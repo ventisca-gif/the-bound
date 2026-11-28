@@ -704,6 +704,8 @@ hookAround('drawFx', (next, f, cx, cy) => {
         ctx.strokeStyle = `rgba(${j === 1 ? '255,207,90' : '255,110,70'},${(1 - kk) * 0.9})`; ctx.lineWidth = 3 - j * 0.6; ctx.beginPath(); ctx.ellipse(x, y, r, r * 0.6, 0, 0, 7); ctx.stroke(); }
       break;
     }
+    // Hooks run oldest first: delegate effects introduced by later form modules.
+    default: ctx.restore(); return next(f,cx,cy);
   }
   ctx.restore();
 });

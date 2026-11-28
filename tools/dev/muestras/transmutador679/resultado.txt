@@ -1,0 +1,1 @@
+PASS: actual touch buttons for all 8 skills and native punches paint visible generated RGBA frames through the complete world render pipeline; no hook/runtime errors

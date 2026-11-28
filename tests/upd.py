@@ -95,6 +95,12 @@ with sync_playwright() as p:
     res['gz_used'] = '/thebound.html.gz' in REQ and '/thebound.html' not in REQ
     shot(pg)
     if fr:
+        # The APK shell and downloaded frame both have a delayed What's New dialog.
+        # Dismiss either via its real close button if it appears during actionability.
+        # This preserves the actual click/save check instead of forcing through an overlay.
+        pg.add_locator_handler(pg.locator('#nwOk'), lambda: pg.locator('#nwOk').click())
+        pg.add_locator_handler(pg.frame_locator('#otaFrame').locator('#nwOk'),
+                               lambda: pg.frame_locator('#otaFrame').locator('#nwOk').click())
         fr.evaluate("closeModal()")
         fr.click('[data-slot]'); pg.wait_for_timeout(1500)
         res['child_gold'] = fr.evaluate('G.P.gold')
