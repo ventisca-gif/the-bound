@@ -471,6 +471,7 @@ function tmAttack(P, i) {
     const r = formId === 'coloso' ? 34 : 29;
     hitArc(P.x, P.y, angle, r, 1.7, damage, formId === 'ascua' ? fire : formId === 'coloso' ? { kb: 22 } : {});
     addFx({ type: 'tmswipe', x: P.x, y: P.y - 9, ang: angle, r: formId === 'coloso' ? 27 : 22, dur: 0.22, flip: (P._tmSw = !P._tmSw), pal: F.swipe });
+    if(formId==='insecto'||formId==='pequena')tmSkillFx678(formId==='insecto'?2:4,P.x+dx*17,P.y+dy*17-9,formId==='insecto'?32:38,angle,0.22);
   });
   sfx(formId === 'ascua' ? 'fire' : 'hit');
 }

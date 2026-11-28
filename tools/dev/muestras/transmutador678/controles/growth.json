@@ -1,0 +1,352 @@
+[
+  {
+    "lv": 1,
+    "form": "ascua",
+    "atk": 48,
+    "def": 13,
+    "hp": 275,
+    "power": 143,
+    "punch": 39,
+    "skill": 72
+  },
+  {
+    "lv": 1,
+    "form": "prisma",
+    "atk": 44,
+    "def": 14,
+    "hp": 303,
+    "power": 139,
+    "punch": 34,
+    "skill": 72
+  },
+  {
+    "lv": 1,
+    "form": "cefiro",
+    "atk": 46,
+    "def": 12,
+    "hp": 275,
+    "power": 138,
+    "punch": 26,
+    "skill": 84
+  },
+  {
+    "lv": 1,
+    "form": "coloso",
+    "atk": 52,
+    "def": 13,
+    "hp": 303,
+    "power": 154,
+    "punch": 59,
+    "skill": 95
+  },
+  {
+    "lv": 1,
+    "form": "insecto",
+    "atk": 46,
+    "def": 12,
+    "hp": 281,
+    "power": 138,
+    "punch": 36,
+    "skill": 76
+  },
+  {
+    "lv": 1,
+    "form": "pequena",
+    "atk": 45,
+    "def": 12,
+    "hp": 281,
+    "power": 136,
+    "punch": 32,
+    "skill": 51
+  },
+  {
+    "lv": 1,
+    "form": "astral",
+    "atk": 48,
+    "def": 14,
+    "hp": 330,
+    "power": 150,
+    "punch": 57,
+    "skill": 83
+  },
+  {
+    "lv": 100,
+    "form": "ascua",
+    "atk": 1277,
+    "def": 293,
+    "hp": 3708,
+    "power": 3364,
+    "punch": 1190,
+    "skill": 2458
+  },
+  {
+    "lv": 100,
+    "form": "prisma",
+    "atk": 1168,
+    "def": 340,
+    "hp": 4125,
+    "power": 3259,
+    "punch": 1056,
+    "skill": 2464
+  },
+  {
+    "lv": 100,
+    "form": "cefiro",
+    "atk": 1221,
+    "def": 277,
+    "hp": 3656,
+    "power": 3223,
+    "punch": 803,
+    "skill": 2855
+  },
+  {
+    "lv": 100,
+    "form": "coloso",
+    "atk": 1403,
+    "def": 301,
+    "hp": 4099,
+    "power": 3667,
+    "punch": 1848,
+    "skill": 3257
+  },
+  {
+    "lv": 100,
+    "form": "insecto",
+    "atk": 1226,
+    "def": 287,
+    "hp": 3781,
+    "power": 3261,
+    "punch": 1106,
+    "skill": 2580
+  },
+  {
+    "lv": 100,
+    "form": "pequena",
+    "atk": 1198,
+    "def": 287,
+    "hp": 3771,
+    "power": 3204,
+    "punch": 993,
+    "skill": 1753
+  },
+  {
+    "lv": 100,
+    "form": "astral",
+    "atk": 1303,
+    "def": 324,
+    "hp": 4491,
+    "power": 3541,
+    "punch": 1791,
+    "skill": 2885
+  },
+  {
+    "lv": 300,
+    "form": "ascua",
+    "atk": 4919,
+    "def": 882,
+    "hp": 13681,
+    "power": 12529,
+    "punch": 5459,
+    "skill": 12846
+  },
+  {
+    "lv": 300,
+    "form": "prisma",
+    "atk": 4393,
+    "def": 1055,
+    "hp": 15554,
+    "power": 11924,
+    "punch": 4733,
+    "skill": 12579
+  },
+  {
+    "lv": 300,
+    "form": "cefiro",
+    "atk": 4638,
+    "def": 824,
+    "hp": 13120,
+    "power": 11824,
+    "punch": 3636,
+    "skill": 14719
+  },
+  {
+    "lv": 300,
+    "form": "coloso",
+    "atk": 5457,
+    "def": 906,
+    "hp": 15274,
+    "power": 13800,
+    "punch": 8567,
+    "skill": 17202
+  },
+  {
+    "lv": 300,
+    "form": "insecto",
+    "atk": 4692,
+    "def": 862,
+    "hp": 13944,
+    "power": 12071,
+    "punch": 5040,
+    "skill": 13394
+  },
+  {
+    "lv": 300,
+    "form": "pequena",
+    "atk": 4552,
+    "def": 862,
+    "hp": 13831,
+    "power": 11780,
+    "punch": 4493,
+    "skill": 9036
+  },
+  {
+    "lv": 300,
+    "form": "astral",
+    "atk": 5041,
+    "def": 997,
+    "hp": 16866,
+    "power": 13264,
+    "punch": 8257,
+    "skill": 15144
+  },
+  {
+    "lv": 500,
+    "form": "ascua",
+    "atk": 10200,
+    "def": 1502,
+    "hp": 27860,
+    "power": 25439,
+    "punch": 13141,
+    "skill": 33597
+  },
+  {
+    "lv": 500,
+    "form": "prisma",
+    "atk": 8907,
+    "def": 1846,
+    "hp": 32317,
+    "power": 23815,
+    "punch": 11139,
+    "skill": 32164
+  },
+  {
+    "lv": 500,
+    "form": "cefiro",
+    "atk": 9492,
+    "def": 1387,
+    "hp": 26004,
+    "power": 23665,
+    "punch": 8638,
+    "skill": 37993
+  },
+  {
+    "lv": 500,
+    "form": "coloso",
+    "atk": 11420,
+    "def": 1542,
+    "hp": 31389,
+    "power": 28292,
+    "punch": 20823,
+    "skill": 45428
+  },
+  {
+    "lv": 500,
+    "form": "insecto",
+    "atk": 9675,
+    "def": 1465,
+    "hp": 28380,
+    "power": 24386,
+    "punch": 12062,
+    "skill": 34829
+  },
+  {
+    "lv": 500,
+    "form": "pequena",
+    "atk": 9322,
+    "def": 1465,
+    "hp": 28009,
+    "power": 23642,
+    "punch": 10680,
+    "skill": 23336
+  },
+  {
+    "lv": 500,
+    "form": "astral",
+    "atk": 10493,
+    "def": 1731,
+    "hp": 34918,
+    "power": 27074,
+    "punch": 19952,
+    "skill": 39760
+  },
+  {
+    "lv": 700,
+    "form": "ascua",
+    "atk": 14809,
+    "def": 2152,
+    "hp": 39890,
+    "power": 36835,
+    "punch": 21832,
+    "skill": 59129
+  },
+  {
+    "lv": 700,
+    "form": "prisma",
+    "atk": 12660,
+    "def": 2713,
+    "hp": 47143,
+    "power": 34104,
+    "punch": 18129,
+    "skill": 55453
+  },
+  {
+    "lv": 700,
+    "form": "cefiro",
+    "atk": 13615,
+    "def": 1965,
+    "hp": 36264,
+    "power": 33804,
+    "punch": 14183,
+    "skill": 66084
+  },
+  {
+    "lv": 700,
+    "form": "coloso",
+    "atk": 16720,
+    "def": 2208,
+    "hp": 45330,
+    "power": 41285,
+    "punch": 34882,
+    "skill": 80616
+  },
+  {
+    "lv": 700,
+    "form": "insecto",
+    "atk": 13973,
+    "def": 2096,
+    "hp": 40616,
+    "power": 35152,
+    "punch": 19937,
+    "skill": 60984
+  },
+  {
+    "lv": 700,
+    "form": "pequena",
+    "atk": 13376,
+    "def": 2096,
+    "hp": 39890,
+    "power": 33885,
+    "punch": 17541,
+    "skill": 40604
+  },
+  {
+    "lv": 700,
+    "form": "astral",
+    "atk": 15287,
+    "def": 2526,
+    "hp": 50770,
+    "power": 39440,
+    "punch": 33259,
+    "skill": 70214
+  }
+]

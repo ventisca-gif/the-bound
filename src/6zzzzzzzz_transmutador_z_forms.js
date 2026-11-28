@@ -6,10 +6,10 @@ Object.assign(TM_FORMS, {
     buff: g => ({ atk: tmLerp(0.04, 0.17, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.02, 0.12, g), spd: tmLerp(0.08, 0.18, g) }),
     punch: 0.85, swipe: ['#52691b', '#b0db47', '#efffc9'],
     techs: [
-      { n: ['Escupitajo verde', 'Green spit'], extraIcon: [0, 1], cd: 3, mp: 0.05, m: 1.8, sim: { k: 'proj', hits: 1 }, run: c => c.extra('spit') },
+      { n: ['Escupitajo verde', 'Green spit'], extraIcon: [0, 2], cd: 3, mp: 0.05, m: 1.8, sim: { k: 'proj', hits: 1 }, run: c => c.extra('spit') },
       { n: ['Resina pegajosa', 'Sticky resin'], extraIcon: [1, 2], cd: 8, mp: 0.08, m: 1.5, sim: { k: 'nova', hits: 1 }, run: c => c.extra('resin') },
-      { n: ['Ráfaga de alas', 'Wing gust'], extraIcon: [1, 1], cd: 7, mp: 0.08, m: 0.65, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('gust') },
-      { n: ['Vuelo rasante', 'Low flight'], extraIcon: [0, 0], cd: 18, mp: 0.12, m: 0, sim: { k: 'buff', aspdP: 18, dur: 6 }, run: c => c.extra('flight') }
+      { n: ['Ráfaga de alas', 'Wing gust'], extraIcon: [2, 2], cd: 7, mp: 0.08, m: 0.65, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('gust') },
+      { n: ['Vuelo rasante', 'Low flight'], extraIcon: [3, 2], cd: 18, mp: 0.12, m: 0, sim: { k: 'buff', aspdP: 18, dur: 6 }, run: c => c.extra('flight') }
     ]
   },
   pequena: {
@@ -18,10 +18,10 @@ Object.assign(TM_FORMS, {
     buff: g => ({ atk: tmLerp(0.02, 0.12, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.02, 0.10, g), spd: tmLerp(0.10, 0.22, g), aspd: tmLerp(0.10, 0.22, g), crit: tmLerp(2, 6, g) }),
     punch: 0.78, swipe: ['#42595e', '#8dc7cb', '#ffffff'],
     techs: [
-      { n: ['Doble puño', 'Double punch'], extraIcon: [3, 1], cd: 4, mp: 0.05, m: 1.25, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('double') },
-      { n: ['Pulso eléctrico', 'Electric pulse'], extraIcon: [2, 2], cd: 8, mp: 0.09, m: 1.9, sim: { k: 'nova', hits: 1 }, run: c => c.extra('pulse') },
-      { n: ['Paso evasivo', 'Evasive step'], extraIcon: [3, 3], cd: 10, mp: 0.08, m: 1.5, sim: { k: 'dash', hits: 1 }, run: c => c.extra('evade') },
-      { n: ['Enfoque táctico', 'Tactical focus'], extraIcon: [2, 0], cd: 18, mp: 0.12, m: 0, sim: { k: 'buff', shield: 12, crit: 10, defP: 15, dur: 6 }, run: c => c.extra('focus') }
+      { n: ['Doble puño', 'Double punch'], extraIcon: [4, 2], cd: 4, mp: 0.05, m: 1.25, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('double') },
+      { n: ['Pulso eléctrico', 'Electric pulse'], extraIcon: [5, 2], cd: 8, mp: 0.09, m: 1.9, sim: { k: 'nova', hits: 1 }, run: c => c.extra('pulse') },
+      { n: ['Paso evasivo', 'Evasive step'], extraIcon: [6, 2], cd: 10, mp: 0.08, m: 1.5, sim: { k: 'dash', hits: 1 }, run: c => c.extra('evade') },
+      { n: ['Enfoque táctico', 'Tactical focus'], extraIcon: [7, 2], cd: 18, mp: 0.12, m: 0, sim: { k: 'buff', shield: 12, crit: 10, defP: 15, dur: 6 }, run: c => c.extra('focus') }
     ]
   }
 });
@@ -79,33 +79,34 @@ hookAfter('updatePlayer', () => {
   // Native idle has a single frame: wingbeats use walk frames while hovering, without changing position.
   if (flying && !P.busy && !P.dead && !P.job && !P.fishing && P.anim === 'idle') { P.anim = 'walk'; P.loopAnim = true; P.af = Math.floor(G.t * 12) % ANIMS.walk[1]; }
 });
-function tmExtraFx(row, x, y, size, ang = 0, dur = 0.45) { addFx({ type: 'tmextra', row, x, y, size, ang, dur }); }
+function tmExtraFx(row, x, y, size, ang = 0, dur = 0.45) { tmSkillFx678([0,1,5,4][row],x,y,size,ang,dur); }
 function tmExtraAttack(c, name) {
   const { P, dx, dy, angle, damage, later, ex, ey, grow } = c;
+  if(name==='spit')tmSkillFx678(0,P.x+dx*12,P.y+dy*12-(tmFlying(P)?24:18),24,angle,0.18);
   if (name === 'spit') later(0.08, () => spawnProj('p', P.x + dx * 9, P.y + dy * 9, angle,
     { z: tmFlying(P) ? 24 : 18, spd: 230, dmg: damage, art: 'tmspit', poison: 4, life: 0.85, ex: 16 }));
   if (name === 'resin') later(0.12, () => { hitCircle(ex,ey,32*grow,damage,{ root: 2, slow: 3 }); tmExtraFx(1,ex,ey-6,70*grow); });
   if (name === 'gust') for (let j=0;j<3;j++) later(0.08+j*0.12, () => {
     hitArc(P.x,P.y,angle,48*grow,1.8,damage,{ kb: 45, slow: 1 });
-    addFx({ type: 'tmwind', x: P.x+dx*20,y: P.y+dy*20,r: 30*grow,dur: 0.4 });
+    tmSkillFx678(2,P.x+dx*27,P.y+dy*27-12,70*grow,angle,0.36);
   });
-  if (name === 'flight') { addBuff(P,'tm_insecto_flight',{ spdP: 30, aspdP: 18 },6); refreshLook(); }
+  if (name === 'flight') { tmSkillFx678(3,P.x,P.y-18,74,0,6,{follow:P,form:'insecto',buff:'tm_insecto_flight',oy:-18,loop:true}); addBuff(P,'tm_insecto_flight',{ spdP: 30, aspdP: 18 },6); refreshLook(); }
   if (name === 'double') for (let j=0;j<2;j++) later(0.08+j*0.16, () => {
     setAnim(P,'atk'); hitArc(P.x,P.y,angle,31,1.7,damage,j ? { kb: 20 } : {});
     const side = j ? 3 : -3;
-    tmExtraFx(3,P.x+dx*16-dy*side,P.y+dy*16+dx*side-8,28,angle,0.22);
+    tmExtraFx(3,P.x+dx*20-dy*side,P.y+dy*20+dx*side-8,48,angle,0.24);
   });
-  if (name === 'pulse') later(0.14, () => { hitCircle(P.x,P.y,42*grow,damage,{ stun: 0.7 }); tmExtraFx(2,P.x,P.y-7,90*grow); });
+  if (name === 'pulse') later(0.14, () => { hitCircle(P.x,P.y,42*grow,damage,{ stun: 0.7 }); tmExtraFx(2,P.x,P.y-3,84*grow); });
   if (name === 'evade') {
     const x0=P.x,y0=P.y;
     // Native collision on every step, like Céfiro; cannot clip through walls or enter locked terrain.
     for (let j=1;j<=8;j++) later(j*0.02, () => moveEnt(G.map,P,dx*8,dy*8));
     later(0.18, () => { hitArc(P.x,P.y,angle,30,1.6,damage,{}); tmExtraFx(3,P.x+dx*15,P.y+dy*15-7,30,angle); });
     addBuff(P,'tm_pequena_evade',{ dodge: 15 },2);
-    addFx({ type: 'tmdash',x:x0,y:y0-8,x2:x0+dx*50,y2:y0+dy*50-8,dur:0.3 });
+    tmSkillFx678(6,x0+dx*22,y0+dy*22-8,84,angle,0.32);
   }
   if (name === 'focus') { P.shield = Math.max(P.shield || 0, P.S.maxhp*0.12); P.shieldT=6;
-    addBuff(P,'tm_pequena_focus',{ crit:10,defP:15 },6); tmExtraFx(2,P.x,P.y-10,55,0,0.6); }
+    addBuff(P,'tm_pequena_focus',{ crit:10,defP:15 },6); tmSkillFx678(7,P.x,P.y-10,54,0,6,{follow:P,form:'pequena',buff:'tm_pequena_focus',oy:-10,loop:true}); }
 }
 hookAround('drawProj', (next,e,cx,cy) => {
   if (e.art !== 'tmspit') return next(e,cx,cy);
@@ -122,16 +123,9 @@ hookAround('drawFx', (next,f,cx,cy) => {
   ctx.save();ctx.translate(f.x-cx,f.y-cy);ctx.rotate(f.ang||0);ctx.imageSmoothingEnabled=true;
   ctx.globalAlpha=Math.min(1,(1-k)*3);ctx.drawImage(TM_EXTRA_SHEET,...src,-w/2,-h/2,w,h);ctx.restore();
 });
-const TM_EXTRA_ICON_CACHE = new Map();
-function tmExtraIcon(row,col) {
-  const key=row+':'+col;
-  if (TM_EXTRA_ICON_CACHE.has(key)) return TM_EXTRA_ICON_CACHE.get(key);
-  const canvas=mkCanvas(40,40),c=canvas.getContext('2d'),src=TM_EXTRA_FRAMES.vfx[row][col],s=36/Math.max(src[2],src[3]);
-  c.drawImage(TM_EXTRA_SHEET,...src,(40-src[2]*s)/2,(40-src[3]*s)/2,src[2]*s,src[3]*s);
-  const url=canvas.toDataURL();TM_EXTRA_ICON_CACHE.set(key,url);return url;
-}
+function tmExtraIcon(row,col) { return tmVfxIcon678(row,col); }
 hookAfter('updateHUD', () => {
-  if (!TM_EXTRA_SHEET.naturalWidth || !tmActive(G.P) || !TM_EXTRA_FRAMES[tmFormId(G.P)]) return;
+  if (!TM_VFX678_SHEET.naturalWidth || !tmActive(G.P) || !TM_EXTRA_FRAMES[tmFormId(G.P)]) return;
   const P=G.P;
   TM_FORMS[tmFormId(P)].techs.forEach((t,i) => {
     const b=document.querySelector('#tmControls [data-tmt="'+i+'"]');
