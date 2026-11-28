@@ -1,23 +1,25 @@
 {
- "build": 298,
- "ver": "6.76",
+ "build": 299,
+ "ver": "6.77",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 38464533,
- "sha256": "f5c8645b5766eb48f7a1d274508a626d7013298a71afc788501b4087befd4c14",
+ "size": 42129060,
+ "sha256": "034438828041d24dd04b041de7fae867da1a1062857466151210917d88cf6216",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 23677838,
- "gzSha256": "19bca2bdd493f161318f4fe3844567fa97a5a7b9082261b670dac441219cbbde",
+ "gzSize": 26448512,
+ "gzSha256": "914e796847da1e58ad13fba9cc026adf42d108bb69560be0bccc68ce6a6df54b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Gear 4 conserva las proporciones de la cabeza y añade ojeras negras de frente y de perfil.",
-   "Nuevas estelas y destellos en las demostraciones, con una lámina pixel art de las cuatro técnicas."
+   "Transmutador: Insecto y Forma pequeña en el Brazalete de núcleos, con cuatro direcciones y sprites HD sin fondo.",
+   "Insecto: escupitajo verde, resina pegajosa, ráfaga de alas y vuelo rasante. Forma pequeña: doble puño, pulso eléctrico, paso evasivo y enfoque táctico.",
+   "Ambas formas escalan con nivel, estadísticas y equipo; conservan joystick, ataque sin espada y guardado. Equilibrio PvP revisado."
   ],
   "en": [
-   "Gear 4 preserves native head proportions and adds dark eye markings to front and side views.",
-   "New trails and flashes in the visual demos, plus a pixel-art storyboard of the four techniques."
+   "Transmutador: Insect and Small form in the Core Bracelet, with four directions and transparent HD sprites.",
+   "Insect: green spit, sticky resin, wing gust and low flight. Small form: double punch, electric pulse, evasive step and tactical focus.",
+   "Both forms scale with level, stats and equipment, retaining native joystick, unarmed attacks and saves. PvP balance reviewed."
   ]
  }
 }
