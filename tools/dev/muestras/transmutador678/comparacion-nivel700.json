@@ -1,0 +1,161 @@
+[
+  {
+    "atk": 30123,
+    "def": 10755,
+    "hp": 76082,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 183707.32403623025,
+    "heal": 152.16400000000002,
+    "shield": 0,
+    "manaF": 0.6582993892558893,
+    "basicShare": 0.6084089285694483,
+    "det": [
+      "tm_ascua_0:133k/2.5s",
+      "tm_ascua_1:58k/6s",
+      "tm_ascua_2:190k/8s",
+      "tm_ascua_3:222k/13s",
+      "tm_ascua_4:109k/20s"
+    ],
+    "form": "ascua",
+    "score": 234324818460.03775,
+    "name": "Ascua",
+    "punch": 43664,
+    "power": 83987
+  },
+  {
+    "atk": 25751,
+    "def": 16239,
+    "hp": 91590,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 146718.3961187052,
+    "heal": 183.18,
+    "shield": 1265.400795383347,
+    "manaF": 0.8791953833470734,
+    "basicShare": 0.6357323751342968,
+    "det": [
+      "tm_prisma_0:124k/3s",
+      "tm_prisma_1:59k/14s",
+      "tm_prisma_2:62k/8s",
+      "tm_prisma_3:117k/16s"
+    ],
+    "form": "prisma",
+    "score": 360528038091.17694,
+    "name": "Prisma",
+    "punch": 36155,
+    "power": 82245
+  },
+  {
+    "atk": 27694,
+    "def": 9630,
+    "hp": 68812,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 178353.14697137376,
+    "heal": 137.624,
+    "shield": 0,
+    "manaF": 0.9794556865146181,
+    "basicShare": 0.6272900446373922,
+    "det": [
+      "tm_cefiro_0:142k/4s",
+      "tm_cefiro_1:143k/7s",
+      "tm_cefiro_2:107k/9s"
+    ],
+    "form": "cefiro",
+    "score": 185533576056.92432,
+    "name": "Céfiro",
+    "punch": 28324,
+    "power": 76714
+  },
+  {
+    "atk": 34010,
+    "def": 11273,
+    "hp": 86743,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 278132.5944599682,
+    "heal": 173.486,
+    "shield": 0,
+    "manaF": 0.992428810720268,
+    "basicShare": 0.6329543833546352,
+    "det": [
+      "tm_coloso_0:211k/5s",
+      "tm_coloso_1:190k/7s",
+      "tm_coloso_2:282k/10s",
+      "tm_coloso_3:94k/18s"
+    ],
+    "form": "coloso",
+    "score": 422784478442.2228,
+    "name": "Coloso",
+    "punch": 69894,
+    "power": 93604
+  },
+  {
+    "atk": 31095,
+    "def": 13006,
+    "hp": 97404,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 217192.2463427828,
+    "heal": 194.808,
+    "shield": 0,
+    "manaF": 1,
+    "basicShare": 0.673214052549632,
+    "det": [
+      "tm_astral_0:158k/6s",
+      "tm_astral_1:188k/8s",
+      "tm_astral_2:88k/12s",
+      "tm_astral_3:247k/18s"
+    ],
+    "form": "astral",
+    "score": 424427277479.8701,
+    "name": "Titán Astral",
+    "punch": 66551,
+    "power": 91439
+  },
+  {
+    "atk": 28423,
+    "def": 10495,
+    "hp": 77438,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 173452.87700154277,
+    "heal": 154.876,
+    "shield": 0,
+    "manaF": 0.8885348885648824,
+    "basicShare": 0.611130486199241,
+    "det": [
+      "tm_insecto_0:137k/3s",
+      "tm_insecto_1:121k/8s",
+      "tm_insecto_2:105k/7s"
+    ],
+    "form": "insecto",
+    "score": 220072879753.7415,
+    "name": "Insecto",
+    "punch": 39835,
+    "power": 80332
+  },
+  {
+    "atk": 27208,
+    "def": 10857,
+    "hp": 75790,
+    "crit": 65,
+    "dodge": 0,
+    "dps": 164667.48333272504,
+    "heal": 151.58,
+    "shield": 505.2666666666666,
+    "manaF": 1,
+    "basicShare": 0.6748955817818449,
+    "det": [
+      "tm_pequena_0:98k/4s",
+      "tm_pequena_1:149k/8s",
+      "tm_pequena_2:105k/10s"
+    ],
+    "form": "pequena",
+    "score": 219441086130.10138,
+    "name": "Forma pequeña",
+    "punch": 35019,
+    "power": 77505
+  }
+]

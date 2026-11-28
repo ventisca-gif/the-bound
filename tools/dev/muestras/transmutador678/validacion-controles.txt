@@ -1,0 +1,1 @@
+PASS: touch joystick in four directions, native basic attack, 8 skill controls, flight/revert, HD atlas, saved choice and monotonic damage growth; no runtime/hook errors

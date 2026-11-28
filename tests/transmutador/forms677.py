@@ -67,7 +67,7 @@ with sync_playwright() as p:
         }""",[form,slot])
         page.wait_for_function('testMob.hp < testMob.maxhp')
         if status:
-            assert page.evaluate('(key)=>testMob[key]>0',status),(form,slot,status)
+            page.wait_for_function('(key)=>testMob.hp < testMob.maxhp && testMob[key]>0',arg=status)
     page.evaluate("G.P.busy=0;tmToggle(G.P,'insecto');G.P.cds={};G.P.mp=G.P.S.maxmp;tmAttack(G.P,0);tmToggle(G.P)")
     page.wait_for_timeout(180)
     assert page.evaluate("!G.ents.some(e=>e.type==='proj' && e.art==='tmspit' && !e.remove)")
