@@ -11,6 +11,6 @@ Pruebas aprobadas en esta continuación:
 - Paquete update/: tamaños, SHA-256 y descompresión gzip verificados.
 - tools/dev/pvp.py: Transmutador 0.998745; todas las clases entre 0.99 y 1.01.
 
-La prueba completa del actualizador tests/upd.py pasó al repetirla: descarga gzip, reinicio, conservación de oro/partida, rechazo por SHA-256 incorrecto, aviso de APK mínimo, rollback por arranque fallido y por timeout, y fallback de gzip dañado a HTML. errs: []. Resultado completo en updater-result.txt. Regresión general e interacciones de mapas pendientes de resultado final.
+La prueba completa del actualizador tests/upd.py pasó al repetirla: descarga gzip, reinicio, conservación de oro/partida, rechazo por SHA-256 incorrecto, aviso de APK mínimo, rollback por arranque fallido y por timeout, y fallback de gzip dañado a HTML. errs: []. Resultado completo en updater-result.txt. Regresión general terminada: sin PAGEERROR ni envolturas nuevas, ajuste estricto sin avisos y sin premios duplicados. La prueba de todos los NPCs informa dos definiciones antiguas sin lines (glp_broker/glp_warden), que ya estaban en 6.76 y no son cambios de esta versión. Interacciones de todos los mapas: RESULTS vacío, cero fallos.
 
-Publicación pendiente: git push no dispone de credenciales y el navegador muestra GitHub sin sesión iniciada. No se solicitó autorización al conector, por petición del usuario. El código y los archivos update/ están preparados; no están publicados en main.
+Publicación mediante la conexión autorizada de GitHub: PR #293. El servidor compila, comprueba formas/combate/PvP, partidas y capas, y valida la actualización y su recuperación antes de generar update/.
