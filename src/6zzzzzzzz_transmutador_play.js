@@ -349,6 +349,10 @@ function tmBuildPoseAtlas(form) {
 }
 function tmAtlas(P = G.P) {
   const form = tmFormId(P);
+  if (typeof tmExtraAtlas === 'function' && TM_EXTRA_FRAMES[form]) {
+    const atlas = tmExtraAtlas(P);
+    return atlas || getAtlas('tm:extra:loading', () => buildHeroAtlas(tmLook(P, 'ascua')));
+  }
   // Forms without a pose sheet (Titán Astral) are drawn with the engine on the player's body.
   if (TM_POSE_SHEET.naturalWidth && TM_POSE_FRAMES[form]) return getAtlas('tm:poses:' + form, () => tmBuildPoseAtlas(form));
   const app = normApp(P.app), stage = tmStage(P);
@@ -410,6 +414,7 @@ function tmAttack(P, i) {
   const blast = (x, y, r, src, col) => { hitCircle(x, y, r, damage, src); addFx({ type: 'tmblast', x, y, r, dur: 0.45, light: r * 2, pal: col }); };
   const fire = { fire: 1, burn: 1 }, ST = ['#3a8aff', '#ffe14a', '#ffffff'], CO = ['#8a1a10', '#ffcf5a', '#ffffff'];
   const c = {
+    extra: name => tmExtraAttack({ P, dx, dy, angle, damage, later, ex, ey, grow }, name),
     // Ascua
     ascuaComet: () => later(0.08, () => spawnProj('p', P.x + dx * 6, P.y - 6, angle, { ...fire, spd: 230, dmg: damage, art: 'tmfire', tmS: 1 + stage * 0.15, ex: Math.round(19 * grow), life: 0.8, glow: 18, glowC: 'rgb(255,140,40)' })),
     ascuaFan: () => { const offs = stage >= 2 ? [-0.42, -0.21, 0, 0.21, 0.42] : [-0.31, 0, 0.31]; addFx({ type: 'tmcone', x: P.x, y: P.y - 8, ang: angle, r: 46 * grow, dur: 0.3 });
@@ -757,7 +762,8 @@ function tmBuildTechs(controls, form) {
     const button = document.createElement('button');
     button.className = 'chip'; button.dataset.tmt = i;
     const name = L2(t.n[0], t.n[1]); button.setAttribute('aria-label', name); button.title = name;
-    if (t.img !== undefined && typeof TM_ICONS !== 'undefined') { const icon = new Image(30, 30); icon.src = TM_ICONS[t.img]; icon.alt = ''; icon.style.cssText = 'vertical-align:middle;image-rendering:pixelated'; button.append(icon); }
+    if (t.extraIcon) { const icon = new Image(30, 30); icon.alt = ''; icon.style.verticalAlign = 'middle'; if (TM_EXTRA_SHEET.naturalWidth) icon.src = tmExtraIcon(...t.extraIcon); button.append(icon); }
+    else if (t.img !== undefined && typeof TM_ICONS !== 'undefined') { const icon = new Image(30, 30); icon.src = TM_ICONS[t.img]; icon.alt = ''; icon.style.cssText = 'vertical-align:middle;image-rendering:pixelated'; button.append(icon); }
     else { const s = document.createElement('b'); s.textContent = t.icon; s.style.cssText = 'font-size:22px;line-height:30px;display:inline-block;width:30px;text-align:center;vertical-align:middle'; button.append(s); }
     button.append(document.createElement('span'));
     tmBtnAct(button, () => { if (tmActive(G.P)) tmAttack(G.P, i); });

@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.76', GAME_BUILD = 298;
+const GAME_VER = '6.77', GAME_BUILD = 299;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.77", "b": 299, "d": "2026-11-28", "es": ["Transmutador: Insecto y Forma pequeña en el Brazalete de núcleos, con cuatro direcciones y sprites HD sin fondo.", "Insecto: escupitajo verde, resina pegajosa, ráfaga de alas y vuelo rasante. Forma pequeña: doble puño, pulso eléctrico, paso evasivo y enfoque táctico.", "Ambas formas escalan con nivel, estadísticas y equipo; conservan joystick, ataque sin espada y guardado. Equilibrio PvP revisado."], "en": ["Transmutador: Insect and Small form in the Core Bracelet, with four directions and transparent HD sprites.", "Insect: green spit, sticky resin, wing gust and low flight. Small form: double punch, electric pulse, evasive step and tactical focus.", "Both forms scale with level, stats and equipment, retaining native joystick, unarmed attacks and saves. PvP balance reviewed."]},
 {"v": "6.76", "b": 298, "d": "2026-11-28", "es": ["Gear 4 conserva las proporciones de la cabeza y añade ojeras negras de frente y de perfil.", "Nuevas estelas y destellos en las demostraciones, con una lámina pixel art de las cuatro técnicas."], "en": ["Gear 4 preserves native head proportions and adds dark eye markings to front and side views.", "New trails and flashes in the visual demos, plus a pixel-art storyboard of the four techniques."]},
 {"v": "6.75", "b": 297, "d": "2026-11-28", "es": ["Gear 3 y Gear 4 en Transformaciones como adelantos bloqueados de la fruta Goma Goma.", "Gear 4: hombros unidos al torso de perfil y demostraciones visuales de sus cuatro técnicas."], "en": ["Locked Gear 3 and Gear 4 previews in Transformations for the Rubber Fruit.", "Gear 4: fixed shoulder alignment in side views and added visual demos for all four techniques."]},
 {
