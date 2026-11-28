@@ -109,7 +109,8 @@ function tmExtraAttack(c, name) {
     addBuff(P,'tm_pequena_focus',{ crit:10,defP:15 },6); tmSkillFx678(7,P.x,P.y-10,54,0,6,{follow:P,form:'pequena',buff:'tm_pequena_focus',oy:-10,loop:true}); }
 }
 hookAround('drawProj', (next,e,cx,cy) => {
-  if (e.art !== 'tmspit') return next(e,cx,cy);
+  // Use the new projectile painter when its atlas is ready; retain the old loading fallback.
+  if (e.art !== 'tmspit' || TM_VFX678_SHEET.naturalWidth) return next(e,cx,cy);
   if (!TM_EXTRA_SHEET.naturalWidth) return next(e,cx,cy);
   const src=TM_EXTRA_FRAMES.vfx[0][Math.floor(e.t*12)%2];
   ctx.save(); ctx.translate(e.x-cx,e.y-cy-e.z); ctx.rotate(e.ang); ctx.imageSmoothingEnabled=true;
