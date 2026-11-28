@@ -1,25 +1,25 @@
 {
- "build": 299,
- "ver": "6.77",
+ "build": 300,
+ "ver": "6.78",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 42129060,
- "sha256": "034438828041d24dd04b041de7fae867da1a1062857466151210917d88cf6216",
+ "size": 43607851,
+ "sha256": "eff48eb0e2799db923a39e8e8a815689f7b26dbe3d800699a3277c3977ab3464",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 26448512,
- "gzSha256": "914e796847da1e58ad13fba9cc026adf42d108bb69560be0bccc68ce6a6df54b",
+ "gzSize": 27566952,
+ "gzSha256": "54f0364f5e9620640db83f969380f640755c0e479dfdf406ee9158baccd3e163",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Transmutador: Insecto y Forma pequeña en el Brazalete de núcleos, con cuatro direcciones y sprites HD sin fondo.",
-   "Insecto: escupitajo verde, resina pegajosa, ráfaga de alas y vuelo rasante. Forma pequeña: doble puño, pulso eléctrico, paso evasivo y enfoque táctico.",
-   "Ambas formas escalan con nivel, estadísticas y equipo; conservan joystick, ataque sin espada y guardado. Equilibrio PvP revisado."
+   "Insecto y Forma pequeña: ocho animaciones HD nuevas para ácido, resina, alas, vuelo, doble puño, pulso, evasión y escudo táctico.",
+   "Efectos orientados con cada ataque, puñetazos básicos con impacto e iconos que coinciden con las técnicas. Las auras se limpian al volver a humano.",
+   "Mejora visual: conserva daño, estadísticas, controles y partidas de la 6.77."
   ],
   "en": [
-   "Transmutador: Insect and Small form in the Core Bracelet, with four directions and transparent HD sprites.",
-   "Insect: green spit, sticky resin, wing gust and low flight. Small form: double punch, electric pulse, evasive step and tactical focus.",
-   "Both forms scale with level, stats and equipment, retaining native joystick, unarmed attacks and saves. PvP balance reviewed."
+   "Insect and Small form: eight new HD animations for acid, resin, wings, flight, double punch, pulse, evasion and tactical shield.",
+   "Direction-aware attack effects, basic punch impacts and matching skill icons. Auras clear when reverting to human.",
+   "Visual improvement: preserves 6.77 damage, statistics, controls and saves."
   ]
  }
 }
