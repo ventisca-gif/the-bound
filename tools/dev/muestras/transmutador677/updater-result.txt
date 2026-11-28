@@ -1,0 +1,63 @@
+shot out677/updater-retry_0.png
+shot out677/updater-retry_1.png
+shot out677/updater-retry_2.png
+shot out677/updater-retry_3.png
+shot out677/updater-retry_4.png
+shot out677/updater-retry_5.png
+{
+ "apk_build": 299,
+ "opts_has_upd": true,
+ "modal_after_check": true,
+ "title_msg": "¡Nueva versión 9.300 disponible! Toca para actualizar.",
+ "frame": true,
+ "child_build": 300,
+ "child_ota": 300,
+ "child_footer": "TEST 9.300 | v6.77 · Transmutador: Insecto y Forma pequeña",
+ "child_news_open": true,
+ "meta": {
+  "b": 300,
+  "v": "9.300",
+  "fails": 0,
+  "bad": 0
+ },
+ "gz_used": true,
+ "child_gold": 4321,
+ "back_opens_menu": true,
+ "child_opts_ver": "Versión 9.300 · descargada (APK 299)",
+ "relaunch_build": 300,
+ "relaunch_msg": "Tienes la última versión (9.300).",
+ "bad_sha_msg": "La descarga llegó dañada. Inténtalo otra vez.",
+ "bad_sha_still": 300,
+ "needs_apk": true,
+ "fails_meta": {
+  "b": 301,
+  "v": "9.301",
+  "fails": 2,
+  "bad": 301
+ },
+ "rollback_frame": false,
+ "rollback_build": 299,
+ "rollback_meta": {
+  "b": 301,
+  "v": "9.301",
+  "fails": 2,
+  "bad": 301
+ },
+ "rollback_slot": 2,
+ "timeout_frame": false,
+ "timeout_title": true,
+ "timeout_meta": {
+  "b": 302,
+  "v": "9.302",
+  "fails": 0,
+  "bad": 302
+ },
+ "gz_fallback": true,
+ "gz_fallback_meta": {
+  "b": 303,
+  "v": "9.303",
+  "fails": 1,
+  "bad": 302
+ },
+ "errs": []
+}

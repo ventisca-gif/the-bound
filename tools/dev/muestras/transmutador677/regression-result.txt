@@ -1,0 +1,142 @@
+== smoke
+JS> {"jobs": 68, "eq": ["weapon", "head", "body", "legs", "feet", "acc", "neck"], "items": 2264, "recipes": 791, "mobs": 269, "bosses": 123, "skills": 205, "cos": 503, "plots": 14, "mounds": 102}
+JS> []
+JS> ["acc:rey_cangrejo", "acc:ajolote_ancestral", "acc:salamandra_madre", "acc:leviatan", "acc:coloso_ruinas", "acc:faraon", "acc:gusano_roca", "acc:devorador_carmesi", "acc:eco_nihil", "acc:rey_grifo_aurion", "acc:tifon", "acc:seraviel", "acc:telar_viviente", "acc:nihil", "acc:reina_arpia", "acc:co
+JS> {"bad": [], "q": 239, "npcs": 2225, "bosses": "volcanus,gruk,vael,morgana,ent,reyslime,golemhielo,kragg,colmillo,renegado,sahrak,yarak,coloso,eclipsor,ignaroth,desatado,tj_reina,tj_nudo,tj_rueca,tj_hilandera"}
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+== flow
+JS> {"slots": ["s1", "s3", "s5", "s6"], "mob": "hongo", "lv": 8}
+JS> {"hp": 494, "max": 494, "kills": 2}
+JS> true
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+== guide
+JS> "Despertar\nLa Anciana Mira te pidi\u00f3 demostrar que puedes defenderte. Derrota slimes al sur de la aldea.\nRecibes ahora:  Hacha de Cobre Ca\u00f1a de Cobre Pico de Cobre\n120 XP\n 40\n Poci\u00f3n de Vida Peque\u00f1a \u00d73"
+JS> ["pocion1", "b_1", "hacha1", "cana1", "pico1"]
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== skills2
+JS> "g13:spin:ok g14:slash:ok g15:buff:ok g16:shield:ok g17:leap:ok g18:slam:ok m13:meteor:ok m14:rain:ok m15:field:ok m16:nova:ok m17:vortex:ok m18:proj:ok a13:proj:ok a14:mark:ok a15:rain:ok a16:nova:ok a17:proj:ok a18:buff:ok a13:proj:ok a14:mark:ok a15:rain:ok a16:nova:ok a17:proj:ok a18:buff:ok
+JS> []
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== skills3
+JS> "g19:skyfall:ok m19:beams:ok a19:rain:ok s19:flurry:ok d1:proj:ok d2:proj:ok d4:nova:ok d5:heal:ok d6:buff:ok d8:heal:ok d9:dash:ok d11:buff:ok d12:buff:ok d13:rain:ok d14:field:ok d15:shield:ok d16:buff:ok d17:proj:ok d18:nova:ok d19:concert:ok ev_b1:heal:ok ev_b2:nova:ok i1:summon:ok i4:sumbuf
+JS> []
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== jobs2
+JS> [125, 162, "a00"]
+JS> "{\"a00\":{\"c\":\"trigo\",\"t\":1795904080593}}"
+JS> {"inv": "pocion1:4 b_1:1 trigo:4", "agr": {"lv": 3, "xp": 67}, "farm": "{\"a00\":{\"c\":\"trigo\",\"t\":1795904082279},\"a02\":{\"c\":\"trigo\",\"t\":1795904082280}}"}
+JS> [106, 134, 1, ["hacha1", "cana1", "pico1"]]
+JS> {"inv": "pocion1:4 b_1:1 trigo:4", "exc": {"lv": 1, "xp": 0}, "hidden": null}
+JS> {"w": "{\"id\":\"w_guerrero_1\",\"up\":2}", "gold": 4628, "atk": 47}
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+== romance
+JS> [102, 153]
+JS> {"partner": "greta", "rel": {"t": 1000, "a": 1000, "ch": 1795904103552, "ck": 1795904106699}}
+JS> [110, 163]
+JS> []
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+== boss3
+JS> [96, 171]
+JS> {"st": "fight", "hp": 12641, "max": 12641}
+JS> {"st": "fight", "hp": 11725}
+JS> {"st": "fight", "hp": 11725, "d": 113}
+JS> {"st": null, "hp": null, "max": null, "d": null}
+JS> 11725
+JS> {"st": "idle", "hp": 11725, "max": 12641}
+JS> {"dead": false, "t": 19.18239999999985, "resp": null, "ent": true, "px": 109, "py": 171, "paused": false, "map": "world"}
+== family
+JS> true
+JS> {"kids": 1}
+JS> [2, true]
+JS> ["orco"]
+JS> {"kid": [["world", -95, 9, "atk"]], "kills": {}}
+JS> []
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+== world2
+JS> {"ev": ["asalto:albor:6"], "mobs": 6, "safe": false}
+JS> {"ev": [], "towns": "{\"albor\":{\"happy\":62}}"}
+JS> {"towns": "{\"albor\":{\"ruled\":\"bandidos\",\"since\":61}}", "regime": 6, "mul": 1.6402265906799585}
+JS> {"towns": "{}", "ev": ["festival:albor"], "mul": 0.8201132953399792}
+JS> []
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+== slots
+JS> {"name": "Segunda", "slot": 1}
+JS> {"name": "Primero", "slot": 0}
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== portrait
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== apk
+JS> {"rtc": true, "online": true, "back": "function"}
+JS> {"panel": true}
+JS> {"panel": false}
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+== perf
+JS> {"chunks": 3, "chunkAvg": "8.30", "chunkMax": "10.2", "uAvg": "1.98", "rAvg": "2.09", "rMax": "104.4", "frames": 334, "ents": 309, "objsDrawn": 228}
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: WebSocket connection to 'wss://ns.photonengine.io:19093/684c5254-9cf5-496e-bb22-d0d370a0822d?libversion=4.3.2.0' failed: Error in connection establishment: net::ERR_EMPTY_RESPONSE
+error: Client: NameServer: PhotonPeer[_onError] - Connection error: Event
+error: Client: Error: 3001 NameServer peer error
+error: Client: Error: 3004 NameServer peer timeout
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+error: Failed to load resource: net::ERR_EMPTY_RESPONSE
+== fit
+Revisión de ajuste: 2043 prendas, 1329900 dibujos.
+Avisos solo en estructuras nuevas: 0 en 0 prendas.
+Avisos que también tiene la estructura clásica (diseño de la prenda): 0 en 0 prendas.
+== capas
+Más envueltas: drawEnt 69, killMob 64, placeDiveSpots 54, interactTarget 49, calcStats 47, doInteract 46, genFurn2 36, socialRecv 34, drawHero 33, npcAtlas 31, socialPresence 31, hitMob 29
+Ganchos (una sola capa por función): accBarHTML 1, accWire 1, appEditorHTML 2, archiTick 1, banner 2, basicAttack 5, bindAppEditor 2, bldDrawFloors 1, bodyTorsoShape 1, bossKilled 4, bossMove 1, buggyGloveBasic 1, calcStats 3, canEquip 1, canOffer 1, captureSoul 1, cleanGear 1, cmSync 1, collectLights 1, completeQuest 1, coupleDance 1, crewDuelEnd 1, crewPoster 1, crewTechniqueAttack 1, cursedOffer 1, dailyCheck 1, darkness 1, dawnAssets 1, dawnMerrySprite 1, dawnSpawnPeople 1, devourerStomp 1, dfCast 1, dfEat 1, dfTabHow 1, dfTrySpawn 1, doInteract 1, downUI 1, drawBubble 1, drawEnt 14, drawFx 3, drawHero 11, drawOverhead 1, drawProj 2, drawWeapon 1, duelStart 1, equipFromInv 2, exitInterior 1, explode 2, extraPresence 2, extraRecv 2, famTree 1, famTreeHTML 1, farmAction 2, finishChunk 1, fitCheck 1, fitHeadLayer 1, floatText 2, gainJobXp 2, gainXp 1, gearTiers 3, gearVis 1, genFurn2 1, genIcon 1, giveItem 4, giveUpDown 1, guiaJobs 1, hbGather 1, hbPageHTML 1, hbRender 1, hdEnsure 1, hdOrn 2, heroKey 1, heroLook 7, heroPose 2, hitMob 7, hlAdd 1, huntUpdate 1, hurtPlayer 6, initPlayerRuntime 1, interactTarget 8, itemSources 4, kidDie 2, killMob 19, lkGear 1, makeDawn 7, makeInterior 4, makeMerryBajo 1, makeTower 1, mbCookEnd 1, mbCookStart 1, mbTrainEnd 1, mobAtlasFor 6, mobStats 1, mrTick 1, newPlayer 1, normApp 4, nvKill 2, nvOn 2, nvTargets 1, objSprite 1, openDialog 2, orangeOverviewColor 5, otherPOI 6, pickFish 1, playerAtlas 3, playerDie 7, pwFx 1, qhJobsHTML 2, qhOpen 2, questEvent 1, renderChar 1, renderChunk 8, renderInv 1, renderMap 3, renderOpts 2, renderPanel 3, renderWardrobe 1, rmCanStart 1, romFlirt 1, romPartnerTalk 1, romScene 1, romTalk 1, romanceMenu 2, saveGame 2, selvaRestoreStay 1, serializeP 1, setMap 14, setOpts 1, spawnMob 1, srSet 1, srToggle 1, startComp 1, startGame 6, startWedding 1, syrupCrewStats 2, telegraph 1, tiCleared 6, tiEnd 3, tiEnterFloor 1, tiModFor 1, tiOpen 2, tiSpawn 2, tiStart 1, tioRecv 1, toast 3, transOpen 2, updateBoss 3, updateCamera 5, updateHUD 5, updateMob 5, updateNPC 2, updatePlayer 8, updateSpawns 1, useItem 1, useSkill 3, v33Tick 2, v74Dens 2, vaelPhase 1, vrSeal 1, wiCanStart 1, worldPOI 3, wpRoute 1, xMsg 2
+Capas: 0 envolturas nuevas sobre la referencia.
+== doble toque
+ "fallos": [],
+ "errores": [
+  "glp_broker: Cannot read properties of undefined (reading 'length')",
+  "glp_warden: Cannot read properties of undefined (reading 'length')"
+ ],
+ "errores de página": []
+}

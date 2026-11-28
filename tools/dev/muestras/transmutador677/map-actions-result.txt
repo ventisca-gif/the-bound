@@ -1,0 +1,23 @@
+MAPS [['world', 41, ''], ['submarino', 4, ''], ['nerea', 0, ''], ['archipielago', 6, ''], ['cielo', 11, ''], ['espiritual', 0, ''], ['reino_celeste', 0, ''], ['velo_roto', 2, ''], ['jardin_sonrisa', 0, ''], ['japon', 37, ''], ['sin_pintar', 0, ''], ['peru', 0, ''], ['lima', 22, ''], ['lima_norte', 10, ''], ['mexico_mapa', 0, ''], ['mexico', 18, ''], ['ln_desierto', 3, ''], ['jp_osore', 1, ''], ['mx_desierto', 3, ''], ['espana_mapa', 0, ''], ['espana', 15, ''], ['trujillo', 16, ''], ['cusco', 6, ''], ['machupicchu', 5, ''], ['dawn', 25, ''], ['selva', 0, ''], ['brasil', 0, ''], ['grand_line', 3, '']]
+done world 0 0
+done world 25 0
+done submarino 0 0
+done archipielago 0 0
+done cielo 0 0
+done velo_roto 0 0
+done japon 0 0
+done japon 25 0
+done lima 0 0
+done lima_norte 0 0
+done mexico 0 0
+done ln_desierto 0 0
+done jp_osore 0 0
+done mx_desierto 0 0
+done espana 0 0
+done trujillo 0 0
+done cusco 0 0
+done machupicchu 0 0
+done dawn 0 0
+done grand_line 0 0
+RESULTS
+
