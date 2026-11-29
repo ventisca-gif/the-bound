@@ -100,9 +100,9 @@ const TM_FORMS = {
     ]
   },
   astral: {
-    n: ['Titán Astral', 'Astral Titan'], role: ['Gigante cósmico', 'Cosmic giant'], gem: ['#3a2c8a', '#ffd85a'], col: '#8a7ee6', giant: 2,
+    n: ['Titán Astral', 'Astral Titan'], role: ['Gigante cósmico', 'Cosmic giant'], gem: ['#c92835', '#f5f7f6'], col: '#d72d39', giant: 2,
     buff: g => ({ atk: tmLerp(0.10, 0.28, g), def: tmLerp(0.15, 0.35, g), hp: tmLerp(0.20, 0.40, g), spd: -0.15, aspd: -0.18 }), armor: 0.25,
-    punch: 1.3, swipe: ['#3a2c8a', '#ffd85a', '#ffffff'],
+    punch: 1.3, swipe: ['#b21c2c', '#f3f5f4', '#ffffff'],
     techs: [
       { n: ['Pisotón estelar', 'Star stomp'], icon: '👣', cd: 6, mp: 0.07, m: 1.9, sim: { k: 'slam', hits: 1, f: 0.85 }, run: c => c.astralStomp() },
       { n: ['Rayo de la corona', 'Crown beam'], icon: '🔆', cd: 8, mp: 0.09, m: 2.4, sim: { k: 'dash', hits: 1, f: 0.8 }, run: c => c.astralBeam() },
@@ -138,8 +138,10 @@ const TM_PAL = {
     m: P5(['#0a1416', '#142428', '#1e363a', '#2c4e52', '#3e6a6c']), s: P5(['#1e8a6c', '#3aa88a', '#7ad8b8', '#d0fff0', '#ffffff']) },
   cefiro: { skin: pal(['#1a5a7a', '#2e8ab0', '#5ab8d8', '#a8e4f4']), hair: pal(['#06080e', '#10141e', '#1c2232', '#2e5a78']), eyes: 'dorado',
     m: P5(['#0a0e1e', '#141c36', '#22305a', '#34488a', '#4a64b4']), s: P5(['#8a6a08', '#c89a10', '#ffd630', '#fff0a0', '#ffffff']), scarf: P5(['#8a6a08', '#c89a10', '#ffd630', '#fff0a0', '#ffffff']) },
-  astral: { skin: pal(['#3a2c8a', '#5a4cc0', '#8a7ee6', '#d2caff']), hair: pal(['#3a2c8a', '#5a4cc0', '#8a7ee6', '#d2caff']), eyes: 'dorado',
-    m: P5(['#160a2a', '#2a1648', '#42246a', '#603a92', '#8a5cc0']), s: P5(['#6a4a14', '#b08a2a', '#dcbc4a', '#f8e48a', '#ffffff']) },
+  // Way Big reference palette: white/red body, black accents and green eyes.
+  astral: { skin: pal(['#89989d', '#bec8ca', '#e7eded', '#ffffff']), hair: pal(['#761421', '#b91f30', '#de3442', '#ff7880']), eyes: 'verde',
+    m: P5(['#78878d', '#aab8bd', '#d0dadd', '#edf1f0', '#ffffff']), s: P5(['#67131f', '#9e1b2a', '#cc2938', '#ee4c57', '#ff969c']),
+    dark: P5(['#080b0d', '#14191c', '#242b2f', '#3d474c', '#626e75']) },
   coloso: { skin: pal(['#5a0e0a', '#9a2216', '#cc3e28', '#f07a52']), hair: pal(['#6a6a78', '#a8a8b8', '#d8d8e4', '#ffffff']), eyes: 'dorado',
     m: P5(['#3a1e08', '#6a3a12', '#9a5a20', '#c8843a', '#eab868']), s: P5(['#6a4a14', '#b08a2a', '#dcbc4a', '#f8e48a', '#ffffff']) }
 };
@@ -159,8 +161,8 @@ function tmLook(P, form) {
   } else if (form === 'astral') {
     // Titán Astral (draft): cosmic giant, bald with a floating crown of light; drawn 2× in the world.
     L.hs = { ...L.hs, cap: 'bald', bang: 'none', tail: null, back: 0, side: 0, r8HD: null, r8Base: null };
-    L.top = { k: 'plate', m: C5.m, s: C5.s, t: 12 + stage }; L.bot = { k: 'greaves', m: C5.m, s: C5.s }; L.feet = { k: 'sabatons', m: C5.m };
-    L.back = { k: 'cape', o: P5(['#0a0620', '#1a1240', '#2a1e60', '#3e2c86', '#5a44b0']), i: C5.m, tr: C5.s };
+    L.top = { k: 'plate', m: C5.m, s: C5.s, t: 12 + stage }; L.bot = { k: 'greaves', m: C5.m, s: C5.s }; L.feet = { k: 'sabatons', m: C5.dark };
+    L.back = { k: 'cape', o: C5.dark, i: C5.s, tr: C5.m };
   } else {
     // Bigger body: the widest structure of the player's gender (Titán / Guerrera).
     const bt = app.g === 'f' ? 6 : 5; if (BODY_T[app.g === 'f' ? 'f' : 'm'][bt]) { L.bt = bt; L.btS = BODY_T[app.g === 'f' ? 'f' : 'm'][bt]; }
@@ -240,9 +242,21 @@ function tmDrawArms(p, A, L) {
   if (!A.side) { arm(A.tx0 - aw - 1, -(ps.rax || 0), ps.ray, A.up); arm(A.tx0 + A.tw + 1, -(ps.lax || 0), ps.lay, A.up); }
   else { arm(Math.round(A.cx - 1 + A.d * 2), ps.rax, ps.ray, true); arm(Math.round(A.cx - 2 - A.d), ps.lax, ps.lay, false); }
 }
+// Keep legacy gold armour ornaments inside Astral's red/white/black palette.
+function tmAstralPalette(p) {
+  for(let i=0;i<p.d.length;i++){
+    const c=p.d[i],r=uR(c),g=uG(c),b=uB(c);
+    if(uA(c)&&r>90&&g>50&&r>g*1.03&&g>b*1.25){
+      const v=TM_PAL.astral.s[clamp(Math.round((r+g)/100)-1,0,4)];
+      p.d[i]=rgbU(uR(v),uG(v),uB(v),uA(c));
+    }
+  }
+}
+hookAfter('hdOrn',(_,q,p,L)=>{if(L.tmForm==='astral')tmAstralPalette(q);});
 function tmDrawAstral(p, A, fr) {
+  tmAstralPalette(p);
   // Stars twinkling on the skin and armour, and a floating crown of light above the head.
-  const star = [C('#fff6c0'), C('#ffffff'), C('#c8b8ff')], gold = C('#ffd85a'), glow = C('#fff2b0');
+  const star = [C('#f2f5f3'), C('#ffffff'), C('#9ce85d')], gold = C('#d72d39'), glow = C('#f4f7f5');
   for (let i = 0; i < 9; i++) { const x = Math.round(A.tx0 - 2 + tmHash(i, 11) * (A.tw + 4)), y = Math.round(A.hy - 4 + tmHash(11, i) * (A.base - A.hy));
     if (tmOpaque(p, x, y) && tmHash(i, fr) > 0.35) p.set(x, y, star[i % 3]); }
   const hx = Math.round(A.hx); let top = -1; for (let y = 0; y < A.torsoTop; y++) if (tmOpaque(p, hx, y)) { top = y; break; } if (top < 4) return;

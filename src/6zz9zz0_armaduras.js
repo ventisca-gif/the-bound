@@ -172,7 +172,7 @@ function apGearIcon(id,cls){const key=id+':'+cls;if(AP_ICON_CACHE.has(key))retur
 }
 genIcon = function(spec){return spec[0]==='ap_gear'&&ITEMS[spec[1]]?apGearIcon(spec[1],AP_CLASSES.includes(spec[2])?spec[2]:'guerrero'):AP_OLD_ICON.apply(this,arguments);};
 for(const it of Object.values(ITEMS))if(it.t==='armor'||(it.t==='cos'&&AP_COS.has(it.cos))){it.icon=['ap_gear',it.id];for(const c of AP_CLASSES)UI_ICONS.push('ap_gear:'+it.id+':'+c);}
-{const prev=iconHTML;iconHTML=function(spec,...args){if(spec?.[0]==='ap_gear'&&!spec[2])spec=[...spec,apIconClass||G.P?.cls||'guerrero'];return prev.call(this,spec,...args);};}
+{const prev=iconHTML;iconHTML=function(spec,...args){if(spec?.[0]==='ap_gear'){const c=spec[2]||apIconClass||G.P?.cls||'guerrero';spec=[spec[0],spec[1],AP_CLASSES.includes(c)?c:'guerrero'];}return prev.call(this,spec,...args);};}
 const AP_PREVIEWS=new Map();
 function apEquippedPreview(canvas,it,cls){const P=G.P,gear=Object.assign({},gearTiers(P)),cos=Object.assign({},P.cos||{});gear[it.slot]=it.tier;delete cos[it.slot];
  const app=normApp(P.app),key=JSON.stringify([cls,app,gear,cos]);let A=AP_PREVIEWS.get(key);

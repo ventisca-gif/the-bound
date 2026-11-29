@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.79 · Efectos del Transmutador corregidos</div>
+  <div class="tfoot">v6.80 · Titán Astral e iconos del Transmutador</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.79', GAME_BUILD = 301;
+const GAME_VER = '6.80', GAME_BUILD = 302;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.80", "b": 302, "d": "2026-11-28", "es": ["Titán Astral: nueva paleta blanca, roja y negra con ojos verdes, basada en la referencia de Way Big. Conserva el cuerpo original, sus cuatro direcciones y su tamaño gigante.", "Corregidos los iconos de equipo del Transmutador en personaje, inventario, tiendas y catálogo: las armaduras ahora resuelven su variante de clase registrada. Verificadas también sus 37 espadas."], "en": ["Astral Titan: new white, red and black palette with green eyes based on the Way Big reference. Keeps the original body, four directions and giant size.", "Fixed Transmutador equipment icons in character, inventory, shops and catalogue: armour now resolves a registered class variant. All 37 swords also verified."]},
 {"v": "6.79", "b": 301, "d": "2026-11-28", "es": ["Corregidos los efectos de Insecto y Forma pequeña que no se dibujaban al pulsar sus técnicas: el dibujador anterior ahora deja pasar las animaciones nuevas.", "El escupitajo utiliza su nuevo proyectil HD. Se comprueba el dibujado real en el lienzo del mapa al tocar los ocho botones y usar los puños."], "en": ["Fixed Insect and Small form effects not drawing when tapping skills: the older renderer now delegates newer animations.", "Spit uses its new HD projectile. Tests verify actual world-canvas drawing from all eight touch buttons and basic punches."]},
 {"v": "6.78", "b": 300, "d": "2026-11-28", "es": ["Insecto y Forma pequeña: ocho animaciones HD nuevas para ácido, resina, alas, vuelo, doble puño, pulso, evasión y escudo táctico.", "Efectos orientados con cada ataque, puñetazos básicos con impacto e iconos que coinciden con las técnicas. Las auras se limpian al volver a humano.", "Mejora visual: conserva daño, estadísticas, controles y partidas de la 6.77."], "en": ["Insect and Small form: eight new HD animations for acid, resin, wings, flight, double punch, pulse, evasion and tactical shield.", "Direction-aware attack effects, basic punch impacts and matching skill icons. Auras clear when reverting to human.", "Visual improvement: preserves 6.77 damage, statistics, controls and saves."]},
 {"v": "6.77", "b": 299, "d": "2026-11-28", "es": ["Transmutador: Insecto y Forma pequeña en el Brazalete de núcleos, con cuatro direcciones y sprites HD sin fondo.", "Insecto: escupitajo verde, resina pegajosa, ráfaga de alas y vuelo rasante. Forma pequeña: doble puño, pulso eléctrico, paso evasivo y enfoque táctico.", "Ambas formas escalan con nivel, estadísticas y equipo; conservan joystick, ataque sin espada y guardado. Equilibrio PvP revisado."], "en": ["Transmutador: Insect and Small form in the Core Bracelet, with four directions and transparent HD sprites.", "Insect: green spit, sticky resin, wing gust and low flight. Small form: double punch, electric pulse, evasive step and tactical focus.", "Both forms scale with level, stats and equipment, retaining native joystick, unarmed attacks and saves. PvP balance reviewed."]},
@@ -31170,7 +31171,7 @@ function apGearIcon(id,cls){const key=id+':'+cls;if(AP_ICON_CACHE.has(key))retur
 }
 genIcon = function(spec){return spec[0]==='ap_gear'&&ITEMS[spec[1]]?apGearIcon(spec[1],AP_CLASSES.includes(spec[2])?spec[2]:'guerrero'):AP_OLD_ICON.apply(this,arguments);};
 for(const it of Object.values(ITEMS))if(it.t==='armor'||(it.t==='cos'&&AP_COS.has(it.cos))){it.icon=['ap_gear',it.id];for(const c of AP_CLASSES)UI_ICONS.push('ap_gear:'+it.id+':'+c);}
-{const prev=iconHTML;iconHTML=function(spec,...args){if(spec?.[0]==='ap_gear'&&!spec[2])spec=[...spec,apIconClass||G.P?.cls||'guerrero'];return prev.call(this,spec,...args);};}
+{const prev=iconHTML;iconHTML=function(spec,...args){if(spec?.[0]==='ap_gear'){const c=spec[2]||apIconClass||G.P?.cls||'guerrero';spec=[spec[0],spec[1],AP_CLASSES.includes(c)?c:'guerrero'];}return prev.call(this,spec,...args);};}
 const AP_PREVIEWS=new Map();
 function apEquippedPreview(canvas,it,cls){const P=G.P,gear=Object.assign({},gearTiers(P)),cos=Object.assign({},P.cos||{});gear[it.slot]=it.tier;delete cos[it.slot];
  const app=normApp(P.app),key=JSON.stringify([cls,app,gear,cos]);let A=AP_PREVIEWS.get(key);
@@ -62863,9 +62864,9 @@ const TM_FORMS = {
     ]
   },
   astral: {
-    n: ['Titán Astral', 'Astral Titan'], role: ['Gigante cósmico', 'Cosmic giant'], gem: ['#3a2c8a', '#ffd85a'], col: '#8a7ee6', giant: 2,
+    n: ['Titán Astral', 'Astral Titan'], role: ['Gigante cósmico', 'Cosmic giant'], gem: ['#c92835', '#f5f7f6'], col: '#d72d39', giant: 2,
     buff: g => ({ atk: tmLerp(0.10, 0.28, g), def: tmLerp(0.15, 0.35, g), hp: tmLerp(0.20, 0.40, g), spd: -0.15, aspd: -0.18 }), armor: 0.25,
-    punch: 1.3, swipe: ['#3a2c8a', '#ffd85a', '#ffffff'],
+    punch: 1.3, swipe: ['#b21c2c', '#f3f5f4', '#ffffff'],
     techs: [
       { n: ['Pisotón estelar', 'Star stomp'], icon: '👣', cd: 6, mp: 0.07, m: 1.9, sim: { k: 'slam', hits: 1, f: 0.85 }, run: c => c.astralStomp() },
       { n: ['Rayo de la corona', 'Crown beam'], icon: '🔆', cd: 8, mp: 0.09, m: 2.4, sim: { k: 'dash', hits: 1, f: 0.8 }, run: c => c.astralBeam() },
@@ -62901,8 +62902,10 @@ const TM_PAL = {
     m: P5(['#0a1416', '#142428', '#1e363a', '#2c4e52', '#3e6a6c']), s: P5(['#1e8a6c', '#3aa88a', '#7ad8b8', '#d0fff0', '#ffffff']) },
   cefiro: { skin: pal(['#1a5a7a', '#2e8ab0', '#5ab8d8', '#a8e4f4']), hair: pal(['#06080e', '#10141e', '#1c2232', '#2e5a78']), eyes: 'dorado',
     m: P5(['#0a0e1e', '#141c36', '#22305a', '#34488a', '#4a64b4']), s: P5(['#8a6a08', '#c89a10', '#ffd630', '#fff0a0', '#ffffff']), scarf: P5(['#8a6a08', '#c89a10', '#ffd630', '#fff0a0', '#ffffff']) },
-  astral: { skin: pal(['#3a2c8a', '#5a4cc0', '#8a7ee6', '#d2caff']), hair: pal(['#3a2c8a', '#5a4cc0', '#8a7ee6', '#d2caff']), eyes: 'dorado',
-    m: P5(['#160a2a', '#2a1648', '#42246a', '#603a92', '#8a5cc0']), s: P5(['#6a4a14', '#b08a2a', '#dcbc4a', '#f8e48a', '#ffffff']) },
+  // Way Big reference palette: white/red body, black accents and green eyes.
+  astral: { skin: pal(['#89989d', '#bec8ca', '#e7eded', '#ffffff']), hair: pal(['#761421', '#b91f30', '#de3442', '#ff7880']), eyes: 'verde',
+    m: P5(['#78878d', '#aab8bd', '#d0dadd', '#edf1f0', '#ffffff']), s: P5(['#67131f', '#9e1b2a', '#cc2938', '#ee4c57', '#ff969c']),
+    dark: P5(['#080b0d', '#14191c', '#242b2f', '#3d474c', '#626e75']) },
   coloso: { skin: pal(['#5a0e0a', '#9a2216', '#cc3e28', '#f07a52']), hair: pal(['#6a6a78', '#a8a8b8', '#d8d8e4', '#ffffff']), eyes: 'dorado',
     m: P5(['#3a1e08', '#6a3a12', '#9a5a20', '#c8843a', '#eab868']), s: P5(['#6a4a14', '#b08a2a', '#dcbc4a', '#f8e48a', '#ffffff']) }
 };
@@ -62922,8 +62925,8 @@ function tmLook(P, form) {
   } else if (form === 'astral') {
     // Titán Astral (draft): cosmic giant, bald with a floating crown of light; drawn 2× in the world.
     L.hs = { ...L.hs, cap: 'bald', bang: 'none', tail: null, back: 0, side: 0, r8HD: null, r8Base: null };
-    L.top = { k: 'plate', m: C5.m, s: C5.s, t: 12 + stage }; L.bot = { k: 'greaves', m: C5.m, s: C5.s }; L.feet = { k: 'sabatons', m: C5.m };
-    L.back = { k: 'cape', o: P5(['#0a0620', '#1a1240', '#2a1e60', '#3e2c86', '#5a44b0']), i: C5.m, tr: C5.s };
+    L.top = { k: 'plate', m: C5.m, s: C5.s, t: 12 + stage }; L.bot = { k: 'greaves', m: C5.m, s: C5.s }; L.feet = { k: 'sabatons', m: C5.dark };
+    L.back = { k: 'cape', o: C5.dark, i: C5.s, tr: C5.m };
   } else {
     // Bigger body: the widest structure of the player's gender (Titán / Guerrera).
     const bt = app.g === 'f' ? 6 : 5; if (BODY_T[app.g === 'f' ? 'f' : 'm'][bt]) { L.bt = bt; L.btS = BODY_T[app.g === 'f' ? 'f' : 'm'][bt]; }
@@ -63003,9 +63006,21 @@ function tmDrawArms(p, A, L) {
   if (!A.side) { arm(A.tx0 - aw - 1, -(ps.rax || 0), ps.ray, A.up); arm(A.tx0 + A.tw + 1, -(ps.lax || 0), ps.lay, A.up); }
   else { arm(Math.round(A.cx - 1 + A.d * 2), ps.rax, ps.ray, true); arm(Math.round(A.cx - 2 - A.d), ps.lax, ps.lay, false); }
 }
+// Keep legacy gold armour ornaments inside Astral's red/white/black palette.
+function tmAstralPalette(p) {
+  for(let i=0;i<p.d.length;i++){
+    const c=p.d[i],r=uR(c),g=uG(c),b=uB(c);
+    if(uA(c)&&r>90&&g>50&&r>g*1.03&&g>b*1.25){
+      const v=TM_PAL.astral.s[clamp(Math.round((r+g)/100)-1,0,4)];
+      p.d[i]=rgbU(uR(v),uG(v),uB(v),uA(c));
+    }
+  }
+}
+hookAfter('hdOrn',(_,q,p,L)=>{if(L.tmForm==='astral')tmAstralPalette(q);});
 function tmDrawAstral(p, A, fr) {
+  tmAstralPalette(p);
   // Stars twinkling on the skin and armour, and a floating crown of light above the head.
-  const star = [C('#fff6c0'), C('#ffffff'), C('#c8b8ff')], gold = C('#ffd85a'), glow = C('#fff2b0');
+  const star = [C('#f2f5f3'), C('#ffffff'), C('#9ce85d')], gold = C('#d72d39'), glow = C('#f4f7f5');
   for (let i = 0; i < 9; i++) { const x = Math.round(A.tx0 - 2 + tmHash(i, 11) * (A.tw + 4)), y = Math.round(A.hy - 4 + tmHash(11, i) * (A.base - A.hy));
     if (tmOpaque(p, x, y) && tmHash(i, fr) > 0.35) p.set(x, y, star[i % 3]); }
   const hx = Math.round(A.hx); let top = -1; for (let y = 0; y < A.torsoTop; y++) if (tmOpaque(p, hx, y)) { top = y; break; } if (top < 4) return;
