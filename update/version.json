@@ -1,25 +1,25 @@
 {
- "build": 307,
- "ver": "6.85",
+ "build": 308,
+ "ver": "6.86",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54070863,
- "sha256": "139f008186f8c9c7b6a6434dd7e282009f3a426e394d33c6893363b1161249eb",
+ "size": 54088041,
+ "sha256": "9f39d4c8861b9f8fc788b7ce6935aa5b137b5b671b229d0c9cd72e451c06ec20",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35460489,
- "gzSha256": "32f6a2ac2af0da8d431c2784db470b2939da17458f90395be6eed5b2c0aa441e",
+ "gzSize": 35466922,
+ "gzSha256": "96c35375879ebeb0682ffa5b292d82b5bbc4d40430cf87e9516e20916826cf14",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Rasguños, moretones morados y una pequeña marca de sangre en el labio según el porcentaje de vida, dibujados con el motor en todos los cuerpos y sobre la ropa existente. Las marcas nuevas son estéticas.",
-   "Se mantiene la ropa rasgada y su recuperación habitual con la vida. Iris puede limpiar incluso marcas leves por 100 de oro, sin cambiar el estado de la ropa ni curar vida gratis.",
-   "Adrenalina: 30 % al sobrevivir a un golpe con 15 % de vida o menos; +20 % velocidad y +15 % ataque durante 5 s, con 30 s de recarga desde la activación. Las marcas y la activación se sincronizan online y por WiFi local."
+   "Las marcas de combate se ven aunque desactives la ropa rasgada. Tienen un 60 % de probabilidad al recibir daño y quedar por debajo del 75 % de vida.",
+   "Una flecha amarilla guía hasta las tres llamas del Mundo Espiritual. Lúmina abre Más Allá, con la Calzada del Alba y el Santuario de la Vigilia.",
+   "El Aura del Conquistador puede chocar con la de Shanks o la de otro jugador con PvP activo. Pulsa Empuja durante tres segundos para ganar el embate."
   ],
   "en": [
-   "Native-engine scratches, purple bruises and a small lip blood mark based on HP percentage, on every body and existing garment. The new marks are cosmetic.",
-   "Preserves existing torn clothes and their usual recovery with HP. Iris cleans even light marks for 100 gold without changing clothing damage or healing HP for free.",
-   "Adrenaline: 30% when surviving a hit at 15% HP or less; +20% speed and +15% attack for 5 seconds, with a 30-second cooldown from activation. Marks and activation synchronize online and over local WiFi."
+   "Battle marks are visible independently of torn clothes. A hit leaving you below 75% HP has a 60% chance to leave marks.",
+   "A yellow arrow leads to the three Spirit World flames. Lumina opens the Beyond, with the Dawn Causeway and Vigil Sanctuary.",
+   "Conqueror’s Aura can clash with Shanks or another player with PvP enabled. Tap Push for three seconds to win."
   ]
  }
 }
