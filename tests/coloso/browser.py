@@ -42,13 +42,37 @@ with sync_playwright() as p:
       checkLoom((p.wb?.d||0)>ranking && allies.every(e=>e.ai.tgt===m),'player scores without dismissing hunters');
       const victim=allies[0], original=Math.random;
       victim.ai.pots=0; victim.ai.dashCd=9;
-      const victimHP=victim.ai.hpN=aihStats(victim.aih).S.maxhp;
+      const stats=aihStats(victim.aih).S, oldAtk=m.atk;
+      const victimHP=victim.ai.hpN=stats.maxhp;
+      m.atk=Math.min(m.atk, stats.maxhp/(2*dmgRedP(stats.def,m.lv)));
+      const playerHP=p.hp;
+      victim.x=m.x-20;
+      for (const e of AIH_LIST) {
+        e.ai.tgt=null; e.ai.st=allies.includes(e)?'idle':'heal'; e.ai.t=2;
+      }
+      G.fx=[];
+      m.state='idle';m.busyT=0;m.loomCounter=0;m.loomHasStruck=false;
+      m.loomLastSummon=undefined;
       updateMob(m,.02);
+      checkLoom(victim.ai.tgt===m,'boss engages a nearby available hunter before the player');
+      allies[1].ai.t=0;
       const warning=G.fx.find(f=>f.type==='tele' && f.col==='rgba(198,86,246,0.35)');
-      checkLoom(warning,'counter has a visible ground warning');
+      checkLoom(warning && warning.x===victim.x && warning.y===victim.y,'first attack targets a hunter');
+      checkLoom(G.fx.filter(f=>f.type==='tele').length===1,'no simultaneous player attack');
       Math.random=()=>.5;
-      try { warning.cb(warning); } finally { Math.random=original; }
-      checkLoom(victim.ai.hpN<victimHP,'counter deals damage to hunter');
+      try { warning.cb(warning); } finally { Math.random=original; m.atk=oldAtk; }
+      checkLoom(victim.ai.hpN<victimHP && p.hp===playerHP,'first hit reaches the hunter only');
+      m.busyT=0; m.loomCounter=0;
+      updateMob(m,.02);
+      const adds=G.ents.filter(e=>e.loomSummoner===m);
+      checkLoom(adds.length===3&&adds.every(e=>e.mid==='cb_golem'),'native summon marks exactly its golems');
+      const golem=adds[0], golemHP=golem.hp;
+      const interceptor=allies[1];
+      interceptor.ai.cd=0; interceptor.x=golem.x+4; interceptor.y=golem.y+3;
+      updateNPC(interceptor,.05);
+      checkLoom(interceptor.ai.tgt===golem && golem.hp<golemHP,'hunter switches and damages summoned golem');
+      checkLoom(victim.ai.tgt===m,'one hunter keeps the Colossus engaged');
+      for (const add of adds) add.remove=true;
       const otherId=Object.keys(BOSSES).find(k=>k!=='coloso_telar'&&BOSSES[k].art?.[0]==='hum');
       const other=spawnMob(otherId,500,m.x+22,m.y,m.L,null,true);
       const otherHP=other.hp;
@@ -80,6 +104,7 @@ with sync_playwright() as p:
     (out / "cuatro-direcciones.png").write_bytes(base64.b64decode(sheet))
     page.evaluate("""() => {
       const m=loomFixture,p=G.P, original=Math.random, moves=m.def.moves;
+      for (const e of AIH_LIST) { e.ai.st='heal'; e.ai.tgt=null; e.ai.t=8; }
       p.x=m.x;p.y=m.y+18;p.L=m.L;p.ills={};p.inj=null;p.hp=p.S.maxhp;p.ifr=0;p.shield=0;
       p.S.dodge=0;p.S.def=0;p.battleRoll686=null;p._battleHp685=p.hp;SETTINGS.tear=false;
       m.atk=p.S.maxhp*.54 / (1.6 * dmgRedP(0,p.lv) * .902);m.mcd=-1;m.busyT=0;m.state='fight';m.loomCounter=Infinity;

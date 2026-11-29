@@ -70,7 +70,9 @@ hookAround('mobAtlasFor', (next, art) => art?.[0] === 'loom_colossus'
   ? getAtlas('loom_colossus', () => mobAtlas(112, 120, loomColossusFrame)) : next(art));
 
 function loomHuntEligible(m, e) {
-  return m?.wb && !m.dying && !m.remove && m.hp > 1 && m.map === e.map
+  const owner = m?.loomSummoner;
+  return (m?.wb || owner && !owner.dying && !owner.remove)
+    && !m.dying && !m.remove && m.hp > (m.wb ? 1 : 0) && m.map === e.map
     && (m.L === e.L || m.L < 0 || e.L < 0)
     && dist2(m.x, m.y, e.x, e.y) < 280 ** 2;
 }
@@ -86,25 +88,85 @@ function loomHunterHit(m, e) {
   floatText(m.x, m.y - m.hgt, amount, '#a8d8ff');
 }
 
-// Target the hunters with a separate area warning so the boss keeps its player AI.
-hookAfter('updateBoss', (_, m) => {
-  if (!m.wb || m.dying || m.state !== 'fight' || m.busyT > 0 || (m.loomCounter || 0) > G.t) return;
-  const target = AIH_LIST.find(e => !e.remove && !e.hidden && e.ai.st === 'fight'
-    && e.ai.tgt === m && dist2(m.x, m.y, e.x, e.y) < 110 ** 2);
-  if (!target) return;
-  m.loomCounter = G.t + (m.enraged ? 4 : 6);
+const LOOM_AVAILABLE = ['idle', 'go', 'travel', 'rest', 'emote'];
+
+function loomEngage(e, target) {
+  e.mt = null;
+  Object.assign(e.ai, {st:'fight', tgt:target, ft:0});
+}
+
+function loomAssignHunter(e) {
+  const a = e.ai, current = a.tgt;
+  if (current ? !current.wb : !LOOM_AVAILABLE.includes(a.st) || a.t > 0) return;
+  // One hunter stays on the Colossus while the others intercept its summons.
+  const boss = current || G.ents.find(m => m.wb && loomHuntEligible(m, e) && !a.skip?.has(m));
+  if (!boss) return;
+  const covered = AIH_LIST.some(h => h !== e && h.ai.tgt === boss
+    && !h.hidden && !h.remove && h.ai.st === 'fight' && loomHuntEligible(boss, h));
+  if (!covered && current) return;
+  const golem = covered && G.ents.find(m => m.loomSummoner === boss && loomHuntEligible(m, e) && !a.skip?.has(m)
+    && !AIH_LIST.some(h => h !== e && h.ai.tgt === m && h.ai.st === 'fight' && !h.remove && !h.hidden));
+  const target = golem || (!current ? boss : null);
+  if (target) loomEngage(e, target);
+}
+
+function loomCounter(m, target) {
   const {x, y} = target, r = 34;
-  telegraph({shape:'circle', x, y, r, dur:0.85, col:'rgba(198,86,246,0.35)', cb:() => {
+  mobFace(m, x-m.x, y-m.y);
+  setAnim(m, 'atk');
+  m.busyT = .85;
+  telegraph({shape:'circle', x, y, r, dur:.85, col:'rgba(198,86,246,0.35)', cb: f => {
     if (m.dying || m.remove || G.map.id !== m.map) return;
-    const inside = e => dist2(x, y / 0.6, e.x, e.y / 0.6) <= r ** 2;
+    const inside = e => (e.L === m.L || e.L < 0 || m.L < 0)
+      && dist2(f.x, f.y / .6, e.x, e.y / .6) <= f.r ** 2;
     const p = G.P;
-    if (!p.dead && !G.pSafe && (p.L === m.L || p.L < 0) && inside(p)) hurtPlayer(m.atk * 0.72, {lv:m.lv});
+    if (!p.dead && !G.pSafe && inside(p)) hurtPlayer(m.atk * .72, {lv:m.lv});
     for (const e of AIH_LIST) {
-      if (e.remove || e.hidden || e.ai.st === 'down' || !loomHuntEligible(m, e) || !inside(e)) continue;
+      if (e.remove || e.hidden || e.ai.st === 'down' || e.map !== m.map || !inside(e)) continue;
       const stats = aihStats(e.aih).S;
-      aihHurt(e, Math.max(1, Math.round(m.atk * 0.72 * dmgRedP(stats.def, m.lv))), m);
+      aihHurt(e, Math.max(1, Math.round(m.atk * .72 * dmgRedP(stats.def, m.lv))), m);
     }
-    addFx({type:'ring', x, y, r, dur:0.48, col:'#e387ff'});
-    burst(x, y, 16, {sp:65, up:44, g:100, life:0.46, c:['#9e4fda','#e9adff','#ffe2b0']});
+    addFx({type:'ring', x, y, r, dur:.48, col:'#e387ff'});
+    burst(x, y, 16, {sp:65, up:44, g:100, life:.46, c:['#9e4fda','#e9adff','#ffe2b0']});
   }});
+}
+
+hookAround('updateBoss', (next, m, dt, d, dh, speed, moveTo) => {
+  if (!m.wb) return next(m, dt, d, dh, speed, moveTo);
+  let target = null, closest = 176 ** 2, recruit = null, nearRecruit = 176 ** 2;
+  for (const e of AIH_LIST) {
+    if (e.remove || e.hidden || !loomHuntEligible(m, e)) continue;
+    const distance = dist2(m.x, m.y, e.x, e.y);
+    if (e.ai.st === 'fight' && e.ai.tgt === m && distance < closest) {
+      target = e; closest = distance;
+    } else if (!e.ai.tgt && !e.ai.skip?.has(m) && LOOM_AVAILABLE.includes(e.ai.st) && distance < nearRecruit) {
+      recruit = e; nearRecruit = distance;
+    }
+  }
+  if (!target && recruit && (d < m.aggroR + 30 || m.state === 'fight')) {
+    target = recruit; closest = nearRecruit; loomEngage(recruit, m);
+  }
+  if (!target) return next(m, dt, d, dh, speed, moveTo);
+  if (m.state !== 'fight') {
+    m.state = 'fight'; m.mcd = 1; m.lostT = 0;
+    showBoss(m); sfx('boss'); setMusic('boss');
+  }
+  m.lostT = 0; m.oocT = 0;
+  if (m.hp < m.maxhp * .5 && !m.enraged) {
+    m.enraged = true; m.spd *= 1.25;
+    floatText(m.x, m.y-m.hgt-10, '¡FURIA!', '#ff4040', true);
+  }
+  if (m.busyT > 0) { m.busyT -= dt; return; }
+  if (closest > 110 ** 2) { moveTo(target.x, target.y, speed); return; }
+  if ((m.loomCounter || 0) > G.t) { setAnim(m, 'idle', true); return; }
+  m.loomCounter = G.t + (m.enraged ? 2.1 : 3);
+  const canSummon = m.loomHasStruck && G.t - (m.loomLastSummon ?? -Infinity) >= 12
+    && !G.ents.some(e => e.loomSummoner === m && !e.dying && !e.remove);
+  if (!canSummon) {
+    m.loomHasStruck = true;
+    loomCounter(m, target);
+  } else {
+    m.loomLastSummon = G.t;
+    bossMove(m, 'summon');
+  }
 });
