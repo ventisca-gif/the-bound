@@ -38,7 +38,7 @@ function tearApply(p, L) { const M = p.meta, lvl = L.tear | 0; if (!M || !lvl) r
 { const _pa = playerAtlas; playerAtlas = function (P) { TEAR_CUR = (P && P === G.P && SETTINGS.tear !== false) ? (P.tear | 0) : 0; try { return _pa.apply(this, arguments); } finally { TEAR_CUR = 0; } }; }
 { const _ra = remoteAtlas; remoteAtlas = function (r) { TEAR_CUR = (r && SETTINGS.tear !== false) ? (r.tear | 0) : 0; try { return _ra.apply(this, arguments); } finally { TEAR_CUR = 0; } }; }
 // el nivel de rotura sigue a tu vida
-V33_TICKS.push(() => { const P = G.P; if (!P || !P.S || !P.S.maxhp) return; const f = P.dead ? 0 : P.hp / P.S.maxhp, cur = P.tear | 0; let lvl = cur;
+V33_TICKS.push(() => { if (typeof battleSync685 === 'function') { battleSync685(); return; } const P = G.P; if (!P || !P.S || !P.S.maxhp) return; const f = P.dead ? 0 : P.hp / P.S.maxhp, cur = P.tear | 0; let lvl = cur;
   if (f < 0.25) lvl = 2; else if (f < 0.5) lvl = Math.max(cur, 1) === 2 && f < 0.32 ? 2 : 1; else if (f >= 0.6) lvl = 0; else lvl = cur;
   if (P.dead || P.downed) lvl = cur; if (lvl !== cur) { P.tear = lvl; P.atlas = playerAtlas(P); uiDirty.hud = true; netPresence(true); } });
 { const _ep = extraPresence; extraPresence = function (o) { const r = _ep.apply(this, arguments); if (G.P && G.P.tear) o.tr = G.P.tear; return r; }; }

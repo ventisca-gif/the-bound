@@ -1,0 +1,66 @@
+{
+  "acceptedHit": true,
+  "shieldSafe": true,
+  "dodgeSafe": true,
+  "invulnerabilitySafe": true,
+  "bodies": 22,
+  "cases": 4224,
+  "changedPixels": 176033,
+  "cache": 96,
+  "outfitDirections": 1416,
+  "thresholds": [
+    {
+      "hp": 1,
+      "level": 0
+    },
+    {
+      "hp": 0.75,
+      "level": 0
+    },
+    {
+      "hp": 0.749,
+      "level": 1
+    },
+    {
+      "hp": 0.5,
+      "level": 1
+    },
+    {
+      "hp": 0.499,
+      "level": 2
+    },
+    {
+      "hp": 0.25,
+      "level": 2
+    },
+    {
+      "hp": 0.249,
+      "level": 3
+    },
+    {
+      "hp": 0.1,
+      "level": 3
+    },
+    {
+      "hp": 0.099,
+      "level": 4
+    }
+  ],
+  "adrenaline": {
+    "chance": 0.3,
+    "threshold": 0.15,
+    "duration": 5,
+    "cooldown": 30,
+    "speed": 20,
+    "attack": 15
+  },
+  "clinic": {
+    "price": 100,
+    "clothesUnchanged": true,
+    "hpUnchanged": true,
+    "doubleTapSafe": true
+  },
+  "realWebRTC": false,
+  "photonProtocol": true,
+  "errors": []
+}
