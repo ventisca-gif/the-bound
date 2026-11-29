@@ -34,7 +34,7 @@ function df683Draw(c,f,cx,cy){
 hookAround('drawFx',(next,f,cx,cy)=>f?.type==='df683'?df683Draw(ctx,f,cx,cy):next(f,cx,cy));
 // Native 16px icons match the existing inventory and skill bar, with unique item keys for map caches.
 hookAround('genIcon',(next,spec)=>{
- const fruit=DF683_KEYS.find(k=>DF683[k].item===spec[0]),skill=spec[0]==='df683skill'&&DF683_IDS[spec[1]],kind=fruit||skill?.kind;if(!kind)return next(spec);
+ const fruit=Object.keys(DF683).find(k=>DF683[k].item===spec[0]),skill=spec[0]==='df683skill'&&DF683_IDS[spec[1]],kind=fruit||skill?.kind;if(!kind)return next(spec);
  const D=DF683[kind],p=new Pix(16,16),dark=C(D.shade),mid=C(D.color),light=C(D.light),ink=C('#282334');
  if(fruit){
   p.ell(8,10,5.5,5,mid);p.ell(6,8,3.3,3.3,light);p.ell(10,12,3.7,2.3,dark);p.vl(8,1,4,C('#416a37'));p.line(8,2,12,1,C('#72a75a'));

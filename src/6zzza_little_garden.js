@@ -2,7 +2,7 @@
 const GARDEN_W = 448;
 const GARDEN_LANDING = [139,230];
 const GARDEN_PLACES = [
-  ['Little Garden · cerrado', 'Little Garden · closed', ...GARDEN_LANDING],
+  ['Little Garden', 'Little Garden', ...GARDEN_LANDING],
   ['Selva de los helechos', 'Fern jungle', 156,192],
   ['Cavernas del Diente Verde', 'Green Tooth caves', 194,149],
   ['Valle de los Fósiles', 'Fossil Valley', 239,194],
