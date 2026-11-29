@@ -74,10 +74,13 @@ function cosAuraPaintPreview(cv,A,id,time,dir){
  const P=G.P,cv=$('#wdPrev');if(!P||!cv||$('#panel').hidden||panelTab!=='wardrobe'||!P.atlas)return prev.apply(this,arguments);
  if(wdMode!=='aura'&&!P.cosAura)return prev.apply(this,arguments);wdPrevT+=dt;const frame=Math.floor(wdPrevT*12);if(cv._caTick===frame)return;cv._caTick=frame;
  const id=wdMode==='aura'?WDA.preview:P.cosAura,dir=[0,1,3,2][wdDir];cosAuraPaintPreview(cv,P.atlas,id,wdPrevT,DIRS[dir]);
- if(wdMode==='aura')$$('[data-cac]',$('#pbody')).forEach(c=>cosAuraPaintPreview(c,P.atlas,c.dataset.cac,wdPrevT,'down'));
+ if(wdMode==='aura'){
+  const root=$('#pbody'),bounds=root.getBoundingClientRect();
+  $$('[data-cac]',root).forEach(c=>{const r=c.getBoundingClientRect();if(r.bottom>=Math.max(0,bounds.top)&&r.top<=Math.min(innerHeight,bounds.bottom))cosAuraPaintPreview(c,P.atlas,c.dataset.cac,wdPrevT,'down');});
+ }
 };}
 if(typeof GSIS!=='undefined')GSIS.unshift(['cos_auras','✦ '+L2('Auras cosméticas','Cosmetic auras'),()=>[
- L2('Armario › Auras: seis efectos de energía, oro como moneda y colección permanente por personaje. Usa «Ver» para probar sin pagar.','Wardrobe › Auras: six energy effects, bought with gold and permanently collected per character. Use Preview to try without paying.'),
+ L2('Armario › Auras: efectos cosméticos, oro como moneda y colección permanente por personaje. Usa «Ver» para probar sin pagar.','Wardrobe › Auras: cosmetic effects, bought with gold and permanently collected per character. Use Preview to try without paying.'),
  ...Object.values(COS_AURAS).map(D=>D.n+': '+fmt(D.pr)+' '+L2('oro','gold')+'.'),
- L2('Se adaptan a las cinco estructuras femeninas y cinco masculinas y al fotograma final del pelo y la ropa. Puedes equipar una o quitarla. No cambian tus estadísticas; se ven en multijugador.','They adapt to all five female and five male bodies and the final hair and clothing frame. Equip one or remove it. No stat changes; visible in multiplayer.')],()=>null]);
+ L2('Se adaptan a todas las estructuras femeninas y masculinas y al fotograma final del pelo y la ropa. Puedes equipar una o quitarla. No cambian tus estadísticas; se ven en multijugador.','They adapt to all female and male bodies and the final hair and clothing frame. Equip one or remove it. No stat changes; visible in multiplayer.')],()=>null]);
 {const st=document.createElement('style');st.textContent='.caHead{display:flex;gap:.6em;align-items:center;flex-wrap:wrap}.caHead h3{margin:.2em 0;flex:1}.caGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em}.caCard{border:1px solid #886740;border-radius:.55em;background:rgba(16,11,24,.65);padding:.6em;min-width:0}.caCard.equipped{border:2px solid #f4cc76}.caCard h4{margin:0;font-size:1em}.caCard canvas{display:block;width:100%;height:auto;image-rendering:pixelated}.caCard p{font-size:.8em;min-height:2.6em;margin:.3em 0}.caCard small{display:block;color:#ebca86;margin:.3em 0}.caCard .row{display:flex;gap:.3em;flex-wrap:wrap}.caCard .btn{white-space:normal;font-size:.75em;padding:.3em .55em}.wdL #wdPrev.cosAuraPreview{width:min(100%,13em);height:auto;aspect-ratio:12/11}@media(max-width:900px){.caGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:470px){.caGrid{grid-template-columns:1fr}.caCard canvas{max-width:12em;margin:auto}}';document.head.appendChild(st);}

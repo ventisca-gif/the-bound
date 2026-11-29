@@ -1,0 +1,69 @@
+{
+  "gold": 8840000,
+  "owned": 11,
+  "statsUnchanged": true,
+  "combatAurasUnchanged": true,
+  "save": true,
+  "legacy": true,
+  "presence": true,
+  "bodyViews": 88,
+  "composites": 880,
+  "protectedPixels": 2204680,
+  "frameCache": 80,
+  "effectCache": 24,
+  "maskCache": 80,
+  "purchases": [
+    {
+      "id": "a681_marea",
+      "price": 55000,
+      "goldAfter": 9945000
+    },
+    {
+      "id": "a681_reloj",
+      "price": 85000,
+      "goldAfter": 9860000
+    },
+    {
+      "id": "a681_aurora",
+      "price": 75000,
+      "goldAfter": 9785000
+    },
+    {
+      "id": "a681_lava",
+      "price": 95000,
+      "goldAfter": 9690000
+    },
+    {
+      "id": "a681_festival",
+      "price": 65000,
+      "goldAfter": 9625000
+    },
+    {
+      "id": "a681_dragon",
+      "price": 160000,
+      "goldAfter": 9465000
+    },
+    {
+      "id": "a681_zorro",
+      "price": 150000,
+      "goldAfter": 9315000
+    },
+    {
+      "id": "a681_serafin",
+      "price": 170000,
+      "goldAfter": 9145000
+    },
+    {
+      "id": "a681_sakura",
+      "price": 125000,
+      "goldAfter": 9020000
+    },
+    {
+      "id": "a681_abismo",
+      "price": 180000,
+      "goldAfter": 8840000
+    }
+  ],
+  "worldVisible": true,
+  "mobileReachable": true
+}
