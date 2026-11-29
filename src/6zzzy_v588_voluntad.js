@@ -76,10 +76,10 @@ WORLD_DRAW.push((cx, cy) => { for (let i = CQ_FX.length - 1; i >= 0; i--) { cons
 { const _pd = playerDie; playerDie = function () { if (G.P) G.P.cqKO = 0; return _pd.apply(this, arguments); }; }
 BOSSES[SH_BOSS].moves.push('sh_conquista'); FAR.push('sh_conquista'); NEAR.push('sh_conquista');
 { const _bm = bossMove; bossMove = function (m, mv) { if (mv !== 'sh_conquista') return _bm.apply(this, arguments); const P = G.P;
-  if (m.cqNext && G.t < m.cqNext) return _bm.call(this, m, 'sh_presion'); m.cqNext = G.t + 18; setAnim(m, 'atk'); m.busyT = 1.6;
+  if (m.cqNext && G.t < m.cqNext) return _bm.call(this, m, 'sh_presion'); m.cqNext = G.t + 18; setAnim(m, 'atk'); m.busyT = 1.6; cqShanks686(m);
   floatText(m.x, m.y - 60, '👑 ' + L2('¡Aura del Conquistador!', 'Conqueror\'s Aura!'), '#ff4a4a', true);
   telegraph({ shape: 'circle', x: m.x, y: m.y, r: 210, dur: 1.4, col: 'rgba(120,0,10,0.28)', cb: () => { cqFx(m.x, m.y, 210, m.map, m); G.shake = 12; sfx('boss');
-    if (dist2(P.x, P.y, m.x, m.y) > 210 * 210 || P.dead) return; const r = volRank();
+    if (dist2(P.x, P.y, m.x, m.y) > 210 * 210 || P.dead || CQ_UI686.match?.boss===m) return; const r = volRank();
     if (r < 6) { P.cqKO = Math.max(0.8, 3 - r * 0.35); floatText(P.x, P.y - 50, '😵 ' + L2('¡Te desmayas!', 'You faint!'), '#ff6a6a', true); toast('👑 ' + L2('Tu voluntad (rango ', 'Your will (rank ') + r + L2(') no aguanta el aura de Shanks. Con rango 6 la resistes.', ') cannot withstand Shanks\'s aura. At rank 6 you resist it.'), 'warn', 5); }
     else { hurtPlayer(m.atk * 0.6, { lv: m.lv }); floatText(P.x, P.y - 50, '👑 ' + L2('¡Tu voluntad resiste!', 'Your will holds!'), '#ffd040', true); } } }); }; }
 

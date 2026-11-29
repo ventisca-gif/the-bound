@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.86 · Más Allá y Choque del Conquistador
+
+- Las marcas se dibujan con independencia de la opción de ropa rasgada. Cada nuevo daño por debajo del 75 % de vida da una tirada del 60 % hasta que aparecen. El grado sigue la vida actual y la limpieza de Iris vuelve a habilitar la tirada al recibir daño.
+- Lúmina en el Mundo Espiritual conecta con la Calzada del Alba y Narel devuelve a la plaza. El mapa Más Allá usa terreno, colisiones, bloques de dibujo y NPC del motor. La flecha de velas tiene prioridad sobre la guía general y desaparece al encender la tercera.
+- El choque usa una ventana de 1,4 s y tres segundos de pulsaciones. Dos jugadores deben tener PvP habilitado. Solo el ganador envía el golpe mediante el sistema PvP existente, tras recibir la puntuación final. Shanks usa su preparación de aura y una puntuación objetivo local. La presencia transmite la animación a observadores en la misma sala o enlace WiFi.
+- La prueba battle686.py abre el juego, verifica marcas, tránsito, colisiones y velas, y prueba el choque con Shanks y dos clientes del protocolo online.
+
 ## 6.85 · Marcas estéticas de combate y adrenalina
 
 - Conserva tearApply y sus roturas de ropa. El tick antiguo delega en battleSync685, que mantiene exactamente la histéresis 25/32/50/60 %; las prendas siguen reparándose al recuperar vida. Iris no cambia P.tear ni cura HP al limpiar las marcas.
