@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.87 · Coloso del Telar</div>
+  <div class="tfoot">v6.88 · Gólems del Coloso</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -4258,7 +4258,7 @@ function bossMove(m, mv) {
   switch (mv) {
     case 'slam': { const r = m.range + 30; telegraph({ shape: 'circle', x: m.x, y: m.y, r, dur: 0.9, cb: hitIn(m.x, m.y, r, 1.6, { stun: 1 }) }); m.busyT = 0.9; break; }
     case 'hop': { const tx = P.x, ty = P.y; telegraph({ shape: 'circle', x: tx, y: ty, r: 36, dur: 0.9, cb: f => { m.x = tx; m.y = ty; hitIn(tx, ty, 36, 1.7)(f); } }); m.busyT = 0.95; break; }
-    case 'summon': { if (G.ents.filter(e => e.summoned && !e.dying && !e.remove).length >= 6) { bossMove(m, 'slam'); return; } const id = m.def.minion || 'slime_v'; for (let k = 0; k < (m.enraged ? 4 : 3); k++) { const an = k / 3 * Math.PI * 2; const s = spawnMob(id, Math.max(1, m.lv - 4), m.x + Math.cos(an) * 30, m.y + Math.sin(an) * 22, m.L, null); s.state = 'chase'; s.home = { x: m.x, y: m.y }; s.summoned = 1; s.map = m.map; addFx({ type: 'ring', x: s.x, y: s.y, r: 16, dur: 0.5, col: '#c070ff' }); } m.busyT = 0.6; break; }
+    case 'summon': { if (G.ents.filter(e => e.summoned && !e.dying && !e.remove).length >= 6) { bossMove(m, 'slam'); return; } const id = m.def.minion || 'slime_v'; for (let k = 0; k < (m.enraged ? 4 : 3); k++) { const an = k / 3 * Math.PI * 2; const s = spawnMob(id, Math.max(1, m.lv - 4), m.x + Math.cos(an) * 30, m.y + Math.sin(an) * 22, m.L, null); s.state = 'chase'; s.home = { x: m.x, y: m.y }; s.summoned = 1; if (m.wb) s.loomSummoner = m; s.map = m.map; addFx({ type: 'ring', x: s.x, y: s.y, r: 16, dur: 0.5, col: '#c070ff' }); } m.busyT = 0.6; break; }
     case 'roots': case 'rain': { const n = mv === 'rain' ? 6 : 4; for (let k = 0; k < n; k++) { const x = P.x + (Math.random() - 0.5) * 90, y = P.y + (Math.random() - 0.5) * 60; setTimeout(() => telegraph({ shape: 'circle', x, y, r: 24, dur: 0.9, cb: hitIn(x, y, 24, 1.2, mv === 'roots' ? { slow: 2 } : {}) }), k * 160); } m.busyT = 0.8; break; }
     case 'charge': { telegraph({ shape: 'line', x: m.x, y: m.y, ang: a, len: 150, w: 22, dur: 0.75 }); m.busyT = 1.2; setTimeout(() => { m.dash = { a, hit: 0 }; }, 750); break; }
     case 'volley': { const n = m.enraged ? 9 : 6; for (let k = 0; k < n; k++) { const an = a + (k - (n - 1) / 2) * 0.22; spawnProj('m', m.x, m.y - 10, an, { spd: 110, dmg: m.atk * 0.8, art: m.mid === 'ignaroth' ? 'fire' : m.mid === 'morgana' ? 'poison' : 'evil', life: 2, poison: m.mid === 'morgana' }); } sfx('cast'); m.busyT = 0.5; break; }
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.87', GAME_BUILD = 309;
+const GAME_VER = '6.88', GAME_BUILD = 310;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.88", "b": 310, "d": "2026-11-29", "es": ["El Coloso del Telar prioriza a los jugadores cazadores cercanos antes de atacar al héroe.", "Los cazadores interceptan los gólems de obsidiana invocados por el Coloso mientras uno mantiene ocupado al jefe."], "en": ["The Loom Colossus prioritizes nearby player hunters before attacking the hero.", "Hunters intercept the Colossus's summoned obsidian golems while one keeps the boss engaged."]},
 {"v": "6.87", "b": 309, "d": "2026-11-29", "es": ["Nuevo diseño para el Coloso del Telar, con armadura de obsidiana, un bastidor de bronce e hilos luminosos.", "Los jugadores cazadores ayudan exclusivamente contra el Coloso. Pueden dañarlo y él puede contraatacar. El ranking cuenta solo tu daño.", "Los ataques enemigos con aviso y los proyectiles conservan el origen del golpe para calcular las fracturas."], "en": ["A new look for the Loom Colossus, with obsidian armor, a bronze frame and luminous threads.", "Player hunters only team up with you against the Loom Colossus. They can damage it and it can strike back. Rankings count your damage only.", "Enemy telegraphs and projectiles retain their attack source when checking for fractures."]},
 {"v": "6.86", "b": 308, "d": "2026-11-29", "es": ["Las marcas de combate se ven aunque desactives la ropa rasgada. Tienen un 60 % de probabilidad al recibir daño y quedar por debajo del 75 % de vida.", "Una flecha amarilla guía hasta las tres llamas del Mundo Espiritual. Lúmina abre Más Allá, con la Calzada del Alba y el Santuario de la Vigilia.", "El Aura del Conquistador puede chocar con la de Shanks o la de otro jugador con PvP activo. Pulsa Empuja durante tres segundos para ganar el embate."], "en": ["Battle marks are visible independently of torn clothes. A hit leaving you below 75% HP has a 60% chance to leave marks.", "A yellow arrow leads to the three Spirit World flames. Lumina opens the Beyond, with the Dawn Causeway and Vigil Sanctuary.", "Conqueror’s Aura can clash with Shanks or another player with PvP enabled. Tap Push for three seconds to win."]},
 {"v": "6.85", "b": 307, "d": "2026-11-29", "es": ["Rasguños, moretones morados y una pequeña marca de sangre en el labio según el porcentaje de vida, dibujados con el motor en todos los cuerpos y sobre la ropa existente. Las marcas nuevas son estéticas.", "Se mantiene la ropa rasgada y su recuperación habitual con la vida. Iris puede limpiar incluso marcas leves por 100 de oro, sin cambiar el estado de la ropa ni curar vida gratis.", "Adrenalina: 30 % al sobrevivir a un golpe con 15 % de vida o menos; +20 % velocidad y +15 % ataque durante 5 s, con 30 s de recarga desde la activación. Las marcas y la activación se sincronizan online y por WiFi local."], "en": ["Native-engine scratches, purple bruises and a small lip blood mark based on HP percentage, on every body and existing garment. The new marks are cosmetic.", "Preserves existing torn clothes and their usual recovery with HP. Iris cleans even light marks for 100 gold without changing clothing damage or healing HP for free.", "Adrenaline: 30% when surviving a hit at 15% HP or less; +20% speed and +15% attack for 5 seconds, with a 30-second cooldown from activation. Marks and activation synchronize online and over local WiFi."]},
@@ -60304,10 +60305,7 @@ function aihKill(m, e) { m.hp = 0; m.dying = 0.001; setAnim(m, 'hurt'); burst(m.
 function aihFindMob(e) { const h = e.aih; let best = null, bd = 260 * 260; for (const m of G.ents) { if (m.type !== 'mob' || m.lv > h.lv + 8 || m.lv < Math.max(1, h.lv - 40) || (e.ai.skip && e.ai.skip.has(m)) || (m.L !== e.L && m.L >= 0 && e.L >= 0)) continue; const d = dist2(m.x, m.y, e.x, e.y); if (d < bd && aihFree(m, e)) { bd = d; best = m; } } return best; }
 function aihFindRes(e) { const M = G.map; if (!M.objs) return null; let best = null, bd = 180 * 180; for (const o of M.objs) { if (o.hidden || (o.k !== 'tree' && o.k !== 'ore')) continue; const d = dist2(o.px, o.py, e.x, e.y); if (d < bd) { bd = d; best = o; } } return best; }
 function aihUpdate(e, dt) { const h = e.aih, A = e.ai, P = G.P; if (!h || e.hidden) return; A.t -= dt; A.cd -= dt;
-  if (!A.tgt && ['idle', 'go', 'travel', 'rest', 'emote'].includes(A.st) && A.t <= 0 && G.map?.isWorld) {
-    const boss = G.ents.find(m => loomHuntEligible(m, e) && !(A.skip && A.skip.has(m)));
-    if (boss) { e.mt = null; A.st = 'fight'; A.tgt = boss; A.ft = 0; }
-  }
+  if (G.map?.isWorld) loomAssignHunter(e);
   const near = dist2(e.x, e.y, P.x, P.y) < 40 * 40 && !A.tgt && A.st !== 'chat'; if (near && A.st !== 'gather' && A.st !== 'fish' && A.st !== 'down' && A.st !== 'revive' && A.st !== 'flee' && A.st !== 'heal') { e.dir = dirFromVec(P.x - e.x, P.y - e.y); if (!A.hi) { A.hi = 1; if (Math.random() < 0.5) { aihSay(e, pick(AIH_HI)); setAnim(e, 'wave'); A.waveT = 1.5; } } A.waveT = (A.waveT || 0) - dt; setAnim(e, A.waveT > 0 ? 'wave' : 'idle', true); stepAnim(e, dt, 5); return; }
   switch (A.st) {
     case 'idle': setAnim(e, 'idle', true); if (A.t > 0) break; aihDecide(e); break;
@@ -60327,8 +60325,8 @@ function aihUpdate(e, dt) { const h = e.aih, A = e.ai, P = G.P; if (!h || e.hidd
     case 'go': if (aihMove(e, A.p[0], A.p[1], 34, dt)) { A.st = 'idle'; A.t = 1 + Math.random() * 3; } break;
     case 'goRes': { const o = A.o; if (!o || o.hidden) { A.st = 'idle'; A.t = 1; break; } if (aihMove(e, o.px + (e.x < o.px ? -12 : 12), o.py + 4, 34, dt)) { A.st = 'gather'; A.t = 4 + Math.random() * 4; e.dir = e.x < o.px ? 'right' : 'left'; } break; }
     case 'gather': setAnim(e, A.o && A.o.k === 'ore' ? 'mine' : 'chop', true); if (A.t <= 0) { A.st = 'idle'; A.t = 1; if (Math.random() < 0.3) floatText(e.x, e.y - 34, '+1 ' + (A.o && A.o.k === 'ore' ? L2('mineral', 'ore') : L2('madera', 'wood')), '#c8e0a0'); } break;
-    case 'fight': { const m = A.tgt; if (!m || m.dying || m.remove || m.hp <= 0 || (m.wb ? !loomHuntEligible(m, e) : m._aih !== e || !aihFreeFight(m, e))) { if (m && m._aih === e) m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.6 + Math.random(); break; }
-      const rng = AIH_RANGED.has(h.cls) ? 64 : m.wb ? 30 : 20, d = Math.hypot(m.x - e.x, m.y - e.y); if (d > rng) { A.ft = (A.ft || 0) + dt; m._aihT = G.t; if (A.ft > 6) { (A.skip = A.skip || new WeakSet()).add(m); m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.5; break; } aihMove(e, m.x, m.y, 52, dt); break; } A.ft = 0;
+    case 'fight': { const m = A.tgt; if (!m || m.dying || m.remove || m.hp <= 0 || ((m.wb || m.loomSummoner) ? !loomHuntEligible(m, e) : m._aih !== e || !aihFreeFight(m, e))) { if (m && m._aih === e) m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.6 + Math.random(); break; }
+      const rng = AIH_RANGED.has(h.cls) ? 64 : (m.wb || m.loomSummoner) ? 30 : 20, d = Math.hypot(m.x - e.x, m.y - e.y); if (d > rng) { A.ft = (A.ft || 0) + dt; m._aihT = G.t; if (A.ft > 6) { (A.skip = A.skip || new WeakSet()).add(m); m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.5; break; } aihMove(e, m.x, m.y, 52, dt); break; } A.ft = 0;
       e.dir = dirFromVec(m.x - e.x, m.y - e.y); if (A.cd > 0) { if (e.anim !== 'atk' && e.anim !== 'cast') setAnim(e, 'idle', true); break; }
       A.cd = 0.8 + Math.random() * 0.4; const sk = Math.random() < 0.18; setAnim(e, sk || AIH_RANGED.has(h.cls) ? 'cast' : 'atk'); e.af = 0; m._aihT = G.t;
       const k = clamp(0.14 + (h.lv - m.lv) * 0.012, 0.05, 0.7) * (sk ? 2.2 : 1) * aihPow(h), dmg = Math.max(1, Math.round(m.maxhp * k * (0.85 + Math.random() * 0.3)));
@@ -65299,7 +65297,9 @@ hookAround('mobAtlasFor', (next, art) => art?.[0] === 'loom_colossus'
   ? getAtlas('loom_colossus', () => mobAtlas(112, 120, loomColossusFrame)) : next(art));
 
 function loomHuntEligible(m, e) {
-  return m?.wb && !m.dying && !m.remove && m.hp > 1 && m.map === e.map
+  const owner = m?.loomSummoner;
+  return (m?.wb || owner && !owner.dying && !owner.remove)
+    && !m.dying && !m.remove && m.hp > (m.wb ? 1 : 0) && m.map === e.map
     && (m.L === e.L || m.L < 0 || e.L < 0)
     && dist2(m.x, m.y, e.x, e.y) < 280 ** 2;
 }
@@ -65315,27 +65315,87 @@ function loomHunterHit(m, e) {
   floatText(m.x, m.y - m.hgt, amount, '#a8d8ff');
 }
 
-// Target the hunters with a separate area warning so the boss keeps its player AI.
-hookAfter('updateBoss', (_, m) => {
-  if (!m.wb || m.dying || m.state !== 'fight' || m.busyT > 0 || (m.loomCounter || 0) > G.t) return;
-  const target = AIH_LIST.find(e => !e.remove && !e.hidden && e.ai.st === 'fight'
-    && e.ai.tgt === m && dist2(m.x, m.y, e.x, e.y) < 110 ** 2);
-  if (!target) return;
-  m.loomCounter = G.t + (m.enraged ? 4 : 6);
+const LOOM_AVAILABLE = ['idle', 'go', 'travel', 'rest', 'emote'];
+
+function loomEngage(e, target) {
+  e.mt = null;
+  Object.assign(e.ai, {st:'fight', tgt:target, ft:0});
+}
+
+function loomAssignHunter(e) {
+  const a = e.ai, current = a.tgt;
+  if (current ? !current.wb : !LOOM_AVAILABLE.includes(a.st) || a.t > 0) return;
+  // One hunter stays on the Colossus while the others intercept its summons.
+  const boss = current || G.ents.find(m => m.wb && loomHuntEligible(m, e) && !a.skip?.has(m));
+  if (!boss) return;
+  const covered = AIH_LIST.some(h => h !== e && h.ai.tgt === boss
+    && !h.hidden && !h.remove && h.ai.st === 'fight' && loomHuntEligible(boss, h));
+  if (!covered && current) return;
+  const golem = covered && G.ents.find(m => m.loomSummoner === boss && loomHuntEligible(m, e) && !a.skip?.has(m)
+    && !AIH_LIST.some(h => h !== e && h.ai.tgt === m && h.ai.st === 'fight' && !h.remove && !h.hidden));
+  const target = golem || (!current ? boss : null);
+  if (target) loomEngage(e, target);
+}
+
+function loomCounter(m, target) {
   const {x, y} = target, r = 34;
-  telegraph({shape:'circle', x, y, r, dur:0.85, col:'rgba(198,86,246,0.35)', cb:() => {
+  mobFace(m, x-m.x, y-m.y);
+  setAnim(m, 'atk');
+  m.busyT = .85;
+  telegraph({shape:'circle', x, y, r, dur:.85, col:'rgba(198,86,246,0.35)', cb: f => {
     if (m.dying || m.remove || G.map.id !== m.map) return;
-    const inside = e => dist2(x, y / 0.6, e.x, e.y / 0.6) <= r ** 2;
+    const inside = e => (e.L === m.L || e.L < 0 || m.L < 0)
+      && dist2(f.x, f.y / .6, e.x, e.y / .6) <= f.r ** 2;
     const p = G.P;
-    if (!p.dead && !G.pSafe && (p.L === m.L || p.L < 0) && inside(p)) hurtPlayer(m.atk * 0.72, {lv:m.lv});
+    if (!p.dead && !G.pSafe && inside(p)) hurtPlayer(m.atk * .72, {lv:m.lv});
     for (const e of AIH_LIST) {
-      if (e.remove || e.hidden || e.ai.st === 'down' || !loomHuntEligible(m, e) || !inside(e)) continue;
+      if (e.remove || e.hidden || e.ai.st === 'down' || e.map !== m.map || !inside(e)) continue;
       const stats = aihStats(e.aih).S;
-      aihHurt(e, Math.max(1, Math.round(m.atk * 0.72 * dmgRedP(stats.def, m.lv))), m);
+      aihHurt(e, Math.max(1, Math.round(m.atk * .72 * dmgRedP(stats.def, m.lv))), m);
     }
-    addFx({type:'ring', x, y, r, dur:0.48, col:'#e387ff'});
-    burst(x, y, 16, {sp:65, up:44, g:100, life:0.46, c:['#9e4fda','#e9adff','#ffe2b0']});
+    addFx({type:'ring', x, y, r, dur:.48, col:'#e387ff'});
+    burst(x, y, 16, {sp:65, up:44, g:100, life:.46, c:['#9e4fda','#e9adff','#ffe2b0']});
   }});
+}
+
+hookAround('updateBoss', (next, m, dt, d, dh, speed, moveTo) => {
+  if (!m.wb) return next(m, dt, d, dh, speed, moveTo);
+  let target = null, closest = 176 ** 2, recruit = null, nearRecruit = 176 ** 2;
+  for (const e of AIH_LIST) {
+    if (e.remove || e.hidden || !loomHuntEligible(m, e)) continue;
+    const distance = dist2(m.x, m.y, e.x, e.y);
+    if (e.ai.st === 'fight' && e.ai.tgt === m && distance < closest) {
+      target = e; closest = distance;
+    } else if (!e.ai.tgt && !e.ai.skip?.has(m) && LOOM_AVAILABLE.includes(e.ai.st) && distance < nearRecruit) {
+      recruit = e; nearRecruit = distance;
+    }
+  }
+  if (!target && recruit && (d < m.aggroR + 30 || m.state === 'fight')) {
+    target = recruit; closest = nearRecruit; loomEngage(recruit, m);
+  }
+  if (!target) return next(m, dt, d, dh, speed, moveTo);
+  if (m.state !== 'fight') {
+    m.state = 'fight'; m.mcd = 1; m.lostT = 0;
+    showBoss(m); sfx('boss'); setMusic('boss');
+  }
+  m.lostT = 0; m.oocT = 0;
+  if (m.hp < m.maxhp * .5 && !m.enraged) {
+    m.enraged = true; m.spd *= 1.25;
+    floatText(m.x, m.y-m.hgt-10, (LANG_EN ? "FURY!" : '¡FURIA!'), '#ff4040', true);
+  }
+  if (m.busyT > 0) { m.busyT -= dt; return; }
+  if (closest > 110 ** 2) { moveTo(target.x, target.y, speed); return; }
+  if ((m.loomCounter || 0) > G.t) { setAnim(m, 'idle', true); return; }
+  m.loomCounter = G.t + (m.enraged ? 2.1 : 3);
+  const canSummon = m.loomHasStruck && G.t - (m.loomLastSummon ?? -Infinity) >= 12
+    && !G.ents.some(e => e.loomSummoner === m && !e.dying && !e.remove);
+  if (!canSummon) {
+    m.loomHasStruck = true;
+    loomCounter(m, target);
+  } else {
+    m.loomLastSummon = G.t;
+    bossMove(m, 'summon');
+  }
 });
 
 // A branch of the Veil, built from the same tiles, collision and NPC systems.

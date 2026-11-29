@@ -1,25 +1,23 @@
 {
- "build": 309,
- "ver": "6.87",
+ "build": 310,
+ "ver": "6.88",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54095214,
- "sha256": "a1bfb81ba30d16dff824bc40391e2bc89195f668f3b8cd9e4b004ea08e334930",
+ "size": 54097976,
+ "sha256": "36caaf9e1b86661c40194c43754d7bdcdcc55cd5bb12fbb6862521ca3bd8b256",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35469556,
- "gzSha256": "5b19500740e3fc3aeedef6e57a036da368276f5e5bc759b46ec66482af7911eb",
+ "gzSize": 35470423,
+ "gzSha256": "6bf77510812e2118cdc47393fe5386f1f6006673420f347292d2b91be992ce6b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Nuevo diseño para el Coloso del Telar, con armadura de obsidiana, un bastidor de bronce e hilos luminosos.",
-   "Los jugadores cazadores ayudan exclusivamente contra el Coloso. Pueden dañarlo y él puede contraatacar. El ranking cuenta solo tu daño.",
-   "Los ataques enemigos con aviso y los proyectiles conservan el origen del golpe para calcular las fracturas."
+   "El Coloso del Telar prioriza a los jugadores cazadores cercanos antes de atacar al héroe.",
+   "Los cazadores interceptan los gólems de obsidiana invocados por el Coloso mientras uno mantiene ocupado al jefe."
   ],
   "en": [
-   "A new look for the Loom Colossus, with obsidian armor, a bronze frame and luminous threads.",
-   "Player hunters only team up with you against the Loom Colossus. They can damage it and it can strike back. Rankings count your damage only.",
-   "Enemy telegraphs and projectiles retain their attack source when checking for fractures."
+   "The Loom Colossus prioritizes nearby player hunters before attacking the hero.",
+   "Hunters intercept the Colossus's summoned obsidian golems while one keeps the boss engaged."
   ]
  }
 }
