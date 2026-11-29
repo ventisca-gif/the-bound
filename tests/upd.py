@@ -82,7 +82,9 @@ with sync_playwright() as p:
     pg.goto(U); pg.wait_for_timeout(5500)
     res['modal_after_check'] = pg.evaluate("!document.getElementById('modal').hidden && !!document.getElementById('updGo')")
     res['title_msg'] = pg.evaluate("document.getElementById('tUpdMsg').textContent"); shot(pg)
-    pg.click('#updGo'); pg.wait_for_timeout(4000)
+    pg.click('#updGo')
+    # Wait for the real OTA frame: large lossless art packages can take over four seconds.
+    pg.wait_for_selector('#otaFrame', state='attached', timeout=30000)
     # 3) se reinició en la versión nueva
     res['frame'] = pg.evaluate("!!document.getElementById('otaFrame')")
     fr = pg.frames[1] if len(pg.frames) > 1 else None

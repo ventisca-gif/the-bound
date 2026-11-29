@@ -69,6 +69,8 @@ function A2flake(x, cx, cy, col) { x.fillStyle = col || '#e8f8ff'; x.fillRect(Ma
   const W = COS_AURA_FX.width, H = COS_AURA_FX.height, c = opts.target || mkCanvas(W, H), x = c.getContext('2d'), M = COS_AURA_FX.maskOf(sprite, key);
   x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, W, H); x.imageSmoothingEnabled = false;
   const fx = opts.fx || mkCanvas(W / 2, H / 2), g = fx.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W / 2, H / 2); g.scale(.5, .5); g.imageSmoothingEnabled = false; g.lineJoin = 'miter'; g.lineCap = 'square'; g.globalAlpha = Math.min(1, opts.strength ?? 1);
+  // Generated artwork keeps the full 192x176 target; native effects retain their pixel grid.
+  if(AURA2[kind].hd){x.save();try{AURA2[kind](x,M,time);}finally{x.restore();}if(!opts.effectOnly)x.drawImage(sprite,COS_AURA_FX.padX,COS_AURA_FX.padY);return c;}
   try { AURA2[kind](g, M, time); } catch (e) { } g.globalAlpha = 1; x.drawImage(fx, 0, 0, W, H);
   if (!opts.effectOnly) x.drawImage(sprite, COS_AURA_FX.padX, COS_AURA_FX.padY); return c; }; }
 
