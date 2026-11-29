@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.90 · Isla Drum
+
+- Isla nueva en Grand Line, nivel 650. Dalton inicia la expedición y las revanchas. Cinco encuentros hasta Wapol (658), escenas de Nami, Kureha, Hiriluk y Chopper, y retorno al Merry por el mismo desembarco.
+- Chopper se recluta en el castillo tras completar el arco. Se suma a la selección de tierra, con cuatro técnicas de Hito Hito y el escalado de la tripulación. El bono del arco solo cuenta una vez. Luffy desbloquea Stamp y Rocket tras el arco y puede alternar su abrigo desde su diálogo.
+- Sets de Dalton (650) y Wapol (700) compatibles con todas las clases. Botín con garantía guardada y fuentes en la Lupa. Atlas generados con cuatro direcciones y efectos propios para Drum.
+
 ## 6.89 · Little Garden
 
 - Desembarco en la isla existente del mar de Dawn. Dorry inicia el arco a nivel 700 con tripulación. Seis combates de nivel 705–715, flecha de ruta y escenas con los sprites actuales de la tripulación.

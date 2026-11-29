@@ -32,6 +32,7 @@ const CREW_TECHNIQUES={
 SYRUP_ALLIES[BAR_SANJI]=[45200,4200,61];
 const CREW_TECH_COLORS={blade:'#adedd7',rubber:'#ffcc93',axe:'#ffe381',kick:'#ffd4a9',sweep:'#acecdb',shot:'#fff2ba',powder:'#ff9b54'};
 SAVEKEYS.push('dawnCrewTactics');
+function crewTechniqueLocked(id,i,P){return id===SHELLS_CAST_IDS.luffy&&i>=5&&!P.drumRuns;}
 function crewTechniqueMenu(npc){
  const P=G.P,id=npc.id,skills=CREW_TECHNIQUES[id];
  const choose=i=>{
@@ -41,7 +42,7 @@ function crewTechniqueMenu(npc){
  };
  const pref=P.dawnCrewTactics?.[id]??-1;
  const items=[{label:(pref<0?'✓ ':'')+L2('Automático','Automatic'),icon:['talk'],fn:()=>choose(-1)}];
- skills.forEach(([es,en,range,hits,,cd],i)=>items.push({
+ skills.forEach(([es,en,range,hits,,cd],i)=>!crewTechniqueLocked(id,i,P)&&items.push({
   label:(pref===i?'✓ ':'')+L2(es,en)+' · '+range+' px · '+hits+'× · '+cd+' s',
   icon:['sword'],fn:()=>choose(i)
  }));
@@ -61,6 +62,7 @@ function crewTechniqueAttack(M,e,m,foes,live,boost=1,floor=.22){
  const preferred=G.P.dawnCrewTactics?.[e.id];
  let best=-1,score=-Infinity;
  skills.forEach((s,i)=>{
+  if(crewTechniqueLocked(e.id,i,G.P))return;
   const [,,reach,,weight,,mode]=s;
   if((cooldown[i]||0)>G.t||dist>reach**2)return;
   const value=i===preferred?99:weight+(clustered&&['sweep','powder'].includes(mode)?.95:0)+(m.hp<m.maxhp*.38&&s[3]===1?.28:0)+reach*.001;

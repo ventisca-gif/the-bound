@@ -10,7 +10,7 @@ const DAWN_CREW=[
 const GAIMON_ID='rare_gaimon';
 const CREW_LANDING_LIMIT=3;
 const CREW_NAMI_BIT=1<<2;
-const dawnCrewAvailable=P=>P.baratieSanji?31:P.syrupUsopp?15:7;
+const dawnCrewAvailable=P=>(P.baratieSanji?31:P.syrupUsopp?15:7)|(P.drumChopper?32:0);
 const dawnCrewCount=mask=>DAWN_CREW.reduce((n,_,i)=>n+Number(!!(mask&(1<<i))),0);
 SAVEKEYS.push('dawnCrewJoined','dawnCrewAshore','rareClue','rareChestMask','rareDone','rareRecall');
 const dawnCrewMask=P=>P.dawnCrewAshore==null?CREW_LANDING_LIMIT:P.dawnCrewAshore&dawnCrewAvailable(P)&~CREW_NAMI_BIT;
@@ -80,9 +80,9 @@ function rareDock(landing){
 }
 function dawnCrewMenu(){
  const P=G.P;
- if(!P?.dawnCrewJoined||G.map?.id!=='dawn')return;
+ if(!P?.dawnCrewJoined||!(G.map?.id==='dawn'||G.map?.grandLine))return;
  const mask=dawnCrewMask(P);
- const labels=DAWN_CREW.slice(0,P.baratieSanji?5:P.syrupUsopp?4:3).map(([,name,role],i)=>[
+ const labels=DAWN_CREW.flatMap(([,name,role],i)=>!(dawnCrewAvailable(P)&(1<<i))?[]:[[name,role,i]]).map(([name,role,i])=>[
   name+' · '+(i===2?L2('Al timón','At the helm'):(mask&(1<<i))?L2('A tierra','Ashore'):L2('A bordo','On board'))+' · '+role,
   ()=>{
    if(G.P!==P||P.dead||i===2)return;
@@ -102,12 +102,12 @@ XACT.rare_land=[L2('Desembarcar en la Isla de los Animales Raros','Land on the I
 XACT.rare_sail=[L2('Volver a la embarcación','Return to your ship'),'ways',()=>rareDock(false)];
 function dawnCrewAtHelm(){
  const P=G.P,H=P?.dawnHelm;
- return G.map?.id==='dawn'&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
+ return (G.map?.id==='dawn'||G.map?.grandLine)&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
 }
 function dawnTalkAboard(){
  if(!dawnCrewAtHelm())return;
  xMsg(L2('Tripulación a bordo','Crew aboard'),L2('¿Con quién quieres hablar?','Who would you like to speak with?'),
-  DAWN_CREW.slice(0,G.P.baratieSanji?5:G.P.syrupUsopp?4:3).map(([id,name,role])=>[name+' · '+role,()=>{
+  DAWN_CREW.filter((_,i)=>dawnCrewAvailable(G.P)&(1<<i)).map(([id,name,role])=>[name+' · '+role,()=>{
    if(!dawnCrewAtHelm())return;
    openDialog({id,type:'npc',map:'dawn',dawnCrew:true,aboard:true,atlas:npcAtlas(id),
     def:{...NPCS[id],title:role,lines:dawnCrewLines(id,true)}});

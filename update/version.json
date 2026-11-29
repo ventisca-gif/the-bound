@@ -1,25 +1,25 @@
 {
- "build": 311,
- "ver": "6.89",
+ "build": 312,
+ "ver": "6.90",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54479021,
- "sha256": "eddb1c4441486a591b8ec9426591d5420b917f3bc20ceeb51115fea023637596",
+ "size": 55279211,
+ "sha256": "96933259f5510ef0046b63b593d263847489f60b109132fa06652609fc1440fc",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35752977,
- "gzSha256": "a1b5220182df0c67f2c49d08488039f439cc1da69787795b78a07af9e7d013f5",
+ "gzSize": 36352161,
+ "gzSha256": "0ffb0f02780cce530501478686d8218c2eccee1775ff3152b0f3d924bd62fcc9",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Little Garden abre su desembarco en Dawn. Dorry inicia la expedición de nivel 700, con seis combates de nivel 705 a 715 y escenas de la tripulación.",
-   "Dorry y Brogy sueltan armas de nivel 700, equipables tras completar el arco. La ropa, las armas y la fruta tienen garantía acumulada. Repetir la expedición no vuelve a aumentar el poder de la tripulación.",
-   "Galdino puede soltar la fruta Doru Doru con cuatro técnicas de cera: proyectil, servicio de velas, muro y Campeón."
+   "Isla Drum abre en Grand Line a nivel 650. Busca a Dalton para salvar a Nami, llegar al castillo y enfrentarte a Wapol.",
+   "Recluta a Chopper tras completar el arco. Sus cuatro formas se usan con las técnicas de tripulación. Luffy tiene un abrigo de Drum y dos técnicas nuevas.",
+   "Consigue armaduras de nivel 650 y 700 y cosméticos de los jefes. La Lupa muestra sus ataques, botín y garantía. Repetir no vuelve a subir el poder de la tripulación."
   ],
   "en": [
-   "Little Garden opens its Dawn landing. At level 700, Dorry starts a six-fight expedition with level 705–715 opponents and crew cutscenes.",
-   "Dorry and Brogy drop level-700 weapons, equipable after completing the arc. Clothing, weapons and the fruit have pity counters. Replays do not give another crew power bonus.",
-   "Galdino can drop the Wax-Wax Fruit with Wax Shot, Candle Service, Wax Wall and Candle Champion."
+   "Drum Island opens in Grand Line at level 650. Find Dalton to help Nami, reach the castle and face Wapol.",
+   "Recruit Chopper after the arc. His four forms use crew techniques. Luffy gets a Drum coat and two new moves.",
+   "Earn level-650 and level-700 armour and boss cosmetics. The Magnifier lists attacks, rewards and pity. Replays do not grant another crew bonus."
   ]
  }
 }
