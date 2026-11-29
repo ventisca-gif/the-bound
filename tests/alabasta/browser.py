@@ -19,6 +19,7 @@ with sync_playwright() as playwright:
     page.locator('#ccGo').click()
     page.locator('#introOk').click()
     page.wait_for_function("Object.keys(AL_ART.poses).length === 6")
+    page.wait_for_function("Object.keys(AL_CREW_IMAGES).length === 6 && Object.keys(AL_CREW_ATTACK_IMAGES).length === 6")
     page.evaluate("""() => {
       window.alCheck=(condition,msg)=>{if(!condition)throw Error(msg);};
       const P=G.P,M=makeGrandLine(),[x,y]=dawnPx(AL_MOOR);
@@ -117,9 +118,11 @@ with sync_playwright() as playwright:
        alCheck(base!==outfit&&base.fw===outfit.fw&&base.fh===outfit.fh,'native pose dimensions '+id);
        const pixels=img=>{const c=mkCanvas(img.width,img.height),g=c.getContext('2d');g.drawImage(img,0,0);return g.getImageData(0,0,c.width,c.height).data;};
        const from=pixels(base.img),to=pixels(outfit.img);
+       const generated=AL_CREW_KEYS.has(id);
+       alCheck(Boolean(outfit.alCrewGenerated)===generated&&base.ax===outfit.ax&&base.ay===outfit.ay,'costume anchor and art '+id);
        let changed=0;
        for(let i=0;i<from.length;i+=4){
-        alCheck(from[i+3]===to[i+3],'original sprite silhouette '+id);
+        if(!generated)alCheck(from[i+3]===to[i+3],'original sprite silhouette '+id);
         if(from[i]!==to[i]||from[i+1]!==to[i+1]||from[i+2]!==to[i+2])changed++;
        }
        alCheck(changed>8,'outfit colors applied '+id);
@@ -265,9 +268,12 @@ with sync_playwright() as playwright:
        for(const wear of ['normal','desert']){
         p.alabastaCrewWear[id]=wear;
         const a=npcAtlas(id),g=mkCanvas(a.fw*4,a.fh*4).getContext('2d');
+        const art=AL_CREW_ATTACK_IMAGES[AL_CREW_KEYS.get(id)];
+        alCheck(art.width===4*AL_CREW_SRC_W&&art.height===skills.length*AL_CREW_SRC_H,'one sheet row per technique '+id);
         alCheck(a.idx.walk!=null&&a.idx.atk!=null,'directional native animation for '+id+'/'+wear);
         for(const [row,dir] of ['down','up','left','right'].entries())for(let k=0;k<skills.length;k++){
-         const e={id,dir,anim:'atk',dawnCrew:true,crewPose:{index:k,start:G.t-.32,end:G.t+.32}};
+         const e={id,dir,x:360,y:280,atlas:a,alOutfit:wear==='desert',anim:'atk',dawnCrew:true,crewPose:{index:k,start:G.t-.32,end:G.t+.32}};
+         alCheck(alCrewAttackFrame(e,0,0)===(wear==='desert'),'draw correct technique for equipped outfit '+id+'/'+dir+'/'+k);
          const act=alCrewAction(e);
          alCheck(act&&[act.x,act.y,act.sx,act.sy].every(Number.isFinite),'each technique pose '+id+'/'+dir+'/'+k);
          atlasBlit(g,a,a.idx.atk+k%4,DIRI[dir],0,row*a.fh,a.fw,a.fh);

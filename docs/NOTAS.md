@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.96 · Trajes de combate de Alabasta
+
+- Los seis combatientes del Merry incluyen sprites ilustrados de Alabasta para caminar y atacar en cuatro direcciones. Los fotogramas de impacto respetan las técnicas, el daño y la recarga existentes.
+
 ## 6.95 · Armario del Merry y Suna Suna
 
 - Armario por tripulante: según la isla, traje habitual o traje de Alabasta. La elección se guarda y las técnicas usan poses del atlas equipado, con sus secuencias originales y variaciones por técnica en las cuatro vistas.
