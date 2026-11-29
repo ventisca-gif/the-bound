@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.91 · Drum y el Going Merry
+
+- Recortes por dibujo, margen entre fotogramas y retratos completos de Drum. Las siluetas de Luffy y Chopper mantienen la escala durante caminata y ataque.
+- Los ataques de Drum resuelven el terreno marcado y conservan su origen. El cañón de Wapol en furia apunta a dos zonas escalonadas. La prueba de combate usa personajes 650 y 700 con los despertares disponibles y sus transformaciones.
+- Dalton indica el origen de las armaduras y las piezas que lleva el jugador. Luffy regala el abrigo a cuadros directamente al Armario tras vencer a Wapol. Bajo cubierta aparece Chopper al reclutarlo y se pueden escuchar diálogos entre los tripulantes.
+
 ## 6.90 · Isla Drum
 
 - Isla nueva en Grand Line, nivel 650. Dalton inicia la expedición y las revanchas. Cinco encuentros hasta Wapol (658), escenas de Nami, Kureha, Hiriluk y Chopper, y retorno al Merry por el mismo desembarco.

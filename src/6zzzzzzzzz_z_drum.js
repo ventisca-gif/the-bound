@@ -27,20 +27,28 @@ function drAtlas(key) {
   p.ell(26,y-17,4,11,white);p.ell(22,y+9,14,4,mid);
   if(d!=='up'){p.set(18,y-6,C('#381d33'));p.set(26,y-6,C('#381d33'));p.rect(20,y-3,5,4,white);}
  }));
- const w=DR_CELL,h=DR_CELL,dirs={down:0,up:1,left:2,right:3};
- const cells=Object.fromEntries(Object.entries(dirs).map(([d,i])=>[d,[i*w,Math.max(0,actor)*h]]));
- let atlas;
- if(!animated)atlas=a47HumAtlas(im,cells,w,h,key==='wapol'?1.43:form>=0?1.18:1.05);
- else {
-  const dim=key==='chopper'?40:54,anims=['idle','walk','atk','cast','hurt'],idx={};
-  let count=0;for(const a of anims){idx[a]=count;count+=ANIMS[a][1];}
-  const canvas=mkCanvas(dim*count,dim*4),g=canvas.getContext('2d');g.imageSmoothingEnabled=false;
-  for(const [d,i] of Object.entries(dirs))for(const a of anims)for(let f=0;f<ANIMS[a][1];f++){
-   const src=a==='walk'?[0,1,0,2][f%4]:a==='atk'||a==='cast'?[0,3,3,0][f%4]:0;
-   g.drawImage(im,i*w,src*h,w,h,(idx[a]+f)*dim,DIRI[d]*dim,dim,dim);
-  }
-  atlas={img:canvas,fw:dim,fh:dim,idx,ax:dim>>1,ay:dim-3};
+ const size=DR_CELL,dirs=['down','up','left','right'];
+ const dim=key==='chopper'?40:key==='luffy'?54:key==='wapol'?76:form>=0?60:56;
+ const idx={};
+ let count=0;
+ for(const a of ['idle','walk','atk','cast','hurt']){
+  idx[a]=count;count+=ANIMS[a][1];
  }
+ const canvas=mkCanvas(dim*count,dim*4),g=canvas.getContext('2d');
+ g.imageSmoothingEnabled=false;
+ const drawn=dim-8,pad=4;
+ for(const [i,d] of dirs.entries())for(const a in idx)for(let f=0;f<ANIMS[a][1];f++){
+  const pose=a==='walk'?[0,1,0,2][f]:a==='atk'||a==='cast'?[0,3,3,0][f]:0;
+  const step=a==='walk'&&f%2?-1:0,thrust=a==='atk'?[0,1,3,1][f]:0;
+  const dx=(d==='left'?-1:d==='right'?1:0)*thrust;
+  const row=animated?pose:actor;
+  g.drawImage(im,i*size,row*size,size,size,(idx[a]+f)*dim+pad+dx,DIRI[d]*dim+pad+step,drawn,drawn);
+ }
+ const atlas={img:canvas,fw:dim,fh:dim,idx,ax:dim>>1,ay:dim-6,drawPortrait(cvs){
+  const x=cvs.getContext('2d'),scale=Math.min(cvs.width,cvs.height);
+  x.clearRect(0,0,cvs.width,cvs.height);x.imageSmoothingEnabled=false;
+  x.drawImage(canvas,0,DIRI.down*dim,dim,dim,(cvs.width-scale)/2,(cvs.height-scale)/2,scale,scale);
+ }};
  DR_ASSET.cache.set(key,atlas);return atlas;
 }
 hookAround('mobAtlasFor',(next,a)=>a?.[0]==='drum_actor'?drAtlas(a[1]):next(a));
@@ -174,6 +182,7 @@ function drStart() {
 DLG_HOOKS.push((npc,opts)=>{
  const p=G.P;
  if(npc.id==='dr_dalton'){
+  opts.push({label:L2('Armaduras de Drum','Drum armor'),icon:['anvil'],fn:drArmorTalk});
   if(p.dawnCrewJoined)opts.push({label:L2('Organizar tripulación','Manage crew'),icon:['talk'],fn:()=>{closeDialog();dawnCrewMenu();}});
   if(DR_RUN.active)opts.push({label:L2('Abandonar expedición','Leave expedition'),icon:['talk'],fn:()=>{drEnd(DR_RUN.active);closeDialog();}});
   else opts.unshift({label:p.drumRuns?L2('Repetir el arco de Drum','Replay the Drum arc'):L2('Empezar el arco de Drum','Begin the Drum arc'),icon:['talk'],fn:drStart});
@@ -184,7 +193,7 @@ DLG_HOOKS.push((npc,opts)=>{
    p.drumChopper=true;npc.remove=true;markDirty(true);closeDialog();
    banner('Tony Tony Chopper',L2('Médico a bordo. Elígelo en Tripulación para que baje contigo.','Doctor aboard. Pick him in Crew to bring him ashore.'));
   }});
- if(npc.id===DR_LUF&&p.drumRuns&&(npc.dawnCrew||npc.aboard))opts.push({
+ if(npc.id===DR_LUF&&p.drumRuns&&(npc.dawnCrew||npc.aboard||G.map?.merryBajo))opts.push({
   label:p.drumLuffyCoat?L2('Armario de Luffy · ropa habitual','Luffy’s wardrobe · usual clothes'):L2('Armario de Luffy · abrigo de Drum','Luffy’s wardrobe · Drum coat'),
   icon:['hanger'],fn:()=>{p.drumLuffyCoat=!p.drumLuffyCoat;drCoatCrew();markDirty(true);closeDialog();}});
 });
@@ -223,18 +232,32 @@ const DR_MOVES={
 };
 FAR.push('dr_arrow','dr_cannon','dr_snow');
 NEAR.push('dr_glove','dr_maw','dr_snow');
+function drStrike(run,m,key,x,y,r,dur,power,col,row){
+ telegraph({shape:'circle',x,y,r,dur,col:col+'48',cb:f=>{
+  if(DR_RUN.active!==run||run.boss!==m||m.dying||m.remove||G.map!==run.map)return;
+  const p=G.P;
+  const dx=p.x-f.x,dy=(p.y-f.y)/.6;
+  if(dx*dx+dy*dy<=r*r)hurtPlayer(m.atk*power,{
+   type:'mob',boss:true,mid:m.mid,name:m.name,lv:m.lv,slow:key==='dr_snow'?2:0
+  });
+  burst(x,y,18,{sp:90,up:30,g:100,life:.45,c:[col,'#eef5ff']});
+  addFx({type:'drumArt',row,x,y,r,dur:.50});
+ }});
+}
 hookAround('bossMove',(next,m,key)=>{
  const a=DR_MOVES[key],run=DR_RUN.active;
  if(!a||run?.boss!==m)return next(m,key);
  const p=G.P,[r,dur,power,col,row]=a,remote=FAR.includes(key);
  const x=remote?p.x:m.x,y=remote?p.y:m.y;
  m.busyT=dur+.1;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
- telegraph({shape:'circle',x,y,r,dur,col:col+'48',cb:f=>{
-  if(DR_RUN.active!==run||run.boss!==m||m.dying||m.remove||G.map!==run.map)return;
-  if(dist2(p.x,p.y/.6,f.x,f.y/.6)<=r*r)hurtPlayer(m.atk*power,{lv:m.lv,slow:key==='dr_snow'?2:0});
-  burst(x,y,18,{sp:90,up:30,g:100,life:.45,c:[col,'#eef5ff']});
- }});
- addFx({type:'drumArt',row,x,y,r,dur:dur+.5});sfx('cast');
+ drStrike(run,m,key,x,y,r,dur,power,col,row);
+ if(key==='dr_cannon'&&m.enraged){
+  // The second shot covers his flank, with a longer warning and its own footprint.
+  const sign=p.x<m.x?-1:1;
+  drStrike(run,m,key,x-sign*68,y+20,49,dur+.48,power*.75,col,row);
+  m.busyT+=.48;
+ }
+ sfx('cast');
 });
 hookAround('drawFx',(next,f,cx,cy)=>{
  if(f.type!=='drumArt')return next(f,cx,cy);
@@ -293,6 +316,22 @@ const DR_SETS={
  53:{lv:650,n:L2('Guardia de Dalton','Dalton’s Guard'),m:SY.verde,s:SY.crema,boss:'dr_chessmarimo'},
  54:{lv:700,n:L2('Bastión de Drum','Drum Bastion'),m:SY.blanco,s:SY.morado,boss:'dr_wapol'}
 };
+function drArmorTalk(){
+ const sets=Object.entries(DR_SETS).map(([tier,armor])=>{
+  const ids=DR_ARM_PARTS.map(([key])=>'dr_'+key+tier);
+  const owned=ids.filter(id=>drOwned(G.P,id)).length;
+  const source=armor.n+' · '+L2('nivel ','level ')+armor.lv+' · '+BOSSES[armor.boss].n+' · '+owned+'/4';
+  const pieces=ids.map(id=>{
+   const item=ITEMS[id],obtained=drOwned(G.P,id),wins=G.P.drumPity?.[id]||0;
+   const status=obtained?L2('Obtenida','Collected'):L2('Garantía en ','Guaranteed in ')+Math.max(1,12-wins);
+   return '<div>'+iconHTML(item.icon,18)+' '+esc(item.n.split(' · ')[0])+' · '+esc(status)+'</div>';
+  }).join('');
+  return '<div class="frame"><b>'+esc(source)+'</b>'+pieces+'</div>';
+ });
+ xMsg(L2('Armaduras de Drum','Drum armor'),sets.join('')+'<p>'+L2(
+  '17 % por pieza. Las piezas llegan a Inventario → Equipo.',
+  '17% per piece. Find the pieces under Inventory → Gear.')+'</p>');
+}
 const DR_ARM_PARTS=[['h','head',.45,1.5],['b','body',1,3.5],['l','legs',.60,2],['f','feet',.35,0]];
 fitKind('body','drum_coat',(p,a,s)=>{
  const {tx0,tw,torsoTop:y,th,up,side,cx}=a,base=s.m,fur=s.s;
@@ -375,9 +414,10 @@ hookAround('itemSources',(next,id)=>{
 });
 GSIS.unshift(['drum','❄ '+DRUM,()=>[
  L2('Grand Line · Atraca a nivel 650 y habla con Dalton. Vuelve a hablarle para repetir. El poder de tripulación solo aumenta la primera vez.','Grand Line · Land at level 650 and talk to Dalton. Talk to him again to replay. Crew power only grows on the first clear.'),
+ L2('Guardia de Dalton (650): Chessmarimo. Bastión de Drum (700): Wapol. Revisa Inventario → Equipo al recoger las piezas o pregúntale a Dalton por tu colección.','Dalton’s Guard (650): Chessmarimo. Drum Bastion (700): Wapol. Check Inventory → Gear after looting pieces or ask Dalton about your collection.'),
  ...DR_FOES.map(([id,name,lv,,,,,attack])=>name+' · '+lv+' · '+attack+' — '+DR_LOOT[id].map(({id,ch,pity})=>ITEMS[id].n+' '+Math.round(ch*100)+'% / '+pity).join(', ')),
  L2('Tras la recuperación de Nami, habla con Chopper en el castillo para reclutarlo. En Tripulación puedes elegirlo para bajar a tierra.','After Nami recovers, talk to Chopper in the castle to recruit him. Select him in Crew to go ashore.'),
- L2('Chopper usa formas de la Hito Hito: Heavy Point, Horn Point, Arm Point y Guard Point. Luffy puede alternar el abrigo de Drum al hablar contigo.','Chopper uses Human-Human forms: Heavy Point, Horn Point, Arm Point and Guard Point. Luffy can toggle his Drum coat in conversation.')
+ L2('Después de vencer a Wapol, habla con Luffy a bordo del Going Merry y pídele el Abrigo de Luffy · Drum. Lo recibes directamente en Armario → Torso.','After defeating Wapol, talk to Luffy aboard the Going Merry and ask him for Luffy’s Drum Coat. It goes straight to Wardrobe → Torso.')
 ],()=>({loc:DRUM_MOOR,m:GL_ID,t:DRUM})]);
 for(const [key,src] of Object.entries(DR_IMAGE))a47Load(src,im=>{
  DR_ASSET[key]=im;
