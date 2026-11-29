@@ -202,7 +202,7 @@ with sync_playwright() as playwright:
       alCheck(G.ents.filter(e=>e.id===AL_ROBIN&&!e.remove).length===1,'Robin is not duplicated');
       alCheck(DR_RUN.active===null&&AL_RUN.active===null,'recruitment keeps the route complete');
       const b=spawnMob(AL_ENEMY('croc3'),680,p.x+42,p.y,0,null,true);b.stun=100;b.state='fight';
-      p.target=b;p.dawnCrewTactics??={};p.dawnCrewTactics[AL_ROBIN]=3;e.nextAssist=0;
+      p.target=b;p.dawnCrewTactics??={};p.dawnCrewTactics[AL_ROBIN]=3;e.nextAssist=0;e.crewCooldown=[];[e.x,e.y]=[p.x,p.y];
       alCheck(crewTechniqueAttack(M,e,b,[b],()=>true,1,.23),'Robin attacks through native battle AI');
       alCheck(p.shield>0&&G.fx.some(f=>f.type==='crewTechnique'&&f.mode==='flower'),'Hana Hana protection and art');
       alCheck(alGuide().some(line=>line.includes('Sombrero de Robin')&&line.includes('16%')),'new base probability listed');
