@@ -1,23 +1,25 @@
 {
- "build": 310,
- "ver": "6.88",
+ "build": 311,
+ "ver": "6.89",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54097976,
- "sha256": "36caaf9e1b86661c40194c43754d7bdcdcc55cd5bb12fbb6862521ca3bd8b256",
+ "size": 54479021,
+ "sha256": "eddb1c4441486a591b8ec9426591d5420b917f3bc20ceeb51115fea023637596",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35470423,
- "gzSha256": "6bf77510812e2118cdc47393fe5386f1f6006673420f347292d2b91be992ce6b",
+ "gzSize": 35752977,
+ "gzSha256": "a1b5220182df0c67f2c49d08488039f439cc1da69787795b78a07af9e7d013f5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El Coloso del Telar prioriza a los jugadores cazadores cercanos antes de atacar al héroe.",
-   "Los cazadores interceptan los gólems de obsidiana invocados por el Coloso mientras uno mantiene ocupado al jefe."
+   "Little Garden abre su desembarco en Dawn. Dorry inicia la expedición de nivel 700, con seis combates de nivel 705 a 715 y escenas de la tripulación.",
+   "Dorry y Brogy sueltan armas de nivel 700, equipables tras completar el arco. La ropa, las armas y la fruta tienen garantía acumulada. Repetir la expedición no vuelve a aumentar el poder de la tripulación.",
+   "Galdino puede soltar la fruta Doru Doru con cuatro técnicas de cera: proyectil, servicio de velas, muro y Campeón."
   ],
   "en": [
-   "The Loom Colossus prioritizes nearby player hunters before attacking the hero.",
-   "Hunters intercept the Colossus's summoned obsidian golems while one keeps the boss engaged."
+   "Little Garden opens its Dawn landing. At level 700, Dorry starts a six-fight expedition with level 705–715 opponents and crew cutscenes.",
+   "Dorry and Brogy drop level-700 weapons, equipable after completing the arc. Clothing, weapons and the fruit have pity counters. Replays do not give another crew power bonus.",
+   "Galdino can drop the Wax-Wax Fruit with Wax Shot, Candle Service, Wax Wall and Candle Champion."
   ]
  }
 }
