@@ -25,6 +25,7 @@ function injCompose(L,dir,parts,anim='idle',frame=0,draw=drawHero){
  draw(p,look,dir,anim,frame);
  const M=p.meta,S=L.btS||{},B={...BODYP.normal,...S},side=M.side,up=M.up,d=dir==='left'?-1:1;
  const q=hdDetail(p,hdMats(look));hdOrn(q,p,look);
+ if(look.top?.modaStyle!==undefined)modaDressplate(q,p.meta,look.top.modaStyle,look);
  const out=new Pix(128,112),X=8,Y=4,ground=M.base,phase=moving?Math.sin(frame*Math.PI/2):0,crawl=parts.ll?.k==='rota'&&parts.rl?.k==='rota';
  const physical=(i,leg)=>{const lr=side?(i===1?(dir==='left'?'l':'r'):(dir==='left'?'r':'l')):up?(i===0?'l':'r'):(i===0?'r':'l');return lr+(leg?'l':'a');};
  const armBroken=!!(parts.la||parts.ra),bothArms=!!(parts.la&&parts.ra);
@@ -92,9 +93,14 @@ function injCompose(L,dir,parts,anim='idle',frame=0,draw=drawHero){
  copy([2],torsoMap);
  arm(1,false);
  if(!side&&!up&&bothArms)arm(0,false);
- const weapon=()=>{if(!L.weapon||bothArms)return;const use=joints.arms.find(a=>a.limb==='ra'&&!a.injured)||joints.arms.find(a=>!a.injured);if(!use)return;
-  const ps=heroPose(dir,anim,frame,L);if(ps.noWeapon||ps.wang==null)return;const w=new Pix(64,56);w.t=new Uint8Array(64*56);w.tg=8;
-  drawWeapon(w,L.weapon,use.hand[0]+X,use.hand[1]+Y,ps.wang,ps.wph);w.outline(OUTL,false);const z=hdDetail(w,hdMats(L));for(let i=0;i<z.d.length;i++)if(z.d[i])out.d[i]=z.d[i];
+ const weapon=()=>{if(!L.weapon||bothArms)return;const usable=joints.arms.filter(a=>!a.injured),primary=usable.find(a=>a.limb==='ra')||usable[0];if(!primary)return;
+  const ps=heroPose(dir,anim,frame,L);if(ps.noWeapon||ps.wang==null)return;
+  const hands=L.weapon.dual||L.weapon.k==='dagger'?usable:[primary];
+  for(const use of hands){const ang=use===primary||ps.dual?ps.wang:{down:1.9,up:-1.9,left:2.4,right:.7}[dir],w=new Pix(64,56),hx=use.hand[0]+X,hy=use.hand[1]+Y;w.t=new Uint8Array(64*56);w.tg=8;
+   drawWeapon(w,L.weapon,hx,hy,ang,ps.wph);w.outline(OUTL,false);const z=hdDetail(w,hdMats(L)),key=armKey(L.weapon),art=key&&armHD(key);
+   if(art){const cls=key.split('_')[0];armRot(z,art,ARM_PIVK32[key]||ARM_PIV32[cls],hx*2,hy*2,ang);}
+   for(let i=0;i<z.d.length;i++)if(z.d[i])out.d[i]=z.d[i];
+  }
  };
  if(up)weapon();
  copy([5,6,7],(x,y)=>[x+Math.round(headDX*2)/2,y+Math.round(headDY*2)/2]);
