@@ -51,7 +51,8 @@ with sync_playwright() as p:
         e.ai.tgt=null; e.ai.st=allies.includes(e)?'idle':'heal'; e.ai.t=2;
       }
       G.fx=[];
-      m.state='idle';m.busyT=0;
+      m.state='idle';m.busyT=0;m.loomCounter=0;m.loomHasStruck=false;
+      m.loomLastSummon=undefined;
       updateMob(m,.02);
       checkLoom(victim.ai.tgt===m,'boss engages a nearby available hunter before the player');
       allies[1].ai.t=0;
