@@ -35,7 +35,7 @@ with sync_playwright() as p:
  # Every registered torso cosmetic works through the same masks, including clothes introduced in future.
  outfits=A.evaluate('''()=>{let n=0;for(const [id,C] of Object.entries(COSM)){if(C.slot!=='body')continue;for(const g of ['m','f']){const L=heroLook('guerrero',normApp({...DEF_APP,g,bt:g==='f'?11:9}),{body:4,legs:4,feet:4},{body:id},{}),atlas=buildHeroAtlas(L);for(const dir of DIRS){const f=battleFrame685(atlas,dir,'walk',1,4);ensure(f?.battle685,'cosmetic '+id);n++;}}}return {outfitDirections:n};}''')
  # Fractures and crawling are retained in the decorated frame without changing the native face dimensions.
- A.evaluate('''()=>{const P=G.P;P.hp=P.S.maxhp*.08;P.battleClean685=false;P.inj={v:2,parts:{ll:{k:'rota',d:calDay()},rl:{k:'rota',d:calDay()},ra:{k:'rota',d:calDay()}}};P.inj=injNormalize(P.inj);calcStats(P);battleSync685();window.battleWorld=0;const draw=ctx.drawImage.bind(ctx);ctx.drawImage=function(im,...a){if([...BATTLE_RENDER685.frames.values()].some(f=>f.battle685===im))battleWorld++;return draw(im,...a);};closeModal();closePanel();}''')
+ A.evaluate('''()=>{const P=G.P;P.hp=P.S.maxhp*.08;P.battleClean685=false;P.battleRoll686=true;P.inj={v:2,parts:{ll:{k:'rota',d:calDay()},rl:{k:'rota',d:calDay()},ra:{k:'rota',d:calDay()}}};P.inj=injNormalize(P.inj);calcStats(P);battleSync685();window.battleWorld=0;const draw=ctx.drawImage.bind(ctx);ctx.drawImage=function(im,...a){if([...BATTLE_RENDER685.frames.values()].some(f=>f.battle685===im))battleWorld++;return draw(im,...a);};closeModal();closePanel();}''')
  A.wait_for_function('battleWorld>0');A.screenshot(path=str(out/'rasgunos-arrastre-en-juego.png'))
  A.evaluate('markDirty(true);saveGame()');saved_cd=A.evaluate('loadLocal().adrenalCd685');A.reload();A.locator('#tslots [data-slot]').first.click();A.wait_for_function('!!G.P?.S');assert A.evaluate('G.P.adrenalCd685')>0 and A.evaluate('G.P.adrenalCd685')<=saved_cd
  B.evaluate("()=>{window.remoteMarks685=0;const draw=ctx.drawImage.bind(ctx);ctx.drawImage=function(im,...a){if([...BATTLE_RENDER685.frames.values()].some(f=>f.battle685===im))remoteMarks685++;return draw(im,...a);};}")
@@ -43,7 +43,9 @@ with sync_playwright() as p:
  if '--no-rtc' not in sys.argv:
   A.evaluate('ICE.iceServers=[];rtcHostStart()');A.wait_for_function('rtcUI.code.length>20');B.evaluate('(c)=>{ICE.iceServers=[];return rtcJoin(c)}',A.evaluate('rtcUI.code'));B.wait_for_function('rtcUI.code.length>20');A.evaluate('(c)=>rtcHostAccept(c)',B.evaluate('rtcUI.code'))
   for pg in (A,B):pg.wait_for_function('rtcOpen()',timeout=20000);pg.evaluate('closeModal();closePanel()')
-  A.evaluate('G.P.battleRoll686=true;G.P.adrenalCd685=0;adrenaline685(G.P,()=>0);netPresence(true)')
+  B.wait_for_function('[...G.remote.values()].some(r=>r.rtc)')
+  assert A.evaluate("G.P.hp=G.P.S.maxhp*.08;G.P.battleClean685=false;G.P.battleRoll686=true;G.P.adrenalCd685=0;battleSync685();adrenaline685(G.P,()=>0)")
+  A.evaluate("netPresence(true)")
   B.wait_for_function('[...G.remote.values()].some(r=>r.rtc&&r.battleLevel685===4&&r.ad685)');B.wait_for_function('remoteMarks685>0')
   A.evaluate("battleClean685();removeBuff(G.P,'adrenalina685');netPresence(true)");B.wait_for_function('[...G.remote.values()].every(r=>!r.rtc||r.battleLevel685===0&&!r.ad685)')
   for pg in (A,B):
