@@ -217,9 +217,12 @@ function alTextile(id,a){
  const img=textile(a.img,1),hd=a.dawnPixels&&a.hd?textile(a.hd,2):null;
  return {...a,img,hi:null,hd,hdL:hd?{}:null,blitHD:null,drawPortrait:null,hna:1};
 }
-function alCrewAtlas(id,a){
- if(!AL_CREW_ATLASES.has(a))AL_CREW_ATLASES.set(a,alTextile(id,a));
- return AL_CREW_ATLASES.get(a);
+function alCrewAtlas(id,a,generated=true){
+ const hasArt=generated&&!!AL_CREW_IMAGES[AL_CREW_KEYS.get(id)];
+ const cached=AL_CREW_ATLASES.get(a);
+ if(cached?.id===id&&cached.hasArt===hasArt)return cached.atlas;
+ const painted=alTextile(id,a),atlas=hasArt?alCrewGeneratedAtlas(id,a,painted):painted;
+ AL_CREW_ATLASES.set(a,{id,hasArt,atlas});return atlas;
 }
 function alCrewWear(P,id){
  const wear=P?.alabastaCrewWear?.[id];
@@ -235,7 +238,7 @@ hookBefore('drawEnt',e=>{
  const wear=alCrewWear(G.P,e.id),form=e.id===DR_CH?e.drumForm:null;
  if(e.alWear!==wear||e.alForm!==form){
   e.alWear=wear;e.alOutfit=wear==='desert';e.alForm=form;
-  if(form!=null){const a=drAtlas('form'+form);e.atlas=e.alOutfit?alCrewAtlas(e.id,a):a;}
+  if(form!=null){const a=drAtlas('form'+form);e.atlas=e.alOutfit?alCrewAtlas(e.id,a,false):a;}
   else e.atlas=npcAtlas(e.id);
  }
 });

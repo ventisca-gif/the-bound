@@ -119,6 +119,6 @@ hookAround('drawEnt',(next,e,cx,cy)=>{
  if((e.dir==='down'||e.dir==='up')&&seq&&e.atlas?.idx[seq]!=null)e.anim=seq;
  ctx.save();try{
   ctx.translate(ox+x,oy+y);ctx.scale(sx,sy);ctx.translate(-ox,-oy);
-  return next(e,cx,cy);
+  if(!alCrewAttackFrame(e,cx,cy))return next(e,cx,cy);
  }finally{e.anim=anim;ctx.restore();}
 });
