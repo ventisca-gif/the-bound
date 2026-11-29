@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.93 · Robin y Alabasta HD
+
+- Robin se recluta en la tumba real tras vencer a Crocodile. Usa la selección, el bono y la IA de tripulación, con cuatro técnicas de Hana Hana y diálogos en el Merry. La Robin estática se retira al reclutarla.
+- Atlas HD de jefes y NPC desde las imágenes originales, con paso alternado, ataques direccionales y fotograma de impacto sincronizado con su aviso. Las técnicas laterales de Luffy, Zoro, Usopp y Sanji mantienen el atuendo de Alabasta; frente y espalda usan el atlas original de combate con ese mismo atuendo.
+- El sombrero y abrigo de Robin y la capa de Crocodile tienen 16 % y garantía a la novena victoria por pieza. La guía de Vivi muestra el contador restante.
+
 ## 6.92 · Alabasta
 
 - Isla conectada por los puentes del Sandora en Grand Line, desde el desembarco de Nanohana hasta Yuba, Rainbase y Alubarna. Vivi presenta la expedición a nivel 670.

@@ -65,7 +65,7 @@ DLG_HOOKS.push((npc,opts)=>{if(npc.id==='marina')opts.push({label:L2('Islas de D
 {const old=setMap;setMap=function(M,x,y,dir){if(M?.dawn&&!DAWN_TRAVEL_OPEN&&!G.P?.dawnHelm&&!(M.grandLine&&G.P?.dawnBoat?.bellhaven)){toast(dawnLandingNotice(),'info',5);return false;}return old.apply(this,arguments);};}
 function dawnSpawnPeople(M){
  for(const d of M.npcDefs){
-  if(d.id==='dawn_luffy'&&G.P.dawnCrewJoined)continue;
+  if(d.id==='dawn_luffy'&&G.P.dawnCrewJoined||d.id==='alabasta_robin'&&G.P.alabastaRobin)continue;
   if(G.ents.some(e=>e.type==='npc'&&e.map===M.id&&e.id===d.id&&!e.remove))continue;
   const at=freePxNear(M,d.x*16+8,d.y*16+12,5);
   if(at)spawnNPC(d.id,at[0],at[1],M.id,{face:d.face});
