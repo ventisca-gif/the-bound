@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.96 · Trajes de combate de Alabasta</div>
+  <div class="tfoot">v6.97 · Mapa de Grand Line</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.96', GAME_BUILD = 318;
+const GAME_VER = '6.97', GAME_BUILD = 319;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.97", "b": 319, "d": "2026-11-29", "es": ["El mapa de Grand Line muestra Isla Drum y Alabasta incluso antes de navegar. Sus puertos se pueden seguir con la flecha dorada."], "en": ["The Grand Line map shows Drum Island and Alabasta before sailing there. Follow their ports with the golden arrow."]},
 {"v": "6.96", "b": 318, "d": "2026-11-29", "es": ["Los seis combatientes del Merry estrenan sprites de Alabasta en cuatro direcciones y poses ilustradas para sus técnicas. El armario conserva el daño y la recarga de cada técnica."], "en": ["All six Merry fighters gain four-direction Alabasta sprites and illustrated skill poses. Wardrobe choices keep each technique’s damage and cooldown."]},
 {"v": "6.95", "b": 317, "d": "2026-11-29", "es": ["Armario de la tripulación: elige traje habitual, de Alabasta o según la isla. Los trajes conservan las poses de sus técnicas.", "Robin usa efectos ilustrados para sus cuatro técnicas Hana Hana.", "Crocodile añade Desert Spada, Sables y Desert Girasole. La Suna Suna conserva sus cuatro técnicas de ataque y añade una dispersión Logia del 20 % contra golpes físicos elegibles en tierra."], "en": ["Crew wardrobe: choose the usual outfit, Alabasta clothes, or match the island. Combat poses respect these choices.", "Robin has illustrated effects for her four Flower-Flower techniques.", "Crocodile adds Desert Spada, Sables and Desert Girasole. The Sand-Sand Fruit keeps its four attacks and adds a 20% Logia evade chance against eligible physical hits on land."]},
 {"v": "6.94", "b": 316, "d": "2026-11-29", "es": ["Seis jefes de Alabasta usan nuevos sprites HD generados a partir de sus diseños originales, con dos pasos y una pose de ataque en las cuatro direcciones."], "en": ["Six Alabasta bosses use new HD sprites generated from their original designs, with alternating steps and a signature attack pose in all four directions."]},
@@ -62305,7 +62306,11 @@ SAVEKEYS.push('rmVisual');
 function makeGrandLine(){
  if(G.maps[GL_ID])return G.maps[GL_ID];
  const w=960,h=720,N=w*h,M={id:GL_ID,w,h,I:(x,y)=>y*w+x,ter:new Uint8Array(N),lvl:new Uint8Array(N),reg:new Uint8Array(N),flags:new Uint8Array(N),chunks:new Map(),isWorld:false,dawn:1,grandLine:true,overviewMinimap:true,dark:0,music:'town',camps:[],bossAt:[],halos:[],temples:[],exit:{x:-9,y:-9},dawnData:{pois:[]}};
- initMapObjs(M);populateGrandLinePort(M);M.drawMissingChunk=(g,cx,cy,ox,oy)=>glpDrawMissingChunk(M,g,cx,cy,ox,oy);M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),P.x,P.y+16,P.dir);};
+ initMapObjs(M);
+ populateGrandLinePort(M);
+ drPopulate(M);
+ alPopulate(M);
+ M.drawMissingChunk=(g,cx,cy,ox,oy)=>glpDrawMissingChunk(M,g,cx,cy,ox,oy);M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),P.x,P.y+16,P.dir);};
  G.maps[GL_ID]=M;return M;
 }
 function rmaSailTo(id,at){
@@ -62400,8 +62405,23 @@ WORLD_DRAW.push((cx,cy)=>{
  ctx.save();ctx.strokeStyle='#e9d2a1';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x-cx,y-cy,20+Math.sin(G.t*2)*2,0,Math.PI*2);ctx.stroke();ctx.fillStyle='#f5e4b8';ctx.font='12px "Pixelify Sans"';ctx.textAlign='center';ctx.fillText(L2('Regreso a Dawn','Return to Dawn'),x-cx,y-cy-30);ctx.restore();
 });
 MAPC.grand_line=['Grand Line','Grand Line','#4697b6','ship'];
-MAPW_LIST.push({id:GL_ID,n:'Grand Line',mk:makeGrandLine,how:L2('Navega desde el extremo sur de Cabos Gemelos. Sigue hacia el este para llegar al Puerto de las Campanas (nivel 620).','Sail from the southern end of Twin Cape. Head east to Bellhaven (level 620).')});
+MAPW_LIST.push({id:GL_ID,n:'Grand Line',mk:()=>makeGrandLine(),how:L2('Entra por Cabos Gemelos. Navega al este hacia el Puerto de las Campanas (nivel 620), Isla Drum (nivel 650) y Alabasta (nivel 670).','Enter from Twin Cape. Sail east to Bellhaven (level 620), Drum Island (level 650) and Alabasta (level 670).')});
 LUPA_DAWN.push(['grandline664',()=>L2('Grand Line · mar abierto','Grand Line · open sea'),()=>[L2('Desde Reverse Mountain, desciende a Cabos Gemelos. Tras la promesa de Laboon puedes navegar al Grand Line por el sur.','From Reverse Mountain, descend to Twin Cape. After Laboon’s promise you can sail into the Grand Line from the south.'),L2('La primera escala es el Puerto de las Campanas (nivel 620). Puedes volver a Cabos Gemelos por la señal de regreso.','The first stop is Bellhaven (level 620). The return marker leads back to Twin Cape.')],()=>({m:'dawn',loc:RMC_EXIT.slice(),t:'Grand Line'})]);
+
+hookAfter('renderMap',()=>{
+ if(MAPW_LIST[MAPW]?.id!==GL_ID)return;
+ const M=G.maps[GL_ID],canvas=document.getElementById('wm');
+ if(!M||!canvas?.width)return;
+ const g=canvas.getContext('2d'),sx=canvas.width/M.w,sy=canvas.height/M.h;
+ g.save();
+ g.textAlign='center';g.textBaseline='bottom';
+ g.font='bold 13px sans-serif';g.lineJoin='round';g.lineWidth=3;
+ g.strokeStyle='#14283a';g.fillStyle='#fff1cd';
+ for(const [name,x,y] of [[DRUM,DRUM_PIER[0],DR_R[1]-8],[AL_NAME,AL_PIER[0],AL_BOX[1]-8]]){
+  g.strokeText(name,x*sx,y*sy);g.fillText(name,x*sx,y*sy);
+ }
+ g.restore();
+});
 
 // Native Grand Line chapter: Puerto de las Campanas.
 const GL_PORT = L2('Puerto de las Campanas', 'Bellhaven');
@@ -65559,7 +65579,6 @@ function drPopulate(M){
  for(const [id,x,y] of [['dr_dalton',475,469],['dr_kureha',478,403],['dr_chopper',472,405]])
   M.npcDefs.push({id,x,y,face:'down'});
 }
-hookAfter('makeGrandLine',M=>{drPopulate(M);return M;});
 hookAfter('setMap',(_,M)=>{
  if(M?.drum&&G.map===M&&G.P?.drumChopper)
   for(const e of G.ents)if(e.id===DR_CH&&!e.dawnCrew)e.remove=true;
@@ -66586,7 +66605,6 @@ function alPopulate(M){
  M.npcDefs??=[];
  for(const [id,x,y] of AL_NPCS)M.npcDefs.push({id:AL_PREFIX+id,x,y,face:'down'});
 }
-hookAfter('makeGrandLine',M=>{alPopulate(M);return M;});
 hookAround('glpDrawMissingChunk',(next,M,g,cx,cy,ox,oy)=>{
  if(!M?.alabasta||!alInside(cx*CH+CH/2,cy*CH+CH/2))return next(M,g,cx,cy,ox,oy);
  for(let y=cy*CH;y<(cy+1)*CH;y++)for(let x=cx*CH;x<(cx+1)*CH;x++){
