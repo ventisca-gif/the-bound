@@ -54,6 +54,8 @@ with sync_playwright() as p:
  A.evaluate("G.P.fruit='ito';dfSyncSkills();G.P.slots=DFS.ito.slice();markDirty(true);saveGame()")
  assert A.evaluate("loadLocal().fruit==='ito'")
  A.reload();A.locator('#tslots [data-slot]').first.click();A.wait_for_function("G.P?.fruit==='ito'&&DFS.ito.every(id=>G.P.skills[id]===10)")
+ # Unknown/cross-map animation events are ignored; bounded remote VFX never deal damage.
+ wire=A.evaluate('''()=>{const M=G.map,P=G.P,r={map:M.id,x:P.x,y:P.y,df683:'goro'},hp=P.hp,ents=G.ents.map(e=>e.hp);G.fx=[];for(const id of ['constructor','__proto__','missing'])nfxPlay(r,{k:'df683',m:M.id,id});nfxPlay(r,{k:'df683',m:'other',id:'goro_raigo'});if(G.fx.length)throw Error('invalid event');nfxPlay(r,{k:'df683',m:M.id,id:'goro_raigo',x:Infinity,y:-999,r:999,dur:999,length:999,delay:999,mode:'callback'});const f=G.fx.find(f=>f.net);if(!f||f.r!==100||f.dur!==5||f.length!==180||f.delay!==1||f.mode!=='area'||f.x>M.w*16||f.y<0||P.hp!==hp||G.ents.some((e,i)=>e.hp!==ents[i]))throw Error('wire bounds/damage');return true;}''')
  # Multiplayer: presence + transient VFX; only normal PvP packets can carry damage.
  if '--no-rtc' not in sys.argv:
   A.evaluate('ICE.iceServers=[];rtcHostStart()');A.wait_for_function('rtcUI.code.length>20');offer=A.evaluate('rtcUI.code');B.evaluate('(code)=>{ICE.iceServers=[];return rtcJoin(code)}',offer);B.wait_for_function('rtcUI.code.length>20');A.evaluate('(code)=>rtcHostAccept(code)',B.evaluate('rtcUI.code'))
@@ -76,4 +78,4 @@ with sync_playwright() as p:
   if frame==2:(out/'cinco-frutas.png').write_bytes(raw)
  frames[0].save(out/'cinco-frutas.gif',save_all=True,append_images=frames[1:],duration=180,loop=0,disposal=2)
  assert not errors,errors
- result={'worldSkills':report,'damage':damage,'scaling':scaling,'guard':guard,'synergy':synergy,'discovery':discovery,'realWebRTC':'--no-rtc' not in sys.argv,'photonProtocol':True,'errors':errors};(out/'resultado.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print(json.dumps(result,ensure_ascii=False));b.close()
+ result={'worldSkills':report,'damage':damage,'scaling':scaling,'guard':guard,'synergy':synergy,'discovery':discovery,'realWebRTC':'--no-rtc' not in sys.argv,'photonProtocol':True,'wireValidation':wire,'errors':errors};(out/'resultado.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print(json.dumps(result,ensure_ascii=False));b.close()

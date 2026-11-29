@@ -122,7 +122,7 @@ hookBefore('initPlayerRuntime',P=>{if(P){P.df683GuardUntil=0;P.df683GuardHP=0;}}
 hookAround('dfNewAbsorb',(next,P,src,damage)=>{const left=next(P,src,damage);if(P.fruit!=='nikyu'||(P.df683GuardUntil||0)<=G.t||!P.df683GuardHP||src?.pvp||!dfNewCombatReady(P))return left;const n=Math.min(left,P.df683GuardHP);P.df683GuardHP-=n;return left-n;});
 // Extend existing transient animation events; never serialize callbacks or damage from a remote client.
 hookAround('nfxPlay',(next,r,ev)=>{
- if(ev?.k!=='df683')return next(r,ev);if(!DF683_IDS[ev.id]||!G.map||r.map!==G.map.id||ev.m!==G.map.id)return;
+ if(ev?.k!=='df683')return next(r,ev);if(!Object.prototype.hasOwnProperty.call(DF683_IDS,ev.id)||!G.map||r.map!==G.map.id||ev.m!==G.map.id)return;
  const x=clamp(+ev.x||0,0,G.map.w*16),y=clamp(+ev.y||0,0,G.map.h*16),radius=clamp(+ev.r||20,6,100),dur=clamp(+ev.dur||.6,.15,5);
  const mode=['line','volley','area','guard'].includes(ev.mode)?ev.mode:'area';
  df683Effect(ev.id,x,y,radius,dur,{mode,net:1,angle:Number.isFinite(ev.angle)?ev.angle:undefined,length:clamp(+ev.length||100,8,180),delay:clamp(+ev.delay||0,0,1),follow:ev.follow?r:null},false);
