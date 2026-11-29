@@ -1,21 +1,25 @@
 {
- "build": 316,
- "ver": "6.94",
+ "build": 317,
+ "ver": "6.95",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 57288925,
- "sha256": "9e30a049b9e0046ee3dc5c04365d7053e9c99e800d53be300e3220f76e667ceb",
+ "size": 57631805,
+ "sha256": "f95ef4546436640b7218cd7ccce482f0953540ef2d9653b19c45076d0ecd8573",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 37861214,
- "gzSha256": "6732982a3938a17497ac2259992e600b47a11dcc7625c428857737bbf2e628da",
+ "gzSize": 38116807,
+ "gzSha256": "49cef0009bb0f08173e85adb16638443ea98bdc5c4c11c612a206034c7fdaf13",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Seis jefes de Alabasta usan nuevos sprites HD generados a partir de sus diseños originales, con dos pasos y una pose de ataque en las cuatro direcciones."
+   "Armario de la tripulación: elige traje habitual, de Alabasta o según la isla. Los trajes conservan las poses de sus técnicas.",
+   "Robin usa efectos ilustrados para sus cuatro técnicas Hana Hana.",
+   "Crocodile añade Desert Spada, Sables y Desert Girasole. La Suna Suna conserva sus cuatro técnicas de ataque y añade una dispersión Logia del 20 % contra golpes físicos elegibles en tierra."
   ],
   "en": [
-   "Six Alabasta bosses use new HD sprites generated from their original designs, with alternating steps and a signature attack pose in all four directions."
+   "Crew wardrobe: choose the usual outfit, Alabasta clothes, or match the island. Combat poses respect these choices.",
+   "Robin has illustrated effects for her four Flower-Flower techniques.",
+   "Crocodile adds Desert Spada, Sables and Desert Girasole. The Sand-Sand Fruit keeps its four attacks and adds a 20% Logia evade chance against eligible physical hits on land."
   ]
  }
 }
