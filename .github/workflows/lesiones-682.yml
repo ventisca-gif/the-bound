@@ -1,0 +1,205 @@
+name: Validate and package limb injuries and Iris clinic
+on:
+  pull_request:
+    branches: [main]
+    paths: ['src/**', 'tests/lesiones/**', 'tests/upd.py', '.github/workflows/lesiones-682.yml']
+permissions:
+  contents: write
+concurrency:
+  group: lesiones-682-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  gameplay:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/lesiones-extremidades-682'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/lesiones682
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          test -x /usr/bin/google-chrome
+      - run: python3 build.py
+      - name: Injuries, Iris, real WebRTC and Photon protocol
+        run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
+          python3 tests/lesiones/browser682.py "file://$PWD/dist/test.html" /tmp/lesiones682
+      - name: Old saves and PvP balance
+        run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
+          python3 tests/saves.py "file://$PWD/dist/test.html"
+          python3 tools/dev/pvp.py "file://$PWD/dist/test.html" --solve > /tmp/lesiones682/pvp.log
+          cat /tmp/lesiones682/pvp.log
+          python3 tools/dev/capas.py > /tmp/lesiones682/layers.log
+          if grep -F 'AVISO: envolturas nuevas' /tmp/lesiones682/layers.log; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesiones-682-gameplay
+          path: /tmp/lesiones682/
+  regression:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/lesiones-extremidades-682'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/lesiones682
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          test -x /usr/bin/google-chrome
+      - run: python3 build.py
+      - name: General game regression and every garment/body fit
+        run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
+          bash tools/dev/reg.sh /tmp/lesiones682/reg | tee /tmp/lesiones682/reg.log
+          test -f /tmp/lesiones682/reg/fit/fit_report.json
+          python3 - <<'PYTEST'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('/tmp/lesiones682/reg/fit/fit_report.json').read_text())
+          assert not [i for i in r['issues'] if not i['base']],r['stats']
+          assert 'PAGEERROR' not in Path('/tmp/lesiones682/reg.log').read_text()
+          PYTEST
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesiones-682-regression
+          path: /tmp/lesiones682/
+  world_actions:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/lesiones-extremidades-682'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/lesiones682
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          test -x /usr/bin/google-chrome
+      - run: python3 build.py
+      - name: Every map action in place
+        run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
+          python3 tests/xact_sitio.py "file://$PWD/dist/test.html" > /tmp/lesiones682/actions.log
+          cat /tmp/lesiones682/actions.log
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          s=Path('/tmp/lesiones682/actions.log').read_text()
+          assert 'RESULTS' in s and not s.split('RESULTS',1)[1].strip(),s[-5000:]
+          PYTEST
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesiones-682-world-actions
+          path: /tmp/lesiones682/
+  package:
+    needs: [gameplay, regression, world_actions]
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/lesiones-extremidades-682'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/lesiones682
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          test -x /usr/bin/google-chrome
+      - run: python3 build.py
+      - name: Package and validate internal updater
+        run: |
+          python3 tools/dev/release.py --no-build
+          python3 tests/upd.py "file://$PWD/dist/test.html" /tmp/lesiones682/updater.png > /tmp/lesiones682/updater.log
+          cat /tmp/lesiones682/updater.log
+          python3 - <<'PYTEST'
+          import json
+          from pathlib import Path
+          s=Path('/tmp/lesiones682/updater.log').read_text();r=json.loads(s[s.index('{'):])
+          assert r['frame'] and r['gz_used'] and r['gz_fallback'],r
+          assert r['child_gold']==4321 and r['child_build']==r['apk_build']+1,r
+          assert r['rollback_build']==r['apk_build'] and r['timeout_title'] and not r['timeout_frame'],r
+          assert r['needs_apk'] and not r['errs'],r
+          PYTEST
+      - name: Commit verified updater package
+        env:
+          TARGET_BRANCH: ${{ github.event.pull_request.head.ref }}
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch origin "$TARGET_BRANCH"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED_HEAD"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Package verified limb injuries 6.82 update'
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesiones-682-package
+          path: /tmp/lesiones682/

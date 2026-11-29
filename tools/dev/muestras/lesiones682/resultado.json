@@ -1,0 +1,24 @@
+{
+  "thresholds": true,
+  "accumulation": true,
+  "migration": true,
+  "expiry": true,
+  "costFourFractures": 12000,
+  "realHit": true,
+  "shieldSafe": true,
+  "invulnerabilitySafe": true,
+  "bodies": 22,
+  "cases": 2464,
+  "headPixels": 407232,
+  "outfitCases": 96,
+  "cache": 9,
+  "clinic": {
+    "price": 9800,
+    "gold": 10200,
+    "saved": true
+  },
+  "realWebRTC": false,
+  "pvpHit": true,
+  "photonProtocol": true,
+  "errors": []
+}

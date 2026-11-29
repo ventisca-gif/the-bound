@@ -1,23 +1,25 @@
 {
- "build": 303,
- "ver": "6.81",
+ "build": 304,
+ "ver": "6.82",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 54006940,
- "sha256": "1e5da33a82548a6849a0499a6cba45f9680e82633e71e4444a95e884b8f1ffee",
+ "size": 54021867,
+ "sha256": "2da1d4051d09557e88959c9225d64781cc500070f3968f7cfe0c23781220e7a5",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35437461,
- "gzSha256": "46310c0d9ea6d5253e25adf4ad8d374b2d784b40178edb9ed0513a865de4a302",
+ "gzSize": 35445590,
+ "gzSha256": "9507a937c1d3d3589b612852eabb6956e69a97b6265489522c6e9e8adc81b860",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Diez auras cosméticas nuevas en Armario: cinco animadas con el motor y cinco con arte HD de fantasía y anime. Se compran una sola vez con oro, se guardan y no cambian estadísticas.",
-   "El catálogo conserva sus once auras anteriores y anima únicamente las tarjetas visibles."
+   "Lesiones independientes en brazos y piernas: cojera, cabestrillos y arrastre con las dos piernas fracturadas, con las estructuras originales en cuatro direcciones.",
+   "Se guardan y se sincronizan en online y WiFi local. Los golpes fuertes de monstruos o jugadores con PvP activado pueden causar lesiones; no las causan esquivas ni escudos que absorben todo.",
+   "Iris en Albor muestra cada lesión y cobra el tratamiento completo con oro; protegida la compra ante doble toque."
   ],
   "en": [
-   "Ten new cosmetic wardrobe auras: five native engine animations and five with HD fantasy and anime artwork. Buy once with gold; saved permanently without stat bonuses.",
-   "The catalogue retains its eleven earlier auras and animates visible cards only."
+   "Independent arm and leg injuries: limping, slings and dragging with both legs fractured, using original body structures in four directions.",
+   "Saved and synchronized online and over local WiFi. Strong monster or enabled-PvP hits can cause injuries; dodges and fully absorbed hits cannot.",
+   "Iris in Albor lists every injury and charges gold for the complete treatment, with double-tap protection."
   ]
  }
 }

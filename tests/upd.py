@@ -146,6 +146,9 @@ with sync_playwright() as p:
     pg.evaluate("closeModal(); updRun(true)"); pg.wait_for_timeout(1500)
     pg.click('#updGo'); pg.wait_for_timeout(2500)
     pg.wait_for_timeout(64000)
+    # The watchdog fires after mounting; download and parent boot have their own cost.
+    # Check actual recovery completion rather than sampling halfway through boot().
+    pg.wait_for_function("!document.getElementById('otaFrame') && !document.getElementById('title').hidden", timeout=20000)
     res['timeout_frame'] = pg.evaluate("!!document.getElementById('otaFrame')")
     res['timeout_title'] = pg.evaluate("!document.getElementById('title').hidden")
     res['timeout_meta'] = pg.evaluate("JSON.parse(localStorage.getItem('thebound.ota'))")
