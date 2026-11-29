@@ -1,25 +1,25 @@
 {
- "build": 304,
- "ver": "6.82",
+ "build": 305,
+ "ver": "6.83",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 54021867,
- "sha256": "2da1d4051d09557e88959c9225d64781cc500070f3968f7cfe0c23781220e7a5",
+ "size": 62619875,
+ "sha256": "8c34922f57b70aa20960971bd9b642198270bff52e41925f962d16a9f58246c1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35445590,
- "gzSha256": "9507a937c1d3d3589b612852eabb6956e69a97b6265489522c6e9e8adc81b860",
+ "gzSize": 41949851,
+ "gzSha256": "cceddf1eb07753224c3b654352dc8714f5f8fbb294ff06f47070d61ae79700bd",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Lesiones independientes en brazos y piernas: cojera, cabestrillos y arrastre con las dos piernas fracturadas, con las estructuras originales en cuatro direcciones.",
-   "Se guardan y se sincronizan en online y WiFi local. Los golpes fuertes de monstruos o jugadores con PvP activado pueden causar lesiones; no las causan esquivas ni escudos que absorben todo.",
-   "Iris en Albor muestra cada lesión y cobra el tratamiento completo con oro; protegida la compra ante doble toque."
+   "Cinco Frutas del Diablo: Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito, con cuatro técnicas cada una y veinte animaciones HD de ataque.",
+   "Daño según ataque total, rango por nivel y bono de habilidades: conserva equipo, mejoras, despertares y transformaciones. El Transmutador puede usar las frutas de la barra normal en sus formas.",
+   "Aparecen en tierra firme de Dawn con el permiso existente, aviso y marcador. Inventario, una sola fruta, agua y retirada por Shanks mantienen sus reglas; efectos visibles en online y WiFi local."
   ],
   "en": [
-   "Independent arm and leg injuries: limping, slings and dragging with both legs fractured, using original body structures in four directions.",
-   "Saved and synchronized online and over local WiFi. Strong monster or enabled-PvP hits can cause injuries; dodges and fully absorbed hits cannot.",
-   "Iris in Albor lists every injury and charges gold for the complete treatment, with double-tap protection."
+   "Five Devil Fruits: Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String, each with four techniques and twenty HD attack animations.",
+   "Damage uses total attack, level-based rank and skill bonus, retaining equipment, upgrades, awakenings and transformations. Transmutador can use normal-bar fruit skills while transformed.",
+   "Appear on dry Dawn land with the existing permit, alert and marker. Inventory, one-fruit rule, water and Shanks removal retain their rules; effects visible online and over local WiFi."
   ]
  }
 }
