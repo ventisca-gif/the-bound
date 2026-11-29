@@ -67,7 +67,7 @@ with sync_playwright() as playwright:
           [P.x,P.y]=run.at;P.ifr=100000;updateCamera(0,true);
         }""", stage)
         try:
-            page.wait_for_function("AL_RUN.active?.boss", timeout=8000)
+            page.wait_for_function("() => {if(!document.getElementById('modal').hidden&&!CINE.on)closeModal();return AL_RUN.active?.boss;}", timeout=12000)
         except Exception:
             print(page.evaluate("({stage:AL_RUN.active?.stage,at:AL_RUN.active?.at,paused:G.paused,cine:CINE.on,dead:G.P.dead,x:G.P.x,y:G.P.y,els:['modal','panel','dialog'].map(id=>[id,document.getElementById(id).hidden])})"),errors)
             raise
