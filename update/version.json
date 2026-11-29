@@ -1,25 +1,25 @@
 {
- "build": 305,
- "ver": "6.83",
- "date": "2026-11-28",
+ "build": 306,
+ "ver": "6.84",
+ "date": "2026-11-29",
  "file": "thebound.html",
- "size": 62619875,
- "sha256": "8c34922f57b70aa20960971bd9b642198270bff52e41925f962d16a9f58246c1",
+ "size": 54056274,
+ "sha256": "04b309cc936101d7735d4c6defe88335504b57ff059fa3e7bd5496e5c405e3a1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 41949851,
- "gzSha256": "cceddf1eb07753224c3b654352dc8714f5f8fbb294ff06f47070d61ae79700bd",
+ "gzSize": 35455025,
+ "gzSha256": "048e865721ade186ee5527592fac3df36ebfcc21646a0a1cfac49dc1c26dd355",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Cinco Frutas del Diablo: Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito, con cuatro técnicas cada una y veinte animaciones HD de ataque.",
-   "Daño según ataque total, rango por nivel y bono de habilidades: conserva equipo, mejoras, despertares y transformaciones. El Transmutador puede usar las frutas de la barra normal en sus formas.",
-   "Aparecen en tierra firme de Dawn con el permiso existente, aviso y marcador. Inventario, una sola fruta, agua y retirada por Shanks mantienen sus reglas; efectos visibles en online y WiFi local."
+   "Reemplazados los veinte efectos de Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito por animaciones dibujadas con el motor del juego, con doce cuadros por técnica.",
+   "Retirados los cinco atlas de imágenes de esos ataques: el contenido del juego baja unos 8,56 MB y la descarga unos 6,49 MB.",
+   "Se conservan daño, nivel, equipo, despertares, transformaciones, controles y sincronización online/WiFi. Caché de efectos limitada a 64 cuadros."
   ],
   "en": [
-   "Five Devil Fruits: Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String, each with four techniques and twenty HD attack animations.",
-   "Damage uses total attack, level-based rank and skill bonus, retaining equipment, upgrades, awakenings and transformations. Transmutador can use normal-bar fruit skills while transformed.",
-   "Appear on dry Dawn land with the existing permit, alert and marker. Inventory, one-fruit rule, water and Shanks removal retain their rules; effects visible online and over local WiFi."
+   "Replaced all twenty Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String effects with native engine animations, with twelve frames per technique.",
+   "Removed the five attack image sheets: game content is approximately 8.56 MB smaller and the download approximately 6.49 MB smaller.",
+   "Preserves damage, level, equipment, awakenings, transformations, controls and online/WiFi synchronization. Effect cache limited to 64 frames."
   ]
  }
 }
