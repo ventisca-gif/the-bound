@@ -50,7 +50,7 @@ with sync_playwright() as p:
   page.evaluate("""() => {
    const m=DR_RUN.active.boss;
    m.stun=100;m.dir='down';
-   const move=m.def.moves.find(id=>id.startsWith('dr_'));
+   const move=m.mid==='dr_wapol'?'dr_cannon':m.def.moves.find(id=>id.startsWith('dr_'));
    bossMove(m,move);
    const warning=G.fx.findLast(f=>f.type==='tele'&&f.cb);
    drCheck(warning,'boss telegraph');warning.cb(warning);
@@ -236,6 +236,10 @@ with sync_playwright() as p:
    drCheck(DR_MERRY_TALKS.some(([a,b,t])=>(e.id===a||e.id===b)&&choices.includes(t)),'ship banter for '+e.id);
    closeDialog();
   }
+  const luffy=crew.find(e=>e.id===DR_LUF),coat=G.P.drumLuffyCoat,opts=[];
+  for(const hook of DLG_HOOKS)hook(luffy,opts);
+  opts.find(o=>o.label.startsWith('Armario de Luffy')).fn();
+  drCheck(G.P.drumLuffyCoat!==coat&&luffy.atlas===npcAtlas(DR_LUF),'below-deck Luffy changes clothes immediately');
   openDialog(crew.find(e=>e.id===DR_CH));
  }""")
  page.locator("#dopts").get_by_text("El nuevo médico").click()

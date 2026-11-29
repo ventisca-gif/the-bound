@@ -195,7 +195,9 @@ DLG_HOOKS.push((npc,opts)=>{
   }});
  if(npc.id===DR_LUF&&p.drumRuns&&(npc.dawnCrew||npc.aboard||G.map?.merryBajo))opts.push({
   label:p.drumLuffyCoat?L2('Armario de Luffy · ropa habitual','Luffy’s wardrobe · usual clothes'):L2('Armario de Luffy · abrigo de Drum','Luffy’s wardrobe · Drum coat'),
-  icon:['hanger'],fn:()=>{p.drumLuffyCoat=!p.drumLuffyCoat;drCoatCrew();markDirty(true);closeDialog();}});
+  icon:['hanger'],fn:()=>{p.drumLuffyCoat=!p.drumLuffyCoat;
+   if(G.map?.merryBajo)npc.atlas=npcAtlas(npc.id);
+   drCoatCrew();markDirty(true);closeDialog();}});
 });
 V33_TICKS.push(dt=>{
  const r=DR_RUN.active,p=G.P,M=G.map;
