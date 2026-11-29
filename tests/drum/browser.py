@@ -56,7 +56,7 @@ with sync_playwright() as p:
   }""")
   page.wait_for_timeout(200)
   page.evaluate("closeModal();closePanel();closeDialog();for(const f of G.fx)if(f.type==='drumArt')f.t=f.dur*.7;for(const e of G.ents)e.chat=null")
-  page.screenshot(path=str(out/f"combate-{i}.png"))
+  page.screenshot(path=str(out/f"combate-{i}.png"),style='#modal,#panel,#dialog{display:none!important}')
   page.evaluate("""() => {
    const m=DR_RUN.active.boss;
    for(const row of DR_LOOT[m.mid])(G.P.drumPity||={})[row.id]=row.pity-1;
@@ -75,7 +75,7 @@ with sync_playwright() as p:
   drCheck(!!npc,'recruitable Chopper NPC');
   for(const f of DLG_HOOKS)f(npc,opts);
   opts.find(o=>o.label==='Reclutar a Chopper').fn();
-  drCheck(p.drumChopper&&(dawnCrewAvailable(p)&32),'crew recruitment');
+  drCheck(p.drumChopper&&(dawnCrewAvailable(p)&32)&&npc.remove,'crew recruitment replaces castle NPC');
   p.dawnCrewAshore=33;
   p.target=spawnMob('dr_lapahn',650,p.x+36,p.y,0,null,true);p.target.stun=100;p.target.state='fight';
   G.map.glpCrew.trail=[[p.x,p.y]];G.map.glpCrew.lastTrail=G.t;
@@ -88,7 +88,7 @@ with sync_playwright() as p:
 
  }""")
  page.evaluate("closeModal();closePanel();closeDialog();updateCamera(0,true)")
- page.screenshot(path=str(out/"chopper.png"))
+ page.screenshot(path=str(out/"chopper.png"),style="#modal,#panel,#dialog{display:none!important}")
  art=page.evaluate("""() => {
   const grid=mkCanvas(720,760),g=grid.getContext('2d');g.fillStyle='#202d42';g.fillRect(0,0,720,760);g.imageSmoothingEnabled=false;
   g.font='bold 15px sans-serif';g.fillStyle='#e5f1fd';

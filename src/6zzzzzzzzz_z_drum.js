@@ -79,6 +79,11 @@ function drPopulate(M){
   M.npcDefs.push({id,x,y,face:'down'});
 }
 hookAfter('makeGrandLine',M=>{drPopulate(M);return M;});
+hookAfter('setMap',(_,M)=>{
+ if(M?.drum&&G.map===M&&G.P?.drumChopper)
+  for(const e of G.ents)if(e.id===DR_CH&&!e.dawnCrew)e.remove=true;
+});
+
 hookAround('glpDrawMissingChunk',(next,M,g,cx,cy,ox,oy)=>{
  if(!M?.drum||!drInBounds(cx*CH+CH/2,cy*CH+CH/2))return next(M,g,cx,cy,ox,oy);
  for(let y=cy*CH;y<(cy+1)*CH;y++)for(let x=cx*CH;x<(cx+1)*CH;x++){
@@ -176,7 +181,7 @@ DLG_HOOKS.push((npc,opts)=>{
  if(npc.id===DR_CH&&p.drumRuns&&!p.drumChopper&&p.dawnCrewJoined&&drOnFoot())opts.unshift({
   label:L2('Reclutar a Chopper','Recruit Chopper'),icon:['talk'],fn:()=>{
    if(p.drumChopper||!p.drumRuns||!drOnFoot())return;
-   p.drumChopper=true;markDirty(true);closeDialog();
+   p.drumChopper=true;npc.remove=true;markDirty(true);closeDialog();
    banner('Tony Tony Chopper',L2('Médico a bordo. Elígelo en Tripulación para que baje contigo.','Doctor aboard. Pick him in Crew to bring him ashore.'));
   }});
  if(npc.id===DR_LUF&&p.drumRuns&&(npc.dawnCrew||npc.aboard))opts.push({
