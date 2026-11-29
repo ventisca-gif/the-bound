@@ -15,6 +15,11 @@ const dawnCrewCount=mask=>DAWN_CREW.reduce((n,_,i)=>n+Number(!!(mask&(1<<i))),0)
 SAVEKEYS.push('dawnCrewJoined','dawnCrewAshore','rareClue','rareChestMask','rareDone','rareRecall');
 const dawnCrewMask=P=>P.dawnCrewAshore==null?CREW_LANDING_LIMIT:P.dawnCrewAshore&dawnCrewAvailable(P)&~CREW_NAMI_BIT;
 function dawnCrewLines(id,aboard=false){
+ if(id==='dr_chopper')return [
+  aboard?L2('Voy a revisar el botiquín antes de zarpar.','I’ll check the medicine kit before we sail.'):
+    L2('Ten cuidado. Te sigo con el botiquín.','Be careful. I’m right behind you with the medicine kit.'),
+  L2('Si te golpean, avísame. ¡Para eso estoy aquí!','Tell me if you get hit. That’s what I’m here for!')
+ ];
  if(id==='baratie_sanji')return [
   aboard?L2('La cena está en la cocina. Si Luffy pregunta por el postre, dile que todavía se enfría.','Dinner is in the galley. If Luffy asks for dessert, tell him it is still cooling.'):
     L2('Yo te cubro. Después buscamos un sitio donde cocinar con calma.','I’ll cover you. After that, let’s find somewhere quiet to cook.'),

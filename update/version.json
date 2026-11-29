@@ -1,25 +1,25 @@
 {
- "build": 312,
- "ver": "6.90",
+ "build": 313,
+ "ver": "6.91",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 55279211,
- "sha256": "96933259f5510ef0046b63b593d263847489f60b109132fa06652609fc1440fc",
+ "size": 55247666,
+ "sha256": "922ae1dd4ef659ca74afe2567a18299c663bb95ab9a9c2942c769663ae99f25c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 36352161,
- "gzSha256": "0ffb0f02780cce530501478686d8218c2eccee1775ff3152b0f3d924bd62fcc9",
+ "gzSize": 36326044,
+ "gzSha256": "2dca62c61016585ce06d82f40c2535d95434961576a5c903c777802489007c84",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Isla Drum abre en Grand Line a nivel 650. Busca a Dalton para salvar a Nami, llegar al castillo y enfrentarte a Wapol.",
-   "Recluta a Chopper tras completar el arco. Sus cuatro formas se usan con las técnicas de tripulación. Luffy tiene un abrigo de Drum y dos técnicas nuevas.",
-   "Consigue armaduras de nivel 650 y 700 y cosméticos de los jefes. La Lupa muestra sus ataques, botín y garantía. Repetir no vuelve a subir el poder de la tripulación."
+   "Sprites y retratos de Drum completos en las cuatro direcciones.",
+   "Los cañones de Wapol cubren dos zonas al entrar en furia. Habla con Dalton para consultar los dos sets de armadura y tus piezas.",
+   "Pídele a Luffy su abrigo de Drum a bordo y equipa el cosmético en Armario. Toda la tripulación tiene nuevas conversaciones en el Merry."
   ],
   "en": [
-   "Drum Island opens in Grand Line at level 650. Find Dalton to help Nami, reach the castle and face Wapol.",
-   "Recruit Chopper after the arc. His four forms use crew techniques. Luffy gets a Drum coat and two new moves.",
-   "Earn level-650 and level-700 armour and boss cosmetics. The Magnifier lists attacks, rewards and pity. Replays do not grant another crew bonus."
+   "Complete Drum sprites and portraits in all four directions.",
+   "Wapol targets two areas with his cannons when enraged. Ask Dalton about both armor sets and your pieces.",
+   "Ask Luffy for his Drum coat aboard the Merry and equip it in the wardrobe. The whole crew has new ship conversations."
   ]
  }
 }

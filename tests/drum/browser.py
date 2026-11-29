@@ -1,5 +1,5 @@
 """Drum Island ship, story, armor, wardrobe, and recruitment through the game."""
-import base64, os, sys
+import base64, os, re, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
@@ -50,11 +50,12 @@ with sync_playwright() as p:
   page.evaluate("""() => {
    const m=DR_RUN.active.boss;
    m.stun=100;m.dir='down';
-   const move=m.def.moves.find(id=>id.startsWith('dr_'));
+   const move=m.mid==='dr_wapol'?'dr_cannon':m.def.moves.find(id=>id.startsWith('dr_'));
    bossMove(m,move);
+   const warning=G.fx.findLast(f=>f.type==='tele'&&f.cb);
+   drCheck(warning,'boss telegraph');warning.cb(warning);
    drCheck(G.fx.some(f=>f.type==='drumArt'),'generated boss effect');
   }""")
-  page.wait_for_timeout(200)
   page.evaluate("closeModal();closePanel();closeDialog();for(const f of G.fx)if(f.type==='drumArt')f.t=f.dur*.7;for(const e of G.ents)e.chat=null")
   page.screenshot(path=str(out/f"combate-{i}.png"),style='#modal,#panel,#dialog{display:none!important}')
   page.evaluate("""() => {
@@ -63,6 +64,48 @@ with sync_playwright() as p:
    hitMob(m,1e12,{});
   }""")
   if i in (2,4):scene("cura.png" if i==2 else "despedida.png")
+ damage=page.evaluate("""() => {
+  const p=G.P,save={...p,app:{...p.app}},map=G.map,results=[];
+  for(const lv of [650,700])for(const cls of ['guerrero','mago','transmutador']){
+   const C=CLASSES[cls];
+   Object.assign(p,{cls,lv,skills:{},equip:{},evo:EVO[cls]?cls:null,spec:SPECS[cls]?.[0]?.[0],
+    tmFire:cls==='transmutador',sr:cls==='transmutador'?null:'dragon',srF:cls==='transmutador'?0:1});
+   Object.assign(p.app,{asc:1,evo:cls,tmForm:'coloso'});
+   p.attr=Object.fromEntries(Object.keys(C.base).map(k=>[k,Math.floor(C.base[k]+C.grow[k]*(lv-1))]));
+   p.attr[C.main]+=3*(lv-1);
+   for(const slot of ['weapon','head','body','legs','feet']){
+    const val=i=>(i.atk||0)+(i.def||0)+(i.hpB||0)/10;
+    const best=Object.values(ITEMS).filter(i=>i.slot===slot&&(i.lv||0)<=lv&&(!i.cls||i.cls===cls)&&!i.leg&&!i.curse).sort((a,b)=>val(b)-val(a))[0];
+    if(best)p.equip[slot]={id:best.id,up:7};
+   }
+   calcStats(p);drCheck(tmActive(p)||p.app.asc&&p.evo&&p.spec&&p.srF,'awakened and transformed build '+cls);
+   const row=[];
+   for(const [id,,,,,moves] of DR_FOES){
+    const m=spawnMob(id,BOSSES[id].lv,p.x,p.y,0,null,true);
+    const run=DR_RUN.active={map,stage:0,boss:m};
+    G.fx=[];p.hp=p.S.maxhp;p.ifr=0;p.shield=0;G.paused=false;
+    const prev=Math.random;Math.random=()=>.65;
+    try {
+     const move=id==='dr_wapol'?'dr_cannon':moves.find(x=>x.startsWith('dr_'));
+     m.enraged=id==='dr_wapol';
+     bossMove(m,move);
+     const warnings=G.fx.filter(f=>f.type==='tele'&&f.cb);
+     drCheck(warnings.length===(m.enraged?2:1),'warning counts '+id);
+     const f=warnings[0],hp=p.hp; p.x=f.x;p.y=f.y+f.r*.7;f.cb(f);
+     drCheck(p.hp===hp,'sidestep '+id);
+     p.x=f.x;p.y=f.y;f.cb(f);
+     const lost=(hp-p.hp)/p.S.maxhp;
+     drCheck(lost>.08&&lost<.92,'impact challenge '+id+' '+cls+' '+lost);
+     drCheck(hitMob(m,p.S.atk,{})>0&&m.hp>p.S.atk*20,'player can damage boss '+id);
+     row.push(Math.round(lost*100));
+    }finally{Math.random=prev;drEnd(run);}
+   }
+   results.push([lv,cls,row]);
+  }
+  Object.assign(p,save);G.ents=G.ents.filter(e=>!e.remove);calcStats(p);G.fx=[];
+  return results;
+ }""")
+ print("HP lost (%) against Lapahn / Chess / Kuromarimo / Chessmarimo / Wapol",damage)
  page.evaluate("""() => {
   const p=G.P;
   drCheck(p.drumRuns===1&&crewPowerInfo(p).bonus>drBefore,'first clear crew bonus');
@@ -133,3 +176,75 @@ with sync_playwright() as p:
  }""")
  assert not errors,errors
  print("PASS",stats)
+ page.evaluate("""() => {
+  for(const key of ['luffy','chopper','wapol','chess','kuromarimo','dalton','kureha','hiriluk','nami','sanji','form0','form1','form2','form3']){
+   const a=drAtlas(key),{fw,fh}=a,g=a.img.getContext('2d');
+   for(let row=0;row<4;row++)for(let col=0;col<a.img.width/fw;col++){
+    const data=g.getImageData(col*fw,row*fh,fw,fh).data;
+    let visible=0;
+    for(let y=0;y<fh;y++)for(let x=0;x<fw;x++)if(data[(y*fw+x)*4+3]>35){
+     visible++;
+     drCheck(x>0&&x<fw-1&&y>0&&y<fh-1,'art touches cell edge '+key+' '+row+' '+col);
+    }
+    drCheck(visible>40,'blank frame '+key);
+   }
+  }
+ }""")
+ page.evaluate("""() => {
+  const p=G.P;
+  p.lv=650;p.dawnCrewJoined=1;p.syrupUsopp=1;p.baratieSanji=1;
+  const set1=DR_ARM_PARTS.map(([key])=>'dr_'+key+'53'),set2=DR_ARM_PARTS.map(([key])=>'dr_'+key+'54');
+  drCheck([...set1,...set2].every(id=>drOwned(p,id)),'all eight armor pieces recovered through drops');
+  const first=p.inv.findIndex(it=>it.id==='dr_b53');
+  equipFromInv(first);
+  drCheck(gearTiers(p).body===53&&gearVis(p.cls,'body',53).k==='drum_coat','armor equipped through native inventory');
+  drCheck(canEquip('dr_b54')!=null,'700 armor stays gated');
+  p.lv=700;drCheck(canEquip('dr_b54')===null,'700 armor unlocks');
+  drCheck(BOSS_EXTRA.dr_wapol().some(([id])=>id==='dr_b54'),'Wapol boss loot');
+  drArmorTalk();
+ }""")
+ page.locator("#modal").get_by_text("Guardia de Dalton",exact=False).wait_for()
+ page.screenshot(path=str(out/"dalton-armaduras.png"))
+ page.evaluate("""() => {
+  closeModal();
+  const p=G.P,m=makeGrandLine(),[x,y]=dawnPx(DRUM_MOOR);
+  p.dawnHelm=dawnHelm('skiff',{x,y});setMap(m,x,y,'up');
+  dawnTalkAboard();
+ }""")
+ page.locator("#modal").get_by_role("button", name="Luffy · Capitán", exact=True).click()
+ page.locator("#dopts").get_by_text("Pedir el abrigo de Drum").click()
+ page.locator("#dmsg").click()
+ page.locator("#dmsg").get_by_text("Quedará en tu Armario",exact=False).wait_for()
+ page.screenshot(path=str(out/"luffy-regalo.png"))
+ page.evaluate("""() => {
+  const p=G.P;
+  drCheck(p.wardrobe.filter(id=>id===DR_LUF_GIFT).length===1&&!giveCosmetic(DR_LUF_GIFT),'gift unlock and idempotence');
+  drCheck(COSM[DR_LUF_GIFT].slot==='body','gift appears under torso');
+  p.cos.body=DR_LUF_GIFT;refreshLook();
+  drCheck(gearTiers(p).body===53,'cosmetic keeps armor');
+  const result=fitCheck(DR_LUF_GIFT);
+  drCheck(!result.issues.length,'plaid coat fits current body presets');
+  closeDialog();mbGoDown();
+ }""")
+ page.wait_for_function("G.map?.merryBajo&&!G.fading")
+ page.evaluate("""() => {
+  const crew=G.map.mbCrew;
+  drCheck(crew.length===6&&crew.some(e=>e.id===DR_CH),'all six recruited crew below deck');
+  for(const e of crew){
+   openDialog(e);
+   const choices=Array.from(document.querySelectorAll('#dopts .dopt'),b=>b.textContent);
+   drCheck(DR_MERRY_TALKS.some(([a,b,t])=>(e.id===a||e.id===b)&&choices.includes(t)),'ship banter for '+e.id);
+   closeDialog();
+  }
+  const luffy=crew.find(e=>e.id===DR_LUF),coat=G.P.drumLuffyCoat,opts=[];
+  for(const hook of DLG_HOOKS)hook(luffy,opts);
+  opts.find(o=>o.label.startsWith('Armario de Luffy')).fn();
+  drCheck(G.P.drumLuffyCoat!==coat&&luffy.atlas===npcAtlas(DR_LUF),'below-deck Luffy changes clothes immediately');
+  openDialog(crew.find(e=>e.id===DR_CH));
+ }""")
+ page.locator("#dopts").get_by_text("El nuevo médico").click()
+ page.locator("#dopts").get_by_text(re.compile("Escuchar a .*Luffy")).click()
+ page.locator("#dmsg").click()
+ page.locator("#dmsg").get_by_text("Te guardamos un sitio",exact=False).wait_for()
+ page.screenshot(path=str(out/"chopper-barco.png"))
+ assert not errors,errors
