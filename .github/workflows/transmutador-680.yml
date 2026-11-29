@@ -1,0 +1,79 @@
+name: Validate and package Astral palette and equipment icons
+on:
+  pull_request:
+    branches: [main]
+    paths: ['src/**', 'tests/transmutador/**', '.github/workflows/transmutador-680.yml']
+permissions:
+  contents: write
+concurrency:
+  group: transmutador-680-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/transmutador-palette-icons-680'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/tm680
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          test -x /usr/bin/google-chrome
+      - run: python3 build.py
+      - name: Actual equipment icons, native Astral palette and inherited effects
+        run: |
+          python3 tests/transmutador/palette_icons680.py "file://$PWD/dist/test.html" /tmp/tm680
+          python3 tests/transmutador/visible679.py "file://$PWD/dist/test.html" /tmp/tm680/visible
+          python3 tests/transmutador/forms677.py "file://$PWD/dist/test.html" /tmp/tm680/controls
+      # Visual-only revision: verify effects, inherited controls, hooks, old saves and OTA.
+      - name: Hook layers and old saves
+        run: |
+          python3 tools/dev/capas.py > /tmp/tm680/layers.log
+          cat /tmp/tm680/layers.log
+          if grep -F 'AVISO: envolturas nuevas' /tmp/tm680/layers.log; then exit 1; fi
+          python3 tests/saves.py "file://$PWD/dist/test.html"
+      - name: Package and validate internal updater
+        run: |
+          python3 tools/dev/release.py --no-build
+          python3 tests/upd.py "file://$PWD/dist/test.html" /tmp/tm680/updater.png > /tmp/tm680/updater.log
+          cat /tmp/tm680/updater.log
+          python3 - <<'PYTEST'
+          import json
+          from pathlib import Path
+          s=Path('/tmp/tm680/updater.log').read_text()
+          r=json.loads(s[s.index('{'):])
+          assert r['frame'] and r['gz_used'] and r['gz_fallback'],r
+          assert r['child_gold']==4321 and r['child_build']==r['apk_build']+1,r
+          assert r['rollback_build']==r['apk_build'] and r['timeout_title'] and not r['timeout_frame'],r
+          assert r['needs_apk'] and not r['errs'],r
+          PYTEST
+      - name: Commit verified update to the feature branch
+        env:
+          TARGET_BRANCH: ${{ github.event.pull_request.head.ref }}
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch origin "$TARGET_BRANCH"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED_HEAD"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Package verified Transmutador 6.80 update'
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transmutador-680-validation
+          path: /tmp/tm680/

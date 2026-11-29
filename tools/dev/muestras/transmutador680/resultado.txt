@@ -1,0 +1,1 @@
+PASS: 387 armour/weapon icon variants contain atlas pixels and native CSS; character and inventory slots visible; Astral white/red/black palette in native four-direction atlas and all body structures; no runtime/hook errors
