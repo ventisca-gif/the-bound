@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.92 · Alabasta
+
+- Isla conectada por los puentes del Sandora en Grand Line, desde el desembarco de Nanohana hasta Yuba, Rainbase y Alubarna. Vivi presenta la expedición a nivel 670.
+- Ocho encuentros de 670 a 680. La primera derrota de Luffy detiene el duelo, Robin lo rescata y la ruta sigue hasta la tumba. La tripulación reutiliza sus siluetas, poses y anclajes con la ropa del desierto. La primera victoria suma a los arcos anteriores y la revancha no acumula poder.
+- Armas para las ocho clases, dos conjuntos universales y cosméticos de Baroque Works con garantías separadas por pieza. Fuentes en Lupa y en el diálogo de Vivi.
+
 ## 6.91 · Drum y el Going Merry
 
 - Recortes por dibujo, margen entre fotogramas y retratos completos de Drum. Las siluetas de Luffy y Chopper mantienen la escala durante caminata y ataque.

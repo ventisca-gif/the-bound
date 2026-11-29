@@ -124,3 +124,5 @@ A petición de Sergio se prepara Villa Foosha de One Piece: Shanks y su tripulac
 
 
 **Reverse Mountain y Grand Line vacío (v6.64).** Continúa el mismo escenario crossover, sin CRON ni ERAS. La montaña y los cabos siguen en Dawn con el aspecto de la propuesta original. Tras la promesa de Laboon se puede navegar a un mar independiente llamado Grand Line y regresar. Por ahora no hay islas ni nuevos arcos en ese mar; no se adelantan personajes ni acontecimientos de la primera isla.
+
+**Alabasta (6.92).** Arco del crossover de Grand Line. Vivi lleva a la tripulación de Nanohana a Alubarna. Crocodile derrota a Luffy en el desierto, Robin lo rescata y el enfrentamiento final ocurre en la tumba real. La expedición se puede repetir.

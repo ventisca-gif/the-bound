@@ -32,7 +32,8 @@ hookAround('renderChunk',(next,M,cx,cy)=>{
  const left=cx*CH,top=cy*CH;
  const inBellhaven=left<234&&left+CH>123&&top<409&&top+CH>316;
  const inDrum=M.drum&&left<=DR_R[2]&&left+CH>=DR_R[0]&&top<=DR_R[3]&&top+CH>=DR_R[1];
- if(inBellhaven||inDrum)return finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy));
+ const inAl=M.alabasta&&left<=AL_BOX[2]&&left+CH>=AL_BOX[0]&&top<=AL_BOX[3]&&top+CH>=AL_BOX[1];
+ if(inBellhaven||inDrum||inAl)return finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy));
  const p=new Pix(CHP,CHP);for(let y=0;y<CHP;y++)for(let x=0;x<CHP;x++){
   const px=cx*CHP+x,py=cy*CHP+y;p.set(x,y,dawnSouthernWaterPixel(px,py,false,(py&127)*128+(px&127)));
  }return p.canvas();
@@ -63,10 +64,10 @@ hookAfter('serializeP',(save,P)=>{
 hookAround('selvaRestoreStay',(next,P)=>{
  const S=P.rmaStay;if(!S||!['dawn',GL_ID].includes(S.m))return next(P);
  const M=S.m===GL_ID?makeGrandLine():makeDawn();
- if(S.m===GL_ID&&!S.h&&(S.b?.bellhaven||S.b?.drum)&&S.b.h){
+ if(S.m===GL_ID&&!S.h&&(S.b?.bellhaven||S.b?.drum||S.b?.alabasta)&&S.b.h){
   const tx=Math.floor(S.x/16),ty=Math.floor(S.y/16);
   const i=tileAt(M,tx,ty);
-  const [x,y]=i>=0&&!SOLID_T[M.ter[i]]&&!M.solidO[i]?[S.x,S.y]:dawnPx(S.b.drum?DRUM_PIER:GL_PORT_PIER);
+  const [x,y]=i>=0&&!SOLID_T[M.ter[i]]&&!M.solidO[i]?[S.x,S.y]:dawnPx(S.b.alabasta?AL_PIER:S.b.drum?DRUM_PIER:GL_PORT_PIER);
   P.inside=null;P.dawnHelm=null;P.dawnBoat=S.b;return {map:M,x,y};
  }
  P.dawnHelm=S.h||S.b?.h||dawnHelm('skiff',{x:P.retX,y:P.retY});

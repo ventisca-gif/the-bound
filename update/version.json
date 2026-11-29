@@ -1,25 +1,25 @@
 {
- "build": 313,
- "ver": "6.91",
+ "build": 314,
+ "ver": "6.92",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 55247666,
- "sha256": "922ae1dd4ef659ca74afe2567a18299c663bb95ab9a9c2942c769663ae99f25c",
+ "size": 55630017,
+ "sha256": "4efd9f094df711603b52a827e89571e0f115d2afdaed3055d772c816deeab844",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 36326044,
- "gzSha256": "2dca62c61016585ce06d82f40c2535d95434961576a5c903c777802489007c84",
+ "gzSize": 36608520,
+ "gzSha256": "ccda0a26d98c7a4c493503fdf9ca233920dea02869a050f74295c17830a01322",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Sprites y retratos de Drum completos en las cuatro direcciones.",
-   "Los cañones de Wapol cubren dos zonas al entrar en furia. Habla con Dalton para consultar los dos sets de armadura y tus piezas.",
-   "Pídele a Luffy su abrigo de Drum a bordo y equipa el cosmético en Armario. Toda la tripulación tiene nuevas conversaciones en el Merry."
+   "Alabasta llega a Grand Line: desembarca en Nanohana a nivel 670 y habla con Vivi.",
+   "Ocho encuentros, seis cinemáticas, equipos y cosméticos de Baroque Works. Crocodile cierra el arco a nivel 680.",
+   "La tripulación conserva su estructura original y recibe atuendos del desierto y una mejora en la primera victoria."
   ],
   "en": [
-   "Complete Drum sprites and portraits in all four directions.",
-   "Wapol targets two areas with his cannons when enraged. Ask Dalton about both armor sets and your pieces.",
-   "Ask Luffy for his Drum coat aboard the Merry and equip it in the wardrobe. The whole crew has new ship conversations."
+   "Alabasta arrives in Grand Line: land at Nanohana at level 670 and talk to Vivi.",
+   "Eight encounters, six cinematics, Baroque Works gear and cosmetics. Crocodile closes the arc at level 680.",
+   "The crew keeps its original proportions and gains desert outfits and a first-clear bonus."
   ]
  }
 }
