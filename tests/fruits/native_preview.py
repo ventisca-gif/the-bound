@@ -1,0 +1,32 @@
+"""Native fruit VFX sample and real touch/render verification, with no image-sheet dependencies."""
+import base64,io,json,os,sys,time,gzip
+from pathlib import Path
+from PIL import Image
+from playwright.sync_api import sync_playwright
+out=Path(sys.argv[2] if len(sys.argv)>2 else 'tools/dev/muestras/fruits-native');out.mkdir(parents=True,exist_ok=True)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('THEBOUND_CHROME','/tmp/chromium'),args=['--allow-file-access-from-files']);pg=b.new_page(viewport={'width':1100,'height':720},has_touch=True);errors=[]
+ pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('console',lambda m:errors.append(m.text) if m.type=='warning' and ('hook ' in m.text or 'df cast' in m.text) else None)
+ pg.route('https://raw.githubusercontent.com/**/update/version.json*',lambda r:r.abort());pg.goto(sys.argv[1]);pg.locator('#tNew').click();pg.locator('#ccName').fill('Motor de frutas');pg.locator('#ccGo').click();pg.locator('#introOk').click()
+ pg.evaluate('''()=>{closePanel();closeModal();G.P.lv=590;calcStats(G.P);G.P.ifr=1e8;G.ents=G.ents.filter(e=>e.type!=='mob');window.nativeDraws=[];const draw=ctx.drawImage.bind(ctx);ctx.drawImage=function(im,...args){if([...DF684_CACHE.values()].includes(im)&&ctx.globalAlpha>0)nativeDraws.push({alpha:ctx.globalAlpha,w:im.width,h:im.height});return draw(im,...args);};}''')
+ checks=[]
+ for kind in ['hie','goro','suna','nikyu','ito']:
+  pg.evaluate('k=>{G.P.fruit=k;dfSyncSkills();G.P.slots=DFS[k].slice();uiDirty.hud=true}',kind)
+  for slot in range(4):
+   pg.evaluate('G.P.busy=0;G.P.mp=G.P.S.maxmp;G.P.cds={};G.P.acts=[];G.fx=[];nativeDraws=[];G.P.dir="right"')
+   pg.locator(f'.sk[data-s="{slot}"]').tap();pg.wait_for_function('nativeDraws.length>0')
+   assert pg.evaluate('s=>G.P.cds[G.P.slots[s]]>0',slot)
+   checks.append({'kind':kind,'slot':slot,'nativeWorldDraws':pg.evaluate('nativeDraws.length')})
+   if slot==3:pg.screenshot(path=str(out/f'{kind}-en-juego.png'))
+ # All 20 sprites / all 12 phases, visible pixels, distinct per skill, deterministic and bounded cache.
+ report=pg.evaluate('''()=>{let cases=0,hashes=new Set(),times=[];for(const id of Object.keys(DF683_IDS))for(let i=0;i<12;i++){const t=performance.now(),p=df684Paint(id,i/11);times.push(performance.now()-t);if(!p.d.some(x=>uA(x)))throw Error('blank '+id);let hash=0;for(let j=0;j<p.d.length;j++)hash=(Math.imul(hash,31)+p.d[j])|0;hashes.add(hash);const q=df684Paint(id,i/11);if(p.d.some((v,j)=>v!==q.d[j]))throw Error('non-deterministic');df684Frame(id,i/12);cases++;}if(DF684_CACHE.size>64||hashes.size<200)throw Error('cache/distinct');const p=G.P,M=ctx.getTransform(),alpha=ctx.globalAlpha;let directions=0;for(const kind of DF683_KEYS)for(const id of DFS[kind])for(const dir of DIRS){p.fruit=kind;dfSyncSkills();p.dir=dir;p.acts=[];G.fx=[];const atlas=p.atlas;df683Cast(id);const f=G.fx.find(f=>f.type==='df683');if(!f)throw Error('missing effect');if(f.mode==='line'||f.mode==='volley'){const [dx,dy]=DIRV[dir];if(Math.abs(Math.cos(f.angle)-dx)>.001||Math.abs(Math.sin(f.angle)-dy)>.001)throw Error('direction');}f.t=.3;drawFx(f,p.x-100,p.y-100);const n=ctx.getTransform();if(['a','b','c','d','e','f'].some(k=>n[k]!==M[k])||ctx.globalAlpha!==alpha||p.atlas!==atlas)throw Error('canvas/body state');directions++;}p.acts=[];times.sort((a,b)=>a-b);return {frames:cases,distinct:hashes.size,directions,cache:DF684_CACHE.size,maxCache:64,medianRasterMs:times[Math.floor(times.length/2)],p95RasterMs:times[Math.floor(times.length*.95)]};}''')
+ pg.evaluate('''()=>{window.nativeLooks={};for(const g of ['m','f']){const L=heroLook('guerrero',normApp({...DEF_APP,g,bt:2}),{body:4,legs:4,feet:4},{},{});L.weapon=null;L.back=null;nativeLooks[g]=buildHeroAtlas(L);}}''')
+ render='''([kind,frame,overview])=>{const W=overview?1200:720,H=overview?1100:740,c=mkCanvas(W,H),x=c.getContext('2d'),keys=overview?DF683_KEYS:[kind];x.fillStyle='#152c35';x.fillRect(0,0,W,H);x.fillStyle='#f7e8c8';x.font='bold '+(overview?24:25)+'px sans-serif';x.fillText(overview?'THE BOUND · 20 habilidades con el motor del juego':DF683[kind].n+' · Efectos del motor del juego',18,33);x.font='14px sans-serif';x.fillStyle='#b6cbd0';x.fillText('Píxeles nativos · Cristales, electricidad, arena, presión e hilos',18,58);for(const [col,k] of keys.entries()){if(overview){x.fillStyle=DF683[k].color;x.font='bold 20px sans-serif';x.fillText(DF683[k].n,col*240+18,89);}for(let row=0;row<4;row++){const bx=overview?col*240+5:12+(row%2)*354,by=overview?102+row*247:83+Math.floor(row/2)*326,bw=overview?230:342,bh=overview?237:314,cx=bx+bw/2,cy=by+(overview?100:133),id=DFS[k][row],A=nativeLooks[row%2?'f':'m'];x.fillStyle='#203c42';x.fillRect(bx,by,bw,bh);x.fillStyle='#2b4849';x.beginPath();x.ellipse(cx,cy+54,overview?65:98,overview?20:31,0,0,Math.PI*2);x.fill();x.fillStyle='#466058';for(let i=0;i<20;i++){const px=bx+10+(i*43)%(bw-20),py=cy+35+(i*13)%33;x.fillRect(px,py,3,1);}x.imageSmoothingEnabled=false;atlasBlit(x,A,A.idx.cast+frame%ANIMS.cast[1],DIRI.right,cx-36,cy+10,72,72);const im=df684Frame(id,frame/12),sz=overview?190:263;x.drawImage(im,cx-sz/2,cy-sz/2-12,sz,sz);x.fillStyle=DF683[k].color;x.font='bold '+(overview?14:19)+'px sans-serif';x.fillText(SK[id].n.split(' · ')[0],bx+12,by+bh-(overview?22:42),bw-24);if(!overview){x.font='14px sans-serif';x.fillStyle='#d1ded9';const names={hie:['Corte con cristales','Faisán de plumas heladas','Pilares de hielo','Suelo agrietado y escarcha'],goro:['Rayo ramificado','Pilar eléctrico y arcos','Dragón eléctrico','Esfera y descarga radial'],suna:['Cuchilla de arena','Tornado con escombros','Remolino de arena','Suelo roto y rocas'],nikyu:['Huella de presión','Ráfaga de seis huellas','Cúpula de repulsión','Explosión de presión'],ito:['Cinco hilos de colores','Látigo de hilo comprimido','Jaula de hilos','Dieciséis puntas convergentes']};x.fillText(names[k][row],bx+12,by+bh-18,bw-24);}}}return c.toDataURL();}'''
+ for kind in ['hie','goro','suna','nikyu','ito','all']:
+  frames=[]
+  for frame in range(12):
+   data=pg.evaluate(render,[kind,frame,kind=='all']);raw=base64.b64decode(data.split(',')[1]);frames.append(Image.open(io.BytesIO(raw)).convert('RGBA'))
+   if frame==5:(out/f'{kind}.png').write_bytes(raw)
+  frames[0].save(out/f'{kind}.gif',save_all=True,append_images=frames[1:],duration=100,loop=0,disposal=2)
+ report['worldSkills']=checks;report['errors']=errors;assert not errors,errors
+ (out/'verification.json').write_text(json.dumps(report,indent=2));print(json.dumps(report));b.close()
