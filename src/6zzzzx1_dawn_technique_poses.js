@@ -8,7 +8,7 @@ const CREW_SIDE_POSES=Object.fromEntries(Object.entries({
 }));
 {const old=drawEnt;drawEnt=function(e,cx,cy){
  const pose=e.crewPose,img=CREW_SIDE_POSES[e.id];
- if((!e.alOutfit&&(e.drumCoat||(e.id===SHELLS_CAST_IDS.luffy&&G.P?.drumLuffyCoat)))||!pose||!img?.naturalWidth||e.anim!=='atk'||e.hp===0||G.t<pose.start+.16||G.t>pose.end-.12||
+ if((!e.alOutfit&&e.alWear!=='normal'&&(e.drumCoat||(e.id===SHELLS_CAST_IDS.luffy&&G.P?.drumLuffyCoat)))||!pose||!img?.naturalWidth||e.anim!=='atk'||e.hp===0||G.t<pose.start+.16||G.t>pose.end-.12||
    (e.dir!=='left'&&e.dir!=='right'))return old.apply(this,arguments);
  if(pose.index*240>=img.naturalWidth)return old.apply(this,arguments);
  const w=120,h=80;

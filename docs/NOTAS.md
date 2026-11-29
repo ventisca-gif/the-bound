@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.95 · Armario del Merry y Suna Suna
+
+- Armario por tripulante: según la isla, traje habitual o traje de Alabasta. La elección se guarda y las técnicas usan poses del atlas equipado, con sus secuencias originales y variaciones por técnica en las cuatro vistas.
+- VFX ilustrados para las cuatro técnicas de Robin y de la Suna Suna. Crocodile alterna entre Desert Spada, Sables y Desert Girasole, y conserva su gancho final.
+- Suna Suna aplica su escalado de ataque total, rango y bono de habilidad. Logia con 20 % de dispersión frente a golpes físicos elegibles en tierra. Botín de Crocodile final con 12 % base y garantía a la décima victoria.
+
 ## 6.94 · Poses ilustradas de los jefes de Alabasta
 
 - Los seis diseños de jefe de Alabasta conservan su sprite de reposo y usan pasos y poses de ataque HD generados con el sprite del juego como referencia directa. Se corrigieron los perfiles que apuntaban en la dirección equivocada. Las poses vuelven a su anclaje base tras el golpe.

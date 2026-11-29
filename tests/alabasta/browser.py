@@ -133,7 +133,7 @@ with sync_playwright() as playwright:
      g.fillStyle='#283346';g.fillRect(0,0,720,704);g.imageSmoothingEnabled=false;g.font='15px sans-serif';
      g.fillStyle='#f3e4c9';
      ['Frente','Espalda','Izquierda','Derecha'].forEach((name,i)=>g.fillText(name,140+i*143,23));
-     const rows=[...AL_CREW_PALETTES.keys(),'alabasta_vivi','alabasta_robin','croc'];
+     const rows=[...AL_CREW_PALETTES.keys(),'alabasta_vivi','croc'];
      rows.forEach((id,i)=>{
       const a=NPCS[id]?npcAtlas(id):alAtlas(id);
       g.fillText(NPCS[id]?.n||'Crocodile',11,68+i*73);
@@ -221,3 +221,59 @@ with sync_playwright() as playwright:
     page.screenshot(path=str(out / 'robin-merry.png'))
     assert not errors, errors
     print('PASS: HD four directions, Robin recruitment and techniques, new pity items and Merry dialogue')
+    page.wait_for_function("AL_FRUIT_VFX.hana&&AL_FRUIT_VFX.sand")
+    page.evaluate("""() => {
+      closeDialog();closeModal();closePanel();
+      const p=G.P,M=G.map;
+      p.dawnHelm=null;p.dawnBoat={alabasta:true};p.fruit='suna';p.ifr=0;p.shield=0;p.hp=p.S.maxhp;G.paused=false;
+      const oldRandom=Math.random,hp=p.hp,source={dfPhysical:true,lv:670},oldDodge=p.S.dodge;
+      p.S.dodge=0;
+      try{
+       Math.random=()=>.19;hurtPlayer(1000,source);
+       alCheck(p.hp===hp&&G.fx.some(f=>f.id==='suna_girasole'),'Logia dodges eligible physical hit below 20%');
+       Math.random=()=>.20;hurtPlayer(1000,source);
+       alCheck(p.hp<hp,'exact 20% boundary');
+       for(const flag of ['pvp','haki','burn','sand']){
+        alCheck(!alSunaLogia(p,{...source,[flag]:true}),'Logia excludes '+flag);
+       }
+      }finally{Math.random=oldRandom;p.S.dodge=oldDodge;}
+      const ids=DFS.suna;
+      alCheck(ids.length===4&&ids.every(id=>df683Power(p,id,10)>df683Power(p,id,1)), 'all four techniques scale with rank');
+      const st={...p,S:{...p.S,atk:p.S.atk*1.2}};
+      alCheck(ids.every(id=>df683Power(st,id,10)>df683Power(p,id,10)),'equipped attack scales all four techniques');
+      p.fruit=null;p.hp=hp;p.ifr=100000;
+      const b=spawnMob(AL_ENEMY('croc3'),680,p.x+50,p.y,0,null,true);
+      const run=AL_RUN.active={map:M,owner:p,boss:b,stage:7};
+      for(const [i,move] of AL_SAND_MOVES.entries()){
+       G.fx=[];bossMove(b,move);
+       const tele=G.fx.filter(f=>f.type==='tele'&&f.cb);
+       alCheck(tele.length===(i===1?2:1)&&tele[0].shape===(i===0?'line':'circle'),'native sand warning '+move);
+       alCheck(G.fx.some(f=>f.id===['suna_spada','suna_sables','suna_girasole'][i]),'sand effect '+move);
+      }
+      alEnd(run);
+      alCheck(AL_SOURCES.get('df683_suna').pity===10,'Crocodile fruit pity');
+      const [x,y]=dawnPx(AL_MOOR);p.dawnHelm=dawnHelm('skiff',{x,y});setMap(M,x,y,'up');
+      dawnTalkAboard();
+    }""")
+    page.locator('#modal').get_by_role('button', name='Luffy · Capitán',exact=True).click()
+    page.locator('#dopts').get_by_text('Armario · Alabasta').click()
+    page.locator('#dopts').get_by_text('Traje de Alabasta').click()
+    page.evaluate("""() => {
+      const p=G.P;
+      alCheck(alCrewWear(p,AL_LUF)==='desert'&&serializeP(p).alabastaCrewWear[AL_LUF]==='desert','saved wardrobe at sea');
+      for(const [id,skills] of Object.entries(CREW_TECHNIQUES).filter(([id])=>AL_CREW_PALETTES.has(id))){
+       for(const wear of ['normal','desert']){
+        p.alabastaCrewWear[id]=wear;
+        const a=npcAtlas(id),g=mkCanvas(a.fw*4,a.fh*4).getContext('2d');
+        alCheck(a.idx.walk!=null&&a.idx.atk!=null,'directional native animation for '+id+'/'+wear);
+        for(const [row,dir] of ['down','up','left','right'].entries())for(let k=0;k<skills.length;k++){
+         const e={id,dir,anim:'atk',dawnCrew:true,crewPose:{index:k,start:G.t-.32,end:G.t+.32}};
+         const act=alCrewAction(e);
+         alCheck(act&&[act.x,act.y,act.sx,act.sy].every(Number.isFinite),'each technique pose '+id+'/'+dir+'/'+k);
+         atlasBlit(g,a,a.idx.atk+k%4,DIRI[dir],0,row*a.fh,a.fw,a.fh);
+        }
+       }
+      }
+    }""")
+    print('PASS: Alabasta wardrobe, all crew technique poses, Crocodile patterns, Suna scaling and Logia threshold')
+    assert not errors, errors
