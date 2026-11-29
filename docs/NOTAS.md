@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.84 · Sustitución de imágenes de ataques por efectos nativos
+
+- Sustituye los veinte VFX de las cinco frutas de 6.83 por Pix: cristales/faisán/escarcha, rayos/dragón/esfera, arena/tornado/rocas, huellas/cúpula/explosión e hilos/jaula/puntas. Doce cuadros deterministas por técnica, dibujos 192² generados bajo demanda, LRU 64. Efectos separados del personaje original.
+- Retira los cinco módulos de imagen del juego, sus PNG de referencia, los prompts antiguos y su empaquetador. Solo permanecen las referencias de los poderes y muestras históricas fuera del contenido jugable. Reducción aproximada: 8,56 MB de contenido y 6,49 MB de descarga.
+- No cambia DF683_ROWS/DFS/DFR, daño, maná, recargas, rangos, inventario, Shanks, despertares o transformaciones. Mantiene df683Sprite/drawFx y el protocolo NFX df683 con sus validaciones. Los teléfonos reciben los dibujos nuevos con los mismos eventos.
+- tests/fruits/native_preview.py verifica veinte botones reales en mapa, 240 cuadros distintos y reproducibles, ochenta casos de dirección, estado del lienzo/personaje, límite de caché y exporta las muestras. browser683 admite ambos dibujadores y comprueba reglas completas, guardado, WebRTC real y protocolo Photon. CI fruits-684 valida todo antes de empaquetar.
+
 ## 6.83 · Cinco frutas de One Piece
 
 - Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito; cuatro técnicas por fruta. Reutilizan DFR/DFS/SK, dfEat/useItem, el árbol y cuatro casillas, dfSyncSkills, dfRank y el inventario. Catálogo total: once frutas. No añaden moneda, árbol de despertar ni sistema paralelo.

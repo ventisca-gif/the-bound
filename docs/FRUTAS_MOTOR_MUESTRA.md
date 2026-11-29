@@ -1,6 +1,6 @@
 # Muestra de las veinte técnicas con el motor original
 
-Prototipo visual solicitado por Ventisca: recrea los ataques de las cinco frutas con Pix, sus polígonos, trazos, elipses, paletas y sombreado. No incorpora imágenes generadas de ataques. Conserva personajes, controles y técnicas de 6.83. Esta rama es una muestra para revisar, no una publicación nueva del actualizador.
+Prototipo visual solicitado por Ventisca: recrea los ataques de las cinco frutas con Pix, sus polígonos, trazos, elipses, paletas y sombreado. No incorpora imágenes generadas de ataques. Conserva personajes, controles y técnicas de 6.83. La recreación se integra en la versión 6.84 del actualizador.
 
 - Hie Hie: sable con facetas, faisán con plumas y cola, pilares de hielo y suelo de escarcha.
 - Goro Goro: descarga ramificada, pilar eléctrico, dragón con cuernos y colmillos y esfera Raigo.
@@ -14,17 +14,17 @@ Cada técnica tiene doce fotogramas deterministas. Se generan solo al necesitarl
 
 | Contenido | 6.83 con atlas | Muestra nativa |
 |---|---:|---:|
-| Juego sin comprimir | 62.619.875 bytes | 54.055.319 bytes |
-| Descarga gzip nivel 9 | 41.949.851 bytes | 35.455.081 bytes |
+| Juego sin comprimir | 62.619.875 bytes | 54.056.274 bytes |
+| Descarga gzip nivel 9 | 41.949.851 bytes | 35.455.025 bytes |
 
-Ahorro: 8.564.556 bytes sin comprimir y 6.494.770 bytes de descarga. El nuevo dibujador ocupa 12.780 bytes. La demostración independiente mide unos 94 KB, incluidos los personajes originales dibujados por el motor. Estas medidas no equivalen al almacenamiento total de Android, que incluye APK, cachés y partidas.
+Ahorro: 8.563.601 bytes sin comprimir y 6.494.826 bytes de descarga. El nuevo dibujador ocupa 12.780 bytes. La demostración independiente mide unos 94 KB, incluidos los personajes originales dibujados por el motor. Estas medidas no equivalen al almacenamiento total de Android, que incluye APK, cachés y partidas.
 
 ## Muestras y reproducción
 
 - [Vista general animada de las veinte técnicas](../tools/dev/muestras/fruits-native/all.gif)
 - [Hie Hie](../tools/dev/muestras/fruits-native/hie.gif), [Goro Goro](../tools/dev/muestras/fruits-native/goro.gif), [Suna Suna](../tools/dev/muestras/fruits-native/suna.gif), [Nikyu Nikyu](../tools/dev/muestras/fruits-native/nikyu.gif), [Ito Ito](../tools/dev/muestras/fruits-native/ito.gif).
 - [Demostración HTML sin conexión](../tools/dev/muestras/fruits-native/frutas-motor.html): cinco frutas, cuatro direcciones, cuerpo masculino/femenino y pausa. Los efectos se calculan con el mismo código Pix del juego; las pequeñas imágenes de personajes son exportaciones de sus atlas nativos.
-- Fuentes: src/6zzzzzzzz_fruits684_native.js y src/6zzzzzzzz_fruits683_visual.js. Las fuentes de los atlas anteriores quedan en tools/art para comparar, pero sus cinco módulos se excluyen del juego.
+- Fuentes: src/6zzzzzzzz_fruits684_native.js y src/6zzzzzzzz_fruits683_visual.js. Los atlas anteriores y su empaquetador se retiraron; permanecen disponibles en el historial Git.
 - Compilar: `python3 build.py`.
 - Pruebas y muestras: `python3 tests/fruits/native_preview.py file://$PWD/dist/test.html tools/dev/muestras/fruits-native`.
 - HTML independiente y tamaños: `python3 tools/dev/fruits_native_demo.py file://$PWD/dist/test.html`.
