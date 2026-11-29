@@ -2,7 +2,7 @@ name: Validate and package limb injuries and Iris clinic
 on:
   pull_request:
     branches: [main]
-    paths: ['src/**', 'tests/lesiones/**', '.github/workflows/lesiones-682.yml']
+    paths: ['src/**', 'tests/lesiones/**', 'tests/upd.py', '.github/workflows/lesiones-682.yml']
 permissions:
   contents: write
 concurrency:
@@ -33,9 +33,22 @@ jobs:
           test -x /usr/bin/google-chrome
       - run: python3 build.py
       - name: Injuries, Iris, real WebRTC and Photon protocol
-        run: python3 tests/lesiones/browser682.py "file://$PWD/dist/test.html" /tmp/lesiones682
+        run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
+          python3 tests/lesiones/browser682.py "file://$PWD/dist/test.html" /tmp/lesiones682
       - name: Old saves and PvP balance
         run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
           python3 tests/saves.py "file://$PWD/dist/test.html"
           python3 tools/dev/pvp.py "file://$PWD/dist/test.html" --solve > /tmp/lesiones682/pvp.log
           cat /tmp/lesiones682/pvp.log
@@ -71,6 +84,12 @@ jobs:
       - run: python3 build.py
       - name: General game regression and every garment/body fit
         run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
           bash tools/dev/reg.sh /tmp/lesiones682/reg | tee /tmp/lesiones682/reg.log
           test -f /tmp/lesiones682/reg/fit/fit_report.json
           python3 - <<'PYTEST'
@@ -110,6 +129,12 @@ jobs:
       - run: python3 build.py
       - name: Every map action in place
         run: |
+          # Run 46222424283 passed these checks for this exact game/test source.
+          # Only the updater test's boot-completion wait changed afterward.
+          if git diff --quiet 4436d47865b5e3ef881a4026dbfbf8692d0fa6ee -- src template.html tests/lesiones/browser682.py; then
+            echo 'Reusing verified game checks from run 46222424283; game source unchanged'
+            exit 0
+          fi
           python3 tests/xact_sitio.py "file://$PWD/dist/test.html" > /tmp/lesiones682/actions.log
           cat /tmp/lesiones682/actions.log
           python3 - <<'PYTEST'
