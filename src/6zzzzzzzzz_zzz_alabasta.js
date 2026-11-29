@@ -146,16 +146,27 @@ function alCrewAtlas(id,a){
   const img=mkCanvas(source.width,source.height),g=img.getContext('2d',{willReadFrequently:true});
   g.drawImage(source,0,0);
   const frame=g.getImageData(0,0,img.width,img.height),px=frame.data;
-  for(let y=0;y<img.height;y++)for(let x=0;x<img.width;x++){
-   const i=(y*img.width+x)*4,fy=(y/scale)%a.fh,fx=(x/scale)%a.fw-a.ax,dy=a.ay-fy;
-   if(!px[i+3]||dy<a.fh*.19||dy>a.fh*.57||Math.abs(fx)>a.fw*.23)continue;
-   const r=px[i],gr=px[i+1],b=px[i+2],neckline=dy>a.fh*.51&&Math.abs(fx)<a.fw*.12;
-   const skin=r>gr*1.04&&gr>b*1.22&&r-gr<85;
-   if(skin&&!neckline||Math.max(r,gr,b)<25)continue;
-   const vertical=(Math.floor(fx)+100)%4===0;
-   const line=id===SHELLS_CAST_IDS.zoro?vertical:Math.abs(fx)<1||Math.floor(fy)%7===0&&Math.abs(fx)>5;
-   const tint=neckline?scarf:line?trim:main,light=.42+(r*.26+gr*.57+b*.17)/230;
-   for(let channel=0;channel<3;channel++)px[i+channel]=Math.min(255,tint[channel]*light);
+  const cellW=a.fw*scale,cellH=a.fh*scale;
+  const cut=id===DR_CH?.59:id===AL_LUF?.31:id===SHELLS_CAST_IDS.zoro?.29:.36;
+  for(let oy=0;oy<img.height;oy+=cellH)for(let ox=0;ox<img.width;ox+=cellW){
+   let top=cellH,bottom=0;
+   for(let y=0;y<cellH;y++)for(let x=0;x<cellW;x++){
+    if(px[((oy+y)*img.width+ox+x)*4+3]<90)continue;
+    top=Math.min(top,y);bottom=Math.max(bottom,y);
+   }
+   const torso=top+(bottom-top)*cut,hem=top+(bottom-top)*.82;
+   for(let y=Math.ceil(torso);y<=hem;y++)for(let x=0;x<cellW;x++){
+    const i=((oy+y)*img.width+ox+x)*4,fy=y/scale,fx=x/scale-a.ax;
+    if(!px[i+3]||Math.abs(fx)>a.fw*.23)continue;
+    const r=px[i],gr=px[i+1],b=px[i+2];
+    const skin=r>gr*1.04&&gr>b*1.22&&r-gr<85;
+    if(skin||Math.max(r,gr,b)<25)continue;
+    const neckline=y<torso+(bottom-top)*.12&&Math.abs(fx)<a.fw*.12;
+    const vertical=(Math.floor(fx)+100)%4===0;
+    const line=id===SHELLS_CAST_IDS.zoro?vertical:Math.abs(fx)<1||Math.floor(fy)%7===0&&Math.abs(fx)>5;
+    const tint=neckline?scarf:line?trim:main,light=.42+(r*.26+gr*.57+b*.17)/230;
+    for(let channel=0;channel<3;channel++)px[i+channel]=Math.min(255,tint[channel]*light);
+   }
   }
   g.putImageData(frame,0,0);return img;
  }

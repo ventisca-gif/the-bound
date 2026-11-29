@@ -109,6 +109,20 @@ with sync_playwright() as playwright:
       alCheck(canEquip('al_56_body')&&itemSources('al_56_body')[0][0].includes('Crocodile'),'level gate and source');
       const all=[...fitCheck(':55').issues,...fitCheck(':56').issues,...fitCheck('c_al_').issues];
       alCheck(!all.some(i=>!i.base),'armor and cosmetic body fit '+JSON.stringify(all.slice(0,1)));
+      const boat=p.dawnBoat;
+      for(const id of AL_CREW_PALETTES.keys()){
+       p.dawnBoat=null;const base=npcAtlas(id);
+       p.dawnBoat=boat;const outfit=npcAtlas(id);
+       alCheck(base!==outfit&&base.fw===outfit.fw&&base.fh===outfit.fh,'native pose dimensions '+id);
+       const pixels=img=>{const c=mkCanvas(img.width,img.height),g=c.getContext('2d');g.drawImage(img,0,0);return g.getImageData(0,0,c.width,c.height).data;};
+       const from=pixels(base.img),to=pixels(outfit.img);
+       let changed=0;
+       for(let i=0;i<from.length;i+=4){
+        alCheck(from[i+3]===to[i+3],'original sprite silhouette '+id);
+        if(from[i]!==to[i]||from[i+1]!==to[i+1]||from[i+2]!==to[i+2])changed++;
+       }
+       alCheck(changed>8,'outfit colors applied '+id);
+      }
       alLootGuide();
     }""")
     page.screenshot(path=str(out / 'botin.png'))
