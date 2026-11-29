@@ -1,0 +1,112 @@
+{
+  "frames": 240,
+  "distinct": 240,
+  "directions": 80,
+  "cache": 64,
+  "maxCache": 64,
+  "medianRasterMs": 0.39999999944120646,
+  "p95RasterMs": 1.599999999627471,
+  "worldSkills": [
+    {
+      "kind": "hie",
+      "slot": 0,
+      "nativeWorldDraws": 2
+    },
+    {
+      "kind": "hie",
+      "slot": 1,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "hie",
+      "slot": 2,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "hie",
+      "slot": 3,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "goro",
+      "slot": 0,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "goro",
+      "slot": 1,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "goro",
+      "slot": 2,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "goro",
+      "slot": 3,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "suna",
+      "slot": 0,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "suna",
+      "slot": 1,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "suna",
+      "slot": 2,
+      "nativeWorldDraws": 2
+    },
+    {
+      "kind": "suna",
+      "slot": 3,
+      "nativeWorldDraws": 3
+    },
+    {
+      "kind": "nikyu",
+      "slot": 0,
+      "nativeWorldDraws": 2
+    },
+    {
+      "kind": "nikyu",
+      "slot": 1,
+      "nativeWorldDraws": 5
+    },
+    {
+      "kind": "nikyu",
+      "slot": 2,
+      "nativeWorldDraws": 3
+    },
+    {
+      "kind": "nikyu",
+      "slot": 3,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "ito",
+      "slot": 0,
+      "nativeWorldDraws": 1
+    },
+    {
+      "kind": "ito",
+      "slot": 1,
+      "nativeWorldDraws": 3
+    },
+    {
+      "kind": "ito",
+      "slot": 2,
+      "nativeWorldDraws": 2
+    },
+    {
+      "kind": "ito",
+      "slot": 3,
+      "nativeWorldDraws": 5
+    }
+  ],
+  "errors": []
+}

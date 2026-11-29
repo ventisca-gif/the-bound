@@ -1,10 +1,8 @@
-// Full-resolution lossless sheets, separate from every native character/body atlas.
-const DF683_ART={hie:DF683_ART_HIE,goro:DF683_ART_GORO,suna:DF683_ART_SUNA,nikyu:DF683_ART_NIKYU,ito:DF683_ART_ITO};
-function df683Sprite(c,id,frame,x,y,w,h,alpha=1){
- const D=DF683_IDS[id],im=D&&DF683_ART[D.kind];if(!im?.naturalWidth)return false;
- frame=clamp(frame|0,0,3);const bounds=D.kind==='nikyu'?[0,314,610,880,1254]:null;
- const sx=Math.round(frame*im.naturalWidth/4),sy=bounds?bounds[D.row]:Math.round(D.row*im.naturalHeight/4),ex=Math.round((frame+1)*im.naturalWidth/4),ey=bounds?bounds[D.row+1]:Math.round((D.row+1)*im.naturalHeight/4);
- c.save();try{c.globalAlpha*=alpha;c.imageSmoothingEnabled=true;c.drawImage(im,sx,sy,ex-sx,ey-sy,x-w/2,y-h/2,w,h);}finally{c.restore();}return true;
+// Native Pix-rendered VFX: no downloaded or embedded fruit sheets.
+function df683Sprite(c,id,frame,x,y,w,h,alpha=1,phase=null){
+ if(!Object.prototype.hasOwnProperty.call(DF683_IDS,id))return false;
+ const image=df684Frame(id,phase===null?frame/4:phase);
+ c.save();try{c.globalAlpha*=alpha;c.imageSmoothingEnabled=false;c.drawImage(image,x-w/2,y-h/2,w,h);}finally{c.restore();}return true;
 }
 function df683Draw(c,f,cx,cy){
  const D=DF683_IDS[f.id];if(!D)return;const theme=DF683[D.kind],p=clamp(f.t/f.dur,0,1),delay=f.delay||0;
@@ -18,7 +16,7 @@ function df683Draw(c,f,cx,cy){
    const length=f.length||140,cycle=f.mode==='volley'?(f.t*4)%1:p,travel=Math.min(length,12+cycle*length*1.45),frame=cycle<.18?0:cycle<.42?1:cycle<.86?2:3;
    c.translate(x,y-13);c.rotate(f.angle||0);
    const width=D.kind==='ito'?104:D.kind==='nikyu'?74:92,height=D.kind==='ito'?54:D.kind==='suna'?50:64;
-   if(!df683Sprite(c,f.id,frame,travel,0,width,height)){
+   if(!df683Sprite(c,f.id,frame,travel,0,width,height,1,cycle)){
     c.strokeStyle=theme.color;c.lineWidth=4;c.beginPath();c.moveTo(0,0);c.lineTo(travel,0);c.stroke();
    }
   }else{
@@ -27,7 +25,7 @@ function df683Draw(c,f,cx,cy){
    let frame=charge?Math.min(1,Math.floor(progress*2)):p>.86?3:f.dur>1.6?1+Math.floor(f.t*7)%2:2;
    if(f.mode==='guard')frame=p<.1?0:p>.92?3:1+Math.floor(f.t*5)%2;
    const guard=f.mode==='guard',w=guard?77:r*2.55,h=guard?70:r*2.15;
-   if(!df683Sprite(c,f.id,frame,x,y-(guard?20:12),w,h,guard?.82:1)){
+   if(!df683Sprite(c,f.id,frame,x,y-(guard?20:12),w,h,guard?.82:1,f.t*(guard?.65:1.1))){
     c.fillStyle=theme.color;c.globalAlpha*=.25;c.beginPath();c.ellipse(x,y,r*.8,r*.6,0,0,7);c.fill();
    }
   }
