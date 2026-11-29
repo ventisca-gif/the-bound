@@ -1,25 +1,21 @@
 {
- "build": 317,
- "ver": "6.95",
+ "build": 318,
+ "ver": "6.96",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 57631805,
- "sha256": "f95ef4546436640b7218cd7ccce482f0953540ef2d9653b19c45076d0ecd8573",
+ "size": 60833668,
+ "sha256": "c56242175d45b6a5539de548f76134e663bfb41aa2b1de1a99bedfcd6b75165a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 38116807,
- "gzSha256": "49cef0009bb0f08173e85adb16638443ea98bdc5c4c11c612a206034c7fdaf13",
+ "gzSize": 40537776,
+ "gzSha256": "80ca3af0fbe74f8770b1fd8e3a42378ea9ed4083fb3ca9b8fdc058a4ce1f528a",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Armario de la tripulación: elige traje habitual, de Alabasta o según la isla. Los trajes conservan las poses de sus técnicas.",
-   "Robin usa efectos ilustrados para sus cuatro técnicas Hana Hana.",
-   "Crocodile añade Desert Spada, Sables y Desert Girasole. La Suna Suna conserva sus cuatro técnicas de ataque y añade una dispersión Logia del 20 % contra golpes físicos elegibles en tierra."
+   "Los seis combatientes del Merry estrenan sprites de Alabasta en cuatro direcciones y poses ilustradas para sus técnicas. El armario conserva el daño y la recarga de cada técnica."
   ],
   "en": [
-   "Crew wardrobe: choose the usual outfit, Alabasta clothes, or match the island. Combat poses respect these choices.",
-   "Robin has illustrated effects for her four Flower-Flower techniques.",
-   "Crocodile adds Desert Spada, Sables and Desert Girasole. The Sand-Sand Fruit keeps its four attacks and adds a 20% Logia evade chance against eligible physical hits on land."
+   "All six Merry fighters gain four-direction Alabasta sprites and illustrated skill poses. Wardrobe choices keep each technique’s damage and cooldown."
   ]
  }
 }
