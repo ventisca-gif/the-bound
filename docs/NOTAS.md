@@ -1,5 +1,16 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.83 · Cinco frutas de One Piece
+
+- Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito; cuatro técnicas por fruta. Reutilizan DFR/DFS/SK, dfEat/useItem, el árbol y cuatro casillas, dfSyncSkills, dfRank y el inventario. Catálogo total: once frutas. No añaden moneda, árbol de despertar ni sistema paralelo.
+- Potencia por impacto = S.atk × (m + mr × (dfRank() − 1)) × (1 + S.skillP / 100). Rango 1 en 500, 10 en 590; después crecen con el ataque. El equipo, mejoras, atributos, despertares y formas ya contribuyen a S.atk/skillP; no se vuelve a multiplicar S.power ni la defensa de armadura. Defensa, críticos y pasivas siguen en hitMob. Los jefes resisten los controles de estas técnicas.
+- Dawn: reutiliza dfNewDiscovery, aviso, waypoint y DF_SPAWN único. Cada intento de 45 s conserva primero las tiradas anteriores; si no apareció otra fruta, 25 % para una nueva elegible, no llevada ni comida. Exige dfHas(), dura cuatro minutos. Agua, una fruta y Shanks (Voluntad 3 o duelo ganado) conservados.
+- Nikyu: barrera de monstruos de cinco segundos, capacidad 15 % de vida máxima, no absorbe PvP. Se limpia con la fruta/mapa/muerte y no se guarda como protección permanente. Las técnicas diferidas validan personaje, mapa, vida y fruta antes de golpear.
+- VFX separados del cuerpo: cinco atlas originales RGBA de 1254², cuatro técnicas × cuatro fases, WebP sin pérdida sin reducir tamaño. drawFx delega al nuevo dibujador, direcciones por ángulo. Iconos nativos diferentes para mapa/inventario y veinte iconos de habilidad. Fuentes, referencias y prompts: tools/art/ref/fruits683; empaquetador reproducible tools/art/fruits683_pack.py.
+- Red: evento transitorio NFX df683 con id, posición, área y orientación limitados; la presencia envía fruta y estado de barrera. No contiene callbacks ni aplica daño remoto desde VFX. Mantiene transporte de salas/Photon y WebRTC. Daño PvP sigue el consentimiento y límites existentes.
+- Formas SR: mezcla existente 2+2 y botón para cambiar pareja. Transmutador: deja pasar las frutas propias equipadas en barra normal; botones específicos de la forma intactos.
+- Prueba tests/fruits/browser683.py: veinte botones táctiles y dibujo real del mapa, maná/recarga/restricciones, impactos/controles/jefes, cancelaciones, escalado/mejoras/evolución/TM/SR, guardado, descubrimiento/recogida/iconos, Shanks, WebRTC real y protocolo Photon. CI fruits-683 ejecuta regresión, ajuste completo de cuerpos, acciones de mapas, partidas antiguas, PvP y actualizador antes de empaquetar.
+
 ## 6.82 · Lesiones por extremidad y clínica de Iris
 
 - `P.inj` v2 conserva `k/d` y añade `parts.ll/rl/la/ra` (tipo y día por extremidad) y contusión aparte. Migra la antigua pierna rota a una pierna, valida datos y cura cada lesión por su propia fecha. No reinicia fechas por impactos repetidos de igual severidad.

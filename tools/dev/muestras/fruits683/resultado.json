@@ -1,0 +1,265 @@
+{
+  "worldSkills": [
+    {
+      "kind": "hie",
+      "slot": 0,
+      "worldDraws": 7
+    },
+    {
+      "kind": "hie",
+      "slot": 1,
+      "worldDraws": 6
+    },
+    {
+      "kind": "hie",
+      "slot": 2,
+      "worldDraws": 13
+    },
+    {
+      "kind": "hie",
+      "slot": 3,
+      "worldDraws": 6
+    },
+    {
+      "kind": "goro",
+      "slot": 0,
+      "worldDraws": 7
+    },
+    {
+      "kind": "goro",
+      "slot": 1,
+      "worldDraws": 6
+    },
+    {
+      "kind": "goro",
+      "slot": 2,
+      "worldDraws": 6
+    },
+    {
+      "kind": "goro",
+      "slot": 3,
+      "worldDraws": 6
+    },
+    {
+      "kind": "suna",
+      "slot": 0,
+      "worldDraws": 6
+    },
+    {
+      "kind": "suna",
+      "slot": 1,
+      "worldDraws": 5
+    },
+    {
+      "kind": "suna",
+      "slot": 2,
+      "worldDraws": 5
+    },
+    {
+      "kind": "suna",
+      "slot": 3,
+      "worldDraws": 6
+    },
+    {
+      "kind": "nikyu",
+      "slot": 0,
+      "worldDraws": 5
+    },
+    {
+      "kind": "nikyu",
+      "slot": 1,
+      "worldDraws": 5
+    },
+    {
+      "kind": "nikyu",
+      "slot": 2,
+      "worldDraws": 5
+    },
+    {
+      "kind": "nikyu",
+      "slot": 3,
+      "worldDraws": 6
+    },
+    {
+      "kind": "ito",
+      "slot": 0,
+      "worldDraws": 6
+    },
+    {
+      "kind": "ito",
+      "slot": 1,
+      "worldDraws": 5
+    },
+    {
+      "kind": "ito",
+      "slot": 2,
+      "worldDraws": 5
+    },
+    {
+      "kind": "ito",
+      "slot": 3,
+      "worldDraws": 6
+    }
+  ],
+  "damage": [
+    {
+      "id": "hie_sable",
+      "hits": 1,
+      "damage": 4747.08
+    },
+    {
+      "id": "hie_faisan",
+      "hits": 1,
+      "damage": 5648.759999999999
+    },
+    {
+      "id": "hie_tiempo",
+      "hits": 1,
+      "damage": 4229.9400000000005
+    },
+    {
+      "id": "hie_edad",
+      "hits": 4,
+      "damage": 2114.9700000000003
+    },
+    {
+      "id": "goro_sango",
+      "hits": 1,
+      "damage": 4680.780000000001
+    },
+    {
+      "id": "goro_elthor",
+      "hits": 1,
+      "damage": 6218.94
+    },
+    {
+      "id": "goro_dragon",
+      "hits": 1,
+      "damage": 6921.719999999999
+    },
+    {
+      "id": "goro_raigo",
+      "hits": 1,
+      "damage": 9746.1
+    },
+    {
+      "id": "suna_spada",
+      "hits": 1,
+      "damage": 4999.02
+    },
+    {
+      "id": "suna_sables",
+      "hits": 3,
+      "damage": 1922.7
+    },
+    {
+      "id": "suna_girasole",
+      "hits": 1,
+      "damage": 4163.639999999999
+    },
+    {
+      "id": "suna_muerte",
+      "hits": 1,
+      "damage": 8977.02
+    },
+    {
+      "id": "nikyu_pad",
+      "hits": 1,
+      "damage": 4680.780000000001
+    },
+    {
+      "id": "nikyu_tsuppari",
+      "hits": 6,
+      "damage": 1268.9820000000002
+    },
+    {
+      "id": "nikyu_guardia",
+      "hits": 1,
+      "damage": 3142.6200000000003
+    },
+    {
+      "id": "nikyu_ursus",
+      "hits": 1,
+      "damage": 9361.560000000001
+    },
+    {
+      "id": "ito_cinco",
+      "hits": 5,
+      "damage": 999.804
+    },
+    {
+      "id": "ito_overheat",
+      "hits": 1,
+      "damage": 6988.0199999999995
+    },
+    {
+      "id": "ito_parasito",
+      "hits": 1,
+      "damage": 3527.1600000000003
+    },
+    {
+      "id": "ito_sagrados",
+      "hits": 8,
+      "damage": 1230.528
+    }
+  ],
+  "scaling": [
+    {
+      "level": 500,
+      "rank": 1,
+      "damage": 2940
+    },
+    {
+      "level": 550,
+      "rank": 6,
+      "damage": 3660.0000000000005
+    },
+    {
+      "level": 590,
+      "rank": 10,
+      "damage": 4236
+    },
+    {
+      "level": 700,
+      "rank": 10,
+      "damage": 4236
+    }
+  ],
+  "guard": {
+    "cap": 2050,
+    "seconds": 5,
+    "pvpPierces": true
+  },
+  "synergy": {
+    "upgrade": 17367.600000000002,
+    "upgraded": 26764.460000000003,
+    "evolution": true,
+    "transmutador": true,
+    "srMix": true
+  },
+  "discovery": [
+    {
+      "kind": "hie",
+      "island": "Foosha"
+    },
+    {
+      "kind": "goro",
+      "island": "Foosha"
+    },
+    {
+      "kind": "suna",
+      "island": "Foosha"
+    },
+    {
+      "kind": "nikyu",
+      "island": "Foosha"
+    },
+    {
+      "kind": "ito",
+      "island": "Foosha"
+    }
+  ],
+  "realWebRTC": false,
+  "photonProtocol": true,
+  "errors": []
+}

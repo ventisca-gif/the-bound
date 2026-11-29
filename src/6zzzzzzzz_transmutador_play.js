@@ -490,7 +490,7 @@ function tmAttack(P, i) {
   sfx(formId === 'ascua' ? 'fire' : 'hit');
 }
 hookBefore('basicAttack', () => { if (tmActive(G.P)) { tmAttack(G.P, -1); return HOOK_SKIP; } });
-hookBefore('useSkill', slot => { if (tmActive(G.P)) { if (tmForm(G.P).techs[slot]) tmAttack(G.P, slot); return HOOK_SKIP; } });
+hookBefore('useSkill', slot => { if (tmActive(G.P)) { const id=G.P.slots?.[slot]; if(SK[id]?.fruit && DFS[G.P.fruit]?.includes(id)) return; if (tmForm(G.P).techs[slot]) tmAttack(G.P, slot); return HOOK_SKIP; } });
 
 // pvp.py: SK-like rotation of a form, so tools/dev/pvp.py can weigh the Transmutador with the other classes.
 function tmPvpSim(P, S, form) {
