@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.96', GAME_BUILD = 318;
+const GAME_VER = '6.97', GAME_BUILD = 319;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.97", "b": 319, "d": "2026-11-29", "es": ["El mapa de Grand Line muestra Isla Drum y Alabasta incluso antes de navegar. Sus puertos se pueden seguir con la flecha dorada."], "en": ["The Grand Line map shows Drum Island and Alabasta before sailing there. Follow their ports with the golden arrow."]},
 {"v": "6.96", "b": 318, "d": "2026-11-29", "es": ["Los seis combatientes del Merry estrenan sprites de Alabasta en cuatro direcciones y poses ilustradas para sus técnicas. El armario conserva el daño y la recarga de cada técnica."], "en": ["All six Merry fighters gain four-direction Alabasta sprites and illustrated skill poses. Wardrobe choices keep each technique’s damage and cooldown."]},
 {"v": "6.95", "b": 317, "d": "2026-11-29", "es": ["Armario de la tripulación: elige traje habitual, de Alabasta o según la isla. Los trajes conservan las poses de sus técnicas.", "Robin usa efectos ilustrados para sus cuatro técnicas Hana Hana.", "Crocodile añade Desert Spada, Sables y Desert Girasole. La Suna Suna conserva sus cuatro técnicas de ataque y añade una dispersión Logia del 20 % contra golpes físicos elegibles en tierra."], "en": ["Crew wardrobe: choose the usual outfit, Alabasta clothes, or match the island. Combat poses respect these choices.", "Robin has illustrated effects for her four Flower-Flower techniques.", "Crocodile adds Desert Spada, Sables and Desert Girasole. The Sand-Sand Fruit keeps its four attacks and adds a 20% Logia evade chance against eligible physical hits on land."]},
 {"v": "6.94", "b": 316, "d": "2026-11-29", "es": ["Seis jefes de Alabasta usan nuevos sprites HD generados a partir de sus diseños originales, con dos pasos y una pose de ataque en las cuatro direcciones."], "en": ["Six Alabasta bosses use new HD sprites generated from their original designs, with alternating steps and a signature attack pose in all four directions."]},

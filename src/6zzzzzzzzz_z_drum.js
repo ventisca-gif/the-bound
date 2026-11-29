@@ -94,7 +94,6 @@ function drPopulate(M){
  for(const [id,x,y] of [['dr_dalton',475,469],['dr_kureha',478,403],['dr_chopper',472,405]])
   M.npcDefs.push({id,x,y,face:'down'});
 }
-hookAfter('makeGrandLine',M=>{drPopulate(M);return M;});
 hookAfter('setMap',(_,M)=>{
  if(M?.drum&&G.map===M&&G.P?.drumChopper)
   for(const e of G.ents)if(e.id===DR_CH&&!e.dawnCrew)e.remove=true;

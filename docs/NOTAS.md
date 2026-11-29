@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.97 · Mapa de Grand Line
+
+- Abrir el mapa desde otro mundo genera Isla Drum y Alabasta antes de dibujar el mapa. Ambas islas tienen su nombre visible y sus puertos se pueden seleccionar en la lista para marcar la ruta.
+
 ## 6.96 · Trajes de combate de Alabasta
 
 - Los seis combatientes del Merry incluyen sprites ilustrados de Alabasta para caminar y atacar en cuatro direcciones. Los fotogramas de impacto respetan las técnicas, el daño y la recarga existentes.
