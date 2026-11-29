@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.87 · Coloso del Telar
+
+- El jefe semanal usa un atlas de cuatro direcciones dibujado con el motor. Los jugadores cazadores cercanos pueden combatirlo incluso mientras el héroe lo tiene de objetivo. Su daño real está limitado al 8 % de la vida máxima total y el golpe final y el ranking son del jugador. El Coloso contraataca a los cazadores con una zona visible. El resto de los jefes conserva la retirada.
+- Los efectos enemigos diferidos conservan su origen al comprobar lesiones. La prueba del Coloso incluye golpes de pisotón y proyectil, fracturas en ambas piernas y marcas de combate con las roturas de ropa desactivadas.
+
 ## 6.86 · Más Allá y Choque del Conquistador
 
 - Las marcas se dibujan con independencia de la opción de ropa rasgada. Cada nuevo daño por debajo del 75 % de vida da una tirada del 60 % hasta que aparecen. El grado sigue la vida actual y la limpieza de Iris vuelve a habilitar la tirada al recibir daño.
