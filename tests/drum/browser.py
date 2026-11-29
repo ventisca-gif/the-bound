@@ -55,7 +55,7 @@ with sync_playwright() as p:
    drCheck(G.fx.some(f=>f.type==='drumArt'),'generated boss effect');
   }""")
   page.wait_for_timeout(200)
-  page.evaluate("closeModal();closePanel();closeDialog()")
+  page.evaluate("closeModal();closePanel();closeDialog();for(const f of G.fx)if(f.type==='drumArt')f.t=f.dur*.7;for(const e of G.ents)e.chat=null")
   page.screenshot(path=str(out/f"combate-{i}.png"))
   page.evaluate("""() => {
    const m=DR_RUN.active.boss;
@@ -114,6 +114,19 @@ with sync_playwright() as p:
   return c.toDataURL().split(',')[1];
  }""")
  (out/"armaduras-650-700.png").write_bytes(base64.b64decode(armor))
+ luffy=page.evaluate("""() => {
+  const c=mkCanvas(720,372),g=c.getContext('2d');g.fillStyle='#233147';g.fillRect(0,0,720,372);g.imageSmoothingEnabled=false;
+  g.fillStyle='#f0eac9';g.font='bold 15px sans-serif';
+  const dirs=['down','up','left','right'],labels=['Frente','Espalda','Izquierda','Derecha'];
+  dirs.forEach((_,i)=>g.fillText(labels[i],110+i*152,22));
+  const a=npcAtlas(DR_LUF);
+  for(const [row,[label,anim,frame]] of [['Reposo','idle',0],['Caminata','walk',1],['Ataque','atk',1]].entries()){
+   g.fillText(label,10,97+row*100);
+   dirs.forEach((d,i)=>atlasBlit(g,a,a.idx[anim]+frame,DIRI[d],92+i*152,27+row*100,100,100));
+  }
+  return c.toDataURL().split(',')[1];
+ }""")
+ (out/"luffy-abrigo.png").write_bytes(base64.b64decode(luffy))
  stats=page.evaluate("""() => {
   const d=BOSSES.dr_wapol;
   return [600,630,650,700].map(lv=>({lv,...mobStats(d,lv,true),speed:d.spd,range:d.r}));

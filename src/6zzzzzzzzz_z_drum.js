@@ -79,11 +79,6 @@ function drPopulate(M){
   M.npcDefs.push({id,x,y,face:'down'});
 }
 hookAfter('makeGrandLine',M=>{drPopulate(M);return M;});
-hookAround('renderChunk',(next,M,cx,cy)=>{
- const x=cx*CH,y=cy*CH;
- if(!M?.drum||x>DR_R[2]||x+CH<DR_R[0]||y>DR_R[3]||y+CH<DR_R[1])return next(M,cx,cy);
- return finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy));
-});
 hookAround('glpDrawMissingChunk',(next,M,g,cx,cy,ox,oy)=>{
  if(!M?.drum||!drInBounds(cx*CH+CH/2,cy*CH+CH/2))return next(M,g,cx,cy,ox,oy);
  for(let y=cy*CH;y<(cy+1)*CH;y++)for(let x=cx*CH;x<(cx+1)*CH;x++){
