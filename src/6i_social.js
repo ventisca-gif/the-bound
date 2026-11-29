@@ -20,7 +20,7 @@ function socialPresence(o) {
 function socialRecv(r, pr) {
   const P = G.P; r.dk = typeof pr.dk === 'string' && DANCES[pr.dk] ? pr.dk : null; petRecv(r, pr); r.pvp = !!pr.pvp; r.rd = !!pr.rd; const wasDn = r.dn; r.dn = !!pr.dn; if (r.dn && !wasDn) { r.chat = '¡Ayúdame!'; r.chatT = G.t; }
   const first = r.pvSeen === undefined; let mx = r.pvSeen || 0;
-  if (Array.isArray(pr.pv)) for (const h of pr.pv) { if (!h || !(h.s > (r.pvSeen || 0))) continue; mx = Math.max(mx, h.s); if (first || h.to !== NET.myId || !PVP.on || !r.pvp || P.dead || r.map !== P.map) continue; hurtPlayer(clamp(+h.d || 0, 0, 99999), { pvp: r.name }); P.lastPvp = r.name; }
+  if (Array.isArray(pr.pv)) for (const h of pr.pv) { if (!h || !(h.s > (r.pvSeen || 0))) continue; mx = Math.max(mx, h.s); if (first || h.to !== NET.myId || !PVP.on || !r.pvp || P.dead || r.map !== P.map) continue; hurtPlayer(clamp(+h.d || 0, 0, 99999), { pvp: r.name, lv: r.lv }); P.lastPvp = r.name; }
   r.pvSeen = Array.isArray(pr.pv) ? mx : (r.pvSeen === undefined ? 0 : r.pvSeen);
   const f2 = r.rvSeen === undefined; let m2 = r.rvSeen || 0;
   if (Array.isArray(pr.rv)) for (const h of pr.rv) { if (!h || !(h.s > (r.rvSeen || 0))) continue; m2 = Math.max(m2, h.s); if (!f2 && h.to === NET.myId && P.downed) reviveFromDown(r.name); }
