@@ -1,25 +1,25 @@
 {
- "build": 308,
- "ver": "6.86",
+ "build": 309,
+ "ver": "6.87",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54088041,
- "sha256": "9f39d4c8861b9f8fc788b7ce6935aa5b137b5b671b229d0c9cd72e451c06ec20",
+ "size": 54095214,
+ "sha256": "a1bfb81ba30d16dff824bc40391e2bc89195f668f3b8cd9e4b004ea08e334930",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35466922,
- "gzSha256": "96c35375879ebeb0682ffa5b292d82b5bbc4d40430cf87e9516e20916826cf14",
+ "gzSize": 35469556,
+ "gzSha256": "5b19500740e3fc3aeedef6e57a036da368276f5e5bc759b46ec66482af7911eb",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Las marcas de combate se ven aunque desactives la ropa rasgada. Tienen un 60 % de probabilidad al recibir daño y quedar por debajo del 75 % de vida.",
-   "Una flecha amarilla guía hasta las tres llamas del Mundo Espiritual. Lúmina abre Más Allá, con la Calzada del Alba y el Santuario de la Vigilia.",
-   "El Aura del Conquistador puede chocar con la de Shanks o la de otro jugador con PvP activo. Pulsa Empuja durante tres segundos para ganar el embate."
+   "Nuevo diseño para el Coloso del Telar, con armadura de obsidiana, un bastidor de bronce e hilos luminosos.",
+   "Los jugadores cazadores ayudan exclusivamente contra el Coloso. Pueden dañarlo y él puede contraatacar. El ranking cuenta solo tu daño.",
+   "Los ataques enemigos con aviso y los proyectiles conservan el origen del golpe para calcular las fracturas."
   ],
   "en": [
-   "Battle marks are visible independently of torn clothes. A hit leaving you below 75% HP has a 60% chance to leave marks.",
-   "A yellow arrow leads to the three Spirit World flames. Lumina opens the Beyond, with the Dawn Causeway and Vigil Sanctuary.",
-   "Conqueror’s Aura can clash with Shanks or another player with PvP enabled. Tap Push for three seconds to win."
+   "A new look for the Loom Colossus, with obsidian armor, a bronze frame and luminous threads.",
+   "Player hunters only team up with you against the Loom Colossus. They can damage it and it can strike back. Rankings count your damage only.",
+   "Enemy telegraphs and projectiles retain their attack source when checking for fractures."
   ]
  }
 }

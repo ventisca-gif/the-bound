@@ -57,9 +57,33 @@ V33_TICKS.push(dt => { const P = G.P; if (!P || !P.S) return; illT += dt || 0; i
   if ((P.tear | 0) >= 2 && P.S && P.hp < P.S.maxhp * 0.25 && Math.random() < 0.0015 * s) illGet('infeccion');
   for (const k in P.ills) if (Math.random() < 0.012 * s) { P.chat = ILL[k].msg; P.chatT = G.t; if (k === 'resfriado' || k === 'gripe') { P.stunT = 0; } if (k === 'fiebre') G.shake = Math.max(G.shake || 0, 2); break; } });
 // picaduras venenosas y mordiscos de la Luna de Sangre
-{ const _hp = hurtPlayer; hurtPlayer = function (base, src) { const P = G.P, h0 = P ? P.hp : 0, m = typeof CUR_MOB !== 'undefined' ? CUR_MOB : null; const r = _hp.apply(this, arguments);
-    try { if (!P || P.spect || DUEL || P.hp >= h0) return r; if(src&&src.pvp){injMaybe({lv:src.lv||P.lv},h0-P.hp);return r;} if(!m||!m.def)return r; const a = m.def.art || []; if (/spider|snake|scorp|plant/.test(a[0] + ' ' + a[1]) && Math.random() < 0.04) illGet('intox'); if (m.blood && Math.random() < 0.02) illGet('infeccion');
-      injMaybe(m, h0 - P.hp); } catch (e) { } return r; }; }
+let injuryTelegraphMob = null;
+hookAround('telegraph', (next, o) => {
+  const mob = CUR_MOB;
+  if (!mob || typeof o?.cb !== 'function') return next(o);
+  const cb = o.cb;
+  return next({...o, cb: f => {
+    const previous = injuryTelegraphMob;
+    injuryTelegraphMob = mob;
+    try { return cb(f); } finally { injuryTelegraphMob = previous; }
+  }});
+});
+hookAfter('spawnProj', (proj, owner) => {
+  if (proj && owner === 'm' && CUR_MOB) proj.injurySource = {lv:CUR_MOB.lv, def:CUR_MOB.def};
+});
+{ const _hp = hurtPlayer; hurtPlayer = function (base, src) {
+  const P = G.P, before = P?.hp;
+  const m = src?.injurySource || injuryTelegraphMob || CUR_MOB;
+  const r = _hp.apply(this, arguments);
+  if (!P || P.spect || DUEL || !(P.hp < before)) return r;
+  if (src?.pvp) { injMaybe({lv:src.lv || P.lv}, before - P.hp); return r; }
+  if (!m?.def) return r;
+  const art = m.def.art || [];
+  if (/spider|snake|scorp|plant/.test(art[0] + ' ' + art[1]) && Math.random() < 0.04) illGet('intox');
+  if (m.blood && Math.random() < 0.02) illGet('infeccion');
+  injMaybe(m, before - P.hp);
+  return r;
+}; }
 
 // ---------- lesiones: golpes de enemigos mucho más fuertes ----------
 const INJ = {

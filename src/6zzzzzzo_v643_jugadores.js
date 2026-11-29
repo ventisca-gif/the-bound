@@ -134,6 +134,10 @@ function aihKill(m, e) { m.hp = 0; m.dying = 0.001; setAnim(m, 'hurt'); burst(m.
 function aihFindMob(e) { const h = e.aih; let best = null, bd = 260 * 260; for (const m of G.ents) { if (m.type !== 'mob' || m.lv > h.lv + 8 || m.lv < Math.max(1, h.lv - 40) || (e.ai.skip && e.ai.skip.has(m)) || (m.L !== e.L && m.L >= 0 && e.L >= 0)) continue; const d = dist2(m.x, m.y, e.x, e.y); if (d < bd && aihFree(m, e)) { bd = d; best = m; } } return best; }
 function aihFindRes(e) { const M = G.map; if (!M.objs) return null; let best = null, bd = 180 * 180; for (const o of M.objs) { if (o.hidden || (o.k !== 'tree' && o.k !== 'ore')) continue; const d = dist2(o.px, o.py, e.x, e.y); if (d < bd) { bd = d; best = o; } } return best; }
 function aihUpdate(e, dt) { const h = e.aih, A = e.ai, P = G.P; if (!h || e.hidden) return; A.t -= dt; A.cd -= dt;
+  if (!A.tgt && ['idle', 'go', 'travel', 'rest', 'emote'].includes(A.st) && A.t <= 0 && G.map?.isWorld) {
+    const boss = G.ents.find(m => loomHuntEligible(m, e) && !(A.skip && A.skip.has(m)));
+    if (boss) { e.mt = null; A.st = 'fight'; A.tgt = boss; A.ft = 0; }
+  }
   const near = dist2(e.x, e.y, P.x, P.y) < 40 * 40 && !A.tgt && A.st !== 'chat'; if (near && A.st !== 'gather' && A.st !== 'fish' && A.st !== 'down' && A.st !== 'revive' && A.st !== 'flee' && A.st !== 'heal') { e.dir = dirFromVec(P.x - e.x, P.y - e.y); if (!A.hi) { A.hi = 1; if (Math.random() < 0.5) { aihSay(e, pick(AIH_HI)); setAnim(e, 'wave'); A.waveT = 1.5; } } A.waveT = (A.waveT || 0) - dt; setAnim(e, A.waveT > 0 ? 'wave' : 'idle', true); stepAnim(e, dt, 5); return; }
   switch (A.st) {
     case 'idle': setAnim(e, 'idle', true); if (A.t > 0) break; aihDecide(e); break;
@@ -153,13 +157,14 @@ function aihUpdate(e, dt) { const h = e.aih, A = e.ai, P = G.P; if (!h || e.hidd
     case 'go': if (aihMove(e, A.p[0], A.p[1], 34, dt)) { A.st = 'idle'; A.t = 1 + Math.random() * 3; } break;
     case 'goRes': { const o = A.o; if (!o || o.hidden) { A.st = 'idle'; A.t = 1; break; } if (aihMove(e, o.px + (e.x < o.px ? -12 : 12), o.py + 4, 34, dt)) { A.st = 'gather'; A.t = 4 + Math.random() * 4; e.dir = e.x < o.px ? 'right' : 'left'; } break; }
     case 'gather': setAnim(e, A.o && A.o.k === 'ore' ? 'mine' : 'chop', true); if (A.t <= 0) { A.st = 'idle'; A.t = 1; if (Math.random() < 0.3) floatText(e.x, e.y - 34, '+1 ' + (A.o && A.o.k === 'ore' ? L2('mineral', 'ore') : L2('madera', 'wood')), '#c8e0a0'); } break;
-    case 'fight': { const m = A.tgt; if (!m || m.dying || m.remove || m.hp <= 0 || m._aih !== e || !aihFreeFight(m, e)) { if (m && m._aih === e) m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.6 + Math.random(); break; }
-      const rng = AIH_RANGED.has(h.cls) ? 64 : 20, d = Math.hypot(m.x - e.x, m.y - e.y); if (d > rng) { A.ft = (A.ft || 0) + dt; m._aihT = G.t; if (A.ft > 6) { (A.skip = A.skip || new WeakSet()).add(m); m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.5; break; } aihMove(e, m.x, m.y, 52, dt); break; } A.ft = 0;
+    case 'fight': { const m = A.tgt; if (!m || m.dying || m.remove || m.hp <= 0 || (m.wb ? !loomHuntEligible(m, e) : m._aih !== e || !aihFreeFight(m, e))) { if (m && m._aih === e) m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.6 + Math.random(); break; }
+      const rng = AIH_RANGED.has(h.cls) ? 64 : m.wb ? 30 : 20, d = Math.hypot(m.x - e.x, m.y - e.y); if (d > rng) { A.ft = (A.ft || 0) + dt; m._aihT = G.t; if (A.ft > 6) { (A.skip = A.skip || new WeakSet()).add(m); m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 0.5; break; } aihMove(e, m.x, m.y, 52, dt); break; } A.ft = 0;
       e.dir = dirFromVec(m.x - e.x, m.y - e.y); if (A.cd > 0) { if (e.anim !== 'atk' && e.anim !== 'cast') setAnim(e, 'idle', true); break; }
       A.cd = 0.8 + Math.random() * 0.4; const sk = Math.random() < 0.18; setAnim(e, sk || AIH_RANGED.has(h.cls) ? 'cast' : 'atk'); e.af = 0; m._aihT = G.t;
       const k = clamp(0.14 + (h.lv - m.lv) * 0.012, 0.05, 0.7) * (sk ? 2.2 : 1) * aihPow(h), dmg = Math.max(1, Math.round(m.maxhp * k * (0.85 + Math.random() * 0.3)));
       if (sk) { const col = AIH_SKC[h.cls] || '#ffffff'; burst(m.x, m.y - 14, 16, { sp: 80, up: 50, g: 60, life: 0.5, c: [col, '#ffffff'] }); addFx({ type: 'ring', x: m.x, y: m.y, r: 26, dur: 0.4, col }); A.cd += 0.6; }
       if (AIH_RANGED.has(h.cls)) for (let s = 0; s < 4; s++) part(e.x + (m.x - e.x) * s / 4, e.y - 14 + (m.y - e.y) * s / 4, { vz: 0, g: 0, life: 0.25, c: h.cls === 'mago' ? '#8ac8ff' : '#e0d0a0', s: 1 });
+      if (m.wb) { loomHunterHit(m, e); break; }
       // 6.47: sus golpes a un jefe NO le quitan vida de verdad (Sergio encontró al Rey Vael al 25 %: los jefes del mundo guardan su vida y la
       // pelea con los cazadores no terminaba nunca); se ven los números y se retiran cuando «llevan» el 75 %, pero el jefe sigue lleno para ti.
       if (m.boss) { m._aihV = (m._aihV || 0) + dmg; m.flash = 0.12; floatText(m.x, m.y - (m.hgt || 30), dmg, '#b8b8c8'); if (m._aihV >= m.maxhp * 0.75) { m._aihV = 0; (A.skip = A.skip || new WeakSet()).add(m); m._aih = null; A.tgt = null; A.st = 'idle'; A.t = 2; aihSay(e, pick([L2('Este jefe para otro, me retiro.', 'This boss is for someone else, I\'m out.'), L2('Lo dejo para quien venga.', 'Leaving it for whoever comes.')])); } break; }
@@ -186,7 +191,7 @@ function aihFarSpot(e) { const M = G.map, h = e.aih; if (M.camps && M.camps.leng
 function aihSameL(p, e) { return p && ((p[2] | 0) === (e.L | 0) || e.L < 0); }
 function aihFreeFight(m, e) { const P = G.P; if (P.target === m || G.t - (m._pHitT || -99) < 12) return false; if (m.boss) return !aihBossMine(m); if (m.state && m.state !== 'idle') return false; return true; }
 const aihBossMine = b => { const P = G.P; return P.target === b || G.t - (b._pHitT || -99) < 25 || (b.map === P.map && dist2(b.x, b.y, P.x, P.y) < 220 * 220) || (typeof BOSS_UI !== 'undefined' && BOSS_UI === b); };
-function aihFindBoss(e) { const h = e.aih; for (const m of G.ents) { if (m.type !== 'mob' || !m.boss || m.dying || m.ti || m.duel || m.map !== e.map || (e.ai.skip && e.ai.skip.has(m))) continue; if (h.lv < (m.lv || 1) - 10 || m.hp <= m.maxhp * 0.3 || aihBossMine(m)) continue; if (dist2(m.x, m.y, e.x, e.y) < 300 * 300 && (m.L === e.L || m.L < 0 || e.L < 0)) return m; } return null; }
+function aihFindBoss(e) { const h = e.aih; for (const m of G.ents) { if (m.type !== 'mob' || !m.boss || m.wb || m.dying || m.ti || m.duel || m.map !== e.map || (e.ai.skip && e.ai.skip.has(m))) continue; if (h.lv < (m.lv || 1) - 10 || m.hp <= m.maxhp * 0.3 || aihBossMine(m)) continue; if (dist2(m.x, m.y, e.x, e.y) < 300 * 300 && (m.L === e.L || m.L < 0 || e.L < 0)) return m; } return null; }
 // 6.44b: instinto de supervivencia: esquivan (con dash, según su destreza y clase), llevan pociones propias (las gastan y las
 // recuperan con el tiempo), y si están mal y sin pociones huyen y se sientan a recuperarse.
 const aihPots = h => 3 + Math.min(5, Math.floor(h.lv / 100));
@@ -204,7 +209,7 @@ function aihLine(e) { const L = AIH_LINES[e.aih.chat % AIH_LINES.length], t = L[
 hookBefore('updateNPC', (e, dt) => { if (e && e.aih) { aihUpdate(e, dt); return HOOK_SKIP; } });
 // 6.44: los enemigos (todos, también jefes y súper jefes, según donde estén) atacan a los jugadores cazadores de verdad:
 // los que pelean con uno le devuelven los golpes y los agresivos van a por el que tengan cerca (si no te persiguen a ti).
-hookBefore('updateMob', (m, dt) => { if (!m || m.dying || m.ghost || m.duel || m.ti || m.aihSrc || !AIH_LIST.length) return; if (m.state && m.state !== 'idle' && !(m.boss && !aihBossMine(m))) return;
+hookBefore('updateMob', (m, dt) => { if (!m || m.wb || m.dying || m.ghost || m.duel || m.ti || m.aihSrc || !AIH_LIST.length) return; if (m.state && m.state !== 'idle' && !(m.boss && !aihBossMine(m))) return;
   let e = m._aih; if (e && (e.remove || e.hidden || e.ai.st === 'down' || e.map !== m.map)) { m._aih = null; e = null; }
   if (!e && m.def && m.def.ai !== 'passive') { m._aihScan = (m._aihScan || 0) - dt; if (m._aihScan <= 0) { m._aihScan = 0.6; const R = (m.boss ? 140 : (m.aggroR || 80)) * 0.8; for (const h of AIH_LIST) { if (h.remove || h.hidden || h.ai.st === 'down' || h.map !== m.map || (h.L !== m.L && h.L >= 0 && m.L >= 0)) continue; if (dist2(h.x, h.y, m.x, m.y) < R * R) { e = h; m._aih = h; m._aihT = G.t; if (h.ai.st !== 'fight' && h.ai.st !== 'revive') { h.ai.st = 'fight'; h.ai.tgt = m; h.ai.ft = 0; } break; } } } }
   if (!e) return; if (G.t - (m._aihT || -9) > 6 && Math.hypot(e.x - m.x, e.y - m.y) > 160) { m._aih = null; return; } m._aihT = Math.max(m._aihT || 0, G.t - 5);
