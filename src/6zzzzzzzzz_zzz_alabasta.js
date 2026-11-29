@@ -26,7 +26,7 @@ const AL_CAST={
 const AL_RUN={active:null},AL_ART={cache:new Map(),poses:{}},AL_PREFIX='alabasta_';
 const AL_NPCS=[['vivi',810,437],['ace',816,433],['karoo',806,434],['toto',753,359],['igaram',818,331],
  ['koza',878,321],['chaka',850,263],['pell',861,251],['cobra',845,243],['robin',860,233]];
-SAVEKEYS.push('alabastaRuns','alabastaPity','alabastaRobin');
+SAVEKEYS.push('alabastaRuns','alabastaPity','alabastaRobin','alabastaCrewWear');
 CREW_POW_ARCS.push(['alabasta',AL_NAME,P=>P.alabastaRuns||0]);
 
 function alFoot(P=G.P,M=G.map){return !!(M?.grandLine&&P?.dawnBoat?.alabasta&&!P.dawnHelm&&!P.dead);}
@@ -176,7 +176,8 @@ const AL_CREW_PALETTES=new Map([
  [BAR_SANJI,[[43,62,103],[147,174,212],[73,103,167]]],
  [ORANGE_NAMI,[[111,66,155],[235,221,198],[110,169,210]]],
  [SYRUP_USOPP,[[120,77,42],[198,167,109],[86,132,155]]],
- [DR_CH,[[109,79,149],[224,195,206],[117,126,188]]]
+ [DR_CH,[[109,79,149],[224,195,206],[117,126,188]]],
+ [AL_ROBIN,[[67,44,85],[222,198,179],[129,143,185]]]
 ]);
 const AL_CREW_ATLASES=new WeakMap();
 for(const [id,src] of Object.entries(AL_POSE_IMAGES))a47Load(src,img=>{
@@ -220,14 +221,36 @@ function alCrewAtlas(id,a){
  if(!AL_CREW_ATLASES.has(a))AL_CREW_ATLASES.set(a,alTextile(id,a));
  return AL_CREW_ATLASES.get(a);
 }
+function alCrewWear(P,id){
+ const wear=P?.alabastaCrewWear?.[id];
+ return wear==='normal'||wear==='desert'?wear:alFoot(P)?'desert':'auto';
+}
 hookAround('npcAtlas',(next,id)=>{
- const a=next(id);
- return alFoot()&&AL_CREW_PALETTES.has(id)?alCrewAtlas(id,a):a;
+ const wear=AL_CREW_PALETTES.has(id)?alCrewWear(G.P,id):'auto';
+ const original=id===AL_LUF&&wear!=='auto'?shellsCastAtlas('luffy'):next(id);
+ return wear==='desert'&&AL_CREW_PALETTES.has(id)?alCrewAtlas(id,original):original;
 });
 hookBefore('drawEnt',e=>{
- if(e.dawnCrew&&AL_CREW_PALETTES.has(e.id)&&!!e.alOutfit!==alFoot()){
-  e.alOutfit=alFoot();e.atlas=npcAtlas(e.id);
+ if(!e.dawnCrew||!AL_CREW_PALETTES.has(e.id))return;
+ const wear=alCrewWear(G.P,e.id),form=e.id===DR_CH?e.drumForm:null;
+ if(e.alWear!==wear||e.alForm!==form){
+  e.alWear=wear;e.alOutfit=wear==='desert';e.alForm=form;
+  if(form!=null){const a=drAtlas('form'+form);e.atlas=e.alOutfit?alCrewAtlas(e.id,a):a;}
+  else e.atlas=npcAtlas(e.id);
  }
+});
+DLG_HOOKS.push((npc,opts)=>{
+ const p=G.P,id=npc.id;
+ if(!p?.alabastaRuns||!AL_CREW_PALETTES.has(id)||!(npc.dawnCrew||npc.aboard||G.map?.merryBajo))return;
+ opts.push({label:L2('Armario · Alabasta','Wardrobe · Alabasta'),icon:['hanger'],fn:()=>{
+  typeText(L2('Elige qué ropa llevo. El cambio se guarda para los próximos viajes.','Choose what I wear. Your choice is saved for future voyages.'));
+  const labels={auto:L2('Según la isla','Match the island'),normal:L2('Traje habitual','Usual outfit'),desert:L2('Traje de Alabasta','Alabasta outfit')};
+  setOpts(Object.entries(labels).map(([wear,label])=>({label,fn:()=>{
+   (p.alabastaCrewWear??={})[id]=wear;
+   npc.atlas=npcAtlas(id);
+   markDirty(true);closeDialog();
+  }})));
+ }});
 });
 
 const AL_CINEMAS=[
@@ -307,6 +330,7 @@ hookAfter('crewTechniqueAttack',(ok,M,e,m)=>{
 hookAround('drawFx',(next,f,cx,cy)=>{
  if(f.type!=='crewTechnique'||f.mode!=='flower')return next(f,cx,cy);
  const t=clamp(f.t/f.delay,0,1),fold=f.tech===3;
+ if(alGeneratedFlower(f,cx,cy))return;
  const x=(fold?f.x:lerp(f.x,f.endX,t))-cx,y=(fold?f.y:lerp(f.y,f.endY,t))-cy;
  ctx.save();ctx.globalAlpha=clamp(1-Math.max(0,f.t-f.delay)/.25,0,1);
  ctx.fillStyle='#f098bf';
@@ -554,7 +578,7 @@ for(const [boss,id,es,en,slot,k,m,s] of [
 function alGiveLoot(m){
  const p=G.P,counts=p.alabastaPity??={};
  for(const {id,ch,pity} of AL_LOOT[m.mid]||[]){
-  if(drOwned(p,id))continue;
+  if(drOwned(p,id)||id==='df683_suna'&&p.fruit==='suna')continue;
   const n=counts[id]=Math.min(pity,(counts[id]|0)+1);
   if(n<pity&&Math.random()>=Math.min(1,ch*dropEventMul()))continue;
   if(giveItem(id,1,true)){delete counts[id];lootFx(m.x,m.y,id);}
@@ -573,7 +597,7 @@ function alGuide(){
  return [
   L2('Grand Line · Desembarca en Nanohana desde nivel 670. Habla con Vivi. Completar la expedición suma una mejora permanente de tripulación, además de las anteriores.','Grand Line · Land at Nanohana from level 670 and talk to Vivi. Completing the expedition adds one permanent crew bonus on top of earlier arcs.'),
   L2('Tras la victoria final, puedes invitar a Robin desde la tumba real. Tiene cuatro técnicas de Hana Hana y ocupa una plaza del grupo de tierra.','After the final victory, invite Robin at the royal tomb. She has four Flower-Flower techniques and takes one shore slot.'),
-  ...AL_FIGHTS.map(([id,name,lv,,,attack])=>name+' · '+lv+' · '+attack+' — '+(AL_LOOT[AL_ENEMY(id)]||[]).map(({id,ch,pity})=>ITEMS[id].n+' '+Math.round(ch*100)+'% / '+(G.P&&drOwned(G.P,id)?L2('obtenido','collected'):L2('garantía en ','guaranteed in ')+Math.max(1,pity-(G.P?.alabastaPity?.[id]||0)))).join(', '))
+  ...AL_FIGHTS.map(([id,name,lv,,,attack])=>name+' · '+lv+' · '+(id.startsWith('croc')?L2('Desert Spada, Sables y Desert Girasole','Desert Spada, Sables and Desert Girasole')+(id==='croc3'?' + '+L2('gancho','hook'):''):attack)+' — '+(AL_LOOT[AL_ENEMY(id)]||[]).map(({id,ch,pity})=>ITEMS[id].n+' '+Math.round(ch*100)+'% / '+(G.P&&drOwned(G.P,id)?L2('obtenido','collected'):L2('garantía en ','guaranteed in ')+Math.max(1,pity-(G.P?.alabastaPity?.[id]||0)))).join(', '))
  ];
 }
 function alLootGuide(){
