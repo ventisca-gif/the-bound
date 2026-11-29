@@ -1,23 +1,23 @@
 {
- "build": 302,
- "ver": "6.80",
+ "build": 303,
+ "ver": "6.81",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 43610095,
- "sha256": "697c4b818c3af7b090731ee2e3bb37a66e494ef67a50457f2a89bc93fb6a097b",
+ "size": 54006940,
+ "sha256": "1e5da33a82548a6849a0499a6cba45f9680e82633e71e4444a95e884b8f1ffee",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 27567523,
- "gzSha256": "d71510e603ebbdb693b1a9b9266589a4831f425a05853ffc70835b3860bbcdda",
+ "gzSize": 35437461,
+ "gzSha256": "46310c0d9ea6d5253e25adf4ad8d374b2d784b40178edb9ed0513a865de4a302",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Titán Astral: nueva paleta blanca, roja y negra con ojos verdes, basada en la referencia de Way Big. Conserva el cuerpo original, sus cuatro direcciones y su tamaño gigante.",
-   "Corregidos los iconos de equipo del Transmutador en personaje, inventario, tiendas y catálogo: las armaduras ahora resuelven su variante de clase registrada. Verificadas también sus 37 espadas."
+   "Diez auras cosméticas nuevas en Armario: cinco animadas con el motor y cinco con arte HD de fantasía y anime. Se compran una sola vez con oro, se guardan y no cambian estadísticas.",
+   "El catálogo conserva sus once auras anteriores y anima únicamente las tarjetas visibles."
   ],
   "en": [
-   "Astral Titan: new white, red and black palette with green eyes based on the Way Big reference. Keeps the original body, four directions and giant size.",
-   "Fixed Transmutador equipment icons in character, inventory, shops and catalogue: armour now resolves a registered class variant. All 37 swords also verified."
+   "Ten new cosmetic wardrobe auras: five native engine animations and five with HD fantasy and anime artwork. Buy once with gold; saved permanently without stat bonuses.",
+   "The catalogue retains its eleven earlier auras and animates visible cards only."
   ]
  }
 }
