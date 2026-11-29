@@ -1,5 +1,6 @@
 // 6.83: five fruits, twenty techniques. Uses DFR/DFS, inventory, ranks, slots and existing stats.
 const DF683={
+ doru:{n:'Doru Doru',en:'Wax-Wax',ic:'🕯',type:'Paramecia',color:'#e4dcfb',shade:'#79749a',light:'#fff3da',owner:'Mr. 3'},
  hie:{n:'Hie Hie',en:'Ice-Ice',ic:'❄',type:'Logia',color:'#8feaff',shade:'#477cac',light:'#edfcff',owner:'Kuzan'},
  goro:{n:'Goro Goro',en:'Rumble-Rumble',ic:'⚡',type:'Logia',color:'#87cfff',shade:'#5362c0',light:'#f2ffff',owner:'Enel'},
  suna:{n:'Suna Suna',en:'Sand-Sand',ic:'🏜',type:'Logia',color:'#d5a96b',shade:'#986632',light:'#ffe4b2',owner:'Crocodile'},
@@ -8,6 +9,12 @@ const DF683={
 };
 // [id, ES, EN, cooldown, mana, multiplier per hit, multiplier/rank, hits, description ES/EN]
 const DF683_ROWS={
+ doru:[
+ ['doru_gota','Proyectil de cera','Wax Shot',6,22,2.7,.13,1,'Lanza cera endurecida por delante y ralentiza a enemigos comunes.','Send hardened wax ahead, slowing ordinary foes.'],
+ ['doru_vela','Servicio de Velas','Candle Service',13,32,1.45,.085,2,'Dos pulsos en la zona de la vela inmovilizan brevemente a enemigos comunes.','Two pulses at the candle briefly root ordinary foes.'],
+ ['doru_muro','Muro de Cera','Wax Wall',22,38,1.55,.08,1,'Un muro de cera absorbe hasta el 15 % de tu vida máxima contra monstruos durante cinco segundos y rechaza enemigos cercanos.','A wax wall absorbs up to 15% of max HP from monsters for five seconds and repels nearby foes.'],
+ ['doru_campeon','Campeón de Cera','Candle Champion',29,54,4.7,.23,1,'El Campeón de Cera lanza un puñetazo de frente que empuja a enemigos comunes.','The Candle Champion throws a frontal punch that knocks ordinary foes back.']
+ ],
  hie:[
  ['hie_sable','Ice Saber · Sable de Hielo','Ice Saber',6,20,2.5,.12,1,'Corte frontal de hielo que ralentiza a los enemigos comunes.','A frontal ice slash that slows ordinary enemies.'],
  ['hie_faisan','Ice Block · Pheasant Beak','Ice Block · Pheasant Beak',10,28,3,.14,1,'Un faisán de hielo atraviesa la línea frontal y congela brevemente a los comunes.','An ice pheasant pierces the front line and briefly freezes ordinary enemies.'],
@@ -39,7 +46,7 @@ const DF683_ROWS={
  ['ito_sagrados','God Thread · Hilos Sagrados','God Thread',32,59,.64,.032,8,'Dieciséis puntas de hilo convergen en ocho impactos de área. Adaptación jugable de la técnica de Doflamingo.','Sixteen thread tips converge in eight area impacts. A gameplay adaptation of Doflamingo’s technique.']
  ]
 };
-const DF683_IDS={},DF683_KEYS=Object.keys(DF683);
+const DF683_IDS={},DF683_KEYS=Object.keys(DF683).filter(k=>k!=='doru');
 for(const [kind,D] of Object.entries(DF683)){
  D.item='df683_'+kind;D.rank=3;D.colors=[D.shade,D.color,D.light];
  D.desc=L2('Cuatro técnicas de '+D.n+' inspiradas en '+D.owner+'. El daño usa tu ataque total, rango de fruta y bono de habilidades.','Four '+D.en+' techniques inspired by '+D.owner+'. Damage uses total attack, fruit rank and skill bonus.');
@@ -85,6 +92,12 @@ function df683Cast(id){
  const area=(r,delay,control={},hits=1,interval=.55,dur=delay+(hits-1)*interval+.45)=>{df683Effect(id,tx,ty,r,dur,{mode:'area',delay});for(let i=0;i<hits;i++)later(delay+i*interval,()=>{df683Circle(M,tx,ty,r,damage,control);burstAt(tx,ty,i%2?5:9);sfx('hit');});};
  setAnim(P,'cast');P.busy=.32;
  switch(id){
+ case 'doru_gota':line(152,18,.22,{slow:1.5});break;
+ case 'doru_vela':area(47,.45,{root:.95},2,.62);break;
+ case 'doru_muro':
+  P.df683GuardUntil=G.t+5;P.df683GuardHP=Math.round(P.S.maxhp*.15);
+  df683Circle(M,x,y,44,damage,{kb:115});df683Effect(id,x,y,36,5,{mode:'guard',follow:P});sfx('buff');break;
+ case 'doru_campeon':setAnim(P,'atk');P.busy=.65;line(127,33,.39,{kb:160});break;
  case 'hie_sable':setAnim(P,'atk');line(95,29,.2,{slow:1.8});break;
  case 'hie_faisan':line(170,18,.3,{freeze:.7});break;
  case 'hie_tiempo':area(34,.35,{freeze:1.25});break;
@@ -119,7 +132,7 @@ function df683Cast(id){
 function df683Clear(P){if(!P)return;P.df683GuardUntil=0;P.df683GuardHP=0;G.fx=G.fx.filter(f=>f.type!=='df683'||f.net||f.follow&&f.follow!==P);}
 hookAfter('dfClearNewEffects',(_,P)=>df683Clear(P));
 hookBefore('initPlayerRuntime',P=>{if(P){P.df683GuardUntil=0;P.df683GuardHP=0;}});
-hookAround('dfNewAbsorb',(next,P,src,damage)=>{const left=next(P,src,damage);if(P.fruit!=='nikyu'||(P.df683GuardUntil||0)<=G.t||!P.df683GuardHP||src?.pvp||!dfNewCombatReady(P))return left;const n=Math.min(left,P.df683GuardHP);P.df683GuardHP-=n;return left-n;});
+hookAround('dfNewAbsorb',(next,P,src,damage)=>{const left=next(P,src,damage);if(!['nikyu','doru'].includes(P.fruit)||(P.df683GuardUntil||0)<=G.t||!P.df683GuardHP||src?.pvp||!dfNewCombatReady(P))return left;const n=Math.min(left,P.df683GuardHP);P.df683GuardHP-=n;return left-n;});
 // Extend existing transient animation events; never serialize callbacks or damage from a remote client.
 hookAround('nfxPlay',(next,r,ev)=>{
  if(ev?.k!=='df683')return next(r,ev);if(!Object.prototype.hasOwnProperty.call(DF683_IDS,ev.id)||!G.map||r.map!==G.map.id||ev.m!==G.map.id)return;
@@ -127,8 +140,8 @@ hookAround('nfxPlay',(next,r,ev)=>{
  const mode=['line','volley','area','guard'].includes(ev.mode)?ev.mode:'area';
  df683Effect(ev.id,x,y,radius,dur,{mode,net:1,angle:Number.isFinite(ev.angle)?ev.angle:undefined,length:clamp(+ev.length||100,8,180),delay:clamp(+ev.delay||0,0,1),follow:ev.follow?r:null},false);
 });
-hookAfter('extraPresence',(_,o)=>{o.df683=DF683[G.P?.fruit]?G.P.fruit:null;o.df683g=G.P?.fruit==='nikyu'&&G.P.df683GuardHP>0&&G.P.df683GuardUntil>G.t?1:0;});
-hookAfter('extraRecv',(_,r,pr)=>{r.df683=typeof pr.df683==='string'&&Object.prototype.hasOwnProperty.call(DF683,pr.df683)?pr.df683:null;r.df683g=pr.df683g===1&&r.df683==='nikyu';});
+hookAfter('extraPresence',(_,o)=>{o.df683=DF683[G.P?.fruit]?G.P.fruit:null;o.df683g=['nikyu','doru'].includes(G.P?.fruit)&&G.P.df683GuardHP>0&&G.P.df683GuardUntil>G.t?1:0;});
+hookAfter('extraRecv',(_,r,pr)=>{r.df683=typeof pr.df683==='string'&&Object.prototype.hasOwnProperty.call(DF683,pr.df683)?pr.df683:null;r.df683g=pr.df683g===1&&['nikyu','doru'].includes(r.df683);});
 // Same discovery slot, alert, map marker, pick-up and inventory as every other Dawn fruit.
 hookAround('dfTrySpawn',(next)=>{
  const P=G.P,M=G.map,due=!!P&&M?.id==='dawn'&&!P.dead&&!DF_SPAWN.f&&G.t-DF_SPAWN.t>=45;

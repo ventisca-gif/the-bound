@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.89 · Little Garden
+
+- Desembarco en la isla existente del mar de Dawn. Dorry inicia el arco a nivel 700 con tripulación. Seis combates de nivel 705–715, flecha de ruta y escenas con los sprites actuales de la tripulación.
+- Espada de Dorry y hacha de Brogy de nivel 700 y con requisito de completar el arco. Cosméticos adaptados con los anclajes del motor. Garantías por recompensa guardadas en el perfil.
+- Galdino puede soltar Doru Doru, que usa las ranuras, rangos, maná, tiempos y sincronización de fruta existentes. Sus cuatro técnicas usan un atlas comprimido de cera. Repetir no vuelve a dar el bono de la tripulación.
+
 ## 6.88 · Gólems del Coloso
 
 - El Coloso prioriza al cazador cercano que lucha con él. Puede involucrar a uno disponible antes del primer golpe. Sin cazador cercano, retoma su comportamiento habitual. Sus ataques de área pueden alcanzar a cualquiera dentro del aviso.
