@@ -157,3 +157,65 @@ with sync_playwright() as playwright:
     (out / 'armaduras.png').write_bytes(base64.b64decode(pieces))
     assert not errors, errors
     print('PASS: docking, connected terrain, all stages, scripted recovery, no duplicates, loot and fits')
+    animated = page.evaluate("""() => {
+      const dirs=['down','up','left','right'];
+      const names=[['croc','Crocodile'],['one','Mr. 1'],['bon','Bon Clay'],['double','Doublefinger'],['four','Mr. 4'],
+       ['merry','Merry Christmas'],['robin','Robin']];
+      const c=mkCanvas(1020,830),g=c.getContext('2d');
+      g.fillStyle='#222e47';g.fillRect(0,0,c.width,c.height);
+      g.fillStyle='#f5dbc0';g.font='17px sans-serif';g.imageSmoothingEnabled=false;
+      ['Frente','Espalda','Izquierda','Derecha'].forEach((n,i)=>g.fillText(n,167+212*i,26));
+      for(const [r,[id,label]] of names.entries()){
+       const A=alAtlas(id),sz=A.fw*2;
+       alCheck(A.hd&&A.hd.width===A.img.width*2,'HD source for '+id);
+       const hx=A.hd.getContext('2d'),sample=(col,row)=>hx.getImageData(col*sz,row*sz,sz,sz).data;
+       const different=(a,b)=>a.some((v,i)=>v!==b[i]);
+       g.fillStyle='#f9dca9';g.fillText(label,12,93+r*112);
+       for(const [i,dir] of dirs.entries()){
+        const row=DIRI[dir],walk1=sample(A.idx.walk,row),walk2=sample(A.idx.walk+2,row);
+        const attack=sample(A.idx.atk+2,row);
+        alCheck(different(walk1,walk2)&&different(attack,sample(A.idx.idle,row)),'four directional frames '+id+'/'+dir);
+        for(const col of [A.idx.walk,A.idx.walk+2,A.idx.atk+2]){
+         const f=sample(col,row);
+         for(let q=0;q<sz;q++)alCheck(!f[q*4+3]&&!f[(q*sz)*4+3]&&!f[(q*sz+sz-1)*4+3]&&!f[((sz-1)*sz+q)*4+3],
+          'unexpected sprite clipping '+id+'/'+dir);
+        }
+        g.drawImage(A.hd,A.idx.walk*sz,row*sz,sz,sz,126+i*212,37+r*112,91,91);
+        g.drawImage(A.hd,(A.idx.atk+2)*sz,row*sz,sz,sz,225+i*212,37+r*112,91,91);
+       }
+      }
+      return c.toDataURL().split(',')[1];
+    }""")
+    (out / 'animaciones-hd.png').write_bytes(base64.b64decode(animated))
+    page.evaluate("""() => {
+      const p=G.P;
+      p.alabastaRuns=1;p.dawnCrewAshore=64;
+      const npc=G.ents.find(e=>e.id===AL_ROBIN&&!e.remove);
+      alCheck(npc,'Robin is at the tomb before recruitment');
+      [p.x,p.y]=[npc.x+9,npc.y+15];updateCamera(0,true);openDialog(npc);
+    }""")
+    page.locator('#dopts').get_by_text('Invitar a Robin al Merry').click()
+    page.wait_for_function("G.ents.some(e=>e.id===AL_ROBIN&&e.dawnCrew&&!e.remove)")
+    page.evaluate("""() => {
+      const p=G.P,e=G.ents.find(e=>e.id===AL_ROBIN&&!e.remove&&e.dawnCrew),M=G.map;
+      alCheck(p.alabastaRobin&&serializeP(p).alabastaRobin&&(dawnCrewAvailable(p)&64),'Robin saved and selectable');
+      alCheck(G.ents.filter(e=>e.id===AL_ROBIN&&!e.remove).length===1,'Robin is not duplicated');
+      alCheck(DR_RUN.active===null&&AL_RUN.active===null,'recruitment keeps the route complete');
+      const b=spawnMob(AL_ENEMY('croc3'),680,p.x+42,p.y,0,null,true);b.stun=100;b.state='fight';
+      p.target=b;p.dawnCrewTactics??={};p.dawnCrewTactics[AL_ROBIN]=3;e.nextAssist=0;e.crewCooldown=[];[e.x,e.y]=[p.x,p.y];
+      alCheck(crewTechniqueAttack(M,e,b,[b],()=>true,1,.23),'Robin attacks through native battle AI');
+      alCheck(p.shield>0&&G.fx.some(f=>f.type==='crewTechnique'&&f.mode==='flower'),'Hana Hana protection and art');
+      alCheck(alGuide().some(line=>line.includes('Sombrero de Robin')&&line.includes('16%')),'new base probability listed');
+    }""")
+    page.screenshot(path=str(out / 'robin-hana.png'))
+    page.evaluate("""() => {
+      const p=G.P,M=G.map,[x,y]=dawnPx(AL_MOOR);
+      p.dawnHelm=dawnHelm('skiff',{x,y});setMap(M,x,y,'up');
+      dawnTalkAboard();
+    }""")
+    page.locator('#modal').get_by_role('button', name='Robin · Arqueóloga',exact=True).click()
+    page.locator('#dopts').get_by_text('Nami y las cartas del Sandora').click()
+    page.locator('#dmsg').click()
+    page.screenshot(path=str(out / 'robin-merry.png'))
+    assert not errors, errors
+    print('PASS: HD four directions, Robin recruitment and techniques, new pity items and Merry dialogue')

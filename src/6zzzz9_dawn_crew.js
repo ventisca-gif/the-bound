@@ -10,11 +10,17 @@ const DAWN_CREW=[
 const GAIMON_ID='rare_gaimon';
 const CREW_LANDING_LIMIT=3;
 const CREW_NAMI_BIT=1<<2;
-const dawnCrewAvailable=P=>(P.baratieSanji?31:P.syrupUsopp?15:7)|(P.drumChopper?32:0);
+const dawnCrewAvailable=P=>(P.baratieSanji?31:P.syrupUsopp?15:7)|(P.drumChopper?32:0)|(P.alabastaRobin?64:0);
 const dawnCrewCount=mask=>DAWN_CREW.reduce((n,_,i)=>n+Number(!!(mask&(1<<i))),0);
 SAVEKEYS.push('dawnCrewJoined','dawnCrewAshore','rareClue','rareChestMask','rareDone','rareRecall');
 const dawnCrewMask=P=>P.dawnCrewAshore==null?CREW_LANDING_LIMIT:P.dawnCrewAshore&dawnCrewAvailable(P)&~CREW_NAMI_BIT;
 function dawnCrewLines(id,aboard=false){
+ if(id==='alabasta_robin')return [
+  aboard?L2('Nami me prestó una carta del Sandora. Hay una anotación que quiero enseñarte.','Nami lent me a map of the Sandora. There’s a note I want to show you.'):
+    L2('Puedo abrir paso desde aquí. Avísame antes de entrar entre los guardias.','I can clear a path from here. Let me know before you run in among the guards.'),
+  L2('En las ruinas conviene mirar primero el suelo. Las inscripciones pueden estar bajo tus pies.','In ruins it pays to look down first. The inscriptions may be under your feet.')
+ ];
+
  if(id==='dr_chopper')return [
   aboard?L2('Voy a revisar el botiquín antes de zarpar.','I’ll check the medicine kit before we sail.'):
     L2('Ten cuidado. Te sigo con el botiquín.','Be careful. I’m right behind you with the medicine kit.'),

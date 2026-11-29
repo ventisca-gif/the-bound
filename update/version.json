@@ -1,25 +1,25 @@
 {
- "build": 314,
- "ver": "6.92",
+ "build": 315,
+ "ver": "6.93",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 55630017,
- "sha256": "4efd9f094df711603b52a827e89571e0f115d2afdaed3055d772c816deeab844",
+ "size": 56114205,
+ "sha256": "b64dc301b0a3d40ccb8e7e14142e4449d740cc7cb1d6595ae7a004240200ad23",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 36608520,
- "gzSha256": "ccda0a26d98c7a4c493503fdf9ca233920dea02869a050f74295c17830a01322",
+ "gzSize": 36971871,
+ "gzSha256": "74b18a79df104688b1ade7915217829636044fa5310f03157038e94670c8faee",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Alabasta llega a Grand Line: desembarca en Nanohana a nivel 670 y habla con Vivi.",
-   "Ocho encuentros, seis cinemáticas, equipos y cosméticos de Baroque Works. Crocodile cierra el arco a nivel 680.",
-   "La tripulación conserva su estructura original y recibe atuendos del desierto y una mejora en la primera victoria."
+   "Robin se puede unir al Going Merry tras completar Alabasta. Tiene diálogos nuevos y cuatro técnicas de Hana Hana.",
+   "Sprites HD de Alabasta con caminatas y ataques en cuatro direcciones; los ataques de la tripulación conservan su ropa del desierto.",
+   "Nuevos cosméticos de Robin y Crocodile con probabilidad base y garantía visible por pieza."
   ],
   "en": [
-   "Alabasta arrives in Grand Line: land at Nanohana at level 670 and talk to Vivi.",
-   "Eight encounters, six cinematics, Baroque Works gear and cosmetics. Crocodile closes the arc at level 680.",
-   "The crew keeps its original proportions and gains desert outfits and a first-clear bonus."
+   "Robin can join the Going Merry after Alabasta, with new conversations and four Flower-Flower crew techniques.",
+   "HD Alabasta sprites have four-direction walk and attack frames; the crew keeps its desert outfit during attacks.",
+   "New Robin and Crocodile cosmetics have a visible base chance and guarantee per piece."
   ]
  }
 }

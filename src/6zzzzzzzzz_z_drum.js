@@ -42,7 +42,15 @@ function drAtlas(key) {
   const step=a==='walk'&&f%2?-1:0,thrust=a==='atk'?[0,1,3,1][f]:0;
   const dx=(d==='left'?-1:d==='right'?1:0)*thrust;
   const row=animated?pose:actor;
-  g.drawImage(im,i*size,row*size,size,size,(idx[a]+f)*dim+pad+dx,DIRI[d]*dim+pad+step,drawn,drawn);
+  const sx=i*size,sy=row*size,x=(idx[a]+f)*dim+pad+dx,y=DIRI[d]*dim+pad+step;
+  if(!animated&&a==='walk'){
+   const cut=Math.round(size*.72),upper=Math.round(drawn*cut/size),half=drawn/2;
+   g.drawImage(im,sx,sy,size,cut,x,y,drawn,upper);
+   for(let leg=0;leg<2;leg++){
+    const short=f===0&&leg===0||f===2&&leg===1?2:0;
+    g.drawImage(im,sx+leg*size/2,sy+cut,size/2,size-cut,x+leg*half,y+upper,half,drawn-upper-short);
+   }
+  }else g.drawImage(im,sx,sy,size,size,x,y,drawn,drawn);
  }
  const atlas={img:canvas,fw:dim,fh:dim,idx,ax:dim>>1,ay:dim-6,drawPortrait(cvs){
   const x=cvs.getContext('2d'),scale=Math.min(cvs.width,cvs.height);

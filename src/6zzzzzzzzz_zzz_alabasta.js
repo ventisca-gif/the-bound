@@ -1,6 +1,6 @@
 // Alabasta uses the native Grand Line map, combat, crew, inventory and cinematic player.
 const AL_NAME='Alabasta',AL_BOX=[710,217,941,457],AL_PIER=[810,444],AL_MOOR=[810,456],AL_LV=670;
-const AL_LUF=SHELLS_CAST_IDS.luffy;
+const AL_LUF=SHELLS_CAST_IDS.luffy,AL_ROBIN='alabasta_robin';
 const AL_FIGHTS=[
  ['croc','Crocodile',671,'sand',[784,363],L2('Primer duelo en el desierto','First desert duel')],
  ['four','Mr. 4',670,'bomb',[781,314],L2('Pelotas explosivas','Explosive baseballs')],
@@ -26,7 +26,7 @@ const AL_CAST={
 const AL_RUN={active:null},AL_ART={cache:new Map()},AL_PREFIX='alabasta_';
 const AL_NPCS=[['vivi',810,437],['ace',816,433],['karoo',806,434],['toto',753,359],['igaram',818,331],
  ['koza',878,321],['chaka',850,263],['pell',861,251],['cobra',845,243],['robin',860,233]];
-SAVEKEYS.push('alabastaRuns','alabastaPity');
+SAVEKEYS.push('alabastaRuns','alabastaPity','alabastaRobin');
 CREW_POW_ARCS.push(['alabasta',AL_NAME,P=>P.alabastaRuns||0]);
 
 function alFoot(P=G.P,M=G.map){return !!(M?.grandLine&&P?.dawnBoat?.alabasta&&!P.dawnHelm&&!P.dead);}
@@ -95,22 +95,44 @@ function alAtlas(id){
  if(row<0)return getAtlas('Alabasta:'+id,()=>buildAtlas(alLook(id),['idle','walk','atk','cast','hurt']));
  const {key,ids}=AL_IMAGE_ROWS[row],im=AL_ART[key];
  if(!im)return getAtlas('Alabasta:'+id,()=>buildAtlas(alLook(id),['idle','walk','atk','cast','hurt']));
- const c=AL_CELL,at=ids.indexOf(id)*c,directions=['down','up','left','right'];
+ const c=AL_CELL,at=ids.indexOf(id)*c,dirs=['down','up','left','right'];
  const dim=id==='karoo'?46:id==='croc'?83:73,idx={};
+ const reach={croc:11,one:10,bon:12,double:7,four:8,merry:5,robin:4}[id]||5;
  let n=0;
  for(const a of ['idle','walk','atk','cast','hurt']){idx[a]=n;n+=ANIMS[a][1];}
- const img=mkCanvas(dim*n,dim*4),g=img.getContext('2d');
- g.imageSmoothingEnabled=false;
- for(const [i,dir] of directions.entries())for(const a in idx)for(let f=0;f<ANIMS[a][1];f++){
-  const sx=(idx[a]+f)*dim+5,sy=DIRI[dir]*dim+5;
-  const swing=a==='atk'?[0,1,3,1][f]:0,step=a==='walk'&&f%2?2:0;
-  g.drawImage(im,i*c,at,c,c,sx+(dir==='left'?-swing:dir==='right'?swing:0),sy-step,dim-10,dim-10);
- }
- const res={img,fw:dim,fh:dim,ax:dim>>1,ay:dim-7,idx,drawPortrait(cvs){
+ const res=dawnPixelAtlas(dim,dim,idx,n,(g,col,row)=>{
+  const dir=dirs.find(d=>DIRI[d]===row),sx=dirs.indexOf(dir)*c;
+  const size=(dim-20)*2,baseX=dim-size/2,baseY=dim*2-size-9;
+  const side=dir==='left'||dir==='right',sign=dir==='left'?-1:1;
+  if(col>=idx.walk&&col<idx.atk){
+   const f=col-idx.walk,bob=[-2,0,-2,0][f],cut=Math.round(c*.72);
+   const top=Math.round(size*cut/c),legs=size-top,half=c/2;
+   g.drawImage(im,sx,at,c,cut,baseX,baseY+bob,size,top);
+   for(let leg=0;leg<2;leg++){
+    const lift=(f===0&&leg===0||f===2&&leg===1)?5:0;
+    const dx=side?(leg?1:-1)*[3,1,-3,-1][f]*sign:0;
+    g.drawImage(im,sx+leg*half,at+cut,half,c-cut,baseX+leg*size/2+dx,baseY+top+bob,size/2,legs-lift);
+   }
+   return;
+  }
+  if(col>=idx.atk&&col<idx.cast){
+   const f=col-idx.atk,push=[-.2,.26,1,.36][f]*reach;
+   const lean=(id==='bon'?.18:id==='croc'?.09:.13)*[0,.15,1,.4][f];
+   g.translate(dim,dim*2-8);
+   if(side)g.transform(1,0,-lean*sign,1,push*sign,0);
+   else g.translate(0,(dir==='up'?-1:1)*push*.48);
+   g.drawImage(im,sx,at,c,c,-size/2,-size-1,size,size);
+   return;
+  }
+  const bob=col===1||col>=idx.cast&&col<idx.hurt?-2:0;
+  g.drawImage(im,sx,at,c,c,baseX,baseY+bob,size,size);
+ });
+ res.frames={idle:2,walk:4,atk:4,cast:2,hurt:1};
+ res.drawPortrait=cvs=>{
   const g=cvs.getContext('2d'),d=Math.min(cvs.width,cvs.height);
   g.clearRect(0,0,cvs.width,cvs.height);g.imageSmoothingEnabled=false;
-  g.drawImage(img,0,0,dim,dim,(cvs.width-d)/2,(cvs.height-d)/2,d,d);
- }};
+  g.drawImage(res.hd,0,0,dim*2,dim*2,(cvs.width-d)/2,(cvs.height-d)/2,d,d);
+ };
  AL_ART.cache.set(id,res);return res;
 }
 for(const [id,[name,es,en]] of Object.entries(AL_CAST))
@@ -139,8 +161,7 @@ const AL_CREW_PALETTES=new Map([
  [DR_CH,[[109,79,149],[224,195,206],[117,126,188]]]
 ]);
 const AL_CREW_ATLASES=new WeakMap();
-function alCrewAtlas(id,a){
- if(AL_CREW_ATLASES.has(a))return AL_CREW_ATLASES.get(a);
+function alTextile(id,a){
  const [main,trim,scarf]=AL_CREW_PALETTES.get(id);
  function textile(source,scale){
   const img=mkCanvas(source.width,source.height),g=img.getContext('2d',{willReadFrequently:true});
@@ -171,8 +192,11 @@ function alCrewAtlas(id,a){
   g.putImageData(frame,0,0);return img;
  }
  const img=textile(a.img,1),hd=a.dawnPixels&&a.hd?textile(a.hd,2):null;
- const look={...a,img,hi:null,hd,hdL:hd?{}:null,blitHD:null,drawPortrait:null,hna:1};
- AL_CREW_ATLASES.set(a,look);return look;
+ return {...a,img,hi:null,hd,hdL:hd?{}:null,blitHD:null,drawPortrait:null,hna:1};
+}
+function alCrewAtlas(id,a){
+ if(!AL_CREW_ATLASES.has(a))AL_CREW_ATLASES.set(a,alTextile(id,a));
+ return AL_CREW_ATLASES.get(a);
 }
 hookAround('npcAtlas',(next,id)=>{
  const a=next(id);
@@ -229,6 +253,66 @@ function alCine(ids,done){
   return {s:'al_'+id,title,txt};
  }),done);
 }
+function alRecruitRobin(npc){
+ const p=G.P;
+ if(!alFoot()||!p.alabastaRuns||p.alabastaRobin||AL_RUN.active||npc.remove)return;
+ p.alabastaRobin=true;
+ for(const e of G.ents)if(e.id===AL_ROBIN&&!e.dawnCrew)e.remove=true;
+ closeDialog();markDirty(true);
+ banner('Nico Robin',L2('Arqueóloga a bordo. Elígela en Organizar tripulación.','Archaeologist aboard. Select her in Manage crew.'));
+}
+hookAfter('setMap',(_,M)=>{
+ if(M!==G.map||!M?.alabasta||!G.P?.alabastaRobin)return;
+ for(const e of G.ents)if(e.id===AL_ROBIN&&!e.dawnCrew)e.remove=true;
+});
+DAWN_CREW.push([AL_ROBIN,'Robin',L2('Arqueóloga','Archaeologist')]);
+MB_CREW.push([AL_ROBIN,21,9,'down',P=>!!P.alabastaRobin]);
+SYRUP_ALLIES[AL_ROBIN]=[48300,4340,76];
+CREW_TECH_COLORS.flower='#ef97bc';
+CREW_TECHNIQUES[AL_ROBIN]=[
+ ['Clutch · Agarre','Clutch · Grab',102,1,1.48,3.1,'flower'],
+ ['Seis Fleur · Giro','Seis Fleur · Twist',115,3,1.62,4.1,'flower'],
+ ['Ochenta Fleur · Delphinium','Ochenta Fleur · Delphinium',150,4,1.76,5.1,'flower'],
+ ['Cien Fleur · Muro','Cien Fleur · Wall',76,1,1.35,5.8,'flower']
+];
+hookAfter('crewTechniqueAttack',(ok,M,e,m)=>{
+ if(!ok||e.id!==AL_ROBIN)return ok;
+ const index=e.crewPose.index;
+ if(index===3&&d2(G.P,e)<84**2)
+  G.P.shield=Math.max(G.P.shield||0,Math.round(G.P.S.maxhp*.065));
+ return ok;
+});
+hookAround('drawFx',(next,f,cx,cy)=>{
+ if(f.type!=='crewTechnique'||f.mode!=='flower')return next(f,cx,cy);
+ const t=clamp(f.t/f.delay,0,1),fold=f.tech===3;
+ const x=(fold?f.x:lerp(f.x,f.endX,t))-cx,y=(fold?f.y:lerp(f.y,f.endY,t))-cy;
+ ctx.save();ctx.globalAlpha=clamp(1-Math.max(0,f.t-f.delay)/.25,0,1);
+ ctx.fillStyle='#f098bf';
+ const count=[4,6,8,10][f.tech],radius=(fold?24:14)*t;
+ for(let i=0;i<count;i++){
+  const angle=i*Math.PI*2/count+f.angle;
+  const xx=Math.round(x+Math.cos(angle)*radius),yy=Math.round(y+Math.sin(angle)*radius*.58);
+  ctx.fillStyle='#af507d';ctx.fillRect(xx-2,yy-2,6,5);
+  ctx.fillStyle='#ffc5d2';ctx.fillRect(xx-1,yy-4,4,5);
+  ctx.fillStyle='#f098bf';ctx.fillRect(xx+1,yy-6,2,5);
+ }
+ ctx.restore();
+});
+DLG_HOOKS.push((npc,opts)=>{
+ const p=G.P;
+ if(npc.id===AL_ROBIN&&!npc.dawnCrew&&!p.alabastaRobin&&p.alabastaRuns&&alFoot()&&!AL_RUN.active)
+  opts.unshift({label:L2('Invitar a Robin al Merry','Invite Robin aboard'),icon:['talk'],fn:()=>alRecruitRobin(npc)});
+ if(npc.id!==AL_ROBIN||!p.alabastaRobin||!(npc.dawnCrew||npc.aboard||G.map?.merryBajo))return;
+ if(G.map?.id!=='dawn'&&G.map?.id!==GL_ID||npc.aboard)
+  opts.push({label:L2('Técnicas de Hana Hana','Flower-Flower techniques'),icon:['sword'],fn:()=>crewTechniqueMenu(npc)});
+ const talks=[
+  [L2('El poneglyph de Alabasta','Alabasta’s Poneglyph'),L2('Cobra guardó el secreto de su familia. Lo que busco es la historia de quienes hicieron esas piedras.','Cobra protected his family’s secret. I’m looking for the story of the people who made those stones.')],
+  [L2('Nami y las cartas del Sandora','Nami and the Sandora charts'),L2('Nami: Si encuentras un paso entre las dunas, dímelo. Robin: Solo si me acompañas a leer las marcas del puente.','Nami: If you find a route through the dunes, tell me. Robin: Only if you come help me read the marks on the bridge.')],
+  [L2('Chopper en la biblioteca','Chopper in the library'),L2('Chopper: ¿Los libros también pueden guardar plantas medicinales? Robin: Sí. Empezaremos por las que crecen junto al río.','Chopper: Can books keep medicinal plants, too? Robin: Yes. We’ll start with the ones that grow by the river.')]
+ ];
+ for(const [label,line] of talks.slice(0,p.drumChopper?3:2))opts.push({label,icon:['book'],fn:()=>typeText(line)});
+});
+
 function alNext(run){
  if(AL_RUN.active!==run)return;
  const [,name,,,tile]=AL_FIGHTS[run.stage],coords=dawnPx(tile);
@@ -337,7 +421,7 @@ hookAround('bossMove',(next,m,move)=>{
  const run=AL_RUN.active,key=move.startsWith('al_')?move.slice(3):null,a=AL_MOVES[key];
  if(!a||run?.boss!==m)return next(m,move);
  const p=G.P,[r,dur,mul,col,ranged]=a,x=ranged?p.x:m.x,y=ranged?p.y:m.y;
- m.busyT=dur+.2;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
+ m.busyT=dur+.2;m.alStrikeAt=G.t+dur;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
  alStrike(run,m,key,x,y,r,dur,mul,col);
  if(key==='blade'||key==='hook'&&m.enraged){
   const sign=p.x>=m.x?1:-1;
@@ -345,6 +429,12 @@ hookAround('bossMove',(next,m,move)=>{
   m.busyT+=.42;
  }
  sfx('cast');
+});
+
+hookBefore('drawEnt',e=>{
+ if(!e.alStrikeAt||e.anim!=='atk'||G.t>e.alStrikeAt+.21)return;
+ const remaining=e.alStrikeAt-G.t;
+ e.af=remaining>.29?0:remaining>.045?1:remaining>-.12?2:3;
 });
 
 const AL_LOOT=Object.fromEntries(AL_FIGHTS.slice(1).map(([id])=>[AL_ENEMY(id),[]])),AL_SOURCES=new Map();
@@ -429,6 +519,16 @@ for(const [boss,es,en,m,s] of AL_COS)for(const [slot,k,partEs,partEn] of [
  it(item,{n,t:'cos',cos:id,price:28000,rar:4,icon:['hanger']});
  AL_SOURCES.set(id,alRegisterDrop(boss,item,.25,7));
 }
+for(const [boss,id,es,en,slot,k,m,s] of [
+ ['croc2','al_robin_cowboy','Sombrero de Robin','Robin’s Hat','head','ranger',SY.morado,SY.crema],
+ ['croc3','al_robin_coat','Abrigo de Robin','Robin’s Coat','body','drum_coat',SY.morado,SY.blanco],
+ ['croc3','al_croc_cape','Capa de Crocodile','Crocodile’s Cape','back','cape',SY.negro,SY.crema]
+]){
+ const cos='c_'+id,item='cosi_'+cos,n=L2(es,en);
+ cosm(cos,n,slot,()=>({k,m,s,o:m,i:s,tr:s,cover:slot==='head'?'hat':undefined}),{src:AL_NAME+' · Crocodile'});
+ it(item,{n,t:'cos',cos,price:31500,rar:4,icon:['hanger']});
+ AL_SOURCES.set(cos,alRegisterDrop(boss,item,.16,9));
+}
 function alGiveLoot(m){
  const p=G.P,counts=p.alabastaPity??={};
  for(const {id,ch,pity} of AL_LOOT[m.mid]||[]){
@@ -450,7 +550,8 @@ hookAround('itemSources',(next,id)=>{
 function alGuide(){
  return [
   L2('Grand Line · Desembarca en Nanohana desde nivel 670. Habla con Vivi. Completar la expedición suma una mejora permanente de tripulación, además de las anteriores.','Grand Line · Land at Nanohana from level 670 and talk to Vivi. Completing the expedition adds one permanent crew bonus on top of earlier arcs.'),
-  ...AL_FIGHTS.map(([id,name,lv,,,attack])=>name+' · '+lv+' · '+attack+' — '+(AL_LOOT[AL_ENEMY(id)]||[]).map(({id,ch,pity})=>ITEMS[id].n+' '+Math.round(ch*100)+'% / '+pity).join(', '))
+  L2('Tras la victoria final, puedes invitar a Robin desde la tumba real. Tiene cuatro técnicas de Hana Hana y ocupa una plaza del grupo de tierra.','After the final victory, invite Robin at the royal tomb. She has four Flower-Flower techniques and takes one shore slot.'),
+  ...AL_FIGHTS.map(([id,name,lv,,,attack])=>name+' · '+lv+' · '+attack+' — '+(AL_LOOT[AL_ENEMY(id)]||[]).map(({id,ch,pity})=>ITEMS[id].n+' '+Math.round(ch*100)+'% / '+(G.P&&drOwned(G.P,id)?L2('obtenido','collected'):L2('garantía en ','guaranteed in ')+Math.max(1,pity-(G.P?.alabastaPity?.[id]||0)))).join(', '))
  ];
 }
 function alLootGuide(){
@@ -458,3 +559,9 @@ function alLootGuide(){
 }
 GSIS.unshift(['alabasta','☀ '+AL_NAME,alGuide,()=>({loc:AL_MOOR,m:GL_ID,t:AL_NAME})]);
 LUPA_DAWN.push(['alabasta',()=>AL_NAME,alGuide,()=>({loc:AL_MOOR,m:GL_ID,t:AL_NAME})]);
+
+const AL_TECH_SHEETS=new WeakMap();
+function alTechniqueSheet(id,im){
+ if(!AL_TECH_SHEETS.has(im))AL_TECH_SHEETS.set(im,alTextile(id,{img:im,fw:240,fh:160,ax:120}).img);
+ return AL_TECH_SHEETS.get(im);
+}
