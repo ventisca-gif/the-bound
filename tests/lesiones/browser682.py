@@ -17,6 +17,7 @@ with sync_playwright() as p:
   P.inj=null;injMaybe({lv:100},P.S.maxhp*.25);if(P.inj?.parts.ll?.k!=='cojera')throw Error('quarter');
   P.inj=null;injMaybe({lv:100},P.S.maxhp*.35001);if(P.inj?.parts.ll?.k!=='rota')throw Error('severe');
   P.inj=null;for(let i=0;i<4;i++)injMaybe({lv:125},1);if(Object.keys(P.inj.parts).length!==4)throw Error('accumulate');
+  P.hp=P.S.maxhp; // Isolate the limb-only quote from the new cosmetic cleaning service.
   if(injEffects(P).spd!==.4||injEffects(P).atk!==.75||clinicQuote(P).cost!==12000)throw Error('effects/cost');
   const unchanged=JSON.stringify(P.inj);injMaybe({lv:125},1);if(JSON.stringify(P.inj)!==unchanged)throw Error('duplicate renew');
   const save=serializeP(P);if(Object.keys(save.inj.parts).length!==4)throw Error('save');

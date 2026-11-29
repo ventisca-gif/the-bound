@@ -1,25 +1,25 @@
 {
- "build": 306,
- "ver": "6.84",
+ "build": 307,
+ "ver": "6.85",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 54056274,
- "sha256": "04b309cc936101d7735d4c6defe88335504b57ff059fa3e7bd5496e5c405e3a1",
+ "size": 54070863,
+ "sha256": "139f008186f8c9c7b6a6434dd7e282009f3a426e394d33c6893363b1161249eb",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 35455025,
- "gzSha256": "048e865721ade186ee5527592fac3df36ebfcc21646a0a1cfac49dc1c26dd355",
+ "gzSize": 35460489,
+ "gzSha256": "32f6a2ac2af0da8d431c2784db470b2939da17458f90395be6eed5b2c0aa441e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Reemplazados los veinte efectos de Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito por animaciones dibujadas con el motor del juego, con doce cuadros por técnica.",
-   "Retirados los cinco atlas de imágenes de esos ataques: el contenido del juego baja unos 8,56 MB y la descarga unos 6,49 MB.",
-   "Se conservan daño, nivel, equipo, despertares, transformaciones, controles y sincronización online/WiFi. Caché de efectos limitada a 64 cuadros."
+   "Rasguños, moretones morados y una pequeña marca de sangre en el labio según el porcentaje de vida, dibujados con el motor en todos los cuerpos y sobre la ropa existente. Las marcas nuevas son estéticas.",
+   "Se mantiene la ropa rasgada y su recuperación habitual con la vida. Iris puede limpiar incluso marcas leves por 100 de oro, sin cambiar el estado de la ropa ni curar vida gratis.",
+   "Adrenalina: 30 % al sobrevivir a un golpe con 15 % de vida o menos; +20 % velocidad y +15 % ataque durante 5 s, con 30 s de recarga desde la activación. Las marcas y la activación se sincronizan online y por WiFi local."
   ],
   "en": [
-   "Replaced all twenty Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String effects with native engine animations, with twelve frames per technique.",
-   "Removed the five attack image sheets: game content is approximately 8.56 MB smaller and the download approximately 6.49 MB smaller.",
-   "Preserves damage, level, equipment, awakenings, transformations, controls and online/WiFi synchronization. Effect cache limited to 64 frames."
+   "Native-engine scratches, purple bruises and a small lip blood mark based on HP percentage, on every body and existing garment. The new marks are cosmetic.",
+   "Preserves existing torn clothes and their usual recovery with HP. Iris cleans even light marks for 100 gold without changing clothing damage or healing HP for free.",
+   "Adrenaline: 30% when surviving a hit at 15% HP or less; +20% speed and +15% attack for 5 seconds, with a 30-second cooldown from activation. Marks and activation synchronize online and over local WiFi."
   ]
  }
 }

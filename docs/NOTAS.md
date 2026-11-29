@@ -1,5 +1,15 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.85 · Marcas estéticas de combate y adrenalina
+
+- Conserva tearApply y sus roturas de ropa. El tick antiguo delega en battleSync685, que mantiene exactamente la histéresis 25/32/50/60 %; las prendas siguen reparándose al recuperar vida. Iris no cambia P.tear ni cura HP al limpiar las marcas.
+- Nuevas marcas por vida: <75 % rasguños; <50 % moretones; <25 % sangre mínima en el labio; <10 % mayor intensidad. No escriben INJ ni ILL ni modifican estadísticas. Las lesiones/enfermedades previas conservan sus reglas. Se atenúan al curar. battleClean685 se guarda: Iris las elimina hasta recibir daño de nuevo.
+- Dibujado sobre copias del fotograma final real (atlasBlit/HD forzado); máscaras de capa, silueta, piel y anclajes del motor, sin cambiar la prenda o el cuerpo base. Pose fracturada/arrastre mantiene sus articulaciones; otras formas usan la silueta original y no inventan labios humanos. Caché LRU 96. Se prueba que ningún píxel de fondo se vuelve opaco ni se altera la silueta.
+- Iris reutiliza clinicQuote/injCure. Servicio estético 100 de oro, también sin fracturas; token contra presupuesto obsoleto, oro insuficiente y doble toque. No modifica la rotura de ropa. El tratamiento de fracturas y enfermedades sigue con sus precios existentes.
+- Adrenalina universal: por golpe real sobrevivido a <=15 % HP, tirada <0,30; buff nativo spdP20/atkP15 durante 5 s; CD 30 s desde el éxito. Fallo no inicia CD. No se activa con esquiva, invulnerabilidad, absorción completa, muerte o duelo narrativo. CD restante se guarda y valida 0..30; recargar no lo reinicia. Usa el sistema de buffs, no habilidades equipables ni botones nuevos. Icono propio en barra de buffs y anillo nativo compartido.
+- Red: bm685 entero 0..4 y ad685 0/1 en extraPresence/extraRecv; limpieza explícita, tanto sala/Photon como WebRTC/WiFi. El daño PvP sigue su sistema normal; la presencia no crea buffs en otros clientes. Evento de activación usa el NFX ring ya existente.
+- tests/lesiones/battle685.py: umbrales, ropa y curación existentes, ausencia de cambios de stats/silueta, 4.224 casos de 22 cuerpos, 1.416 vistas de prendas, caché, arrastre, clínica real, coste/doble toque/presupuesto, 30 % y límites, daño aceptado/escudos/esquiva, cinco segundos reales de buff y CD restante/guardado, dibujo real remoto, WebRTC y protocolo Photon. Muestras en tools/dev/muestras/battle685. CI battle-685 valida también lesiones/frutas anteriores, regresión, ropa, mapas, partidas antiguas, PvP y actualizador.
+
 ## 6.84 · Sustitución de imágenes de ataques por efectos nativos
 
 - Sustituye los veinte VFX de las cinco frutas de 6.83 por Pix: cristales/faisán/escarcha, rayos/dragón/esfera, arena/tornado/rocas, huellas/cúpula/explosión e hilos/jaula/puntas. Doce cuadros deterministas por técnica, dibujos 192² generados bajo demanda, LRU 64. Efectos separados del personaje original.

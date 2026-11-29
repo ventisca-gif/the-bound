@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.84 · Efectos de frutas con el motor</div>
+  <div class="tfoot">v6.85 · Marcas de combate y adrenalina</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.84', GAME_BUILD = 306;
+const GAME_VER = '6.85', GAME_BUILD = 307;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.85", "b": 307, "d": "2026-11-29", "es": ["Rasguños, moretones morados y una pequeña marca de sangre en el labio según el porcentaje de vida, dibujados con el motor en todos los cuerpos y sobre la ropa existente. Las marcas nuevas son estéticas.", "Se mantiene la ropa rasgada y su recuperación habitual con la vida. Iris puede limpiar incluso marcas leves por 100 de oro, sin cambiar el estado de la ropa ni curar vida gratis.", "Adrenalina: 30 % al sobrevivir a un golpe con 15 % de vida o menos; +20 % velocidad y +15 % ataque durante 5 s, con 30 s de recarga desde la activación. Las marcas y la activación se sincronizan online y por WiFi local."], "en": ["Native-engine scratches, purple bruises and a small lip blood mark based on HP percentage, on every body and existing garment. The new marks are cosmetic.", "Preserves existing torn clothes and their usual recovery with HP. Iris cleans even light marks for 100 gold without changing clothing damage or healing HP for free.", "Adrenaline: 30% when surviving a hit at 15% HP or less; +20% speed and +15% attack for 5 seconds, with a 30-second cooldown from activation. Marks and activation synchronize online and over local WiFi."]},
 {"v": "6.84", "b": 306, "d": "2026-11-29", "es": ["Reemplazados los veinte efectos de Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito por animaciones dibujadas con el motor del juego, con doce cuadros por técnica.", "Retirados los cinco atlas de imágenes de esos ataques: el contenido del juego baja unos 8,56 MB y la descarga unos 6,49 MB.", "Se conservan daño, nivel, equipo, despertares, transformaciones, controles y sincronización online/WiFi. Caché de efectos limitada a 64 cuadros."], "en": ["Replaced all twenty Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String effects with native engine animations, with twelve frames per technique.", "Removed the five attack image sheets: game content is approximately 8.56 MB smaller and the download approximately 6.49 MB smaller.", "Preserves damage, level, equipment, awakenings, transformations, controls and online/WiFi synchronization. Effect cache limited to 64 frames."]},
 {"v": "6.83", "b": 305, "d": "2026-11-28", "es": ["Cinco Frutas del Diablo: Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito, con cuatro técnicas cada una y veinte animaciones HD de ataque.", "Daño según ataque total, rango por nivel y bono de habilidades: conserva equipo, mejoras, despertares y transformaciones. El Transmutador puede usar las frutas de la barra normal en sus formas.", "Aparecen en tierra firme de Dawn con el permiso existente, aviso y marcador. Inventario, una sola fruta, agua y retirada por Shanks mantienen sus reglas; efectos visibles en online y WiFi local."], "en": ["Five Devil Fruits: Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String, each with four techniques and twenty HD attack animations.", "Damage uses total attack, level-based rank and skill bonus, retaining equipment, upgrades, awakenings and transformations. Transmutador can use normal-bar fruit skills while transformed.", "Appear on dry Dawn land with the existing permit, alert and marker. Inventory, one-fruit rule, water and Shanks removal retain their rules; effects visible online and over local WiFi."]},
 {"v": "6.82", "b": 304, "d": "2026-11-28", "es": ["Lesiones independientes en brazos y piernas: cojera, cabestrillos y arrastre con las dos piernas fracturadas, con las estructuras originales en cuatro direcciones.", "Se guardan y se sincronizan en online y WiFi local. Los golpes fuertes de monstruos o jugadores con PvP activado pueden causar lesiones; no las causan esquivas ni escudos que absorben todo.", "Iris en Albor muestra cada lesión y cobra el tratamiento completo con oro; protegida la compra ante doble toque."], "en": ["Independent arm and leg injuries: limping, slings and dragging with both legs fractured, using original body structures in four directions.", "Saved and synchronized online and over local WiFi. Strong monster or enabled-PvP hits can cause injuries; dodges and fully absorbed hits cannot.", "Iris in Albor lists every injury and charges gold for the complete treatment, with double-tap protection."]},
@@ -24061,7 +24062,7 @@ function tearApply(p, L) { const M = p.meta, lvl = L.tear | 0; if (!M || !lvl) r
 { const _pa = playerAtlas; playerAtlas = function (P) { TEAR_CUR = (P && P === G.P && SETTINGS.tear !== false) ? (P.tear | 0) : 0; try { return _pa.apply(this, arguments); } finally { TEAR_CUR = 0; } }; }
 { const _ra = remoteAtlas; remoteAtlas = function (r) { TEAR_CUR = (r && SETTINGS.tear !== false) ? (r.tear | 0) : 0; try { return _ra.apply(this, arguments); } finally { TEAR_CUR = 0; } }; }
 // el nivel de rotura sigue a tu vida
-V33_TICKS.push(() => { const P = G.P; if (!P || !P.S || !P.S.maxhp) return; const f = P.dead ? 0 : P.hp / P.S.maxhp, cur = P.tear | 0; let lvl = cur;
+V33_TICKS.push(() => { if (typeof battleSync685 === 'function') { battleSync685(); return; } const P = G.P; if (!P || !P.S || !P.S.maxhp) return; const f = P.dead ? 0 : P.hp / P.S.maxhp, cur = P.tear | 0; let lvl = cur;
   if (f < 0.25) lvl = 2; else if (f < 0.5) lvl = Math.max(cur, 1) === 2 && f < 0.32 ? 2 : 1; else if (f >= 0.6) lvl = 0; else lvl = cur;
   if (P.dead || P.downed) lvl = cur; if (lvl !== cur) { P.tear = lvl; P.atlas = playerAtlas(P); uiDirty.hud = true; netPresence(true); } });
 { const _ep = extraPresence; extraPresence = function (o) { const r = _ep.apply(this, arguments); if (G.P && G.P.tear) o.tr = G.P.tear; return r; }; }
@@ -64975,6 +64976,101 @@ V33_TICKS.push(() => {
   TT_TECH.forEach((tk, i) => { const btn = c.children[i], cd = Math.ceil(P.cds['tt_' + i] || 0), dis = cd > 0 || P.mp < Math.ceil(P.S.maxmp * tk.mp);
     if (btn.disabled !== dis) btn.disabled = dis; const s = cd ? ' ' + cd : ''; if (btn.lastChild.textContent !== s) btn.lastChild.textContent = s; });
 });
+
+// 6.85: cosmetic battle marks over existing torn garments, and a shared emergency adrenaline passive.
+SAVEKEYS.push('battleClean685','adrenalCd685');
+const BATTLE685={scratch:.75,bruise:.5,blood:.25,severe:.1,cleanCost:100,critical:.15,chance:.3,cooldown:30,duration:5};
+SK.adrenalina685={id:'adrenalina685',n:L2('Adrenalina','Adrenaline'),icon:['heart','#ffbd65'],type:'system',cls:'system',req:1,max:1};
+function battleLevel685(P=G.P){if(!P||P.dead||P.downed||P.dn||P.battleClean685)return 0;const max=P.S?.maxhp||P.maxhp;if(!(max>0)||!Number.isFinite(P.hp))return 0;const f=P.hp/max;return f<BATTLE685.severe?4:f<BATTLE685.blood?3:f<BATTLE685.bruise?2:f<BATTLE685.scratch?1:0;}
+function battleSync685(){
+ const P=G.P;if(!P?.S)return;
+ if(P.battleClean685&&Number.isFinite(P._battleHp685)&&P.hp<P._battleHp685)P.battleClean685=false;
+ P._battleHp685=P.hp;
+ if(P.dead||P.downed)return;
+ const level=SETTINGS.tear===false?0:battleLevel685(P),f=P.hp/P.S.maxhp,cur=P.tear|0;let tear=cur;
+ // Preserve the existing 50/25/32/60-percent torn-garment hysteresis.
+ if(f<.25)tear=2;else if(f<.5)tear=cur===2&&f<.32?2:1;else if(f>=.6)tear=0;
+ const changed=P.battleLevel685!==level||cur!==tear;P.battleLevel685=level;
+ if(cur!==tear){P.tear=tear;P.atlas=playerAtlas(P);uiDirty.hud=true;}
+ if(changed)netPresence(true);
+}
+function battleClean685(P=G.P){if(!P)return;P.battleClean685=true;P._battleHp685=P.hp;P.battleLevel685=0;uiDirty.hud=true;netPresence(true);markDirty(true);}
+function adrenaline685(P=G.P,roll=Math.random){
+ if(!P?.S||P!==G.P||P.dead||P.downed||P.spect||P.ghost||DUEL||!(P.hp>0)||P.hp>P.S.maxhp*BATTLE685.critical||(P.adrenalCd685||0)>0)return false;
+ if(roll()>=BATTLE685.chance)return false;
+ P.adrenalCd685=BATTLE685.cooldown;P.adrenalUntil685=G.t+BATTLE685.duration;addBuff(P,'adrenalina685',{spdP:20,atkP:15},BATTLE685.duration);uiDirty.hud=true;
+ addFx({type:'ring',x:P.x,y:P.y,r:24,dur:.6,col:'#ffc36b'});burst(P.x,P.y-14,10,{sp:55,up:22,g:15,life:.5,c:['#d97c44','#ffd394','#fff2cc']});
+ nfxPush({k:'f',o:{type:'ring',x:P.x,y:P.y,r:24,dur:.6,col:'#ffc36b'}});
+ banner('⚡ '+L2('¡Adrenalina!','Adrenaline!'),L2('+20 % velocidad y +15 % ataque · 5 s · recarga 30 s','+20% speed and +15% attack · 5 s · 30 s cooldown'));sfx('buff');netPresence(true);markDirty(true);return true;
+}
+hookAround('hurtPlayer',(next,...args)=>{const P=G.P,hp=P?.hp;const r=next(...args);if(P&&G.P===P&&Number.isFinite(hp)&&P.hp<hp&&!P.spect&&!P.ghost&&!DUEL){P.battleClean685=false;P._battleHp685=P.hp;battleSync685();adrenaline685(P);}return r;});
+hookBefore('initPlayerRuntime',P=>{if(!P)return;P.battleClean685=P.battleClean685===true;P.adrenalCd685=Number.isFinite(P.adrenalCd685)?clamp(P.adrenalCd685,0,30):0;P._battleHp685=P.hp;P.adrenalUntil685=0;});
+hookAfter('playerDie',()=>{if(G.P?.buffs)removeBuff(G.P,'adrenalina685');});
+function battleTick685(dt){const P=G.P;if(!P||G.paused)return;const b=P.buffs?.find(b=>b.id==='adrenalina685');if(b){b.t=Math.min(b.t,Math.max(0,(P.adrenalUntil685||0)-G.t));if(b.t<=0){removeBuff(P,'adrenalina685');uiDirty.hud=true;netPresence(true);}}const cd=P.adrenalCd685||0;if(cd>0){P.adrenalCd685=Math.max(0,cd-Math.max(0,dt||0));if(Math.ceil(cd)!==Math.ceil(P.adrenalCd685))markDirty();}}
+V33_TICKS.push(battleTick685);
+hookAfter('injCure',()=>battleClean685());
+hookAround('clinicQuote',(next,P)=>{const q=next(P),level=battleLevel685(P),tear=P.tear|0;if(!level)return q;const n=L2('Limpieza de rasguños, moretones y labio (estético)','Clean scratches, bruises and lip (cosmetic)');return {...q,injuries:[...q.injuries,{id:'battle685',n,cure:BATTLE685.cleanCost}],cost:q.cost+BATTLE685.cleanCost,token:JSON.stringify([q.token,level,tear,!!P.battleClean685])};});
+hookAfter('extraPresence',(_,o)=>{o.bm685=SETTINGS.tear===false?0:battleLevel685(G.P);o.ad685=G.P?.buffs?.some(b=>b.id==='adrenalina685'&&b.t>0)?1:0;});
+hookAfter('extraRecv',(_,r,pr)=>{r.battleLevel685=Number.isInteger(pr.bm685)&&pr.bm685>=0&&pr.bm685<=4?pr.bm685:0;r.ad685=pr.ad685===1;});
+GSIS.unshift(['battle685','🩹 '+L2('Marcas de combate y adrenalina','Battle marks and adrenaline'),()=>[
+ L2('Se conserva la ropa rasgada existente. Por debajo del 75 % de vida aparecen rasguños; del 50 %, moretones morados; del 25 %, una pequeña marca de sangre en el labio; del 10 %, marcas más visibles. Al recuperar vida disminuyen. Estas marcas nuevas solo cambian el aspecto.','Existing torn garments are preserved. Below 75% HP scratches appear; below 50%, purple bruises; below 25%, a small blood mark on the lip; below 10%, stronger marks. Healing reduces them. These new marks are cosmetic only.'),
+ L2('Iris en Albor limpia incluso marcas leves por 100 de oro, junto a su tratamiento habitual de lesiones y enfermedades. Las marcas no vuelven hasta recibir daño de nuevo. La ropa rasgada sigue recuperándose con la vida, como siempre.','Iris in Albor cleans even light marks for 100 gold, alongside her usual injury and illness treatment. Marks stay clear until damage is taken again. Torn clothes still recover with HP, as before.'),
+ L2('Adrenalina: al sobrevivir a un golpe con 15 % de vida o menos, 30 % de probabilidad de ganar +20 % de velocidad y +15 % de ataque durante 5 s. Recarga de 30 s desde la activación. No resucita ni se activa con golpes esquivados o totalmente absorbidos.','Adrenaline: survive a hit at 15% HP or less for a 30% chance of +20% speed and +15% attack for 5 seconds. A 30-second cooldown starts on activation. It does not resurrect or trigger on dodged or fully absorbed hits.')
+],()=>null]);
+
+// Cosmetic overlays are applied to copies of finished native frames, with garment/face masks.
+const BATTLE_RENDER685={ids:new WeakMap(),seq:0,frames:new Map(),max:96};
+function battlePut685(q,x,y,color,a=1,allow=()=>true){x=Math.round(x);y=Math.round(y);if(x<0||y<0||x>=q.w||y>=q.h)return;const i=y*q.w+x,old=q.d[i];if(uA(old)>180&&allow(i,x,y))q.d[i]=uMix(old,color,a);}
+function battlePatch685(q,x,y,rx,ry,color,a,allow){for(let yy=Math.floor(y-ry);yy<=Math.ceil(y+ry);yy++)for(let xx=Math.floor(x-rx);xx<=Math.ceil(x+rx);xx++){const r=(xx-x)**2/(rx*rx)+(yy-y)**2/(ry*ry);if(r<=1)battlePut685(q,xx,yy,color,a*(1-r*.45),allow);}}
+function battleScratch685(q,x,y,len,dir,allow,metal=false){const dark=C(metal?'#444554':'#7b3443'),light=C(metal?'#c6bdb7':'#bc6b72');for(let k=0;k<len;k++){const xx=x+k*dir,yy=y+Math.floor(k*.55);battlePut685(q,xx,yy,dark,.8,allow);battlePut685(q,xx,yy-1,light,.45,allow);}}
+function battleNative685(q,p,L,level){
+ const M=p.meta;if(!M||!q.t)return;const sx=q.w/p.w,sy=q.h/p.h,skin=new Set((L.skin||M.sk||[]).map(c=>c>>>0)),purple=C('#684472');
+ const body=(i)=>[1,2,3,4,9].includes(q.t[i]),face=(i)=>q.t[i]===5&&skin.has(q.d[i]>>>0);
+ const rawFace=q.d.slice();const faceSafe=(i)=>q.t[i]===5&&skin.has(rawFace[i]>>>0);
+ // Choose occupied pixels by anatomical tag so dresses, armour and future garments work without a registry.
+ const candidates=[];for(let y=Math.round(M.torsoTop*sy);y<Math.min(q.h,M.base*sy);y++)for(let x=0;x<q.w;x++){const i=y*q.w+x;if(body(i)&&uA(q.d[i])>180)candidates.push([x,y,q.t[i]]);}
+ const targets=[[M.tx0+M.tw*.22,M.torsoTop+M.th*.62,2],[M.tx0+M.tw*.75,M.torsoTop+M.th*.8,2],[M.cx-3,M.legTop+(M.base-M.legTop)*.55,1],[M.cx+3,M.legTop+(M.base-M.legTop)*.3,1],[M.tx0-1,M.torsoTop+M.th*.4,3],[M.tx0+M.tw+1,M.torsoTop+M.th*.55,3]];
+ if(M.up)targets.unshift([M.cx,M.torsoTop+M.th*.58,4]);
+ let mark=0;for(const [tx,ty,tag] of targets.slice(0,level===1?3:level===2?4:6)){
+  let best=null,dist=1e9;for(const c of candidates){if(c[2]!==tag)continue;const d=(c[0]-tx*sx)**2+(c[1]-ty*sy)**2;if(d<dist){best=c;dist=d;}}
+  if(!best)continue;const [x,y]=best,metal=L.top?.k==='plate'||L.bot?.k==='greaves';battleScratch685(q,x,y,level>=3?5:3,mark++%2?-1:1,body,metal);
+  if(level>=2&&tag!==2)battlePatch685(q,x,y+2,2.2+(level===4?1:0),1.5,purple,.45,i=>body(i)&&skin.has(rawFace[i]>>>0));
+ }
+ if(!M.up){const cheekX=(M.side?M.hx+M.d*3.5:M.hx+3)*sx,cheekY=(M.hy+FACE.ey+3)*sy;
+  if(level>=2)battlePatch685(q,cheekX,cheekY,2.1,1.6,purple,level===4?.65:.5,faceSafe);
+  if(level>=1)battleScratch685(q,cheekX-1,cheekY-1,level>=3?4:2,M.d||1,faceSafe);
+  if(level>=3){const mx=(M.side?M.hx+(M.d<0?-6:5):M.hx)*sx,my=(Math.round(M.hy)+FACE.ey+FACE.mouth)*sy,lipSafe=(i,x,y)=>faceSafe(i)||(q.t[i]===5&&Math.abs(x-mx)<=2&&Math.abs(y-my)<=1);
+   for(const [dx,dy] of [[0,0],[0,1],[M.side?M.d:1,1],...(level===4?[[0,2]]:[])])battlePut685(q,mx+dx,my+dy,C(dy?'#9d3445':'#c4505b'),.9,lipSafe);
+  }
+ }
+ return {changed:q.d.reduce((n,c,i)=>n+(c!==rawFace[i]),0),meta:M};
+}
+function battlePose685(q,pose,L,level){
+ const M=pose.meta,[X,Y]=pose.offset,convert=([x,y])=>[(x+X)*2,(y+Y)*2],body=(i)=>uA(q.d[i])>180,purple=C('#684472');
+ for(const joint of [...pose.joints.arms,...pose.joints.legs]){const a=joint.elbow||joint.knee,b=joint.hand||joint.ankle,[x,y]=convert([(a[0]+b[0])*.5,(a[1]+b[1])*.5]);battleScratch685(q,x,y,level>=3?5:3,1,body);if(level>=2)battlePatch685(q,x,y+2,2.5,1.5,purple,.42,body);}
+ const head=pose.head,faceMask=new Set(),source=pose.source,skin=new Set(L.skin||M.sk||[]);
+ for(let y=0;y<source.h;y++)for(let x=0;x<source.w;x++){const i=y*source.w+x;if(source.t[i]===5&&skin.has(source.d[i])){const xx=Math.round(x+(X+head.dx)*2),yy=Math.round(y+(Y+head.dy)*2);faceMask.add(yy*q.w+xx);}}
+ const face=i=>faceMask.has(i),cx=(M.hx+head.dx+X)*2,ey=(M.hy+head.dy+Y+FACE.ey+3)*2;
+ if(!M.up){if(level>=2)battlePatch685(q,cx+(M.side?M.d*7:6),ey,2.2,1.5,purple,.5,face);battleScratch685(q,cx+(M.side?M.d*5:4),ey-1,3,1,face);if(level>=3){battlePut685(q,cx+(M.side?M.d*8:1),ey+2,C('#b74755'),.9,face);battlePut685(q,cx+(M.side?M.d*8:2),ey+3,C('#8f2e3e'),.9,face);}}
+}
+function battleGeneric685(q,level){let x0=q.w,y0=q.h,x1=0,y1=0;for(let y=0;y<q.h;y++)for(let x=0;x<q.w;x++)if(uA(q.d[y*q.w+x])>180){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}if(x1<=x0)return;
+ const allow=()=>true;for(const [fx,fy] of [[.4,.55],[.6,.73],...(level>=2?[[.3,.66],[.65,.45]]:[])]){const x=x0+(x1-x0)*fx,y=y0+(y1-y0)*fy;battleScratch685(q,x,y,level>=3?5:3,1,allow);if(level>=2)battlePatch685(q,x,y+2,2.5,1.8,C('#684472'),.45,allow);}
+}
+function battleFrame685(A,dir,anim='idle',frame=0,level=1){
+ if(!A?.img||!level)return null;dir=DIRS.includes(dir)?dir:'down';anim=A.idx[anim]===undefined?'idle':anim;frame=clamp(Math.floor(frame)||0,0,(A.frames?.[anim]||ANIMS[anim]?.[1]||1)-1);
+ let id=BATTLE_RENDER685.ids.get(A);if(!id){id=++BATTLE_RENDER685.seq;BATTLE_RENDER685.ids.set(A,id);}const key=id+':'+dir+':'+anim+':'+frame+':'+level;
+ if(BATTLE_RENDER685.frames.has(key)){const f=BATTLE_RENDER685.frames.get(key);BATTLE_RENDER685.frames.delete(key);BATTLE_RENDER685.frames.set(key,f);return f;}
+ let q,p=null;const L=A.hdL;let native=false;
+ if(A.injPose){const c=A.injPose.c,raw=c.getContext('2d').getImageData(0,0,c.width,c.height);q=new Pix(c.width,c.height);q.d.set(new Uint32Array(raw.data.buffer));battlePose685(q,A.injPose,A.injPose.look||{skin:A.injPose.meta.sk},level);}
+ else if(L&&A.hdDraw&&A.fw===48&&A.fh===48){native=true;const mirror=dir==='right'&&L.mirror!==false;p=new Pix(A.fw,A.fh);p.t=new Uint8Array(p.w*p.h);p.tg=0;A.hdDraw(p,L,mirror?'left':dir,anim,frame);p.outline(OUTL,false);const mask=hdDetail(p,hdMats(L));hdOrn(mask,p,L);const c=mkCanvas(A.fw*2,A.fh*2),x=c.getContext('2d');x.imageSmoothingEnabled=false;hdEnsure(A,A.idx[anim]+frame,DIRI[dir],true);atlasBlit(x,A,A.idx[anim]+frame,DIRI[dir],0,0,c.width,c.height);q=new Pix(c.width,c.height);q.d.set(new Uint32Array(x.getImageData(0,0,c.width,c.height).data.buffer));if(mirror)q.flipX();q.t=mask.t;battleNative685(q,p,L,level);if(mirror)q.flipX();}
+ else {const c=mkCanvas(A.fw*2,A.fh*2),x=c.getContext('2d');x.imageSmoothingEnabled=false;atlasBlit(x,A,A.idx[anim]+frame,DIRI[dir],0,0,c.width,c.height);q=new Pix(c.width,c.height);q.d.set(new Uint32Array(x.getImageData(0,0,c.width,c.height).data.buffer));battleGeneric685(q,level);}
+ const c=q.canvas(),img=mkCanvas(A.fw,A.fh*4),x=img.getContext('2d');x.imageSmoothingEnabled=false;for(let row=0;row<4;row++)x.drawImage(c,0,row*A.fh,A.fw,A.fh);
+ const F={...A,img,idx:{},frames:{},hdL:null,hd:null,hdX:null,hdDone:null,battle685:c,battleNative:native,blitHD(x,col,row,px,py,w,h){x.drawImage(c,0,0,c.width,c.height,px,py,w,h);}};for(const a in A.idx){F.idx[a]=0;F.frames[a]=1;}
+ BATTLE_RENDER685.frames.set(key,F);while(BATTLE_RENDER685.frames.size>BATTLE_RENDER685.max)BATTLE_RENDER685.frames.delete(BATTLE_RENDER685.frames.keys().next().value);return F;
+}
+hookAround('drawEnt',(next,e,...args)=>{if(!e||e!==G.P&&e.type!=='remote'||e.dead||e.dying||e.downed||e.dn||e.riding||e.rd||SETTINGS.tear===false)return next(e,...args);
+ const level=e===G.P?battleLevel685(e):e.battleLevel685|0,A=e.atlas;if(!level)return next(e,...args);const F=battleFrame685(A,e.dir,e.anim,e.af,level);if(!F)return next(e,...args);e.atlas=F;try{return next(e,...args);}finally{e.atlas=A;}});
+hookAfter('drawEnt',(_,e,cx,cy)=>{if(!e||e!==G.P&&e.type!=='remote'||e.dead||e.dn||e.map!==G.map?.id)return;const active=e===G.P?e.buffs?.some(b=>b.id==='adrenalina685'&&b.t>0):e.ad685;if(!active)return;ctx.save();try{ctx.strokeStyle='#ffd18a';ctx.globalAlpha=.45+Math.sin(G.t*8)*.15;ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(e.x-cx,e.y-cy-1,10,4,0,0,Math.PI*2);ctx.stroke();}finally{ctx.restore();}});
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
