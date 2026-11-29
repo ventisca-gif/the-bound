@@ -203,7 +203,7 @@ V33_TICKS.push(dt=>{
   const P=G.P,M=G.map;
   const state=M?.glpCrew;
   if (!M?.grandLine) return;
-  if (!(glpOnFoot(P)||drOnFoot(P,M)) || !P.dawnCrewJoined) {
+  if (!(glpOnFoot(P)||drOnFoot(P,M)||alFoot(P,M)) || !P.dawnCrewJoined) {
     glpClearCrew(M);
     return;
   }
@@ -212,7 +212,7 @@ V33_TICKS.push(dt=>{
     M.glpCrew={owner:P};
   }
   const boss=G.bossBar;
-  const target=boss?.map===M.id&&(GL_PORT_FOES.some(([id])=>id===boss.mid)||DR_RUN.active?.boss===boss)?boss:null;
+  const target=boss?.map===M.id&&(GL_PORT_FOES.some(([id])=>id===boss.mid)||DR_RUN.active?.boss===boss||AL_RUN.active?.boss===boss)?boss:null;
   dawnCrewFollow(M,P,dt,M.glpCrew,glpDuel?GLP_DUEL_CREW:null,target);
 });
 const GLP_DUEL_BEATS = [

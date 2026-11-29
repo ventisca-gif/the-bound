@@ -1,0 +1,145 @@
+"""Exercise Alabasta's naval landing, replay, unique crew, combat, loot and cinematics."""
+import base64
+import os
+from pathlib import Path
+import sys
+from playwright.sync_api import sync_playwright
+
+out = Path(sys.argv[2])
+out.mkdir(parents=True, exist_ok=True)
+with sync_playwright() as playwright:
+    browser = playwright.chromium.launch(executable_path=os.getenv('THEBOUND_CHROME', '/usr/bin/google-chrome'))
+    page = browser.new_page(viewport={'width': 1100, 'height': 720})
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.on('console', lambda msg: errors.append(msg.text) if msg.type == 'warning' and 'hook ' in msg.text else None)
+    page.goto(sys.argv[1])
+    page.locator('#tNew').click()
+    page.locator('#ccName').fill('Ventisca')
+    page.locator('#ccGo').click()
+    page.locator('#introOk').click()
+    page.evaluate("""() => {
+      window.alCheck=(condition,msg)=>{if(!condition)throw Error(msg);};
+      const P=G.P,M=makeGrandLine(),[x,y]=dawnPx(AL_MOOR);
+      alCheck(M.alabasta&&M.drum&&dawnSurface(M,x,y,18),'Grand Line includes old and new islands');
+      P.lv=669;P.dawnCrewJoined=1;P.syrupUsopp=1;P.baratieSanji=1;P.drumChopper=true;P.drumRuns=1;
+      P.dawnCrewAshore=1|2|32;P.dawnHelm=dawnHelm('skiff',{x,y});
+      setMap(M,x,y,'up');[P.x,P.y]=[x,y];alCheck(alDock()==='al_lock','dock level check');
+      P.lv=670;calcStats(P);P.hp=P.S.maxhp;P.ifr=100000;alCheck(alDock()==='al_land','dock unlock');
+    }""")
+    page.screenshot(path=str(out / 'nanohana.png'))
+    page.evaluate("XACT.al_land[2]()")
+    page.wait_for_function("alFoot()&&!G.fading")
+    page.evaluate("""() => {
+      const P=G.P,M=G.map,visit=new Set(),q=[AL_PIER];
+      for(let i=0;i<q.length;i++){
+        const [x,y]=q[i],key=M.I(x,y);
+        if(visit.has(key)||!alInside(x,y)||blockedFor(M,x,y,P.L))continue;
+        visit.add(key);q.push([x-1,y],[x+1,y],[x,y-1],[x,y+1]);
+      }
+      for(const [id,,,,[x,y]] of AL_FIGHTS){
+        alCheck([-2,-1,0,1,2].some(dx=>[-2,-1,0,1,2].some(dy=>visit.has(M.I(x+dx,y+dy)))),'connected boss arena '+id);
+      }
+      const save=serializeP(P);
+      alCheck(selvaRestoreStay({...P,rmaStay:save.rmaStay}).map===M,'on-foot save restores');
+      window.alOld=crewPowerInfo(P).bonus;
+      const vivi=G.ents.find(e=>e.id==='alabasta_vivi');alCheck(vivi,'Vivi native NPC');
+      openDialog(vivi);
+    }""")
+    page.locator('#dmsg').click()
+    page.screenshot(path=str(out / 'vivi-dialogo.png'))
+    page.locator('#dopts').get_by_text('Ayudar a Vivi').click()
+
+    def scene(name, advance=True):
+        page.wait_for_function("CINE.on")
+        page.evaluate("CINE.t=2")
+        page.wait_for_timeout(140)
+        page.locator('#cineC').screenshot(path=str(out / (name + '.png')))
+        if advance:
+            page.locator('#cineX').click()
+
+    scene('llegada')
+    for stage, name in enumerate(['duelo', 'mr4', 'merry', 'bon', 'double', 'mr1', 'agua', 'final']):
+        page.evaluate("""stage => {
+          const P=G.P,run=AL_RUN.active;
+          closeModal();closePanel();closeDialog();
+          alCheck(run.stage===stage&&run.at,'route objective '+stage);
+          [P.x,P.y]=run.at;P.ifr=100000;updateCamera(0,true);
+        }""", stage)
+        try:
+            page.wait_for_function("AL_RUN.active?.boss", timeout=8000)
+        except Exception:
+            print(page.evaluate("({stage:AL_RUN.active?.stage,at:AL_RUN.active?.at,paused:G.paused,cine:CINE.on,dead:G.P.dead,x:G.P.x,y:G.P.y,els:['modal','panel','dialog'].map(id=>[id,document.getElementById(id).hidden])})"),errors)
+            raise
+        page.evaluate("""() => {
+          const p=G.P,m=AL_RUN.active.boss;
+          const unique=G.ents.filter(e=>e.id===AL_LUF&&!e.remove);
+          alCheck(unique.length===1,'one Luffy on the map');
+          const suit=npcAtlas(AL_LUF),original=shellsCastAtlas('luffy');
+          alCheck(suit.fw===original.fw&&suit.fh===original.fh&&suit.ax===original.ax&&suit.ay===original.ay,'original structure');
+          m.stun=100;
+          G.fx=[];
+          bossMove(m,m.def.moves[0]);
+          alCheck(G.fx.some(f=>f.type==='tele'&&f.cb),'visible boss pattern');
+          for(const f of [...G.fx])if(f.type==='tele'&&f.cb)f.cb(f);
+          for(const e of G.ents)e.chat=null;
+        }""")
+        page.screenshot(path=str(out / (name+'.png')))
+        page.evaluate("""stage => {
+          const p=G.P,m=AL_RUN.active.boss;
+          if(!stage){p.hp=0;playerDie();alCheck(!p.dead&&CINE.on,'first duel defeat enters the story without resetting the hero');return;}
+          const loot=AL_LOOT[m.mid];
+          for(const row of loot)(p.alabastaPity??={})[row.id]=row.pity-1;
+          hitMob(m,1e12,{});
+          alCheck(loot.every(({id})=>drOwned(p,id)),'loot guarantee '+stage);
+        }""", stage)
+        if stage == 0:
+            scene('derrota', False)
+            page.evaluate("CINE.t=15;cineNext()")
+            scene('rescate')
+            page.evaluate("alCheck(G.P.hp>=G.P.S.maxhp*.74,'scripted recovery')")
+        elif stage in (2, 6, 7):
+            scene({2:'plaza',6:'revancha',7:'lluvia'}[stage])
+    page.evaluate("""() => {
+      const p=G.P,bonus=crewPowerInfo(p).bonus;
+      alCheck(p.alabastaRuns===1&&bonus>alOld,'new first-clear bonus stacks with Drum');
+      p.alabastaRuns++;
+      alCheck(crewPowerInfo(p).bonus===bonus,'repeat does not increase bonus');
+      alCheck(Object.keys(CLASSES).every(cls=>ITEMS['al_weapon_'+cls]),'all classes receive a weapon');
+      alCheck(canEquip('al_56_body')&&itemSources('al_56_body')[0][0].includes('Crocodile'),'level gate and source');
+      const all=[...fitCheck(':55').issues,...fitCheck(':56').issues,...fitCheck('c_al_').issues];
+      alCheck(!all.some(i=>!i.base),'armor and cosmetic body fit '+JSON.stringify(all.slice(0,1)));
+      alLootGuide();
+    }""")
+    page.screenshot(path=str(out / 'botin.png'))
+    sheet = page.evaluate("""() => {
+     closeModal();
+     const canvas=mkCanvas(720,704),g=canvas.getContext('2d'),cols=['down','up','left','right'];
+     g.fillStyle='#283346';g.fillRect(0,0,720,704);g.imageSmoothingEnabled=false;g.font='15px sans-serif';
+     g.fillStyle='#f3e4c9';
+     ['Frente','Espalda','Izquierda','Derecha'].forEach((name,i)=>g.fillText(name,140+i*143,23));
+     const rows=[...AL_CREW_PALETTES.keys(),'alabasta_vivi','alabasta_robin','croc'];
+     rows.forEach((id,i)=>{
+      const a=NPCS[id]?npcAtlas(id):alAtlas(id);
+      g.fillText(NPCS[id]?.n||'Crocodile',11,68+i*73);
+      cols.forEach((d,j)=>atlasBlit(g,a,a.idx.idle,DIRI[d],120+j*143,30+i*73,90,72));
+     });
+     return canvas.toDataURL().split(',')[1];
+    }""")
+    (out / 'personajes.png').write_bytes(base64.b64decode(sheet))
+    pieces = page.evaluate("""() => {
+      const c=mkCanvas(770,433),g=c.getContext('2d');
+      g.fillStyle='#283346';g.fillRect(0,0,770,433);
+      g.font='15px sans-serif';g.fillStyle='#fcdfad';g.imageSmoothingEnabled=false;
+      const rows=[[55,'m'],[55,'f'],[56,'m'],[56,'f']];
+      for(const [i,[tier,gender]] of rows.entries()){
+       const app=normApp({...DEF_APP,g:gender}),gear={head:tier,body:tier,legs:tier,feet:tier,weapon:1};
+       const a=buildHeroAtlas(heroLook('guerrero',app,gear,{},{}));
+       g.fillText(AL_GEAR[tier].name+' · '+(gender==='m'?'M':'F'),14,68+i*101);
+       for(const [j,dir] of ['down','up','left','right'].entries())atlasBlit(g,a,a.idx.idle,DIRI[dir],232+j*118,19+i*101,91,91);
+      }
+      return c.toDataURL().split(',')[1];
+    }""")
+    (out / 'armaduras.png').write_bytes(base64.b64decode(pieces))
+    assert not errors, errors
+    print('PASS: docking, connected terrain, all stages, scripted recovery, no duplicates, loot and fits')
