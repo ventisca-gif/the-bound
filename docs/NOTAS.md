@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.94 · Poses ilustradas de los jefes de Alabasta
+
+- Los seis diseños de jefe de Alabasta conservan su sprite de reposo y usan pasos y poses de ataque HD generados con el sprite del juego como referencia directa. Se corrigieron los perfiles que apuntaban en la dirección equivocada. Las poses vuelven a su anclaje base tras el golpe.
+
 ## 6.93 · Robin y Alabasta HD
 
 - Robin se recluta en la tumba real tras vencer a Crocodile. Usa la selección, el bono y la IA de tripulación, con cuatro técnicas de Hana Hana y diálogos en el Merry. La Robin estática se retira al reclutarla.

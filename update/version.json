@@ -1,25 +1,21 @@
 {
- "build": 315,
- "ver": "6.93",
+ "build": 316,
+ "ver": "6.94",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 56114205,
- "sha256": "b64dc301b0a3d40ccb8e7e14142e4449d740cc7cb1d6595ae7a004240200ad23",
+ "size": 57288925,
+ "sha256": "9e30a049b9e0046ee3dc5c04365d7053e9c99e800d53be300e3220f76e667ceb",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 36971871,
- "gzSha256": "74b18a79df104688b1ade7915217829636044fa5310f03157038e94670c8faee",
+ "gzSize": 37861214,
+ "gzSha256": "6732982a3938a17497ac2259992e600b47a11dcc7625c428857737bbf2e628da",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Robin se puede unir al Going Merry tras completar Alabasta. Tiene diálogos nuevos y cuatro técnicas de Hana Hana.",
-   "Sprites HD de Alabasta con caminatas y ataques en cuatro direcciones; los ataques de la tripulación conservan su ropa del desierto.",
-   "Nuevos cosméticos de Robin y Crocodile con probabilidad base y garantía visible por pieza."
+   "Seis jefes de Alabasta usan nuevos sprites HD generados a partir de sus diseños originales, con dos pasos y una pose de ataque en las cuatro direcciones."
   ],
   "en": [
-   "Robin can join the Going Merry after Alabasta, with new conversations and four Flower-Flower crew techniques.",
-   "HD Alabasta sprites have four-direction walk and attack frames; the crew keeps its desert outfit during attacks.",
-   "New Robin and Crocodile cosmetics have a visible base chance and guarantee per piece."
+   "Six Alabasta bosses use new HD sprites generated from their original designs, with alternating steps and a signature attack pose in all four directions."
   ]
  }
 }

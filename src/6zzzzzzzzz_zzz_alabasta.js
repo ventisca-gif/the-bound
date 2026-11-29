@@ -23,7 +23,7 @@ const AL_CAST={
  karoo:['Karoo','¡Cuac!','Quack!'],
  toto:['Toto','El agua de Yuba no se ha ido. A veces hay que cavar un poco más.','Yuba’s water is still here. Sometimes you just need to dig a little deeper.']
 };
-const AL_RUN={active:null},AL_ART={cache:new Map()},AL_PREFIX='alabasta_';
+const AL_RUN={active:null},AL_ART={cache:new Map(),poses:{}},AL_PREFIX='alabasta_';
 const AL_NPCS=[['vivi',810,437],['ace',816,433],['karoo',806,434],['toto',753,359],['igaram',818,331],
  ['koza',878,321],['chaka',850,263],['pell',861,251],['cobra',845,243],['robin',860,233]];
 SAVEKEYS.push('alabastaRuns','alabastaPity','alabastaRobin');
@@ -93,7 +93,7 @@ function alAtlas(id){
  if(AL_ART.cache.has(id))return AL_ART.cache.get(id);
  const row=AL_IMAGE_ROWS.findIndex(r=>r.ids.includes(id));
  if(row<0)return getAtlas('Alabasta:'+id,()=>buildAtlas(alLook(id),['idle','walk','atk','cast','hurt']));
- const {key,ids}=AL_IMAGE_ROWS[row],im=AL_ART[key];
+ const {key,ids}=AL_IMAGE_ROWS[row],im=AL_ART[key],authored=AL_ART.poses[id];
  if(!im)return getAtlas('Alabasta:'+id,()=>buildAtlas(alLook(id),['idle','walk','atk','cast','hurt']));
  const c=AL_CELL,at=ids.indexOf(id)*c,dirs=['down','up','left','right'];
  const dim=id==='karoo'?46:id==='croc'?83:73,idx={};
@@ -104,6 +104,22 @@ function alAtlas(id){
   const dir=dirs.find(d=>DIRI[d]===row),sx=dirs.indexOf(dir)*c;
   const size=(dim-20)*2,baseX=dim-size/2,baseY=dim*2-size-9;
   const side=dir==='left'||dir==='right',sign=dir==='left'?-1:1;
+  const posedX=sx/c*AL_POSE_WIDTH,posedW=Math.round(size*AL_POSE_WIDTH/c),posedLeft=dim-posedW/2;
+  const moving=col>=idx.walk&&col<idx.atk,striking=col>=idx.atk&&col<idx.cast;
+  if(authored&&(moving||striking)){
+   if(moving){
+    const f=col-idx.walk,pose=[1,0,2,0][f];
+    g.drawImage(authored,posedX,pose*c,AL_POSE_WIDTH,c,posedLeft,baseY,posedW,size);
+   }else{
+    const f=col-idx.atk;
+    if(f===0)g.drawImage(authored,posedX,0,AL_POSE_WIDTH,c,posedLeft,baseY+2,posedW,size);
+    else{
+     const shift=[0,0,3,1][f]*(side?sign:0);
+     g.drawImage(authored,posedX,c*3,AL_POSE_WIDTH,c,posedLeft+shift,baseY-[0,1,2,0][f],posedW,size);
+    }
+   }
+   return;
+  }
   if(col>=idx.walk&&col<idx.atk){
    const f=col-idx.walk,bob=[-2,0,-2,0][f],cut=Math.round(c*.72);
    const top=Math.round(size*cut/c),legs=size-top,half=c/2;
@@ -125,9 +141,11 @@ function alAtlas(id){
    return;
   }
   const bob=col===1||col>=idx.cast&&col<idx.hurt?-2:0;
-  g.drawImage(im,sx,at,c,c,baseX,baseY+bob,size,size);
+  if(authored)g.drawImage(authored,posedX,0,AL_POSE_WIDTH,c,posedLeft,baseY+bob,posedW,size);
+  else g.drawImage(im,sx,at,c,c,baseX,baseY+bob,size,size);
  });
  res.frames={idle:2,walk:4,atk:4,cast:2,hurt:1};
+ res.alAuthored=!!authored;
  res.drawPortrait=cvs=>{
   const g=cvs.getContext('2d'),d=Math.min(cvs.width,cvs.height);
   g.clearRect(0,0,cvs.width,cvs.height);g.imageSmoothingEnabled=false;
@@ -161,6 +179,10 @@ const AL_CREW_PALETTES=new Map([
  [DR_CH,[[109,79,149],[224,195,206],[117,126,188]]]
 ]);
 const AL_CREW_ATLASES=new WeakMap();
+for(const [id,src] of Object.entries(AL_POSE_IMAGES))a47Load(src,img=>{
+ AL_ART.poses[id]=img;AL_ART.cache.delete(id);
+ for(const e of G.ents)if(e.def?.art?.[0]==='al_actor'&&e.def.art[1]===id)e.atlas=alAtlas(id);
+});
 function alTextile(id,a){
  const [main,trim,scarf]=AL_CREW_PALETTES.get(id);
  function textile(source,scale){

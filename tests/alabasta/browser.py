@@ -18,6 +18,7 @@ with sync_playwright() as playwright:
     page.locator('#ccName').fill('Ventisca')
     page.locator('#ccGo').click()
     page.locator('#introOk').click()
+    page.wait_for_function("Object.keys(AL_ART.poses).length === 6")
     page.evaluate("""() => {
       window.alCheck=(condition,msg)=>{if(!condition)throw Error(msg);};
       const P=G.P,M=makeGrandLine(),[x,y]=dawnPx(AL_MOOR);
@@ -168,6 +169,7 @@ with sync_playwright() as playwright:
       for(const [r,[id,label]] of names.entries()){
        const A=alAtlas(id),sz=A.fw*2;
        alCheck(A.hd&&A.hd.width===A.img.width*2,'HD source for '+id);
+       alCheck(id==='robin'||A.alAuthored,'generated attack and walk frames for '+id);
        const hx=A.hd.getContext('2d'),sample=(col,row)=>hx.getImageData(col*sz,row*sz,sz,sz).data;
        const different=(a,b)=>a.some((v,i)=>v!==b[i]);
        g.fillStyle='#f9dca9';g.fillText(label,12,93+r*112);
