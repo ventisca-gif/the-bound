@@ -1,23 +1,23 @@
 {
- "build": 301,
- "ver": "6.79",
+ "build": 302,
+ "ver": "6.80",
  "date": "2026-11-28",
  "file": "thebound.html",
- "size": 43608732,
- "sha256": "031636a0dbc56986569882ba59247e059cdb52e671abf625aadc554351222946",
+ "size": 43610095,
+ "sha256": "697c4b818c3af7b090731ee2e3bb37a66e494ef67a50457f2a89bc93fb6a097b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 27567066,
- "gzSha256": "afa22374e8241ffb25b65bd1e9ee204a3ea6bfde551c06c1d0350eb554810f12",
+ "gzSize": 27567523,
+ "gzSha256": "d71510e603ebbdb693b1a9b9266589a4831f425a05853ffc70835b3860bbcdda",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Corregidos los efectos de Insecto y Forma pequeña que no se dibujaban al pulsar sus técnicas: el dibujador anterior ahora deja pasar las animaciones nuevas.",
-   "El escupitajo utiliza su nuevo proyectil HD. Se comprueba el dibujado real en el lienzo del mapa al tocar los ocho botones y usar los puños."
+   "Titán Astral: nueva paleta blanca, roja y negra con ojos verdes, basada en la referencia de Way Big. Conserva el cuerpo original, sus cuatro direcciones y su tamaño gigante.",
+   "Corregidos los iconos de equipo del Transmutador en personaje, inventario, tiendas y catálogo: las armaduras ahora resuelven su variante de clase registrada. Verificadas también sus 37 espadas."
   ],
   "en": [
-   "Fixed Insect and Small form effects not drawing when tapping skills: the older renderer now delegates newer animations.",
-   "Spit uses its new HD projectile. Tests verify actual world-canvas drawing from all eight touch buttons and basic punches."
+   "Astral Titan: new white, red and black palette with green eyes based on the Way Big reference. Keeps the original body, four directions and giant size.",
+   "Fixed Transmutador equipment icons in character, inventory, shops and catalogue: armour now resolves a registered class variant. All 37 swords also verified."
   ]
  }
 }
