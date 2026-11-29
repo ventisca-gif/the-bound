@@ -20,6 +20,28 @@ with sync_playwright() as playwright:
     page.locator('#introOk').click()
     page.wait_for_function("Object.keys(AL_ART.poses).length === 6")
     page.wait_for_function("Object.keys(AL_CREW_IMAGES).length === 6 && Object.keys(AL_CREW_ATTACK_IMAGES).length === 6")
+    page.evaluate("openPanel('map')")
+    page.locator('#mwGrp').click()
+    for _ in range(page.evaluate("mapGrpList(1).length")):
+        if page.locator('#wm').count() and page.locator('.mwt b').inner_text() == 'Grand Line':
+            break
+        page.locator('#mwNext').click()
+    assert page.locator('.mwt b').inner_text() == 'Grand Line'
+    assert page.locator('#mwList').get_by_text('Isla Drum', exact=True).is_visible()
+    assert page.locator('#mwList').get_by_text('Alabasta · Nanohana', exact=True).is_visible()
+    assert page.evaluate("""() => {
+      const M=G.maps[GL_ID],canvas=document.getElementById('wm');
+      const color=([x,y])=>Array.from(canvas.getContext('2d').getImageData(
+         Math.floor(x*canvas.width/M.w),Math.floor(y*canvas.height/M.h),1,1).data).join(',');
+      const sea=color([600,320]);
+      return G.P.map!==GL_ID&&M.drum&&M.alabasta
+        &&M.ter[M.I(454,445)]===T.SNOW&&M.ter[M.I(864,355)]===T.SAND
+        &&color([454,445])!==sea&&color([864,355])!==sea;
+    }""")
+    page.screenshot(path=str(out / 'mapa-grand-line.png'))
+    page.locator('#mwList').get_by_text('Isla Drum', exact=True).click()
+    assert page.evaluate("G.P.wp?.m===GL_ID&&G.P.wp.x===DRUM_MOOR[0]&&G.P.wp.y===DRUM_MOOR[1]")
+    print('PASS: cold Grand Line map, visible Drum and Alabasta, waypoint to Drum')
     page.evaluate("""() => {
       window.alCheck=(condition,msg)=>{if(!condition)throw Error(msg);};
       const P=G.P,M=makeGrandLine(),[x,y]=dawnPx(AL_MOOR);

@@ -1,21 +1,21 @@
 {
- "build": 318,
- "ver": "6.96",
+ "build": 319,
+ "ver": "6.97",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 60833668,
- "sha256": "c56242175d45b6a5539de548f76134e663bfb41aa2b1de1a99bedfcd6b75165a",
+ "size": 60834517,
+ "sha256": "d0a4f05dba7b7bfb752436c6036552794144a878eec2a814165ed6df53d7c5e6",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 40537776,
- "gzSha256": "80ca3af0fbe74f8770b1fd8e3a42378ea9ed4083fb3ca9b8fdc058a4ce1f528a",
+ "gzSize": 40538127,
+ "gzSha256": "83353261d65738d745adfa052cfe99b8743aec73185bcb31000986665eb935bf",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Los seis combatientes del Merry estrenan sprites de Alabasta en cuatro direcciones y poses ilustradas para sus técnicas. El armario conserva el daño y la recarga de cada técnica."
+   "El mapa de Grand Line muestra Isla Drum y Alabasta incluso antes de navegar. Sus puertos se pueden seguir con la flecha dorada."
   ],
   "en": [
-   "All six Merry fighters gain four-direction Alabasta sprites and illustrated skill poses. Wardrobe choices keep each technique’s damage and cooldown."
+   "The Grand Line map shows Drum Island and Alabasta before sailing there. Follow their ports with the golden arrow."
   ]
  }
 }

@@ -56,7 +56,6 @@ function alPopulate(M){
  M.npcDefs??=[];
  for(const [id,x,y] of AL_NPCS)M.npcDefs.push({id:AL_PREFIX+id,x,y,face:'down'});
 }
-hookAfter('makeGrandLine',M=>{alPopulate(M);return M;});
 hookAround('glpDrawMissingChunk',(next,M,g,cx,cy,ox,oy)=>{
  if(!M?.alabasta||!alInside(cx*CH+CH/2,cy*CH+CH/2))return next(M,g,cx,cy,ox,oy);
  for(let y=cy*CH;y<(cy+1)*CH;y++)for(let x=cx*CH;x<(cx+1)*CH;x++){

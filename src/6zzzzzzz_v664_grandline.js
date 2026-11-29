@@ -5,7 +5,11 @@ SAVEKEYS.push('rmVisual');
 function makeGrandLine(){
  if(G.maps[GL_ID])return G.maps[GL_ID];
  const w=960,h=720,N=w*h,M={id:GL_ID,w,h,I:(x,y)=>y*w+x,ter:new Uint8Array(N),lvl:new Uint8Array(N),reg:new Uint8Array(N),flags:new Uint8Array(N),chunks:new Map(),isWorld:false,dawn:1,grandLine:true,overviewMinimap:true,dark:0,music:'town',camps:[],bossAt:[],halos:[],temples:[],exit:{x:-9,y:-9},dawnData:{pois:[]}};
- initMapObjs(M);populateGrandLinePort(M);M.drawMissingChunk=(g,cx,cy,ox,oy)=>glpDrawMissingChunk(M,g,cx,cy,ox,oy);M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),P.x,P.y+16,P.dir);};
+ initMapObjs(M);
+ populateGrandLinePort(M);
+ drPopulate(M);
+ alPopulate(M);
+ M.drawMissingChunk=(g,cx,cy,ox,oy)=>glpDrawMissingChunk(M,g,cx,cy,ox,oy);M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),P.x,P.y+16,P.dir);};
  G.maps[GL_ID]=M;return M;
 }
 function rmaSailTo(id,at){
@@ -100,5 +104,20 @@ WORLD_DRAW.push((cx,cy)=>{
  ctx.save();ctx.strokeStyle='#e9d2a1';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x-cx,y-cy,20+Math.sin(G.t*2)*2,0,Math.PI*2);ctx.stroke();ctx.fillStyle='#f5e4b8';ctx.font='12px "Pixelify Sans"';ctx.textAlign='center';ctx.fillText(L2('Regreso a Dawn','Return to Dawn'),x-cx,y-cy-30);ctx.restore();
 });
 MAPC.grand_line=['Grand Line','Grand Line','#4697b6','ship'];
-MAPW_LIST.push({id:GL_ID,n:'Grand Line',mk:makeGrandLine,how:L2('Navega desde el extremo sur de Cabos Gemelos. Sigue hacia el este para llegar al Puerto de las Campanas (nivel 620).','Sail from the southern end of Twin Cape. Head east to Bellhaven (level 620).')});
+MAPW_LIST.push({id:GL_ID,n:'Grand Line',mk:()=>makeGrandLine(),how:L2('Entra por Cabos Gemelos. Navega al este hacia el Puerto de las Campanas (nivel 620), Isla Drum (nivel 650) y Alabasta (nivel 670).','Enter from Twin Cape. Sail east to Bellhaven (level 620), Drum Island (level 650) and Alabasta (level 670).')});
 LUPA_DAWN.push(['grandline664',()=>L2('Grand Line · mar abierto','Grand Line · open sea'),()=>[L2('Desde Reverse Mountain, desciende a Cabos Gemelos. Tras la promesa de Laboon puedes navegar al Grand Line por el sur.','From Reverse Mountain, descend to Twin Cape. After Laboon’s promise you can sail into the Grand Line from the south.'),L2('La primera escala es el Puerto de las Campanas (nivel 620). Puedes volver a Cabos Gemelos por la señal de regreso.','The first stop is Bellhaven (level 620). The return marker leads back to Twin Cape.')],()=>({m:'dawn',loc:RMC_EXIT.slice(),t:'Grand Line'})]);
+
+hookAfter('renderMap',()=>{
+ if(MAPW_LIST[MAPW]?.id!==GL_ID)return;
+ const M=G.maps[GL_ID],canvas=document.getElementById('wm');
+ if(!M||!canvas?.width)return;
+ const g=canvas.getContext('2d'),sx=canvas.width/M.w,sy=canvas.height/M.h;
+ g.save();
+ g.textAlign='center';g.textBaseline='bottom';
+ g.font='bold 13px sans-serif';g.lineJoin='round';g.lineWidth=3;
+ g.strokeStyle='#14283a';g.fillStyle='#fff1cd';
+ for(const [name,x,y] of [[DRUM,DRUM_PIER[0],DR_R[1]-8],[AL_NAME,AL_PIER[0],AL_BOX[1]-8]]){
+  g.strokeText(name,x*sx,y*sy);g.fillText(name,x*sx,y*sy);
+ }
+ g.restore();
+});
