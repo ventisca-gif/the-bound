@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.88 · Gólems del Coloso
+
+- El Coloso prioriza al cazador cercano que lucha con él. Puede involucrar a uno disponible antes del primer golpe. Sin cazador cercano, retoma su comportamiento habitual. Sus ataques de área pueden alcanzar a cualquiera dentro del aviso.
+- Solo sus propios gólems de obsidiana se marcan para interceptación. Un cazador mantiene el combate con el Coloso mientras los demás pueden atacar a sus invocaciones.
+
 ## 6.87 · Coloso del Telar
 
 - El jefe semanal usa un atlas de cuatro direcciones dibujado con el motor. Los jugadores cazadores cercanos pueden combatirlo incluso mientras el héroe lo tiene de objetivo. Su daño real está limitado al 8 % de la vida máxima total y el golpe final y el ranking son del jugador. El Coloso contraataca a los cazadores con una zona visible. El resto de los jefes conserva la retirada.
