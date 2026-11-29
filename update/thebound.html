@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.81 · Diez auras nuevas en el armario</div>
+  <div class="tfoot">v6.82 · Lesiones por extremidad y clínica de Iris</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -7178,7 +7178,7 @@ function socialPresence(o) {
 function socialRecv(r, pr) {
   const P = G.P; r.dk = typeof pr.dk === 'string' && DANCES[pr.dk] ? pr.dk : null; petRecv(r, pr); r.pvp = !!pr.pvp; r.rd = !!pr.rd; const wasDn = r.dn; r.dn = !!pr.dn; if (r.dn && !wasDn) { r.chat = (LANG_EN ? "Help me!" : '¡Ayúdame!'); r.chatT = G.t; }
   const first = r.pvSeen === undefined; let mx = r.pvSeen || 0;
-  if (Array.isArray(pr.pv)) for (const h of pr.pv) { if (!h || !(h.s > (r.pvSeen || 0))) continue; mx = Math.max(mx, h.s); if (first || h.to !== NET.myId || !PVP.on || !r.pvp || P.dead || r.map !== P.map) continue; hurtPlayer(clamp(+h.d || 0, 0, 99999), { pvp: r.name }); P.lastPvp = r.name; }
+  if (Array.isArray(pr.pv)) for (const h of pr.pv) { if (!h || !(h.s > (r.pvSeen || 0))) continue; mx = Math.max(mx, h.s); if (first || h.to !== NET.myId || !PVP.on || !r.pvp || P.dead || r.map !== P.map) continue; hurtPlayer(clamp(+h.d || 0, 0, 99999), { pvp: r.name, lv: r.lv }); P.lastPvp = r.name; }
   r.pvSeen = Array.isArray(pr.pv) ? mx : (r.pvSeen === undefined ? 0 : r.pvSeen);
   const f2 = r.rvSeen === undefined; let m2 = r.rvSeen || 0;
   if (Array.isArray(pr.rv)) for (const h of pr.rv) { if (!h || !(h.s > (r.rvSeen || 0))) continue; m2 = Math.max(m2, h.s); if (!f2 && h.to === NET.myId && P.downed) reviveFromDown(r.name); }
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.81', GAME_BUILD = 303;
+const GAME_VER = '6.82', GAME_BUILD = 304;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "6.82", "b": 304, "d": "2026-11-28", "es": ["Lesiones independientes en brazos y piernas: cojera, cabestrillos y arrastre con las dos piernas fracturadas, con las estructuras originales en cuatro direcciones.", "Se guardan y se sincronizan en online y WiFi local. Los golpes fuertes de monstruos o jugadores con PvP activado pueden causar lesiones; no las causan esquivas ni escudos que absorben todo.", "Iris en Albor muestra cada lesión y cobra el tratamiento completo con oro; protegida la compra ante doble toque."], "en": ["Independent arm and leg injuries: limping, slings and dragging with both legs fractured, using original body structures in four directions.", "Saved and synchronized online and over local WiFi. Strong monster or enabled-PvP hits can cause injuries; dodges and fully absorbed hits cannot.", "Iris in Albor lists every injury and charges gold for the complete treatment, with double-tap protection."]},
 {"v": "6.81", "b": 303, "d": "2026-11-28", "es": ["Diez auras cosméticas nuevas en Armario: cinco animadas con el motor y cinco con arte HD de fantasía y anime. Se compran una sola vez con oro, se guardan y no cambian estadísticas.", "El catálogo conserva sus once auras anteriores y anima únicamente las tarjetas visibles."], "en": ["Ten new cosmetic wardrobe auras: five native engine animations and five with HD fantasy and anime artwork. Buy once with gold; saved permanently without stat bonuses.", "The catalogue retains its eleven earlier auras and animates visible cards only."]},
 {"v": "6.80", "b": 302, "d": "2026-11-28", "es": ["Titán Astral: nueva paleta blanca, roja y negra con ojos verdes, basada en la referencia de Way Big. Conserva el cuerpo original, sus cuatro direcciones y su tamaño gigante.", "Corregidos los iconos de equipo del Transmutador en personaje, inventario, tiendas y catálogo: las armaduras ahora resuelven su variante de clase registrada. Verificadas también sus 37 espadas."], "en": ["Astral Titan: new white, red and black palette with green eyes based on the Way Big reference. Keeps the original body, four directions and giant size.", "Fixed Transmutador equipment icons in character, inventory, shops and catalogue: armour now resolves a registered class variant. All 37 swords also verified."]},
 {"v": "6.79", "b": 301, "d": "2026-11-28", "es": ["Corregidos los efectos de Insecto y Forma pequeña que no se dibujaban al pulsar sus técnicas: el dibujador anterior ahora deja pasar las animaciones nuevas.", "El escupitajo utiliza su nuevo proyectil HD. Se comprueba el dibujado real en el lienzo del mapa al tocar los ocho botones y usar los puños."], "en": ["Fixed Insect and Small form effects not drawing when tapping skills: the older renderer now delegates newer animations.", "Spit uses its new HD projectile. Tests verify actual world-canvas drawing from all eight touch buttons and basic punches."]},
@@ -24127,30 +24128,27 @@ V33_TICKS.push(dt => { const P = G.P; if (!P || !P.S) return; illT += dt || 0; i
   for (const k in P.ills) if (Math.random() < 0.012 * s) { P.chat = ILL[k].msg; P.chatT = G.t; if (k === 'resfriado' || k === 'gripe') { P.stunT = 0; } if (k === 'fiebre') G.shake = Math.max(G.shake || 0, 2); break; } });
 // picaduras venenosas y mordiscos de la Luna de Sangre
 { const _hp = hurtPlayer; hurtPlayer = function (base, src) { const P = G.P, h0 = P ? P.hp : 0, m = typeof CUR_MOB !== 'undefined' ? CUR_MOB : null; const r = _hp.apply(this, arguments);
-    try { if (!P || P.spect || DUEL || (src && src.pvp) || !m || !m.def || P.hp >= h0) return r; const a = m.def.art || []; if (/spider|snake|scorp|plant/.test(a[0] + ' ' + a[1]) && Math.random() < 0.04) illGet('intox'); if (m.blood && Math.random() < 0.02) illGet('infeccion');
+    try { if (!P || P.spect || DUEL || P.hp >= h0) return r; if(src&&src.pvp){injMaybe({lv:src.lv||P.lv},h0-P.hp);return r;} if(!m||!m.def)return r; const a = m.def.art || []; if (/spider|snake|scorp|plant/.test(a[0] + ' ' + a[1]) && Math.random() < 0.04) illGet('intox'); if (m.blood && Math.random() < 0.02) illGet('infeccion');
       injMaybe(m, h0 - P.hp); } catch (e) { } return r; }; }
 
 // ---------- lesiones: golpes de enemigos mucho más fuertes ----------
 const INJ = {
   contusion: { n: L2('Contusión', 'Bruise'), days: 1, cure: 600, sev: 1, eff: { def: 0.9 }, what: L2('−10 % defensa. Se cura sola en 1 día.', '−10% defence. Heals by itself in 1 day.') },
   cojera: { n: L2('Esguince (cojeas)', 'Sprain (limping)'), days: 2, cure: 1200, sev: 2, eff: { spd: 0.7 }, what: L2('−30 % velocidad: cojeas. Se cura en 2 días.', '−30% speed: you limp. Heals in 2 days.') },
-  rota: { n: L2('Pierna rota (gateas)', 'Broken leg (crawling)'), days: 4, cure: 3000, sev: 3, eff: { spd: 0.4, atk: 0.9 }, what: L2('−60 % velocidad y −10 % ataque: vas gateando. Se cura en 4 días o con la médica.', '−60% speed and −10% attack: you crawl. Heals in 4 days or with the doctor.') } };
-function injMaybe(m, dmg) { const P = G.P; if (!P.S || P.dead) return; const gap = (m.lv || 1) - P.lv, f = dmg / P.S.maxhp; if (gap < 15 && f < 0.25) return;
-  const roll = Math.random(); let k = null; if ((gap >= 25 || f >= 0.35) && roll < 0.04) k = 'rota'; else if (roll < 0.12) k = 'cojera'; else if (roll < 0.3) k = 'contusion'; if (!k) return;
-  const cur = P.inj && INJ[P.inj.k]; if (cur && cur.sev >= INJ[k].sev) return; P.inj = { k, d: calDay() }; calcStats(P); banner('🩹 ' + INJ[k].n, INJ[k].what); sfx('hurt'); G.shake = Math.max(G.shake || 0, 6); netPresence(true); markDirty(); }
-function injCure() { const P = G.P; if (!P.inj) return; P.inj = null; calcStats(P); netPresence(true); markDirty(); }
-V33_TICKS.push(() => { const P = G.P; if (!P || !P.inj || !INJ[P.inj.k]) return; if (calDay() - P.inj.d >= INJ[P.inj.k].days) { toast('🙂 ' + L2('Ya estás bien: ', 'You\'re fine now: ') + INJ[P.inj.k].n, 'quest', 4); injCure(); } });
+  rota: { n: L2('Fractura', 'Fracture'), days: 4, cure: 3000, sev: 3, eff: { spd: 0.4, atk: 0.9 }, what: L2('Una pierna: −30 % velocidad. Las dos: −60 % y te arrastras. Un brazo: −10 % ataque; ambos: −25 %. Dura 4 días por extremidad o cúrate con Iris.', 'One leg: −30% speed. Both: −60% and you drag yourself. One arm: −10% attack; both: −25%. Lasts 4 days per limb or get treatment from Iris.') } };
+function injMaybe(m,dmg){const P=G.P;if(!P||!P.S||P.dead||!m||!Number.isFinite(dmg)||dmg<=0)return;const gap=(m.lv||1)-P.lv,f=dmg/P.S.maxhp;if(gap<15&&f<.25)return;
+ const roll=Math.random();let k=null;if((gap>=25||f>=.35)&&roll<.04)k='rota';else if(roll<.12)k='cojera';else if(roll<.3)k='contusion';if(!k)return;
+ if(k==='contusion'){injApply(null,k);return;}const s=injNormalize(P.inj),pool=(k==='rota'?INJ_PARTS:['ll','rl']).filter(id=>!s?.parts[id]||INJ[s.parts[id].k].sev<INJ[k].sev);if(pool.length)injApply(pool[Math.min(pool.length-1,Math.floor(Math.random()*pool.length))],k);
+}
+function injCure(){const P=G.P;if(!P||!P.inj)return;P.inj=null;calcStats(P);netPresence(true);markDirty();}
+V33_TICKS.push(injExpire);
 // efectos en las estadísticas
-{ const _cs = calcStats; calcStats = function (P) { const r = _cs.apply(this, arguments); try { if (P && P === G.P && P.S) { const S = P.S, effs = []; for (const k in P.ills || {}) if (ILL[k]) effs.push(ILL[k].eff); if (P.inj && INJ[P.inj.k]) effs.push(INJ[P.inj.k].eff);
+{ const _cs = calcStats; calcStats = function (P) { const r = _cs.apply(this, arguments); try { if (P && P === G.P && P.S) { const S = P.S, effs = []; for (const k in P.ills || {}) if (ILL[k]) effs.push(ILL[k].eff); if (P.inj && INJ[P.inj.k]) effs.push(injEffects(P));
         for (const e of effs) { if (e.spd) S.spd *= e.spd; if (e.atk) S.atk = Math.round(S.atk * e.atk); if (e.def) S.def = Math.round(S.def * e.def); if (e.hp) S.maxhp = Math.round(S.maxhp * e.hp); if (e.mp) S.maxmp = Math.round(S.maxmp * e.mp); }
         if (P.hp > S.maxhp) P.hp = S.maxhp; if (effs.length) S.power = Math.round(S.atk * 2 + S.def * 1.5 + S.maxhp / 10); } } catch (e) { } return r; }; }
 // cojear y gatear: se dibuja sobre cualquier ropa, cuerpo y clase (tú y los demás jugadores online)
 function injOf(e) { if (e === G.P) return G.P.inj && G.P.inj.k; if (e && e.type === 'remote') return e.inj; return null; }
-{ const _de = drawEnt; drawEnt = function (e, cx, cy) { const k = injOf(e); if (!k || k === 'contusion' || e.riding || e.rd) return _de.apply(this, arguments); const moving = e.anim === 'walk', fx = Math.round(e.x - cx), fy = Math.round(e.y - cy);
-    ctx.save(); try { if (k === 'cojera') { if (moving) ctx.translate(0, (e.af % 2) ? 2 : 0); return _de.apply(this, arguments); }
-      // pierna rota: gateando (cuerpo bajo e inclinado) o sentado si estás quieto
-      const sk = moving ? (e.dir === 'left' ? 0.35 : e.dir === 'right' ? -0.35 : 0) : 0, sy = moving ? 0.58 + ((e.af % 2) ? 0.03 : 0) : 0.72;
-      ctx.translate(fx, fy); ctx.transform(1, 0, sk, sy, 0, 0); ctx.translate(-fx, -fy); return _de.apply(this, arguments); } finally { ctx.restore(); } }; }
+// Articulated injury frames are composed in lesiones_682_render; never scale the world context.
 { const _ep = extraPresence; extraPresence = function (o) { const r = _ep.apply(this, arguments); const P = G.P; if (P && P.inj) o.inj = P.inj.k; return r; }; }
 { const _er = extraRecv; extraRecv = function (r, pr) { _er.apply(this, arguments); r.inj = typeof pr.inj === 'string' && INJ[pr.inj] ? pr.inj : null; }; }
 
@@ -24175,11 +24173,10 @@ ROM_WHERE.medica_iris = L2('Consulta de Albor', 'Albor clinic');
 if (typeof WED_SPOUSE_LINES !== 'undefined') WED_SPOUSE_LINES.medica_iris = L2('¡La médica Iris se casa! Ahora sí que estamos en buenas manos.', 'Doctor Iris is getting married! Now we really are in good hands.');
 { const _na = npcAtlas; npcAtlas = function (id) { if (id === 'medica_iris') { const app = { g: 'f', bt: 0, hs: 6, hair: 'castano', eyes: 'verde', skin: 0, top: [0, 'blanco'], bot: [0, 'blanco'], shoe: [0, 'blanco'] }; const L = heroLook('bardo', app, { weapon: 0 }, { body: 'c_enfermera', head: 'c_cofia' }, {}); L.weapon = null; L.back = null; return getAtlas('npc_medica_iris', () => buildHeroAtlas(L)); } return _na.apply(this, arguments); }; }
 { const _pd = placeDiveSpots; placeDiveSpots = function (W) { _pd(W); const t = TOWNS.find(t => t.k === 'albor'); if (!t) return; const [x, y] = freeTileNear(W, Math.round((t.x0 + t.x1) / 2) + 6, Math.round((t.y0 + t.y1) / 2) - 3); W.npcDefs.push({ id: 'medica_iris', x, y, face: 'down', wander: 0 }); }; }
-function clinicMenu() { const P = G.P, ills = Object.keys(P.ills || {}), inj = P.inj && INJ[P.inj.k] ? P.inj.k : null, cost = ills.reduce((a, k) => a + ILL[k].cure, 0) + (inj ? INJ[inj].cure : 0);
-  const rows = ills.map(k => `<div class="news bad">🤒 <b>${esc(ILL[k].n)}</b> · ${esc(ILL[k].what)} · ${fmt(ILL[k].cure)} ${L2('oro', 'gold')}</div>`).concat(inj ? [`<div class="news bad">🩹 <b>${esc(INJ[inj].n)}</b> · ${esc(INJ[inj].what)} · ${fmt(INJ[inj].cure)} ${L2('oro', 'gold')}</div>`] : []);
-  openModal(`<h2>🩺 ${L2('Consulta de la médica Iris', 'Doctor Iris\'s clinic')}</h2><div class="pvBody">${rows.join('') || `<div class="news good">${L2('Estás sano. ¡Cuídate del frío!', 'You\'re healthy. Watch out for the cold!')}</div>`}</div>
-    <div class="row">${cost ? `<button class="btn gold" id="clCure">${L2('Curarme', 'Cure me')} · ${fmt(cost)} ${L2('oro', 'gold')}</button>` : ''}<button class="btn" id="clShop">${L2('Uniforme y cofia', 'Uniform and cap')}</button><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div>`, 'party');
-  $('#mclose').onclick = closeModal; const c = $('#clCure'); if (c) c.onclick = () => { if (P.gold < cost) { toast(L2('No tienes oro suficiente', 'Not enough gold'), 'warn'); return; } P.gold -= cost; for (const k of ills) illCure(k); injCure(); P.cold = 0; banner('💚 ' + L2('¡Curado!', 'Cured!'), L2('Iris: «Ya estás como nuevo. Ten más cuidado.»', 'Iris: "Good as new. Be more careful."')); sfx('level'); closeModal(); };
+function clinicMenu(){const P=G.P,Q=clinicQuote(P),{ills,injuries,cost}=Q;let paid=false;
+ const rows=ills.map(k=>`<div class="news bad">🤒 <b>${esc(ILL[k].n)}</b> · ${fmt(ILL[k].cure)} ${L2('oro','gold')}</div>`).concat(injuries.map(a=>`<div class="news bad">🩹 <b>${esc(a.n)}</b> · ${fmt(a.cure)} ${L2('oro','gold')}</div>`));
+ openModal(`<h2>🩺 ${L2('Consulta de la médica Iris','Doctor Iris’s clinic')}</h2><div class="pvBody">${rows.join('')||`<div class="news good">${L2('Estás sano. ¡Cuídate!','You are healthy. Take care!')}</div>`}</div><div class="row">${cost?`<button class="btn gold" id="clCure">${L2('Curar todas las lesiones y enfermedades','Treat all injuries and illnesses')} · ${fmt(cost)} ${L2('oro','gold')}</button>`:''}<button class="btn" id="clShop">${L2('Uniforme y cofia','Uniform and cap')}</button><button class="btn" id="mclose">${L2('Cerrar','Close')}</button></div>`,'party');
+ $('#mclose').onclick=closeModal;const c=$('#clCure');if(c)c.onclick=()=>{if(paid||G.P!==P)return;const fresh=clinicQuote(P);if(fresh.token!==Q.token){toast(L2('El tratamiento cambió; revisa el importe.','Treatment changed; review the price.'),'info');clinicMenu();return;}if(!Number.isFinite(P.gold)||P.gold<cost){toast(L2('No tienes oro suficiente','Not enough gold'),'warn');return;}paid=true;c.disabled=true;P.gold-=cost;for(const k of ills)illCure(k);injCure();P.cold=0;markDirty(true);banner('💚 '+L2('¡Curado!','Cured!'),L2('Iris: «Ya estás como nuevo.»','Iris: “Good as new.”'));sfx('level');closeModal();};
   $('#clShop').onclick = () => { const L_ = [['cosi_c_enfermera', 'c_enfermera'], ['cosi_c_cofia', 'c_cofia']]; openModal(`<h2>👩‍⚕️ ${L2('Uniforme de enfermería', 'Nurse uniform')}</h2><div class="slist">${L_.map(([i, c2]) => `<div class="srow">${iconHTML(['hanger'], 24)}<div class="sn"><b>${esc(ITEMS[i].n)}</b><small>${(P.wardrobe || []).includes(c2) ? L2('ya lo tienes', 'owned') : fmt(ITEMS[i].price) + ' ' + L2('oro', 'gold')}</small></div><button class="btn sm" data-cl="${i}" ${(P.wardrobe || []).includes(c2) ? 'disabled' : ''}>${L2('Comprar', 'Buy')}</button></div>`).join('')}</div><div class="row"><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div>`, 'party'); $('#mclose').onclick = closeModal;
     $$('[data-cl]').forEach(b => b.onclick = () => { const it_ = ITEMS[b.dataset.cl]; if (P.gold < it_.price) { toast(L2('No tienes oro suficiente', 'Not enough gold'), 'warn'); return; } P.gold -= it_.price; P.wardrobe = P.wardrobe || []; if (!P.wardrobe.includes(it_.cos)) P.wardrobe.push(it_.cos); sfx('coin'); toast('🎁 ' + it_.n, 'quest'); markDirty(true); closeModal(); }); }; }
 DLG_HOOKS.push((npc, opts) => { if (npc.id === 'medica_iris') opts.unshift({ label: L2('Consulta médica', 'Medical checkup'), icon: ['heart', '#6aff7a'], fn: () => { closeDialog(); clinicMenu(); } }); });
@@ -62691,6 +62688,159 @@ for (const [i, name] of ['Miss Monday','Vivi','Mr. 9','Igaram','Mr. 5','Miss Val
     atlas:()=>getAtlas('glp:arc:'+id,()=>dawnPixelAtlas(64,76,{idle:0},1,
       g=>g.drawImage(glpCastSheet,i*128,0,128,152,0,0,128,152)))
   };
+}
+
+// 6.82: individual limbs, migration and shared online/LAN state.
+const INJ_PARTS=['ll','rl','la','ra'];
+const INJ_LABEL={ll:L2('Pierna izquierda','Left leg'),rl:L2('Pierna derecha','Right leg'),la:L2('Brazo izquierdo','Left arm'),ra:L2('Brazo derecho','Right arm')};
+function injNormalize(raw,day=calDay()){
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))return null;
+ const parts={},now=Math.max(0,Math.floor(day)),date=v=>Number.isFinite(v)?Math.min(now,Math.max(0,Math.floor(v))):now;
+ let bruise=null;
+ if(raw.v===2){
+  if(raw.parts&&typeof raw.parts==='object')for(const id of INJ_PARTS){const a=Object.prototype.hasOwnProperty.call(raw.parts,id)&&raw.parts[id];if(a&&(a.k==='rota'||a.k==='cojera'&&id.endsWith('l'))){const d=date(a.d);if(now-d<INJ[a.k].days)parts[id]={k:a.k,d};}}
+  if(raw.bruise&&typeof raw.bruise==='object'){const d=date(raw.bruise.d);if(now-d<INJ.contusion.days)bruise={d};}
+ }else if(Object.prototype.hasOwnProperty.call(INJ,raw.k)){
+  const d=date(raw.d);if(now-d<INJ[raw.k].days){if(raw.k==='contusion')bruise={d};else parts.rl={k:raw.k,d};}
+ }
+ const list=Object.values(parts);if(!list.length&&!bruise)return null;
+ const worst=list.reduce((a,b)=>INJ[b.k].sev>INJ[a.k].sev?b:a,list[0]||{k:'contusion',d:bruise.d});
+ return {v:2,k:worst.k,d:Math.min(...list.map(x=>x.d),bruise?bruise.d:now),parts,bruise};
+}
+function injRecords(P=G.P){const s=injNormalize(P&&P.inj);if(!s)return [];const a=INJ_PARTS.filter(id=>s.parts[id]).map(id=>({id,k:s.parts[id].k,d:s.parts[id].d,n:INJ_LABEL[id]+' · '+INJ[s.parts[id].k].n,cure:INJ[s.parts[id].k].cure}));if(s.bruise)a.push({id:'bruise',k:'contusion',d:s.bruise.d,n:INJ.contusion.n,cure:INJ.contusion.cure});return a;}
+function injEffects(P){const s=injNormalize(P.inj);if(!s)return {};const legs=['ll','rl'].filter(k=>s.parts[k]),brokenLegs=legs.filter(k=>s.parts[k].k==='rota').length,arms=['la','ra'].filter(k=>s.parts[k]).length;
+ return {spd:brokenLegs===2?.4:legs.length?.7:1,atk:arms===2?.75:arms===1||brokenLegs===2?.9:1,def:s.bruise?.9:1};}
+function injApply(part,kind,day=calDay()){
+ const P=G.P;if(!P||!Object.prototype.hasOwnProperty.call(INJ,kind))return false;
+ const s=injNormalize(P.inj)||{v:2,parts:{},bruise:null};
+ if(kind==='contusion'){if(s.bruise)return false;s.bruise={d:day};}
+ else {if(!INJ_PARTS.includes(part)||kind==='cojera'&&!part.endsWith('l'))return false;const old=s.parts[part];if(old&&INJ[old.k].sev>=INJ[kind].sev)return false;s.parts[part]={k:kind,d:day};}
+ P.inj=injNormalize(s);calcStats(P);banner('🩹 '+(kind==='contusion'?INJ[kind].n:INJ_LABEL[part]+' · '+INJ[kind].n),L2('Iris en Albor puede curarte.','Iris in Albor can heal you.'));sfx('hurt');G.shake=Math.max(G.shake||0,6);netPresence(true);markDirty();return true;
+}
+function injExpire(){const P=G.P;if(!P||!P.inj)return;const before=JSON.stringify(P.inj),next=injNormalize(P.inj);if(JSON.stringify(next)===before)return;P.inj=next;calcStats(P);netPresence(true);markDirty();toast('🙂 '+L2('Una lesión se ha curado.','An injury has healed.'),'quest',4);}
+function injWire(s){s=injNormalize(s);return s?[...INJ_PARTS.map(k=>s.parts[k]?s.parts[k].k==='rota'?2:1:0),s.bruise?1:0]:null;}
+function injReadWire(a){if(!Array.isArray(a)||a.length!==5||!a.every(v=>Number.isInteger(v)&&v>=0&&v<=2)||a[4]>1||a[2]===1||a[3]===1)return null;const s={v:2,parts:{},bruise:a[4]?{d:calDay()}:null};INJ_PARTS.forEach((id,i)=>{if(a[i])s.parts[id]={k:a[i]===2?'rota':'cojera',d:calDay()};});return injNormalize(s);}
+hookBefore('initPlayerRuntime',P=>{if(P)P.inj=injNormalize(P.inj,Number.isFinite(P.cal?.d)?P.cal.d:calDay());});
+hookAfter('extraPresence',(_,o)=>{o.inj2=injWire(G.P&&G.P.inj);o.inj=o.inj2?(G.P.inj?.k||'rota'):null;});
+hookAfter('extraRecv',(_,r,pr)=>{r.injState=Object.prototype.hasOwnProperty.call(pr,'inj2')?injReadWire(pr.inj2):injNormalize({k:pr.inj,d:calDay()});});
+function clinicQuote(P){const ills=Object.keys(P.ills||{}).filter(k=>Object.prototype.hasOwnProperty.call(ILL,k)),injuries=injRecords(P);return {ills,injuries,cost:ills.reduce((n,k)=>n+ILL[k].cure,0)+injuries.reduce((n,a)=>n+a.cure,0),token:JSON.stringify([ills.map(k=>[k,P.ills[k]]),injNormalize(P.inj)])};}
+GSIS.unshift(['lesiones682','🩹 '+L2('Fracturas por extremidad','Limb fractures'),()=>[
+ L2('Los golpes que recibes de enemigos o jugadores con PvP activado pueden lesionarte si te superan en 15 niveles o quitan al menos el 25 % de tu vida máxima. No se lesionan golpes esquivados o absorbidos por completo.','Hits from enemies or players with PvP enabled can injure you when they are 15 levels higher or remove at least 25% of your maximum HP. Dodged or fully absorbed hits do not injure you.'),
+ L2('La fractura requiere 25 niveles de diferencia o un golpe de al menos 35 % de vida, y tiene un 4 % de probabilidad. Puede afectar a cada brazo o pierna; las lesiones iguales no renuevan su duración.','A fracture needs a 25-level gap or a hit removing at least 35% of HP, with a 4% chance. Each arm or leg can be affected; equal injuries do not renew their duration.'),
+ INJ.rota.what,
+ L2('Iris está en Albor, junto a la plaza. Una fractura cuesta 3.000 de oro por extremidad; un esguince, 1.200; una contusión, 600. Su consulta muestra el total junto con las enfermedades. Las fracturas también se curan solas en 4 días de juego, los esguinces en 2 y las contusiones en 1.','Iris is in Albor by the square. Each fractured limb costs 3,000 gold; a sprain 1,200; a bruise 600. Her clinic shows the total including illnesses. Fractures also heal in 4 game days, sprains in 2 and bruises in 1.'),
+ L2('Las lesiones se guardan y se ven tanto online como por WiFi local. Una pierna lesionada cojea; con las dos fracturadas te arrastras. Los brazos fracturados llevan cabestrillo.','Injuries are saved and visible both online and over local WiFi. One injured leg limps; both fractured legs drag. Fractured arms use a sling.')
+],()=>null]);
+
+// 6.82: bounded, articulated native injury frames. No world-context deformation.
+const INJ_RENDER={ids:new WeakMap(),seq:0,frames:new Map(),max:96};
+function injFrame(A,dir,s,anim,frame){
+ if(!A?.hdL?.top||!A.hdDraw||A.fw!==48||A.fh!==48||!s?.parts||!Object.keys(s.parts).length)return null;
+ anim=ANIMS[anim]?anim:'idle';frame=clamp(Number.isFinite(frame)?Math.floor(frame):0,0,(ANIMS[anim]?.[1]||1)-1);dir=DIRS.includes(dir)?dir:'down';
+ let id=INJ_RENDER.ids.get(A);if(!id){id=++INJ_RENDER.seq;INJ_RENDER.ids.set(A,id);}
+ const sig=INJ_PARTS.map(k=>s.parts[k]?s.parts[k].k==='rota'?2:1:0).join(''),key=id+':'+sig+':'+dir+':'+anim+':'+frame;
+ let F=INJ_RENDER.frames.get(key);if(F){INJ_RENDER.frames.delete(key);INJ_RENDER.frames.set(key,F);return F;}
+ const pose=injCompose(A.hdL,dir,s.parts,anim,frame,A.hdDraw),img=mkCanvas(64,224),g=img.getContext('2d');g.imageSmoothingEnabled=false;
+ for(let row=0;row<4;row++)g.drawImage(pose.c,0,row*56,64,56);
+ F={img,fw:64,fh:56,ax:32,ay:48,idx:{},frames:{},injPose:pose,blitHD(c,col,row,x,y,w,h){c.drawImage(pose.c,0,0,128,112,x,y,w,h);}};
+ for(const a in ANIMS){F.idx[a]=0;F.frames[a]=1;}
+ INJ_RENDER.frames.set(key,F);while(INJ_RENDER.frames.size>INJ_RENDER.max)INJ_RENDER.frames.delete(INJ_RENDER.frames.keys().next().value);return F;
+}
+hookAround('drawEnt',(next,e,...args)=>{
+ if(!e||e!==G.P&&e.type!=='remote'||e.dead||e.dying||e.downed||e.dn||e.anim==='dead'||e.riding||e.rd)return next(e,...args);
+ const s=e===G.P?e.inj:e.injState,A=e.atlas;if(!s?.parts)return next(e,...args);
+ const F=injFrame(A,e.dir,s,e.anim||'idle',e.af||0);if(!F)return next(e,...args);
+ e.atlas=F;try{return next(e,...args);}finally{e.atlas=A;}
+});
+function injCompose(L,dir,parts,anim='idle',frame=0,draw=drawHero){
+ const moving=anim==='walk';
+ const p=new Pix(48,48);p.t=new Uint8Array(48*48);
+ const look={...L,weapon:null,mirror:false};
+ draw(p,look,dir,anim,frame);
+ const M=p.meta,S=L.btS||{},B={...BODYP.normal,...S},side=M.side,up=M.up,d=dir==='left'?-1:1;
+ const q=hdDetail(p,hdMats(look));hdOrn(q,p,look);
+ if(look.top?.modaStyle!==undefined)modaDressplate(q,p.meta,look.top.modaStyle,look);
+ const out=new Pix(128,112),X=8,Y=4,ground=M.base,phase=moving?Math.sin(frame*Math.PI/2):0,crawl=parts.ll?.k==='rota'&&parts.rl?.k==='rota';
+ const physical=(i,leg)=>{const lr=side?(i===1?(dir==='left'?'l':'r'):(dir==='left'?'r':'l')):up?(i===0?'l':'r'):(i===0?'r':'l');return lr+(leg?'l':'a');};
+ const armBroken=!!(parts.la||parts.ra),bothArms=!!(parts.la&&parts.ra);
+ const legBroken=!!(parts.ll||parts.rl);
+ const scale=2,hipY=crawl?(side?37:39):M.legTop,neckY=crawl?(side?33:34):M.torsoTop;
+ const hipX=crawl&&side?M.cx-d*4:M.cx;
+ const shoulderX=crawl&&side?hipX+d*(M.th-1):M.cx;
+ const lean=legBroken?phase*.6:0;
+ const bob=crawl?(moving?Math.abs(phase)*.45:0):(legBroken?Math.max(0,phase)*.8:0);
+ // Rigid torso rotation in profile. Only torso perspective changes in front/back.
+ const torsoMap=(x,y)=>{
+  if(!crawl)return [x+lean,y+bob];
+  if(side){const a=d*Math.PI*.37,rx=x-M.cx,ry=y-M.legTop;return [hipX+Math.cos(a)*rx-Math.sin(a)*ry,hipY+Math.sin(a)*rx+Math.cos(a)*ry+bob];}
+  return [x,neckY+(y-M.torsoTop)*.5+bob];
+ };
+ const neck=torsoMap(M.hx,M.torsoTop),headDX=neck[0]-M.hx,headDY=neck[1]-M.torsoTop;
+ // Copy native head/hair pixels at an integer translation: never flatten the face.
+ const copy=(tags,fn)=>{for(let y=0;y<q.h;y++)for(let x=0;x<q.w;x++){const i=y*q.w+x;if(!q.d[i]||!tags.includes(q.t[i]))continue;const [nx,ny]=fn(x/2,y/2);out.set(Math.round((nx+X)*2),Math.round((ny+Y)*2),q.d[i]);}};
+ // A shaded jointed strip, using the current garment's native palette.
+ const segment=(a,b,w,pal,back=false)=>{
+  let vx=b[0]-a[0],vy=b[1]-a[1],len=Math.hypot(vx,vy)||1,nx=-vy/len,ny=vx/len;
+  const steps=Math.ceil(len*2);
+  for(let j=0;j<=steps;j++){const t=j/steps;for(let k=-w;k<=w;k+=.5){const u=(k+w)/(w*2||1),c=pal[back?1:u<.24?3:u>.76?1:2]||pal[2];
+    const x=a[0]+vx*t+nx*k,y=a[1]+vy*t+ny*k;out.set(Math.round((x+X)*2),Math.round((y+Y)*2),c);
+  }}
+ };
+ const dot=(pt,r,pal)=>{out.tg=0;out.ball((pt[0]+X)*2,(pt[1]+Y)*2,r*2,r*2,pal.slice(1));};
+ const wrap=(a,b,w)=>{segment(a,b,w+0.15,P5(['#606776','#9ba7b7','#d5dde4','#eff3ed','#ffffff']));const vx=b[0]-a[0],vy=b[1]-a[1];for(const t of [.25,.6]){const z=[a[0]+vx*t,a[1]+vy*t];out.hl(Math.round((z[0]+X-w)*2),Math.round((z[1]+Y)*2),Math.max(2,Math.round(w*3)),C('#aebac6'));}};
+ const skin=L.skin,cloth=L.top.m,legPal=L.bot.m,boot=L.feet.m;
+ const joints={legs:[],arms:[]};
+ const leg=(i,back)=>{
+  const limb=physical(i,true),hurt=!!parts[limb],sg=i===0?-1:1,lw=(S.lw||B.lw||3),lh=(S.lh||B.lh||8),spread=Math.max(2,(M.tw-lw)/2-1);
+  let hip,knee,ankle,toe;
+  if(crawl&&side){hip=[hipX+sg*.6,hipY+sg*.4];knee=[hipX-d*(lh*.5),ground-4+sg*.7];ankle=[hipX-d*(lh+2),ground-2+sg*.7];toe=[ankle[0]-d*2,ground-1+sg*.7];}
+  else if(crawl){const sign=up?1:-1;hip=[M.cx+sg*spread*.65,hipY];knee=[hip[0]+sg*1.5,hipY+sign*2+1];ankle=[hip[0]+sg*2.3,hipY+sign*5+2];toe=[ankle[0]+sg,ankle[1]+1];}
+  else {const injured=hurt,step=injured?0:phase*(side?2:1)*(i===0?1:-1),x=side?M.cx+sg*.8:M.cx+sg*spread;
+   hip=[x+lean,M.legTop+bob];knee=[x+(injured?(side?-d*2:sg*.7):step*.4)+lean,M.legTop+lh*.5+bob];
+   ankle=[x+(injured?(side?-d*3:sg*1.3):step)+lean,ground-2-(injured?2.2:Math.max(0,step)*.35)];toe=[ankle[0]+(side?d*2:sg*.7),ankle[1]+1];
+  }
+  joints.legs.push({hip,knee,ankle,injured:hurt,limb});
+  segment(hip,knee,lw*.45,legPal,back);dot(knee,lw*.44,legPal);segment(knee,ankle,lw*.42,legPal,back);segment(ankle,toe,lw*.5,boot,back);
+  if(hurt)wrap([knee[0]*.65+ankle[0]*.35,knee[1]*.65+ankle[1]*.35],[knee[0]*.15+ankle[0]*.85,knee[1]*.15+ankle[1]*.85],lw*.47);
+ };
+ const arm=(i,back)=>{
+  const limb=physical(i,false),sg=i===0?-1:1,aw=(S.aw||B.aw||2),al=(S.al||B.al||6),injured=!!parts[limb],spread=M.tw/2+aw*.45;
+  let shoulder,elbow,hand;
+  if(crawl&&side){shoulder=[shoulderX+sg*.6,neckY+1+bob];elbow=[shoulder[0]+d*2,ground-6+sg*.5];hand=[shoulder[0]+d*(3+(moving?phase*sg*2:0)),ground-1+sg*.5];}
+  else if(crawl){shoulder=[M.cx+sg*spread,neckY+1+bob];elbow=[shoulder[0]+sg*1.4,ground-5];hand=[shoulder[0]+sg*(1.6+phase*.7),ground-1-(up?2:0)];}
+  else {shoulder=[side?M.cx+sg*.75:M.cx+sg*spread,M.torsoTop+1+bob];elbow=[shoulder[0]+(side?d:sg*.35),shoulder[1]+al*.55];hand=[shoulder[0]+(side?phase*sg*1.5:phase*sg*.5),shoulder[1]+al];}
+  if(injured){elbow=[shoulder[0]+(side?-d*1.1:sg*.6),shoulder[1]+al*.55];hand=[side?shoulder[0]+d*3:M.cx-sg*1.3,shoulder[1]+al*.43];}
+  if(!injured&&['atk','cast','slam','chop','mine','fish','dig','gather','wave','cheer','hug','kiss'].includes(anim)){
+   const ps=heroPose(dir,anim,frame,L),dx=ps.rax||0,dy=ps.ray||0;hand=[shoulder[0]+dx,Math.min(ground,shoulder[1]+al+dy)];elbow=[(shoulder[0]+hand[0])/2+(side?-d:sg), (shoulder[1]+hand[1])/2+1];
+  }
+  joints.arms.push({shoulder,elbow,hand,injured,limb});
+  const sleeve=L.top.k==='swim'||L.top.k==='warpaint'?skin:cloth;
+  segment(shoulder,elbow,aw*.48,sleeve,back);dot(elbow,aw*.48,sleeve);segment(elbow,hand,aw*.46,['tunic','dress','hawaii','swim'].includes(L.top.k)?skin:sleeve,back);dot(hand,aw*.53,L.top.hand||L.top.k==='plate'&&L.top.m||skin);
+  if(L.top.cuff&&!injured)segment([hand[0],hand[1]-.7],[hand[0],hand[1]],aw*.5,L.top.cuff,back);
+  if(injured){wrap(elbow,hand,aw*.53);const sling=P5(['#384453','#626f80','#a7b7c6','#d2dfe4','#f4f4ed']);
+   segment([shoulder[0],shoulder[1]-.5],[hand[0],hand[1]+1],.45,sling);segment(elbow,[hand[0],hand[1]+1],aw*.65,sling);
+  }
+ };
+ // Rear limbs, torso, near limbs, then unchanged native head and hair.
+ leg(0,side);leg(1,false);arm(0,side||up);
+ copy([4,9],torsoMap);
+ copy([2],torsoMap);
+ arm(1,false);
+ if(!side&&!up&&bothArms)arm(0,false);
+ const weapon=()=>{if(!L.weapon||bothArms)return;const usable=joints.arms.filter(a=>!a.injured),primary=usable.find(a=>a.limb==='ra')||usable[0];if(!primary)return;
+  const ps=heroPose(dir,anim,frame,L);if(ps.noWeapon||ps.wang==null)return;
+  const hands=L.weapon.dual||L.weapon.k==='dagger'?usable:[primary];
+  for(const use of hands){const ang=use===primary||ps.dual?ps.wang:{down:1.9,up:-1.9,left:2.4,right:.7}[dir],w=new Pix(64,56),hx=use.hand[0]+X,hy=use.hand[1]+Y;w.t=new Uint8Array(64*56);w.tg=8;
+   drawWeapon(w,L.weapon,hx,hy,ang,ps.wph);w.outline(OUTL,false);const z=hdDetail(w,hdMats(L)),key=armKey(L.weapon),art=key&&armHD(key);
+   if(art){const cls=key.split('_')[0];armRot(z,art,ARM_PIVK32[key]||ARM_PIV32[cls],hx*2,hy*2,ang);}
+   for(let i=0;i<z.d.length;i++)if(z.d[i])out.d[i]=z.d[i];
+  }
+ };
+ if(up)weapon();
+ copy([5,6,7],(x,y)=>[x+Math.round(headDX*2)/2,y+Math.round(headDY*2)/2]);
+ if(!up)weapon();
+ out.outline(OUTL,false);
+ return {c:out.canvas(),joints,head:{dx:Math.round(headDX*2)/2,dy:Math.round(headDY*2)/2},source:q,meta:M,offset:[X,Y]};
 }
 
 // Transmutador starter attire and wrist device.
