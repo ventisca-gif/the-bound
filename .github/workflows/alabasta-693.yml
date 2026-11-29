@@ -33,6 +33,8 @@ jobs:
           python3 build.py
       - name: Test Alabasta battles, storyline, crew, armor and loot
         run: python3 tests/alabasta/browser.py "file://$PWD/dist/test.html" /tmp/alabasta693/alabasta
+      - name: Verify Drum sprites and crew
+        run: python3 tests/drum/browser.py "file://$PWD/dist/test.html" /tmp/alabasta693/drum
       - name: Check old saves and package the updater
         run: |
           python3 tests/saves.py "file://$PWD/dist/test.html"
