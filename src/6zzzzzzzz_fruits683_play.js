@@ -62,15 +62,15 @@ function df683Ready(P){return dfNewCombatReady(P)&&!P.spect&&!P.ghost&&!P.job&&!
 hookBefore('useSkill',slot=>{const P=G.P,id=P?.slots?.[slot],D=DF683_IDS[id];if(D&&(P.fruit!==D.kind||!df683Ready(P)||G.paused))return HOOK_SKIP;});
 // Reuse the native casting path: ownership, mana, cooldowns and learned rank remain authoritative.
 hookAround('dfCast',(next,id)=>{const D=DF683_IDS[id];if(!D)return next(id);if(G.P?.fruit===D.kind&&df683Ready(G.P))df683Cast(id);});
-function df683Circle(M,x,y,r,dmg,control={}){
- dfNewHitCircle(M,x,y,r,dmg,m=>m.boss?{}:control);
+function df683Circle(M,x,y,r,dmg,control={},monsterMul=1){
+ dfNewHitCircle(M,x,y,r,dmg*monsterMul,m=>m.boss?{}:control);
  pvpCircle(x,y,r,dmg);
 }
-function df683Sweep(M,x,y,a,length,width,dmg,control={}){
+function df683Sweep(M,x,y,a,length,width,dmg,control={},monsterMul=1){
  const dx=Math.cos(a),dy=Math.sin(a);
  // Share the same shape for monsters and consenting PvP targets.
  for(const m of G.ents){if(!dfNewMob(m,M))continue;const px=m.x-x,py=m.y-y,along=px*dx+py*dy,across=px*dy-py*dx;
-  if(along>=-8&&along<=length+(m.rad||6)&&Math.abs(across)<=width+(m.rad||6))hitMob(m,dmg,m.boss?{}:control);
+  if(along>=-8&&along<=length+(m.rad||6)&&Math.abs(across)<=width+(m.rad||6))hitMob(m,dmg*monsterMul,m.boss?{}:control);
  }
  if(pvpOn())for(const r of pvpTargets()){const px=r.x-x,py=r.y-y,along=px*dx+py*dy,across=px*dy-py*dx;if(along>=-8&&along<=length+7&&Math.abs(across)<=width+7)pvpHit(r,dmg);}
 }
@@ -85,11 +85,12 @@ function df683Cast(id){
  const angle=target?Math.atan2(target.y-y,target.x-x):Math.atan2(dy,dx);
  if(target)P.dir=dirFromVec(target.x-x,target.y-y);
  const tx=target?.x??x+Math.cos(angle)*75,ty=target?.y??y+Math.sin(angle)*75;
+ const monsterMul=kind==='goro'&&goroAmaruActive(P)?GORO_AMARU.bonus:1;
  const valid=()=>G.P===P&&G.map===M&&P.fruit===kind&&df683Ready(P);
  const later=(t,fn)=>delayAct(t,()=>{if(valid())fn();});
  const burstAt=(px,py,n=9)=>burst(px,py-8,n,{sp:85,up:22,g:50,life:.35,c:DF683[kind].colors});
- const line=(length,width,delay,control={},visual='line')=>{const len=df683Line(M,x,y,angle,length);df683Effect(id,x,y,width,.65,{angle,length:len,mode:visual,delay});later(delay,()=>{df683Sweep(M,x,y,angle,len,width,damage,control);burstAt(x+Math.cos(angle)*len,y+Math.sin(angle)*len);sfx('hit');});};
- const area=(r,delay,control={},hits=1,interval=.55,dur=delay+(hits-1)*interval+.45)=>{df683Effect(id,tx,ty,r,dur,{mode:'area',delay});for(let i=0;i<hits;i++)later(delay+i*interval,()=>{df683Circle(M,tx,ty,r,damage,control);burstAt(tx,ty,i%2?5:9);sfx('hit');});};
+ const line=(length,width,delay,control={},visual='line')=>{const len=df683Line(M,x,y,angle,length);df683Effect(id,x,y,width,.65,{angle,length:len,mode:visual,delay});later(delay,()=>{df683Sweep(M,x,y,angle,len,width,damage,control,monsterMul);burstAt(x+Math.cos(angle)*len,y+Math.sin(angle)*len);sfx('hit');});};
+ const area=(r,delay,control={},hits=1,interval=.55,dur=delay+(hits-1)*interval+.45)=>{df683Effect(id,tx,ty,r,dur,{mode:'area',delay});for(let i=0;i<hits;i++)later(delay+i*interval,()=>{df683Circle(M,tx,ty,r,damage,control,monsterMul);burstAt(tx,ty,i%2?5:9);sfx('hit');});};
  setAnim(P,'cast');P.busy=.32;
  switch(id){
  case 'doru_gota':line(152,18,.22,{slow:1.5});break;

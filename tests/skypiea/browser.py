@@ -152,7 +152,49 @@ with sync_playwright() as pw:
        G.fx=[];df683Cast(s);
        check(G.fx.some(f=>f.type==='df683'&&f.id===s),'four cast effects '+s);
       }
-      p.acts=[];p.equip.weapon={id};
+      p.acts=[];
+      const d=GORO_AMARU,beforeMana=p.mp,baseAtk=p.S.atk,maxhp=p.S.maxhp;
+      p.mp=Math.max(beforeMana,50);
+      check(goroAmaruActivate()&&goroAmaruActive(p),'Amaru activates with Goro Goro');
+      check(!goroAmaruActivate()&&p.S.atk===baseAtk&&p.S.maxhp===maxhp,'no global stat inflation; cooldown');
+      const strength=df683Power(p,DFS.goro[0]),px=p.x,py=p.y;
+      const target=spawnMob(skyjBoss('satori'),682,px+24,py,0,null,true),hit=hitMob,pvp=pvpCircle;
+      let recorded=0,rival=0;
+      hitMob=(m,dmg)=>{if(m===target)recorded=dmg;return 0;};
+      pvpCircle=(_x,_y,_r,dmg)=>{rival=dmg;};
+      try{
+       df683Circle(G.map,px,py,60,strength,{},GORO_AMARU.bonus);
+       check(recorded===strength*1.12&&rival===strength,'fruit bonus is PvE-only');
+      }finally{hitMob=hit;pvpCircle=pvp;target.remove=true;}
+      p._goroUntil=G.t-.01;
+      check(!goroAmaruActive(p),'Amaru expires');
+      const fit=fitCheck('c_skyj_');
+      check(fit.stats.draws>1000&&!fit.issues.some(i=>!i.base),'all regional outfits fit all bodies');
+      const aid=SHELLS_CAST_IDS.luffy;
+      for(const cls of ['guerrero','mago','transmutador']){
+       const C=CLASSES[cls],lv=690,base={...p,cls,lv,equip:{},skills:{},trz:{lv:0},app:{...p.app,asc:0}};
+       base.attr=Object.fromEntries(Object.keys(C.base).map(k=>[k,Math.floor(C.base[k]+C.grow[k]*(lv-1))]));
+       base.attr[C.main]+=3*(lv-1);
+       for(const slot of ['weapon','head','body','legs','feet']){
+        const val=i=>(i.atk||0)+(i.def||0)+(i.hpB||0)/10;
+        const best=Object.values(ITEMS).filter(i=>i.slot===slot&&(i.lv||0)<=lv&&(!i.cls||i.cls===cls)&&!i.leg&&!i.curse).sort((a,b)=>val(b)-val(a))[0];
+        if(best)base.equip[slot]={id:best.id,up:7};
+       }
+       const boosted={...base,app:{...base.app,asc:1,tmForm:'coloso'},trz:{lv:50},
+        evo:EVO[cls]?cls:null,spec:SPECS[cls]?.[0]?.[0],sr:cls==='transmutador'?null:'dragon',
+        srF:cls==='transmutador'?0:1,tmFire:cls==='transmutador'};
+       calcStats(base);calcStats(boosted);
+       check(boosted.S.atk>base.S.atk&&boosted.S.def>base.S.def,'real upgraded stats '+cls);
+       const ally=syrupCrewStats(boosted,aid,690);
+       check(ally.boost>=1&&ally.lv>0,'crew remains useful '+cls);
+       for(const [key,,level,at,moves] of SKYJ_STAGES){
+        const mid=skyjBoss(key),def=BOSSES[mid],m={...mobStats(def,level,true),mid,lv:level};
+        const move=moves[0],weight=SKYJ_MOVES[move][2],damage=skyjStrikeDamage(m,move,weight,boosted);
+        const percent=damage*dmgRedP(boosted.S.def,level)/boosted.S.maxhp;
+        check(percent>.04&&percent<.68,'real upgraded impact '+key+' '+cls+' '+percent);
+       }
+      }
+      p.equip.weapon={id};
       check(gearTiers(p).skyjStaff&&heroLook(p.cls,normApp(p.app),gearTiers(p),{}).weapon.k==='staff','native wielded staff');
       const [x,y]=dawnPx(SKYJ_STAGES[1][3]),m=spawnMob(skyjBoss('satori'),682,x,y,0,null,true);
       G.fx=[];hitMob(m,1,{});
