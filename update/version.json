@@ -1,21 +1,21 @@
 {
- "build": 320,
- "ver": "6.98",
+ "build": 321,
+ "ver": "6.99",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 63234848,
- "sha256": "c22845657bfb35fd330c10091e644e984e19496416c40b0f7854b2735a33b1d6",
+ "size": 64111992,
+ "sha256": "fb32eef24fe644b89167c97fd3dcb73f196c89f45da5d2b0a054ac16a7bf0946",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 42347096,
- "gzSha256": "c18a53e15c6a33e9a3966ad431ebd553427b2fc9c2382674aeaf26cc6d0554e2",
+ "gzSize": 43008313,
+ "gzSha256": "58e47cacff36a7177a1e1c099712a30716883f0e32f98d526da6e7ad61133dd0",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Jaya y Skypiea: navega con el Merry desde Mock Town al Mar Blanco, disputa ocho encuentros del 680 al 690 y enfrenta a Enel dos veces. Incluye ropa con garantía, bastón eléctrico para cada clase y mejora de tripulación al completar el arco."
+   "Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."
   ],
   "en": [
-   "Jaya and Skypiea: sail the Merry from Mock Town into the White Sea, fight eight encounters from level 680 to 690, and face Enel twice. Includes guaranteed outfit drops, a lightning staff for every class, and a first-clear crew upgrade."
+   "Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."
   ]
  }
 }
