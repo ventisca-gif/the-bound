@@ -1,21 +1,21 @@
 {
- "build": 321,
- "ver": "6.99",
+ "build": 322,
+ "ver": "7.00",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 64111992,
- "sha256": "fb32eef24fe644b89167c97fd3dcb73f196c89f45da5d2b0a054ac16a7bf0946",
+ "size": 64118379,
+ "sha256": "0b041b8503aa4d4af376b1aa30419ed17138c7dea3f77d8846b62f448823052d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43008313,
- "gzSha256": "58e47cacff36a7177a1e1c099712a30716883f0e32f98d526da6e7ad61133dd0",
+ "gzSize": 43010649,
+ "gzSha256": "734414bec6425b1eebeada3a450dbb67c37d597e5d3c0425547f79cfda579d4e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."
+   "La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."
   ],
   "en": [
-   "Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."
+   "The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."
   ]
  }
 }
