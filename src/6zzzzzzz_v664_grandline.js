@@ -47,14 +47,14 @@ hookAround('renderChunk',(next,M,cx,cy)=>{
 // Disable Dawn encounters, island events and scheduled raids only while updating the empty new sea.
 // Rendering and sailing still see dawn=true, so no duplicate movement or ship systems are needed.
 hookAround('v33Tick',(next,dt)=>{
- const M=G.map;if(!M?.grandLine&&!M?.skypiea&&!M?.tidePort)return next(dt);
+ const M=G.map;if(!M?.grandLine&&!M?.skypiea)return next(dt);
  const d=M.dawn;M.dawn=0;try{return next(dt);}finally{M.dawn=d;}
 });
-hookBefore('nvOn',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
-hookBefore('rmCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
-hookBefore('wiCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
-hookBefore('mrTick',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort){MR.boat=null;return HOOK_SKIP;}});
-hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m===EXP_TIDE_ID?EXP_TIDE_SEA.slice():G.map?.grandLine&&wp.m===SKYJ_ID?JAYA_STREAM.slice():G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
+hookBefore('nvOn',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('rmCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('wiCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('mrTick',()=>{if(G.map?.grandLine||G.map?.skypiea){MR.boat=null;return HOOK_SKIP;}});
+hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m===SKYJ_ID?JAYA_STREAM.slice():G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
 function rmaRegionalScale(){const P=G.P;return G.map?.rmCape?.visualV2&&P&&P.x>=1440*16&&P.x<1632*16&&P.y>=RMA_TOP*16&&P.y<(RMA_CAPE_Y+144)*16&&!merryDeck() ? .42 : 1;}
 hookAfter('dawnMerrySprite',S=>{
  if(!S||rmaRegionalScale()===1)return;

@@ -167,7 +167,7 @@ function mbGoDown() {
 function mbGoUp() {
   const P = G.P, S = P._mbTrip; if (G.fading || P.dead) return;
   transition(() => {
-    P.inside = null; P._mbTrip = null; const M = S?.m===EXP_TIDE_ID ? makeTidePort() : S?.m===SKYJ_ID ? makeSkypiea() : S?.m===GL_ID ? makeGrandLine() : makeDawn();
+    P.inside = null; P._mbTrip = null; const M = S?.m===SKYJ_ID ? makeSkypiea() : S?.m===GL_ID ? makeGrandLine() : makeDawn();
     if (S && S.h) { P.dawnHelm = S.h; setMap(M, S.x, S.y, S.dir || 'down'); }
     else { const [x, y] = dawnPx(ORANGE_QUAY); P.dawnHelm = dawnHelm('skiff', { x, y }); setMap(M, x, y, 'down'); }
     markDirty(true);

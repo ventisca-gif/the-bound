@@ -251,7 +251,7 @@ function skyjEnd(run){
  SKYJ_RUN.active=null;
 }
 function skyjStart(stage,scene){
- if(EXP.run||SKYJ_RUN.active||G.P.lv<SKYJ_LEVEL||!G.P.dawnCrewJoined)return;
+ if(SKYJ_RUN.active||G.P.lv<SKYJ_LEVEL||!G.P.dawnCrewJoined)return;
  closeDialog();
  const run=SKYJ_RUN.active={map:G.map,owner:G.P,stage,boss:null};
  skyjCine(scene,()=>{if(SKYJ_RUN.active===run)skyjAim(run);});
@@ -274,7 +274,7 @@ V33_TICKS.push(dt=>{
  const run=SKYJ_RUN.active,p=G.P,M=G.map;
  if(skyjOnIsland(p,M)&&p.dawnCrewJoined){
   if(M.glpCrew?.owner!==p){glpClearCrew(M);M.glpCrew={owner:p};}
-  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss||EXP.run?.boss,skyjStoryCrew(p,run));
+  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss,skyjStoryCrew(p,run));
  }else if(M.skypiea)glpClearCrew(M);
  if(!run)return;
  if(run.owner!==p||run.map!==M||!(skyjOnJaya(p,M)||skyjOnIsland(p,M))||run.boss?.remove&&!run.boss.dying){skyjEnd(run);return;}
@@ -349,7 +349,6 @@ hookAround('bossMove',(next,m,move)=>{
  m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;m.skyjMove=key;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
  const strike=(px,py,radius,time,scale=1)=>telegraph({shape:'circle',x:px,y:py,r:radius,dur:time,col:col+'60',cb:f=>{
   if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||run.finish||G.map!==run.map)return;
-  if(key==='orbs'&&expIntercept(run,f))return;
   if(skyjInsideStrike(p,f,radius))hurtPlayer(skyjStrikeDamage(m,key,mul*scale,p),{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
   skyjHitCrew(key,f,radius);
   const trial=SKYJ_TRIAL_ART[key];

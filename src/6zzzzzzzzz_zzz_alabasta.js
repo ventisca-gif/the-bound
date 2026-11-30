@@ -377,7 +377,7 @@ function alEnd(run){
 }
 function alStart(){
  const p=G.P;
- if(EXP.run||!alFoot()||p.lv<AL_LV||!p.dawnCrewJoined||AL_RUN.active)return;
+ if(!alFoot()||p.lv<AL_LV||!p.dawnCrewJoined||AL_RUN.active)return;
  closeDialog();
  const run=AL_RUN.active={map:G.map,owner:p,stage:0,boss:null};
  alCine(['arrival'],()=>alNext(run));

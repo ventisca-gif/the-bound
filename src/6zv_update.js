@@ -1,4250 +1,113 @@
-// ================= v4.3: ACTUALIZADOR INTERNO Y NOVEDADES =================
-// El juego busca en GitHub (update/version.json) si hay una versiÃ³n nueva. Si la hay, avisa, descarga el juego nuevo
-// (update/thebound.html), lo guarda en el telÃ©fono (IndexedDB) y se reinicia con Ã©l. El APK instalado no cambia, asÃ­ que
-// la firma sigue siendo la misma y la partida (localStorage) es compartida: la versiÃ³n descargada corre en un iframe
-// srcdoc, que tiene el mismo origen que la pÃ¡gina del APK.
-// Seguridad: se comprueban tamaÃ±o, SHA-256 y nÃºmero de versiÃ³n. Si la versiÃ³n descargada no llega al tÃ­tulo dos veces
-// seguidas (o en 60 s), se marca como mala y se vuelve a la versiÃ³n del APK.
-// Publicar una versiÃ³n nueva: subir GAME_VER/GAME_BUILD, aÃ±adir su entrada al principio de CHANGELOG y ejecutar
-// python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.02', GAME_BUILD = 324;
-const UPD_MIN_APK = 24;   // primer APK con actualizador; sÃºbelo solo si cambia la parte Android (tools/apk)
-const UPD_REPO = 'ventisca-gif/the-bound';
-const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
-const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
-// Novedades: la mÃ¡s nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
-const CHANGELOG = /*CL*/
-[
-{"v":"7.02","b":324,"d":"2026-11-29","es":["Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del RevÃ©s."],"en":["Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."]},
-{"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["CosmÃ©ticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
-{"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus tÃ©cnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosmÃ©ticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
-{"v": "6.99", "b": 321, "d": "2026-11-29", "es": ["Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro tÃ©cnicas."], "en": ["Enel transforms into Amaru. After the fight, trigger Luffyâ€™s Golden Rifle at Shandoraâ€™s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."]},
-{"v": "6.98", "b": 320, "d": "2026-11-29", "es": ["Jaya y Skypiea: navega con el Merry desde Mock Town al Mar Blanco, disputa ocho encuentros del 680 al 690 y enfrenta a Enel dos veces. Incluye ropa con garantÃ­a, bastÃ³n elÃ©ctrico para cada clase y mejora de tripulaciÃ³n al completar el arco."], "en": ["Jaya and Skypiea: sail the Merry from Mock Town into the White Sea, fight eight encounters from level 680 to 690, and face Enel twice. Includes guaranteed outfit drops, a lightning staff for every class, and a first-clear crew upgrade."]},
-{"v": "6.97", "b": 319, "d": "2026-11-29", "es": ["El mapa de Grand Line muestra Isla Drum y Alabasta incluso antes de navegar. Sus puertos se pueden seguir con la flecha dorada."], "en": ["The Grand Line map shows Drum Island and Alabasta before sailing there. Follow their ports with the golden arrow."]},
-{"v": "6.96", "b": 318, "d": "2026-11-29", "es": ["Los seis combatientes del Merry estrenan sprites de Alabasta en cuatro direcciones y poses ilustradas para sus tÃ©cnicas. El armario conserva el daÃ±o y la recarga de cada tÃ©cnica."], "en": ["All six Merry fighters gain four-direction Alabasta sprites and illustrated skill poses. Wardrobe choices keep each techniqueâ€™s damage and cooldown."]},
-{"v": "6.95", "b": 317, "d": "2026-11-29", "es": ["Armario de la tripulaciÃ³n: elige traje habitual, de Alabasta o segÃºn la isla. Los trajes conservan las poses de sus tÃ©cnicas.", "Robin usa efectos ilustrados para sus cuatro tÃ©cnicas Hana Hana.", "Crocodile aÃ±ade Desert Spada, Sables y Desert Girasole. La Suna Suna conserva sus cuatro tÃ©cnicas de ataque y aÃ±ade una dispersiÃ³n Logia del 20 % contra golpes fÃ­sicos elegibles en tierra."], "en": ["Crew wardrobe: choose the usual outfit, Alabasta clothes, or match the island. Combat poses respect these choices.", "Robin has illustrated effects for her four Flower-Flower techniques.", "Crocodile adds Desert Spada, Sables and Desert Girasole. The Sand-Sand Fruit keeps its four attacks and adds a 20% Logia evade chance against eligible physical hits on land."]},
-{"v": "6.94", "b": 316, "d": "2026-11-29", "es": ["Seis jefes de Alabasta usan nuevos sprites HD generados a partir de sus diseÃ±os originales, con dos pasos y una pose de ataque en las cuatro direcciones."], "en": ["Six Alabasta bosses use new HD sprites generated from their original designs, with alternating steps and a signature attack pose in all four directions."]},
-{"v": "6.93", "b": 315, "d": "2026-11-29", "es": ["Robin se puede unir al Going Merry tras completar Alabasta. Tiene diÃ¡logos nuevos y cuatro tÃ©cnicas de Hana Hana.", "Sprites HD de Alabasta con caminatas y ataques en cuatro direcciones; los ataques de la tripulaciÃ³n conservan su ropa del desierto.", "Nuevos cosmÃ©ticos de Robin y Crocodile con probabilidad base y garantÃ­a visible por pieza."], "en": ["Robin can join the Going Merry after Alabasta, with new conversations and four Flower-Flower crew techniques.", "HD Alabasta sprites have four-direction walk and attack frames; the crew keeps its desert outfit during attacks.", "New Robin and Crocodile cosmetics have a visible base chance and guarantee per piece."]},
-{"v": "6.92", "b": 314, "d": "2026-11-29", "es": ["Alabasta llega a Grand Line: desembarca en Nanohana a nivel 670 y habla con Vivi.", "Ocho encuentros, seis cinemÃ¡ticas, equipos y cosmÃ©ticos de Baroque Works. Crocodile cierra el arco a nivel 680.", "La tripulaciÃ³n conserva su estructura original y recibe atuendos del desierto y una mejora en la primera victoria."], "en": ["Alabasta arrives in Grand Line: land at Nanohana at level 670 and talk to Vivi.", "Eight encounters, six cinematics, Baroque Works gear and cosmetics. Crocodile closes the arc at level 680.", "The crew keeps its original proportions and gains desert outfits and a first-clear bonus."]},
-{"v": "6.91", "b": 313, "d": "2026-11-29", "es": ["Sprites y retratos de Drum completos en las cuatro direcciones.", "Los caÃ±ones de Wapol cubren dos zonas al entrar en furia. Habla con Dalton para consultar los dos sets de armadura y tus piezas.", "PÃ­dele a Luffy su abrigo de Drum a bordo y equipa el cosmÃ©tico en Armario. Toda la tripulaciÃ³n tiene nuevas conversaciones en el Merry."], "en": ["Complete Drum sprites and portraits in all four directions.", "Wapol targets two areas with his cannons when enraged. Ask Dalton about both armor sets and your pieces.", "Ask Luffy for his Drum coat aboard the Merry and equip it in the wardrobe. The whole crew has new ship conversations."]},
-{"v": "6.90", "b": 312, "d": "2026-11-29", "es": ["Isla Drum abre en Grand Line a nivel 650. Busca a Dalton para salvar a Nami, llegar al castillo y enfrentarte a Wapol.", "Recluta a Chopper tras completar el arco. Sus cuatro formas se usan con las tÃ©cnicas de tripulaciÃ³n. Luffy tiene un abrigo de Drum y dos tÃ©cnicas nuevas.", "Consigue armaduras de nivel 650 y 700 y cosmÃ©ticos de los jefes. La Lupa muestra sus ataques, botÃ­n y garantÃ­a. Repetir no vuelve a subir el poder de la tripulaciÃ³n."], "en": ["Drum Island opens in Grand Line at level 650. Find Dalton to help Nami, reach the castle and face Wapol.", "Recruit Chopper after the arc. His four forms use crew techniques. Luffy gets a Drum coat and two new moves.", "Earn level-650 and level-700 armour and boss cosmetics. The Magnifier lists attacks, rewards and pity. Replays do not grant another crew bonus."]},
-{"v": "6.89", "b": 311, "d": "2026-11-29", "es": ["Little Garden abre su desembarco en Dawn. Dorry inicia la expediciÃ³n de nivel 700, con seis combates de nivel 705 a 715 y escenas de la tripulaciÃ³n.", "Dorry y Brogy sueltan armas de nivel 700, equipables tras completar el arco. La ropa, las armas y la fruta tienen garantÃ­a acumulada. Repetir la expediciÃ³n no vuelve a aumentar el poder de la tripulaciÃ³n.", "Galdino puede soltar la fruta Doru Doru con cuatro tÃ©cnicas de cera: proyectil, servicio de velas, muro y CampeÃ³n."], "en": ["Little Garden opens its Dawn landing. At level 700, Dorry starts a six-fight expedition with level 705â€“715 opponents and crew cutscenes.", "Dorry and Brogy drop level-700 weapons, equipable after completing the arc. Clothing, weapons and the fruit have pity counters. Replays do not give another crew power bonus.", "Galdino can drop the Wax-Wax Fruit with Wax Shot, Candle Service, Wax Wall and Candle Champion."]},
-{"v": "6.88", "b": 310, "d": "2026-11-29", "es": ["El Coloso del Telar prioriza a los jugadores cazadores cercanos antes de atacar al hÃ©roe.", "Los cazadores interceptan los gÃ³lems de obsidiana invocados por el Coloso mientras uno mantiene ocupado al jefe."], "en": ["The Loom Colossus prioritizes nearby player hunters before attacking the hero.", "Hunters intercept the Colossus's summoned obsidian golems while one keeps the boss engaged."]},
-{"v": "6.87", "b": 309, "d": "2026-11-29", "es": ["Nuevo diseÃ±o para el Coloso del Telar, con armadura de obsidiana, un bastidor de bronce e hilos luminosos.", "Los jugadores cazadores ayudan exclusivamente contra el Coloso. Pueden daÃ±arlo y Ã©l puede contraatacar. El ranking cuenta solo tu daÃ±o.", "Los ataques enemigos con aviso y los proyectiles conservan el origen del golpe para calcular las fracturas."], "en": ["A new look for the Loom Colossus, with obsidian armor, a bronze frame and luminous threads.", "Player hunters only team up with you against the Loom Colossus. They can damage it and it can strike back. Rankings count your damage only.", "Enemy telegraphs and projectiles retain their attack source when checking for fractures."]},
-{"v": "6.86", "b": 308, "d": "2026-11-29", "es": ["Las marcas de combate se ven aunque desactives la ropa rasgada. Tienen un 60 % de probabilidad al recibir daÃ±o y quedar por debajo del 75 % de vida.", "Una flecha amarilla guÃ­a hasta las tres llamas del Mundo Espiritual. LÃºmina abre MÃ¡s AllÃ¡, con la Calzada del Alba y el Santuario de la Vigilia.", "El Aura del Conquistador puede chocar con la de Shanks o la de otro jugador con PvP activo. Pulsa Empuja durante tres segundos para ganar el embate."], "en": ["Battle marks are visible independently of torn clothes. A hit leaving you below 75% HP has a 60% chance to leave marks.", "A yellow arrow leads to the three Spirit World flames. Lumina opens the Beyond, with the Dawn Causeway and Vigil Sanctuary.", "Conquerorâ€™s Aura can clash with Shanks or another player with PvP enabled. Tap Push for three seconds to win."]},
-{"v": "6.85", "b": 307, "d": "2026-11-29", "es": ["RasguÃ±os, moretones morados y una pequeÃ±a marca de sangre en el labio segÃºn el porcentaje de vida, dibujados con el motor en todos los cuerpos y sobre la ropa existente. Las marcas nuevas son estÃ©ticas.", "Se mantiene la ropa rasgada y su recuperaciÃ³n habitual con la vida. Iris puede limpiar incluso marcas leves por 100 de oro, sin cambiar el estado de la ropa ni curar vida gratis.", "Adrenalina: 30 % al sobrevivir a un golpe con 15 % de vida o menos; +20 % velocidad y +15 % ataque durante 5 s, con 30 s de recarga desde la activaciÃ³n. Las marcas y la activaciÃ³n se sincronizan online y por WiFi local."], "en": ["Native-engine scratches, purple bruises and a small lip blood mark based on HP percentage, on every body and existing garment. The new marks are cosmetic.", "Preserves existing torn clothes and their usual recovery with HP. Iris cleans even light marks for 100 gold without changing clothing damage or healing HP for free.", "Adrenaline: 30% when surviving a hit at 15% HP or less; +20% speed and +15% attack for 5 seconds, with a 30-second cooldown from activation. Marks and activation synchronize online and over local WiFi."]},
-{"v": "6.84", "b": 306, "d": "2026-11-29", "es": ["Reemplazados los veinte efectos de Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito por animaciones dibujadas con el motor del juego, con doce cuadros por tÃ©cnica.", "Retirados los cinco atlas de imÃ¡genes de esos ataques: el contenido del juego baja unos 8,56 MB y la descarga unos 6,49 MB.", "Se conservan daÃ±o, nivel, equipo, despertares, transformaciones, controles y sincronizaciÃ³n online/WiFi. CachÃ© de efectos limitada a 64 cuadros."], "en": ["Replaced all twenty Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String effects with native engine animations, with twelve frames per technique.", "Removed the five attack image sheets: game content is approximately 8.56 MB smaller and the download approximately 6.49 MB smaller.", "Preserves damage, level, equipment, awakenings, transformations, controls and online/WiFi synchronization. Effect cache limited to 64 frames."]},
-{"v": "6.83", "b": 305, "d": "2026-11-28", "es": ["Cinco Frutas del Diablo: Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito, con cuatro tÃ©cnicas cada una y veinte animaciones HD de ataque.", "DaÃ±o segÃºn ataque total, rango por nivel y bono de habilidades: conserva equipo, mejoras, despertares y transformaciones. El Transmutador puede usar las frutas de la barra normal en sus formas.", "Aparecen en tierra firme de Dawn con el permiso existente, aviso y marcador. Inventario, una sola fruta, agua y retirada por Shanks mantienen sus reglas; efectos visibles en online y WiFi local."], "en": ["Five Devil Fruits: Ice-Ice, Rumble-Rumble, Sand-Sand, Paw-Paw and String-String, each with four techniques and twenty HD attack animations.", "Damage uses total attack, level-based rank and skill bonus, retaining equipment, upgrades, awakenings and transformations. Transmutador can use normal-bar fruit skills while transformed.", "Appear on dry Dawn land with the existing permit, alert and marker. Inventory, one-fruit rule, water and Shanks removal retain their rules; effects visible online and over local WiFi."]},
-{"v": "6.82", "b": 304, "d": "2026-11-28", "es": ["Lesiones independientes en brazos y piernas: cojera, cabestrillos y arrastre con las dos piernas fracturadas, con las estructuras originales en cuatro direcciones.", "Se guardan y se sincronizan en online y WiFi local. Los golpes fuertes de monstruos o jugadores con PvP activado pueden causar lesiones; no las causan esquivas ni escudos que absorben todo.", "Iris en Albor muestra cada lesiÃ³n y cobra el tratamiento completo con oro; protegida la compra ante doble toque."], "en": ["Independent arm and leg injuries: limping, slings and dragging with both legs fractured, using original body structures in four directions.", "Saved and synchronized online and over local WiFi. Strong monster or enabled-PvP hits can cause injuries; dodges and fully absorbed hits cannot.", "Iris in Albor lists every injury and charges gold for the complete treatment, with double-tap protection."]},
-{"v": "6.81", "b": 303, "d": "2026-11-28", "es": ["Diez auras cosmÃ©ticas nuevas en Armario: cinco animadas con el motor y cinco con arte HD de fantasÃ­a y anime. Se compran una sola vez con oro, se guardan y no cambian estadÃ­sticas.", "El catÃ¡logo conserva sus once auras anteriores y anima Ãºnicamente las tarjetas visibles."], "en": ["Ten new cosmetic wardrobe auras: five native engine animations and five with HD fantasy and anime artwork. Buy once with gold; saved permanently without stat bonuses.", "The catalogue retains its eleven earlier auras and animates visible cards only."]},
-{"v": "6.80", "b": 302, "d": "2026-11-28", "es": ["TitÃ¡n Astral: nueva paleta blanca, roja y negra con ojos verdes, basada en la referencia de Way Big. Conserva el cuerpo original, sus cuatro direcciones y su tamaÃ±o gigante.", "Corregidos los iconos de equipo del Transmutador en personaje, inventario, tiendas y catÃ¡logo: las armaduras ahora resuelven su variante de clase registrada. Verificadas tambiÃ©n sus 37 espadas."], "en": ["Astral Titan: new white, red and black palette with green eyes based on the Way Big reference. Keeps the original body, four directions and giant size.", "Fixed Transmutador equipment icons in character, inventory, shops and catalogue: armour now resolves a registered class variant. All 37 swords also verified."]},
-{"v": "6.79", "b": 301, "d": "2026-11-28", "es": ["Corregidos los efectos de Insecto y Forma pequeÃ±a que no se dibujaban al pulsar sus tÃ©cnicas: el dibujador anterior ahora deja pasar las animaciones nuevas.", "El escupitajo utiliza su nuevo proyectil HD. Se comprueba el dibujado real en el lienzo del mapa al tocar los ocho botones y usar los puÃ±os."], "en": ["Fixed Insect and Small form effects not drawing when tapping skills: the older renderer now delegates newer animations.", "Spit uses its new HD projectile. Tests verify actual world-canvas drawing from all eight touch buttons and basic punches."]},
-{"v": "6.78", "b": 300, "d": "2026-11-28", "es": ["Insecto y Forma pequeÃ±a: ocho animaciones HD nuevas para Ã¡cido, resina, alas, vuelo, doble puÃ±o, pulso, evasiÃ³n y escudo tÃ¡ctico.", "Efectos orientados con cada ataque, puÃ±etazos bÃ¡sicos con impacto e iconos que coinciden con las tÃ©cnicas. Las auras se limpian al volver a humano.", "Mejora visual: conserva daÃ±o, estadÃ­sticas, controles y partidas de la 6.77."], "en": ["Insect and Small form: eight new HD animations for acid, resin, wings, flight, double punch, pulse, evasion and tactical shield.", "Direction-aware attack effects, basic punch impacts and matching skill icons. Auras clear when reverting to human.", "Visual improvement: preserves 6.77 damage, statistics, controls and saves."]},
-{"v": "6.77", "b": 299, "d": "2026-11-28", "es": ["Transmutador: Insecto y Forma pequeÃ±a en el Brazalete de nÃºcleos, con cuatro direcciones y sprites HD sin fondo.", "Insecto: escupitajo verde, resina pegajosa, rÃ¡faga de alas y vuelo rasante. Forma pequeÃ±a: doble puÃ±o, pulso elÃ©ctrico, paso evasivo y enfoque tÃ¡ctico.", "Ambas formas escalan con nivel, estadÃ­sticas y equipo; conservan joystick, ataque sin espada y guardado. Equilibrio PvP revisado."], "en": ["Transmutador: Insect and Small form in the Core Bracelet, with four directions and transparent HD sprites.", "Insect: green spit, sticky resin, wing gust and low flight. Small form: double punch, electric pulse, evasive step and tactical focus.", "Both forms scale with level, stats and equipment, retaining native joystick, unarmed attacks and saves. PvP balance reviewed."]},
-{"v": "6.76", "b": 298, "d": "2026-11-28", "es": ["Gear 4 conserva las proporciones de la cabeza y aÃ±ade ojeras negras de frente y de perfil.", "Nuevas estelas y destellos en las demostraciones, con una lÃ¡mina pixel art de las cuatro tÃ©cnicas."], "en": ["Gear 4 preserves native head proportions and adds dark eye markings to front and side views.", "New trails and flashes in the visual demos, plus a pixel-art storyboard of the four techniques."]},
-{"v": "6.75", "b": 297, "d": "2026-11-28", "es": ["Gear 3 y Gear 4 en Transformaciones como adelantos bloqueados de la fruta Goma Goma.", "Gear 4: hombros unidos al torso de perfil y demostraciones visuales de sus cuatro tÃ©cnicas."], "en": ["Locked Gear 3 and Gear 4 previews in Transformations for the Rubber Fruit.", "Gear 4: fixed shoulder alignment in side views and added visual demos for all four techniques."]},
-{
- "v": "6.74",
- "b": 296,
- "d": "2026-11-28",
- "es": [
-  "Puerto de las Campanas: duelo de la plaza, tripulaciÃ³n de apoyo sin duplicados y arco repetible. La primera victoria aumenta el poder permanente de la tripulaciÃ³n. El terreno se muestra mientras cargan las texturas."
- ],
- "en": [
-  "Bellhaven: square duel, crew support without duplicate actors, and a replayable chapter. The first clear increases permanent crew power. Terrain stays visible while textures load."
- ]
-},
-{
- "v": "6.73",
- "b": 295,
- "d": "2026-11-28",
- "es": [
-  "Grand Line: desembarca en Puerto de las Campanas desde el nivel 620. Investiga el banquete con Naira y desafÃ­a a Varda y MÃ¡stil Gris."
- ],
- "en": [
-  "Grand Line: land at Bellhaven from level 620. Investigate the banquet with Naira and challenge Varda and Grey Mast."
- ]
-},
-{
- "v": "6.72",
- "b": 294,
- "d": "2026-11-27",
- "es": [
-  "Despertar TitÃ¡nico: los puÃ±os gigantes se unen al final de los brazos, a la altura de las manos. La cara queda despejada en reposo y al caminar en las cuatro direcciones."
- ],
- "en": [
-  "Titanic Awakening: giant fists attach at the ends of the arms, at hand height. The face stays clear while idle and walking in all four directions."
- ]
-},
-{
- "v": "6.71",
- "b": 293,
- "d": "2026-11-27",
- "es": [
-  "TitÃ¡n Astral, quinta forma del Transmutador en el brazalete. Es un gigante cÃ³smico con PisotÃ³n estelar, Rayo de la corona, Lluvia de estrellas y Supernova."
- ],
- "en": [
-  "Astral Titan is the fifth Transmuter form on the bracelet. This cosmic giant uses Star Stomp, Crown Beam, Star Shower, and Supernova."
- ]
-},
-{
- "v": "6.70",
- "b": 292,
- "d": "2026-11-27",
- "es": [
-  "Activar GrÃ¡ficos HD manualmente desactiva el modo optimizado y guarda tu elecciÃ³n para que el juego no lo reactive por su cuenta."
- ],
- "en": [
-  "Manually enabling HD graphics turns off optimized mode and saves your choice so the game does not turn it back on automatically."
- ]
-},
-{
- "v": "6.69",
- "b": 291,
- "d": "2026-11-27",
- "es": [
-  "Prisma es mÃ¡s grande. Los cuatro sprites del Transmutador conservan mÃ¡s detalle en HD y se ven completos en el retrato."
- ],
- "en": [
-  "Prism is larger. All four Transmuter sprites retain more detail in HD and have properly framed portraits."
- ]
-},
-{
- "v": "6.68",
- "b": 290,
- "d": "2026-11-27",
- "es": [
-  "Transmutador: sprites nuevos de reposo y caminata en cuatro direcciones para Ascua, Prisma, CÃ©firo y Coloso."
- ],
- "en": [
-  "Transmuter: new idle and four-direction walk sprites for Ascua, Prisma, CÃ©firo and Coloso."
- ]
-},
-{"v":"6.67","b":289,"d":"2026-11-28","es":["Arreglado el error rojo Â«flt is not a functionÂ» que salÃ­a en el inventario despuÃ©s de tocar los botones del Transmutador."],"en":["Fixed the red â€œflt is not a functionâ€ error in the inventory after tapping the Transmuter buttons."]},
-{"v":"6.66","b":288,"d":"2026-11-28","es":["Transmutador: Brazalete de nÃºcleos con selector de cuatro formas desde el nivel 1: Ascua (fuego), Prisma (cristal celeste resistente), CÃ©firo (velocidad de tormenta) y Coloso (gigante rojo de cuatro brazos que lanza rocas, el mÃ¡s fuerte). Cada forma tiene sus tÃ©cnicas y su puÃ±o, y se hace mÃ¡s fuerte con tu nivel hasta el mÃ¡ximo.","Efectos de fuego, cristal, rayo, rocas y terremoto nuevos en todas las tÃ©cnicas. Las armaduras dan un extra de defensa y vida en las formas, y el Transmutador puede llevar anillos y amuletos de cualquier clase.","Arreglado: volver a forma humana despuÃ©s de repartir puntos, el botÃ³n de transformar en el mÃ³vil y Â«Mostrar mi ropa baseÂ» con el atuendo del Transmutador. Duelos PvP reajustados con la clase nueva."],"en":["Transmuter: Core Bracelet with a four-form selector from level 1: Ember (fire), Prism (tough sky-blue crystal), Zephyr (storm speed) and Colossus (red four-armed giant that hurls rocks, the strongest). Each form has its own techniques and punch, and grows stronger with your level up to the maximum.","New fire, crystal, lightning, rock and quake effects on every technique. Armour gives extra defence and life in the forms, and the Transmuter can wear rings and amulets of any class.","Fixed: returning to human form after spending points, the transform button on phones and â€œShow my base clothesâ€ with the Transmuter outfit. PvP duels rebalanced with the new class."]},
-{"v":"6.65","b":287,"d":"2026-11-27","es":["Nueva clase Transmutador con atuendo personalizable y forma de Fuego. Usa puÃ±os y cinco tÃ©cnicas de fuego cuyo daÃ±o escala con tu nivel y ataque."],"en":["New Transmuter class with customizable outfit and a Fire form. Use unarmed attacks and five fire techniques that scale with level and attack."]},
-{
- "v": "6.64",
- "b": 286,
- "d": "2026-11-27",
- "es": [
-  "Reverse Mountain y Cabos Gemelos con el dibujo de la propuesta original: roca rojiza, espuma, corrientes, faros, casa, palmeras y Laboon. Se mantienen tu personaje y el Going Merry originales.",
-  "Nuevo mapa marÃ­timo Grand Line, independiente y por ahora vacÃ­o: solo mar navegable y regreso a Cabos Gemelos. No se aÃ±ade la primera isla.",
-  "Desembarco en ambos faros, recorrido de ida y vuelta por la montaÃ±a y guardado de ubicaciÃ³n y barco entre ambos mares. Las partidas de la 6.63 se recolocan en el nuevo muelle sin perder progreso."
- ],
- "en": [
-  "Reverse Mountain and Twin Cape use the original proposal artwork: red rock, foam, currents, lighthouses, cottage, palms and Laboon. Your original character and Going Merry remain.",
-  "New independent Grand Line sea map, empty for now: only navigable ocean and a return route to Twin Cape. No first island is added.",
-  "Land at either lighthouse, travel both ways through the mountain and save your location and ship across the seas. Version 6.63 saves move to the new pier without losing progress."
- ]
-},
-{
- "v": "6.63",
- "b": 285,
- "d": "2026-11-27",
- "es": [
-  "Reverse Mountain y Cabos Gemelos dentro del mar de Dawn: canales navegables, dos faros, muelle y Crocus, con las texturas y los barcos originales. La zona ocupa una extensiÃ³n libre al sureste, sin alterar Shells Town ni las demÃ¡s islas.",
-  "Escenas con el Going Merry y los sprites de la tripulaciÃ³n y tu personaje. La promesa de Laboon conserva el progreso anterior y entrega el premio una sola vez, antes de la cinemÃ¡tica.",
-  "La primera isla del Grand Line llegarÃ¡ en otro mapa marÃ­timo; la salida continÃºa cerrada. Se conservan Brasil y todas las actualizaciones anteriores."
- ],
- "en": [
-  "Reverse Mountain and Twin Cape in the Dawn Sea: navigable channels, two lighthouses, a pier and Crocus, using the original textures and ships. The area occupies an unused south-eastern extension without changing Shells Town or the other islands.",
-  "Scenes use the Going Merry and the original crew and player sprites. Laboonâ€™s promise preserves previous progress and awards its reward once, before the cutscene.",
-  "The first Grand Line island will have its own sea map; the exit remains closed. Brazil and all previous updates are preserved."
- ]
-},
-{
- "v": "6.62",
- "b": 284,
- "d": "2026-11-27",
- "es": [
-  "ğŸ‡§ğŸ‡· Â¡Brasil! AviÃ³n desde Albor, Lima, MÃ©xico o EspaÃ±a (2.500 de oro). RÃ­o de Janeiro: Copacabana con edificios frente al mar, el calÃ§adÃ£o de ondas y la playa llena de sombrillas; el Cristo Redentor en lo alto del Corcovado (la cÃ¡mara sube para verlo entero); el morro con casas de ladrillo y tanques azules; la Escalera SelarÃ³n y los arcos de Lapa; la Lagoa con el hipÃ³dromo.",
-  "ğŸš¡ TelefÃ©rico al Pan de AzÃºcar. ğŸŒˆ Cataratas del IguazÃº con pasarelas sobre el rÃ­o, niebla y arcoÃ­ris; ğŸš¤ pilota el bote contra la corriente hasta la niebla de la cascada y vuelve. ğŸ§© Devuelve los azulejos caÃ­dos a los escalones de su color en la SelarÃ³n.",
-  "ğŸŒ¿ Pasto tropical nuevo, mÃ¡s verde y con florecitas. Comida: feijoada, pan de queso, acaÃ­, agua de coco, coxinha y brigadeiro. Todo en Lupa â€º Ciudades y vida y en el Mapa."
- ],
- "en": [
-  "ğŸ‡§ğŸ‡· Brazil! Plane from Albor, Lima, Mexico or Spain (2,500 gold). Rio de Janeiro: Copacabana with seafront buildings, the wave calÃ§adÃ£o and a beach full of umbrellas; Christ the Redeemer on top of Corcovado (the camera rises to see it whole); the morro with brick houses and blue tanks; the SelarÃ³n Steps and the Lapa arches; the Lagoa with the racecourse.",
-  "ğŸš¡ Cable car to the Sugarloaf. ğŸŒˆ Iguazu Falls with walkways over the river, mist and rainbow; ğŸš¤ pilot the boat against the current to the falls' mist and back. ğŸ§© Put the fallen tiles back on the steps of their colour at the SelarÃ³n.",
-  "ğŸŒ¿ New tropical grass, greener and with little flowers. Food: feijoada, cheese bread, aÃ§aÃ­, coconut water, coxinha and brigadeiro. All in Magnifier â€º Cities and life and on the Map."
- ]
-},
-{
- "v": "6.61",
- "b": 283,
- "d": "2026-11-27",
- "es": [
-  "ğŸ® Mercado nocturno: ya no se compra desde el diÃ¡logo. Cinco pilluelos roban farolillos y huyen de ti entre los puestos; si los persigues mucho se cansan. AcorrÃ¡lalos y atrÃ¡palos.",
-  "ğŸ›· Trineo sobre el lago helado (ya no es una carrera cuesta abajo): elige carril, âš” para correr y empujar, suÃ©ltalo en la lÃ­nea azul y barre el hielo con âš” para dejarlo en la diana. 3 trineos que chocan entre sÃ­.",
-  "ğŸŒ  Con 5 fragmentos estelares, el astrÃ³nomo abre una lluvia de estrellas: botan y ruedan al caer; atrapa todas las que puedas. ğŸ›¡ En la defensa del pueblo, âš” junto al portÃ³n lo repara entre golpe y golpe.",
-  "ğŸ’Œ Se quitÃ³ la cÃ¡psula del tiempo: si enterraste oro, se te devuelve con el +50 % al entrar."
- ],
- "en": [
-  "ğŸ® Night market: no more buying from the dialog. Five rascals steal lanterns and run from you between the stalls; if you chase them long they get tired. Corner them and catch them.",
-  "ğŸ›· Sled on the frozen lake (no longer a downhill race): pick a lane, âš” to run and push, let go at the blue line and sweep the ice with âš” to stop it on the target. 3 sleds that knock each other.",
-  "ğŸŒ  With 5 star fragments, the astronomer opens a meteor shower: the stars bounce and roll when they land; catch as many as you can. ğŸ›¡ In the village defence, âš” next to the gate repairs it between hits.",
-  "ğŸ’Œ The time capsule was removed: if you buried gold, you get it back with the +50% when you log in."
- ]
-},
-{
- "v": "6.60",
- "b": 282,
- "d": "2026-11-27",
- "es": [
-  "ğŸ° Vael restaurado: tras vencer al Rey Vael, Ilda de Vael te espera al sur de las Ruinas. Cinco obras con troncos, piedra y oro (columnas y estandartes, torres del portÃ³n, jardÃ­n y fuente, mercado con vecinos y salÃ³n del trono) que cambian las ruinas en el mapa.",
-  "ğŸ‘‘ Al terminar, el Velo devuelve el eco del rey, capÃ­tulo nuevo en el Libro, 300.000 de oro y el tÃ­tulo Â«Restaurador de VaelÂ». La revancha con el rey se pide a Ilda.",
-  "ğŸŒ« Isla Velada: un islote de Altavela que baja con la niebla (3 dÃ­as de cada 7). La capitana del puerto de Puerto Coral te lleva; toca las 4 runas en el orden del mural para despertar el santuario de los Vientos: oro, Plumas de Alado y el tÃ­tulo Â«Explorador de la nieblaÂ»."
- ],
- "en": [
-  "ğŸ° Vael restored: after defeating King Vael, Ilda of Vael waits south of the Ruins. Five works with logs, stone and gold (columns and banners, gate towers, garden and fountain, a market with neighbours and the throne hall) that change the ruins on the map.",
-  "ğŸ‘‘ When finished, the Veil returns the king's echo, a new chapter in the Book, 300,000 gold and the title \"Restorer of Vael\". Ask Ilda for a rematch with the king.",
-  "ğŸŒ« Veiled Isle: an Altavela islet that comes down with the fog (3 days out of 7). The Puerto Coral harbour captain takes you there; touch the 4 runes in the order of the mural to awaken the shrine of the Winds: gold, Alado feathers and the title \"Fog explorer\"."
- ]
-},
-{
- "v": "6.59",
- "b": 281,
- "d": "2026-11-27",
- "es": [
-  "ğŸ® Mercado nocturno en Albor (20:00-2:00): tres puestos con farolillos y ofertas al 60 % que cambian cada noche. ğŸ¥š BÃºsqueda de huevos: 8 huevos por el valle con radar frÃ­o/tibio/caliente.",
-  "ğŸ¹ Tiro con arco al norte de Albor: dianas a 3 distancias, viento y una mira que va y viene. ğŸ›· Carrera de trineos en los Picos Helados: pista de nieve contra 3 rivales, hielo que acelera y troncos que saltas con âš”.",
-  "ğŸ›¡ Defensa del pueblo: 4 oleadas de monstruos van a por el portÃ³n sur de Albor. ğŸŒ€ Laberinto que cambia en el Bosque Susurrante: los muros se mueven cada 25 s.",
-  "ğŸŒ  Estrellas fugaces de noche: corre al brillo y coge el Fragmento estelar; el astrÃ³nomo de Albor cambia 5 por un deseo. ğŸ’Œ CÃ¡psula del tiempo: entierra oro y un mensaje, Ã¡brela a los 7 dÃ­as con +50 % y tu dibujo de aquel dÃ­a.",
-  "Todo sale en el Mapa (ğŸª Actividades) y en Lupa â€º Sistemas."
- ],
- "en": [
-  "ğŸ® Night market in Albor (20:00-2:00): three lantern-lit stalls with 60% offers that change every night. ğŸ¥š Egg hunt: 8 eggs around the valley with a cold/warm/hot radar.",
-  "ğŸ¹ Archery north of Albor: targets at 3 distances, wind and a sweeping sight. ğŸ›· Sled race on the Frozen Peaks: snow track against 3 rivals, ice that speeds you up and logs you jump with âš”.",
-  "ğŸ›¡ Village defence: 4 waves of monsters go for Albor's south gate. ğŸŒ€ Shifting maze in the Whispering Forest: the walls move every 25 s.",
-  "ğŸŒ  Shooting stars at night: run to the glow and take the Star fragment; the Albor astronomer trades 5 for a wish. ğŸ’Œ Time capsule: bury gold and a message, open it after 7 days with +50% and your drawing from that day.",
-  "Everything is on the Map (ğŸª Activities) and in Magnifier â€º Systems."
- ]
-},
-{
- "v": "6.58",
- "b": 280,
- "d": "2026-11-27",
- "es": [
-  "ğŸ“” Diario del hÃ©roe con dibujo: cada pÃ¡gina nueva guarda cÃ³mo eras ese dÃ­a (cuerpo, pelo, armadura y cosmÃ©ticos) y el libro te dibuja junto a la hazaÃ±a.",
-  "ğŸ”® Guardia arcana (mago) e ğŸŒ² Instinto del bosque (arquero): desde nivel 200 reciben menos daÃ±o de monstruos y jefes (hasta âˆ’40 % y âˆ’50 % a nivel 700). No cuenta en PvP. Se ve en Personaje.",
-  "âš– PvP: el mago habÃ­a quedado un poco fuerte en duelo; las 7 clases vuelven a estar igualadas.",
-  "Arreglos: el nombre del NPC mÃ¡s cercano ya no se dibuja encima de otro; la Fruta Transparente dice bien dÃ³nde aparece."
- ],
- "en": [
-  "ğŸ“” Hero's diary with drawings: every new page saves how you looked that day (body, hair, armour and cosmetics) and the book draws you next to the deed.",
-  "ğŸ”® Arcane guard (mage) and ğŸŒ² Forest instinct (archer): from level 200 they take less damage from monsters and bosses (up to âˆ’40% and âˆ’50% at level 700). Not in PvP. Shown in Character.",
-  "âš– PvP: the mage had become a bit strong in duels; all 7 classes are even again.",
-  "Fixes: the nearest NPC's name no longer draws over another; the Clear Fruit says correctly where it appears."
- ]
-},
-{
- "v": "6.57",
- "b": 279,
- "d": "2026-11-27",
- "es": [
-  "ğŸ“¦ El juego pesa 3,6 MB menos (39,6 â†’ 35,9 MB): las 564 imÃ¡genes de sprites, mapas y armas se recomprimieron sin pÃ©rdida. Los pÃ­xeles son exactamente los mismos; solo carga y se actualiza antes."
- ],
- "en": [
-  "ğŸ“¦ The game is 3.6 MB smaller (39.6 â†’ 35.9 MB): the 564 sprite, map and weapon images were recompressed losslessly. The pixels are exactly the same; it just loads and updates faster."
- ]
-},
-{
- "v": "6.56",
- "b": 278,
- "d": "2026-11-27",
- "es": [
-  "âš¡ MÃ¡s fluido en celulares sencillos: EspaÃ±a ~17 % mÃ¡s rÃ¡pida y la Aldea de Albor hasta ~20 % tras visitar ciudades (los NPC de la ciudad que dejas ya no se recorren desde otros mapas). La multitud lejana de las plazas llenas se dibuja sin el detalle HD fino y se libera memoria al cambiar de mapa.",
-  "ğŸ“¦ Actualizaciones ~40 % mÃ¡s pequeÃ±as (descarga comprimida, con la normal de respaldo). Se quitÃ³ el lÃ­mite de 40 MB que pronto habrÃ­a impedido actualizar.",
-  "ğŸ“± Crear personaje en horizontal: el botÃ³n Â«Comenzar aventuraÂ» queda siempre a la vista y Â«NovedadesÂ» ya no tapa el tÃ­tulo. Botones al tamaÃ±o del dedo en el tÃ­tulo, crear personaje, menÃºs y barra superior.",
-  "ğŸ—‚ PestaÃ±as del menÃº con iconos distintos (ğŸ¦´ Mascotas, ğŸ… Pase) y borde difuminado cuando hay mÃ¡s para deslizar. Mapa: botÃ³n para plegar la leyenda. Texto mÃ¡s legible sobre el atardecer de las ventanas.",
-  "ğŸ’¬ Los bocadillos de los NPC ya no se tapan entre sÃ­ ni con el clima. Postura ya no pisa a Bloquear. Las casillas Â«+Â» vacÃ­as solo salen si tienes una habilidad por colocar. Consejos de talar, minar y pescar al dÃ­a (casillas ğŸª“ â› ğŸ£). NÃºmeros enormes en corto (3,07 mil M)."
- ],
- "en": [
-  "âš¡ Smoother on low-end phones: Spain ~17% faster and Albor Village up to ~20% after visiting cities (NPCs of the city you leave are no longer processed from other maps). Far crowds in busy squares are drawn without fine HD detail and memory is freed when changing maps.",
-  "ğŸ“¦ Updates ~40% smaller (compressed download, with the normal one as backup). Removed the 40 MB limit that would soon have blocked updates.",
-  "ğŸ“± Character creation in landscape: the Â«Start adventureÂ» button always stays in view and Â«What's NewÂ» no longer covers the title. Finger-sized buttons on the title, character creation, menus and top bar.",
-  "ğŸ—‚ Menu tabs with distinct icons (ğŸ¦´ Pets, ğŸ… Pass) and a faded edge when there are more to swipe. Map: button to fold the legend. Easier to read text over the sunset of the windows.",
-  "ğŸ’¬ NPC speech bubbles no longer cover each other or the weather. Stance no longer overlaps Block. Empty Â«+Â» slots only show when you have a skill to place. Chopping, mining and fishing tips updated (ğŸª“ â› ğŸ£ slots). Huge numbers in short form (3.07B)."
- ]
-},
-{
- "v": "6.55",
- "b": 277,
- "d": "2026-11-27",
- "es": [
-  "ğŸ¨ Tinte de ropa: en el Armario puedes teÃ±ir el cosmÃ©tico de cada ranura (8 colores, 5.000 de oro). ğŸ‘” Perchas: guarda hasta 3 conjuntos y pÃ³ntelos de un toque.",
-  "ğŸ’ƒ Desfile de moda los sÃ¡bados (16:00-20:00) en las plazas: cada semana un color de tema; compites contra 3 modelos por oro y reputaciÃ³n.",
-  "Torre Infinita: pisos especiales ğŸ’° tesoro, ğŸ›’ mercader (cambia piedras por una Pluma de FÃ©nix) y âš  trampa; y cada 100 pisos sale ğŸª Tu Reflejo, un enemigo con tu mismo aspecto.",
-  "ğŸ² Devuelve la visita a tus vecinos: despuÃ©s de que te visiten, te esperan para cenar junto a la plaza de cualquier ciudad (18:00-21:00).",
-  "ğŸ’€ Al caer, un aviso dice quÃ© te derrotÃ³; BitÃ¡cora â€º CaÃ­das guarda las Ãºltimas 10 con un consejo. âš– En el inventario se ve cuÃ¡nto cambia tu ataque, defensa y vida si te pones cada pieza."
- ],
- "en": [
-  "ğŸ¨ Clothes dye: in the Wardrobe you can dye the cosmetic in each slot (8 colours, 5,000 gold). ğŸ‘” Hangers: save up to 3 outfits and wear them with one tap.",
-  "ğŸ’ƒ Fashion runway on Saturdays (16:00-20:00) in the squares: a colour theme each week; compete against 3 models for gold and reputation.",
-  "Infinite Tower: special floors ğŸ’° treasure, ğŸ›’ merchant (trades stones for a Phoenix Feather) and âš  trap; and every 100 floors ğŸª Your Reflection appears, an enemy with your own look.",
-  "ğŸ² Return your neighbours' visit: after they visit you, they wait for you for dinner by the square of any city (18:00-21:00).",
-  "ğŸ’€ When you fall, a notice says what defeated you; Logbook â€º Falls keeps the last 10 with a tip. âš– In the inventory you see how much your attack, defence and HP change if you wear each piece."
- ]
-},
-{
- "v": "6.54",
- "b": 276,
- "d": "2026-11-27",
- "es": [
-  "ğŸ“… Reto de la semana de la Torre Infinita con top en lÃ­nea: la sala muestra los 5 mejores de la semana."
- ],
- "en": [
-  "ğŸ“… Infinite Tower weekly challenge with an online leaderboard: the hall shows the week's top 5."
- ]
-},
-{
- "v": "6.53",
- "b": 275,
- "d": "2026-11-27",
- "es": [
-  "â˜• Chocolatada navideÃ±a: en los dÃ­as de Navidad, DoÃ±a Rosa reparte chocolate caliente y panetÃ³n junto a la plaza de Lima, Lima Norte, Trujillo y Cusco (una vez al dÃ­a por ciudad). ğŸ‡ AÃ±o Nuevo: las doce uvas de la suerte en la plaza de EspaÃ±a.",
-  "ğŸ³ Concurso de cocina los domingos (10:00-18:00) en cada ciudad: presenta tu mejor plato contra 3 cocineros y gana oro y reputaciÃ³n.",
-  "ğŸ¾ Tu mascota te ayuda en los oficios: al talar, minar, pescar o recoger a veces trae una unidad mÃ¡s.",
-  "ğŸ“š CÃ³dice de colecciones en la BitÃ¡cora: peces, flores y platos; cada pÃ¡gina completa da oro y un tÃ­tulo.",
-  "Prueba nueva que pulsa dos veces todos los premios de los diÃ¡logos de los 2.098 personajes para que no se repita el bug de los regalos infinitos: 0 fallos."
- ],
- "en": [
-  "â˜• Christmas hot chocolate: on Christmas days, DoÃ±a Rosa hands out hot chocolate and panettone by the square of Lima, North Lima, Trujillo and Cusco (once a day per city). ğŸ‡ New Year: the twelve lucky grapes in the square of Spain.",
-  "ğŸ³ Cooking contest on Sundays (10:00-18:00) in each city: present your best dish against 3 cooks and win gold and reputation.",
-  "ğŸ¾ Your pet helps in your jobs: chopping, mining, fishing or gathering sometimes brings one more.",
-  "ğŸ“š Collections Codex in the Logbook: fish, flowers and dishes; each completed page gives gold and a title.",
-  "New test that double-taps every dialog reward of all 2,098 characters so the infinite gifts bug can't come back: 0 failures."
- ]
-},
-{
- "v": "6.52",
- "b": 274,
- "d": "2026-11-27",
- "es": [
-  "Avisos mÃ¡s ordenados: los repetidos se juntan (Â«Ã—2Â»), los Â«+N objetoÂ» del mismo objeto se suman, se ven 3 a la vez, ya no tapan la barra del jefe y quedan en BitÃ¡cora â€º ğŸ“œ Avisos.",
-  "Las barras de tu equipo ya no tapan la misiÃ³n; el regalo diario espera a que termines de luchar. Opciones â€º Interfaz: HUD compacto y nombres de NPC solo cerca (los de misiÃ³n siempre se ven).",
-  "ğŸ“ Marcadores propios en el mapa (hasta 12): toca Â«MarcarÂ» y luego el mapa; con ğŸ§­ la flecha te lleva.",
-  "Torre Infinita: ğŸ“£ avisos rÃ¡pidos para el grupo (Â¡Ayuda!, Â¡AquÃ­!, Â¡A por el jefe!), ğŸª¶ Pluma de FÃ©nix (te levanta una vez por subida si nadie puede reanimarte), ğŸ“… reto de la semana con la misma mecÃ¡nica en todos los pisos, tÃ­tulos y marcos por llegar a los pisos 25, 50, 100 y 200, rÃ©cord del grupo en lÃ­nea y el bardo reanima el doble de rÃ¡pido y cura al equipo."
- ],
- "en": [
-  "Tidier notices: repeated ones are merged (Â«Ã—2Â»), Â«+N itemÂ» of the same item add up, 3 are shown at once, they no longer cover the boss bar and they are kept in Logbook â€º ğŸ“œ Notices.",
-  "Your team bars no longer cover the quest; the daily gift waits until you finish fighting. Options â€º Interface: compact HUD and NPC names only when near (quest NPCs always shown).",
-  "ğŸ“ Your own map markers (up to 12): tap Â«MarkÂ» and then the map; with ğŸ§­ the arrow takes you there.",
-  "Infinite Tower: ğŸ“£ quick calls for the group (Help!, Over here!, Go for the boss!), ğŸª¶ Phoenix Feather (gets you up once per climb if nobody can revive you), ğŸ“… weekly challenge with the same mechanic on every floor, titles and frames for reaching floors 25, 50, 100 and 200, online group record, and the bard revives twice as fast and heals the team."
- ]
-},
-{
- "v": "6.51",
- "b": 273,
- "d": "2026-11-27",
- "es": [
-  "Vestuario de la Torre Infinita: 33 prendas cosmÃ©ticas nuevas en 14 conjuntos (crop top y short de volantes, vestido salvia de mangas abullonadas, blazer de espiga con paÃ±uelo, chaqueta utilitaria oliva, gabardina, blazer de cuadros, top halter con pantalÃ³n ancho blanco, suÃ©ter de rayas con minifalda vaquera y gorra, conjuntos de girasol, carÃ¡cter fuerte y afilado, gÃ³tico de volantes, perlas, otoÃ±o y calabaza). Para todas las estructuras de cuerpo, de hombre y de mujer, en las cuatro direcciones.",
-  "CÃ³mo se consiguen: cada 5 pisos superados de la Torre Infinita (en cualquier modo) recibes la siguiente prenda, y los jefes de la torre dan una prenda que te falte (15 %, segura a los 6 jefes). Lupa â€º Sistemas â€º ğŸ§¥ Vestuario de la Torre muestra lo que tienes y el siguiente premio."
- ],
- "en": [
-  "Infinite Tower wardrobe: 33 new cosmetic pieces in 14 sets (crop top and ruffle shorts, sage puff-sleeve dress, herringbone blazer with scarf, olive utility jacket, trench coat, plaid blazer, halter top with white wide-leg trousers, striped sweater with denim mini skirt and cap, sunflower, strong and sharp character, ruffled gothic, pearls, autumn and pumpkin sets). For every body structure, male and female, in all four directions.",
-  "How to get them: every 5 floors cleared in the Infinite Tower (any mode) gives you the next piece, and tower bosses drop a piece you are missing (15%, guaranteed by the 6th boss). Magnifier â€º Systems â€º ğŸ§¥ Tower wardrobe shows what you have and the next reward."
- ]
-},
-{
- "v": "6.50",
- "b": 272,
- "d": "2026-11-27",
- "es": [
-  "Torre Infinita en lÃ­nea (de 2 a 7 jugadores): si caes y queda otro jugador de tu grupo en el piso, quedas Â«DerribadoÂ» 18 segundos, como en el mundo normal. Tu amigo puede reanimarte con el botÃ³n de acciÃ³n a tu lado. Si nadie llega o te rindes, tu subida termina como antes. Si tu grupo sube de piso mientras estÃ¡s derribado, te levantas y vas con ellos.",
-  "Torre Infinita en equipo de 4 (con jugadores cazadores y cazadores de los portales): si caes y queda un compaÃ±ero en pie, quedas Â«DerribadoÂ» y el compaÃ±ero mÃ¡s cercano corre a levantarte. TÃº tambiÃ©n puedes reanimar a un compaÃ±ero caÃ­do con el botÃ³n de acciÃ³n a su lado. Si el equipo supera el piso mientras estÃ¡s derribado, te levantas."
- ],
- "en": [
-  "Online Infinite Tower (2 to 7 players): if you fall and another player from your group is still on the floor, you are Â«DownedÂ» for 18 seconds, like in the normal world. Your friend can revive you with the action button next to you. If nobody comes or you give up, your climb ends as before. If your group goes up a floor while you are downed, you get up and go with them.",
-  "Infinite Tower team of 4 (with player hunters and portal hunters): if you fall and a teammate is still standing, you are Â«DownedÂ» and the closest teammate runs to get you up. You can also revive a fallen teammate with the action button next to them. If the team clears the floor while you are downed, you get up."
- ]
-},
-{
- "v": "6.49",
- "b": 271,
- "d": "2026-11-27",
- "es": [
-  "Arreglo grave: los vecinos que te visitan en casa daban regalos infinitos si no cerrabas la ventana y seguÃ­as pulsando Â«Recibir su regaloÂ». Ahora el botÃ³n desaparece en cuanto recibes el regalo.",
-  "Arreglo general de las conversaciones: al pulsar una opciÃ³n del menÃº de un personaje, la lista se actualiza sola, asÃ­ las recompensas de una sola vez (regalos, tÃ­tulos, cobros) ya no se pueden repetir. Los botones viejos que quedaban en pantalla ya no hacen nada.",
-  "El botÃ³n â†© (Ãºltima ventana) ya no tapa el texto de la BitÃ¡cora: se coloca justo a su derecha."
- ],
- "en": [
-  "Major fix: neighbours visiting your home gave infinite gifts if you kept the window open and pressed Â«Accept the giftÂ» again. Now the button disappears as soon as you get the gift.",
-  "General conversation fix: after choosing an option in a character's menu, the list refreshes by itself, so one-time rewards (gifts, titles, payouts) can no longer be repeated. Stale buttons left on screen no longer do anything.",
-  "The â†© button (last window) no longer covers the Logbook text: it now sits right next to it."
- ]
-},
-{
- "v": "6.48",
- "b": 270,
- "d": "2026-11-27",
- "es": [
-  "Arreglo de la fase de los sellos (Rey Vael y jefes del Velo Roto): a mitad de vida el jefe se vuelve inmune hasta que pisas 3 sellos dorados, pero los sellos podÃ­an salir dentro de columnas o muros y era imposible romper el escudo. Ahora salen siempre en suelo que se puede pisar, llevan el rÃ³tulo Â«SELLOÂ» con una barra de progreso, el jefe avisa Â«INMUNE Â· pisa los sellos 1/3Â» y, si algo falla, el escudo se rompe solo a los 35 segundos.",
-  "RevisiÃ³n general de errores a nivel 5, 150, 400 y 700 (todas las pestaÃ±as, botones de Atajos, la Lupa y todos los mapas): sin errores. Los jugadores cazadores ya no intentan aparecer en lugares que no son mapas jugables."
- ],
- "en": [
-  "Seal phase fix (King Vael and Broken Veil bosses): at half HP the boss becomes immune until you stand on 3 golden seals, but seals could appear inside pillars or walls and the shield was impossible to break. Now they always appear on walkable ground, have a â€œSEALâ€ label with a progress bar, the boss shows â€œIMMUNE Â· stand on the seals 1/3â€ and, if something goes wrong, the shield breaks on its own after 35 seconds.",
-  "General error check at level 5, 150, 400 and 700 (every tab, Shortcut button, the Magnifier and every map): no errors. Player hunters no longer try to appear in places that aren't playable maps."
- ]
-},
-{
- "v": "6.47",
- "b": 269,
- "d": "2026-11-27",
- "es": [
-  "Arreglo: los ataques en Ã¡rea de enemigos y jefes te alcanzaban mÃ¡s lejos de lo que mostraba la zona roja (por encima y por debajo del enemigo, hasta un 40 % mÃ¡s). Ahora solo te golpean si estÃ¡s dentro de la zona que se ve.",
-  "Devorador CarmesÃ­ (asedio de la Luna de Sangre): un anillo en el suelo marca siempre dÃ³nde estÃ¡n sus pies y hasta dÃ³nde llega su golpe, pega un 15 % menos y pisotea algo menos seguido.",
-  "Arreglo: los jugadores cazadores dejaban a los jefes con poca vida. Ahora sus golpes a un jefe no le quitan vida de verdad: el jefe estÃ¡ siempre entero para ti.",
-  "Torre Infinita: ya no sale el MuÃ±eco de prueba (era inmortal). La torre no da experiencia, oro ni objetos: solo Piedras de Mejora y, desde el piso 30, Piedras de Mejora Superior (los jefes dan varias). Fuera de la torre los enemigos dan lo de siempre."
- ],
- "en": [
-  "Fix: enemy and boss area attacks reached farther than the red zone showed (above and below the enemy, up to 40% more). Now they only hit you if you are inside the zone you see.",
-  "Crimson Devourer (Blood Moon siege): a ring on the ground always shows where its feet are and how far its hit reaches, it hits 15% less and stomps a bit less often.",
-  "Fix: player hunters left bosses at low HP. Their hits on a boss no longer take real HP: the boss is always whole for you.",
-  "Infinite Tower: the Training dummy no longer appears (it was immortal). The tower gives no XP, gold or items: only Upgrade Stones and, from floor 30, Superior Upgrade Stones (bosses give several). Outside the tower enemies give the usual rewards."
- ]
-},
-{
- "v": "6.46",
- "b": 268,
- "d": "2026-11-27",
- "es": [
-  "Arreglo de las armas malditas: al quitarte un arma maldita y volver a ponÃ©rtela perdÃ­a su pacto, el progreso para dominarla, y si estaba dominada o purificada (Â¡50.000 de oro!), y te volvÃ­a a ofrecer el pacto. Ahora lo conserva todo.",
-  "Revisado: equipar y quitar objetos malditos (anillo, collar, yelmo y armas con cada pacto) y normales, uno o varios a la vez, no baja tus estadÃ­sticas para siempre. Al quitarlos vuelven exactamente igual, y dos malditos a la vez suman sus efectos como deben."
- ],
- "en": [
-  "Cursed weapon fix: taking off a cursed weapon and putting it back on lost its pact, the progress to dominate it, and whether it was dominated or purified (50,000 gold!), and offered the pact again. Now it keeps everything.",
-  "Checked: equipping and removing cursed items (ring, necklace, helm and weapons with each pact) and normal ones, one or several at once, doesn't lower your stats permanently. When removed they go back exactly the same, and two cursed items at once add up their effects as they should."
- ]
-},
-{
- "v": "6.45",
- "b": 267,
- "d": "2026-11-27",
- "es": [
-  "Arreglo grave de la Torre Infinita en equipo: con un jugador cazador de compaÃ±ero la vida salÃ­a Â«NaNÂ», los enemigos se quedaban a 0 sin morir y se les seguÃ­a pegando sin fin (con lag). Ahora los compaÃ±eros tienen su vida y su ataque de verdad, los enemigos mueren y se sube de piso con normalidad. AdemÃ¡s, si alguna vez aparece un nÃºmero roto, el juego lo corrige solo.",
-  "Jugadores cazadores con instinto de supervivencia: esquivan con dash (mÃ¡s los Ã¡giles), llevan sus propias pociones (las gastan y las recuperan con el tiempo) y, si se quedan sin pociones y con poca vida, huyen y se sientan a recuperarse antes de volver a pelear."
- ],
- "en": [
-  "Major fix for the Infinite Tower in a team: with a player hunter as a companion, HP showed â€œNaNâ€, enemies stayed at 0 without dying and kept being hit endlessly (with lag). Companions now have their real HP and attack, enemies die and floors go up normally. If a broken number ever appears, the game fixes it on its own.",
-  "Player hunters with survival instinct: they dodge with a dash (agile ones more), carry their own potions (they use them and get them back over time) and, when out of potions and low on HP, they run away and sit down to recover before fighting again."
- ]
-},
-{
- "v": "6.44",
- "b": 266,
- "d": "2026-11-27",
- "es": [
-  "Torre Infinita, mÃ¡s fÃ¡cil de encontrar: en la Torre de los Portales, la plataforma de teletransporte dorada junto a la entrada te lleva a la Sala de la Torre Infinita (portal, top y la guardiana Ilse).",
-  "Jugadores cazadores: su perfil es como tu ficha de personaje (equipo, estadÃ­sticas reales, atributos y su historia). Van a tu velocidad, usan dash y montura en los mapas abiertos y rodean los obstÃ¡culos. Los enemigos, jefes y sÃºper jefes tambiÃ©n los atacan: pueden caer y se levantan solos o los levanta otro. Pueden pelear contra jefes, pero nunca los rematan ni se meten si tÃº los estÃ¡s peleando (y el jefe se recupera cuando se van).",
-  "Jugadores cazadores: asÃ­ se llaman ahora (para no confundirlos con los cazadores de los portales). Viven su propia aventura, sin tu hilo: mejoran su equipo (+1 a +10), suben oficios, consiguen formas, vencen jefes, suben la Torre Infinita y viajan por todos los paÃ­ses y mapas. MÃ­ralo en su perfil (ğŸ“– Su historia).",
-  "Se transforman en combate con su aura y su destello, y cambian de forma en plena pelea si tienen varias. Tienen diÃ¡logos nuevos segÃºn dÃ³nde estÃ¡n y quÃ© han hecho. No te pueden revivir.",
-  "Puedes atacar a un jugador cazador sin pedirle duelo: se defiende (y se transforma). Si gana o pierde, lo recuerda.",
-  "Torre Infinita Â· Equipo de 4: tÃº y 3 compaÃ±eros con IA (cazadores de los portales y jugadores cazadores de tu nivel), con rÃ©cord de equipo.",
-  "Torre Infinita Â· En lÃ­nea: con tu grupo, hasta 4 o hasta 7 jugadores, sin top (solo para ver cuÃ¡nto aguantÃ¡is). Los enemigos que vence uno desaparecen para todos y subÃ­s juntos."
- ],
- "en": [
-  "Infinite Tower, easier to find: in the Portal Tower, the golden teleporter pad by the entrance takes you to the Infinite Tower Hall (portal, leaderboard and the warden Ilse).",
-  "Player hunters: their profile looks like your character sheet (gear, real stats, attributes and their story). They move at your speed, use dash and mounts on open maps and walk around obstacles. Enemies, bosses and super bosses attack them too: they can fall and get up on their own or another one helps them. They can fight bosses but never finish them or join if you are fighting them (and the boss recovers when they leave).",
-  "Player hunters: that's their name now (so they aren't confused with the portal hunters). They live their own adventure, without your thread: they upgrade gear (+1 to +10), raise jobs, get forms, defeat bosses, climb the Infinite Tower and travel across every country and map. See it in their profile (ğŸ“– Their story).",
-  "They transform in combat with their aura and flash, and switch forms mid-fight if they have several. They have new dialogue depending on where they are and what they've done. They can't revive you.",
-  "You can attack a player hunter without asking for a duel: they fight back (and transform). Win or lose, they remember it.",
-  "Infinite Tower Â· Team of 4: you and 3 AI companions (portal hunters and player hunters of your level), with a team record.",
-  "Infinite Tower Â· Online: with your group, up to 4 or up to 7 players, no leaderboard (just to see how long you last). Enemies one of you defeats vanish for everyone and you climb together."
- ]
-},
-{
- "v": "6.43",
- "b": 265,
- "d": "2026-11-27",
- "es": [
-  "Torre Infinita: en la Torre de los Portales, el portal dorado del centro. Salas sin fin: cada piso los enemigos suben 5 niveles y entran 5 o mÃ¡s, y cada 10 pisos hay un jefe. Salen todos los enemigos del juego y los jefes de zona, continente, cueva y portal (sin sÃºper jefes ni jefes de la historia), mÃ¡s 6 enemigos y 2 jefes nuevos propios de la torre, con mecÃ¡nicas por piso (rÃ¡pidos, acorazados, furiosos, enjambre, Ã©lite, oscuridad, se regeneran o explotan). Pueden pasar del nivel 700: es una prueba de resistencia con top en lÃ­nea.",
-  "Si caes en la torre no mueres como siempre: la subida termina, vuelves a la entrada y tu mejor piso queda en el top. Puedes volver a empezar en el Ãºltimo mÃºltiplo de 10 que superaste.",
-  "Cazadores por todo el mundo: en cada mapa abierto y en las ciudades hay 8-18 cazadores con nombre propio (Zack, Luna, Vale99â€¦) que van y vienen por el mapa: farmean, viajan, talan, pican, pescan, saludan, charlan entre ellos, descansan y suben de nivel solos; no te ayudan ni comparten experiencia, y no te roban los monstruos ni tu zona de farmeo. Habla con ellos para ver su perfil o desafiarlos a un duelo.",
-  "Hay algo menos de gente por las calles de EspaÃ±a y muy poco menos en PerÃº."
- ],
- "en": [
-  "Infinite Tower: in the Portal Tower, the golden portal in the middle. Endless rooms: each floor enemies gain 5 levels and 5 or more come in, and every 10 floors there is a boss. Every enemy in the game and the zone, continent, cave and portal bosses show up (no super bosses or story bosses), plus 6 enemies and 2 bosses of the towerâ€™s own, with mechanics per floor (fast, armored, furious, swarm, elite, darkness, regenerating or exploding). They can go past level 700: it is an endurance test with an online leaderboard.",
-  "If you fall in the tower you donâ€™t die as usual: the climb ends, you go back to the entrance and your best floor goes on the leaderboard. You can restart at the last multiple of 10 you cleared.",
-  "Hunters around the world: every open map and city has 8-18 hunters with their own names (Zack, Luna, Vale99â€¦) who come and go across the map: they farm, travel, chop, mine, fish, wave, chat with each other, rest and level up on their own; they donâ€™t help you or share XP, and they donâ€™t steal your monsters or your farming zone. Talk to them to see their profile or challenge them to a duel.",
-  "Slightly fewer people on the streets of Spain and a little fewer in Peru."
- ]
-},
-{
- "v": "6.42",
- "b": 264,
- "d": "2026-11-26",
- "es": [
-  "Auras de transformaciÃ³n: cada forma y cada fusiÃ³n tiene su aura animada detrÃ¡s del personaje, solo mientras estÃ¡s transformado. Despertar Dorado: llamas de luz en punta con el centro blanco y rayos. Alado CaÃ­do: aura angelical con alas de luz celeste. Fantasma: niebla de luna con fantasmitas. TambiÃ©n Lobo, Vampiro, DragÃ³n (y 2.0), Eco sin Pintar, Hielo (y Cristal 2.0), Engranaje 2, Tejedor Primordial, DragÃ³n de Hielo, Boceto de Fuego y Ãngel de Niebla.",
-  "Al transformarte sale un destello propio de cada forma que desaparece en menos de medio segundo.",
-  "Engranaje 2: al transformarte te agachas un momento (mano en la rodilla y el puÃ±o en el suelo) echando vapor.",
-  "ğŸŒ€ Transformaciones â€º Â«Aura: sÃ­ / noÂ» para apagar el aura si no te gusta (tambiÃ©n la dejan de ver los demÃ¡s en el online)."
- ],
- "en": [
-  "Transformation auras: every form and fusion has its own animated aura behind the character, only while transformed. Golden Awakening: spiky flames of light with a white core and lightning. Fallen Winged: an angelic aura with wings of sky-blue light. Ghost: moonlit mist with little ghosts. Also Wolf, Vampire, Dragon (and 2.0), Unpainted Echo, Ice (and Crystal 2.0), Gear 2, Primordial Weaver, Ice Dragon, Fire Sketch and Mist Angel.",
-  "When you transform, each form shows its own flash that fades in under half a second.",
-  "Gear 2: when you transform you crouch for a moment (hand on the knee and fist on the ground) letting off steam.",
-  "ğŸŒ€ Transformations â€º Â«Aura: on / offÂ» to turn the aura off if you donâ€™t like it (other players online stop seeing it too)."
- ]
-},
-{
- "v": "6.41",
- "b": 263,
- "d": "2026-11-26",
- "es": [
-  "Oro equilibrado: la carrera de relevos, la carrera de dragones, los casos del Tren Misterio, el duelo de cocina y las esculturas de arena se podÃ­an repetir sin lÃ­mite pagando 80.000-600.000 cada vez. Ahora pagan entero las 3 primeras veces de cada dÃ­a, el 40 % de la 4.Âª a la 6.Âª y el 15 % despuÃ©s (avisa cuando baja).",
-  "Revisados los trabajos (100-2.000 por ronda) y los minijuegos de los pueblos: pagan en lÃ­nea con el resto del juego.",
-  "Ãrbol genealÃ³gico: los nietos y bisnietos cuyo padre o madre ya pasÃ³ al Memorial volvÃ­an a no salir; ahora salen. El Memorial guarda los 100 antepasados mÃ¡s recientes y los mÃ¡s antiguos se borran del todo, para que la partida no crezca (toda la familia ocupa unos 10-16 KB)."
- ],
- "en": [
-  "Balanced gold: the relay race, dragon race, Mystery Train cases, cooking duel and sand sculptures could be repeated endlessly paying 80,000-600,000 each time. They now pay in full the first 3 times each day, 40% from the 4th to the 6th and 15% after that (with a notice).",
-  "Jobs (100-2,000 per round) and town minigames checked: they pay in line with the rest of the game.",
-  "Family tree: grandchildren and great-grandchildren whose parent had moved to the Memorial didnâ€™t show; now they do. The Memorial keeps the 100 most recent ancestors and older ones are deleted for good, so the save doesnâ€™t grow (the whole family takes about 10-16 KB)."
- ]
-},
-{
- "v": "6.40",
- "b": 262,
- "d": "2026-11-26",
- "es": [
-  "Arreglo grave: Â«Cambiar pigmentosÂ» de Tinta (Tierras sin Pintar) pagaba otra vez cada vez que pulsabas sin cerrar la conversaciÃ³n (oro infinito). Lo mismo en entregar paquetes del cartero, el regalo de la fiesta y los loquitos de las ciudades, el misterio de detective, la leyenda y la Ãºltima campana del Velo: ahora solo pagan una vez.",
-  "Arreglo: el duelo de rivales dejaba la pantalla parada con un error rojo. AdemÃ¡s tu pareja y tus hijos que te seguÃ­an se duplicaban en la arena: ahora vuelven a casa durante el duelo.",
-  "Camposanto: solo las 12 tumbas mÃ¡s recientes de tu familia tienen cuerpo y datos; las generaciones antiguas pasan al Memorial del monumento (Â«Rendir tributoÂ») con su nombre, generaciÃ³n y aÃ±os, para que no se sature.",
-  "En lÃ­nea, el cementerio se comparte: los demÃ¡s ven tus 3 Ãºltimos fallecidos y tÃº ves los suyos en hasta 4 tumbas de tu Camposanto, con el nombre de su familia."
- ],
- "en": [
-  "Serious fix: Tintaâ€™s Â«Trade pigmentsÂ» (Unpainted Lands) paid again every time you tapped without closing the conversation (infinite gold). Same for the postmanâ€™s parcels, the city festival gift and calmed nutters, the detective mystery, the legend and the Veilâ€™s last bell: they now pay only once.",
-  "Fix: the rival duel froze the screen with a red error. Your partner and children following you also duplicated in the arena: they now go home during the duel.",
-  "Graveyard: only your familyâ€™s 12 most recent graves have a body and details; older generations move to the monumentâ€™s Memorial (Â«Pay tributeÂ») with their name, generation and years, so it doesnâ€™t fill up.",
-  "Online, the graveyard is shared: others see your 3 latest departed and you see theirs in up to 4 graves of your Graveyard, with their familyâ€™s name."
- ]
-},
-{
- "v": "6.39",
- "b": 261,
- "d": "2026-11-26",
- "es": [
-  "En el Camposanto del Alba ves a tu familiar enterrado delante de su lÃ¡pida: su cuerpo tumbado bajo la tierra, con su aspecto (con canas si se fue mayor) y tus flores alrededor.",
-  "Al acercarte ves sobre la tumba su nombre, el dÃ­a en que naciÃ³, el dÃ­a en que muriÃ³ y cuÃ¡nto lleva fallecido. Descansa con los ojos cerrados.",
-  "AcÃ©rcate a su tumba y elige Â«Dejar unas palabrasÂ» (5 frases o las tuyas): tu personaje las dice y quedan escritas sobre la tumba.",
-  "Tu pareja, la madre o el padre de ese hijo, tiene frases nuevas: duelo los primeros dÃ­as, luto despuÃ©s y recuerdos con el tiempo. En Â«RelaciÃ³n â™¥Â» sale Â«Hablar de <nombre>Â» (un recuerdo cada vez) e Â«Ir juntos a su tumbaÂ» con la flecha dorada."
- ],
- "en": [
-  "In the Dawn Graveyard you see your relative buried in front of their headstone: their body lying under the earth, with their look (with grey hair if they left old) and your flowers around.",
-  "When you get close you see their name, the day they were born, the day they died and how long ago above the grave. They rest with their eyes closed.",
-  "Walk up to their grave and choose Â«Leave a few wordsÂ» (5 phrases or your own): your character says them and they stay written above the grave.",
-  "Your partner, that childâ€™s mother or father, has new lines: grief in the first days, mourning afterwards and memories over time. Â«Relationship â™¥Â» shows Â«Talk about <name>Â» (a memory each time) and Â«Go to their grave togetherÂ» with the golden arrow."
- ]
-},
-{
- "v": "6.38",
- "b": 260,
- "d": "2026-11-26",
- "es": [
-  "Mapa â€º Tierras del VÃ­nculo: nueva categorÃ­a Â«Camposanto del AlbaÂ» con la entrada y la tumba de cada familiar fallecido (â€  nombre y edad). TÃ³cala y la flecha dorada te lleva.",
-  "Cuando fallece un hijo o un nieto, la flecha dorada apunta sola a su tumba (al sur de Albor, cruzando la vÃ­a del tren).",
-  "Ãrbol genealÃ³gico: botÃ³n Â«ğŸ•¯ Ir al CamposantoÂ»."
- ],
- "en": [
-  "Map â€º Lands of the Bound: new Â«Dawn GraveyardÂ» category with the entrance and the grave of each relative who passed away (â€  name and age). Tap it and the golden arrow leads you there.",
-  "When a child or grandchild passes away, the golden arrow points to their grave by itself (south of Albor, across the railway).",
-  "Family tree: Â«ğŸ•¯ Go to the GraveyardÂ» button."
- ]
-},
-{
- "v": "6.37",
- "b": 259,
- "d": "2026-11-26",
- "es": [
-  "El manÃ¡ se recupera mÃ¡s rÃ¡pido: 1,45 % por segundo en combate (antes 1,2 %) y 4 % fuera de combate (antes 3 %). Con el coste nuevo de la 6.36, la barra baja al empezar la pelea y luego se mantiene.",
-  "No hace falta subir Inteligencia para lanzar mÃ¡s habilidades: el coste y la recuperaciÃ³n van en % de tu manÃ¡ mÃ¡ximo."
- ],
- "en": [
-  "Mana regenerates faster: 1.45% per second in combat (was 1.2%) and 4% out of combat (was 3%). With the 6.36 cost, the bar drops at the start of a fight and then holds.",
-  "You donâ€™t need Intelligence to cast more skills: cost and regen are a % of your max mana."
- ]
-},
-{
- "v": "6.36",
- "b": 258,
- "d": "2026-11-26",
- "es": [
-  "El manÃ¡ importa: cada habilidad de tu clase cuesta lo de siempre o un % de tu manÃ¡ mÃ¡ximo segÃºn su recarga (9 s â‰ˆ 3 %, 30 s â‰ˆ 11 %, 60 s â‰ˆ 22 %). Antes el mago, el bardo y el invocador tenÃ­an manÃ¡ casi infinito. Lanzarlas todas en cuanto salen gasta algo mÃ¡s de lo que recuperas en combate: hay que elegir.",
-  "La barra pone en gris las habilidades que no te alcanzan y la ficha de cada una dice su coste real.",
-  "Arquero: EspÃ­ritu del Bosque cura un 25 % (antes 20 %), se recarga en 24 s y da +20 % de defensa durante 8 s. Mago: Escudo Arcano absorbe un 30 % (antes 25 %) y Armadura de Escarcha da +30 % de defensa durante 25 s."
- ],
- "en": [
-  "Mana matters: each class skill costs its usual amount or a % of your max mana based on its cooldown (9 s â‰ˆ 3%, 30 s â‰ˆ 11%, 60 s â‰ˆ 22%). Before, mages, bards and summoners had almost infinite mana. Casting them all as soon as they are ready costs a bit more than you regain in combat: you have to choose.",
-  "The bar greys out skills you canâ€™t afford and each skillâ€™s card shows its real cost.",
-  "Archer: Forest Spirit heals 25% (was 20%), recharges in 24 s and gives +20% defence for 8 s. Mage: Arcane Shield absorbs 30% (was 25%) and Frost Armour gives +30% defence for 25 s."
- ]
-},
-{
- "v": "6.35",
- "b": 257,
- "d": "2026-11-26",
- "es": [
-  "Los enemigos de tu nivel ya hacen daÃ±o de verdad: monstruos Ã—1,6, jefes Ã—1,8 y sÃºper jefes Ã—2,2 contra ti (no contra tus aliados ni en PvP). Sube poco a poco de nivel 15 a 60, asÃ­ que el principio no cambia. Los jefes del Mar de Dawn ya tenÃ­an su reto y no suben mÃ¡s. Usa tus habilidades de cura, escudo y defensa, pociones y esquiva.",
-  "Calidad de armaduras: cada armadura que consigues (botÃ­n, HerrerÃ­a, tienda, misiÃ³n) puede salir Mala (12 %, âˆ’5 %), Normal (77 %), Buena (10 %, +8 %) o Excelente (1 %, +15 %) en defensa y vida. Se ve en el inventario con un puntito de color y en su detalle, te avisa al conseguirla y se conserva al equiparla. Las que ya tenÃ­as son Normales.",
-  "Revisadas todas las habilidades activas de las 7 clases: todas se lanzan y hacen lo que dicen."
- ],
- "en": [
-  "Enemies of your level now really hurt: monsters Ã—1.6, bosses Ã—1.8 and super bosses Ã—2.2 against you (not against allies or in PvP). It ramps up from level 15 to 60, so the start doesnâ€™t change. Dawn Sea bosses already had their challenge and donâ€™t go higher. Use your heal, shield and defence skills, potions and dodging.",
-  "Armour quality: every armour you get (loot, Forge, shop, quest) can be Poor (12%, âˆ’5%), Normal (77%), Good (10%, +8%) or Excellent (1%, +15%) in defence and HP. It shows in the bag with a coloured dot and in its details, you get a notice, and itâ€™s kept when equipped. The ones you already had are Normal.",
-  "All active skills of the 7 classes checked: they all cast and do what they say."
- ]
-},
-{
- "v": "6.34",
- "b": 256,
- "d": "2026-11-26",
- "es": [
-  "â–¦ Atajos â€º â˜  Objetos malditos (nuevo): cÃ³mo funcionan (la maldiciÃ³n solo cuenta mientras llevas el objeto puesto; se quita como cualquier equipo y puedes llevar los 3 a la vez), cÃ³mo salen (fantasmas, Niebla maldita y jefes: 2 %, jefes 8 %), cuÃ¡ntos tienes, cuÃ¡les llevas puestos y el arma maldita de tu clase con su pacto, cÃ³mo dominarla o purificarla.",
-  "El aviso Â«Â¡Un objeto maldito!Â» dice dÃ³nde mirarlo, y estÃ¡ tambiÃ©n en Lupa â€º Sistemas.",
-  "Huerto: al tocar un bancal vacÃ­o eliges quÃ© plantar. Cada semilla dice el nivel de Agricultura que pide (ğŸ”’ si te falta), cuÃ¡nto tarda y si es de temporada.",
-  "Arreglo: Â«DÃ³nde conseguirÂ» de Coralita, Nacarita, Piedra del Mar y sus troncos daba error; ahora dice en quÃ© islas del Mar de Dawn estÃ¡n."
- ],
- "en": [
-  "â–¦ Shortcuts â€º â˜  Cursed items (new): how they work (the curse only counts while you wear the item; take it off like any gear and you can wear all 3), how they drop (ghosts, Cursed Fog and bosses: 2%, bosses 8%), how many you have, which you wear, and your classâ€™s cursed weapon with its pact and how to dominate or purify it.",
-  "The Â«A cursed item!Â» notice says where to look, and itâ€™s also in Magnifier â€º Systems.",
-  "Garden: tapping an empty plot lets you choose what to plant. Each seed shows the Farming level it needs (ğŸ”’ if you lack it), how long it takes and whether it is in season.",
-  "Fix: Â«Where to getÂ» for Coralite, Nacrite, Seastone and their logs gave an error; it now says which Dawn Sea islands they are on."
- ]
-},
-{
- "v": "6.33",
- "b": 255,
- "d": "2026-11-26",
- "es": [
-  "â–¦ Atajos â€º Â¿QuÃ© hago ahora? mÃ¡s claro. âš” Para subir de nivel: barra de experiencia, cuÃ¡nto te falta, cuÃ¡ntos monstruos de tu nivel son, cuÃ¡les y dÃ³nde estÃ¡n, con âœ LlÃ©vame (flecha dorada).",
-  "ğŸ›¡ Tu armadura (nuevo): por ranura, la mejor que puedes forjar en la HerrerÃ­a para tu nivel y clase, si ya la llevas, sus materiales (tienes / pide) y el oro, con flecha a la HerrerÃ­a y al sitio del material que falta.",
-  "âš’ Tala, MinerÃ­a y Pesca: tope 130 y hasta 160 con las 3 maestrÃ­as, el Ã¡rbol, veta o pez de tu nivel y el siguiente, quÃ© herramienta te falta, los Ã¡rboles, vetas y peces del Mar de Dawn (tier 23-25) con la herramienta que piden, y consejos."
- ],
- "en": [
-  "â–¦ Shortcuts â€º What do I do now? is clearer. âš” To level up: experience bar, how much you need, how many monsters of your level that is, which ones and where, with âœ Take me (golden arrow).",
-  "ğŸ›¡ Your armour (new): per slot, the best you can forge at the Forge for your level and class, whether you already wear it, its materials (have / need) and gold, with an arrow to the Forge and to where the missing material is.",
-  "âš’ Woodcutting, Mining and Fishing: cap 130 and up to 160 with the 3 masteries, your levelâ€™s tree, vein or fish and the next, which tool you lack, the Dawn Sea trees, veins and fish (tier 23-25) with the tool they need, and tips."
- ]
-},
-{
- "v": "6.32",
- "b": 254,
- "d": "2026-11-26",
- "es": [
-  "Conjunto de la Bruja CarmesÃ­ en el Taller de Morwenna (Albor), por piezas: Sombrero CarmesÃ­ con Gafas, Top Doble de Hombro CaÃ­do (polera negra de cuello alto, blusa gris, collar con colgante y el hombro al aire), Falda de Capas Rasgada, Botas Altas de Cordones y Capa Rasgada CarmesÃ­.",
-  "Cada pieza va a su ranura del Armario (Cabeza, Torso, Piernas, Pies y Espalda), se ajusta a todas las estructuras de hombre y mujer y se ve en las cuatro direcciones. El sombrero deja ver tu peinado por debajo del ala."
- ],
- "en": [
-  "Crimson Witch outfit at Morwennaâ€™s Workshop (Albor), sold by pieces: Crimson Hat with Goggles, Off-Shoulder Double Top (black turtleneck, grey blouse, pendant necklace and a bare shoulder), Tattered Layered Skirt, Laced Thigh-High Boots and Tattered Crimson Cape.",
-  "Each piece goes to its Wardrobe slot (Head, Torso, Legs, Feet and Back), fits every male and female body type and shows in all four directions. The hat lets your hairstyle show under the brim."
- ]
-},
-{
- "v": "6.31",
- "b": 253,
- "d": "2026-11-26",
- "es": [
-  "DÃ­a, tarde y noche en todo el Mar de Dawn, con la hora del reloj de arriba: amanecer rosado, tarde dorada y noche azul con las ventanas encendidas y faroles en el barco.",
-  "El mapa del Mar de Dawn ya cabe entero y se ven todas las islas; con + se arrastra con el dedo.",
-  "Pesca en la popa del Going Merry con Luffy y Usopp: 6 lances, pulsa âš” cuando pique el corcho. Peces de Dawn, botas viejasâ€¦ y a veces un Rey Marino bebÃ©.",
-  "Historias de Usopp: Â¿verdad o mentira? Acierta y gana oro.",
-  "Banquete de la tripulaciÃ³n: al terminar cada arco (y una vez al dÃ­a) todos bailan en el comedor y Sanji sirve carne (bono de 20 min).",
-  "Mapas de Nami: recorre todos los lugares de cada isla y Nami la dibuja (oro por isla y premio grande al completar el mar).",
-  "Den Den Mushi: el caracol telÃ©fono del Merry suena y te llaman Garp, Makino, Zeff, Johnny, Gaimon, Kaya o Smoker con encargos.",
-  "Romance con Nami, con sus propias frases y todo el sistema de pareja: coquetear, regalos, abrazo, beso, paseo de la mano, pareja, boda e hijos que mezclan tu pelo con el naranja de Nami.",
-  "Todo en el menÃº del barco y en Lupa â€º Crossovers â€º Vida a bordo del Merry."
- ],
- "en": [
-  "Day, afternoon and night across the whole Dawn Sea, following the clock at the top: pink dawn, golden afternoon and blue night with lit windows and ship lanterns.",
-  "The Dawn Sea map now fits entirely and shows every island; with + you can drag it with your finger.",
-  "Fishing off the Going Merryâ€™s stern with Luffy and Usopp: 6 casts, press âš” when the float bites. Dawn fish, old bootsâ€¦ and sometimes a baby Sea King.",
-  "Usoppâ€™s stories: true or lie? Guess right and win gold.",
-  "Crew feast: after clearing each arc (and once a day) everyone dances in the dining room and Sanji serves meat (20-min bonus).",
-  "Namiâ€™s maps: visit every place on each island and Nami draws it (gold per island and a big prize for completing the sea).",
-  "Den Den Mushi: the Merryâ€™s snail phone rings and Garp, Makino, Zeff, Johnny, Gaimon, Kaya or Smoker call with tasks.",
-  "Romance with Nami, with her own lines and the whole couple system: flirting, gifts, hug, kiss, hand-in-hand walk, partner, wedding and children who mix your hair with Namiâ€™s orange.",
-  "All in the ship menu and Lupa â€º Crossovers â€º Life aboard the Merry."
- ]
-},
-{
- "v": "6.30",
- "b": 252,
- "d": "2026-11-26",
- "es": [
-  "Casa de Dadan nueva en el Monte Colubo (Villa Foosha), igual que en el anime: casa larga de madera con tejas rojas, torre de vigÃ­a, tendedero y escaleras. No se puede entrar. Fuera estÃ¡n Dadan, Luffy, Ace y Sabo niÃ±os con los sprites de Sergio y su retrato en los diÃ¡logos.",
-  "Primera historia del Mar de Dawn (antes de Shanks): Â«Recuerdo de los hermanosÂ». CinemÃ¡tica de Garp, sigue a Ace hasta el Gray Terminal, conoce a Sabo, pelea con Porchemy, caza el JabalÃ­ Gigante del Colubo, salva el Gray Terminal de Bluejam y la cinemÃ¡tica de las copas de sake. Luffy, Ace y Sabo niÃ±os pelean contigo. Se repite hablando con Dadan.",
-  "Ropa de los tres hermanos (14 prendas sueltas, para todos los cuerpos): sombrero de paja en la cabeza o colgado a la espalda, camiseta Â«56Â», ropa de Ace con su saco y la de Sabo con chistera, abrigo y tubo. La primera vez caen 3 prendas seguras; al repetir, 20 % por prenda y segura a las 8.",
-  "Isla nueva: Aldea Shimotsuki con el Dojo Isshin. Koshiro, alumnos con gi entrenando, Zoro niÃ±o y Kuina (con retrato). Entrenamiento, duelo con Zoro niÃ±o y duelo con Kuina (con la escena de la promesa).",
-  "Isla nueva: Cuartel General de la Marina, con su fortaleza y los dos arcos. Se entra al vestÃ­bulo y Garp acepta un duelo de puÃ±os (nivel 700). En los costados, zonas restringidas con marines de Ã©lite de nivel 690-700.",
-  "Todo explicado en Lupa â€º Crossovers."
- ],
- "en": [
-  "New Dadanâ€™s house on Mount Colubo (Foosha Village), just like the anime: a long wooden house with red tiles, a lookout tower, a clothesline and ladders. You canâ€™t go in. Outside are Dadan and young Luffy, Ace and Sabo with Sergioâ€™s sprites and their portraits in dialogue.",
-  "First Dawn Sea story (before Shanks): â€œMemory of the brothersâ€. Garp cutscene, follow Ace to the Gray Terminal, meet Sabo, fight Porchemy, hunt the Giant Colubo Boar, save the Gray Terminal from Bluejam and the sake cups cutscene. Young Luffy, Ace and Sabo fight alongside you. Replay it by talking to Dadan.",
-  "The three brothersâ€™ clothes (14 separate pieces, for every body): straw hat on the head or hanging on the back, the â€œ56â€ tank top, Aceâ€™s clothes with his sack and Saboâ€™s with top hat, coat and pipe. The first time 3 pieces are guaranteed; on replays, 20% per piece and guaranteed by the 8th.",
-  "New island: Shimotsuki Village with the Isshin Dojo. Koshiro, students in gi training, young Zoro and Kuina (with portraits). Training, a duel with young Zoro and a duel with Kuina (with the promise scene).",
-  "New island: Navy Headquarters, with its fortress and the two arches. Go into the hall where Garp accepts a fist duel (level 700). On the sides, restricted zones with level 690-700 elite marines.",
-  "Everything is explained in Lupa â€º Crossovers."
- ]
-},
-{
- "v": "6.29",
- "b": 251,
- "d": "2026-11-26",
- "es": [
-  "Mapas del tesoro de Buggy: los barcos piratas, los Reyes Marinos, los buscados de Johnny y Yosaku y los buques de guerra sueltan trozos. Nami los lee, la flecha te lleva a una isla, buscas la âœ— roja y cavas con la espada (6 toques) para abrir el cofre.",
-  "La Marina te persigue mÃ¡s fuerte: con recompensa de peligro 3 o mÃ¡s puede salir un buque de guerra de un vicealmirante (mucha vida, andanadas de 3 proyectiles). Hundirlo da mucho oro y dispara tu recompensa.",
-  "Asaltos semanales (pÃ­deselos a Johnny o Yosaku): la venganza de Buggy en Orange Town (cuchillos voladores Bara Bara), la flota de Don Krieg junto al Baratie y Hatchan, Kuroobi y Chew a la vez en Conomi. Cambian cada semana; la primera victoria da 400.000 de oro, 2 trozos de mapa y un material raro.",
-  "Todo explicado en Lupa â€º Crossovers â€º Tesoros, buques y asaltos."
- ],
- "en": [
-  "Buggyâ€™s treasure maps: pirate ships, Sea Kings, Johnny and Yosakuâ€™s wanted pirates and warships drop pieces. Nami reads them, the arrow takes you to an island, you find the red âœ— and dig with the sword (6 taps) to open the chest.",
-  "The Navy hunts you harder: with a bounty of danger 3 or more, a vice admiralâ€™s warship may appear (lots of HP, 3-shot volleys). Sinking it gives lots of gold and sends your bounty soaring.",
-  "Weekly raids (ask Johnny or Yosaku): Buggyâ€™s revenge in Orange Town (Chop-Chop flying knives), Don Kriegâ€™s fleet by the Baratie, and Hatchan, Kuroobi and Chew at once in Conomi. They change every week; the first win gives 400,000 gold, 2 map pieces and a rare material.",
-  "Everything is explained in Lupa â€º Crossovers â€º Treasures, warships and raids."
- ]
-},
-{
- "v": "6.28",
- "b": 250,
- "d": "2026-11-26",
- "es": [
-  "Alvida, revancha (muelle de Loguetown): ahora con la fruta Sube Sube; cuando brilla, los golpes resbalan, y tras embestir se marea. Premio: Espejo Sube Sube.",
-  "Nezumi vuelve al huerto de Nojiko con sus marines (Conomi, tras Arlong).",
-  "Johnny y Yosaku: 3 encargos de cazarrecompensas al dÃ­a; la flecha te lleva al pirata buscado.",
-  "La MontaÃ±a del RevÃ©s (tras Loguetown, al noreste del mar): sube con el Merry, calma a Laboon a caÃ±onazos y recibe el Log Pose.",
-  "La Isla del Barco de Guerra: escolta la balsa de Apis hundiendo 3 barcos de la Marina y conoce al dragÃ³n milenario."
- ],
- "en": [
-  "Alvida rematch (Loguetown pier): now with the Slip-Slip Fruit; when she shines, hits slip off, and after charging she gets dizzy. Reward: Slip-Slip Mirror.",
-  "Nezumi returns to Nojikoâ€™s grove with his marines (Conomi, after Arlong).",
-  "Johnny and Yosaku: 3 bounty hunting jobs a day; the arrow takes you to the wanted pirate.",
-  "Reverse Mountain (after Loguetown, north-east of the sea): climb it with the Merry, calm Laboon with cannon fire and get the Log Pose.",
-  "Warship Island: escort Apisâ€™s raft by sinking 3 Navy ships and meet the thousand-year dragon."
- ]
-},
-{
- "v": "6.27",
- "b": 249,
- "d": "2026-11-26",
- "es": [
-  "Misiones de la tripulaciÃ³n (pÃ­deselas hablando con ellos): Luffy Â«El sombrero de pajaÂ», Zoro Â«La promesa de KuinaÂ», Usopp Â«Una carta para KayaÂ», Sanji Â«El sueÃ±o del All BlueÂ» y Nami Â«Los mandarinos de Bell-mÃ¨reÂ». La flecha dorada te lleva a cada isla.",
-  "Ataques combinados: al completar las misiones de Luffy, Zoro, Usopp y Sanji, el botÃ³n ğŸ¤ (o la tecla C) lanza un gran golpe en Ã¡rea con ese tripulante cuando la barra estÃ¡ llena. La de Nami hace que el Merry navegue un 10 % mÃ¡s rÃ¡pido y que las tormentas esquivadas paguen el doble.",
-  "Sanji ya tiene su cartel de recompensa, y Baratie, Arlong Park y Loguetown suben las recompensas de la tripulaciÃ³n.",
-  "PeriÃ³dico: una gaviota mensajera lo trae una vez al dÃ­a en el Mar de Dawn (Lupa â€º Crossovers â€º PeriÃ³dico)."
- ],
- "en": [
-  "Crew quests (ask them by talking to them): Luffy â€œThe straw hatâ€, Zoro â€œKuinaâ€™s promiseâ€, Usopp â€œA letter for Kayaâ€, Sanji â€œThe All Blue dreamâ€ and Nami â€œBell-mÃ¨reâ€™s tangerine treesâ€. The golden arrow takes you to each island.",
-  "Combined attacks: completing Luffyâ€™s, Zoroâ€™s, Usoppâ€™s and Sanjiâ€™s quests lets the ğŸ¤ button (or the C key) launch a big area hit with that crewmate when the bar is full. Namiâ€™s makes the Merry sail 10 % faster and dodged storms pay double.",
-  "Sanji now has his bounty poster, and the Baratie, Arlong Park and Loguetown raise the crewâ€™s bounties.",
-  "Newspaper: a News Coo brings it once a day in the Dawn Sea (Lupa â€º Crossovers â€º Newspaper)."
- ]
-},
-{
- "v": "6.26",
- "b": 248,
- "d": "2026-11-26",
- "es": [
-  "Batallas en el mar: al timÃ³n del Going Merry, el botÃ³n de la espada dispara los caÃ±ones. Hunde barcos piratas (restos de la flota de Krieg) y el barco de la Marina que te persigue (tu recompensa sube).",
-  "Reyes Marinos: TiburÃ³n, Martillo y Kraken salen del agua, se sumergen y vuelven. Sueltan Carne de Rey Marino para el FestÃ­n del Rey Marino de Sanji.",
-  "Sus ataques marcan el agua en rojo: aparta el barco. El Merry tiene 100 de vida; Usopp lo repara y al atracar queda como nuevo. La cÃ¡mara sigue al enemigo y unas flechas marcan los que no se ven.",
-  "Tormentas: Nami avisa hacia dÃ³nde girar. Dentro llueve, el viento te arrastra y caen rayos. Si la esquivas: oro y viento a favor."
- ],
- "en": [
-  "Sea battles: at the Going Merryâ€™s helm, the sword button fires the cannons. Sink pirate ships (Kriegâ€™s fleet remnants) and the Navy ship chasing you (your bounty rises).",
-  "Sea Kings: Shark, Hammerhead and Kraken rise from the water, dive and come back. They drop Sea King meat for Sanjiâ€™s Sea King Feast.",
-  "Their attacks mark the water in red: move the ship. The Merry has 100 HP; Usopp repairs it and docking makes it as good as new. The camera follows the enemy and arrows mark those off screen.",
-  "Storms: Nami tells you which way to turn. Inside it rains, the wind drags you and lightning strikes. Dodge it: gold and a tailwind."
- ]
-},
-{
- "v": "6.25",
- "b": 247,
- "d": "2026-11-26",
- "es": [
-  "Bajo cubierta del Going Merry: navegando, habla con la tripulaciÃ³n y elige Â«Bajar a la cocina y el comedorÂ». Cocina, comedor con la mesa verde y el mÃ¡stil, y salita con bodega. Toda tu tripulaciÃ³n estÃ¡ abajo y la escalera te devuelve al timÃ³n.",
-  "Cocinar con Sanji: recoge 3 ingredientes por la cocina y pulsa âš” en el fogÃ³n cuando la llama estÃ© en la zona verde. Carne (ataque), risotto (defensa) o postre de mandarina (velocidad) durante 20 min, y la tripulaciÃ³n pega mÃ¡s fuerte.",
-  "Entrenamientos en la salita: punterÃ­a con Usopp, cortes con Zoro y esquivar a Sanji (30 s, oro y un bono de 10 min).",
-  "Lupa â€º Crossovers: pÃ¡ginas nuevas del Going Merry y del poder y duelos de la tripulaciÃ³n."
- ],
- "en": [
-  "Going Merry below deck: while sailing, talk to the crew and choose â€œGo below to the galley and dining roomâ€. Galley, dining room with the green table and the mast, and a lounge with the hold. Your whole crew is below and the ladder takes you back to the helm.",
-  "Cook with Sanji: pick up 3 ingredients around the galley and press âš” at the stove when the flame is in the green zone. Meat (attack), risotto (defense) or tangerine dessert (speed) for 20 min, and the crew hits harder.",
-  "Training in the lounge: aim with Usopp, cuts with Zoro and dodging Sanji (30 s, gold and a 10 min bonus).",
-  "Lupa â€º Crossovers: new pages for the Going Merry and for crew power and duels."
- ]
-},
-{
- "v": "6.24",
- "b": 246,
- "d": "2026-11-25",
- "es": [
-  "Aura del Conquistador: a los enemigos muy dÃ©biles que tumba ahora les sale Â«Â¡KO!Â» en vez de un nÃºmero gigante (como 1.810.944.828) que parecÃ­a daÃ±o real. El efecto no cambia."
- ],
- "en": [
-  "Conqueror's Aura: very weak enemies it knocks out now show â€œKO!â€ instead of a huge number (like 1,810,944,828) that looked like real damage. The effect is unchanged."
- ]
-},
-{
- "v": "6.23",
- "b": 245,
- "d": "2026-11-25",
- "es": [
-  "12 estructuras de cuerpo nuevas. Hombre: TitÃ¡n, Juvenil, GalÃ¡n, Compacto y Larguirucho. Mujer: Alta, Guerrera, Chibi, SeÃ±orial, Llenita, Cintura y Avispa (las dos Ãºltimas con cintura marcada).",
-  "Forma de ojos a elegir aparte, con cualquier cuerpo: Chibi, HÃ©roe, Afilados, Amables, PestaÃ±as o Grandes (o la de tu estructura).",
-  "Toda la ropa, armaduras, cosmÃ©ticos, peinados, armas, transformaciones, la clase Pez, nadar y los bailes se adaptan a las estructuras nuevas.",
-  "Arreglo: los sombreros altos ya no se salen por arriba en la estructura AtlÃ©tica."
- ],
- "en": [
-  "12 new body builds. Male: Titan, Youthful, Dashing, Stocky and Lanky. Female: Tall, Warrior, Chibi, Graceful, Plump, Waisted and Hourglass (the last two with a defined waist).",
-  "Choose your eye shape separately, with any body: Chibi, Hero, Sharp, Gentle, Lashes or Big (or your build's own).",
-  "All clothes, armor, cosmetics, hairstyles, weapons, transformations, the Fish class, swimming and dances fit the new builds.",
-  "Fix: tall hats no longer stick out of the top on the Athletic build."
- ]
-},
-{
- "v": "6.22",
- "b": 244,
- "d": "2026-11-25",
- "es": [
-  "Partida en la nube con un cÃ³digo corto: en el tÃ­tulo toca Â«NubeÂ» (o en Opciones â€º Partida, Â«Subir a la nubeÂ») y recibes un cÃ³digo de 8 letras, como K7QF-92MX.",
-  "En otro mÃ³vil: tÃ­tulo â€º Â«NubeÂ», escribe el cÃ³digo y Â«Bajar de la nubeÂ». Vuelven todos tus hÃ©roes, sin copiar textos largos.",
-  "Con cÃ³digo, la copia se actualiza sola cada 10 minutos de juego. Necesita internet; funciona en la app."
- ],
- "en": [
-  "Cloud save with a short code: on the title screen tap â€œCloudâ€ (or Options â€º Game, â€œUpload to cloudâ€) and you get an 8-letter code, like K7QF-92MX.",
-  "On another phone: title â€º â€œCloudâ€, type the code and â€œDownload from cloudâ€. All your heroes come back, no long text to copy.",
-  "Once you have a code, the backup updates itself every 10 minutes of play. Needs internet; works in the app."
- ]
-},
-{
- "v": "6.21",
- "b": 243,
- "d": "2026-11-25",
- "es": [
-  "Se nota el poder al subir: contra monstruos y jefes de nivel mÃ¡s bajo que tÃº haces +1,5 % de daÃ±o por nivel de ventaja (hasta +75 %) y recibes âˆ’1 % por nivel (hasta âˆ’50 %). A nivel 500 con 60 niveles de ventaja: 6 golpes en vez de 17. A tu nivel o contra mÃ¡s fuertes no cambia; el PvP tampoco.",
-  "Ritmo de nivel alto: los monstruos normales desde nivel 450 tienen menos vida y algo menos de ataque (a nivel 500: unos 13 golpes en vez de 20, y aguantas 16 en vez de 12). Los jefes no cambian.",
-  "Inicio mÃ¡s limpio: hasta terminar Â«DespertarÂ» ya no salen encima el sello de viaje, la prosperidad del pueblo, el pueblo del dÃ­a ni Â«Historia nuevaÂ»; aparecen despuÃ©s, de uno en uno.",
-  "Arreglo: en una partida nueva salÃ­a abajo una barra roja de error (gearTiers)."
- ],
- "en": [
-  "You feel your power as you level: against monsters and bosses below your level you deal +1.5 % damage per level of advantage (up to +75 %) and take âˆ’1 % per level (up to âˆ’50 %). At level 500 with a 60-level lead: 6 hits instead of 17. At your level or against stronger foes nothing changes; PvP neither.",
-  "High-level pace: normal monsters from level 450 have less HP and slightly less attack (at level 500: about 13 hits instead of 20, and you survive 16 instead of 12). Bosses are unchanged.",
-  "Cleaner start: until you finish â€œAwakeningâ€, the travel stamp, town prosperity, town of the day and â€œNew storyâ€ no longer pile on top; they show up afterwards, one at a time.",
-  "Fix: a red error bar (gearTiers) showed at the bottom in a new game."
- ]
-},
-{
- "v": "6.20",
- "b": 242,
- "d": "2026-11-25",
- "es": [
-  "La tripulaciÃ³n se hace mÃ¡s fuerte al completar cada arco del Mar de Dawn y al vencer por primera vez a cada jefe de la historia. Antes solo contaban los jefes hasta Villa Syrup; ahora tambiÃ©n Baratie, Arlong Park y Loguetown. Repetir un arco no la sube.",
-  "Cada arco completado da +15 % de poder y cada jefe vencido +2 % (todo: +126 %): mÃ¡s vida, defensa y daÃ±o en sus tÃ©cnicas.",
-  "Nueva opciÃ³n al hablar con Luffy, Zoro, Usopp o Sanji: Â«DesafiarÂ» para un duelo con su poder actual, con su caminata, sus ataques y sus tÃ©cnicas de siempre. Nadie muere, no da XP ni botÃ­n y da oro la primera vez que ganas a cada poder nuevo. Nami no pelea.",
-  "Â«Poder de la tripulaciÃ³nÂ» al hablarles: arcos completados, batallas y el poder de cada uno."
- ],
- "en": [
-  "The crew grows stronger when you complete each Dawn Sea arc and the first time you beat each story boss. Before, only the bosses up to Syrup Village counted; now Baratie, Arlong Park and Loguetown do too. Replaying an arc does not raise it.",
-  "Each completed arc gives +15 % power and each boss beaten +2 % (everything: +126 %): more HP, defense and technique damage.",
-  "New option when talking to Luffy, Zoro, Usopp or Sanji: â€œChallengeâ€ for a duel at their current power, with their usual walk, attacks and techniques. Nobody dies, it gives no XP or loot, and it pays gold the first time you beat each new power level. Nami doesnâ€™t fight.",
-  "â€œCrew powerâ€ when talking to them: completed arcs, battles and each memberâ€™s power."
- ]
-},
-{
- "v": "6.19",
- "b": 241,
- "d": "2026-11-25",
- "es": [
-  "Frutas del Diablo y transformaciones juntas: transformado y con fruta, la barra lleva 2 tÃ©cnicas de la forma y 2 de la fruta (antes la forma tapaba las 4 casillas y la fruta no se podÃ­a usar).",
-  "BotÃ³n de la fruta junto a la barra: cambia quÃ© 2 tÃ©cnicas de la fruta llevas sin salir de la forma.",
-  "Se suman: el daÃ±o de la fruta sale de tu ataque total, asÃ­ que la transformaciÃ³n tambiÃ©n la hace mÃ¡s fuerte."
- ],
- "en": [
-  "Devil Fruits and transformations together: transformed and with a fruit, the bar holds 2 form techniques and 2 fruit techniques (before, the form took all 4 slots and the fruit could not be used).",
-  "Fruit button next to the bar: changes which 2 fruit techniques you carry without leaving the form.",
-  "They stack: fruit damage comes from your total attack, so the transformation makes it stronger too."
- ]
-},
-{
- "v": "6.18",
- "b": 239,
- "d": "2026-11-25",
- "es": [
-  "Smoker es ahora el jefe mÃ¡s fuerte de su nivel (612). Al bajar al 66 % y al 33 % se vuelve humo 10 s: tus golpes lo atraviesan y suelta anillos de humo.",
-  "BotÃ­n de Smoker con pity: Chaqueta, Vaquero y Botas del Cazador Blanco (25 %, seguras a las 12), adaptadas a los 10 cuerpos.",
-  "Jitte de Piedra Marina (12 %, seguro a las 10): el arma mÃ¡s fuerte por ahora, para todas las clases. Barrido con humo y, cada cuarto golpe, una estocada que inmoviliza.",
-  "Fruta Humo Humo (1 % de Smoker, segura a las 80; tambiÃ©n aparece suelta por Dawn): PuÃ±o Blanco, Serpientes Blancas, Lanzador Blanco, Impulso Blanco (las piernas se vuelven humo) y Cuerpo de Humo (logia 10 s). Todo crece con tu nivel y tu ataque, y se combina con transformaciones.",
-  "Humo nuevo, como en el anime: nubes infladas con luz, sombra y rizos en la fruta, el Jitte y Smoker.",
-  "TÃ©cnicas de Luffy redibujadas: brazos de goma con brillo, puÃ±os con nudillos, palmas abiertas en la Bazuca y el pie en el Hacha.",
-  "PvP reequilibrado: todas las clases quedan igualadas."
- ],
- "en": [
-  "Smoker is now the strongest boss of his level (612). At 66% and 33% he turns into smoke for 10 s: your hits pass through him and he releases smoke rings.",
-  "Smoker loot with pity: White Hunterâ€™s Jacket, Jeans and Boots (25%, guaranteed by 12), fitted to all 10 bodies.",
-  "Seastone Jitte (12%, guaranteed by 10): the strongest weapon so far, for every class. A smoky sweep and, every fourth hit, a thrust that pins enemies.",
-  "Smoke-Smoke Fruit (1% from Smoker, guaranteed by 80; it also appears around Dawn): White Blow, White Snake, White Launcher, White Jet (your legs turn to smoke) and Smoke Body (10 s Logia). Everything grows with your level and attack, and stacks with transformations.",
-  "New anime-style smoke: puffy clouds with light, shadow and curls on the fruit, the Jitte and Smoker.",
-  "Luffyâ€™s techniques redrawn: shiny rubber arms, fists with knuckles, open palms on the Bazooka and the foot on the Axe.",
-  "PvP rebalanced: every class is evened out."
- ]
-},
-{
- "v": "6.17",
- "b": 238,
- "d": "2026-11-25",
- "es": [
-  "Arco de Loguetown (nivel 612, repetible): habla con Luffy en la plaza. TÃº y Luffy contra Smoker; luego Smoker sube a Luffy al patÃ­bulo donde muriÃ³ Roger, junto a Buggy.",
-  "Toda la tripulaciÃ³n (Zoro, Sanji, Usopp y Nami) aparece en la plaza: aguantad 2 minutos a la Marina mientras la ciudad mira la ejecuciÃ³n.",
-  "Tormenta, un rayo sobre el patÃ­bulo y, por un segundo, un hombre con capa verde. Luffy sale libre. 150 000 de oro la primera vez y 40 000 al repetir.",
-  "ArmerÃ­a de Ipponmatsu por dentro: Zoro elige sus espadas (la Kitetsu maldita al aire) y Tashigi aparece con tus hojas de sprites.",
-  "Loguetown con vida: pescadores en el muelle, vendedores, vecinos, niÃ±os y piratas; Nami, Usopp y Sanji pasean por las tiendas y Luffy mira el patÃ­bulo."
- ],
- "en": [
-  "Loguetown arc (level 612, repeatable): talk to Luffy in the square. You and Luffy versus Smoker; then Smoker takes Luffy up the scaffold where Roger died, with Buggy.",
-  "The whole crew (Zoro, Sanji, Usopp and Nami) shows up in the square: hold off the Navy for 2 minutes while the town watches the execution.",
-  "A storm, lightning on the scaffold and, for a second, a man in a green cloak. Luffy is free. 150,000 gold the first time and 40,000 on replays.",
-  "Ipponmatsuâ€™s arms shop inside: Zoro picks his swords (the cursed Kitetsu in the air) and Tashigi appears with your sprite sheets.",
-  "Loguetown comes alive: fishermen on the pier, vendors, townsfolk, kids and pirates; Nami, Usopp and Sanji browse the shops and Luffy looks at the scaffold."
- ]
-},
-{
- "v": "6.16",
- "b": 237,
- "d": "2026-11-25",
- "es": [
-  "Loguetown cobra vida: Ipponmatsu junto a su armerÃ­a, Alvida en las calles del sur, Bartolomeo paseando por la avenida y Smoker en la base de la Marina.",
-  "CinemÃ¡tica en el patÃ­bulo: la primera vez que llegas a la plaza se cuenta cÃ³mo ejecutaron a Gol D. Roger y cÃ³mo empezÃ³ la Gran Era de la PiraterÃ­a (el cartel de la plaza la repite).",
-  "Personajes con tus hojas de sprites: caminan en las cuatro direcciones y Smoker ataca con su porra.",
-  "DesafÃ­os del puerto con Smoker (nivel 610, 612 y 615): contrabandista, vigÃ­a del muelle y el propio Smoker, con oro de premio; el progreso se guarda."
- ],
- "en": [
-  "Loguetown comes alive: Ipponmatsu by his arms shop, Alvida in the southern streets, Bartolomeo strolling the avenue and Smoker at the Navy base.",
-  "Scaffold cutscene: the first time you reach the square you see how Gol D. Roger was executed and how the Great Pirate Era began (the square sign replays it).",
-  "Characters from your sprite sheets: they walk in all four directions and Smoker attacks with his jitte.",
-  "Harbor challenges with Smoker (level 610, 612 and 615): smuggler, dock lookout and Smoker himself, with gold rewards; progress is saved."
- ]
-},
-{
- "v": "6.15",
- "b": 236,
- "d": "2026-11-25",
- "es": [
-  "Loguetown: nueva isla explorable en el Mar de Dawn, al este de Animales Raros y al norte de Conomi.",
-  "Puerto para desembarcar y volver al barco, arco de entrada, plaza de Roger y patÃ­bulo, torre del reloj, armerÃ­a, mercado y base de la Marina.",
-  "Primera etapa del mapa: edificios exteriores y caminos; los combates y la historia de Loguetown llegarÃ¡n despuÃ©s."
- ],
- "en": [
-  "Loguetown: a new explorable island in the Dawn Sea, east of Rare Animals and north of Conomi.",
-  "Working harbor for landing and returning to your ship, entrance arch, Rogerâ€™s square and scaffold, clock tower, arms shop, market and Marine base.",
-  "First map stage: exterior buildings and paths; Loguetown battles and story will follow later."
- ]
-},
-{
- "v": "6.14",
- "b": 235,
- "d": "2026-11-25",
- "es": [
-  "MÃ¡s fluido en celulares de gama baja y media: el juego ya no prepara en segundo plano los 2.300 dibujos de personajes y enemigos mientras juegas (frenaba cada imagen durante minutos al entrar). Los personajes fuera de pantalla gastan mucho menos.",
-  "Modo optimizado (Ajustes): ademÃ¡s, menos multitud de fondo en las ciudades y la interfaz se refresca 15 veces por segundo.",
-  "Robo de vida (Sed de Sangre, armas de guerrero, vampiroâ€¦): cura como mucho un 5 % de tu vida por golpe y un 12 % por segundo. Antes, Juicio Final con Sed de Sangre llenaba toda la vida de una vez.",
-  "Inventario de 900 casillas (antes 200).",
-  "Familia: como mucho 30 familiares vivos; si llegas, no nacen mÃ¡s nietos hasta que haya hueco."
- ],
- "en": [
-  "Smoother on low- and mid-range phones: the game no longer pre-builds the 2,300 character and enemy sprites in the background while you play (it slowed every frame for minutes after starting). Off-screen characters cost much less.",
-  "Optimized mode (Settings): also fewer background crowds in towns and the interface refreshes 15 times per second.",
-  "Life steal (Bloodthirst, warrior weapons, vampireâ€¦): heals at most 5% of your HP per hit and 12% per second. Before, Final Judgement with Bloodthirst refilled all your HP at once.",
-  "900-slot inventory (was 200).",
-  "Family: at most 30 living relatives; once you reach it, no more grandchildren are born until there is room."
- ]
-},
-{
- "v": "6.13",
- "b": 234,
- "d": "2026-11-25",
- "es": [
-  "La enciclopedia se abre al instante (antes 2 segundos) y tocar un enemigo ya no la congela. Los retratos se dibujan poco a poco sin parar la ventana.",
-  "Los mapas grandes cargan mucho mÃ¡s rÃ¡pido: JapÃ³n, MÃ©xico, Lima y Trujillo unas 4 veces mÃ¡s rÃ¡pido; EspaÃ±a y Dawn, el doble.",
-  "Enciclopedia: pestaÃ±as por nivel (1-99 hasta 600+) y del Mar de Dawn, con Alvida, Buggy, Kuro, Baratie, Shanks y Arlong. Ahora todos los enemigos salen en alguna pestaÃ±a, no solo en Â«TodosÂ».",
-  "InglÃ©s: descripciones de todas las habilidades, ventajas de los oficios, recuerdos y trofeos de oficio y la ayuda de Misiones."
- ],
- "en": [
-  "The encyclopedia opens instantly (it took 2 seconds) and tapping an enemy no longer freezes it. Portraits are drawn bit by bit without stalling the window.",
-  "Big maps load much faster: Japan, Mexico, Lima and Trujillo about 4 times faster; Spain and Dawn, twice as fast.",
-  "Encyclopedia: level tabs (1-99 up to 600+) and a Dawn Sea tab with Alvida, Buggy, Kuro, Baratie, Shanks and Arlong. Every enemy now shows up in some tab, not only in \"All\".",
-  "English: descriptions of every skill, job perks, job keepsakes and trophies, and the Quests help."
- ]
-},
-{
- "v": "6.12",
- "b": 233,
- "d": "2026-11-25",
- "es": [
-  "Mejoras por dentro para que el juego pueda seguir creciendo (mÃ¡s niveles y mÃ¡s crossovers) sin romperse: lo nuevo ya no se apila encima de lo anterior.",
-  "RevisiÃ³n completa: mÃ¡s de 200 actividades y minijuegos probados en su sitio, partidas de versiones antiguas, 10 minutos de juego seguido y toda la Lupa, sin errores."
- ],
- "en": [
-  "Under-the-hood improvements so the game can keep growing (more levels and more crossovers) without breaking: new content no longer stacks on top of the old.",
-  "Full review: over 200 activities and minigames tested in place, saves from old versions, 10 minutes of continuous play and the whole Magnifier, with no errors."
- ]
-},
-{
- "v": "6.11",
- "b": 232,
- "d": "2026-11-25",
- "es": [
-  "Ãrboles, vetas (rocas con mineral), hierbas, puntos de buceo y montÃ­culos reaparecen a los 5 segundos en todo el mundo.",
-  "Las herramientas piden menos nivel de personaje: un 25 % menos desde la potencia 5, y las de Dawn 500 (Coralita), 520 (Nacarita) y 540 (Piedra del Mar).",
-  "Avisos claros: si te falta nivel de oficio por encima de tu tope, te dice quÃ© maestro te entrena y dÃ³nde; si te falta herramienta, cuÃ¡l es y quÃ© nivel de personaje pide. Al llegar al tope te avisa y pone la flecha al maestro.",
-  "Lupa â€º Oficios: Â«Siguiente pasoÂ» con tu tope real, el tier al que llegas, la herramienta que te falta y la maestrÃ­a."
- ],
- "en": [
-  "Trees, ore veins, herbs, dive spots and dig mounds respawn after 5 seconds everywhere.",
-  "Tools need a lower character level: 25% less from power 5, and the Dawn ones 500 (Coralite), 520 (Nacrite) and 540 (Seastone).",
-  "Clear warnings: if you need a job level above your cap, it tells you which master trains you and where; if you need a tool, which one and its character level. When you reach the cap it warns you and points the arrow at the master.",
-  "Magnifier â€º Jobs: \"Next step\" with your real cap, the tier you reach, the tool you are missing and the mastery."
- ]
-},
-{
- "v": "6.10",
- "b": 231,
- "d": "2026-11-25",
- "es": [
-  "Peces del Mar de Dawn: se pesca en cualquier orilla de Dawn. Salen los peces de mar de siempre y seis nuevos: Pez Coralino y Barracuda del Este (caÃ±a de Coralita), Pez de NÃ¡car y Pez Espada Rayado (caÃ±a de Nacarita), Anguila de Piedra del Mar y CrÃ­a de Rey del Mar (caÃ±a de Piedra del Mar).",
-  "Lupa â€º Crossovers â€º Minerales, maderas y dÃ³nde talar: ahora tambiÃ©n dice dÃ³nde y con quÃ© se pesca."
- ],
- "en": [
-  "Dawn Sea fish: you can fish from any Dawn shore. You get the usual sea fish and six new ones: Coral Fish and East Barracuda (Coralite rod), Nacre Fish and Striped Swordfish (Nacrite rod), Seastone Eel and Sea King Hatchling (Seastone rod).",
-  "Magnifier â€º Crossovers â€º Ores, woods and where to chop: now also says where and with what to fish."
- ]
-},
-{
- "v": "6.09",
- "b": 230,
- "d": "2026-11-25",
- "es": [
-  "Lupa â€º ğŸ´â€â˜ ï¸ Crossovers (antes Mar de Dawn) y nueva secciÃ³n Crossovers en Sistemas: todos los arcos en orden con cada jefe, Baratie y Arlong Park incluidos, y la flecha te lleva al siguiente paso.",
-  "Lista completa de armaduras de nivel 600 a 700 con sus materiales, y dÃ³nde minar y talar cada mineral y madera de Dawn.",
-  "Tala, MinerÃ­a y Pesca llegan a nivel 130 (160 con Gran Maestro): ya se pueden recoger la Piedra del Mar y el Ãrbol Rey."
- ],
- "en": [
-  "Magnifier â€º ğŸ´â€â˜ ï¸ Crossovers (was Dawn Sea) and a new Crossovers section in Systems: every arc in order with each boss, Baratie and Arlong Park included, and the arrow takes you to the next step.",
-  "Full list of level 600-700 armours with their materials, and where to mine and chop each Dawn ore and wood.",
-  "Woodcutting, Mining and Fishing reach level 130 (160 as Grand Master): Seastone and King Tree can now be gathered."
- ]
-},
-{
- "v": "6.08",
- "b": 229,
- "d": "2026-11-25",
- "es": [
-  "Las armas superadas pierden como mucho un 10 % de daÃ±o (antes 55 %), en todas las armas de nivel 1 a 700."
- ],
- "en": [
-  "Outgrown weapons lose at most 10% damage (was 55%), for every weapon from level 1 to 700."
- ]
-},
-{
- "v": "6.07",
- "b": 228,
- "d": "2026-11-24",
- "es": [
-  "Islas Conomi despuÃ©s de Baratie. Explora Cocoyashi y Arlong Park y enfrÃ©ntate a Arlong de nivel 605.",
-  "El hachazo de Luffy atraviesa cuatro pisos. Tras la victoria quedan las ruinas y se abren nuevos diÃ¡logos con la tripulaciÃ³n.",
-  "Puedes repetir los arcos del Mar de Dawn."
- ],
- "en": [
-  "Conomi Islands after Baratie. Explore Cocoyashi and Arlong Park and fight level 605 Arlong.",
-  "Luffyâ€™s axe kick breaks through four floors. After the victory, revisit the ruins and talk to the crew for new dialogue.",
-  "Replay the Dawn Sea story arcs."
- ]
-},
-{
- "v": "6.06",
- "b": 227,
- "d": "2026-11-24",
- "es": [
-  "Cinco tÃ©cnicas para Luffy, Zoro, Usopp y Sanji. Habla con ellos para elegir una tÃ©cnica prioritaria.",
-  "El Going Merry tiene una cubierta mÃ¡s ancha y caminable. Nami puede mantener el rumbo mientras paseas.",
-  "Nuevas poses de ataque y diÃ¡logos. Usopp conserva la ropa de Villa Syrup."
- ],
- "en": [
-  "Five techniques each for Luffy, Zoro, Usopp and Sanji. Talk to them to select a preferred technique.",
-  "The Going Merry has a wider walkable deck. Nami can hold course while you explore.",
-  "New attack poses and dialogue. Usopp retains his Syrup Village outfit."
- ]
-},
-{
- "v": "6.05",
- "b": 226,
- "d": "2026-11-24",
- "es": [
-  "Pearl, Gin y Don Krieg sueltan 13 piezas para el Armario y cuatro armas de nivel 600â€“605 para todas las clases.",
-  "Cada pieza y arma tiene su propia garantÃ­a a las 10 victorias contra su jefe. Habla con Zeff para repetir los combates tras reclutar a Sanji."
- ],
- "en": [
-  "Pearl, Gin and Don Krieg drop 13 Wardrobe pieces and four level 600â€“605 weapons for all classes.",
-  "Each piece and weapon has its own guarantee after 10 wins against its boss. Talk to Zeff for rematches after recruiting Sanji."
- ]
-},
-{
- "v": "6.04",
- "b": 225,
- "d": "2026-11-24",
- "es": [
-  "Nuevo restaurante marÃ­timo Baratie despuÃ©s de Villa Syrup. Defiende la cubierta contra Pearl (590), Gin (592) y Don Krieg (595), y recluta a Sanji.",
-  "Duelo de 40 segundos entre Zoro y Mihawk. Mihawk tiene un sprite de proporciones adultas, caminata en cuatro direcciones y ataques con cuchillo y espada."
- ],
- "en": [
-  "The Baratie floating restaurant opens after Syrup Village. Defend the deck against Pearl (590), Gin (592) and Don Krieg (595), then recruit Sanji.",
-  "Zoro and Mihawkâ€™s 40-second duel. Mihawk has an adult-proportioned sprite, four-direction movement and dagger and sword attacks."
- ]
-},
-{
- "v": "6.03",
- "b": 224,
- "d": "2026-11-24",
- "es": [
-  "Los 12 enemigos y los 5 jefes de los portales 400-600 de la Torre ya usan los dibujos nuevos del bestiario: en las 4 direcciones, andando y atacando.",
-  "Lupa â€º Sistemas: guÃ­a de los materiales y armaduras nuevas del nivel 700."
- ],
- "en": [
-  "The 12 enemies and 5 bosses of the Towerâ€™s 400-600 portals now use the new bestiary drawings: in 4 directions, walking and attacking.",
-  "Magnifier â€º Systems: guide to the new level-700 materials and armours."
- ]
-},
-{
- "v": "6.02",
- "b": 223,
- "d": "2026-11-24",
- "es": [
-  "Armadura de Clase de los Mares (nivel 700, la mÃ¡s fuerte): cada clase con su diseÃ±o â€” Vicealmirante del Mar Blanco, Navegante de Tormentas, Francotirador de Ultramar, Agente de la Sombra Blanca, Caballero del Barco Fantasma, Doctora del Invierno y Maestro del Karate Marino.",
-  "5 combinaciones de las armaduras de los mares (nivel 630-690): Pirata del Desierto, Emperatriz del Kimono, CapitÃ¡n del Futuro, Bailarina del Rey del Mar y Serpiente del Futuro. Se forjan con la mitad de los materiales de los dos conjuntos que mezclan."
- ],
- "en": [
-  "Sea Class armour (level 700, the strongest): each class with its own design â€” White Sea Vice Admiral, Storm Navigator, Overseas Sharpshooter, White Shadow Agent, Ghost Ship Gentleman, Winter Doctor and Sea Karate Master.",
-  "5 sea armour combinations (level 630-690): Desert Pirate, Kimono Empress, Future Captain, Sea Kingâ€™s Dancer and Future Serpent. Forged with half the materials of the two sets they mix."
- ]
-},
-{
- "v": "6.01",
- "b": 222,
- "d": "2026-11-24",
- "es": [
-  "Nivel mÃ¡ximo 700.",
-  "Minerales y maderas nuevos en las islas del Mar de Dawn que reaparecen a los 5 segundos: Coralita y Palma de Coral, Nacarita y Ãrbol Frutal Raro, Piedra del Mar y Ãrbol Rey. Con sus picos, hachas y caÃ±as (620-680).",
-  "5 armaduras de los mares para cualquier clase, en la HerrerÃ­a con materiales de Dawn: Bailarina del Desierto (620), Emperatriz Serpiente (640), CapitÃ¡n del Abrigo Negro (660), Kimono del Rey del Mar (680) y Traje del Futuro (700).",
-  "Ranking mundial: acepta niveles hasta 700 (antes el servidor rechazaba mÃ¡s de 500)."
- ],
- "en": [
-  "Level cap 700.",
-  "New ores and woods on the Dawn Sea islands that respawn after 5 seconds: Coralite and Coral Palm, Nacrite and Rare Fruit Tree, Seastone and King Tree. With their pickaxes, axes and rods (620-680).",
-  "5 sea armours for any class, at the Forge with Dawn materials: Desert Dancer (620), Serpent Empress (640), Black-Coat Captain (660), Sea Kingâ€™s Kimono (680) and Future Suit (700).",
-  "World ranking: accepts levels up to 700 (the server used to reject anything above 500)."
- ]
-},
-{
- "v": "6.00",
- "b": 221,
- "d": "2026-11-24",
- "es": [
-  "Cazadores de Ã©lite: van con su forma normal y se transforman en batalla (en las mazmorras cuando hay enemigos cerca, +15 % de ataque; en los duelos al bajar del 60 % de vida).",
-  "Valeria, Taro y Dorian llevaban formas que aÃºn no se pueden conseguir (Despertar Dorado y Tejedor Primordial, sin estadÃ­sticas): ahora usan Mitad DragÃ³n, Alado CaÃ­do y Eco sin Pintar."
- ],
- "en": [
-  "Elite hunters: they walk in their normal look and transform in battle (in dungeons when enemies are near, +15% attack; in duels below 60% HP).",
-  "Valeria, Taro and Dorian had forms that cannot be obtained yet (Golden Awakening and Primordial Weaver, no stats): they now use Half-Dragon, Fallen Winged and Unpainted Echo."
- ]
-},
-{
- "v": "5.99",
- "b": 220,
- "d": "2026-11-24",
- "es": [
-  "Torre de los Portales: 5 portales nuevos de nivel alto con mÃ¡s enemigos â€” Fortaleza de Obsidiana (400), JardÃ­n de Cristal Negro (450), Ciudad Hundida del Portal (500), Forja del Dios CaÃ­do (550) y Trono del Ãšltimo Portal (600), con 12 enemigos y 5 jefes nuevos.",
-  "Las mazmorras ya no son todas la misma cueva: fortaleza de salas, anillo con cÃ¡mara central, gran salÃ³n de columnas, catedral con capillas y sala del trono.",
-  "Los cazadores suben de nivel hasta el mÃ¡ximo: peleando contigo, al cerrar portales y entrenando solos cada dÃ­a.",
-  "14 cazadores de Ã©lite (nivel 400-600) con armaduras de los tiers altos y transformaciones te esperan en la Antesala."
- ],
- "en": [
-  "Portal Tower: 5 new high-level portals with more enemies â€” Obsidian Fortress (400), Black Crystal Garden (450), Sunken Portal City (500), Fallen Godâ€™s Forge (550) and Throne of the Last Portal (600), with 12 new enemies and 5 new bosses.",
-  "Dungeons are no longer all the same cave: hall fortress, ring with a central chamber, pillared great hall, cathedral with chapels and throne room.",
-  "Hunters level up to the cap: fighting with you, closing portals and training on their own every day.",
-  "14 elite hunters (level 400-600) with high-tier armour and transformations wait in the Antechamber."
- ]
-},
-{
- "v": "5.98",
- "b": 219,
- "d": "2026-11-24",
- "es": [
-  "Minijuegos: en todos los que se juegan con âš”, mantenerlo pulsado ya no cuenta como muchos toques (igual que se arreglÃ³ la pesca en el hielo).",
-  "Kuro suelta su botÃ­n: Garras del Gato (arma para todas las clases a nivel 580: dos zarpazos por golpe y cada cuarto golpe Â«Paso sin sonidoÂ», un tajo en lÃ­nea sin recibir daÃ±o), sus gafas redondas y su frac, pantalÃ³n y zapatos. Revancha: habla con Kaya al terminar la historia.",
-  "Villa Syrup: todos sus personajes hablan del arco segÃºn el momento de la historia (antes, durante y despuÃ©s del ataque).",
-  "Merry vende la ropa de toda la isla por piezas como cosmÃ©ticos: Dama de la MansiÃ³n, Hipnotista del PÃ©ndulo, Mayordomo Carnero, Gato Ligero, Gato Pesado y Piratas PequeÃ±os (y el conjunto de Kuro cuando ya lo venciste). Gafas de corazÃ³n del hipnotista en Armario â€º ğŸ‘“ Cara."
- ],
- "en": [
-  "Minigames: in every one played with âš”, holding it no longer counts as many taps (like the ice fishing fix).",
-  "Kuro drops his loot: Cat Claws (all-class weapon at level 580: two swipes per attack and every fourth attack â€œSilent Stepâ€, a line slash while untouchable), his round glasses and his tailcoat, trousers and shoes. Rematch: talk to Kaya after the story.",
-  "Syrup Village: every character talks about the arc depending on the story moment (before, during and after the attack).",
-  "Merry sells the whole islandâ€™s clothes piece by piece as cosmetics: Lady of the Manor, Pendulum Hypnotist, Ram Steward, Nimble Cat, Heavy Cat and Little Pirates (and Kuroâ€™s set once you have beaten him). Hypnotistâ€™s heart glasses in Wardrobe â€º ğŸ‘“ Face."
- ]
-},
-{
- "v": "5.97",
- "b": 218,
- "d": "2026-11-24",
- "es": [
-  "Arreglo: en la pesca en el hielo, mantener pulsado âš” retrasaba al pez para siempre (Â«esperandoâ€¦Â») y no se podÃ­a salir. Ahora cuenta un solo toque, el pez pica mÃ¡s tiempo con aviso y vibraciÃ³n, y moviendo el joystick dejas de pescar.",
-  "Arreglo: Zoltan el Errante se duplicaba cada 2 segundos durante el evento del mercader ambulante.",
-  "Goma + Engranaje 2: si tienes la fruta de goma y usas Engranaje 2, +12 % de crÃ­tico y +30 % de daÃ±o crÃ­tico.",
-  "Bara Bara: 4 tÃ©cnicas nuevas (CaÃ±Ã³n, Festival, Pies Saltarines y Cuchillas Voladoras): te partes en pedazos y tus pedazos atacan.",
-  "Fruta Transparente: 2 tÃ©cnicas nuevas (Golpe Fantasma y Velo Espejo), 3 en total.",
-  "Destino de tu familia: cada hijo, nieto o bisnieto tiene el suyo. Unos nunca llegan al 500, otros aceptan su destino, otros encuentran la cura de la vejez (viven hasta 300 aÃ±os) y otros te acompaÃ±an hasta el 500. Ninguno pasa del 500, y desde el 300 solo suben peleando contigo.",
-  "En el Mar de Dawn no puedes llamar a tu familia: te espera en casa."
- ],
- "en": [
-  "Fix: in ice fishing, holding âš” delayed the fish forever (â€œwaitingâ€¦â€) and you could not leave. Now it counts as one tap, the fish bites for longer with a notice and vibration, and moving the joystick ends fishing.",
-  "Fix: Zoltan the Wanderer duplicated every 2 seconds during the travelling merchant event.",
-  "Rubber + Gear 2: with the rubber fruit and Gear 2 active, +12% crit and +30% crit damage.",
-  "Chop-Chop: 4 new techniques (Cannon, Festival, Hopping Feet and Flying Blades): you split into pieces and your pieces attack.",
-  "Clear Fruit: 2 new techniques (Phantom Strike and Mirror Veil), 3 in total.",
-  "Your familyâ€™s fate: every child, grandchild or great-grandchild has their own. Some never reach 500, some accept their fate, some find the cure for old age (living up to 300 years) and some follow you to 500. None go past 500, and from 300 they only level up fighting with you.",
-  "You cannot call your family in the Dawn Sea: they wait at home."
- ]
-},
-{
- "v": "5.96",
- "b": 217,
- "d": "2026-11-24",
- "es": [
-  "TripulaciÃ³n: si Luffy, Zoro, Nami o Usopp caen en una pelea de la historia, se levantan a los 15 s con un tercio de su vida.",
-  "Recompensas de la tripulaciÃ³n: Luffy, Zoro, Nami y Usopp tienen su cartel de Â«se buscaÂ». Sube al vencer juntos a los jefes de la historia (mÃ¡s quien lleva la pelea) y con cada enemigo de Dawn si van contigo. MÃ­ralos en Habilidades â€º Voluntad o en tu cartel â€º ğŸ´â€â˜ ï¸ TripulaciÃ³n.",
-  "Lupa â€º ğŸ´â€â˜ ï¸ Mar de Dawn: la ruta de la historia paso a paso con âœ… y flecha, la tripulaciÃ³n, las frutas y todo el crossover.",
-  "Arreglo: en Atajos, tocar las pestaÃ±as âš” ğŸŒ ğŸ” cerraba el panel y parecÃ­a que desaparecÃ­an los botones."
- ],
- "en": [
-  "Crew: if Luffy, Zoro, Nami or Usopp fall in a story fight, they get back up after 15 s with a third of their HP.",
-  "Crew bounties: Luffy, Zoro, Nami and Usopp have their own wanted posters. They rise when you beat the story bosses together (more for whoever leads the fight) and with every Dawn enemy while they sail with you. See them in Skills â€º Will or in your poster â€º ğŸ´â€â˜ ï¸ Crew.",
-  "Magnifier â€º ğŸ´â€â˜ ï¸ Dawn Sea: the story route step by step with âœ… and an arrow, the crew, the fruits and the whole crossover.",
-  "Fix: in Shortcuts, tapping the âš” ğŸŒ ğŸ” tabs closed the panel, so the buttons seemed to vanish."
- ]
-},
-{
- "v": "5.95",
- "b": 216,
- "d": "2026-11-24",
- "es": [
-  "Nueva pestaÃ±a ğŸ‡ Frutas en el menÃº: todas las Frutas del Diablo del juego (Goma, Transparente, Bara Bara, Mera Mera y Hana Hana) con su icono, su poder, sus tÃ©cnicas, dÃ³nde aparecen, su probabilidad y cuÃ¡ntas victorias te faltan como mucho. Con Â«Marcar en el mapaÂ» te lleva hasta ellas.",
-  "Arreglo: cuando una fruta del Mar de Dawn desaparecÃ­a a los 4 minutos, la flecha seguÃ­a apuntando a ese sitio."
- ],
- "en": [
-  "New ğŸ‡ Fruits tab in the menu: every Devil Fruit in the game (Rubber, Clear, Chop-Chop, Flame-Flame and Flower-Flower) with its icon, power, techniques, where it appears, its chance and how many wins you need at most. â€œMark on the mapâ€ guides you there.",
-  "Fix: when a Dawn Sea fruit vanished after 4 minutes, the arrow kept pointing at that spot."
- ]
-},
-{
- "v": "5.94",
- "b": 215,
- "d": "2026-11-24",
- "es": [
-  "El inventario bloquea comer una segunda Fruta del Diablo mientras tienes un poder. La fruta permanece en tu bolsa. Shanks puede retirar el poder en Foosha.",
-  "Mera Mera y Hana Hana tienen sprites animados propios en sus nueve tÃ©cnicas. El fuego, la Logia, los brazos y los pÃ©talos se dibujan con fotogramas pixel art en el motor."
- ],
- "en": [
-  "The bag blocks eating a second Devil Fruit while you have a power. The fruit stays in your bag. Shanks can remove your power in Foosha.",
-  "Flame-Flame and Flower-Flower have custom animated sprites across all nine techniques. Fire, Logia, arms and petals use pixel art frames in the game engine."
- ]
-},
-{
- "v": "5.93",
- "b": 214,
- "d": "2026-11-24",
- "es": [
-  "Mera Mera de Ace: PuÃ±o de Fuego, Pistolas de Fuego, Pilar de Fuego, Gran Entei y Cuerpo de Fuego. La Logia dura 6 segundos y evita hasta 3 golpes fÃ­sicos de monstruos comunes.",
-  "Hana Hana de Robin: Clutch, Seis Fleur, Ochenta Fleur y Cien Fleur. Usa brazos a distancia, control de grupos y una barrera temporal. Las dos frutas usan la secciÃ³n Habilidades â€º Fruta y progresan con el nivel.",
-  "Aparecen ocasionalmente en el Mar de Dawn. El aviso indica la isla y deja un marcador durante 4 minutos. Shanks retira Hana Hana con Voluntad 1 y Mera Mera con Voluntad 2, o cualquiera si ganaste su duelo."
- ],
- "en": [
-  "Aceâ€™s Flame-Flame Fruit: Fire Fist, Fire Gun, Flame Pillar, Great Flame Emperor and Flame Body. Logia lasts 6 seconds and disperses up to 3 physical hits from ordinary monsters.",
-  "Robinâ€™s Flower-Flower Fruit: Clutch, Seis Fleur, Ochenta Fleur and Cien Fleur. Use arms at a distance, crowd control and a temporary barrier. Both fruits use Skills â€º Fruit and scale with your level.",
-  "They occasionally appear in the Dawn Sea. The alert names the island and marks the spot for 4 minutes. Shanks removes Flower-Flower at Will rank 1 and Flame-Flame at Will rank 2, or either after you win his duel."
- ]
-},
-{
- "v": "5.92",
- "b": 213,
- "d": "2026-11-24",
- "es": [
-  "Villa Syrup se conecta al sur del Mar de Dawn. Tras terminar la historia de Gaimon, desembarca, habla con Usopp y avisa a Kaya en su mansiÃ³n.",
-  "Zoro te ayuda contra Sham y Buchi (nivel 572). Enfrenta a Jango (572) con Nami y Usopp, y a Kuro (580) con Luffy.",
-  "Recluta a Usopp como tirador de nivel 580. Nuevos sprites proporcionados a la referencia, con caminata y tirachinas en cuatro direcciones. Alterna proyectiles normales con la Estrella de PÃ³lvora.",
-  "Habla con Luffy, Zoro, Nami y Usopp en tierra y en el Going Merry. Hay temas nuevos sobre su pasado, la navegaciÃ³n, el combate y lo que pasÃ³ en Villa Syrup."
- ],
- "en": [
-  "Syrup Village joins the southern Dawn Sea. Finish Gaimonâ€™s story, go ashore, talk to Usopp and warn Kaya at her manor.",
-  "Zoro helps you fight Sham and Buchi (level 572). Face Jango (572) with Nami and Usopp, then fight Kuro (580) with Luffy.",
-  "Recruit Usopp as a level 580 sharpshooter. New reference-proportioned sprites with four-direction walking and slingshot attacks. He mixes regular projectiles with Gunpowder Star.",
-  "Talk to Luffy, Zoro, Nami and Usopp on land or aboard the Going Merry. New topics cover their past, navigation, combat and what happened at Syrup Village."
- ]
-},
-{
- "v": "5.91",
- "b": 212,
- "d": "2026-11-24",
- "es": [
-  "Los jefes del Mar de Dawn ahora pegan de verdad: Alvida, Morgan, Cabaji, Buggy y Shanks hacen bastante mÃ¡s daÃ±o, incluso con despertares, transformaciÃ³n y oficios. Esquiva sus ataques marcados y lleva pociones.",
-  "Solo sube el daÃ±o que te hacen a ti: Luffy, Zoro y Nami, los piratas, la Marina, la vida de los jefes y los duelos PvP no cambian."
- ],
- "en": [
-  "Dawn Sea bosses now hit for real: Alvida, Morgan, Cabaji, Buggy and Shanks deal much more damage, even with awakenings, transformations and jobs. Dodge their marked attacks and bring potions.",
-  "Only the damage they deal to you goes up: Luffy, Zoro and Nami, pirates, the Navy, boss HP and PvP duels are unchanged."
- ]
-},
-{
- "v": "5.90",
- "b": 211,
- "d": "2026-11-24",
- "es": [
-  "Tras derrotar a Morgan en Shells Town, navega a Orange Town y lucha junto a Luffy y Zoro contra Cabaji (nivel 567) y Buggy (nivel 570), en ese orden.",
-  "Buggy se divide en varios fragmentos que persiguen al grupo y vuelve a ensamblarse tras los cortes. Su botÃ­n incluye la Fruta Bara Bara, que da 10 % de probabilidad de esquivar ataques, las Garras de Buggy para todas las clases y su vestuario por piezas, con intentos garantizados.",
-  "Recluta a Nami tras vencer a Buggy y el bote se convierte en el Going Merry. Habla con la tripulaciÃ³n en tierra o a bordo y pÃ­dele a Nami que marque el rumbo.",
-  "Desembarca en la Isla de los Animales Raros, ayuda a Gaimon a buscar cinco cofres y elige a quiÃ©n llevar contigo o dejar en el barco. Luffy, Zoro y Nami se quedan en el Mar de Dawn y tienen nuevos pasos de frente y de espaldas."
- ],
- "en": [
-  "After defeating Morgan in Shells Town, sail to Orange Town and fight alongside Luffy and Zoro against Cabaji (level 567) and Buggy (level 570), in that order.",
-  "Buggy splits into pieces that chase the party and reassembles after sword strikes. His drops include the Chop-Chop Fruit, which grants a 10% chance to dodge attacks, Buggy's Claws for all classes, and individual costume pieces, with guaranteed drops after enough attempts.",
-  "Recruit Nami after beating Buggy to turn the small boat into the Going Merry. Talk to the crew on land or aboard and ask Nami to set a waypoint.",
-  "Land on the Island of Rare Animals, help Gaimon search five chests, and choose who goes ashore or stays on the ship. Luffy, Zoro and Nami stay in the Dawn Sea and have new walking frames for facing forward and backward."
- ]
-},
-{
- "v": "5.89",
- "b": 210,
- "d": "2026-11-24",
- "es": [
-  "Rescata a Zoro en el patio de la Base 153 de Shells Town y lucha con Ã©l y Luffy contra Morgan Mano de Hacha, jefe de nivel 550.",
-  "Luffy, Zoro y Morgan tienen sprites nuevos y caminatas en cuatro direcciones. Morgan llama a dos marines cuando le queda el 65 % de vida."
- ],
- "en": [
-  "Rescue Zoro in the courtyard of the 153rd Branch Base in Shells Town and fight alongside him and Luffy against Axe-Hand Morgan, a level 550 boss.",
-  "Luffy, Zoro and Morgan have new sprites and four-direction walking cycles. Morgan calls two marines at 65% health."
- ]
-},
-{
- "v": "5.88",
- "b": 209,
- "d": "2026-11-24",
- "es": [
-  "ğŸ‘‘ Voluntad: sube al vencer enemigos (+1, jefes +25) con 10 rangos. Con el rango 1 despiertas el Aura del Conquistador (ponla en una casilla en Habilidades): onda roja con rayos negros que desmaya a los enemigos segÃºn tu rango y tumba a los muy dÃ©biles. Los jefes aguantan hasta el rango 8.",
-  "ğŸ˜µ Shanks ahora usa su aura: si tu voluntad es menor que rango 6, te desmayas unos segundos en el duelo.",
-  "ğŸ“œ Recompensa y carteles de bÃºsqueda: sube al vencer cualquier enemigo; cada nivel de peligro saca un cartel Â«Se busca Â· vivo o muertoÂ» con tu cara. Lo ves en Habilidades y en carteles de Foosha y La Tortuga Glotona.",
-  "âš“ La Marina en el Mar de Dawn: sus barcos te persiguen y, si te alcanzan, te abordan y peleas en su cubierta. En las islas un marine pregunta por ti: puedes mentir o pelear; con mucho peligro hay emboscadas. Si te derrotan pagas una multa.",
-  "ğŸ›  Arreglo: el botÃ³n de nadar mostraba un texto raro en vez de Â«NadarÂ»."
- ],
- "en": [
-  "ğŸ‘‘ Will: rises by defeating enemies (+1, bosses +25) with 10 ranks. At rank 1 you awaken the Conqueror's Aura (put it in a slot in Skills): a red wave with black lightning that knocks enemies out depending on your rank and drops very weak ones. Bosses resist until rank 8.",
-  "ğŸ˜µ Shanks now uses his aura: if your will is below rank 6, you faint for a few seconds in the duel.",
-  "ğŸ“œ Bounty and wanted posters: it rises with any defeated enemy; each danger level brings a 'Wanted Â· dead or alive' poster with your face. See it in Skills and on posters in Foosha and the Gluttonous Turtle.",
-  "âš“ The Navy in the Dawn Sea: their ships chase you and, if they catch you, they board you and you fight on their deck. On the islands a marine asks about you: you can lie or fight; with high danger there are ambushes. If they beat you, you pay a fine.",
-  "ğŸ›  Fix: the swim button showed odd text instead of 'Swim'."
- ]
-},
-{
- "v": "5.87",
- "b": 208,
- "d": "2026-11-24",
- "es": [
-  "ğŸ›  Arreglo: el mapa del Mar de Dawn daba un error rojo y no dejaba cambiar de mapa con las flechas (un punto de La Tortuga Glotona tenÃ­a una categorÃ­a que no existÃ­a). Ahora el mapa ignora cualquier punto asÃ­.",
-  "ğŸ‘• Ropa de los mares (cosmÃ©ticos por piezas) en La Tortuga Glotona: la Modista Marea, en la recepciÃ³n, la vende y hay maniquÃ­es con la ropa puesta.",
-  "ğŸ—¡ EspadachÃ­n: paÃ±uelo negro atado, camiseta de botones con faja verde (y paÃ±uelo en el brazo), pantalÃ³n negro, botas negras y tres katanas al cinto. ğŸ¯ Francotirador: paÃ±uelo con gafas, peto marrÃ³n con faja blanca, correa y muÃ±equera de rayas, pantalÃ³n y bolsa de lona.",
-  "ğŸ§­ Navegante: camiseta blanca de franjas azules, minifalda naranja y sandalias. ğŸ³ Cocinero: chaqueta negra cruzada con botones dorados, camisa celeste y corbata, pantalÃ³n de traje y zapatos negros. Todo se ve en las 10 estructuras de cuerpo."
- ],
- "en": [
-  "ğŸ›  Fix: the Dawn Sea map showed a red error and the arrows stopped switching maps (a Gluttonous Turtle marker had a category that did not exist). The map now ignores any such marker.",
-  "ğŸ‘• Sea clothes (cosmetics, piece by piece) at the Gluttonous Turtle: Marea the dressmaker sells them at the reception, with mannequins wearing them.",
-  "ğŸ—¡ Swordsman: tied black headscarf, button tee with green belly band (and an arm scarf), black trousers, black boots and three katanas at the hip. ğŸ¯ Sharpshooter: headscarf with goggles, brown bib with white sash, strap and striped wristband, trousers and canvas bag.",
-  "ğŸ§­ Navigator: white tee with blue stripes, orange miniskirt and sandals. ğŸ³ Cook: black double-breasted jacket with gold buttons, light blue shirt and tie, suit trousers and black shoes. Everything fits all 10 body builds."
- ]
-},
-{
- "v": "5.86",
- "b": 207,
- "d": "2026-11-23",
- "es": [
-  "ğŸ¢ La Tortuga Glotona: restaurante flotante sobre una tortuga gigante, cerca de Foosha en el Mar de Dawn. AcÃ©rcate con el bote al muelle de popa y sube (no hace falta la Fruta del Diablo).",
-  "ğŸ½ Por dentro: Bar Pirata, JardÃ­n del CaparazÃ³n con fuente, Terraza con sombrillas, Gran Comedor, RecepciÃ³n con una vitrina de comida gigante y Cocina. Piratas y clientes comiendo, meseros que llevan platos a las mesas, cocineros y la chef BrÃ­gida.",
-  "ğŸ§‘â€ğŸ³ Turno de mesero con Madame Perla (90 s, dentro del mapa): coge platos en el pase con âš” y llÃ©valos a las mesas que piden. Da oro, propinas y experiencia del oficio Restaurante. La chef sirve el plato del dÃ­a (vida y manÃ¡ al mÃ¡ximo).",
-  "ğŸŠ Nadar en el Mar de Dawn: tÃ­rate al agua desde el bote (âš”) o desde la orilla. Vuelve a tu bote, sube a la tortuga o sal en la costa de Foosha (pide la Fruta del Diablo). Si comiste una fruta, el mar te hunde y te rescatan con un salvavidas."
- ],
- "en": [
-  "ğŸ¢ The Gluttonous Turtle: a floating restaurant on a giant turtle near Foosha in the Dawn Sea. Bring your boat to the stern dock and board (no Devil Fruit needed).",
-  "ğŸ½ Inside: Pirate Bar, Shell Garden with a fountain, Terrace with parasols, Great Dining Room, Reception with a giant food showcase and Kitchen. Pirates and diners eating, waiters carrying plates to the tables, cooks and Chef BrÃ­gida.",
-  "ğŸ§‘â€ğŸ³ Waiter shift with Madame Perla (90 s, on the map): take plates at the pass with âš” and bring them to the tables ordering. Gives gold, tips and Restaurant job experience. The chef serves the dish of the day (full health and mana).",
-  "ğŸŠ Swimming in the Dawn Sea: jump in from the boat (âš”) or from the shore. Get back to your boat, climb onto the turtle or come ashore on Foosha's coast (needs the Devil Fruit). If you ate a fruit, the sea drags you down and you get rescued with a lifebuoy."
- ]
-},
-{
- "v": "5.85",
- "b": 206,
- "d": "2026-11-23",
- "es": [
-  "ğŸ§¥ Ropa del Pelirrojo (cosmÃ©ticos): Camisa Abierta con botones y mangas remangadas, PantalÃ³n Corto malva con enredaderas y estrellas, y Capa Negra sobre los hombros con el cuello levantado. Se ven en las 5 estructuras de hombre y de mujer y en las 4 direcciones.",
-  "âš” Caen al vencer a Shanks (duelo o revancha): 30 % por cada prenda que te falte, y cada una es segura a las 15 victorias sin ella. La barra de Shanks enseÃ±a cuÃ¡ntas faltan. Se ponen en el Armario."
- ],
- "en": [
-  "ğŸ§¥ Red Hair's clothes (cosmetics): Open Shirt with buttons and rolled sleeves, mauve Knee Shorts with vines and stars, and a Black Cloak over the shoulders with a raised collar. They fit the 5 male and 5 female builds in all 4 directions.",
-  "âš” They drop when you beat Shanks (duel or rematch): 30% for each piece you are missing, and each one is guaranteed by the 15th win without it. Shanks's bar shows how many are left. Wear them from the Wardrobe."
- ]
-},
-{
- "v": "5.84",
- "b": 205,
- "d": "2026-11-23",
- "es": [
-  "ğŸ‘’ Conjunto de Pirata de Paja (tier 44, nivel 600, cualquier clase): sombrero de paja, chaleco rojo abierto sin mangas, faja amarilla, pantalÃ³n corto azul y sandalias. Un 5 % mÃ¡s fuerte que la Aurora Divina.",
-  "âš” Es el premio del duelo con Shanks en Foosha: 10 % por victoria y seguro a las 15. DespuÃ©s del primer duelo puedes pedirle la revancha. La barra de Shanks enseÃ±a cuÃ¡ntas victorias faltan."
- ],
- "en": [
-  "ğŸ‘’ Straw Pirate set (tier 44, level 600, any class): straw hat, open sleeveless red vest, yellow sash, blue shorts and sandals. 5% stronger than the Divine Aurora.",
-  "âš” It is the reward for the duel with Shanks in Foosha: 10% per win and guaranteed by the 15th. After the first duel you can ask him for a rematch. Shanks's bar shows how many wins are left."
- ]
-},
-{
- "v": "5.83",
- "b": 204,
- "d": "2026-11-23",
- "es": [
-  "ğŸ‡ La Fruta del Diablo de Goma (Hilandera Muda: 5 %, segura a los 20 intentos) sigue abriendo las islas de Dawn y ahora se puede comer: cuerpo de goma con 5 tÃ©cnicas animadas en Habilidades â€º Fruta (Pistola, Ametralladora, Hacha, Bazuca y Globo) y tus golpes cuerpo a cuerpo estiran el brazo con el arma.",
-  "ğŸ Fruta Transparente: aparece a veces en las islas de Dawn con aviso y flecha. Comida: invisibilidad 6 s, los enemigos no te ven.",
-  "âš  Con una fruta no puedes nadar (pierdes vida en el Fondo Marino y en Nerea). Solo puedes tener una: si te comes otra, mueres. Shanks te la puede quitar.",
-  "ğŸ Todos los jefes enseÃ±an encima de su barra de vida lo que sueltan y con quÃ© probabilidad.",
-  "ğŸ” Lupa â€º Sistemas: ProgresiÃ³n crossover (Dawn, frutas y Engranaje 2)."
- ],
- "en": [
-  "ğŸ‡ The Rubber Devil Fruit (Mute Spinner: 5%, guaranteed by the 20th try) still opens the Dawn islands and can now be eaten: a rubber body with 5 animated techniques in Skills â€º Fruit (Pistol, Gatling, Axe, Bazooka and Balloon), and your melee hits stretch your arm with the weapon.",
-  "ğŸ Clear Fruit: it sometimes appears on the Dawn islands with a warning and an arrow. Eaten: 6 s invisibility, enemies cannot see you.",
-  "âš  With a fruit you cannot swim (you lose HP on the Seabed and in Nerea). You can only have one: eat another and you die. Shanks can remove it.",
-  "ğŸ Every boss shows above its health bar what it drops and how likely it is.",
-  "ğŸ” Magnifier â€º Systems: Crossover progression (Dawn, fruits and Gear 2)."
- ]
-},
-{
- "v": "5.82",
- "b": 203,
- "d": "2026-11-23",
- "es": [
-  "ğŸ‡ La Fruta del Diablo ya se puede conseguir: la suelta la Hilandera Muda (nivel 600, Tierras Tejidas) con un 10 %. No se come: llÃ©vala en la mochila.",
-  "â›µ Con la fruta puedes desembarcar en Foosha (muelle del puerto) y en Shells Town desde tu bote del Mar de Dawn. Little Garden aÃºn no tiene desembarco.",
-  "â™¨ AsÃ­ ya se llega a Shanks y a Engranaje 2: duelo en Foosha y luego el ritual."
- ],
- "en": [
-  "ğŸ‡ The Devil Fruit can now be obtained: the Mute Spinner (level 600, Woven Lands) drops it with a 10% chance. It is not eaten: carry it in your bag.",
-  "â›µ With the fruit you can land at Foosha (harbour pier) and Shells Town from your Dawn Sea boat. Little Garden has no landing yet.",
-  "â™¨ This opens the way to Shanks and Gear 2: a duel in Foosha and then the ritual."
- ]
-},
-{
- "v": "5.81",
- "b": 202,
- "d": "2026-11-23",
- "es": [
-  "â™¨ TransformaciÃ³n nueva: Engranaje 2 (nivel 600). Piel roja pÃ¡lida, vapor que sale de todo el cuerpo y estela al correr. Es la forma mÃ¡s fuerte, un poco por encima de las fusiones: +45 % de ataque y +25 % de velocidad. Con espada, dagas o guadaÃ±a el brazo se estira con el arma y golpea a distancia.",
-  "âš” Se consigue con Shanks en Villa Foosha: te dice si estÃ¡s listo (nivel 600 y haber vencido a la Rueca Desbocada) y te enfrentas a Ã©l, el enemigo mÃ¡s fuerte de momento. ğŸ”’ Foosha sigue cerrada, asÃ­ que por ahora no se puede conseguir.",
-  "Habilidades: PuÃ±o Hirviente, Paso de Vapor, Lluvia de PuÃ±os y Estallido Hirviente. Todo en la Lupa â€º Sistemas."
- ],
- "en": [
-  "â™¨ New transformation: Gear 2 (level 600). Pale red skin, steam rising from the whole body and an afterimage when running. The strongest form, just above the fusions: +45% attack and +25% speed. With a sword, daggers or scythe your arm stretches with the weapon and hits at range.",
-  "âš” Obtained from Shanks in Foosha Village: he tells you if you are ready (level 600 and the Runaway Spinning Wheel defeated) and you fight him, the strongest enemy for now. ğŸ”’ Foosha is still closed, so it can't be obtained yet.",
-  "Skills: Boiling Fist, Steam Step, Rain of Fists and Boiling Burst. All in the Magnifier â€º Systems."
- ]
-},
-{
- "v": "5.80",
- "b": 201,
- "d": "2026-11-23",
- "es": [
-  "ğŸº Transformaciones con las armaduras de nivel 505-600: orejas, cuernos, pelaje, escamas, alas y cristales siempre por encima de la armadura. Las capuchas nuevas ya no tapan el pelo de la forma (por ejemplo, el pelo dorado del Despertar Dorado)."
- ],
- "en": [
-  "ğŸº Transformations with level 505-600 armour: ears, horns, fur, scales, wings and crystals always on top of the armour. The new hoods no longer hide the form's hair (for example, the Golden Awakening's golden hair)."
- ]
-},
-{
- "v": "5.79",
- "b": 200,
- "d": "2026-11-23",
- "es": [
-  "ğŸ¨ Las 15 criaturas y los 4 jefes de las Tierras Tejidas tienen sus dibujos nuevos (las mismas mecÃ¡nicas).",
-  "âš” Las 49 armas de nivel 505 a 600 tienen sus dibujos nuevos, cada una con el tema de su tier.",
-  "ğŸµ MÃºsica propia en las Tierras Tejidas (caja de mÃºsica) y otra para sus jefes.",
-  "ğŸ£ Cuatro peces nuevos en los estanques de tinte: Pez Hilo, Carpa de Tinte, Anguila de Huso y Koi de Seda (caÃ±as 15 a 18).",
-  "ğŸ§­ â–¦ Atajos â€º Â¿QuÃ© hago ahora? â€º Tierras Tejidas: te dice quÃ© pico, hacha o caÃ±a forjar, te lleva a la veta, Ã¡rbol o estanque que ya puedes usar, al siguiente jefe y a la forja.",
-  "ğŸ” Lupa â€º Sistemas: Tierras Tejidas (jefes, recursos y herramientas, forja), cada uno con flecha."
- ],
- "en": [
-  "ğŸ¨ The 15 creatures and 4 bosses of the Woven Lands have their new artwork (same mechanics).",
-  "âš” The 49 level 505-600 weapons have their new artwork, each matching its tier's theme.",
-  "ğŸµ Own music in the Woven Lands (music box) and another for its bosses.",
-  "ğŸ£ Four new fish in the dye ponds: Thread Fish, Dye Carp, Spindle Eel and Silk Koi (rods 15 to 18).",
-  "ğŸ§­ â–¦ Shortcuts â€º What do I do now? â€º Woven Lands: tells you which pickaxe, axe or rod to forge, takes you to the vein, tree or pond you can already use, to the next boss and to the forge.",
-  "ğŸ” Magnifier â€º Systems: Woven Lands (bosses, resources and tools, forge), each with an arrow."
- ]
-},
-{
- "v": "5.78",
- "b": 199,
- "d": "2026-11-23",
- "es": [
-  "ğŸ§¶ Las Tierras del VÃ­nculo crecen: al sur de Sahrim y Yarakai (y al este de Nhar) hay una regiÃ³n nueva, las Tierras Tejidas, con un bioma nuevo de algodÃ³n rosado, ovillos gigantes, carretes y ciÃ©nagas de tinte. Se llega por los andenes de las estaciones Sahrim y Yarakai.",
-  "â¬† El nivel mÃ¡ximo sube a 600. Cuatro zonas: Pradera de AlgodÃ³n, Bosque de Ovillos, CiÃ©naga de Tinte e HilanderÃ­a Rota (nivel 500 a 600).",
-  "ğŸ‘¾ 15 criaturas nuevas, cada una con su mecÃ¡nica (se deshacen en ovillitos, se recosen, lanzan telaraÃ±as, aparecen a tu espalda, curan a las demÃ¡s, te arrastranâ€¦) y 4 jefes: la Reina Polilla, el Nudo Ciego, la Rueca Desbocada y la Hilandera Muda.",
-  "ğŸ• Campamento de las Hebras con 6 NPCs: Ovidia, Maese Hilario (forja), Cora, Fray Lino, Pip y BrÃ­gida. Piedra de viaje nueva.",
-  "â› Minerales nuevos (Hebrita, Tintolita, Plata de Huso y Sedalita), cuatro maderas nuevas y picos, hachas y caÃ±as 14 a 17.",
-  "ğŸ›¡ 7 tiers de equipo de nivel 505 a 600: armaduras con un diseÃ±o distinto para cada clase (49 aspectos) y 49 armas nuevas. Todo en la Lupa â€º Sistemas."
- ],
- "en": [
-  "ğŸ§¶ The Lands of the Bound grow: south of Sahrim and Yarakai (and east of Nhar) there is a new region, the Woven Lands, with a new biome of pink cotton, giant yarnballs, spools and dye marshes. Reach it from the Sahrim and Yarakai station platforms.",
-  "â¬† The level cap rises to 600. Four zones: Cotton Meadow, Yarnball Wood, Dye Marsh and Broken Spinning Mill (level 500 to 600).",
-  "ğŸ‘¾ 15 new creatures, each with its own mechanic (they unravel into small yarnballs, sew themselves back up, shoot webs, appear behind you, heal the others, drag youâ€¦) and 4 bosses: the Moth Queen, the Blind Knot, the Runaway Spinning Wheel and the Mute Spinner.",
-  "ğŸ• Thread Camp with 6 NPCs: Ovidia, Master Hilario (forge), Cora, Brother Lino, Pip and BrÃ­gida. New waystone.",
-  "â› New ores (Threadite, Dyestone, Spindle Silver and Silkstone), four new woods and pickaxes, axes and rods 14 to 17.",
-  "ğŸ›¡ 7 tiers of level 505-600 gear: armour with a different design for each class (49 looks) and 49 new weapons. All in the Magnifier â€º Systems."
- ]
-},
-{
- "v": "5.77",
- "b": 198,
- "d": "2026-11-23",
- "es": [
-  "â–¦ Atajos por pÃ¡ginas: los botones se acomodan en pÃ¡ginas con â—€ â–¶ (o deslizando a los lados) y ya no se salen de la pantalla.",
-  "ğŸš• Taxi por app (â–¦ Atajos, solo dentro de una ciudad): eliges una zona, el taxi te recoge y te deja allÃ­.",
-  "ğŸ¤ Conciertos en la plaza algunas noches (âš” para bailar). ğŸšš Vecinos nuevos que se mudan cada semana. ğŸª§ Huelgas de combis.",
-  "ğŸ—¿ Con 25 de reputaciÃ³n el alcalde te nombra Vecino Ilustre: tÃ­tulo y estatua de bronce en la plaza.",
-  "ğŸ” Un misterio en cada ciudad: pistas, testigo y sospechosos (marco Â«DetectiveÂ»). ğŸ‘» Leyendas urbanas de madrugada: la Llorona, la Santa CompaÃ±a, el duende de Chan Chanâ€¦",
-  "ğŸ“· Ãlbum de fauna con el modo foto. ğŸ½ Tu fonda a la hora del almuerzo: sirve tus platos a los vecinos. ğŸ¾ Michi y Firulais aprenden trucos (traer cosas y buscar tesoros)."
- ],
- "en": [
-  "â–¦ Shortcuts in pages: buttons are arranged in pages with â—€ â–¶ (or swipe sideways) and no longer go off screen.",
-  "ğŸš• Taxi app (â–¦ Shortcuts, only inside a city): pick an area, the taxi picks you up and drops you there.",
-  "ğŸ¤ Concerts in the square some nights (âš” to dance). ğŸšš New neighbours moving in every week. ğŸª§ Combi strikes.",
-  "ğŸ—¿ With 25 reputation the mayor names you Distinguished Neighbour: title and a bronze statue in the square.",
-  "ğŸ” A mystery in each city: clues, a witness and suspects (Â«DetectiveÂ» frame). ğŸ‘» Late-night urban legends: La Llorona, the Holy Company, the goblin of Chan Chanâ€¦",
-  "ğŸ“· Wildlife album with photo mode. ğŸ½ Your eatery at lunch time: serve your dishes to the neighbours. ğŸ¾ Kitty and Firulais learn tricks (fetching and digging for treasure)."
- ]
-},
-{
- "v": "5.76",
- "b": 197,
- "d": "2026-11-23",
- "es": [
-  "ğŸ” Lupa â€º ğŸ™ Ciudades y vida: nueva pestaÃ±a con todo lo de las ciudades, la familia y la vida diaria explicado, y Â«Hoy en las ciudadesÂ» (fiestas, mercado, cumpleaÃ±os, partidos, apagones y bodas de hoy).",
-  "ğŸš SÃºbete a una combi en la calle (5 de oro): el cobrador vocea las paradas y bajas con âš” donde quieras. ğŸ‘› De dÃ­a, carteristas: atrÃ¡palos antes de 40 s.",
-  "ğŸ˜ Barrios con personalidad: corredores al amanecer, pintores y mÃºsicos de noche, mariachis en el ZÃ³calo, flamenco en AndalucÃ­a. Al almuerzo, colas y humito en los puestos de comida.",
-  "âš¡ Apagones algunas noches (velas en las ventanas y mÃ¡s loquitos). âš½ Partidos de la selecciÃ³n con goles en toda la ciudad y caravana si gana. ğŸ“° Canillita con el periÃ³dico del dÃ­a.",
-  "ğŸ– BaÃ±istas en verano y chubascos de verano. ğŸ’’ Bodas y bautizos en la plaza. ğŸ§º Abre tu propio puesto en el mercado de los sÃ¡bados.",
-  "ğŸ« Recreo en la escuela de Albor: ve a ver a tus hijos al patio. ğŸ“ Gallos al amanecer, grillos y luciÃ©rnagas de noche, mariposas de dÃ­a."
- ],
- "en": [
-  "ğŸ” Magnifier â€º ğŸ™ Cities & life: a new tab explaining everything about cities, family and daily life, plus Â«Today in the citiesÂ» (today's festivals, market, birthdays, matches, power cuts and weddings).",
-  "ğŸš Hop on a combi in the street (5 gold): the conductor shouts the stops and you get off with âš” wherever you like. ğŸ‘› Pickpockets by day: catch them within 40 s.",
-  "ğŸ˜ Neighbourhoods with character: dawn joggers, painters and musicians at night, mariachis in the ZÃ³calo, flamenco in Andalusia. At lunch, queues and steam at the food stalls.",
-  "âš¡ Power cuts some nights (candles in the windows and more nutters). âš½ National team matches with goals across the city and a caravan if they win. ğŸ“° Newspaper boy with the daily paper.",
-  "ğŸ– Summer beachgoers and summer showers. ğŸ’’ Weddings and christenings in the square. ğŸ§º Open your own stall at the Saturday market.",
-  "ğŸ« Break time at the Albor school: visit your children in the yard. ğŸ“ Roosters at dawn, crickets and fireflies at night, butterflies by day."
- ]
-},
-{
- "v": "5.75",
- "b": 196,
- "d": "2026-11-23",
- "es": [
-  "â–¦ Atajos se desliza hacia abajo: ya se pueden tocar los Ãºltimos botones (un brillo abajo avisa de que hay mÃ¡s).",
-  "â˜” Las ciudades tienen clima: con lluvia la gente se refugia y saca paraguas (en Lima es garÃºa). ğŸš— Hora punta con combis voceando y calles vacÃ­as de madrugada.",
-  "ğŸ‰ Fiestas de cada paÃ­s con guirnaldas, mÃ¡s gente y un regalo diario: DÃ­a de Muertos, Inti Raymi, Fiestas Patrias, Concurso de Marinera, San FermÃ­n y Feria de Abril.",
-  "ğŸ—“ Vecinos con nombre y rutina (casa, trabajo, almuerzo en la plaza) y sus cumpleaÃ±os con fiesta. ğŸ‘® Serenos y policÃ­as de noche que te ayudan con los loquitos y te dan recompensa.",
-  "ğŸ”’ Los puestos cierran de noche (algunos abren 24 horas). ğŸŒ… Surfistas y pescadores al amanecer. ğŸ§º Mercado de los sÃ¡bados.",
-  "ğŸ¾ Adopta al gato o al perro de la calle que acaricias 3 dÃ­as. ğŸ’¼ Los hijos mayores trabajan en un oficio y te traen oro y materiales. ğŸ˜Š ReputaciÃ³n por ciudad: te saludan por tu nombre y te hacen descuento."
- ],
- "en": [
-  "â–¦ Shortcuts now scroll down: the last buttons can be tapped (a glow at the bottom shows there is more).",
-  "â˜” Cities have weather: when it rains people take shelter and open umbrellas (in Lima it is drizzle). ğŸš— Rush hour with shouting combis and empty streets late at night.",
-  "ğŸ‰ Each country's festivals with garlands, more people and a daily gift: Day of the Dead, Inti Raymi, National Holidays, Marinera Contest, San FermÃ­n and April Fair.",
-  "ğŸ—“ Named neighbours with a routine (home, work, lunch in the square) and birthday parties. ğŸ‘® Night watchmen and police who help you with the nutters and pay a reward.",
-  "ğŸ”’ Stalls close at night (some are open 24 hours). ğŸŒ… Surfers and fishermen at dawn. ğŸ§º Saturday market.",
-  "ğŸ¾ Adopt the street cat or dog you pet on 3 days. ğŸ’¼ Grown-up children work a job and bring you gold and materials. ğŸ˜Š Reputation per city: people greet you by name and give you a discount."
- ]
-},
-{
- "v": "5.74",
- "b": 195,
- "d": "2026-11-23",
- "es": [
-  "ğŸŒ† Lima, Lima Norte, Trujillo, Cusco, Machu Picchu, MÃ©xico y EspaÃ±a siguen la hora: de dÃ­a las calles estÃ¡n llenas, al anochecer la gente se va a casa y de madrugada casi no queda nadie. Los domingos sale todo el mundo; EspaÃ±a tiene siesta y cena tarde.",
-  "ğŸŒ™ Vendedores que solo abren de noche (anticuchos, picarones, emoliente, tacos, churrosâ€¦) y, de 22:00 a 5:00, loquitos que buscan pleito. Su fuerza se adapta a la tuya.",
-  "ğŸ‘‚ La gente comenta lo que de verdad has hecho (Â«Â¿QuÃ© se dice por aquÃ­?Â») y a veces cuchichea cuando pasas. ğŸ¤ Cada dÃ­a un vecino te pide un favor, y a veces te visitan en casa con un regalo.",
-  "ğŸ¾ Gatos, perros y palomas por las calles: acarÃ­cialos con âš”; las palomas vuelan si te acercas y el gato te sigue si le das pescado.",
-  "ğŸŒ¸ Huerto por estaciones: 8 cultivos de temporada. Al cosechar un huerto se cosechan todos los que estÃ¡n listos y se vuelven a sembrar.",
-  "ğŸ¡ Rutina de los hijos (escuela, jardÃ­n, cena y cama), cena en familia, diario de cada hijo y fotos de familia en la pared del salÃ³n.",
-  "ğŸ  Volver a casa (â–¦ Atajos), buscador y filtro de oficio en el inventario, ğŸ§º Vida diaria (lista de compra con flecha, Bolsa de rescate cuando la mochila estÃ¡ llena, favor del dÃ­a y avisos) y temporizador de 3 s en el modo foto."
- ],
- "en": [
-  "ğŸŒ† Lima, North Lima, Trujillo, Cusco, Machu Picchu, Mexico and Spain follow the clock: streets are busy by day, people go home at dusk and hardly anyone is left late at night. On Sundays everyone is out; Spain has a siesta and late dinners.",
-  "ğŸŒ™ Vendors who only open at night (anticuchos, picarones, emoliente, tacos, churrosâ€¦) and, from 22:00 to 5:00, nutters looking for a fight. Their strength adapts to yours.",
-  "ğŸ‘‚ People talk about what you have really done (Â«What is the word around here?Â») and sometimes whisper as you pass. ğŸ¤ Every day a neighbour asks you a favour, and sometimes they visit your house with a gift.",
-  "ğŸ¾ Cats, dogs and pigeons on the streets: pet them with âš”; pigeons fly off if you get close and the cat follows you if you give it fish.",
-  "ğŸŒ¸ Seasonal garden: 8 seasonal crops. Harvesting one plot harvests every ripe plot and replants them.",
-  "ğŸ¡ Children's routine (school, garden, dinner and bed), family dinner, a diary for each child and family photos on the living room wall.",
-  "ğŸ  Go home (â–¦ Shortcuts), search and jobs filter in the bag, ğŸ§º Daily life (shopping list with arrow, Rescue bag when your bag is full, favour of the day and alerts) and a 3 s timer in photo mode."
- ]
-},
-{
- "v": "5.73",
- "b": 194,
- "d": "2026-11-21",
- "es": [
-  "El desembarco en Foosha, Little Garden y Shells Town requiere una Fruta del Diablo, que aÃºn no se puede conseguir.",
-  "Desde nivel 500 sigue disponible la navegaciÃ³n por el Mar de Dawn."
- ],
- "en": [
-  "Landing at Foosha, Little Garden and Shells Town requires a Devil Fruit, which cannot be obtained yet.",
-  "Sailing the Dawn Sea remains available from level 500."
- ]
-},
-{
- "v": "5.72",
- "b": 193,
- "d": "2026-11-21",
- "es": [
-  "Shells Town abre al este de Little Garden, en el mismo Mar de Dawn de 1.648 Ã— 360 casillas.",
-  "Desembarca en el muelle central y explora las calles de adoquÃ­n y el exterior de la Base 153. Puedes volver a tu embarcaciÃ³n desde el mismo muelle."
- ],
- "en": [
-  "Shells Town opens east of Little Garden on the same 1,648 Ã— 360 tile Dawn Sea map.",
-  "Land at the central pier to explore the cobbled streets and the outside of the 153rd Branch Base. Return to your ship from the same pier."
- ]
-},
-{
- "v": "5.71",
- "b": 192,
- "d": "2026-11-21",
- "es": [
-  "Luffy niÃ±o usa su nuevo sprite en Foosha y saluda cuando te acercas.",
-  "En Ajustes â†’ Sprites de Dawn puedes alternar entre los dos sprites de Alvida."
- ],
- "en": [
-  "Young Luffy has a new sprite in Foosha and waves when you approach.",
-  "Switch between Alvidaâ€™s two sprites in Settings â†’ Dawn sprites."
- ]
-},
-{
- "v": "5.70",
- "b": 191,
- "d": "2026-11-21",
- "es": [
-  "Mar de Dawn ampliado a 1.168 Ã— 360 casillas. Little Garden aparece en el mapa con el desembarco cerrado.",
-  "Desde nivel 500, Marina te da acceso a un bote que puedes manejar. Localiza el galeÃ³n, aborda y vence a la tripulaciÃ³n y a Alvida.",
-  "Gana el mazo de Alvida para guerrero, registra a la tripulaciÃ³n en el bestiario y toma el timÃ³n del galeÃ³n."
- ],
- "en": [
-  "The Dawn Sea covers 1,168 Ã— 360 tiles. Little Garden is on the map with its landing closed.",
-  "At level 500, Marina grants access to a boat you can steer. Find the galleon, board and defeat the crew and Alvida.",
-  "Earn Alvidaâ€™s warrior mace, register the crew in the bestiary and take the galleonâ€™s helm."
- ]
-},
-{
- "v": "5.69",
- "b": 190,
- "d": "2026-11-21",
- "es": [
-  "ğŸ›  Selva peruana: arreglado el error rojo Â«reading 'y'Â» al caminar, que congelaba el juego y parecÃ­a teletransportarte. El juego ya no se rompe en ningÃºn mapa sin salida a pie."
- ],
- "en": [
-  "ğŸ›  Peruvian jungle: fixed the red error Â«reading 'y'Â» while walking, which froze the game and looked like teleporting. The game no longer breaks on any map without a walk-out exit."
- ]
-},
-{
- "v": "5.68",
- "b": 189,
- "d": "2026-11-20",
- "es": [
-  "Selva peruana de 720 Ã— 360 casillas: rÃ­o, bosque de lupunas, cascada, aguajal, cocha y dos comunidades conectadas por senderos.",
-  "Compra el billete de 10.000 de oro en Jorge ChÃ¡vez, embarca por la Puerta 2 y regresa gratis con Daniela.",
-  "Aprende y practica shipibo-konibo y ashÃ¡ninka con Luz y Elena."
- ],
- "en": [
-  "720 Ã— 360 Peruvian Amazon map: river, lupuna forest, waterfall, aguaje palms, oxbow lake and two communities connected by trails.",
-  "Buy the 10,000 gold ticket at Jorge ChÃ¡vez, board at Gate 2 and fly back free with Daniela.",
-  "Learn and practice Shipibo-Konibo and Ashaninka with Luz and Elena."
- ]
-},
-{
- "v": "5.67",
- "b": 188,
- "d": "2026-11-20",
- "es": [
-  "âš’ â–¦ Atajos â€º Â¿QuÃ© hago ahora?: nueva secciÃ³n de oficios. Primero Tala, MinerÃ­a y Pesca (con tu herramienta equipada y sus casillas); al terminarlas te va mostrando el siguiente oficio, uno a uno, hasta los 68.",
-  "âœ Â«LlÃ©vameÂ» pone la flecha dorada donde practicar y Â«Ver en la LupaÂ» abre la guÃ­a de ese oficio."
- ],
- "en": [
-  "âš’ â–¦ Shortcuts â€º What do I do now?: new jobs section. First Woodcutting, Mining and Fishing (with your equipped tool and its slots); once done it shows the next job, one by one, up to all 68.",
-  "âœ Â«Take meÂ» sets the golden arrow where to practise and Â«See in MagnifierÂ» opens that job's guide."
- ]
-},
-{
- "v": "5.66",
- "b": 187,
- "d": "2026-11-20",
- "es": [
-  "â–¦ Barra de abajo mÃ¡s limpia: se quitan la casilla ï¼‹ y el libro. Quedan hacha, pociÃ³n, pico, caÃ±a, mochila y tu arma.",
-  "ğŸ’ƒ Bailes: los brazos se dibujan encima de la ropa con contorno y se aclaran con prendas negras, asÃ­ se ve el movimiento con cualquier atuendo.",
-  "âœ¦ Armario â€º Auras: 5 auras nuevas con oro: Escarcha cristalina, Pacto carmesÃ­, Humo de sombra, Prisma arcoÃ­ris y Fuegos fatuos."
- ],
- "en": [
-  "â–¦ Cleaner bottom bar: the ï¼‹ slot and the book are gone. Axe, potion, pickaxe, rod, bag and your weapon remain.",
-  "ğŸ’ƒ Dances: arms are drawn over clothes with an outline and brightened on black outfits, so the movement shows with any outfit.",
-  "âœ¦ Wardrobe â€º Auras: 5 new auras for gold: Crystal frost, Crimson pact, Shadow smoke, Rainbow prism and Will-o'-wisps."
- ]
-},
-{
- "v": "5.65",
- "b": 186,
- "d": "2026-11-20",
- "es": [
-  "ğŸ´ El botÃ³n de montura abre tus monturas compradas: elige la que quieras o cambia sin bajarte. En el online se ve la que llevas.",
-  "ğŸ§ª Curas equilibradas: pociones como mucho el 40 % de tu vida (elixir 60 %); platos y bebidas como mucho el 25 % y con 20 s de espera (antes se podÃ­an comer sin parar y curaban miles).",
-  "â› Las vetas y Ã¡rboles nuevos de nivel alto vuelven a salir a los 3 s en el mismo sitio."
- ],
- "en": [
-  "ğŸ´ The mount button opens your purchased mounts: pick any or switch without getting off. Online players see the one you ride.",
-  "ğŸ§ª Balanced healing: potions heal at most 40% of your HP (elixir 60%); dishes and drinks at most 25% with a 20 s cooldown (before they could be spammed for thousands).",
-  "â› The new high-level veins and trees grow back after 3 s in the same spot."
- ]
-},
-{
- "v": "5.64",
- "b": 185,
- "d": "2026-11-20",
- "es": [
-  "ğŸ›  Arreglado el error rojo Â«id is not definedÂ» al usar el TÃ³nico de Fuerza (y cualquier tÃ³nico).",
-  "ğŸ§ª Las pociones tienen 30 s de espera (curar, manÃ¡ y tÃ³nicos por separado). La pociÃ³n rÃ¡pida puede ser cualquiera.",
-  "ğŸª“ Hachas, picos y caÃ±as ahora se equipan en el inventario (Equipar). Talar, picar y pescar ya no es automÃ¡tico con âš”: se pulsa su casilla.",
-  "â–¦ Barra de abajo nueva: hacha Â· pociÃ³n Â· pico Â· caÃ±a Â· â˜… casilla libre (pon lo que quieras; mantÃ©n pulsado para cambiarla) Â· mochila Â· tu arma Â· misiones. La casilla brilla si tienes un Ã¡rbol, una veta o agua al lado.",
-  "â› 7 minerales y 7 maderas nuevas de nivel alto en Celestia, Altavela, el Velo Roto, Lima Norte, Cusco (Vinicunca) y MÃ©xico, con su icono en el mapa.",
-  "âš’ 7 hachas, 7 picos y 7 caÃ±as nuevas (nivel 170-450). Tala, MinerÃ­a y Pesca suben hasta el nivel 120 (+30 con maestrÃ­a).",
-  "ğŸŸ 40 peces nuevos (bestiario y acuario), tambiÃ©n en PerÃº, MÃ©xico y JapÃ³n. ğŸ£ Don Anselmo, el cebero de Puerto Coral: lombrices y cebo dorado para pescar mÃ¡s rÃ¡pido y peces por oro o lombrices.",
-  "ğŸ” Todo en la Lupa â€º Sistemas y en Â«DÃ³nde conseguirÂ» con flecha."
- ],
- "en": [
-  "ğŸ›  Fixed the red error Â«id is not definedÂ» when using the Strength Tonic (and any tonic).",
-  "ğŸ§ª Potions have a 30 s cooldown (healing, mana and tonics separately). The quick potion can be any of them.",
-  "ğŸª“ Axes, pickaxes and rods are now equipped in the bag (Equip). Chopping, mining and fishing are no longer automatic with âš”: tap their slot.",
-  "â–¦ New bottom bar: axe Â· potion Â· pickaxe Â· rod Â· â˜… free slot (put anything; long-press to change) Â· bag Â· your weapon Â· quests. A slot glows when a tree, vein or water is next to you.",
-  "â› 7 new high-level ores and 7 woods in Celestia, Altavela, the Broken Veil, North Lima, Cusco (Vinicunca) and Mexico, with their map icon.",
-  "âš’ 7 new axes, 7 pickaxes and 7 rods (level 170-450). Woodcutting, Mining and Fishing go up to level 120 (+30 with mastery).",
-  "ğŸŸ 40 new fish (bestiary and aquarium), also in Peru, Mexico and Japan. ğŸ£ Old Anselmo, Puerto Coral's bait seller: worms and golden bait to fish faster, and fish for gold or worms.",
-  "ğŸ” Everything in Magnifier â€º Systems and Â«Where to get itÂ» with an arrow."
- ]
-},
-{
- "v": "5.63",
- "b": 184,
- "d": "2026-11-20",
- "es": [
-  "ğŸ’ƒ Armario â€º Bailes: diez bailes nuevos con vista previa gratuita y compra permanente con el oro existente.",
-  "ğŸ­ Se usan en el botÃ³n de gestos y bailes de siempre. AnimaciÃ³n de 32 cuadros, diez cuerpos y cuatro direcciones; se ven online y conservan tu pelo, ropa y aura."
- ],
- "en": [
-  "ğŸ’ƒ Wardrobe â€º Dances: ten new dances with free preview and permanent purchases using existing gold.",
-  "ğŸ­ Use the existing gestures and dances button. 32-frame animation, ten bodies and four directions; visible online, preserving your hair, clothing and aura."
- ]
-},
- {
- "v": "5.62",
- "b": 183,
- "d": "2026-11-20",
- "es": [
-  "âš“ Dawn / Villa Foosha: mapa de 720 Ã— 360, pasto suave, molinos, Partys Bar, palmeras y tripulaciÃ³n de Shanks con cuerpos y animaciones nativas.",
-  "ğŸ”’ La Capitana Marina de Puerto Coral explica el futuro requisito de una fruta del diablo. Viaje todavÃ­a cerrado: no cobra oro ni consume objetos.",
-  "âš” Piratas pendencieros de nivel 500 fuera del pueblo, con vida, EXP, oro y furia del equilibrio existente. Nivel mÃ¡ximo: 500. Escenario preparado para Romance Dawn; el capÃ­tulo completo llegarÃ¡ despuÃ©s."
- ],
- "en": [
-  "âš“ Dawn / Foosha Village: 720 Ã— 360 map, soft grass, windmills, Partys Bar, coastal palms and Shanksâ€™s crew with native bodies and animation.",
-  "ğŸ”’ Captain Marina in Puerto Coral explains the future Devil Fruit requirement. Voyage still closed: no gold charged or items consumed.",
-  "âš” Level-500 brawling pirates outside the village, using existing health, XP, gold and fury balance. Level cap: 500. Romance Dawn setting prepared; the full chapter comes later."
- ]
-},
- {
-  "v": "5.61",
-  "b": 182,
-  "d": "2026-11-20",
-  "es": [
-   "âœ¦ Armario â€º Auras: seis auras de energÃ­a grandes. Prueba gratis, compra con oro, equipa o quita; colecciÃ³n permanente por personaje.",
-   "ğŸ¨ Adaptadas al motor original, las cinco estructuras femeninas y cinco masculinas, los peinados y las cuatro direcciones. Visibles en multijugador; sin cambiar estadÃ­sticas."
-  ],
-  "en": [
-   "âœ¦ Wardrobe â€º Auras: six large energy auras. Preview for free, buy with gold, equip or remove; permanent collection per character.",
-   "ğŸ¨ Fitted to the original engine, all five female and five male bodies, hairstyles and four directions. Visible in multiplayer; no stat changes."
-  ]
- },
- {
-  "v": "5.60",
-  "b": 181,
-  "d": "2026-11-20",
-  "es": [
-   "ğŸ“” El Diario del hÃ©roe ahora es un libro de verdad: portada de cuero con tu hÃ©roe dibujado, pÃ¡ginas de papel (dos a la vez en horizontal) y pasas pÃ¡gina con las flechas, tocando el borde o deslizando el dedo, con animaciÃ³n de hoja."
-  ],
-  "en": [
-   "ğŸ“” The Hero's diary is now a real book: leather cover with your hero drawn, paper pages (two at a time in landscape) and you turn pages with the arrows, by tapping the edge or swiping, with a page-flip animation."
-  ]
- },
- {
-  "v": "5.59",
-  "b": 180,
-  "d": "2026-11-20",
-  "es": [
-   "ğŸ“” Diario del hÃ©roe (â–¦ Atajos): un libro que se escribe solo con tus hazaÃ±as reales (jefes vencidos, cada 50 niveles, pareja, hijos, formas, fusiones y marcos). Tus amigos online pueden leer tus Ãºltimas pÃ¡ginas."
-  ],
-  "en": [
-   "ğŸ“” Hero's diary (â–¦ Shortcuts): a book that writes itself with your real deeds (bosses defeated, every 50 levels, partner, children, forms, fusions and frames). Your online friends can read your latest pages."
-  ]
- },
- {
-  "v": "5.58",
-  "b": 179,
-  "d": "2026-11-20",
-  "es": [
-   "ğŸ§­ Â¿QuÃ© hago ahora? (â–¦ Atajos): tu misiÃ³n, dÃ³nde subir de nivel y quÃ© pasa ahora en el mundo.",
-   "â–¦ Atajos por pestaÃ±as: Todo, Combate, Online y social, Ayuda y menÃºs.",
-   "ğŸ”´ Puntito rojo en lo que tiene algo nuevo (correo, cofre de la isla, impuesto, invitaciones, linterna, hilos para tejer).",
-   "ğŸ’¡ ExplicaciÃ³n corta la primera vez que abres cada sistema.",
-   "ğŸ Regalo diario (racha de 7 dÃ­as) y regalo semanal."
-  ],
-  "en": [
-   "ğŸ§­ What do I do now? (â–¦ Shortcuts): your quest, where to level up and what is happening in the world now.",
-   "â–¦ Shortcuts in tabs: All, Combat, Online & social, Help & menus.",
-   "ğŸ”´ Red dot on whatever has something new (mail, island chest, tax, invitations, lantern, threads to weave).",
-   "ğŸ’¡ Short explanation the first time you open each system.",
-   "ğŸ Daily gift (7-day streak) and weekly gift."
-  ]
- },
- {
-  "v": "5.57",
-  "b": 178,
-  "d": "2026-11-20",
-  "es": [
-   "âš¡ Despertar Dorado guardado en ğŸŒ€ Transformaciones (prÃ³ximamente): Fase 1 Â· Despertar (pelo dorado y erizado), Fase 2 Â· Chispa del Hilo (puntas altas, aura dorada con hilos de luz y chispas) y Fase 3 Â· Corona de Luz (pelo hasta la cintura y mucha electricidad). AÃºn no se puede conseguir; sus poderes y su fuerza son un misterio.",
-   "ğŸ” Lupa â€º Sistemas: entrada del Despertar Dorado."
-  ],
-  "en": [
-   "âš¡ Golden Awakening stored in ğŸŒ€ Transformations (coming soon): Phase 1 Â· Awakening (golden spiky hair), Phase 2 Â· Spark of the Thread (tall spikes, golden aura with threads of light and sparks) and Phase 3 Â· Crown of Light (waist-long hair and lots of electricity). It cannot be obtained yet; its powers and strength are a mystery.",
-   "ğŸ” Magnifier â€º Systems: Golden Awakening entry."
-  ]
- },
- {
-  "v": "5.56",
-  "b": 177,
-  "d": "2026-11-20",
-  "es": [
-   "ğŸŒ Modos online: 10 modos nuevos repartidos en Competir, Juntos y Visitar y escribir.",
-   "ğŸ§µ Telar de recuerdos: cada jefe vencido deja un hilo; en el telar de tu casa tejes un tapiz con tu historia, que tus amigos pueden visitar.",
-   "ğŸŒ™ SueÃ±os de cada noche: el Mundo de los SueÃ±os cambia cada noche (al revÃ©s, rosa, de estrellas o de papel); tu mascota habla y hay 5 estrellas que recoger.",
-   "ğŸŒ‘ Tu sombra ladrona: a veces tu sombra se despega, se lleva oro y huye. AtrÃ¡pala y te lo devuelve con propina.",
-   "ğŸ¨ Colores perdidos: cada dÃ­a el Lienzo en Blanco borra 3 zonas del mundo; repÃ­ntalas caminando por ellas. Tinta, la aprendiz de Mael, cambia los pigmentos.",
-   "ğŸ•° Recuerdo del Velo: visita Albor reciÃ©n fundada hace 5.000 aÃ±os, ayuda a Miren a plantar el primer Ã¡rbol y aparece el Ãrbol de los Fundadores en el presente.",
-   "ğŸ¾ Cartas en botella: tira un mensaje al mar; le llega a otro jugador en una playa y puede contestarte.",
-   "ğŸ² Pueblo del dÃ­a: un reto distinto cada dÃ­a en un pueblo (lluvia de monedas, dÃ­a del baile o dÃ­a del verso).",
-   "ğŸ¾ Mascota con oficio: tu mascota aprende el oficio que haces con ella y te ayuda en Ã©l.",
-   "ğŸ® Linternas de deseos: cada semana sueltas una linterna; el deseo mÃ¡s pedido se cumple para todos.",
-   "ğŸŒ‰ Puentes entre islas: entre todos los jugadores se construyen el Puente de Nhar y el Puente de Brasa.",
-   "ğŸ‡ Jinetes del correo: relevos de 1 a 4 jugadores de Albor a Puerto Coral, con ranking semanal.",
-   "ğŸ­ Teatro en vivo: representa una obra con otros jugadores en el escenario de Albor; el pÃºblico vota.",
-   "ğŸ– Esculturas de arena en la playa de Puerto Coral, con concurso semanal votado.",
-   "ğŸ‰ Torneo de dragones: la Carrera de Dragones con ranking semanal online.",
-   "ğŸ³ Duelo de cocina contra otro jugador o el chef Bruno, con jurado.",
-   "ğŸ” Lupa â€º Sistemas: una entrada para cada novedad."
-  ],
-  "en": [
-   "ğŸŒ Online modes: 10 new modes spread over Compete, Together and Visit and write.",
-   "ğŸ§µ Loom of memories: each defeated boss leaves a thread; on your house loom you weave a tapestry of your story, which your friends can visit.",
-   "ğŸŒ™ A dream every night: the Dream World changes each night (upside-down, pink, starry or paper); your pet talks and there are 5 stars to collect.",
-   "ğŸŒ‘ Your thieving shadow: sometimes your shadow comes loose, takes gold and runs away. Catch it and it returns it with a tip.",
-   "ğŸ¨ Lost colours: every day the Blank Canvas erases 3 zones of the world; repaint them by walking through. Tinta, Mael's apprentice, trades the pigments.",
-   "ğŸ•° Veil memory: visit Albor newly founded 5,000 years ago, help Miren plant the first tree and the Founders' Tree appears in the present.",
-   "ğŸ¾ Messages in a bottle: throw a message into the sea; it washes up for another player, who can reply.",
-   "ğŸ² Town of the day: a different challenge each day in one town (coin rain, dance day or verse day).",
-   "ğŸ¾ Pet with a job: your pet learns the job you do with it and helps you in it.",
-   "ğŸ® Wish lanterns: each week you release a lantern; the most requested wish comes true for everyone.",
-   "ğŸŒ‰ Bridges between islands: all players together build the Nhar Bridge and the Brasa Bridge.",
-   "ğŸ‡ Relay riders: 1 to 4 player relays from Albor to Puerto Coral, with a weekly ranking.",
-   "ğŸ­ Live theatre: perform a play with other players on the Albor stage; the audience votes.",
-   "ğŸ– Sand sculptures on the Puerto Coral beach, with a weekly voted contest.",
-   "ğŸ‰ Dragon tournament: the Dragon Race with a weekly online ranking.",
-   "ğŸ³ Cooking duel against another player or chef Bruno, with a jury.",
-   "ğŸ” Magnifier â€º Systems: one entry for each new feature."
-  ]
- },
- {
-  "v": "5.55",
-  "b": 176,
-  "d": "2026-11-20",
-  "es": [
-   "ğŸŒ Modos online reunidos en â–¦ Atajos â€º ğŸŒ en tres grupos (Competir, Juntos, Visitar y escribir), con todos los modos nuevos.",
-   "ğŸ³ Conquista de territorios: un estandarte en cada pueblo. SÃ¡bados y domingos los gremios lo asaltan (60 s junto al estandarte contra 4 oleadas). El gremio con mÃ¡s puntos es el dueÃ±o la semana siguiente: su bandera sale en el mapa y sus miembros cobran el impuesto del mercado cada dÃ­a.",
-   "ğŸ« Caravanas online: la caravana que escoltas se ve en el online y los jugadores en modo bandido ğŸ´ pueden asaltarla con âš” (si la vacÃ­an, se llevan el botÃ­n). Los escoltas pueden golpear a los bandidos.",
-   "ğŸ® Festival en vivo cada sÃ¡bado a las 20:00 de Lima en Asakusa (JapÃ³n): torre yagura, gente bailando en corro, fuegos artificiales, Bon Odori con el taiko y concurso de disfraces votado por los jugadores.",
-   "ğŸœ Restaurante compartido en Aldea Albor: Ã¡brelo con hasta 2 socios online, cocina en los fogones y sirve en las mesas; sube a nivel 5 con mÃ¡s mesas y decoraciÃ³n. En equipo, mÃ¡s rÃ¡pido y +50 % de propinas.",
-   "ğŸ“¬ Correo con regalos: cartas, oro y objetos a quien hayas visto online o a tu gremio, aunque no estÃ© conectado. Las trae el Cartero del cielo volando.",
-   "ğŸŸ Apuestas en el Coliseo: apuesta Fichas del Coliseo por un jugador que pelea en PvP; si derriba a otro ganas el doble. Mientras apuestas eres espectador.",
-   "ğŸ¾ Cazar a la presa: un jugador se convierte en la Bestia del Telar y los demÃ¡s (hasta 8) la cazan con âš” durante 150 s.",
-   "ğŸš¢ Oficio nuevo: Pescador de altura (CapitÃ¡n Orza, Puerto Coral). Barco con el joystick, red para los bancos de peces y pulso con peces gigantes. 8 peces nuevos.",
-   "â› Oficio nuevo: ArqueÃ³logo en Chan Chan (Trujillo) y ChichÃ©n ItzÃ¡ (MÃ©xico): pala, pincel y mesa de restauraciÃ³n. 8 piezas para tu museo, que los jugadores online pueden visitar.",
-   "ğŸ” Misterio en el tren nocturno: en el tren bala de noche, busca 3 pistas, interroga a 4 pasajeros y acusa al culpable.",
-   "ğŸŒ¸ Estaciones del aÃ±o: cada estaciÃ³n trae un pez de temporada, un plato y un accesorio (orejeras, sombrilla wagasa, mÃ¡scara de zorro, orejas de tanuki) en el puesto de Tsubaki, y su paisaje en JapÃ³n.",
-   "ğŸ” Lupa â€º Sistemas: una entrada para cada novedad."
-  ],
-  "en": [
-   "ğŸŒ Online modes gathered in â–¦ Shortcuts â€º ğŸŒ in three groups (Compete, Together, Visit and write), with all the new modes.",
-   "ğŸ³ Territory conquest: a banner in every town. On Saturdays and Sundays guilds assault it (60 s by the banner against 4 waves). The guild with the most points owns it the following week: its flag shows on the map and its members collect the market tax every day.",
-   "ğŸ« Online caravans: the caravan you escort shows online and players in bandit mode ğŸ´ can raid it with âš” (if they empty it, they take the loot). Escorts can hit the bandits.",
-   "ğŸ® Live festival every Saturday at 20:00 Lima time in Asakusa (Japan): yagura tower, people dancing in a ring, fireworks, Bon Odori with the taiko and a costume contest voted by the players.",
-   "ğŸœ Shared restaurant in Albor Village: open it with up to 2 online partners, cook at the stoves and serve at the tables; it reaches level 5 with more tables and decoration. As a team, faster and +50% tips.",
-   "ğŸ“¬ Mail with gifts: letters, gold and items to anyone you have seen online or to your guild, even if they are offline. The Sky Courier flies them over.",
-   "ğŸŸ Coliseum bets: bet Coliseum tokens on a player fighting in PvP; if they down another you win double. While betting you are a spectator.",
-   "ğŸ¾ Hunt the prey: one player becomes the Loom Beast and the others (up to 8) hunt it with âš” for 150 s.",
-   "ğŸš¢ New job: Deep-sea fisher (Captain Orza, Puerto Coral). Boat with the joystick, net for the schools of fish and a tug-of-war with giant fish. 8 new fish.",
-   "â› New job: Archaeologist at Chan Chan (Trujillo) and ChichÃ©n ItzÃ¡ (Mexico): shovel, brush and restoration table. 8 pieces for your museum, which online players can visit.",
-   "ğŸ” Night train mystery: on the bullet train at night, find 3 clues, question 4 passengers and accuse the culprit.",
-   "ğŸŒ¸ Seasons of the year: each season brings a seasonal fish, a dish and an accessory (earmuffs, wagasa parasol, fox mask, tanuki ears) at Tsubaki's stall, and its landscape in Japan.",
-   "ğŸ” Magnifier â€º Systems: one entry for each new feature."
-  ]
- },
- {
-  "v": "5.54",
-  "b": 175,
-  "d": "2026-11-19",
-  "es": [
-   "â­ La Â«clase avanzadaÂ» pasa a ser el Tercer despertar (nivel 500), despuÃ©s de la AscensiÃ³n (190) y la EvoluciÃ³n de clase (240). Tiene nombres nuevos (GuardiÃ¡n del Telar, Tejedor de Runas, Filo Invisibleâ€¦) y pide la evoluciÃ³n hecha. Se ve en â–¦ Atajos â€º ğŸ“š Pasivas con los tres pasos.",
-   "ğŸ” Lupa â€º Sistemas ordenada: una entrada para cada novedad (facciones, isla, eclipse, fusiones, Ã¡rbol, Coloso, carrera, pesca en hielo, cazadoresâ€¦), con flecha dorada cuando hay un sitio al que ir."
-  ],
-  "en": [
-   "â­ The Â«advanced classÂ» becomes the Third awakening (level 500), after the Ascension (190) and the Class evolution (240). It has new names (Loom Guardian, Rune Weaver, Invisible Edgeâ€¦) and needs the evolution done. Shown in â–¦ Shortcuts â€º ğŸ“š Passives with the three steps.",
-   "ğŸ” Magnifier â€º Systems tidied: one entry for each new feature (factions, island, eclipse, fusions, tree, Colossus, race, ice fishing, huntersâ€¦), with a golden arrow when there is a place to go."
-  ]
- },
- {
-  "v": "5.53",
-  "b": 174,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸŒ Modos online en â–¦ Atajos: gremios, guerra de facciones, torneo de formas, Coloso, isla flotante y hermandad de sangre en un solo sitio.",
-   "âš” Guerra de facciones: VigÃ­as del Alba contra Hijos del Lienzo en Blanco. Tus monstruos suman a tu bando y a su regiÃ³n; el mapa se pinta del color de quien domina. El bando ganador de la semana recibe marco, 400.000 de oro y +5 % de experiencia.",
-   "ğŸ©¸ Hermandad de sangre con otro jugador: juntos, +15 % de daÃ±o y un ataque doble cada 8 s.",
-   "ğŸ Isla flotante propia (nivel 200): 5 niveles, cofre diario, y tus amigos online la pueden visitar.",
-   "ğŸŒ‘ Eclipse del Telar: algunos dÃ­as durante una hora todos los monstruos entran en Furia y dan Ã—2,5 de experiencia, oro y botÃ­n.",
-   "â­ Clases avanzadas (nivel 500): cada clase elige una de dos ramas. ğŸ“š Biblioteca del Telar: 24 libros con pasivas para todas las formas (â–¦ Atajos â€º ğŸ“š Pasivas).",
-   "ğŸ‘ª Herencia de formas: tus hijos heredan tu forma y, al crecer, la fusionan con la suya si forman una fusiÃ³n.",
-   "ğŸ‰ Carrera de dragones en Altavela (juez Ignis): 10 anillos en el cielo; bajar de 60 s da el marco Â«Jinete del cieloÂ»."
-  ],
-  "en": [
-   "ğŸŒ Online modes in â–¦ Shortcuts: guilds, faction war, forms tournament, Colossus, floating island and blood brotherhood in one place.",
-   "âš” Faction war: Dawn Watchers vs Children of the Blank Canvas. Your monsters add to your side and their region; the map is painted the colour of whoever dominates. The week's winning side gets a frame, 400,000 gold and +5% experience.",
-   "ğŸ©¸ Blood brotherhood with another player: together, +15% damage and a double attack every 8 s.",
-   "ğŸ Your own floating island (level 200): 5 levels, daily chest, and your online friends can visit it.",
-   "ğŸŒ‘ Loom Eclipse: some days for an hour all monsters enter Fury and give Ã—2.5 experience, gold and loot.",
-   "â­ Advanced classes (level 500): each class chooses one of two branches. ğŸ“š Loom Library: 24 books with passives for all forms (â–¦ Shortcuts â€º ğŸ“š Passives).",
-   "ğŸ‘ª Form inheritance: your children inherit your form and, as they grow, fuse it with theirs if they make a fusion.",
-   "ğŸ‰ Dragon race in Altavela (judge Ignis): 10 rings in the sky; under 60 s gives the Â«Sky riderÂ» frame."
-  ]
- },
- {
-  "v": "5.52",
-  "b": 173,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ§µ Nueva transformaciÃ³n a la vista en ğŸŒ€ Transformaciones: Tejedor Primordial (nivel 1000, aÃºn no se puede conseguir). El cuerpo se vuelve negro como el Lienzo, el pelo es hilo blanco como una nube, sonrisa blanca y la rueca de los Tejedores como escudo."
-  ],
-  "en": [
-   "ğŸ§µ New transformation in sight in ğŸŒ€ Transformations: Primordial Weaver (level 1000, cannot be obtained yet). The body turns black like the Canvas, the hair is white thread like a cloud, a white grin and the Weavers' spinning wheel as a shield."
-  ]
- },
- {
-  "v": "5.51",
-  "b": 172,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ–ŒğŸ‰ FusiÃ³n Boceto de Fuego (eco + dragÃ³n): el dragÃ³n dibujado a tinta con llamas. +11 / +25 / +35 / +43 % de ataque (un 1 % mÃ¡s que el DragÃ³n de Hielo), 5 poderes y ataque Â«Trazo de FuegoÂ».",
-   "ğŸª½ğŸ‘» FusiÃ³n Ãngel de Niebla (alado + fantasma): alas pÃ¡lidas, aureola rota y cuerpo de niebla. +10 / +30 / +42 % de ataque y ataque Â«Diluvio de PlumasÂ».",
-   "ğŸŒ³ Cada fusiÃ³n tiene su propia maestrÃ­a (1-12) y su Ã¡rbol de poderes. Piden las dos formas en maestrÃ­a 12 y nivel 500, y se ven en el online.",
-   "ğŸ”¥ Furia: los enemigos de nivel 400 o mÃ¡s se transforman al bajar de la mitad de vida (los jefes al 60 %): aura roja, mÃ¡s ataque y defensa.",
-   "âš” Los cazadores de portales se transforman en los duelos: Furia Desatada, Forma Rocosa, Forma Maga, Glacial, CiclÃ³n, Marea, SombrÃ­a o Tormenta.",
-   "ğŸ‘ª Cada hijo (y nieto, bisnietoâ€¦) elige su propia forma al hacerse mayor y se transforma al pelear a tu lado."
-  ],
-  "en": [
-   "ğŸ–ŒğŸ‰ Fire Sketch fusion (echo + dragon): the dragon drawn in ink with flames. +11 / +25 / +35 / +43% attack (1% more than the Ice Dragon), 5 powers and Â«Fire StrokeÂ» attack.",
-   "ğŸª½ğŸ‘» Mist Angel fusion (winged + ghost): pale wings, a broken halo and a mist body. +10 / +30 / +42% attack and Â«Feather DelugeÂ» attack.",
-   "ğŸŒ³ Each fusion has its own mastery (1-12) and power tree. They need both forms at mastery 12 and level 500, and they show online.",
-   "ğŸ”¥ Fury: level 400+ enemies transform when below half HP (bosses at 60%): red aura, more attack and defence.",
-   "âš” Portal hunters transform in duels: Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm.",
-   "ğŸ‘ª Each child (and grandchild, great-grandchildâ€¦) chooses their own form when they grow up and transforms when fighting beside you."
-  ]
- },
- {
-  "v": "5.50",
-  "b": 171,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸŒ³ Ãrbol de poderes (â–¦ Atajos â€º ğŸŒ³): cada rango de maestrÃ­a desde el 3 da un punto. Sube los 3 poderes de cada forma y aprende su poder de ataque con dibujo propio, que salta solo al golpear: Garras de la Luna, Cadenas del Velo, Enjambre de MurciÃ©lagos, Aliento de Brasa, Lanza del Alba, Trazo Final, Estacas de Hielo y Aliento Glacial.",
-   "ğŸŒ Jefe mundial: el Coloso del Telar aparece sÃ¡bados y domingos en las Llanuras Doradas. Ranking semanal online de daÃ±o (Ulrich, el heraldo); el top 10 gana marco, tÃ­tulo Â«RompehilosÂ» y 1.000.000 de oro.",
-   "ğŸ† Torneo de transformaciones (ğŸŒ€ Transformaciones â€º Torneo de formas): duelos PvP online en los que los dos vais transformados. Temporada mensual; el top 3 gana marco, tÃ­tulo y 2.000.000 de oro.",
-   "ğŸš SÃ³tano en tu casa: taller (banco de trabajo y herrerÃ­a) y sala de trofeos con cada jefe que has vencido.",
-   "ğŸ£ Pesca en el hielo en los Picos Helados: 6 peces nuevos, el Pez Escarcha Dorado es muy raro.",
-   "ğŸ—º Diario de viaje (BitÃ¡cora â€º Diario): una postal por paÃ­s y mundo; al completarlo, tÃ­tulo Â«TrotamundosÂ», marco Â«PostalÂ» y 1.000.000 de oro. Nuevos sellos de PerÃº, MÃ©xico y EspaÃ±a.",
-   "âœ¨ Mascotas: nueva evoluciÃ³n MÃ­tico (vÃ­nculo 600) con aura dorada y corona."
-  ],
-  "en": [
-   "ğŸŒ³ Power tree (â–¦ Shortcuts â€º ğŸŒ³): each mastery rank from 3 gives a point. Raise each form's 3 powers and learn its attack power with its own drawing, which triggers on hit: Moon Claws, Veil Chains, Bat Swarm, Ember Breath, Dawn Spear, Final Stroke, Ice Stakes and Glacial Breath.",
-   "ğŸŒ World boss: the Loom Colossus appears on Saturdays and Sundays in the Golden Plains. Online weekly damage ranking (Ulrich, the herald); the top 10 win a frame, the Â«ThreadbreakerÂ» title and 1,000,000 gold.",
-   "ğŸ† Transformation tournament (ğŸŒ€ Transformations â€º Forms tournament): online PvP duels where both of you are transformed. Monthly season; the top 3 win a frame, title and 2,000,000 gold.",
-   "ğŸš Basement in your house: workshop (workbench and smithing) and a trophy room with every boss you have defeated.",
-   "ğŸ£ Ice fishing in the Frozen Peaks: 6 new fish; the Golden Frost Fish is very rare.",
-   "ğŸ—º Travel diary (Logbook â€º Diary): one postcard per country and world; complete it for the Â«GlobetrotterÂ» title, Â«PostcardÂ» frame and 1,000,000 gold. New stamps for Peru, Mexico and Spain.",
-   "âœ¨ Pets: new Mythic evolution (bond 600) with a golden aura and crown."
-  ]
- },
- {
-  "v": "5.49",
-  "b": 170,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‰â„ FusiÃ³n DragÃ³n de Hielo en ğŸŒ€ Transformaciones â€º Fusiones: necesitas el dragÃ³n y el GuardiÃ¡n de Hielo en maestrÃ­a 12 y nivel 500. Mitad +10 %, HÃ­brida +24 %, 2.0 +34 %, Plena +42 % de ataque: la forma mÃ¡s fuerte. El pelo y el dragÃ³n son siempre celestes, uses el pelo que uses.",
-   "ğŸ“ˆ MaestrÃ­a hasta el rango 12 y el doble de rÃ¡pida: 2 puntos por monstruo, 4 por Ã©lite y 15 por jefe (150 por rango).",
-   "âš¡ Cada transformaciÃ³n tiene 3 poderes propios mientras estÃ¡s transformado (por ejemplo, el lobo: Olfato de presa, Furia de la manada y RegeneraciÃ³n lunar).",
-   "â˜… Cazadores de recompensas tambiÃ©n en Lima, Trujillo, MÃ©xico, EspaÃ±a y JapÃ³n, con carteles propios de cada paÃ­s. Las marcas se juntan con las de Vera.",
-   "ğŸŒ Arreglo: los demÃ¡s jugadores del online ahora ven tu transformaciÃ³n (antes no se veÃ­a).",
-   "ğŸ“– Nivel 500: nuevo capÃ­tulo de las CrÃ³nicas del VÃ­nculo, Â«El hilo que aprendeÂ»."
-  ],
-  "en": [
-   "ğŸ‰â„ Ice Dragon fusion in ğŸŒ€ Transformations â€º Fusions: you need the dragon and the Ice Guardian at mastery 12 and level 500. Half +10%, Hybrid +24%, 2.0 +34%, Full +42% attack: the strongest form. Hair and dragon are always sky-blue, whatever hair you use.",
-   "ğŸ“ˆ Mastery up to rank 12 and twice as fast: 2 points per monster, 4 per elite and 15 per boss (150 per rank).",
-   "âš¡ Every transformation has 3 powers of its own while transformed (e.g. the wolf: Prey scent, Pack fury and Lunar regeneration).",
-   "â˜… Bounty hunters also in Lima, Trujillo, Mexico, Spain and Japan, with each country's own posters. Marks add up with Vera's.",
-   "ğŸŒ Fix: other online players now see your transformation (it did not show before).",
-   "ğŸ“– Level 500: new Chronicles of the Bond chapter, Â«The thread that learnsÂ»."
-  ]
- },
- {
-  "v": "5.48",
-  "b": 169,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ›¡ Sede del gremio (Atajos â€º Gremios â€º Â«Ir a la sedeÂ»): un salÃ³n que decoran todos los miembros, con el estandarte de tu gremio y un tablÃ³n con misiones semanales comunes.",
-   "âš” Guerra semanal de gremios: 1 punto por monstruo y 25 por jefe. El gremio ganador de la semana recibe el marco Â«Gremio campeÃ³nÂ», el Estandarte del gremio campeÃ³n y 500.000 de oro por miembro.",
-   "â„ğŸ‰ Monturas nuevas: Lobo de Escarcha (GuardiÃ¡n de Hielo en rango 10) y Draco de Brasa volador (dragÃ³n en rango 10).",
-   "ğŸ“· Oficio nuevo en Machu Picchu: FotÃ³grafo de fauna. AcÃ©rcate despacio a los animales y haz la foto con âš”. Ãlbum de 10 especies (2 raras); al completarlo, montura CÃ³ndor dorado. Marco, colibrÃ­ y tÃ­tulo.",
-   "ğŸŒ¦ El clima cambia el combate: la nieve refuerza el hielo, el sol el fuego, la tormenta el rayo y la lluvia el agua (+10 % de daÃ±o con tu elemento).",
-   "â˜… Cazador de recompensas: Vera (Aldea Albor) cuelga 3 carteles de Â«se buscaÂ» al dÃ­a. Objetivos Ã©lite con flecha roja; marcas de cazador para marco, halcÃ³n, sombrero y corcel.",
-   "ğŸ² Cocina en familia: en tu casa, con tu pareja o tus hijos, usa los fogones. Platos mÃ¡s fuertes que la comida normal (30 min)."
-  ],
-  "en": [
-   "ğŸ›¡ Guild hall (Shortcuts â€º Guilds â€º Â«Go to the hallÂ»): a hall every member decorates, with your guild banner and a board with shared weekly missions.",
-   "âš” Weekly guild war: 1 point per monster and 25 per boss. The week's winning guild gets the Â«Champion guildÂ» frame, the Champion guild banner and 500,000 gold per member.",
-   "â„ğŸ‰ New mounts: Frost Wolf (Ice Guardian at rank 10) and flying Ember Drake (dragon at rank 10).",
-   "ğŸ“· New job in Machu Picchu: Wildlife photographer. Approach animals slowly and take the photo with âš”. Album of 10 species (2 rare); complete it for the Golden condor mount. Frame, hummingbird and title.",
-   "ğŸŒ¦ Weather changes combat: snow strengthens ice, sun fire, storm lightning and rain water (+10% damage with your element).",
-   "â˜… Bounty hunter: Vera (Albor Village) hangs 3 Â«wantedÂ» posters a day. Elite targets with a red arrow; hunter marks for a frame, falcon, hat and steed.",
-   "ğŸ² Family cooking: at home, with your partner or kids, use the stove. Dishes stronger than normal food (30 min)."
-  ]
- },
- {
-  "v": "5.47",
-  "b": 168,
-  "d": "2026-11-19",
-  "es": [
-   "â„ TransformaciÃ³n nueva: GuardiÃ¡n de Hielo (nivel 450), igual de fuerte que el dragÃ³n. Nilo te avisa â†’ Hilde, VigÃ­a del Glaciar (Gruta Congelada, Picos Helados) â†’ 8 NÃºcleos de Escarcha del GÃ³lem de Escarcha â†’ vence al Rey del Invierno Eterno y trae 20 Hielo Eterno y 5 Cristales RÃºnicos â†’ ritual de la escarcha.",
-   "â„ Mitad (+6 %) â†’ Forma de Hielo con corona y placas de hielo (+16 %) â†’ Forma de Cristal 2.0 con esquirlas en la espalda (+26 %, rango 5) â†’ Forma plena con escarcha que cae (+32 %). 4 habilidades: Lanzas de Hielo, Ventisca, Deslizamiento Helado y PrisiÃ³n de Escarcha.",
-   "ğŸºğŸ‰ El pelo, las escamas y los cristales de las transformaciones ahora se ven encima de tu armadura o cosmÃ©tico: el lobo hÃ­brido lleva melena y mechones sobre la ropa y sus orejas ya no las tapa ningÃºn casco ni sombrero.",
-   "ğŸ›¡ Gremios online en â–¦ Atajos: funda uno (nombre, sigla y emblema), busca y Ãºnete (hasta 30), chat del gremio, lista de miembros y donaciones para subir de nivel (+1 % de experiencia y oro de monstruos por nivel, hasta 10 %). Tu sigla sale junto a tu nombre en el online. Necesitan internet (wifi o datos)."
-  ],
-  "en": [
-   "â„ New transformation: Ice Guardian (level 450), as strong as the dragon. Nilo alerts you â†’ Hilde, Glacier Watcher (Frozen Grotto, Frozen Peaks) â†’ 8 Frost Cores from the Frost Golem â†’ defeat the Eternal Winter King and bring 20 Eternal Ice and 5 Rune Crystals â†’ frost ritual.",
-   "â„ Half (+6%) â†’ Ice Form with crown and ice plates (+16%) â†’ Crystal Form 2.0 with shards on the back (+26%, rank 5) â†’ Full form with falling frost (+32%). 4 skills: Ice Lances, Blizzard, Ice Slide and Frost Prison.",
-   "ğŸºğŸ‰ Transformation fur, scales and crystals now show over your armour or cosmetic: the hybrid wolf has a mane and tufts over the clothes and no helmet or hat covers its ears anymore.",
-   "ğŸ›¡ Online guilds in â–¦ Shortcuts: found one (name, tag and emblem), search and join (up to 30), guild chat, member list and donations to level up (+1% monster experience and gold per level, up to 10%). Your tag shows next to your name online. They need internet (wifi or data)."
-  ]
- },
- {
-  "v": "5.46",
-  "b": 167,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ Oficio nuevo en Trujillo: Domador de caballos de paso. Entra al corral, acÃ©rcate al potrillo y sigue sus seÃ±ales â—€ â–¶ para ganarte su confianza; doma 3 antes de que acabe el tiempo.",
-   "âœ‰ Oficio nuevo en Celestia (Isla del Alba): Cartero del cielo. MÃ©tete en la corriente de viento del color de la carta, vuela sobre el vacÃ­o recogiendo plumas (propina), entrega con âš” en el buzÃ³n y vuelve por la corriente blanca.",
-   "ğŸ Recompensas nuevas: marcos Marinera y Correo celeste, mascotas Potrillo de paso y Nube mensajera, y los tÃ­tulos Domador de Oro y Mensajero de las Nubes (nivel 50). AdemÃ¡s +0,1 % de defensa y +0,1 % de crÃ­tico."
-  ],
-  "en": [
-   "ğŸ New job in Trujillo: Paso horse tamer. Enter the corral, get close to the colt and follow its â—€ â–¶ cues to win its trust; tame 3 before time runs out.",
-   "âœ‰ New job in Celestia (Isle of Dawn): Sky courier. Step into the wind current of the letter colour, fly over the void collecting feathers (tips), deliver with âš” at the mailbox and come back on the white current.",
-   "ğŸ New rewards: Marinera and Sky mail frames, Paso foal and Messenger cloud pets, and the Golden Tamer and Messenger of the Clouds titles (level 50). Plus +0.1% defence and +0.1% crit."
-  ]
- },
- {
-  "v": "5.45",
-  "b": 166,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‰ Las escamas del dragÃ³n ahora salen encima de tu ropa o armadura, sea cual sea: en la Forma HÃ­brida en brazos y hombros, y en el HÃ­brido 2.0 tambiÃ©n en el pecho y las piernas, del color de tu pelo."
-  ],
-  "en": [
-   "ğŸ‰ Dragon scales now appear over your clothes or armour, whatever you wear: in the Hybrid Form on arms and shoulders, and in Hybrid 2.0 also on the chest and legs, in your hair colour."
-  ]
- },
- {
-  "v": "5.44",
-  "b": 165,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸª½ TransformaciÃ³n Alado CaÃ­do (nivel 230): Nilo te avisa â†’ Brisa â†’ 12 Plumas del Alba y 8 Aureolas Rotas â†’ vence a Seraviel â†’ ritual de las plumas. Mitad (aureola rota y alitas) â†’ Forma (alas de plumas, una gris) â†’ Forma plena (alas grandes y plumas que caen).",
-   "ğŸ–Œ TransformaciÃ³n Eco sin Pintar (nivel 360): Nilo te avisa â†’ Mael â†’ 12 Tintas Vivas y 4 Pigmentos Puros â†’ vence al Eco del Vencido â†’ ritual del pincel. Mitad (gotas de tinta) â†’ Forma (piel de boceto) â†’ Forma plena (todo en blanco y negro como un dibujo).",
-   "ğŸ’ª Casi tan fuertes como el dragÃ³n (1-2 % menos): Alado +24 % / +30 % de ataque y velocidad; Eco +25 % / +31 % de ataque y esquiva. 4 habilidades propias cada una. Se guardan con tus demÃ¡s formas; guÃ­a e historia en la Lupa â€º Subrazas."
-  ],
-  "en": [
-   "ğŸª½ Fallen Winged transformation (level 230): Nilo alerts you â†’ Brisa â†’ 12 Dawn Feathers and 8 Broken Halos â†’ defeat Seraviel â†’ feather ritual. Half (broken halo, little wings) â†’ Form (feathered wings, one grey) â†’ Full form (big wings, falling feathers).",
-   "ğŸ–Œ Unpainted Echo transformation (level 360): Nilo alerts you â†’ Mael â†’ 12 Living Inks and 4 Pure Pigments â†’ defeat the Echo of the Vanquished â†’ brush ritual. Half (ink drops) â†’ Form (sketch skin) â†’ Full form (all black and white like a drawing).",
-   "ğŸ’ª Almost as strong as the dragon (1-2% less): Winged +24% / +30% attack and speed; Echo +25% / +31% attack and dodge. 4 skills each. Saved with your other forms; guide and story in Magnifier â€º Subraces."
-  ]
- },
- {
-  "v": "5.43",
-  "b": 164,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ™ Oficio nuevo Takoyakero (DÅtonbori, Osaka): plancha de 9 huecos, masa â†’ vuelta â†’ al plato, con clientes que esperan. ğŸ† Oficio nuevo PirotÃ©cnico del rÃ­o (Asakusa): carcasa del color pedido al tubo que brilla, y fuegos en el cielo.",
-   "ğŸ Los 5 oficios de JapÃ³n dan +0,1 % de defensa, +0,1 % de crÃ­tico y recompensas: 7 marcos de retrato con diseÃ±o (Sakura, Gran Ola, NeÃ³n de Tokio, Farolillo rojo, Hanabi, Koi dorado, DragÃ³n de oro), 5 mascotas japonesas (kitsune blanca, grulla, shiba, tanuki, maneki-neko) y 2 monturas (Ciervo de Nara, Kirin dorado).",
-   "ğŸŒ³ BonsÃ¡i en casa: pÃ³dalo una vez al dÃ­a; crece y da muebles zen. ğŸ† Torneo de pesca en barca en Asakusa contra 3 pescadores.",
-   "ğŸ‚ CumpleaÃ±os de tus hijos y parejas: aviso, felicitaciÃ³n con tarta y regalos que les encantan. ğŸ‰ Montar en tu dragÃ³n: tu pareja e hijos que te acompaÃ±an suben a tu lomo."
-  ],
-  "en": [
-   "ğŸ™ New job Takoyaki cook (DÅtonbori, Osaka): 9-hole griddle, batter â†’ flip â†’ plate, with waiting customers. ğŸ† New job River fireworks master (Asakusa): shell of the asked colour to the glowing tube, and fireworks in the sky.",
-   "ğŸ The 5 Japan jobs give +0.1% defense, +0.1% crit and rewards: 7 designed portrait frames (Sakura, Great Wave, Tokyo Neon, Red lantern, Hanabi, Golden koi, Golden dragon), 5 Japanese pets (white kitsune, crane, shiba, tanuki, maneki-neko) and 2 mounts (Nara deer, Golden kirin).",
-   "ğŸŒ³ Bonsai at home: prune it once a day; it grows and gives zen furniture. ğŸ† Boat fishing tournament in Asakusa against 3 fishers.",
-   "ğŸ‚ Birthdays for your kids and partners: a notice, congratulations with cake and gifts they love. ğŸ‰ Dragon riding: your partner and kids who are with you ride on your back."
-  ]
- },
- {
-  "v": "5.42",
-  "b": 163,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‰ DragÃ³n HÃ­brido 2.0: escamas en toda la cara (mezcladas con tu piel), el cuerpo y el torso, ojos encendidos, colmillos, cresta de pÃºas y cuernos largos, todo del color de tu pelo. +26 % de ataque (20 % mÃ¡s que la Mitad DragÃ³n), +10 % de vida y +8 % de defensa.",
-   "Se desbloquea con la forma de dragÃ³n en rango 5 (venciendo enemigos transformado). Toca ğŸ‰: normal â†’ hÃ­brida â†’ hÃ­brido 2.0 â†’ dragÃ³n a cuatro patas. GuÃ­a en la Lupa â€º Subrazas y Sistemas."
-  ],
-  "en": [
-   "ğŸ‰ Dragon Hybrid 2.0: scales on the whole face (blended with your skin), body and torso, glowing eyes, fangs, a spiked crest and long horns, all in your hair colour. +26% attack (20% more than Half-Dragon), +10% HP and +8% defense.",
-   "Unlocks with the dragon form at rank 5 (defeating enemies while transformed). Tap ğŸ‰: normal â†’ hybrid â†’ hybrid 2.0 â†’ four-legged dragon. Guide in Magnifier â€º Subraces and Systems."
-  ]
- },
- {
-  "v": "5.41",
-  "b": 162,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸŒ€ Tus formas se guardan: lobo, fantasma, vampiro y dragÃ³n que consigas se quedan para siempre. Elige cuÃ¡l usar en ğŸŒ€ Transformaciones; cada una guarda su rango. Corvel te hace el ritual de las que te faltan aunque ya tengas otra. La PociÃ³n de Sangre Limpia solo te quita la que llevas.",
-   "ğŸ‰ Forma HÃ­brida del dragÃ³n: escamas en la piel y alas grandes, +16 % de ataque (10 % mÃ¡s que la Mitad DragÃ³n). Toca ğŸ‰: normal â†’ hÃ­brida â†’ dragÃ³n a cuatro patas.",
-   "ğŸº Arreglado: el lobo a cuatro patas no se veÃ­a (se quedaba en hÃ­brido). Ahora se ve, tambiÃ©n en el online.",
-   "ğŸ’ª El porcentaje de cada forma es fijo (el dragÃ³n siempre +32 %), pero se calcula sobre tus estadÃ­sticas: con mejor armadura, espada o nivel, da mÃ¡s fuerza."
-  ],
-  "en": [
-   "ğŸŒ€ Your forms are saved: every wolf, ghost, vampire and dragon form you get stays forever. Choose which to use in ğŸŒ€ Transformations; each keeps its rank. Corvel performs the ritual for the ones you lack even if you already have one. The Clean Blood Potion only removes the one you wear.",
-   "ğŸ‰ Dragon Hybrid Form: scales on the skin and big wings, +16% attack (10% more than Half-Dragon). Tap ğŸ‰: normal â†’ hybrid â†’ four-legged dragon.",
-   "ğŸº Fixed: the four-legged wolf did not show (it stayed hybrid). Now it shows, online too.",
-   "ğŸ’ª Each form's percentage is fixed (the dragon always +32%), but it is calculated on your stats: with better armour, sword or level, it gives more strength."
-  ]
- },
- {
-  "v": "5.40",
-  "b": 161,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‰ MisiÃ³n de la Mitad DragÃ³n (nivel 450): Nilo te avisa en Albor â†’ Â«Una brasa que no se apagaÂ» (habla con Corvel) â†’ Â«Las brasas de IgnarothÂ» (8 brasas) â†’ Â«Escamas para el hiloÂ» (20 Escamas de DragÃ³n y 5 Cristales RÃºnicos) â†’ ritual de la brasa con Corvel.",
-   "ğŸº Lupa â€º Subrazas: cada transformaciÃ³n con Â«CÃ³mo conseguirlaÂ» (pasos marcados âœ…), la ofrenda y dÃ³nde sale, Â«Por quÃ© (historia)Â» y Â«CÃ³mo sumaÂ».",
-   "ğŸ’ª Las transformaciones se suman encima de tu nivel, armadura, armas y accesorios: cuanto mÃ¡s fuerte seas, mÃ¡s dan."
-  ],
-  "en": [
-   "ğŸ‰ Half-Dragon quest (level 450): Nilo alerts you in Albor â†’ Â«An ember that will not go outÂ» (talk to Corvel) â†’ Â«Ignaroth's embersÂ» (8 embers) â†’ Â«Scales for the threadÂ» (20 Dragon Scales and 5 Rune Crystals) â†’ ember ritual with Corvel.",
-   "ğŸº Magnifier â€º Subraces: each transformation with Â«How to get itÂ» (steps ticked âœ…), the offering and where it drops, Â«Why (story)Â» and Â«How it adds upÂ».",
-   "ğŸ’ª Transformations add on top of your level, armour, weapons and accessories: the stronger you are, the more they give."
-  ]
- },
- {
-  "v": "5.39",
-  "b": 160,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‰ TransformaciÃ³n nueva: Mitad DragÃ³n (bloqueada hasta el nivel 450). Ritual con Corvel: 8 Brasas de Ignaroth (las suelta Ignaroth, el DragÃ³n CarmesÃ­) + 200.000 de oro.",
-   "Mitad DragÃ³n (siempre): cuernos, escamas, ojos dorados, alas pequeÃ±as y cola, todo del color de tu pelo. +6 % de ataque, +6 % de vida, +3 % de crÃ­tico.",
-   "Forma de DragÃ³n: dragÃ³n a cuatro patas con alas de membrana, del color de tu pelo. La mÃ¡s fuerte: +32 % de ataque, +15 % de defensa, +15 % de vida y +12 % de velocidad. Habilidades: Aliento de Brasa, Garras de DragÃ³n, Aleteo y Vuelo de DragÃ³n.",
-   "ğŸ“– Historia: la brasa de Ignaroth (que fue un Alado) quedÃ³ en tu hilo. Explicado en la Lupa â€º Sistemas."
-  ],
-  "en": [
-   "ğŸ‰ New transformation: Half-Dragon (locked until level 450). Ritual with Corvel: 8 Ignaroth's Embers (dropped by Ignaroth, the Crimson Dragon) + 200,000 gold.",
-   "Half-Dragon (always): horns, scales, golden eyes, small wings and a tail, all in your hair colour. +6% attack, +6% HP, +3% crit.",
-   "Dragon Form: four-legged dragon with membrane wings, in your hair colour. The strongest: +32% attack, +15% defense, +15% HP and +12% speed. Skills: Ember Breath, Dragon Claws, Wing Gust and Dragon Flight.",
-   "ğŸ“– Story: Ignaroth's ember (he was once a Winged One) stayed in your thread. Explained in Magnifier â€º Systems."
-  ]
- },
- {
-  "v": "5.38",
-  "b": 159,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‘“ Accesorios de cara combinables: lleva uno de cada tipo a la vez (ojos y gafas, nariz, boca/bigotes/barbas, orejas y mejillas). Ponerte uno solo cambia el de su mismo tipo.",
-   "ğŸ¶ Nuevos (40 en total, con oro): hocico de perrito, nariz de gatito con bigotes, nariz de Pinocho, nariz de cerdito, tirita en la nariz, rubor anime, rasguÃ±os de batalla, pintura de guerra, pintura deportiva, corazones bajo los ojos, calcomanÃ­as brillantes y tirita en la mejilla.",
-   "ğŸ“¡ Rastreador: auricular blanco con botÃ³n rojo y lente celeste sobre un ojo (6.000 oro)."
-  ],
-  "en": [
-   "ğŸ‘“ Combinable face accessories: wear one of each type at once (eyes and glasses, nose, mouth/moustaches/beards, ears and cheeks). Putting one on only replaces the one of its type.",
-   "ğŸ¶ New (40 in total, for gold): puppy snout, kitty nose and whiskers, long wooden nose, piggy nose, nose bandage, anime blush, battle scratches, war paint, eye black, hearts under the eyes, glitter stickers and cheek bandage.",
-   "ğŸ“¡ Tracker: white earpiece with a red button and a cyan lens over one eye (6,000 gold)."
-  ]
- },
- {
-  "v": "5.37",
-  "b": 158,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ‘“ Accesorios de cara (27) en Armario â€º ğŸ‘“ Cara o con un sastre: 10 gafas (pasta, aviador, corazÃ³n, estrella, media luna, ojo de gato, visor cibernÃ©tico, 3D, monÃ³culo, antifaz), 6 bigotes y barbas (clÃ¡sico, enroscado, morsa, perilla, barba de mago, gafas con nariz y bigote), 4 pendientes y piercings y 7 de cara (lunar, pecas, estrellas, parche, mascarilla, nariz de payaso, piruleta).",
-   "Tienen su propio hueco: se combinan con cualquier sombrero, casco o peinado, se ven en las 4 estructuras de cuerpo y en el online. Llevar uno da +0,1 % de crÃ­tico y +0,1 % de defensa.",
-   "ğŸ‡¯ğŸ‡µ Los oficios de JapÃ³n ahora solo dan +0,1 % de defensa (nivel 20) y +0,1 % de crÃ­tico (nivel 40), ademÃ¡s de la paga."
-  ],
-  "en": [
-   "ğŸ‘“ Face accessories (27) in Wardrobe â€º ğŸ‘“ Face or at a tailor: 10 glasses (thick-rim, aviator, heart, star, half-moon, cat-eye, cyber visor, 3D, monocle, masquerade), 6 moustaches and beards (classic, handlebar, walrus, goatee, wizard beard, nose-and-moustache glasses), 4 earrings and piercings and 7 face items (beauty mark, freckles, stars, eye patch, face mask, clown nose, lollipop).",
-   "They have their own slot: they go with any hat, helmet or hairstyle, look right on all 4 body types and online. Wearing one gives +0.1% crit and +0.1% defense.",
-   "ğŸ‡¯ğŸ‡µ Japan jobs now only give +0.1% defense (level 20) and +0.1% crit (level 40), plus pay."
-  ]
- },
- {
-  "v": "5.36",
-  "b": 157,
-  "d": "2026-11-19",
-  "es": [
-   "â‡… Inventario: botÃ³n Â«OrdenarÂ» (tipo, valor o nivel) y â˜† Favorito: los objetos con â˜… van primero, no se venden con Â«Vender basuraÂ» y no se pueden tirar.",
-   "ğŸ“ Lista de la compra: en la Lupa â€º ğŸ’ Objetos o en el inventario, apunta lo que quieres fabricar; ves cuÃ¡nto te falta y un globito te avisa cuando lo tienes todo.",
-   "ğŸ¦ BaÃºl compartido: en el baÃºl de tu casa, un baÃºl de 60 huecos que comparten todos tus hÃ©roes.",
-   "ğŸ‡¯ğŸ‡µ Oficios nuevos en JapÃ³n, dentro del mapa: ğŸª· Jardinero del templo (Kinkaku-ji: rastrilla la arena zen y poda bonsÃ¡is), ğŸ›¶ Pescador de barca (estanque de Asakusa: rema, pesca en las ondas, lucha con los peces grandes y vende en la lonja) y ğŸš² Mensajero en bici (Tokio: reparte 3 paquetes esquivando coches). Salen en el mapa de JapÃ³n y en la Lupa; los demÃ¡s jugadores ven tu barca y tu bici."
-  ],
-  "en": [
-   "â‡… Bag: Â«SortÂ» button (type, value or level) and â˜† Favourite: â˜… items go first, are not sold with Â«Sell junkÂ» and can't be dropped.",
-   "ğŸ“ Shopping list: in Magnifier â€º ğŸ’ Items or the bag, note what you want to craft; see what you still need and a bubble tells you when you have it all.",
-   "ğŸ¦ Shared chest: in your house chest, a 60-slot chest shared by all your heroes.",
-   "ğŸ‡¯ğŸ‡µ New jobs in Japan, played on the map: ğŸª· Temple gardener (Kinkaku-ji: rake the zen sand and prune bonsais), ğŸ›¶ Boat fisher (Asakusa pond: row, fish the ripples, fight the big ones and sell at the market) and ğŸš² Bike courier (Tokyo: deliver 3 parcels dodging cars). They are on the Japan map and in the Magnifier; other players see your boat and bike."
-  ]
- },
- {
-  "v": "5.35",
-  "b": 156,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ” Todos los objetos (1768) dicen ya dÃ³nde se consiguen: peces (dÃ³nde pescar, nivel y caÃ±a), peces legendarios (agua, clima y hora), accesorios y fragmentos de cada jefe, platos de la hoguera con sus ingredientes, piezas de construcciÃ³n con su coste, ropa, cultivos, flores y ramos del vivero, excavaciÃ³n, granja, armas malditas y del Lienzo, anillos de cazador, tiendas del Coliseo, la Torre, Oniria y el Tendero Imposible, fiestas, recompensas de misiones y fenÃ³menos (aurora, lluvia, meteoritos, eclipse, niebla maldita).",
-   "ğŸ“‹ En el inventario, debajo de Â«Para quÃ© sirveÂ», sale Â«DÃ³nde conseguirÂ» con hasta 6 formas; la Lupa â€º ğŸ’ Objetos las muestra todas con flecha dorada."
-  ],
-  "en": [
-   "ğŸ” Every item (1768) now says where to get it: fish (where to fish, level and rod), legendary fish (water, weather and time), each boss's accessories and fragments, campfire dishes with their ingredients, building pieces with their cost, clothes, crops, nursery flowers and bouquets, digging, farm, cursed and Canvas weapons, hunter rings, Colosseum, Tower, Oniria and Impossible Shopkeeper shops, festivals, quest rewards and phenomena (aurora, rain, meteors, eclipse, cursed fog).",
-   "ğŸ“‹ In the bag, under Â«What it's forÂ», Â«Where to get itÂ» lists up to 6 ways; Magnifier â€º ğŸ’ Items shows them all with the golden arrow."
-  ]
- },
- {
-  "v": "5.34",
-  "b": 155,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ“˜ Â«Para quÃ© sirveÂ» ahora tambiÃ©n copia lo que explica la Lupa (Sistemas y Oficios) sobre cada objeto: por ejemplo, la Hierba del sueÃ±o o el Polvo Arcano dicen lo mismo que su guÃ­a.",
-   "ğŸ” En el inventario sale tambiÃ©n Â«DÃ³nde conseguirÂ» y un botÃ³n Â«Ver en la LupaÂ» que abre la Lupa con ese objeto marcado (con flecha dorada)."
-  ],
-  "en": [
-   "ğŸ“˜ Â«What it's forÂ» now also copies what the Magnifier (Systems and Jobs) explains about each item: for example, Dream herb or Arcane Dust say the same as their guide.",
-   "ğŸ” The bag also shows Â«Where to get itÂ» and an Â«Open in the MagnifierÂ» button that opens it with that item selected (with the golden arrow)."
-  ]
- },
- {
-  "v": "5.33",
-  "b": 154,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ“‹ Para quÃ© sirve cada objeto: toca cualquier cosa del inventario y al lado salen TODOS sus usos (fabricar en cada oficio, cocinar en la hoguera, alquimia, taller, construir, forja artesanal, maestrÃ­a, subrazas, conjuros, monturas, misiones que lo piden, museo, acuario, regalos, tu tienda y cuÃ¡nto vale).",
-   "ğŸ’ Lupa â€º Objetos: nueva pestaÃ±a con buscador para todo lo que se puede guardar (materiales, comida, pociones, picos, runas y gemas, piezas de construcciÃ³n, objetos de misiÃ³n y equipo), con Â«Para quÃ© sirveÂ» y Â«DÃ³nde conseguirÂ» con flecha dorada. âœ“ = ya lo tienes.",
-   "ğŸ” En las pestaÃ±as Materiales y Equipo de la Lupa tambiÃ©n sale para quÃ© sirve. Explicado en Lupa â€º Sistemas."
-  ],
-  "en": [
-   "ğŸ“‹ What each item is for: tap anything in your bag and ALL its uses appear next to it (crafting in each job, campfire cooking, alchemy, workshop, building, artisan forge, mastery, subraces, spells, mounts, quests that need it, museum, aquarium, gifts, your shop and how much it is worth).",
-   "ğŸ’ Magnifier â€º Items: new tab with a search box for everything you can keep (materials, food, potions, picks, runes and gems, building pieces, quest items and gear), with Â«What it's forÂ» and Â«Where to get itÂ» with the golden arrow. âœ“ = you have it.",
-   "ğŸ” The Magnifier's Materials and Gear tabs also show what each thing is for. Explained in Magnifier â€º Systems."
-  ]
- },
- {
-  "v": "5.32",
-  "b": 153,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ­ Historia nueva Â«Las caras prestadasÂ» (nivel 345, tras decir el nombre de Velmira): Velmira se queda como luz en el Camposanto del Alba. Devuelve sus 4 mÃ¡scaras en altares del mundo y di su nombre ante la tumba de Edrin. Premio: Media mÃ¡scara de Velmira.",
-   "â˜ Historia nueva Â«La Escalera de NubesÂ» (nivel 230): Brisa, arquitecta alada, espera al norte de Albor. Pide los planos a Serafina, canta a 3 nidos de arpÃ­a sin pelear y teje 5 tramos que se ven subir al cielo. Al terminar, la escalera te sube a la Isla del Alba. Premio: Diadema de la CanciÃ³n.",
-   "âœ¨ Historia nueva Â«El eco de AurelÂ» (nivel 247, tras vencer a Nihil): el Telar recuerda a Aurel antes de su caÃ­da. Toca sus 3 recuerdos en las islas del cielo y descubre la frase entera de Nihil y por quÃ© aparecen ecos donde la Ventisca pinta. Premio: Capa de Hilos de Aurel.",
-   "ğŸ§’ Nilo, joven aprendiz de los VigÃ­as (en Albor, junto a la casa de Mira), te avisa al llegar al nivel de cada historia y te manda al sitio con la flecha dorada. Altares, nidos y recuerdos hechos con los sprites del juego (pedestal de piedra y poste de las aureolas).",
-   "ğŸ“– 3 capÃ­tulos nuevos en el Libro del VÃ­nculo (Ã©poca Â«HoyÂ») con cinemÃ¡ticas propias, pistas y personajes. GuÃ­a paso a paso en la Lupa â€º Sistemas â€º ğŸ“œ Historias."
-  ],
-  "en": [
-   "ğŸ­ New story Â«The borrowed facesÂ» (level 345, after saying Velmira's name): Velmira stays as light in the Dawn Graveyard. Return his 4 masks at altars around the world and say his name at Edrin's grave. Reward: Velmira's half mask.",
-   "â˜ New story Â«The Cloud StairwayÂ» (level 230): Brisa, a winged architect, waits north of Albor. Get the plans from Serafina, sing to 3 harpy nests without fighting and weave 5 sections you can see rising to the sky. When finished, the stairway takes you up to the Isle of Dawn. Reward: Diadem of the Song.",
-   "âœ¨ New story Â«The echo of AurelÂ» (level 247, after defeating Nihil): the Loom remembers Aurel before his fall. Touch his 3 memories on the sky isles and learn Nihil's whole sentence and why echoes appear wherever Ventisca paints. Reward: Aurel's Thread Cape.",
-   "ğŸ§’ Nilo, a young Watchers apprentice (in Albor, next to Mira's house), alerts you when you reach each story's level and sends you to the place with the golden arrow. Altars, nests and memories built from the game's own sprites (stone pedestal and halo post).",
-   "ğŸ“– 3 new chapters in the Book of the Bond (era Â«TodayÂ») with their own cutscenes, clues and characters. Step-by-step guide in the Magnifier â€º Systems â€º ğŸ“œ Stories."
-  ]
- },
- {
-  "v": "5.31",
-  "b": 152,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ›  Arreglado: al usar Avatar de Guerra (y otras habilidades con pose especial) con el poncho de Cusco, las blusas de marinera o la blusa de Chiapas puestas, tu personaje se volvÃ­a invisible y salÃ­a la barra roja.",
-   "ğŸ›¡ Si una prenda falla al dibujarse, ahora se salta solo esa prenda: tu personaje nunca vuelve a quedar invisible."
-  ],
-  "en": [
-   "ğŸ›  Fixed: using War Avatar (and other skills with a special pose) while wearing the Cusco poncho, the marinera blouses or the Chiapas blouse made your character invisible and showed the red bar.",
-   "ğŸ›¡ If a garment fails to draw, only that garment is skipped now: your character never turns invisible again."
-  ]
- },
- {
-  "v": "5.30",
-  "b": 151,
-  "d": "2026-11-19",
-  "es": [
-   "ğŸ›¡ El juego ya no se congela si algo falla: se salta ese fotograma y sigue. La barra roja ahora dice dÃ³nde fue el error, para poder arreglarlo.",
-   "ğŸš Cobrador de combi nuevo: 12 paraderos y unos 5.000 de oro. Afuera vas en la puerta y gritas Â«Â¡Sube, sube!Â» en los paraderos; con âš” entras a la combi y cobras asiento por asiento (te hablan: Â«busco sencilloâ€¦Â», Â«Â¿pasa por San MartÃ­n?Â»). En la puerta, âš” te saca otra vez. Â¡Que nadie se baje sin pagar!",
-   "ğŸ›º Mototaxi y vocho taxi: el cliente te habla durante el viaje y le respondes. Una buena respuesta te da propina.",
-   "ğŸ¦™ Arriero de llamas mÃ¡s claro: banderas rojas numeradas en el camino, tus llamas van atadas con una cuerda, se cansan mÃ¡s despacio y el aviso dice quÃ© hacer.",
-   "â­ Los oficios de los paÃ­ses suben el doble de rÃ¡pido (Ã—6 de experiencia)."
-  ],
-  "en": [
-   "ğŸ›¡ The game no longer freezes if something fails: it skips that frame and keeps going. The red bar now says where the error happened, so it can be fixed.",
-   "ğŸš New combi fare collector: 12 stops and about 5,000 gold. Outside you ride the door and shout Â«Get on, get on!Â» at the stops; with âš” you go into the combi and charge seat by seat (they talk to you: Â«looking for changeâ€¦Â», Â«do you go by San MartÃ­n?Â»). At the door, âš” takes you back out. Don't let anyone get off without paying!",
-   "ğŸ›º Mototaxi and Beetle taxi: the customer talks to you during the ride and you answer. A good answer earns a tip.",
-   "ğŸ¦™ Clearer llama muleteer: numbered red flags on the path, your llamas are tied with a rope, they tire more slowly and the hint says what to do.",
-   "â­ Country jobs level up twice as fast (Ã—6 experience)."
-  ]
- },
- {
-  "v": "5.29",
-  "b": 150,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ¦™ Â¡Cusco! Llegas en el Tren Andino desde Trujillo (Lima â†’ bus a Trujillo â†’ tren a Cusco). Plaza de Armas con la Catedral, la CompaÃ±Ã­a, la fuente del Inca y los portales; San Blas con sus puertas azules; la piedra de los 12 Ã¡ngulos; Qorikancha; Mercado de San Pedro; SacsayhuamÃ¡n y el Cristo Blanco.",
-   "â›° Valle Sagrado y mÃ¡s: Pisac con su mercado de tejidos y andenes, Moray con sus andenes circulares, Ollantaytambo y la MontaÃ±a de Siete Colores (Vinicunca). Andenes con muros y escaleras de verdad, gente con chullo y montera, y gente que va montada en llama.",
-   "ğŸ¯ Machu Picchu: tren a Aguas Calientes, camino en zigzag, andenes, casas de piedra con techo de paja, plaza, Templo del Sol, Tres Ventanas, Intihuatana y la escalada al Huayna Picchu entre nubes. Cuidado con el soroche: el mate de coca lo quita.",
-   "ğŸ§­ Oficios de Cusco que no dan fuerza: guÃ­a de Machu Picchu (llevas un grupo y cuentas la historia), arriero de llamas y tintorera de Pisac. Dan ropa andina nueva y ventajas de crÃ­tico, esquiva, vida y velocidad.",
-   "ğŸ§¶ Ropa andina nueva para ti y para todos los cuerpos y peinados: chullos, montera, ponchos, lliclla, polleras y chaleco bordado (tienda de San Blas y premios de los oficios).",
-   "ğŸ“œ Historia extra de PerÃº en el Libro (aparte del lore principal): Cusco, los incas, el Valle Sagrado y Machu Picchu.",
-   "ğŸ Monturas cada vez mÃ¡s rÃ¡pidas: llama de Cusco (2,0Ã—) y el Superdeportivo Â«Toro BravoÂ» de Madrid (2,4Ã—), el auto mÃ¡s caro. ğŸ¾ Las mascotas de PerÃº, MÃ©xico y EspaÃ±a ahora dan un bono pequeÃ±o."
-  ],
-  "en": [
-   "ğŸ¦™ Cusco! You arrive on the Andean Train from Trujillo (Lima â†’ bus to Trujillo â†’ train to Cusco). Main Square with the Cathedral, the Society of Jesus church, the Inca fountain and the arcades; San Blas with its blue doors; the twelve-angled stone; Qorikancha; San Pedro Market; SacsayhuamÃ¡n and the White Christ.",
-   "â›° Sacred Valley and more: Pisac with its textile market and terraces, Moray with its circular terraces, Ollantaytambo and the Rainbow Mountain (Vinicunca). Terraces with real walls and stairs, people in chullos and monteras, and people riding llamas.",
-   "ğŸ¯ Machu Picchu: train to Aguas Calientes, zigzag path, terraces, stone houses with thatched roofs, plaza, Temple of the Sun, Three Windows, Intihuatana and the climb up Huayna Picchu among the clouds. Beware of altitude sickness: coca tea cures it.",
-   "ğŸ§­ Cusco jobs that give no strength: Machu Picchu guide (lead a group and tell the story), llama muleteer and Pisac dyer. They give new Andean clothes and crit, dodge, HP and speed perks.",
-   "ğŸ§¶ New Andean clothes for you, fitting every body and hairstyle: chullos, montera, ponchos, lliclla, pollera skirts and an embroidered vest (San Blas shop and job rewards).",
-   "ğŸ“œ Peru extra story in the Book (apart from the main lore): Cusco, the Incas, the Sacred Valley and Machu Picchu.",
-   "ğŸ Ever faster mounts: Cusco llama (2.0Ã—) and the Â«Toro BravoÂ» supercar in Madrid (2.4Ã—), the most expensive car. ğŸ¾ Peru, Mexico and Spain pets now give a small bonus."
-  ]
- },
- {
-  "v": "5.28",
-  "b": 149,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‡µğŸ‡ª Lima: lustrabotas en la Plaza de Armas (frota con el joystick y pule a tiempo), muralista de Barranco (pinta la pared copiando el boceto), cevichero (cortes al punto y limones exprimidos), cobrador de combi (Â¡sube, sube! y cobra antes de que se bajen) y lonja de Chorrillos (sube las cajas y subasta). AdemÃ¡s, el Puente de los Suspiros: crÃºzalo sin pararte y pide un deseo.",
-   "ğŸœ Trujillo: restaurador de la Huaca de la Luna (quieto para limpiar, apÃ¡rtate si cruje), chalÃ¡n de caballo de paso (conos y paso llano), corso de la primavera (flores desde el carro), pesca con red en caballito de totora y gruista del puerto de Salaverry.",
-   "ğŸ‡²ğŸ‡½ MÃ©xico: clavadista de La Quebrada (escala, salta con la ola y haz piruetas), juego de pelota maya (cadera y aro de piedra), voladores de Papantla (gira el joystick con la cuerda), mariachi en Garibaldi (balcÃ³n correcto, Â¡ajÃºa! y monedas) y platero de Taxco (martilla la plata caliente).",
-   "ğŸ‡ªğŸ‡¸ EspaÃ±a: castells en Barcelona (equilibra la torre humana), paella gigante en Valencia (ingredientes en orden y despega lo que se pega), vareo de aceitunas en AndalucÃ­a, farolero de la Feria de Abril (enciende farolillos y esquiva coches de caballos) y pastor trashumante en Extremadura (lleva el rebaÃ±o al corral con tu perro).",
-   "ğŸ’ª Los 20 son oficios: oro, experiencia de oficio Ã—3 y ventajas pequeÃ±as que suman (+0,1 % de daÃ±o, +0,2 % de defensa, vida, crÃ­tico, esquiva o velocidad).",
-   "ğŸ—º Todo se juega en el mapa, sin ventanas; cada puesto sale en su mapa (Trabajos) y en la Lupa â€º Sistemas hay una guÃ­a por paÃ­s con flecha. Los demÃ¡s jugadores ven a quÃ© trabajas."
-  ],
-  "en": [
-   "ğŸ‡µğŸ‡ª Lima: shoeshiner in the Plaza de Armas (rub with the joystick and polish on time), Barranco muralist (paint the wall copying the sketch), ceviche cook (precise cuts and squeezed limes), combi fare collector (get on, get on! and charge before they get off) and the Chorrillos fish market (carry the crates and auction them). Plus the Bridge of Sighs: cross it without stopping and make a wish.",
-   "ğŸœ Trujillo: Huaca de la Luna restorer (keep still to clean, step away if it creaks), Paso horse rider (cones and smooth gait), spring parade (flowers from the float), reed-boat net fishing and Salaverry port crane operator.",
-   "ğŸ‡²ğŸ‡½ Mexico: La Quebrada cliff diver (climb, jump with the wave and spin), Maya ballgame (hip and stone ring), Papantla flyers (spin the joystick with the rope), Garibaldi mariachi (right balcony, ajÃºa! and coins) and Taxco silversmith (hammer the hot silver).",
-   "ğŸ‡ªğŸ‡¸ Spain: castells in Barcelona (balance the human tower), giant paella in Valencia (ingredients in order and loosen what sticks), olive harvest in Andalusia, April Fair lamplighter (light lanterns and dodge horse carriages) and transhumant shepherd in Extremadura (take the flock to the pen with your dog).",
-   "ğŸ’ª All 20 are jobs: gold, Ã—3 job experience and small stacking perks (+0.1% damage, +0.2% defense, HP, crit, dodge or speed).",
-   "ğŸ—º Everything is played on the map, no windows; each stall shows on its map (Jobs) and Magnifier â€º Systems has a guide per country with an arrow. Other players see what job you are doing."
-  ]
- },
- {
-  "v": "5.27",
-  "b": 148,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸš¶ Sin tirones al caminar entre la gente de Lima y los paÃ­ses: el limpiador de memoria borraba los dibujos de los peatones que seguÃ­an en pantalla y se volvÃ­an a crear cada pocos segundos. Ahora ademÃ¡s se preparan al entrar al paÃ­s.",
-   "ğŸ•¯ï¸ ProcesiÃ³n de la Plaza de Armas: los devotos ya no llenan la pantalla de carteles; su nombre sale al acercarte.",
-   "ğŸ·ï¸ Entre la multitud, los nombres de los NPCs cercanos ya no se montan unos sobre otros.",
-   "ğŸ“ˆ Medido en un celular lento simulado tras 1 minuto en la Plaza de Armas: unas 45 imÃ¡genes por segundo (eran ~15 antes de la 5.26)."
-  ],
-  "en": [
-   "ğŸš¶ No more stutter walking through crowds in Lima and the countries: the memory cleaner was deleting pedestrian sprites still on screen and they were rebuilt every few seconds. They are now also prepared when you enter the country.",
-   "ğŸ•¯ï¸ Plaza de Armas procession: the devotees no longer fill the screen with name tags; their name shows when you get close.",
-   "ğŸ·ï¸ In crowds, nearby NPC names no longer pile on top of each other.",
-   "ğŸ“ˆ Measured on a simulated slow phone after 1 minute in the Plaza de Armas: about 45 frames per second (it was ~15 before 5.26)."
-  ]
- },
- {
-  "v": "5.26",
-  "b": 147,
-  "d": "2026-11-18",
-  "es": [
-   "âš¡ Arreglado el lag de la Plaza de Armas: el suelo de los escenarios de baile se volvÃ­a a dibujar cada vez mÃ¡s veces por fotograma (miles por segundo a los pocos minutos). Pasaba tambiÃ©n en Guadalajara y Sevilla.",
-   "âš¡ Multitudes: con muchos personajes en pantalla, el modo HD ya no borra y vuelve a crear sus dibujos sin parar; los que no caben se dibujan en calidad normal.",
-   "ğŸ“ˆ En un celular lento la Plaza pasa de ~11â€“16 fps a ~23â€“28 fps y ya no empeora con el tiempo."
-  ],
-  "en": [
-   "âš¡ Fixed lag at Lima's Plaza de Armas: the dance stage floor was being redrawn more and more times per frame (thousands per second after a few minutes). It also happened in Guadalajara and Seville.",
-   "âš¡ Crowds: with many characters on screen, HD mode no longer deletes and rebuilds their drawings non-stop; the ones that don't fit are drawn in normal quality.",
-   "ğŸ“ˆ On a slow phone the Plaza goes from ~11â€“16 fps to ~23â€“28 fps and no longer gets worse over time."
-  ]
- },
- {
-  "v": "5.25",
-  "b": 146,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸŒ® Taquero en el mapa: plancha con 5 estaciones de relleno y un Â«con todoÂ». Los clientes llegan con su pedido en un globo; toma el relleno con âš” y entrÃ©galo antes de que se cansen.",
-   "ğŸ’³ Cajero en el mapa: los productos pasan por la cinta y los escaneas con âš” en el lector; luego te pones en la bandeja con el vuelto correcto.",
-   "ğŸ… Tomatina en la calle de Valencia: la gente corre, les lanzas tomates con âš” y te los tiran de vuelta. La calle se va manchando de rojo.",
-   "â›³ Golf en el campo de El Golf: apunta, mide la fuerza y la bola rueda de verdad; los bÃºnkeres la frenan y si sale del campo es +1 golpe.",
-   "ğŸ´ La loterÃ­a y la piÃ±ata siguen en su ventana."
-  ],
-  "en": [
-   "ğŸŒ® Taco cook on the map: a grill with 5 filling stations and a Â«with everythingÂ». Customers arrive with their order in a bubble; grab the filling with âš” and hand it over before they get tired.",
-   "ğŸ’³ Cashier on the map: items move along the belt and you scan them with âš” at the scanner; then stand on the tray with the right change.",
-   "ğŸ… La Tomatina on a Valencia street: people run around, you throw tomatoes with âš” and they throw them back. The street turns red.",
-   "â›³ Golf on the El Golf course: aim, judge the power and the ball really rolls; bunkers slow it down and going out of bounds is +1 stroke.",
-   "ğŸ´ LoterÃ­a and piÃ±ata stay in their window."
-  ]
- },
- {
-  "v": "5.24",
-  "b": 145,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‚ Sandboard de verdad: en la cima del Cerro Carretas te pones la tabla y bajas la duna en el mapa, girando con el joystick entre banderas y piedras.",
-   "âš½ Partido real 3 contra 3 en el Gran Estadio de Madrid (2 minutos, con portero): conduce el balÃ³n y chuta con âš”. Habla con el Entrenador.",
-   "ğŸ VÃ³ley en la plaza de Comas, 3 contra 3: corre hasta la sombra de la pelota para devolverla. Gana el primero en llegar a 7.",
-   "ğŸ’ƒ Los bailes (Ballet FolklÃ³rico, marinera, flamenco y Concurso Nacional) se bailan en la tarima: las flechas caen sobre tu cabeza, sin ventanas.",
-   "ğŸ“ˆ Los oficios de MÃ©xico, PerÃº y EspaÃ±a dan el triple de experiencia."
-  ],
-  "en": [
-   "ğŸ‚ Real sandboarding: at the top of Cerro Carretas you strap on the board and ride down the dune on the map, steering with the joystick between flags and rocks.",
-   "âš½ Real 3-a-side match at Madrid's Great Stadium (2 minutes, with goalkeepers): dribble and shoot with âš”. Talk to the Coach.",
-   "ğŸ Volleyball on the Comas square, 3-a-side: run to the ball's shadow to return it. First to 7 wins.",
-   "ğŸ’ƒ The dances (Folk Ballet, marinera, flamenco and the National Contest) are danced on the stage: the arrows fall above your head, with no windows.",
-   "ğŸ“ˆ Mexico, Peru and Spain jobs give triple experience."
-  ]
- },
- {
-  "v": "5.23",
-  "b": 144,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ´ Monturas: caballo charro y vocho propio (MÃ©xico), caballo de paso (Lima y Trujillo), caballo andaluz y Vespa (EspaÃ±a).",
-   "ğŸ¾ Mascotas: xoloitzcuintle, chihuahua con sombrerito, ajolote, alpaca, perro peruano sin pelo, cuy con chullo, pelÃ­cano, lince ibÃ©rico, torito de peluche y gato madrileÃ±o.",
-   "ğŸ‡²ğŸ‡½ DÃ­a de Muertos con ofrenda en el ZÃ³calo (de noche se llena de velas) y maquillaje de catrina y catrÃ­n; lucha libre en la Arena con 4 mÃ¡scaras; paseo en trajinera por Xochimilco con mariachi.",
-   "ğŸ‡µğŸ‡ª ProcesiÃ³n de octubre en la Plaza de Armas con turrÃ³n de doÃ±a Pepa; Circuito MÃ¡gico del Agua; vÃ³ley y pollada bailable en Comas (aprendes cumbia).",
-   "ğŸœ Trujillo: rema en caballito de totora, surf en Huanchaco, Concurso Nacional de Marinera en el Coliseo y el misterio nocturno de Chan Chan.",
-   "ğŸ‡ªğŸ‡¸ Fallas en Valencia, San FermÃ­n con gigantes y cabezudos, cine de verano y verbena con chotis, y el Camino de Santiago con su Compostela.",
-   "ğŸ“” Tiendas de recuerdos en JapÃ³n, MÃ©xico, Lima, Trujillo y EspaÃ±a con muebles tÃ­picos para tu casa, y un Ã¡lbum de recuerdos."
-  ],
-  "en": [
-   "ğŸ´ Mounts: charro horse and your own Beetle (Mexico), Paso horse (Lima and Trujillo), Andalusian horse and Vespa (Spain).",
-   "ğŸ¾ Pets: xoloitzcuintle, chihuahua with a tiny sombrero, axolotl, alpaca, Peruvian hairless dog, guinea pig in a chullo, pelican, Iberian lynx, plush little bull and Madrid cat.",
-   "ğŸ‡²ğŸ‡½ Day of the Dead altar in the ZÃ³calo (full of candles at night) with catrina and catrÃ­n make-up; lucha libre at the Arena with 4 masks; trajinera ride through Xochimilco with mariachi.",
-   "ğŸ‡µğŸ‡ª October procession in the Plaza de Armas with DoÃ±a Pepa nougat; Magic Water Circuit; volleyball and dance pollada in Comas (learn cumbia).",
-   "ğŸœ Trujillo: paddle a reed boat, surf in Huanchaco, the National Marinera Contest at the Coliseum and the night mystery of Chan Chan.",
-   "ğŸ‡ªğŸ‡¸ Las Fallas in Valencia, San FermÃ­n with giants and big-heads, summer cinema and verbena with chotis, and the Camino de Santiago with its Compostela.",
-   "ğŸ“” Souvenir shops in Japan, Mexico, Lima, Trujillo and Spain with typical furniture for your house, and a souvenir album."
-  ]
- },
- {
-  "v": "5.22",
-  "b": 143,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸšŒ El bus interprovincial tiene icono propio en el mapa (ya no es el del Metropolitano) y un cartel grande Â«BUS A TRUJILLOÂ» en La Victoria (Lima) y en Plaza Norte (Lima Norte), y Â«BUS A LIMAÂ» en Trujillo.",
-   "âœ En el mapa, toca cualquier lugar de la lista y la flecha dorada te lleva hasta Ã©l.",
-   "ğŸ  Si vives en otro paÃ­s (tienes casa en JapÃ³n, Lima, MÃ©xico, EspaÃ±a o Trujillo) y sales del juego allÃ­, al volver apareces en tu casa de ese paÃ­s.",
-   "ğŸš‡ La trinchera del Metropolitano ya no se puede pisar: ni tÃº ni los vecinos. Se cruza por los puentes."
-  ],
-  "en": [
-   "ğŸšŒ The intercity bus has its own map icon (no longer the Metropolitano one) and a big Â«BUS TO TRUJILLOÂ» sign in La Victoria (Lima) and Plaza Norte (North Lima), and Â«BUS TO LIMAÂ» in Trujillo.",
-   "âœ On the map, tap any place in the list and the golden arrow takes you there.",
-   "ğŸ  If you live in another country (you own a house in Japan, Lima, Mexico, Spain or Trujillo) and quit the game there, you come back at your house in that country.",
-   "ğŸš‡ The Metropolitano trench can no longer be walked on, by you or by locals. Cross it over the bridges."
-  ]
- },
- {
-  "v": "5.21",
-  "b": 142,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸœ Â¡Trujillo (La Libertad, PerÃº)! Mapa mÃ¡s grande que Lima: Plaza de Armas con la catedral amarilla y el Monumento a la Libertad, casonas de colores con rejas, JirÃ³n Pizarro, Huanchaco con su muelle y caballitos de totora, Chan Chan, El Golf, Salaverry con su glorieta y puerto, y las dunas del Cerro Carretas.",
-   "ğŸšŒ Bus interprovincial (5.000 de oro) desde Lima (La Victoria) y Lima Norte (Plaza Norte): vas sentado y ves el mar y el desierto por la ventana. Trujillo aparece en el mapa de PerÃº.",
-   "ğŸ‚ Oficio de sandboard en las dunas de Salaverry y â›³ golf de 3 hoyos en El Golf (los dos dan sello cultural).",
-   "ğŸ  Ya te puedes mudar: casas en JapÃ³n, Lima (Miraflores), Ciudad de MÃ©xico, Madrid y Trujillo. Funcionan como tu casa de siempre.",
-   "ğŸ¨ Los oficios de los paÃ­ses tienen icono propio (fÃºtbol, baile, carrito, combi, mototaxi, caja, taco, vocho, sandboard) y dicen dÃ³nde se trabajan.",
-   "âš” Habilidades revisadas: Lluvia de Runas (mago) y Tormenta de Plumas (arquero) ahora caen 3 y 4 veces como dicen, y la Lluvia del FÃ©nix concentra sus flechas en el objetivo."
-  ],
-  "en": [
-   "ğŸœ Trujillo (La Libertad, Peru)! A map bigger than Lima: Main Square with the yellow cathedral and the Liberty Monument, colourful mansions with grilles, JirÃ³n Pizarro, Huanchaco with its pier and reed boats, Chan Chan, El Golf, Salaverry with its gazebo and port, and the Cerro Carretas dunes.",
-   "ğŸšŒ Intercity bus (5,000 gold) from Lima (La Victoria) and North Lima (Plaza Norte): you ride seated and see the sea and the desert through the window. Trujillo appears on the Peru map.",
-   "ğŸ‚ Sandboarding job on the Salaverry dunes and â›³ 3-hole golf in El Golf (both give a cultural seal).",
-   "ğŸ  You can now move: houses in Japan, Lima (Miraflores), Mexico City, Madrid and Trujillo. They work like your usual house.",
-   "ğŸ¨ The country jobs have their own icons (football, dance, cart, minibus, mototaxi, till, taco, Beetle, sandboard) and say where they are worked.",
-   "âš” Skills reviewed: Rune Rain (mage) and Feather Storm (archer) now fall 3 and 4 times as described, and Phoenix Rain focuses its arrows on the target."
-  ]
- },
- {
-  "v": "5.20",
-  "b": 141,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ›¡ Seis armaduras nuevas para todas las clases: Heraldo de Castilla (nivel 400), SeÃ±or de SipÃ¡n (430), Guerrero Inca (440), Guerrero del Sol (460), Guerrero Jaguar (470) y Tercio de Toledo (490).",
-   "â› Minerales nuevos: Mineral de Inti (vetas del Desierto de las Lomas, PerÃº), Mineral de Tonatiuh (vetas del Desierto de las Ãnimas, MÃ©xico) y Mena de Toledo (vetas de Castilla-La Mancha, EspaÃ±a), mÃ¡s el CordobÃ¡n del curtidor de CÃ³rdoba. Las criaturas de esas zonas tambiÃ©n sueltan el mineral.",
-   "âš’ Todas las armas y armaduras de la herrerÃ­a se fabrican sin nivel de HerrerÃ­a.",
-   "ğŸ‘¹ Lupa â€º Enemigos: las criaturas de nivel 410-500 tienen flecha hasta su zona.",
-   "ğŸ¤ Ropa de marinera con la Profesora Milagros en la Plaza de Armas de Lima: vestido azul bordado, falda roja plisada, vestido celeste con encaje, flores para el moÃ±o, terno a rayas y sombrero de paja. Con ella ganas un 50 % mÃ¡s en el concurso. Los bailarines de la tarima ya la llevan.",
-   "ğŸ” Lupa â€º Sistemas: entradas nuevas de Atajos y mapas, marinera y armaduras de PerÃº, MÃ©xico y EspaÃ±a.",
-   "âš– Equilibrio PvP ajustado a nivel 500."
-  ],
-  "en": [
-   "ğŸ›¡ Six new armour sets for every class: Herald of Castile (level 400), Lord of SipÃ¡n (430), Inca Warrior (440), Sun Warrior (460), Jaguar Warrior (470) and Toledo Tercio (490).",
-   "â› New ores: Inti Ore (veins in the Desert of the Lomas, Peru), Tonatiuh Ore (veins in the Desert of the Souls, Mexico) and Toledo Ore (veins in Castile-La Mancha, Spain), plus Cordovan from the CÃ³rdoba tanner. Creatures in those areas also drop the ore.",
-   "âš’ Every weapon and armour at the blacksmith can be made without a Smithing level.",
-   "ğŸ‘¹ Magnifier â€º Enemies: level 410-500 creatures have an arrow to their area.",
-   "ğŸ¤ Marinera clothing from Teacher Milagros in Lima's Plaza de Armas: embroidered blue dress, pleated red skirt, sky-blue lace dress, bun flowers, pinstripe suit and straw hat. It earns 50% more in the contest. The stage dancers now wear it.",
-   "ğŸ” Magnifier â€º Systems: new entries for Shortcuts and maps, marinera and Peru, Mexico and Spain armour.",
-   "âš– PvP balance adjusted for level 500."
-  ]
- },
- {
-  "v": "5.19",
-  "b": 140,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‘— Trajes TÃ­picos de DoÃ±a Chayo en Guadalajara (MÃ©xico): Adelita (blusa blanca con faja, falda negra de cintas y rosa), Jalisco (blusa de cintas y falda de vuelo de colores), Chiapaneca (blusa y falda de flores bordadas y corona de flores), charro (sombrero rojo, sarape y pantalÃ³n), zapatos de baile y camiseta de MÃ©xico con el calendario.",
-   "ğŸ’ƒ Ballet FolklÃ³rico en la tarima de Guadalajara con 6 bailarines: nuevo oficio de bailarÃ­n folklÃ³rico (juego de ritmo, aprendes el Jarabe TapatÃ­o). Con ropa tÃ­pica ganas un 50 % mÃ¡s.",
-   "ğŸ´ LoterÃ­a mexicana con Don Chencho en el ZÃ³calo y ğŸª… piÃ±ata con DoÃ±a Mary en Cuernavaca.",
-   "ğŸ› PerÃº: oficio de vendedor ambulante en Gamarra. Alquila a DoÃ±a Rosa un puesto de ropa o un carrito de comida, la gente se acerca a comprarte, regateas el precio y recoges rÃ¡pido cuando llega el serenazgo.",
-   "ğŸ¤ Concurso de marinera en la Plaza de Armas de Lima (aprendes la Marinera).",
-   "ğŸ‘ EspaÃ±a: tablao flamenco en la Plaza de EspaÃ±a de Sevilla (aprendes el Flamenco y hay traje de flamenca a la venta) y ğŸ… la Tomatina en Valencia.",
-   "âš” Sellos culturales: la primera vez que trabajas en un oficio de MÃ©xico, PerÃº o EspaÃ±a o ganas uno de sus eventos, +0,5 % de daÃ±o para siempre (13 sellos, hasta +6,5 %). No cuenta en duelos. MÃ­ralos en la Lupa â€º Sistemas â€º Fiestas y trabajos."
-  ],
-  "en": [
-   "ğŸ‘— DoÃ±a Chayo's Folk Costumes in Guadalajara (Mexico): Adelita (white blouse with sash, black ribbon skirt and a rose), Jalisco (ribbon blouse and colourful full skirt), Chiapaneca (embroidered flower blouse and skirt with a flower crown), charro (red sombrero, sarape and trousers), dance shoes and a Mexico shirt with the calendar.",
-   "ğŸ’ƒ Folk Ballet on the Guadalajara stage with 6 dancers: new folk dancer job (rhythm game, you learn the Jarabe TapatÃ­o). In traditional clothing you earn 50% more.",
-   "ğŸ´ Mexican loterÃ­a with Don Chencho in the ZÃ³calo and ğŸª… a piÃ±ata with DoÃ±a Mary in Cuernavaca.",
-   "ğŸ› Peru: street vendor job in Gamarra. Rent a clothes stall or food cart from DoÃ±a Rosa, people come to buy, you haggle and pack up fast when the inspectors arrive.",
-   "ğŸ¤ Marinera contest in Lima's Plaza de Armas (you learn the Marinera).",
-   "ğŸ‘ Spain: flamenco tablao in Seville's Plaza de EspaÃ±a (you learn Flamenco and a flamenca dress is on sale) and ğŸ… La Tomatina in Valencia.",
-   "âš” Cultural seals: the first time you work a job in Mexico, Peru or Spain or win one of their events, +0.5% damage forever (13 seals, up to +6.5%). Not in duels. See them in Magnifier â€º Systems â€º Festivals and jobs."
-  ]
- },
- {
-  "v": "5.18",
-  "b": 139,
-  "d": "2026-11-18",
-  "es": [
-   "â–¦ BotÃ³n Â«AtajosÂ» arriba a la derecha: junta en uno solo Mazmorras, Familia, Montura, Jugadores, Lupa, Libro, Mapa, MenÃº y demÃ¡s. TÃ³calo para abrirlo; brilla si algo dentro tiene aviso.",
-   "ğŸŒ€ BotÃ³n Â«TransformacionesÂ» dentro de Atajos (sustituye al botÃ³n de subraza): elige Normal, Forma HÃ­brida, Lobo a cuatro patas o la forma de tu subraza. Las que no tienes salen bloqueadas ğŸ”’ y dicen cÃ³mo conseguirlas.",
-   "ğŸ—º MÃ©xico pasa a los mapas principales."
-  ],
-  "en": [
-   "â–¦ Â«ShortcutsÂ» button at the top right: Dungeons, Family, Mount, Players, Magnifier, Book, Map, Menu and more are now inside one button. Tap it to open; it glows if something inside needs attention.",
-   "ğŸŒ€ Â«TransformationsÂ» button inside Shortcuts (replaces the subrace button): choose Normal, Hybrid Form, four-legged Wolf or your subrace's form. The ones you don't have are locked ğŸ”’ and say how to get them.",
-   "ğŸ—º Mexico is now one of the main maps."
-  ]
- },
- {
-  "v": "5.17",
-  "b": 138,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ—º Mapa: botÃ³n nuevo Â«Mapas secundariosÂ». Las flechas ahora solo pasan por los 6 mapas principales: Tierras del VÃ­nculo, JapÃ³n, PerÃº, EspaÃ±a, Velo Roto y el ArchipiÃ©lago.",
-   "ğŸ“š Los otros 15 mapas (Fondo Marino, Nerea, Islas del Cielo, Lima, MÃ©xico y demÃ¡s) estÃ¡n en Â«Mapas secundariosÂ». El mismo botÃ³n te devuelve a los principales y recuerda el Ãºltimo mapa que viste."
-  ],
-  "en": [
-   "ğŸ—º Map: new Â«Secondary mapsÂ» button. The arrows now only cycle through the 6 main maps: Lands of the Bound, Japan, Peru, Spain, the Broken Veil and the Archipelago.",
-   "ğŸ“š The other 15 maps (Seabed, Nerea, Sky Isles, Lima, Mexico and more) are under Â«Secondary mapsÂ». The same button takes you back to the main ones and remembers the last map you viewed."
-  ]
- },
- {
-  "v": "5.16",
-  "b": 137,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‡ªğŸ‡¸ Â¡EspaÃ±a! Billete en Albor, Lima o MÃ©xico (2.000 de oro). Mapa de EspaÃ±a con 10 comunidades y un mapa grande mÃ¡s grande que PerÃº y MÃ©xico. Entre comunidades se viaja en el AVE.",
-   "ğŸ› Madrid: la Cibeles con el Palacio de Comunicaciones y el Banco de EspaÃ±a, la Gran VÃ­a con el edificio MetrÃ³polis y su estatua alada. Barcelona: Plaza de EspaÃ±a, torres venecianas, fuentes y el Palacio Nacional. Sevilla: Plaza de EspaÃ±a con canal, puentes de azulejos y torres.",
-   "ğŸ° TambiÃ©n la Giralda, la Alhambra, Santiago, Bilbao, el acueducto de Segovia, el Pilar, Valencia, MÃ©rida, Toledo, los molinos de La Mancha y playas.",
-   "âš½ Trabajo de futbolista: tanda de penaltis en el Gran Estadio de Madrid, con su estacionamiento. Camisetas de EspaÃ±a y de MÃ©xico. Comida espaÃ±ola: paella, tortilla, churros, jamÃ³n, gazpacho y mÃ¡s.",
-   "ğŸ– Acapulco crece: bahÃ­a con playa dorada, la Costera con palmeras y hoteles altos, cerros verdes, letras de colores, La Roqueta en lancha, Pie de la Cuesta y Puerto MarquÃ©s.",
-   "ğŸ¥¸ Botarga del Doctor BonachÃ³n: cabezota con gafas y un bigotÃ³n. Las 18 criaturas de nivel 410-500 tienen dibujo propio y ahora pegan con toda su fuerza. Iconos propios para la comida de PerÃº, MÃ©xico, JapÃ³n y EspaÃ±a."
-  ],
-  "en": [
-   "ğŸ‡ªğŸ‡¸ Spain! Ticket at Albor, Lima or Mexico (2,000 gold). Map of Spain with 10 regions and a big map larger than Peru and Mexico. Travel between regions on the AVE train.",
-   "ğŸ› Madrid: Cibeles with the Palace of Communications and the Bank of Spain, Gran VÃ­a with the MetrÃ³polis building and its winged statue. Barcelona: Plaza de EspaÃ±a, Venetian towers, fountains and the National Palace. Seville: Plaza de EspaÃ±a with the canal, tiled bridges and towers.",
-   "ğŸ° Also the Giralda, the Alhambra, Santiago, Bilbao, the Segovia aqueduct, the Pilar, Valencia, MÃ©rida, Toledo, the La Mancha windmills and beaches.",
-   "âš½ Footballer job: penalty shoot-out at the Great Stadium of Madrid, with its car park. Spain and Mexico shirts. Spanish food: paella, tortilla, churros, ham, gazpacho and more.",
-   "ğŸ– Acapulco grows: bay with a golden beach, the Costera with palm trees and tall hotels, green hills, colourful letters, La Roqueta by boat, Pie de la Cuesta and Puerto MarquÃ©s.",
-   "ğŸ¥¸ Doctor BonachÃ³n mascot head: a big head with glasses and a huge moustache. The 18 level 410-500 creatures have their own art and now hit with full strength. Own icons for Peruvian, Mexican, Japanese and Spanish food."
-  ]
- },
- {
-  "v": "5.15",
-  "b": 136,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‡²ğŸ‡½ Â¡MÃ©xico! Billete en Albor o en Lima (1.500 de oro). Mapa de MÃ©xico con 10 estados: toca uno y se abre el mapa grande.",
-   "ğŸ› Ciudad de MÃ©xico: ZÃ³calo con la Catedral, el Palacio Nacional y la bandera gigante, Bellas Artes, Torre Latinoamericana, mariachis y el Paseo de la Reforma con el Ãngel.",
-   "ğŸŒµ Guadalajara y los agaves, Taxco (calles empedradas, Santa Prisca y vochos), Acapulco y La Quebrada, ChichÃ©n ItzÃ¡, CancÃºn, Monterrey, Puebla, Veracruz, Cuernavaca, Oaxaca y Chihuahua. Central de Autobuses para ir de un estado a otro.",
-   "ğŸŒ® Trabajos: taquero y taxista de vocho. Comida mexicana y Farmacias del Doctor BonachÃ³n con su mascota bailando y su disfraz (te pone panzÃ³n).",
-   "ğŸ‘• Gamarra: ambulantes de ropa en el suelo y de comida, y la tienda Â«Ropa PeruanaÂ» con la camiseta de PerÃº (blanca y negra) y el polo Â«PERÃšÂ».",
-   "âš” Nivel mÃ¡ximo 500: Desierto de las Lomas (Lima Norte, 410-448), Monte Osore (JapÃ³n, 420-468) y Desierto de las Ãnimas (MÃ©xico, 470-500), con 15 criaturas y 3 jefes."
-  ],
-  "en": [
-   "ğŸ‡²ğŸ‡½ Mexico! Ticket at Albor or Lima (1,500 gold). Map of Mexico with 10 states: tap one to open the big map.",
-   "ğŸ› Mexico City: ZÃ³calo with the Cathedral, the National Palace and the giant flag, Bellas Artes, the Latin American Tower, mariachis and Paseo de la Reforma with the Angel.",
-   "ğŸŒµ Guadalajara and the agave fields, Taxco (cobbled streets, Santa Prisca and Beetle taxis), Acapulco and La Quebrada, ChichÃ©n ItzÃ¡, CancÃºn, Monterrey, Puebla, Veracruz, Cuernavaca, Oaxaca and Chihuahua. Bus station to travel between states.",
-   "ğŸŒ® Jobs: taco cook and Beetle taxi driver. Mexican food and Doctor BonachÃ³n pharmacies with their dancing mascot and his costume (makes you chubby).",
-   "ğŸ‘• Gamarra: street sellers with clothes on the ground and food, and the Â«Peruvian ClothesÂ» shop with the Peru shirt (white and black) and the Â«PERÃšÂ» T-shirt.",
-   "âš” Level cap 500: Desert of the Lomas (North Lima, 410-448), Mount Osore (Japan, 420-468) and Desert of the Souls (Mexico, 470-500), with 15 creatures and 3 bosses."
-  ]
- },
- {
-  "v": "5.14",
-  "b": 135,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ™ Lima crece al este: Gamarra, San Borja, Surquillo con su mercado y Surco con el Ã“valo Higuereta.",
-   "ğŸšŒ Metropolitano: buses articulados por la VÃ­a Expresa. Compra la tarjeta en la estaciÃ³n, sube y viaja por dentro del bus hasta donde quieras.",
-   "ğŸš† Tren ElÃ©ctrico (LÃ­nea 1) elevado sobre la Av. AviaciÃ³n, de Cabitos a Grau y hasta BayÃ³var.",
-   "ğŸ§± Lima Norte nueva: Comas, Independencia, Los Olivos, Carabayllo y San Juan de Lurigancho, con casas de ladrillo, cerros con casitas, mototaxis y las letras de COMAS.",
-   "ğŸ›’ Supermercados MERCAPLAZA y VERDEMÃS por dentro, Mega Centro, mercados, pollerÃ­as, chifas y bodegas con comida nueva.",
-   "ğŸš Trabajos: chofer de combi (grita Â«Â¡sube, sube!Â» y cobra el pasaje), mototaxista y cajero. Las monturas ya funcionan en Lima y JapÃ³n, y el mapa se ve entero."
-  ],
-  "en": [
-   "ğŸ™ Lima grows east: Gamarra, San Borja, Surquillo with its market and Surco with the Higuereta Roundabout.",
-   "ğŸšŒ Metropolitano: articulated buses along the VÃ­a Expresa. Buy the card at the station, board and ride inside the bus wherever you want.",
-   "ğŸš† Electric Train (Line 1) elevated above AviaciÃ³n Avenue, from Cabitos to Grau and on to BayÃ³var.",
-   "ğŸ§± New North Lima: Comas, Independencia, Los Olivos, Carabayllo and San Juan de Lurigancho, with brick houses, hills full of houses, mototaxis and the COMAS letters.",
-   "ğŸ›’ MERCAPLAZA and VERDEMÃS supermarkets with interiors, Mega Centro, markets, chicken shops, chifas and corner shops with new food.",
-   "ğŸš Jobs: minibus driver (shout Â«hop on!Â» and collect fares), mototaxi driver and cashier. Mounts now work in Lima and Japan, and the map shows whole."
-  ]
- },
- {
-  "v": "5.13",
-  "b": 134,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸ‡µğŸ‡ª Â¡PerÃº! En el AerÃ³dromo de Albor ya se vende el billete a Lima por solo 1.000 de oro (sin nivel mÃ­nimo). La vuelta es gratis.",
-   "ğŸ—º Mapa nuevo de PerÃº (tu imagen) con Lima marcada: tÃ³cala y se abre el mapa de la ciudad con todos sus lugares.",
-   "ğŸ› Lima, el mapa mÃ¡s grande del juego: Plaza de Armas con la pileta de bronce, palmeras, faroles y palomas; Palacio de Gobierno con cambio de guardia a mediodÃ­a; Catedral, Palacio Arzobispal, Municipalidad, portales y balcones de madera; JirÃ³n de la UniÃ³n, Plaza San MartÃ­n, San Francisco, Cerro San CristÃ³bal y el RÃ­mac.",
-   "ğŸŒ´ Miraflores: Parque Kennedy con 16 gatos para acariciar, malecÃ³n con el Parque del Amor, el faro y el Puente Villena; escaleras a la Costa Verde con playa, tablistas y la Rosa NÃ¡utica; parapente sobre el acantilado (300 de oro).",
-   "ğŸ› Larcomar en el acantilado, con terraza al mar y por dentro: comida peruana, cafÃ© y helados de lÃºcuma.",
-   "ğŸ‘¥ Unos 120 limeÃ±os y limeÃ±as, seÃ±oras y seÃ±ores andinos con bombÃ­n y chullo, guardias, escolares, tablistas y carritos de emoliente, anticuchos, picarones, ceviche, helados y chicha. Autos, taxis y combis. Todo visible en el online."
-  ],
-  "en": [
-   "ğŸ‡µğŸ‡ª Peru! Albor Aerodrome now sells tickets to Lima for only 1,000 gold (no minimum level). The flight back is free.",
-   "ğŸ—º New map of Peru (your picture) with Lima marked: tap it to open the city map with all its places.",
-   "ğŸ› Lima, the largest map in the game: Main Square with the bronze fountain, palms, lamps and pigeons; Government Palace with the changing of the guard at noon; Cathedral, Archbishop's Palace, City Hall, arcades and wooden balconies; JirÃ³n de la UniÃ³n, San MartÃ­n Square, San Francisco, San CristÃ³bal Hill and the RÃ­mac.",
-   "ğŸŒ´ Miraflores: Kennedy Park with 16 cats to pet, the boardwalk with the Park of Love, the lighthouse and Villena Bridge; stairs down to the Costa Verde with beach, surfers and the Rosa NÃ¡utica; paragliding over the cliff (300 gold).",
-   "ğŸ› Larcomar in the cliff, with a sea terrace and an inside: Peruvian food, coffee and lÃºcuma ice cream.",
-   "ğŸ‘¥ About 120 Lima locals, Andean women and men with bowler hats and chullos, guards, schoolkids, surfers and carts selling emoliente, anticuchos, picarones, ceviche, ice cream and chicha. Cars, taxis and minibuses. All visible online."
-  ]
- },
- {
-  "v": "5.12",
-  "b": 133,
-  "d": "2026-11-18",
-  "es": [
-   "ğŸš„ JapÃ³n crece: BahÃ­a del Shinkansen al este y al sur con 6 puentes, y dos trenes bala dando la vuelta a toda la isla.",
-   "ğŸš‡ 13 bocas de metro: baja al andÃ©n, espera entre la gente y sube al tren bala (5.000). Dentro paseas por los vagones y te avisa en cada estaciÃ³n.",
-   "ğŸš Metro elevado sobre Tokio: ves la ciudad desde arriba y el interior del vagÃ³n. âœˆ El aviÃ³n ahora es una cabina con pasajeros y azafatas.",
-   "ğŸ® Mercadillo nocturno, cometas, cofres en la niebla, Pez de Crecida, animales domesticables, libro de sellos, acuario y jardÃ­n zen en casa.",
-   "ğŸ“¦ Oficios: cartero, fotÃ³grafo, florista y restaurante en casa. ğŸ‘¥ Cartas entre jugadores, fiestas en casa, caza del tesoro en grupo y relevos.",
-   "ğŸ“” Tres historias de vecinos y el misterio del CÃ¡liz de Arxar. Arreglado: el aviso Â«SiguienteÂ» ya no tapa la BitÃ¡cora."
-  ],
-  "en": [
-   "ğŸš„ Japan grows: Shinkansen Bay to the east and south with 6 bridges, and two bullet trains circling the whole island.",
-   "ğŸš‡ 13 metro entrances: go down to the platform, wait among the crowd and board the bullet train (5,000). Inside you walk the carriages and it asks at every station.",
-   "ğŸš Elevated metro over Tokyo: see the city from above and the inside of the carriage. âœˆ The plane is now a cabin with passengers and attendants.",
-   "ğŸ® Night market, kites, fog chests, Flood Fish, tameable animals, stamp book, aquarium and zen garden at home.",
-   "ğŸ“¦ Jobs: postal worker, photographer, florist and home restaurant. ğŸ‘¥ Player cards, house parties, group treasure hunt and relays.",
-   "ğŸ“” Three neighbour stories and the Arxar Chalice mystery. Fixed: the Â«NextÂ» notice no longer covers the Logbook."
-  ]
- },
- {
-  "v": "5.11",
-  "b": 132,
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ“– BitÃ¡cora (botÃ³n a la izquierda): lo mÃ¡s importante de hoy, 30 logros con tÃ­tulos, marcos para el retrato y muebles, Ã¡lbum de fotos en grupo, mascota exploradora y buzÃ³n.",
-   "ğŸ“œ Misiones: filtros Historia/Secundarias/Trabajo/Hechas, grupos plegables, Â«Ir a entregarÂ», disponibles ordenadas por cercanÃ­a y historial de lo completado.",
-   "ğŸ² SalÃ³n de juegos en los 6 pueblos: cartas coleccionables de enemigos y jefes, concurso de cocina con votos de jugadores, carrera de monturas y pesca por equipos.",
-   "ğŸ™ˆ Escondite en Higashiyama, 3 encargos en cadena de oficio, Pez Tormenta, muÃ±ecos de nieve y estrellas fugaces en Altavela.",
-   "ğŸ  Visita la casa de otros jugadores, mÃ¡ndales notas y regalos. ğŸ›’ Tu tienda: precios y clientes que regatean. ğŸ§¹ Â«Vender basuraÂ» y botÃ³n â†© de Ãºltima ventana."
-  ],
-  "en": [
-   "ğŸ“– Logbook (button on the left): todayâ€™s key info, 30 achievements with titles, portrait frames and furniture, group photo album, exploring pet and mailbox.",
-   "ğŸ“œ Quests: Story/Side/Work/Done filters, foldable groups, Â«Go turn inÂ», available quests sorted by distance and a history of completed ones.",
-   "ğŸ² Game hall in all 6 towns: collectible enemy and boss cards, cooking contest with player votes, mount race and team fishing.",
-   "ğŸ™ˆ Hide-and-seek in Higashiyama, 3 chained job commissions, Storm Fish, snowmen and shooting stars in Altavela.",
-   "ğŸ  Visit other playersâ€™ houses, send them notes and gifts. ğŸ›’ Your shop: prices and haggling customers. ğŸ§¹ Â«Sell junkÂ» and â†© last-window button."
-  ]
- },
- {
-  "v": "5.10",
-  "b": 131,
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ“œ Misiones ordenadas en tres grupos con su color: Historia (principal), Secundarias y Trabajo (tablÃ³n del gremio y encargos de oficio). TambiÃ©n en Â«DisponiblesÂ»."
-  ],
-  "en": [
-   "ğŸ“œ Quests sorted into three colour-coded groups: Story (main), Side and Work (guild board and trade jobs). Also under Â«AvailableÂ»."
-  ]
- },
- {
-  "v": "5.09",
-  "b": 130,
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ’‡ Peinado Ado corregido: melena y flequillo propios, cuatro direcciones y anclajes de cabeza en los cinco cuerpos femeninos y cinco masculinos. Sin compresiÃ³n vertical ni restos del recorte.",
-   "ğŸ¨ Conserva el tinte original/personalizado, los Ã­ndices guardados y la apariencia multijugador."
-  ],
-  "en": [
-   "ğŸ’‡ Fixed Ado hairstyle: native layered hair and fringe, four directions and head anchors for all five female and five male bodies. No vertical squeezing or extraction debris.",
-   "ğŸ¨ Original/custom dye, saved hairstyle indexes and multiplayer appearance preserved."
-  ]
- },
- {
-  "v": "5.08",
-  "b": 129,
-  "es": [
-   "ğŸ¤ Ado llega a STELLAâ˜†LINK, JapÃ³n: concierto propio en la sala existente, aspecto detallado y estilo pequeÃ±o en el armario de pareja.",
-   "ğŸ’™ Romance, paseos, besos, abrazos, cargar en brazos y familia con Ado. Poses sociales y dibujo HD en brazos tambiÃ©n para Miku y Teto.",
-   "ğŸ’‡ Peinado de Ado extraÃ­do del diseÃ±o aprobado: cinco cuerpos por sexo, tinte original/personalizado e hijos que heredan ojos y pelo de sus padres."
-  ],
-  "en": [
-   "ğŸ¤ Ado arrives at STELLAâ˜†LINK, Japan: her own show in the existing hall, detailed appearance and small style in the partner wardrobe.",
-   "ğŸ’™ Romance, walks, kisses, hugs, carrying and family with Ado. Social poses and HD carried rendering also for Miku and Teto.",
-   "ğŸ’‡ Ado hairstyle extracted from the approved design: five bodies per sex, original/custom dye and children inheriting their parents eyes and hair."
-  ]
- },
- {
-  "b": 128,
-  "v": "5.07",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ—º Los 11 mapas son ahora bonitos y muestran todo lo que hay: casas, castillos, torres, Ã¡rboles, lÃ¡pidas, cristales, corales, relieve, agua, lava y los nombres de las zonas (Velo Roto, Tierras sin Pintar, Altavelaâ€¦).",
-   "ğŸ“œ Las ventanas ya no vuelven arriba al elegir algo: la Lupa, el inventario, las tiendas y los demÃ¡s paneles se quedan donde estabas.",
-   "âœ Si eres idol, los fans se te acercan en los pueblos y en JapÃ³n, te piden autÃ³grafos (+fans), algunos te siguen un rato y se van. Cuanto mÃ¡s famoso, mÃ¡s fans. En el online los demÃ¡s tambiÃ©n los ven."
-  ],
-  "en": [
-   "ğŸ—º All 11 maps now look great and show everything: houses, castles, towers, trees, gravestones, crystals, corals, relief, water, lava and zone names (Broken Veil, Unpainted Lands, Altavelaâ€¦).",
-   "ğŸ“œ Windows no longer jump back to the top when you pick something: the Magnifier, inventory, shops and other panels stay where you were.",
-   "âœ If you are an idol, fans come up to you in towns and in Japan, ask for autographs (+fans), some follow you for a while and leave. The more famous, the more fans. Online, other players see them too."
-  ]
- },
- {
-  "b": 127,
-  "v": "5.06",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ—º Mapa: ya se puede deslizar hasta todos los bordes (antes se cortaba abajo y a la derecha) y tambiÃ©n sin zoom. Nuevos iconos: Gremio de Oficios en los 6 pueblos y Museo de Albor.",
-   "ğŸ” Lupa â€º Sistemas: arriba del todo, explicado paso a paso con flecha dorada: Gremio, desbloqueos de oficio, granja, tienda en casa, Museo de Albor, caravanas, mercado entre jugadores, torneo, historia de las idols y ropa de oficio.",
-   "ğŸ” Lupa: la pestaÃ±a Â«PoderÂ» ya no desaparece al entrar en Materiales, Equipo, CosmÃ©ticos o Jefes."
-  ],
-  "en": [
-   "ğŸ—º Map: you can now drag to every edge (it used to cut off at the bottom and right), even without zoom. New icons: Crafters Guild in all 6 towns and the Albor Museum.",
-   "ğŸ” Magnifier â€º Systems: at the very top, explained step by step with the golden arrow: Guild, job unlocks, farm, home shop, Albor Museum, caravans, player market, tournament, the idols' story and job clothing.",
-   "ğŸ” Magnifier: the Â«PowerÂ» tab no longer disappears when you open Materials, Gear, Cosmetics or Bosses."
-  ]
- },
- {
-  "b": 126,
-  "v": "5.05",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ‘• Las 69 prendas de oficio tienen ahora forma propia y ya no repiten ropa que existÃ­a: gorro de trampero, casco con linterna, gorro alto de chef, salacot, mÃ¡scara con tubo, sombrero cÃ³nico, haori con blasones, aletas, geta, sandalias de gladiador y muchas mÃ¡s.",
-   "Se adaptan a todas las estructuras de cuerpo, a las 4 direcciones y a la caminata. Si ya tenÃ­as alguna, la conservas con su dibujo y nombre nuevos."
-  ],
-  "en": [
-   "ğŸ‘• All 69 job clothing pieces now have their own shapes and no longer repeat existing clothes: trapper hat, lamp hard hat, tall chef toque, pith helmet, mask and snorkel, conical kasa, crested haori, fins, geta, gladiator sandals and many more.",
-   "They fit every body structure, all 4 directions and the walk cycle. If you already had one, you keep it with its new look and name."
-  ]
- },
- {
-  "b": 125,
-  "v": "5.04",
-  "d": "2026-11-17",
-  "es": [
-   "â› Oficios mÃ¡s rÃ¡pidos: del nivel 50 al 75 hace falta la mitad de experiencia, y las 30 primeras acciones de cada oficio al dÃ­a dan +50 %.",
-   "ğŸ Los 23 oficios desbloquean algo cada 5 niveles: 114 productos para vender o regalar, 58 muebles y decoraciones, 69 prendas de ropa del oficio, 9 platos de hoguera nuevos (Cocina 55-85) y ventajas de oro y experiencia.",
-   "âš” Cada oficio en nivel 50 da +0,1 % de ataque, como mucho +1 %: ningÃºn oficio es obligatorio.",
-   "ğŸ› Gremio de Oficios en los 6 pueblos: pedidos diarios bien pagados, Taller de oficios, maestrÃ­as para todos los oficios (hasta nivel 105), mercado entre jugadores y torneo diario de oficios.",
-   "ğŸ” Granja en casa: gallinero, establo, corral, colmena, perro trufero, estanque e invernadero. AdemÃ¡s, tienda propia: los vecinos te compran aunque no estÃ©s jugando.",
-   "ğŸ« Caravanas comerciales con el Caravanero, Museo de Albor con 6 colecciones y 7 tÃ­tulos nuevos.",
-   "ğŸ¤ Historia de las idols: 3 misiones con cada una de las 13 idols de STELLAâ˜†LINK y PRISM9, con foto firmada y el tÃ­tulo Â«Amigo de las IdolsÂ»."
-  ],
-  "en": [
-   "â› Faster jobs: levels 50 to 75 need half the experience, and the first 30 actions of each job per day give +50%.",
-   "ğŸ All 23 jobs unlock something every 5 levels: 114 goods to sell or gift, 58 furniture and decorations, 69 job clothing pieces, 9 new campfire dishes (Cooking 55-85) and gold and XP perks.",
-   "âš” Each job at level 50 gives +0.1% attack, at most +1%: no job is mandatory.",
-   "ğŸ› Crafters Guild in all 6 towns: well-paid daily orders, Crafts workshop, masteries for every job (up to level 105), player market and a daily crafts tournament.",
-   "ğŸ” Home farm: henhouse, stable, sheep pen, beehive, truffle dog, fish pond and greenhouse. Plus your own shop: neighbours buy from you even while you are away.",
-   "ğŸ« Trade caravans with the Caravaneer, the Albor Museum with 6 collections and 7 new titles.",
-   "ğŸ¤ The idols' story: 3 quests with each of the 13 idols of STELLAâ˜†LINK and PRISM9, with a signed photo and the title Â«Friend of the IdolsÂ»."
-  ]
- },
- {
-  "b": 124,
-  "v": "5.03",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ¨ Iconos de habilidad dibujados de nuevo: espadas, escudos, llamas, copos, flechas, notas, calaveras, guadaÃ±as, olas y mÃ¡s, con el color de cada elemento. Ya no salen manchas marrones en el Ã¡rbol ni en los botones.",
-   "âœ¨ Quitado el bloque marrÃ³n que tapaba al personaje en Grito, Muro, Avatar, Fortaleza, Ã‰gida, Coro y otras: ahora son ondas y contornos brillantes. Los ataques del guerrero pasan de marrÃ³n a acero y oro.",
-   "ğŸŒ Revisado en multijugador local y online: las 125 armaduras rediseÃ±adas, los 255 cosmÃ©ticos, los 149 peinados (85 femeninos y 64 masculinos, ninguno borrado) y las 122 habilidades se ven igual en el otro telÃ©fono."
-  ],
-  "en": [
-   "ğŸ¨ Skill icons redrawn: swords, shields, flames, snowflakes, arrows, notes, skulls, scythes, waves and more, in each element's colours. No more brown blobs in the tree or the buttons.",
-   "âœ¨ Removed the brown block that covered the character in Shout, Wall, Avatar, Fortress, Aegis, Choir and others: now they are waves and glowing outlines. Warrior skills go from brown to steel and gold.",
-   "ğŸŒ Checked in local and online multiplayer: the 125 redesigned armours, 255 cosmetics, 149 hairstyles (85 female and 64 male, none removed) and 122 skills look the same on the other phone."
-  ]
- },
- {
-  "b": 123,
-  "v": "5.02",
-  "d": "2026-11-17",
-  "es": [
-   "âœ¨ Las 122 habilidades activas de las siete clases reciben poses y efectos propios, en cuatro direcciones y sobre los cinco cuerpos originales de cada sexo.",
-   "ğŸ¨ Iconos nuevos para las 146 habilidades, incluidas las 24 pasivas. Los demÃ¡s jugadores tambiÃ©n ven los nuevos ataques.",
-   "Se conservan daÃ±o, costes, recargas, estados, invocaciones, movimiento y tiempos de golpe. Los nuevos grÃ¡ficos usan cachÃ©s limitadas."
-  ],
-  "en": [
-   "âœ¨ All 122 active skills across seven classes receive their own poses and effects in four directions on the five original bodies of each sex.",
-   "ğŸ¨ New icons for all 146 skills, including 24 passives. Other players can see the new attacks too.",
-   "Damage, costs, cooldowns, statuses, summons, movement and hit timings are preserved. New graphics use bounded caches."
-  ]
- },
- {
-  "b": 122,
-  "v": "5.01",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ›¡ Armaduras pulidas en los 30 niveles de equipo: placas, cuero, telas, emblemas y capas propios, sobre los cinco cuerpos masculinos y femeninos originales.",
-   "ğŸ¨ Iconos nuevos para las 125 piezas en Armaduras del bestiario, inventario, herrerÃ­a y tiendas, con vista de la pieza equipada en cuatro direcciones.",
-   "Se conservan las estadÃ­sticas, el progreso, las animaciones y la cobertura del pelo de cada casco."
-  ],
-  "en": [
-   "ğŸ›¡ Polished armor across all 30 gear tiers: plates, leather, cloth, emblems and capes on the five original male and female bodies.",
-   "ğŸ¨ New icons for all 125 pieces in the bestiary Armor tab, inventory, smithy and shops, plus a four-direction equipped preview.",
-   "Stats, progress, animations and each helmetâ€™s hair coverage are preserved."
-  ]
- },
- {
-  "b": 121,
-  "v": "5.00",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ¨ Los 143 enemigos y jefes aprobados reciben sus dibujos detallados, cuatro vistas, caminata, un ataque animado y VFX separados.",
-   "ğŸ›¡ï¸ Se conservan personajes, NPCs, vida, daÃ±o, estadÃ­sticas y mecÃ¡nicas. Excluidos: Slime Verde, Slime Azul, Imitador, Nihil y Lienya. El Reflejo Eclipsado sigue copiando tu aspecto."
-  ],
-  "en": [
-   "ğŸ¨ The 143 approved enemies and bosses receive detailed artwork, four views, walking, an animated attack and separate VFX.",
-   "ğŸ›¡ï¸ Player/NPC sprites, health, damage, stats and mechanics are preserved. Green Slime, Blue Slime, Mimic, Nihil and Lienya are excluded. The Eclipsed Reflection still copies your appearance."
-  ]
- },
- {
-  "b": 120,
-  "v": "4.99",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ¨ RediseÃ±o visual de los 119 enemigos y 14 jefes seleccionados del bestiario, con cuatro vistas, caminata, animaciones de ataque y VFX en capa separada.",
-   "âš”ï¸ Se conservan vida, daÃ±o, estadÃ­sticas, alcance, colisiones, IA, botÃ­n y cadencias originales. El bestiario muestra los nuevos dibujos con detalle HD."
-  ],
-  "en": [
-   "ğŸ¨ Visual redesign of the selected 119 enemies and 14 bosses, with four views, walking, attack animations and separate-layer VFX.",
-   "âš”ï¸ Original health, damage, stats, reach, collision, AI, loot and attack timing are preserved. Bestiary portraits use the new HD artwork."
-  ]
- },
- {
-  "b": 119,
-  "v": "4.98",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ¥‹ Gi naranja sin mangas, emblema y fajÃ­n azul: chaqueta, pantalÃ³n y pies descalzos para las cinco estructuras femeninas y las cinco masculinas, conservando el busto existente.",
-   "ğŸ“– Lo vende el tendero de cÃ³mics al oeste de Akihabara (JapÃ³n) por 24.000 de oro. Las tres piezas van a Vestuario y solo cambian el aspecto."
-  ],
-  "en": [
-   "ğŸ¥‹ Sleeveless orange gi, emblem and blue sash: jacket, trousers and bare feet for all five female and five male structures, preserving existing body shapes.",
-   "ğŸ“– Sold by the comic shopkeeper in western Akihabara (Japan) for 24,000 gold. All three pieces go to Wardrobe and change appearance only."
-  ]
- },
- {
-  "b": 118,
-  "v": "4.97",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ’‡ Ocho peinados detallados extraÃ­dos de las lÃ¡minas aprobadas: Zero Two, Kanna, Sailor Moon, Senku, Yuichiro, Frieren, 2B y Lina, con sus accesorios y cuatro vistas. TambiÃ©n se incluyen las ocho variantes de la primera muestra.",
-   "ğŸ¨ Tinte original recupera los colores del diseÃ±o; Personalizado utiliza los colores y mechas del estilista. Los accesorios conservan sus colores. Compatible con todas las estructuras de cuerpo."
-  ],
-  "en": [
-   "ğŸ’‡ Eight detailed hairstyles extracted from the approved boards, with accessories and four views: Zero Two, Kanna, Sailor Moon, Senku, Yuichiro, Frieren, 2B and Lina. Includes the eight first-preview variants.",
-   "ğŸ¨ Original dye restores design colors; Custom uses the stylist colors and highlights. Accessories keep their colors. Supports all body builds."
-  ]
- },
- {
-  "b": 117,
-  "v": "4.96",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ¯ JapÃ³n crece hacia el este, al otro lado del rÃ­o: Takayama, un pueblo de la era Edo (casas de madera con celosÃ­as, acequias, linternas, hortensias, sakagura con bola de cedro, mercado de la maÃ±ana y puente rojo), e Higashiyama, el Kioto antiguo (una cuesta con terrazas, muros de piedra y escaleras que sube hasta la pagoda, cerezos llorones, sombrillas rojas y casas de tÃ©).",
-   "ğŸ‘˜ 54 vecinos nuevos, la mayorÃ­a paseando en kimono, y cerezos a los lados de la calle Nakamise de Asakusa.",
-   "ğŸ›º Trabajos nuevos (dan oro y objetos, no poder): Conductor de rickshaw (lleva turistas siguiendo la flecha; propina si llegas rÃ¡pido), Maestro sakero (remueve el arroz en la sakagura), Maestro del tÃ© (bate el matcha al ritmo) y Ceramista (centra el barro en el torno). Mercado de la maÃ±ana con manzanas, miso y muÃ±ecos sarubobo.",
-   "ğŸ—º El mapa de JapÃ³n (y de los otros mundos) se puede ampliar con + y âˆ’ y mover con el dedo."
-  ],
-  "en": [
-   "ğŸ¯ Japan grows east, across the river: Takayama, an Edo-era town (wooden lattice houses, gutters, lanterns, hydrangeas, cedar-ball sake breweries, a morning market and a red bridge), and Higashiyama, old Kyoto (a slope with terraces, stone walls and stairs climbing to the pagoda, weeping cherries, red parasols and teahouses).",
-   "ğŸ‘˜ 54 new locals, most of them strolling in kimono, and cherry trees along Asakusa's Nakamise street.",
-   "ğŸ›º New jobs (gold and items, no power): Rickshaw puller (carry tourists following the arrow; tip if you're quick), Sake brewer (stir the rice at the sakagura), Tea master (whisk matcha to the beat) and Potter (centre the clay on the wheel). Morning market with apples, miso and sarubobo dolls.",
-   "ğŸ—º Japan's map (and the other worlds') can be zoomed with + and âˆ’ and moved with your finger."
-  ]
- },
- {
-  "b": 116,
-  "v": "4.95",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ’‡ Puntas bicolor: de perfil y de espaldas ahora tambiÃ©n se ve el segundo color arriba, como de frente."
-  ],
-  "en": [
-   "ğŸ’‡ Two-tone spikes: from the side and from behind the second colour now shows on top too, like from the front."
-  ]
- },
- {
-  "b": 115,
-  "v": "4.94",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ’‡ Arreglados los 13 peinados nuevos: de perfil y de espaldas ahora tienen su propia forma (capas, largo, coleta, trenzas, coletas o moÃ±o) igual que de frente, en todas las estructuras de chica y chico.",
-   "ğŸ’‡ Seis de ellos (Puntas bicolor, Coleta alta rizada, Ondas largas abiertas, MoÃ±o lateral y los dos bobs) se cortaban por arriba: ahora caben enteros."
-  ],
-  "en": [
-   "ğŸ’‡ Fixed the 13 new hairstyles: from the side and from behind they now have their own shape (layers, length, ponytail, braids, twintails or bun) matching the front, on every female and male body structure.",
-   "ğŸ’‡ Six of them (Two-tone spikes, High curly ponytail, Long open waves, Side bun and both bobs) were cut off at the top: now they fit whole."
-  ]
- },
- {
-  "b": 114,
-  "v": "4.93",
-  "d": "2026-11-16",
-  "es": [
-   "Miku y Teto pueden ser tu pareja, acompaÃ±arte y cambiarse de atuendo. Se aÃ±adieron 13 peinados recoloreables."
-  ],
-  "en": [
-   "Miku and Teto can become your partner, walk with you, and change outfits. Added 13 recolorable hairstyles."
-  ]
- },
- {
-  "b": 113,
-  "v": "4.92",
-  "d": "2026-11-16",
-  "es": [
-   "Neru pasea por Akihabara y regala su traje. Miku y Teto estrenan trajes de concierto, pasos y retratos. Nuevo peinado recoloreable."
-  ],
-  "en": [
-   "Neru walks around Akihabara and gifts her outfit. Miku and Teto have new concert outfits, moves and portraits. New recolorable hairstyle."
-  ]
- },
- {
-  "b": 112,
-  "v": "4.91",
-  "d": "2026-11-16",
-  "es": [
-   "Compra el traje de Kasane Teto hablando con ella en STELLAâ˜†LINK. El set se guarda en tu Armario y se adapta a todos los cuerpos."
-  ],
-  "en": [
-   "Buy Kasane Tetoâ€™s outfit by talking to her at STELLAâ˜†LINK. The set is saved in your Wardrobe and fits every body type."
-  ]
- },
- {
-  "b": 111,
-  "v": "4.90",
-  "d": "2026-11-16",
-  "es": [
-   "Diez criaturas renovadas con cuatro direcciones. Los gÃ³lems de Piedra y Escarcha tienen sprites mÃ¡s grandes."
-  ],
-  "en": [
-   "Ten redesigned creatures with four directions. The Stone and Frost Golems have larger sprites."
-  ]
- },
- {
-  "b": 110,
-  "v": "4.89",
-  "d": "2026-11-16",
-  "es": [
-   "Kasane Teto visita STELLAâ˜†LINK. Habla con Akane para ver su concierto con Hatsune Miku."
-  ],
-  "en": [
-   "Kasane Teto visits STELLAâ˜†LINK. Speak to Akane to watch her concert with Hatsune Miku."
-  ]
- },
- {
-  "b": 109,
-  "v": "4.88",
-  "d": "2026-11-16",
-  "es": [
-   "Hatsune Miku visita STELLAâ˜†LINK en Akihabara. Puedes verla caminar y hablar con ella."
-  ],
-  "en": [
-   "Hatsune Miku visits STELLAâ˜†LINK in Akihabara. You can see her walk and talk to her."
-  ]
- },
- {
-  "b": 108,
-  "v": "4.87",
-  "d": "2026-11-17",
-  "es": [
-   "ğŸ’‡ Peinado nuevo para chicas y chicos: Melena de puntas (larga hasta media espalda, mechones en pico, puntas en la coronilla y flequillo desfilado). En el editor y la peluquerÃ­a, con cualquier color."
-  ],
-  "en": [
-   "ğŸ’‡ New hairstyle for girls and boys: Spiky long mane (down to mid-back, pointed locks, spikes on the crown and a choppy fringe). In the editor and the barber, in any colour."
-  ]
- },
- {
-  "b": 107,
-  "v": "4.86",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ’™ Ruri, la novena integrante de PRISM9 (antes PRISM8), con el sprite de tu dibujo: pasea por el Cruce de Shibuya, se puede enamorar (beso y abrazo con su propio sprite) y baila con el grupo en la sala de Akihabara. La estilista Mio vende su CorsÃ© Azul.",
-   "ğŸ’‡ Peinado nuevo para chicas: Melena de Ruri. Color de pelo nuevo para chicas y chicos: Turquesa vivo.",
-   "ğŸ“– Tienda de cÃ³mics en Akihabara: 8 mangas que se leen desde la mochila (viÃ±etas con las idols, el hÃ©roe, los gatos y la Ventisca) y un dependiente otaku que te cuenta historias y curiosidades del mundo.",
-   "ğŸ—º El mapa de las Tierras sin Pintar (Lienzo Blanco) ya sale en el panel del mapa."
-  ],
-  "en": [
-   "ğŸ’™ Ruri, the ninth member of PRISM9 (formerly PRISM8), with the sprite from your drawing: she hangs around Shibuya Crossing, can be romanced (kiss and hug with her own sprite) and dances with the group at the Akihabara hall. Stylist Mio sells her Blue Corset.",
-   "ğŸ’‡ New hairstyle for girls: Ruri's mane. New hair colour for girls and boys: Bright turquoise.",
-   "ğŸ“– Comic shop in Akihabara: 8 manga you read from your bag (panels with the idols, the hero, the cats and the Ventisca) and an otaku shopkeeper who tells you stories and trivia about the world.",
-   "ğŸ—º The Unpainted Lands (White Canvas) map now shows in the map panel."
-  ]
- },
- {
-  "b": 106,
-  "v": "4.85",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ’— Romance con las idols: las 5 de STELLAâ˜†LINK (te esperan en la sala de Akihabara cuando no actÃºan) y un grupo nuevo, PRISM8, con 8 idols (Kira, Umi, Sena, Hana, Ryo, Mika, Jun y Nene) que pasean por el Cruce de Shibuya. Regalos, citas, pareja, boda e hijos como con cualquier pareja.",
-   "ğŸ¤ PRISM8 actÃºa en la sala de Akihabara un concierto sÃ­ y otro no, con sus 8 idols bailando en el escenario.",
-   "ğŸ’‡ Peinado nuevo: Lobo en capas (melena a capas con flequillo desfilado), el de Kira. TambiÃ©n en el editor y la peluquerÃ­a.",
-   "â™¨ Onsen del Fuji: ryokan al suroeste del lago del Fuji con baÃ±o termal (vida y manÃ¡ al mÃ¡ximo, +8 % de ataque y velocidad), mural del Fuji, leche con cafÃ© y huevos de onsen.",
-   "ğŸ± CafÃ© de gatos en Akihabara: entra, acaricia a los 9 gatos (+5 % de ataque y velocidad) y pide un neko latte.",
-   "ğŸ‘˜ Tienda de kimonos en Asakusa: 6 kimonos y yukatas con flores, obi, sandalias y horquilla kanzashi.",
-   "ğŸ‘— La estilista Mio vende 9 looks mÃ¡s: los 8 de PRISM8 (corsÃ© vaquero, estrellas de mar, vestido boho, tirantes con shorts, gabardina, chaqueta universitaria, peto vaquero y Y2K) y el Traje de Diva Virtual en turquesa."
-  ],
-  "en": [
-   "ğŸ’— Romance with the idols: the 5 of STELLAâ˜†LINK (they wait for you in the Akihabara hall when not performing) and a new group, PRISM8, with 8 idols (Kira, Umi, Sena, Hana, Ryo, Mika, Jun and Nene) who hang around Shibuya Crossing. Gifts, dates, partner, wedding and children like any partner.",
-   "ğŸ¤ PRISM8 performs at the Akihabara hall every other concert, with its 8 idols dancing on stage.",
-   "ğŸ’‡ New hairstyle: Layered wolf cut (Kira's). Also in the editor and the barber.",
-   "â™¨ Fuji Onsen: a ryokan southwest of Fuji's lake with a hot spring bath (full HP and mana, +8% attack and speed), a Fuji mural, coffee milk and onsen eggs.",
-   "ğŸ± Cat cafÃ© in Akihabara: go in, pet the 9 cats (+5% attack and speed) and order a neko latte.",
-   "ğŸ‘˜ Kimono shop in Asakusa: 6 kimonos and yukatas with flowers, obi, sandals and a kanzashi hairpin.",
-   "ğŸ‘— Stylist Mio sells 9 more looks: PRISM8's 8 (denim corset, starfish tee, boho dress, tank top with shorts, trench coat, varsity jacket, denim overalls and Y2K) and the Virtual Diva Outfit in turquoise."
-  ]
- },
- {
-  "b": 105,
-  "v": "4.84",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ‘— 8 trajes de idol nuevos, sacados de tus referencias, que se adaptan a todas las estructuras de cuerpo (chica y chico) y a las 4 direcciones: Uniforme Escolar de Idol, Vestido Blanco de Escenario, Chaqueta Peluda de Pop, Traje de Diva Virtual (en violeta), Top de Estrella Plateada (con horquillas de estrella), Conjunto Rosa Peluche (con calentadores), Armadura de Idol Robot y Vestido Maid de Estrellas.",
-   "ğŸ› Los vende la estilista Mio en la sala STELLAâ˜†LINK de Akihabara (junto a la salida). Cada traje trae parte de arriba, falda y botas, y va directo al armario.",
-   "ğŸ” Lupa â€º Sistemas: JapÃ³n explicado por partes (idols y carrera de idol, Osaka/Okinawa/Nagasaki/Fushimi Inari, rally de sellos, ropa de idol) y una lista con las ideas para las prÃ³ximas versiones (onsen, cafÃ© de gatos, tienda de kimonos, historia y romance de las idols)."
-  ],
-  "en": [
-   "ğŸ‘— 8 new idol outfits, made from your references, that fit every body structure (female and male) and all 4 directions: Idol School Uniform, White Stage Dress, Fluffy Pop Jacket, Virtual Diva Outfit (in violet), Silver Star Top (with star hair clips), Pink Fluffy Set (with leg warmers), Robot Idol Armour and Starry Maid Dress.",
-   "ğŸ› Stylist Mio sells them in the STELLAâ˜†LINK hall in Akihabara (by the exit). Each outfit has a top, skirt and boots, and goes straight to your wardrobe.",
-   "ğŸ” Magnifier â€º Systems: Japan explained in parts (idols and idol career, Osaka/Okinawa/Nagasaki/Fushimi Inari, stamp rally, idol clothes) and a list of ideas for the next versions (onsen, cat cafÃ©, kimono shop, idol story and romance)."
-  ]
- },
- {
-  "b": 104,
-  "v": "4.83",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ—¾ JapÃ³n crece hacia el sur: Osaka, Okinawa y Nagasaki nuevas, y el tÃºnel de toriis de Fushimi Inari en Kioto.",
-   "ğŸ¤ Idols STELLAâ˜†LINK (Hikari, Sora, Mei, Rin y Yuzu) con su sala de conciertos en Akihabara: concierto cada 2 minutos y medio con escenario, luces, pantalla LED y fans con barras de luz. Anima con wotagei (minijuego de ritmo) y gana oro y +5 % de ataque y velocidad.",
-   "ğŸŒŸ Hazte idol: pasa la audiciÃ³n de la productora Akane, da conciertos para ganar fans y oro y sube de rango (Aprendiz â†’ Debut â†’ Idol en ascenso â†’ Idol popular â†’ Top idol â†’ Leyenda de Hoshizora). TÃ­tulos nuevos: Idol en Debut, Top Idol y Leyenda de Hoshizora.",
-   "ğŸ› Tienda de recuerdos: cromos de las 5 idols (colecciÃ³n completa = tÃ­tulo Â«Fan nÃºmero unoÂ»), barra de luz (+10 % en el wotagei), trajes de idol de cada color y botas de plataforma.",
-   "ğŸ™ Osaka Â· DÅtonbori: canal con barcos, puente, carteles gigantes con pulpo, cangrejo y dragÃ³n, pantallas, reflejos de neÃ³n por la noche, paseo en barco (2.000 oro, +8 % de velocidad) y puestos de takoyaki, okonomiyaki y kushikatsu.",
-   "ğŸ¦ˆ Okinawa: playa con palmeras, sombrillas, hibiscos y shisas, y el Acuario Churaumi con su tanque gigante, tiburÃ³n ballena y mantas (+6 % de ataque y velocidad al contemplarlo). Peluche de tiburÃ³n ballena.",
-   "ğŸ˜ Cuesta de Nagasaki: terrazas con casitas, muros de piedra, escaleras, postes con cables, seÃ±ales y espejos, hortensias, mirador y puerto con barcos.",
-   "â›© Fushimi Inari: tÃºnel de toriis uno tras otro, zorros de piedra, tablillas ema y omikuji diaria (hasta +10 % de ataque y velocidad).",
-   "ğŸ“® Rally de 10 sellos por todo JapÃ³n (salen en el mapa). Completo: 50.000 de oro, 5 bentÅs y el tÃ­tulo Â«Viajero de JapÃ³nÂ». 28 vecinos nuevos que hablan en su dialecto."
-  ],
-  "en": [
-   "ğŸ—¾ Japan grows south: new Osaka, Okinawa and Nagasaki, and the Fushimi Inari torii tunnel in Kyoto.",
-   "ğŸ¤ STELLAâ˜†LINK idols (Hikari, Sora, Mei, Rin and Yuzu) with their concert hall in Akihabara: a concert every two and a half minutes with stage, lights, LED screen and fans with penlights. Cheer with wotagei (rhythm minigame) for gold and +5% attack and speed.",
-   "ğŸŒŸ Become an idol: pass producer Akane's audition, give concerts to win fans and gold and rank up (Trainee â†’ Debut â†’ Rising idol â†’ Popular idol â†’ Top idol â†’ Hoshizora legend). New titles: Debut Idol, Top Idol and Hoshizora Legend.",
-   "ğŸ› Merch stand: photo cards of the 5 idols (full collection = title Â«Number one fanÂ»), penlight (+10% wotagei score), idol outfits in each colour and platform boots.",
-   "ğŸ™ Osaka Â· Dotonbori: canal with boats, bridge, giant octopus, crab and dragon signs, screens, neon reflections at night, boat ride (2,000 gold, +8% speed) and takoyaki, okonomiyaki and kushikatsu stalls.",
-   "ğŸ¦ˆ Okinawa: beach with palm trees, umbrellas, hibiscus and shisa, and the Churaumi Aquarium with its giant tank, whale shark and mantas (+6% attack and speed when you gaze at it). Whale shark plushie.",
-   "ğŸ˜ Nagasaki Slopes: terraces with little houses, stone walls, stairs, poles with wires, signs and mirrors, hydrangeas, a viewpoint and a harbour with boats.",
-   "â›© Fushimi Inari: a tunnel of torii one after another, stone foxes, ema boards and a daily omikuji (up to +10% attack and speed).",
-   "ğŸ“® A rally of 10 stamps across Japan (shown on the map). Complete: 50,000 gold, 5 bentos and the title Â«Japan TravellerÂ». 28 new locals who speak their dialect."
-  ]
- },
- {
-  "b": 103,
-  "v": "4.82",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸŒ± JapÃ³n con pasto nuevo: tonos que se funden, matas de hierba, trÃ©boles, florecitas de colores, piedrecitas y pÃ©talos caÃ­dos bajo los cerezos.",
-   "ğŸ—¾ Mapa de JapÃ³n en el panel del mapa (flecha â–¶ hasta Â«JapÃ³nÂ»): barrios con su nombre en espaÃ±ol y en japonÃ©s, tejados de colores, el Fuji nevado, cerezos, templos y leyenda con comida, karaoke y recreativos, monumentos y aeropuerto.",
-   "ğŸ™ Calles como Akihabara y Shinjuku: edificios estrechos y altos pegados unos a otros, cada uno con su fachada, carteles verticales que sobresalen y brillan de noche, carteles por piso, aparatos de aire, depÃ³sitos en la azotea y tiendas iluminadas en la planta baja.",
-   "âš¡ Cables de luz entre los postes de todas las aceras de la ciudad.",
-   "ğŸ® Callejones (yokocho) entre los edificios con linternas rojas, mÃ¡quinas expendedoras, bicis, cubos y cajas. Puestos de takoyaki en Akihabara y de yakitori en Shinjuku (comida que cura).",
-   "ğŸš¦ Cruce de Shibuya con tres pantallas gigantes de anuncios animados: cuando todos los semÃ¡foros se ponen en rojo, la gente cruza a la vez desde las cuatro esquinas, tambiÃ©n en diagonal.",
-   "ğŸš• Taxis amarillos y verdes con luz en el techo, mÃ¡s coches y gente paseando por las aceras."
-  ],
-  "en": [
-   "ğŸŒ± Japan has new grass: blending tones, grass tufts, clovers, little coloured flowers, pebbles and fallen petals under the cherry trees.",
-   "ğŸ—¾ Japan map in the map panel (arrow â–¶ to Â«JapanÂ»): districts named in English and Japanese, coloured roofs, snowy Fuji, cherry trees, temples and a legend with food, karaoke and arcade, landmarks and airport.",
-   "ğŸ™ Streets like Akihabara and Shinjuku: narrow, tall buildings packed together, each with its own facade, vertical signs that stick out and glow at night, signs on every floor, air conditioners, rooftop tanks and lit shops on the ground floor.",
-   "âš¡ Power lines between the poles on every city pavement.",
-   "ğŸ® Alleys (yokocho) between the buildings with red lanterns, vending machines, bikes, bins and crates. Takoyaki stalls in Akihabara and yakitori stalls in Shinjuku (food that heals).",
-   "ğŸš¦ Shibuya Crossing with three giant screens of animated adverts: when every light turns red, people cross at once from all four corners, diagonally too.",
-   "ğŸš• Yellow and green taxis with a roof light, more cars and people walking on the pavements."
-  ]
- },
- {
-  "b": 102,
-  "v": "4.81",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ—º El mapa del principio crece: al sur de Albor hay tierra nueva con el Camposanto del Alba (tributo a los caÃ­dos, tumbas y la cuidadora Odila) y el AerÃ³dromo de Albor.",
-   "âœˆ AerÃ³dromo: pista, terminal, torre y hangar con 4 aviones que aterrizan, embarcan y despegan, y pasajeros entrando. Dentro, viajeros de 12 paÃ­ses, cafÃ©, billete a JapÃ³n (nivel 400) y espera en la sala hasta embarcar.",
-   "ğŸ—¾ JapÃ³n, el mapa mÃ¡s grande del juego: Monte Fuji con la pagoda y los cerezos, Kioto con el PabellÃ³n Dorado, el sendero de toriis y geishas, Akihabara con carteles de anime, Tokio y su torre, Shinjuku y KabukichÅ con neones, Asakusa con la Puerta del Trueno y el aeropuerto. Calles con semÃ¡foros y coches, y 78 japoneses (sin nombre: JaponÃ©s 1, Japonesa 2â€¦).",
-   "ğŸ¤ Se puede entrar al karaoke (minijuego de cantar), al ramen, a los recreativos (mÃ¡quina de peluches y juego de reflejos) y a las konbinis.",
-   "ğŸ‘´ Tus hijos, nietos y bisnietos cumplen aÃ±os, se jubilan a los 65 y mueren de viejos (despacio). Sus tumbas aparecen en el Camposanto. Nuevo ğŸŒ³ Ã¡rbol genealÃ³gico en â¤ Familia."
-  ],
-  "en": [
-   "ğŸ—º The starting map grows: south of Albor there is new land with the Dawn Graveyard (tribute to the fallen, graves and Odila the keeper) and the Albor Aerodrome.",
-   "âœˆ Aerodrome: runway, terminal, tower and hangar with 4 planes that land, board and take off, and passengers walking in. Inside, travellers from 12 countries, a cafÃ©, a ticket to Japan (level 400) and a wait in the lounge until boarding.",
-   "ğŸ—¾ Japan, the largest map in the game: Mount Fuji with the pagoda and cherry trees, Kyoto with the Golden Pavilion, the torii path and geishas, Akihabara with anime billboards, Tokyo and its tower, Shinjuku and KabukichÅ with neon, Asakusa with the Thunder Gate and the airport. Streets with traffic lights and cars, and 78 Japanese people (unnamed: Japanese man 1, Japanese woman 2â€¦).",
-   "ğŸ¤ You can enter the karaoke (singing minigame), the ramen shop, the arcade (claw machine and reflex game) and the konbinis.",
-   "ğŸ‘´ Your children, grandchildren and great-grandchildren grow older, retire at 65 and die of old age (slowly). Their graves appear in the Graveyard. New ğŸŒ³ family tree in â¤ Family."
-  ]
- },
- {
-  "b": 101,
-  "v": "4.80",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ’‡ 20 peinados anime nuevos sacados de tus lÃ¡minas. Chica: Lisa con raya, Coleta anime, Lisa tapando un ojo, Rizos con flequillo, Ondas de lado, Dos trenzas, Coletitas bajas, MoÃ±o despeinado, Media coleta, Bob en capas, Bob con flequillo recto, Corto rizado, Corto liso, Cuadrado largo delante, Lisa larga con flequillo, Cebollas, Cuadrado ondulado, Coletas largas y Ondas largas anime. Chico: Despeinado anime.",
-   "â„ Las nevadas duran mucho menos (de 30 a 75 segundos) y en la nieve de fin de aÃ±o solo nieva 1 minuto de cada 3, asÃ­ el frÃ­o sube menos."
-  ],
-  "en": [
-   "ğŸ’‡ 20 new anime hairstyles taken from your sheets. Female: Straight side part, Anime ponytail, Straight over one eye, Curls with bangs, Side waves, Two braids, Low pigtails, Messy bun, Half-up, Layered bob, Blunt bob, Short curly, Short straight, Angled bob, Long straight with bangs, Space buns, Wavy bob, Long twintails and Long anime waves. Male: Messy anime.",
-   "â„ Snowfalls are much shorter (30 to 75 seconds) and during the end-of-year snow it only snows 1 minute out of 3, so you get less cold."
-  ]
- },
- {
-  "b": 100,
-  "v": "4.79",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸ’‡ 10 peinados anime nuevos al estilo del pelo de Lienya, por mechones con rizos en espiral, flequillo en punta y brillo. Chica: Rizos de diosa, Seda anime, Coletas taladro, Nube rizada y Cola rizada. Chico: Puntas de hÃ©roe, Rizos revueltos, Melena salvaje, Flequillo de prÃ­ncipe y Lobo rebelde. Se ven en las 8 estructuras de cuerpo, con cualquier color y mechas.",
-   "Los peinados emo vuelven a salir en la creaciÃ³n y la peluquerÃ­a (estaban ocultos por error)."
-  ],
-  "en": [
-   "ğŸ’‡ 10 new anime hairstyles in the style of Lienya's hair, drawn lock by lock with spiral curls, pointed fringes and shine. Female: Goddess curls, Anime silk, Drill twintails, Curly cloud and Curly ponytail. Male: Hero spikes, Tousled curls, Wild mane, Prince fringe and Rebel wolf. They fit all 8 body types, with any colour and highlights.",
-   "Emo hairstyles show up again in character creation and at the hairdresser (they were hidden by mistake)."
-  ]
- },
- {
-  "b": 99,
-  "v": "4.78",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸŒ¸ Lienya, despuÃ©s de vencerla, usa exactamente el dibujo de Sergio: pelo lila enorme y rizado, cara oscura y vestido, de frente, de perfil y de espaldas."
-  ],
-  "en": [
-   "ğŸŒ¸ After you defeat her, Lienya uses exactly Sergio's drawing: huge curly lilac hair, dark face and dress, from the front, side and back."
-  ]
- },
- {
-  "b": 98,
-  "v": "4.77",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸŒ¸ Lienya, despuÃ©s de vencerla, vuelve a ser un personaje como los del juego, ahora con un pelo nuevo como el de su dibujo: lila, salvaje y rizado, con volumen arriba y mechones que ondean hasta la cintura. Antes de vencerla se ve su dibujo pequeÃ±o."
-  ],
-  "en": [
-   "ğŸŒ¸ After you defeat her, Lienya is a game-style character again, now with new hair like her drawing: lilac, wild and curly, with volume on top and locks waving down to her waist. Before you defeat her, her small drawing is shown."
-  ]
- },
- {
-  "b": 97,
-  "v": "4.76",
-  "d": "2026-11-16",
-  "es": [
-   "ğŸŒ¸ Lienya ahora se ve con su propio dibujo tambiÃ©n en su forma de persona (cuando te vigila, cuando habla y despuÃ©s de vencerla): pelo salvaje, cara y ojos brillantes."
-  ],
-  "en": [
-   "ğŸŒ¸ Lienya now uses her own drawing in her person form too (when she watches you, talks and after you defeat her): wild hair, face and glowing eyes."
-  ]
- },
- {
-  "b": 96,
-  "v": "4.75",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸŒ¸ Descubrimiento en Las Tierras sin Pintar: Lienya, la Diosa sin Pintar. Al principio solo te vigila desde lejos y desaparece si te acercas.",
-   "DespuÃ©s de vencer a El Lienzo en Blanco te espera junto a la puerta de luz: pregÃºntale quiÃ©n es y revelarÃ¡ su forma verdadera (con el dibujo de Sergio). SÃºper jefe de nivel 410, muy difÃ­cil, con 5 ataques: RÃ¡faga del VacÃ­o, CÃ­rculo de Olvido, TentÃ¡culos Incoloros, Lluvia Sin Color y Desvanecer.",
-   "ğŸ¨ Al vencerla te enseÃ±a el oficio de Artista: pinta los caballetes del borde para devolverle el color (bonos de ataque, defensa, vida y experiencia).",
-   "ğŸ’• Se queda junto a Mael y la puedes enamorar y casarte con ella. CapÃ­tulo nuevo en el Libro del VÃ­nculo con cinemÃ¡tica, y su guÃ­a en la lupa con flecha."
-  ],
-  "en": [
-   "ğŸŒ¸ A discovery in the Unpainted Lands: Lienya, the Unpainted Goddess. At first she only watches you from afar and vanishes if you get close.",
-   "After defeating The Blank Canvas she waits by the door of light: ask her who she is and she will reveal her true form (with Sergio's drawing). A very hard level 410 super boss with 5 attacks: Void Burst, Circle of Oblivion, Colourless Tentacles, Colourless Rain and Vanish.",
-   "ğŸ¨ Once defeated she teaches you the Artist job: paint the border's easels to bring its colour back (attack, defence, HP and experience bonuses).",
-   "ğŸ’• She stays next to Mael and you can win her heart and marry her. New chapter in the Book of the Bond with a cutscene, and her guide in the magnifier with an arrow."
-  ]
- },
- {
-  "b": 95,
-  "v": "4.74",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ’ª Nueva pestaÃ±a Poder en la lupa: tu poder ahora y quÃ© te falta (arma, herrerÃ­a, arma despertada, maestrÃ­a, clase, subraza, Poder del Velo, Trazos y tÃ©cnicas), la tabla del poder mÃ¡ximo a nivel 400 por clase y cada forma de ganar poder explicada: equipo, armas ancestrales, herrerÃ­a, Trazos (lÃ­mite 50), tÃ©cnicas de rivales, mentores y academia, anillos, mascotas, comida y familia."
-  ],
-  "en": [
-   "ğŸ’ª New Power tab in the magnifier: your power now and what you're missing (weapon, blacksmith, awakened weapon, mastery, class, subrace, Veil Power, Strokes and techniques), the level 400 max power table by class and every way to gain power explained: gear, ancestral weapons, blacksmith, Strokes (limit 50), rival, mentor and academy techniques, rings, pets, food and family."
-  ]
- },
- {
-  "b": 94,
-  "v": "4.73",
-  "d": "2026-11-15",
-  "es": [
-   "El nÃºmero de Poder ahora cuenta los Trazos, las tÃ©cnicas (amistades, mentores y academia) y las armas ancestrales. Antes daban su bono en combate pero no salÃ­an en el Poder."
-  ],
-  "en": [
-   "The Power number now counts Strokes, techniques (friendships, mentors and academy) and ancestral weapons. They already gave their bonus in combat but didn't show in Power."
-  ]
- },
- {
-  "b": 93,
-  "v": "4.72",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ›¡ Armaduras de Las Tierras sin Pintar con los conceptos de Sergio (tiers 27-30): abrigo crema y bufanda morada del bardo, tÃºnica con ribetes de oro y colgante del mago, placas de cal agrietadas y capa morada del guerrero, manto de escamas con perla del pez, correas y bufanda del ninja, cÃ­rculo morado y talismanes del invocador, y tÃºnica crema para el arquero.",
-   "Se ajustan a las 8 estructuras de cuerpo (revisiÃ³n automÃ¡tica sin avisos) y cambian de tono por tier: tiza, trazo, cal y lienzo. Van con la cabeza descubierta, como en los dibujos.",
-   "Ya no sale el manto celeste de Celestia con estas armaduras."
-  ],
-  "en": [
-   "ğŸ›¡ Unpainted Lands armour with Sergio's concepts (tiers 27-30): the bard's cream coat and purple scarf, the mage's gold-trimmed robe and pendant, the warrior's cracked lime plates and purple cape, the fish's scale mantle with a pearl, the ninja's straps and scarf, the summoner's purple circle and talismans, and a cream tunic for the archer.",
-   "They fit all 8 body types (automatic check with no warnings) and change tone by tier: chalk, stroke, lime and canvas. Worn bareheaded, like in the drawings.",
-   "Celestia's sky-blue mantle no longer appears with this armour."
-  ]
- },
- {
-  "b": 92,
-  "v": "4.71",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ—¡ Armas de Las Tierras sin Pintar con el dibujo de Sergio: cinco por clase (laÃºd-espada, cetro-pincel, espadÃ³n del vacÃ­o blanco, tridente perlado, katana pÃ¡lida, bastÃ³n de sellosâ€¦). Tiers 27 (nivel 360), 28 (372), 29 (384) y 30 (396) en la herrerÃ­a con Tinta Viva y Pigmento Puro.",
-   "âœ¨ El arma del Lienzo Eterno (tier 31, nivel 400): solo la suelta El Lienzo en Blanco.",
-   "Armaduras de tiza, trazo, cal y lienzo (27-30). Su aspecto propio, como en los conceptos de Sergio, llega en la prÃ³xima versiÃ³n.",
-   "El arquero no salÃ­a en la hoja: lleva arcos de tiza en blanco y lila.",
-   "Dificultad y PvP medidos de nuevo con el equipo nuevo."
-  ],
-  "en": [
-   "ğŸ—¡ Unpainted Lands weapons with Sergio's drawing: five per class (lute-sword, brush-sceptre, white void greatsword, pearl trident, pale katana, seal staffâ€¦). Tiers 27 (level 360), 28 (372), 29 (384) and 30 (396) at the blacksmith with Living Ink and Pure Pigment.",
-   "âœ¨ The Eternal Canvas weapon (tier 31, level 400): only dropped by The Blank Canvas.",
-   "Chalk, stroke, lime and canvas armour (27-30). Their own look, like Sergio's concepts, comes in the next version.",
-   "The archer wasn't on the sheet: it carries chalk bows in white and lilac.",
-   "Difficulty and PvP measured again with the new gear."
-  ]
- },
- {
-  "b": 91,
-  "v": "4.70",
-  "d": "2026-11-15",
-  "es": [
-   "â­ Nivel mÃ¡ximo 400. Las Tierras sin Pintar ahora van del 300 al 400: Orilla del Boceto, Llanura de los Trazos, CiÃ©naga de los Borrones, El Marco Roto y El Lienzo en Blanco (385-400).",
-   "ğŸ–Œ Criaturas con el dibujo de Sergio: Babosa Borrada, Lobo Inacabado, AraÃ±a de Tiza, Caballero VacÃ­o, Esqueleto Sin Tinta, GÃ³lem de Cal, Espectro del Lienzo, Pez PÃ¡lido, Mimo del Silencio y Nihilito.",
-   "âš” Jefes nuevos con su dibujo: Eco del Vencido (310), El Fragmento sin Color (320) y La Sierpe de Tormenta (330), cada uno con su misiÃ³n de Mael; El Lienzo en Blanco tiene su nuevo aspecto y es de nivel 400.",
-   "Lupa â€º Sistemas â€º Â«Las Tierras sin PintarÂ»: cÃ³mo llegar, zonas, criaturas, jefes, misiones y Trazos (ahora desde el nivel 400).",
-   "Dificultad medida otra vez: los 72 jefes dentro de su objetivo. PrÃ³ximamente: las armas y armaduras del Lienzo (tiers 27-30)."
-  ],
-  "en": [
-   "â­ Max level 400. The Unpainted Lands now go from 300 to 400: Sketch Shore, Plain of Strokes, Swamp of Smudges, The Broken Frame and The Blank Canvas (385-400).",
-   "ğŸ–Œ Creatures with Sergio's drawing: Erased Slug, Unfinished Wolf, Chalk Spider, Hollow Knight, Inkless Skeleton, Lime Golem, Canvas Specter, Pale Fish, Mime of Silence and Little Nihil.",
-   "âš” New bosses with their drawing: Echo of the Vanquished (310), The Colourless Fragment (320) and The Storm Serpent (330), each with a quest from Mael; The Blank Canvas has its new look and is level 400.",
-   "Magnifier â€º Systems â€º \"The Unpainted Lands\": how to get there, zones, creatures, bosses, quests and Strokes (now from level 400).",
-   "Difficulty measured again: all 72 bosses within target. Coming soon: the Canvas weapons and armour (tiers 27-30)."
-  ]
- },
- {
-  "b": 90,
-  "v": "4.69",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ–Œ Nuevo continente: Las Tierras sin Pintar (nivel 300-350), el borde del mundo donde la Ventisca todavÃ­a no ha pintado. Se entra por el puente blanco al este de Albor despuÃ©s de vencer a la Luna Sonriente; habla con Mael, la Pintora del Borde.",
-   "Todo se ve como un boceto sin color sobre un vacÃ­o morado, y en el cielo una mano gigante pinta con su pincel. Cada criatura que vences devuelve el color a su zona.",
-   "Criaturas esbozadas (slimes a medio pintar, gÃ³lems de boceto, esqueletos, lobos de carboncillo, borrones de tintaâ€¦), 4 jefes nuevos y el sÃºper jefe El Lienzo en Blanco, con 6 misiones y su capÃ­tulo y cinemÃ¡tica en el Libro del VÃ­nculo.",
-   "Trazos: al nivel mÃ¡ximo la experiencia sigue sumando (hasta 50 Trazos, +0,4 % de ataque, defensa y vida cada uno). Mael cambia Tinta Viva por Trazos.",
-   "Todos los jefes nuevos pasan la mediciÃ³n de dificultad. Explicado en la lupa â€º Sistemas, con flecha al puente."
-  ],
-  "en": [
-   "ğŸ–Œ New continent: The Unpainted Lands (level 300-350), the edge of the world where the Ventisca has not painted yet. Enter through the white bridge east of Albor after defeating the Smiling Moon; talk to Mael, the Painter of the Border.",
-   "Everything looks like a colourless sketch over a purple void, and in the sky a giant hand paints with its brush. Every creature you defeat gives its zone its colour back.",
-   "Sketched creatures (half-painted slimes, sketch golems, skeletons, charcoal wolves, ink smudgesâ€¦), 4 new bosses and the super boss The Blank Canvas, with 6 quests and its chapter and cutscene in the Book of the Bond.",
-   "Strokes: at max level experience keeps adding up (up to 50 Strokes, +0.4% attack, defence and HP each). Mael trades Living Ink for Strokes.",
-   "All new bosses pass the difficulty measurement. Explained in the magnifier â€º Systems, with an arrow to the bridge."
-  ]
- },
- {
-  "b": 89,
-  "v": "4.68",
-  "d": "2026-11-15",
-  "es": [
-   "âš– Dificultad de los 64 jefes medida y ajustada: antes caÃ­an en segundos. Ahora, en solitario y con buen equipo, un jefe de zona dura de 1 a 3 minutos, uno de continente de 3 a 5 y los sÃºper jefes de 6 a 10 (Nihil 9, El Sin Nombre 10).",
-   "Con 4 amigos se tarda unos 2/3 de eso y con 2 hijos, un poco menos que solo: siempre se puede pasar solo, con familia o con amigos.",
-   "Solo cambia la vida de los jefes; el PvP no se toca."
-  ],
-  "en": [
-   "âš– The difficulty of all 64 bosses was measured and adjusted: they used to fall in seconds. Now, solo with good gear, a zone boss lasts 1-3 minutes, a continent boss 3-5 and super bosses 6-10 (Nihil 9, the Nameless One 10).",
-   "With 4 friends it takes about 2/3 of that and with 2 kids a bit less than solo: it can always be beaten solo, with family or with friends.",
-   "Only boss HP changes; PvP is untouched."
-  ]
- },
- {
-  "b": 88,
-  "v": "4.67",
-  "d": "2026-11-15",
-  "es": [
-   "Lupa â€º Sistemas â€º Â«Nihil, el Ente OscuroÂ»: ahora dice dÃ³nde estÃ¡ (Corona del Cielo, en Celestia), el camino de misiones para llegar, cÃ³mo vencer cada ataque, sus fases y quÃ© suelta. Con flecha dorada para ir."
-  ],
-  "en": [
-   "Magnifier â€º Systems â€º \"Nihil, the Dark Entity\": it now says where it is (Crown of the Sky, in Celestia), the quest path to get there, how to beat each attack, its phases and its drops. With a golden arrow to go there."
-  ]
- },
- {
-  "b": 87,
-  "v": "4.66",
-  "d": "2026-11-15",
-  "es": [
-   "Arreglado el fuego que se quedaba pegado al hÃ©roe con la runa de fuego: ahora el aura de la runa solo aparece un instante al golpear a un monstruo, mÃ¡s pequeÃ±a y en el arma.",
-   "Opciones â€º Â«Aura de armas imbuidasÂ» para apagar todas las auras.",
-   "En la forja puedes quitar la runa del arma, y tocar otra vez la misma Esencia de imbuir la cancela."
-  ],
-  "en": [
-   "Fixed the fire stuck to the hero with the fire rune: the rune's aura now only flashes for a moment when you hit a monster, smaller and on the weapon.",
-   "Options â€º \"Imbued weapon aura\" to turn all auras off.",
-   "At the forge you can remove the weapon's rune, and tapping the same Imbue essence again cancels it."
-  ]
- },
- {
-  "b": 86,
-  "v": "4.65",
-  "d": "2026-11-15",
-  "es": [
-   "âš  Nihil renovado con tu dibujo: flota, se ve en las 4 direcciones y tiene 6 ataques nuevos con sus sprites (Orbe UmbrÃ­o, Garra del VacÃ­o, Pilar Oscuro, Lluvia de Cristales, Nova Nihil y PrisiÃ³n SombrÃ­a). Todo se avisa en el suelo; al 60 % llama sombras y al 25 % combina ataques. Solo aparece en la Corona del Cielo.",
-   "ğŸ”¥ Armas imbuidas: fuego, hielo, rayo y agua se ven en tu arma (con tu dibujo) al usar habilidades de ese elemento, con runas o con las nuevas Esencias de imbuir (5 min).",
-   "âš” MaestrÃ­a de armas mucho mÃ¡s rÃ¡pida (sube mÃ¡s con enemigos de nivel alto) y el arma despierta antes.",
-   "ğŸ§ª Las pociones curativas esperan 8 s entre una y otra; el botÃ³n muestra la cuenta atrÃ¡s.",
-   "ğŸ› Museo de aventuras: trofeos de los 64 jefes con su dibujo, hallazgos arqueolÃ³gicos, medallas de festivales y tus primeras armas. Los aldeanos lo visitan y lo comentan.",
-   "ğŸ  Casa Ãºtil: vitrina, pedestal, taller del artesano, biblioteca, sÃ³tano secreto (40 huecos), cama de invitados, macetero mÃ¡gico, mesa de alquimia y decoraciÃ³n nueva.",
-   "ğŸŒ™ JardinerÃ­a mÃ¡gica: 6 plantas que crecen con su clima (la Flor Lunar brilla de noche) y elixires de alquimia.",
-   "ğŸ¤ Amistades, rivales y mentores: charla cada dÃ­a, duelos de rivales y tÃ©cnicas que te enseÃ±an.",
-   "ğŸ‰ Festivales cada 3 dÃ­as: concurso musical, cocina, baile, carrera y apuestas de caracoles.",
-   "ğŸ—¡ Armas ancestrales con historia: despiertan restaurando su santuario, hablando con quien conociÃ³ a su portador y venciendo a su creador.",
-   "ğŸ“œ CrÃ³nicas del mundo en el Libro del VÃ­nculo: jefes, pueblos, familia, descubrimientos, decisiones y secretos sin resolver. ğŸ“ Examen de la Academia con tÃ©cnica exclusiva.",
-   "MÃ¡s de 120 objetos nuevos con sprite. Todo explicado en la lupa â€º Sistemas."
-  ],
-  "en": [
-   "âš  Nihil remade with your drawing: it floats, shows in all 4 directions and has 6 new attacks with their sprites (Umbral Orb, Void Claw, Dark Pillar, Crystal Rain, Nihil Nova and Shadow Prison). Everything is warned on the ground; at 60% it calls shadows and at 25% it combines attacks. It only appears in the Crown of the Sky.",
-   "ğŸ”¥ Imbued weapons: fire, ice, lightning and water show on your weapon (with your drawing) when using skills of that element, with runes or with the new Imbue essences (5 min).",
-   "âš” Much faster weapon mastery (more from high-level enemies) and the weapon awakens sooner.",
-   "ğŸ§ª Healing potions have an 8 s cooldown; the button shows the countdown.",
-   "ğŸ› Adventure museum: trophies from the 64 bosses with their drawing, archaeological finds, festival medals and your first weapons. Villagers visit and comment on it.",
-   "ğŸ  Useful house: display case, pedestal, artisan workshop, library, secret cellar (40 slots), guest bed, magic planter, alchemy table and new decoration.",
-   "ğŸŒ™ Magic gardening: 6 plants that grow with their weather (the Moonflower glows at night) and alchemy elixirs.",
-   "ğŸ¤ Friendships, rivals and mentors: chat every day, rival duels and techniques they teach you.",
-   "ğŸ‰ Festivals every 3 days: music contest, cooking, dance, race and snail betting.",
-   "ğŸ—¡ Ancestral weapons with a story: they awaken by restoring their shrine, talking to whoever knew their bearer and defeating their creator.",
-   "ğŸ“œ World chronicles in the Book of the Bond: bosses, towns, family, discoveries, decisions and unsolved secrets. ğŸ“ Academy exam with an exclusive technique.",
-   "Over 120 new items with sprites. Everything explained in the magnifier â€º Systems."
-  ]
- },
- {
-  "b": 85,
-  "v": "4.64",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ¬ CinemÃ¡ticas en pixel art: el pasado del mundo se ve con escenas animadas y tu propio hÃ©roe aparece en ellas.",
-   "PrÃ³logo con toda la historia: en el Libro del VÃ­nculo (Â«ğŸ¬ Ver el prÃ³logoÂ») y hablando con la Anciana Mira (Â«Ver el pasadoÂ»).",
-   "Cada capÃ­tulo tiene su cinemÃ¡tica: se ve al descubrirlo hablando con un aldeano y desde el Libro con el botÃ³n ğŸ¬ (los siete guardianes, Vael y el Kraken, el Eclipse, el Ã¡mbar, el invierno, la Ventisca, los reyesâ€¦).",
-   "âš  SÃºper jefes: el Desatado, el SeÃ±or del Eclipse, Nihil, la Luna Sonriente y El Sin Nombre son jefes de la historia: barra dorada, aviso al aparecer y cinemÃ¡tica al vencerlos.",
-   "Tejedores mÃ¡s grandes y detallados en las escenas."
-  ],
-  "en": [
-   "ğŸ¬ Pixel art cutscenes: the world's past is shown with animated scenes and your own hero appears in them.",
-   "Prologue with the whole story: in the Book of the Bond (\"ğŸ¬ Watch the prologue\") and talking to Elder Mira (\"See the past\").",
-   "Every chapter has its cutscene: it plays when a villager tells it to you and from the Book with the ğŸ¬ button (the seven guardians, Vael and the Kraken, the Eclipse, the amber, the winter, Ventisca, the kingsâ€¦).",
-   "âš  Super bosses: the Unbound, the Lord of the Eclipse, Nihil, the Smiling Moon and the Nameless One are story bosses: golden bar, warning when they appear and a cutscene when you defeat them.",
-   "Bigger, more detailed Weavers in the scenes."
-  ]
- },
- {
-  "b": 84,
-  "v": "4.63",
-  "d": "2026-11-15",
-  "es": [
-   "ğŸ† Top con tu hÃ©roe: cada fila del top muestra al personaje tal como iba la Ãºltima vez que jugÃ³ (ropa, armadura, arma, cosmÃ©ticos, cuerpo y subraza). Si te cambias, cambia en el top.",
-   "ğŸ‘— Nueva pestaÃ±a Moda: ranking de quiÃ©n tiene mÃ¡s prendas distintas, contando cosmÃ©ticos del armario y todas las armaduras conseguidas.",
-   "Explicado en la lupa â€º Sistemas."
-  ],
-  "en": [
-   "ğŸ† Top with your hero: every row of the top shows the character as they were dressed the last time they played (clothes, armour, weapon, cosmetics, body and subrace). If you change, the top changes too.",
-   "ğŸ‘— New Fashion tab: ranking of who owns the most different clothes, counting wardrobe cosmetics and every armour piece obtained.",
-   "Explained in the magnifier â€º Systems."
-  ]
- },
- {
-  "b": 83,
-  "v": "4.62",
-  "d": "2026-11-15",
-  "es": [
-   "Ropa rasgada de mujer: la ropa sigue puesta y rasgada, y debajo lleva un top que se ve por los rotos del pecho; por los rotos del vientre se ve la piel."
-  ],
-  "en": [
-   "Torn women's clothes: the clothes stay on and torn, with a top underneath visible through the rips on the chest; skin shows through the rips on the belly."
-  ]
- },
- {
-  "b": 82,
-  "v": "4.61",
-  "d": "2026-11-15",
-  "es": [
-   "El castillo de la Academia Arcana se abre: acÃ©rcate al portÃ³n. Dentro hay un gran salÃ³n con alfombra morada, vidrieras, la directora y tres aulas (Fuego, Hielo y Runas) con 18 alumnos que van a clase y salen al recreo. Los profesores enseÃ±an en voz alta. SiÃ©ntate en un pupitre durante la clase: Polvo Arcano y experiencia.",
-   "Ropa rasgada de mujer: ya no queda un top; la ropa sigue puesta con jirones y agujeros en el vientre y el bajo en picos (el pecho siempre protegido). Los rotos de chico y chica usan siempre el color de tu piel.",
-   "Kaela, la Loba del Velo (Velo Roto, cerca de la llegada): chica loba de pelo negro, orejas, cola y colmillos, vestido de jirones, medias de pelaje y boina roja. Se puede enamorar y casar.",
-   "Kaela es la pareja mÃ¡s fuerte: lucha a tu lado sin armadura con su propio nivel (sube hasta 350), tiene vida, aÃºlla para curarte y habla segÃºn lo que pase. Con 6 corazones se transforma en loba y puedes subirte a su lomo (se ve online). TambiÃ©n te regala su ropa.",
-   "Hijos con Kaela: nacen hÃ­bridos (orejas, cola y colmillos del color de su pelo) y de jÃ³venes pueden pasar a forma hÃ­brida con pelaje y hocico."
-  ],
-  "en": [
-   "The Arcane Academy castle opens: walk up to the gate. Inside there's a great hall with a purple carpet, stained glass, the headmistress and three classrooms (Fire, Ice and Runes) with 18 students who go to class and out to break. Professors teach out loud. Sit at a desk during class: Arcane Dust and experience.",
-   "Torn women's clothes: no more top; the clothes stay on with rips and holes over the belly and a jagged hem (the chest is always protected). Rips on men and women always use your skin colour.",
-   "Kaela, the Veil She-Wolf (Broken Veil, near the arrival point): a wolf girl with black hair, ears, tail and fangs, a tattered dress, fur stockings and a red beret. She can be romanced and married.",
-   "Kaela is the strongest partner: she fights by your side without armour at her own level (up to 350), has HP, howls to heal you and talks about what's happening. At 6 hearts she turns into a wolf and you can ride on her back (visible online). She also gives you her clothes.",
-   "Children with Kaela: born hybrids (ears, tail and fangs in their hair colour) and as young adults they can switch to a hybrid form with fur and snout."
-  ]
- },
- {
-  "b": 81,
-  "v": "4.60",
-  "d": "2026-11-15",
-  "es": [
-   "Academia Arcana en el Velo Roto (runa azul junto a la llegada): castillo bajo un cielo de estrellas en espiral, camino de piedra azul con faroles, la Archimaga Ondine, los profesores Ignar (fuego), Nevia (hielo) y Orvel (arcano), alumnos y biblioteca.",
-   "Lecciones diarias con cada profesor (toca 10 runas en 35 s): Polvo Arcano, experiencia y oro. La biblioteca tiene libros con historias que tambiÃ©n dan Polvo Arcano.",
-   "Libros mÃ¡gicos (Librera Folia): vuelan a tu lado 1 minuto y lanzan hechizos con tu fuerza: Fuego, Hielo, Trueno, Arcano, SanaciÃ³n y Escudo. Se gastan; se compran en packs de 3. Los demÃ¡s jugadores los ven online.",
-   "Escobas voladoras (Maese Ramas): Escoba voladora y Escoba astral con estela de estrellas. Son monturas y se ven online.",
-   "TÃºnica y Sombrero de la Academia.",
-   "El top que queda al destrozarse la ropa de mujer ahora es mÃ¡s pequeÃ±o: solo una banda sobre el pecho, con hombros, vientre y brazos al aire."
-  ],
-  "en": [
-   "Arcane Academy in the Broken Veil (blue rune by the arrival point): a castle under a spiralling starry sky, a blue stone path with lanterns, Archmage Ondine, professors Ignar (fire), Nevia (ice) and Orvel (arcane), students and a library.",
-   "Daily lessons with each professor (touch 10 runes in 35 s): Arcane Dust, experience and gold. The library has storybooks that also give Arcane Dust.",
-   "Magic books (Librarian Folia): they fly by your side for 1 minute and cast spells with your power: Fire, Ice, Thunder, Arcane, Healing and Shield. They're consumed; sold in packs of 3. Online players see them.",
-   "Flying brooms (Master Twig): Flying broom and Astral broom with a star trail. They're mounts and visible online.",
-   "Academy Robe and Hat.",
-   "The top left when women's clothes are torn apart is now smaller: just a band over the chest, with shoulders, belly and arms bare."
-  ]
- },
- {
-  "b": 80,
-  "v": "4.59",
-  "d": "2026-11-15",
-  "es": [
-   "Nuevo Devorador CarmesÃ­ (Luna de Sangre) con el diseÃ±o de Sergio: boca llena de colmillos, garras y nÃºcleo de luz, con frente, perfil y espalda, caminata y ataque.",
-   "Ropa de mujer muy daÃ±ada (menos de un cuarto de vida): la tela del vientre se destroza y queda un top oscuro que cubre el pecho.",
-   "FrÃ­o: en los Picos Helados o cuando nieva sube tu medidor â„. Las 14 antorchas nuevas de los Picos, las hogueras y estar bajo techo te calientan. Si llega al 100 % te resfrÃ­as.",
-   "Enfermedades: Resfriado, Gripe, Fiebre del pantano, IntoxicaciÃ³n (picaduras venenosas) e InfecciÃ³n (heridas). Cada una baja algo (velocidad, ataque, vida o manÃ¡), tiene sus sÃ­ntomas y se cura sola en unos dÃ­as.",
-   "Lesiones: los golpes de enemigos mucho mÃ¡s fuertes pueden darte una ContusiÃ³n, un Esguince (cojeas) o romperte la pierna (vas gateando). Se ve en cualquier ropa, cuerpo y clase, tambiÃ©n online.",
-   "MÃ©dica Iris en Albor (con uniforme de enfermerÃ­a y cofia): cura enfermedades y lesiones a cambio de oro, vende su uniforme y cofia y se puede enamorar.",
-   "Todo explicado en la lupa â€º Sistemas â€º Enfermedades, lesiones y frÃ­o."
-  ],
-  "en": [
-   "New Crimson Devourer (Blood Moon) with Sergio's design: a mouth full of fangs, claws and a light core, with front, side and back views, walking and attacking.",
-   "Badly damaged women's clothes (below a quarter of HP): the fabric over the belly is torn away, leaving a dark top that covers the chest.",
-   "Cold: in the Frozen Peaks or when it snows your â„ meter rises. The 14 new torches in the Peaks, campfires and being indoors warm you up. At 100% you catch a cold.",
-   "Illnesses: Cold, Flu, Swamp fever, Poisoning (venomous bites) and Infection (wounds). Each lowers something (speed, attack, HP or mana), has symptoms and heals by itself in a few days.",
-   "Injuries: hits from much stronger enemies can give you a Bruise, a Sprain (you limp) or a broken leg (you crawl). It shows on any clothes, body and class, also online.",
-   "Doctor Iris in Albor (in a nurse uniform and cap): cures illnesses and injuries for gold, sells her uniform and cap, and can be romanced.",
-   "All explained in the magnifier â€º Systems â€º Illness, injuries and cold."
-  ]
- },
- {
-  "b": 79,
-  "v": "4.58",
-  "d": "2026-11-15",
-  "es": [
-   "La ropa de los cuerpos femeninos se rasga un poco mÃ¡s con poca vida: mÃ¡s rotos y mÃ¡s grandes en cintura, costados, brazos y piernas (el pecho sigue protegido)."
-  ],
-  "en": [
-   "Clothes on female bodies tear a bit more at low health: more and bigger rips at the waist, sides, arms and legs (the chest stays protected)."
-  ]
- },
- {
-  "b": 78,
-  "v": "4.57",
-  "d": "2026-11-15",
-  "es": [
-   "Ropa desgarrada segÃºn tu vida: con menos de la mitad aparecen rotos en la ropa, la armadura y los cosmÃ©ticos, y raspones rojos; con menos de un cuarto, mÃ¡s rotos, bordes deshilachados y gotas de sangre. Funciona con todas las prendas y estructuras de cuerpo, protege el pecho de los cuerpos femeninos y se arregla al curarte por encima del 60 %. Se ve online."
-  ],
-  "en": [
-   "Torn clothes based on your health: below half, rips appear in your clothes, armour and cosmetics, plus red scratches; below a quarter, more rips, frayed edges and drops of blood. It works with every item and body type, protects the chest on female bodies and is fixed when you heal above 60%. Visible online."
-  ]
- },
- {
-  "b": 77,
-  "v": "4.56",
-  "d": "2026-11-15",
-  "es": [
-   "El poder vuelve a calcularse como antes (sin el Ã—10). Los rangos de la Torre, los tÃ­tulos y la guÃ­a vuelven a sus nÃºmeros.",
-   "NÃºmeros grandes y claros en la ficha del personaje: el poder sale grande y dorado, y la vida, el manÃ¡, el ataque, la experiencia y los atributos usan una letra que se lee bien (la pixelada confundÃ­a el 8 con la S). El cristal de la Torre tambiÃ©n."
-  ],
-  "en": [
-   "Power is calculated as before again (no Ã—10). Tower ranks, titles and the guide go back to their numbers.",
-   "Big, clear numbers in the character sheet: power is shown big and golden, and HP, mana, attack, experience and attributes use an easy-to-read font (the pixel font made 8 look like S). The Tower crystal too."
-  ]
- },
- {
-  "b": 76,
-  "v": "4.55",
-  "d": "2026-11-15",
-  "es": [
-   "Arreglado: los tÃ­tulos, el tÃ­tulo equipado y otros datos nuevos no se guardaban; por eso volvÃ­a a salir Â«Nuevo tÃ­tulo: AprendizÂ». Ahora se guardan (los ganados antes de esta versiÃ³n se recuperan solos al cumplir su condiciÃ³n).",
-   "El poder ahora se muestra Ã—10 para que los nÃºmeros se lean mejor (antes ~4.000, ahora ~40.000). Los rangos de la Torre, los tÃ­tulos y la guÃ­a de la lupa usan la escala nueva. Vuelve a medir tu poder en el cristal.",
-   "El equipo de tus hijos, nietos y bisnietos es suyo: ya no se lo puedes quitar. SÃ­ puedes darles algo mejor; lo que llevaban se queda en su propia mochila."
-  ],
-  "en": [
-   "Fixed: titles, the equipped title and other new data weren't saved; that's why \"New title: Apprentice\" kept appearing. Now they are saved (titles earned before this version come back on their own when their condition is met).",
-   "Power is now shown Ã—10 so the numbers read better (before ~4,000, now ~40,000). Tower ranks, titles and the magnifier guide use the new scale. Measure your power at the crystal again.",
-   "Your children's, grandchildren's and great-grandchildren's gear is theirs: you can no longer take it. You can give them something better; what they wore stays in their own bag."
-  ]
- },
- {
-  "b": 75,
-  "v": "4.54",
-  "d": "2026-11-15",
-  "es": [
-   "Hijos, nietos y bisnietos: ya no puedes quitarles armas, armaduras o herramientas de mÃ¡s nivel que el tuyo si tÃº nunca las conseguiste. Si alguna vez la tuviste o ya tienes el nivel, sÃ­.",
-   "Menos curaciÃ³n enemiga: las invocaciones de los jefes ya no salen como Curandero, el Curandero cura un 8 % cada 5 s (a un jefe solo un 1,5 %) y ningÃºn jefe puede recuperar mÃ¡s de un 0,6 % de vida por segundo mientras luchas (Devorador CarmesÃ­, Obispo Hueco y todos los demÃ¡s).",
-   "Mucho mÃ¡s fluido con muchos enemigos: los enemigos de la Luna de Sangre, corruptos y sombras ya no se tiÃ±en en cada fotograma (era lo que mÃ¡s lag daba), el velo rojo se prepara una vez, los sonidos de golpe no se amontonan y las partÃ­culas y nÃºmeros se reducen solo cuando hay demasiados."
-  ],
-  "en": [
-   "Children, grandchildren and great-grandchildren: you can no longer take weapons, armour or tools above your level from them if you never got them yourself. If you had it before or have the level, you can.",
-   "Less enemy healing: boss summons no longer spawn as Healers, Healers heal 8% every 5 s (only 1.5% to a boss) and no boss can recover more than 0.6% HP per second while you fight (Crimson Devourer, Hollow Bishop and all the others).",
-   "Much smoother with lots of enemies: Blood Moon, corrupted and shadow enemies are no longer tinted every frame (the biggest cause of lag), the red veil is prepared once, hit sounds don't pile up, and particles and numbers are reduced only when there are too many."
-  ]
- },
- {
-  "b": 74,
-  "v": "4.53",
-  "d": "2026-11-15",
-  "es": [
-   "TÃ­tulos: 26 tÃ­tulos que se ganan por tu poder (Aprendiz, Veterano, Ã‰lite, HÃ©roe, Leyenda, Mito Inmortal) y por logros (nivel mÃ¡ximo, clase despertada, Arma Velada, +10, arma despertada, maestrÃ­a 50, rangos de la Torre, subrazas, boda, Coliseo, misiones diarias, ropa gÃ³tica, oroâ€¦).",
-   "Se equipan en el Armario â€º TÃ­tulos y salen encima de tu personaje con letras de colores, borde, adornos y brillo animado. Los demÃ¡s jugadores los ven online encima de tu nombre.",
-   "Lupa â€º Sistemas: guÃ­as nuevas de Camino al poder mÃ¡ximo, Arma Velada (cÃ³mo conseguirla), HerrerÃ­a (+10), Arma despertada, MaestrÃ­a 50, Clase despertada y TÃ­tulos."
-  ],
-  "en": [
-   "Titles: 26 titles earned by your power (Apprentice, Veteran, Elite, Hero, Legend, Immortal Myth) and by achievements (max level, awakened class, Veiled Weapon, +10, awakened weapon, mastery 50, Tower ranks, subraces, wedding, Coliseum, daily quests, gothic clothes, goldâ€¦).",
-   "Equip them in Wardrobe â€º Titles; they show above your character with coloured letters, outline, ornaments and animated shine. Other players see them online above your name.",
-   "Magnifier â€º Systems: new guides for Road to max power, Veiled Weapon (how to get it), Blacksmith (+10), Awakened weapon, Mastery 50, Awakened class and Titles."
-  ]
- },
- {
-  "b": 73,
-  "v": "4.52",
-  "d": "2026-11-15",
-  "es": [
-   "Arreglado: el nÃºmero de poder no contaba todos tus bonus (maestrÃ­a, arma despertada, clase despertadaâ€¦) si no tenÃ­as subraza. Ahora el poder del menÃº y el del cristal de la Torre incluyen todo.",
-   "La clase despertada ahora fortalece a todas las clases: +10 % de ataque, +8 % de vida y +8 % de defensa, ademÃ¡s de su bonus propio."
-  ],
-  "en": [
-   "Fixed: the power number didn't count all your bonuses (mastery, awakened weapon, awakened classâ€¦) unless you had a subrace. Now the menu power and the Tower crystal include everything.",
-   "Awakened class now strengthens every class: +10% attack, +8% HP and +8% defence, on top of its own bonus."
-  ]
- },
- {
-  "b": 72,
-  "v": "4.51",
-  "d": "2026-11-15",
-  "es": [
-   "Lupa â€º Sistemas â€º Ropa gÃ³tica y de cazador: dÃ³nde conseguir cada prenda gÃ³tica (con su precio), las pelucas, las gafas, el maquillaje blanco y la ropa de cazador."
-  ],
-  "en": [
-   "Magnifier â€º Systems â€º Gothic and hunter clothes: where to get each gothic item (with its price), the wigs, the glasses, the white makeup and the hunter clothes."
-  ]
- },
- {
-  "b": 71,
-  "v": "4.50",
-  "d": "2026-11-15",
-  "es": [
-   "Taller de Morwenna renovado con ropa gÃ³tica nueva y distinta: Vestido de Campana con CorsÃ© (cadenas y cruz ansada), Vestido RomÃ¡ntico de Encaje, Top de Malla y Gargantilla, Chaleco de Tachas y Encaje, Top de Hombros CaÃ­dos y Rosario, Top de Tiras y Malla, Vestido de Campana Vino, Falda de Cuero con Cadenas, Falda TutÃº y Medias Rotas, PantalÃ³n de Cuero con Cordones y Botas de Plataforma.",
-   "Pelucas gÃ³ticas (Bob con Flequillo, Cardada, Larga Ondulada Morada, Melena Ondulada) y Gafas Redondas. Se ajustan a todos los cuerpos.",
-   "Nueva opciÃ³n en el editor (Pelo): Maquillaje blanco gÃ³tico en la piel. Se ve online, igual que el labial.",
-   "La ropa de cazador de la Torre ya no es una copia en negro: la Chaqueta de Cazador tiene cuello alto, cremallera e insignia; la de Cuero, cremallera cruzada y tachas; la Sudadera, bolsillo y cordones; y la Ropa Negra es ahora un chaleco tÃ¡ctico con bolsillos.",
-   "Los cazadores esquivan con dash: en los duelos detectan tus habilidades y se apartan, en el Coliseo esquivan el poder del rival y en las mazmorras salen de las zonas rojas.",
-   "Combate online en el Coliseo: desde el menÃº de torneos invita a un jugador conectado; si acepta, los dos aparecÃ©is en la arena, cuenta atrÃ¡s y a luchar. Quien cae pierde el combate (sin quedar derribado)."
-  ],
-  "en": [
-   "Morwenna's workshop renewed with new, distinct gothic clothes: Bell-Sleeve Corset Dress (chains and ankh), Romantic Lace Dress, Mesh Top and Choker, Studded Vest and Lace, Off-Shoulder Top and Rosary, Strappy Mesh Top, Wine Bell-Sleeve Dress, Chained Leather Skirt, Tutu Skirt and Ripped Tights, Lace-Up Leather Pants and Platform Boots.",
-   "Gothic wigs (Bob with Bangs, Teased, Long Wavy Purple, Wavy Shoulder Hair) and Round Glasses. They fit every body.",
-   "New editor option (Hair): white gothic skin makeup. Visible online, like lipstick.",
-   "Tower hunter clothes are no longer black copies: the Hunter Jacket has a high collar, zip and badge; the Leather one a cross zip and studs; the Hoodie a pocket and strings; and Black Clothes is now a tactical vest with pouches.",
-   "Hunters dodge with a dash: in duels they sense your skills and jump aside, in the Coliseum they dodge the rival's power and in dungeons they dash out of red zones.",
-   "Online Coliseum fights: from the tournament menu invite an online player; if they accept, you both appear in the arena, countdown and fight. Whoever falls loses the fight (without being downed)."
-  ]
- },
- {
-  "b": 70,
-  "v": "4.49",
-  "d": "2026-11-15",
-  "es": [
-   "La MisiÃ³n diaria del Sistema ahora te sube 1 nivel al dÃ­a (mÃ¡s esencias y oro) en vez de dar puntos de atributo, para no romper el equilibrio. En el nivel mÃ¡ximo da esencias y oro extra."
-  ],
-  "en": [
-   "The System Daily Quest now gives you 1 level a day (plus essences and gold) instead of attribute points, to keep the balance. At max level it gives extra essences and gold."
-  ]
- },
- {
-  "b": 69,
-  "v": "4.48",
-  "d": "2026-11-15",
-  "es": [
-   "La Torre de los Portales crece: tres puertas nuevas en el vestÃ­bulo.",
-   "Antesala de los Portales: un gran salÃ³n con alfombra roja, columnas, estatuas, braseros y las 8 puertas gigantes con su nombre y nivel (rojas si aÃºn no puedes), guardias y el tablÃ³n de puertas.",
-   "Coliseo de Cazadores: torneos de duelos (8 cazadores), por parejas y batalla real de 6. Se ven en vivo en la arena desde las gradas, con el pÃºblico animando, o de cerca en modo espectador. Puedes apostar al campeÃ³n y retarlo despuÃ©s.",
-   "SalÃ³n de Pruebas: prueba de fuerza (daÃ±o en 10 s), de resistencia (aguanta oleadas 45 s), de velocidad (recoge 10 luces), examen de ascenso de rango contra un examinador y la MisiÃ³n diaria del Sistema (+2 puntos de atributo al dÃ­a).",
-   "30 cazadores nuevos con el estilo del juego: capuchas, capas, mÃ¡scaras, armaduras y bufandas. Conviven con los de estilo anime.",
-   "El medidor de poder ahora da el mismo nÃºmero que el menÃº del personaje. Los cazadores ya no pasan del nivel 350."
-  ],
-  "en": [
-   "The Portal Tower grows: three new doors in the lobby.",
-   "Portal Antechamber: a great hall with a red carpet, pillars, statues, braziers and the 8 giant gates with their name and level (red if you can't enter yet), guards and the gate board.",
-   "Hunters' Coliseum: duel tournaments (8 hunters), pairs and a 6-way battle royale. Watch live in the arena from the stands, with a cheering crowd, or up close in spectator mode. Bet on the champion and challenge them afterwards.",
-   "Trial Hall: strength trial (damage in 10 s), endurance (survive waves for 45 s), speed (collect 10 lights), a rank-up exam against an examiner and the System Daily Quest (+2 attribute points a day).",
-   "30 new hunters in the game's style: hoods, capes, masks, armour and scarves. They live alongside the anime-style ones.",
-   "The power meter now shows the same number as the character menu. Hunters no longer go above level 350."
-  ]
- },
- {
-  "b": 68,
-  "v": "4.47",
-  "d": "2026-11-15",
-  "es": [
-   "Cazadores con poder propio, como jugadores: estadÃ­sticas de su nivel y clase, mejor equipo de su nivel, pasivas, rango y maestrÃ­a de arma que sube matando enemigos.",
-   "Cazadores mÃ¡s listos: cada uno elige un enemigo distinto, se reparten alrededor, priorizan al jefe y a los heridos, esquivan las zonas rojas, usan la tÃ©cnica de su arma, beben pociones y los bardos y los de agua curan al equipo.",
-   "Mazmorras de verdad: los enemigos ya no vuelven a salir ni el jefe reaparece. Te avisa de cuÃ¡ntos quedan y cuando el portal estÃ¡ limpio.",
-   "Modo espectador: los compaÃ±eros siguen al lÃ­der y exploran juntos hasta el jefe. TÃº solo miras: no puedes atacar ni ganar maestrÃ­a ni experiencia.",
-   "Los 12 enemigos de las mazmorras, el Alfa Nocturno y el SeÃ±or de las Tormentas se ven como en las imÃ¡genes de Sergio. Los jefes tienen 4 direcciones.",
-   "Morwenna, Lilith, Nyx, Raven y Dorian con su nuevo diseÃ±o gÃ³tico en 4 direcciones y con caminata. Ahora se pueden enamorar: regalos, citas, besos y boda."
-  ],
-  "en": [
-   "Hunters with their own power, like players: stats for their level and class, best gear for their level, passives, rank and weapon mastery that grows by killing enemies.",
-   "Smarter hunters: each picks a different enemy, they spread out, focus the boss and wounded foes, dodge red zones, use their weapon technique, drink potions, and bards and water users heal the team.",
-   "Real dungeons: enemies no longer respawn and the boss doesn't come back. You're told how many are left and when the portal is clear.",
-   "Spectator mode: teammates follow the leader and explore together to the boss. You only watch: no attacking, no mastery or experience.",
-   "The 12 dungeon enemies, the Night Alpha and the Lord of Storms look like Sergio's images. Bosses have 4 directions.",
-   "Morwenna, Lilith, Nyx, Raven and Dorian with their new gothic design in 4 directions with walking. They can now be romanced: gifts, dates, kisses and wedding."
-  ]
- },
- {
-  "b": 67,
-  "v": "4.46",
-  "d": "2026-11-15",
-  "es": [
-   "Cazadores nuevos estilo anime, sacados de la imagen de Sergio: 15 diseÃ±os (capas, abrigos, garras, bastones, gemas) y 11 cazadoras de pelo largo, con frente, espalda y perfil, caminata y ataque.",
-   "Cada cazador tiene su propio color de ropa y de pelo (rosa, azul, violeta, menta, rubioâ€¦), asÃ­ no hay dos iguales. Los gigantes se ven mÃ¡s grandes. Los 6 legendarios tambiÃ©n tienen su diseÃ±o nuevo.",
-   "El TitÃ¡n CarmesÃ­ de la Cripta del GÃ³lem Rojo se ve como en la imagen: armadura roja agrietada, garras doradas, ojos amarillos y nÃºcleo de luz que late.",
-   "Navidad con nieve: durante todo el Ãºltimo mes y el dÃ­a de AÃ±o Nuevo nieva y el suelo de todo el mundo se cubre de blanco (menos el desierto y el volcÃ¡n)."
-  ],
-  "en": [
-   "New anime-style hunters taken from Sergio's image: 15 designs (capes, coats, claws, staves, gems) and 11 long-haired huntresses, with front, back and side views, walking and attacking.",
-   "Every hunter has their own clothing and hair color (pink, blue, violet, mint, blondâ€¦), so no two look the same. Giants look bigger. The 6 legendaries also have their new design.",
-   "The Crimson Titan in the Red Golem Crypt looks like the image: cracked red armor, golden claws, yellow eyes and a pulsing light core.",
-   "Snowy Christmas: during the whole last month and on New Year's Day it snows and the ground of the whole world turns white (except desert and volcano)."
-  ]
- },
- {
-  "b": 66,
-  "v": "4.45",
-  "d": "2026-11-15",
-  "es": [
-   "Dos cuerpos nuevos al crear o cambiar tu personaje: Esbelto (hombre) y AtlÃ©tica (mujer). Toda la ropa, armaduras y cosmÃ©ticos se ajustan a ellos.",
-   "NPCs gÃ³ticas: Morwenna en Albor (costurera con tienda de ropa gÃ³tica: vestido, corsÃ©, velo, capa de encaje, guantes, gargantilla y botas), Lilith en el puerto, Nyx en Arxar, Raven en Sahrim y Dorian en Yarakai.",
-   "Fiestas en los pueblos segÃºn el calendario del juego: Semana Santa (alfombras de flores, palmas y procesiÃ³n), Fiesta del Sol, Mes Morado (procesiÃ³n morada con anda, velas y turrÃ³n), DÃ­a de las Ãnimas (altar y pan de Ã¡nimas), Navidad (Ã¡rbol con regalo, nacimiento y panetÃ³n) y AÃ±o Nuevo (fuegos artificiales).",
-   "Las comidas de cada fiesta dan una bendiciÃ³n especial. Todo estÃ¡ en la lupa â€º Sistemas â€º Fiestas."
-  ],
-  "en": [
-   "Two new bodies when creating or changing your character: Slim (male) and Athletic (female). All clothes, armor and cosmetics fit them.",
-   "Gothic NPCs: Morwenna in Albor (seamstress with a gothic clothing shop: dress, corset, veil, lace cape, gloves, choker and boots), Lilith at the port, Nyx in Arxar, Raven in Sahrim and Dorian in Yarakai.",
-   "Town festivals following the game calendar: Holy Week (flower carpets, palms and procession), Sun Festival, Purple Month (purple procession with float, candles and turrÃ³n), Day of Souls (altar and souls bread), Christmas (tree with a gift, nativity and panettone) and New Year (fireworks).",
-   "Each festival's food gives a special blessing. Everything is in the magnifier â€º Systems â€º Festivals."
-  ]
- },
- {
-  "b": 65,
-  "v": "4.44",
-  "d": "2026-11-15",
-  "es": [
-   "Cazadores mucho mÃ¡s variados: cuerpos normales, altos, robustos y gigantes, capas del color de su poder, armaduras, mÃ¡scaras, bufandas, barbas, ojos brillantes y armas segÃºn su clase.",
-   "Poderes con animaciÃ³n propia: pilares de fuego, cristales de hielo, picos de roca, tornados, olas de agua, runas mentales y, nuevos, sombras y rayos.",
-   "Rangos por encima de Astral: Nacional y Mundial. Seis cazadores legendarios en la Torre (Vaelor, el Monarca de las Sombras; Thorgar, la Bestia Dorada; Ilhan, el Sabueso CarmesÃ­; Kiro, el de la MÃ¡scara de Gas; la Doctora Seren y Brutus, el Muro), de nivel 430 a 520: no se unen a nadie.",
-   "Duelos de entrenamiento en la Torre: reta a cualquier cazador (o a un legendario, imposible por ahora). Notas la diferencia de poder en vida, daÃ±o y poderes; a 1 de vida el duelo termina y no mueres. Ganar da maestrÃ­a y esencias.",
-   "Modo espectador: en las retransmisiones pulsa Â«Ver en directoÂ» y entra a ver al cazador (o a su equipo) recorrer la mazmorra y luchar. TÃº eres invisible; sales desde el botÃ³n â›©.",
-   "Maquillaje nuevo: ojeras y ojeras con delineado. Labial negro, rojo, granate, morado, rosa y azul (pestaÃ±a Pelo). Se ve en el online."
-  ],
-  "en": [
-   "Much more varied hunters: normal, tall, burly and giant bodies, capes in their power's colour, armour, masks, scarves, beards, glowing eyes and weapons by class.",
-   "Powers with their own animation: fire pillars, ice crystals, rock spikes, tornadoes, water waves, mind runes and, new, shadows and lightning.",
-   "Ranks above Astral: National and World. Six legendary hunters in the Tower (Vaelor, the Shadow Monarch; Thorgar, the Golden Beast; Ilhan, the Crimson Hound; Kiro, the Gas Mask; Doctor Seren and Brutus, the Wall), level 430 to 520: they team up with nobody.",
-   "Training duels in the Tower: challenge any hunter (or a legendary one, impossible for now). You feel the power gap in HP, damage and powers; at 1 HP the duel ends and you don't die. Winning gives mastery and essences.",
-   "Spectator mode: in the broadcasts press \"Watch live\" and go in to watch the hunter (or their team) explore the dungeon and fight. You are invisible; leave from the â›© button.",
-   "New makeup: dark circles and dark circles with eyeliner. Black, red, burgundy, purple, pink and blue lipstick (Hair tab). Visible online."
-  ]
- },
- {
-  "b": 64,
-  "v": "4.43",
-  "d": "2026-11-15",
-  "es": [
-   "Arreglado: el error rojo Â«Maximum call stack size exceededÂ» al salir de una mazmorra (pasaba si se pisaba otra vez la salida mientras cargaba). Ahora siempre sales bien, aunque falte el punto de vuelta.",
-   "Arreglado: en la Torre de los Portales la ventana de retransmisiones se abrÃ­a sola al caminar.",
-   "Cazadores mucho mÃ¡s Ãºtiles: pegan segÃºn su propio nivel y rango (uno de mÃ¡s nivel pega mucho mÃ¡s) y aguantan mÃ¡s.",
-   "Los cazadores de mÃ¡s de 20 niveles por encima del tuyo no aceptan ir contigo.",
-   "Jefes menos inflados: los cazadores cuentan medio y los hijos un tercio para el escalado del equipo, y los jefes de las mazmorras tienen un 30 % menos de vida."
-  ],
-  "en": [
-   "Fixed: the red error \"Maximum call stack size exceeded\" when leaving a dungeon (it happened if you stepped on the exit again while loading). You now always get out, even if the return point is missing.",
-   "Fixed: in the Portal Tower the broadcast window opened by itself while walking.",
-   "Hunters are much more useful: they hit based on their own level and rank (a higher-level one hits much harder) and are tougher.",
-   "Hunters more than 20 levels above you refuse to go with you.",
-   "Less bloated bosses: hunters count as half and kids as a third for team scaling, and dungeon bosses have 30% less HP."
-  ]
- },
- {
-  "b": 63,
-  "v": "4.42",
-  "d": "2026-11-14",
-  "es": [
-   "Ropa de cazador (cofres de los portales y Tienda del Portal): Chaqueta de Cazador, Chaqueta de Cuero Negra, Gabardina Nocturna, Chaqueta Astral, Ropa Negra, Sudadera Oscura, tres capuchas, pantalones y falda negros, botas y zapatillas negras y dos capas. Se ajustan a las 8 estructuras de cuerpo (con busto en mujer).",
-   "Anillos de Cazador (Hierro, Plata, Oro, Platino y Astral), tan buenos como los mejores accesorios de su nivel.",
-   "6 peinados emo nuevos (3 para chicas y 3 para chicos) con flequillo largo que tapa un ojo.",
-   "Maquillaje de ojos en la creaciÃ³n, la peluquerÃ­a y el estilo de los hijos (pestaÃ±a Pelo): delineado negro, sombras morada, roja y azul, pestaÃ±as largas y ojos ahumados.",
-   "Aspectos de arma: 8 aspectos (Acero Pulido, Plata Lunar, Oro Real, Mithril Azur, Obsidiana, Cristal Celeste, Sombra Eclipsada y Luna Sonriente) que cambian solo el dibujo de tu arma, no el daÃ±o. Los demÃ¡s jugadores tambiÃ©n lo ven."
-  ],
-  "en": [
-   "Hunter clothes (portal chests and Portal Shop): Hunter Jacket, Black Leather Jacket, Night Trench Coat, Astral Jacket, Black Clothes, Dark Hoodie, three hoods, black trousers and skirt, black boots and sneakers and two capes. They fit all 8 body builds (with bust on women).",
-   "Hunter Rings (Iron, Silver, Gold, Platinum and Astral), as good as the best accessories of their level.",
-   "6 new emo hairstyles (3 for girls and 3 for boys) with a long fringe covering one eye.",
-   "Eye makeup in character creation, the hairdresser and kids' style (Hair tab): black eyeliner, purple, red and blue shadow, long lashes and smoky eyes.",
-   "Weapon looks: 8 looks (Polished Steel, Lunar Silver, Royal Gold, Azure Mithril, Obsidian, Celestial Crystal, Eclipsed Shadow and Smiling Moon) that only change your weapon's art, not its damage. Other players see it too."
-  ]
- },
- {
-  "b": 62,
-  "v": "4.41",
-  "d": "2026-11-14",
-  "es": [
-   "Torre de los Portales: un gran centro de cazadores blanco con Selene (la recepcionista de azul), el cristal que mide tu poder y te da rango (Cobre, Hierro, Plata, Oro, Platino y Astral), el ranking, pantallas para ver en directo a los cazadores dentro de los portales y la tienda de esencias.",
-   "40 cazadores vivos con nombre, aspecto, clase, poder (fuego, hielo, roca, aire, agua o mente), rango y nivel propios, algunos robustos y grandes. Entran solos en portales, suben de nivel y de rango y tienen sus diÃ¡logos.",
-   "BotÃ³n â›© Mazmorras (desde nivel 50): las mazmorras del mundo en el que estÃ¡s. Mundo principal: nivel 50, 100, 150, 250 y 340. TambiÃ©n en el ArchipiÃ©lago (170), las Islas del Cielo (210) y el Velo Roto (300).",
-   "Mazmorras en solitario o en equipo de 4: vas con 3 cazadores (invÃ­talos hablando con ellos). Luchan con sus poderes, los enemigos van a por todos y ves la vida del equipo arriba a la izquierda, como en el online.",
-   "Enemigos nuevos en el bestiario: GÃ³lem Rojo, Elemental de Roca, AraÃ±a del Portal, Lobo Nocturno, Cazador Corrupto, Lagarto Ãgneo, Elementales de Fuego y de Hielo, Escarabajo de Acero, Sapo Abisal, Espectro del Portal y GÃ³lem del VacÃ­o. Jefes: TitÃ¡n CarmesÃ­, Alfa Nocturno, Reina ArÃ¡cnida, Rey Sapo Abisal, SeÃ±or de las Tormentas, SeÃ±or Elemental, El Cazador CaÃ­do y el Monarca del VacÃ­o.",
-   "Al cerrar un portal sale un cofre con oro, experiencia, esencias de portal y equipo de tu nivel (mÃ¡s en equipo)."
-  ],
-  "en": [
-   "Portal Tower: a large white hunters' hub with Selene (the receptionist in blue), the crystal that measures your power and gives you a rank (Copper, Iron, Silver, Gold, Platinum and Astral), the ranking, screens to watch hunters live inside portals and the essence shop.",
-   "40 living hunters with their own name, look, class, power (fire, ice, rock, air, water or mind), rank and level, some of them big and burly. They go into portals alone, level up, rank up and have their own dialogue.",
-   "â›© Dungeons button (from level 50): the dungeons of the world you are in. Main world: level 50, 100, 150, 250 and 340. Also in the Archipelago (170), Sky Isles (210) and Broken Veil (300).",
-   "Dungeons solo or as a team of 4: you go with 3 hunters (invite them by talking to them). They fight with their powers, enemies go for everyone and you see the team's HP at the top left, like online.",
-   "New enemies in the bestiary: Red Golem, Rock Elemental, Portal Spider, Night Wolf, Corrupted Hunter, Igneous Lizard, Fire and Ice Elementals, Steel Beetle, Abyssal Toad, Portal Wraith and Void Golem. Bosses: Crimson Titan, Night Alpha, Portal Spider Queen, Abyssal Toad King, Lord of Storms, Elemental Lord, The Fallen Hunter and the Void Monarch.",
-   "Closing a portal drops a chest with gold, experience, portal essences and gear for your level (more as a team)."
-  ]
- },
- {
-  "b": 61,
-  "v": "4.40",
-  "d": "2026-11-14",
-  "es": [
-   "Hijos, nietos y bisnietos usan 4 habilidades de su clase como tÃº (segÃºn su nivel). En su panel eliges cuÃ¡les y las cambias cuando quieras; las nuevas se aÃ±aden solas si hay hueco.",
-   "Hijos invocadores: capturan almas al derrotar enemigos (hasta 8), invocan espÃ­ritus que luchan por ellos (1, 2 desde nivel 60 y 3 desde nivel 150) y en su panel marcas con â˜… las que quieres o borras las que no.",
-   "Se equipan lo mejor que encuentran o forjan en sus expediciones, aunque supere a tu equipo, y pueden llegar a ser mÃ¡s fuertes que tÃº (hasta 1,5 veces).",
-   "Los jefes tambiÃ©n van a por tus hijos: cambian de objetivo cada pocos segundos entre tÃº y los que te acompaÃ±an.",
-   "Escalado por equipo: con mÃ¡s jugadores del grupo cerca o con hijos acompaÃ±Ã¡ndote, los jefes ganan vida (+55 % por miembro) y algo de daÃ±o, y los enemigos normales tambiÃ©n un poco. Solo, todo queda igual.",
-   "Jefes de nivel 200 o mÃ¡s: un 20 % menos de vida (el informe de equilibrio daba de 2 a 6 minutos en solitario).",
-   "Armas: la penalizaciÃ³n del arma vieja cuenta desde la mejor arma que existe para tu nivel (entre los niveles 250 y 300 no hay armas nuevas y antes perdÃ­as la mitad del ataque)."
-  ],
-  "en": [
-   "Kids, grandkids and great-grandkids use 4 skills of their class like you (by level). In their panel you choose which and change them anytime; new ones are added automatically if there is room.",
-   "Summoner kids: they capture souls when defeating enemies (up to 8), summon spirits that fight for them (1, 2 from level 60 and 3 from level 150) and in their panel you â˜… the ones you want or delete the rest.",
-   "They equip the best they find or forge on expeditions, even if it beats your gear, and can become stronger than you (up to 1.5 times).",
-   "Bosses also go for your kids: they switch targets every few seconds between you and the kids with you.",
-   "Team scaling: with more party players nearby or kids following you, bosses gain HP (+55% per member) and some damage, and normal enemies a little. Solo, nothing changes.",
-   "Bosses of level 200+: 20% less HP (the balance report gave 2 to 6 minutes solo).",
-   "Weapons: the old-weapon penalty now counts from the best weapon that exists for your level (there are no new weapons between levels 250 and 300 and you used to lose half your attack)."
-  ]
- },
- {
-  "b": 60,
-  "v": "4.39",
-  "d": "2026-11-14",
-  "es": [
-   "Arreglado: al salir de casa durante la fiesta familiar el juego se congelaba con un error rojo. Ahora la fiesta siempre te deja en la puerta de tu casa y, si la posiciÃ³n de vuelta fallara, sales igualmente sin bloquearse.",
-   "En el panel â¤ Familia ya puedes llamar tambiÃ©n a los hijos, nietos y bisnietos que estÃ¡n de expediciÃ³n: vuelven y se unen a tu equipo si hay hueco (si no, esperan en casa)."
-  ],
-  "en": [
-   "Fixed: leaving the house during the family party froze the game with a red error. The party now always leaves you at your house door and, if the return position ever failed, you still get out without freezing.",
-   "In the â¤ Family panel you can now also call kids, grandkids and great-grandkids who are on an expedition: they come back and join your team if there is room (otherwise they wait at home)."
-  ]
- },
- {
-  "b": 59,
-  "v": "4.38",
-  "d": "2026-11-14",
-  "es": [
-   "Armas: un arma de tu nivel (hasta 10 niveles por debajo) da +10 % de ataque, y un arma vieja pierde mÃ¡s: desde 12 niveles por debajo, un 2,5 % por nivel (hasta âˆ’55 %). Ya no sirve llevar la espada de cobre todo el juego.",
-   "Lupa â€º ğŸ“˜ Sistemas: explica paso a paso armas, maestrÃ­a, posturas, elementos, puntos dÃ©biles de jefes, enemigos en equipo, combos, pueblos y alcalde, forja, alquimia, sueÃ±os, escalada y profundidades, familia y top, con flecha dorada cuando hay un sitio.",
-   "Tus dos parejas a la vez: con una acompaÃ±Ã¡ndote, pÃ­dele a la otra Â«AcompÃ¡Ã±ame tÃº tambiÃ©n â™¥Â». Te siguen las dos (la segunda da +5 % de ataque y defensa) y los demÃ¡s jugadores las ven.",
-   "Al llamar a un hijo, nieto o bisnieto desde el botÃ³n â¤ se une a tu equipo si hay hueco (como mucho 2 a la vez), asÃ­ que los demÃ¡s jugadores tambiÃ©n lo ven. Desde ese panel tambiÃ©n llamas a tus parejas.",
-   "Casa de hasta 4 pisos: escaleras en el rincÃ³n de tu casa. Piso 2: dormitorios de la familia (ahÃ­ duermen tus hijos y nietos), piso 3: salÃ³n de fiestas y piso 4: terraza mirador.",
-   "Fiesta familiar (botÃ³n â¤): toda tu familia, las parejas de tus hijos y tus parejas en tu casa (en el salÃ³n si lo tienes), con baile, confeti y globos de diÃ¡logo. Da AlegrÃ­a familiar: +10 % de experiencia y +5 % de ataque durante 30 minutos."
-  ],
-  "en": [
-   "Weapons: a weapon at your level (up to 10 levels below) gives +10% attack, and an old weapon loses more: from 12 levels below, 2.5% per level (up to âˆ’55%). Carrying the copper sword all game no longer works.",
-   "Magnifier â€º ğŸ“˜ Systems: step-by-step explanations of weapons, mastery, stances, elements, boss weak points, teamwork enemies, combos, towns and mayor, forge, alchemy, dreams, climbing and depths, family and top, with the golden arrow when there is a place.",
-   "Both partners at once: with one following you, ask the other \"Come with me too â™¥\". Both follow you (the second gives +5% attack and defence) and other players see them.",
-   "Calling a kid, grandkid or great-grandkid from the â¤ button makes them join your team if there is room (2 at most), so other players see them too. You can also call your partners from that panel.",
-   "Houses up to 4 floors: stairs in the corner of your house. Floor 2: family bedrooms (your kids and grandkids sleep there), floor 3: party hall and floor 4: lookout terrace.",
-   "Family party (â¤ button): your whole family, your kids' partners and your partners at your home (in the hall if you have it), with dancing, confetti and chat bubbles. Gives Family joy: +10% experience and +5% attack for 30 minutes."
-  ]
- },
- {
-  "b": 58,
-  "v": "4.37",
-  "d": "2026-11-14",
-  "es": [
-   "Posturas con cuerpo: la postura ofensiva (agachado, arma alzada), la defensiva (arma cruzada en guardia) y la veloz (de puntillas, arma atrÃ¡s) cambian la pose de tu personaje en las 4 direcciones, con todas las clases, armas y estructuras de cuerpo. Los demÃ¡s jugadores tambiÃ©n la ven.",
-   "Pueblos vivos tambiÃ©n en CÃ©fira, Aurelia y Lumen (cielo), Puerto Esmeralda (archipiÃ©lago) y Nochebruma (Velo Roto): tablÃ³n, periÃ³dico, mercado con sus propias mercancÃ­as, alcalde, impuestos, bazar y casas abandonadas.",
-   "Familia: nuevo botÃ³n â¤ arriba con toda tu familia. Llama a cualquier hijo o nieto desde cualquier sitio: viene a tu lado y puedes hacer que te acompaÃ±e, mandarle de expediciÃ³n o equiparle, aunque ya viva en su casa con su pareja.",
-   "Los nietos ya tienen todo: crecen, eligen clase, suben de nivel, te acompaÃ±an, van de expediciÃ³n, se casan y pueden tener sus propios hijos. No gastan los hijos que puedes tener con tu pareja.",
-   "Grupo online mÃ¡s sincronizado: los monstruos del lÃ­der se comparten tambiÃ©n en el cielo, el Velo Roto, Altavela, el JardÃ­n de la Sonrisa, Ixtal y las Profundidades; se ven sus papeles (guardiÃ¡n/curandero) y si estÃ¡n mojados, electrizados, quemados o congelados; y si alguien rompe la parte vulnerable de un jefe, se rompe para todos."
-  ],
-  "en": [
-   "Stances with body poses: offensive (crouched, weapon raised), defensive (weapon crossed on guard) and swift (on tiptoes, weapon back) change your character's pose in all 4 directions, with every class, weapon and body build. Other players see it too.",
-   "Living towns also in Cefira, Aurelia and Lumen (sky), Emerald Port (archipelago) and Nochebruma (Broken Veil): board, newspaper, market with their own goods, mayor, taxes, bazaar and abandoned houses.",
-   "Family: new â¤ button at the top with your whole family. Call any kid or grandkid from anywhere: they come to you and you can have them follow you, send them on an expedition or equip them, even if they already live at their own home with their partner.",
-   "Grandkids now have everything: they grow, choose a class, level up, follow you, go on expeditions, marry and can have their own kids. They don't use up the kids you can have with your partner.",
-   "More synced online party: the leader's monsters are now also shared in the sky, the Broken Veil, Altavela, the Smile Garden, Ixtal and the Depths; you see their roles (guardian/healer) and whether they are wet, electrified, burning or frozen; and if someone breaks a boss weak point, it breaks for everyone."
-  ]
- },
- {
-  "b": 57,
-  "v": "4.36",
-  "d": "2026-11-14",
-  "es": [
-   "Mundo de los SueÃ±os: si duermes en tu cama de madrugada (22:00-4:00) a veces sueÃ±as (con Hierba del sueÃ±o, siempre). Apareces en un Albor al revÃ©s, de noche y morado, con 3 pruebas: los Espejos, los Ecos (6 esquirlas en 45 s) y tu propia Sombra. Ganas polvo de sueÃ±o para la tienda de Oniria y, al superar las tres, el Amuleto del SoÃ±ador.",
-   "Escalada: 40 puntos de escalada con cuerda en los acantilados del mundo para subir y bajar sin dar la vuelta.",
-   "Puentes de hielo: una habilidad de hielo congela el agua que tienes delante durante 25 segundos y puedes cruzarla.",
-   "Las Profundidades: cada cueva tiene un pozo con cuerda junto al jefe que baja a 5 niveles mÃ¡s, cada uno mÃ¡s oscuro, con enemigos mÃ¡s fuertes, mejores minerales, un jefe mÃ¡s duro y un cofre diario.",
-   "Legado familiar: a los 20 dÃ­as tus hijos son adultos. Pueden aprender un oficio (te dejan regalos cada dÃ­a en el buzÃ³n de casa), casarse (eliges entre 3 pretendientes), vivir en su propia casa en un pueblo (marcada en el mapa) y tener hasta 2 nietos que mezclan sus rasgos.",
-   "Historias familiares: de vez en cuando un hijo te pide algo (pescar juntos, buscarle si se pierde, un plato por su cumpleaÃ±os o vencer al monstruo de debajo de su cama)."
-  ],
-  "en": [
-   "Dream World: if you sleep in your bed late at night (22:00-4:00) you sometimes dream (always with Dream herb). You appear in a backwards, purple, night-time Albor with 3 trials: the Mirrors, the Echoes (6 shards in 45 s) and your own Shadow. Earn dream dust for Oniria's shop and, after all three, the Dreamer's Amulet.",
-   "Climbing: 40 rope climbing spots on cliffs around the world to go up and down without going around.",
-   "Ice bridges: an ice skill freezes the water in front of you for 25 seconds so you can cross it.",
-   "The Depths: every cave has a rope pit next to the boss that goes down 5 more levels, each darker, with stronger enemies, better ore, a tougher boss and a daily chest.",
-   "Family legacy: after 20 days your kids are adults. They can learn a job (leaving gifts in your home mailbox every day), marry (choose among 3 suitors), live in their own house in a town (marked on the map) and have up to 2 grandchildren who mix their features.",
-   "Family stories: now and then a kid asks you for something (fishing together, finding them when lost, a dish for their birthday or beating the monster under their bed)."
-  ]
- },
- {
-  "b": 56,
-  "v": "4.35",
-  "d": "2026-11-14",
-  "es": [
-   "MaestrÃ­a de armas: cada tipo de arma (espada, lanza, hacha, maza, bÃ¡culo, arco, dagas, laÃºd, guadaÃ±a y aletas) tiene su propia experiencia hasta 50, sin subir de nivel. Desbloquea posturas, contraataque maestro, una tÃ©cnica especial y +5 % de daÃ±o como Gran Maestro.",
-   "Posturas ofensiva, defensiva y veloz con el botÃ³n â—‡ (mantÃ©n pulsado para ver tu maestrÃ­a). Se ven como un aro de color en el suelo, tambiÃ©n en el online. TÃ©cnica especial con el botÃ³n âœ¦.",
-   "Campo de Entrenamiento al sur de Arxar: muÃ±ecos, dianas, armeros, escudos, la Maestra Brienne y dos aprendices que practican. Golpear muÃ±ecos y dianas sube la maestrÃ­a.",
-   "Reacciones elementales: los enemigos se mojan con la lluvia, en el agua o con el pez. Rayo + mojado = Descarga en cadena; hielo + mojado = Congelado; fuego + hielo = Vapor; fuego + rayo = Sobrecarga; agua + fuego = Apagado. En las tormentas caen rayos.",
-   "RaÃ­ces espinosas junto a 6 piedras de viaje tapan cofres: quÃ©malas con una habilidad de fuego, un arma con runa de fuego o una pociÃ³n explosiva. Vuelven a crecer cada dÃ­a.",
-   "Partes vulnerables en algunos jefes: cristal del GÃ³lem de Escarcha (se regenera), escudo del Rey Vael (lo rompe un contraataque perfecto), tambor de Gruk (refuerzos), raÃ­z corazÃ³n del Ent (solo el fuego) y corona del Rey Slime. Al romperlas cambian sus ataques.",
-   "Enemigos en equipo: guardianes (ğŸ›¡, protegen a los de al lado: la mitad de daÃ±o) y curanderos (âœš, curan a sus aliados y se alejan de ti). Los arqueros siguen alejÃ¡ndose. Decide a quiÃ©n atacar primero.",
-   "TÃ©cnicas combinadas (online y WiFi local): si tÃº y otro jugador cercano usÃ¡is una habilidad casi a la vez, sale una tÃ©cnica segÃºn vuestras clases (Espada Electrificada, SinfonÃ­a de Almas, Lluvia Ãgnea, Himno de Guerra, Tormenta Marinaâ€¦)."
-  ],
-  "en": [
-   "Weapon mastery: each weapon type (sword, spear, axe, mace, staff, bow, daggers, lute, scythe and fins) has its own experience up to 50, without levelling up. Unlocks stances, master counter, a special technique and +5% damage as Grand Master.",
-   "Offensive, defensive and swift stances with the â—‡ button (hold to see your mastery). They show as a coloured ring on the ground, online too. Special technique with the âœ¦ button.",
-   "Training Grounds south of Arxar: dummies, targets, weapon racks, shields, Master Brienne and two apprentices practising. Hitting dummies and targets raises mastery.",
-   "Elemental reactions: enemies get wet in the rain, in water or from the fish. Lightning + wet = chain Discharge; ice + wet = Frozen; fire + ice = Steam; fire + lightning = Overload; water + fire = Doused. Lightning strikes during storms.",
-   "Thorny roots next to 6 waystones block chests: burn them with a fire skill, a fire-rune weapon or an explosive potion. They grow back every day.",
-   "Weak points on some bosses: the Frost Golem's crystal (regenerates), King Vael's shield (a perfect counter breaks it), Gruk's drum (reinforcements), the Ent's heart root (only fire) and the Slime King's crown. Breaking them changes their attacks.",
-   "Teamwork enemies: guardians (ğŸ›¡, protect those next to them: half damage) and healers (âœš, heal allies and keep away from you). Archers still keep their distance. Choose who to hit first.",
-   "Combined techniques (online and local WiFi): if you and a nearby player use a skill almost at the same time, a technique triggers based on your classes (Electrified Blade, Symphony of Souls, Fire Rain, War Hymn, Sea Stormâ€¦)."
-  ]
- },
- {
-  "b": 55,
-  "v": "4.34",
-  "d": "2026-11-14",
-  "es": [
-   "Cocina en hogueras: 14 hogueras (fuera de cada pueblo y junto a piedras de viaje) con despensa de ingredientes. 50 platos dibujados, cada uno con su efecto: ataque, defensa, velocidad, vel. de ataque, crÃ­tico, vida, regeneraciÃ³n, experiencia, oro u oficios.",
-   "Recetas de cada reino: solo se cocinan en las hogueras de su regiÃ³n. Incluye platos peruanos: ceviche, tiradito, causa limeÃ±a, lomo saltado, ajÃ­ de gallina, anticuchos, picarones, pachamanca, rocoto relleno, juane, tacacho con cecina, papa a la huancaÃ­na, suspiro limeÃ±o, mazamorra y chicha morada, y mÃ¡s.",
-   "Plato perfecto: sirve el plato cuando la marca pase por la zona dorada y sale â˜… con un 50 % mÃ¡s de efecto y mÃ¡s duraciÃ³n.",
-   "Pesca legendaria: 12 peces legendarios que solo pican con cierto clima, estaciÃ³n y hora (Rey de la Tormenta, Koi Lunar, Paiche Ancestralâ€¦). Sirven para recetas o se liberan para que su espÃ­ritu te bendiga 20 minutos.",
-   "Bestiario â€º Peces: todos los peces del juego tienen dibujo nuevo, con rÃ©cord de tamaÃ±o y cuÃ¡ntos has pescado.",
-   "Alquimia experimental (con el alquimista): mezcla 2 o 3 ingredientes y descubre 16 pociones, algunas con efectos inesperados (gigante, pluma, explosiva, arcoÃ­risâ€¦). Las recetas se guardan en tu grimorio.",
-   "Oficio nuevo ArqueologÃ­a (en la lupa): 8 yacimientos con minijuego de pincel. ReÃºne las piezas y reconstruye 8 historias del mundo.",
-   "Forja artesanal (con el herrero): elige el nÃºcleo de mineral de tu arma, tÃ©mplalo (hasta 3 estrellas) y grÃ¡bale una runa de fuego, hielo, rayo, vida, viento o tierra."
-  ],
-  "en": [
-   "Campfire cooking: 14 campfires (outside each town and next to waystones) with an ingredient pantry. 50 drawn dishes, each with its own effect: attack, defence, speed, attack speed, crit, HP, regeneration, experience, gold or jobs.",
-   "Kingdom recipes: they can only be cooked at campfires in their region. Includes Peruvian dishes: ceviche, tiradito, causa limeÃ±a, lomo saltado, ajÃ­ de gallina, anticuchos, picarones, pachamanca, rocoto relleno, juane, tacacho, papa a la huancaÃ­na, suspiro limeÃ±o, mazamorra and chicha morada, and more.",
-   "Perfect dish: serve when the marker crosses the golden zone to get a â˜… dish with 50% more effect and longer duration.",
-   "Legendary fishing: 12 legendary fish that only bite in certain weather, season and hour (Storm King, Moon Koi, Ancestral Paicheâ€¦). Use them in recipes or release them so their spirit blesses you for 20 minutes.",
-   "Bestiary â€º Fish: every fish in the game has a new drawing, with size record and how many you caught.",
-   "Experimental alchemy (at the alchemist): mix 2 or 3 ingredients and discover 16 potions, some with unexpected effects (giant, feather, explosive, rainbowâ€¦). Recipes are saved in your grimoire.",
-   "New Archaeology job (in the magnifier): 8 dig sites with a brushing minigame. Gather the pieces and rebuild 8 stories of the world.",
-   "Artisan forge (at the blacksmith): choose your weapon's ore core, temper it (up to 3 stars) and engrave a fire, ice, lightning, life, wind or earth rune."
-  ]
- },
- {
-  "b": 54,
-  "v": "4.33",
-  "d": "2026-11-14",
-  "es": [
-   "Pueblos vivos: cada plaza (Albor, Puerto Coral, Arxar, Sahrim, Yarakai y Puerto Brasa) tiene un TablÃ³n del pueblo con periÃ³dico, rumores, mercado, ayuntamiento y bazar.",
-   "El Pregonero: noticias generadas con lo que pasa en el juego (jefes derrotados, asedios, eventos, alcaldes, vecinos que salvaste) y un rumor nuevo cada dÃ­a.",
-   "Prosperidad de cada pueblo: sube si haces encargos, defiendes el pueblo, donas o vendes lo que necesita; baja si ignoras asaltos y hordas. Por debajo de 25 hay casas abandonadas (tapiadas); desde 75 abre un bazar mÃ¡s barato.",
-   "Alcalde: si eres HÃ©roe del pueblo puedes presentarte. Eliges impuestos bajos, normales o altos, cobras las arcas e inviertes en el pueblo. Si tu opiniÃ³n baja de Neutral, te quitan el cargo.",
-   "DÃ­a del Tributo cada 7 dÃ­as (no se puede desactivar): los vecinos pagan al alcalde y, si tienes casa en un pueblo donde no eres alcalde, pagas un pequeÃ±o impuesto.",
-   "Oficio nuevo Comercio (en la lupa): compra mercancÃ­as donde se producen y vÃ©ndelas donde escasean. 8 mercancÃ­as con precios que cambian cada dÃ­a, con la estaciÃ³n y con los eventos. Al entrar en un pueblo te avisa de lo que pagan bien.",
-   "Los vecinos que ayudaste a levantarse te recuerdan: una vez al dÃ­a, si estÃ¡s en apuros, uno te lanza una pociÃ³n."
-  ],
-  "en": [
-   "Living towns: every plaza (Albor, Coral Port, Arxar, Sahrim, Yarakai and Ember Port) has a Town board with newspaper, rumors, market, town hall and bazaar.",
-   "The Herald: news generated from what happens in the game (bosses defeated, sieges, events, mayors, villagers you saved) and a new rumor every day.",
-   "Town prosperity: rises if you do jobs, defend the town, donate or sell what it needs; drops if you ignore raids and hordes. Below 25 there are abandoned (boarded) houses; from 75 a cheaper bazaar opens.",
-   "Mayor: if you are a Hero of the town you can run. Choose low, normal or high taxes, collect the coffers and invest in the town. If your standing drops below Neutral, you lose the post.",
-   "Tribute Day every 7 days (can't be turned off): citizens pay the mayor and, if you own a house in a town where you aren't mayor, you pay a small tax.",
-   "New Trade job (in the magnifier): buy goods where they are made and sell them where they are scarce. 8 goods with prices that change daily, with the season and with events. Entering a town tells you what pays well.",
-   "Villagers you helped up remember you: once a day, if you are in trouble, one throws you a potion."
-  ]
- },
- {
-  "b": 53,
-  "v": "4.32",
-  "d": "2026-11-14",
-  "es": [
-   "ğŸŒ Top mundial: el botÃ³n del menÃº ahora muestra los 50 primeros de todo el mundo en horas jugadas y en nivel mÃ¡ximo, guardados en un servidor.",
-   "Tu fila se sube sola cada 2 minutos mientras juegas y al abrir el menÃº.",
-   "ProtecciÃ³n contra trampas: las horas no pueden bajar ni subir mÃ¡s rÃ¡pido que el tiempo real, y el nivel va de 1 a 350.",
-   "Sin internet se muestra la Ãºltima lista guardada."
-  ],
-  "en": [
-   "ğŸŒ World top: the menu button now shows the world's top 50 in hours played and highest level, stored on a server.",
-   "Your row uploads by itself every 2 minutes while you play and when the menu opens.",
-   "Anti-cheat: hours can't go down or rise faster than real time, and level goes from 1 to 350.",
-   "Offline, the last saved list is shown."
-  ]
- },
- {
-  "b": 52,
-  "v": "4.31",
-  "d": "2026-11-14",
-  "es": [
-   "Tiempo jugado en el menÃº principal (arriba a la derecha): cuenta los minutos y las horas con el juego abierto, tambiÃ©n en el menÃº. Va por cuenta y empieza a contar desde esta versiÃ³n.",
-   "Cada hÃ©roe muestra en su botÃ³n cuÃ¡nto tiempo lleva jugado.",
-   "Nuevo botÃ³n ğŸ† Top jugadores: top de horas jugadas y de nivel mÃ¡ximo. Si inicias sesiÃ³n sales con tu nombre de cuenta.",
-   "El top se comparte entre jugadores al conectarse: en los mundos online y unos segundos al abrir el menÃº."
-  ],
-  "en": [
-   "Time played on the main menu (top right): counts minutes and hours with the game open, menu included. It is per account and starts counting from this version.",
-   "Each hero shows its play time on its button.",
-   "New ğŸ† Top players button: top hours played and highest level. Log in to appear with your account name.",
-   "The top is shared between players when they go online: in online worlds and for a few seconds when the menu opens."
-  ]
- },
- {
-  "b": 51,
-  "v": "4.30",
-  "d": "2026-11-14",
-  "es": [
-   "Luna de sangre y eventos: los monstruos ya te atacan dentro del pueblo (antes se quedaban quietos).",
-   "Asedio de la luna de sangre mÃ¡s justo: ya no se pierde cuando acaba la noche. Solo se pierde si cae el 60 % de las casas o si te alejas del pueblo. El Devorador CarmesÃ­ pisa cada 10-14 segundos y rompe una casa por pisotÃ³n.",
-   "Hijos mÃ¡s resistentes: tienen tu misma vida a su nivel y reciben un 40 % menos de daÃ±o. Si caen, descansan 2 minutos.",
-   "En un asedio o ataque a tu pueblo, tus hijos mayores vienen solos a ayudarte y vuelven a casa al terminar.",
-   "Los hijos hablan con globos de texto: al llegar, en combate, con poca vida, al ganar y de paseo.",
-   "Los enemigos atacan a quien tengan mÃ¡s cerca: a ti o a tus hijos.",
-   "Tus hijos salen en el minimapa (rosa si van contigo, naranja si estÃ¡n de expediciÃ³n, con flecha en el borde si estÃ¡n lejos) y en el mapa grande."
-  ],
-  "en": [
-   "Blood moon and events: monsters now attack you inside towns.",
-   "Fairer blood moon siege: it is no longer lost when the night ends; only if 60% of houses fall or you leave town. The Devourer stomps every 10-14 s and breaks one house per stomp.",
-   "Tougher kids: same HP as you at their level and 40% less damage taken. They rest 2 minutes if they fall.",
-   "During a siege or town attack your grown kids come to help and go home afterwards.",
-   "Kids talk with speech bubbles.",
-   "Enemies attack whoever is closest: you or your kids.",
-   "Your kids show on the minimap and the big map."
-  ]
- },
- {
-  "b": 50,
-  "v": "4.29",
-  "d": "2026-11-14",
-  "es": [
-   "Islas del Cielo: tres pueblos nuevos. CÃ©fira (arpÃ­as con alas de colores y nidos gigantes), Aurelia (la Ãºltima ciudad de los Ã¡ngeles) y Lumen (ciudad de los acertijos). AllÃ­ no entran los monstruos.",
-   "Romance con alas: Aelis (Ã¡ngel guerrera), Nimiel (Ã¡ngel sanadora), Caelith (lectora de estrellas) y Kiri (arpÃ­a cantora), con todo el sistema: corazones, regalos, pasear, besos, pareja, boda e hijos.",
-   "Beso francÃ©s (Amor 8 y Confianza 6): mÃ¡s largo y cercano; el mÃ¡s bajo se pone de puntillas para que las caras queden a la misma altura con cualquier cuerpo.",
-   "Piedras de acertijos en todas las islas del cielo (una pregunta distinta cada dÃ­a) y la Prueba de la Memoria del OrÃ¡culo Vespera en Lumen.",
-   "Oficios nuevos: Carrera de Ãngeles (vuela por los aros contra tres rivales) y Olimpiadas Angelicales (Tiro celeste y Lluvia de plumas, con medallas). 10 ventajas cada uno.",
-   "ArchipiÃ©lago: Puerto Esmeralda, un gran pueblo en el centro con isleÃ±os en bikini y ropa de verano, palmeras, antorchas tiki y mÃ¡s historia. Ailani vende 5 bikinis, camisas hawaianas, bermudas y pareos.",
-   "Oficios nuevos: Surf (minijuego de trucos y combos con tabla) y Arte (pinta lo que quieras en pixel art y vÃ©ndelo en tu galerÃ­a: se vende solo mientras juegas). 10 ventajas cada uno.",
-   "Ixtal, la Ciudad Perdida: un templo al sur de Puerto Esmeralda con un puzle de cuatro estatuas. Dentro, dos mazmorras de nivel 300 (Templo Hundido y Cripta del Sol), 10 enemigos nuevos y 2 jefes con armas y armaduras de tier 23-24.",
-   "Experiencia revisada: del nivel 251 al 350 los enemigos dan un 40 % mÃ¡s (ahora hacen falta unos 50 por nivel en todo el juego, como antes del 250).",
-   "Fondo Marino: 12 almejas gigantes con minijuego, perlas rosas, doradas y de luna, 30 perlas perdidas escondidas (premio final: LÃ¡grima de Luna), la sirena Perlina que compra perlas y ensarta el Collar de Perlas Doradas, tortugas marinas y la ballena del abismo.",
-   "Las ventajas de los oficios nuevos salen en el panel de oficios y en la lupa âš’."
-  ],
-  "en": [
-   "Sky Isles: three new towns. Cefira (harpies), Aurelia (angels) and Lumen (riddles). No monsters there.",
-   "Winged romance: Aelis, Nimiel, Caelith and Kiri with the full system.",
-   "French kiss (Love 8, Trust 6): longer and closer; the shorter one goes on tiptoe so faces line up with any body.",
-   "Riddle stones on every sky island (new question each day) and Oracle Vespera's Memory Trial in Lumen.",
-   "New jobs: Angel Race and Angelic Olympics, 10 perks each.",
-   "Archipelago: Emerald Port, a big central town with islanders in bikinis and summer clothes. Ailani sells bikinis, Hawaiian shirts, shorts and sarongs.",
-   "New jobs: Surfing (trick and combo minigame) and Art (paint pixel art and sell it in your gallery). 10 perks each.",
-   "Ixtal, the Lost City: a statue puzzle and two level 300 dungeons with 10 new enemies and 2 bosses (tier 23-24 gear).",
-   "Experience: level 251-350 enemies give 40% more (about 50 kills per level across the game).",
-   "Seabed: giant clam minigame, pink, golden and moon pearls, 30 hidden lost pearls, Perlina the mermaid, sea turtles and the abyss whale.",
-   "New job perks show in the jobs panel and the âš’ magnifier tab."
-  ]
- },
- {
-  "b": 49,
-  "v": "4.28",
-  "d": "2026-11-14",
-  "es": [
-   "Hijos equilibrados: a su mismo nivel hacen la mitad de tu daÃ±o (nunca mÃ¡s) y tienen el 60 % de tu vida y tu defensa (mÃ¡s con armadura). Tienen su propio nivel, hasta el 350, y ganan experiencia contigo.",
-   "Los enemigos tambiÃ©n atacan a tus hijos (y los ataques de Ã¡rea de los jefes les alcanzan). Ellos esquivan las zonas rojas.",
-   "Barra de vida pequeÃ±a siempre visible sobre tus hijos, tambiÃ©n en el online.",
-   "PvP: tus hijos luchan contra el otro jugador (con daÃ±o reducido para no romper el duelo) y Ã©l puede golpearlos.",
-   "Te acompaÃ±an como mucho 2 hijos a la vez. Puedes tener 3 hijos con cada pareja (6 con dos parejas).",
-   "Expediciones: manda a un hijo a explorar solo. Viaja en tren, yate, galeÃ³n o aeronave, lucha, sube de nivel, guarda lo que encuentra en su mochila (la puedes mirar) y se equipa solo. Si pasas cerca de su campamento, le verÃ¡s luchando. Puedes formar equipo con Ã©l cuando quieras.",
-   "Con la familia completa puedes seguir yendo a la cama con tu pareja (escena de corazones).",
-   "Los botones de Montar y del armario de tu pareja ya no tapan nada: estÃ¡n en la fila de iconos de arriba (caballo y percha).",
-   "Lupa ğŸ” â†’ âš’ Oficios: tu nivel en cada oficio, cÃ³mo se hace, para quÃ© sirve y la flecha dorada al sitio mÃ¡s cercano para tu nivel."
-  ],
-  "en": [
-   "Balanced kids: at the same level they deal half your damage (never more) and have 60% of your HP and defence (more with armour). They have their own level, up to 350.",
-   "Enemies also attack your kids (boss area attacks hit them too). Kids dodge red zones.",
-   "Small HP bar always visible over your kids, online too.",
-   "PvP: your kids fight the other player (reduced damage) and can be hit.",
-   "At most 2 kids follow you at once. 3 kids per partner (6 with two partners).",
-   "Expeditions: send a kid exploring alone. They travel, fight, level up, keep loot in their own bag (view only) and gear up. Pass by their camp to see them. Team up any time.",
-   "With a full family you can still go to bed with your partner (heart scene).",
-   "Mount and partner wardrobe buttons no longer cover anything: they are in the top icon row.",
-   "Magnifier ğŸ” â†’ âš’ Jobs: your level, how it works, what it's for and the golden arrow to the nearest place."
-  ]
- },
- {
-  "b": 48,
-  "v": "4.27",
-  "d": "2026-11-14",
-  "es": [
-   "La escena de la cama al tener un hijo ya se ve siempre: la cÃ¡mara se centra en la cama (antes quedaba tapada por el panel de misiones), la pareja se dibuja encima de los muebles y la cama matrimonial se elige primero."
-  ],
-  "en": [
-   "The bed scene when having a child is always visible now: the camera centres on the bed (it used to be hidden under the quest panel), the couple is drawn above the furniture and the double bed is picked first."
-  ]
- },
- {
-  "b": 47,
-  "v": "4.26",
-  "d": "2026-11-14",
-  "es": [
-   "El Colgante de Promesa ahora te lo regala la persona cuando llegÃ¡is a 10 corazones de Confianza y de Amor (una vez por persona). Con Ã©l ya puedes pedirle que sea tu pareja.",
-   "Al besaros o abrazaros ya no se ve la lÃ­nea rara de las manos cogidas.",
-   "Tu pareja habla: de vez en cuando dice cosas en un globo de texto segÃºn lo que pasa (de noche, en combate, si tienes poca vida, a caballo, en el Velo Roto, en Nochebruma, en brazos, de la manoâ€¦). Los demÃ¡s jugadores tambiÃ©n ven sus globos.",
-   "Al montar, tu pareja sube detrÃ¡s de ti y te agarra de la cintura, con cualquier montura (caballos, grifo y dragÃ³n) y cualquier cuerpo. Se baja a tu lado al desmontar y tambiÃ©n se ve online."
-  ],
-  "en": [
-   "The Promise Pendant is now given to you when you reach 10 hearts of Trust and Love with someone (once per person). With it you can ask them to be your partner.",
-   "The odd line of held hands no longer shows while you kiss or hug.",
-   "Your partner talks: now and then they say something in a speech bubble depending on what is happening (night, combat, low health, riding, the Broken Veil, Nochebruma, being carried, holding handsâ€¦). Other players see the bubbles too.",
-   "When you ride, your partner climbs on behind you and holds your waist, on any mount (horses, griffin and dragon) and with any body. They get off beside you when you dismount, and it shows online too."
-  ]
- },
- {
-  "b": 46,
-  "v": "4.25",
-  "d": "2026-11-14",
-  "es": [
-   "MÃºsica nueva en todo el Velo Roto (y el JardÃ­n de la Sonrisa): suenan las dos canciones de los vÃ­deos de Sergio, una detrÃ¡s de otra y en bucle. Sigue el volumen de mÃºsica de Opciones.",
-   "La pareja que te acompaÃ±a se ve en el online con la ropa que le hayas puesto en su armario (antes los demÃ¡s la veÃ­an con su ropa de siempre). TambiÃ©n se ve en brazos o sobre tus hombros."
-  ],
-  "en": [
-   "New music across the Broken Veil (and the Garden of the Smile): the two songs from Sergio's videos play one after the other, looping. It follows the music volume in Options.",
-   "The partner who travels with you is shown online wearing the outfit you chose in their wardrobe (others used to see their default clothes). Also when carried in your arms or on your shoulders."
-  ]
- },
- {
-  "b": 45,
-  "v": "4.24",
-  "d": "2026-11-14",
-  "es": [
-   "HerrerÃ­a: las armas ya no piden nivel de HerrerÃ­a en ninguna forja; solo tu nivel, oro y materiales.",
-   "Todos los oficios suben 2,5 veces mÃ¡s rÃ¡pido.",
-   "Con tu pareja al lado ya puedes hablar con los demÃ¡s: Â«HablarÂ» elige al otro personaje que tengas delante.",
-   "Puedes tener hasta dos parejas. La que tratas pasa a ser la principal, asÃ­ que boda, casa, cambio de ropa, llevarla en brazos e hijos funcionan con las dos. Las dos viven en tu casa.",
-   "Ilvaine, la hechicera del Velo Roto, entra en todo el sistema de pareja: noviazgo, boda e hijos, que pueden heredar su piel lavanda.",
-   "Nueva forma de llevar a tu pareja: sobre los hombros (ademÃ¡s de en brazos y besarla). Los demÃ¡s jugadores lo ven.",
-   "Al decidir tener un hijo os metÃ©is en la cama y salen corazones durante unos segundos (los demÃ¡s jugadores ven los corazones).",
-   "Nochebruma: un pueblo dark fantasy nevado en el centro del Velo Roto, con nieve azul, luna pÃ¡lida, faroles en espiral con coronas, Ã¡rbol de luces, carrusel, trineo de regalos y el Vigilante de Piedra asomando tras la torre. AllÃ­ no atacan los monstruos y 6 vecinos te cuentan cÃ³mo es su mundo. El Vigilante te quita algo de corrupciÃ³n."
-  ],
-  "en": [
-   "Smithing: weapons no longer require a Smithing level at any forge; only your level, gold and materials.",
-   "Every profession levels up 2.5 times faster.",
-   "With your partner next to you, you can now talk to others: \"Talk\" picks the other character in front of you.",
-   "You can have up to two partners. The one you interact with becomes the main one, so wedding, home, outfits, carrying and children work with both. Both live in your house.",
-   "Ilvaine, the Broken Veil sorceress, joins the whole partner system: dating, wedding and children, who can inherit her lavender skin.",
-   "New way to carry your partner: on your shoulders (besides in your arms and kissing). Other players see it.",
-   "When you decide to have a child you both get into bed and hearts pop out for a few seconds (other players see the hearts).",
-   "Nochebruma: a snowy dark fantasy town in the middle of the Broken Veil, with blue snow, a pale moon, spiral lamps with wreaths, a tree of lights, a carousel, a sleigh full of gifts and the Stone Watcher peering from behind the tower. Monsters do not attack there and 6 villagers tell you about their world. The Watcher removes some corruption."
-  ]
- },
- {
-  "b": 44,
-  "v": "4.23",
-  "d": "2026-11-14",
-  "es": [
-   "Subrazas en el PvP: en un duelo funcionan las 4 habilidades de cada subraza (zarpazo, aullido, salto, almas heladas, atravesar, poseer, lamento, agarre de sangre, murciÃ©lagos, sed de sangreâ€¦) y el rival ve tu transformaciÃ³n, tus efectos y tus proyectiles en su telÃ©fono.",
-   "Las subrazas estÃ¡n igualadas entre sÃ­ y no importa tu clase: contra jugadores, el daÃ±o de una habilidad de subraza depende de tu nivel y de la habilidad, no del ataque de tu clase. Lobo, fantasma y vampiro hacen el mismo daÃ±o por segundo (el vampiro cuenta lo que se cura).",
-   "En duelo, Poseer se mete en el rival y le arranca el alma en 4 golpes; Vuelo Nocturno da esquiva.",
-   "Rocas de minerÃ­a (todos los minerales), Ã¡rboles, hierbas, montÃ­culos y puntos de buceo reaparecen a los 5 segundos en el mismo sitio."
-  ],
-  "en": [
-   "Subraces in PvP: in a duel all 4 skills of each subrace work (claw rake, howl, pounce, icy souls, phase through, possess, wail, blood grip, bats, bloodthirstâ€¦) and your opponent sees your transformation, effects and projectiles on their phone.",
-   "Subraces are balanced against each other regardless of your class: against players, a subrace skill's damage depends on your level and the skill, not your class's attack. Wolf, ghost and vampire deal the same damage per second (the vampire counts its healing).",
-   "In a duel, Possess slips into the opponent and tears out their soul in 4 hits; Night Flight gives dodge.",
-   "Mining rocks (every ore), trees, herbs, mounds and diving spots respawn after 5 seconds in the same place."
-  ]
- },
- {
-  "b": 43,
-  "v": "4.22",
-  "d": "2026-11-14",
-  "es": [
-   "La lupa ğŸ” te guÃ­a en todo: la flecha dorada funciona tambiÃ©n dentro del Velo Roto y del JardÃ­n de la Sonrisa, y si el sitio estÃ¡ en otro mapa te lleva primero al portal o a la puerta.",
-   "Cada secreto de ğŸ— Secretos apunta al sitio exacto del paso en el que vas (Fenrik, Malvia, el islote, los pedestales, el altar que falta, los trozos del nombreâ€¦).",
-   "Nuevo aviso ğŸ“ bajo la misiÃ³n: te dice cuÃ¡l es el siguiente secreto y dÃ³nde ir. TÃ³calo para encender la flecha.",
-   "PestaÃ±as nuevas en la lupa: ğŸ‘¹ Enemigos (todos, con nivel, botÃ­n, dÃ³nde salen y flecha al campamento mÃ¡s cercano) y ğŸº Subrazas (pasivas, habilidades, ofrenda y dÃ³nde estÃ¡ Corvel).",
-   "Lobo: el botÃ³n ğŸº pasa ahora por la forma hÃ­brida (pelaje en la cara y el cuerpo, hocico, colmillos y ojos dorados, con tu ropa y tus cosmÃ©ticos) y luego por el lobo a cuatro patas.",
-   "Vampiro: Agarre de Sangre sustituye a Mordisco. Sujeta a un enemigo y le chupa la sangre 2,5 s mientras te curas; tambiÃ©n funciona con jugadores online que tengan el PvP activado (en duelo es la Ãºnica habilidad de subraza que se puede usar)."
-  ],
-  "en": [
-   "The ğŸ” guide leads you everywhere: the golden arrow also works inside the Broken Veil and the Garden of the Smile, and if the place is on another map it first takes you to the portal or door.",
-   "Each secret in ğŸ— Secrets points to the exact place of the step you are on (Fenrik, Malvia, the islet, the pedestals, the missing altar, the pieces of the nameâ€¦).",
-   "New ğŸ“ notice under the quest: it tells you the next secret and where to go. Tap it to turn on the arrow.",
-   "New guide tabs: ğŸ‘¹ Enemies (all of them, with level, loot, where they appear and an arrow to the nearest camp) and ğŸº Subraces (passives, skills, offering and where Corvel is).",
-   "Wolf: the ğŸº button now goes through the hybrid form (fur on face and body, snout, fangs and golden eyes, with your clothes and cosmetics) and then the four-legged wolf.",
-   "Vampire: Blood Grip replaces Bite. It holds an enemy and drinks its blood for 2.5 s while you heal; it also works on online players with PvP on (in a duel it is the only subrace skill you can use)."
-  ]
- },
- {
-  "b": 42,
-  "v": "4.21",
-  "d": "2026-11-14",
-  "es": [
-   "Lanzas, hachas y mazas para el guerrero (24, sacadas de la hoja de Sergio, tiers 22 a 26) con su propia animaciÃ³n de ataque: la lanza llega mÃ¡s lejos, el hacha da mÃ¡s crÃ­tico y la maza aturde.",
-   "6 mascotas espectrales con su dibujo: Sapo FÃºngico, Babosa de Ectoplasma, BÃºho de las Almas, Polilla Calavera, Lobo de Niebla y Rape Farolillo. Las vende Corvel.",
-   "Nueva regiÃ³n del Velo Roto: el Bosque de la Torre Hueca, con niebla azul, la torre de Corvel el Encapuchado, la Biblioteca Anegada de la hechicera Ilvaine y la caldera de la bruja Grizzla.",
-   "Nuevo jefe: Ossaryn, el Rey de las Rosas Azules (calavera coronada). Te seÃ±ala y caen estrellas, hace florecer rosas que atrapan y levanta a sus caballeros.",
-   "6 enemigos nuevos con mecÃ¡nicas: Bruja de la Caldera (charcos de veneno), Espectro de la Niebla (se vuelve intangible y aparece detrÃ¡s), Huargo Espectral (aullido de manada), Caballero de las Rosas (escudo de espinas), Bibliotecario Ahogado (pÃ¡ginas) y Polilla Calavera Gigante (polvo que ralentiza). En el Velo Roto se gana un 35 % mÃ¡s de experiencia.",
-   "Subrazas: Mitad Lobo, Mitad Fantasma o Mitad Vampiro (ritual de Corvel). Cambian tu aspecto en todas las estructuras de cuerpo y tienen pasivas. El botÃ³n ğŸº/ğŸ‘»/ğŸ¦‡ te transforma cuando quieras: lobo a cuatro patas con el pelaje del color que elijas, fantasma blanco y transparente con tu ropa, o vampiro con alas. Cada una trae 4 habilidades propias (zarpazo, aullido, poseer, mordisco, enjambre de murciÃ©lagos, vuelo...). La PociÃ³n de Sangre Limpia la quita.",
-   "Ilvaine, la Hechicera del Ojo: conjuros nuevos con su botÃ³n ğŸ”® (Ojo del Abismo, Velas Flotantes, Marea de Tinta y PÃ¡ginas Cortantes), lectura diaria del Ojo, su marca del tercer ojo con labios negros, y se la puede enamorar.",
-   "La guÃ­a ğŸ” tiene una pestaÃ±a nueva, ğŸ— Secretos: explica paso a paso todas las misiones y mundos secretos del Velo Roto, con pistas que se piden una a una.",
-   "Las novedades largas ya no se cortan en la ventana de actualizaciÃ³n."
-  ],
-  "en": [
-   "Spears, axes and maces for the warrior (24, taken from Sergio's sheet, tiers 22 to 26) with their own attack animation: the spear reaches further, the axe crits more and the mace stuns.",
-   "6 spectral pets with their drawing: Fungus Toad, Ectoplasm Slug, Owl of Souls, Skull Moth, Mist Wolf and Lantern Angler. Corvel sells them.",
-   "New Broken Veil region: the Hollow Tower Woods, with blue mist, the tower of Corvel the Hooded, the Flooded Library of the sorceress Ilvaine and the cauldron of the witch Grizzla.",
-   "New boss: Ossaryn, King of the Blue Roses (a crowned skull). He points at you and stars fall, makes roses bloom that trap you and raises his knights.",
-   "6 new enemies with mechanics: Cauldron Hag (poison puddles), Mist Wraith (turns intangible and appears behind you), Spectral Warg (pack howl), Knight of the Roses (thorn shield), Drowned Librarian (pages) and Giant Skull Moth (slowing dust). In the Broken Veil you earn 35% more experience.",
-   "Subraces: Half-Wolf, Half-Ghost or Half-Vampire (Corvel's ritual). They change your look on every body type and have passives. The ğŸº/ğŸ‘»/ğŸ¦‡ button transforms you whenever you want: a four-legged wolf with the fur color you choose, a white see-through ghost with your outfit, or a winged vampire. Each brings 4 skills of its own (claw rake, howl, possess, bite, bat swarm, flight...). The Clean Blood Potion removes it.",
-   "Ilvaine, the Sorceress of the Eye: new spells with their ğŸ”® button (Eye of the Abyss, Floating Candles, Ink Tide and Cutting Pages), a daily Reading of the Eye, her third-eye mark with black lips, and she can be romanced.",
-   "The ğŸ” guide has a new tab, ğŸ— Secrets: it explains step by step every secret quest and world of the Broken Veil, with hints you ask for one at a time.",
-   "Long patch notes are no longer cut off in the update window."
-  ]
- },
- {
-  "b": 41,
-  "v": "4.20",
-  "d": "2026-11-14",
-  "es": [
-   "Historia principal del Velo Roto con El Hombre sin Rostro: 7 jefes nuevos con diseÃ±o y mecÃ¡nica propios (Ghorm el Gran Brujo Sapo te atrapa con la lengua, Cornaviva embiste, Lady Morwen se divide en reflejos que explotan, Lady Sanguia se cura con tu vida, Baalzor lanza anillos de fuego, el Reflejo Eclipsado copia tu aspecto y alterna inmunidad a habilidades o ataques, y Risotto el bufÃ³n salta y deja trampas). Ya son 12 jefes en el continente.",
-   "CorrupciÃ³n del Velo: sube mientras exploras. Con 30 % ves el mundo distinto y salen enemigos corruptos; con 60 % se abren muros secretos, aprendes el Grito del Velo (toca el contador) y algunos personajes te cuentan secretos. Oren la purifica.",
-   "Jefes con memoria: si vences a un jefe casi siempre con habilidades o con ataques normales, la prÃ³xima vez resiste ese tipo de daÃ±o y te da otra recompensa.",
-   "Luna de sangre: los jefes del Velo salen en versiÃ³n Sangrienta, mÃ¡s fuertes y con mÃ¡s botÃ­n.",
-   "Heredero del Eclipse: al vencer a la Luna Sonriente recibes una corona de eclipse y +8 % de daÃ±o de noche.",
-   "Bioma secreto: el JardÃ­n de la Sonrisa, solo cuando la luna sonrÃ­e (de medianoche a las 3). Criaturas adorables de nivel 350 que abrazan muy fuerte, el Tendero Imposible (Reloj sin Manecillas, Sombra Embotellada, Una MaÃ±ana, Mapa de Ninguna Parte) y El Sin Nombre, que no se vence luchando: hay que descubrir su nombre verdadero.",
-   "Arma Velada con voluntad propia: habla, crece con cada criatura del Velo y a las 300 te deja elegir entre Guardiana (escudos para ti y tu grupo) o Devoradora (daÃ±o y robo de vida contra criaturas malditas).",
-   "Tres finales segÃºn tus decisiones: El Amanecer, La Nueva Luna o El Heredero Corrupto. Nuevo capÃ­tulo de las CrÃ³nicas.",
-   "Las clases siguen igualadas a nivel 350."
-  ],
-  "en": [
-   "Main story of the Broken Veil with the Faceless Man: 7 new bosses with their own design and mechanic (Ghorm the Great Toad Warlock grabs you with his tongue, Cornaviva charges, Lady Morwen splits into exploding reflections, Lady Sanguia heals from your life, Baalzor casts rings of fire, the Eclipsed Reflection copies your look and switches immunity between skills and attacks, and Risotto the jester blinks and leaves traps). The continent now has 12 bosses.",
-   "Veil Corruption: it rises while you explore. At 30% the world looks different and corrupted enemies appear; at 60% secret walls open, you learn the Veil Scream (tap the meter) and some characters tell you secrets. Oren purifies it.",
-   "Bosses with memory: if you beat a boss mostly with skills or with basic attacks, next time it resists that damage type and gives a different reward.",
-   "Blood moon: Veil bosses appear in a Bloody version, stronger and with more loot.",
-   "Eclipse Heir: defeating the Smiling Moon gives you an eclipse crown and +8% damage at night.",
-   "Secret biome: the Garden of the Smile, only while the moon smiles (midnight to 3). Adorable level 350 creatures that hug very hard, the Impossible Shopkeeper (Handless Clock, Bottled Shadow, A Morning, Map of Nowhere) and the Nameless One, who cannot be beaten by fighting: you must discover its true name.",
-   "Veiled Weapon with a will of its own: it talks, grows with every Veil creature and at 300 lets you choose Guardian (shields for you and your group) or Devourer (damage and lifesteal against cursed creatures).",
-   "Three endings based on your choices: The Dawn, The New Moon or The Corrupted Heir. New Chronicles chapter.",
-   "Classes remain balanced at level 350."
-  ]
- },
- {
-  "b": 40,
-  "v": "4.19",
-  "d": "2026-11-13",
-  "es": [
-   "Armaduras dark fantasy propias para los tiers 22 a 26, adaptadas a todos los cuerpos: Lobo Nocturno (cuello de pelo y capucha de lobo), Sepulcrales (placas con vidriera de luz y corona), Velo Roto (corsÃ© carmesÃ­, gorguera y velo), Eclipsadas (sol eclipsado, hombreras doradas y casco de cuernos) y Luna Sonriente (traje de bufÃ³n con la sonrisa de la luna y cascabeles).",
-   "Poder del Velo: desde el nivel 251, cada nivel da +0,5 % de ataque y vida (hasta +50 % a nivel 350). Igual para todas las clases.",
-   "Pantano de las Almas Perdidas: nuevo botÃ³n de linterna. Apagada, aparecen puentes espectrales hacia un islote con cofres de Esencia Espectral.",
-   "Aldea de las Campanas Muertas: Nocturna, la Mercader del Eclipse, solo vende de noche (Elixir del Eclipse y mÃ¡s). Oren te pide decidir: tocar o romper la Ãºltima campana, y la aldea lo recuerda.",
-   "Bosque de los Susurros: lee las 3 estelas y toca los pedestales en orden para disipar las ilusiones que protegen a Varkhul. Si te equivocas, aparece un Imitador con tu propio aspecto.",
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×¼ï”èµ©hºÚn¶X§zÍKËÈOOOOOOOOOOOOOOOOHŒÎˆPÕPSVQÔˆS•T““ÈH“Õ‘QQTÈOOOOOOOOOOOOOOOOB‹ËÈ[YYÛÈ\ØØH[ˆÚ]Xˆ
+\]Kİ™\œÚ[Û‹šœÛÛŠHÚH^H[˜H™\œÚpìÛˆY]˜KˆÚHH^K]š\ØK\ØØ\™ØH[YYÛÈY]›Â‹ËÈ
+\]KİX›İ[™š[
+KÈİX\™H[ˆ[[0êY›Û›È
+[™^YŠHHÙH™Z[šXÚXHÛÛˆ0ê[ˆ[TÈ[œİ[YÈ›ÈØ[XšXK\ğëH]YB‹ËÈHš\›XHÚYİYHÚY[™ÈHZ\ÛXHHH\YH
+ØØ[İÜ˜YÙJH\ÈÛÛ\\YNˆH™\œÚpìÛˆ\ØØ\™ØYHÛÜœ™H[ˆ[ˆYœ˜[YB‹ËÈÜ˜ÙØË]YHY[™H[Z\Û[ÈÜšYÙ[ˆ]YHH0èYÚ[˜H[TË‚‹ËÈÙYİ\šYYˆÙHÛÛ\YX˜[ˆ[Xpì[ËÒKLMˆH°î›Y\›ÈH™\œÚpìÛ‹ˆÚHH™\œÚpìÛˆ\ØØ\™ØYH›ÈYØH[0ë][ÈÜÈ™XÙ\Â‹ËÈÙYİZY\È
+È[ˆŒÊKÙHX\˜ØHÛÛ[ÈX[HHÙHY[™HHH™\œÚpìÛˆ[TË‚‹ËÈX›XØ\ˆ[˜H™\œÚpìÛˆY]˜NˆİXš\ˆĞSQWÕ‘T‹ÑĞSQWĞ•RSpìXY\ˆİH[˜YH[š[˜Ú\[ÈHÒS‘ÑSÑÈHZ™Xİ]\‚‹ËÈ]ÛŒÈÛÛËÙ]‹Ü™[X\ÙKœH
+\ØÜšX™H\]KİX›İ[™š[H\]Kİ™\œÚ[Û‹šœÛÛŠKˆYYÛÈİXš\›ÈHH˜[XHXZ[‹‚˜ÛÛœİĞSQWÕ‘TˆH	ÍËŒÉËĞSQWĞ•RSHÌNÂ˜ÛÛœİTÓRS—ĞTÈHÈËÈš[Y\ˆTÈÛÛˆXİX[^˜YÜÈğî˜™[ÈÛÛÈÚHØ[XšXHH\H[™›ÚY
+ÛÛËØ\ÊB˜ÛÛœİTÔ‘TÈH	İ™[\ØØKYÚY‹İKX›İ[™	ÎÂ˜ÛÛœİTĞTÑWÑQˆH	ÚÎ‹ËÜ˜]Ë™Ú]X\Ù\˜ÛÛ[˜ÛÛKÉÈ
+ÈTÔ‘TÈ
+È	ËÛXZ[‹İ\]KÉÎÂ˜ÛÛœİTĞT×ÔQÑHH	ÚÎ‹ËÙÚ]X‹˜ÛÛKÉÈ
+ÈTÔ‘TÈ
+È	ËÜ™[X\Ù\ËÛ]\İ	ÎÂ‹ËÈ›İ™YY\ÎˆHpè\ÈY]˜Hš[Y\›Ëˆ”ÓÓˆ\İšXİÈ[™H\ÈX\˜Ø\È
+ÛÛËÙ]‹Ü™[X\ÙKœHÈYJK‚˜ÛÛœİÒS‘ÑSÑÈHÊÓ
+‹Â–ÂÈˆˆËŒÈ‹˜ˆŒÌK™ˆŒŒ‹LLKLÌ‹™\È–È“H]HH]ÛˆHÜ˜[™[™H[™YØH^\šY[˜ÚXH\İHš]™[ÌˆÜÈ™Y™\ÈÛÛœÙ\˜[ˆÛÛ\È[YÜ›ÜÛÜÈÛÛˆ\]Z\È]˜[˜YÈHHš\[XÚpìÛˆZ˜H[™[X]H[YØYÜ‹ˆ—K™[ˆ–È•H]Ûˆ[™Ü˜[™[™H›İ]HÜ˜[È^\šY[˜ÙH›İYÚ]™[Ìˆ›ÜÜÈ]XÚÜÈ™[XZ[ˆ[™Ù\›İ\ÈYØZ[œİY˜[˜ÙYÙX\‹[™HÜ™]ÈX]™\ÈHš[˜[›İÜÈÈH^Y\‹ˆ—_KÈˆˆËŒˆ‹˜ˆŒÌ™ˆŒŒ‹LLKLH‹™\È–È“Z\Ú[Û™\ÈH\ÛÜH›Øš[‹™]˜[˜Ú\ÈH[™[HÜ›ØÛÙ[Kš]˜[Y\]]›ÈH[ØÚÈİÛ‹ÛÛ™XİÜ™\ÈÛÛÜ\˜]]›ÜÈ[X^[KHØ[\[˜H™\İ]\˜YHHY\È[™]°ê\Ëˆ—K™[ˆ–È•\ÛÜ[™›Øš[ˆZ\ÜÚ[ÛœË[™[[™Ü›ØÛÙ[H™[X]Ú\ËHY\]™H[ØÚÈİÛˆš]˜[ÛÛÜ\˜]]™HX^[HÛÛ™XİÜœËH™\İÜ™Y™[[™[œÚYKSİ]Üˆ—_KÈˆˆËŒH‹˜ˆˆÌŒË™ˆŒŒ‹LLKLH‹™\ÈˆÈÛÜÛpê]XÛÜÈH˜^XHHÚŞ\YXH˜\ØYÜÈ[ˆÜÈ]Y[™ÜÈHØYH™Y™Kˆ[™[Y[™HİX]›È[X›Ü™\Ë›ÛX˜XÚÜÈ\İ[\YÜË˜Z˜HÜ^˜YHHØš[\˜\ÈÜ˜Y\Ëˆ—K™[ˆˆÈ’˜^XH[™ÚŞ\YXHÛÜÛY]XÜÈ˜\ÙYÛˆXXÚ›ÜÜÈİ]š]ˆ[™[\È›İ\ˆ[\Ë]\›™Y›İ\Ù\œËH^Y\™YØ\Ú[™ÛÛ[šÛ]Ëˆ—_KÈˆˆËŒ‹˜ˆˆÌŒ‹™ˆŒŒ‹LLKLH‹™\ÈˆÈ“HÛÜ›ÈÛÜ›È\Ø›Ü]YXH[X\H\ÙHš]™[ˆİ\È0êXÛšXØ\È™XÚX™[ˆ[ˆ›Û›È[\Ü˜[ÛÛ˜H[Ûœİ[ÜËˆ[™[H[X\HY[™[ˆÛÛš[ÜÈÛÜÛpê]XÛÜÈ\İ[ÜËHÜÈ™Y™\ÈHÚŞ\YXHÛÛœÙ\˜[ˆ]š\ÛÜÈHÛÛ\È\Ü]Z]˜X›\Ëˆ—K™[ˆˆÈ•H[X›KT[X›HœZ][›ØÚÜÈ[X\H]]™[ˆ]ÈXÚš\]Y\ÈØZ[ˆH[\Ü˜\H[XYÙH›Û\ÈYØZ[œİ[Ûœİ\œËˆ[™[[™[X\H]™HÙ\\˜]HÛÜÛY]XÈÙ]Ë[™ÚŞ\YXH›ÜÜÙ\ÈÙY\[YÜ˜\YÙÙXX›H]XÚÜËˆ—_KÈˆˆ‹NH‹˜ˆˆÌŒK™ˆŒŒ‹LLKLH‹™\ÈˆÈ‘[™[ÙH˜[œÙ›Ü›XH[ˆ[X\Kˆ˜\ÈH˜][KXİ]˜H[šY›HÜ˜YÈHY™H[ÈHHØ[\[˜HHÚ[™Ü˜Kˆ[™[š[˜[İY[HHÛÜ›ÈÛÜ›ËÛÛˆÜš]HHY™XİÜÈHİ\ÈİX]›È0êXÛšXØ\Ëˆ—K™[ˆˆÈ‘[™[˜[œÙ›Ü›\È[È[X\KˆY\ˆHšYÚšYÙÙ\ˆY™x &\ÈÛÛ[ˆšY›H]Ú[™Ü˜x &\È™[ˆš[˜[[™[›ÜÈH[X›KT[X›HœZ]Ú]™]È\›ÜˆHœZ][™[›İ\ˆXÚš\]Y\Ëˆ—_KÈˆˆ‹N‹˜ˆˆÌŒ™ˆŒŒ‹LLKLH‹™\ÈˆÈ’˜^XHHÚŞ\YXNˆ˜]™YØHÛÛˆ[Y\œH\ÙH[ØÚÈİÛˆ[X\ˆ›[˜ÛË\Ü]HØÚÈ[˜İY[›ÜÈ[[LH[™œ™[HH[™[ÜÈ™XÙ\Ëˆ[˜Û^YH›ÜHÛÛˆØ\˜[0ëXK˜\İ0ìÛˆ[0êXİšXÛÈ\˜HØYHÛ\ÙHHYZ›Ü˜HHš\[XÚpìÛˆ[ÛÛ\]\ˆ[\˜ÛËˆ—K™[ˆˆÈ’˜^XH[™ÚŞ\YXNˆØZ[HY\œHœ›ÛH[ØÚÈİÛˆ[ÈHÚ]HÙXKšYÚZYÚ[˜Ûİ[\œÈœ›ÛH]™[ÈL[™˜XÙH[™[ÚXÙKˆ[˜ÛY\ÈİX\˜[YYİ]š]›ÜËHYÚš[™ÈİY™ˆ›Üˆ]™\HÛ\ÜË[™Hš\œİXÛX\ˆÜ™]È\Ü˜YKˆ—_KÈˆˆ‹MÈ‹˜ˆˆÌNK™ˆŒŒ‹LLKLH‹™\ÈˆÈ‘[X\HHÜ˜[™[™H]Y\İ˜H\ÛH[HH[X˜\İH[˜Û\ÛÈ[\ÈH˜]™YØ\‹ˆİ\ÈY\ÜÈÙHYY[ˆÙYİZ\ˆÛÛˆH›XÚHÜ˜YKˆ—K™[ˆˆÈ•HÜ˜[™[™HX\ÚİÜÈ[H\Û[™[™[X˜\İH™Y›Ü™HØZ[[™È\™Kˆ›ÛİÈZ\ˆÜÈÚ]HÛÛ[ˆ\œ›İËˆ—_KÈˆˆ‹Mˆ‹˜ˆˆÌN™ˆŒŒ‹LLKLH‹™\ÈˆÈ“ÜÈÙZ\ÈÛÛX˜]Y[\È[Y\œH\İ™[˜[ˆÜš]\ÈH[X˜\İH[ˆİX]›È\™XØÚ[Û™\ÈHÜÙ\È[\İ˜Y\È\˜Hİ\È0êXÛšXØ\Ëˆ[\›X\š[ÈÛÛœÙ\˜H[pì[ÈHH™XØ\™ØHHØYH0êXÛšXØKˆ—K™[ˆˆÈ[Ú^Y\œHšYÚ\œÈØZ[ˆ›İ\‹Y\™Xİ[Ûˆ[X˜\İHÜš]\È[™[\İ˜]YÚÚ[ÜÙ\ËˆØ\™›Ø™HÚÚXÙ\ÈÙY\XXÚXÚš\]Yx &\È[XYÙH[™ÛÛÛİÛ‹ˆ—_KÈˆˆ‹MH‹˜ˆˆÌMË™ˆŒŒ‹LLKLH‹™\ÈˆÈ\›X\š[ÈHHš\[XÚpìÛˆ[YÙH˜Z™HXš]X[H[X˜\İHÈÙYğî›ˆH\ÛKˆÜÈ˜Z™\ÈÛÛœÙ\˜[ˆ\ÈÜÙ\ÈHİ\È0êXÛšXØ\Ëˆ‹”›Øš[ˆ\ØHY™XİÜÈ[\İ˜YÜÈ\˜Hİ\ÈİX]›È0êXÛšXØ\È[˜H[˜Kˆ‹Ü›ØÛÙ[HpìXYH\Ù\ÜYKØX›\ÈH\Ù\Ú\˜\ÛÛKˆHİ[˜Hİ[˜HÛÛœÙ\˜Hİ\ÈİX]›È0êXÛšXØ\ÈH]\]YHHpìXYH[˜H\Ü\œÚpìÛˆÙÚXH[Œ	HÛÛ˜HÛÛ\È°ë\ÚXÛÜÈ[YÚX›\È[ˆY\œ˜Kˆ—K™[ˆˆÈÜ™]ÈØ\™›Ø™NˆÚÛÜÙHH\İX[İ]š][X˜\İHÛİ\ËÜˆX]ÚH\Û[™ˆÛÛX˜]ÜÙ\È™\ÜXİ\ÙHÚÚXÙ\Ëˆ‹”›Øš[ˆ\È[\İ˜]YY™™XİÈ›Üˆ\ˆ›İ\ˆ›İÙ\‹Q›İÙ\ˆXÚš\]Y\Ëˆ‹Ü›ØÛÙ[HYÈ\Ù\ÜYKØX›\È[™\Ù\Ú\˜\ÛÛKˆHØ[™TØ[™œZ]ÙY\È]È›İ\ˆ]XÚÜÈ[™YÈHŒ	HÙÚXH]˜YHÚ[˜ÙHYØZ[œİ[YÚX›H\ÚXØ[]ÈÛˆ[™ˆ—_KÈˆˆ‹M‹˜ˆˆÌM‹™ˆŒŒ‹LLKLH‹™\ÈˆÈ”ÙZ\È™Y™\ÈH[X˜\İH\Ø[ˆY]›ÜÈÜš]\ÈÙ[™\˜YÜÈH\\ˆHİ\È\Ùpì[ÜÈÜšYÚ[˜[\ËÛÛˆÜÈ\ÛÜÈH[˜HÜÙHH]\]YH[ˆ\ÈİX]›È\™XØÚ[Û™\Ëˆ—K™[ˆˆÈ”Ú^[X˜\İH›ÜÜÙ\È\ÙH™]ÈÜš]\ÈÙ[™\˜]Yœ›ÛHZ\ˆÜšYÚ[˜[\ÚYÛœËÚ][\›˜][™Èİ\È[™HÚYÛ˜]\™H]XÚÈÜÙH[ˆ[›İ\ˆ\™Xİ[ÛœËˆ—_KÈˆˆ‹LÈ‹˜ˆˆÌMK™ˆŒŒ‹LLKLH‹™\ÈˆÈ”›Øš[ˆÙHYYH[š\ˆ[ÛÚ[™ÈY\œH˜\ÈÛÛ\]\ˆ[X˜\İKˆY[™Hpè[ÙÛÜÈY]›ÜÈHİX]›È0êXÛšXØ\ÈH[˜H[˜Kˆ‹”Üš]\ÈH[X˜\İHÛÛˆØ[Z[˜]\ÈH]\]Y\È[ˆİX]›È\™XØÚ[Û™\ÎÈÜÈ]\]Y\ÈHHš\[XÚpìÛˆÛÛœÙ\˜[ˆİH›ÜH[\ÚY\Ëˆ‹“Y]›ÜÈÛÜÛpê]XÛÜÈH›Øš[ˆHÜ›ØÛÙ[HÛÛˆ›Ø˜Xš[YY˜\ÙHHØ\˜[0ëXHš\ÚX›HÜˆY^˜Kˆ—K™[ˆˆÈ”›Øš[ˆØ[ˆ›Ú[ˆHÛÚ[™ÈY\œHY\ˆ[X˜\İKÚ]™]ÈÛÛ™\œØ][ÛœÈ[™›İ\ˆ›İÙ\‹Q›İÙ\ˆÜ™]ÈXÚš\]Y\Ëˆ‹’[X˜\İHÜš]\È]™H›İ\‹Y\™Xİ[ÛˆØ[È[™]XÚÈœ˜[Y\ÎÈHÜ™]ÈÙY\È]È\Ù\İ]š]\š[™È]XÚÜËˆ‹“™]È›Øš[ˆ[™Ü›ØÛÙ[HÛÜÛY]XÜÈ]™HHš\ÚX›H˜\ÙHÚ[˜ÙH[™İX\˜[YH\ˆYXÙKˆ—_KÈˆˆ‹Lˆ‹˜ˆˆÌM™ˆŒŒ‹LLKLH‹™\ÈˆÈ[X˜\İHYØHHÜ˜[™[™Nˆ\Ù[X˜\˜ØH[ˆ˜[›Ú[˜HHš]™[ÌHX›HÛÛˆš]šKˆ‹“ØÚÈ[˜İY[›ÜËÙZ\ÈÚ[™[pè]XØ\Ë\]Z\ÜÈHÛÜÛpê]XÛÜÈH˜\›Ü]YHÛÜšÜËˆÜ›ØÛÙ[HÚY\œ˜H[\˜ÛÈHš]™[ˆ‹“Hš\[XÚpìÛˆÛÛœÙ\˜HİH\İXİ\˜HÜšYÚ[˜[H™XÚX™H]Y[™ÜÈ[\ÚY\ÈH[˜HYZ›Ü˜H[ˆHš[Y\˜HšXİÜšXKˆ—K™[ˆˆÈ[X˜\İH\œš]™\È[ˆÜ˜[™[™Nˆ[™]˜[›Ú[˜H]]™[Ì[™[ÈÈš]šKˆ‹‘ZYÚ[˜Ûİ[\œËÚ^Ú[™[X]XÜË˜\›Ü]YHÛÜšÜÈÙX\ˆ[™ÛÜÛY]XÜËˆÜ›ØÛÙ[HÛÜÙ\ÈH\˜È]]™[ˆ‹•HÜ™]ÈÙY\È]ÈÜšYÚ[˜[›ÜÜ[ÛœÈ[™ØZ[œÈ\Ù\İ]š]È[™Hš\œİXÛX\ˆ›Û\Ëˆ—_KÈˆˆ‹LH‹˜ˆˆÌLË™ˆŒŒ‹LLKLH‹™\ÈˆÈ”Üš]\ÈH™]˜]ÜÈH[HÛÛ\]ÜÈ[ˆ\ÈİX]›È\™XØÚ[Û™\Ëˆ‹“ÜÈØpì[Û™\ÈHØ\ÛİXœ™[ˆÜÈ›Û˜\È[[˜\ˆ[ˆ\šXKˆX›HÛÛˆ[Ûˆ\˜HÛÛœİ[\ˆÜÈÜÈÙ]ÈH\›XY\˜HH\ÈY^˜\Ëˆ‹”0ëY[HHY™HİHXœšYÛÈH[HH›Ü™ÈH\]Z\H[ÛÜÛpê]XÛÈ[ˆ\›X\š[ËˆÙHHš\[XÚpìÛˆY[™HY]˜\ÈÛÛ™\œØXÚ[Û™\È[ˆ[Y\œKˆ—K™[ˆˆÈÛÛ\]H[HÜš]\È[™Ü˜Z]È[ˆ[›İ\ˆ\™Xİ[ÛœËˆ‹•Ø\Û\™Ù]ÈÛÈ\™X\ÈÚ]\ÈØ[››ÛœÈÚ[ˆ[œ˜YÙYˆ\ÚÈ[ÛˆX›İ]›İ\›[ÜˆÙ]È[™[İ\ˆYXÙ\Ëˆ‹\ÚÈY™H›Üˆ\È[HÛØ]X›Ø\™HY\œH[™\]Z\][ˆHØ\™›Ø™KˆHÚÛHÜ™]È\È™]ÈÚ\ÛÛ™\œØ][ÛœËˆ—_KÈˆˆ‹L‹˜ˆˆÌL‹™ˆŒŒ‹LLKLH‹™\ÈˆÈ’\ÛH[HXœ™H[ˆÜ˜[™[™HHš]™[Lˆ\ØØHH[Ûˆ\˜HØ[˜\ˆH˜[ZKYØ\ˆ[Ø\İ[ÈH[™œ™[\HHØ\Ûˆ‹”™XÛ]HHÚÜ\ˆ˜\ÈÛÛ\]\ˆ[\˜ÛËˆİ\ÈİX]›È›Ü›X\ÈÙH\Ø[ˆÛÛˆ\È0êXÛšXØ\ÈHš\[XÚpìÛ‹ˆY™HY[™H[ˆXœšYÛÈH[HHÜÈ0êXÛšXØ\ÈY]˜\Ëˆ‹ÛÛœÚYİYH\›XY\˜\ÈHš]™[LHÌHÛÜÛpê]XÛÜÈHÜÈ™Y™\ËˆH\H]Y\İ˜Hİ\È]\]Y\Ë›İ0ë[ˆHØ\˜[0ëXKˆ™\]\ˆ›ÈY[™HHİXš\ˆ[Ù\ˆHHš\[XÚpìÛ‹ˆ—K™[ˆˆÈ‘[H\Û[™Ü[œÈ[ˆÜ˜[™[™H]]™[Lˆš[™[ÛˆÈ[˜[ZK™XXÚHØ\İH[™˜XÙHØ\Ûˆ‹”™XÜZ]ÚÜ\ˆY\ˆH\˜Ëˆ\È›İ\ˆ›Ü›\È\ÙHÜ™]ÈXÚš\]Y\ËˆY™HÙ]ÈH[HÛØ][™ÛÈ™]È[İ™\Ëˆ‹‘X\›ˆ]™[ML[™]™[MÌ\›[İ\ˆ[™›ÜÜÈÛÜÛY]XÜËˆHXYÛšYšY\ˆ\İÈ]XÚÜË™]Ø\™È[™]Kˆ™\^\ÈÈ›İÜ˜[[›İ\ˆÜ™]È›Û\Ëˆ—_KÈˆˆ‹H‹˜ˆˆÌLK™ˆŒŒ‹LLKLH‹™\ÈˆÈ“]HØ\™[ˆXœ™HİH\Ù[X˜\˜ÛÈ[ˆ]Û‹ˆÜœH[šXÚXHH^YXÚpìÛˆHš]™[ÌÛÛˆÙZ\ÈÛÛX˜]\ÈHš]™[ÌHHÌMHH\ØÙ[˜\ÈHHš\[XÚpìÛ‹ˆ‹‘ÜœHHœ›ÙŞHİY[[ˆ\›X\ÈHš]™[Ì\]Z\X›\È˜\ÈÛÛ\]\ˆ[\˜ÛËˆH›ÜK\È\›X\ÈHHœ]HY[™[ˆØ\˜[0ëXHXİ[][YKˆ™\]\ˆH^YXÚpìÛˆ›ÈY[™HH][Y[\ˆ[Ù\ˆHHš\[XÚpìÛ‹ˆ‹‘Ø[[›ÈYYHÛÛ\ˆHœ]HÜHÜHÛÛˆİX]›È0êXÛšXØ\ÈHÙ\˜Nˆ›ŞYXİ[Ù\šXÚ[ÈH™[\Ë]\›ÈHØ[\pìÛ‹ˆ—K™[ˆˆÈ“]HØ\™[ˆÜ[œÈ]È]Ûˆ[™[™Ëˆ]]™[ÌÜœHİ\ÈHÚ^YšYÚ^Y][ÛˆÚ]]™[Ìx $ÍÌMHÜÛ™[È[™Ü™]Èİ]ØÙ[™\Ëˆ‹‘ÜœH[™œ›ÙŞH›Ü]™[MÌÙX\ÛœË\]Z\X›HY\ˆÛÛ\][™ÈH\˜ËˆÛİ[™ËÙX\ÛœÈ[™HœZ]]™H]HÛİ[\œËˆ™\^\ÈÈ›İÚ]™H[›İ\ˆÜ™]ÈİÙ\ˆ›Û\Ëˆ‹‘Ø[[›ÈØ[ˆ›ÜHØ^UØ^œZ]Ú]Ø^ÚİØ[™HÙ\šXÙKØ^Ø[[™Ø[™HÚ[\[Û‹ˆ—_KÈˆˆ‹‹˜ˆˆÌL™ˆŒŒ‹LLKLH‹™\ÈˆÈ‘[ÛÛÜÛÈ[[\ˆš[Üš^˜HHÜÈYØYÜ™\ÈØ^˜YÜ™\ÈÙ\˜Ø[›ÜÈ[\ÈH]XØ\ˆ[0ê\›ÙKˆ‹“ÜÈØ^˜YÜ™\È[\˜Ù\[ˆÜÈğìÛ[\ÈHØœÚYX[˜H[›ØØYÜÈÜˆ[ÛÛÜÛÈZY[˜\È[›ÈX[Y[™HØİ\YÈ[™Y™Kˆ—K™[ˆˆÈ•HÛÛHÛÛÜÜİ\Èš[Üš]^™\È™X\˜H^Y\ˆ[\œÈ™Y›Ü™H]XÚÚ[™ÈH\›Ëˆ‹’[\œÈ[\˜Ù\HÛÛÜÜİ\ÉÜÈİ[[[Û™YØœÚYX[ˆÛÛ[\ÈÚ[HÛ™HÙY\ÈH›ÜÜÈ[™ØYÙYˆ—_KÈˆˆ‹È‹˜ˆˆÌK™ˆŒŒ‹LLKLH‹™\ÈˆÈ“Y]›È\Ùpì[È\˜H[ÛÛÜÛÈ[[\‹ÛÛˆ\›XY\˜HHØœÚYX[˜K[ˆ˜\İYÜˆHœ›Û˜ÙHH[ÜÈ[Z[›ÜÛÜËˆ‹“ÜÈYØYÜ™\ÈØ^˜YÜ™\È^]Y[ˆ^Û\Ú]˜[Y[HÛÛ˜H[ÛÛÜÛËˆYY[ˆpìX\›ÈH0ê[YYHÛÛ˜X]XØ\‹ˆ[˜[šÚ[™ÈİY[HÛÛÈHpì[Ëˆ‹“ÜÈ]\]Y\È[™[ZYÛÜÈÛÛˆ]š\ÛÈHÜÈ›ŞYXİ[\ÈÛÛœÙ\˜[ˆ[ÜšYÙ[ˆ[ÛÛH\˜HØ[İ[\ˆ\Èœ˜Xİ\˜\Ëˆ—K™[ˆˆÈH™]ÈÛÚÈ›ÜˆHÛÛHÛÛÜÜİ\ËÚ]ØœÚYX[ˆ\›[Ü‹Hœ›Û™Hœ˜[YH[™[Z[›İ\È™XYËˆ‹”^Y\ˆ[\œÈÛ›HX[H\Ú][İHYØZ[œİHÛÛHÛÛÜÜİ\Ëˆ^HØ[ˆ[XYÙH][™]Ø[ˆİšZÙH˜XÚËˆ˜[šÚ[™ÜÈÛİ[[İ\ˆ[XYÙHÛ›Kˆ‹‘[™[^H[YÜ˜\È[™›Ú™Xİ[\È™]Z[ˆZ\ˆ]XÚÈÛİ\˜ÙHÚ[ˆÚXÚÚ[™È›Üˆœ˜Xİ\™\Ëˆ—_KÈˆˆ‹ˆ‹˜ˆˆÌ™ˆŒŒ‹LLKLH‹™\ÈˆÈ“\ÈX\˜Ø\ÈHÛÛX˜]HÙH™[ˆ][œ]YH\ØXİ]™\ÈH›ÜH˜\ÙØYKˆY[™[ˆ[ˆŒ	HH›Ø˜Xš[YY[™XÚXš\ˆpì[ÈH]YY\ˆÜˆX˜Z›È[ÍH	HHšYKˆ‹•[˜H›XÚH[X\š[HİpëXH\İH\È™\È[X\È[][™È\Ü\š]X[ˆ0î›Z[˜HXœ™Hpè\È[0èKÛÛˆHØ[˜YH[[˜HH[Ø[X\š[ÈHHšYÚ[XKˆ‹‘[]\˜H[ÛÛœ]Z\İYÜˆYYHÚØØ\ˆÛÛˆHHÚ[šÜÈÈHHİ›ÈYØYÜˆÛÛˆ”Xİ]›Ëˆ[ØH[\Z˜H\˜[H™\ÈÙYİ[™ÜÈ\˜HØ[˜\ˆ[[X˜]Kˆ—K™[ˆˆÈ˜]HX\šÜÈ\™Hš\ÚX›H[™\[™[HÙˆÜ›ˆÛİ\ËˆH]X]š[™È[İH™[İÈÍIH\ÈHŒ	HÚ[˜ÙHÈX]™HX\šÜËˆ‹HY[İÈ\œ›İÈXYÈÈH™YHÜ\š]ÛÜ››[Y\Ëˆ[Z[˜HÜ[œÈH™^[Û™Ú]H]ÛˆØ]\Ù]Ø^H[™šYÚ[Ø[˜İX\Kˆ‹ÛÛœ]Y\›Ü¸ &\È]\˜HØ[ˆÛ\ÚÚ]Ú[šÜÈÜˆ[›İ\ˆ^Y\ˆÚ]”[˜X›Yˆ\\Ú›Üˆ™YHÙXÛÛ™ÈÈÚ[‹ˆ—_KÈˆˆ‹H‹˜ˆˆÌË™ˆŒŒ‹LLKLH‹™\ÈˆÈ”˜\Ùİpì[ÜË[Ü™]Û™\È[Ü˜YÜÈH[˜H\]YpìXHX\˜ØHHØ[™Ü™H[ˆ[Xš[ÈÙYğî›ˆ[Ü˜Ù[Z™HHšYKXZ˜YÜÈÛÛˆ[[İÜˆ[ˆÙÜÈÜÈİY\œÜÈHÛØœ™HH›ÜH^\İ[Kˆ\ÈX\˜Ø\ÈY]˜\ÈÛÛˆ\İ0ê]XØ\Ëˆ‹”ÙHX[Y[™HH›ÜH˜\ÙØYHHİH™Xİ\\˜XÚpìÛˆXš]X[ÛÛˆHšYKˆ\š\ÈYYH[\X\ˆ[˜Û\ÛÈX\˜Ø\È]™\ÈÜˆLHÜ›ËÚ[ˆØ[XšX\ˆ[\İYÈHH›ÜHšHİ\˜\ˆšYHÜ˜]\Ëˆ‹Y™[˜[[˜NˆÌ	H[ÛØœ™]š]š\ˆH[ˆÛÛHÛÛˆMH	HHšYHÈY[›ÜÎÈ
+ÌŒ	H™[ØÚYYH
+ÌMH	H]\]YH\˜[HHËÛÛˆÌÈH™XØ\™ØH\ÙHHXİ]˜XÚpìÛ‹ˆ\ÈX\˜Ø\ÈHHXİ]˜XÚpìÛˆÙHÚ[˜Ü›Ûš^˜[ˆÛ›[™HHÜˆÚQšHØØ[ˆ—K™[ˆˆÈ“˜]]™KY[™Ú[™HØÜ˜]Ú\Ë\œHœZ\Ù\È[™HÛX[\›ÛÙX\šÈ˜\ÙYÛˆ\˜Ù[YÙKÛˆ]™\H›ÙH[™^\İ[™ÈØ\›Y[ˆH™]ÈX\šÜÈ\™HÛÜÛY]XËˆ‹”™\Ù\™\È^\İ[™ÈÜ›ˆÛİ\È[™Z\ˆ\İX[™XÛİ™\HÚ]ˆ\š\ÈÛX[œÈ]™[ˆYÚX\šÜÈ›ÜˆLÛÛÚ]İ]Ú[™Ú[™ÈÛİ[™È[XYÙHÜˆX[[™È›Üˆœ™YKˆ‹Y™[˜[[™NˆÌ	HÚ[ˆİ\š]š[™ÈH]]MIHÜˆ\ÜÎÈ
+ÌŒ	HÜYY[™
+ÌMIH]XÚÈ›ÜˆHÙXÛÛ™ËÚ]HÌ\ÙXÛÛ™ÛÛÛİÛˆœ›ÛHXİ]˜][Û‹ˆX\šÜÈ[™Xİ]˜][ÛˆŞ[˜Ú›Ûš^™HÛ›[™H[™İ™\ˆØØ[ÚQšKˆ—_KÈˆˆ‹‹˜ˆˆÌ‹™ˆŒŒ‹LLKLH‹™\ÈˆÈ”™Y[\^˜YÜÈÜÈ™Z[HY™XİÜÈHYHYKÛÜ›ÈÛÜ›Ëİ[˜Hİ[˜KšZŞ]HšZŞ]HH]È]ÈÜˆ[š[XXÚ[Û™\ÈXZ˜Y\ÈÛÛˆ[[İÜˆ[YYÛËÛÛˆØÙHİXY›ÜÈÜˆ0êXÛšXØKˆ‹”™]\˜YÜÈÜÈÚ[˜ÛÈ]\ÈH[pèYÙ[™\ÈH\ÛÜÈ]\]Y\Îˆ[ÛÛ[šYÈ[YYÛÈ˜Z˜H[›ÜÈMˆPˆHH\ØØ\™ØH[›ÜÈ‹HP‹ˆ‹”ÙHÛÛœÙ\˜[ˆpì[Ëš]™[\]Z\Ë\Ü\\™\Ë˜[œÙ›Ü›XXÚ[Û™\ËÛÛ›Û\ÈHÚ[˜Ü›Ûš^˜XÚpìÛˆÛ›[™KÕÚQšKˆØXÚ0êHHY™XİÜÈ[Z]YHHİXY›ÜËˆ—K™[ˆˆÈ”™\XÙY[Ù[HXÙKRXÙK[X›KT[X›KØ[™TØ[™]ËT]È[™İš[™ËTİš[™ÈY™™XİÈÚ]˜]]™H[™Ú[™H[š[X][ÛœËÚ]Ù[™Hœ˜[Y\È\ˆXÚš\]YKˆ‹”™[[İ™YHš]™H]XÚÈ[XYÙHÚY]ÎˆØ[YHÛÛ[\È\›Ş[X][HMˆPˆÛX[\ˆ[™HİÛ›ØY\›Ş[X][H‹HPˆÛX[\‹ˆ‹”™\Ù\™\È[XYÙK]™[\]Z\Y[]ØZÙ[š[™ÜË˜[œÙ›Ü›X][ÛœËÛÛ›ÛÈ[™Û›[™KÕÚQšHŞ[˜Ú›Ûš^˜][Û‹ˆY™™XİØXÚH[Z]YÈœ˜[Y\Ëˆ—_KÈˆˆ‹È‹˜ˆˆÌK™ˆŒŒ‹LLKL‹™\ÈˆÈÚ[˜ÛÈœ]\È[XX›ÎˆYHYKÛÜ›ÈÛÜ›Ëİ[˜Hİ[˜KšZŞ]HšZŞ]HH]È]ËÛÛˆİX]›È0êXÛšXØ\ÈØYH[˜HH™Z[H[š[XXÚ[Û™\ÈH]\]YKˆ‹‘pì[ÈÙYğî›ˆ]\]YHİ[˜[™ÛÈÜˆš]™[H›Û›ÈHXš[YY\ÎˆÛÛœÙ\˜H\]Z\ËYZ›Ü˜\Ë\Ü\\™\ÈH˜[œÙ›Ü›XXÚ[Û™\Ëˆ[˜[œÛ]]YÜˆYYH\Ø\ˆ\Èœ]\ÈHH˜\œ˜H›Ü›X[[ˆİ\È›Ü›X\Ëˆ‹\\™XÙ[ˆ[ˆY\œ˜Hš\›YHH]ÛˆÛÛˆ[\›Z\ÛÈ^\İ[K]š\ÛÈHX\˜ØYÜ‹ˆ[™[\š[Ë[˜HÛÛHœ]KYİXHH™]\˜YHÜˆÚ[šÜÈX[Y[™[ˆİ\È™YÛ\ÎÈY™XİÜÈš\ÚX›\È[ˆÛ›[™HHÚQšHØØ[ˆ—K™[ˆˆÈ‘š]™H]š[œZ]ÎˆXÙKRXÙK[X›KT[X›KØ[™TØ[™]ËT]È[™İš[™ËTİš[™ËXXÚÚ]›İ\ˆXÚš\]Y\È[™Ù[H]XÚÈ[š[X][ÛœËˆ‹‘[XYÙH\Ù\Èİ[]XÚË]™[X˜\ÙY˜[šÈ[™ÚÚ[›Û\Ë™]Z[š[™È\]Z\Y[\Ü˜Y\Ë]ØZÙ[š[™ÜÈ[™˜[œÙ›Ü›X][ÛœËˆ˜[œÛ]]YÜˆØ[ˆ\ÙH›Ü›X[X˜\ˆœZ]ÚÚ[ÈÚ[H˜[œÙ›Ü›YYˆ‹\X\ˆÛˆH]Ûˆ[™Ú]H^\İ[™È\›Z][\[™X\šÙ\‹ˆ[™[ÜKÛ™KYœZ][KØ]\ˆ[™Ú[šÜÈ™[[İ˜[™]Z[ˆZ\ˆ[\ÎÈY™™XİÈš\ÚX›HÛ›[™H[™İ™\ˆØØ[ÚQšKˆ—_KÈˆˆ‹ˆ‹˜ˆˆÌ™ˆŒŒ‹LLKL‹™\ÈˆÈ“\Ú[Û™\È[™\[™Y[\È[ˆœ˜^›ÜÈHY\›˜\ÎˆÛÚ™\˜KØX™\İš[ÜÈH\œ˜\İ™HÛÛˆ\ÈÜÈY\›˜\Èœ˜Xİ\˜Y\ËÛÛˆ\È\İXİ\˜\ÈÜšYÚ[˜[\È[ˆİX]›È\™XØÚ[Û™\Ëˆ‹”ÙHİX\™[ˆHÙHÚ[˜Ü›Ûš^˜[ˆ[ˆÛ›[™HHÚQšHØØ[ˆÜÈÛÛ\ÈY\\ÈH[Ûœİ[ÜÈÈYØYÜ™\ÈÛÛˆ”Xİ]˜YÈYY[ˆØ]\Ø\ˆ\Ú[Û™\ÎÈ›È\ÈØ]\Ø[ˆ\Ü]Z]˜\ÈšH\ØİYÜÈ]YHXœÛÜ˜™[ˆÙËˆ‹’\š\È[ˆ[›Üˆ]Y\İ˜HØYH\ÚpìÛˆHÛØœ˜H[˜][ZY[ÈÛÛ\]ÈÛÛˆÜ›ÎÈ›İYÚYHHÛÛ\˜H[HØ›HÜ]YKˆ—K™[ˆˆÈ’[™\[™[\›H[™YÈ[š\šY\Îˆ[\[™ËÛ[™ÜÈ[™˜YÙÚ[™ÈÚ]›İYÜÈœ˜Xİ\™Y\Ú[™ÈÜšYÚ[˜[›ÙHİXİ\™\È[ˆ›İ\ˆ\™Xİ[ÛœËˆ‹”Ø]™Y[™Ş[˜Ú›Ûš^™YÛ›[™H[™İ™\ˆØØ[ÚQšKˆİ›Û™È[Ûœİ\ˆÜˆ[˜X›YT”]ÈØ[ˆØ]\ÙH[š\šY\ÎÈÙÙ\È[™[HXœÛÜ˜™Y]ÈØ[››İˆ‹’\š\È[ˆ[›Üˆ\İÈ]™\H[š\H[™Ú\™Ù\ÈÛÛ›ÜˆHÛÛ\]H™X]Y[Ú]İX›K]\›İXİ[Û‹ˆ—_KÈˆˆ‹H‹˜ˆˆÌË™ˆŒŒ‹LLKL‹™\ÈˆÈ‘Y^ˆ]\˜\ÈÛÜÛpê]XØ\ÈY]˜\È[ˆ\›X\š[ÎˆÚ[˜ÛÈ[š[XY\ÈÛÛˆ[[İÜˆHÚ[˜ÛÈÛÛˆ\HH˜[\ğëXHH[š[YKˆÙHÛÛ\˜[ˆ[˜HÛÛH™^ˆÛÛˆÜ›ËÙHİX\™[ˆH›ÈØ[XšX[ˆ\İY0ë\İXØ\Ëˆ‹‘[Ø]0è[ÙÛÈÛÛœÙ\˜Hİ\ÈÛ˜ÙH]\˜\È[\š[Ü™\ÈH[š[XH0î›šXØ[Y[H\È\š™]\Èš\ÚX›\Ëˆ—K™[ˆˆÈ•[ˆ™]ÈÛÜÛY]XÈØ\™›Ø™H]\˜\Îˆš]™H˜]]™H[™Ú[™H[š[X][ÛœÈ[™š]™HÚ]˜[\ŞH[™[š[YH\ÛÜšËˆ^HÛ˜ÙHÚ]ÛÛÈØ]™Y\›X[™[HÚ]İ]İ]›Û\Ù\Ëˆ‹•HØ][ÙİYH™]Z[œÈ]È[]™[ˆX\›Y\ˆ]\˜\È[™[š[X]\Èš\ÚX›HØ\™ÈÛ›Kˆ—_KÈˆˆ‹‹˜ˆˆÌ‹™ˆŒŒ‹LLKL‹™\ÈˆÈ•]0è[ˆ\İ˜[ˆY]˜H[]H›[˜ØK›Ú˜HH™YÜ˜HÛÛˆÚ›ÜÈ™\™\Ë˜\ØYH[ˆH™Y™\™[˜ÚXHHØ^HšYËˆÛÛœÙ\˜H[İY\œÈÜšYÚ[˜[İ\ÈİX]›È\™XØÚ[Û™\ÈHİH[Xpì[ÈÚYØ[Kˆ‹ÛÜœ™YÚYÜÈÜÈXÛÛ›ÜÈH\]Z\È[˜[œÛ]]YÜˆ[ˆ\œÛÛ˜Z™K[™[\š[ËY[™\ÈHØ]0è[ÙÛÎˆ\È\›XY\˜\ÈZÜ˜H™\İY[™[ˆİH˜\šX[HHÛ\ÙH™YÚ\İ˜YKˆ™\šYšXØY\È[Xšpê[ˆİ\ÈÍÈ\ÜY\Ëˆ—K™[ˆˆÈ\İ˜[][ˆ™]ÈÚ]K™Y[™›XÚÈ[]HÚ]Ü™Y[ˆ^Y\È˜\ÙYÛˆHØ^HšYÈ™Y™\™[˜ÙKˆÙY\ÈHÜšYÚ[˜[›ÙK›İ\ˆ\™Xİ[ÛœÈ[™ÚX[Ú^™Kˆ‹‘š^Y˜[œÛ]]YÜˆ\]Z\Y[XÛÛœÈ[ˆÚ\˜Xİ\‹[™[ÜKÚÜÈ[™Ø][ÙİYNˆ\›[İ\ˆ›İÈ™\ÛÛ™\ÈH™YÚ\İ\™YÛ\ÜÈ˜\šX[ˆ[ÍÈİÛÜ™È[ÛÈ™\šYšYYˆ—_KÈˆˆ‹ÎH‹˜ˆˆÌK™ˆŒŒ‹LLKL‹™\ÈˆÈÛÜœ™YÚYÜÈÜÈY™XİÜÈH[œÙXİÈH›Ü›XH\]YpìXH]YH›ÈÙHXZ˜X˜[ˆ[[Ø\ˆİ\È0êXÛšXØ\Îˆ[XZ˜YÜˆ[\š[ÜˆZÜ˜HZ˜H\Ø\ˆ\È[š[XXÚ[Û™\ÈY]˜\Ëˆ‹‘[\Øİ\]Z›È][^˜HİHY]›È›ŞYXİ[ˆÙHÛÛ\YX˜H[XZ˜YÈ™X[[ˆ[Y[›È[X\H[ØØ\ˆÜÈØÚÈ›İÛ™\ÈH\Ø\ˆÜÈpì[ÜËˆ—K™[ˆˆÈ‘š^Y[œÙXİ[™ÛX[›Ü›HY™™XİÈ›İ˜]Ú[™ÈÚ[ˆ\[™ÈÚÚ[ÎˆHÛ\ˆ™[™\™\ˆ›İÈ[YØ]\È™]Ù\ˆ[š[X][ÛœËˆ‹”Ü]\Ù\È]È™]È›Ú™Xİ[Kˆ\İÈ™\šYHXİX[ÛÜ›XØ[˜\È˜]Ú[™Èœ›ÛH[ZYÚİXÚ]ÛœÈ[™˜\ÚXÈ[˜Ú\Ëˆ—_KÈˆˆ‹Î‹˜ˆˆÌ™ˆŒŒ‹LLKL‹™\ÈˆÈ’[œÙXİÈH›Ü›XH\]YpìXNˆØÚÈ[š[XXÚ[Û™\ÈY]˜\È\˜H0èXÚYË™\Ú[˜K[\ËY[ËØ›Hpì[Ë[ÛË]˜\ÚpìÛˆH\ØİYÈ0èXİXÛËˆ‹‘Y™XİÜÈÜšY[YÜÈÛÛˆØYH]\]YKpìY]^›ÜÈ°è\ÚXÛÜÈÛÛˆ[\XİÈHXÛÛ›ÜÈ]YHÛÚ[˜ÚY[ˆÛÛˆ\È0êXÛšXØ\Ëˆ\È]\˜\ÈÙH[\X[ˆ[›Û™\ˆH[X[›Ëˆ‹“YZ›Ü˜Hš\İX[ˆÛÛœÙ\˜Hpì[Ë\İY0ë\İXØ\ËÛÛ›Û\ÈH\Y\ÈHH‹ÍËˆ—K™[ˆˆÈ’[œÙXİ[™ÛX[›Ü›NˆZYÚ™]È[š[X][ÛœÈ›ÜˆXÚY™\Ú[‹Ú[™ÜË›YÚİX›H[˜Ú[ÙK]˜\Ú[Ûˆ[™XİXØ[ÚY[ˆ‹‘\™Xİ[Û‹X]Ø\™H]XÚÈY™™XİË˜\ÚXÈ[˜Ú[\XİÈ[™X]Ú[™ÈÚÚ[XÛÛœËˆ]\˜\ÈÛX\ˆÚ[ˆ™]™\[™ÈÈ[X[‹ˆ‹•š\İX[[\›İ™[Y[ˆ™\Ù\™\È‹ÍÈ[XYÙKİ]\İXÜËÛÛ›ÛÈ[™Ø]™\Ëˆ—_KÈˆˆ‹ÍÈ‹˜ˆˆNK™ˆŒŒ‹LLKL‹™\ÈˆÈ•˜[œÛ]]YÜˆ[œÙXİÈH›Ü›XH\]YpìXH[ˆ[œ˜^˜[]HH°î˜Û[ÜËÛÛˆİX]›È\™XØÚ[Û™\ÈHÜš]\ÈÚ[ˆ›Û™Ëˆ‹’[œÙXİÎˆ\Øİ\]Z›È™\™K™\Ú[˜HYØZ›ÜØK°èY˜YØHH[\ÈHY[È˜\Ø[Kˆ›Ü›XH\]YpìXNˆØ›Hpì[Ë[ÛÈ[0êXİšXÛË\ÛÈ]˜\Ú]›ÈH[™›Ü]YH0èXİXÛËˆ‹[X˜\È›Ü›X\È\ØØ[[ˆÛÛˆš]™[\İY0ë\İXØ\ÈH\]Z\ÎÈÛÛœÙ\˜[ˆ›Ş\İXÚË]\]YHÚ[ˆ\ÜYHHİX\™YËˆ\]Z[Xœš[È”™]š\ØYËˆ—K™[ˆˆÈ•˜[œÛ]]YÜˆ[œÙXİ[™ÛX[›Ü›H[ˆHÛÜ™Hœ˜XÙ[]Ú]›İ\ˆ\™Xİ[ÛœÈ[™˜[œÜ\™[Üš]\Ëˆ‹’[œÙXİˆÜ™Y[ˆÜ]İXÚŞH™\Ú[‹Ú[™Èİ\İ[™İÈ›YÚˆÛX[›Ü›NˆİX›H[˜Ú[XİšXÈ[ÙK]˜\Ú]™Hİ\[™XİXØ[›Øİ\Ëˆ‹›İ›Ü›\ÈØØ[HÚ]]™[İ]È[™\]Z\Y[™]Z[š[™È˜]]™H›Ş\İXÚË[˜\›YY]XÚÜÈ[™Ø]™\Ëˆ”˜[[˜ÙH™]šY]ÙYˆ—_KÈˆˆ‹Íˆ‹˜ˆˆN™ˆŒŒ‹LLKL‹™\ÈˆÈ‘ÙX\ˆÛÛœÙ\˜H\È›ÜÜ˜Ú[Û™\ÈHHØX™^˜HHpìXYHÚ™\˜\È™YÜ˜\ÈHœ™[HHH\™š[ˆ‹“Y]˜\È\İ[\ÈH\İ[ÜÈ[ˆ\È[[Üİ˜XÚ[Û™\ËÛÛˆ[˜H0è[Z[˜H^[\H\ÈİX]›È0êXÛšXØ\Ëˆ—K™[ˆˆÈ‘ÙX\ˆ™\Ù\™\È˜]]™HXY›ÜÜ[ÛœÈ[™YÈ\šÈ^YHX\šÚ[™ÜÈÈœ›Û[™ÚYHšY]ÜËˆ‹“™]È˜Z[È[™›\Ú\È[ˆHš\İX[[[ÜË\ÈH^[X\İÜX›Ø\™ÙˆH›İ\ˆXÚš\]Y\Ëˆ—_KÈˆˆ‹ÍH‹˜ˆˆMË™ˆŒŒ‹LLKL‹™\ÈˆÈ‘ÙX\ˆÈHÙX\ˆ[ˆ˜[œÙ›Ü›XXÚ[Û™\ÈÛÛ[ÈY[[ÜÈ›Ü]YXYÜÈHHœ]HÛÛXHÛÛXKˆ‹‘ÙX\ˆˆÛXœ›ÜÈ[šYÜÈ[ÜœÛÈH\™š[H[[Üİ˜XÚ[Û™\Èš\İX[\ÈHİ\ÈİX]›È0êXÛšXØ\Ëˆ—K™[ˆˆÈ“ØÚÙYÙX\ˆÈ[™ÙX\ˆ™]šY]ÜÈ[ˆ˜[œÙ›Ü›X][ÛœÈ›ÜˆHX˜™\ˆœZ]ˆ‹‘ÙX\ˆˆš^YÚİ[\ˆ[YÛ›Y[[ˆÚYHšY]ÜÈ[™YYš\İX[[[ÜÈ›Üˆ[›İ\ˆXÚš\]Y\Ëˆ—_KÂˆˆˆ‹Í‹ˆ˜ˆˆM‹ˆ™ˆŒŒ‹LLKL‹ˆ™\ÈˆÂˆ”Y\ÈH\ÈØ[\[˜\ÎˆY[ÈHH^˜Kš\[XÚpìÛˆH\Ş[ÈÚ[ˆ\XØYÜÈH\˜ÛÈ™\]X›KˆHš[Y\˜HšXİÜšXH][Y[H[Ù\ˆ\›X[™[HHHš\[XÚpìÛ‹ˆ[\œ™[›ÈÙH]Y\İ˜HZY[˜\ÈØ\™Ø[ˆ\È^\˜\Ëˆ‚ˆKˆ™[ˆˆÂˆ™[]™[ˆÜ]X\™HY[Ü™]Èİ\ÜÚ]İ]\XØ]HXİÜœË[™H™\^XX›HÚ\\‹ˆHš\œİÛX\ˆ[˜Ü™X\Ù\È\›X[™[Ü™]ÈİÙ\‹ˆ\œ˜Z[ˆİ^\Èš\ÚX›HÚ[H^\™\ÈØYˆ‚ˆBŸKÂˆˆˆ‹ÌÈ‹ˆ˜ˆˆMKˆ™ˆŒŒ‹LLKL‹ˆ™\ÈˆÂˆ‘Ü˜[™[™Nˆ\Ù[X˜\˜ØH[ˆY\ÈH\ÈØ[\[˜\È\ÙH[š]™[ŒŒˆ[™\İYØH[˜[œ]Y]HÛÛˆ˜Z\˜HH\ØY°ëXHH˜\™HHpè\İ[Üš\Ëˆ‚ˆKˆ™[ˆˆÂˆ‘Ü˜[™[™Nˆ[™]™[]™[ˆœ›ÛH]™[ŒŒˆ[™\İYØ]HH˜[œ]Y]Ú]˜Z\˜H[™Ú[[™ÙH˜\™H[™Ü™^HX\İˆ‚ˆBŸKÂˆˆˆ‹Ìˆ‹ˆ˜ˆˆMˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ‘\Ü\\ˆ]0è[šXÛÎˆÜÈpì[ÜÈÚYØ[\ÈÙH[™[ˆ[š[˜[HÜÈœ˜^›ÜËHH[\˜HH\ÈX[›ÜËˆHØ\˜H]YYH\ÜZ˜YH[ˆ™\ÜÛÈH[Ø[Z[˜\ˆ[ˆ\ÈİX]›È\™XØÚ[Û™\Ëˆ‚ˆKˆ™[ˆˆÂˆ•][šXÈ]ØZÙ[š[™ÎˆÚX[š\İÈ]XÚ]H[™ÈÙˆH\›\Ë][™ZYÚˆH˜XÙHİ^\ÈÛX\ˆÚ[HYH[™Ø[Ú[™È[ˆ[›İ\ˆ\™Xİ[ÛœËˆ‚ˆBŸKÂˆˆˆ‹ÌH‹ˆ˜ˆˆLËˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ•]0è[ˆ\İ˜[]Z[H›Ü›XH[˜[œÛ]]YÜˆ[ˆ[œ˜^˜[]Kˆ\È[ˆÚYØ[HğìÜÛZXÛÈÛÛˆ\Ûİ0ìÛˆ\İ[\‹˜^[ÈHHÛÜ›Û˜K]šXHH\İ™[\ÈHİ\\››İ˜Kˆ‚ˆKˆ™[ˆˆÂˆ\İ˜[][ˆ\ÈHšY˜[œÛ]]\ˆ›Ü›HÛˆHœ˜XÙ[]ˆ\ÈÛÜÛZXÈÚX[\Ù\Èİ\ˆİÛ\Ü›İÛˆ™X[Kİ\ˆÚİÙ\‹[™İ\\››İ˜Kˆ‚ˆBŸKÂˆˆˆ‹Ì‹ˆ˜ˆˆL‹ˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆXİ]˜\ˆÜ°èYšXÛÜÈX[X[Y[H\ØXİ]˜H[[ÙÈÜ[Z^˜YÈHİX\™HH[XØÚpìÛˆ\˜H]YH[YYÛÈ›ÈÈ™XXİ]™HÜˆİHİY[Kˆ‚ˆKˆ™[ˆˆÂˆ“X[X[H[˜X›[™ÈÜ˜\XÜÈ\›œÈÙ™ˆÜ[Z^™Y[ÙH[™Ø]™\È[İ\ˆÚÚXÙHÛÈHØ[YHÙ\È›İ\›ˆ]˜XÚÈÛˆ]]ÛX]XØ[Kˆ‚ˆBŸKÂˆˆˆ‹H‹ˆ˜ˆˆLKˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ”š\ÛXH\Èpè\ÈÜ˜[™KˆÜÈİX]›ÈÜš]\È[˜[œÛ]]YÜˆÛÛœÙ\˜[ˆpè\È][H[ˆHÙH™[ˆÛÛ\]ÜÈ[ˆ[™]˜]Ëˆ‚ˆKˆ™[ˆˆÂˆ”š\ÛH\È\™Ù\‹ˆ[›İ\ˆ˜[œÛ]]\ˆÜš]\È™]Z[ˆ[Ü™H]Z[[ˆ[™]™H›Ü\›Hœ˜[YYÜ˜Z]Ëˆ‚ˆBŸKÂˆˆˆ‹‹ˆ˜ˆˆLˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ•˜[œÛ]]YÜˆÜš]\ÈY]›ÜÈH™\ÜÛÈHØ[Z[˜]H[ˆİX]›È\™XØÚ[Û™\È\˜H\ØİXKš\ÛXKğêYš\›ÈHÛÛÜÛËˆ‚ˆKˆ™[ˆˆÂˆ•˜[œÛ]]\ˆ™]ÈYH[™›İ\‹Y\™Xİ[ÛˆØ[ÈÜš]\È›Üˆ\ØİXKš\ÛXKğêYš\›È[™ÛÛÜÛËˆ‚ˆBŸKÈˆˆ‹È‹˜ˆŒK™ˆŒŒ‹LLKL‹™\È–È\œ™YÛYÈ[\œ›Üˆ›Ú›È0ªÙ›\È›İH[˜İ[Û°®È]YHØ[0ëXH[ˆ[[™[\š[È\Üpê\ÈHØØ\ˆÜÈ›İÛ™\È[˜[œÛ]]YÜ‹ˆ—K™[ˆ–È‘š^YH™Y8 '›\È›İH[˜İ[Û¸ 'H\œ›Üˆ[ˆH[™[ÜHY\ˆ\[™ÈH˜[œÛ]]\ˆ]ÛœËˆ—_KÈˆˆ‹ˆ‹˜ˆŒ™ˆŒŒ‹LLKL‹™\È–È•˜[œÛ]]YÜˆœ˜^˜[]HH°î˜Û[ÜÈÛÛˆÙ[XİÜˆHİX]›È›Ü›X\È\ÙH[š]™[Nˆ\ØİXH
+YYÛÊKš\ÛXH
+Üš\İ[Ù[\İH™\Ú\İ[JKğêYš\›È
+™[ØÚYYHÜ›Y[JHHÛÛÜÛÈ
+ÚYØ[H›Ú›ÈHİX]›Èœ˜^›ÜÈ]YH[˜H›ØØ\Ë[pè\ÈY\JKˆØYH›Ü›XHY[™Hİ\È0êXÛšXØ\ÈHİHpì[ËHÙHXÙHpè\ÈY\HÛÛˆHš]™[\İH[pè^[[Ëˆ‹‘Y™XİÜÈHYYÛËÜš\İ[˜^[Ë›ØØ\ÈH\œ™[[İÈY]›ÜÈ[ˆÙ\È\È0êXÛšXØ\Ëˆ\È\›XY\˜\È[ˆ[ˆ^˜HHY™[œØHHšYH[ˆ\È›Ü›X\ËH[˜[œÛ]]YÜˆYYH]˜\ˆ[š[ÜÈH[][]ÜÈHİX[]ZY\ˆÛ\ÙKˆ‹\œ™YÛYÎˆ›Û™\ˆH›Ü›XH[X[˜H\Üpê\ÈH™\\\ˆ[ÜË[›İ0ìÛˆH˜[œÙ›Ü›X\ˆ[ˆ[pìİš[H0ªÓ[Üİ˜\ˆZH›ÜH˜\Ùp®ÈÛÛˆ[]Y[™È[˜[œÛ]]YÜ‹ˆY[ÜÈ”™XZ\İYÜÈÛÛˆHÛ\ÙHY]˜Kˆ—K™[ˆ–È•˜[œÛ]]\ˆÛÜ™Hœ˜XÙ[]Ú]H›İ\‹Y›Ü›HÙ[XİÜˆœ›ÛH]™[Nˆ[X™\ˆ
+š\™JKš\ÛH
+İYÚÚŞKX›YHÜ\İ[
+K™\\ˆ
+İÜ›HÜYY
+H[™ÛÛÜÜİ\È
+™Y›İ\‹X\›YYÚX[]\›È›ØÚÜËHİ›Û™Ù\İ
+KˆXXÚ›Ü›H\È]ÈİÛˆXÚš\]Y\È[™[˜Ú[™Ü›İÜÈİ›Û™Ù\ˆÚ][İ\ˆ]™[\ÈHX^[][Kˆ‹“™]Èš\™KÜ\İ[YÚš[™Ë›ØÚÈ[™]XZÙHY™™XİÈÛˆ]™\HXÚš\]YKˆ\›[İ\ˆÚ]™\È^˜HY™[˜ÙH[™Y™H[ˆH›Ü›\Ë[™H˜[œÛ]]\ˆØ[ˆÙX\ˆš[™ÜÈ[™[][]ÈÙˆ[HÛ\ÜËˆ‹‘š^Yˆ™]\›š[™ÈÈ[X[ˆ›Ü›HY\ˆÜ[™[™ÈÚ[ËH˜[œÙ›Ü›H]ÛˆÛˆÛ™\È[™8 'ÚİÈ^H˜\ÙHÛİ\ø 'HÚ]H˜[œÛ]]\ˆİ]š]ˆ”Y[È™X˜[[˜ÙYÚ]H™]ÈÛ\ÜËˆ—_KÈˆˆ‹H‹˜ˆŒË™ˆŒŒ‹LLKLÈ‹™\È–È“Y]˜HÛ\ÙH˜[œÛ]]YÜˆÛÛˆ]Y[™È\œÛÛ˜[^˜X›HH›Ü›XHHYYÛËˆ\ØHpì[ÜÈHÚ[˜ÛÈ0êXÛšXØ\ÈHYYÛÈİ^[Èpì[È\ØØ[HÛÛˆHš]™[H]\]YKˆ—K™[ˆ–È“™]È˜[œÛ]]\ˆÛ\ÜÈÚ]İ\İÛZ^˜X›Hİ]š][™Hš\™H›Ü›Kˆ\ÙH[˜\›YY]XÚÜÈ[™š]™Hš\™HXÚš\]Y\È]ØØ[HÚ]]™[[™]XÚËˆ—_KÂˆˆˆ‹‹ˆ˜ˆˆ‹ˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ”™]™\œÙH[İ[Z[ˆHØX›ÜÈÙ[Y[ÜÈÛÛˆ[XZ›ÈHH›ÜY\İHÜšYÚ[˜[ˆ›ØØH›Úš^˜K\Ü[XKÛÜœšY[\Ë˜\›ÜËØ\ØK[Y\˜\ÈHX›ÛÛ‹ˆÙHX[Y[™[ˆH\œÛÛ˜Z™HH[ÛÚ[™ÈY\œHÜšYÚ[˜[\Ëˆ‹ˆ“Y]›ÈX\HX\°ë][[ÈÜ˜[™[™K[™\[™Y[HHÜˆZÜ˜H˜Xğë[ÎˆÛÛÈX\ˆ˜]™YØX›HH™YÜ™\ÛÈHØX›ÜÈÙ[Y[ÜËˆ›ÈÙHpìXYHHš[Y\˜H\ÛKˆ‹ˆ‘\Ù[X˜\˜ÛÈ[ˆ[X›ÜÈ˜\›ÜË™XÛÜœšYÈHYHHY[HÜˆH[ÛpìXHHİX\™YÈHXšXØXÚpìÛˆH˜\˜ÛÈ[™H[X›ÜÈX\™\Ëˆ\È\Y\ÈHH‹ŒÈÙH™XÛÛØØ[ˆ[ˆ[Y]›È]Y[HÚ[ˆ\™\ˆ›ÙÜ™\ÛËˆ‚ˆKˆ™[ˆˆÂˆ”™]™\œÙH[İ[Z[ˆ[™Ú[ˆØ\H\ÙHHÜšYÚ[˜[›ÜÜØ[\ÛÜšÎˆ™Y›ØÚË›Ø[Kİ\œ™[ËYÚİ\Ù\ËÛİYÙK[\È[™X›ÛÛ‹ˆ[İ\ˆÜšYÚ[˜[Ú\˜Xİ\ˆ[™ÛÚ[™ÈY\œH™[XZ[‹ˆ‹ˆ“™]È[™\[™[Ü˜[™[™HÙXHX\[\H›Üˆ›İÎˆÛ›H˜]šYØX›HØÙX[ˆ[™H™]\›ˆ›İ]HÈÚ[ˆØ\Kˆ›Èš\œİ\Û[™\ÈYYˆ‹ˆ“[™]Z]\ˆYÚİ\ÙK˜]™[›İØ^\È›İYÚH[İ[Z[ˆ[™Ø]™H[İ\ˆØØ][Ûˆ[™Ú\XÜ›ÜÜÈHÙX\Ëˆ™\œÚ[Ûˆ‹ŒÈØ]™\È[İ™HÈH™]ÈY\ˆÚ]İ]ÜÚ[™È›ÙÜ™\ÜËˆ‚ˆBŸKÂˆˆˆ‹ŒÈ‹ˆ˜ˆˆKˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ”™]™\œÙH[İ[Z[ˆHØX›ÜÈÙ[Y[ÜÈ[›È[X\ˆH]ÛˆØ[˜[\È˜]™YØX›\ËÜÈ˜\›ÜË]Y[HHÜ›Øİ\ËÛÛˆ\È^\˜\ÈHÜÈ˜\˜ÛÜÈÜšYÚ[˜[\ËˆH›Û˜HØİ\H[˜H^[œÚpìÛˆXœ™H[İ\™\İKÚ[ˆ[\˜\ˆÚ[ÈİÛˆšH\È[pè\È\Û\Ëˆ‹ˆ‘\ØÙ[˜\ÈÛÛˆ[ÛÚ[™ÈY\œHHÜÈÜš]\ÈHHš\[XÚpìÛˆHH\œÛÛ˜Z™KˆH›ÛY\ØHHX›ÛÛˆÛÛœÙ\˜H[›ÙÜ™\ÛÈ[\š[ÜˆH[™YØH[™[Z[È[˜HÛÛH™^‹[\ÈHHÚ[™[pè]XØKˆ‹ˆ“Hš[Y\˜H\ÛH[Ü˜[™[™HYØ\°èH[ˆİ›ÈX\HX\°ë][[ÎÈHØ[YHÛÛ[°î˜HÙ\œ˜YKˆÙHÛÛœÙ\˜[ˆœ˜\Ú[HÙ\È\ÈXİX[^˜XÚ[Û™\È[\š[Ü™\Ëˆ‚ˆKˆ™[ˆˆÂˆ”™]™\œÙH[İ[Z[ˆ[™Ú[ˆØ\H[ˆH]ÛˆÙXNˆ˜]šYØX›HÚ[›™[ËÛÈYÚİ\Ù\ËHY\ˆ[™Ü›Øİ\Ë\Ú[™ÈHÜšYÚ[˜[^\™\È[™Ú\ËˆH\™XHØØİ\Y\È[ˆ[\ÙYÛİ]YX\İ\›ˆ^[œÚ[ÛˆÚ]İ]Ú[™Ú[™ÈÚ[ÈİÛˆÜˆHİ\ˆ\Û[™Ëˆ‹ˆ”ØÙ[™\È\ÙHHÛÚ[™ÈY\œH[™HÜšYÚ[˜[Ü™]È[™^Y\ˆÜš]\ËˆX›ÛÛ¸ &\È›ÛZ\ÙH™\Ù\™\È™]š[İ\È›ÙÜ™\ÜÈ[™]Ø\™È]È™]Ø\™Û˜ÙK™Y›Ü™HHİ]ØÙ[™Kˆ‹ˆ•Hš\œİÜ˜[™[™H\Û[™Ú[]™H]ÈİÛˆÙXHX\ÈH^]™[XZ[œÈÛÜÙYˆœ˜^š[[™[™]š[İ\È\]\È\™H™\Ù\™Yˆ‚ˆBŸKÂˆˆˆ‹Œˆ‹ˆ˜ˆˆˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'áéü'áíÈ0¨Pœ˜\Ú[H]špìÛˆ\ÙH[›Ü‹[XKpê^XÛÈÈ\ÜpìXH
+‹LHÜ›ÊKˆ°ë[ÈH˜[™Z\›ÎˆÛÜXØX˜[˜HÛÛˆYYšXÚ[ÜÈœ™[H[X\‹[Ø[0éØY0èÛÈHÛ™\ÈHH^XH[˜HHÛÛXœš[\ÎÈ[Üš\İÈ™Y[Üˆ[ˆÈ[È[ÛÜ˜Ûİ˜YÈ
+Hğè[X\˜HİX™H\˜H™\›È[\›ÊNÈ[[Üœ›ÈÛÛˆØ\Ø\ÈHYš[ÈH[œ]Y\È^[\ÎÈH\ØØ[\˜HÙ[\°ìÛˆHÜÈ\˜ÛÜÈH\NÈHYÛØHÛÛˆ[\0ìÙ›Û[Ëˆ‹ˆ¼'æ¨H[Y°ê\šXÛÈ[[ˆH^°î˜Ø\‹ˆ<'ã"Ø]\˜]\È[YİX^°îˆÛÛˆ\Ø\™[\ÈÛØœ™H[°ë[ËšYX›HH\˜Ûğë\š\ÎÈ<'æ©[İH[›İHÛÛ˜HHÛÜœšY[H\İHHšYX›HHHØ\ØØYHHY[™Kˆ<'éêH]Y[™HÜÈ^[Z›ÜÈØpëYÜÈHÜÈ\ØØ[Û™\ÈHİHÛÛÜˆ[ˆHÙ[\°ìÛ‹ˆ‹ˆ¼'ã/È\İÈ›ÜXØ[Y]›Ëpè\È™\™HHÛÛˆ›Ü™XÚ]\ËˆÛÛZYNˆ™ZZ›ØYK[ˆH]Y\ÛËXØpëKYİXHHÛØÛËÛŞ[šHHœšYØYZ\›ËˆÙÈ[ˆ\H8 .ˆÚ]YY\ÈHšYHH[ˆ[X\Kˆ‚ˆKˆ™[ˆˆÂˆ¼'áéü'áíÈœ˜^š[H[™Hœ›ÛH[›Ü‹[XKY^XÛÈÜˆÜZ[ˆ
+‹LÛÛ
+Kˆš[ÈH˜[™Z\›ÎˆÛÜXØX˜[˜HÚ]ÙXYœ›ÛZ[[™ÜËHØ]™HØ[0éØY0èÛÈ[™H™XXÚ[Ùˆ[Xœ™[\ÎÈÚš\İH™YY[Y\ˆÛˆÜÙˆÛÜ˜Ûİ˜YÈ
+HØ[Y\˜Hš\Ù\ÈÈÙYH]ÚÛJNÈH[Üœ›ÈÚ]œšXÚÈİ\Ù\È[™›YH[šÜÎÈHÙ[\°ìÛˆİ\È[™H\H\˜Ú\ÎÈHYÛØHÚ]H˜XÙXÛİ\œÙKˆ‹ˆ¼'æ¨HØX›HØ\ˆÈHİYØ\›ØY‹ˆ<'ã"YİX^H˜[ÈÚ]Ø[İØ^\Èİ™\ˆHš]™\‹Z\İ[™˜Z[˜›İÎÈ<'æ©[İH›Ø]YØZ[œİHİ\œ™[ÈH˜[ÉÈZ\İ[™˜XÚËˆ<'éêH]H˜[[ˆ[\È˜XÚÈÛˆHİ\ÈÙˆZ\ˆÛÛİ\ˆ]HÙ[\°ìÛ‹ˆ‹ˆ¼'ã/È™]È›ÜXØ[Ü˜\ÜËÜ™Y[™\ˆ[™Ú]]H›İÙ\œËˆ›ÛÙˆ™ZZ›ØYKÚY\ÙHœ™XYpéØpëKÛØÛÛ]Ø]\‹ÛŞ[šH[™œšYØYZ\›Ëˆ[[ˆXYÛšYšY\ˆ8 .ˆÚ]Y\È[™Y™H[™ÛˆHX\ˆ‚ˆBŸKÂˆˆˆ‹ŒH‹ˆ˜ˆˆËˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'ãëˆY\˜ØYÈ›Øİ\››ÎˆXH›ÈÙHÛÛ\˜H\ÙH[pè[ÙÛËˆÚ[˜ÛÈ[Y[ÜÈ›Ø˜[ˆ˜\›Û[ÜÈH^Y[ˆHH[™HÜÈY\İÜÎÈÚHÜÈ\œÚYİY\È]XÚÈÙHØ[œØ[‹ˆXÛÜœ°è[[ÜÈH]°è\[ÜËˆ‹ˆ¼'æíÈš[™[ÈÛØœ™H[YÛÈ[YÈ
+XH›È\È[˜HØ\œ™\˜HİY\İHX˜Z›ÊNˆ[YÙHØ\œš[8¦¥\˜HÛÜœ™\ˆH[\Z˜\‹İpê[[È[ˆH0ë[™XH^[H˜\œ™H[Y[ÈÛÛˆ8¦¥\˜HZ˜\›È[ˆHX[˜KˆÈš[™[ÜÈ]YHÚØØ[ˆ[™HğëKˆ‹ˆ¼'ã(ÛÛˆHœ˜YÛY[ÜÈ\İ[\™\Ë[\İ°ìÛ›Û[ÈXœ™H[˜H]šXHH\İ™[\Îˆ›İ[ˆHYY[ˆ[ØY\È]˜\HÙ\È\È]YHYY\Ëˆ<'æèH[ˆHY™[œØH[YX›Ë8¦¥[È[Ü0ìÛˆÈ™\\˜H[™HÛÛHHÛÛKˆ‹ˆ¼'ä£ÙH]Z]0ìÈHğè\İ[H[Y[\ÎˆÚH[\œ˜\İHÜ›ËÙHH]Y[™HÛÛˆ[
+ÍL	H[[˜\‹ˆ‚ˆKˆ™[ˆˆÂˆ¼'ãëˆšYÚX\šÙ]ˆ›È[Ü™H^Z[™Èœ›ÛHHX[ÙËˆš]™H˜\ØØ[ÈİX[[\›œÈ[™[ˆœ›ÛH[İH™]ÙY[ˆHİ[ÎÈYˆ[İHÚ\ÙH[HÛ™È^HÙ]\™YˆÛÜ›™\ˆ[H[™Ø]Ú[Kˆ‹ˆ¼'æíÈÛYÛˆHœ›Ş™[ˆZÙH
+›ÈÛ™Ù\ˆHİÛš[˜XÙJNˆXÚÈH[™K8¦¥È[ˆ[™\Ú]ÛÈ]H›YH[™H[™İÙY\HXÙHÚ]8¦¥ÈİÜ]ÛˆH\™Ù]ˆÈÛYÈ]Û›ØÚÈXXÚİ\‹ˆ‹ˆ¼'ã(Ú]Hİ\ˆœ˜YÛY[ËH\İ›Û›ÛY\ˆÜ[œÈHY][ÜˆÚİÙ\ˆHİ\œÈ›İ[˜ÙH[™›ÛÚ[ˆ^H[™ÈØ]Ú\ÈX[H\È[İHØ[‹ˆ<'æèH[ˆHš[YÙHY™[˜ÙK8¦¥™^ÈHØ]H™\Z\œÈ]™]ÙY[ˆ]Ëˆ‹ˆ¼'ä£H[YHØ\İ[HØ\È™[[İ™YˆYˆ[İH\šYYÛÛ[İHÙ]]˜XÚÈÚ]H
+ÍL	HÚ[ˆ[İHÙÈ[‹ˆ‚ˆBŸKÂˆˆˆ‹Œ‹ˆ˜ˆˆ‹ˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'ãì˜Y[™\İ]\˜YÎˆ˜\È™[˜Ù\ˆ[™^H˜Y[[HH˜Y[H\Ü\˜H[İ\ˆH\ÈZ[˜\ËˆÚ[˜ÛÈØœ˜\ÈÛÛˆ›Û˜ÛÜËYY˜HHÜ›È
+ÛÛ[[˜\ÈH\İ[™\\ËÜœ™\È[Ü0ìÛ‹˜\™0ë[ˆHY[KY\˜ØYÈÛÛˆ™XÚ[›ÜÈHØ[0ìÛˆ[›Û›ÊH]YHØ[XšX[ˆ\ÈZ[˜\È[ˆ[X\Kˆ‹ˆ¼'ädH[\›Z[˜\‹[™[È]Y[™H[XÛÈ[™^KØ\0ë][ÈY]›È[ˆ[Xœ›ËÌŒHÜ›ÈH[0ë][È0ªÔ™\İ]\˜YÜˆH˜Y[0®ËˆH™]˜[˜ÚHÛÛˆ[™^HÙHYHH[Kˆ‹ˆ¼'ã*È\ÛH™[YNˆ[ˆ\ÛİHH[]™[H]YH˜Z˜HÛÛˆHšYX›H
+È0ëX\ÈHØYHÊKˆHØ\][˜H[Y\ÈHY\ÈÛÜ˜[H]˜NÈØØH\È[˜\È[ˆ[Ü™[ˆ[]\˜[\˜H\Ü\\ˆ[Ø[X\š[ÈHÜÈšY[ÜÎˆÜ›Ë[X\ÈH[YÈH[0ë][È0ªÑ^Ü˜YÜˆHHšYX›p®Ëˆ‚ˆKˆ™[ˆˆÂˆ¼'ãì˜Y[™\İÜ™YˆY\ˆY™X][™ÈÚ[™È˜Y[[HÙˆ˜Y[ØZ]ÈÛİ]ÙˆHZ[œËˆš]™HÛÜšÜÈÚ]ÙÜËİÛ™H[™ÛÛ
+ÛÛ[[œÈ[™˜[›™\œËØ]HİÙ\œËØ\™[ˆ[™›İ[Z[‹HX\šÙ]Ú]™ZYÚ›İ\œÈ[™H›Û™H[
+H]Ú[™ÙHHZ[œÈÛˆHX\ˆ‹ˆ¼'ädHÚ[ˆš[š\ÚYH™Z[™]\›œÈHÚ[™ÉÜÈXÚËH™]ÈÚ\\ˆ[ˆH›ÛÚËÌÛÛ[™H]H”™\İÜ™\ˆÙˆ˜Y[‹ˆ\ÚÈ[H›ÜˆH™[X]ÚÚ]HÚ[™Ëˆ‹ˆ¼'ã*È™Z[Y\ÛNˆ[ˆ[]™[H\Û]]ÛÛY\ÈİÛˆÚ]H›ÙÈ
+È^\Èİ]ÙˆÊKˆHY\ÈÛÜ˜[\˜›İ\ˆØ\Z[ˆZÙ\È[İH\™NÈİXÚH[™\È[ˆHÜ™\ˆÙˆH]\˜[È]ØZÙ[ˆHÚš[™HÙˆHÚ[™ÎˆÛÛ[YÈ™X]\œÈ[™H]H‘›ÙÈ^Ü™\—‹ˆ‚ˆBŸKÂˆˆˆ‹NH‹ˆ˜ˆˆKˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'ãëˆY\˜ØYÈ›Øİ\››È[ˆ[›Üˆ
+ŒŒLŒ
+Nˆ™\ÈY\İÜÈÛÛˆ˜\›Û[ÜÈHÙ™\\È[Œ	H]YHØ[XšX[ˆØYH›ØÚKˆ<'éfˆ°îœÜ]YYHHY]›ÜÎˆY]›ÜÈÜˆ[˜[HÛÛˆ˜Y\ˆœ°ë[ËİXš[ËØØ[Y[Kˆ‹ˆ¼'ãîH\›ÈÛÛˆ\˜ÛÈ[›ÜHH[›ÜˆX[˜\ÈHÈ\İ[˜ÚX\ËšY[ÈH[˜HZ\˜H]YH˜HHšY[™Kˆ<'æíÈØ\œ™\˜HHš[™[ÜÈ[ˆÜÈXÛÜÈ[YÜÎˆ\İHHšY]™HÛÛ˜HÈš]˜[\ËY[È]YHXÙ[\˜HH›Û˜ÛÜÈ]YHØ[\ÈÛÛˆ8¦¥ˆ‹ˆ¼'æèHY™[œØH[YX›ÎˆÛXY\ÈH[Ûœİ[ÜÈ˜[ˆHÜˆ[Ü0ìÛˆİ\ˆH[›Ü‹ˆ<'ã X™\š[È]YHØ[XšXH[ˆ[›ÜÜ]YHİ\İ\œ˜[NˆÜÈ]\›ÜÈÙH]Y]™[ˆØYHHËˆ‹ˆ¼'ã(\İ™[\ÈYØXÙ\ÈH›ØÚNˆÛÜœ™H[œš[ÈHÛÙÙH[œ˜YÛY[È\İ[\È[\İ°ìÛ›Û[ÈH[›ÜˆØ[XšXHHÜˆ[ˆ\Ù[Ëˆ<'ä£ğè\İ[H[Y[\Îˆ[Y\œ˜HÜ›ÈH[ˆY[œØZ™K0èXœ™[HHÜÈÈ0ëX\ÈÛÛˆ
+ÍL	HHHXZ›ÈH\]Y[0ëXKˆ‹ˆ•ÙÈØ[H[ˆ[X\H
+<'ãªˆXİ]šYY\ÊHH[ˆ\H8 .ˆÚ\İ[X\Ëˆ‚ˆKˆ™[ˆˆÂˆ¼'ãëˆšYÚX\šÙ][ˆ[›Üˆ
+ŒŒLŒ
+Nˆ™YH[\›‹[]İ[ÈÚ]Œ	HÙ™™\œÈ]Ú[™ÙH]™\HšYÚˆ<'éfˆYÙÈ[ˆYÙÜÈ\›İ[™H˜[^HÚ]HÛÛİØ\›KÚİ˜Y\‹ˆ‹ˆ¼'ãîH\˜Ú\H›ÜÙˆ[›Üˆ\™Ù]È]È\İ[˜Ù\ËÚ[™[™HİÙY\[™ÈÚYÚˆ<'æíÈÛY˜XÙHÛˆHœ›Ş™[ˆXZÜÎˆÛ›İÈ˜XÚÈYØZ[œİÈš]˜[ËXÙH]ÜYYÈ[İH\[™ÙÜÈ[İH[\Ú]8¦¥ˆ‹ˆ¼'æèHš[YÙHY™[˜ÙNˆØ]™\ÈÙˆ[Ûœİ\œÈÛÈ›Üˆ[›Ü‰ÜÈÛİ]Ø]Kˆ<'ã ÚY[™ÈX^™H[ˆHÚ\Ü\š[™È›Ü™\İˆHØ[È[İ™H]™\HHËˆ‹ˆ¼'ã(ÚÛİ[™Èİ\œÈ]šYÚˆ[ˆÈHÛİÈ[™ZÙHHİ\ˆœ˜YÛY[ÈH[›Üˆ\İ›Û›ÛY\ˆ˜Y\ÈH›ÜˆHÚ\Úˆ<'ä£[YHØ\İ[Nˆ\HÛÛ[™HY\ÜØYÙKÜ[ˆ]Y\ˆÈ^\ÈÚ]
+ÍL	H[™[İ\ˆ˜]Ú[™Èœ›ÛH]^Kˆ‹ˆ‘]™\][™È\ÈÛˆHX\
+<'ãªˆXİ]š]Y\ÊH[™[ˆXYÛšYšY\ˆ8 .ˆŞ\İ[\Ëˆ‚ˆBŸKÂˆˆˆ‹N‹ˆ˜ˆˆˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'äåX\š[È[0ê\›ÙHÛÛˆXZ›ÎˆØYH0èYÚ[˜HY]˜HİX\™HğìÛ[È\˜\È\ÙH0ëXH
+İY\œË[Ë\›XY\˜HHÛÜÛpê]XÛÜÊHH[Xœ›ÈHXZ˜H[ÈHH^˜pìXKˆ‹ˆ¼'å+ˆİX\™XH\˜Ø[˜H
+XYÛÊHH<'ã,ˆ[œİ[È[›ÜÜ]YH
+\œ]Y\›ÊNˆ\ÙHš]™[Œ™XÚX™[ˆY[›ÜÈpì[ÈH[Ûœİ[ÜÈH™Y™\È
+\İH8¢$	HH8¢$L	HHš]™[Ì
+Kˆ›ÈİY[H[ˆ”ˆÙH™H[ˆ\œÛÛ˜Z™Kˆ‹ˆ¸¦¥ˆ”ˆ[XYÛÈX°ëXH]YYYÈ[ˆØÛÈY\H[ˆY[ÎÈ\ÈÈÛ\Ù\ÈY[™[ˆH\İ\ˆYİX[Y\Ëˆ‹ˆ\œ™YÛÜÎˆ[›ÛXœ™H[”Èpè\ÈÙ\˜Ø[›ÈXH›ÈÙHXZ˜H[˜Ú[XHHİ›ÎÈHœ]H˜[œÜ\™[HXÙHšY[ˆ0ìÛ™H\\™XÙKˆ‚ˆKˆ™[ˆˆÂˆ¼'äå\›ÉÜÈX\HÚ]˜]Ú[™ÜÎˆ]™\H™]ÈYÙHØ]™\ÈİÈ[İHÛÚÙY]^H
+›ÙKZ\‹\›[İ\ˆ[™ÛÜÛY]XÜÊH[™H›ÛÚÈ˜]ÜÈ[İH™^ÈHYYˆ‹ˆ¼'å+ˆ\˜Ø[™HİX\™
+XYÙJH[™<'ã,ˆ›Ü™\İ[œİ[˜İ
+\˜Ú\ŠNˆœ›ÛH]™[Œ^HZÙH\ÜÈ[XYÙHœ›ÛH[Ûœİ\œÈ[™›ÜÜÙ\È
+\È8¢$	H[™8¢$L	H]]™[Ì
+Kˆ›İ[ˆ”ˆÚİÛˆ[ˆÚ\˜Xİ\‹ˆ‹ˆ¸¦¥ˆ”ˆHXYÙHY™XÛÛYHHš]İ›Û™È[ˆY[ÎÈ[ÈÛ\ÜÙ\È\™H]™[ˆYØZ[‹ˆ‹ˆ‘š^\ÎˆH™X\™\İ”ÉÜÈ˜[YH›ÈÛ™Ù\ˆ˜]ÜÈİ™\ˆ[›İ\ÈHÛX\ˆœZ]Ø^\ÈÛÜœ™XİHÚ\™H]\X\œËˆ‚ˆBŸKÂˆˆˆ‹MÈ‹ˆ˜ˆˆÎKˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'äéˆ[YYÛÈ\ØHËˆPˆY[›ÜÈ
+ÎKˆ8¡¤ˆÍKHPŠNˆ\ÈM[pèYÙ[™\ÈHÜš]\ËX\\ÈH\›X\ÈÙH™XÛÛ\š[ZY\›ÛˆÚ[ˆ0ê\™YKˆÜÈ0ë^[\ÈÛÛˆ^Xİ[Y[HÜÈZ\Û[ÜÎÈÛÛÈØ\™ØHHÙHXİX[^˜H[\Ëˆ‚ˆKˆ™[ˆˆÂˆ¼'äéˆHØ[YH\ÈËˆPˆÛX[\ˆ
+ÎKˆ8¡¤ˆÍKHPŠNˆHMÜš]KX\[™ÙX\Ûˆ[XYÙ\ÈÙ\™H™XÛÛ\™\ÜÙYÜÜÛ\ÜÛKˆH^[È\™H^XİHHØ[YNÈ]\İØYÈ[™\]\È˜\İ\‹ˆ‚ˆBŸKÂˆˆˆ‹Mˆ‹ˆ˜ˆˆÎˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¸¦¨Hpè\È›ZYÈ[ˆÙ[[\™\ÈÙ[˜Ú[ÜÎˆ\ÜpìXHŒMÈ	Hpè\È°è\YHHH[XHH[›Üˆ\İHŒŒ	H˜\Èš\Ú]\ˆÚ]YY\È
+ÜÈ”ÈHHÚ]YY]YHZ˜\ÈXH›ÈÙH™XÛÜœ™[ˆ\ÙHİ›ÜÈX\\ÊKˆH][]YZ˜[˜HH\È^˜\È[˜\ÈÙHXZ˜HÚ[ˆ[][Hš[›ÈHÙHX™\˜HY[[ÜšXH[Ø[XšX\ˆHX\Kˆ‹ˆ¼'äéˆXİX[^˜XÚ[Û™\È	Hpè\È\]YpìX\È
+\ØØ\™ØHÛÛ\š[ZYKÛÛˆH›Ü›X[H™\Ü[ÊKˆÙH]Z]0ìÈ[0ë[Z]HHPˆ]YH›ÛÈXœ°ëXH[\YYÈXİX[^˜\‹ˆ‹ˆ¼'äìHÜ™X\ˆ\œÛÛ˜Z™H[ˆÜš^›Û[ˆ[›İ0ìÛˆ0ªĞÛÛY[˜\ˆ]™[\˜p®È]YYHÚY[\™HHHš\İHH0ªÓ›İ™YY\ğ®ÈXH›È\H[0ë][Ëˆ›İÛ™\È[[Xpì[È[YÈ[ˆ[0ë][ËÜ™X\ˆ\œÛÛ˜Z™KY[°îœÈH˜\œ˜Hİ\\š[Ü‹ˆ‹ˆ¼'åàˆ\İpìX\È[Y[°îˆÛÛˆXÛÛ›ÜÈ\İ[ÜÈ
+<'é­X\ØÛİ\Ë<'ãáH\ÙJHH›Ü™HY[Z[˜YÈİX[™È^Hpè\È\˜H\Û^˜\‹ˆX\Nˆ›İ0ìÛˆ\˜HYØ\ˆH^Y[™Kˆ^Èpè\ÈYÚX›HÛØœ™H[]\™XÙ\ˆH\È™[[˜\Ëˆ‹ˆ¼'ä«ÜÈ›ØØY[ÜÈHÜÈ”ÈXH›ÈÙH\[ˆ[™HğëHšHÛÛˆ[Û[XKˆÜİ\˜HXH›È\ØHH›Ü]YX\‹ˆ\ÈØ\Ú[\È0ªÊğ®È˜XğëX\ÈÛÛÈØ[[ˆÚHY[™\È[˜HXš[YYÜˆÛÛØØ\‹ˆÛÛœÙZ›ÜÈH[\‹Z[˜\ˆH\ØØ\ˆ[0ëXH
+Ø\Ú[\È<'ê¤È8¦ãÈ<'ã¨ÊKˆ°î›Y\›ÜÈ[›Ü›Y\È[ˆÛÜÈ
+ËÈZ[JKˆ‚ˆKˆ™[ˆˆÂˆ¸¦¨HÛ[Ûİ\ˆÛˆİËY[™Û™\ÎˆÜZ[ˆŒMÉH˜\İ\ˆ[™[›Üˆš[YÙH\ÈŒŒ	HY\ˆš\Ú][™ÈÚ]Y\È
+”ÜÈÙˆHÚ]H[İHX]™H\™H›ÈÛ™Ù\ˆ›ØÙ\ÜÙYœ›ÛHİ\ˆX\ÊKˆ˜\ˆÜ›İÙÈ[ˆ\ŞHÜ]X\™\È\™H˜]ÛˆÚ]İ]š[™H]Z[[™Y[[ÜH\Èœ™YYÚ[ˆÚ[™Ú[™ÈX\Ëˆ‹ˆ¼'äéˆ\]\È	HÛX[\ˆ
+ÛÛ\™\ÜÙYİÛ›ØYÚ]H›Ü›X[Û™H\È˜XÚİ\
+Kˆ™[[İ™YHPˆ[Z]]Ûİ[ÛÛÛˆ]™H›ØÚÙY\]\Ëˆ‹ˆ¼'äìHÚ\˜Xİ\ˆÜ™X][Ûˆ[ˆ[™ØØ\NˆH0ªÔİ\Y™[\™p®È]Ûˆ[Ø^\Èİ^\È[ˆšY]È[™0ªÕÚ]	ÜÈ™]ğ®È›ÈÛ™Ù\ˆÛİ™\œÈH]Kˆš[™Ù\‹\Ú^™Y]ÛœÈÛˆH]KÚ\˜Xİ\ˆÜ™X][Û‹Y[\È[™Ü˜\‹ˆ‹ˆ¼'åàˆY[HXœÈÚ]\İ[˜İXÛÛœÈ
+<'é­]Ë<'ãáH\ÜÊH[™H˜YYYÙHÚ[ˆ\™H\™H[Ü™HÈİÚ\KˆX\ˆ]ÛˆÈ›ÛHYÙ[™ˆX\ÚY\ˆÈ™XY^İ™\ˆHİ[œÙ]ÙˆHÚ[™İÜËˆ‹ˆ¼'ä«”ÈÜYXÚX˜›\È›ÈÛ™Ù\ˆÛİ™\ˆXXÚİ\ˆÜˆHÙX]\‹ˆİ[˜ÙH›ÈÛ™Ù\ˆİ™\›\È›ØÚËˆ[\H0ªÊğ®ÈÛİÈÛ›HÚİÈÚ[ˆ[İH]™HHÚÚ[ÈXÙKˆÚÜ[™ËZ[š[™È[™š\Ú[™È\È\]Y
+<'ê¤È8¦ãÈ<'ã¨ÈÛİÊKˆYÙH[X™\œÈ[ˆÚÜ›Ü›H
+ËŒĞŠKˆ‚ˆBŸKÂˆˆˆ‹MH‹ˆ˜ˆˆÍËˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'ãª[HH›ÜNˆ[ˆ[\›X\š[ÈYY\ÈpìZ\ˆ[ÛÜÛpê]XÛÈHØYH˜[\˜H
+ÛÛÜ™\ËKŒHÜ›ÊKˆ<'äe\˜Ú\ÎˆİX\™H\İHÈÛÛš[ÜÈH0ìÛ[ÜÈH[ˆÜ]YKˆ‹ˆ¼'ä È\Ùš[HH[ÙHÜÈğèX˜YÜÈ
+MŒLŒŒ
+H[ˆ\È^˜\ÎˆØYHÙ[X[˜H[ˆÛÛÜˆH[XNÈÛÛ\]\ÈÛÛ˜HÈ[Ù[ÜÈÜˆÜ›ÈH™\]XÚpìÛ‹ˆ‹ˆ•Üœ™H[™š[š]Nˆ\ÛÜÈ\ÜXÚX[\È<'ä¬\ÛÜ›Ë<'æäˆY\˜ØY\ˆ
+Ø[XšXHYY˜\ÈÜˆ[˜H[XHH°ê[š^
+HH8¦¨˜[\NÈHØYHL\ÛÜÈØ[H<'ê§ˆH™Y›Z›Ë[ˆ[™[ZYÛÈÛÛˆHZ\Û[È\ÜXİËˆ‹ˆ¼'ãlˆ]Y[™HHš\Ú]HH\È™XÚ[›ÜÎˆ\Üpê\ÈH]YHHš\Ú][‹H\Ü\˜[ˆ\˜HÙ[˜\ˆ[ÈHH^˜HHİX[]ZY\ˆÚ]YY
+NŒLŒNŒ
+Kˆ‹ˆ¼'ä [ØY\‹[ˆ]š\ÛÈXÙH]pêHH\œ›İ0ìÎÈš]0èXÛÜ˜H8 .ˆØpëY\ÈİX\™H\È0î›[X\ÈLÛÛˆ[ˆÛÛœÙZ›Ëˆ8¦¥ˆ[ˆ[[™[\š[ÈÙH™Hİpè[ÈØ[XšXHH]\]YKY™[œØHHšYHÚHHÛ™\ÈØYHY^˜Kˆ‚ˆKˆ™[ˆˆÂˆ¼'ãªÛİ\ÈYNˆ[ˆHØ\™›Ø™H[İHØ[ˆYHHÛÜÛY]XÈ[ˆXXÚÛİ
+ÛÛİ\œËKÛÛ
+Kˆ<'äe[™Ù\œÎˆØ]™H\ÈÈİ]š]È[™ÙX\ˆ[HÚ]Û™H\ˆ‹ˆ¼'ä È˜\Ú[Ûˆ[Ø^HÛˆØ]\™^\È
+MŒLŒŒ
+H[ˆHÜ]X\™\ÎˆHÛÛİ\ˆ[YHXXÚÙYZÎÈÛÛ\]HYØZ[œİÈ[Ù[È›ÜˆÛÛ[™™\]][Û‹ˆ‹ˆ’[™š[š]HİÙ\ˆÜXÚX[›ÛÜœÈ<'ä¬™X\İ\™K<'æäˆY\˜Ú[
+˜Y\ÈİÛ™\È›ÜˆHÙ[š^™X]\ŠH[™8¦¨˜\È[™]™\HL›ÛÜœÈ<'ê§ˆ[İ\ˆ™Y›Xİ[Ûˆ\X\œË[ˆ[™[^HÚ][İ\ˆİÛˆÛÚËˆ‹ˆ¼'ãlˆ™]\›ˆ[İ\ˆ™ZYÚ›İ\œÉÈš\Ú]ˆY\ˆ^Hš\Ú][İK^HØZ]›Üˆ[İH›Üˆ[›™\ˆHHÜ]X\™HÙˆ[HÚ]H
+NŒLŒNŒ
+Kˆ‹ˆ¼'ä Ú[ˆ[İH˜[H›İXÙHØ^\ÈÚ]Y™X]Y[İNÈÙØ›ÛÚÈ8 .ˆ˜[ÈÙY\ÈH\İLÚ]H\ˆ8¦¥ˆ[ˆH[™[ÜH[İHÙYHİÈ]XÚ[İ\ˆ]XÚËY™[˜ÙH[™Ú[™ÙHYˆ[İHÙX\ˆXXÚYXÙKˆ‚ˆBŸKÂˆˆˆ‹M‹ˆ˜ˆˆÍ‹ˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¼'äáH™]ÈHHÙ[X[˜HHHÜœ™H[™š[š]HÛÛˆÜ[ˆ0ë[™XNˆHØ[H]Y\İ˜HÜÈHYZ›Ü™\ÈHHÙ[X[˜Kˆ‚ˆKˆ™[ˆˆÂˆ¼'äáH[™š[š]HİÙ\ˆÙYZÛHÚ[[™ÙHÚ][ˆÛ›[™HXY\˜›Ø\™ˆH[ÚİÜÈHÙYZÉÜÈÜKˆ‚ˆBŸKÂˆˆˆ‹LÈ‹ˆ˜ˆˆÍKˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ¸¦%HÚØÛÛ]YH˜]šYpìXNˆ[ˆÜÈ0ëX\ÈH˜]šYYğìXH›ÜØH™\\HÚØÛÛ]HØ[Y[HH[™]0ìÛˆ[ÈHH^˜HH[XK[XH›ÜKZš[ÈHİ\ØÛÈ
+[˜H™^ˆ[0ëXHÜˆÚ]YY
+Kˆ<'ãaÈpì[ÈY]›Îˆ\ÈØÙH]˜\ÈHHİY\H[ˆH^˜HH\ÜpìXKˆ‹ˆ¼'ãlÈÛÛ˜İ\œÛÈHÛØÚ[˜HÜÈÛZ[™ÛÜÈ
+LŒLNŒ
+H[ˆØYHÚ]YYˆ™\Ù[HHYZ›Üˆ]ÈÛÛ˜HÈÛØÚ[™\›ÜÈHØ[˜HÜ›ÈH™\]XÚpìÛ‹ˆ‹ˆ¼'ä/ˆHX\ØÛİHH^]YH[ˆÜÈÙšXÚ[ÜÎˆ[[\‹Z[˜\‹\ØØ\ˆÈ™XÛÙÙ\ˆH™XÙ\È˜YH[˜H[šYYpè\Ëˆ‹ˆ¼'äæˆğìÙXÙHHÛÛXØÚ[Û™\È[ˆHš]0èXÛÜ˜NˆXÙ\Ë›Ü™\ÈH]ÜÎÈØYH0èYÚ[˜HÛÛ\]HHÜ›ÈH[ˆ0ë][Ëˆ‹ˆ”YX˜HY]˜H]YH[ØHÜÈ™XÙ\ÈÙÜÈÜÈ™[Z[ÜÈHÜÈpè[ÙÛÜÈHÜÈ‹ŒN\œÛÛ˜Z™\È\˜H]YH›ÈÙH™\]H[YÈHÜÈ™YØ[ÜÈ[™š[š]ÜÎˆ˜[ÜËˆ‚ˆKˆ™[ˆˆÂˆ¸¦%HÚš\İX\ÈİÚØÛÛ]NˆÛˆÚš\İX\È^\ËğìXH›ÜØH[™Èİ]İÚØÛÛ]H[™[™]Û™HHHÜ]X\™HÙˆ[XK›Ü[XKZš[È[™İ\ØÛÈ
+Û˜ÙHH^H\ˆÚ]JKˆ<'ãaÈ™]ÈYX\ˆHÙ[™HXÚŞHÜ˜\\È[ˆHÜ]X\™HÙˆÜZ[‹ˆ‹ˆ¼'ãlÈÛÛÚÚ[™ÈÛÛ\İÛˆİ[™^\È
+LŒLNŒ
+H[ˆXXÚÚ]Nˆ™\Ù[[İ\ˆ™\İ\ÚYØZ[œİÈÛÛÚÜÈ[™Ú[ˆÛÛ[™™\]][Û‹ˆ‹ˆ¼'ä/ˆ[İ\ˆ][È[ˆ[İ\ˆ›ØœÎˆÚÜ[™ËZ[š[™Ëš\Ú[™ÈÜˆØ]\š[™ÈÛÛY][Y\Èœš[™ÜÈÛ™H[Ü™Kˆ‹ˆ¼'äæˆÛÛXİ[ÛœÈÛÙ^[ˆHÙØ›ÛÚÎˆš\Ú›İÙ\œÈ[™\Ú\ÎÈXXÚÛÛ\]YYÙHÚ]™\ÈÛÛ[™H]Kˆ‹ˆ“™]È\İ]İX›K]\È]™\HX[ÙÈ™]Ø\™Ùˆ[‹NÚ\˜Xİ\œÈÛÈH[™š[š]HÚYÈYÈØ[‰İÛÛYH˜XÚÎˆ˜Z[\™\Ëˆ‚ˆBŸKÂˆˆˆ‹Lˆ‹ˆ˜ˆˆÍˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ]š\ÛÜÈpè\ÈÜ™[˜YÜÎˆÜÈ™\]YÜÈÙH[[ˆ
+0ªğåÌ°®ÊKÜÈ0ªÊÓˆØš™]ğ®È[Z\Û[ÈØš™]ÈÙHİ[X[‹ÙH™[ˆÈHH™^‹XH›È\[ˆH˜\œ˜H[™Y™HH]YY[ˆ[ˆš]0èXÛÜ˜H8 .ˆ<'äç]š\ÛÜËˆ‹ˆ“\È˜\œ˜\ÈHH\]Z\ÈXH›È\[ˆHZ\ÚpìÛÈ[™YØ[ÈX\š[È\Ü\˜HH]YH\›Z[™\ÈHXÚ\‹ˆÜÚ[Û™\È8 .ˆ[\™˜^ˆQÛÛ\XİÈH›ÛXœ™\ÈH”ÈÛÛÈÙ\˜ØH
+ÜÈHZ\ÚpìÛˆÚY[\™HÙH™[ŠKˆ‹ˆ¼'äãHX\˜ØYÜ™\È›Ü[ÜÈ[ˆ[X\H
+\İHLŠNˆØØH0ªÓX\˜Ø\°®ÈHYYÛÈ[X\NÈÛÛˆ<'éëHH›XÚHH]˜Kˆ‹ˆ•Üœ™H[™š[š]Nˆ<'äèÈ]š\ÛÜÈ°è\YÜÈ\˜H[Ü\È
+0¨P^]YHK0¨P\]pëHK0¨PHÜˆ[™Y™HJK<'ê­ˆ[XHH°ê[š^
+H]˜[H[˜H™^ˆÜˆİXšYHÚH˜YYHYYH™X[š[X\JK<'äáH™]ÈHHÙ[X[˜HÛÛˆHZ\ÛXHYXğè[šXØH[ˆÙÜÈÜÈ\ÛÜË0ë][ÜÈHX\˜ÛÜÈÜˆYØ\ˆHÜÈ\ÛÜÈKLLHŒ°êXÛÜ™[Ü\È[ˆ0ë[™XHH[˜\™È™X[š[XH[Ø›HH°è\YÈHİ\˜H[\]Z\Ëˆ‚ˆKˆ™[ˆˆÂˆ•YY\ˆ›İXÙ\Îˆ™\X]YÛ™\È\™HY\™ÙY
+0ªğåÌ°®ÊK0ªÊÓˆ][p®ÈÙˆHØ[YH][HY\È\™HÚİÛˆ]Û˜ÙK^H›ÈÛ™Ù\ˆÛİ™\ˆH›ÜÜÈ˜\ˆ[™^H\™HÙ\[ˆÙØ›ÛÚÈ8 .ˆ<'äç›İXÙ\Ëˆ‹ˆ–[İ\ˆX[H˜\œÈ›ÈÛ™Ù\ˆÛİ™\ˆH]Y\İÈHZ[HÚYØZ]È[[[İHš[š\ÚšYÚ[™ËˆÜ[ÛœÈ8 .ˆ[\™˜XÙNˆÛÛ\XİQ[™”È˜[Y\ÈÛ›HÚ[ˆ™X\ˆ
+]Y\İ”ÜÈ[Ø^\ÈÚİÛŠKˆ‹ˆ¼'äãH[İ\ˆİÛˆX\X\šÙ\œÈ
+\ÈLŠNˆ\0ªÓX\šğ®È[™[ˆHX\ÈÚ]<'éëHH\œ›İÈZÙ\È[İH\™Kˆ‹ˆ’[™š[š]HİÙ\ˆ<'äèÈ]ZXÚÈØ[È›ÜˆHÜ›İ\
+[Kİ™\ˆ\™HKÛÈ›ÜˆH›ÜÜÈJK<'ê­ˆÙ[š^™X]\ˆ
+Ù]È[İH\Û˜ÙH\ˆÛ[XˆYˆ›Ø›ÙHØ[ˆ™]š]™H[İJK<'äáHÙYZÛHÚ[[™ÙHÚ]HØ[YHYXÚ[šXÈÛˆ]™\H›ÛÜ‹]\È[™œ˜[Y\È›Üˆ™XXÚ[™È›ÛÜœÈKLL[™ŒÛ›[™HÜ›İ\™XÛÜ™[™H˜\™™]š]™\ÈÚXÙH\È˜\İ[™X[ÈHX[Kˆ‚ˆBŸKÂˆˆˆ‹LH‹ˆ˜ˆˆÌËˆ™ˆŒŒ‹LLKLÈ‹ˆ™\ÈˆÂˆ•™\İX\š[ÈHHÜœ™H[™š[š]NˆÌÈ™[™\ÈÛÜÛpê]XØ\ÈY]˜\È[ˆMÛÛš[ÜÈ
+Ü›ÜÜHÚÜH›Û[\Ë™\İYÈØ[šXHHX[™Ø\ÈX[Û˜Y\Ë›^™\ˆH\ÜYØHÛÛˆpì]Y[ËÚ\]Y]H][]\šXHÛ]˜KØX˜\™[˜K›^™\ˆHİXY›ÜËÜ[\ˆÛÛˆ[[0ìÛˆ[˜ÚÈ›[˜ÛËİpê]\ˆH˜^X\ÈÛÛˆZ[šY˜[H˜\]Y\˜HHÛÜœ˜KÛÛš[ÜÈHÚ\˜\ÛÛØ\°èXİ\ˆY\HHYš[YËğìİXÛÈH›Û[\Ë\›\Ëİğì[ÈHØ[X˜^˜JKˆ\˜HÙ\È\È\İXİ\˜\ÈHİY\œËHÛXœ™HHH]Z™\‹[ˆ\ÈİX]›È\™XØÚ[Û™\Ëˆ‹ˆğìÛ[ÈÙHÛÛœÚYİY[ˆØYHH\ÛÜÈİ\\˜YÜÈHHÜœ™H[™š[š]H
+[ˆİX[]ZY\ˆ[ÙÊH™XÚX™\ÈHÚYİZY[H™[™KHÜÈ™Y™\ÈHHÜœ™H[ˆ[˜H™[™H]YHH˜[H
+MH	KÙYİ\˜HHÜÈˆ™Y™\ÊKˆ\H8 .ˆÚ\İ[X\È8 .ˆ<'ééH™\İX\š[ÈHHÜœ™H]Y\İ˜HÈ]YHY[™\ÈH[ÚYİZY[H™[Z[Ëˆ‚ˆKˆ™[ˆˆÂˆ’[™š[š]HİÙ\ˆØ\™›Ø™NˆÌÈ™]ÈÛÜÛY]XÈYXÙ\È[ˆMÙ]È
+Ü›ÜÜ[™Y™›HÚÜËØYÙHY™‹\ÛY]™H™\ÜË\œš[™Ø›Û™H›^™\ˆÚ]ØØ\™‹Û]™H][]H˜XÚÙ]™[˜ÚÛØ]ZY›^™\‹[\ˆÜÚ]Ú]HÚYK[YÈ›İ\Ù\œËİš\YİÙX]\ˆÚ][š[HZ[šHÚÚ\[™Ø\İ[™›İÙ\‹İ›Û™È[™Ú\œÚ\˜Xİ\‹Y™›YÛİXË5×o;æÚ$z{-®éÜj×
    "Catedral del Eclipse: enciende los 3 altares para abrir la reja del Rey de las Campanas.",
    "Castillo de la Luna Sonriente: la Luna te mira y, si te ve, los enemigos se vuelven mÃ¡s rÃ¡pidos. Al vencerla eliges entre dos finales, cada uno con su recompensa.",
    "Enemigos nuevos: Lancero Sepulcral y AcÃ³lito del Velo. Nuevas mecÃ¡nicas: la cruz de luz del Obispo Hueco y los lanceros de Varkhul.",

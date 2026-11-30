@@ -91,7 +91,7 @@ function rareDock(landing){
 }
 function dawnCrewMenu(){
  const P=G.P;
- if(!P?.dawnCrewJoined||!(G.map?.id==='dawn'||G.map?.grandLine||G.map?.skypiea||G.map?.tidePort))return;
+ if(!P?.dawnCrewJoined||!(G.map?.id==='dawn'||G.map?.grandLine))return;
  const mask=dawnCrewMask(P);
  const labels=DAWN_CREW.flatMap(([,name,role],i)=>!(dawnCrewAvailable(P)&(1<<i))?[]:[[name,role,i]]).map(([name,role,i])=>[
   name+' · '+(i===2?L2('Al timón','At the helm'):(mask&(1<<i))?L2('A tierra','Ashore'):L2('A bordo','On board'))+' · '+role,
@@ -113,7 +113,7 @@ XACT.rare_land=[L2('Desembarcar en la Isla de los Animales Raros','Land on the I
 XACT.rare_sail=[L2('Volver a la embarcación','Return to your ship'),'ways',()=>rareDock(false)];
 function dawnCrewAtHelm(){
  const P=G.P,H=P?.dawnHelm;
- return (G.map?.id==='dawn'||G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
+ return (G.map?.id==='dawn'||G.map?.grandLine)&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
 }
 function dawnTalkAboard(){
  if(!dawnCrewAtHelm())return;

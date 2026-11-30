@@ -1,1596 +1,1421 @@
-# The Bound: notas para continuar en otro chat
-
-## 7.02 ¬∑ Expediciones del Merry y Puerto del Rev√©s
-
-- El dial perdido y la inscripci√≥n de Shandora se inician en el Merry. Usopp intercepta orbes, Robin abre rutas del asedio y Conis permite elegir el destino de la r√©plica de la campana.
-- Revancha de Enel con carriles inclinados y conductores de grupo. Crocodile cierra una ruta con arena y el rival de Mock Town responde al estilo de ataque.
-- Puerto del Rev√©s aparece en Grand Line al este de Jaya. La calle baja cambia con la marea y se puede recorrer en barca. La compuerta se rompe durante la pelea.
-
-## 7.01 ¬∑ Atuendos de los jefes de Skypiea
-
-- Atuendos por jefe de Jaya y Skypiea. Enel incluye el aro, cuatro tambores, faja cruzada, bombachos estampados y tobilleras. Las prendas existentes conservan su ID.
-
-## 7.00 ¬∑ Amaru jugable
-
-- Con Goro Goro a nivel 680, Amaru se activa junto a la barra r√°pida: 30 de man√°, 10 s de duraci√≥n, +12 % al da√±o de las t√©cnicas de Goro Goro contra monstruos y 45 s de recarga.
-- Enel de Maxim y Amaru entregan cosm√©ticos distintos con garant√≠a, usando las estructuras nativas del jugador. Satori y Ohm avisan dos zonas de peligro.
-
-## 6.99 ¬∑ Amaru y el Rifle Dorado
-
-- Zoro apoya contra Ohm, Usopp y Sanji en Maxim y Luffy contra Amaru. El jugador conserva el control en todos los combates y debe activar el Rifle Dorado en la campana al debilitar a Enel.
-- Amaru tiene un atlas de cuatro vistas y ataques de palmas, tormenta y Raigo. La Goro Goro tiene arte nuevo para la fruta y las cuatro t√©cnicas existentes. Bot√≠n de Enel final al 12 % y garant√≠a en la d√©cima victoria.
-
-## 6.98 ¬∑ Jaya y Skypiea
-
-- Mock Town aparece al norte de Grand Line. Nivel 680, Cricket y Bellamy habilitan la corriente; el Merry entra por la Puerta del Cielo y desembarca en Angel Island. Conis activa las pruebas, Shandora y los dos duelos con Enel.
-- Los rayos de Enel no interrumpen a Luffy. El bast√≥n de nivel 690 se obtiene por clase, y la ropa y el bast√≥n tienen garant√≠a. La primera victoria de Skypiea suma un solo arco al poder de la tripulaci√≥n.
-
-## 6.97 ¬∑ Mapa de Grand Line
-
-- Abrir el mapa desde otro mundo genera Isla Drum y Alabasta antes de dibujar el mapa. Ambas islas tienen su nombre visible y sus puertos se pueden seleccionar en la lista para marcar la ruta.
-
-## 6.96 ¬∑ Trajes de combate de Alabasta
-
-- Los seis combatientes del Merry incluyen sprites ilustrados de Alabasta para caminar y atacar en cuatro direcciones. Los fotogramas de impacto respetan las t√©cnicas, el da√±o y la recarga existentes.
-
-## 6.95 ¬∑ Armario del Merry y Suna Suna
-
-- Armario por tripulante: seg√∫n la isla, traje habitual o traje de Alabasta. La elecci√≥n se guarda y las t√©cnicas usan poses del atlas equipado, con sus secuencias originales y variaciones por t√©cnica en las cuatro vistas.
-- VFX ilustrados para las cuatro t√©cnicas de Robin y de la Suna Suna. Crocodile alterna entre Desert Spada, Sables y Desert Girasole, y conserva su gancho final.
-- Suna Suna aplica su escalado de ataque total, rango y bono de habilidad. Logia con 20 % de dispersi√≥n frente a golpes f√≠sicos elegibles en tierra. Bot√≠n de Crocodile final con 12 % base y garant√≠a a la d√©cima victoria.
-
-## 6.94 ¬∑ Poses ilustradas de los jefes de Alabasta
-
-- Los seis dise√±os de jefe de Alabasta conservan su sprite de reposo y usan pasos y poses de ataque HD generados con el sprite del juego como referencia directa. Se corrigieron los perfiles que apuntaban en la direcci√≥n equivocada. Las poses vuelven a su anclaje base tras el golpe.
-
-## 6.93 ¬∑ Robin y Alabasta HD
-
-- Robin se recluta en la tumba real tras vencer a Crocodile. Usa la selecci√≥n, el bono y la IA de tripulaci√≥n, con cuatro t√©cnicas de Hana Hana y di√°logos en el Merry. La Robin est√°tica se retira al reclutarla.
-- Atlas HD de jefes y NPC desde las im√°genes originales, con paso alternado, ataques direccionales y fotograma de impacto sincronizado con su aviso. Los sprites de Drum sin caminata propia alternan el apoyo de los pies. Las t√©cnicas laterales de Luffy, Zoro, Usopp y Sanji mantienen el atuendo de Alabasta; frente y espalda usan el atlas original de combate con ese mismo atuendo.
-- El sombrero y abrigo de Robin y la capa de Crocodile tienen 16 % y garant√≠a a la novena victoria por pieza. La gu√≠a de Vivi muestra el contador restante.
-
-## 6.92 ¬∑ Alabasta
-
-- Isla conectada por los puentes del Sandora en Grand Line, desde el desembarco de Nanohana hasta Yuba, Rainbase y Alubarna. Vivi presenta la expedici√≥n a nivel 670.
-- Ocho encuentros de 670 a 680. La primera derrota de Luffy detiene el duelo, Robin lo rescata y la ruta sigue hasta la tumba. La tripulaci√≥n reutiliza sus siluetas, poses y anclajes con la ropa del desierto. La primera victoria suma a los arcos anteriores y la revancha no acumula poder.
-- Armas para las ocho clases, dos conjuntos universales y cosm√©ticos de Baroque Works con garant√≠as separadas por pieza. Fuentes en Lupa y en el di√°logo de Vivi.
-
-## 6.91 ¬∑ Drum y el Going Merry
-
-- Recortes por dibujo, margen entre fotogramas y retratos completos de Drum. Las siluetas de Luffy y Chopper mantienen la escala durante caminata y ataque.
-- Los ataques de Drum resuelven el terreno marcado y conservan su origen. El ca√±√≥n de Wapol en furia apunta a dos zonas escalonadas. La prueba de combate usa personajes 650 y 700 con los despertares disponibles y sus transformaciones.
-- Dalton indica el origen de las armaduras y las piezas que lleva el jugador. Luffy regala el abrigo a cuadros directamente al Armario tras vencer a Wapol. Bajo cubierta aparece Chopper al reclutarlo y se pueden escuchar di√°logos entre los tripulantes.
-
-## 6.90 ¬∑ Isla Drum
-
-- Isla nueva en Grand Line, nivel 650. Dalton inicia la expedici√≥n y las revanchas. Cinco encuentros hasta Wapol (658), escenas de Nami, Kureha, Hiriluk y Chopper, y retorno al Merry por el mismo desembarco.
-- Chopper se recluta en el castillo tras completar el arco. Se suma a la selecci√≥n de tierra, con cuatro t√©cnicas de Hito Hito y el escalado de la tripulaci√≥n. El bono del arco solo cuenta una vez. Luffy desbloquea Stamp y Rocket tras el arco y puede alternar su abrigo desde su di√°logo.
-- Sets de Dalton (650) y Wapol (700) compatibles con todas las clases. Bot√≠n con garant√≠a guardada y fuentes en la Lupa. Atlas generados con cuatro direcciones y efectos propios para Drum.
-
-## 6.89 ¬∑ Little Garden
-
-- Desembarco en la isla existente del mar de Dawn. Dorry inicia el arco a nivel 700 con tripulaci√≥n. Seis combates de nivel 705‚Äì715, flecha de ruta y escenas con los sprites actuales de la tripulaci√≥n.
-- Espada de Dorry y hacha de Brogy de nivel 700 y con requisito de completar el arco. Cosm√©ticos adaptados con los anclajes del motor. Garant√≠as por recompensa guardadas en el perfil.
-- Galdino puede soltar Doru Doru, que usa las ranuras, rangos, man√°, tiempos y sincronizaci√≥n de fruta existentes. Sus cuatro t√©cnicas usan un atlas comprimido de cera. Repetir no vuelve a dar el bono de la tripulaci√≥n.
-
-## 6.88 ¬∑ G√≥lems del Coloso
-
-- El Coloso prioriza al cazador cercano que lucha con √©l. Puede involucrar a uno disponible antes del primer golpe. Sin cazador cercano, retoma su comportamiento habitual. Sus ataques de √°rea pueden alcanzar a cualquiera dentro del aviso.
-- Solo sus propios g√≥lems de obsidiana se marcan para interceptaci√≥n. Un cazador mantiene el combate con el Coloso mientras los dem√°s pueden atacar a sus invocaciones.
-
-## 6.87 ¬∑ Coloso del Telar
-
-- El jefe semanal usa un atlas de cuatro direcciones dibujado con el motor. Los jugadores cazadores cercanos pueden combatirlo incluso mientras el h√©roe lo tiene de objetivo. Su da√±o real est√° limitado al 8 % de la vida m√°xima total y el golpe final y el ranking son del jugador. El Coloso contraataca a los cazadores con una zona visible. El resto de los jefes conserva la retirada.
-- Los efectos enemigos diferidos conservan su origen al comprobar lesiones. La prueba del Coloso incluye golpes de pisot√≥n y proyectil, fracturas en ambas piernas y marcas de combate con las roturas de ropa desactivadas.
-
-## 6.86 ¬∑ M√°s All√° y Choque del Conquistador
-
-- Las marcas se dibujan con independencia de la opci√≥n de ropa rasgada. Cada nuevo da√±o por debajo del 75 % de vida da una tirada del 60 % hasta que aparecen. El grado sigue la vida actual y la limpieza de Iris vuelve a habilitar la tirada al recibir da√±o.
-- L√∫mina en el Mundo Espiritual conecta con la Calzada del Alba y Narel devuelve a la plaza. El mapa M√°s All√° usa terreno, colisiones, bloques de dibujo y NPC del motor. La flecha de velas tiene prioridad sobre la gu√≠a general y desaparece al encender la tercera.
-- El choque usa una ventana de 1,4 s y tres segundos de pulsaciones. Dos jugadores deben tener PvP habilitado. Solo el ganador env√≠a el golpe mediante el sistema PvP existente, tras recibir la puntuaci√≥n final. Shanks usa su preparaci√≥n de aura y una puntuaci√≥n objetivo local. La presencia transmite la animaci√≥n a observadores en la misma sala o enlace WiFi.
-- La prueba battle686.py abre el juego, verifica marcas, tr√°nsito, colisiones y velas, y prueba el choque con Shanks y dos clientes del protocolo online.
-
-## 6.85 ¬∑ Marcas est√©ticas de combate y adrenalina
-
-- Conserva tearApply y sus roturas de ropa. El tick antiguo delega en battleSync685, que mantiene exactamente la hist√©resis 25/32/50/60 %; las prendas siguen repar√°ndose al recuperar vida. Iris no cambia P.tear ni cura HP al limpiar las marcas.
-- Nuevas marcas por vida: <75 % rasgu√±os; <50 % moretones; <25 % sangre m√≠nima en el labio; <10 % mayor intensidad. No escriben INJ ni ILL ni modifican estad√≠sticas. Las lesiones/enfermedades previas conservan sus reglas. Se aten√∫an al curar. battleClean685 se guarda: Iris las elimina hasta recibir da√±o de nuevo.
-- Dibujado sobre copias del fotograma final real (atlasBlit/HD forzado); m√°scaras de capa, silueta, piel y anclajes del motor, sin cambiar la prenda o el cuerpo base. Pose fracturada/arrastre mantiene sus articulaciones; otras formas usan la silueta original y no inventan labios humanos. Cach√© LRU 96. Se prueba que ning√∫n p√≠xel de fondo se vuelve opaco ni se altera la silueta.
-- Iris reutiliza clinicQuote/injCure. Servicio est√©tico 100 de oro, tambi√©n sin fracturas; token contra presupuesto obsoleto, oro insuficiente y doble toque. No modifica la rotura de ropa. El tratamiento de fracturas y enfermedades sigue con sus precios existentes.
-- Adrenalina universal: por golpe real sobrevivido a <=15 % HP, tirada <0,30; buff nativo spdP20/atkP15 durante 5 s; CD 30 s desde el √©xito. Fallo no inicia CD. No se activa con esquiva, invulnerabilidad, absorci√≥n completa, muerte o duelo narrativo. CD restante se guarda y valida 0..30; recargar no lo reinicia. Usa el sistema de buffs, no habilidades equipables ni botones nuevos. Icono propio en barra de buffs y anillo nativo compartido.
-- Red: bm685 entero 0..4 y ad685 0/1 en extraPresence/extraRecv; limpieza expl√≠cita, tanto sala/Photon como WebRTC/WiFi. El da√±o PvP sigue su sistema normal; la presencia no crea buffs en otros clientes. Evento de activaci√≥n usa el NFX ring ya existente.
-- tests/lesiones/battle685.py: umbrales, ropa y curaci√≥n existentes, ausencia de cambios de stats/silueta, 4.224 casos de 22 cuerpos, 1.416 vistas de prendas, cach√©, arrastre, cl√≠nica real, coste/doble toque/presupuesto, 30 % y l√≠mites, da√±o aceptado/escudos/esquiva, cinco segundos reales de buff y CD restante/guardado, dibujo real remoto, WebRTC y protocolo Photon. Muestras en tools/dev/muestras/battle685. CI battle-685 valida tambi√©n lesiones/frutas anteriores, regresi√≥n, ropa, mapas, partidas antiguas, PvP y actualizador.
-
-## 6.84 ¬∑ Sustituci√≥n de im√°genes de ataques por efectos nativos
-
-- Sustituye los veinte VFX de las cinco frutas de 6.83 por Pix: cristales/fais√°n/escarcha, rayos/drag√≥n/esfera, arena/tornado/rocas, huellas/c√∫pula/explosi√≥n e hilos/jaula/puntas. Doce cuadros deterministas por t√©cnica, dibujos 192¬≤ generados bajo demanda, LRU 64. Efectos separados del personaje original.
-- Retira los cinco m√≥dulos de imagen del juego, sus PNG de referencia, los prompts antiguos y su empaquetador. Solo permanecen las referencias de los poderes y muestras hist√≥ricas fuera del contenido jugable. Reducci√≥n aproximada: 8,56 MB de contenido y 6,49 MB de descarga.
-- No cambia DF683_ROWS/DFS/DFR, da√±o, man√°, recargas, rangos, inventario, Shanks, despertares o transformaciones. Mantiene df683Sprite/drawFx y el protocolo NFX df683 con sus validaciones. Los tel√©fonos reciben los dibujos nuevos con los mismos eventos.
-- tests/fruits/native_preview.py verifica veinte botones reales en mapa, 240 cuadros distintos y reproducibles, ochenta casos de direcci√≥n, estado del lienzo/personaje, l√≠mite de cach√© y exporta las muestras. browser683 admite ambos dibujadores y comprueba reglas completas, guardado, WebRTC real y protocolo Photon. CI fruits-684 valida todo antes de empaquetar.
-
-## 6.83 ¬∑ Cinco frutas de One Piece
-
-- Hie Hie, Goro Goro, Suna Suna, Nikyu Nikyu e Ito Ito; cuatro t√©cnicas por fruta. Reutilizan DFR/DFS/SK, dfEat/useItem, el √°rbol y cuatro casillas, dfSyncSkills, dfRank y el inventario. Cat√°logo total: once frutas. No a√±aden moneda, √°rbol de despertar ni sistema paralelo.
-- Potencia por impacto = S.atk √ó (m + mr √ó (dfRank() ‚àí 1)) √ó (1 + S.skillP / 100). Rango 1 en 500, 10 en 590; despu√©s crecen con el ataque. El equipo, mejoras, atributos, despertares y formas ya contribuyen a S.atk/skillP; no se vuelve a multiplicar S.power ni la defensa de armadura. Defensa, cr√≠ticos y pasivas siguen en hitMob. Los jefes resisten los controles de estas t√©cnicas.
-- Dawn: reutiliza dfNewDiscovery, aviso, waypoint y DF_SPAWN √∫nico. Cada intento de 45 s conserva primero las tiradas anteriores; si no apareci√≥ otra fruta, 25 % para una nueva elegible, no llevada ni comida. Exige dfHas(), dura cuatro minutos. Agua, una fruta y Shanks (Voluntad 3 o duelo ganado) conservados.
-- Nikyu: barrera de monstruos de cinco segundos, capacidad 15 % de vida m√°xima, no absorbe PvP. Se limpia con la fruta/mapa/muerte y no se guarda como protecci√≥n permanente. Las t√©cnicas diferidas validan personaje, mapa, vida y fruta antes de golpear.
-- VFX separados del cuerpo: cinco atlas originales RGBA de 1254¬≤, cuatro t√©cnicas √ó cuatro fases, WebP sin p√©rdida sin reducir tama√±o. drawFx delega al nuevo dibujador, direcciones por √°ngulo. Iconos nativos diferentes para mapa/inventario y veinte iconos de habilidad. Fuentes, referencias y prompts: tools/art/ref/fruits683; empaquetador reproducible tools/art/fruits683_pack.py.
-- Red: evento transitorio NFX df683 con id, posici√≥n, √°rea y orientaci√≥n limitados; la presencia env√≠a fruta y estado de barrera. No contiene callbacks ni aplica da√±o remoto desde VFX. Mantiene transporte de salas/Photon y WebRTC. Da√±o PvP sigue el consentimiento y l√≠mites existentes.
-- Formas SR: mezcla existente 2+2 y bot√≥n para cambiar pareja. Transmutador: deja pasar las frutas propias equipadas en barra normal; botones espec√≠ficos de la forma intactos.
-- Prueba tests/fruits/browser683.py: veinte botones t√°ctiles y dibujo real del mapa, man√°/recarga/restricciones, impactos/controles/jefes, cancelaciones, escalado/mejoras/evoluci√≥n/TM/SR, guardado, descubrimiento/recogida/iconos, Shanks, WebRTC real y protocolo Photon. CI fruits-683 ejecuta regresi√≥n, ajuste completo de cuerpos, acciones de mapas, partidas antiguas, PvP y actualizador antes de empaquetar.
-
-## 6.82 ¬∑ Lesiones por extremidad y cl√≠nica de Iris
-
-- `P.inj` v2 conserva `k/d` y a√±ade `parts.ll/rl/la/ra` (tipo y d√≠a por extremidad) y contusi√≥n aparte. Migra la antigua pierna rota a una pierna, valida datos y cura cada lesi√≥n por su propia fecha. No reinicia fechas por impactos repetidos de igual severidad.
-- Mantiene los umbrales existentes: diferencia >=15 niveles o da√±o real >=25 % de vida para una lesi√≥n; fractura con gap >=25 o da√±o >=35 % y tirada <4 %. Selecciona una extremidad que a√∫n pueda empeorar. Tambi√©n se aplica a da√±o PvP aceptado con nivel del emisor validado; el flag PvP sigue siendo voluntario. DUEL y da√±o sin p√©rdida de vida no lesionan.
-- Una pierna afectada: velocidad √ó0,7; ambas fracturadas: √ó0,4 y ataque √ó0,9. Un brazo fracturado: ataque √ó0,9; ambos: √ó0,75. Se toma la peor reducci√≥n de ataque, no se multiplica por miembro. La contusi√≥n mantiene defensa √ó0,9. No cambian controles ni balance base de clases.
-- `lesiones_682_render`: composici√≥n HD sobre drawHero/hdDetail/hdOrn con anclajes reales, cabeza sin escala, rodillas/codos/cabestrillos y arma en la mano utilizable. Conserva ropa, casco, pelo y accesorios; poses se cachean con l√≠mite 96. Retira el viejo aplastamiento de todo ctx. Usa atlas temporal solo durante drawEnt, sin alterar el atlas original, sus animaciones o el guardado. Las transformaciones con atlas no humanoide conservan sus propios sprites y las penalizaciones de lesi√≥n.
-- Red: `inj2` de cinco n√∫meros (cuatro extremidades y contusi√≥n), validado y con limpieza expl√≠cita; compatibilidad con presencia antigua `inj`. Todos los transportes usan extraPresence/extraRecv: sala, WebRTC/WiFi y Photon. Estado nuevo viaja sin fechas del otro dispositivo.
-- Iris, en Albor junto a la plaza: lista cada extremidad y enfermedades; 3.000 por fractura, 1.200 esguince, 600 contusi√≥n. Valida presupuesto vigente, oro suficiente y un √∫nico cobro; cura/guarda y publica presencia sin lesiones. No crea otra m√©dica ni moneda.
-- Pruebas en tests/lesiones/browser682.py: umbrales, da√±o aceptado/escudo/invulnerabilidad, migraci√≥n y expiraci√≥n individual, consulta real y doble toque, todos los cuerpos y cuatro direcciones, preservaci√≥n de cara, dibujo real del mapa, dos canales WebRTC y protocolo Photon. Muestras en tools/dev/muestras/lesiones682. CI lesiones-682 valida tambi√©n regresi√≥n, mapas, partidas antiguas, PvP y actualizador antes de empaquetar.
-
-## 6.81 ¬∑ Diez auras cosm√©ticas del armario
-
-- Cinco dise√±os nativos: Marea de Jade (55.000), Relojer√≠a Arcana (85.000), Aurora Boreal (75.000), Coraz√≥n de Lava (95.000) y Cintas de Festival (65.000).
-- Cinco dise√±os con arte generado original: Drag√≥n Celeste (160.000), Despertar del Zorro (150.000), Alas de Seraf√≠n (170.000), Susurro Sakura (125.000) y Reino Abisal (180.000). Atlas RGBA de cuatro fotogramas, WebP sin p√©rdida, sin reducir la fuente. Fuentes y empaquetador en tools/art/ref/auras681 y tools/art/auras681_pack.py.
-- Reutiliza oro, compra/equipamiento/guardado cosAuraOwn/cosAura, presencia online y m√°scara del fotograma final existentes. No modifica estad√≠sticas ni P.auras. Cat√°logo total: 21. Cach√©s limitadas y modo optimizado; solo animan tarjetas visibles.
-- tests/auras/wardrobe681.py: compras reales, fondos insuficientes, compra duplicada, prueba gratuita, quitar, guardado, red, 880 combinaciones de 22 cuerpos y cuatro direcciones, preservaci√≥n de p√≠xeles y dibujado en el mapa/m√≥vil. Capturas y GIF en tools/dev/muestras/auras681.
-
-## 6.80 ¬∑ Tit√°n Astral e iconos del Transmutador
-
-- Referencia visual de Way Big: blanco y rojo, detalles negros, ojos verdes. `TM_PAL.astral`, corona/estrellas y paleta del brazalete actualizadas; mantiene geometr√≠a, cuerpo, capa, escala gigante y animaciones nativas. No cambia estad√≠sticas ni habilidades.
-- Iconos: el selector de variantes `ap_gear` usaba la clase transmutador, ausente de `AP_CLASSES`, mientras el generador ya resolv√≠a esa clase como guerrero. Se normaliza la clase de la clave HTML con la misma regla del generador, tanto impl√≠cita como expl√≠cita. Evita casillas sin fondo en personaje/inventario/tiendas/herrer√≠a/enciclopedia sin duplicar el atlas ni a√±adir envolturas.
-- Las 37 espadas ya ten√≠an iconos y p√≠xeles v√°lidos; se comprueban junto a todas las armaduras (387 variantes) en `tests/transmutador/palette_icons680.py`. La versi√≥n 6.79 reproduce icono CSS vac√≠o en h_1; la correcci√≥n comprueba CSS, p√≠xeles del atlas y paneles reales. Muestras en `tools/dev/muestras/transmutador680/`.
-
-## 6.79 ¬∑ Efectos visibles desde los botones reales
-
-- Causa: los ganchos `hookAround` se ejecutan en orden de registro (el antiguo es el externo). El `drawFx` del Transmutador capturaba cualquier tipo `tm*`, pero su switch no delegaba tipos desconocidos: `tmextra`/`tm678` nunca alcanzaban los dibujadores posteriores. Ahora el caso `default` restaura el contexto y llama a `next`.
-- El dibujador antiguo de `tmspit` tambi√©n deja pasar al nuevo atlas cuando est√° listo; conserva su fallback durante la carga.
-- `tests/transmutador/visible679.py`: toca los ocho botones reales, instrumenta exclusivamente el contexto del lienzo del mapa y exige llamadas visibles a drawImage con el atlas nuevo y la fila de cada t√©cnica. Tambi√©n comprueba pu√±os. La 6.78 falla esta prueba; no basta con crear G.fx ni probar el pintor de sprites de forma aislada.
-
-## 6.78 ¬∑ Efectos HD para Insecto y Forma peque√±a
-
-- Ocho filas de VFX generados, cuatro fotogramas por t√©cnica, RGBA/WebP sin p√©rdida a resoluci√≥n original; fuente en `tools/art/ref/transmutador678/vfx.png`, empaquetador `tools/art/transmutador678_pack.py`.
-- `src/6zzzzzzzz_transmutador_z_vfx.js`: capas animadas separadas del cuerpo, orientaci√≥n seg√∫n ataque, impactos de pu√±os b√°sicos, aura de vuelo y escudo t√°ctico mientras dura su mejora. Limpieza al cambiar forma/volver a humano/morir, sin crear part√≠culas cada fotograma. Ocho iconos coinciden con los nuevos efectos.
-- No cambia da√±o, atributos, man√°, recargas, colisiones ni partidas. Pruebas `tests/transmutador/vfx678.py` y `forms677.py`; comparaci√≥n de siete formas con nivel/equipo iguales y muestras animadas del motor en `tools/dev/muestras/transmutador678/`.
-
-## 6.77 ¬∑ Insecto y Forma peque√±a
-
-- Contin√∫a desde `aa0532d` (6.76, build 298); a√±ade dos formas intermedias al selector existente, antes del Tit√°n Astral, sin modificar los IDs anteriores ni el equipo humano.
-- `src/6zzzzzzzz_transmutador_z_forms.js`: Insecto (resina, veneno, empuje y vuelo rasante 6 s con velocidad/alas; conserva las colisiones nativas) y Forma peque√±a (26 px: doble pu√±o, pulso con aturdimiento, paso evasivo con `moveEnt`, enfoque con 12 % de escudo y defensa/cr√≠tico). Cuatro t√©cnicas por forma, bot√≥n ‚öî para pu√±os, joystick original.
-- Usa `tmGrowth`, `tmDamage`, `tmMastery`, `tmArmorSum` y `calcStats` existentes: da√±o base `(0.9*ataque + 0.65*nivel) * multiplicador * maestr√≠a`; t√©cnicas √ó1‚Üí2.6 y pu√±os √ó1‚Üí1.8 entre nivel 1 y 700. Bonos moderados de las nuevas formas; no se agregan estad√≠sticas permanentes. PvP recalculado con `pvp.py --solve`; fuerza media 0.99‚Äì1.01.
-- Arte generado con referencias del usuario: `tools/art/ref/transmutador677/` y empaquetador `tools/art/transmutador677_pack.py`; recortes RGBA y WebP sin p√©rdida, sin reducir la resoluci√≥n de origen. `tmExtraAtlas` dibuja directamente desde el atlas HD en cuatro direcciones, mantiene la escala de cabeza entre poses y deja los VFX aparte. Perfiles corregidos (las referencias ten√≠an perfiles izquierdos mirando a la derecha). Dos estados de atlas para Insecto (suelo/vuelo); cach√© limitada a claves fijas.
-- Partidas: la selecci√≥n se guarda en `app.tmForm` existente; vuelo y mejoras son efectos temporales `tm_*`, se limpian al cambiar de forma o volver a humano. Gu√≠a ES/EN en Lupa ‚Ä∫ Sistemas ‚Ä∫ Transmutador: Insecto y Forma peque√±a.
-- Pruebas: `tests/transmutador/forms677.py` comprueba joystick t√°ctil real en cuatro direcciones, ataque original, 8 t√©cnicas, da√±o/veneno/ra√≠z/aturdimiento reales, cancelaci√≥n al volver a humano, vuelo, guardado, atlas y crecimiento 1/100/300/500/700. Muestras del motor y tabla en `tools/dev/muestras/transmutador677/`. CI `.github/workflows/transmutador-677.yml` valida y empaqueta `update/` antes de fusionar.
-
-
-> Resumen corto para pasar a otra cuenta de Claude: `docs/MEMORIA_CLAUDE.md`.
-
-Versi√≥n de esta actualizaci√≥n: **6.82 (build 304)** ¬∑ Lesiones por extremidad. Anterior: **6.81 (build 303)**. Historial: **6.67 (build 289)** ¬∑ arreglo del filtro del inventario (ver ¬ß 6.67); anterior **6.66 (build 288)** ¬∑ Transmutador: Brazalete de n√∫cleos y cuatro formas (ver ¬ß 6.66); anterior **6.65 (build 287)** ¬∑ clase Transmutador; anterior **6.64 (build 286)** ¬∑ propuesta visual original y mar independiente Grand Line; anterior **6.63 (build 285)** ¬∑ Reverse Mountain y Cabos Gemelos en Dawn; anterior **6.62 (build 284)** ¬∑ Brasil: R√≠o de Janeiro e Iguaz√∫ (ver ¬ß 6.62); anterior **6.61 (build 283)** ¬∑ actividades rehechas con juego de verdad y sin c√°psula (ver ¬ß 6.61); anterior **6.60 (build 282)** ¬∑ Vael restaurado e Isla Velada (ver ¬ß 6.60); anterior **6.59 (build 281)** ¬∑ 8 actividades nuevas en el mapa (ver ¬ß 6.59); anterior **6.58 (build 280)** ¬∑ diario con dibujo, guardia de mago/arquero contra monstruos, PvP reajustado y arreglos (ver ¬ß 6.58); anterior **6.57 (build 279)** ¬∑ im√°genes recomprimidas sin p√©rdida, 39,6 ‚Üí 35,9 MB (ver ¬ß 6.57); anterior **6.56 (build 278)** ¬∑ revisi√≥n de pantallas en el celular, rendimiento (Espa√±a, Albor, memoria), actualizaciones comprimidas sin l√≠mite de 40 MB y n√∫meros en corto (ver ¬ß 6.56); anterior **6.55 (build 277)** ¬∑ moda (tinte, perchas, desfile), pisos especiales y Reflejo en la Torre, devolver la visita, ca√≠das y comparar equipo (ver ¬ß 6.55); anterior **6.54 (build 276)** ¬∑ top en l√≠nea del reto semanal (reglas de Firebase nuevas, ver ¬ß 6.54); anterior **6.53 (build 275)** ¬∑ chocolatada, uvas, concurso de cocina, mascotas en oficios, C√≥dice y prueba de doble toque (ver ¬ß 6.53); anterior **6.52 (build 274)** ¬∑ calidad de vida (avisos, mapa, opciones) y Torre ampliada (ver ¬ß 6.52); anterior **6.51 (build 273)** ¬∑ Vestuario de la Torre Infinita: 33 prendas de premio (ver ¬ß 6.51); anterior **6.50 (build 272)** ¬∑ derribado y reanimar en la Torre Infinita en l√≠nea y en equipo (ver ¬ß 6.50); anterior **6.49 (build 271)** ¬∑ regalos infinitos de los vecinos y opciones de di√°logo que se repet√≠an (ver ¬ß 6.49); anterior **6.48 (build 270)** ¬∑ fase de los sellos sin inmunidad eterna y barrido de errores (ver ¬ß 6.48); anterior **6.47 (build 269)** ¬∑ los ataques en √°rea pegan donde se ve la zona roja, Devorador Carmes√≠, jefes intactos ante jugadores cazadores y torre solo con piedras de mejora (ver ¬ß 6.47); anterior **6.46 (build 268)** ¬∑ las armas malditas conservan su pacto; revisi√≥n de estad√≠sticas con malditos (ver ¬ß 6.46); anterior **6.45 (build 267)** ¬∑ arreglo NaN de la torre en equipo e instinto de supervivencia (ver ¬ß 6.45); anterior **6.44 (build 266)** ¬∑ jugadores cazadores con vida propia y modos de equipo y en l√≠nea de la Torre Infinita (ver ¬ß 6.44); anterior **6.43 (build 265)** ¬∑ Torre Infinita y cazadores con IA en todos los mapas (ver ¬ß 6.43); anterior **6.42 (build 264)** ¬∑ auras de transformaci√≥n, destello y pose del Engranaje 2 (ver ¬ß 6.42); anterior **6.41 (build 263)** ¬∑ oro de minijuegos equilibrado (ver ¬ß 6.41); anterior **6.40 (build 262)** ¬∑ oro infinito arreglado, duelo de rivales, memorial y cementerio compartido (ver ¬ß 6.40); anterior **6.39 (build 261)** ¬∑ la tumba por dentro y el luto de tu pareja (ver ¬ß 6.38); anterior **6.38 (build 260)** ¬∑ el Camposanto y las tumbas de la familia en el mapa (ver ¬ß 6.38; publicada con la 6.39); anterior **6.37 (build 259)** ¬∑ el man√° se recupera m√°s r√°pido (ver ¬ß 6.36); anterior **6.36 (build 258)** ¬∑ el man√° importa, mago y arquero m√°s resistentes (ver ¬ß 6.36); anterior **6.35 (build 257)** ¬∑ enemigos que pegan de verdad y calidad de armaduras (ver ¬ß 6.35); anterior **6.34 (build 256)** ¬∑ objetos malditos en Atajos, selector del huerto y prueba de da√±o (ver ¬ß 6.34; publicada junto con la 6.35); anterior **6.33 (build 255)** ¬∑ ¬´¬øQu√© hago ahora?¬ª con flecha de nivel, armadura y oficios de Dawn (ver ¬ß 6.33); anterior **6.32 (build 254)** ¬∑ conjunto de la Bruja Carmes√≠ en el Taller de Morwenna (ver ¬ß 6.32); anterior **6.31 (build 253)** ¬∑ d√≠a/tarde/noche en el Mar de Dawn, mapa que cabe entero y vida a bordo del Merry (pesca en la popa, Usopp, banquete, mapas de Nami, Den Den Mushi) y romance con Nami (ver ¬ß 6.31); anterior **6.30 (build 252)** ¬∑ infancia de Luffy (casa de Dadan, recuerdo de los hermanos y su ropa), Aldea Shimotsuki y Cuartel General de la Marina (ver ¬ß 6.30); anterior **6.29 (build 251)** ¬∑ mapas del tesoro, buque de la Marina y asaltos semanales (ver ¬ß 6.29); anterior **6.28 (build 250)** ¬∑ Alvida, Nezumi, Johnny y Yosaku, Monta√±a del Rev√©s y Barco de Guerra (ver ¬ß 6.28); anterior **6.27 (build 249)** ¬∑ misiones de la tripulaci√≥n, combos, cartel de Sanji y peri√≥dico (ver ¬ß 6.27); anterior **6.26 (build 248)** ¬∑ batallas en el mar, Reyes Marinos y tormentas (ver ¬ß 6.26); anterior **6.25 (build 247)** ¬∑ bajo cubierta del Going Merry, cocina y entrenamientos (ver ¬ß 6.25); anterior **6.24 (build 246)** ¬∑ ¬´¬°KO!¬ª del Aura del Conquistador (ver ¬ß 6.24); anterior **6.23 (build 245)** ¬∑ 12 estructuras nuevas y forma de ojos a elegir (ver ¬ß 6.23); anterior **6.22 (build 244)** ¬∑ partida en la nube con c√≥digo corto (ver ¬ß 6.22); anterior **6.21 (build 243)** ¬∑ se siente el poder, ritmo de nivel alto e inicio limpio (ver ¬ß 6.21); anterior **6.20 (build 242)** ¬∑ poder y duelos de la tripulaci√≥n (ver ¬ß 6.20); anterior **6.19 (build 241)** ¬∑ frutas y transformaciones juntas (ver ¬ß 6.19); anterior **6.18 (build 239)** ¬∑ Smoker, Jitte y Fruta Humo Humo (ver ¬ß 6.18); anterior **6.17 (build 238)** ¬∑ arco de Loguetown (ver ¬ß 6.17); anterior **6.16 (build 237)** ¬∑ personajes y desaf√≠os de Loguetown, cinem√°tica de Roger (ver ¬ß 6.16); anterior **6.15 (build 236)** ¬∑ Loguetown (ver ¬ß 6.15); anterior **6.14 (build 235)** ¬∑ gama baja, robo de vida, inventario 900, tope de familia (ver ¬ß 6.14); anterior **6.13 (build 234)** ¬∑ enciclopedia y mapas r√°pidos, bestiario completo, ingl√©s (ver ¬ß 6.13); anterior **6.12 (build 233)** ¬∑ ganchos sin apilar y pruebas nuevas (ver ¬ß 6.12); anterior **6.11 (build 232)** ¬∑ oficios m√°s claros, recursos a 5 s y revisi√≥n de errores (ver ¬ß 6.11); anterior **6.10 (build 231)** ¬∑ peces del Mar de Dawn y revisi√≥n de oficios (ver ¬ß 6.10); anterior **6.09 (build 230)** ¬∑ Lupa ‚Ä∫ Crossovers y oficios a 130/160 (ver ¬ß 6.09); anterior **6.08 (build 229)** ¬∑ armas superadas como mucho ‚àí10 % (ver ¬ß 6.08); anterior **6.07 (build 228)** ¬∑ Islas Conomi y Arlong Park; anterior **6.04 (build 225)** ¬∑ Baratie despu√©s de Villa Syrup, duelo de Mihawk y reclutamiento de Sanji; anterior **6.03 (build 224)** ¬∑ enemigos de los portales con los dibujos de Sergio (ver ¬ß 6.03); anterior **6.02 (build 223)** ¬∑ armaduras de clase de los mares y combinaciones (ver ¬ß 6.02); anterior **6.01 (build 222)** ¬∑ nivel 700, materiales y armaduras de los mares (ver ¬ß 6.01); anterior **6.00 (build 221)** ¬∑ cazadores de √©lite que se transforman en batalla (ver ¬ß 6.00); anterior **5.99 (build 220)** ¬∑ portales 400-600, planos de mazmorra y cazadores que suben (ver ¬ß 5.99); anterior **5.98 (build 219)** ¬∑ bot√≠n de Kuro, di√°logos y ropa de Villa Syrup, minijuegos con ‚öî (ver ¬ß 5.98); anterior **5.97 (build 218)** ¬∑ Bara Bara, Transparente, Goma + Engranaje 2, destino de la familia y arreglos (ver ¬ß 5.97); anterior **5.96 (build 217)** ¬∑ tripulaci√≥n, carteles y Lupa del Mar de Dawn (ver ¬ß 5.96); anterior **5.95 (build 216)** ¬∑ pesta√±a üçá Frutas (ver ¬ß 5.95); anterior **5.91 (build 212)** ¬∑ jefes del Mar de Dawn con da√±o de verdad (ver ¬ß 5.91); anterior **5.90 (build 211)** ¬∑ Orange Town, Cabaji, Buggy y el Going Merry; anterior **5.89 (build 210)** ¬∑ Rescate en Shells Town; anterior **5.88 (build 209)** ¬∑ Voluntad, Aura del Conquistador, recompensa y la Marina (ver ¬ß 5.88); anterior **5.87 (build 208)** ¬∑ ropa de los mares en La Tortuga Glotona y arreglo del mapa (ver ¬ß 5.87); anterior **5.86 (build 207)** ¬∑ La Tortuga Glotona y nadar en el Mar de Dawn (ver ¬ß 5.86); anterior **5.85 (build 206)** ¬∑ Ropa del Pelirrojo, cosm√©ticos que suelta Shanks (ver ¬ß 5.85); anterior **5.84 (build 205)** ¬∑ Conjunto de Pirata de Paja, premio de Shanks (ver ¬ß 5.84); anterior **5.83 (build 204)** ¬∑ frutas que se comen, goma, Fruta Transparente y bot√≠n en la barra de jefes (ver ¬ß 5.83); anterior **5.82 (build 203)** ¬∑ Fruta del Diablo y desembarco en Foosha (ver ¬ß 5.82); anterior **5.81 (build 202)** ¬∑ transformaci√≥n Engranaje 2 y duelo con Shanks (ver ¬ß 5.81); anterior **5.80 (build 201)** ¬∑ transformaciones con las armaduras 37-43 (ver ¬ß 5.80); anterior **5.79 (build 200)** ¬∑ dibujos de Sergio para criaturas, jefes y armas de las Tierras Tejidas, m√∫sica, peces y gu√≠a (ver ¬ß 5.79); anterior **5.78 (build 199)** ¬∑ Tierras Tejidas, nivel 600 y equipo 505-600 (ver ¬ß 5.78); anterior **5.77 (build 198)** ¬∑ Atajos por p√°ginas, taxi, conciertos, misterios y leyendas (ver ¬ß 5.77); anterior **5.76 (build 197)** ¬∑ barrios, noches y playas + Lupa ‚Ä∫ üèô Ciudades y vida (ver ¬ß 5.76); anterior **5.75 (build 196)** ¬∑ ciudades que viven y Atajos deslizable (ver ¬ß 5.75); anterior **5.74 (build 195)** ¬∑ vida en las ciudades (ver ¬ß 5.74); anterior **5.73 (build 194)** ¬∑ desembarcos del Mar de Dawn cerrados hasta la Fruta del Diablo; anterior **5.72 (build 193)** ¬∑ Shells Town; anterior **5.71 (build 192)** ¬∑ saludo de Luffy y selector de Alvida; anterior **5.70 (build 191)** ¬∑ gale√≥n de Alvida (ver ¬ß 5.70-5.73); anterior **5.69 (build 190)** ¬∑ arreglo de la selva (ver ¬ß 5.69); anterior **5.68 (build 189)** ¬∑ Selva peruana; anterior **5.67 (build 188)** ¬∑ oficios en ¬´¬øQu√© hago ahora?¬ª (ver ¬ß 5.67); anterior **5.66 (build 187)** ¬∑ barra sin Ôºã/libro, brazos de baile visibles, 5 auras (ver ¬ß 5.66); anterior **5.65 (build 186)** ¬∑ elegir montura, curas con tope, recursos nuevos a 3 s (ver ¬ß 5.65); anterior **5.64 (build 185)** ¬∑ herramientas equipables, barra de abajo nueva, minerales, maderas y peces (ver ¬ß 5.64); anterior **5.63 (build 184)** ¬∑ Bailes comprables en Armario; anterior **5.62 (build 183)** ¬∑ Dawn/Foosha y viaje de Marina cerrado; anterior **5.61 (build 182)** ¬∑ Auras cosm√©ticas en el armario; anterior **5.60 (build 181)** ¬∑ el diario como libro de verdad (ver ¬ß 5.60); anterior **5.59 (build 180)** ¬∑ Diario del h√©roe (ver ¬ß 5.59); anterior **5.58 (build 179)** ¬∑ mejoras de comodidad (ver ¬ß 5.58); anterior **5.57 (build 178)** ¬∑ Despertar Dorado guardado y bloqueado (ver ¬ß 5.57); anterior **5.56 (build 177)** ¬∑ inventos (telar de recuerdos, sue√±os de cada noche, sombra ladrona, colores perdidos, recuerdo del Velo, botellas, pueblo del d√≠a, mascota con oficio, linternas, puentes) y m√°s modos online (relevos, teatro, esculturas, torneo de dragones, duelo de cocina) (ver ¬ß 5.56); anterior **5.55 (build 176)** ¬∑ modos online nuevos (territorios, caravana con bandidos, festival en vivo, restaurante, correo, apuestas, presa), pesca de altura, arque√≥logo y museo, tren nocturno, estaciones (ver ¬ß 5.55); anterior **5.54 (build 175)** ¬∑ tercer despertar de clase y Lupa ordenada (ver ¬ß 5.54); anterior **5.53 (build 174)** ¬∑ modos online, facciones, hermandad, isla flotante, eclipse, clases avanzadas, biblioteca, herencia de formas, carrera de dragones (ver ¬ß 5.53); anterior **5.52 (build 173)** ¬∑ forma Tejedor Primordial bloqueada (nivel 1000) (ver ¬ß 5.52); anterior **5.51 (build 172)** ¬∑ fusiones Boceto de Fuego y √Ångel de Niebla, furia de enemigos 400+, formas de cazadores, formas de los hijos (ver ¬ß 5.51); anterior **5.50 (build 171)** ¬∑ √°rbol de poderes con ataques, jefe mundial, torneo de formas, s√≥tano, pesca en hielo, diario de viaje, mascota M√≠tica (ver ¬ß 5.50); anterior **5.49 (build 170)** ¬∑ fusi√≥n Drag√≥n de Hielo, maestr√≠a 12, poderes, cazadores por pa√≠s, formas visibles en el online (ver ¬ß 5.49); anterior **5.48 (build 169)** ¬∑ sede y guerra de gremios, monturas de hielo y fuego, fot√≥grafo, clima en combate, cazador de recompensas, cocina en familia (ver ¬ß 5.48); anterior **5.47 (build 168)** ¬∑ Guardi√°n de Hielo, pelo y escamas sobre la ropa, gremios online (ver ¬ß 5.47); anterior **5.46 (build 167)** ¬∑ oficios Domador de caballos de paso y Cartero del cielo (ver ¬ß 5.46); anterior **5.45 (build 166)** ¬∑ escamas del drag√≥n encima de la ropa (ver ¬ß 5.45); anterior **5.44 (build 165)** ¬∑ transformaciones Alado Ca√≠do y Eco sin Pintar (ver ¬ß 5.44); anterior **5.43 (build 164)** ¬∑ takoyaki, pirotecnia, recompensas japonesas, bons√°i, torneo, cumplea√±os y montar en el drag√≥n (ver ¬ß 5.43); anterior **5.42 (build 163)** ¬∑ Drag√≥n H√≠brido 2.0 (ver ¬ß 5.42); anterior **5.41 (build 162)** ¬∑ formas guardadas, h√≠brida del drag√≥n y arreglo del lobo a cuatro patas (ver ¬ß 5.41); anterior **5.40 (build 161)** ¬∑ misi√≥n del drag√≥n y gu√≠a de transformaciones (ver ¬ß 5.40); anterior **5.39 (build 160)** ¬∑ transformaci√≥n Mitad Drag√≥n de nivel 450 (ver ¬ß 5.39); anterior **5.38 (build 159)** ¬∑ accesorios de cara combinables (uno por tipo) y 13 nuevos con el Rastreador (ver ¬ß 5.38); anterior **5.37 (build 158)** ¬∑ 27 accesorios de cara con hueco propio (ver ¬ß 5.37); anterior **5.36 (build 157)** ¬∑ ordenar/favoritos, lista de la compra, ba√∫l compartido y 3 oficios en Jap√≥n (ver ¬ß 5.36); anterior **5.35 (build 156)** ¬∑ ¬´D√≥nde conseguir¬ª para los 1768 objetos (ver ¬ß 5.35); anterior **5.34 (build 155)** ¬∑ ¬´Para qu√© sirve¬ª con lo que dice la Lupa y bot√≥n a la Lupa (ver ¬ß 5.34); anterior **5.33 (build 154)** ¬∑ para qu√© sirve cada objeto (inventario y Lupa ‚Ä∫ üéí Objetos, ver ¬ß 5.33); anterior **5.32 (build 153)** ¬∑ tres historias: Velmira, la Escalera de Nubes y el eco de Aurel (ver ¬ß 5.32); anterior **5.31 (build 152)** ¬∑ arreglo de Avatar de Guerra / prendas invisibles (ver ¬ß 5.31); anterior **5.30 (build 151)** ¬∑ juego a prueba de errores, cobrador de combi con interior, clientes que hablan, arriero m√°s claro (ver ¬ß 5.30); anterior **5.29 (build 150)** ¬∑ Cusco, Machu Picchu, llama, superdeportivo y mascotas con bono (ver ¬ß 5.29); anterior **5.28 (build 149)** ¬∑ 20 oficios en Lima, Trujillo, M√©xico y Espa√±a (ver ¬ß 5.28); anterior **5.27 (build 148)** ¬∑ rendimiento de Lima: peatones, nombres y procesi√≥n (ver ¬ß 5.27); anterior **5.26 (build 147)** ¬∑ lag de la Plaza de Armas (ver ¬ß 5.26); anterior **5.25 (build 146)** ¬∑ taquero, cajero, Tomatina y golf dentro del mapa (ver ¬ß 5.25); anterior **5.24 (build 145)** ¬∑ juegos de los pa√≠ses dentro del mapa (ver ¬ß 5.24); anterior **5.23 (build 144)** ¬∑ monturas, mascotas y fiestas de los pa√≠ses (ver ¬ß 5.23); anterior **5.22 (build 143)** ¬∑ arreglos de viaje y casa (ver ¬ß 5.22); anterior **5.21 (build 142)** ¬∑ Trujillo, bus interprovincial, casas en otros pa√≠ses (ver ¬ß 5.21); anterior **5.20 (build 141)** ¬∑ armaduras de Per√∫, M√©xico y Espa√±a, minerales y ropa de marinera (ver ¬ß 5.20); anterior **5.19 (build 140)** ¬∑ fiestas y trabajos en M√©xico, Per√∫ y Espa√±a (ver ¬ß 5.19); anterior **5.18 (build 139)** ¬∑ bot√≥n ‚ñ¶ Atajos (`src/6zz9zzu_atajos.js`: la fila `#tr .trbtns` sigue existiendo y los sistemas meten ah√≠ sus botones como siempre, pero solo se ve al abrir `#bHub`; `#bSr` oculto y sustituido por `#bTrans` üåÄ con `transOpen`/`transSet`) y M√©xico en mapas principales; anterior **5.17 (build 138)** ¬∑ bot√≥n ¬´Mapas secundarios¬ª en el mapa (`MAPW_MAIN` en `src/6zt_v39.js`: world, japon, peru, mexico_mapa, espana_mapa, velo_roto, archipielago; un mapa nuevo de `MAPW_LIST` cae en secundarios salvo que lo a√±adas a `MAPW_MAIN`); anterior **5.16 (build 137)** ¬∑ Espa√±a, Acapulco, criaturas y comidas; anterior **5.15 (build 136)** ¬∑ M√©xico, Gamarra y nivel 500; anterior **5.14 (build 135)** ¬∑ Metropolitano, Tren El√©ctrico y Lima Norte; anterior **5.13 (build 134)** ¬∑ Per√∫: Lima; anterior **5.12 (build 133)** ¬∑ trenes de Jap√≥n, avi√≥n caminable y 17 ideas; anterior **5.11 (build 132)** ¬∑ Bit√°cora, logros y juegos; anterior **5.10 (build 131)** ¬∑ misiones separadas por tipo; anterior **5.09 (build 130)** ¬∑ Peinado Ado nativo; anterior **5.08 (build 129)** ¬∑ Ado en Jap√≥n publicada; anterior **5.07 (build 128)**, mapas bonitos en los 11 mundos, ventanas que no vuelven arriba y fans de idol; antes 5.06, mapa deslizable hasta los bordes y Lupa con lo nuevo; antes 5.05, ropa de oficio con formas propias; antes 5.04, oficios con desbloqueos cada 5 niveles, Gremio de Oficios, granja, tienda, museo, caravanas, mercado entre jugadores e historia de las idols, publicada en el actualizador interno.
-
-
-
-
-
-## Despertar Tit√°nico (en `main`, sin publicar)
-
-- `src/6zzzzzzzzz_titan.js`: transformaci√≥n original, la m√°s fuerte por ahora, para todas las clases menos el Transmutador. Etapa 1 ¬´Pu√±o Tit√°n¬ª (cada golpe sale como un pu√±o gigante) y etapa 2 ¬´Doble Tit√°n¬ª (los dos pu√±os; se desbloquea con maestr√≠a 40). Bot√≥n ü•ä junto al mapa (`#bTitan`): apagado ‚Üí etapa 1 ‚Üí etapa 2 ‚Üí apagado.
-- Dura 2 minutos; al acabarse quedas agotado (`tt_tired`: ‚àí20 % de velocidad y ‚àí10 % de ataque, 20 s) y no se puede repetir en 90 s. La maestr√≠a (`P.titanM`, +0,5 por enemigo y +5 por jefe derrotados transformado) llega a 100 y entonces no tiene l√≠mite. Buff en `calcStats`: +30 % de ataque (etapa 2: +45 %, +10 % de velocidad de ataque) + hasta +15 % por maestr√≠a.
-- C√≥mo se consigue: nivel 610, 8 `titan_frag` (los sueltan jefes de nivel 500+, 35 %) y 500 000 de oro; se usa un fragmento desde el inventario. Se guarda `titanOwn` y `titanM` (`SAVEKEYS`).
-- Pu√±os gigantes siempre visibles mientras est√°s despertado: capa propia junto al jugador (`ttDrawFists`, gancho `drawEnt`), m√°s grande que el personaje, dibujada en p√≠xeles a 2√ó (`ttFistArt`: dedos, pulgar, brillo y brazalete dorado, con el color de piel del jugador). Etapa 1 el brazo ¬´r¬ª, etapa 2 los dos; de frente/espaldas a los lados, de perfil delante (el lejano detr√°s del cuerpo). Al golpear el pu√±o sale hacia delante. Pose de guardia (`heroPose`: un poco agachado).
-- 4 t√©cnicas (`TT_TECH`, botones `#ttControls`): Martillo tit√°nico, R√°faga tit√°nica, Embestida tit√°nica e Impacto final. VFX `ttfist` (pu√±o gigante con el color de piel del jugador) y `ttwave`, en capa aparte.
-- No se puede usar en duelos PvP (como las formas de `SR`), as√≠ que no cambia `PVP_CLS`.
-- El Transmutador no puede comer frutas (`dfEat`) ni usar las transformaciones `SR` (`srToggle`): ¬´Tu cuerpo ya est√° ligado al Brazalete de n√∫cleos¬ª.
-- Prueba: `python3 tests/play.py file://$PWD/dist/test.html out.png 900 500 @tests/titan.txt`.
-
-## Tit√°n Astral (quinta forma del Transmutador, en `main`, sin publicar)
-
-- `TM_FORMS.astral` en `src/6zzzzzzzz_transmutador_play.js`: gigante c√≥smico original (piel √≠ndigo con estrellas, calvo con corona de luz flotante, armadura violeta y dorada, capa de cielo nocturno), dibujado con el motor (`tmLook`, `tmDrawAstral`) porque no tiene hoja en `TM_POSE_FRAMES`; `tmAtlas` usa la hoja de poses solo si existe para esa forma.
-- `giant: 2`: en el mapa se dibuja al doble (escala entera, sin desenfoque; gancho `drawEnt`).
-- T√©cnicas: Pisot√≥n estelar, Rayo de la corona (`tmbeam`), Lluvia de estrellas (`tmmeteor` con `pal`) y Supernova (`tmsupernova`). Lento y resistente.
-- PvP (`pvp.py`): Transmutador 0,96, todas las clases entre 0,96 y 1,03; `PVP_CLS` sin cambios.
-
-## 6.67 ¬∑ Arreglo del inventario
-
-- `renderInv` (`src/61_menus.js`) asignaba el clic de filtro a todos los `.chip` del documento, tambi√©n a los botones del HUD (Transmutador): al tocarlos, `invFilter` quedaba `undefined` y sal√≠a ¬´flt is not a function¬ª. Ahora solo `.chip[data-f]`, y un filtro desconocido vuelve a ¬´Todo¬ª. Botones nuevos del HUD con clase `chip` ya no se ven afectados.
-
-## 6.66 ¬∑ Transmutador: Brazalete de n√∫cleos
-
-- `src/6zzzzzzzz_transmutador_play.js`: `TM_FORMS` con cuatro formas originales, todas desde el nivel 1, elegidas en el selector del brazalete (`#tmPick`, bot√≥n ¬´‚åö Transformar¬ª y ¬´‚áÑ¬ª para cambiar sin volver a humano). `P.app.tmForm` guarda la forma (tambi√©n colorea la gema del brazalete, `L.tmGem` en `_art.js`). `P.tmFire` = transformado.
-  - **Ascua** (fuego, 5 t√©cnicas), **Prisma** (cristal celeste, tanque: escudo y defensa), **C√©firo** (esp√≠ritu de tormenta, velocidad, embestida y sobremarcha) y **Coloso** (gigante rojo de cuatro brazos con armadura de bronce y pelo plateado, estructura Tit√°n/Guerrera; ataques de roca: proyectil `tmrock`, pe√±ascos `tmboulder`, pilares `tmrockspikes`; el que m√°s da√±o hace). Dise√±os propios dibujados con `drawHero` sobre el cuerpo del jugador (`tmLook`, detalles `tmDrawFlames/Shards/Storm/Arms`), as√≠ que caminan con las poses nativas en las 4 direcciones y con todas las estructuras de `BODY_T`.
-  - Crecimiento con el nivel (`tmGrowth`, 0 al nivel 1 ‚Üí 1 en `MAXLV`): buff de forma `F.buff(g)` en `calcStats` (gancho), maestr√≠a de t√©cnicas `TM_MASTERY` (√ó2,6 t√©cnicas, √ó1,8 pu√±o a nivel m√°ximo) y etapas visuales I‚ÄìIV (1/100/300/500). Las armaduras dan `F.armor` √ó su defensa y vida extra en la forma. Coste de man√° `tmCost` = parte del man√° m√°ximo √ó 0,3.
-  - VFX en capa aparte (`drawFx`/`drawProj` con ganchos, tipos `tm*`), aura y part√≠culas en `drawEnt`/`updatePlayer`.
-  - Botones del HUD con `pointerdown` (como los de acci√≥n) y solo se reescriben si cambia el texto: antes se reescrib√≠an 60 veces por segundo y en el m√≥vil no respond√≠an. Volver a humano nunca se bloquea.
-- El Transmutador puede llevar anillos y amuletos de cualquier clase (`canEquip`, gancho); las armas siguen siendo las suyas.
-- ¬´Mostrar mi ropa base¬ª en el Armario muestra el atuendo del Transmutador si est√° activo en el editor.
-- PvP: `tools/dev/pvp.py` mide el Transmutador con `tmPvpSim` (cada forma, cuenta la m√°s fuerte). `PVP_CLS` recalculado con `--solve`: todas las clases entre 0,99 y 1,01.
-- Prueba: `python3 tests/transmutador/browser.py file://$PWD/dist/test.html` (selector, las cuatro formas y sus t√©cnicas, volver a humano tras repartir puntos).
-
-## 5.68 ¬∑ Selva peruana
-
-- Jorge Ch√°vez (interior de la terminal de Lima): la azafata de tierra vende el billete por 10.000 de oro. La Puerta 2 tiene el mismo horario general de embarque que la Puerta 1 y un billete independiente. Daniela, junto a la pista de aterrizaje del Aguaje, ofrece el regreso gratis.
-- Mapa de 720 √ó 360 casillas con el motor original. Los sectores de terreno reutilizan la cach√© de 90 del juego y los √°rboles se agrupan en la cuadr√≠cula espacial. Las partidas conservan el billete y la posici√≥n en la Selva, incluso si se vuelve a abrir el juego.
-- El Puerto del Aguaje y el Tambo del Bosque son comunidades ficticias. Luz y Elena ense√±an vocabulario shipibo-konibo y ash√°ninka. Fuentes: [BDPI shipibo-konibo](https://bdpi.cultura.gob.pe/lenguas/shipibo-konibo), [BDPI ashaninka](https://bdpi.cultura.gob.pe/lenguas/ashaninka), [MINEDU shipibo-konibo](https://repositorio.minedu.gob.pe/handle/20.500.12799/11210), [MINEDU ash√°ninka](https://www.gob.pe/institucion/minedu/informes-publicaciones/4516704-biblioteca-ashaninka), [Ministerio de Cultura, ken√©](https://www.gob.pe/institucion/cultura/informes-publicaciones/1379-kene-arte-ciencia-y-tradicion-en-diseno) y [Sernanp](https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-pacaya-samiria/).
-
-## C√≥mo trabajar (lo que Sergio pidi√≥)
-
-- Responde siempre en espa√±ol, corto y concreto. √âl manda listas largas con capturas y quiere todo hecho de una vez.
-- **Recordatorios de la 5.03-5.07** (tambi√©n en `docs/MEMORIA_CLAUDE.md`): no borrar nada; ropa nueva con forma propia que no repita la existente; todo visible en multijugador; cada sistema nuevo en la Lupa ‚Ä∫ Sistemas y en el mapa; mapas de todos los mundos bonitos y deslizables hasta los bordes; las ventanas conservan el desplazamiento al elegir algo.
-- **Trabajos y juegos sin ventanas (5.24-5.25):** los oficios y actividades se juegan **dentro del mapa**, movi√©ndote con el joystick y usando ‚öî, con NPCs, objetos y efectos en el mundo (sandboard bajando la duna, partido real de f√∫tbol, v√≥ley en la cancha, bailes en la tarima, taquero, cajero, Tomatina, golf). **Nada de minijuegos en ventana/modal.** Excepciones que Sergio acept√≥: loter√≠a y pi√±ata. Cada mec√°nica nueva debe ser propia (no reutilizar la misma). Los oficios de los pa√≠ses deben subir r√°pido (√ó3 de experiencia, `COUNTRY_JOBS`).
-- **Al terminar una versi√≥n, abre el pull request a `main` y fusi√≥nalo sin preguntar.** Los tel√©fonos se actualizan solos desde `update/` en `main`.
-- **Contenido nuevo (lo pidi√≥ en la 4.96):** prefiere actividades interactivas y oficios/trabajos (dan oro, objetos para vender o decorar, experiencia de oficio) en vez de m√°s poder; nada de buffs de fuerza nuevos salvo que lo pida. Zonas nuevas con **mucha gente** (japonesas y japoneses, en kimono si encaja), con **subidas y bajadas** (terrazas, muros, escaleras), que **salgan en el mapa con sus puntos** y que el mapa se pueda **ampliar y mover** si la zona no entra.
-- Lo que Sergio a√±adi√≥ por su cuenta en otras versiones (personajes de otras franquicias) **no se toca**: es su juego. Claude no crea personajes de otras franquicias; propone una versi√≥n original.
-- Antes de un cambio visual grande, haz una muestra con el propio motor y espera su visto bueno. Si ya dijo ¬´s√≠ a todo¬ª, sigue.
-- Cuando manda una imagen en pixel art, extrae los sprites de la imagen (no los redibujes): detecta la cuadr√≠cula con FFT, muestrea el centro de cada celda y recorta el fondo. As√≠ salieron id√©nticos las armas de cobre, el campamento, las criaturas de Altavela y las armas dark fantasy.
-- Ropa y armaduras nuevas: `fitKind` + `python3 tools/dev/fitcheck.py file://$PWD/dist/test.html out` con 0 avisos (cubre tiers hasta el 26). En mujer llevan busto solas.
-- Dificultad de jefes: `python3 tools/dev/jefes.py file://$PWD/dist/test.html` (`--solve` da `BOSS_TUNE` para `src/6zz9j_v468.js`). Calibrado con peleas reales (√ó2,2). Objetivos solo: zona 1,25-3 min, continente 3-5, s√∫per 6-10. Sergio: ¬´si tardas 10 minutos es porque el jefe es dif√≠cil, no todos iguales¬ª. Un jefe nuevo debe pasar por aqu√≠.
-- Tras tocar da√±o, vida o curas: `python3 tools/dev/pvp.py file://$PWD/dist/test.html` (fuerza 0,9-1,1; hoy 0,997-1,011 tras la 5.20, medido a nivel 500) y `tools/dev/balance.py` (niveles hasta 350). Si tocas habilidades de subraza, `tests/srpvp.txt` y ajusta `SR_PVPK`.
-- `tools/i18n/vendor/acorn.js` no est√° en git (est√° en `.git/info/exclude`): en una sesi√≥n nueva, `npm pack acorn@8.14.0` y copia `package/dist/acorn.js` ah√≠, o `build.py` falla al traducir. Textos nuevos con `L2('es', 'en')`.
-- Pruebas: `python3 tests/play.py file://$PWD/dist/test.html out.png 900 500 @tests/<nombre>.txt` (debe terminar en `JS> []`).
-
-## Qu√© se a√±adi√≥ de la 4.12 a la 4.26 (archivos `src/6zw‚Ä¶6zyzc`)
-
-- **4.12** busto en cuerpos femeninos y NPCs (`bodyBust` en `6zw_bodies.js`; Esbelta/Menuda 1, Cl√°sica 2, Curvas 3).
-- **4.13** armas tier 1-6 de la hoja de cobre (`tools/dev/armas.py` ‚Üí `6zyd_armas_data.js`, motor `6zye_armas.js`: icono 16, mano 16/32 HD, atlas de ataque HD; dagas en ambas manos, aletas del pez). Campamento de los **Vig√≠as del Alba** en la Costa Coral (169-178, 168-177) con 8 NPCs de su dibujo (`tools/dev/campamento.py`), 5 misiones, uniforme cosm√©tico y lore de Edrin Valcorde (`6zyg_vigias.js`).
-- **4.14** `6zyh_netfx.js`: ataques y habilidades visibles en el online (eventos en la presencia), saltos/poses por nombre, tiers hasta 26 en red. `6zyi_optimo.js`: modo optimizado, lag autom√°tico, 15 fps en reposo, limpieza de atlas. `6zyj_inv.js`: seleccionar varios, tirar objetos de misi√≥n, tarjeta de tren repetida a saldo, scroll que no salta. `6zyk_velo.js`: armas superadas pierden hasta 30 % (m√°s de 20 niveles por debajo) y el Velo on√≠rico blanco acolchado.
-- **4.15** Altavela, el Continente Celestial (`6zyl_celeste.js`, nivel 220+, puerta en la Isla de los Vientos) e investigaci√≥n en grupo (`6zym_investiga.js`: mapas rotos, estelas, tumbas).
-- **4.16** criaturas de Altavela con su dibujo (`tools/dev/criaturas.py`), lupa üîé ¬´D√≥nde conseguir¬ª con flecha dorada (`P.wp`) y auras de color por habilidad (`6zyo_v416.js`).
-- **4.17** jefes del mundo con mec√°nicas y zoom del mapa (`6zyp_jefes.js`; peligros `HZ`, `BMECH[id]`).
-- **4.18** **Continente del Velo Roto** (`6zys_velo_roto.js`): nivel m√°ximo 350, tiers 22-26 con las armas dark fantasy (`tools/dev/armas_vr.py`), portal antiguo al oeste de Arxar (Fenrik el lobo ‚Üí Malvia la bruja ‚Üí 3 Esencias de Nihil), 5 regiones, cielo visible con la Luna Sonriente. Personajes dark fantasy dibujados en c√≥digo en `6zyr_velo_art.js` (`VR_ART`) y `VR_KIND` en `6zys`.
-- **4.19** `6zyt_velo2.js`: armaduras propias tiers 22-26 (Lobo Nocturno, Sepulcrales, Velo Roto, Eclipsadas, Luna Sonriente), Poder del Velo (+0,5 % ataque/vida por nivel desde 251), linterna y puentes espectrales, tienda del eclipse nocturna, decisi√≥n de la campana, s√≠mbolos + Imitador, altares de la catedral, mirada de la Luna y dos finales.
-- **4.20** `6zyu_velo3.js`: El Hombre sin Rostro y 7 jefes nuevos (12 en el continente), Corrupci√≥n del Velo (`P.vrCor`, Grito del Velo, muros), jefes con memoria (`P.vrMem`), lunas de sangre, Heredero del Eclipse, Jard√≠n de la Sonrisa (0:00-3:00) con el Tendero Imposible y El Sin Nombre (nombre: **Velmira**), Arma Velada (`wv_<clase>`, Guardiana/Devoradora) y tres finales.
-- **4.21** `6zyw_velo4.js` (datos de imagen en `6zyv_velo4_data.js`, generados con `tools/dev/velo4.py` desde `tools/dev/velo4_ref/hoja.png`): 24 lanzas/hachas/mazas del guerrero (`av_<tipo>_<0-7>`, `gear.av`, atlas de ataque `WSPR_IMG.av`), 6 mascotas espectrales (`PETV`, las vende Corvel), regi√≥n **Bosque de la Torre Hueca** (`VR_ZONES[VR4_ZI]`, torre, Biblioteca Anegada, caldera), jefe Ossaryn (`rey_rosas`, humanoide que camina), 6 enemigos con mec√°nicas (`VR4_MOBS`), +35 % de XP en el Velo, **subrazas** (`P.sr` lobo/fantasma/vampiro, `P.srF` transformado, `P.srC` pelaje; bot√≥n üê∫/üëª/ü¶á; lobo a cuatro patas dibujado al doble en `drawWolf`; 4 habilidades `srl*/srf*/srv*` que sustituyen las ranuras; desactivadas en duelos; Poci√≥n de Sangre Limpia), NPCs Corvel, Ilvaine (romance, conjuros üîÆ `CJ`, marca `c_tercer_ojo`) y Grizzla, detalles de cara para NPCs (`L.xf`: tercer ojo, labios, nariz, aretes, dientes) y la pesta√±a üóù Secretos de la gu√≠a (`SECRETS`, pistas una a una en `P.secH`).
-
-- **4.22** `6zyx_velo5.js`: flecha dorada en cualquier mapa (`P.wp.m` = mapa del destino, `wpRoute` lleva al portal/puerta; `WP_M` recuerda el mapa de cada bot√≥n ¬´Seguir¬ª), sitio exacto por paso en cada secreto (`SEC_WHERE`, `VRP`), aviso üìç ¬´Siguiente¬ª bajo la misi√≥n (`secNext`, `#secChip`), pesta√±as üëπ Enemigos y üê∫ Subrazas en la lupa (`guiaX`), lobo h√≠brido (`P.srF` 1 = h√≠brido, 2 = cuatro patas; `wolfHybrid`) y Agarre de Sangre del vampiro (`srv1`, tipo `vgrab`: el tipo `grab` ya lo usa el pez), que tambi√©n chupa a jugadores con PvP.
-- **4.23** `6zyy_v423.js`: subrazas en el PvP con todas sus habilidades y visibles online (`srCast`, `srToggle` y `cjCast` van por `nfxWrap`; tipos de efecto `claw/howl/bite/cj` en `NFX_TYPES`). Contra jugadores el da√±o de subraza sale de `srBase(P)` (nivel) √ó habilidad √ó `SR_PVPK`, no de la clase; se mide con `tests/srpvp.txt` (hoy 1123-1127 de da√±o por segundo). Recursos (rocas, √°rboles, hierbas, mont√≠culos y buceo) reaparecen a los 5 s (`RES_RESPAWN`).
-- **4.24** `6zyz_v424.js`: armas sin nivel de Herrer√≠a (`jlv = 1`), oficios √ó2,5 (`JOB_XPMUL`), ¬´Hablar¬ª prefiere a otro NPC antes que a la pareja que te acompa√±a, dos parejas (`P.partner2`; `swapPartner` al abrir el di√°logo hace principal a la que tratas), Ilvaine con piel propia en `SKINS` para los hijos, llevar a la pareja sobre los hombros (`COMP.carry = 2`, `o.cy = 2` online), escena de la cama con corazones antes de tener un hijo (`bedScene`) y el pueblo **Nochebruma** (`NB`, centro del Velo Roto, sin enemigos: `G.pSafe` para los monstruos; 6 vecinos `nb_*`; decorado `vr_casanieve/farolesp/arbolnav/carrusel/trineo/torrenieve/gigante`).
-- **4.25** `6zyzb_v425.js` + `6zyza_musica_data.js` (`tools/dev/musica.py`, audio en `assets/music/velo1.mp3` y `velo2.mp3`, sacado de sus dos v√≠deos con ffmpeg): m√∫sica propia en todo el Velo Roto (`currentMusic` ‚Üí `'velo'`, se reproduce con `AudioBufferSource` por `mGain`: pista 1 ‚Üí pista 2 ‚Üí bucle). La pareja acompa√±ante viaja online con su ropa (`o.cp[6]` = `P.pOut`). Hoja de todo lo nuevo de la 4.21-4.25 en `docs/sprites/novedades_421_425.png`.
-- **4.26** `6zyzc_v426.js`: Colgante de Promesa regalado al llegar a 1000/1000 (`colgMax`, `R.colg`), sin l√≠nea de manos al besar, globos de la pareja seg√∫n contexto (`PT_TALK`, viajan online en `o.pc`) y la pareja montada detr√°s abrazando la cintura (`drawPassenger`, `drawWaistHands`; recorte de piernas para que vaya sentada).
-- **4.27** `6zyzd_v427.js`: escena de la cama siempre visible: `updateCamera` se centra en la cama sin l√≠mite de borde durante `BED_SC`, `drawList.sort` pone al jugador al final para que la pareja se dibuje sobre los muebles, `bedScene`/`drawBedPair` rehechos (centro real del dibujo, prefiere `bigbed`). Prueba `tests/v427.txt`.
-- **4.28** `6zyze_v428.js`: hijos con nivel propio (`k.lv`, `k.xp`, `kidGainXp`) y fuerza relativa a la tuya (`KID_POW` 0,5 del da√±o por segundo, 60 % de vida, defensa completa, `kidRatio` ‚â§ 1, `kidGearF`); los enemigos se fijan en ellos (`m.ktgt`; `updateMob`/`updateProj` se ejecutan con `G.P` cambiado por `kidProxy` y `KID_AGGRO` desv√≠a `hurtPlayer` a `kidHurtRaw`); los `telegraph` de jefes tambi√©n les da√±an; esquivan (`kidDodge`); PvP con `kidPvp` (√ó`KID_PVP`) y golpes a hijos ajenos por `o.pvk`; m√°ximo 2 acompa√±ando (`KID_FOL_MAX`), 3 por pareja (`KID_PER_PARTNER`); expediciones (`k.explore`, `k.xc`, `kidSimStep` por minuto real con recuperaci√≥n al volver, bot√≠n en `k.inv`, `kidAutoEquip`, el hijo aparece en su campamento con `kidExploreAI`); cama con la familia completa; Montar y armario de la pareja en `#tr .trbtns`; lupa ‚öí Oficios (`JOB_GUIDE` con `how`, `ben`, `perks` y `find`). Prueba `tests/v428.txt`.
-- **4.29** tres archivos. `6zyzf_cielo2.js`: utilidades comunes (`XACT` = objetos interactuables en cualquier mapa con `o.xact`, `putNear`, `addJob` + `JOBP2` para oficios nuevos con ventajas que suman stats en `calcStats` y se copian a `JOB_PERKS`, `mgHud`, `WORLD_DRAW`); pueblos del cielo `CEL_TOWNS` (C√©fira, Aurelia, Lumen) a√±adidos en `makeSky`; vecinos `CEL_NPC` con alas de color (`wingC`); romance `au_aelis`, `au_nimiel`, `au_caelith`, `cf_kiri`; beso franc√©s `romKiss2` (iguala alturas con `atlasHeadTop`); `SKY_RIDDLES` diarios; prueba de memoria `MEM`; oficios `carrera` (`RACE`, aros alrededor de Aurelia, rivales tipo `racer`) y `olimpiadas` (`OLY`, dianas `diana_celeste` y plumas). `6zyzg_archi2.js`: XP √ó1,4 para monstruos de nivel >250 (`mobStats`); bikini = `swim` con `bik: 1` (`fitKind`, usa `A.sk`, que ahora va en `p.meta` de `35_art_hero.js`); Puerto Esmeralda (`PE`) en `makeArchi`; isle√±os con atlas de h√©roe (`ISL_APP`, sin arma); oficios `surf` (`SURF`, bot√≥n `#surfBtn`) y `arte` (editor 24√ó24 `artEditor`, `P.arts`, ventas pasivas cada minuto); Ixtal (`IX`, estatuas `IX_SOL` este-sur-oeste-norte, `P.ixOpen`), mazmorras `makeIxtal(1|2)` (`IX_FL`, jefes `quetzal_obsidiana` y `rey_sol_ixtal`, `P.ixBoss1/2`). `6zyzh_mar.js`: almejas gigantes (`gclam`, `P.gclD`), 30 perlas perdidas (`P.pearlF`), Perlina, `collar_perlas_doradas`, `lagrima_luna`, tortugas y ballena (`mrFauna` en `drawExtra`). Pruebas `tests/v429.txt`, `v429b.txt`, `v429c.txt`.
-- **4.30** `6zyzi_v430.js`: `m.noSafe` por fin se respeta (`updateMob` quita `G.pSafe`); asedio en `6zq_towns.js` (se pierde con el 60 % de casas rotas o 45 s lejos, pisot√≥n cada 10-14 s y 1 casa); hijos con vida completa (`kidMaxHp`) y ‚àí40 % de da√±o (`kidHurtRaw`), descanso 2 min; los enemigos persiguen al m√°s cercano (`m.ktgt` revisado cada 1,2 s); globos `KID_TALK`/`kidSay`; ayuda en asedios y ataques al pueblo (`kidsToHelp`, `k.helpEv`); hijos en minimapa y mapa (`kidSpots`, `MAPC.kid`). Prueba `tests/v430.txt`.
-- **4.31** `6zyzj_v431.js`: tiempo jugado (`HRS`, por cuenta en `thebound.pt.<cuenta>`, cuenta tambi√©n en el men√∫; por h√©roe `P.playT` en `SAVEKEYS`), cuadro ‚è± y bot√≥n üèÜ en el t√≠tulo (`#tPlay`), top de horas y nivel (`thebound.rank`). No hay servidor: el top se comparte por chismorreo (`o.rk`/`o.rkl` en la presencia del online y sala oculta `tb_top` de Photon unos segundos en el men√∫, evento 7). Prueba `tests/v431.txt`.
-- **4.32** `6zyzk_v432.js`: top mundial en Firebase Realtime Database (plan gratis, proyecto `the-bound-3afef` de Sergio, `TOP_URL`). PUT `/top/<id>.json` cada 2 min y GET de los 50 primeros por `h` (minutos) y `lv`. Reglas en `docs/firebase_rules.json` (hay que pegarlas en la consola; sin ellas el servidor rechaza todo). Filas del servidor con prefijo `w:` en `thebound.rank`.
-- **4.33** `6zyzl_v433.js`: pueblos vivos en los 6 pueblos del mapa principal (`PV_TOWNS`). Tabl√≥n `pv_tablon` (XACT `pv_board`) con pesta√±as noticias/mercado/ayuntamiento/bazar; `P.pv` = { pros, mayor, tr (carga), saved, log }. Prosperidad (`pvAddPros`), casas tapiadas `PV_ABSET` (<25), bazar (‚â•75), alcalde e impuestos (`PV_TAX`, `pvDay` en `newDay`, D√≠a del Tributo cada 7 d√≠as), oficio `comercio` (`PV_GOODS`, `PV_TRADE`, `pvPrice`), rescate de vecinos salvados (`pvRescueTick`). Prueba `tests/v433.txt`.
-- **4.34** `6zyzm_v434.js` (`P.ofi`): cocina en hogueras (`ofi_hoguera`, XACT `ofi_fire`, `PL` = 50 platos con plantillas `drawDish`, ingredientes `IG` ‚Üí `ig_*`, platos `pl_*` y perfectos `plp_*`, mejora `plato`), pesca legendaria `LEGF` (12, `legOk` por clima/estaci√≥n/hora; `LEG` ya exist√≠a en `69_weapons.js`), dibujo de todos los peces (`drawFish`, icono `['ofi','fx_<id>']`, secci√≥n Peces del bestiario), alquimia experimental `AX` (`axFor` determinista), oficio `arqueologia` (`ARQ`, `ofi_arq`), forja artesanal (`FG_CORE`, `FG_RUNE`, guardado en `equip.weapon.fg`, runas solo contra monstruos). Prueba `tests/v434.txt`.
-- **4.35** `6zyzn_v435.js`: maestr√≠a de armas (`P.wm` por tipo `wmType`, `WM_UNL`, posturas `P.wpos` con bot√≥n `#bPos`, t√©cnica `#bTec`/`WM_TECH` solo contra monstruos), Campo de Entrenamiento al sur de Arxar (`TR`, `tr_*`, Maestra Brienne), reacciones elementales (`m.el` wet/shock, `elReact`, `P._el` de la habilidad), ra√≠ces quemables `rz_root`/`rz_chest`, partes de jefe `BP` (`m.bp`), roles de enemigos `m.role` guard/healer, combos online `CMB` (evento `{k:'sk'}` por `nfxPush`). Prueba `tests/v435.txt`.
-- **4.36** `6zyzo_v436.js`: Mundo de los Sue√±os (mapa `sueno` = copia espejada de Albor, `SUENO` estado, `sleepHome` envuelto, pruebas `dr_trial` mirror/echo/shadow, Oniria, `polvo_sueno`, `acc_sonador`; `DREAM` ya exist√≠a en `6zyk_velo.js`), escalada (`cl_up`/`cl_down`, `CLIMB`), puentes de hielo (`ICEB`, `blockedFor` envuelto, dibujo en `bldDrawFloors`), Profundidades (`deepDef` crea `CAVES[prof_<cueva>_<n>]`, pozo `deep_go`, cofre `deep_chest`), legado (`kidAdult` a los 20 d√≠as, `k.ljob`, `k.spouse`, `k.house` con marca `MAPC.kidhome`, `k.gkids`, buz√≥n `P.leg.box`, historias `LEG_ST`). Prueba `tests/v436.txt`.
-- **4.37** `6zyzp_v437.js`: poses de postura `st_of/st_de/st_ve` por `heroPose` (como los bailes, `stanceAtlasFor`, se dibujan en reposo tambi√©n para remotos), pueblos vivos en otros mapas (`PV_XT`: cefira, aurelia, lumen, esmeralda, nochebruma; tableros al crear `makeSky/makeArchi/makeVelo`), familia (`famMigrate` pasa `k.gkids` a `P.kids` con `gparent`/`parent: 'gk:<id>'`, bot√≥n `#famBtn`, `famCall`), sincron√≠a de grupo ampliada (`SYNC_MAPS`, papel y estado elemental en `o.mb[9..10]`, partes de jefe `o.bpk`). Prueba `tests/v437.txt`.
-- **4.38** `6zyzq_v438.js` (+ `WOG` en `6zyk_velo.js`): arma de tu nivel +10 % (`wAtLevel`), arma vieja ‚àí2,5 %/nivel desde 12 por debajo (m√°x 55 %); lupa ‚Ä∫ üìò Sistemas (`GSIS`, `guiaSis`); segunda pareja `COMP2` (`comp2Start`, online `o.cp2` ‚Üí `r.rcp2`); `famCall` une al equipo si hay hueco (`KID_FOL_MAX` 2 para toda la descendencia); pisos de casa `homeCfg(id).floors` hasta 4 (`makeFloor`, `hs_up`/`hs_down`, mapas `<casa>#f<n>`); fiesta familiar `FIESTA` (`famParty`). Prueba `tests/v438.txt`.
-- **4.39** `6zyzr_v439.js`: arreglo del bloqueo al salir de casa en la fiesta (`currentMusic` le√≠a `REGIONS[undefined]` con `P.x` NaN por `P.retX` vac√≠o; ahora `safeRet` pone la puerta de casa y `setMap`/`exitInterior`/`currentMusic` se protegen) y llamar a hijos de expedici√≥n desde ‚ù§ (`kidRecall`). Prueba `tests/v439.txt`.
-- **4.40** `6zyzs_v440.js`: `wTopLv` (penalizaci√≥n de arma desde la mejor arma existente), habilidades de hijos (`kidSkills` 4 de `kidSkPool`, `kidCast` simplificado por `eff.k`), almas e invocaciones de hijos invocadores (`k.souls`, `k.soulSet`, entidad `ksum`), `kidForge` en expediciones, `kidRatio` hasta 1,5, jefes que eligen hijo (`m.bkt` con `kidProxy`), escalado por equipo (`teamSize`/`teamScale`: jefes +55 % vida y +15 % da√±o por miembro), jefes nv. 200+ ‚àí20 % vida. Informe de equilibrio (balance.py): jefes en solitario 1-6 min, te matan en 9-60 s si no esquivas; enemigos normales 2‚Üí15 golpes de nivel 10 a 350. Prueba `tests/v440.txt`.
-- **4.41** `6zyzt_v441.js` (`P.hunt`): Torre de los Portales (mapa `torre_portales`, `makeTower`, suelo blanco en `bldDrawFloors`), Selene, cristal de poder (`tpTest`, rangos `HN_RK`/`HN_RKSC`), ranking, retransmisiones (`HN_RUNS`), tienda de esencias; 40 cazadores `HN` (NPCS `hn_<i>`, poderes `HN_PW`); mazmorras `DG` (8, CAVES `mz_<id>[_eq]` con `makeCave`; salida por `dgLeave`/`P.dgRet`); aliados `HUNT.allies` (tipo `hunter`, `huntUpdate`, `huntPower`, aggro con `HUNT_AGGRO`), barras `#huntBars`; enemigos `DG_MOBS` y jefes `DG_BOSS`; bot√≥n `#dgBtn` desde nivel 50. Prueba `tests/v441.txt`.
-- **4.42** `6zyzu_v442.js`: 16 cosm√©ticos de cazador con tipos existentes (`DG_COSMS`; la capa usa `{o, i, tr}`), anillos `anillo_cazador_1..5` (95 % del mejor accesorio de su nivel), 6 peinados emo (`bang: 'long'`), maquillaje `app.mk` (`MK`; `normApp`/`heroKey`/`heroLook` llevan `mk`, se pinta tras `drawHero` con `p.meta.ey/eyes`), aspectos de arma `P.wskin`/`P.wskins` (`gearTiers` cambia solo el tier de dibujo). fitcheck: 0 avisos. Prueba `tests/v442.txt`.
-- **4.43** `6zyzv_v443.js`: arreglo de recursi√≥n infinita al salir de mazmorra (`dgLeave` con candado `DG_LEAVING`), retransmisi√≥n que se reabr√≠a (en 6zyzt solo refresca con la ventana abierta), `huntAtk` por nivel y rango del cazador, `hnAccepts` (rechazan si su nivel > el tuyo + 20), `teamSize` (cazadores 0,5, hijos 0,33; jefes +40 % por miembro), jefes de mazmorra ‚àí30 % de vida. Prueba `tests/v443.txt`.
-- **4.44** `6zyzw_v444.js`: `BODYP.tall`/`giant` (solo NPCs), `hnLook`/`hnAtlas` (aspecto √∫nico por cazador con idle/walk/atk/cast/hurt), `pwFx` (animaci√≥n de cada poder; nuevos `sombra` y `rayo`), rangos Nacional/Mundial y 6 legendarios `MON`, duelos (`duelStart`, mapa `tp_arena` con `makeDuelArena` ‚Äî ojo, `makeArena` es el coliseo), espectador (`spectStart`/`spectEnd`, `P.spect` invisible e invulnerable, el cazador explora), ojeras (`MK` 7-8) y labial (`app.lip`, `LIPS`). Prueba `tests/v444.txt`.
-- **4.45** `6zyzx_v445.js`: `BODY_T.m[4]` Esbelto y `BODY_T.f[4]` Atl√©tica (fitcheck 0 avisos), NPCs `goth_*` (`gothShop`, `GOTH_COS`), fiestas `REL` seg√∫n `calDate()` (`relNow`, decoraci√≥n `REL_D` en la plaza de cada `TOWNS`, procesi√≥n con NPCs `rel_fiel`, interacci√≥n `relx`, comidas con buff `fiesta_rel`), entrada `fiestas` en `GSIS`. La procesi√≥n es local (no se sincroniza). Prueba `tests/v445.txt`.
-- **4.46** `6zyzy_v446.js` + `6zyzx0_art_hd.js` (PNG en base64): sprites sacados de im√°genes de Sergio con `tools/art/make_hd.sh` (originales en `tools/art/ref`; `hunters_extract.py` recorta, `hunters_views.py` crea espalda/perfil/m√°scara de pelo y 11 cazadoras con cabeza de pelo largo, `titan_extract.py` recorta el tit√°n del fondo con simetr√≠a). En el juego: `HNA`/`hnaAtlas(spec)` arma idle/walk/atk/cast/hurt en 4 direcciones con lienzo HD propio (`A.hi`, `atlasBlit` lo usa), `hnaAssign` reparte modelo por sexo/clase y cambia tono de ropa (`hue`) y ti√±e pelo gris (`hair`); `MON` en `HNA_MON`. Tit√°n: `BOSSES.titan_carmesi.art[4].hi='titan'` ‚Üí `titanAtlas()`. Nieve: `xmasSnow()` (mes 11 entero y d√≠a 1 del mes 0) fuerza `curWx` a nieve y `getChunk` devuelve trozos blanqueados (`snowChunk`). Las im√°genes cargan as√≠ncronas: hasta entonces se usa el dibujo viejo. Prueba `tests/v446.txt`.
-- **4.47** `6zyzz_v447.js` + `6zyzy0_art_v447.js` (de `tools/art/make_v447.py`, que usa `tools/art/sheet_extract.py`: `find`/`cut`/`shrink`/`pack` para hojas de fondo oscuro). `a47HumAtlas` (humanoide 4 vistas ‚Üí idle/walk/atk/cast/hurt) y `a47MobAtlas` (criatura, 1 vista volteada o 4 vistas). Enemigos: `MOBS[id].art = ['art47', id]` (el arte viejo queda en `A47_OLD` mientras carga); jefes `['art47b','alfa'|'torm']`. G√≥ticos: `npcAtlas` + `ROM.goth_*` (Raven y Dorian hombres). Cazadores: `hnStats(h)` (equipo `hnGear`, maestr√≠a `hnState(h).wm`), `huntAtk`/`huntHurt` reescritos, IA nueva envolviendo `huntUpdate` (objetivo propio, reparto, esquiva `tele`, `hnTech`, `hnHealTeam`, pociones). Mazmorras: `caveSpawns` no repone en `CAVES[id].dg` (`c.filled`, `CAVE_RT.done`), `dgLeft()`. Espectador: `basicAttack`/`useSkill`/`wmGain`/`gainXp` bloqueados con `P.spect`. Prueba `tests/v447.txt`.
-- **4.48** `6zz0_v448.js` (carga antes de `6zz_i18n.js`): `tpPower` = `S.power`, `HN_RKSC` reescalado, `hnLv` con tope `MAXLV`. 30 cazadores `h.proc` (desde `HN_PROC0`) con `hnLookProc` (capucha/capa/m√°scara) y `buildAtlas` cl√°sico. Salas `TPR` (`tp_antesala`, `tp_coliseo`, `tp_pruebas`) con `tprMake`/`tprGo`, puertas `tp_door` en el vest√≠bulo (envoltura de `makeTower`), suelo `M.tw2`/`M.fl`, arena `M.ring`. Torneos `TOUR` (`tourStart`, `tourTick`, luchadores `type:'tf'` con `tfUpdate`/`tfHit`, se simula si no est√°s en el Coliseo, apuestas, `tourSpect`/`tourSpectEnd`, `TOUR_LAST` para retar al campe√≥n). Pruebas `TRIAL` (`str`/`res`/`vel`), examen (`duelStart` con `o.exam`, envoltura de `duelEnd`), misi√≥n diaria `dq()`/`dqMenu` en `hunt().dq`. Prueba `tests/v448.txt`.
-- **4.49** la misi√≥n diaria (`dqMenu`) da 1 nivel (`gainXp` hasta el siguiente) en vez de +2 atributos; Sergio no quiere atributos extra (poder infinito). En nivel m√°ximo: esencias y oro.
-- **4.50** `6zz1_v450.js`: tipos `fitKind` nuevos `gt_campana`, `gt_romantico`, `gt_malla`, `gt_tachas`, `gt_hombros` (skin), `gt_tiras` (skin), piernas `gt_faldacuero`/`gt_tutu`/`gt_cordones`, pies `gt_plataforma`, pelucas `gt_bob`/`gt_cardado`/`gt_larga`/`gt_melena` (`gtWig`, cover full) y `gt_gafas` (face). Mangas retocadas tras dibujar (`GT_SLEEVE` en envoltura de `drawHero`: campana, malla, encaje, tachas). `GOTH_COS` reemplazada por `GT_NEW` (los cosm√©ticos viejos siguen existiendo). Piel blanca `app.pale` ‚Üí `GT_PALE`. Ropa de cazador: `hn_chaqueta`, `hn_cuero`, `hn_sudadera`, `hn_tactico` (cambiando `COSM[id].vis`). `aiDash(e, fx, fy)` + `dodgeT` (duelo: `duelDodge` en `useSkill`/`basicAttack`; aliados: zonas `tele`; Coliseo: `tfUpdate`/`tfHit`). Combate online: `CARENA` (no `ARENA`, que ya existe en `6u_arena.js`) con presencia `ari`/`ara`/`arl`, `arenaGo`, `startDown` ‚Üí pierde. fitcheck 0 avisos. Prueba `tests/v450.txt`.
-- **4.51** entrada `ropa_gotica` en `GSIS` (lupa ‚Ä∫ Sistemas): c√≥mo conseguir ropa g√≥tica, pelucas, maquillaje y ropa de cazador, en ES/EN. Sergio quiere que todo lo nuevo se explique en la lupa en los dos idiomas.
-- **4.52** al final de `6zz1_v450.js`: `calcStats` recalcula `S.power` despu√©s de todas las envolturas (antes la de subrazas era la √∫nica que lo recalculaba) y la evoluci√≥n de clase (`P.evo`) da +10 % atk, +8 % vida/def a todas. Poder a nivel 350 (medido en el juego, 70 % atributos al principal): mejor equipo ~20.500‚Äì22.000; +10, arma despertada 10 y maestr√≠a 50 ~37.700‚Äì41.000; + clase despertada ~41.300‚Äì45.700; + subraza transformada: lobo ~47.500‚Äì52.900, vampiro ~46.000‚Äì51.000, fantasma ~45.000‚Äì50.000 (sin transformar la subraza no suma poder). Sin contar mascotas, anillos, comida ni familia.
-- **4.53** `6zz2_v453.js`: `TITLES` ([id, nombre, estilo, condici√≥n(P), c√≥mo]) en `P.titles`/`P.title`, comprobaci√≥n cada 3 s, `titSprite` (degradado `TIT_ST`, borde, rombos/cruces, brillo animado en `TIT_ANIM`), dibujo en `WORLD_DRAW` sobre el jugador y los remotos (presencia `tt`). Armario ‚Ä∫ T√≠tulos envolviendo `renderWardrobe` (`wdMode = 'tit'`). Gu√≠as `GSIS`: poder, velada, herreria, despertar, maestria50, evolucion, titulos. `P.arWins` (Coliseo online) y `P.dqN` (misiones diarias). Prueba `tests/v453.txt`.
-- **4.54** `6zz3_v454.js`: `P.seen` (objetos conseguidos; envoltura de `giveItem`) y `kidGearLocked` en `openKid` ([data-kun]). Curaci√≥n: invocaciones sin rol, curandero propio (`hlT2`, 8 %/5 s, jefe 1,5 %) y tope de curaci√≥n de jefes (`_hb`, 0,6 %/s salvo `return`/`idle`). Rendimiento (medido con CPU √ó6: luna de sangre con 60 enemigos de 3 a ~11 FPS): nada de `ctx.filter` por fotograma (`tintAtlas` en cach√© + `NOFILTER` neutraliza el setter de `ctx.filter`), `sfx` limitado, `burst`/`part`/`floatText` se reducen con carga, velo rojo en cach√© (`bmOverlay`). Script de medida: copiar el de esta versi√≥n (playwright + `Emulation.setCPUThrottlingRate`). Prueba `tests/v454.txt`.
-- **4.55** `6zz4_v455.js`: OJO, el guardado usa la lista `SAVEKEYS` (52_player.js): todo campo nuevo de `G.P` hay que a√±adirlo con `SAVEKEYS.push(...)` o se pierde al recargar (pas√≥ con `titles`, `title`, `seen`, `arWins`, `dqN`, `dqLast`). Equipo de la familia: `[data-kun]` siempre bloqueado; `[data-keq]` manda lo viejo a `k.inv`. Prueba `tests/v455.txt`.
-- **4.56** Sergio NO quer√≠a poder √ó10: quer√≠a ver los n√∫meros grandes. Revertido (se deshace `sc10` en `hunt().score`); CSS de n√∫meros claros (Verdana negrita) en `.chR` (`.pwv` para el poder, envoltura de `renderChar`) y `#tpRes`. La letra pixelada confunde el 8 con la S: para n√∫meros importantes usar esta letra.
-- **4.57** `6zz5_v457.js`: ropa desgarrada gen√©rica. `tearApply(p, L)` se ejecuta tras `drawHero` si `L.tear` (1 o 2): agujeros en posiciones relativas a `p.meta` (torso/piernas/brazos, `TEAR_HOLES`), solo sobre p√≠xeles de ropa (no piel, pelo ni contorno), borde oscurecido, bajo deshilachado (nivel 2), raspones y gotas rojas; protege la mitad alta del torso en mujeres y la entrepierna; de espaldas los rotos de capa son tela oscura. `TEAR_CUR` se mete en `heroKey`/`heroLook` solo dentro de `playerAtlas`/`remoteAtlas`. `P.tear` sigue la vida (<50 % ‚Üí 1, <25 % ‚Üí 2, ‚â•60 % ‚Üí 0). Online: presencia `tr`. `SETTINGS.tear === false` lo apaga. Prueba `tests/v457.txt`.
-- **4.58** `TEAR_HOLES_F` (agujeros extra solo en cuerpos femeninos y tama√±o 2 en nivel 2), en `6zz5_v457.js`. A Sergio le gusta el efecto.
-- **4.59** `6zz6_v459.js` + `6zz5a_art_v459.js` (`tools/art/make_v459.py`: frente recortado, perfil comprimido, espalda pintada con dos esferas). Devorador: `BOSSES.devorador_carmesi.art = ['art59','devo']`. Top al destrozarse la ropa de mujer: envoltura de `tearApply` (nivel 2: mitad alta del torso ‚Üí top `TOPB`, vientre ‚Üí piel). Fr√≠o `P.cold` (Picos o nieve; calientan `o.warm` antorchas, hogueras `ofi_fire`, `campfire`, interiores), `coldHud`. Enfermedades `ILL` en `P.ills` {clave: d√≠a} (ojo: el d√≠a 0 es v√°lido, usar `k in P.ills`), efectos en `calcStats`. Lesiones `INJ` en `P.inj` {k, d} por `injMaybe` (desde `hurtPlayer` con `CUR_MOB`: 15+ niveles o golpe ‚â•25 %), cojera/gateo con transformaci√≥n en `drawEnt` (jugador y remotos, presencia `inj`). M√©dica `medica_iris` (atlas de h√©roe con cosm√©ticos `c_enfermera`/`c_cofia`, `clinicMenu`, `ROM`). `SAVEKEYS`: ills, inj, cold. Gu√≠a `GSIS` 'salud'. Prueba `tests/v459.txt`.
-- **4.60** `6zz7_v460.js` + `6zz6a_art_v460.js` (fondo pixelado del castillo, `tools/art/make_v460.py`). Mapa `academia` (`makeAcademy`, 44√ó76, filas 0-39 = muro tapado por el cielo dibujado en `bldDrawFloors`), entrada `acad_go` cerca de `VR_GATE`, salida por `exitInterior` (vuelve a `P.acRet`). NPCs `acad_*`, lecciones `LESSON` (`hunt().lessons` por d√≠a), biblioteca `ACAD_TOMES` (`hunt().tomes`), `polvo_arcano`. Libros `BOOKS` (`libro_*`, consumibles por `useItem`; `P.book` 60 s; dibujo flotante con presencia `bk`). Escobas: `MOUNTS.escoba`/`escoba_astral` (`broom`, `genMount` envuelto; online gratis porque `mt` ya se env√≠a). Top m√°s peque√±o en `tearApply` (marca capas `p.t`: 5 piel, 2 top, para que el HD no pinte rayas). Prueba `tests/v460.txt`.
-- **4.61** `6zz8_v461.js`: `TEAR_TOP = false` apaga el top de 4.59/4.60 (sus envolturas lo comprueban); nuevos jirones de vientre y bajo dentado. Castillo `castillo_arcano` (`makeCastle`, `CAST` horario 46 s clase / 24 s recreo, alumnos `M.stu` con `castStep`/`castWay` por las puertas, profesores con frases `CAST_SUBJ`, pupitres `cast_desk` ‚Üí `castEndClass`), entrada `castGo` (port√≥n o acercarse), salida al patio. Kaela `loba_kaela`: sprite de h√©roe con `heroLook` + gear `{sr:'lobo', sf, sc:'negro'}` y cosm√©ticos `loba_vestido`/`loba_medias`/`boina`, `L.fang`; `P.kaela` {lv,k,hp,down,wolf} (SAVEKEYS); combate en `compUpdate`; montura `MOUNTS.loba_kaela` (`kaeRide`, genMount con `wolfAtlas`); hijos `kidWolf` (envoltura de `kidAtlas` con `sr` lobo, `k.wf` forma h√≠brida). Prueba `tests/v461.txt`.
-- **4.62** en `6zz8_v461.js` (`holeTop`): rotos del pecho muestran el top `TOPB` y los del vientre la piel; la ropa sigue puesta. As√≠ lo quiere Sergio: ropa rasgada + top debajo, las dos cosas.
-- **4.63** `6zz9_v463.js`: el top ense√±a al h√©roe de cada fila (√∫ltimo aspecto: `lkOf(P)` = JSON {c, a, g, cs, hh}, guardado por cuenta en `thebound.lk.<cuenta>` y en la fila `L[id].k`; retrato con `remoteAtlas` + HD recortado, `lkPortrait`, en cola `lkQueue`). Pesta√±a üëó Moda (`HRS.tab = 'm'`): `modaCount` = cosm√©ticos del armario + armaduras distintas (vistas, inventario, equipo, cofre); total `modaTotal()` = 265 hoy. Servidor: `/lk/<id>` {n, lv, c, m, k, t} con √≠ndice en `m` (**hay que pegar las reglas nuevas de `docs/firebase_rules.json`** o solo se ve tu propio aspecto). Online: √≠ndice 5 de las filas = prendas y presencia `rkk` = aspecto. Gu√≠a `GSIS` 'top_moda'. Prueba `tests/v463.txt`.
-- **4.64** `6zz9a_cine.js`: cinem√°ticas pixel art (256√ó144, `CN_SC` escenas, `cnChapterScenes` cap√≠tulo ‚Üí escenas, `cnPrologue`, `cinePlay`/`cineEnd`; se ven al descubrir un cap√≠tulo con el di√°logo abierto, desde el Libro üé¨ y con Mira). `SUPER_BOSS` (s√∫per jefes: barra dorada `#bossbar.super`, aviso `#sbBan` una vez por h√©roe en `P.superSeen`, cinem√°tica al vencerlos). **Lore oficial y reglas en `docs/LORE.md`** (enlazado desde `AGENTS.md`). Prueba `tests/v464.txt`.
-- **4.65** Nihil con el dibujo de Sergio: `tools/dev/nihil.py` (refs en `tools/dev/nihil_ref/`) ‚Üí `6zz9c_nihil_data.js` (atlas 10√ó4 a la mitad de su p√≠xel, 6 ataques √ó 5 fotogramas); `6zz9d_nihil.js`: `art ['nihx']`, `BMECH.nihil` con 6 ataques (`NIH_ATK`, zonas `NHZ`, orbes `NORB`, efectos `NFX` en `WORLD_DRAW`), fases al 60 % y 25 %. Espadas imbuidas: `tools/dev/imbuidas.py` ‚Üí `6zz9b_imbue_data.js`; `imbueOf`, `drawImbue`, `P.imb` (Esencias de imbuir) en `6zz9e_v465.js` junto con la maestr√≠a nueva (`wmNeed` = 8¬∑lv^1.3 + extra por nivel del enemigo), arma despertada √ó1,5 y espera de pociones curativas (`POT_CD` 8 s, `P.healCd`). `6zz9f_casa.js`: trofeos `trofeo_<jefe>` (64), museo (`P.mus` {tr, fd, md, fw}, ¬°d√≠a+1 porque el d√≠a 0 es v√°lido!), hallazgos `FINDS` (excavaci√≥n 5 %), muebles `NEWF` (BK con `f: 'nf_<k>'`, `FURN_ACT`), s√≥tano `P.cellar`, biblioteca `P.libDay`. `6zz9g_vida.js`: jardiner√≠a m√°gica `MCROPS` (crecen √ó3 con su clima restando a `F.t`), alquimia `ALCH`, taller `WORK`, amistades `P.fr` + t√©cnicas `P.tech`/`TECH` (mentores `MENTORS`), duelos de rivales con `duelStart` (`FR_DUEL`), festivales cada 3 d√≠as (`FEST_GAMES`, medallas), armas ancestrales `ANC`/`P.anc`, Cr√≥nicas del mundo (pesta√±a `mundo` del Libro). `6zz9h_examen.js`: examen de la Academia ‚Üí `a_arcana`. 120 objetos nuevos. Pruebas `tests/v465.txt` y `tests/v465n.txt`.
-
-- **4.66** `6zz9i_v466.js`: la runa ya no deja el aura fija (solo 0,9 s tras golpear, `P._runeT`), habilidad 1,5 s, `SETTINGS.imbue` en Opciones, ¬´Quitar la runa¬ª en `fgOpen`, esencia igual = cancelar, aura m√°s peque√±a (`drawImbue` reemplazado). A Sergio le molest√≥ el fuego permanente.
-
-- **4.67** gu√≠a `GSIS` 'nihil_jefe' completa (d√≥nde est√°, misiones q33-q44, ataques, fases, bot√≠n) con flecha (`m: 'cielo'`, posici√≥n del jefe en `SKY_ISLES` corona). Sergio quiere que cada jefe importante tenga en la lupa d√≥nde est√° y c√≥mo llegar.
-
-- **4.68** `6zz9j_v468.js` `BOSS_TUNE` (vida de cada jefe) desde `tools/dev/jefes.py --solve`. Antes los jefes ca√≠an en 10 s-2 min. Compa√±√≠a en solitario: hijos, Kaela y mascotas (los cazadores solo en mazmorras, como dijo Sergio).
-
-- **4.69** `6zz9k_sinpintar.js`: Las Tierras sin Pintar (mapa `sin_pintar` 220√ó160, `M.tsp`, `TSP_ZONES`), entrada `sp_puente` al este de Albor (`TSP_WPOS.gate`, requiere `vr6`), suelo sin color con composici√≥n `saturation`/`screen` en `tspGround` seg√∫n `P.tsp.p[zona]` (color por victorias), cielo `tspSky` (mano con pincel y rostro blanco, referencia de Sergio en el chat). Criaturas esbozadas: `art ['tsp', variante, ...art]` ‚Üí `tspSketch` sobre cualquier atlas ('w', 'part', 'ink', 'gold'). Jefes `tsp_golem`, `tsp_rey`, `tsp_borron_gran`, `tsp_marco` y s√∫per jefe `lienzo_blanco` (c√≠rculos `SHZ` que borran, `P.paleT` ‚àí15 % ataque, `P.inkT` ceguera), misiones `tsp0`-`tsp5` de Mael, Trazos `P.trz` (post-350, `trzGain` desde `gainXp`, no en duelos), cap√≠tulo `CH_SIN_PINTAR`, escena `sinpintar`. El nivel m√°ximo sigue en 350 (subirlo toca top/Firebase, PvP y muchos topes). Prueba `tests/v469.txt`.
-
-- **4.70** `MAXLV = 400`. `tools/dev/lienzo.py` (hojas en `tools/dev/lienzo_ref/`, sin cuadr√≠cula uniforme: recorte + reducci√≥n BOX + 16 colores) ‚Üí `6zz9l_lienzo_data.js`; `6zz9m_v470.js`: `art ['lz', k]`, criaturas con nombres de Sergio (ids de la 4.69 + `tsp_arana`, `tsp_pez`, `tsp_mimo`, `tsp_eco_sombra`), jefes `eco_vencido`, `fragmento_sin_color`, `sierpe_lienzo` (misiones `tsp6`-`tsp8`), `lienzo_blanco` nivel 400, zonas 300-400 (`LZ_ZONE`, segundo jefe por zona `boss2`). Top mundial hasta 400: **Sergio debe pegar otra vez `docs/firebase_rules.json`** (`lv <= 400`). Pendiente: armas (`tools/dev/lienzo_ref/armas.png`, 30) y armaduras (`armaduras.png`, 6 clases; el ¬´ninja¬ª es el asesino y falta el arquero) para tiers 27-30.
-
-- **4.71** `tools/dev/armas_lz.py` (hoja `lienzo_ref/armas.png`, recorte + enderezar por eje principal + `armas.py`) ‚Üí `6zz9n_armas_lz_data.js`; `6zz9o_armas_lz.js`: tiers 27-30 (`LZ_T`, nombres `LZ_WN`, recetas con `tinta_viva`/`pigmento_puro`) y 31 = `wlz_<clase>` (6 % de `lienzo_blanco`); armaduras 27-30 con el dibujo de placas gen√©rico (sustituido en la 4.72); `cleanGear` acepta hasta 31. Arquero: arco del Velo en lila (no estaba en la hoja). Prueba `tests/v471.txt`.
-
-- **4.72** `6zz9p_armaduras_lz.js`: trajes por clase de `lienzo_ref/armaduras.png` como `fitKind` (`lz_bardo`, `lz_mago`, `lz_guerrero`, `lz_pez`, `lz_ninja`, `lz_invocador`, `lz_arquero`, piernas `lz_wrap`), paletas por tier `LZA` 27-30, cabeza descubierta (`gearVis` head ‚Üí null), capa propia en vez del manto celeste de 6zs_sky (tier ‚â•19 pon√≠a `TIERP[21]`), `fitItems` incluye 27-30 (fitcheck 0 avisos).
-
-- **4.73** `6zz9q_v473.js`: √∫ltima envoltura de `calcStats` que recalcula `S.power` (las de 6zz9* iban despu√©s de la de 4.52). Poder medido a nivel 400 (mismo m√©todo para todas: mejor equipo con accesorios, Arma del Lienzo, +10, arma despertada 10, maestr√≠a 50, clase despertada, lobo transformado): 58k-83k; + 50 Trazos 70k-100k; + todas las t√©cnicas 83k-119k. A 350 con el mismo m√©todo: 53k-75k. Script: copiar el de esta conversaci√≥n (/tmp pow.txt) si hace falta.
-
-- **4.74** `6zz9r_poder.js`: pesta√±a üí™ Poder de la lupa (`guiaPower`, secciones `GPOW`, tabla `GPOW_TAB` con lo medido en 4.73, ¬´Tu poder ahora¬ª con checklist). Si cambian fuentes de poder, actualizar ah√≠ la tabla y los textos. Sergio quiere todo lo importante del poder en esa pesta√±a.
-
-- **4.75** `tools/dev/diosa.py` (hoja `lienzo_ref/diosa_hoja.png`, usa cut/shrink de lienzo.py) ‚Üí `6zz9s_diosa_data.js`; `6zz9t_diosa.js`: Lienya. `P.lny` {st 0 vigila, 1 espera tras `tsp5`, 2 vencida}, `LNY_W` aparici√≥n lejana (`noTalk`), forma de persona `lnyLook` (heroLook + `lny_pluma`), jefe `lienya` 410 (`art ['lny']`, `BMECH.lienya`, zonas `LHZ`, efectos `LFX` de 5 ataques, `BOSS_TUNE` 2,36 = 12 min solo), oficio `artista` (caballetes `sp_caballete`, `tspAddPaint`), romance `ROM.lienya`, cap√≠tulo `CH_LIENYA`. Prueba `tests/v475.txt`. **4.76**: su forma de persona es su dibujo reducido a 58 px (`LNY_PSHEET`, `lnyAtlas`), **4.77**: corregido: el sprite de h√©roe es su forma tras vencerla (`P.lny.st >= 2` ‚Üí `lnyAtlasP`) con pelo propio `fitKind head 'lny_pelo'` (lila `LNY_HL`, rizado); antes de vencerla, su dibujo reducido. **4.78**: tras vencerla usa su dibujo de persona extra√≠do (`tools/dev/lienya_p.py`, `lienzo_ref/lienya_persona.png` ‚Üí `6zz9s2_lienya_p_data.js`, `lnyAtlasP`); la espalda se genera.
-- **4.79** `6zz9u_pelo_anime.js`: 10 peinados anime (chica `diosa`, `seda`, `taladro`, `nube`, `cola`; chico `puntas`, `revuelto`, `salvaje`, `principe`, `lobo`) con la marca `ah` en `HS_F`/`HS_M`. Envoltura de `drawHero`: pinta la cabeza calva y luego `ahDraw` dibuja dos capas medidas con `p.meta` (capa B solo en huecos vac√≠os = detr√°s del cuerpo; capa F encima con la cara protegida). Pincel: `ahLock` (mech√≥n que se afina, cada uno con su n√∫mero; donde uno pisa a otro sale l√≠nea oscura), `ahCap` (casquete con aro de brillo), `ahCurlEnd`/`ahHook` (rizos en espiral) y limpieza de p√≠xeles sueltos. Piezas en `ahCtx`: `cap`, `fringe`, `sidelocks`, `mane`, `tufts`, `ahoge`, `spikes`, `nape`. Con casco/sombrero/capucha (`L.head`) usa los par√°metros cl√°sicos de la entrada. Arreglado `isPezStyle` (ahora por `pz`, antes por posici√≥n: ocultaba los emo y cualquier peinado nuevo fuera de la clase pez).
-- **4.80** `6zz9v_v480.js`: 19 peinados anime de chica y 1 de chico sacados de las l√°minas de Sergio (marca `ah`). Piezas nuevas en `ahMore(c)` (envuelve `ahCtx`): `hang`, `tie`, `braid`, `bun`, `blunt`, `eyelock`, `bob`, `curlRing`; `ahPair` para piezas dobles. Nueva capa `c.E` en `ahDraw` (encima de la cara, sin m√°scara: mech√≥n que tapa un ojo y punta central del flequillo). Clima: envoltura de `weatherTick` recorta cada nevada a 30-75 s (`SNOW_MAX`); en la nieve de fin de a√±o (`xmasSnow`) `curWx` solo devuelve nieve 1 minuto de cada 3 (el suelo sigue blanco).
-- **4.81** `6zz9x_v481.js` + `6zz9y_japon.js` + `6zz9w_jp_glyphs.js` (de `tools/dev/jp_glyphs.py`: glifos de 10/12 px de WenQuanYi Sharp; `jpText(ctx, texto, x, y, color, tama√±o, vertical)`, `jpW`; recoge solo los kana/kanji de esos dos archivos + `JP_TEXTS`). Utilidades: `XSPR[clave]` (sprites propios v√≠a `genFurn2`), `DL_HOOKS` (dibujos ordenados con el mundo: `{type:'xdraw', x, y, draw, light}` empujados antes del jugador), `xMsg`, `xwAtlas(i, apps)` (atlas de h√©roe solo idle/walk para gente de fondo). **Sur de Albor** (`SA`): `saExpand` en envoltura de `makeCamps` (despu√©s de `nature`, as√≠ no cambia el decorado), mar ‚Üí tierra en x 46-110, y 186-229, camino de piedra x 97-98 desde la salida sur, asfalto de pista/plataforma en `saDecorate` (envoltura de `decorateWorld`). **Camposanto** (`SA.cem`, XACT `cm_tributo`, `cm_caido`, `cm_fam`; 12 tumbas familiares ocultas que muestra `cmSync` seg√∫n `P.fallen`; Odila `cm_cuidadora`). **Aviones**: reloj real `aeNow()` de 160 s, 4 aviones desfasados 40 s (`aePlane(Q, t, puerta)`: aterriza 0-18, rueda, puerta 28-50, rodaje, despega 56-72), mismo c√≥digo para Albor (`AE_Q.albor`) y Jap√≥n (`M.aeQ = JP_Q`); pasajeros `AE_WALK`. **Terminal** `makeTerminal(id, o)` (viajeros `AEV` con atlas de h√©roe, `ae_taquilla`/`jp_taquilla` venden `P.aeTk` 'jp'/'al', `aeBoarding()`, XACT `ae_embarcar`, `flightCine`). **Jap√≥n** `makeJapan()` 320√ó220: suelo propio `M.jg`/`M.jm` pintado en envoltura de `renderChunk` (`jpPaint`), zonas `JP_ZONES`, rejilla `JP_VR`/`JP_HR`, manzanas con edificios `jpb_<tipo>_<ancho>_<var>` (`jpBld`), callej√≥n de Kabukich≈ç, Asakusa `JP_ASK`, Kioto, Fuji (reducido a 400 px; la c√°mara sube con `JP_BIAS` cerca del Fuji y de la torre: la pantalla del m√≥vil mide unas 13 casillas de alto), coches `JP_CARS` (izquierda, sem√°foros `jpLight`), NPCs `jp_1`‚Ä¶`jp_78` (`JP_LOOKS`, sombrilla `def.umb`), interiores `makeJpIn(k)` (karaoke, ramen, konbini, arcade; salida por envoltura de `exitInterior` a `P.jpRet`), minijuegos `mgOverlay` (`jpKaraoke`, XACT `jp_ufo`, `jp_arcade`). **Familia**: `kidAgeY` (0,9 a√±os por d√≠a; los viejos empiezan con 30 como mucho), `kidRetire` (65), `kidDie` (82-98 por `kidDeathAge`) ‚Üí `P.fallen`, `famTree`. OJO: `M.tower` lo usa la Torre de los Portales (pinta suelo blanco): no reutilizar ese nombre. SAVEKEYS: fallen, aeTk, cmDay, cmFl, jp. Prueba `tests/v481.txt`.
-
-- **4.82** `6zz9z_japon2.js` (Jap√≥n, segunda parte). Pasto: `jpGrass` (ruido suave `jpVN` en coordenadas del mundo + tramado Bayer 4√ó4 en 5 tonos `JPG_PAL`, matas, tr√©boles, flores, p√©talos en `PINK`), se pinta con `putImageData` por casilla desde el `default` de `jpPaint`; ojo, `arr.map(C)` pasa el √≠ndice como alfa: usar `map(h => C(h))`. Edificios: `jpb_slim_<1-3>_<0-15>` (`jpSlim`, margen `JP_SLIM_M` para el cartel vertical que sobresale, carteles por piso con `JP_SLIM_W`/`JP_SIGNC`, azotea, planta baja) y `jpb_screen_5_<v>` (`jpScreenB`; anuncios animados `jpAd` dibujados en `WORLD_DRAW` sobre `M.jpScr`, encima de la oscuridad). En `makeJapan`: `ZK` con `slim`, `row()` rellena huecos de 1-2 casillas con `slim`, pantallas en las manzanas `5,1`/`5,2`/`6,2` alrededor del cruce `JP_SCR` (marca `jm` 11, rayas diagonales en la envoltura de `jpPaint`), callejones `jpAlley` (suelo `JP_G.ALLEY` = 12, arco `jp_yokocho0/1`, `jp_chochin3`, `jp_basura`, `jp_cajas`, `jp_aire`, puestos `jp_takoyaki`/`jp_yatai` con XACT `jp_tako`/`jp_yatai` ‚Üí objetos `jp_takoyaki`/`jp_yakitori`), postes cada 14 casillas en `M.jpPoles` y cables en `M.drawPost` (`jpCables`). Sem√°foro de 24 s con fase `all` (todo rojo) en la que sale la multitud del cruce (`JP_PED`, `jpPedTick`; peatones de acera con `xwAtlas(i, JP_APPS_W)`). Taxis: `c.taxi` y `jpTaxiSign`. Motor: `50_engine.js` difumina tambi√©n los `furn` con `jpb` cuando est√°s detr√°s. Mapa: `MAPW_LIST` incluye `japon`, `mapOverview` envuelto (`jpOverview`, 3 px por casilla, tejados `JP_ROOF`, Fuji), `otherPOI` con `MAPC` `jpfood`/`jpfun`/`jpsight`/`jpplane`, nombres de barrio con kanji en una envoltura de `renderMap`. `JP_ZONES` empieza por `shibuya`. Gu√≠a `GSIS` 'japon2'. Glifos: `tools/dev/jp_glyphs.py` escanea tambi√©n `6zz9z_japon2.js`. Prueba `tests/v482.txt`.
-
-- **4.83** `6zz9za_japon3.js` (Jap√≥n, tercera parte). `JP_H` = 300: la franja sur (y 212-296) la crea `jpSouth(M)` en una envoltura de `makeJapan` (despu√©s de la de 4.82; recalcula `M.jpScr` y ordena `M.jpPoles`). Suelos `JP_G.CANAL` 14, `RET` 15 (muro de contenci√≥n, `T.IWALL`) y `STEP` 16, pintados en otra envoltura de `jpPaint`. Zonas nuevas al principio de `JP_ZONES` (`fushimi`, `nagasaki`, `osaka`, `okinawa`; `z.mn` = nombre corto del mapa). Edificios `jpb_osaka_6_<v>` (pulpo/cangrejo/drag√≥n), `jpb_nhouse_<w>_<v>` (casitas de Nagasaki, fondo 6) y `jpb_live_10_0` (sala de conciertos, manzana `1,2` de Akihabara, puerta `ik: 'live'`). Nagasaki: 6 terrazas cada 12 filas desde y 214, escaleras en `NG_SX`. Osaka: canal y 241-246, puente x 176-181, barcos `OS_BOATS` (reloj `G.t`), reflejos en `WORLD_DRAW`, paseantes en `JP_PED`, XACT `jp_crucero` (minijuego visual con `mgOverlay`), `jp_oko`, `jp_kushi`. Okinawa: `jp_acuario` (puerta `ik: 'acuario'`), interiores con `jpRoom`, `makeLive`, `makeAcuario` (envoltura de `makeJpIn`); c√°mara 64 px m√°s alta en esos dos (envoltura de `updateCamera`). Fushimi: `jp_torii2` en cada fila 158-203 con `jpb` (se difuminan), `jp_omikuji` (diaria, `P.jp.omi`). Idols: `IDOLS` (5, cosm√©ticos `c_idol_v_<k>`/`c_idol_f_<k>` sobre `gt_romantico`/`gt_tutu` y `c_idol_botas` sobre `gt_plataforma`), `IDOL_APPS`, `idolPortrait`; conciertos por reloj real (`LIVE_CYC` 150 s, `LIVE_ON` 80 s, `liveIdx`); `jpRhythm(o)` minijuego de ritmo gen√©rico; wotagei `jp_wota` (`P.jp.wota`); carrera `P.jp.idol` {fans, cd, n}, rangos `IDOL_RK`; tienda `jp_merch` (cromos `P.jp.cards`); t√≠tulos en `TITLES`. Sellos `JP_STAMPS` (10, `P.jp.st`, `P.jp.stDone`). Anuncios de pantalla `JP_ADS` = 7 (idols y corredor). NPCs `jp2_<zona>_<n>` (`JP_NPC2`). Mapa: `MAPC` `jpidol`, `jpstamp`. Gu√≠a `GSIS` 'japon3'. Prueba `tests/v483.txt`.
-
-- **4.84** `6zz9zb_idol_moda.js`: 8 trajes de idol de las referencias de Sergio (`IDOL_SETS`, cosm√©ticos `c_idol_<k>_v/_f/_b/_h`, paletas `IDP`). Tipos `fitKind` con `{ skin: true }`: cuerpos `id_uniforme`, `id_volantes`, `id_peluche`, `id_diva`, `id_estrella`, `id_rosa`, `id_robot`, `id_maid`; piernas `id_plaid`, `id_volantes_f`, `id_diva_f`, `id_mini`, `id_rosa_f`, `id_cuadros`, `id_maid_f` (dobladillo proporcional `idHem`, medias/botas con `idLegsBelow`); cabeza `id_horquillas`. Mangas tras `drawHero` seg√∫n `spec.sl` ('puff', 'det', 'bare') y `spec.gl` (guantes; nunca la √∫ltima fila de la mano o el revisor dice ¬´flota¬ª al balancear el brazo), por capas `p.t` = 3 o por colores fuera del torso. La paleta negra de algunos tipos llega como `s.k` (envoltura de su `draw`). Vendedora `jp_moda` en `makeLive`. El Traje de Diva Virtual va en violeta (referencia de una franquicia). `giveItem` de un objeto `t: 'cos'` lo mete directo en `P.wardrobe`. Lupa: `jp_idols`, `jp_sur`, `jp_sellos` (sustituyen a `japon3`), `jp_moda`, `jp_ideas`. fitcheck 0 avisos. Prueba `tests/v484.txt`.
-
-- **4.85** `6zz9zc_japon4.js`: `JP_RESERVE`/`jpReserved` (el `Fs` de `makeJapan` no llena esas zonas de √°rboles). Edificios con interior `jpb_ryokan_12_0` (onsen, Fuji, puerta `ik: 'onsen'`), `jpb_nekocafe_6_0` (SPEC `2,1` de Akihabara) y `jpb_kimono_8_0` (Asakusa); interiores `makeOnsen`, `makeNekoCafe` (gatos `M.cats` en `V33_TICKS`/`DL_HOOKS`, `nekoSprite`), `makeKimonoIn`. Peinado `AH.lobo_capas` (¬´Lobo en capas¬ª). Romance: NPCs `idol_<k>` para las 5 de STELLA‚òÜLINK (en la sala; se van a `_stage` mientras act√∫an) y las 8 de PRISM8 (`PRISM`, Shibuya), `ROM`/`ROM_WHERE`, atlas en `npcAtlas` (`IDOL_NPC`). Conciertos alternos: `jpLiveGroup()` (par STELLA, impar PRISM8). Ropa: `idDefineSet(S)` crea cosm√©ticos `c_idol_<k>_*`; tipos nuevos `id_corse`, `id_grafica`, `id_tirantes`, `id_varsity`, `id_peto`, `id_kimono_f`, `id_kanzashi` y flores en `kimono` (fitKind sobre el tipo base). Diva Virtual tambi√©n en turquesa (`diva_turquesa`) porque Sergio lo pidi√≥. Las idols de PRISM8 son dise√±os propios inspirados en estilos de ropa de sus fotos, no las personas reales. fitcheck 0 avisos (719 prendas). Prueba `tests/v485.txt`.
-
-- **4.86** `6zz9ze_japon5.js` + `6zz9zd_ruri_data.js` (de `tools/dev/ruri.py`, dibujo en `tools/art/ref/prism_novena.png`: 2 filas √ó 4 vistas, celda 11,7 px; atlas de 10 columnas: reposo 2, caminata 4, beso 2 con ojo cerrado y rubor, abrazo 2; `idx` con Proxy para que cualquier otra animaci√≥n caiga en reposo). Ruri `idol_ruri` (Shibuya, `ROM`), PRISM8 pasa a PRISM9 y el escenario baila 9 (`jpLiveGroup` envuelto: `r.n`, `r.at`). Peinado `AH.melena_ruri`, color `HAIRS.turquesa_v` (¬´Turquesa vivo¬ª, al final de `HAIR_ORDER`). Tienda de c√≥mics `jpb_comics_6_0` (SPEC `0,1` de Akihabara, interior `makeComicsIn`), mangas `jp_manga_<k>` (`COMICS`, se leen con `comicRead` desde `useItem` sin gastarse; caras en `comicFace`), charla `COMIC_TALK`. `MAPW_LIST` incluye `sin_pintar`. Sergio mand√≥ un zip ¬´4.86 Miku¬ª que a√±ad√≠a a Hatsune Miku como NPC con su nombre y sprite: no se public√≥ (Claude no a√±ade personajes registrados de otras empresas con su nombre y su aspecto). Prueba `tests/v486.txt`.
-
-- **4.87** `6zz9zf_pelo_puntas.js`: peinado `AH.melena_puntas` (¬´Melena de puntas¬ª) en `HS_F` y `HS_M`: mechones largos con `ahLock` que acaban en pico (m√°s mechones en la vista de espaldas para tapar huecos), puntas en la coronilla con `c.spikes`, flequillo `point`. Dise√±o propio (Sergio pidi√≥ una melena larga de puntas; no es copia de ning√∫n personaje).
-
-- **4.94** `6zz9zp_peinados_fix.js`: los 13 peinados de `6zz9zo_peinados_ref.js` (`HS.refHair`) usan de perfil y de espaldas un peinado anime equivalente (`REF_AH[refHair]`, se pone `HS.ah` solo durante ese `drawHero`) y de frente el dibujo de referencia se encoge por arriba si no cabe (envoltura de `drawReferenceFringe` con un b√∫fer 40 px m√°s alto; deja 2 filas libres para el contorno). No se borr√≥ nada.
-
-- **4.95** en `6zz9zp_peinados_fix.js`: Puntas bicolor (`refHair` 0) pinta con `L.hair2` la parte de arriba tambi√©n de perfil (hasta `hy - 5`) y de espaldas (mitad derecha, hasta `hy - 1`). Sergio pidi√≥ no tocar lo que a√±adi√≥ de otras franquicias en otras versiones.
-
-- **4.96** `6zz9zq_japon6.js`: `JP_W` 420 (la ciudad acaba en `JP_CX1` = 315; `6zz9y` usa esa constante para calles, manzanas y aceras). Al este del r√≠o (x 317-320, puentes en y 29-32, 60-61, 125-128, 186-187): Takayama (`JE.tk`, calles `TK_LANES` con acequia `CANAL`, callejas `TK_ALLEYS`, casas `jpb_edo_*`, mercado `jp_asaichi0-3`, rickshaw, puente rojo) e Higashiyama (`JE.hi`, cuesta `HI_ST` x 364-371, terrazas `HI_T` con `RET`+`STEP`, casas `jpb_kyo_*`, pagoda, `jp_shidare`, `jp_nodate`). Oficios `addJob` sin poder: `rickshaw` (`P.jp.rk`, flecha en `WORLD_DRAW`, propina < 60 s), `sakero` (XACT `jp_sake`), `sado` (`jp_sado`, usa `jpRhythm`), `ceramica` (`jp_ceramica`); ventajas con claves propias (`rkG`, `skB`, `skG`, `sdG`, `ceQ`) que no tocan estad√≠sticas. 54 NPCs `jp3_tk_*`/`jp3_hi_*` (2 de cada 3 en kimono: `JP_NPC3_LOOK` con `KIMONO_SETS`). Mapa de otros mundos: `#wmScroll` desplazable (dedo o arrastrar con rat√≥n), zoom `MAPZO[id]` con `MAPZ_STEPS` (botones `#wmZin`/`#wmZout`) en `6zt_v39.js`. Prueba `tests/v496.txt`.
-
-## Pendiente o ideas que dej√≥ abiertas
-
-- **Ideas propuestas a√∫n sin hacer (5.56-5.58):** oficios (bombero, veterinario, apicultor, carpintero, relojero, zapatero, cervecero, alfarero, fontanero, electricista, pizzero, heladero, deshollinador, titiritero, escultor, tatuador, cart√≥grafo, esp√≠a, archivero, socorrista, piloto de globo, criador de dragones); constelaciones del h√©roe, ecos de jugadores, c√°psula del tiempo, laberinto que cambia, pesadillas, cartas del Telar, adivina del Velo, estrellas fugaces, espejo de otros caminos, radio de Albor; barco pirata compartido, trineos, mercado nocturno, b√∫squeda de huevos, mapa del tesoro compartido, defensa del pueblo, tiro con arco, casa compartida entre jugadores; isla misteriosa, castillo de Vael restaurado, Turqu√≠a o Brasil. **¬´Diario del h√©roe¬ª ya hecho en la 5.59** (un libro que se escribe solo con tus haza√±as reales: primer jefe, boda, hijos, formas, r√©cords; con fechas y capturas dibujadas con el motor, y se puede ense√±ar a amigos online).
-- **Pendiente:** desbloquear el Despertar Dorado (nivel, misi√≥n, fuerza, online `sf` 2-3) y la fase 4; versi√≥n Play Store cuando Sergio lo pida.
-
-
-- El top mundial depende de las reglas de Firebase (`docs/firebase_rules.json`) pegadas en la consola del proyecto `the-bound-3afef`.
-- Los jefes no se reflejan desde el l√≠der (cada uno ve su jefe con sus mec√°nicas); se comparten el da√±o (`o.bd`) y las partes vulnerables.
-
-- Lanzas, hachas y mazas solo las usa el guerrero; si las quiere para otras clases, hay que darles agarre y atlas por clase.
-- El demonio, el brujo sapo y los dem√°s personajes dark fantasy siguen dibujados en c√≥digo: si manda los personajes sobre fondo liso, extraerlos igual que las criaturas.
-- ¬´Cooperativo local¬ª de la propuesta del Velo Roto (la captura ven√≠a cortada).
-- Confirmar qu√© quiso decir con ¬´que las razas puedan rivalizar¬ª (se interpret√≥ como clases igualadas en PvP).
-- APK: no ha cambiado la parte Android desde la 4.11; las versiones llegan por el actualizador interno.
-
-## Sprites
-
-Las hojas de todo lo creado est√°n en `docs/sprites/` (personajes del Velo Roto, criaturas de Altavela, campamento, armas tier 1-6 y 22-26, ataques, armaduras y uniforme). Las im√°genes de referencia ya recortadas est√°n en `tools/dev/*_ref/`.
-
-## 4.97: peinados de las l√°minas aprobadas
-`6zz9zr_peinados_muestra.js`: 8 variantes iniciales y selector original/personalizado (`app.r8Dye=1` significa personalizado; ausencia significa original). Los colores elegidos no se borran al recuperar el original.
-`6zz9zs_hair8_data.js`: 32 vistas RGB/RLE con m√°scaras separadas de cabello, accesorios y orejas. `6zz9zt_hair8_detail.js` a√±ade 8 entradas detalladas al final de ambos cat√°logos, sin cambiar √≠ndices anteriores. Mantiene cuerpo/cara/ropa originales y sus anclajes, con capa fina en `hdDetail`. No sustituir estos p√≠xeles por los modelos param√©tricos de la primera muestra. Las m√°scaras de accesorio no se ti√±en; orejas siguen la piel elegida.
-Pruebas: `python3 tests/hair8/browser.py`; `tests/hair8/check.js` tambi√©n funciona cargado despu√©s del motor. Valida 7040 dibujos y eventos del editor, incluyendo normalizaci√≥n/guardado del tinte. Previews del motor en `docs/sprites/peinados_*_motor.png`.
-
-## 4.98: gi naranja aprobado
-`src/6zz9zu_gi_preview.js`: cinco estructuras por sexo, con busto femenino existente. Vendedor: `jp_comic_st`, tienda de c√≥mics al oeste de Akihabara, punto [127,52]. Conjunto de 24.000 de oro: chaqueta con faj√≠n, pantal√≥n y pies descalzos en Vestuario. Recompra bloqueada; las piezas que falten cuestan 8.000 cada una. Solo cosm√©ticos. Integraci√≥n: `tests/gi/browser.py`.
-
-## 4.99: los 133 redise√±os seleccionados
-Sergio autoriz√≥ los 119 enemigos y 14 jefes de ¬´Retoque recomendado¬ª de la auditor√≠a 4.98. Lista exacta: tests/r133/selection.json. Solo dibujo, cuatro vistas, caminata, ataque y VFX separados. Archivos 6zz9zv_r133_data.js, 6zz9zw_r133_art.js, 6zz9zx_r133_runtime.js, 6zz9zy_r133_vfx.js. Se conserva art[0], dimensiones y anclajes originales, combatWidth y toda la l√≥gica de combate. No cambia vida, da√±o, alcance, colisiones, IA, bot√≠n ni cadencias. Cach√© HD de 8 MiB y atlas de 12 MiB, efectos hasta 80 cuadros. Tests/r133/browser.py valida todos los dibujos, animaciones, VFX y estado de spawn antes/despu√©s. No modificar los 93 redise√±os prioritarios ni las 55 entradas a conservar, que quedan fuera de esta petici√≥n.
-
-## 5.00: 143 dibujos detallados aprobados
-86 enemigos y 57 jefes de las propuestas, excluyendo Slime Verde, Slime Azul e Imitador, adem√°s de Nihil y Lienya. Solo arte; personajes y NPCs mantienen sus sprites. Datos PNG compactos `6zz9zz0_r143_data_*`, render `6zz9zz1_r143_runtime.js`, efectos `6zz9zz2_r143_vfx.js`. Los discriminadores de art, dimensiones/anclajes y combatWidth originales se conservan. El Reflejo Eclipsado mantiene la copia din√°mica del jugador; solo recibe VFX nuevos. Caminata y ataque por deformaci√≥n de los dibujos aprobados, con apoyo alterno y sin modificar tiempos del motor. Caches acotadas; dibujos incrustados sin descargas externas. Pruebas `tests/r143/browser.py`: 143 spawns antes/despu√©s, exclusiones y funciones/NPCs protegidos, vistas/animaciones/VFX y l√≠mites de memoria.
-
-
-## 5.01 ¬∑ Armaduras pulidas
-
-`src/6zz9zz0_armaduras.js` detalla las prendas equipadas dentro de sus m√°scaras originales, conservando anclajes, cinco estructuras por sexo, cara, pelo, busto y silueta. Los cascos siguen usando `cover` y el ajuste existente. Las 125 piezas reciben iconos sacados de su dibujo real por clase. Bestiario ‚Ä∫ Armaduras muestra la pieza sobre el personaje en cuatro direcciones; los cosm√©ticos y capas elegidos se respetan. Sin cambios de estad√≠sticas, inventario ni guardado. `tests/armor` comprueba todos los tiers, cuerpos, animaciones, pelo/cascos, datos y la interfaz; el ajuste incluye todos los tiers 1‚Äì30.
-
-Validaci√≥n 5.01: 58.944 cuadros comparados, 2.952 cuadros HD, 8.344 combinaciones de peinado/casco/direcci√≥n, 875 iconos por clase y 125 filas en Armaduras. Ajuste: 1.095 prendas, 256.080 dibujos, cero avisos. Guardado/recarga y pruebas del actualizador (SHA, reinicio, rechazo de descarga da√±ada y rollback) correctos. Regresiones de peinados, gi, 133 y 143 criaturas correctas. Las capturas son del motor real, no los conceptos generados.
-
-
-## 5.02 ¬∑ Habilidades distintas
-
-`src/6zz9zz0_habilidades.js`: registro expl√≠cito SV_ART para las 122 activas, poses SV_OF sobre heroPose/drawHero originales, 12 fotogramas y cuatro direcciones. Atlas de generaci√≥n perezosa (4 entradas) y efectos separados (96 entradas). No modifica SK, SAVEKEYS, da√±o, costes, recargas ni tiempos. useSkill conserva toda la ejecuci√≥n original y solo activa el dibujo tras un lanzamiento aceptado; delayAct conserva su tiempo y propaga la etiqueta visual a efectos y proyectiles. Los campos conservan sus cbTick de da√±o. Eventos de red validados por clase. Iconos de interfaz para las 146 habilidades sin sustituir los colores internos de SK. `tests/skills` compara los resultados de cada habilidad y conserva cuerpo/cara/pelo en las diez estructuras.
-
-Validaci√≥n 5.02: 122 activas aceptadas y comparadas contra la ejecuci√≥n original (costes, recargas, da√±o, estados, tiempos de acciones, invocaciones y posiciones id√©nticos), rechazos sin animaci√≥n y red por clase. 58.560 cuadros en diez cuerpos/cuatro direcciones, 976 HD y 2.928 efectos; l√≠mites de cach√© y liberaci√≥n de atlas HD comprobados. Regresiones de peinados, gi, 133/143 criaturas y ajuste de 1.095 prendas/256.080 dibujos sin avisos. Pruebas del actualizador: integridad SHA, progreso conservado tras recargar, rechazo de descarga da√±ada y rollback. Recuperaci√≥n del worker de terreno cuando se detiene entre solicitudes del mismo fotograma.
-
-
-## 5.03 ¬∑ Iconos nuevos
-
-`src/6zz9zz3_iconos.js`: iconos 16√ó16 dibujados a mano para las 146 habilidades (`SVI_GLYPH` fx ‚Üí dibujo, `SVI_PAS` estad√≠stica de la pasiva ‚Üí dibujo, `SVI_DRAW` con 36 dibujos). Sustituye solo `genIcon(['sv_skill', id])`; SK no cambia. En `6zz9zz0_habilidades.js`: el guerrero pasa de marr√≥n a acero/oro (`SV_COL.guerrero`), `dot` ya no usa el tono m√°s oscuro, Grito son ondas y los escudos/marcas son contornos sin relleno (el relleno `C_[0]` era el bloque marr√≥n que Sergio ve√≠a sobre el personaje).
-
-Multijugador revisado con `tests/net501/browser.py` (presencia ‚Üí `upsertRemote`, igual que sala, WiFi y Photon): 763 casos de armaduras de los 30 tiers √ó 7 clases, 255 cosm√©ticos y los 149 peinados (85 F, 64 M, con y sin tinte) dan el mismo dibujo en el otro jugador; las 122 activas llegan como `sv`. `tests/net501/rtc.py` lo repite con dos p√°ginas por WebRTC real (p√≠xeles HD id√©nticos y habilidad recibida). Si un amigo ve otra cosa, lo m√°s probable es que su tel√©fono no se haya actualizado.
-
-
-## 5.04 ¬∑ Oficios y Gremio
-
-- `src/6zz9zz4_oficios.js`: ritmo (`OFX_CURVE` multiplica la experiencia ganada por 1/curva desde el nivel 20, m√≠nimo 0,45; `OFX_DAILY` 30 acciones con +50 % por d√≠a de juego), +0,1 % de ataque por oficio en nivel 50 (`ofAtkBonus`, tope 1 %). Cat√°logo `OFU[job]` = `p` productos (`ofp_*`, precio con getter que suma la ventaja `sell`), `f` muebles (`BK` con `ofs` = [forma, color, color2], dibujados por `offPaint`, nivel exigido en `bkCanCraft`), `c` ropa (`cosm` reutilizando tipos existentes; se da al llegar al nivel y `ofCatchUp` la da a partidas viejas), `k` ventajas (`xp`, `gold`, `dbl`, `sell`). Los 11 oficios de minijuego se generan desde `OF_MINI`. Platos `OF_DISHES` (tier 5, nivel en `OF_DISH_LV`, duran el doble). Gremio `gremio_<pueblo>` en los 6 pueblos: pedidos (`ofOrderList`, 3 por d√≠a), Taller (`ofWorkshop`), maestr√≠as para todo oficio sin maestro (`MAST[job].gremio`).
-- `src/6zz9zz5_ampliacion.js`: granja (`FARM`, `farmPaint`, `FURN_ACT.of_of_<k>`, una vez por d√≠a), tienda en casa (`of_tienda`, `homeShopState`, ventas por tiempo real), t√≠tulos (`OF_TITLES`), Museo de Albor (`curadora_museo`, `MUSEUM`, `openAlborMuseum`), caravanas (`openCaravan`, `O.car`), mercado (`MKT`; presencia `mk`/`mkb`/`mkd`, el comprador paga al pedir y se le devuelve si no hay entrega en 25 s) y torneo (`TOR`, presencia `tor`).
-- `src/6zz9zz6_idols_historia.js`: `IDOL_STORY` (3 misiones `is_<idol>1-3` por idol, foto firmada `foto_<idol>`, t√≠tulo `t_idols`, colecci√≥n del museo).
-- Pruebas: `tests/oficios/oficios.txt`, `tests/oficios/ampliacion.txt` (play.py) y `tests/oficios/mercado_rtc.py` (dos jugadores por WebRTC).
-
-
-## 5.05 ¬∑ Ropa de oficio con formas propias
-
-`src/6zz9zz7_ropa_oficios.js`: las 69 prendas de `OF_COS` dejan de reutilizar cortes existentes. Cada una tiene su `fitKind` (`of_trapper`, `of_hardhat`, `of_toque`, `of_flannel`, `of_raincoat`, `of_maekake`, `of_wellies`, `of_geta`, `of_jewelmantle`‚Ä¶) dibujado solo con anclajes; `RO_SPEC` da nombre, tipo y colores y reescribe `COSM[id].vis` (mismos ids e items). Pies con `roFeet` (p√≠xeles del calzado por pie), piernas con `roLegPix`. Sergio aprob√≥ la muestra del motor (23 conjuntos). fitcheck --strict: 0 avisos; ninguna coincide m√°s de un 66 % de color con la ropa existente.
-
-
-## 5.06 ¬∑ Mapa y Lupa
-
-- `src/6zyp_jefes.js` (`mapZoomWire`): el l√≠mite de arrastre se calcula con la ventana visible (`wrap.clientWidth/Height`), no con el tama√±o del lienzo, y se puede arrastrar sin zoom si el mapa no cabe. Antes no se llegaba al borde de abajo ni al de la derecha.
-- `src/6zz9zz8_guia_oficios.js`: categor√≠as de mapa `oficio` (Gremio) y `museo`, 10 entradas `of_*` arriba de la Lupa ‚Ä∫ Sistemas, y la pesta√±a ¬´Poder¬ª se a√±ade tambi√©n en la vista antigua de la Lupa (`guiaAddJobChip`).
-
-
-## 5.07 ¬∑ Mapas, desplazamiento y fans
-
-- `src/6zz9zz9_mapas.js`: `mapOverview` de los mundos que no son el principal ni Jap√≥n se dibuja a 4 px por casilla (`mapPretty`): relieve, agua con brillo, lava, vac√≠o con estrellas y la miniatura real de cada objeto (`objSprite`, los grandes √ó2 con sombra). Nombres de zonas (`MAP_ZONES`: Velo Roto, Tierras sin Pintar, Altavela, islas del Archipi√©lago si tienen centro).
-- `src/6zz9zz9a_scroll.js`: `openModal` y `renderPanel` guardan el desplazamiento de cada zona con barra y lo recuperan si despu√©s de redibujar sigue la misma pantalla (t√≠tulo + pesta√±as activas).
-- `src/6zz9zz9b_fans.js`: fans de idol (`FANS`, `fanTick`) seg√∫n `idolRank`: llegan, piden aut√≥grafo (+fans), a veces te siguen y se van; presencia `fan` para que los dem√°s los vean. Pruebas `tests/oficios/fans_rtc.py`.
-
-## 5.08 ¬∑ Ado en Jap√≥n
-Ado (`jp_ado`) usa los dos dise√±os aprobados extra√≠dos de `tools/dev/ado_ref`: detallado por defecto y peque√±o en el Armario de pareja. `6zz9zz0_ado_data.js` contiene PNG y m√°scaras RGB de pelo, `6zz9zz0_ado_runtime.js` registra romance/familia, atlas HD social, herencia de aspecto, peinado para ambos sexos con tinte original/personalizado y concierto exclusivo de 90 s en la sala STELLA existente (Akane). No a√±ade otro edificio ni elimina conciertos. Miku/Teto tambi√©n reciben atlas sociales con brazos articulados, pose de rodillas flexionadas y render HD al cargarlas; identidad de ojos/pelo expl√≠cita para hijos. Atuendo remoto por rcompAtlas; concierto por presencia validada/fecha de fin, instrumental procedural original sin grabaciones. Pruebas y capturas reales en tests/ado.
-
-
-## 5.09 ¬∑ Ajuste del peinado Ado
-`src/6zz9zz0_ado_z_hair.js` sustituye solo el pintor del peinado Ado. La m√°scara de la 5.08 se comprim√≠a bajo la cabeza y conservaba huecos/restos de la extracci√≥n. Ahora el flequillo y melena se dibujan en dos capas nativas con ocho m√°scaras pixeladas HD, cabeza proporcional a `p.meta.hrx/hry` y largo ligado al suelo/piernas; contornos, mechas azul oscuro y mech√≥n superior. Cuatro direcciones (perfiles sim√©tricos), cinco cuerpos por sexo, ropa/manos/armas protegidas y tinte original/personalizado. Mismos √≠ndices, guardado, NPC Ado y atlas sociales. `tests/ado/hair-fit.js`: 1.040 cuadros, 92.227 p√≠xeles del cuerpo protegidos y 40 comprobaciones de tinte en el motor local; se ejecuta tambi√©n en Chromium mediante tests/ado/browser.py.
-
-## 5.10 ¬∑ Misiones por tipo
-`questCat(Q)` en `src/61_menus.js`: `story` (Q.main), `work` (tabl√≥n `Q.board`, `rew.job` o todo objetivo de oficio/fabricar/entregar troncos, minerales, hierbas o peces) y `side`. El panel agrupa por esos tres tipos.
-
-## 5.11 ¬∑ Bit√°cora, logros y juegos (Sergio pidi√≥ las 18 propuestas y ¬´que nada se repita¬ª)
-- `src/61_menus.js` `renderQuests`: pesta√±as Todas/Historia/Secundarias/Trabajo/Hechas (`qFilt`), grupos plegables (`SETTINGS.qFold`), ¬´Ir a entregar¬ª (`qGoNpc` ‚Üí `setWp`), disponibles por distancia (`qDist`) con toque ‚Üí mapa, historial `P.qlog` (lo escribe la envoltura de `completeQuest` en `6zz9zzc`).
-- `src/6zz9zzc_bitacora.js`: `P.bit` (SAVEKEYS `bit`, `qlog`) con contadores `c` (`bitAdd`), logros `BIT_ACH` (30; recompensas `g` oro, `t` t√≠tulo nuevo en `TITLES` `t_b_*`, `fr` marco del retrato `BIT_FR`, `bk` mueble `BIT_FURN` con `musOnly`), bot√≥n `#bBit` a la izquierda y `#bLast` (√∫ltima ventana, `SETTINGS.lastW`), ventana `openBitacora(tab)` con `BIT_RENDER`/`BIT_WIRE` (hoy, logros, cartas, album, mascota, buzon, marcos). Mascota exploradora `b.px` (tiempo real). √Ålbum en `storage` aparte (`thebound.alb.<nombre>`, m√°x. 24, JPEG del canvas). Buz√≥n por presencia `o.bx` (como `PVP.out`, deduplicado por `sid:s`; regalos con acuse `ack` o devoluci√≥n a los 30 s). Visitas: el anfitri√≥n manda `cfg` + `builds` de su casa; el visitante entra en el mapa `visita` (`HOUSES.visita` temporal, registros en `BLD.rem.__visit` como remotos, `P.homes` cambiado solo mientras se construye); en ese mapa solo se puede hablar. ¬´Vender basura¬ª (`junkList`, nunca lo mejorado, forjado, √©pico o de misi√≥n).
-- `src/6zz9zzd_juegos.js`: cartas (`cardDef` desde MOBS/BOSSES, dibujo del bestiario r143/r133, `BIT().cards`, duelo `CDUEL` ‚Äî ojo, `DUEL` ya existe en 6zyzw), Sal√≥n de juegos `salon_<pueblo>` (MAPC `salon`), cocina `COOK` (votos `o.ck` ‚Üí acci√≥n ¬´Votar plato¬ª ‚Üí `mailSend {k:'vote'}`), carrera `MRACE` (`o.mr`), pesca por equipos `TF` (`o.tf`), nieve `SNOW` (`o.sm`), estrellas `STARS` (Altavela de noche), Pez Tormenta, cadenas `c_pez*`, `c_mue*`, `c_gui*` (`Q.chain`), escondite `SEEK` con Hana `jp_escondite` (Higashiyama), tienda en casa: `shopTick` reescrito con `s.m` (precio) y `S.log` (comentarios).
-- Ya exist√≠a y no se repiti√≥: aviso al subir de oficio con desbloqueos (5.04), tienda en casa (5.04, solo se ampli√≥), concursos de pesca/carrera/baile de las fiestas, torneo de oficios, t√≠tulos (se a√±adieron nuevos).
-- Pruebas: `tests/v511.txt`, `v511b.txt`, `v511c.txt` (visita y escondite), `v511d.txt` y `tests/v511_rtc.py` (dos jugadores por WebRTC: nota, regalo, visita, voto, carrera, pesca en equipo, mu√±ecos).
-
-## 5.12 ¬∑ Trenes de Jap√≥n, avi√≥n caminable y 17 ideas (Sergio pidi√≥ todo de una vez)
-- `src/6zz9zze_jp_trenes.js`: `jpGrow(M)` copia Jap√≥n a 460√ó336 despu√©s de crearlo (todas las capas por casilla, `prepPalettes`, `objGrid`), Bah√≠a del Shinkansen (`JPX`: franja este x 422-453 y sur y 302-329, 6 puentes `M.jpBridges`), zonas `bahia`/`bahia_s`. Anillo del tren bala (`JPR`, `jprPath`, `jprDraw` en `M.drawExtra`; viaducto sobre el mar, terrapl√©n s√≥lido en tierra). Metro: `JPS_ST` (13 estaciones, `jpsPlace` pone `jps_boca` con XACT `jps_bajar`), horario por reloj real `jpsState(k)` (3 trenes, 12 s parado + 16 s de viaje), and√©n `makeJpStation` (`jpRoom`, gente `M.crowd`, panel, tren entrando), interior `makeShinTrain(k)` (`P.shin`, `jptUI`, `shinAlight`). Metro elevado `ELV` (anillo x 143-263, y 30-126, `elevState`, `P.elev`, dibujo en `WORLD_DRAW` a `ELV_LIFT` = 40 px, el jugador se pinta dentro con `drawEnt` y `_elevDraw`; presencia `o.ev`). Avi√≥n: `flightCine` envuelto ‚Üí `planeBoard` (cabina `avion_jp`/`avion_al`, 60 s, ¬´Llegar ya¬ª). OJO: banderas como `P.shin`/`P.plane` se ponen dentro de `transition` (si no, el tick las borra antes de cambiar de mapa).
-- `src/6zz9zzf_mundo.js`: mercadillo `NM` (s√°b/dom 19-02 h, `nmSpots`), charcos/`FOGCH`/Pez de Crecida, cometas (`KITE`, objeto `cometa`, presencia `o.kt`), animales `TAME_K`/`WILD` (`tameFeed`, `BIT().tamed`, `fol`, presencia `o.tm`), sellos `STAMPS`/`stampAdd` (Bit√°cora ‚Ä∫ Sellos; no repite `JP_STAMPS`), acuario `bit_acuario` (`FURN_ACT`, `BIT().aq`, se env√≠a en las visitas) y jard√≠n zen `ZEN` (Sato, Kioto).
-- `src/6zz9zzg_oficios2.js`: oficios `cartero` (Correos `correos_<pueblo>`, `ofx2().post`), `fotografo` (Luc√≠a, `PH_JOBS`, envoltura de `photoShot`), `floristeria` (Vivero, `FLOR`/`FLOR_X`, ramos `ramo_*` con `gift: 'bouquet'`), `restaurante` (`bit_mesa_rest`, `REST`). Iconos `flor`/`ramo`/`paquete`/`camara` en `genIcon` (ojo: dentro de genIcon `shade`/`light` son locales; desde fuera usa `uMix`).
-- `src/6zz9zzh_online2.js`: cartas entre jugadores (`PVC`, mensajes `cdreq/cdok/cdpick/cdquit/ctrade/ctradeok/ctradeno`), fiestas (`partyInvite`, `o.vis`/`o.hb`/`o.pty` para que anfitri√≥n y visitas se vean), tesoro `HUNT2` (Capitana Brisa, pistas por `PARTY`), relevos `RELAY` (usa `mraceStart(npc, { n, onEnd })`).
-- `src/6zz9zzi_historias.js`: `dayGap` en `canOffer` (cap√≠tulo al d√≠a siguiente, `BIT().qday`), historias `d_tom*`, `d_nor*`, `d_tob*`, misterio `m_caliz` (testigos `m_*`, pistas XACT `mys_c1-3`, acusar en Darius, t√≠tulo `t_b_detective`).
-- Pruebas: `tests/v512a.txt` (trenes y avi√≥n), `tests/v512b.txt` (ideas) y `tests/v512_rtc.py` (dos jugadores).
-
-## 5.13 ¬∑ Per√∫: Lima (Sergio mand√≥ el mapa de Per√∫ y fotos de la Plaza de Armas, Miraflores, el Puente Villena y Larcomar)
-- `src/6zz9zzj0_peru_data.js`: `PE_MAP_PNG`, su imagen del mapa de Per√∫ recoloreada (`tools/dev/peru_mapa.py`, original en `tools/dev/peru_ref/mapa_peru.jpg`).
-- `src/6zz9zzj_peru.js`:
-  - Vuelo: la taquillera de Albor vende el billete a Lima (`PE_TICKET` 1.000, sin nivel, `P.aeTk = 'pe'`); `XACT.ae_embarcar` envuelto (Albor con 'pe' ‚Üí `goLima`; terminal `pe_terminal` con 'al' ‚Üí `aeArriveAlbor`); HUD propio (`P._peHud`). Terminal de Lima con `makeTerminal('pe_terminal', AE_PE)` (panel `lm_panel`), salida por envoltura de `exitInterior` a `P.peRet`. El panel de Albor (`XSPR.ae_panel`) ahora dice TOKIO y LIMA.
-  - Mapa `lima` 480√ó360 (`makeLima`, `M.lima`): suelo propio por casilla `M.lg` (`LM_G`), marcas `M.lm` (1/2 l√≠neas, 3/4 cebras, 5-10 pista, 12 baranda, 13 cristal, 20 c√©sped cortado, 31/32 quebrada, 40/41 barandas del puente), `M.ld` profundidad (acantilado, mar). Costa con `lmCoast(x)` (`LM_COAST`) y `lmD(x, y)`: <0 tierra, 0-12 acantilado (`lmCliff`), 13-17 Circuito de Playas, 18 vereda, 19-27 playa, 28+ mar. Calles `LM_HR`/`LM_VR` (se conduce por la derecha), aeropuerto `LM_Q` (mismos aviones que Albor y Tokio por `M.aeQ`), Plaza de Armas `LM_PLAZA`, quebrada y Puente Villena `LM_RAV`, Larcomar `LM_LARCO`, bajadas `LM_STAIRS`, muelle `LM_PIER`. Zonas y carteles `LM_ZONES`/`lmZoneAt`.
-  - Edificios `lmb_<tipo>_<ancho>_<var>` (`lmBld`: col, portal, muni, palacio, catedral, arzob, sanfran, torre, depa, ofi, casa, iglesia, larco, huaca, rosa) con balcones lime√±os (`lmBalcon`); decorado `XSPR.lm_*` (pileta, palmeras, faroles, rejas, banderas, El Beso, mosaicos, faro, carritos, olivos, cruz, San Mart√≠n‚Ä¶). `lmBuild` reparte todo y llena las manzanas (`LM_RES` = zonas que no se llenan).
-  - Gente: `PE_LOOKS` (aspecto de h√©roe, `peApp`, `PE_APPS_W`), 120 NPCs `pe_1‚Ä¶pe_120` + oficios `PE_STAFF`, sombreros `lmHat` (bomb√≠n, chullo, casco, gorra, paja) dibujados con `atlasHeadTop`; vendedores con `PE_SELL` (platos `pl_*` de la 4.34 y comida nueva `pe_*`). Peatones `LM_PED`, tr√°fico `LM_CARS` (autos, taxis, combis con `lmCombi`), guardias que desfilan 11:45-12:45 (`M.guards`), palomas (`M.doves`), gatos del Parque Kennedy (`M.cats`, XACT `lm_gato`, `P.pe.cats`, +2.000 al acariciar los 16), parapentes, gaviotas y tablistas.
-  - Parapente (`XACT.lm_parapente`, `LM_PG`, 24 s; `updatePlayer` envuelto; presencia `o.pg` para que los dem√°s vean la vela).
-  - Larcomar por dentro: `makeLarcomar()` (`M.peIn = 'larco'`, tiendas `lmi_tienda_*`, ventanales al mar con atardecer).
-  - Mapas: `MAPW_LIST` + `peru` (objeto falso `PE_MAPM`, `M.peru`; tocar Lima o el bot√≥n ¬´Ver el mapa de Lima¬ª abre `lima`) y `lima` (`lmOverview` a 3 px por casilla con miniaturas, `LM_POI`, `LM_LABELS`, `MAPC.pesight/pefood/peplane/pefun/pecity`). Minimapa y nombre del barrio junto a la hora en Lima.
-  - Lupa ‚Ä∫ Sistemas `peru` (arriba), sellos `m_lima`, `pe_larcomar`, `pe_parapente`; `SAVEKEYS` `pe`. Lore en `docs/LORE.md` ¬ß19.
-- Pruebas: `tests/v513.txt` (billete, vuelo, Larcomar, compra, parapente, gatos, guardia, mapas, vuelta) y `tests/v513_rtc.py` (dos jugadores en Lima, parapente y Larcomar).
-
-## 5.14 ¬∑ Lima crece: Metropolitano, Tren El√©ctrico y Lima Norte (Sergio mand√≥ fotos del Metropolitano, Plaza Vea y Comas)
-- `src/6zz9zzj_peru.js`: `LM_W` 720 (este nuevo), `LM_VR` con 490‚Ä¶706, enganches `lmGround2`/`lmBuild2`, veh√≠culos por mapa (`M.lcars`, `M.llanes`, `M.HR`/`M.VR`, `c.moto`), lo propio de Lima centro comprueba `M.id === 'lima'` (parapentes, tablistas, puente, POI), `M.zoneAt` para otros mapas, panor√°mica a 2 px por casilla por mapa (`MAP_OV[M.id]`).
-- `src/6zt_v39.js`: el mapa de otros mundos se puede reducir (escala m√≠nima 0,3) para verlo entero.
-- `src/6zz9zzk_lima2.js`:
-  - Suelo nuevo `LM_G2` (TRENCH 18 con columna en `M.lm & 15` y and√©n `& 16`, DIRT 19, ARID 20) pintado por envoltura de `lmPaint` (`lmPaint2`).
-  - Lima este: zonas (`LM_ZONES.unshift`: V√≠a Expresa, √ìvalo Higuereta `LM_OVAL`, Gamarra, San Borja, Surquillo, Surco), trinchera `VX` con puentes (`M.vxOver`), Av. Aviaci√≥n `LM_AVIA`, mercado de Surquillo, parque de San Borja, Gamarra.
-  - Edificios nuevos por envoltura de `lmBld` (`LM_BLD2`: gama, super, mega, mercado, pollo, chifa, bodega, ladrillo). Supermercados con nombre propio (`PE_SUPER`: MERCAPLAZA rojo, VERDEM√ÅS verde; MEGA CENTRO): no se usan las marcas reales.
-  - L√≠neas `LM_LINES` (mt: 8 estaciones de Plaza de Flores a Chimpu Ocllo; tren: 6 de Cabitos a Bay√≥var). Reloj real `lineState(L, v, now)` (ida y vuelta, `seg`/`dwell`, `nv` veh√≠culos), posici√≥n en cada mapa `linePosY`/`lineX`. Buses en la trinchera y autos de la V√≠a Expresa en `lmTrenchDraw` (M.drawExtra), viaducto con columnas (DL_HOOKS), tablero, estaciones y trenes en WORLD_DRAW (`VIA_LIFT`).
-  - Subir: XACT `lm_est` (`line`, `si`), tarjeta `P.pe.card` (100 de oro, recargas; mt 25, tren 20), interior `makeRideIn` (`mt_bus_in`/`tren_in`, `M.rideIn`, LED con la pr√≥xima estaci√≥n), `P.ride` {lk, v, skew}, panel `#lmRide` (bajar / siguiente parada), `lmAlight` deja en la calle de la estaci√≥n (Lima o Lima Norte).
-  - Lima Norte `makeLimaNorte` (380√ó280, `LN_*`, `M.lima = 1`, `M.npre = 'pn_'`): cerros √°ridos con casitas, avenida con berma de tierra, trinchera del ramal norte, viaducto hasta Bay√≥var, plaza de Comas con letras (`ln_comas`, `ln_arco`), manzanas de ladrillo, mercado, MERCAPLAZA, VERDEM√ÅS, MEGA CENTRO, mototaxis. Vecinos `pn_1‚Ä¶pn_90` y `pe_121‚Ä¶pe_200` (`peMakeNPCs`, `lmNid`).
-  - Comida nueva (`pe_pollo`, `pe_chaufa`, `pe_wantan`, `pe_gaseosa`, `pe_pan`); puertas de poller√≠as, chifas y bodegas (`lm_comida`).
-  - Oficios (`addJob`): `chofer` (`LM_ROUTES`, `LM_DRV`, panel `#lmDrv`: ¬´¬°Sube, sube!¬ª, ¬´¬°Pasaje!¬ª, algunos no pagan; perk `cfG`), `mototaxi` (`LM_MOTO_DEST`, `mtG`), `cajero` (`makeSuper`, XACT `lm_caja`, `lmCajaRound`: total y vuelto, `cjG`). El veh√≠culo se dibuja en lugar del jugador y viaja en la presencia (`o.dv`).
-  - Monturas: `lmMountMap` (Lima, Lima Norte, Jap√≥n) envolviendo `mountOf`, `toggleMount` y `setMap`.
-  - Mapas: `MAPW_LIST` + `lima_norte`, bot√≥n ¬´Ver Lima Norte¬ª en el mapa de Per√∫, `MAPC.petrans/peshop/pejob`, etiquetas `LM_LABELS2`. Sellos `pe_metro`, `pe_tren`, `m_limanorte`. Lupa `peru2`.
-- Pruebas: `tests/v514.txt` y `tests/v514_rtc.py` (dos jugadores: parapente, Larcomar y la combi).
-
-## 5.15 ¬∑ M√©xico, ropa peruana en Gamarra y nivel 500
-- `src/40_data.js`: `MAXLV` 500.
-- `src/6zz9zzl_gamarra.js`: tipos `fitKind` `pe_banda` (banda diagonal) y `pe_polo` (escudo y letras), cosm√©ticos `c_pe_camiseta`, `c_pe_camiseta_negra`, `c_pe_polo` (dise√±o propio, sin marca ni escudo oficial), tienda ¬´Ropa Peruana¬ª (`pe_ropa`, punto en el mapa), mantas de ropa en el suelo (`lm_manta0-3`) con `pe_ambulante` y ambulantes de comida `pe_ambulante_c` en las veredas de Gamarra (envoltura de `lmBuild2`).
-- `src/6zz9zzm0_mexico_data.js` + `tools/dev/mexico_mapa.py` (original en `tools/dev/mexico_ref/`): mapa de M√©xico.
-- `src/6zz9zzm_mexico.js`: mapa `mexico` 900√ó500 (`makeMexico`, `M.lima = 1` + `M.mx`, `M.HR/VR`, `M.pedApps`), 10 estados `MX_ST` (zona `t`, punto en la imagen `p`, centro `c`, Central de Autobuses `at`), zonas `MX_ZONES` (Z√≥calo, Reforma, AICM, Taxco, Acapulco, Canc√∫n, Chich√©n). Suelo nuevo 21 (agave) y 22 (cerros de Taxco) por envoltura de `lmPaint2`. Edificios `LM_BLD2` (mxcol, mxcasa, taxco, mxcat, palnac, bellas, latino, guadcat, prisca, piram, hotelcun, taqueria, farmacia, talavera) y decorado `mx_*`. Mexicanos `MX_LOOKS`/`mxApp`/`mx_1‚Ä¶mx_140` con sombrero de charro (envoltura de `lmHat`). Viaje: billete `P.aeTk = 'mx'` en Albor o Lima, terminal `mx_terminal` (`aeIn 'mx'`), vuelta a Albor gratis o a Lima; `XACT.ae_embarcar` envuelto otra vez. Oficios `taquero` (`mxTacoRound`) y `taxista` (vocho, `LM_DRV.kind = 'vocho'`, presencia `o.dv`). Mascota `mx_doctor` que baila y cosm√©ticos `c_mx_doctor` (tipo `mx_doc`, bata con panza) y `c_mx_doctor_espejo` (tipo `mx_espejo`, cara). Mapas `mexico_mapa` (estados) y `mexico`.
-- `src/6zz9zzn_nivel500.js`: `CB` (ln_desierto, jp_osore, mx_desierto), `makeCombat`, `cbTick`, 15 criaturas `CB_MOBS` con arte existente y 3 jefes; `cbF` rebaja vida y ataque por encima del 400 porque no hay equipo nuevo (balance.py: igual que en el 400). Puertas en Lima Norte, Jap√≥n y Chihuahua. `tools/dev/balance.py` mide hasta el 500.
-- Arreglo: `lm_comida` abr√≠a el di√°logo sin `atlas` (fallaba el retrato).
-- Pruebas: `tests/v515.txt`. fitcheck 0 avisos.
-
-## 5.16 ¬∑ Espa√±a, bah√≠a de Acapulco, criaturas propias y comidas (Sergio mand√≥ fotos de Acapulco y de Espa√±a)
-- `src/6zz9zzo_criaturas.js`: arte `['cbx', clave]` (envoltura de `mobAtlasFor`, `CBX[clave](p, dir, anim, f)` con `mobAtlas`) para las 15 criaturas y los 3 jefes de nivel 410-500. Ayudas `cbxHum`, `cbxQuad`, `cbxGhost`, `cbxBug`. `cbF` (en `6zz9zzn_nivel500.js`) ahora devuelve 1: fuerza completa (Sergio traer√° armaduras nuevas).
-- `src/6zz9zzp_comidas.js`: `genIcon(['comida', id])` con `CMD[id]` (16√ó16) para todas las comidas `pe_*`, `mx_*`, `jp_*` y `es_*`. Para una comida nueva: a√±ade `CMD.id` y usa `icon: ['comida', id]`.
-- `src/6zz9zzq_acapulco.js`: `MX_H` 640. Bah√≠a `ACA` (elipse `acaE`): mar, playa dorada (suelo 23), hoteles, Costera, colonias, cerros con selva (suelo 24); `M.acaB` guarda la banda de cada casilla. Se ocultan los objetos del Acapulco de la 5.15 (`bldHideObj`) y se construye todo en `acaBuild`. Letras `mx_letras_aca`/`mx_letras_gro`, palapas, hamacas, faro, mirador, lancha a La Roqueta (`mx_lanchero`, 150 de oro), vendedores `mx_playa_v` (agua de coco y c√≥ctel de camar√≥n), ba√±istas `mx_aca1‚Ä¶30`. Zonas nuevas: Costera, Bah√≠a, La Roqueta, La Quebrada, Pie de la Cuesta, Puerto Marqu√©s.
-- `src/6zz9zzr_camisetas.js`: tipo `jersey` (cuello, hombros, franja o greca, escudito, n√∫mero en la espalda) y cosm√©ticos `c_es_camiseta`, `c_es_camiseta_azul`, `c_mx_camiseta`, `c_mx_camiseta_blanca`. Botarga `c_mx_botarga` (tipo `mx_botarga`, `{ face: true }`: cabezota con canas, gafas y bigot√≥n); la mascota `mx_doctor` la lleva puesta.
-- `src/6zz9zzs_espana.js` y `src/6zz9zzt_espana2.js`: mapa `espana` 1040√ó640 (`makeEspana`, `M.lima = 1` + `M.es`), 10 comunidades `ES_ST` (zona `t`, punto del mapa `p`, centro `c`, estaci√≥n del AVE `at`), zonas `ES_ZONES`, suelos 25 (c√©sped del estadio con l√≠neas) y 26 (tierra seca). Edificios `LM_BLD2`: escol, esgran, esblanca, esbar, comunic (Palacio de Comunicaciones), bancoes, metropolis, mnac, sevarc, sevcentro, giralda, santiago, museotit, pilar, artes, alhambra, alcazar, merida, estacion, gradas. Decorado `es_*` (Cibeles, torres venecianas y de Sevilla, puentes y bancos de azulejos, molinos, acueducto, h√≥rreo, naranjo, encina, porter√≠as, focos, vallas, coches, bandera). Gente `ES_LOOKS`/`esApp`/`es_1‚Ä¶es_160` + personal (boina por envoltura de `lmHat`). Viaje: billete `P.aeTk = 'es'` (2.000) en Albor, Lima y M√©xico; terminal `es_terminal` (`aeIn 'es'`), desde Madrid a Albor gratis, Lima o M√©xico. AVE `XACT.es_ave` (250). Oficio `futbolista` (`esPenalty`/`esShoot`, ventaja `fbG`). Mapa propio de Espa√±a dibujado con su contorno y las comunidades (`ES_MAPM`, `ES_OUT`). Comida `es_*` en bares, churrer√≠as, arrocer√≠as y pulper√≠as.
-- Pruebas: `tests/v516.txt`. fitcheck 0 avisos.
-
-## 5.19 ¬∑ Fiestas y trabajos en M√©xico, Per√∫ y Espa√±a (Sergio mand√≥ fotos de trajes t√≠picos y la camiseta de M√©xico)
-- `src/6zz9zzv_fiestas.js`:
-  - Ropa: tipos `idK` `mx_blusa` (hombros ca√≠dos, volante, `rib` cintas, `fl` flores, `dots` lunares, `cint` faja; `sl: 'puff'`) y `mx_falda` (falda larga hasta el tobillo con pretina en `legTop - 1` para que no ¬´flote¬ª en la caminata; `hb` cintas contadas desde el bajo, `multi` bandas, `fl`, `dots`, `ruf`, `lace`), `fitKind` `mx_flor` (rosa, mo√±o o corona `crown`), `mx_sombrero`, `mx_sarape` y `mx_azteca` (camiseta `jersey` + anillos del calendario, sin escudo ni marca). OJO: la falda debe usar una paleta distinta de la blusa (`MXP.negro2`, `rojo2`, `naranja2`): el retoque de mangas de la ropa de idol convierte en piel los colores de la blusa que quedan fuera del torso. Cosm√©ticos `FS_COS` (`c_mx_adelita_*`, `c_mx_jalisco_*`, `c_mx_chiapas_*`, `c_mx_charro_*`, `c_mx_sarape`, `c_mx_zapatos_baile`, `c_mx_camiseta_calendario`, `c_es_flamenca_*`); los venden `mx_trajes` (Do√±a Chayo, Guadalajara) y `es_tablao` (Sevilla) por `PE_SELL`. fitcheck 0 avisos.
-  - NPCs con ropa propia: `fsNpc` + `FS_LOOK` (envoltura de `npcAtlas`), bailarines en `FS_DANCERS` (envoltura de `drawEnt`: caminata en el sitio y giran). Tarimas `FS_STG` dibujadas en el suelo con `M.drawExtra` (se envuelve en un tick, marca `.fs`) y papel picado en `WORLD_DRAW`. Puntos del mapa `FS_POI` (envoltura de `otherPOI`). Se colocan envolviendo `mxBuild`, `lmBuild2` (solo `lima`) y `esBuild`; `fsFree` busca una casilla libre.
-  - Juegos: `fsRhythm` (ritmo con flechas: ballet folkl√≥rico, marinera, flamenco), `fsLoteria` (tabla 4√ó4, 46 cartas `LOT_CARDS`, 3 rivales), `fsPinata`, `fsTomatina`. Bailes nuevos en `DANCES`: `jarabe`, `marinera`, `flamenco` (`fsLearn`).
-  - Oficios `folklorico` (perk `fkG`; +50 % con ropa t√≠pica, `fsWearing`) y `ambulante` (`AMB`, Do√±a Rosa `pe_mayorista` en Gamarra: alquiler 50, 8 clientes `pe_N` con `e.scene = 1` que caminan al carrito, pedido, precio justo/rebaja/turista seg√∫n `AMB_WHO`, serenazgo con bot√≥n ¬´Recoger¬ª en `mgHud`; si te alejas m√°s de 72 px se acaba).
-  - Sellos culturales `CUL` (13) en `P.cul` (SAVEKEYS `cul`), `culGain(k)`: +0,5 % de ataque cada uno por envoltura de `calcStats` (no con `pvpOn()`). Los oficios lo dan solos por envoltura de `gainJobXp`. Lupa ‚Ä∫ Sistemas `fiestas`.
-- Pruebas manuales con `tests/play.py` (Guadalajara, Lima/Gamarra, Sevilla y los cuatro juegos), sin errores.
-
-## 5.20 ¬∑ Armaduras de Per√∫, M√©xico y Espa√±a (Sergio mand√≥ 9 fotos: marinera, Sip√°n, inca, guerrero del sol, jaguar, armadura espa√±ola y una medieval)
-- `src/6zz9zzw_armaduras_pais.js`: `ARP[t]` = [clave, nombre, nivel, casco, pechera, fald√≥n, pies, capa] para los tiers 31 (Heraldo de Castilla, 400; el arma 31 sigue siendo el Lienzo Eterno), 32 Sip√°n (430), 33 Inca (440), 34 Sol (460), 35 Jaguar (470), 36 Toledo (490). Iguales para todas las clases (envoltura de `gearVis` y de `heroLook` para la capa). Tipos `fitKind`: cabezas `ar_sipan`, `ar_inca`, `ar_sol`, `ar_jaguar`, `ar_morion`, `ar_capelina`; cuerpos `ar_*_b`; piernas `ar_faldon` (`pat` plates/stripes/greca/bells, `s2` mitad de otro color, `fringe`, `spots`, `knee`). Nombres por pieza en `ARP_N`. `fitItems` y `cleanGear` hasta 36. fitcheck 0 avisos (1369 prendas).
-- Materiales: `mineral_inti`, `mineral_tonatiuh`, `mena_toledo`, `cordoban` (recetas `ARP_REC`). Vetas `fs_veta` (XACT; nivel 400; se agotan 90 s, `M.vetas`, sprite `fs_veta_<k>` / `_x`) en `ln_desierto`, `mx_desierto` (envoltura de `makeCombat`) y alrededor de Toledo en `espana`. Las criaturas `CB_MOBS` sueltan el mineral de su pa√≠s (6 %). Rafael el curtidor (`es_curtidor`, Cordob√°n a 25.000) y Maese Gonzalo (`es_herrero_toledo`, abre la herrer√≠a).
-- Todas las recetas de herrer√≠a de armas y armaduras con `jlv = 1`.
-- `mobWhere` envuelto: las criaturas de `CB` dan flecha a la puerta de su zona (o a la zona si ya est√°s dentro).
-- Marinera: `pe_saco` (terno a rayas) y `pe_paja` (sombrero de paja), cosm√©ticos `PE_MAR`, a la venta con `pe_marinera`; `FS_TRAJE.pe` da +50 % en el concurso (envoltura de `fsMarinera`). Los bailarines de la tarima llevan la ropa.
-- Lupa ‚Ä∫ Sistemas: `interfaz519`, `marinera`, `armaduras_pais`.
-- PvP: `PVP_CLS` recalculado con `pvp.py --solve` a nivel 500 (antes de esta versi√≥n ya estaba en 0,86-1,14).
-
-## 5.21 ¬∑ Trujillo (Sergio mand√≥ fotos de la Plaza de Armas de Trujillo, Huanchaco, Salaverry y las dunas)
-- `src/6zz9zzx_trujillo.js`:
-  - Mapa `trujillo` 780√ó440 (`makeTrujillo`, `M.lima = 1` + `M.tru`, `trBuild`): costa `trCoast`/`trSea`/`trBeach`, calles `TR_HR`/`TR_VR`, zonas `TR_ZONES` (`trZoneAt`), reservas `TR_RES`. Plaza de Armas `TR_PZ` (catedral `trucat`, `tru_libertad`, casonas `trucasa` con rejas `trReja`), Jir√≥n Pizarro (adoqu√≠n), Huanchaco `TR_HU` (muelle, `tru_caballito`), Chan Chan `TR_CC` (`tru_chanchan`), El Golf `TR_GOLF` (suelo 28, `trugolf`, `tru_bandera_golf`, casas `trucasajard`), Salaverry `TR_SV` (`tru_glorieta`, `tru_pergola`, `truiglesia`, muelle), dunas `TR_DUNA` (suelo 27 con altura en `M.ld`, caminable), Terminal `TR_TERM` (`truterm`). Gente `tr_1‚Ä¶tr_160` (aspecto peruano, `TR_NPC_LOOK`) y personal `tr_bus`, `tr_guia`, `tr_sandboard`, `tr_golf`, `tr_pescador`, `tr_chanchan`, `tr_marinera`.
-  - Bus: `busMenu`/`busBoard` ‚Üí cabina `bus_pe` (`makeBusCabin`, ventanas con mar y desierto en `busDrawIn`, `P.bus`, barra `#busBar`, 45 s o ¬´Llegar ya¬ª). Paradas en Lima (`trPlaceTerm`, XACT `pe_terminal_bus`, cerca de Gamarra) y Lima Norte; vuelta con `trArriveLima`.
-  - Oficio `sandboard` (`trSandboard`, perk `sbG`) y golf (`trGolf`, `TR_HOLES`); sellos `CUL.sandboard` y `CUL.golf`.
-  - Casas en otros pa√≠ses: `AB_HOUSES` (`hogar_jp/pe/mx/es/tru` en `HOUSES`, puerta `abDoor` con XACT `ab_casa`, `P.abRet`; envoltura de `exitInterior`). Ojo: los ids no pueden empezar por `casa_a/p/x/s/y` (`townOfInterior`).
-  - Mapa de Per√∫: pin `PE_TRU` y bot√≥n ¬´Ver el mapa de Trujillo¬ª; `MAPW_LIST` `trujillo` (secundario).
-  - Iconos de oficios: `JOBX` + `UI_ICONS` `jobx:<k>` + `genIcon`; `renderJobs` envuelto (antes `[icono, 2]` inexistente mostraba un trozo de la hoja) y cambia ¬´Fabrica en posadas¬ª por el sitio del oficio.
-  - Habilidades: `castExtra` envuelto para que `skyfall` con `n > 1` caiga n veces (ev_m1, ev_a2); `SK.a19.eff.area` 42. Medido con un mu√±eco (sumando lo que devuelve `hitMob`, porque el mu√±eco se cura): las de un golpe hacen lo que dicen; Acorde del Trueno (ev_b2) hace unas 3 veces lo descrito (no se toc√≥).
-
-## 5.22 ¬∑ Arreglos de viaje y casas en otros pa√≠ses
-- `src/6zz9zzy_v522.js`: icono `jobx:busi` y categor√≠a `MAPC.pebus` (los POI de bus interprovincial pasan de `petrans` a `pebus`), carteles `tru_cartel_bus`/`tru_cartel_lima` (`trSign`), locator de la Lupa `trujillo` a la parada real. Lista del mapa: tocar una fila `.mreg` hace `setWp` (si las filas cuadran con `otherPOI`). `lmTrenchBlock`: en Lima la trinchera (`LM_G2.TRENCH`) quedaba con suelo transitable (17); ahora `IWALL`, se recolocan los NPCs que estaban dentro y un tick saca al jugador si queda dentro. `P.abLast` (SAVEKEYS) guarda el pa√≠s al guardar (`abCountryOf`); `startGame` envuelto te pone en la puerta de tu casa de ese pa√≠s si la tienes (`AB_MAP_HOME`).
-
-## 5.23 ¬∑ Monturas, mascotas, fiestas y recuerdos (todas las ideas que Sergio acept√≥)
-- `src/6zz9zzz_ideas.js`: utilidades `ipRect`/`ipPut`/`ipXact`/`ipNpc` (aspecto con `FS_LOOK[id][3]` = parche de `app`, p. ej. ropa morada). Monturas `MOUNTS` caballo_charro, caballo_paso, caballo_andaluz y veh√≠culos `vocho_m`/`vespa` (`D.car`, envoltura de `drawEnt`); `ipMountShop`. Mascotas `PETX` ‚Üí `PETS.px_*` (`pass: 1`, no salen en la tienda general; dibujos propios `PET_DRAW` v√≠a `pdraw` en `genPet`); `ipPetShop(pa√≠s)`. Recuerdos `SOUV` (muebles `BK` + `bk_sv_*`, `P.album`, `albumOpen`, 20.000 al completar un pa√≠s).
-- M√©xico: ofrenda `mx_ofrenda` (`P.mxOfr` por d√≠a, velas de noche en `WORLD_DRAW`), maquillaje `mx_catrina` (face), lucha `mx_lucha` (`LUCHA_RIV`, m√°scaras `mx_mascara`), trajinera `makeXochi` (mapa `xochimilco`, `TRJ`).
-- Per√∫: procesi√≥n `PROC` (12 `pe_proc_*` con `e.scene` dando la vuelta a `LM_PLAZA`, anda en `WORLD_DRAW`), comidas `pe_turron`/`pe_pollada` (`CMD`), fuentes `pe_fuente_magica` (`IP.fuentes`, `IP.show`), v√≥ley `pnVoley`, bailes `DANCES.cumbia`/`chotis`.
-- Trujillo: remar `tru_remar` (`P.totora`, usa la navegaci√≥n del Archipi√©lago poniendo `M.archi = 1` mientras remas; `stampAdd('m_archi')` bloqueado en Trujillo), surf `truSurf` (reutiliza `surfStart`), concurso `tru_concurso` (trofeo `bk_tr_trofeo`), Chan Chan `tru_pista` (`P.ccm`, de noche, tocado `c_tr_tocado`).
-- Espa√±a: Fallas `es_falla` (`P.falla`), gigantes `GIGANTES` (dibujados aparte) y `esCabezudos`, cine `es_cine`, Camino `P.camino` (sello autom√°tico por comunidad con `esState`; Compostela + `bk_es_compostela`).
-
-## 5.24 ¬∑ Juegos dentro del mapa (Sergio: ¬´que no sean interfaces, que sea en el mismo juego¬ª)
-- `src/6zz9zzzz_enjuego.js`: estado √∫nico `ACT` (`k` = sb/fut/vol/rhy, `onAtk` intercepta `basicAttack`; `actEnd`, `actClean` quita NPCs temporales `actTmp`; `setMap` envuelto termina la actividad). Sandboard (`trSandboard` reescrito: bajada con `ACT.vy`, banderas y piedras en `WORLD_DRAW`, tabla bajo el jugador). F√∫tbol `esMatch` (3 contra 3 con portero, bal√≥n con fricci√≥n, NPCs `npcStep`; rivales `es_rival` con camiseta verde; los `es_jugador` del estadio se apartan con `actOld`). V√≥ley `pnVoley` reescrito (cancha en `LN_PLAZA`, pelota en arco con sombra en el punto de ca√≠da, ayudantes y rivales). `fsRhythm` reescrito sin modal: botones `#rhyBar`, notas sobre la cabeza, `doDance`.
-- `COUNTRY_JOBS`: √ó3 de experiencia (adem√°s de `JOB_XPMUL`). Siguen siendo men√∫s: taquero, cajero, loter√≠a, pi√±ata, Tomatina y golf.
-
-## 5.25 ¬∑ Taquero, cajero, Tomatina y golf dentro del mapa
-- En `src/6zz9zzzz_enjuego.js` (secci√≥n 5.25), con el mismo `ACT`: `mxTacoRound` reescrito (`ACT.k = 'taco'`: estaciones `TQ_ST` alrededor de donde empiezas, ¬´con todo¬ª, clientes `mx_*` con globo de pedido y paciencia, 8 por turno). `lmCajaRound`/`XACT.lm_caja` ‚Üí `cjStart` (`'caja'`: cinta con `LM_PROD`, lector con luz, bandejas de vuelto). `fsTomatina` reescrito (`'tom'`: 12 vecinos `es_*` que corren y lanzan, proyectiles `ACT.tom`, manchas). `trGolf` reescrito (`'golf'`: `GOLF_HOLES`, fases walk/aim/pow/roll, b√∫nker = arena frena, fuera de `TR_GOLF` = +1).
-- Regla guardada en `AGENTS.md`, `docs/NOTAS.md` y `docs/MEMORIA_CLAUDE.md`: nada de minijuegos en ventana (salvo loter√≠a y pi√±ata).
-
-
-## 5.26 ‚Äî Plaza sin lag
-- Causa: el tick de `src/6zz9zzv_fiestas.js` envolv√≠a `M.drawExtra` buscando `.fs` y `bldHookMap` lo re-envolv√≠a (busca `M._bde`): ping-pong que a√±ad√≠a una capa por fotograma ‚Üí `fsGround` miles de veces/seg (Lima, M√©xico, Espa√±a). Ahora se envuelve una vez (`M._fsw`) y se actualiza `M._bde`.
-- `src/6zyi_optimo.js`: si los 26 (14 poca memoria) dibujos HD se usaron en los √∫ltimos 2 s, el personaje nuevo va sin HD en vez de expulsar uno visible.
-- Regla: al envolver `M.drawExtra` desde un tick, marca el mapa (no la funci√≥n) para no re-envolver.
-
-## 5.27 ¬∑ M√°s rendimiento en Lima (sigue a la 5.26, hecha en paralelo en otro chat)
-- Medido con CPU √ó6 (Playwright + `Emulation.setCPUThrottlingRate`, 900√ó405) tras 1 minuto en la Plaza de Armas: 5.25 = 14,7 FPS y 40 ms de dibujo; con 5.26 + 5.27 = ~45 FPS y 5,4 ms.
-- `src/6zz9zzzzz_v527.js`: `atlasBlit` marca `A.lu`; `optGC` no borra atlas dibujados en los √∫ltimos 45 s (antes borraba los de peatones `xwAtlas`, gente del aeropuerto y fans, que no est√°n en `G.ents`, y se redibujaban cada pocos segundos: ~12 ms cada uno, ~70 ms en celular lento). `setMap` prepara todos los atlas de peatones (`M.lima`) durante la transici√≥n. Devotos de la procesi√≥n (`PROC.ents`) con `noTag`.
-- `src/51_entities.js`: `lblNearNpc()` ‚Äî solo el NPC m√°s cercano (<40 px) se salta el control de nombres encimados (antes todos los de <40 px).
-- Comprobado 90 s en Lima: `V33_TICKS`, `WORLD_DRAW`, `DL_HOOKS`, `ATL`, `HD_LIVE` y la memoria no crecen.
-
-## 5.28 ¬∑ 20 oficios en los pa√≠ses (Sergio: ¬´que nada se repita, agrega todo, gu√≠a en la Lupa, trabajos que den 0,1 % de da√±o y 0,2 % de defensa, todo en pantalla y con su punto en el mapa¬ª)
-- `src/6zz9zzzzzz_oficios528.js`, todo con el estado `ACT` (claves `v8_<oficio>`, `v8K()`; `v8Off()` limpia y devuelve la montura prestada; `setMap` y morir terminan la actividad).
-- Base: `v8Job(k, mapa, emoji, ‚Ä¶, sitio, tama√±o, encargado, ‚Ä¶, patr√≥n de ventajas)` crea el NPC `v8_<k>` (`ipNpc`), el oficio (`addJob` con `find` para la Lupa y el panel), `XACT.v8_<k>`, icono `jobx:v8_<k>` y lo mete en `COUNTRY_JOBS` (√ó3). `v8Place` se engancha a `lmBuild2` (solo `lima`), `trBuild`, `mxBuild` y `esBuild`: busca un hueco libre con `v8Spot` (ipRect hasta radio 90), pone el cartel `XSPR.v8s_<k>`, el encargado y el punto `pejob`; `V8.at[k]` = {x0, y0, w, h, cx, cy, px, py}. `V8_PLACE[k]` a√±ade extras (carril de la calle para combi y corso, mar para lonja, red y gr√∫a, puente).
-- `V8_UNDER`: dibujo a ras de suelo (debajo de los personajes) con una sola envoltura de `M.drawExtra` por mapa (`M._v8w`, actualiza `M._bde` como el arreglo de la 5.26). `WORLD_DRAW` para lo que va encima (globos, flores, cuerdas).
-- Ventajas: `V8_PERKS` (4 patrones con +0,1‚Äì0,3 % de da√±o/defensa/vida, +0,1 % cr√≠tico/esquiva, +0,2 % velocidad en los niveles 5/15/30/50/75) + paga `v8<k>` +10/+15 %. Con los 20 al 75: +5,2 % da√±o, +5,5 % defensa, +5 % vida, +1 % cr√≠tico. Iguales para todas las clases (no cambia el equilibrio PvP entre clases).
-- Mec√°nicas (ninguna repite otra): lustrabotas (alternar ‚óÄ‚ñ∂ + anillo), muralista (fila por distancia a la pared), cevichero (franja del cuchillo + machacar ‚öî), cobrador (combi `lmCombi` por la calle, gritar en paradero y cobrar), lonja (cargar lento + subasta con pujas), restaurador (quieto = limpia, crujido = apartarse), chal√°n (caballo prestado, conos en orden, ¬´paso llano¬ª por paradas y giros), corso (carro por la calle, flores al üôã por vereda), redero (remas sobre el mar a mano, red que se hunde y ventana para recoger), gruista (gancho con viento y barco que se mece), clavadista (anillo en agarres, ola, piruetas y entrada limpia), pelota maya (bote con altura, cadera baja, centro = aro), voladores (velocidad angular del joystick contra la cuerda), mariachi (balc√≥n por color, ¬°aj√∫a!, monedas), platero (alturas por columna + calor/horno), castells (inclinaci√≥n + subir solo recto), paella (orden de ingredientes + manchas en el borde), vareo (mantas, suelo, cesta que pesa, almazara), farolero (farolillos que se apagan + coches de caballos), pastor (ovejas que huyen de ti y del perro, corral).
-- Puente de los Suspiros (Lima, junto al muralista): `XACT.v8_suspiros`, cruzar en 6 s sin pararse; `P.v8wish` = d√≠a (SAVEKEYS).
-- Multijugador: la presencia lleva `o.v8` (lista blanca) y los dem√°s ven ¬´emoji + oficio¬ª sobre tu cabeza. Las actividades se juegan en cada dispositivo.
-- Lupa ‚Ä∫ Sistemas: `oficios528_<mapa>` (una gu√≠a por pa√≠s con flecha al puesto m√°s cercano) y cada oficio en Lupa ‚Ä∫ Oficios y en el panel de oficios con su sitio.
-- Pruebas manuales (scripts en el chat): los 20 arrancan, se juegan con joystick/‚öî y pagan (oro y experiencia), sin errores, tambi√©n con `?lang=en`.
-
-
-
-## 5.29 ¬∑ Cusco, Machu Picchu, llama, superdeportivo y mascotas con bono (Sergio mand√≥ fotos de Cusco, Machu Picchu, Pisac, Moray y Vinicunca)
-- Todo en `src/6zz9zzzzzzz_cusco.js`.
-- Mascotas `px_*`: `PX_BON` (bono peque√±o por mascota v√≠a `petStats`, `gainJobXp`, `gainXp`, `killMob` y un tick para el ajolote). La descripci√≥n del panel sale de `PETS[px_k].d`.
-- Monturas: `MOUNTS.llama` (2,0√ó, 150.000, dibujo propio por envoltura de `genMount`, la vende `cz_establo`) y `MOUNTS.toro_bravo` (`car: 'toro'`, 2,4√ó, 2.500.000, `toroSpr`, `es_concesionario` en la Gran V√≠a). Las velocidades nuevas siempre por encima de las anteriores.
-- Ropa andina (`fitKind`): `cz_chullo`, `cz_montera` (cabeza), `cz_poncho`, `cz_lliclla`, `cz_chaleco` (cuerpo), `cz_pollera` (piernas). Cosm√©ticos `CZ_COS` (`c_cz_*`), a la venta en `cz_ropa` (San Blas). fitcheck 0 avisos (1385 prendas). Se ven en las 4 estructuras de cada sexo.
-- Mapa `cusco` 600√ó420 (`makeCusco`/`czBuild`, `M.lima = 1` + `M.cz`): suelos 29 piedra, 30 puna, 31 siete colores (franja en `M.ld`), 32 and√©n (nivel en `M.ld`), 33 muro de and√©n (s√≥lido), 34 roca (s√≥lida), 35 nieve; `czTerr` hace andenes con muros y escaleras (`J.STEP`). Edificios `czcat`, `czcomp`, `czportal`, `czcasa`, `czblas`, `czigl`, `czqori`, `czmercado`, `czesta`, `czadobe`. Zonas `CZ_ZONES` (con `h` = cap√≠tulo de historia extra). Gente `cz_1‚Ä¶160` (`CZ_LK`/`czApp`: chullo, montera, poncho, lliclla, pollera), algunos montados en llama (`e.llama`), llamas sueltas `cz_llamita`, turistas `tur_1‚Ä¶30`, peatones con `CZ_APPS_W`.
-- Mapa `machupicchu` 240√ó192 (`makeMachuPicchu`/`mpBuild`): suelo 36 selva (s√≥lido), r√≠o Urubamba (mar), Aguas Calientes, camino en zigzag, andenes, `mp_casa`, `mp_ruina`, `mp_torreon`, `mp_3ventanas`, `mp_inti`, `mp_guardian`, escalera del Huayna Picchu y nubes en `drawPost`.
-- Trenes: cabina `andino_pe` (`czBoard`/`czArrive`, `CZT.view` andes o valle, barra `#czTrBar`). Trujillo (`XACT.tru_andino` junto a la Terminal, tambi√©n `tr_bus`) ‚áÑ Cusco (`cz_estacion`, 8.000) y Cusco ‚áÑ Aguas Calientes (`mp_estacion`, 3.000).
-- Soroche: `czAlt` (Vinicunca, Huayna Picchu, algo en Sacsayhuam√°n), `P.soro` 0-100, mareo `P.soroD` (velocidad √ó0,55), `#soroHud`; mate de coca (`cz_mate`, 40) lo quita y protege 5 min (`P.soroImm`).
-- Oficios (con la base `v8Job`/`v8Place` de la 5.28, patr√≥n de ventajas sin da√±o `CZ_PI_NO_ATK`): `guia_mp` (escolta de 6 turistas por `MP_SPOTS`, fotos y perdidos), `arriero` (caravana de 4 llamas por el rastro del jugador, cansancio y llama plantada) y `tintorera` (3 ollas en la franja de temperatura con le√±a). Ropa de premio en `CZ_JOB_COS` por nivel (`giveCosmetic`).
-- Historia extra (aparte del lore): `CZ_HIST`, `czHist(k)`, `P.czH`, pesta√±a ¬´Historias extra¬ª en `openBook`. Ver `docs/LORE.md` ¬ß Historias extra.
-- Sellos `m_cusco`, `cz_12`, `cz_moray`, `cz_vinicunca`, `m_machupicchu`, `cz_huayna`, `tren_andino`. Mapa de Per√∫ con pin de Cusco (`PE_CUS`) y botones; `MAPW_LIST` cusco y machupicchu (secundarios). Lupa ‚Ä∫ Sistemas `cusco529`.
-- Medido: Plaza de Armas del Cusco con CPU √ó6 a ~46 FPS. Todo accesible a pie (comprobado con b√∫squeda de caminos).
-
-## 5.30 ¬∑ A prueba de errores, cobrador con interior, clientes que hablan (Sergio: error rojo ¬´reading '3'¬ª al usar una habilidad en el arriero, que se congel√≥ todo)
-- El error no se pudo reproducir (se probaron todas las habilidades, subrazas y fotogramas HD con la ropa andina). Se blind√≥ el juego: `src/70_main.js` `loop` llama a `loopBody` dentro de `try` y siempre pide el siguiente fotograma (antes un error lo congelaba para siempre); `errShow(e)` pone en la barra roja `#errlog` el mensaje con `archivo:l√≠nea` de las dos primeras llamadas y lo guarda en `localStorage 'thebound.lasterr'`. **Si Sergio vuelve a ver la barra roja, p√≠dele la captura: la l√≠nea es del `dist/test.html` de esa versi√≥n.**
-- `src/6zz9zzzzzzzz_v530.js`: `v33Tick` protege cada funci√≥n de `V33_TICKS` y `drawEnt` protege cada personaje (`errOnce`, un aviso por error distinto). Oficios de pa√≠s √ó2 m√°s (√ó6 en total).
-- Cobrador de combi reescrito (la versi√≥n de la 5.28 se quit√≥ de `6zz9zzzzzz_oficios528.js`): 12 paraderos, `COB_PAY` 170 por pasajero + `COB_BONUS` 800 (‚âà5.000). Mapa interior `combi_in` (`makeCombiIn`, `cobInDraw` con ventanas que pasan la calle, asientos `M.seats`). `cobEnter`/`cobExit` cambian de mapa con `ACT.swap = true` (los envoltorios de `setMap` de la 5.24 y la 5.28 no terminan la actividad) y `ACT.inMap` (el tick de la 5.28 no la corta). Pasajeros sentados con di√°logo (`COB_ASK`, algunos piden dos toques) v√≠a `e.chat`.
-- Mototaxi y vocho (`LM_DRV` no combi): `DRV_TALK` por tipo, globo sobre el veh√≠culo, dos respuestas en `#drvTalk`; la buena suma `D.tipT` (+80) que se paga al terminar (envoltura de `lmDriveEnd`).
-- Arriero: banderas numeradas (`V8_UNDER`), cuerda entre las llamas, cansancio 4,2/s (antes 7,5), descanso 30/s, sin tir√≥n hacia atr√°s si una se planta, aviso claro en el HUD.
-
-## 5.31 (build 152): personaje invisible con Avatar de Guerra
-
-- Causa: las habilidades con pose especial (`sv_skill`, `src/6zz9zz0_habilidades.js`) dan anclajes fraccionarios (`torsoTop` 28,13‚Ä¶). `cz_poncho` (`src/6zz9zzzzzzz_cusco.js`) y `mx_blusa` (`src/6zz9zzv_fiestas.js`) usaban la fila como √≠ndice de franja (`s.st[(y + e) % n]`, `s.fl[(x + y) % n]`) ‚Üí `undefined[3]` y `drawEnt` dejaba de dibujar al jugador. Ahora redondean `torsoTop`/`legTop`.
-- Red de seguridad en `fitKind` (`src/6zx_fit.js`): cada dibujo va en try/catch con `errOnce('fit:<ranura>:<k>')`; el original queda en `FITK[ranura][k].raw`.
-- Al crear prendas que indexen paletas con `x`/`y`, redondea antes (`Math.round(A.torsoTop)`). Prueba: todas las prendas √ó 8 estructuras √ó 4 direcciones √ó pose `sv_skill` (0 fallos).
-
-## 5.32 (build 153): tres historias del Libro del V√≠nculo
-
-Todo en `src/6zz9zzzzzzzzz_historias531.js` (estado `P.h31`: `esc` tramos, `nid` nidos, `mem` recuerdos, `car` caras). Lore en `docs/LORE.md` ¬ß 23-25.
-- **Las caras prestadas** (`vm1` 4 banderas `h31_cara_*`, `vm2` bandera `h31_tumba`): NPC `velmira_luz` aparece en el camposanto (`SA.cem`) cuando `vh8` est√° hecha. Altares `h31_altar0-3` (`XACT.h31_cara`, ocultos hasta aceptar `vm1`; su `loc` se corrige al colocarlos). La l√°pida de Edrin (`cm_caido` gi 0) se envuelve para ¬´Decir Velmira¬ª. Premio `c_h31_mascara` (`fitKind head h31_mascara`, `face`).
-- **La Escalera de Nubes** (`es1` hablar con `serafina`, `es2` 3 nidos `h31_nido` en la Isla del Alba, `es3` bandera `h31_escalera`): NPC `brisa_alada` junto a la base `h31_escbase` (al oeste del camino norte de Albor, `H31_W.esc`). Cada tramo: 5 `pluma_alba` + 40.000 oro. La escalera se dibuja con `DL_HOOKS` (`h31DrawStairs`). Subir: `h31Climb()` ‚Üí `cielo` en la Isla del Alba. Premio `c_h31_diadema`.
-- **El eco de Aurel** (`au1` lo da `tejedora_ultima` tras `q45`, `au2` 3 recuerdos `h31_mem` en jardin/alba/corona, `au3` hablar con Lys): NPC `aurel_eco` en la Isla del Telar. Premio `c_h31_capa_aurel` (`fitKind back`).
-- Cap√≠tulos `CH_H31_CARAS`, `CH_H31_ESCALERA`, `CH_H31_AUREL` (√©poca ¬´Hoy¬ª), escenas `CN_SC.h31_caras/h31_escalera/h31_aurel`, pistas `n_h31_velmira`, `p_h31_escalera`, `n_h31_aurel` (abren cap√≠tulos ya existentes), `BOOK_WHO` √ó3, gu√≠a `GSIS` `h531` con flecha.
-- Probado: las tres historias de principio a fin por c√≥digo (0 errores), `fitcheck` 0 avisos, captura de la escalera.
-- **Nilo** (`nilo_vigia`, joven aprendiz de los Vig√≠as, en Albor cerca de Mira): da `hn_esc` (nivel 230, tras `q41` ‚Üí hablar con Brisa), `hn_aur` (247, tras `q45` ‚Üí hablar con Lys) y `hn_vel` (345, tras `vh8` ‚Üí hablar con Velmira). Son el requisito de `es1`, `au1` y `vm1`. Al poder ofrecerse, cartel + aviso una vez (`P.h31.nt`). Sergio lo pidi√≥: ¬´un joven que, al llegar al nivel, pide ir a esos lugares¬ª.
-- Sprites: altares sobre el pedestal de piedra de los muebles (`nf_pedestal`), recuerdos sobre el poste de `skyhalo`, nidos con `WOOD`. Sergio pidi√≥ partir siempre de los sprites del juego para objetos nuevos.
-- Prueba: `tests/h532.txt` (debe acabar en `JS> []`).
-
-## 5.33 (build 154): para qu√© sirve cada objeto
-
-- Sergio pidi√≥ que cada objeto del inventario diga al lado para qu√© sirve (todos sus usos, en los dos idiomas) y que la Lupa permita buscar materiales, comida, picos, pociones, runas, etc.
-- C√≥digo: `src/6zz9zzzzzzzzzz_usos.js`. `itemUses(id)` devuelve las l√≠neas; `usoHTML(id)` el recuadro ¬´üìã Para qu√© sirve¬ª. El √≠ndice inverso (`usoBuild`, en cach√© por idioma) se saca solo de `RECIPES` (todos los oficios), `ALCH`, `WORK`, `PL` (hogueras y platos del gremio), `BK` (construcci√≥n y granja), `FG_CORE`/`FG_RUNE`, `MAST`, `SR`, `CJ`, `MOUNTS` (huevos), `IMPOS`, `DRM_SHOP`, `TP_SHOP`, `QUESTS` (obj), `MUSEUM`, `AQ_FISH` y ramos de la florister√≠a. Lo que se gasta en un sitio suelto va a mano en `USO_X` (piedras de mejora, fichas, perlas, polvos, esencias, plumas, mapas‚Ä¶). Si un sistema nuevo gasta objetos con `takeItem`, a√±√°delo a `usoBuild` o a `USO_X`.
-- Por tipo: equipo (equipar, mejorar +1/+10, forja), herramientas (potencia), cosm√©ticos (armario), consumibles (cura, man√°, comida, t√≥nicos, fiesta, platos, peces legendarios, libros, mangas‚Ä¶), semillas, piezas de construcci√≥n, trofeos, peces, troncos, productos de oficio, alquimia experimental, comida para domar, regalos, tu tienda y precio de venta. Material sin recetas = ¬´üíé Tesoro o bot√≠n¬ª (p. ej. Hierro Estelar: solo se vende).
-- Lupa: pesta√±a nueva **üéí Objetos** (`guiaObj`, filtros `USO_F`, buscador) con ¬´Para qu√© sirve¬ª + ¬´D√≥nde conseguir¬ª (`itemSources`). Las pesta√±as Materiales y Equipo tambi√©n muestran los usos. Entrada en Lupa ‚Ä∫ Sistemas (`usos`).
-- Ojo: `$(sel)` no admite contexto (el 2.¬∫ par√°metro se ignora); dentro de un elemento usa `el.querySelector`.
-- Prueba: `tests/v533.txt` (debe acabar en `JS> []`).
-
-## 5.34 (build 155): ¬´Para qu√© sirve¬ª guiado por la Lupa
-
-- Sergio: ¬´La lupa gu√≠ate por eso ya que ah√≠ dice todo¬ª. `usoLupa(id)` busca el nombre del objeto en las frases de Lupa ‚Ä∫ Sistemas (`GSIS`) y en `JOB_GUIDE` (Oficios) y las a√±ade como ¬´üìò Lupa ‚Ä∫ sistema: frase¬ª (m√°x. 4; ignora frases donde solo sale un nombre m√°s largo, p. ej. ¬´Piedra¬ª dentro de ¬´Piedra de Mejora¬ª). As√≠, todo lo que se explique en la Lupa sale solo en el objeto.
-- Inventario: debajo, ¬´üîé D√≥nde conseguir¬ª (`itemSources`) y bot√≥n ¬´Ver en la Lupa¬ª (abre `guiaObj` con el objeto elegido).
-
-## 5.35 (build 156): ¬´D√≥nde conseguir¬ª para todos los objetos
-
-- Sergio: cada objeto del inventario debe tener una gu√≠a de c√≥mo se consigue (no el texto gen√©rico). Antes, 706 objetos no ten√≠an fuente; ahora 0.
-- `usoSrcExtra(id)` (en `src/6zz9zzzzzzzzzz_usos.js`) envuelve `itemSources` y a√±ade: peces (`it.hab`, `RESLV[tier]` y ca√±a `ceil(tier/2)`, como `pickFish`), `LEGF` (agua, clima, hora), `BOSSES[].acc` y `BOSSES[].frag` (fragmentos del V√≠nculo), tienda de Celestia (`acc_cielo_`/`col_cielo_`), anillos de cazador, armas malditas (`cursedW`) y del Lienzo (`wlz_`), platos `PL` (pl_/plp_), ingredientes `ig_` (hoguera), `FARM`, semillas‚Üícultivo, `FLOR` (vivero y ramos), `DIG_LOOT`, `BK` (bk_ con coste), `cosSources` (ropa), `axp`, fiestas `REL[].item`, `ARENA_SHOP`, `TP_SHOP`, `DRM_SHOP`, `IMPOS`, `ALCH`, `WORK`, recompensas de `QUESTS` (rew.items y give), resto de monstruos que lo sueltan y frases de la Lupa que hablan de conseguirlo. Lo suelto, a mano en `USO_SRC`.
-- Objeto nuevo: comprueba con `tests/v533.txt` que ¬´sin fuente¬ª siga en 0; si no, a√±√°delo a su tabla o a `USO_SRC`.
-
-## 5.36 (build 157): inventario c√≥modo y tres oficios en Jap√≥n
-
-- C√≥digo: `src/6zz9zzzzzzzzzzz_v536.js`. Prueba: `tests/v536.txt` (debe acabar en `JS> []`).
-- **Ordenar** (`invSortNow`, `P.invSortK`): primer toque ordena, los siguientes cambian tipo/valor/nivel. **Favorito** = `s.lock` en la casilla del inventario (ya lo respetaba `junkList`): estrella ‚òÖ, va primero, no se tira ni se marca en la selecci√≥n m√∫ltiple, no entra en el ba√∫l compartido.
-- **Lista de la compra** (`P.shopL`, `P.shopN`, `usoRecipe`, `usoReady`): bot√≥n en Lupa ‚Ä∫ üéí Objetos y en el inventario para lo que se fabrica (RECIPES, ALCH, WORK, PL, BK). Filtro ¬´üìù Mi lista¬ª. Cada 2 s comprueba y avisa con toast y globito.
-- **Ba√∫l compartido** (`openBank`, bot√≥n en `openStorage`): `localStorage` `thebound.bank.<cuenta>`, 60 huecos, solo en ese tel√©fono (no va a la nube). Cada movimiento guarda la partida al momento (`saveGame(true)`) para que no se dupliquen objetos.
-- **Oficios de Jap√≥n** con el sistema V8 de la 5.28 (`jp7Job` llama a `v8Job` con mapa `japon` y pone el aspecto japon√©s `JP_NPC_LOOK`; `jp7Place` en `makeJapan`): `jardinero` (jard√≠n del Kinkaku-ji, `JP_KIN`; arena 8√ó4 con piedras: caminar en la direcci√≥n del dibujo y ‚öî para los c√≠rculos, luego 3 bons√°is; premio a veces `bk_zen_arena`/`bk_zen_bonsai`/`bk_zen_farol`), `barquero` (estanque de Asakusa, tiles `JP_G.POND`; barca con inercia, ondas, corcho, pez grande que tira, vender en el muelle con ‚öî; da `carpa` o `koi`) y `mensajero` (Tokio; bici √ó1,7 de velocidad v√≠a `calcStats`, 3 puertas `jp_in`, flechas en el borde, choques con `JP_CARS`). En el online se ven el nombre (o.v8) y la barca o la bici.
-- Pendiente de decidir con Sergio: una cuarta transformaci√≥n (subraza) de nivel 450.
-
-## 5.37 (build 158): accesorios de cara
-
-- Sergio: lista de accesorios tipo gafas, bigotes falsos y dem√°s (hab√≠a pocas gafas y todo ocupaba el hueco del sombrero). Y que los oficios de Jap√≥n den solo +0,1 % de cr√≠tico y defensa.
-- C√≥digo: `src/6zz9zzzzzzzzzzzz_v537.js`. Prueba: `tests/v537.txt`.
-- Hueco propio en el aspecto: `P.app.fa` (como el labial `app.lip`: `normApp`, `heroKey`, `heroLook` ‚Üí `L.fa`, y `drawHero` dibuja encima con `p.meta`: `m.hx`, `m.ey`, `m.eyes`, boca `BODY_T.mo || FACE.mouth`, `m.chin`; capa HD `p.tg = 7`). Viaja en el online dentro de `a: normApp(P.app)`. Compras en `P.faOwn` (SAVEKEYS).
-- `FA` = 27 accesorios en 4 grupos (`FA_G`: gafas, bigote, joya, cara), cada uno con su dibujo propio (`faAdd(id, es, en, precio, grupo, draw)`); ayudas `faGlasses`, `faLens`, `faEars`/`faEarY`. Se compran y ponen en Armario ‚Ä∫ üëì Cara (`wdMode = 'fa'`) o desde un sastre (`D.shop === 'tailor'`). Muestra hecha con el motor en f0, m2 y f3, frente y perfiles.
-- Ventaja: con un accesorio puesto +0,1 % de cr√≠tico y +0,1 % de defensa (`calcStats`). Oficios de Jap√≥n: `JOBP2` = paga +10 % (10), +0,1 % defensa (20), +0,1 % cr√≠tico (40), paga +15 % (60).
-- Pendiente: Sergio debe confirmar la transformaci√≥n de nivel 450 (propuesta: Mitad Drag√≥n con la brasa de Ignaroth; alternativas Alado Ca√≠do, Eco sin Pintar, Tejedor Despierto).
-
-## 5.38 (build 159): accesorios de cara combinables
-
-- Sergio: poder llevar uno de cada tipo a la vez sin que se quite el otro, m√°s ideas (nariz y mejillas) y un ¬´Rastreador¬ª de un ojo (su imagen era el scouter de otra franquicia: se hizo un dise√±o propio, auricular blanco con bot√≥n rojo y lente celeste).
-- `P.app.fa` es ahora una lista `'id,id,‚Ä¶'` (vale el valor antiguo de uno solo). `faList(v)` deja uno por tipo y los ordena para dibujar (`FA_ORD`: mejilla, boca, nariz, ojos, orejas). Tipos (`FA_G`): ojos, nariz, boca, orejas, mejilla (los antiguos se reasignan con `FA_RE`/`FA_MOVE`, mismos ids). `faWear(id)` cambia solo el de su tipo; `faWear(null, tipo)` lo quita.
-- 13 nuevos (40 en total): hocico de perrito, nariz de gatito, Pinocho, cerdito, tirita en la nariz, rubor anime, rasgu√±os, pintura de guerra, pintura deportiva, corazones, calcoman√≠as brillantes, tirita en la mejilla y `fa_rastreador`. La ventaja sigue siendo +0,1 % de cr√≠tico y defensa en total (no se suma).
-
-## 5.39 (build 160): transformaci√≥n Mitad Drag√≥n
-
-- Sergio aprob√≥ la muestra (`tools/art/muestras/muestra_dragon.js`) y pidi√≥: bloqueada de momento (nivel 450), m√°s fuerte que las otras y todo del color del pelo del personaje.
-- C√≥digo: `src/6zz9zzzzzzzzzzzzz_v539.js`. Prueba: `tests/v539.txt`.
-- `SR.dragon` (aparece con üîí en üåÄ Transformaciones y en el ritual de Corvel hasta el nivel `DRG_LV` = 450). Ofrenda 8 `brasa_ignaroth` (la suelta `BOSSES.ignaroth`, 1-2 por victoria) + 200.000 oro.
-- Paleta `drgPal(L)` desde `L.hair` (escamas, alas, panza); cuernos de marfil y ojos dorados fijos. Mitad: `drgOverlay` en `drawHero` (capa 5). Forma: `dragonAtlas` (80√ó64, HD = escalado √ó2) v√≠a `buildHeroAtlas` cuando `L.sr === 'dragon' && L.srF`.
-- Fuerza (no cuenta en duelos, `srOk`): mitad +6 % ataque, +6 % vida, +3 % cr√≠tico; forma +32 % ataque, +15 % defensa, +15 % vida, +12 % velocidad (el lobo da +22 % de ataque y ‚àí10 % de defensa).
-- Habilidades `srd1`-`srd4`: Aliento de Brasa (`dbreath`, cono de fuego), Garras (`claw`), Aleteo (`dwing`, empuja) y Vuelo (`fly`, ya exist√≠a). Lore: `docs/LORE.md` ¬ß 26.
-
-## 5.40 (build 161): misi√≥n del drag√≥n y gu√≠a de las transformaciones
-
-- Sergio: conseguir el drag√≥n con una misi√≥n y materiales, gu√≠a en la Lupa con c√≥mo conseguir cada forma y su historia; las transformaciones deben sumarse a lo fuerte que seas (ya eran porcentajes sobre tus estad√≠sticas finales; ahora la gu√≠a lo explica).
-- C√≥digo: `src/6zz9zzzzzzzzzzzzzz_v540.js`. Prueba: `tests/v540.txt`.
-- Misiones: `hn_drg` (Nilo, nivel 450, aviso autom√°tico con `H31_HN`) ‚Üí `dr1` (Corvel, 8 `brasa_ignaroth`, no se gastan) ‚Üí `dr2` (20 `escama` + 5 `ore7`, se gastan). XP a escala (`xpToNext(450)`: ~1 nivel en total). El ritual del drag√≥n exige `dr2` (`drgReady`); Corvel ofrece ¬´Ritual de la brasa¬ª aunque no hayas hecho la misi√≥n de las rosas.
-- Lupa ‚Ä∫ üê∫ Subrazas (`guiaX('sub')`): `SR_GUIDE[k].how()` (pasos, con ‚úÖ en el drag√≥n) y `lore()`, ofrenda con ¬´D√≥nde conseguir¬ª, y `SR_SCALE` (c√≥mo suma). Lupa ‚Ä∫ Sistemas ‚Ä∫ Mitad Drag√≥n con flecha a Nilo o Corvel.
-
-## 5.41 (build 162): formas guardadas y Forma H√≠brida del drag√≥n
-
-- Sergio (pidi√≥ recordarlo): **todas las transformaciones conseguidas se guardan** y se elige cu√°l usar. Y el porcentaje de cada forma es fijo (no sube), pero se aplica sobre tus estad√≠sticas finales, as√≠ que con mejor equipo da m√°s.
-- C√≥digo: `src/6zz9zzzzzzzzzzzzzzz_v541.js`. Prueba: `tests/v541.txt`.
-- `P.srOwn` (formas conseguidas) y `P.srXs` (rango de cada una); `srUse(k)` cambia de forma; `transOpen` reescrito (guardadas con ¬´Usar esta forma¬ª, la activa con sus estados y ¬´Quit√°rmela¬ª, bloqueadas con requisitos). El ritual sirve para las que faltan (las tenidas salen ¬´‚úì Ya la tienes¬ª; las de sangre piden `sr1`). Corvel: ¬´Ritual: conseguir otra forma¬ª. La Poci√≥n de Sangre Limpia solo quita la puesta.
-- Drag√≥n con 3 estados (`SR_FORMS`, `srToggle`): h√≠brida (`drgHybrid`: escamas en la piel, alas grandes; +16 % ataque, +8 % vida, +5 % defensa) y a cuatro patas (`L.srF === 2` ‚Üí `dragonAtlas`).
-- Arreglo: `gearTiers` y `lkGear` guardaban `sf = 1` siempre; ahora `sf = 2` para la forma completa (el lobo a cuatro patas nunca se ve√≠a).
-
-## 5.42 (build 163): Drag√≥n H√≠brido 2.0
-
-- Sergio aprob√≥ la muestra (`tools/art/muestras/muestra_dragon_hibrido2.js`) con +20 % de da√±o y escamas tambi√©n en el torso.
-- C√≥digo: `src/6zz9zzzzzzzzzzzzzzzz_v542.js`. Prueba: `tests/v542.txt`.
-- Estado `P.srF = 3` (ciclo del drag√≥n 0 ‚Üí 1 ‚Üí 3 ‚Üí 2 ‚Üí 0); `srSet(3)` monta la h√≠brida y marca 3; `gearTiers`/`lkGear` env√≠an `sf = 3`. `drawHero` dibuja como h√≠brida y encima `drgHybrid2` (escamas en la cara mezcladas con la piel, cuerpo, torso encima de la ropa, ojos, colmillos, cresta, cuernos).
-- Fuerza: +26 % de ataque (Mitad 6 % + 20 %), +10 % de vida, +8 % de defensa (sobre las estad√≠sticas finales). Se desbloquea con la forma de drag√≥n en rango `DRG2_RANK` = 5. Bot√≥n en üåÄ Transformaciones (üîí hasta el rango 5) y gu√≠a (paso 5 de `SR_GUIDE.dragon`, Lupa ‚Ä∫ Sistemas).
-
-## 5.43 (build 164): m√°s Jap√≥n, recompensas de oficio, bons√°i, torneo, cumplea√±os y montar en el drag√≥n
-
-- C√≥digo: `src/6zz9zzzzzzzzzzzzzzzzz_v543.js`. Prueba: `tests/v543.txt`.
-- No repetido: el fot√≥grafo con √°lbum y el mercado entre jugadores ya exist√≠an (no se hicieron).
-- Oficios (`jp7Job`): `takoyaki` (D≈çtonbori; plancha 3√ó3, ventanas `TK_FLIP`/`TK_DONE`, clientes con pedido de 6 u 8) y `hanabi` (Asakusa; 5 tubos y 3 cajas de color, `hbBoom` lanza part√≠culas en el cielo).
-- Recompensas `JP_REW` por nivel (15/30/50) en los 5 oficios japoneses: marcos nuevos en `BIT_FR` con CSS propio (sakura, ola, neon, chochin, hanabi, koi, ryu), mascotas en `PETS` (shiba, kitsune, tanuki, maneki, grulla) y monturas en `MOUNTS` (`ciervo_nara`, `kirin`; se cr√≠an en el establo con `cria_ciervo`/`talisman_kirin`). Ventajas `jpPerks`: +0,1 % defensa (20), +0,1 % cr√≠tico (40) y paga. Pedido de Sergio: los oficios dan solo +0,1 % y cosas nuevas (marcos, mascotas, monturas).
-- Bons√°i: `FURN_ACT.zen_bonsai` (podar 1 vez al d√≠a, `P.bonsai`), crece (dibujo extra) y da muebles zen en 3/6/10/15.
-- Torneo de barca: opci√≥n en `v8_barquero` (1 al d√≠a, `P.btT`), 3 rivales con barca que pescan las ondas; premios y marco Koi al ganar.
-- Cumplea√±os: hijos cada `BD_YEAR` (84 d√≠as) desde `k.born`; parejas (`romPartners`) en su d√≠a (hash del id). Aviso, felicitar (`bdCelebrate`: tarta + oro), regalos ¬´le encantan¬ª ese d√≠a.
-- Montar en el drag√≥n: con `srF === 2`, pareja (`COMP`, `COMP2`) e hijos (`FOLLOW_KIDS`) hasta 2 se dibujan sobre el lomo.
-- Pendiente: Sergio debe elegir transformaci√≥n nueva (muestras de Alado Ca√≠do y Eco sin Pintar en `tools/art/muestras/muestra_alado_eco.js`).
-
-## 5.44 (build 165): transformaciones Alado Ca√≠do y Eco sin Pintar
-
-- Sergio aprob√≥ las dos muestras y pidi√≥: nivel seg√∫n la zona donde se consiguen y fuerza a 1-2 % del drag√≥n (guiarse por el H√≠brido 2.0 y la forma completa).
-- C√≥digo: `src/6zz9zzzzzzzzzzzzzzzzzz_v544.js`. Prueba: `tests/v544.txt`. Lore ¬ß 27 y ¬ß 28.
-- `SR.alado` (nivel 230, ofrenda 8 `aureola_rota`) y `SR.eco` (nivel 360, ofrenda 12 `tinta_viva`), con `forms()` y `why()` (v5.41 los usa en üåÄ y en el ritual). Estados 0 ‚Üí 1 ‚Üí 2 (`srToggle`). Dibujo: mitad `aladoHalf`/`ecoHalf`, forma y plena con las funciones de la muestra.
-- Fuerza: Alado forma +24 %, plena +30 % ataque, +14 % def/vida, +14 % vel, +5 esquiva; Eco forma +25 %, plena +31 %, +14 % def/vida, +10 % vel, +5 esquiva (drag√≥n: 2.0 +26 %, completo +32 %).
-- Misiones: `hn_ala`/`hn_eco` (Nilo) ‚Üí `ala1`/`eco1` (materiales) ‚Üí `ala2` (Seraviel) / `eco2` (Eco del Vencido) ‚Üí ritual con Brisa / Mael (`aeReady`). Habilidades `sra1-4` y `sre1-4` (nuevas: `afeather`, `alight`, `eink`, `epage`, `eerase`).
-- La regla de `sr1` (misi√≥n de las rosas) solo se aplica a lobo, fantasma y vampiro.
-
-## 5.45 (build 166): escamas del drag√≥n encima de la ropa
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzz_v545.js`: `drgClothScales` pinta escamas sobre la ropa (capas `p.t` 3 brazos, 2 torso, 1 piernas; sin capas, por zonas). H√≠brida: brazos y hombros; 2.0: tambi√©n pecho y piernas.
-- Muestras enviadas (sin publicar): Hijo del Mar y Guardi√°n de Hielo (`tools/art/muestras/muestra_mar_hielo.js`). Pendiente de que Sergio las apruebe.
-- Lista pendiente que Sergio acept√≥: oficios Domador de caballos de paso (Trujillo) y Cartero del cielo (Celestia) con recompensas nuevas; huerto por estaciones, visitas de vecinos, diario de los hijos; mazmorra semanal, barcos piratas, expedici√≥n con el drag√≥n; duelo de baile, carreras de monturas, clanes con sede (opci√≥n en Atajos, con internet); matsuri de Asakusa y ryokan.
-
-## 5.46 (build 167): Domador de caballos de paso y Cartero del cielo
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzz_v546.js`. Domador (`v8Job` en Trujillo, corral junto a la huaca): ac√©rcate al potrillo y sigue las se√±ales ‚óÄ ‚ñ∂ (`ACT.colt.tr` = confianza); 3 potrillos. Cartero del cielo (`v8Job` en 'cielo', buz√≥n al sur de la Isla del Alba, lejos del jefe): corrientes de colores ‚Üí `csFly` te lleva volando a las islas 2-4 (`SKY_ISLES[1..3]`), plumas = propina, ‚öî en el buz√≥n, vuelve por la corriente blanca. Durante el vuelo `hurtPlayer` no hace da√±o.
-- Recompensas (`JP_REW`): marcos `marinera` y `correo`, mascotas `potrillo` y `nube`, t√≠tulos `t_domador_oro` y `t_cartero_nubes` (nivel 50). Solo +0,1 % de cr√≠tico y defensa. Prueba: `tests/v546.txt`.
-- Pendiente de la lista aceptada: huerto por estaciones, visitas de vecinos, diario de los hijos, mazmorra semanal, barcos piratas, expedici√≥n con el drag√≥n, duelo de baile, carreras de monturas, clanes con sede (opci√≥n en Atajos con internet), matsuri de Asakusa y ryokan. Muestras Hijo del Mar y Guardi√°n de Hielo esperando aprobaci√≥n.
-
-## 5.47 (build 168): Guardi√°n de Hielo, pelo y escamas encima de la ropa, gremios online
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzz_v547.js`. Guardi√°n de Hielo (`SR.hielo`, ‚ùÑ, nivel 450, misma fuerza que el drag√≥n: 1,06 / 1,16 / 1,26 (srF 3, rango 5) / 1,32). Hilde (`hilde_glaciar`) junto a la Gruta Congelada (217, 23). Misiones `hn_hie` ‚Üí `hie1` (8 `nucleo_escarcha`, los suelta `golemhielo`) ‚Üí `hie2` (vence `rey_invierno`, 20 `hielo_eterno`, 5 `ore7`). Habilidades `sri1-4`. Dibujo `hieloDraw` (placas de 4√ó3, no puntos).
-- Encima de la ropa: `iceClothCrystals` (hielo) y `wolfGearFur` (lobo h√≠brido: melena y mechones; orejas repintadas al final para que no las tape ning√∫n casco). El drag√≥n ya lo hac√≠a desde la 5.45.
-- Gremios: bot√≥n üõ° en Atajos (`#bClan`), `clanOpen`/`clanLoad`. Firebase (`TOP_URL`): `cl/{id}`, `cm/{id}/{jugador}`, `cc/{id}/{msg}`. **Sergio tiene que pegar `docs/firebase_rules.json` en la consola de Firebase** (Realtime Database ‚Ä∫ Reglas) o el servidor rechaza los gremios. Tambi√©n sube el nivel m√°ximo de las reglas del Top a 500. Ventaja: +1 % de experiencia y oro de monstruos por nivel del gremio (m√°x. 10 %), en `killMob`. Sigla en el nombre online (`o.ct`).
-- Prueba: `tests/v547.txt` (con un servidor simulado en el navegador).
-
-## 5.48 (build 169): sede y guerra de gremios, monturas, fot√≥grafo, clima, cazador, cocina en familia
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzz_v548.js`.
-- Gremios: Firebase `cg/{id}` (`d` decoraci√≥n ¬´hueco:mueble¬ª, `wk/k/b` semana, monstruos y jefes; `pw/pk` semana anterior). Mapa `sede_gremio` (`makeSede`, se abre desde la ventana del gremio), tabl√≥n `cgBoard` (misiones `CG_MISS` y ranking `cwRank`), premio `cwClaim` (marco `gremio_oro`, cosm√©tico `c_estandarte_gremio`, 500.000 de oro, t√≠tulo `t_gremio_camp`). Los monstruos se suben cada minuto (`CG.pend`). **Reglas nuevas `cg` en `docs/firebase_rules.json`: Sergio tiene que pegarlas otra vez.**
-- Monturas `lobo_escarcha` (wolfAtlas con pelaje de hielo) y `draco_brasa` (dragonAtlas de fuego, vuela), al llegar la forma al rango 10.
-- Oficio `fotografo` (Machu Picchu, `v8Job`): `FOTO_SP` (10 especies, 2 raras), `P.album`, `pluma_condor` ‚Üí montura `condor_dorado`. Marco `foto`, mascota `colibri`, t√≠tulo `t_fotografo`.
-- Clima: `WX_EL` + `myElem()` (arma imbuida, runa o forma hielo/drag√≥n) ‚Üí +10 % en `hitMob` al aire libre.
-- Cazadora Vera (`cazadora_vera`, Albor): `btyList()` 3 objetivos al d√≠a (semilla del d√≠a), √©lite √ó9 de vida al acercarte, flecha roja, `P.btyPts` ‚Üí `BTY_SHOP` (marco `sebusca`, mascota `halcon`, `c_sombrero_cazador`, montura `corcel_cazador`), t√≠tulo `t_cazador`.
-- Cocina en familia: fogones `fam_stove` en tu casa (XACT `famcook`), actividad en el mapa con 4 puestos; platos `fam_*` (t√≥nicos de 30 min).
-- Muestra pendiente de aprobar: fusi√≥n Drag√≥n de Hielo (`tools/art/muestras/muestra_fusion.js`). Prueba: `tests/v548.txt`.
-
-## 5.49 (build 170): fusi√≥n Drag√≥n de Hielo, maestr√≠a 12, poderes, cazadores por pa√≠s, formas en el online
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzz_v549.js`. Fusi√≥n: `P.fus` con `P.sr === 'dragon'`; `gearTiers` a√±ade `fu`, `heroLook` pone `L.fus`, pelo `FUS_HAIR` (celeste, ignora `hair`/`hair2`) y ojos de hielo; el drag√≥n entero sale de hielo porque `drgPal` usa el pelo. `fusIce` a√±ade cristales, escarcha y aliento. Fuerza 1,10 / 1,24 / 1,34 / 1,42. Requisito `fusOk()`: las dos formas, maestr√≠a 12 en ambas y nivel 500. Secci√≥n ¬´Fusiones¬ª en `transOpen`.
-- Maestr√≠a: `srRank` tope 12 (`6zyw_velo4.js`); las habilidades siguen con tope 10. +1 punto extra por monstruo (2), √©lite 4, jefe 15.
-- Poderes: `FORM_POW` (3 por forma, y `fusion`), activos solo transformado y fuera de duelos: `dr`, `slow`, `steal`, `regen`, `gold`, `xp`, `low`, `night`, `boss`, `crit`, `dodge`, `spd`.
-- Cazadores `caz_lima`, `caz_trujillo`, `caz_mexico`, `caz_espana`, `caz_japon` (`BTY_C`, objetivos `cb_*` cerca del cazador, `P.btyC`). Las marcas van a `P.btyPts` (canje con Vera o desde el bot√≥n).
-- Online: `upsertRemote` usa `lkGear(pr.g)` para conservar `sr/sf/sc/fu` (antes `cleanGear` lo borraba y nadie ve√≠a las formas).
-- Cr√≥nicas: cap√≠tulo `CH_HILO` ¬´El hilo que aprende¬ª al llegar al nivel 500 (LORE.md ¬ß30).
-- Prueba: `tests/v549.txt`.
-
-## 5.50 (build 171): √°rbol de poderes, jefe mundial, torneo de formas, s√≥tano, pesca en hielo, diario, mascota M√≠tica
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzz_v550.js`: √°rbol `P.ptree[forma] = { s: [niveles de los 3 poderes], a: nivel del ataque }`; puntos = maestr√≠a ‚àí 2; `powNow` multiplica √ó1/√ó1,5/√ó2. Ataques `FORM_ATK` con `pfxCast` (salta al golpear, 5 s de espera) y `pfxDraw(g, f, cx, cy)` (tambi√©n la vista previa de la ventana). Bot√≥n üå≥ `#bTree` en Atajos. Pesca en hielo: hoyos `hielo_hoyo` (XACT `icefish`) junto a (190, 33) y (196, 30), peces `ph_*`. Diario: pesta√±a `diario` en la Bit√°cora, `DIARY`, `postcard()`, sellos `m_peru`, `m_mexico`, `m_espana`; premio `P.diaryDone`. Mascotas: `PET_EVO` (6t_atlantis) gana la 4.¬™ etapa M√≠tico (v√≠nculo 600) con aura y corona.
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzz_v551.js`: Coloso del Telar (`BOSSES.coloso_telar`, `wbOn()` s√°bados y domingos, en `WB_AT`), heraldo `heraldo_coloso`, da√±o en `ev/wb/{semana}/{jugador}`, premio top 10 (`coloso`, `t_rompehilos`). Torneo: victoria cuando el rival cae tras tu golpe y los dos est√°is transformados, derrota al rev√©s; `ev/tt/{AAAAMM}/{jugador}`; top 3 (`campeon_formas`, `t_campeon_formas`). S√≥tano: escalera `sot_down` en la casa ‚Üí mapa `sotano` (banco, herrer√≠a, trofeos de `P.bossKills`).
-- **Reglas nuevas `ev` en `docs/firebase_rules.json`: Sergio tiene que pegarlas.**
-- Muestras pendientes de aprobar: fusiones Lobo de Sombra, √Ångel de Niebla y Boceto de Fuego (`tools/art/muestras/muestra_fusiones2.js`). Pruebas: `tests/v550.txt`, `tests/v551.txt`.
-
-## 5.51 (build 172): fusiones Boceto de Fuego y √Ångel de Niebla, furia, formas de cazadores y de los hijos
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzz_v552.js`. Fusiones nuevas en `P.fus2` (`FUS2.bf` sobre el drag√≥n, `FUS2.an` sobre el alado); el Drag√≥n de Hielo sigue en `P.fus`. Online por `gear.f2` (`lkGear`). Fuerza: bf 1,11/1,25/1,35/1,43; an 1,10/1,30/1,42. Maestr√≠a propia de cada fusi√≥n en `P.fusX` (`fusOwnRank`; tambi√©n la del Drag√≥n de Hielo desde ahora). √Årbol: claves `fusion`, `fus_bf` (5 poderes), `fus_an`; ataques `inkfire` y `mist`. En `v550` se cambiaron `ptKey`, `ptRank`, `ptT` (tantos niveles como poderes), la lista y los nombres del √°rbol (`fusTreeList`, `fusTreeName`).
-- Furia: monstruos de nivel 400+ al 50 % (jefes al 60 %): `mobFuria` (+35/40 % ataque, +25/30 % defensa).
-- Cazadores de portales: `HN_FORM` por poder; en el duelo al 60 % (`hnFormOn`, +32 % de ataque).
-- Hijos: `k.form` al llegar a la etapa 2 (lo eligen al azar entre las 7 formas), se transforman al pelear sigui√©ndote (`k.ft`, +25 % de da√±o en sus disparos).
-- Prueba: `tests/v552.txt`.
-
-## 5.52 (build 173): Tejedor Primordial (nivel 1000, bloqueada)
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzz_v553.js`: `SR.tejedor` con `tejDraw` (cuerpo negro de lienzo, pelo de hilo blanco, sonrisa, faja y rueca en la plena). Sergio mand√≥ una imagen de un personaje conocido: se hizo una forma original de nuestro lore. Bloqueada: el ritual no la da, `srUse` la rechaza por debajo del nivel 1000 y un tick la quita de `srOwn`. Cuando se suba el nivel m√°ximo hay que darle misi√≥n, habilidades propias (ahora usa las del drag√≥n) y fuerza.
-- Hoja de muestras con el motor: `tools/art/muestras/hoja_formas.py URL salida.png "<config>" [script extra]`.
-
-## 5.53 (build 174): modos online, facciones, hermandad, isla flotante, eclipse, clases avanzadas, biblioteca, herencia, carrera
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzz_v554.js`. Atajos: `#bOnl` (üåê `onlOpen`) y `#bLib` (üìö `libOpen`).
-- Eclipse: `eclInfo/eclOn` (d√≠a por hash de la fecha UTC, 1 de cada 4, una hora UTC); `spawnMob` ‚Üí `mobFuria`; √ó2,5 en `killMob`.
-- Facciones: `P.fac` ('a'/'l'), `ev/fw/{semana}/{jugador}` {n, f, p, rg}; `facSum`, `facMap` (mapa del mundo por regiones). Premio: marco `faccion`, 400.000, +5 % de experiencia la semana siguiente.
-- Hermandad: presencia `hbq` (propuesta) / `hba` (acepto) con `NET.myId`; `P.blood = {n}`; cerca (<170 px): +15 % y golpe doble cada 8 s.
-- Isla: `P.isl.lv` 1-5, mapa `isla_<nombre>` con `sky: 1`; presencia `isl`/`isn` para visitar. Al cargar dentro de la isla, el s√≥tano o la sede se vuelve fuera (`startGame`).
-- Clases avanzadas `SPECS` (`P.spec`, nivel 500). Biblioteca `TBOOKS` (24, `P.books`).
-- Herencia: `k.inh` (tu forma) y `k.fus2` (fusi√≥n al crecer si encaja). Carrera: juez `v8_carrera_drg` en el cielo, `raceStart`, `P.raceBest`, marco `carrera`.
-- **Reglas: a√±adido `ev/fw` en `docs/firebase_rules.json` (pegar otra vez).** Prueba: `tests/v554.txt`.
-
-## 5.54 (build 175): tercer despertar de clase y Lupa ordenada
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v555.js`. Ya exist√≠an la Ascensi√≥n (`6ze_ascension.js`, nivel 190, `app.asc`) y la Evoluci√≥n de clase (`6zs_sky.js`, nivel 240, misi√≥n q42 ¬´Despertar del V√≠nculo¬ª, `P.evo`). La ¬´clase avanzada¬ª de la 5.53 (`SPECS`, `P.spec`) pasa a ser el **tercer despertar**: nombres nuevos (`SPEC2`), solo cuenta con `P.evo`, y `libOpen` ense√±a los tres pasos.
-- Lupa ‚Ä∫ Sistemas: fuera las entradas resumen (`v546`, `v548`‚Ä¶`v554`), dentro una por novedad (`n_*`) con flecha cuando hay sitio. `SR_GUIDE.tejedor` para la pesta√±a Subrazas. Prueba: `tests/v555.txt`.
-
-## 5.55 (build 176): modos online nuevos, pesca de altura, arque√≥logo y museo, tren nocturno, estaciones
-
-Sergio eligi√≥ de las ideas todas menos la mazmorra por turnos, la ciudad que crece y las mascotas que trabajan, y pidi√≥ todos los modos en üåê Modos online y cada novedad en la Lupa.
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v556.js` (online). Canal de golpes `x6` en la presencia (`x6Send(id, k, %)`, `X6_RECV[k]`, con n√∫mero de serie como el PvP); el da√±o es un % de la vida (`v6Hurt`), no depende del nivel. `V6_PRES`/`V6_RECVS` para a√±adir campos a la presencia. `o.mk` = clave de correo (`evMe()`), se guarda en `P.mailBook`. `V6DBG.terr` / `V6DBG.fe` fuerzan fin de semana / festival en las pruebas. Categor√≠a de mapa `MAPC.online`, `v6Poi` (texto que se actualiza).
-  - Territorios: estandarte `terr_flag` por pueblo (`TR6.flag`), `terrStart` (ACT `terr`, 60 s, 4 oleadas `terrMob`), Firebase `ev/tr/{semana}/{pueblo}/{gremio}` {n, tg, ic, p}; due√±o = m√°s puntos la semana anterior (`terrOwner`); impuesto diario `P.terrTax`.
-  - Caravana online: ampl√≠a la de los caravaneros (`CARAVAN` de `6x_legacy.js`): presencia `cv`, `bnd` (modo bandido `P.bnd`), `cvl` (qui√©n la saque√≥). Golpes `cv` (a la caravana) y `bd` (al bandido). Marco `bandido` a los 5 saqueos.
-  - Festival: `feOn()` domingo 01:00 UTC (= s√°bado 20:00 Lima), torre `fe_yagura` en Asakusa (`FE6.at`), corro de 16 NPC, fuegos, Bon Odori (ACT `fe_bon`), votos `ev/fe/{semana}/{jugador}` {n, v}; ganador: marco `estrella_fest` + 1.000.000. Marco `matsuri` al ir a uno.
-  - Restaurante: puerta `rs_door` en Albor (`RS6.door`), mapa `resto_<due√±o>` (`makeResto`, nivel 1-5 por `rsLv(xp)`), turno ACT `rest`, socios por presencia `rsi` (invitaci√≥n) y `rsb` (trabajando), Firebase `ev/rs/{due√±o}` {n, xp, m}. `P.rest = {o, on}`, `P.restC.xp`.
-  - Correo: Firebase `ml/{clave}/{id}` {f, x, g, i, q}; `mlOpen`, sondeo cada 90 s, p√°jaro del Cartero del cielo (`ML6.bird`). `P.mlGot` evita cobrar dos veces.
-  - Apuestas: `betOpen` (Lanista o Modos online), fichas `ficha_coliseo`, `BET6.cur`; el espectador apaga su PvP; se resuelve con `kb` (qui√©n derrib√≥) en la presencia. Marco `apostador`.
-  - Presa: ACT `presa` (150 s, √ó1,3 velocidad, zarpazo `ps` 12 %), cazadores `ph` 1,5-3 %, `pry`/`prc` en la presencia, `preyDraw` sustituye al personaje. Marco `cazabestias`.
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v556b.js`:
-  - Pesca de altura: NPC `capitan_altura` (Puerto Coral), oficio `altamar` (`addJob`), ACT `alta` (barco por el mar con `altWater`, red, pulso con gigantes), peces `ma_*`. `P.boat = 1` durante el viaje (si no, el puente de hielo te devuelve a la orilla).
-  - Arque√≥logo: `v8Job('arqueologo', 'trujillo')` dentro de Chan Chan + excavaci√≥n en Chich√©n Itz√° (`ARQ_MX`, `XACT.arq_mx`, `ACT.inMap = 'mexico'`). Piezas `ARQ6` (8), `P.arq = {pc, mus}`, mesa `arq_mesa` (ACT `arqmesa`), museo `museo_<due√±o>` (`makeMuseo`), presencia `mu`. Marcos `arqueo` (oficio 15) y `museo`.
-  - Tren nocturno: en `jp_shin_*` de noche (`ipNight`), revisor `jps_revisor` ‚Üí `tmStart` (ACT `tmis`): 4 pasajeros `tm_s0-3`, 3 pistas (zapato, olor, destino), una sola persona encaja en las tres. `P.tmDay` (un caso por d√≠a del juego), marco `detective`.
-  - Estaciones: ya exist√≠an (`calDate().season`); ahora peces `sf_*` (15 % en `pickFish`), platos `est_*` (curan, sin bonos de fuerza), accesorios `c_est_orejeras/wagasa/kitsune/tanuki` (fitKind, 0 avisos en fitcheck), Tsubaki `vend_estacion` en Albor y Asakusa, part√≠culas en Jap√≥n.
-  - `onlOpen` nuevo con todos los modos en tres grupos; Lupa: `n_terr`, `n_cvon`, `n_fest`, `n_rest`, `n_correo`, `n_apuestas`, `n_presa`, `n_altamar`, `n_arqueo`, `n_tren`, `n_estaciones` (y `n_modos` actualizado).
-- **Reglas nuevas en `docs/firebase_rules.json`: `ev/tr`, `ev/fe`, `ev/rs` y `ml`. Sergio tiene que pegarlas en la consola de Firebase** (si no, territorios, votos, restaurante compartido y correo no guardan).
-- Prueba: `tests/v556.txt`. Muestra de los accesorios: `tools/dev/mock.py` con `fitItems().filter(o => o.id.startsWith('c_est_'))`.
-
-## 5.56 (build 177): inventos y m√°s modos online
-
-Sergio pidi√≥ todas las ¬´cosas que no hay en otro juego¬ª y todos los modos online de la lista; los oficios, m√°s adelante.
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v557.js` (inventos):
-  - Telar de recuerdos: hilos = `P.bossKills` sin tejer; telar `tz_telar` en cada casa (`makeHome`), ACT `tejer`, `P.tapiz`; tapiz encima del telar; visita `tapiz_<due√±o>` (presencia `tz`). Marco `tapiz`.
-  - Sue√±os: ampl√≠a `dreamEnter` (4.36): tema por `calDay() % 4` (`DRM_TH`, superposici√≥n con `globalCompositeOperation`), mascota que habla (`PETE.chat`), 5 estrellas (`DRM7.st`). `P.drmLog`, marco `sonador`.
-  - Sombra: `SOMB`, cada 75 s un 8 % de probabilidad (nivel 20+, al aire libre); roba el 10 % del oro (m√°x. 50.000). Marco `sombra`.
-  - Colores perdidos: `colzToday()` (3 piedras del camino al d√≠a, semilla de la fecha real), ACT `colz` al entrar, gris con `saturation` en `V8_UNDER`, `P.colz`, `pigmento_lienzo`, NPC `tinta_aprendiz`. Marco `lienzo`.
-  - Recuerdo del Velo: NPC `horas_velo` + reloj `horas_reloj` (Albor), mapa `albor_pasado` (`makePast`, sepia), NPC `past_miren/tobo/nia`, 3 semillas ‚Üí `P.pastTree` ‚Üí objeto `past_tree` visible en Albor (`PTREE`). Marco `fundadores`. Salida con `musOut` (`P.musVisit`).
-  - Botellas: Firebase `bt/{id}` {f, fk, x}; tirar junto al agua (`btNearWater`); cada 3 min puede aparecer una en la arena (`BT7.bottle`); contestar = carta a `ml/{fk}`.
-  - Pueblo del d√≠a: `pdToday()` (pueblo + reto `monedas`/`baile`/`verso`), `P.pdDay`.
-  - Mascota con oficio: `gainJobXp` suma a `P.petJobP[mascota][oficio]`; a los 300 aprende (`P.petJob`): +15 % de experiencia y +10 % de paga (`v8Pay`).
-  - Linternas: altar `ln_altar` (Albor), Firebase `ev/ln/{semana}/{jugador}` {n, w}; `LN7.win` = deseo m√°s pedido la semana anterior (`oro`, `oficio`, `suerte`, `nieve` ‚Üí `curWx`).
-  - Puentes: `PT_B` (nhar, brasa), Firebase `ev/pt/{puente}` (contador de aportes, meta 60, 50.000 de oro, 5 al d√≠a); `ptBuild` pone `T.BRIDGE` en el mundo (no tocar `W.wdist`: lo usa el dibujo de nen√∫fares).
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v557b.js` (online):
-  - Relevos: NPC `maestra_postas`, `RL_CP` (Albor ‚Üí Llanuras ‚Üí Colinas Orcas ‚Üí Puerto Coral), presencia `rl` {L, s, d}, ACT `relevo` (se arma dentro de la transici√≥n), Firebase `ev/rl/{semana}` {n, t}.
-  - Teatro: escenario `th_stage` (Albor), `TH_PLAYS` (3 obras), presencia `th` {L, p, s}, papeles libres = NPC, votos `x6` `tv`. Marco `teatro`.
-  - Esculturas: cubo `sa_cubo` en la playa de Puerto Coral (`SA7.at`), ACT `arena` (cuadr√≠cula 8√ó5), Firebase `ev/sa/{semana}` {n, g} y votos `ev/sav/{semana}` {n, v}. Marco `arena`.
-  - Torneo de dragones: al terminar una carrera (`ACT.at >= 10`) guarda `P.drW` y `ev/dr/{semana}` {n, t}; presencia `drc`. Marco `dragon_campeon`. (No hay crianza de dragones.)
-  - Duelo de cocina: NPC `chef_bruno`, mapa `cocina_duelo` (`makeCocina`), reto por presencia `cdq`/`cda`, ACT `cdue`, contra el chef si no hay rival. Marco `chef`.
-  - `onlOpen` se ampl√≠a a√±adiendo botones a los tres grupos. Lupa: `n_tapiz`, `n_suenos`, `n_sombra`, `n_colores`, `n_pasado`, `n_botella`, `n_pueblodia`, `n_petjob`, `n_linternas`, `n_puentes`, `n_relevos`, `n_teatro`, `n_esculturas`, `n_torneodr`, `n_duelococina`.
-- **Reglas nuevas en `docs/firebase_rules.json`: `bt`, `ev/ln`, `ev/pt`, `ev/rl`, `ev/dr`, `ev/sa`, `ev/sav`. Sergio tiene que pegarlas otra vez (borrar todo y pegar el archivo entero).**
-- Prueba: `tests/v557.txt`.
-
-## 5.57 (build 178): Despertar Dorado (guardado, bloqueado)
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v558.js`: `SR.dorado` con 3 fases (`forms`: 1 Despertar, 2 Chispa del Hilo, 3 Corona de Luz). Bloqueado (`DZ_LOCK`): el ritual no lo da, `srUse` lo rechaza y un tick lo quita de `srOwn` (salvo `P._dzTest` en pruebas). Poderes `FORM_POW.dorado` y fuerza = ¬´???¬ª.
-- Aspecto (lo eligi√≥ Sergio de la primera muestra): `heroLook` cambia en cada fase el peinado (`DZ_HS`: chico 32 ‚Üí 27 ‚Üí 7, chica 52 ‚Üí 54 ‚Üí 51), el pelo a `HAIRS.dz_oro`/`dz_oro3` y los ojos a turquesa; `dzDraw` (en `drawHero`) a√±ade en la fase 3 la melena hasta la cintura (capa 6, tambi√©n en HD). `srSet(3)` envuelto como el Cristal 2.0. Aura (`dzAura` en `WORLD_DRAW`): brillo suave en la 1, aura dorada con hilos de luz y rayos en la 2 y la 3.
-- Muestra de la fase 4 (Bestia Carmes√≠ del Hilo: pelaje carmes√≠, cola, aura roja) guardada para m√°s adelante: `tools/art/muestras/dorado_fase4.py`.
-- Muestra de los reemplazos de la versi√≥n Play Store: `tools/art/muestras/play_reemplazos.py`.
-- Para desbloquear: quitar `DZ_LOCK`, darle misi√≥n, poderes (`FORM_POW.dorado`), fuerza por fase comparada con el drag√≥n, gu√≠a `SR_GUIDE.dorado`, y comprobar el online (`upsertRemote`/`lkGear`: hoy `sf` se reduce a 1 en `6zz9_v463.js`, hay que permitir 2 y 3).
-- Prueba: `tests/v558.txt`.
-
-## 5.58 (build 179): mejoras de comodidad
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v559.js`: bot√≥n üß≠ `#bQh` (`qhOpen`: misi√≥n seguida, zona por nivel con `REGIONS` + `QH_ZONES`, eventos activos); pesta√±as de Atajos `#trTabs` (`TR_TABS`, `P.trTab`; botones nuevos sin pesta√±a salen en ¬´Ayuda¬ª); puntito rojo `.hasdot` (`dotFlags`, tambi√©n en `#bHub`); tutorial de primera vez (`openModal` envuelto: busca en `GSIS` el t√≠tulo de la ventana, ense√±a su primera l√≠nea, `P.tutSeen`); regalo diario con racha de 7 (`P.dailyR`) y semanal (`P.weeklyR`), solo desde nivel 3 y 3 monstruos vencidos.
-- Sergio no quiso los filtros del mapa. C√°lculo de nivel 1 ‚Üí 500: unos 23.500 monstruos (~35-45 h con misiones y bonos): normal.
-- Prueba: `tests/v559.txt`.
-
-## 5.59 (build 180): Diario del h√©roe
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v560.js`: `P.heroLog` (p√°ginas {d, ic, t, lv}) y `P.heroSnap` (foto de jefes, hijos, formas, fusiones, marcos, pareja y tramo de 50 niveles); un tick cada 2 s compara y escribe p√°ginas nuevas. Bot√≥n üìî `#bDiary` (pesta√±a Ayuda), `hlOpen`; presencia `dy` (√∫ltimas 8 p√°ginas) para leer el diario de amigos online. Idea pendiente: dibujar en cada p√°gina el aspecto del h√©roe de ese momento. Prueba: `tests/v560.txt`.
-
-## 5.60 (build 181): el diario como libro de verdad
-
-- `src/6zz9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v561.js`: `hlOpen` abre una capa propia `#hbOverlay` (no un modal) con `#dyBook`: portada de cuero con el h√©roe (`P.atlas`), p√°gina de presentaci√≥n, una p√°gina por haza√±a y p√°gina final. Dos p√°ginas a la vez en horizontal, una en vertical; flechas, tocar el borde o deslizar (`hbTurn`), animaci√≥n `.hbflip`. **Ojo: `#hbBook` ya es el bot√≥n del Libro en la barra r√°pida: no reutilizar ids `hb*` del hotbar.** Prueba: `tests/v560.txt`.
-
-
-## 5.61 (build 182): auras cosm√©ticas en el Armario
-
-Ventisca aprob√≥ las seis muestras grandes y pidi√≥ comprarlas con la moneda existente. `src/6zzz0_cos_aura_art.js` conserva sus dise√±os: Energ√≠a violeta (25.000), Tormenta celeste (40.000), Corona solar (60.000), √ìrbitas astrales (80.000), Eclipse fracturado (100.000), Jard√≠n espectral (50.000 de oro). `src/6zzz1_cos_auras.js`: Armario ‚Ä∫ Auras junto a Cosm√©ticos/Estilista/T√≠tulos/Cara; ¬´Ver¬ª gratis, compra permanente por personaje, equipar una y quitar gratis; Lupa ‚Ä∫ Sistemas. `cosAuraOwn`/`cosAura` en SAVEKEYS, migraci√≥n de partidas antiguas. **P.auras no se toca**, son buffs temporales anteriores. Presencia online `cau`, validada por lista cerrada.
-
-Regla permanente de Ventisca: conservar las diez estructuras (cinco por sexo), las caras, el pelo, la ropa y el motor originales. Se toma el fotograma final del atlas (incluye los peinados futuros) y se dibujan los VFX aparte antes del sprite, sin cambios de estad√≠sticas. Cach√©s: 80 cuadros y 24 efectos, 12 fps de efectos (8 en modo optimizado), hasta 3 construcciones nuevas de efectos remotos por fotograma. Pruebas `tests/auras/browser.py`: compras, oro insuficiente, no cobrar dos veces, guardado, migraci√≥n, red, los 151 peinados en diez cuerpos/cuatro direcciones, dise√±os, cach√©s, interfaz y capturas.
-
-## 5.62 ¬∑ Dawn / Foosha, preparado y con viaje cerrado
-
-- Se integra la muestra aprobada en el motor nativo: 720 √ó 360 casillas, suelo suave por chunks, molinos, Partys Bar, Goa/Colubo, puerto y palmeras costeras. `6zzz1z_dawn_terrain.js` contiene campos precalculados; regenerar con `node tools/dev/dawn_bake.cjs` desde `tools/dev/dawn_design.js`. No calcularlos durante el juego.
-- `6zzz2_dawn_map.js`: mapa, objetos, colisiones y ocho campamentos (tres piratas cada uno); carga por proximidad, sin √©lites aleatorios, fuera de Foosha.
-- `6zzz3_dawn_people.js`: Shanks, Benn Beckman, Lucky Roux, Yasopp, Limejuice, Building Snake, dos marineros de fondo, Makino y Luffy. `drawHero`/`fitKind`/HD, diez estructuras y cuatro direcciones; NPCs amistosos, no enemigos para farmear.
-- Pirata pendenciero nivel 500: copia el balance de `cb_golem` (245929 vida, 38692 ataque bruto, 1174 defensa, 11085 EXP de f√≥rmula; el bono global √ó5/3 da 18475 EXP normales antes de modificadores del jugador, y 552 oro). Mantiene furia y modificadores globales. MAXLV permanece 500.
-- Marina **existente** (`marina`, Puerto Coral 229,129) a√±ade ¬´Isla Dawn ¬∑ viaje cerrado¬ª. `DAWN_TRAVEL_OPEN=false` es una constante de versi√≥n y `setMap` rechaza la llegada. La fruta del diablo es requisito futuro sin recetas, drops ni entrega; aun con fruta en inventario el viaje queda cerrado. Nunca cobrar ni consumir nada. Sus otros destinos siguen funcionando.
-- Primera ambientaci√≥n para Romance Dawn, **no** se afirma que el cap√≠tulo completo est√© implementado. No publicar un acceso hasta que Sergio lo pida. Referencias: perfil oficial Shanks https://one-piece.com/character/Shanks/index.html y Foosha https://live-action.onepiece-base.com/location/windmill-village/.
-- Pruebas: `tests/dawn/browser.py`, regresi√≥n de auras/pelos/red, actualizador y fitcheck. Im√°genes nativas de muestra adem√°s de capturas del juego en CI.
-
-
-## 5.63 ¬∑ Bailes del armario
-
-- `src/6zzz4_bailes.js`: diez bailes aprobados (Thriller, Single Ladies, Carlton, Running Man, Shuffle, Charleston, Rasputin, YMCA, Disco y Merlina), 32 cuadros a 12,5 fps. Armario ‚Ä∫ Bailes: Ver gratis, Comprar con `P.gold` (5.000‚Äì12.000), bot√≥n Abrir mis bailes hacia el `#bEmo`/`#emoPop` existente.
-- Usa `P.dances` y SAVEKEYS existentes; compra idempotente, sin otra moneda ni inventario. Conserva pase y fiestas. No a√±ade bot√≥n de gameplay. Animaciones locales/remotas a trav√©s de animN/stepAnim; el render ya no limita todos los bailes a cuatro cuadros.
-- Pose original y brazos articulados solo con `danceJoints`, anclados a hombros, longitud limitada; respeta piel en manga corta y pu√±os. Atlas de vista previa limitado a tres; solo anima el seleccionado; usa pelo/ropa/aura actual.
-- ES/EN, ayuda en Lupa ‚Ä∫ Sistemas. Validaci√≥n de compra, guardado, bot√≥n existente, 3.200 cuadros HD (10 cuerpos √ó 10 bailes √ó 4 vistas √ó 8 poses), relojes local/remoto, m√≥vil, auras y actualizador.
-
-## 5.64 ¬∑ Herramientas equipables, barra de abajo, minerales y peces (Sergio: ¬´el t√≥nico da error rojo; no me deja equipar el hacha; quita lo autom√°tico¬ª)
-
-- Arreglo: `useItem` (52_player) usaba `id` en vez de `s.id` en los t√≥nicos ‚Üí error rojo ¬´id is not defined¬ª. Pociones: `POT_CD` = 30 y espera por grupo en `src/6zzz5_herramientas.js` (`potGroup`: heal ‚Üí `P.healCd`, man√° ‚Üí `P.manaCd`, t√≥nicos/otras pociones ‚Üí `P.buffCd`).
-- Herramientas: `P.tEq = {tala, mineria, pesca}` (SAVEKEYS). `bestTool` de esos tres oficios devuelve SOLO la equipada (`eqTool`); la pala sigue igual. La primera herramienta de cada tipo se equipa sola y `tEqMigrate` equipa la mejor al cargar si no hay ninguna. Bot√≥n Equipar en el inventario (marca ¬´E¬ª); ¬´Vender basura¬ª no la vende.
-- Barra `#hotbar` (orden `HB_SLOTS`): `hbAxe` ¬∑ `hbPot` ¬∑ `hbPick` ¬∑ `hbRod` ¬∑ `hbFree` (‚òÖ, `P.hbFree`, mantener pulsado = elegir) ¬∑ `hbBag` ¬∑ `hbChar` (icono del arma equipada) ¬∑ `hbBook`. `body.hb8` reduce las casillas y en horizontal desplaza la barra 4,6em a la izquierda para no tapar ‚óá. Brillo `.near` si hay √°rbol/veta/agua (`hbFindRes`, `hbFindWater`). Teclado: Z/X/C/V.
-- ‚öî ya no tala/pica/pesca: `interactTarget` devuelve null para `tree`/`ore`/`fish`; `hbGather(job)` copia la l√≥gica de `doInteract` para √°rbol/veta y llama a `startFishing`. La ca√±a se mantiene pulsada para recoger (`reel.hold`). Textos de misiones de oficio en `HB_JOBS`.
-- `toolNeed(job, tier)` (52_player): niveles 1-11 como antes (`ceil(t/2)`); 12-18 piden potencia t-5 (hacha/pico) o t-4 (ca√±a). `RESLV` 12-18 = 78‚Ä¶114. `JOB_EXT` (+45) sube Tala/Miner√≠a/Pesca a 120 (+30 maestr√≠a) v√≠a el tope de `6zn_v37`.
-- `NV_RES`: minerales `ore12-18` (Aurorita, Cerule√≠ta, Velonita, Quilla, Cuarzo de Vinicunca, √ìpalo de Fuego, Tejedita) y maderas `log12-18` (especies `arbolnube`, `sauceaurora`, `roblevelado`, `quenua`, `palosanto`, `ahuehuete`, `arboltelar`). Se colocan al entrar en `cielo`, `reino_celeste`, `velo_roto` (14 y 18), `lima_norte`, `cusco` (en `CZ_VI`, Vinicunca) y `mexico` (`nvPlace` en `setMap`/`otherPOI`, categor√≠a de mapa `nvveta`, `NV_AT` para la flecha).
-- `NV_TOOLS`: `hacha7-13`, `pico7-13`, `cana8-14` (nivel 170-450) en la herrer√≠a; la de potencia p se hace con mineral/madera de nivel p+4 (hacha7/pico7 con Eclipsita/Sombra), as√≠ no hay c√≠rculo.
-- `NV_FISH`: 40 peces `pz_*` (nivel 12-18) en h√°bitats del mundo y en `peru`/`andes`/`mexico`/`japon` (`FISH_MAP`: se pesca con la ca√±a en Lima, Lima Norte, Trujillo, Cusco, Machu Picchu, M√©xico, Xochimilco y Jap√≥n). Forma de dibujo en `FX_SHAPE`. Algunos peces b√°sicos ganan esos h√°bitats.
-- Don Anselmo (`cebero`, muelle de Puerto Coral, `NPC_CAT` store): lombrices (`lombriz`) y `cebo_dorado` (buff `cebo`: espera √ó0,65/√ó0,45, +20/40 % XP de pesca, m√°s peces de nivel alto) y los 40 peces por oro o lombrices. Lombrices tambi√©n al talar (15 %) y excavar (25 %) y en la tienda de Albor/Puerto.
-- Lupa ‚Ä∫ Sistemas `herram564`; ¬´D√≥nde conseguir¬ª con flecha (`itemSources` envuelto). Prueba manual con scripts de play (talar, minar en Cusco, pesca, tienda, mapa).
-
-## 5.65 ¬∑ Elegir montura, curas equilibradas, recursos a 3 s
-
-- `src/6zzz6_v565.js`: con 2+ monturas, `toggleMount` abre `mountPicker` (lista de `P.mounts`, montar/cambiar/desmontar). Cambiar en marcha pone `P.mount` y `netPresence(true)` (viaja en `o.mt`). Con `window._mPick` se llama a la funci√≥n original con sus comprobaciones de terreno. Kaela queda fuera.
-- Curas (`potGroup` en `6zzz5`): grupo `food` (platos, comida y bebidas que curan) con 20 s (`P.foodCd`); tope por uso `healCapK`: pociones 40 % de vida/man√° m√°ximos, elixir 60 %, comida 25 % (se recorta `I.heal` solo durante la llamada). El viejo `POT_CD` de `6zz9e` se apaga si existe `potGroup` (antes bloqueaba la comida con la espera de las pociones).
-- Vetas/√°rboles de `nvPlace` llevan `o.nv`; `respawnResources` los repone a los 3 s.
-- `docs/skill_the-bound-dev.md`: skill corta para pegar en la cuenta (la sincronizada ocupa ~45 KB y estaba en la 4.2).
-
-## 5.66 ¬∑ Barra limpia, brazos de baile, 5 auras (Sergio: ¬´quita Ôºã y el libro¬ª; ¬´los bailes no mueven los brazos con la ropa¬ª)
-
-- `src/6zzz7_v566.js`: `HB_HIDE` oculta `#hbFree`, `#hbBook` y el bot√≥n `#ihbf` del inventario (el c√≥digo sigue). La barra vuelve a quedar centrada (desplazada 2,4em en horizontal).
-- Bailes: el GIF que mand√≥ (`TheBound_10_Bailes_GIF.zip`) usa las mismas poses que `danceShopPose`; el problema era que los brazos (tag 3) quedaban del color de la ropa y sin borde. `35_art_hero` guarda en `p._dArms` los p√≠xeles de los brazos delanteros con `ps.danceJoints`; un `drawHero` final los repinta encima de todas las capas, con contorno `OUTL` bajo `torsoTop-1` y aclarados (+48) si la luminancia < 70.
-- Auras: `COS_AURAS` + `escarcha`, `carmesi`, `humo`, `prisma`, `fatuo` (45k-90k de oro). Dibujo en `AURA2` a media resoluci√≥n con `COS_AURA_FX.maskOf` (filas de la silueta del atlas final), envolviendo `COS_AURA_FX.draw`. El tope de `cosAuraOwn` ya no es 6 sino el n√∫mero de auras.
-
-## 5.67 ¬∑ Oficios en ¬´¬øQu√© hago ahora?¬ª
-
-- `src/6zzz8_v567.js` envuelve `qhOpen` (6zz9‚Ä¶v559) y a√±ade, tras ¬´Ahora en el mundo¬ª, la secci√≥n ‚öí Oficios X/68: primero `QH_CORE` (tala, mineria, pesca) hasta su tope sin maestr√≠a (`jobBaseCap` = `JOBMAX` + `JOB_EXT`), luego el primer oficio de `JOBS` sin terminar. Botones ¬´Ll√©vame¬ª (`JOB_GUIDE[k].find` ‚Üí `setWp`) y ¬´Ver en la Lupa¬ª (`GJOB` + `guiaJobs`). `JOB_GUIDE` de los tres oficios ya habla de las casillas.
-- `AGENTS.md`: regla de herramientas/casillas para el futuro.
-
-## 5.69 ¬∑ Error rojo en la selva peruana
-
-- `makeSelva` (6zzz9a) no pon√≠a `M.exit`; `updatePlayer` (53_maps) le√≠a `M.exit.y` al caminar hacia abajo en cualquier mapa no-mundo ‚Üí error cada fotograma (congelado y saltos). Ahora la selva tiene `M.exit = {x:-9, y:-9}` como Cusco y `53_maps` comprueba `M.exit &&`. **Todo mapa nuevo debe tener `M.exit`** (usa `{x:-9, y:-9}` si se sale en veh√≠culo).
-
-## 5.70-5.73 ¬∑ Mar de Dawn (resumen, hechas en otro chat)
-
-- 5.70 (`6zzzd_dawn_ships.js`, `6zzze_alvida_battle.js`): Mar de Dawn de 1.168 √ó 360 casillas; desde nivel 500 Marina da un bote manejable; abordaje del gale√≥n, tripulaci√≥n y Alvida; mazo de Alvida (guerrero), bestiario y tim√≥n del gale√≥n. Little Garden en el mapa con el desembarco cerrado.
-- 5.71 (`6zzzf_luffy_saludo.js`, `6zzzg_dawn_sprites.js`): sprite propio de Luffy ni√±o en Foosha que saluda al acercarte; Ajustes ‚Ä∫ Sprites de Dawn alterna los dos sprites de Alvida.
-- 5.72 (`6zzzh_shells_town.js`): Shells Town al este de Little Garden (mar de 1.648 √ó 360), muelle central, calles y exterior de la Base 153.
-- 5.73: desembarcar en Foosha, Little Garden y Shells Town pide una Fruta del Diablo que a√∫n no se consigue; navegar sigue abierto desde el nivel 500.
-
-## 5.74 ¬∑ Vida en las ciudades (Sergio: ¬´horarios en Per√∫, Lima Norte, Trujillo, Lima, M√©xico y Espa√±a; de noche menos gente y loquitos que te ataquen adaptados a tu poder; agrega todo menos lo social¬ª)
-
-Todo en `src/6zzzi_v574_vida.js`, guardado en `P.v74` (SAVEKEYS). Sin fuerza nueva para el jugador.
-- Horarios: `V74_CITY` (lima, lima_norte, trujillo, cusco, machupicchu, mexico, espana) con la expresi√≥n de sus NPCs de multitud (`pe_`, `pn_`, `tr_`, `cz_`/`tur_`, `mx_`, `es_`). `v74Dens(h, pa√≠s)` da la fracci√≥n en la calle (Espa√±a: siesta 14:30-17 y cena tarde; M√©xico: noche animada; domingo todos). Cada NPC se queda o se va seg√∫n `v74H(id)`; se esconde con `e.map = 'hidden'` + `e._v74h` y solo si est√° a m√°s de 250 px (no desaparecen delante de ti). Nada cambia mientras hay una actividad `ACT.k`. `e.v74keep` los deja fijos (favor del d√≠a).
-- Vendedores nocturnos `V74_NV` (19:00-4:00) junto al NPC ancla (`pe_1`, `pn_1`, `tr_1`, `cz_1`, `mx_1`, `es_1`); venden con `PE_SELL`. Farolito en `WORLD_DRAW`.
-- Loquitos: `MOBS.lq_pe/lq_mx/lq_es` con looks `HLOOKS.lq1-3` (humanoides del motor). Entre 22:00 y 5:00, cada 28-58 s (45 %), m√°ximo 2, salen de la casa de un NPC escondido a 130-300 px. `v74LqScale` usa tus `P.S` reales: 6-10 golpes para tumbarlos y 25-35 de los suyos para tumbarte; XP √ó1,4 y algo de oro. Se van de d√≠a, si te alejas 620 px o cambias de mapa. Contador `P.v74.lq`.
-- Rumores (`v74Facts`): di√°logo ¬´üëÇ ¬øQu√© se dice por aqu√≠?¬ª en la multitud de las ciudades y los aldeanos (`def.tf`), y cuchicheos (`v74Whisper`).
-- Favor del d√≠a (`P.v74.fav`, uno por d√≠a de juego) con madera/mineral/pez/cosecha seg√∫n tus oficios o comida del puesto nocturno; flecha con `itemSources`. Visitas a casa: `v74_vecina`/`v74_vecino` en el jard√≠n con regalo (9-19 h, 55 %).
-- Animales: entidades `type: 'san'` (¬°el campo es `ak`, no `k`: el render trata `d.k` como objeto del mapa!), atlas con `genPet` y un `PETS.__v74` temporal. ‚öî cerca para acariciar (si no hay un NPC m√°s cerca); pescado ‚Üí el gato te sigue.
-- Huerto por estaciones `V74_SC` (2 por estaci√≥n): en su estaci√≥n √ó2 de velocidad y +1 pieza, fuera √ó0,5. El granjero (`shop: 'farm'`) vende las de la estaci√≥n √ó5. `farmAction` cosecha todos los listos del mapa y resiembra los vac√≠os a 220 px (`v74HarvestAll`).
-- Casa (`v74HomeMap`: planta baja de la casa nueva): `v74KidPhase` escuela L-V 8-14 (solo hijos de etapa 1: se quitan y vuelven solos), jard√≠n, cena (19-22) y cama (22-7, `e._sleep`). Cena en la mesa (16,6) con pareja o hijos: vida/man√° llenos y +15 % de exp. de oficio 30 min (`P.v74.dinB`). Diario por hijo `k.dia` + `k.log` de expediciones (bot√≥n üìñ en `openKid`). Fotos `P.v74.pics` (m√°x. 6, PNG 84√ó60 dibujado con los atlas): boda, nacimiento, crecer, cenas; las 3 √∫ltimas en la pared del sal√≥n (20,4-23,3) y galer√≠a mirando la pared.
-- Atajos: üè† `v74GoHome` (cada 15 min; no en pelea, mazmorras ni Dawn) y üß∫ `v74LifeOpen` (lista de compra, Bolsa de rescate `P.v74.bag` que recibe lo que `giveItem` no pudo meter, favor y avisos `P.v74.ntf`). Inventario: buscador üîé y chip ‚öí Oficio (filtran ocultando casillas, sin re-render). Modo foto (ya exist√≠a en la Bit√°cora): ‚è± 3 s y üë®‚Äçüë©‚Äçüëß foto de familia.
-- Pruebas: `tests/v574.txt` (Lima d√≠a/noche, loquito, rumores, favor), `v574b` (vendedora, animales, inventario, lista, bolsa), `v574c` (cena, fotos, diario, üè†), `v574d` (escuela, huerto, avisos, temporizador), `v574e` (M√©xico, Espa√±a, Trujillo, Lima Norte, Cusco; tambi√©n con `?lang=en`).
-- La foto y el modo foto ya exist√≠an (5.11); el ¬´social¬ª 16-17 no se hizo (Sergio lo descart√≥).
-
-## 5.75 ¬∑ Ciudades que viven (Sergio: ¬´agrega todo¬ª + ¬´en Atajos hay un bot√≥n que no se ve, que se pueda deslizar¬ª)
-
-Todo en `src/6zzzj_v575_ciudad.js` (estado en `P.v74`: `rep`, `adopt`, `lqClaim`, `bday`, `fest`, `petLook`).
-- Atajos: `body.hubOpen #tr .trbtns` con `box-sizing:border-box`, `max-height:var(--hubMax)` (calculado cada tick con `v75HubFit` = alto de ventana ‚àí arriba del panel ‚àí 8) y `overflow-y:auto`; clase `v75more` = brillo abajo si queda contenido. Un toque tras deslizar no cuenta como clic.
-- Clima en ciudades: `curWx` envuelto (antes las ciudades daban siempre ¬´clear¬ª): Lima/Lima Norte lluvia ‚Üí `fog` (gar√∫a), Trujillo casi nunca llueve. `drawWeather` se dibuja en las ciudades poniendo `M.isWorld` un instante. `v74Dens` envuelto: lluvia √ó0,55, verano +0,1, fiestas +0,25. Paraguas en `drawEnt` para el 75 % de la multitud.
-- Fiestas `V75_FEST` por mes del juego (no se repiten con las `REL` de 6zyzx: se quit√≥ ¬´Se√±or de los Milagros¬ª porque ya existe el Mes Morado). Guirnaldas y confeti en `WORLD_DRAW` alrededor del ancla, anfitri√≥n `v75_fest_<k>` con regalo diario y comida (`PE_SELL`). Items nuevos `v75_pan_muerto`, `v75_chiriuchu`.
-- Tr√°fico: `M._v75cars` guarda todos los coches y `M.lcars` se recorta por `v75TrafDens(h)`; en hora punta las combis vocean m√°s. Peatones `LM_PED` recortados a 36 √ó densidad.
-- Puestos (`PE_SELL` en ciudad, salvo `nv_` y `v75_`) cerrados de 22 a 7 salvo `v75Is24(id)` (30 %): se quitan las opciones üõí y salen ¬´üîí CERRADO¬ª.
-- Vecinos con rutina: 3 por ciudad `v75r_<mapa>_<i>` (`V75_RN` por pa√≠s), casa/trabajo cerca del ancla (`M._v75r`), fases `v75RPhase`, caminan con `moveEnt` (si se atascan fuera de pantalla saltan). `updateNPC` no los toca. Cumplea√±os `v75BdayOf` (50 % de los d√≠as): fiesta 18-21:30 en la plaza con globos e invitados; regalo de comida ‚Üí oro y +2 de reputaci√≥n.
-- Serenos/polic√≠as `v75_ser_<pa√≠s><i>` (21-5:30) patrullan cerca de ti con linterna, corren al loquito y le quitan 10 % cada 1,4 s; recompensa por `S.lq - S.lqClaim`.
-- Adoptar: `v75PetHook` (llamado desde la caricia de 6zzzi) cuenta d√≠as por `e.akey`; con 3 d√≠as sale ¬´Adoptar¬ª ‚Üí `PETS.v75_michi` (+5 % exp. oficio) o `PETS.v75_firulais` (+10 % oro de favores/serenos), con el color del animal (`S.petLook`, borra `ATL` 'PET'+id). `pass: 1` para que no salgan en la tienda.
-- Amanecer 5-8: surfistas en la Costa Verde (`lmCoast`) y pescadores `v75_pesc_lima` / `v75_pesc_tru` (Huanchaco, `trCoast`, `TR_HU`). Mercado s√°bados 7-14: 4 puestos con toldo por pa√≠s (`V75_MK`), el semillero vende las semillas de temporada.
-- Hijos mayores con oficio (`k.v75j`): en casa ganan oro (8 + nivel √ó 1,5 por minuto real) y 1 material cada 6 min (`v75KidMat`), hasta 8 h; ¬´Recoger¬ª en su ventana.
-- Reputaci√≥n por ciudad `v75Rep`: favor +2, loquito +1, recompensa +1, fiesta +1, cumplea√±os +2, caricia +0,5. 5 ‚Üí te saludan por tu nombre; 10 ‚Üí ‚àí10 % en sus puestos. üß∫ Vida diaria ‚Ä∫ üèô Ciudades.
-- Pruebas: `tests/v575.txt` (Atajos, rutina, cierre, sereno, amanecer, mercado, fiesta, adopci√≥n, descuento) y `tests/v575b.txt` (hijo con oficio, Ciudades, mascota).
-
-## 5.76 ¬∑ Barrios, noches y playas (Sergio: ¬´agrega todo¬ª + ¬´en la Lupita una secci√≥n de eventos de ciudades con informaci√≥n de todo lo que agregaste¬ª)
-
-Todo en `src/6zzzk_v576_barrios.js` (estado de sesi√≥n en `V76`; lo guardado sigue en `P.v74`).
-- Lupa ‚Ä∫ üèô Ciudades y vida (`GUIA.tab = 'ciu'`, `guiaCiu`, lista `LUPA_CIU` [id, t√≠tulo, l√≠neas(), flecha()]): ¬´Hoy en las ciudades¬ª se calcula en vivo; el resto resume 5.74-5.76. **Al a√±adir algo de ciudades o vida diaria, a√±√°delo tambi√©n aqu√≠.** El chip se inserta antes de ¬´Materiales¬ª.
-- Combi: proveedor en `V74_X` junto a una combi de `M.lcars` ‚Üí `V76.ride`; `updatePlayer` envuelto pega al jugador a `lmCarXY(c)` y el `drawEnt` del jugador no se dibuja; ‚öî (`doInteract`) baja a la vereda m√°s cercana (`v76Spot` evita `LM_G.ROAD`). 5 de oro. El cobrador vocea el nombre de cada zona nueva.
-- Barrios `V76_AMB` [mapa, zonas (`zoneAt`/`lmZoneAt`), desde, hasta, NPC, cantidad, tipo jog/paint/music/sell]: aparecen cerca de ti y se van al salir de la zona u hora.
-- Comida: humo con `part()` sobre los `PE_SELL` de comida abiertos y colas de hasta 3 vecinos (12:00-14:30, `e._v76q` guarda su sitio).
-- Apag√≥n (`v76Blackout`, 15 % de d√≠as por ciudad, 20:00-1:00): capa oscura con hueco alrededor del jugador, velas en las casas y loquitos m√°s seguidos. Partido (20 % de d√≠as por pa√≠s, 20-22 h; gana 60 %): ¬´¬°GOOOL!¬ª y caravana con bocinas.
-- Canillita 6-10 h (peri√≥dico de 10 de oro con `v76Headlines`). Playa en verano 10-17:30 en Lima y Trujillo con toalla y sombrilla; chubasco 15:00-15:36 (30 % de d√≠as; `curWx` devuelve lluvia aunque sea Lima).
-- Bodas/bautizos (35 % de d√≠as, 11-13:30, en el ancla): arroz ‚Üí comida y +1 de reputaci√≥n; padrino 100 de oro ‚Üí +2.
-- Carterista (`MOBS.v76_carterista`, 10-19 h, cada 2,5-5 min con 30 %): roba 3 % del oro (tope 3.000 + nivel √ó 40), huye con `updateMob` propio; si lo tumbas en 40 s devuelve +20 %.
-- Puesto propio en el mercado del s√°bado (5.¬∫ toldo morado ¬´¬°Se alquila!¬ª): vecinos que vienen a comprar cosecha, semillas, peces, madera o mineral a 1,4-1,8 √ó precio; ‚öî o alejarse cierra.
-- Recreo en Albor (L-V 10:00-10:36 y 12:00-12:36, `v76SchoolAt` busca sitio libre junto al centro): maestra, 4 compa√±eros, tus hijos de etapa 1 (`kidEnt` en 'world') y una pelota.
-- Naturaleza: ¬´¬°Kikirik√≠!¬ª al amanecer, grillos de noche, luci√©rnagas (noche, no invierno) y mariposas (d√≠a, primavera/verano) en `V76.buzz`.
-- Pruebas: `tests/v576.txt` (Lupa, combi, barrios, colas, canillita, carterista, puesto, apag√≥n, recreo; tambi√©n con `?lang=en`).
-
-## 5.77 ¬∑ Atajos por p√°ginas, taxi, misterios y leyendas (Sergio: ¬´la 8 no y la 12 ya est√°; el taxi solo en su lugar; en Atajos botones derecha/izquierda por p√°ginas¬ª)
-
-Todo en `src/6zzzl_v577_ciudad3.js` (guardado en `P.v74`: `newN`, `newD`, `ilustre`, `mys`, `fauna`, `leg`, `pt`, `concert`, `fondaD`).
-- Atajos: `v77HubPage` (cada 250 ms) quita el desplazamiento de la 5.75, mide qu√© botones se ven de verdad (estilo calculado, sin `v77off`), calcula cu√°ntas filas de 4 caben (alto de ventana ‚àí arriba del panel ‚àí barra) y oculta con la clase `v77off` las de otras p√°ginas. Barra `#v77nav` (‚óÄ p√°gina x/y ‚óè ‚ñ∂) dentro de la cuadr√≠cula; sus clics no cierran el panel. Deslizar a los lados (45 px) cambia de p√°gina. Ocultar un bot√≥n de Atajos seg√∫n el sitio: clase `v77hide` (no `style.display`, que lo pisa `trTabsApply`).
-- Taxi üöï (`bV77Taxi`, solo visible en ciudades con `M.lima`, menos Machu Picchu): zonas con `v77Zones` (muestreo cada 5 casillas con `zoneAt`, punto m√°s cercano al centro de cada zona); precio 15 + casillas √ó 0,5; el taxi amarillo llega dibujado, `transition` a la zona.
-- `v77Area(M, clave, x, y, w, h)`: busca un hueco libre (sin muros, objetos, carretera ni agua) y lo guarda en `M._v77a`. Lo usan el escenario, la estatua y la fonda. La estatua se dibuja con `DL_HOOKS` (`xdraw`) para que respete la profundidad.
-- Concierto (25 % de noches por ciudad, 20-23 h): banda `v77_band_<pa√≠s><i>`, luces y p√∫blico; ‚öî cerca = bailar (`doDance`) y +1 de reputaci√≥n por concierto.
-- Mudanzas: un d√≠a por semana por ciudad (`v77MoveDay`), cami√≥n 10-17 h, vecino `v77n_<mapa>_<k>` (hasta 3) que luego entra en `M._v75r` con su rutina (`v75RSetup` envuelto).
-- Huelga (10 % de d√≠as, 6-20 h): `v75Traffic` envuelto quita las combis.
-- Vecino Ilustre: alcalde `v77_alc_<pa√≠s>` (9-17 h); con 25 de reputaci√≥n t√≠tulo `t_ilustre` (a√±adido a `TITLES`/`TIT_ID`) y estatua de bronce (atlas del jugador te√±ido). ¬°Ojo: guardar d√≠as como `calDay() + 1` cuando se use como verdadero/falso, el d√≠a 0 existe!
-- Misterio por ciudad `V77_MYS`: pistas 0 y 2 son objetos (‚öî ¬´Examinar la pista¬ª), la 1 es la testigo; `v77MysData` decide culpable y rasgos (`V77_TR`) de forma fija por ciudad; acusar con ¬´¬°Fuiste t√∫!¬ª tras 3 pistas. Marco `detective` en `BIT_FR`.
-- Fauna: `photoShot` envuelto ‚Üí `v77FaunaScan` (11 especies; luci√©rnagas solo de noche, mariposas de d√≠a). Pesta√±a üì∑ en üß∫ Vida diaria. Completo: marco `fauna` + 20.000 de oro.
-- Fonda (12-15 h, 500 de oro al d√≠a por ciudad): hasta 3 clientes piden un plato que tengas; ‚öî cerca = servir (√ó2 del precio, +50 % si < 15 s); se van a los 40 s.
-- Leyendas `V77_LEG` (30 % de noches, 1-4 h, una vez por leyenda): fantasma semitransparente (`e.v77g` en `drawEnt`), objeto perdido con flecha, devolverlo da oro y p√°gina del diario.
-- Trucos de mascota (`P.v74.pt[pet]` en segundos con Michi/Firulais): 30/90/180 min ‚Üí saludo, traer cosas (cada 8 min), buscar tesoros (cada 15 min).
-- Lupa ‚Ä∫ üèô Ciudades y vida: 8 entradas nuevas y ¬´Hoy¬ª con conciertos, huelgas, mudanzas y leyendas.
-- Pruebas: `tests/v577.txt` y `tests/v577a.txt` (Atajos por p√°ginas a 870√ó390).
-
-## 5.78 ¬∑ Las Tierras Tejidas, nivel 600 y equipo 505-600
-Sergio pidi√≥ ampliar las Tierras del V√≠nculo con un bioma que no existiera, 15 enemigos con mec√°nicas propias, 3-4 jefes, NPCs, minerales nuevos y equipo nuevo (armaduras distintas por clase y armas) hasta el nivel 600. Despu√©s quiere redise√±ar enemigos y jefes √©l mismo.
-- `src/40_data.js`: `MAXLV` 600. `src/10_world.js`: las regiones con `noGen` no entran en el reparto de genWorld.
-- `src/6zzzm_v578_tejidas.js`: regi√≥n `tejidas` (`REGIONS`, `GRASSP` rosa) en el mar al sur del continente del este (x 240-371, y 192-229) con `tjExpand` al final de buildWorld (envoltura de `makeCamps`, como el sur de Albor): no cambia nada del resto del mundo. Zonas `TJZ.zones` (Pradera de Algod√≥n 500-528, Bosque de Ovillos 520-552, Ci√©naga de Tinte 545-578, Hilander√≠a Rota 572-600), puentes desde los andenes Sahrim (x 298) y Yarakai (x 345), Campamento de las Hebras (zona segura, piedra de viaje `tejidas`) con 6 NPCs (`tj_ovidia`, `tj_hilario` abre la herrer√≠a, `tj_cora` cambia 20 `hebra_suelta` por 1 `ore19`, `tj_lino`, `tj_pip`, `tj_brigida`). Decorado `XSPR.tj_*`, √°rboles `arbolalgodon`/`robleovillo`/`saucehilo`/`ceibaseda` y vetas `ore19`-`ore22` (Hebrita, Tintolita, Plata de Huso, Sedalita; `RESLV` 116-134) con picos/hachas/ca√±as 14-17. 15 criaturas `TJ_MOBS` con `mech` (split, dust, pierce, resew, web, trail, wool, ambush, puddle, splash, double, snip, blink, mend, pull: `tjMech` envolviendo `updateMob`, `hitMob` y `killMob`) y 4 jefes `tj_reina` 540, `tj_nudo` 565, `tj_rueca` 585, `tj_hilandera` 600 con movimientos propios `tj_polvo`, `tj_atadura`, `tj_giro`, `tj_deshilar`, `tj_silencio` (envoltura de `bossMove`, a√±adidos a `FAR`/`NEAR`). Lupa ‚Ä∫ Sistemas `tejidas578`.
-- `src/6zzzn_v578_criaturas.js`: arte `['cbx', 'tj_*']` de las 19 (primera versi√≥n: Sergio las redise√±ar√°).
-- `src/6zzzo_v578_equipo.js`: tiers 37-43 (505, 520, 535, 550, 565, 580, 600). Armaduras con `fitKind` (`tj_*`): el 37 es el ¬´legado¬ª de cada clase (Coloso de Obsidiana, Arcanista Estelar, Halc√≥n de la Tormenta, Hoja Carmes√≠, Sinfon√≠a √Åurea, Se√±or de los Pactos, Leviat√°n Abisal); 38-43 tienen un tema por tier (Escarcha, Ra√≠z, Engranaje, Prisma, F√©nix, Aurora) y un dise√±o por clase (`tjSet`, `TJ_HEADS`, `TJB`, `TJ_BACK`; nombres en `TJ_SETN`). Las piezas `h_/b_/l_/f_37..43` son comunes y la descripci√≥n lista el aspecto de cada clase. Armas `w_<clase>_37..43` dibujadas en c√≥digo (`TJ_WDRAW`, `tjWeaponPix` ‚Üí `ARM_HPIX`/`ARM_HDP`/`ARM_PIX` y agarre), efecto de ataque = atlas del tier 26 recoloreado (`tjAtlas`). Recetas en la herrer√≠a con `TJ_REC` (minerales + restos de jefes). fitcheck de los tiers 37-43: 0 avisos.
-- `PVP_CLS` recalculado a nivel 600 con `pvp.py --solve`.
-- Hojas: `docs/sprites/tejidas_criaturas.png`, `docs/sprites/tejidas_armaduras.png`, `docs/sprites/tejidas_armas.png`. Prueba: `tests/tejidas578.txt`.
-
-## 5.79 ¬∑ Tierras Tejidas: dibujos de Sergio, m√∫sica, peces y gu√≠a
-Sergio mand√≥ dos hojas: criaturas y jefes (20 filas x 6 vistas, en el orden de la hoja del juego; la √∫ltima fila es una Reina Polilla grande, que es la que se usa) y 13/12/11 armas por clase. Pidi√≥ usar sus dibujos sin cambiar mec√°nicas, m√∫sica para el bioma y que la Lupa y ¬´¬øQu√© hago ahora?¬ª gu√≠en con los jefes, minerales, hachas, picos y ca√±as.
-- `tools/dev/tejidas.py` (hojas en `tools/dev/tejidas_ref/`) ‚Üí `src/6zzzp_v579_tejidas_data.js`: atlas de monstruo 10x4 (`TJS_SHEET`, `TJS_SIZE`) y armas a 16 y 32 px con agarre (`TJW_IMG`). Las armas elegidas por tema est√°n en `TJW_PICK` (√≠ndice desde 1 en la fila de su hoja, un arma por tier 37-43); si Sergio quiere otra, se cambia ah√≠ y se vuelve a ejecutar.
-- `src/6zzzq_v579_tejidas2.js`: arte `['tjs', clave]` (queda el `cbx` de la 5.78 si faltara la imagen); armas a `ARM_HPIX`/`ARM_HDP`/`ARM_PIX`; `THEMES.tejidas` y `THEMES.tejidas_boss`; peces `pz_hilo`, `pz_carpatinte`, `pz_anguilahuso`, `pz_koiseda` (h√°bitat `tejidas`, tiers 19-22); tarjeta ¬´Tierras Tejidas¬ª en ¬øQu√© hago ahora? (`tjQhHTML`, `tjJobStep`, `tjNextBoss`, `tjNextGear`) y entradas de la Lupa `tejidas_jefes`, `tejidas_recursos`, `tejidas_equipo` con flecha. La gu√≠a de Tala/Miner√≠a/Pesca de la Lupa lleva a los recursos nuevos cuando ya puedes con ellos.
-- Prueba: `tests/tejidas579.txt`.
-
-## 5.80 ¬∑ Transformaciones con las armaduras 37-43
-Sergio pregunt√≥ c√≥mo se ven las armaduras nuevas con las transformaciones (¬´las escamas y el pelaje primero, que se vean¬ª). Revisado con el motor (`docs/sprites/transformaciones_tejidas.png`): orejas de lobo, cuernos, pelaje del lobo h√≠brido, escamas del 2.0, alas, cristales de hielo y pelo dorado ya se pintan encima (envolturas de `drawHero` de 5.39-5.58). √önico arreglo: con una forma puesta, las cabezas `tj_*` con `cover: 'hood'` pierden el `cover` (envoltura de `heroLook` en `6zzzo_v578_equipo.js`) para que se vea el pelo de la forma.
-
-## 5.81 ¬∑ Engranaje 2 (transformaci√≥n de nivel 600)
-Sergio aprob√≥ la muestra de vapor (`tools/art/muestras/muestra_vapor.js`) y pidi√≥: nombre ¬´Engranaje 2¬ª, que se consiga con Shanks a nivel 600 (¬´te dir√° si est√°s listo y te enfrentas a √©l, el enemigo m√°s fuerte de momento¬ª), que sea la forma m√°s fuerte ¬´por poco¬ª, y que en la forma el brazo se estire con el arma (ataque a distancia). Foosha sigue cerrada, as√≠ que no se puede conseguir todav√≠a.
-- `src/6zzzr_v581_engranaje2.js`: `SR.vapor` (‚ô®, `lv` 600, ofrenda 3 `tj_engranaje` + 200.000 de oro), un solo estado (`srF` 1). Fuerza: mitad √ó1,06 de ataque; forma √ó1,45 (la plena del Boceto de Fuego es √ó1,43), √ó1,25 de velocidad, √ó1,06 de vida y √ó1,04 de defensa; no cuenta en duelos (`srOk`). Habilidades `srh1`-`srh4` (`vjet`, `phase`, `vrain`, `vburst`), `FORM_POW.vapor`, fuera de `KID_FORMS`.
-- Dibujo: la piel se cambia en `heroLook` (tambi√©n en HD y en otros jugadores) y las mejillas en `drawHero`. El vapor (`vapSteam`, detr√°s y delante) y la estela al correr van en `drawEnt` como efectos aparte. El brazo estirado (`VAP_ARMS`, `DL_HOOKS`, con el arma de 16 px en la punta) sale con espada, dagas, guada√±a y aletas del pez: golpe extra a 40-130 px.
-- Shanks: opci√≥n ¬´‚ô® Engranaje 2 ¬∑ ¬øestoy listo?¬ª (nivel, Rueca vencida, `P.vaporOk`) y ¬´‚öî Duelo con Shanks¬ª ‚Üí `BOSSES.dawn_shanks_boss` (nivel 600, vida 80, ataque 4,4, defensa 4,0: m√°s fuerte que la Hilandera), atlas con `dawnLook('dawn_shanks')` y espada, movimientos `sh_corte` y `sh_presion`. Al vencerlo, `P.vaporOk = 1` y Shanks hace el ritual. En el ritual de Corvel la forma sale bloqueada. Prueba: `tests/engranaje2.txt`.
-
-## 5.82 ¬∑ Fruta del Diablo y desembarco en Foosha
-Sergio: ¬´la primera fruta del diablo, drop 10 % del jefe m√°s dif√≠cil de 600¬ª (mand√≥ la foto de la fruta morada con espirales y rabito amarillo) y revisar la subida del 500 al 600.
-- `src/6zzzs_v582_fruta.js`: `dawn_fruta_diablo` con icono propio `['dfruit']` (16 px). La suelta `tj_hilandera` al morir con un 10 % √ó `dropEventMul()`, solo si no la tienes (envoltura de `bossKilled`). No se gasta. `dawnTravelStatus().open` es verdadero si la llevas (Shells Town ya lo usaba); `dawnLandingNotice` dice d√≥nde se consigue. Foosha: desembarco nuevo en el muelle `M.port` (522, 267) del mapa `dawn` con el bote (`foosha_land`/`foosha_sail`/`foosha_closed`, `P.fooshaBerth`). `DAWN_TRAVEL_OPEN` sigue en `false` (llegar al mapa sin bote sigue cerrado). Little Garden sigue sin desembarco. Textos de Engranaje 2 y Lupa al d√≠a. Prueba: `tests/fruta582.txt`.
-- Duelo de Shanks (5.81): el NPC ya no se esconde cambiando su mapa (se volv√≠a a crear otro); se aparta y vuelve a su sitio.
-- Subida 500-600: con `xpToNext` = 40¬∑L^1,5 + 60 y la experiencia de las criaturas nuevas salen 23-24 monstruos de tu nivel por nivel, igual que del 200 al 500 (24-27). No se cambi√≥.
-
-## 5.83 ¬∑ Frutas del Diablo: comerlas, goma, Fruta Transparente y bot√≠n en la barra de jefes
-Sergio: la fruta sigue siendo llave pero tambi√©n la ¬´real¬ª (mismo dise√±o): comida da poderes de goma con 4-5 t√©cnicas con animaci√≥n (Pistola, Ametralladora, pie al cielo que cae, golpes de espada estirados, y otra); no puedes nadar (el mundo submarino quita vida); Shanks quita la fruta; si te comes dos, mueres; fruta de invisibilidad (pera transl√∫cida) que aparece en las islas de Shanks con aviso; drop 5 % con pity; bot√≠n y probabilidad encima de la barra de cada jefe; todo en la Lupa como progresi√≥n crossover.
-- `6zzzs_v582_fruta.js` cambiado: `DF_CH` 0,05 y `DF_PITY` 20 (`P.dfPity`); `dfHas` cuenta tambi√©n `P.dfKey` (se pone al conseguir cualquier fruta) y `P.fruit`: las islas quedan abiertas aunque te la comas. Cae si no la llevas y no tienes la de goma comida (`dfCanDrop`).
-- `src/6zzzt_v583_frutas.js`: `P.fruit` ('goma' | 'transparente'). `dawn_fruta_diablo` pasa a `t: 'cons'` (¬´Fruta del Diablo de Goma¬ª); `df_transparente` (icono `['dfruit2']`). `useItem` ‚Üí `dfEat` (aviso y confirmaci√≥n; con fruta puesta, comer otra mata con `playerDie`). T√©cnicas `SK.gom1-5` (`gpist`, `ggat`, `ghacha`, `gbaz`, `gglobo`) y `tra1` (`tinvis`, buff `invis` + `ambush`), `cls: 'fruta'`, `fruit: 1`; rango = 1 + (nivel ‚àí 500)/10 (tope 10), `dfSyncSkills` cada tick; se lanzan con `useSkill` envuelto (`dfCast`). Dibujo: `DF_FX` (brazos/pierna de goma con el color de la piel, en `DL_HOOKS`) y globo `P.gfusen` (‚àí65 % de da√±o en `hurtPlayer`). Pasiva de goma: brazo estirado con el arma en el ataque b√°sico (reusa `VAP_ARMS` de 5.81). Secci√≥n en Habilidades (columna derecha, `.dfsk`) con botones de casilla.
-- No nadar: en `submarino` y `nerea` pierdes 4 % de vida por segundo con fruta. Shanks: ¬´üçá Quitarme la fruta¬ª.
-- Fruta Transparente en el mapa `dawn` (en tierra, sin bote): cada 45 s 12 % de que aparezca a 6-20 casillas (`DF_SPAWN`), con aviso, flecha y 4 min; se coge con `df_pick`.
-- Barra de jefes: `showBoss` a√±ade `.bdrops` con `drops` + extras por c√≥digo (`BOSS_EXTRA`: fruta de la Hilandera con ¬´segura en N¬ª) + `acc`/`reward`.
-- Lupa ‚Ä∫ Sistemas `crossover583`. Pruebas: `tests/frutas583.txt`, `tests/frutas583b.txt`. No se toc√≥ `PVP_CLS`: las t√©cnicas de fruta no son de clase.
-
-## 5.84 ¬∑ Conjunto de Pirata de Paja (tier 44)
-Sergio aprob√≥ la muestra (`tools/art/muestras/muestra_pirata_paja.js`) y pidi√≥: premio por ganar a Shanks, 10 % con pity 15.
-- `src/6zzzu_v584_pirata.js`: `fitKind` `pp_chaleco` (pecho abierto, faja con nudo) y `pp_corto` (corto con dobladillo, piernas de piel) + sombrero `dawn_hat` y `sandals`. La piel del personaje va en `m.sk` (la paleta de la prenda, porque el motor copia el objeto y pierde otros campos); los brazos pasan a piel al final de `drawHero` (capa 3). `gearVis` tier 44 para cualquier clase; `heroLook` pone la piel; `cleanGear`/`fitItems` aceptan el 44 (fitcheck: 0 avisos). `h_44`/`b_44`/`l_44`/`f_44`: defensa y vida √ó1,05 de la f√≥rmula del tier 43.
-- Premio: al vencer a `dawn_shanks_boss`, 10 % √ó `dropEventMul()` o seguro a las 15 (`P.ppPity`), las 4 piezas juntas, una sola vez (`P.ppGot`). `BOSS_EXTRA` lo ense√±a en la barra. Opci√≥n ¬´‚öî Revancha con Shanks¬ª tras el primer duelo (`P.vaporOk`). Lupa ‚Ä∫ Progresi√≥n crossover, paso 6. Prueba: `tests/pirata584.txt`.
-
-## 5.85 ¬∑ Ropa del Pelirrojo (cosm√©ticos)
-Sergio mand√≥ la foto de Shanks sentado y pidi√≥ su ropa por partes como cosm√©ticos (¬´hazla igual¬ª), drop 30 % con pity 15 por prenda.
-- `src/6zzzv_v585_pelirrojo.js`: `fitKind` `pel_camisa` (body: blanca lila, abierta en V hasta media altura ‚Äîmenos honda en mujer‚Äî, botones gris oscuro, solapas sobre los hombros, fald√≥n por fuera; mangas remangadas: del codo abajo piel, envoltura de `drawHero` sobre la capa 3), `pel_bermuda` (legs: malva marr√≥n con estrella amarilla y enredadera verde, dobladillo oscuro y la √∫ltima fila de tela en piel) y `pel_capa` (back: negra y larga, cuello alto en punta; otra envoltura de `drawHero` pinta de negro lo alto de los brazos y el borde de los hombros para que vaya ¬´sobre los hombros¬ª; de frente no tapa el hueco entre las piernas). La piel viaja en `L.top.sk`/`L.bot.sk` (envoltura de `heroLook`). fitcheck: 0 avisos.
-- Cosm√©ticos `c_pel_camisa`, `c_pel_bermuda`, `c_pel_capa` (+ objetos `cosi_*` para la barra y el bot√≠n). Al vencer `dawn_shanks_boss`: por cada prenda que falte, 30 % √ó `dropEventMul()` o segura a las 15 (`P.skPity[id]`), con `giveCosmetic`. `BOSS_EXTRA[SH_BOSS]` encadena lo del Pirata de Paja y las prendas. La opci√≥n de revancha a√±ade ¬´¬∑ ropa 30 %¬ª. `itemSources` y Lupa ‚Ä∫ Progresi√≥n crossover paso 7. Prueba: `tests/pelirrojo585.txt`.
-
-## 5.86 ¬∑ La Tortuga Glotona (restaurante flotante) y nadar en el Mar de Dawn
-Sergio pidi√≥ ¬´el restaurante flotante igual con otro nombre¬ª (un barco-restaurante conocido de un anime): se le dijo que igual no, y aprob√≥ la versi√≥n original (`tools/art/muestras/muestra_tortuga.js`, `docs/sprites/muestra_tortuga_glotona.png`). Dijo que el ¬´original¬ª se lo pedir√° a otra IA: esta es otra distinta. Pidi√≥ interior estilo juego de gesti√≥n (salas de colores desde arriba), meseros atendiendo, vitrina de comida gigante (foto de un buffet) y poder nadar por el mar de Foosha.
-- `src/6zzzw_v586_tortuga.js`. Exterior: `tgShipPix` (la muestra sin cielo ni mar), dibujado con `DL_HOOKS` en `TG_AT` (580, 296) del mapa `dawn` para que se ordene con el bote; el casco pasa a `T.IWALL` (solo colisi√≥n: el mar se pinta con `dawnPaint`). Muelle `TG_DOCK`: `tort_board` con bote, gale√≥n o nadando; `P._tortTrip` guarda el tim√≥n y la posici√≥n; `tort_leave` lo devuelve.
-- Interior `makeTortuga()` (48√ó36, `M.tortuga`, `renderChunk` propio `tgPaint`): salas por `tgRoom` (bar, jard√≠n, terraza, comedor, recepci√≥n, cocina), paredes en x 16/31 e y 17 con puertas `TG_DOORS`. Muebles `XSPR.tg_*` (mesas con mantel y platos, sof√°, vitrina de comida gigante, fogones, encimeras, neveras, pase, sombrillas, fuente con tortuga, √°rboles, bancos, columnas con l√°mpara, barra con botellas, estante, cartel, ancla). NPCs con el motor nativo (`TG_CAST` en `DAWN_CAST`, atlas con `sit`): chef, ma√Ætre, 3 meseros (`tgWaiter`, rutas `TG_ROUTES`, llevan plato `tgCarry`), pinches, barman, 6 piratas y 6 clientes sentados (`tgSit`, comentan con `chat`).
-- Turno de mesero (`ACT.k = 'tgm'`, 90 s): pedidos en `TG_TABLES` con üçΩ, se coge en el pase (`TG_PASS`) y se entrega con ‚öî; oro, propinas, `gainJobXp('restaurante')`, `P.tgServe`. Chef: plato del d√≠a por 500 de oro.
-- Nadar: tim√≥n `dawnHelm('swim')` (velocidad 120, solo asoma medio cuerpo con ondas). Desde el bote ‚öî sin otra acci√≥n, o ¬´Nadar¬ª en la orilla. `P.dawnBoat` deja el bote dibujado; `swim_boat` vuelve a √©l; `swim_out` sale a tierra solo en la costa de Foosha (470-600 √ó 215-300) y con `dfHas()`. Con `P.fruit` pierdes 6 % de vida por segundo y al 8 % te rescatan al bote o al muelle de la tortuga. No se puede abordar a Alvida nadando.
-- Mapa (`otherPOI`) y Lupa ‚Ä∫ Sistemas `tortuga586`. Prueba: `tests/tortuga586.txt`.
-
-## 5.87 ¬∑ Ropa de los mares (cosm√©ticos) y arreglo del mapa
-Sergio: el mapa del Mar de Dawn daba ¬´Cannot read properties of undefined (reading '2') ¬∑ drawPOIs¬ª y no dejaba cambiar de mapa. Causa: la 5.86 a√±ad√≠a puntos con categor√≠a `'shop'`, que no existe en `MAPC`. Arreglo: categor√≠a `'inn'` en `6zzzw` y `drawPOIs` envuelto para ignorar categor√≠as desconocidas. **Regla: los puntos de `otherPOI`/`worldPOI` usan una clave de `MAPC`.** Tambi√©n `townPriceMul('tortuga')` fallaba en la tienda: ahora devuelve 1.
-- Pidi√≥ la ropa de 4 personajes de un anime (fotos) por piezas, como cosm√©ticos que se compran en la tortuga. Se hizo como ropa com√∫n con nombres gen√©ricos (Espadach√≠n, Francotirador, Navegante, Cocinero), sin nombres de personajes.
-- `src/6zzzx_v587_ropa_mar.js`: `fitKind` `rm_panuelo` y `rm_gafas` (cabeza, `cover: 'hat'`), `rm_henley` (camiseta con haramaki y pa√±uelo en el brazo), `rm_peto` (peto, faja, correa), `rm_marinera`, `rm_traje` (cuerpo), `rm_pantalon` (`cuff` opcional) y `rm_minifalda` (piernas), `rm_zapato` (pies), `rm_katanas` y `rm_bolsa` (espalda). Mangas cortas, sin mangas, pa√±uelo y mu√±equera con `RM_ARM` (envoltura de `drawHero` sobre la capa 3); la piel va en `L.top.sk`/`L.bot.sk`. fitcheck: 0 avisos (15 prendas).
-- 15 cosm√©ticos `c_rm_*` + objetos `cosi_c_rm_*` (12.000-30.000 de oro) en `SHOPS.tgmoda.tortuga`; NPC `tg_modista` (Modista Marea, recepci√≥n 27,30) con ¬´Ver la ropa de los mares¬ª; maniqu√≠es `XSPR.rm_maniqui`/`rm_maniqui2` dibujados con el motor. Lupa `tortuga586` ampliada. Prueba: `tests/ropamar587.txt` (abre el mapa de Dawn, cambia con la flecha, compra).
-
-## 5.88 ¬∑ Voluntad, Aura del Conquistador, recompensa y la Marina
-Sergio pidi√≥ (im√°genes de un anime): aura roja con rayos negros que se expande y desmaya seg√∫n tu voluntad, que la voluntad suba venciendo enemigos, que Shanks la use, carteles de ¬´se busca¬ª con recompensa que sube con cualquier enemigo, y la Marina navegando en botes, intercept√°ndote en el mar y busc√°ndote por las islas (¬´a veces pregunta¬ª). Nombres propios: ¬´Aura del Conquistador¬ª, ¬´Voluntad¬ª, ¬´Marina¬ª.
-- `src/6zzzy_v588_voluntad.js`. Voluntad `P.vol` (envoltura de `killMob`: +1, jefes +25), rangos `VOL_T` (0-10, `volRank`). T√©cnica `SK.cqa` (`cls 'fruta'`, `cq: 1`, se sincroniza con `cqSync` desde el rango 1; `useSkill` envuelto): radio `90 + 12¬∑rango`, aturde (`m.stun`, `m.cqKOT`) a enemigos de nivel ‚â§ tu nivel + 4¬∑rango, tumba a los de nivel ‚â§ tu nivel ‚àí 30 + 3¬∑rango; jefes resisten hasta el rango 8; Shanks nunca cae; recarga `45 ‚àí 2¬∑rango` (m√≠nimo 25 s). No funciona en la tortuga. Efecto `CQ_FX` (onda y rayos en `WORLD_DRAW`, aura en `drawEnt`), visible en multijugador (`o.cq`).
-- Desmayo del jugador `P.cqKO` (bloquea `updatePlayer`, ataque y t√©cnicas; estrellitas). Shanks: movimiento `sh_conquista` (cada 18 s como mucho, radio 210): rango < 6 ‚Üí desmayo `3 ‚àí 0,35¬∑rango` s.
-- Recompensa `P.bounty` (nivel √ó 60; jefes √ó 3.000; marines √ó 400), peligro `BNT_T` 0-7 (`bntTier`), cartel en lienzo (`bntPosterCanvas`, retrato con el atlas del jugador) al subir de peligro y desde Habilidades; carteles `XSPR.cq_cartel` (xact `cq_cartel`) en Foosha y en la tortuga. `o.bty` en la presencia.
-- Marina: `fitKind` `mr_gorra` y `mr_uniforme` (capit√°n con charreteras y capa blanca), `mrLook` (usa `dawnLook` sin dejarlo en `DAWN_CAST`), mobs `dawn_marine`/`dawn_marine_cap` (copia de `dawn_pirata`, nivel `500 + 12¬∑peligro`). `mrTick`: en el mar, barco `MR.boat` (sprite `XSPR.mr_barco`, `DL_HOOKS`) que aparece cada `mrEvery()` s y te persigue (m√°s lento que el bote: se puede huir); si te alcanza ‚Üí `mrBoard` a `marina_deck` (pelea; al ganar, oro y ¬´Volver a tu barco¬ª). En tierra: `MR.spy` (NPC `dawn_marine_spy`) se acerca y pregunta; opciones Mentir (probabilidad seg√∫n peligro y voluntad) o Pelear; si lo ignoras 30 s te reconoce; desde peligro 4, emboscadas (`mrSquad`). Si mueres cerca de la patrulla: ‚àí10 % de oro y ‚àí10 % de recompensa.
-- Arreglo 5.86: el `interactTarget` de nadar devolv√≠a la funci√≥n de la etiqueta como texto (`tgLab`).
-- Lupa `voluntad588`. Prueba: `tests/voluntad588.txt` (fija `Math.random` solo para la primera tirada; cierra el cartel, que pausa el juego).
-
-## 5.91 ¬∑ Jefes del Mar de Dawn con da√±o de verdad
-Sergio pregunt√≥ si los jefes de Dawn (Shanks, Morgan, Buggy, Cabaji‚Ä¶) quitan vida a alguien de su nivel con transformaciones, despertares y oficios. Medido con el motor (h√©roe del mismo nivel que el jefe, mejor equipo +10, golpe normal): con despertares y transformaci√≥n quitaban 2-5 % al guerrero y 7-15 % al mago (Shanks 4,8 % / 15 %, Morgan 3,1 % / 10 %, Alvida 2,2 % / 7 %): la defensa (`dmgRedP`) quitaba el 93-97 %. Sergio aprob√≥ subirlo. En la historia pelea √©l con Luffy y Zoro (Morgan, Cabaji, Buggy); en Dawn no se puede llamar a hijos ni pareja.
-- `src/6zzzzb_dawn_reto.js`: `DAWN_RETO` multiplica solo el da√±o que el jefe hace AL JUGADOR (Alvida √ó2,2, Morgan √ó2, Cabaji √ó2, Buggy √ó2, Shanks √ó1,7). El origen se sigue con `DAWN_RETO_SRC`: envolturas de `updateBoss`, `addFx` (`cb`/`cbTick` de avisos y efectos), `spawnProj` (`e.dawnReto`), `setTimeout` (solo si hay jefe activo) y `src.orangeBoss`. No cambian: da√±o a Luffy/Zoro (`shellsHurtAlly`, `orangeAllyHurt`), refuerzos y monstruos, vida de los jefes, PvP.
-- Resultado (despertares + transformaci√≥n, a su nivel): guerrero 4,9-8,1 %, bardo 9-15 %, mago 15,6-26 % por golpe normal; el Corte de Shanks (√ó2,1) ~17 % / ~54 %. Probado en vivo Cabaji y Buggy con Luffy y Zoro: 25/25 golpes atribuidos.
-- Medici√≥n: script de Playwright en node (no hay `tools/dev` para esto); `jefes.py` no cambia (la vida es la misma).
-
-## 5.95 ¬∑ Pesta√±a üçá Frutas
-Sergio pidi√≥ un icono de frutas arriba en el men√∫, como la Enciclopedia, con todas las Frutas del Diablo, su icono, su poder y c√≥mo conseguirlas con su probabilidad en el Mar de Dawn; y revisar que no haya errores con las frutas.
-- `src/6zzzzj_frutas_tab.js`: pesta√±a `frutas` en `TABS` (detr√°s de `best`, icono `['dfruit']`). `renderPanel` tiene una tabla fija: la envoltura cambia `renderEncyclo` por `renderFruitsTab` mientras dibuja y marca la pesta√±a. Recorre `DFR`: una fruta nueva sale sola (con `itemSources` si no tiene ficha en `dfTabHow`). Probabilidades le√≠das de `DF_CH`/`DF_PITY` (Goma, Hilandera), `BUGGY_REWARD_TABLE` (Bara, Buggy) y `dfTrySpawn` (Transparente 12 % cada 45 s a pie; Mera y Hana 13 % cada una cada 45 s en Dawn, tambi√©n desde el bote). Bot√≥n ¬´Marcar en el mapa¬ª (`setWp`). Si una fruta del mapa est√° fuera, lo dice.
-- Revisi√≥n de errores (prueba en el motor): las 5 frutas se comen, se bloquea la segunda, todas las t√©cnicas se lanzan sin errores, Shanks las quita y borra sus t√©cnicas. Arreglo: al caducar una fruta del mapa (4 min) la flecha `P.wp` segu√≠a; ahora se borra si apuntaba a ella.
-- Pendiente menor (sin cambiar): la descripci√≥n de la Fruta Transparente dice ¬´Foosha y Shells Town¬ª, pero aparece cerca de ti en cualquier tierra de Dawn.
-
-## 5.96 ¬∑ Tripulaci√≥n que se levanta, carteles de la tripulaci√≥n y Lupa ‚Ä∫ Mar de Dawn
-Sergio aprob√≥ la propuesta (compa√±ero ca√≠do vuelve a los 15 s) y pidi√≥ recompensa con cartel para la tripulaci√≥n que suba con la historia, que la Lupa explique el crossover y arreglar Atajos (¬´presionas un bot√≥n y desaparecen otros¬ª).
-- Villa Syrup medido (antes de esto): Kuro 580 (6,7 M de vida, √ó1,92 de `DAWN_RETO`), Sham/Buchi/Jango 572. Con despertares y transformaci√≥n la embestida de Kuro quita 8,6 % al guerrero y 27,7 % al mago; a Luffy 13,5 %. El jefe ataca 2 de cada 3 veces a la tripulaci√≥n.
-- `src/6zzzzk_dawn_tripulacion.js`:
-  - Compa√±eros de pelea (NPC con `shellsDefense`: Shells, Orange, Syrup) con `hp` 0 ‚Üí `crewDownAt`; a los 15 s vuelven con 1/3 de `maxhp`.
-  - `P.crewBty`/`P.crewBtyT` (luffy, zoro, nami, usopp; se unen con Morgan vencido, `dawnCrewJoined`, `syrupUsopp`). Al unirse traen lo de los jefes ya vencidos. Envoltura de `killMob` en `dawn`/`alvida_deck`/`marina_deck`: jefe de la historia `CREW_BTY_FIGHT` ‚Üí quien lleva la pelea nivel √ó 7.000, el otro √ó 4.500, el resto √ó 900; enemigos normales √ó 25 (marines √ó 160) si `dawnCrewJoined`. Peligro con `BNT_T`; al subir, aviso y cartel (`crewPoster`, retrato con `npcAtlas`). Lista en Habilidades (`.cqsk`) y bot√≥n üè¥‚Äç‚ò†Ô∏è en tu cartel (`crewPosters`).
-  - Lupa: chip `dawn` (`guiaDawn`, `LUPA_DAWN`): ruta de la historia con ‚úÖ y flecha al siguiente paso, tripulaci√≥n, frutas y las fichas `GSIS` del crossover (crossover583, fruta582, dawn_element_fruits, voluntad588, tortuga586, engranaje2).
-- Arreglo Atajos (`src/6zz9zzu_atajos.js`): el `pointerdown` que cierra el panel no exclu√≠a `#trTabs` (las pesta√±as ‚ñ¶ ‚öî üåê üîç est√°n fuera de `.trbtns`), as√≠ que tocar una pesta√±a cerraba Atajos.
-
-## 5.97 ¬∑ Pesca en el hielo, Zoltan, frutas y destino de la familia
-Sergio (capturas): pesca en el hielo ¬´3/5 esperando‚Ä¶¬ª que nunca pica y no deja salir; muchos ¬´Zoltan el Errante¬ª en la plaza; destino de hijos/nietos/bisnietos; buff Goma + Engranaje 2; 4 t√©cnicas Bara Bara con sprites (pedazos que atacan) y 3 de la Transparente.
-- Pesca en el hielo (`6zz9zzzzzzzzzzzzzzzzzzzzzzzz_v550.js`): `#bAtk` mantenido llama a `basicAttack` cada fotograma (`inp.attack` en `53_maps.js`) y cada llamada en espera sumaba +1 s. Ahora `icefAtk` ignora llamadas a menos de 0,25 s (solo cuenta el toque), penaliza +0,5 s con tope 4, el pique dura 1,4 s con texto y vibraci√≥n, y mover el joystick 0,6 s termina (`moveInput`). **Ojo con otros minijuegos que usen `ACT.onAtk`: el mismo problema de mantener pulsado.**
-- Zoltan (`6b_world.js` `spawnEventMobs`): comprobaba `m.ev` pero el mercader lleva `evNpc`; `worldTick` lo llamaba cada 2 s ‚Üí uno nuevo cada 2 s.
-- `src/6zzzzl_v597_frutas2.js`: `gomaVapor` (+12 cr√≠tico, tope 75; +30 da√±o cr√≠tico; no en PvP por `srOk`). T√©cnicas `bara1-4` (`bcanon`, `bfest`, `bpies`, `bcuch`) y `tra2-3` (`tfant`, `tvelo`) en `DFS`, lanzadas por envoltura de `dfCast` (`df2Cast`). Pedazos recortados del fotograma del atlas del jugador (`baraDrawPiece`, `BARA_PIECES`, tambi√©n HD), cuchillos `baraKnife`, efectos en `DL_HOOKS` (`BARA_FX`). Partido (`P.baraSplit`): no se dibuja el personaje y recibe ‚àí40 %; Velo (`P.traVeil`) ‚àí35 %.
-- `src/6zzzzm_v597_familia.js`: `kidFate` (hash del id: 40 % `humilde` tope 120-480, 30 % `destino`, 15 % `cura` jubila 200 / muere 260-300, 15 % `leyenda` jubila al 500 o 120 / muere +40). `KID_LV_MAX` 500, desde `KID_SOLO_LV` 300 solo suben con `gainXp` (contigo, `KID_XP_WITH_YOU`). `ageDay` sustituida con esas edades. Familia bloqueada en `dawn`, `alvida_deck`, `marina_deck` y `tortuga` (`famCall`, `familyOnMap`). Ficha en Lupa ‚Ä∫ Ciudades y vida (`LUPA_CIU` 'destino'). Los hijos ya pod√≠an llevar cualquier armadura que les des (tambi√©n las del Mar de Dawn, tier 44).
-
-## 5.98 ¬∑ Minijuegos, Kuro y Villa Syrup
-Sergio: revisar todos los minijuegos (mantener ‚öî), que Kuro suelte su ropa, gafas y garras (todas las clases, mec√°nica distinta), di√°logos del arco para todos los de la isla y su ropa como cosm√©ticos que se compran.
-- Minijuegos (`6zz9zzzz_enjuego.js`): la envoltura de `basicAttack` que reparte a `ACT.onAtk` (unos 45 minijuegos) ignora la llamada si la anterior fue hace < 0,09 s (‚öî mantenido = un solo toque).
-- `src/6zzzzn_v598_syrup.js`:
-  - Prendas `fitKind`: `sy_frac` (Kuro; Merry con `vest` y `gold:false`; `gloves` pinta las manos de blanco), `sy_vestido`, `sy_gaban`, `sy_camisa`, `sy_faja` (brazos a piel), `sy_tirantes`, `sy_falda`, `sy_corto`, `sy_rayas`, `sy_cuernos` (medidas de la cabeza cl√°sica, 1 px dentro de la sien para que no flote al escalar), `sy_cola` (empieza en el borde del torso). Piel en `L.top.sk`/`L.bot.sk` para `SY_SKIN`. fitcheck: 0 avisos.
-  - Gafas `fa_kuro` y `fa_jango` (`faAdd` + `FA_ID`). Las de Kuro, bloqueadas en el Armario hasta vencerlo.
-  - `SY_SETS` (7 conjuntos, 26 piezas) ‚Üí `cosi_*`, tienda `SHOPS.symoda.syrup` en el di√°logo de Merry (lo de Kuro solo con `bossKills.syrup_kuro`).
-  - Arma `w_kuro_claws` (lv 580, tier 42, todas las clases): lleva `buggyClaws` para que el motor llame a `buggyGloveBasic`, envuelta ‚Üí `kuroClawBasic` (2 zarpazos √ó0,62; cada 4.¬∫ golpe ¬´Paso sin sonido¬ª: 78 px en l√≠nea √ó1,8, `ifr` 0,3). Dibujo `kuro_claws` en `drawWeapon`, `gearTiers.kcl`.
-  - Bot√≠n `KURO_DROPS` (garras 20 %/10, gafas y 3 piezas 30 %/12, `P.kuroPity`, `BOSS_EXTRA`; gafas en `P.faOwn`, en la barra con el objeto de muestra `fai_kuro`). Revancha desde Kaya (`P.kuroRematch` devuelve `bossKills` si no ganas).
-  - Di√°logos `SY_LINES` por fase (`syPhase`: antes/durante/despu√©s) para Usopp, Kaya, Merry, los 3 ni√±os, Lina, Teo, Mara y Dario. Ficha en Lupa ‚Ä∫ Mar de Dawn.
-
-## 5.99 ¬∑ Torre de los Portales: portales 400-600, planos de mazmorra y cazadores
-Sergio: en la Torre solo hay cazadores de bajo nivel (que puedan subir a 600), dise√±os nuevos con armaduras y formas, mazmorras que no se repitan (parec√≠an laberinto), portales m√°s altos con m√°s enemigos; ¬´luego te paso los enemigos y los mejoro¬ª (arte provisional con las familias del motor).
-- Antes: 8 mazmorras (50-340), todas con el mismo generador de `makeCave` (8 salas con t√∫neles). Los cazadores `HN` ten√≠an el nivel fijo (30-350; solo sub√≠a la maestr√≠a).
-- `src/6g_caves.js`: `makeCave` acepta `D.w`/`D.h` y, si `D.layout`, usa `caveLayout(M, D, R, carve, start)` (devuelve `[entrada, salas‚Ä¶]`); sin `layout` todo sigue igual.
-- `src/6zzzzo_v599_portales.js`:
-  - `DG2_MOBS` (12) y `DG2_BOSS` (5) tambi√©n en `DG_MOBS`/`DG_BOSS`; `DG2` ‚Üí `DG` (d400-d600, mundo `world`). `TPR.tp_antesala.w` se ensancha (un portal cada 7 casillas).
-  - `DG_LAYOUT` por portal: `salas`, `anillo`, `arena`, `nave`, `trono` (o `cueva`), tama√±o y `more` (+enemigos por grupo). `M._bossPt` coloca al jefe donde pide el plano (envoltura de `makeCave`). Comprobado: todos los grupos y el jefe se alcanzan desde la entrada en los 13.
-  - Cazadores: `hnGainLv`; experiencia al matar con aliados (`hnNeed`), +2 al cerrar portal, entrenan cada d√≠a (`newDay`, m√°s los de bajo nivel). Se borra su atlas en cach√© al subir.
-  - `HN_ELITE` (14, nivel 400-600, `h.elite`): `hnEliteLook` = `heroLook` con tier 31-44 y forma (`gear.sr`/`sf`), en la Antesala (envoltura de `tprMake`).
-  - Ficha `portales599` en Lupa ‚Ä∫ Sistemas.
-- Enemigos para que Sergio mejore el arte: centinela_obsidiana, espadachin_portal, arana_cristal_negro, lagarto_cristal, espectro_hundido, sapo_hundido, cangrejo_hundido, escarabajo_forja, golem_forja, cazador_sombra, arpia_trono, guardian_trono; jefes castellano_obsidiana, reina_cristal, leviatan_hundido, dios_forja, ultimo_portador.
-- `tests/v447.txt` termina en `1` tambi√©n en `main` sin estos cambios (no es de esta versi√≥n).
-
-## 6.00 ¬∑ Cazadores de √©lite que se transforman en batalla
-Sergio: ¬´que en batalla activen sus transformaciones¬ª y que la forma de Dorian (Tejedor) es rara y no tiene estad√≠sticas. Pidi√≥ las im√°genes de los enemigos nuevos de los portales (se le envi√≥ una hoja hecha con el motor: 12 enemigos y 5 jefes, 4 direcciones, andar y atacar).
-- `SR.tejedor` (nivel 1000) y `SR.dorado` (nivel 9999) est√°n bloqueadas: no dan estad√≠sticas a nadie. `HN_FORM_OK` las descarta; Valeria ‚Üí `dragon`, Taro ‚Üí `alado`, Dorian ‚Üí `eco`.
-- `hnEliteAtlas(h, on)`: atlas normal (sin forma) y transformado (`gear.sr`/`sf`), en `HN_ATL` con clave `id` o `id:f`. `hnAtlas` de un √©lite devuelve el normal.
-- Mazmorras: tick cada 0,4 s; un aliado √©lite con un enemigo a menos de 150 px se transforma (`hnEliteForm`: texto con el nombre de la forma, destello y anillo), +15 % en `huntAtk`; sin enemigos vuelve a la forma normal.
-- Duelos: `mobAtlasFor` da el atlas normal al rival `duel_*` si `DUEL.o.h.elite`; la envoltura de `hnFormOn` (al 60 % de vida) cambia al transformado.
-
-## 6.01 ¬∑ Nivel 700, materiales de Dawn y armaduras de los mares
-Sergio: subir a 700, el ranking solo detectaba hasta 500, armaduras como la ropa de sus im√°genes (moda de los mares) que no se repitan, que se consigan con materiales de Dawn (¬´agregas unos 5 y despu√©s combinaciones¬ª), minerales y √°rboles nuevos en las islas que salgan cada 5 s.
-- `MAXLV` 700 (`src/40_data.js`). **Ranking:** `docs/firebase_rules.json` validaba `lv <= 500`; ahora `<= 700`. **Sergio tiene que pegar el archivo en la consola de Firebase (Realtime Database ‚Ä∫ Reglas) para que el servidor lo acepte.**
-- `src/6zzzzp_v601_mares.js`:
-  - Recursos `DW_RES` tiers 23-25 (`ore23-25`, `log23-25`, especies `palmacoral`, `frutalraro`, `arbolrey`, `RESLV` 140/146/152). Picos/hachas/ca√±as 18-20 (620/650/680) en la Herrer√≠a. `dwPlaceRes` (envoltura de `makeDawn`): 8 vetas y 8 √°rboles por isla (Foosha, Shells, Orange, Animales Raros, Syrup; los raros lejos de Foosha), `o.dwRes`; un tick baja `o.respawn` a 5 s.
-  - Armaduras tiers 45-49 (`MS_SETS`, nivel 620/640/660/680/700, cualquier clase, `gearVis` por tier como el 44): Bailarina del Desierto (`of_headwrap`, `ms_danza`, `ms_harem`), Emperatriz Serpiente (`id_kanzashi`, `ms_serpiente`, `ms_falda_raja`), Capit√°n del Abrigo Negro (`ms_tricornio`, `ms_capitan`), Kimono del Rey del Mar (`of_kasa`, `ms_kimono`, `baggy`, `of_geta`), Traje del Futuro (`ms_cascos`, `ms_futuro`, `ms_mallas`, `ms_botas`). Sin capa de clase con estas armaduras. Recetas `r_[hblf]_45..49` con los materiales nuevos. fitcheck: 0 avisos (1.807 prendas).
-  - Muestra previa de una armadura por clase: `tools/art/muestras/muestra_armaduras_700.js` (pendiente de que Sergio elija).
-
-## 6.02 ¬∑ Armaduras de clase de los mares y combinaciones
-Sergio aprob√≥ la muestra de una armadura por clase y pidi√≥ seguir con las combinaciones. Se le pas√≥ el enlace de las reglas de Firebase (consola ‚Ä∫ Realtime Database ‚Ä∫ Reglas: borrar todo y pegar `docs/firebase_rules.json` entero).
-- `src/6zzzzq_v602_clases.js` (los `fitKind` `x7_*` copiados de `tools/art/muestras/muestra_armaduras_700.js`):
-  - Tier 50 (nivel 700, defensa √ó1,1): `gearVis` por clase con `X7_CLS`; capa blanca (guerrero) o negra y roja (bardo), sin capa en el resto; sin bufanda del asesino.
-  - Tiers 51-55 (`X8_SETS`, nivel 630/645/660/675/690, √ó1,07): combinan piezas de dos conjuntos de la 6.01 con colores nuevos; la receta suma la mitad de los materiales de cada conjunto (`mix`).
-  - `xArmor` crea objetos y recetas (Herrer√≠a). Lupa ‚Ä∫ Mar de Dawn ‚Ä∫ Materiales y armaduras de los mares.
-- fitcheck: 0 avisos (1.975 prendas). `of_fedora` necesita `s` (la cinta) adem√°s de `m`.
-- Lupa ‚Ä∫ Sistemas: ficha `mares602` con materiales, armaduras y combinaciones (Sergio la pidi√≥ all√≠). Sergio ya peg√≥ las reglas de Firebase (ranking hasta 700).
-- `docs/ESCALADO_600_700.md`: gu√≠a para escalar enemigos, jefes y transformaciones del 600 al 700 (f√≥rmulas, tablas medidas, objetivos). Sergio se la pasar√° a otra IA. **Pendiente: armas de nivel 650 y 700 (hoy la mejor es tier 43).**
-
-## 6.03 ¬∑ Enemigos de los portales con los dibujos de Sergio
-Sergio mand√≥ su bestiario (17 filas √ó 7 vistas, en el orden de la hoja que le envi√≥ el juego: frente, perfil izq., perfil der., espalda, andando, atacando, ataque especial) y pidi√≥ usarlo tal cual.
-- `tools/dev/portales.py` (hoja en `tools/dev/portales_ref/bestiario.png`; reutiliza `cut`/`shrink` de `tejidas.py` con el modo que deja solo la pieza principal) ‚Üí `src/6zzzzr_v603_portales_data.js` (`PORT_SHEET`, `PORT_SIZE`, atlas 10√ó4). Filas `ROWY`, alto en el juego por enemigo en `ROWS`.
-- `src/6zzzzs_v603_portales_art.js`: arte `['port', id, artViejo]`; mientras la imagen no ha cargado usa el dibujo provisional de la 5.99. Mismas mec√°nicas.
-- Si Sergio cambia un dibujo: sustituir la hoja y volver a ejecutar `python3 tools/dev/portales.py`.
-
-## 6.08 ¬∑ Armas superadas: como mucho ‚àí10 %
-- Sergio: un arma superada pierde como mucho un 10 % de da√±o (antes 55 % desde la 4.38), en todas las armas de nivel 1 a 700. `WOG.max = 0.10` en `src/6zyk_velo.js` (empieza a 12 niveles por debajo de la mejor arma de tu clase que puedas llevar, `wTopLv`, 2,5 % por nivel). Texto del Poder (`src/6zz9r_poder.js`) actualizado. No cambia nada con el arma de tu nivel (monstruos y PvP igual).
-- Verificado: el jefe m√°s fuerte es **Arlong (nivel 605**, no 615), 9,36 M de vida, `DAWN_RETO` √ó2,03. Armas m√°s altas: 600 por clase y Lanza de Asedio Dorada 605. Simulaci√≥n en el motor, solo, mejor equipo +7, sin tripulaci√≥n ni Furia: a nivel 605 sin forma tarda 9-16 min y mueres en 2-4 mordiscos; con la mejor transformaci√≥n (Mitad Drag√≥n) 6-11 min y 3-7 mordiscos; a nivel 700 con transformaci√≥n 5,6-10 min y 4-9 mordiscos. Resiste las transformaciones y sigue siendo un reto; no se toc√≥.
-- Con los 3 despertares (Ascensi√≥n, Evoluci√≥n de clase y la mejor rama del Tercer despertar) y los 24 libros del Telar: nivel 605 sin forma 6,6-10,8 min y 2-5 mordiscos; con todo (3 despertares + Mitad Drag√≥n) 4,5-7,3 min y 4-10 mordiscos; nivel 700 con todo 4,1-6,6 min y 5-13 mordiscos. Sigue siendo un reto, sobre todo para mago, arquero y asesino.
-- Con TODO al m√°ximo (3 despertares, Mitad Drag√≥n, 24 libros, oficios a nivel 75 y trazos 50/50): los oficios dan +1 % de ataque (`ofAtkBonus`, m√°x. 1, se divide entre 100; en el chat se dijo ¬´√ó2¬ª por error) y las ventajas `JOBP2` con los 68 oficios a 75 suman +15,5 % ataque, +20,6 % defensa, +29 % vida, +10 cr√≠tico, +8 esquiva y +8,7 % velocidad, y los trazos +20 % de ataque, defensa y vida. Nivel 605: 3,2-5,2 min; guerrero 21 mordiscos, el resto 9. Nivel 700: 2,9-4,7 min; guerrero 29 mordiscos, el resto 12-13. Ya no es tan dif√≠cil, pero ese jugador es muy raro (Sergio: casi nadie hace los trazos). No se toc√≥.
-
-## 6.09 ¬∑ Lupa ‚Ä∫ Crossovers
-- `src/6zzzzz4_crossovers_lupa.js`. La pesta√±a üîé ¬´üè¥‚Äç‚ò†Ô∏è Mar de Dawn¬ª se llama ahora ¬´Crossovers¬ª (`LUPA_DAWN`, chips en `src/6zzzzk_dawn_tripulacion.js`). Orden: ruta, armaduras (`cx_armor`), materiales (`mares601`), arcos (Syrup, Baratie, Conomi), tripulaci√≥n, frutas y el resto.
-- Ruta reescrita con los 9 pasos y cada jefe con ‚úÖ/‚öî: faltaba Conomi / Arlong Park y despu√©s de Baratie la flecha no llevaba a ning√∫n sitio. Ahora: Baratie ‚Üí Shanks (Foosha, casilla 527,252) ‚Üí Conomi (`conomiNavigate` o `CON_MOOR`).
-- Lupa ‚Ä∫ Sistemas ‚Ä∫ `crossovers`: todo junto (ruta, armaduras, materiales, tripulaci√≥n, frutas) con la flecha de la ruta.
-- **Error arreglado**: Piedra del Mar y √Årbol Rey (tier 25) piden oficio 152, pero el tope era 150 (75 + `JOB_EXT` 45 + 30 de Gran Maestro). Sergio prefiri√≥ subir el tope: `JOB_EXT` de tala, miner√≠a y pesca = 55 ‚Üí 130 sin maestr√≠a, 160 con Gran Maestro. La ventana de maestr√≠a mostraba un m√°ximo equivocado (sin `JOB_EXT`); arreglado en `src/6zn_v37.js`.
-- Un arco nuevo de un crossover: a√±ade su paso a la ruta de `6zzzzz4` y su p√°gina a `LUPA_DAWN`. Sus armaduras, a `CX_ARMOR`.
-- (Resuelto en la 6.10: peces de Dawn de tier 23-25 en `src/6zzzzz5_dawn_peces.js`.)
-
-## 6.10 ¬∑ Peces del Mar de Dawn y revisi√≥n de oficios
-- `src/6zzzzz5_dawn_peces.js`: `FISH_MAP.dawn = 'dawn'` (se pesca en todo el mapa de Dawn), los peces con h√°bitat `mar` tambi√©n tienen `dawn`, y 6 peces propios (`pz_dw_*`, tiers 23-25, 2 por tier). Envoltura de `pickFish`: en Dawn, si puedes pescar alguno propio, el 50 % de las veces pica uno de Dawn (si no, se perd√≠an entre 20+ peces de mar). Lupa ‚Ä∫ Crossovers ‚Ä∫ materiales lo explica.
-- Revisi√≥n de oficios (simulaci√≥n con `gainJobXp` real, sin la bonificaci√≥n diaria, 3 s de caminar entre recursos): Miner√≠a 1‚Üí75 ‚âà 1,5 h de acciones, ‚Üí130 ‚âà 2,2 h, ‚Üí160 ‚âà 2,7 h (~2.100 recursos); Tala parecido (3 h a 160). La experiencia va √ó2,5 (`JOB_XPMUL`), hasta √ó2,2 por nivel (`OFX_CURVE`) y hasta √ó1,45 por maestr√≠a. Herrer√≠a sube muy r√°pido (una armadura de tier alto da miles de XP). Pesca ‚âà 5-6 s por pez.
-- Lo que de verdad frena no es la experiencia: (1) las herramientas piden nivel de personaje (potencia 7-13: 170-450; Coralita 620, Nacarita 650, Piedra del Mar 680) y sin ellas no puedes recoger el tier de tu nivel de oficio; (2) las maestr√≠as piden oro (15.000 / 60.000 / 200.000) y materiales, y hay que ir a Albor, Arxar o el Puerto; (3) fuera de Dawn y las zonas nuevas, los recursos tardan 70-80 s en reaparecer.
-- Gu√≠a de oficios: la flecha ¬´√Årbol/Veta para tu nivel¬ª (`JOB_GUIDE.tala/mineria.find`) ahora tambi√©n exige que tu herramienta pueda recogerlo (antes pod√≠a llevarte a uno imposible). Est√° al final de `src/6zzzzz5_dawn_peces.js`.
-
-## 6.11 ¬∑ Oficios m√°s claros y revisi√≥n de errores
-- `src/6zzzzz6_oficios_claros.js`: herramientas desde potencia 5 a un 75 % del nivel de personaje (`TOOL_LV_OLD` guarda el original; las de Dawn 500/520/540) y sus recetas igual; `ocAdvice(job)` (tier al que llegas, herramienta que falta y su nivel, maestr√≠a) en Lupa ‚Ä∫ Oficios como ¬´Siguiente paso¬ª (el t√≠tulo pon√≠a siempre /75, ahora `jobCap`); envoltura de `hbGather` con avisos que dicen qu√© falta; aviso √∫nico al llegar al tope (`P.capWarn`, SAVEKEYS) con flecha al maestro (`MAST`, `townLoc`).
-- Reaparici√≥n a 5 s (Sergio: ¬´como todo¬ª): √°rboles y vetas (`src/52_player.js`, antes 70/80), hierbas (antes 50), buceo (`src/6k_island.js`, antes 70) y mont√≠culos de excavaci√≥n (`src/54_jobs2.js`, antes 90).
-- Revisi√≥n de errores: `tools/dev/reg.sh` limpio (smoke, flow, guide, skills2/3, jobs2, romance, boss3, family, world2, slots, portrait, apk, perf y fitcheck 0 avisos en 1988 prendas). Lupa entera (Sistemas, Crossovers, Ciudades, 6 pesta√±as, 68 oficios, paneles) sin errores. Las 228 `XACT` ejecutadas con ‚öî: sin errores reales; los que salen son de llamarlas sin su objeto del mapa (normal). Un caso: ¬´remar¬ª fuera de Trujillo dejaba `archi` en un mapa sin `bossAt` y `archiTick` fallaba en cada fotograma; en Trujillo funciona, pero ahora `archiTick` se salta si faltan `camps`/`bossAt`.
-- Sin arreglar (dise√±o, no error): muchos jefes no tienen accesorio (`B.acc`); `giveItem` ya lo ignora.
-
-## 6.12 ¬∑ Ganchos sin apilar y pruebas nuevas
-- **Ganchos** (`src/00h_hooks.js` + `src/zz_hooks_fin.js`): `hookBefore` / `hookAfter` / `hookAround` registran c√≥digo nuevo y se instalan en UNA capa por funci√≥n al final de la carga (mismo efecto que la envoltura m√°s externa). Un gancho roto avisa con `errOnce` y el juego sigue. Probado: orden, `HOOK_SKIP`, sustituci√≥n del resultado y aislamiento de errores. Pasados a ganchos los archivos 6.09-6.11 (`hbGather`, `gainJobXp`, `guiaJobs`, `archiTick`, `pickFish`). Regla en `AGENTS.md`.
-- No se reescribieron las capas antiguas: el perfil (`Profiler` de Chrome, 8 s andando por Trujillo) da 73 % de tiempo libre y ninguna capa aparece como coste; reescribir cientos de envolturas que funcionan era el mayor riesgo de romper el juego. `tools/dev/capas.py` (en `reg.sh`) avisa si alguna crece (referencia `tools/dev/capas_ref.json`: drawEnt 69, killMob 64, placeDiveSpots 54, interactTarget 49, calcStats 48‚Ä¶).
-- **Pruebas nuevas**: `tests/saves.py` (partidas de 5.59 y 6.00 ‚Üí cargan, se juegan y se vuelven a guardar: OK) y `tests/xact_sitio.py` (204 tipos de acci√≥n en 18 mapas, junto a su objeto real con `doInteract` y ‚öî: 0 errores).
-- **Sesi√≥n larga** (10 min andando y atacando, cambio de mapa a mitad): 60 fps estables, memoria plana (~98-116 MB), 0 errores.
-- **Nivel 10.000**: las f√≥rmulas aguantan (vida de jefe ~3.000 millones, lejos de `Number.MAX_SAFE_INTEGER`); `calcStats` 0,04 ms. Pendiente para entonces: un formato corto de n√∫meros (3,07 B) en la interfaz, porque `fmt` los escribe completos.
-- Conocido, no es error: los personajes de cada ciudad visitada se quedan en `G.ents` (2.473 tras 5 ciudades), pero no cuestan nada (update 0,9 ms y render 2,1 ms igual que con 260) y al volver la ciudad los necesita. No se tocan.
-
-## 6.13 ¬∑ Enciclopedia y mapas r√°pidos, bestiario completo, ingl√©s
-- **Enciclopedia** (medido en escritorio): abrir 2,3 s ‚Üí 0,16 s; tocar un enemigo 1-2 s ‚Üí ~40 ms; reabrir 1 s ‚Üí 45 ms. `renderBestiary` (`src/61_menus.js`) guarda los retratos ya pintados (`BEST_MINI`) y los pinta por trozos con `bestChunk` (8 ms por fotograma); las capas de los dibujos de Sergio (`src/6zz9zx_r133_runtime.js`, `src/6zz9zz1_r143_runtime.js`) guardan el suyo (`R133_PORT`, `R143_PORT`) y tambi√©n van por trozos (`r143Ready` sigue esperando a todos). Comprobado: los 361 retratos id√©nticos p√≠xel a p√≠xel con y sin cach√©. `buildItemSources` solo se calcula fuera de la pesta√±a Enemigos. La vista ¬´C√≥mo queda puesta¬ª de Armaduras se dibuja tras pintar la lista (1 s ‚Üí 15 ms al abrir la pesta√±a).
-- **Mapas**: `prepPalettes` (`src/20_terrain.js`) reescrita con el mismo resultado bit a bit (comprobado en los 22 mapas contra el algoritmo viejo): Dawn 3,1 s ‚Üí 0,3 s, Espa√±a 1,2 s ‚Üí 0,07 s, M√©xico 1 s ‚Üí 0,06 s. `spawnNPC` (`src/51_entities.js`) genera el sprite del NPC la primera vez que se usa (getter `atlas`; `animN` no lo fuerza mientras `e._atlP`). Total primera visita: Jap√≥n 2 s ‚Üí 0,24 s, M√©xico 2,4 ‚Üí 0,5, Lima 1,6 ‚Üí 0,55, Trujillo 1,1 ‚Üí 0,33, Espa√±a 2,2 ‚Üí 1, Dawn ~1 s.
-- **Bestiario**: 221 de 361 enemigos solo sal√≠an en ¬´Todos¬ª. Pesta√±as nuevas por nivel (`lv0`‚Ä¶`lv600`, 600+ incluye lo que pase de 700) y `dawn` (prefijos `dawn_/shells_/orange_/syrup_/baratie_/con_/rare_` y `DAWN_RETO`): las franjas cubren 361/361; Dawn 21 (5 enemigos y 16 jefes).
-- **Ingl√©s**: `JOB_PERKS` de `src/6zz9zzzzzzzzzzzzzzzzz_v543.js` usaba solo el espa√±ol; recuerdos y trofeos de oficio (`src/6zzzzz7_ingles.js`, con el nombre ya traducido de `JOBS`); frase del viajero de Egipto. Las 118 descripciones de habilidades y una l√≠nea de la gu√≠a llevan `{m}` o `;`, que `tools/i18n/tr.js` descarta a prop√≥sito (`isCandidate`), as√≠ que se traducen en tiempo de juego con `EN_FIX` (`src/6zzzzz7_ingles.js`). Un texto nuevo con `{‚Ä¶}` o `;` debe ir con `L2` o en `EN_FIX`. Revisado con un escaneo en ingl√©s de objetos, enemigos, NPCs, misiones, Lupa, habilidades, oficios y paneles: lo que queda en espa√±ol son nombres propios (Causa lime√±a, Plaza de Armas, San Ferm√≠n‚Ä¶). La historia del Mar de Dawn ya era biling√ºe.
-- **Tripulaci√≥n**: comprobada en Foosha (Luffy, Zoro y Sanji te siguen; m√°ximo 3 en tierra y Nami al tim√≥n, por dise√±o).
-- **Pruebas**: a Dawn solo se entra en barco y sobre agua (`src/6zzzd_dawn_ships.js`); `tests/xact_sitio.py` ahora entra as√≠ (antes no llegaba a entrar) y acepta mapas como argumentos (`... dawn`).
-
-## 6.14 ¬∑ Gama baja, robo de vida, inventario 900 y tope de familia
-- **Gama baja/media** (medido con `Emulation.setCPUThrottlingRate` 6√ó = gama baja y 4√ó = gama media de Chrome): `runWarm` (`src/70_main.js`) precalentaba los ~2.300 sprites (todos los NPC del mundo y todos los enemigos) durante la partida; un sprite tarda m√°s que sus 4 ms, as√≠ que frenaba cada fotograma minutos tras entrar. Ahora solo en el t√≠tulo o si el juego va sobrado (`OPT.ema` ‚â§ 20 ms); nunca en modo optimizado ni con `OPT_LOWMEM`. Ganchos en `src/6zzzzz6_oficios_claros.js`: `updateNPC` de NPC fuera de pantalla (m√°s de 1,3 pantallas) 4 veces por segundo con el tiempo acumulado (no a los que siguen, escenas, tripulaci√≥n ni hijos); `interactTarget` reutiliza el resultado 100 ms si no te mueves; en modo optimizado `updateHUD` a 15 Hz y `v74Dens` √ó 0,55 (menos multitud de fondo, se esconde lejos). Modo optimizado con 4√ó: 25-30 fps en mundo, Lima, M√©xico, Jap√≥n y Dawn; Espa√±a ~20 (es la multitud). Antes 10-24 fps con 6√ó.
-- Visto y descartado: el lienzo ya es peque√±o (~400√ó225 √ó `HDS`, 1 en modo optimizado), los `V33_TICKS` cuestan ~1 ms por fotograma en total.
-- **Robo de vida** (`lifeStealAmt` en `src/51_entities.js`): como mucho 5 % de la vida m√°xima por golpe y 12 % por segundo (`LIFESTEAL_HIT`, `LIFESTEAL_SEC`); el da√±o no cambia. Juicio Final (760 % en √°rea) + Sed de Sangre + arma de guerrero (hasta ~11 % de robo) curaba toda la vida con un golpe. Descripci√≥n de Sed de Sangre actualizada (y `EN_FIX`). `pvp.py`: fuerzas 0,91-1,10 (dentro de la regla).
-- **Inventario**: `INV_MAX` 900 (antes 200). La ventana dibuja solo las casillas ocupadas y dos filas vac√≠as (640 objetos: abre en 0,11 s en escritorio).
-- **Familia**: cada pareja tiene hasta 2 hijos y los nietos tambi√©n, as√≠ que crec√≠a 2, 4, 8, 16‚Ä¶ m√°s r√°pido de lo que mueren de viejos (82-98 a√±os, `AGE_PER_DAY` 0,9). `famRoom()` en `src/6zyzo_v436.js`: con 30 familiares vivos (`FAM_LIVE_MAX`) no nacen m√°s nietos hasta que haya hueco. Los hijos del jugador no tienen tope.
-
-
-## 6.15 ¬∑ Loguetown: primera etapa del mapa
-- Isla en el mismo Mar de Dawn (`src/6zzzzzb_loguetown.js`), regi√≥n 1424,416 de 208√ó256 casillas; este de Animales Raros, norte de Conomi. No expande las dimensiones ni mueve islas anteriores.
-- Edificios exteriores, puerto navegable, arco con paso libre, plaza de Roger con pat√≠bulo, torre del reloj, armer√≠a, mercado y base de la Marina. Solo mapa: sin nuevos jefes, recompensas, misiones ni interiores comerciales. Se conserva el permiso de desembarco existente de Fruta del Diablo.
-- Arte con `Pix` y cach√© `spr`, terreno en chunks; los ganchos nuevos no apilan envolturas. Siete puntos en el mapa y carteles biling√ºes.
-- Referencias: im√°genes de Sergio; ONE PIECE.com, ficha de Roger, tomo 11 y ficha de Ipponmatsu. La distribuci√≥n es una adaptaci√≥n jugable, no un plano can√≥nico exacto.
-- Validaci√≥n local: compilaci√≥n y comprobaci√≥n de caminos, l√≠mite, idempotencia, colisiones de pilares y acceso a los siete puntos. Las pruebas del navegador se ejecutan en CI: el entorno local impide arrancar Chromium.
-
-## 6.16 ¬∑ Loguetown cobra vida
-- `src/6zzzzzc_logue_sprites.js` (generado): hojas de sprites de Sergio para Alvida, Ipponmatsu (`merchant`), Smoker (+ `smoker_atk` con 4 cuadros de ataque), Roger y Bartolomeo. Se regenera con `python3 tools/dev/logue_pack.py <carpeta>` (nombres de archivo en `SRC`): limpia el halo semitransparente, separa piezas por fila (la porra de Smoker que invade la celda vecina se queda con su due√±o), escala por la altura del reposo de frente (`HGT`) y deja celdas 240√ó144 HD con los pies en y=139. Las hojas originales no est√°n en el repositorio.
-- `src/6zzzzzd_logue_encounters.js`: Ipponmatsu (armer√≠a), Alvida (muelle), Bartolomeo (mercado, pasea) y Smoker (base de la Marina) aparecen solo mientras est√°s en tierra en Loguetown (`logueActive`) y se quitan al irte. Atlas `dawnPixelAtlas(120,72)`: 0 reposo, 1-2 caminar, 3-6 ataque (Smoker con su hoja de ataque; los dem√°s reutilizan los pasos), 7 herido.
-- Desaf√≠os del puerto (Smoker): contrabandista 610 (`dawn_boarder`), vig√≠a del muelle 612 (`dawn_marine`) y Smoker 615 (su hoja). 60 000 / 80 000 / 120 000 de oro. `P.logueHarborDone` 0-3 (guardado). Lupa ‚Ä∫ Crossovers paso 10 y flecha de la ruta a Smoker.
-- **Roger no es un NPC** (Sergio: ¬´est√° muerto, solo una cinem√°tica explicando c√≥mo muri√≥ ah√≠¬ª). Cinem√°tica `logueRogerCine` (escenas `CN_SC.logue_plaza`, `logue_roger`, `logue_era`) la primera vez que pisas la plaza (`P.logueRoger`) y desde el cartel de la plaza.
-- Pruebas: `python3 tests/loguetown/encounters.py file://$PWD/dist/test.html [salida]` (personajes, cuatro direcciones, cinem√°tica, los 3 desaf√≠os, guardado, limpieza al irse) y `tests/loguetown/local_browser.py`. En el contenedor de Claude: `pip install playwright==1.63.0` y `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`; acorn con `npm pack acorn@8.14.0` en `tools/i18n/vendor/` (no se sube).
-
-## 6.17 ¬∑ Arco de Loguetown
-- `src/6zzzzze_logue_arc.js`. Hojas nuevas de Sergio: Tashigi (reposo, gesto, pensando; `logueTalkAtlas` las usa como reposo hablando) y Dragon (caminata). `logue_pack.py` quita el fondo crema y la sombra con `unbg` y reparte las piezas por el centro (fila y columna).
-- Ciudad viva (`LOGUE_TOWN`, motor `heroLook`): pescadores con ca√±a en el muelle, vendedores, vecinos, ni√±o, anciana, piratas y un marine de guardia. Tripulaci√≥n (`LOGUE_CREW`) seg√∫n el progreso: Luffy mira el pat√≠bulo, Nami y Sanji en el mercado/puerto, Usopp entre tiendas. Los que ya te siguen (`dawnCrewMask`) no se duplican.
-- Armer√≠a por dentro: mapa `logue_armeria` (22√ó15, `lgShopPaint`, muebles `lg_*` en `genFurn2`). Puerta `logue_shop_in` delante de la armer√≠a (76,157). Escena `LG_LINES` (Ipponmatsu, Zoro, Tashigi) cada vez que entras. Al salir se repone el barco amarrado (`P.dawnBoat`): el Mar de Dawn exige `dawnHelm` para entrar.
-- Ipponmatsu ya no est√° fuera: vive dentro de la armer√≠a.
-- Arco repetible (`logueArcStart`, opci√≥n en Luffy de la plaza, en Luffy si te sigue o en Smoker; nivel 600+): `meet` ‚Üí `fight` (jefe `logue_arc_smoker` 612, humo en c√≠rculo y porra en l√≠nea; Luffy aliado) ‚Üí `capture` (Luffy y Buggy en el pat√≠bulo con `z` 108, el p√∫blico mira) ‚Üí `horde` 120 s (marines `dawn_marine` en oleadas; Zoro, Sanji, Usopp y Nami con `crewTechniqueAttack`; contador `#logueTimer`) ‚Üí `dragon` (tormenta, rayo, Dragon 1,2 s, Buggy cae, Luffy libre) ‚Üí premio (150 000 / 40 000) y `P.logueArcN`.
-- Durante el arco la tripulaci√≥n que te sigue se oculta (`P._lgAshore`, se devuelve aunque guardes a mitad), la patrulla de la Marina se pausa (`logueMarinePause`) y la c√°mara ense√±a lo alto del pat√≠bulo.
-- Prueba: `python3 tests/loguetown/arc.py file://$PWD/dist/test.html [salida]`.
-
-## 6.18 ¬∑ Smoker, su bot√≠n y la Fruta Humo Humo
-- `src/6zzzzzf_smoker_botin.js`. Smoker del arco (`logue_arc_smoker`): vida 84, ataque 4,5, defensa 4,05, `DAWN_RETO` 2,15 (Arlong 605: 68/4,3/3,85/2,03). Logia 10 s al 66 % y al 33 % (`m.smLogiaUntil`): `hitMob` no le hace nada (gancho `hookBefore`), anillos de humo cada 1,6 s.
-- Humo ¬´como en el anime¬ª: `smokeCloud(bolas, alfa)` dibuja nubes en pasadas (contorno, sombra, cuerpo, brillo y rizos); `smokeBlob`, `smokeTrail`, `smokeFx`. √ösalo para cualquier humo o nube nueva.
-- Ropa (cosm√©ticos `c_sm_chaqueta` body `sm_chaqueta`, `c_sm_vaquero` legs `sm_vaquero`, `c_sm_botas` feet `boots`): chaqueta abierta (pecho con abdominales; en mujer, top azul), cuello y pu√±os de pelo verde, guantes marrones y cinto de puros en el brazo (gancho de `drawHero` sobre la capa 3). fitcheck: 0 avisos.
-- `w_sm_jitte` (nivel 612, tier 44, ataque = mejor arma √ó1,05, todas las clases): `buggyClaws` ‚Üí `smJitteBasic` (barrido 1,02 con humo; cada 4.¬∫ golpe ¬´Piedra Marina¬ª, l√≠nea 92 px √ó1,9 que inmoviliza a los comunes). `gearTiers.jit`, `drawWeapon` `sm_jitte` (`drawSpriteRot` solo lee sprites de 16 px).
-- Fruta `moku` (`df_moku`, icono `DAWN_FRUIT_PIXELS.df_moku` sacado de la imagen de Sergio, rango 3 para que Shanks la quite): `moku_puno`, `moku_serpiente`, `moku_lanzador`, `moku_impulso` (buff `moku_jet` +85 % velocidad 4 s, piernas de humo y estela que hace da√±o) y `moku_logia` (10 s: los golpes f√≠sicos de comunes atraviesan, jefes ‚àí30 %, da√±o de humo alrededor cada 0,6 s). Combinaciones: con el cuerpo de humo, Pu√±o √ó1,3, serpientes el doble y el impulso 8 s. Da√±o = ataque √ó (m + mr¬∑(rango ‚àí 1)) como Mera/Hana.
-- Bot√≠n (`SM_DROPS`, `P.smPity`, `BOSS_EXTRA.logue_arc_smoker`): Jitte 12 %/10, ropa 25 %/12, fruta 1 %/80. En Dawn, tras vencer a Smoker una vez, 3 % cada 45 s de que aparezca la fruta (`dfTrySpawn`).
-- PvP: `PVP_CLS` recalculado con `pvp.py --solve` (el guerrero sal√≠a 1,13).
-- Prueba: `python3 tests/loguetown/smoker618.py file://$PWD/dist/test.html [salida]`.
-- T√©cnicas de Luffy (`6zzzzx_dawn_techniques.js`): `rubberLimb`, `rubberFist`, `rubberPalm` (Bazuca, 2 palmas), `rubberFoot` (Hacha); el efecto `crewTechnique` lleva `tech` (√≠ndice de la t√©cnica).
-
-## 6.19 ¬∑ Frutas del Diablo y transformaciones juntas (build 240; build 241 mueve el bot√≥n ‚áÑ que tapaba otro bot√≥n)
-- `src/6zzzzzg_fruta_forma.js`. Antes `srSet` pon√≠a las 4 t√©cnicas de la forma en `P.slots` y las de la fruta no se pod√≠an usar transformado. Ahora (gancho `hookAfter('srSet')`), con forma y fruta: `[forma 1, forma 2, fruta, fruta]`. Sergio: ¬´2 de la fruta y otras 2 de la transformaci√≥n¬ª, para que las batallas no sean m√°s f√°ciles por tener 8 t√©cnicas.
-- La casilla 0 sigue siendo la t√©cnica 1 de la forma (el tick de `6zyw_velo4.js` rehace la barra si cambia). Bot√≥n `#bDfForm` (fruta + ‚áÑ) junto a la barra: `P.srFruitPair` rota la pareja de t√©cnicas de fruta (primero las que llevabas puestas). Al salir de la forma vuelve tu barra (`P.srSlots`).
-- El da√±o de la fruta usa `P.S.atk`, que ya incluye la forma (Engranaje 2 +37 % en la prueba). Prueba: `tests/fruta_forma619.txt`.
-
-## 6.20 ¬∑ Poder de la tripulaci√≥n y duelos
-Sergio: ¬´revisa que con cada batalla aumente su poder, o sea si completas el arco una vez, y agrega una opci√≥n al hablarles para desafiarlos con su poder actual¬ª + ¬´no borres nada¬ª + ¬´Nami no pelea, as√≠ que no la agregues¬ª + ¬´que en las luchas amistosas salgan sus animaciones de caminata y de ataque que ya existen¬ª + ¬´sube de poder si completas una vez el arco; repetirla no sube, estar√≠a muy OP¬ª.
-- Revisado antes: `syrupCrewStats` (`src/6zzzzf_syrup_story.js`, lo usan Syrup, Baratie, Conomi, Loguetown y la tripulaci√≥n que te sigue) solo contaba la PRIMERA victoria sobre 7 jefes (Morgan ‚Ä¶ Kuro) + el nivel. Baratie, Arlong Park, Loguetown y repetir un arco no sub√≠an nada. Los carteles (`crewBty`) s√≠ suben con cada jefe, pero solo en los mapas `dawn`/cubiertas y Sanji no tiene cartel (no se toc√≥).
-- `src/6zzzzzh_crew_poder.js` (solo ganchos, nada borrado):
-  - `crewPowerInfo(P)`: arcos `CREW_POW_ARCS` (Shells/Morgan, Orange/Buggy, Syrup/Kuro, Baratie/Krieg, Arlong Park/Arlong por `bossKills`; Loguetown por `P.logueArcN`) y jefes `CREW_POW_BOSSES` (18). Solo cuenta la PRIMERA vez: arcos completados √ó 15 % + jefes vencidos √ó 2 % (todo = +126 %, tope +150 %, `CREW_POW`). Repetir un arco o un jefe no suma (Sergio: ¬´estar√≠a muy OP¬ª). `hookAfter('syrupCrewStats')`: vida √ó (1+b), defensa √ó (1+0,6b), `boost` √ó (1+0,5b). El da√±o de las t√©cnicas sigue con su tope de `crewTechniqueAttack` (2,8 % de la vida del enemigo por t√©cnica).
-  - ¬´Poder¬ª que se ense√±a = 100 √ó `boost` (Zoro a nivel 620: 111 sin nada, 124 con Shells Town, igual al repetirlo, 215 con todo). Es de toda la tripulaci√≥n.
-  - Duelo (`crewDuelStart`, DLG_HOOKS al hablar con Luffy, Zoro, Usopp o Sanji en el Mar de Dawn, tambi√©n los de la ciudad `logue_c_*`, y desde la hoja ¬´Poder de la tripulaci√≥n¬ª): jefes `crew_rival_<k>` con arte `['crew_rival', id]` (su atlas de NPC). Nivel = el tuyo (600-700). Vida `CREW_DUEL_HP` 0,35 y ataque `CREW_DUEL_ATK` 0,6 de un jefe de Dawn, crecen con el poder; `DAWN_RETO` 1,0. Camina con su caminata del atlas y ataca con sus fotogramas de ataque; sus t√©cnicas (`CREW_TECHNIQUES`) usan `crewPose` + `baratiePose` (se queda quieto, `hookBefore('updateBoss')`) y de lado la pose `CREW_SIDE_POSES` (gancho `drawEnt` propio: el de 6zzzzx1 busca por `e.id` y el rival es un mob con `crewRival`). Aviso en el suelo 0,6 s (se esquivan).
-  - Nadie muere: `hookBefore('killMob')` y `hookBefore('playerDie')` cierran el duelo (te deja al 25 %). Sin XP, bot√≠n ni `bossKills`. Oro (nivel √ó 120 √ó poder/100) solo la primera vez que ganas a cada poder nuevo (`P.crewDuel[k] = {w, l, best}`). El que te sigue se aparta (`P._cdAshore`, se devuelve al cargar). Se cancela si te alejas 420 px o cambias de mapa. El resto de la tripulaci√≥n no ataca al rival (`hookBefore('crewTechniqueAttack')`). Solo local (no se sincroniza).
-  - Nami no pelea: no tiene duelo ni opci√≥n de desaf√≠o (sigue sumando poder como el resto).
-  - Medido (guerrero 620, mejor equipo +7, sin forma ni despertares, quieto sin esquivar): ~13 % de vida por segundo; golpe m√°s fuerte 15-29 %. Modelo de `tools/dev/jefes.py` antes de bajar la vida: 10-25 min ‚Üí ahora ~4 min con poder inicial y ~8 con el m√°ximo.
-  - Lupa ‚Ä∫ Sistemas ‚Ä∫ `crew_poder`.
-- Prueba: `python3 tests/crew/poder.py file://$PWD/dist/test.html [salida]`.
-
-## 6.21 ¬∑ Se siente el poder, ritmo de nivel alto e inicio limpio
-Sergio pregunt√≥ si el juego es bueno; le di la opini√≥n (mucho y bien hecho, pero mucho ruido al empezar, dificultad que sube con el nivel en vez de bajar y el crossover que impide Play Store). Respuesta: ¬´haga todo lo que dice de pulir ‚Ä¶ pruebe el ritmo de dificultad, quiero que se sienta el poder y tu aumento de fuerza¬ª. Play Store ¬´de momento no¬ª (quiz√° una copia solo con el contenido propio, m√°s adelante).
-- `src/6zzzzzi_pulido.js` (solo ganchos):
-  - Arreglo: barra roja de error en partida nueva (`gearTiers` sin `P.equip`, desde el m√≠mico del Velo en `mobAtlasFor`). `hookAround('gearTiers')`.
-  - Inicio limpio: hasta terminar `q1` (y nivel < 4) los toasts `üìÆ`/`üèò`/`üìú` y los banners ¬´Pueblo del d√≠a¬ª/¬´Historia nueva¬ª van a `QUIET_Q` y salen despu√©s, uno cada 4 s.
-  - Ventaja por nivel (`LVADV`): contra mobs de nivel menor, +1,5 % de da√±o por nivel (m√°x. +75 %) y ‚àí1 % de da√±o recibido (m√°x. ‚àí50 %). `hookAround('hitMob')` y `hookAround('hurtPlayer')` (solo si el origen es un mob; PvP no). `pvp.py`: 0,99-1,01.
-  - Nivel alto (`HILV`): `hookAfter('mobStats')` en mobs normales desde nivel 450: vida hasta √ó0,65 y ataque hasta √ó0,85 a nivel 500+. Jefes igual.
-- Medido (h√©roe con el mejor equipo de su nivel, media de clases; script tipo `balance.py`), golpes para matar un monstruo de tu nivel ‚Üí con 60 niveles de ventaja: nivel 100 3 ‚Üí 1,0 (antes 1,8); nivel 300 8,4 ‚Üí 4,1 (antes 7,1); nivel 500 19,9 ‚Üí ahora 12,9 a su nivel y 6,2 con +60 (antes 16,8). Golpes que aguantas a nivel 500: 13,9 ‚Üí 16,3.
-- Pendiente visto (no tocado): no hay monstruos normales de nivel 610-700 en `MOBS` (solo jefes, portales y el Mar de Dawn); 20 botones en pantalla a nivel 1; el juego pesa ~37 MB.
-
-## 6.22 ¬∑ Partida en la nube con c√≥digo corto (Supabase)
-Sergio: ¬´¬øhabr√≠a un m√©todo m√°s sencillo para los jugadores? ‚Ä¶ solo un c√≥digo¬ª. Antes el ¬´c√≥digo de cuenta¬ª era la partida entera comprimida en texto (bloque largu√≠simo) + contrase√±a. Eligi√≥ la opci√≥n con servidor (Supabase gratis) frente a copia en archivo (que ped√≠a APK nuevo).
-- **Proyecto Supabase de Sergio**: `thebound`, URL `https://pwlifmvuvisvdtukrdot.supabase.co`, regi√≥n West US (Oregon), plan Free. Clave **publishable** en el juego (p√∫blica por dise√±o). La **secret/service_role nunca** va en el juego ni en el repositorio. El plan gratis pausa el proyecto tras 7 d√≠as sin uso: se reactiva con ¬´Restore¬ª en el panel.
-- SQL (ya ejecutado por Sergio en SQL Editor): tabla `public.cloud_saves(code PK ^[A-Z2-9]{8}$, secret_hash, data ‚â§ 3 MB, game_ver, created_at, updated_at)` con RLS activado y **sin pol√≠ticas** (la clave p√∫blica no puede leer ni borrar la tabla: probado, 401). Funciones `security definer` con `grant execute to anon`: `tb_save_upload(p_code, p_secret, p_data, p_ver)` ‚Üí `new`/`ok`/`taken`/`bad` (sha256 del secreto; el primer m√≥vil se queda el c√≥digo) y `tb_save_download(p_code)` ‚Üí data o null. El SQL completo est√° en `tools/nube/supabase.sql` (para recrearlo: SQL Editor ‚Ä∫ pegar ‚Ä∫ Run).
-- `src/6zzzzzj_nube.js`: `NUBE` (url, key, alfabeto sin 0/O/1/I, copia cada 10 min). Sube `packCode` (el de `66_party`, que es el que gana) de todos los h√©roes de la cuenta abierta (`kind: 'account'` con `h`/`s` para que la contrase√±a siga igual) o de invitado (`kind: 'guest'`). C√≥digo + secreto en `localStorage` `thebound.nube.<cuenta|_guest>`. Bajar en otro m√≥vil no trae el secreto: si ese m√≥vil sube, recibe un c√≥digo nuevo. Si la cuenta ya existe con h√©roes, pide tocar ¬´Bajar¬ª otra vez para reemplazar.
-- Interfaz: t√≠tulo ‚Ä∫ bot√≥n ¬´Nube¬ª en la barra de cuenta (`accUI = 'nube'`, ganchos `accBarHTML`/`accWire`); Opciones ‚Ä∫ Partida ‚Ä∫ ¬´Subir a la nube¬ª (`hookAfter('renderOpts')`). Copia autom√°tica: `hookAfter('saveGame')` cada 10 min si ya hay c√≥digo. Sin emoji ‚òÅ/‚öî en botones: la fuente pixel no los tiene.
-- Red: el entorno de Claude Code ¬´the-bound¬ª permite `pwlifmvuvisvdtukrdot.supabase.co` (el ¬´Default¬ª no). Playwright necesita `proxy=HTTPS_PROXY` e `ignore_https_errors` para llegar.
-- Prueba (necesita red): `python3 tests/nube/nube.py file://$PWD/dist/test.html [salida]` (m√≥vil A sube, m√≥vil B baja con el c√≥digo en min√∫sculas y guion; c√≥digo falso ‚Üí ¬´No hay ninguna partida¬ª). No est√° en `reg.sh` porque depende de internet. Deja filas de prueba (`Nubecita`) en la tabla; no molestan.
-
-## 6.23 ¬∑ 12 estructuras de cuerpo nuevas y forma de ojos a elegir
-Sergio pidi√≥ ¬´5 m√°s de ejemplo de cada g√©nero¬ª, vio la muestra (motor del juego) y dijo ¬´me gust√≥ todos ‚Ä¶ las prendas y armaduras y todo colocado, igual las manos¬ª, m√°s ¬´una de mujer extra con buena cintura¬ª (referencia de cintura de avispa) y, al ver dos versiones, quiso las dos (¬´agrega tambi√©n la que tiene cintura pero un poco menos¬ª). Tambi√©n: ¬´recuerda transformaciones y cambios en las estructuras nuevas¬ª y ¬´que los ojos existentes se puedan personalizar ‚Ä¶ sin que fallen prendas, armaduras, transformaciones¬ª.
-- `src/6zzzzzk_cuerpos.js`: `BODY_T.m` 5-9 Tit√°n, Juvenil, Gal√°n, Compacto, Larguirucho; `BODY_T.f` 5-11 Alta, Guerrera, Chibi, Se√±orial, Llenita, Cintura (torso 10, `wd` 3) y Avispa (torso 12, `wd` 4). Solo se a√±aden al final: √≠ndices viejos, partidas y NPCs (`npcBodyFor` usa % 4) no cambian.
-  - `normApp` limitaba `bt` al n√∫mero de estructuras de HOMBRE para los dos sexos: gancho por sexo.
-  - `waist: 3` (cintura de avispa) y `hips: 2` en `hookAfter('bodyTorsoShape')`: recorte despu√©s de la ropa, as√≠ vestidos y armaduras siguen la silueta. Con personajes de 48 px la cintura solo se nota si hay hueco entre brazo y torso (por eso torso m√°s ancho y recorte de 3-4 px).
-  - `FIT_BODIES` (revisor de ropa) solo ten√≠a las 4 primeras de cada sexo; la 5.¬™ (Atl√©tica/Esbelto, desde 4.45) nunca se hab√≠a revisado. Ahora todas (22). Arreglos: piernas de Compacto (lh 6) y Chibi (lh 5) para que las botas no floten; cabezas ajustadas (Tit√°n 7,8√ó8, Gal√°n 7,4√ó7,8, Chibi 8,2√ó8,8; Alta, Cintura y Avispa con la cabeza cl√°sica) para que cascos con aletas/cuernos no se separen; `hookAround('fitHeadLayer')` encoge sombreros altos tambi√©n en cabezas cl√°sicas m√°s altas que la cl√°sica (Atl√©tica, Guerrera; la cl√°sica no cambia).
-  - `FIT_OK_NEW`: 33 parejas exactas prenda + estructura revisadas a ojo con imagen (vestidos en Tit√°n/Compacto, trajes de idol y top de danzarina con la cintura recortada, botas en Chibi, Catrina en Esbelto/Larguirucho): falsos avisos del revisor. Cualquier otra pareja se sigue avisando. `fitcheck --strict`: 0 avisos (1.991 prendas, 1,3 M dibujos, ~1,5 min).
-- `src/6zzzzzl_ojos.js`: `app.eyst` ‚àà chibi, hero, sharp, soft, lash, big (vac√≠o = la de la estructura). `hookAfter('heroLook')` pone `L.btS.eye`; viaja en `normApp` (partida, multijugador, clave del atlas). Fila ¬´Forma de ojos¬ª en el editor (creaci√≥n y peluquer√≠a) bajo ¬´Estructura¬ª.
-- Comprobado: 19 estados de transformaci√≥n √ó cuerpos nuevos (`playerAtlas`), Pez etapas 1-2, nadar, bailes, posturas: sin errores y con imagen.
-- Prueba: `python3 tests/cuerpos/cuerpos.py file://$PWD/dist/test.html`.
-
-## 6.24 ¬∑ Aura del Conquistador: ¬´¬°KO!¬ª en vez del n√∫mero gigante
-Sergio vio ¬´1810944828¬ª sobre un slime de nivel 1 (√©l nivel 116) y pregunt√≥ si el aura es demasiado OP.
-- Revisado (`src/6zzzy_v588_voluntad.js`): con rango r, ¬´tumba¬ª a los mobs de nivel ‚â§ tu nivel ‚àí 30 + 3r con `hitMob(vida √ó 50 + 1e9)` (KO asegurado), aturde 2 + 0,3r s a los de hasta tu nivel + 4r, los jefes resisten hasta rango 8 y Shanks nunca cae. Recarga 39 s. No es OP: solo mata al instante a lo que ya cae de un golpe (‚â• 21 niveles por debajo con rango 3); a tu nivel solo aturde. No se cambi√≥ el equilibrio.
-- `src/6zzzzzi_pulido.js` ¬ß 5: `hookAround('hitMob')` con base ‚â• 1e9 (solo lo usa el aura) silencia el n√∫mero (`hookBefore('floatText')`) y escribe ¬´¬°KO!¬ª. Los golpes normales siguen mostrando su da√±o.
-
-## 6.25 ¬∑ Bajo cubierta del Going Merry, cocina con Sanji y entrenamientos
-Sergio pas√≥ 3 im√°genes de referencia (bodega/comedor de madera, cocina-comedor del Merry del anime con mesa verde, sof√° verde, m√°stil y escalera; cocina con mantel de cuadros, nevera y cabeza de carnero) y aprob√≥ ¬´todas tus ideas menos la 4¬ª (mejoras del barco). Plan por partes (6.25 en adelante): 1) bajo cubierta, 2) cocina y entrenamientos, 3) combate naval, Reyes Marinos y tormentas, 4) misiones de la tripulaci√≥n, combos, cartel de Sanji y peri√≥dico, 5) arcos (Alvida revancha, Nezumi, Johnny y Yosaku, Monta√±a del Rev√©s/Laboon, Isla del Barco de Guerra), 6) mapas del tesoro, persecuci√≥n de la Marina y asaltos semanales. Todo en Lupa ‚Ä∫ Crossovers.
-- `src/6zzzzzm_merry_bajo.js`: mapa `merry_bajo` (28√ó15, `mbPaint`, `M.merryBajo`) con cocina (suelo de cuadros), comedor y salita/bodega; muebles `mb_*` en `XSPR` (estilo de La Tortuga: `TGP`, contorno `OUTL`). Se baja con un bot√≥n a√±adido al men√∫ del barco (`hookBefore('xMsg')` cuando el t√≠tulo es `DAWN_MERRY_NAME`; solo con el Going Merry, es decir `dawnCrewJoined` y tim√≥n `skiff`). `P._mbTrip = {h, x, y, dir}` como `_tortTrip`; la escalera (`mb_subir`) vuelve al tim√≥n en el mismo sitio. Tripulaci√≥n abajo (`MB_CREW`, solo la que tienes).
-- `src/6zzzzzn_merry_vida.js` (ACT, sin ventanas): cocina `mbcook` (3 ingredientes en `MB_ING_SPOT`, fog√≥n con barra de fuego 0,62-0,84, 3 intentos) ‚Üí `P.mbMeal` y `addBuff('mb_comida')` 20 min (atkP/defP/spdP 4-13 %), y `hookAfter('syrupCrewStats')` +5-26 % a la tripulaci√≥n; el bono se restaura al cargar (`initPlayerRuntime`). Entrenamientos `mbtrain` (usopp, zoro, sanji) en `MB_ROOM`: 30 s, 900 de oro por punto la primera vez del d√≠a (¬º despu√©s), bono 10 min, r√©cords en `P.mbTrain`. Lupa ‚Ä∫ Crossovers: `merry625` y `crew620`.
-- Pruebas: `python3 tests/merry/bajo.py file://$PWD/dist/test.html` y `python3 tests/merry/vida.py file://$PWD/dist/test.html`.
-
-## 6.26 ¬∑ Batallas en el mar, Reyes Marinos y tormentas
-- `src/6zzzzzo_mar_batalla.js` (`NV`). Ca√±ones: `hookBefore('basicAttack')` al tim√≥n del Merry (skiff + `dawnCrewJoined`) o del gale√≥n, salvo paseando por cubierta; auto-apunta al blanco m√°s cercano a 420 px, la bala tarda 0,35 s + distancia/700 y falla si el blanco se aparta 38 px (con Usopp apunta adelantado y recarga 0,75 s en vez de 1,1).
-- Blancos: `MR.boat` (Marina de 6zzzy, ahora con `hp` 6-12; hundido: oro, `bntGain` y `MR.nextSea`), piratas propios (`nvSpawnPirate`, rodean a ~290√ó200 y disparan) y Reyes Marinos (`nvSpawnKing`, dibujo `mobAtlasFor(['sea', tiburon|martillo|kraken, escala])` recortado por la l√≠nea del agua; suben, atacan 8 s, se sumergen y vuelven hasta 3 veces). Ataques = avisos rojos (`nvMark`) que da√±an al Merry si sigue dentro al acabar.
-- `P.merryHp` (100, en partida): a 0 media vela (`hookAround('updatePlayer')`); Usopp +2 cada 2 s tras 8 s sin combate; en tierra vuelve a 100.
-- Tormentas (`NV.storm`): Nami avisa; dentro, lluvia y oscuridad (`WORLD_DRAW`), viento que arrastra y rayos (avisos amarillos); esquivarla entera da oro y `nv_viento` (spdP 10, 3 min).
-- C√°mara: `hookAround('updateCamera')` desplaza la vista hacia el enemigo m√°s cercano (el Merry ocupa casi toda la pantalla); flechas en el borde para los que no se ven.
-- `nv_carne_rey` (bot√≠n de Rey Marino) ‚Üí `MB_DISH.festin` (Fest√≠n del Rey Marino: ataque, defensa y velocidad) en la cocina del Merry. Lupa ‚Ä∫ Crossovers: `mar626` con lo hundido (`P.nvStats`).
-- Aparici√≥n: Rey Marino cada 2-4 min (55 %), piratas 1,8-3,5 min (50 %, m√°x. 2), tormenta 4-7 min (45 %); nunca durante escenas, arcos, minijuegos ni paseando por cubierta.
-- Prueba: `python3 tests/mar/batalla.py file://$PWD/dist/test.html`.
-
-## 6.27 ¬∑ Misiones de la tripulaci√≥n, ataques combinados, cartel de Sanji y peri√≥dico
-- `src/6zzzzzp_tripulacion_misiones.js`. Misiones con el sistema normal (`q()`, `turnin` = el tripulante; `canOffer` solo si ya est√° en la tripulaci√≥n; `setWp` a la isla del paso ¬´hablar¬ª): `cq_luffy` (Makino, 30 marines, duelo), `cq_zoro` (‚â•10 en Cortes, Ipponmatsu, duelo), `cq_usopp` (Kaya, ‚â•12 en Punter√≠a), `cq_sanji` (Zeff, 3 peces, Fest√≠n) y `cq_nami` (Nojiko, Genzo, esquivar una tormenta). Marcas `flag` desde `mbTrainEnd`, `crewDuelEnd`, `mbCookEnd` y el fin de `NV.storm`. 60.000 de oro cada una.
-- Combos (`P.crewCombo`, barra `P.crewComboE` de 30 golpes en el Mar de Dawn): bot√≥n `#bCombo` ü§ù (right 13,2 em, bottom 9,4 em; tecla C) solo si un tripulante con combo te sigue a menos de 220 px. Da√±o √ó7-9 de tu ataque en √°rea (jefes √ó0,6), con la pose y el efecto de t√©cnica del tripulante. Premio de Nami: +10 % de velocidad al tim√≥n del Merry (`hookAround('updatePlayer')`) y tormentas esquivadas √ó2.
-- Cartel de Sanji: `CREW_BTY` + `crewKey` (editado en `6zzzzk_dawn_tripulacion.js`, solo se a√±adi√≥ `sanji`) y `CREW_BTY_FIGHT` con Baratie, Conomi y Loguetown.
-- Peri√≥dico: gaviota cada d√≠a (`P.newsDay`) en Dawn con la tripulaci√≥n; Lupa ‚Ä∫ Crossovers ‚Ä∫ `news627`. P√°gina `cq627` con las misiones.
-- Arreglo: el cartel nuevo de un tripulante se abr√≠a solo (ventana que pausa el juego) aunque estuvieras en mitad de un arco; al a√±adir Loguetown a `CREW_BTY_FIGHT`, vencer a Smoker abr√≠a el de Luffy justo antes del pat√≠bulo y paraba el arco. Ahora (`hookBefore('crewPoster')`) en arcos, escenas y minijuegos (`nvCalm`) solo queda el aviso.
-- Prueba: `python3 tests/crew/misiones.py file://$PWD/dist/test.html` (la patrulla de la Marina de Loguetown puede matarte en la prueba: por eso se anula `hurtPlayer` tras el duelo).
-
-
-
-
-
-
-
-
-## 6.62 ¬∑ Brasil: R√≠o de Janeiro e Iguaz√∫ (`src/6zzzzzzz_v662_brasil.js`)
-Sergio aprob√≥ la muestra (`tools/art/muestras/muestra_rio.js`, `rio.py`, sin publicar) y mand√≥ fotos: Cristo Redentor (pedestal oscuro, terraza, escaleras mec√°nicas, toldos verdes), Pan de Az√∫car, Iguaz√∫ con pasarelas y arco√≠ris, favela de ladrillo con tanques azules, Escalera Selar√≥n, playa con edificios y sombrillas, hip√≥dromo junto a la Lagoa. Pidi√≥ ¬´un pasto distinto¬ª.
-- Mapa propio `brasil` (200√ó140), NO usa el motor de Lima: terreno para chocar y todo el dibujo est√°tico en `M.decorate` (se pinta una vez por trozo de 128 px: pasto tropical, cal√ßad√£o, asfalto, fachadas, favela, mosaicos, hip√≥dromo, Cristo, cascada, roca del Pan de Az√∫car, acantilados). Lo que se mueve (olas, telef√©rico, niebla, arco√≠ris, caballos) en `M.drawExtra`. Coordenadas en `BRZ` (ojo: `BR` ya exist√≠a en `40_data.js`).
-- Pasto tropical: `BR_COL` (4 verdes, hojas largas, florecitas amarillas/rosas/blancas).
-- Cristo: `brCristo` (pedestal de granito oscuro, t√∫nica que se abre, mangas, cabeza). Es m√°s alto que media pantalla: `hookBefore/After('updateCamera')` sube la c√°mara hasta 175 px al estar en la plaza (sin acumularse: se quita el desplazamiento del fotograma anterior).
-- Viaje: `goBrasil()`; billete `P.aeTk='br'` (2.500) en `ae_/pe_/mx_/es_taquilla` y embarque con `XACT.ae_embarcar` (Puerta 1). Vuelta desde `br_taquilla` (Gale√£o) a Albor, Lima, M√©xico o Espa√±a con `flightCine`.
-- Gente: `br_1` (ancla) ‚Ä¶ `br_80` en `V74_CITY.brasil` (`c: 'mx'` para el horario de multitud; Brasil tambi√©n vive de noche). Vendedores con `PE_SELL`: aca√≠/coco, quiosco, feijoada, cafeter√≠a del mirador. 6 comidas `br_*`.
-- Actividades (mec√°nicas nuevas, en el mapa): üö° telef√©rico `ACT.k='brtele'` (viaje de 7 s en la cabina; primera subida +5.000); üö§ bote `brbote` (corriente que empuja m√°s cerca de la cascada, rocas, ‚öî aceler√≥n con espera, aguantar 3 s en la niebla y volver al embarcadero en 90 s); üß© mosaico `brmos` (llevar de uno en uno 8 azulejos al escal√≥n que brilla con su color; ¬´No encaja¬ª si no).
-- Mapa: `MAPW_LIST` (`brasil`), `otherPOI` con zonas y actividades (`MAPC.br`). Lupa ‚Ä∫ Ciudades y vida: `brasil662`. Guardado `P.br`.
-- La letra pixelada no tiene ¬´√ß¬ª: en los nombres sobre la cabeza se escribe ¬´aca√≠¬ª.
-- Prueba: `tests/v662.txt`.
-
-## 6.61 ¬∑ Actividades con juego de verdad (`src/6zzzzzzz_v659_actividades.js`)
-Sergio: ¬´c√°psula del tiempo no, y que las actividades sean √∫nicas y gameplay real, no una interfaz¬ª. Se revis√≥ qu√© mec√°nicas ya exist√≠an (`ACT.k`: sandboard, carreras de dragones con anillos, ritmo, restaurante, cajero, territorios, asaltos‚Ä¶) para no repetir.
-- üèÆ Mercado: fuera las compras por di√°logo. `ACT.k='pil'`: 5 NPC `v659_pil0-4` que HUYEN del jugador (vector opuesto, m√°s r√°pido a <70 px, se cansan con `st`/`tired`, atracci√≥n al centro del mercado a >200 px, `moveEnt` con intento lateral en esquinas). Atrapar = tocarlos. 75 s.
-- üõ∑ Trineo: ya no es carrera (repet√≠a sandboard y carreras). Mapa `v659_lago` (30√ó44): fases `aim` (joystick = carril) ‚Üí `run` (‚öî empuja, `A.v` hasta 270) ‚Üí en la l√≠nea `rel` se suelta ‚Üí `slide` (fricci√≥n 58, barriendo con ‚öî 22; el jugador corre detr√°s) ‚Üí 3 trineos con choques. Puntos por distancia a la diana (10/6/3). El hielo y la diana van en `M.drawExtra` (debajo de los personajes); `WORLD_DRAW` dibuja encima de todo.
-- üå† Astr√≥nomo: fuera los deseos por di√°logo. Con 5 `v659_frag` abre `ACT.k='lluvia'` (40 s): estrellas que caen, botan (`z`, `vz`) y ruedan rebotando en lo bloqueado; 6 s antes de apagarse.
-- üõ° Defensa: `onAtk` ‚Üí `v659DefAtk` repara el port√≥n (+4 %) si est√°s al lado y ning√∫n monstruo lo golpea (lo propio frente a asaltos y territorios).
-- üíå C√°psula quitada (NPC, di√°logo y Lupa). `hookAfter('startGame')`: si hab√≠a `P.v659.cap`, devuelve `gold √ó 1,5` con aviso.
-- Partidas guardadas dentro de la pista vieja (`v659_pista`) o el lago vuelven a la puerta al cargar.
-- Prueba: `tests/v659.txt` actualizada.
-
-## 6.60 ¬∑ Vael restaurado e Isla Velada (`src/6zzzzzzz_v660_vael_isla.js`)
-- Lore: `docs/LORE.md` punto 15a. Cap√≠tulo `CH_V660` (¬´Vael vuelve a sonar¬ª, era Hoy) y pistas `n_v660_eco` / `p_v660_isla`. La cinem√°tica es la de cap√≠tulo nuevo (sale unos segundos despu√©s de desbloquearlo).
-- Vael: `P.v660.st` 0-5. `v660_ilda` aparece al sur de las Ruinas (44,50) solo con `bossKills.vael`. Cada obra pide troncos (`icon[0]==='log'`), piedra o mineral (`'ore'`/`'stone'`) y oro (`V660_ST`). `v660Apply()` coloca los objetos en el mapa del mundo con `o.v660` (se repite al cargar con `hookAfter('startGame')`); obra 1 repara las columnas (`broken`/`ivy` a false). El trono es dibujo (`WORLD_DRAW`) para no tapar el centro.
-- El jefe `vael`: con `st ‚â• 1` no reaparece solo (`spot.respawn` muy lejos); revancha desde Ilda (`V660_DUEL`, se apaga con `hookAfter('killMob')`). Con `st ‚â• 4` los campamentos a ‚â§24 casillas tienen `c.n = 0` (vecinos sin monstruos al lado). Vecinos `v660_vec0-7` (4 con la obra 4, 8 con la 5) y `v660_eco` con la 5. Final: 300.000 de oro, cap√≠tulo, t√≠tulo `t_v660_vael`.
-- Isla Velada: mapa `v660_isla` (64√ó48) por `makeInterior`; 3 de cada 7 d√≠as (`v660Fog`: `calDay() % 7` en 1, 3, 5) desde la `marina` de Puerto Coral (opci√≥n en su di√°logo). Mural `XACT.v660mural` muestra el orden del d√≠a (`v660Order`, semilla del d√≠a); runas `XACT.v660run` (4 obeliscos). Una vez por d√≠a de niebla: oro + `v660_pluma`; la primera 100.000 y t√≠tulo `t_v660_niebla`. Niebla dibujada. Barquera `v660_barq` para volver; si guardas en la isla, al cargar vuelves al puerto.
-- Mapa: categor√≠a `MAPC.v660`. Lupa ‚Ä∫ Sistemas `n_v660` (dice cu√°ndo vuelve la niebla).
-- Prueba: `tests/v660.txt`.
-
-## 6.59 ¬∑ Actividades del mundo (`src/6zzzzzzz_v659_actividades.js`)
-De la lista de ideas (¬´las otras ideas s√≠¬ª; oficios no). Todo en el mapa, con NPCs (`v75Temp` en el mundo), `ACT`, `WORLD_DRAW` y `mgHud`. Guardado `P.v659`. Puntos del mapa: categor√≠a `MAPC.act659` (`hookAfter('worldPOI')`); Lupa ‚Ä∫ Sistemas `n_act659`. Posiciones en `V659_AT` (casillas del mundo).
-- üèÆ Mercado nocturno (`v659_mn0-2`, 20:00-2:00, junto a la plaza de Albor): `v659Deals(i)` con semilla del d√≠a; 2 ofertas por puesto al 60 % (comida / materiales / pociones), una compra cada una por noche (`S.mn`). Farolillos dibujados.
-- ü•ö Huevos (`v659_huevos`): `ACT.k='huevos'`, 8 huevos con `v659Free` (ojo: `freePxNear` devuelve `[x, y]`), radar por distancia, 180 s. Primera del d√≠a: oro por huevo + `v659_huevo_oro` con los 8.
-- üèπ Arco (`v659_arco`): `ACT.k='arco'`, `V659_ROWS` (3 distancias), mira autom√°tica (`aim`), viento, ‚öî = `ACT.onAtk`. Las 3 primeras tandas del d√≠a dan premio completo; r√©cord `S.arcoBest`.
-- üõ∑ Trineos (`v659_trineo`, junto a la piedra de viaje de los Picos; lejos del Golem de Hielo): mapa propio `v659_pista` (26√ó150, nieve) por `makeInterior` (`hookAround`); rivales `v659_rv0-2` son NPC del motor con trineo dibujado debajo; hielo, montones de nieve, troncos (‚öî salta, `P.z`). `hookAround('updatePlayer')` deja pasar ‚öî pero devuelve la posici√≥n (la mueve la actividad), tambi√©n en el arco.
-- üõ° Defensa (`v659_defensa`): 4 oleadas `spawnMob` (ya se a√±ade a `G.ents`) con `m.v659def`; `hookBefore('updateMob')` los lleva al port√≥n salvo si est√°s a <70 px o les pegaste. Port√≥n 100 % (‚àí4 %/s por monstruo pegado).
-- üåÄ Laberinto (`v659_lab`): mapa `v659_lab` 31√ó31, DFS con semilla, se rehace cada 25 s (`v659MazeCarve`, tu casilla queda libre, `M.chunks` nuevo). Cofre en el centro.
-- üå† Estrellas (`V659_ST`): de noche, en el mundo, cada 40-90 s; el fragmento dura 45 s. `v659_astro` cambia 5 `v659_frag` por oro, 25 % de experiencia del nivel o 2 huevos dorados.
-- üíå C√°psula (`v659_capsula`): 1.000 / 10.000 / 100.000 de oro + mensaje (`V659_MSG`, con `setOpts`; cambiar `#dopts` a mano no sirve porque el di√°logo lo vuelve a pintar), `S.cap.open = d√≠a + 7`; al abrir +50 % y el dibujo de aquel d√≠a en `#dport` (`v658DrawLook`).
-- Al cargar una partida guardada dentro de la pista o el laberinto, vuelves a la puerta (`hookAfter('startGame')`). La barra de jefe se quita al cambiar de mapa.
-- Prueba: `tests/v659.txt` (juega las 8 y termina en `JS> []`).
-
-## 6.58 ¬∑ Diario con dibujo, mago/arquero m√°s resistentes y arreglos (`src/6zzzzzzz_v658.js`)
-Sergio, tras la lista de pendientes: monstruos 610-700, armas 650/700, oficios y franquicias, m√°s adelante (las franquicias las hace √©l); transformaciones bloqueadas se quedan; ¬´lo dem√°s hazlo¬ª.
-- Diario: `hookAfter('hlAdd')` pone `lk` en la p√°gina nueva; `P.heroLooks` (en `SAVEKEYS`, m√°x. 80, sin repetir por `heroKey`) guarda `{c, a, g, s, h}` = clase, `normApp`, `gearTiers`, `P.cos`, casco oculto. El libro de la 5.60 (`hbPageHTML`/`hbRender`, `‚Ä¶_v561.js`) pinta un `canvas.v658pg` junto al icono con `heroLook`+`buildHeroAtlas` (HD con `hdEnsure(‚Ä¶, true)`), recortado al contorno. El tinte de la 6.55 no se guarda (solo vive en `playerAtlas`). P√°ginas anteriores a la 6.58 y diarios de amigos: sin dibujo.
-- `v658Guard(P)`: mago 0‚Üí40 %, arquero 0‚Üí50 % de da√±o de monstruos entre nivel 200 y 700 (`hookAround('hurtPlayer')`, no si `src.pvp`/`src.duel`/`PVP.duel`). L√≠nea en Personaje. `aguante.py` a nivel 600: mago 21 ‚Üí 42 s, arquero 16 ‚Üí 28 s; mago a 500 aguanta el minuto.
-- PvP: `pvp.py` daba mago 1,12 **antes de este cambio** (la prueba calcula con estad√≠sticas, no pasa por `hurtPlayer`). `--solve` ‚Üí `PVP_CLS` nuevo; fuerza 0,996-1,007.
-- Nombres: `hookBefore('drawOverhead')` reserva al empezar el fotograma el sitio del nombre de `lblNearNpc()`.
-- Fruta Transparente: aparece en cualquier isla de Dawn (texto corregido).
-- `tests/v574.txt` fallaba al azar (el favor necesita un vecino de multitud a 60-260 px); ahora coloca al jugador al lado. No era un fallo del juego.
-- Nota vieja corregida: los peces de tier 23-25 ya existen desde la 6.10 (`src/6zzzzz5_dawn_peces.js`).
-
-## 6.57 ¬∑ Im√°genes sin p√©rdida y ¬´¬øsobra c√≥digo antiguo?¬ª
-Sergio pregunt√≥ si el c√≥digo antiguo es necesario y si se pod√≠a borrar sin perder calidad.
-- Revisi√≥n: contando cada nombre declarado en `src/` contra todo el c√≥digo, solo ~34 nombres no se usan en ning√∫n sitio y suman unos pocos KB (de 38 MB). Algunos los usan las p√°ginas de prueba o las herramientas (`classLook` en `tests/chars.html`, `ADO_APP` en `tools/art/muestras`, `UPD_MIN_APK` lo lee `release.py`). **No se borr√≥ c√≥digo**: no se ganaba nada visible y se arriesgaba romper algo.
-- Las envolturas antiguas (`drawEnt` 69 capas, `killMob` 64‚Ä¶) no son c√≥digo muerto: cada capa es lo que a√±adi√≥ una versi√≥n (efectos, misiones, oficios). Quitarlas quita funciones; juntarlas en una sola ser√≠a reescribir media base sin cambio visible.
-- El peso est√° en las im√°genes: `tools/dev/png_sin_perdida.py` (oxipng nivel 4, `pip install pyoxipng`) recomprime las 564 PNG incrustadas: 14,0 ‚Üí 11,4 MB (‚àí20 %). Compara los p√≠xeles RGBA de cada imagen antes y despu√©s y deja la original si no son id√©nticos. Se conservan los perfiles de color (`iCCP`, 7 im√°genes). El juego pasa de 39,6 a 35,9 MB. **P√°salo de nuevo despu√©s de extraer sprites nuevos** (las herramientas de extracci√≥n guardan PNG sin optimizar).
-
-## 6.56 ¬∑ Revisi√≥n de pantallas y rendimiento (`src/6zzzzzzz_v656_rendimiento.js`, `src/6zzzzzzz_v656_interfaz.js`)
-Sergio pidi√≥ revisar el juego (interfaces y qu√© mejorar) y luego ¬´mejora todo lo que dices‚Ä¶ hasta mejora de fps, quiz√°s Espa√±a quitar boca¬ª.
-- Medici√≥n: CPU 4√ó m√°s lenta (celular sencillo), `loopBody` medio con y sin los cambios en la misma partida.
-  - Espa√±a 21,7 ‚Üí 18,0 ms por fotograma; Albor tras visitar Lima, M√©xico y Espa√±a 38 ‚Üí 30 ms.
-- Rendimiento:
-  - `v656NpcDt` (lo llama el bucle de `update` en `src/53_maps.js`): los NPC fuera de pantalla ya no pasan cada fotograma por `updateNPC` (~30 capas) para que el gancho de la 6.14 dijera ¬´todav√≠a no¬ª; 4/s a m√°s de 1,3 pantallas, 2/s a m√°s de 2,5. Lo caro era la llamada, no el NPC.
-  - Ciudades aparcadas (`hookBefore('setMap')`, `v656Parkable`): al salir de un mapa no mundial con ‚â•60 NPC parqueables, sus NPC pasan a `M._v656park` (mismos objetos) y vuelven a `G.ents` al regresar. Antes Lima/M√©xico/Espa√±a dejaban m√°s de 1.600 entidades que recorr√≠a todo el juego. No se aparcan los que siguen, escenas, pareja, hijos, mascotas ni los `*cart*` (salen en el mapa de Lima).
-  - Multitud lejana sin HD (¬´sin boca ni brillos finos¬ª): con ‚â•18 NPC en pantalla, `hookBefore('hdEnsure')` deja el sprite normal a los que est√°n a m√°s de 160 px (manhattan) si su cuadro HD no est√° hecho. `V656.curE` lo pone `hookBefore('drawEnt')`.
-  - `hookBefore('v33Tick')`: las funciones de `V33_TICKS` sin par√°metro que solo tocan la pantalla (`$(`, `document.`; sin `dt`, `moveEnt`, `setAnim`‚Ä¶) corren 10 veces por segundo (`v656IsUI`). Las de juego siguen en cada fotograma.
-  - Descartado: filtrar NPC lejanos en `interactTarget` (no mejoraba y romp√≠a la fonda de `tests/v577.txt`).
-  - `tests/v574.txt` ya fallaba en la 6.55 (`reading 'it'`); no es de esta versi√≥n.
-  - Al cambiar de mapa, a los 4 s: `optGC(true)` y se vac√≠an los `M.chunks` de los mapas donde no est√°s (se repintan solos).
-- Actualizador (`src/6zv_update.js`, `tools/dev/release.py`): **el l√≠mite era `size < 40e6` y el juego ya pesaba 39,6 MB**; ahora 150 MB. `release.py` escribe adem√°s `update/thebound.html.gz` (`gzip`, mtime 0) y `gz`/`gzSize`/`gzSha256` en `version.json`. Desde la 6.56 se descarga el `.gz` con `DecompressionStream` y se comprueban los dos SHA-256; si falla, se baja `thebound.html` como siempre. Hay que subir **los dos archivos** (los tel√©fonos con 6.55 o menos solo conocen `thebound.html`). `tests/upd.py` prueba `gz_used` y `gz_fallback`.
-- Interfaz (CSS en el bloque ¬´6.56¬ª al final del `<style>` de `template.html`):
-  - Crear personaje en horizontal (alto ‚â§ 560 px): la columna izquierda queda fija y solo se desliza la derecha; `#tupd` (Novedades/Buscar actualizaci√≥n) oculto mientras creas.
-  - `@media (pointer:coarse)`: botones, chips, pesta√±as, muestras de color y botones de la barra superior de al menos 32 px. Auditor√≠a: 0 botones peque√±os en t√≠tulo, crear y HUD (antes 9, 71 y 2).
-  - Pesta√±as: Mascotas `['bone', '#e0d8c2']`, Pase `['medal', '#ffd040']`; `#ptabs.mL/.mR` difumina el borde con m√°s pesta√±as y la elegida se desliza a la vista; `.tab{flex-shrink:0}`.
-  - `TIPS.tools/tree/ore/fish/herb` al d√≠a con las casillas ü™ì ‚õè üé£ de la 5.64.
-  - `hookAround('drawBubble')`: un bocadillo que pisa otro del mismo fotograma sube encima; ninguno baja de y = 22 (franja del clima).
-  - `body.v656noslot`: las casillas ¬´+¬ª vac√≠as se esconden si no hay puntos ni habilidades activas sin colocar.
-  - Mapa: bot√≥n `.v656leg` para plegar la leyenda (`localStorage thebound.legOff`). Texto con contorno sobre `.frame.land`.
-  - `#acts #bPos, #bTec { right: 19.2em }`: Postura pisaba a Bloquear en el celular (sus `em` son m√°s peque√±as).
-- `fmt` (src/00_core.js): desde 1.000 millones usa `fmtShort` (3,07 mil M ¬∑ 1,25 B ¬∑ en ingl√©s 3.07B / 1.25T). Hasta 999.999.999 sigue completo.
-- Sin tocar (siguen pendientes): Despertar Dorado, monstruos normales de nivel 610-700, armas de nivel 650/700 (necesitan decisi√≥n o dibujos de Sergio). Las envolturas antiguas (`drawEnt` 69, `killMob` 64) se dejan como est√°n.
-- Herramientas de medici√≥n usadas (no est√°n en el repo): auditor√≠a de botones por pantalla y `loopBody` con/sin cambios; se pueden rehacer con Playwright y `Emulation.setCPUThrottlingRate`.
-
-## 6.55 ¬∑ Moda, pisos especiales de la Torre, devolver la visita, ca√≠das y comparar equipo
-- De la segunda lista de ideas (menos ¬´jugar con amigos¬ª). Ya exist√≠an y no se repiten: Fiestas Patrias, D√≠a de Muertos y San Ferm√≠n (`V75` fiestas), la mascota que crece (Cr√≠a ‚Üí M√≠tico por v√≠nculo) y el bot√≥n ¬´Ir a la Torre de los Portales¬ª.
-- `src/6zzzzzzw_v655_moda.js`: üé® tinte `P.cosTint` {ranura: grados} + `P.cosTintId` (se quita si cambias la prenda); se aplica solo dentro de `playerAtlas` (`TINT_CUR`, `hookAfter('heroKey'/'heroLook')`, gira el tono de `m`/`s`, no la piel; los grises toman color). üëî `P.cosSets[0..2]`. üíÉ desfile `v655_moda` (s√°bado `calDay()%7===5`, 16-20 h, `MODA_TEMAS` por semana, `modaScore` mira el color de `m[2]` de cada prenda con tinte; `P.v655.moda` semana).
-- `src/6zzzzzzx_v655_torre3.js`: pisos especiales `tiSpecial(f)` (12 %, desde el 6, no jefe, no en l√≠nea; `hookBefore('tiSpawn')`): tesoro (piedras), tienda (`ti_tendero`, `TI.shop`: pluma por 12 piedras, superior por 6), trampa (`TI.trap` 15 s de zonas, `hookBefore('tiCleared')` lo retiene). ü™û `ti_reflejo` (MOBS no enumerable, `m.atlas = playerAtlas(P)`) cada 100 pisos con el jefe.
-- `src/6zzzzzzy_v655_vida.js`: üç≤ devolver la visita (`P.v655v.vb` al hablar con el vecino que visita; 3 d√≠as, 18-21 h junto a la plaza con `v75Temp`; cena: vida/man√° llenos, +8 amistad `frOf`, +2 rep). üíÄ `P.deaths` (10) con `hookAround('hurtPlayer')` (√∫ltimo golpe) y `hookBefore('playerDie')`; Bit√°cora ‚Ä∫ Ca√≠das con consejo. ‚öñ comparar: `v655Cmp` pone la pieza en `P.equip` un momento, `calcStats` y la quita (cach√© 60; restaura vida/man√°).
-- Prueba: `tests/v655.txt`.
-
-## 6.54 ¬∑ Top en l√≠nea del reto semanal de la Torre (final de `src/6zzzzzzu_v652_torre2.js`)
-- `tiWkPush` ‚Üí `ev/tiw/{FW_WEEK()}/{evMe()}` {n, f, lv, t} al superar un piso del reto; la sala muestra el top 5 de la semana (`#tiWkTop`, `evTop`).
-- **A√±adido `ev/tiw` en `docs/firebase_rules.json`: hay que volver a pegar las reglas en Firebase** (Sergio pidi√≥ el archivo completo para borrar y pegar).
-
-## 6.53 ¬∑ Chocolatada, uvas, concurso de cocina, mascotas en oficios, C√≥dice y prueba de doble toque (`src/6zzzzzzv_v653_contenido.js`)
-- De la lista aprobada por Sergio. Ya exist√≠an y no se repiten: Navidad con nieve/√°rbol/regalo (4.45-4.46), visitas, favores y amistad de vecinos, visitar casas, torneo de pesca de Asakusa y trucos de la mascota adoptada.
-- `P.v653` {choco{mapa: d√≠a}, uvas, cook (semana), cx{f, fl, d, got}} en `SAVEKEYS`. NPC temporales con `v75Temp` junto al ancla de la ciudad (`v75Anchor`): `v653_choco` (Lima, Lima Norte, Trujillo, Cusco; mes 11 d√≠a ‚â• 3, 9-20 h: 2 chocolates + panet√≥n, +1 rep), `v653_uvas` (Espa√±a, d√≠a 1 del mes 0: 12 uvas, +2 rep), `v653_jueza` (domingo `calDay() % 7 === 6`, 10-18 h; `v653Cook`: mejor plato de `RECIPES` cocina por precio contra 3 rivales; oro por puesto y rep).
-- Mascota en oficios: `hookAfter('giveItem')` guarda el √∫ltimo objeto del fotograma y `hookAfter('gainJobXp')` da +1 (10 %) si hay `P.pet`.
-- C√≥dice (Bit√°cora ‚Ä∫ üìö): peces `FISH`, flores `FLOR`, platos de cocina; p√°gina completa = 20.000 oro + t√≠tulo `t_cx_*`. Cuenta desde 6.53 (y lo que haya en la mochila al cargar).
-- Lupa ‚Ä∫ Ciudades y vida ‚Ä∫ üéÑ y ¬´Hoy en las ciudades¬ª.
-- **`tests/doble_toque.py`** (tambi√©n en `reg.sh`): abre el di√°logo de cada NPC (2.098), pulsa cada opci√≥n de premio y la repite; 0 fallos.
-- Prueba: `tests/contenido653.txt`.
-
-## 6.52 ¬∑ Calidad de vida y Torre Infinita ampliada (`src/6zzzzzzt_v652_qol.js`, `src/6zzzzzzu_v652_torre2.js`)
-- Sergio aprob√≥ la lista de ideas (¬´s√≠, haz todo eso¬ª). Ya exist√≠an: buscador del inventario (5.74), ‚òÜ Favorito que no se vende con ¬´Vender basura¬ª, confirmar compras (2.¬∫ toque en la tienda) y visitar casas de otros jugadores.
-- **Avisos** (`hookAround('toast')`): repetidos se juntan (¬´√ó2¬ª), ¬´+N objeto¬ª del mismo objeto se suman, m√°x. 3 (`TOAST_MAX`), bajan si hay barra de jefe, historial `TOAST_LOG` (60) en Bit√°cora ‚Ä∫ üìú Avisos.
-- `#huntBars` (compa√±eros del equipo) se coloca bajo la Bit√°cora/‚Ü©. `hookBefore('dailyCheck')` espera si `qolBusy()` (torre, jefe, duelo, enemigos persiguiendo). Opciones ‚Ä∫ Interfaz: `SETTINGS.hudC` (HUD compacto, clase `body.hudc`) y `SETTINGS.npcNear` (nombres de NPC solo cerca salvo los de misi√≥n, `hookAround('drawEnt')`).
-- **Marcadores del mapa** `P.mapMk` [{m, x, y, n}] (m√°x. 12, cualquier mapa del selector): ¬´üìç Marcar¬ª + toque; üß≠ sigue con `setWp`, ‚úï borra.
-- **Torre**: üì£ avisos r√°pidos (`#tiPing`, en l√≠nea por `netChat`; en equipo ¬´¬°Aqu√≠!¬ª reagrupa y ¬´¬°A por el jefe!¬ª adelanta el poder de los compa√±eros). ü™∂ `pluma_fenix` (`hookBefore('tiEnd')` con 'dead': revive al 50 %, una por subida; jefes desde el piso 20 25 %, y cada 25 pisos). üìÖ modo `'semana'` (`tiWkMod()` = `TI_MOD_K[FW_WEEK() % n]` en todos los pisos v√≠a `hookAfter('tiModFor')`; r√©cord `P.ti.wk`, no toca `best` ni el top). Hitos 25/50/100/200 en `BIT_ACH` con t√≠tulos `t_ti_*` y marcos `torre`/`abismo`/`arcoiris` (`P.ti.top`). R√©cord del grupo en l√≠nea `P.ti.bestOn`/`bestOnW`. Bardo: reanima en 1 s y cura +35 % al equipo al superar un piso.
-- Pruebas: `tests/qol652.txt`, `tests/ti2_652.txt`.
-
-## 6.51 ¬∑ Vestuario de la Torre Infinita (`src/6zzzzzzs_v651_torre_ropa.js`)
-- Sergio mand√≥ 9 referencias de ropa y pidi√≥ cosm√©ticos de premio en la Torre Infinita que no repitan la ropa actual, para todas las estructuras (hombre y mujer).
-- 33 prendas en 14 conjuntos (`TWR`, `TWR_SETS`): 15 tipos nuevos de cuerpo `tw_*` (crop, puff largo/corto, blazer, utility, trench, plaid, halter, stripes, blusa, cropjk, corset, goth, ruffle, offsh, pumpkin), 12 de piernas (ruffshort, wide, jeanskirt, sunskirt, layers, aline, highwaist, ripshort, chain, jeans, chino) y 2 de espalda (mochila, mimbre); gafas, gorra, sandalias y botines reutilizan `shades`/`cap`/`sandals`/`boots`.
-- Mangas: `TW_ARMS` (bare, short, puff, spuff, bell, stripe, tee) se aplican en `hookAfter('drawHero')` sobre los p√≠xeles de brazo (`p.t === 3`). Piel en la prenda (`TW_SKIN_TOP`/`TW_SKIN_BOT` ‚Üí `sk` en `hookAfter('heroLook')`), como en 6.30.
-- Premios (`P.twWard` {hi, pity}): al superar un piso m√∫ltiplo de 5 por encima del mejor hito (cualquier modo), la siguiente prenda que falte en orden; jefes de la torre: una al azar (15 % √ó eventos, segura a los 6). Lupa ‚Ä∫ Sistemas ‚Ä∫ üß• Vestuario de la Torre.
-- fitcheck `c_tw_`: 0 avisos. Prueba: `tests/tw_ropa651.txt`.
-
-## 6.50 ¬∑ Derribado y reanimar en la Torre Infinita (final de `src/6zzzzzzn_v643_torre.js`)
-- Sergio: ¬´en la torre infinita en l√≠nea mi amigo muri√≥: que tenga la opci√≥n de revivirlo (derribado), ya existe en el mundo normal; agr√©galo en las torres en l√≠nea de 4 y 7 jugadores y en el equipo de 4 con IA¬ª.
-- Antes `hookBefore('playerDie')` de la torre llamaba a `tiEnd('dead')` siempre. Ahora, si `tiCanDown()` (en l√≠nea: `tioPeers().length > 0`; equipo: alg√∫n `HUNT.allies` en pie) ‚Üí `startDown()` (6i_social, 18 s). Los amigos reaniman con lo de siempre (`dn` en la presencia ‚Üí `reviveTarget` ‚Üí `PVP.rv`).
-- `hookBefore('giveUpDown')` en la torre: rendirse o fin del tiempo ‚Üí `tiEnd('dead')` (nunca `_playerDieOrig`). `hookBefore('tiEnd')` limpia `P.downed`. `hookAfter('downUI')` cambia el texto.
-- Te levantas si el equipo supera el piso (`hookBefore('tiCleared')`) o si tu grupo sube (`hookBefore('tioRecv')` con `t.f > TI.floor`).
-- Equipo: `hookBefore('huntUpdate')`: el compa√±ero en pie m√°s cercano corre hacia ti y te levanta en 2,5 s (¬´¬°Aguanta, te levanto!¬ª). T√∫ reanimas a un compa√±ero ca√≠do (`a.down`): `interactTarget` devuelve `kind: 'tirev'`, `doInteract` empieza `P.tiRev` (2 s, a 44 px).
-- Prueba: `tests/ti_derribado649.txt` (equipo, reanimar compa√±ero, todos ca√≠dos, en l√≠nea simulada con `G.remote`, solo).
-
-## 6.49 ¬∑ Regalos infinitos de los vecinos y di√°logos que se repet√≠an (`src/62_dialogs.js`)
-- Sergio: ¬´los vecinos que te visitan en casa te dan regalo pero si no cierras esa ventana te dan regalos infinitos¬ª y ¬´busca m√°s bugs de interfaces¬ª.
-- Causa general: `dialogMenu` arma las opciones una vez; las de `DLG_HOOKS` que miran una marca al construirse (p. ej. `npc.v74gave`) segu√≠an en pantalla tras pulsarlas. Arreglo en `setOpts`: contador `dlgOptGen`; si la lista viene de `dialogMenu` (`dlgMenuGen`) y la opci√≥n no abri√≥ otra lista ni cerr√≥ el di√°logo, se rearma con `dialogMenu(null, true)` (no cambia el texto). Los botones de una lista vieja ya no hacen nada (doble toque).
-- Adem√°s el regalo comprueba `npc.v74gave` dentro de su `fn`. Revisados los botones ¬´Cobrar/Recoger/Reclamar¬ª de las ventanas: todos se protegen o se vuelven a dibujar.
-- `#bLast` (‚Ü© √∫ltima ventana) se coloca a la derecha de `#bBit` midiendo su ancho (antes, `left` fijo tapaba ¬´Bit√°cora¬ª).
-- Prueba: `tests/vecino649.txt`.
-
-## 6.48 ¬∑ Fase de los sellos y barrido de errores (`src/6zzzzzzr_v648_sellos.js`)
-- Sergio: ¬´el Rey Vael es inmune a mis golpes por mucho tiempo¬ª y ¬´busca bugs en el juego¬ª.
-- Era la mec√°nica de `vaelPhase` (6zyp_jefes) y `vrSeal` (6zys_velo_roto): a la mitad (o `frac`) de vida, `m.invuln` hasta pisar 3 sellos (`HZ`, `k: 'seal'`, 1,5 s). Fallos: los sellos sal√≠an a 80-90 px sin mirar el terreno (dentro de columnas/muros en las Ruinas), no guardaban su mapa (sellos viejos al reaparecer el jefe) y nada romp√≠a el escudo.
-- Arreglo: `hookAfter('vaelPhase'/'vrSeal')` ‚Üí `sealFix` coloca cada sello en la casilla pisable y alcanzable desde el jefe (`sealSpot`, BFS 9 casillas) m√°s cercana a su sitio, guarda `h.map` y avisa; un tick quita sellos hu√©rfanos o de otro mapa, rompe el escudo si no quedan sellos o pasan 35 s (`m.invT0`) y recuerda ¬´INMUNE ¬∑ pisa los sellos n/3¬ª cada 6 s; r√≥tulo ¬´SELLO¬ª con barra de progreso. Prueba: `tests/sellos_jefes.py` (Rey Vael en las Ruinas).
-- **Barrido** `tests/barrido.py` (niveles 5/150/400/700: 15 pesta√±as, 17 botones de Atajos, 212 fichas de la Lupa ‚Ä∫ Sistemas, todos los mapas jugables de `MAPW_LIST` jugando 1,8 s): sin errores. Solo sali√≥ que `peru`/`mexico_mapa`/`espana_mapa` de `MAPW_LIST` son la imagen para elegir ciudad (sin `M.I`/`M.ter`), no mapas: `aihCount` ya no pone jugadores cazadores ah√≠ y el barrido los salta.
-
-## 6.47 ¬∑ Alcance de los ataques en √°rea, Devorador Carmes√≠ y jefes intactos (`src/6zzzzzzq_v647_alcance.js`)
-- Sergio: el Devorador Carmes√≠ le pegaba ¬´aunque no est√© en su rango¬ª y muy fuerte; y un jugador cazador le dej√≥ al Rey Vael al ~25 %.
-- **Causa general**: `drawFx` dibuja las zonas `telegraph({ shape: 'circle' })` como elipse (alto 0,6 √ó ancho) pero los golpes comprobaban un c√≠rculo (`dist2 < r¬≤`): por encima/debajo alcanzaban hasta un 40 % m√°s lejos. Arreglo: `hookAround('telegraph')` marca la zona que se resuelve (`TELE_CUR`) y `hookBefore('hurtPlayer')` descarta el da√±o si est√°s fuera de la elipse dibujada (+5 %). No cambia dibujos ni el da√±o a enemigos (tus habilidades siguen igual).
-- **Devorador Carmes√≠** (asedio, `6zq_towns`): ‚àí15 % de ataque (`hookAfter('spawnMob')`), pisot√≥n cada 13-17 s (`hookAfter('devourerStomp')`) y anillo en el suelo con sus pies y su alcance (`hookBefore('drawEnt')`). Medido a nivel 142 (guerrero, mejor equipo +5): 4-9 % de vida por golpe (media 5,7 %; antes 5-10 %).
-- **Jefes y jugadores cazadores**: los jefes atacan sin parar a los cazadores cercanos (`m._aih`), as√≠ que la recuperaci√≥n de la 6.44 no llegaba, y los jefes del mundo guardan su vida al alejarte (`hpLeft`, 5 min). Ahora los golpes de los cazadores a un jefe son solo visuales (`m._aihV`; se retiran al ¬´llevar¬ª el 75 %); un jefe con `_aihHurt` antiguo se recupera al acercarte.
-- **Torre Infinita** (Sergio): sin `tp_dummy` (Mu√±eco de prueba, ai `none`, vida √ó1e6) ‚Äî `tiPools` excluye ai `none`, vida > √ó50, ataque < 0,2 y `dummy`. Recompensas: `hookAround('killMob')` en enemigos `m.ti` activa `TI_MUTE` (ganchos `hookBefore` de `gainXp` ‚Üí nada, `giveItem` ‚Üí solo `piedra1`/`piedra2`, `floatText` ‚Üí sin ¬´+X XP/ORO¬ª; en la 6.47 se cambiaban las funciones un momento y capas.py lo marcaba, en la 6.48 son ganchos) y devuelve el oro; luego da piedras: normales 12-30 % de `piedra1` y, desde el piso 30, 2-10 % de `piedra2`; jefes 2-4 (+1 cada 50 pisos) `piedra1` y desde el 20, 1-2 (+1 cada 100) `piedra2`. Fuera de la torre nada cambia.
-- Pruebas: `tests/alcance_jefes.py`, `tests/ti_premios.py` (84 enemigos en la torre: 0 XP, 0 oro, 11 `piedra1` + 1 `piedra2`; fuera, lo mismo antes y despu√©s).
-
-## 6.46 ¬∑ Armas malditas que conservan su pacto y revisi√≥n de estad√≠sticas (`src/6zzzzzzp_v646_malditos.js`)
-- Sergio pidi√≥ verificar que equipar/quitar objetos malditos y normales no baje estad√≠sticas para siempre ni que dos malditos se cuenten mal.
-- Resultado (`tests/malditos_stats.py`, funciones reales `equipFromInv`/`unequip`/ventana del pacto): cada maldito solo, todos a la vez, 300 cambios al azar, quitarlo todo y guardar: las estad√≠sticas y los atributos vuelven **exactamente** a la base (`calcStats` se calcula de cero; las maldiciones de `6x_legacy` y de `6zp_combat` solo se aplican si van equipadas). Anillo + pacto se multiplican bien. La √∫nica diferencia es `lockSlot` undefined ‚Üí ‚àí1 (los dos = sin sello). Ojo en pruebas: dar copias nuevas del mismo objeto cambia la calidad (`ql`, 6.35) y parece que bajan las estad√≠sticas.
-- **Fallo arreglado**: `equipFromInv` copia solo `{ id, up }`; `ql` (6.35) y `fg` (4.34) ten√≠an su arreglo, pero no los campos de la maldici√≥n: el arma perd√≠a `pact`, `domK`, `dom`, `pur` al volver a equiparla y se ofrec√≠a otra vez el pacto. `hookAround('equipFromInv')` los conserva (y vuelve a sellar una habilidad con el Pacto del Silencio si no hab√≠a sello); `hookBefore('cursedOffer')` no abre la ventana si ya tiene pacto, est√° dominada o purificada.
-
-## 6.45 ¬∑ Arreglo NaN de la Torre Infinita en equipo e instinto de supervivencia
-- Sergio mand√≥ capturas: en el equipo de 4 con jugadores cazadores su vida sal√≠a `NaN`, los enemigos se quedaban a 0 sin morir y se les pegaba sin fin con lag.
-- Causa: `hnInit`/`hnStats` (6zyzz_v447) recalculan a los compa√±eros con datos de cazador de portal (`hnLv(h)` ‚Üí `hnState(h)` con `h.i`); un jugador cazador no los tiene ‚Üí `maxhp`, `atk` NaN ‚Üí `hitMob(m, NaN)` ‚Üí vida NaN del enemigo (nunca ‚â§ 0) y el robo de vida contagiaba NaN a `P.hp`.
-- Arreglo (`tiAllies`): el compa√±ero jugador cazador lleva `S0: 1` y `S` con sus estad√≠sticas de verdad (`aihStats`; ataque √ó0,55 como compa√±ero), `h.i`/`h.lv`, `pots`, `tcd`, `hcd`. Red de seguridad: `hookBefore('hitMob')` ignora golpes no num√©ricos y remata enemigos con vida NaN; un tick corrige `P.hp`/`P.mp`, la vida de los compa√±eros y enemigos con vida NaN.
-- Supervivencia (`src/6zzzzzzo_v643_jugadores.js`): `aihDodge` (esquiva con dash seg√∫n destreza y clase, m√°x. 35 %, recarga 2,5-4,5 s), pociones propias `A.pots` (3 + 1 cada 100 niveles, m√°x. 8; se recupera 1 cada 45 s fuera de combate; se usan al 35 %), estados `flee` (huir 3,5 s con dash del atacante) y `heal` (sentado, +6 %/s hasta 85 %); con poca vida y sin pociones no buscan pelea.
-- Prueba: `tests/ti_equipo_nan.py` (4 pisos con 2 jugadores cazadores: 0 NaN).
-
-## 6.44 ¬∑ Jugadores cazadores con vida propia, sala y modos de la Torre Infinita
-- Sergio: llamarlos **¬´Jugadores cazadores¬ª** (se confund√≠a con los cazadores de los portales); que mejoren su equipo, trabajen y viajen por cada pa√≠s y mapa con su propia historia (sin el hilo del jugador); formas a elegir o todas las que consigan, cambiando en pleno combate, con el efecto de transformaci√≥n (solo formas desbloqueables); di√°logos nuevos; no pueden revivirte; atacarlos sin pedir duelo. Torre Infinita: modo de 4 con cazadores y jugadores cazadores, y modo solo en l√≠nea de 4 o 7 jugadores sin top. Pidi√≥ las reglas de Firebase completas y el enlace (se le enviaron).
-- `src/6zzzzzzo_v643_jugadores.js`: poblaci√≥n mundial `aihPop()` (misma semilla por mapa que en la 6.43 ‚Üí los niveles guardados siguen; 273 en 21 hogares: `aihHomes`, `aihCountId`). Estado `P.aihW[k]` = { m (mapa donde est√°), r (+0..10), j [tala, miner√≠a, pesca], f (formas), fs, s (historia, m√°x. 10 [d√≠a, c√≥digo, dato]), tb (torre), w/l (contra ti) } en `SAVEKEYS`. `aihLife(horas)` al cargar (horas fuera, m√°x. 72) y cada 10 min: nivel, refinado, oficios, formas (lv 250+, `AIH_FORMS_ALL` = 8 desbloqueables), jefes (no de historia, `tiStoryBoss`), torre y viajes (no viaja quien est√°s viendo). `aihRoster(M)` = los que est√°n en ese mapa (m√°x. n + 4). Perfil `aihProfile` (üìñ), di√°logos `aihTalkLine` (√∫ltimo hecho, de d√≥nde es, formas, refinado, revancha, nivel), t√≠tulo ¬´Jugador cazador ¬∑ clase ¬∑ Nv. ¬∑ +r¬ª.
-  - Formas: `h.tf` (transformado) y `h.sr` (forma elegida, mitad); `aihAtlas` guarda una por forma/transformaci√≥n (clave con `:T`). En combate contra enemigos de su nivel se transforma y cambia de forma (cada 9 s, 30 %); vuelve 6 s despu√©s. Aura y destello con `trAuraEnt` (la condici√≥n de `src/6zzzzzzm_v642_auras.js` acepta `e.aih` y `e.aihSrc`). `aihPow` = +4 % por refinado, +20 % transformado.
-  - Atacarlos: `hookBefore('basicAttack')` con un jugador cazador delante y sin enemigos a < 46 px ‚Üí `aihHostile`: enemigo `aihx_<hash>` (ficha no enumerable, aspecto de su atlas), se transforma al 60 %, 30 % de experiencia, sin oro ni bot√≠n ni alma (`hookBefore('captureSoul')`). Si caes o te alejas (> 420 px) vuelve a ser cazador (`aihCalm`, apunta ¬´te venci√≥¬ª); si lo vences desaparece 45 s (apunta ¬´perdi√≥¬ª). Escondidos: no se dibujan ni se puede hablar con ellos.
-- `src/6zzzzzzn_v643_torre.js`: `tiStart(f, modo)` con `'solo'` (top en l√≠nea), `'team'` y `'online'`. Equipo: `tiAllies` (2 de `huntPick` + 1-2 jugadores cazadores de tu nivel como `HUNT.allies`, con `huntUpdate`), r√©cord `P.ti.best4` sin top. En l√≠nea: `TIO` y presencia `tio` {k, h, m, f, kd} (`hookAfter('extraPresence'/'extraRecv')`, sin Firebase): empieza el l√≠der del grupo (`PARTY.id === NET.myId`, `tioHost(4|7)`), los del grupo en la Torre de los Portales reciben la invitaci√≥n; cada uno juega su copia del piso (misma semilla), los enemigos vencidos (`m.tioI`) se quitan en los dem√°s y al subir de piso le siguen; vida √ó(1 + 0,35 por jugador extra); sin top. Probado con un remoto simulado (`tests/ti_modos.py`); falta probarlo con dos tel√©fonos de verdad.
-- Segunda tanda (Sergio mand√≥ capturas: perfil como su ficha, monturas, dash, velocidad de jugador, no chocar, que suban de verdad, que puedan caer y levantarse, que los enemigos y jefes los ataquen, que no le roben jefes, y no encontraba la Torre Infinita):
-  - Perfil (`aihProfile`) con el dise√±o de la ficha (`charwrap`, ranuras, `statLine`, atributos) y estad√≠sticas reales: `aihStats(h)` crea un personaje temporal (`newPlayer`), reparte atributos (65 % principal, 30 % vitalidad), pone el mejor equipo de su nivel con su refinado y pasa `calcStats` (no toca a G.P; cach√© 60).
-  - Movimiento (`aihMove`): su velocidad (`aihSpd`, la de `calcStats`, 70-110), dash a veces (√ó2,6 durante 0,22 s), montura propia (`h.mt`, el 70 % desde nivel 30) en mapas abiertos para ir lejos (dibujo con `genMount`, `hookAround('drawEnt')`), y camino BFS (`aihPath`, caja con margen 12, m√°x. 5000 casillas) cuando se atascan.
-  - Vida real: `aihHurt`/`aihDown`/`aihRevive`; poci√≥n al 30 % (cada 18 s); ca√≠dos (`dead`) se levantan solos a los 25-45 s o los levanta otro cazador cercano (estado `revive`, 3 s).
-  - Enemigos contra cazadores (`hookBefore('updateMob')`): el que pelea con uno le devuelve los golpes y los agresivos atacan al que tengan cerca si no te persiguen a ti; jefes y s√∫per jefes igual (√ó1,6). Jefes (`aihFindBoss`): solo si nadie los pelea (`aihBossMine`: tu objetivo, golpe < 25 s, < 220 px o barra de jefe), nunca bajan de 25 % por ellos y se retiran; el jefe vuelve a vida llena 15 s despu√©s (`m._aihHurt`).
-  - Torre Infinita: plataforma `ti_tp` (`tp_cristal`) junto a la entrada del vest√≠bulo ‚Üí mapa `ti_sala` (`tiSalaMake`: portal `ti_open`, tablero `ti_rank`, NPC `ti_guardiana`). Al terminar una subida vuelves a la sala; salir de la sala te deja junto a la plataforma; guardar en la sala guarda en la Torre de los Portales.
-- Pruebas: `tests/jcaz.py`, `tests/ti_modos.py`.
-- **Firebase**: no cambian las reglas respecto a la 6.43 (`ev/ti`); si no se pegaron, hay que pegar `docs/firebase_rules.json` entero en https://console.firebase.google.com/project/the-bound-3afef/database/the-bound-3afef-default-rtdb/rules.
-
-## 6.43 ¬∑ Torre Infinita y cazadores con IA (`src/6zzzzzzn_v643_torre.js`, `src/6zzzzzzo_v643_jugadores.js`)
-- Sergio: modo ¬´Torre Infinita¬ª dentro de la Torre de los Portales (salas sin fin, +5 niveles por piso, 5 enemigos, jefe cada 10, todos los enemigos del juego combinados con mec√°nicas, pueden pasar de 700, solo prueba de resistencia con top, sin tocar el nivel m√°ximo ni las estad√≠sticas). Y cazadores por todos los mapas (15-20) con nombres como de jugador (sin llamarlos ¬´jugadores¬ª en el juego) que hacen lo que har√≠a cualquiera que juega, de cualquier nivel, que farmean, talan y suben solos, sin ayudarnos ni compartir experiencia, sin robarnos los enemigos ni la zona; solo hablar y desafiar. Menos ciudadanos en Espa√±a y muy pocos menos en Per√∫.
-- **Torre Infinita**: portal dorado `ti_open` en el vest√≠bulo (`hookAfter('makeTower')`). Un solo mapa `torre_infinita` que `tiMake(f)` rehace en cada piso (30√ó26, formas c√≠rculo/columnas/cruz/anillo, 8 temas cada 10 pisos, suelo en `hookAfter('bldDrawFloors')`): el piso 1000 pesa lo mismo que el 1. Nivel `f √ó TI_LV` (5), enemigos `tiCountOf` (5, +1 cada 25 pisos, m√°x. 9), jefe cada `TI_BOSS` (10; cada 50 `arquitecto_torre`, cada 100 `reina_vertigo`). Mec√°nicas `TI_MODS` desde el piso 5 (`tiModFor`, semilla del piso).
-  - Enemigos: TODOS los de `MOBS` que se pueden pelear; jefes: todos menos s√∫per jefes y jefes de historia (`tiStoryBoss`: `SUPER_BOSS`, `frag`/`quest`/`reward`, `where` sin cueva, Dawn y Ecos de Nihil, `TI_STORY_RE`; Sergio: ¬´no pongas s√∫per jefes, jefes de historia¬ª), quedan ~60 (`tiPools`), como copias `ti_<id>` NO enumerables (`tiDef`): no salen en bestiario/Lupa, sin bot√≠n de su ficha, sin `bossKilled` (no avanzan historias), y `P.best` no guarda sus muertes. Nuevos: 6 enemigos `TI_MOBS` y 2 jefes `TI_BOSSES` (solo salen aqu√≠, `reg: ['torre_inf']`). Oro de los enemigos al 50 %; experiencia normal.
-  - Al superar un piso: +20 % de vida y 30 % de man√° (todo tras un jefe) y portal `ti_next` en el centro. Caer (`hookBefore('playerDie')`) o salir por la puerta (`hookBefore('exitInterior')`, con confirmaci√≥n) termina la subida sin muerte normal (`tiEnd`). `hookAround('saveGame')`: si se guarda dentro, se guarda en el sitio desde el que entraste.
-  - R√©cord `P.ti` {best, bestT, runs, lastF} (en `SAVEKEYS`); se puede empezar en el √∫ltimo m√∫ltiplo de 10 + 1 superado. Top en l√≠nea `ev/ti/{jugador}` {n, f, lv, t}: **a√±adido `ti` en `docs/firebase_rules.json` (hay que volver a pegar las reglas en Firebase)**. Prueba: `python3 tests/ti.py file://$PWD/dist/test.html` (261 enemigos y 102 jefes probados dentro de la torre sin errores).
-- **Cazadores con IA** (`AIH_*`, entidades `type: 'npc'` con `e.aih`, `NPCS['aih_<hash>']` no enumerable): `aihCount` = 18 en `world`, 15 en los dem√°s mapas de `MAPW_LIST`, 8 en ciudades de Per√∫ y 10 en las dem√°s de `V74_CITY`; la mitad con `OPT.on`. Sin cazadores en interiores, cuevas, torre, fondo marino, Velo espiritual, jard√≠n secreto ni mapas de Dawn/mar.
-  - `aihRoster(M)`: lista fija por mapa (semilla del mapa): nombre de `AIH_NAMES`, clase, apariencia de jugador (`normApp`, todas las estructuras `BODY_T`), nivel cerca de los campamentos del mapa (o cualquiera), forma pasiva (`gear.sr`) en el 25 % de los de nivel 250+. `P.aihLv[k]` guarda su nivel; `P.aihT` hace que suban un poco mientras no juegas (m√°x. 72 h).
-  - Sprite: `aihAtlas` (heroLook + drawHero, solo idle/walk/atk/cast/chop/mine/hurt) creado al verlos, cach√© `AIH_ATL` de 40 y se libera tras 20 s sin verlos. Nombre y nivel en azul (`hookAfter('drawEnt')`).
-  - Cerebro (`hookBefore('updateNPC')` ‚Üí `aihUpdate`, decisi√≥n en `aihDecide` seg√∫n su forma de ser `seed % 4`: farmero, viajero, sociable, recolector): pelear (`aihFindMob`, ‚àí40/+8 niveles; 18 % de golpes con habilidad, √ó2,2 y efecto de su clase), talar/picar (`aihFindRes`), pescar (`aihFindWater`), viajar corriendo a otro campamento de su nivel (`aihFarSpot`), charlar en pareja con otro cazador (`AIH_TALK`), saludar/bailar/animar, descansar sentado (tambi√©n tras pelear con poca vida) y pasear; te saludan al acercarte (`AIH_HI`, una vez). Da√±o = % de la vida del enemigo seg√∫n la diferencia de nivel; no usan `hitMob`/`killMob` (`aihKill`): no dan experiencia ni oro ni misiones al jugador. El enemigo se queda peleando con el cazador (`hookBefore('updateMob')`). Suben con `6 + 0,4¬∑nivel` victorias de su nivel.
-  - Antirrobo `aihFree`: nunca tu objetivo, ni lo que te persigue, ni lo que golpeaste hace < 12 s, ni lo de tu zona de farmeo (150 px alrededor de tu √∫ltimo golpe, 25 s), ni lo que tienes a < 90 px; si golpeas a uno suyo, te lo dejan (`hookAfter('hitMob')`). En mapas grandes se recolocan fuera de pantalla en campamentos cercanos a ti y lejos de tu zona (`V33_TICKS`).
-  - `hookAfter('interactTarget')`: si hay un NPC de verdad a < 34 px, ¬´Hablar¬ª lo elige antes que al cazador (misiones y tiendas no se tapan). `tests/flow.txt` fall√≥ una vez esperando `#rev` tras morir y pas√≥ dos veces seguidas despu√©s (casual).
-  - Hablar (`hookAround('openDialog')`): perfil y duelo (`aihDuel` ‚Üí `duelStart` y luego pone su sprite de jugador al rival). `hookAfter('v74Dens')`: Espa√±a √ó0,72, Per√∫ √ó0,9. Prueba: `python3 tests/aih.py file://$PWD/dist/test.html`.
-
-## 6.42 ¬∑ Auras de transformaci√≥n, destello y pose del Engranaje 2 (`src/6zzzzzzm_v642_auras.js`)
-- Sergio pidi√≥ un aura para cada forma y fusi√≥n (solo transformado), un destello al transformarse que desaparece al instante, un bot√≥n para apagarla y que se vieran ¬´m√°s realistas, como las fotos, en pixel art avanzado y animado¬ª. Referencias que mand√≥: aura de llamas en punta con el centro blanco (Dorado), aura angelical celeste con alas de luz (Alado), niebla espectral con fantasmitas (Fantasma) y la pose agachada echando vapor (Engranaje 2). Muestras: `tools/art/muestras/auras_formas.py URL salida.png` (todas las formas, fusiones, pose y destellos) y `auras_bloqueadas.py` (la primera muestra).
-- `TR_AURA[clave] = { mode, add, blur, levels, glow(c, X, Y, p, F), det(c, X, Y, p, F) }`. Cada aura se pre-renderiza en `TRB_N` = 20 fotogramas (bucle de `TRB_LOOP` = 2 s; usar solo ciclos enteros de `p`): brillo desenfocado + detalle n√≠tido y luego pixel art (alfa por niveles con tramado Bayer, color a 16 tonos). Cach√© `TRB_CACHE` de `TRB_MAX` = 8 auras, un fotograma cada vez que hace falta. Se dibuja DETR√ÅS del personaje con `hookBefore('drawEnt')` (jugador y remotos); `mode: 'lighter'` = color real + `add` (0,4) de luz sumada (el Dorado usa `add: 1`, luz completa, porque sobre la hierba la luz sumada ti√±e de verde el azul y el celeste).
-- Claves: forma (`P.sr`) o fusi√≥n: `fus_dh` (drag√≥n + `P.fus` / `gear.fu`), `fus_bf` y `fus_an` (`P.fus2` / `gear.f2`), con `trKeyP(P)` y `trKeyG(gear)`. El aura antigua del Dorado (`dzAura` en `_v558`) se quit√≥.
-- Destello: `TR_FLASH[clave](x, y, u)`, 0,45 s (`TRF_DUR`), delante del personaje en `WORLD_DRAW`; sale al pasar de normal a transformado o de forma a fusi√≥n (`e._trF`, `e._trK`). En el online solo se ve si el otro jugador ya estaba en tu mapa.
-- Engranaje 2: al transformarse `e._poseT` (1,1 s) cambia el atlas a la pose `st_g2` (`hookAround('heroPose')`, `stanceAtlasFor`, `hookAround('drawEnt')`): `crouch` 3, una mano en la rodilla y el pu√±o en el suelo, 4 direcciones y todas las estructuras.
-- Bot√≥n ‚ú® ¬´Aura: s√≠/no¬ª en üåÄ Transformaciones (`hookAfter('transOpen')`): `P.trAuraOff` (en `SAVEKEYS`), `gear.na` para el online. El destello y la pose salen igual con el aura apagada. Lupa ‚Ä∫ Sistemas: `n_auras_tr`.
-- Una forma nueva solo tiene que a√±adir su `TR_AURA` y su `TR_FLASH`.
-
-## 6.41 ¬∑ Oro de minijuegos y trabajos (`src/6zzzzzzl_v641_oro.js`, `goldDim`)
-- Revisi√≥n de los 209 `P.gold +=`: trabajos (`v8Pay` y los de ciudad) 100-2.000 por ronda de ~1 min; minijuegos de pueblo (`6zz9zzd_juegos`, fiestas) 200-3.000; monstruos `m.gold` = 2 + 1,1 √ó nivel (~150 a nv 139, ~660 a 600); premios grandes con marca por d√≠a, semana o vez (torneos, coloso 50.000 + 5.000/nivel al d√≠a, cofre de la isla 20.000 √ó nivel¬≤ al d√≠a, buz√≥n por id).
-- Repetibles sin l√≠mite y desproporcionados (pago fijo, cualquier nivel, 1-3 min): relevos (`v557b`, hasta 600.000), carrera de dragones (`v554`, hasta 400.000), Tren Misterio `tmis` (`v556b`, 80.000 + 800/nivel), duelo de cocina (`v557b`, 120.000 + 500/nivel), esculturas de arena (`v557b`). Ahora se multiplican por `goldDim(clave)`: √ó1 las 3 primeras del d√≠a del calendario, √ó0,4 de la 4.¬™ a la 6.¬™ y √ó0,15 despu√©s (`P.gdim`, SAVEKEYS) con aviso. Para algo nuevo que pague mucho y se pueda repetir, usa `goldDim`.
-- **Familia y memoria**: vivos con tope 30 (`FAM_LIVE_MAX`, 6.14), 12 tumbas (`P.fallen`) y `P.fallenOld` ahora con tope 100 (antes 300): con todo lleno la familia ocupa ~10-16 KB de una partida de ~110-120 KB (la partida va en `localStorage`, no hace crecer el APK). `hookAround('famTreeHTML')`: los vivos cuyo `gparent` ya est√° en el Memorial cuelgan de la ra√≠z (antes desaparec√≠an del √°rbol) y abajo dice cu√°ntos hay en el Memorial. Prueba `tests/arbol641.txt`.
-- Prueba: `tests/oro641.txt`.
-
-## 6.40 ¬∑ Arreglos de oro infinito, duelo de rivales, memorial y cementerio compartido (`src/6zzzzzzk_v640_familia.js`)
-- **Oro infinito**: ¬´Cambiar pigmentos¬ª de Tinta (`6zz9...v557.js`) usaba el n√∫mero contado al abrir la conversaci√≥n y la opci√≥n segu√≠a ah√≠: cada pulsaci√≥n pagaba otra vez sin tener pigmentos. Arreglado contando al pulsar. Revisi√≥n autom√°tica de todas las opciones `fn` y `onclick` que dan oro u objetos sin comprobar antes su marca: arreglados el paquete del cartero (`6zz9zzg_oficios2`), regalo de la fiesta y loquitos (`6zzzj_v575_ciudad`), detective y leyenda (`6zzzl_v577_ciudad3`) y la √∫ltima campana (`6zyt_velo2`). Regla: en una opci√≥n de di√°logo, vuelve a comprobar dentro del `fn` (no en el `DLG_HOOKS`) lo que se gasta o la marca de ¬´ya cobrado¬ª. Los premios grandes (torneos, semanas, buz√≥n) ya iban con marca por semana o por id.
-- **Duelo de rivales** (`6zz9g_vida`): `duelStart` sin `o.pw` ‚Üí el tick de `6zyzw_v444` hac√≠a `HN_PW[undefined]` cada 4,5 s (barra roja). `hookBefore('duelStart')` le da un poder al azar, `hookBefore('pwFx')` ignora uno desconocido, y se termina el paseo con la pareja (`endComp`) y los hijos que te siguen (se duplicaban en la arena).
-- **Memorial**: `famPrune` deja 12 en `P.fallen` (las tumbas) y pasa las antiguas a `P.fallenOld` (`{n, g, gen, b, d, a}`, m√°x. 300, SAVEKEYS); `XACT.cm_tributo` a√±ade la lista con a√±os (`calDate().y`).
-- **Cementerio compartido**: `hookAfter('extraPresence')` manda `o.cmf` (3 √∫ltimos, con `cmfApp`) si est√°s en el mundo; `hookAfter('extraRecv')` lo guarda saneado en `r.cmf`; `hookAfter('cmSync')` reparte las 12 tumbas: hasta 4 de otros jugadores (`o.rf`) y el resto tuyas. Sus tumbas tienen cuerpo (`lutoSprite`), ¬´+ nombre / Familia de X¬ª y ficha con flores.
-- Prueba: `tests/arreglos640.txt`.
-
-## 6.38 ¬∑ El Camposanto en el mapa (`src/6zzzzzzi_v638_camposanto.js`)
-- Sergio no sab√≠a c√≥mo llegar a ver a su hijo fallecido (el aviso de `kidDie` dec√≠a ¬´Camposanto del Alba, al sur de Albor¬ª sin flecha ni icono). `MAPC.cem` + `hookAfter('worldPOI')`: entrada (`SA.cem.gate`) y cada tumba visible de `SA.famG` (`o.fi` = √≠ndice en `P.fallen`, tras `cmSync`). `hookAfter('kidDie')` pone `setWp` en su tumba a los 1,5 s con aviso; `hookAfter('famTree')` a√±ade ¬´üïØ Ir al Camposanto¬ª. Lupa ‚Ä∫ Sistemas ‚Ä∫ Camposanto lo explica.
-- **6.39** (`src/6zzzzzzj_v639_luto.js`): Sergio prefiri√≥ verlo en el juego y no en una ventana: `lutoGround` (en `V8_UNDER`, capa del suelo dentro de `M.drawExtra` sin envolverlo otra vez) dibuja delante de cada tumba visible de `SA.famG` una fosa de tierra y su `drawHero` girado ‚àí90¬∞ al 62 % (pelo `blanco` si muri√≥ con 60+, `lutoSprite` en cach√©) y las flores del d√≠a. `XACT.cm_fam` a√±ade ¬´Dejar unas palabras¬ª (`LUTO_WORDS` o texto libre de 60): el jugador lo dice (`P.chat`) y se guarda en `P.cmWords[f.id]`, que `WORLD_DRAW` escribe sobre la tumba al acercarte, con la l√≠nea ¬´Naci√≥ ‚Ä¶ - muri√≥ ‚Ä¶ - hace N d√≠as¬ª (`lutoDate` con `calDate`, `lutoAgo`). Ojos cerrados: `lutoSprite` dibuja con `drawHero` en un `Pix` propio y tapa cada ojo (`p.meta.eyes`, fila `hy + FACE.ey`) con piel y una l√≠nea de pesta√±as antes del contorno. La letra del mapa no tiene ‚ú¶ ‚úù ¬´ ¬ª ‚Ä† ¬∑ ni comillas: sal√≠an ¬´?¬ª (tambi√©n en el ¬´‚Ä† nombre¬ª de la 4.81, ahora ¬´+ nombre¬ª). Luto: `lutoOf(k)` (hijos con `f.parent === k`, sin `parent` si es la pareja actual, y nietos cuyo padre era de `k`); `hookAround('romanceMenu')` pone la frase de duelo (‚â§3 d√≠as), luto (‚â§14) o recuerdo (`lutoLine`) una vez al d√≠a y `hookBefore('setOpts')` a√±ade ¬´Hablar de <nombre>¬ª (+confianza una vez al d√≠a) e ¬´Ir juntos a su tumba¬ª (`cemGo`). Prueba `tests/luto639.txt`.
-- Ingl√©s: todo lo nuevo de la 6.32-6.39 va con `L2('es', 'en')`. `tools/dev/ingles.py` abre en `?lang=en` ¬´¬øQu√© hago ahora?¬ª, ‚ò† malditos, el huerto, la calidad en el inventario, el coste de man√°, la tumba, las palabras, el luto de la pareja, el mapa, la Lupa y la ropa de la bruja, y avisa si queda espa√±ol (0 restos). Regla: textos nuevos siempre con `L2`.
-- Prueba: `tests/camposanto638.txt`.
-
-## 6.36 ¬∑ El man√° importa; mago y arquero (`src/6zzzzzzh_v636_mana.js`)
-- Medido con `tools/dev/mana.py` (4 habilidades m√°s altas lanzadas en cuanto salen / lo que recuperas en combate, 1,2 %/s del m√°ximo + `mpReg`): mago, bardo e invocador √ó0,08-0,23 a nivel 150-600 (infinito); guerrero, arquero, asesino y pez √ó0,4-0,9. El coste era fijo y `maxmp` llega a ~23.000.
-- `skillMpCost(id)` = m√°x(`s.mp`, `maxmp` √ó `MANA_K` 0,216 √ó `cd` / 60): ahora √ó1,1-1,2 en todas las clases desde nivel ~60 (a nivel 20 las f√≠sicas siguen √ó2 por su coste de siempre). Solo habilidades de tu clase/evoluci√≥n; no frutas (`s.fruit`), Voluntad (`s.cq`), subrazas (`sr_*`) ni runas/conjuros. `hookAround('useSkill')` comprueba el man√° y cobra el resto si se lanz√≥ (los `cds` pasan de 0 a > 0); `hookAfter('updateHUD')` marca `nomp`; `hookAfter('renderPanel')` a√±ade el coste real en la ficha.
-- Arquero: `SK.a7` cura 25 % (+2), recarga 24 s y `addBuff` +20 % defensa 8 s. Mago: `SK.m11` 30 % (+3), `SK.m7` +30 % (+3) durante 25 s. Aguante (quieto, jefe cada 1,5 s): mago nv 148 33 ‚Üí 36 s, con ¬´todo¬ª vivo; arquero mejora m√°s con la defensa (la prueba no simula el +20 %). Sin exagerar, como pidi√≥ Sergio: siguen siendo las clases m√°s fr√°giles si no esquivan.
-- **6.37**: `hookAfter('updatePlayer')` suma 0,25 %/s en combate y 1 %/s fuera (total 1,45 % y 4 %): las 4 habilidades en cuanto salen ‚âà √ó1,0 de lo recuperado. Sergio: nadie sube man√° en las estad√≠sticas; con coste y recuperaci√≥n en % del m√°ximo, no hace falta.
-- Prueba: `tests/mana636.txt`.
-
-## 6.35 ¬∑ Enemigos que pegan y calidad de armaduras (`src/6zzzzzzg_v635_reto.js`, `RETO`, `ARMQ`)
-- Sergio aprob√≥ subir el da√±o tras la prueba de la 6.34. `hookAround('hurtPlayer')` multiplica el golpe por `retoMul(src)`: monstruos √ó1,6, jefes √ó1,8, s√∫per jefes (`isSuper`) √ó2,2, con rampa de nivel 15 a 60 (`RETO.lv0/lv1`). Sin efecto en PvP (`src.pvp`), `DUEL`, `CREW_DUEL`, rivales de tripulaci√≥n ni jefes con `DAWN_RETO` (ya √ó1,7-2,2). Origen: `src` si es un monstruo; si no (golpes de patr√≥n sin origen), el jefe vivo m√°s cercano a 450 px.
-- Todo el da√±o de enemigos al jugador pasa por `hurtPlayer` (revisado con grep: lo dem√°s es veneno, ahogo, frutas en el agua o eventos por % de vida). Medido uno por uno (`tools/dev/enemigos.py`, 263 monstruos y 119 jefes a su nivel, guerrero/mago con equipo +0 sin extras): monstruos mediana 4 % / 10 % por golpe, jefes 9 % / 22 %, s√∫per jefes 11 % / 27 %. Los m√°s flojos son los de pr√°ctica de nivel 1 (diana, mu√±eco, carterista) y los de nivel < 15 (rampa).
-- Aguante (`tools/dev/aguante.py`, ahora con el jefe como origen): si te quedas quieto recibiendo, nv 148 guerrero muere en 28 s sin habilidades y aguanta con ellas; mago/arquero caen en 13-33 s; con despertares/forma/oficios casi todos aguantan hasta 300. A 500-600 mago y arquero caen aun con todo (9-36 s): ojo, la prueba suma √ó1,8 tambi√©n a los jefes de Dawn y golpea cada 1,5 s sin esquivar. Pendiente si Sergio quiere reforzar las curas/escudos del arquero (solo Esp√≠ritu del Bosque) y del mago.
-- Habilidades: `tools/dev/habilidades.py` lanza todas las activas de las 7 clases a nivel 600 contra un mu√±eco: todas funcionan. Las √∫nicas ¬´sin efecto¬ª son esperadas: invocador (Invocar Almas, Furia Espectral, Rey de los Muertos, Legi√≥n) piden almas/esp√≠ritus, y Juicio del Cazador del arquero es una marca (no hace da√±o).
-- Calidad de armadura (`ARMQ`: mala 12 % √ó0,95, normal 77 %, buena 10 % √ó1,08, excelente 1 % √ó1,15 a `def` y `hpB` de la pieza): `hookBefore/After('giveItem')` la tira en las casillas nuevas (`s.ql`), `hookAround('equipFromInv')` la copia a `P.equip[slot].ql` (equipFromInv crea un objeto nuevo), `hookAfter('calcStats')` suma la diferencia, `hookAfter('renderPanel')` (pesta√±a inv) pone puntito y etiqueta. Se pierde (vuelve a Normal) si pasa por sistemas que copian solo `{id, up}` (ba√∫l compartido, mercado).
-- Huerto 6.34: el selector solo sale con m√°s de un tipo de semilla o si la √∫nica est√° bloqueada; ¬´Cosechar todo¬ª (`V74_HV`) resiembra sin preguntar (la regresi√≥n `jobs2` fallaba).
-- `ARQ` ya exist√≠a (`6zyzm_v434.js`): por eso el nombre `ARMQ` (un `const` repetido rompe la traducci√≥n de `build.py`).
-- Pruebas: `tests/reto635.txt`.
-
-## 6.34 ¬∑ Objetos malditos, huerto con selector y prueba de da√±o (`src/6zzzzzzf_v634_malditos.js`)
-- **Objetos malditos** (no se cambi√≥ c√≥mo funcionan): `anillo_maldito` (acc), `collar_sangriento` (neck), `yelmo_vacio` (head, tier 15) de `6x_legacy`; caen de fantasmas, `cursedFog` o jefes (2 %, jefes 8 %), al azar y repetibles; la maldici√≥n est√° en `calcStats` solo si va equipado. Armas `wc_<clase>` de `6zp_combat` (nv 140; desde 120, jefes 5 %, fantasmas 0,4 %; pactos `PACTS`, dominar 200, purificar con el Or√°culo 50.000). `curseOpen()` en Atajos (`#bCurse` ‚ò†, pesta√±a de ayuda), Lupa ‚Ä∫ Sistemas ‚Ä∫ `malditos634` y `hookBefore('toast')` a√±ade ¬´Mira ‚ñ¶ Atajos ‚Ä∫ ‚ò†¬ª al aviso.
-- **Huerto**: `hookAround('farmAction')` en bancal vac√≠o abre ¬´¬øQu√© plantas?¬ª (`farmSeedRows`: nivel `RESLV[tier]`, üîí, tiempo, temporada `V74_SCROP`/`seasonNow`); la elegida se planta con la funci√≥n original viendo solo esa semilla (`P.inv` temporal y se limpian los montones gastados).
-- **Arreglo**: `itemSources` de `ore/log 23-25` romp√≠a en `6zzz5_herramientas.js` (`NV_RES` no tiene esos tiers): guarda a√±adida; `hookAfter('itemSources')` pone sus islas de Dawn y flecha si el mapa existe.
-- **Revisi√≥n de errores**: todas las pesta√±as, toda la Lupa ‚Ä∫ Sistemas, todos los botones de Atajos y ¬´¬øQu√© hago ahora?¬ª a nivel 5/130/400/700: sin errores (el √∫nico era el de arriba). `tests/xact_sitio.py`, `reg.sh`, `saves.py`, `upd.py`.
-- **Prueba de da√±o** (pedida por Sergio tras el Se√±or del Eclipse; `hurtPlayer` real, 40 golpes con esquiva, mejor equipo de Herrer√≠a, pasivas al m√°ximo; ¬´todo¬ª = 3 despertares seg√∫n nivel + Forma Espectral + oficios al tope + trazos a 700). % de vida por golpe normal de un monstruo / jefe de tu mismo nivel:
-  - Equipo +0, puntos en ataque, sin extras: guerrero 1,9 / 3,3 % a nv 130, 3,1 / 5,2 % a 300, 5,1 / 8,4 % a 500, 5,7 / 12,7 % a 600; mago 4,5 / 7,5 % (130), 7,8 / 12,6 % (300), 12,6 / 20,7 % (500), 13,9 / 31 % (600).
-  - Puntos en defensa: m√°s o menos la mitad. Con ¬´todo¬ª: 0,6-4 % (monstruos) y 1-8 % (jefes). Equipo +10: un 25-30 % menos.
-  - Se√±or del Eclipse (148): guerrero 2,7 % (+0) / 1,9 % (+10) / 0,4-1,2 % con todo; mago 6,4 % / 4,6 % / 1,2-3 %. S√∫per jefes 98-410 parecidos (guerrero 1,5-4,8 %, mago 3,5-11 % sin extras).
-  - Conclusi√≥n: hasta nivel ~300 los enemigos de tu nivel apenas hacen da√±o (sobre todo al guerrero o con despertares/forma/defensa); se nota a partir de 500-600 y en el Mar de Dawn. **No se cambi√≥**: se le propuso a Sergio subir el da√±o de los jefes y s√∫per jefes (como `DAWN_RETO` en 5.91) y decidir si quiere que cueste m√°s.
-- **Aguante con habilidades** (`tools/dev/aguante.py`, 60 s contra la media de los jefes de tu nivel, un golpe cada 1,5 s sin esquivar ni pociones, equipo +0, puntos en ataque; habilidades al m√°ximo en cuanto salen, curas si la vida < 70 %, sin contar man√°): guerrero (Grito, Baluarte, Fortaleza, √âgida, √âgida Ser√°fica) baja de ~120-500 %/min a 37-150 %/min (sobrevive el minuto hasta 500); mago (Armadura de Escarcha, Escudo Arcano) solo dura el doble (muere a nv 300+ sin ¬´todo¬ª); arquero (Esp√≠ritu del Bosque, una cura del 38 % cada 30 s) casi no cambia; bardo (curas + Balada + Coro + Aria) es el que m√°s aguanta (vivo 68-84 % hasta 500); pez (Burbuja, Marea, Coraza) a medias. Con ¬´todo¬ª casi todos aguantan el minuto salvo mago/arquero a 600. Es decir: golpe a golpe quitan poco, pero si te quedas recibiendo sin esquivar ni curarte, un jefe de tu nivel te mata en 15-50 s (mago/arquero 6-25 s).
-- Prueba: `tests/malditos634.txt`.
-
-## 6.33 ¬∑ ¬´¬øQu√© hago ahora?¬ª con flechas, armadura y oficios (`src/6zzzzzzd_v633_quehago.js`, `Q3`)
-- Solo ganchos: `hookAfter('qhOpen')` a√±ade la experiencia que falta y los monstruos de tu nivel en ¬´‚öî Para subir de nivel¬ª (`q3MobTarget`: `mobWhere` de los `MOBS` con tu nivel; primero el mapa donde est√°s, luego los que `wpRoute` sabe alcanzar) con ‚ûú Ll√©vame, y la secci√≥n ¬´üõ° Tu armadura¬ª (`q3BestRecipe`: la receta de Herrer√≠a de m√°s defensa con nivel ‚â§ el tuyo y tu clase, por ranura; materiales tienes/pide, oro, nivel de Herrer√≠a, ‚ûú Herrer√≠a con `JOB_GUIDE.herreria.find` y ‚ûú al primer material que falta con `itemSources`).
-- `hookAround('qhJobsHTML')` rehace la secci√≥n de oficios con los mismos `data-qhwp`/`data-qhg`: tope real (`jobCap`, ¬´hasta 160 con maestr√≠a¬ª), recurso de tu tier y el siguiente (`RESLV`, `log`/`ore`/`FISH`), `ocAdvice` (herramienta que falta, siguiente tier, maestr√≠a con bot√≥n ‚≠ê), desplegable del Mar de Dawn (tiers 23-25, islas y herramienta con su nivel de personaje) y consejos (`Q3_TIPS`). Tala/Miner√≠a/Pesca siguen saliendo hasta 160 si falta maestr√≠a.
-- `killMob` (antes/despu√©s) mide la experiencia real por monstruo (`Q3.xpf`, ‚âà1,67 sobre `mobStats` por los bonos de `gainXp`) para el ¬´‚âàN monstruos¬ª.
-- **Progresi√≥n medida** (`calcStats` con el mejor equipo de Herrer√≠a de cada nivel, media de clases, monstruos de tu nivel, 3 s entre monstruos, solo matando, sin misiones ni eventos): nivel 50 ‚âà 1 h, 100 ‚âà 3 h, 200 ‚âà 9 h, 300 ‚âà 16 h, 400 ‚âà 23 h, 500 ‚âà 31 h, 600 ‚âà 38 h. Por nivel: ~1 min a nivel 10-25, ~3 min a 100, 4-5 min de 150 a 600 (plano; nunca se dispara). Hay monstruos normales para todos los niveles 1-600. Las misiones, el tabl√≥n y los eventos lo acortan.
-- Prueba: `tests/quehago633.txt`.
-
-## 6.32 ¬∑ Conjunto de la Bruja Carmes√≠ (`src/6zzzzzzc_v632_bruja.js`, `BC`)
-- Pedido de Sergio con un dibujo de referencia: sombrero de ala ancha con gafas, capa rasgada, top doble con hombro al aire, collar, falda y botas altas. Lo vende Morwenna (`GOTH_COS.push(...BC_COS)`) por piezas, 7000-9500 de oro; cada una va a su ranura del Armario.
-- Tipos `fitKind`: `bc_sombrero` (head, `cover: 'hat'`), `bc_top` (body, `{ skin: true }`), `bc_falda` (legs, piernas en `BC.leg` para que las botas sepan qu√© pintar), `bc_botas` (feet), `bc_capa` (back).
-- Ganchos de `drawHero`: (1) el pelo se dibuja despu√©s del sombrero, as√≠ que al final se borra el pelo (capa 6 o sus colores) que queda por encima del p√≠xel m√°s bajo del sombrero en cada columna: cada peinado se ve a su manera bajo el ala; (2) hombro al aire solo de frente: piel en las 2 filas de arriba del brazo derecho de la pantalla (capa 3 = brazo, como `6zzzzzu_inf_ropa`) y borde negro de la manga ca√≠da.
-- No cambia la piel (la muestra usaba gris azulado; en el juego queda la piel del jugador, o el maquillaje blanco g√≥tico si lo eligi√≥).
-- Muestras en `tools/dev/muestras/bruja/` (y las de Nami del beso e hijos en `tools/dev/muestras/nami/`). `fitcheck c_bc_`: 0 avisos.
-
-## 6.31 ¬∑ D√≠a y noche en Dawn, mapa y vida a bordo del Merry
-Sergio eligi√≥ las ideas 10-14 y pidi√≥ d√≠a, tarde y noche en todo el Mar de Dawn con el reloj de la interfaz, y que el mapa de Dawn se pudiera deslizar para ver todas las islas.
-- `src/6zzzzzx_v631_mapa.js`: `hookAfter('renderMap')` para los mapas secundarios: sin zoom, el lienzo se encoge hasta caber en `#wmScroll` (antes se calculaba con el alto de antes de colocar la ventana y en el m√≥vil quedaba cortado: 302 px en 233); `touch-action: none` y arrastre por puntero de cualquier tipo (antes solo rat√≥n); un arrastre no cuenta como toque en un icono.
-- `src/6zzzzzy_v631_dia.js`: `dawnSky(h)` con la hora de `G.time` (la del reloj): oscuridad como el mundo (noche 20-5 h, anochecer 18:30-20, amanecer 5-7; m√°ximo 0,6) y tono encima (rosado 5-7:30, dorado 16-20) en `WORLD_DRAW`. `hookAround('darkness')` solo para `M.dawn` (los interiores no cambian). `hookAfter('collectLights')`: ventanas de los edificios grandes (huella ‚â• 9), luz suave en los NPCs, alrededor del jugador y dos faroles en el barco.
-- `src/6zzzzzz_v631_merry.js`, desde el men√∫ del barco (`hookBefore('xMsg')` con `DAWN_MERRY_NAME`) y los di√°logos de la tripulaci√≥n:
-  - Usopp (`USOPP_TALES` [verdad, es, en]): 5 aciertos al d√≠a dan 20.000 de oro (luego 2.000); racha `P.usoppBest`.
-  - Pesca en la popa: `ACT.k = 'mpesca'`, 6 lances (espera 2-5,5 s, pica 0,8 s, ‚öî). `MP_CATCH`: peces `pz_dw_*`, bota, Rey Marino beb√© (4 %, 100.000). Ca√±as, sedal y corchos con `DL_HOOKS` desde Luffy y Usopp en la popa; la c√°mara mira a la popa (`hookAfter('updateCamera')`), no se mueve el barco (`hookAround('updatePlayer')`) y ‚öî no dispara ca√±ones (`hookAround('nvOn')`).
-  - Banquete: `FEAST_ARCS` (jefes finales de cada arco; `P.feastSeen`/`P.feastReady`) o una vez al d√≠a (`P.feastDay`). `feastGo` baja al comedor (`P._feastGo`) y `feastStart` hace bailar a `M.mbCrew` 22 s; ‚öî brinda. Premio 50.000 (10.000 el diario) + carne del capit√°n ‚òÖ‚òÖ‚òÖ 20 min (`P.mbMeal`).
-  - Mapas de Nami: `NAMI_ISLES` (cajas de cada isla); los puntos son los de `otherPOI` en tierra (sin campamentos). A pie, a menos de 6 casillas. `P.namiMap`/`P.namiDone`; 60.000 por isla y 300.000 al completar todas.
-  - Den Den Mushi: `DDM_CALLS` (go / fish / kill / marine), 3 llamadas al d√≠a (`P.ddmDay`), encargo en `P.ddm` con flecha; los peces se entregan solos al llegar; las bajas cuentan con `hookAfter('killMob')`.
-  - Lupa ‚Ä∫ Crossovers ‚Ä∫ `merry631`. El nombre del Mar de Dawn en el mapa ya nombra todas las islas.
-- `src/6zzzzzzb_v631_nami.js` ¬∑ romance con Nami (Sergio: ¬´con sus propios di√°logos y todo el sistema de pareja hasta casarse y tener hijos que combinen el pelo¬ª): `ROM[ORANGE_NAMI]` (le encantan joyas, reliquias y anillos), `ROM_WHERE`, `NPCS[ORANGE_NAMI].look` (LK con `HAIRS.naranja`, ojos caf√©: lo leen `partnerApp`/`mixApps` para los hijos y `wedAtlas` para la boda). Frases propias con `hookAround` de `romTalk`, `romFlirt` (el oro que llevas ayuda un poco) y `romPartnerTalk`. Su sprite no tiene abrazo ni beso: `romScene` usa `namiRomAtlas()` (motor con la ropa de navegante de la 5.87). A bordo no tiene cuerpo: `romanceMenu` le da coordenadas junto a ti y la escena la pone a tu lado un momento. En Dawn, paseo de la mano (`startComp`), baile y boda (`startWedding`) piden tierra firme (sin gastar el anillo). Lupa `nami631`.
-- Pruebas: `python3 tests/merry/abordo.py file://$PWD/dist/test.html` y `python3 tests/merry/nami_amor.py file://$PWD/dist/test.html`.
-- Ideas que siguen pendientes: Garp en Foosha y Koby/Helmeppo, mandarinos de Bell-m√®re, Gin, Chouchou, Mohji y Richie, Momoo, peces y Reyes Marinos peque√±os, Dragon en Loguetown, Tashigi, ejecuci√≥n de Buggy en Loguetown, patrulla de Fullbody y Jango, cofre falso de Roger, taberna de Makino.
-
-## 6.30 ¬∑ Infancia de Luffy, Shimotsuki y el Cuartel de la Marina
-Sergio mand√≥ la casa de Dadan, hojas de sprites de Dadan, Garp, Luffy, Ace y Sabo ni√±os, Zoro ni√±o y Kuina (luego con fondo transparente, `tools/art/ref/infancia/transparentes/`), la aldea Shimotsuki, alumnos del dojo y el cuartel de la Marina.
-- Sprites: `tools/dev/inf_pack.py` ‚Üí `src/6zzzzzs_inf_sprites.js` (`INF_IMAGES`, `INF_CELL` 96√ó96). Celdas: 4 filas (abajo, izquierda, derecha, arriba) √ó 6 columnas (reposo, paso 1-4, hablar). Quita el halo marr√≥n y la sombra gris pegados por fuera del contorno (relleno desde lo transparente por p√≠xeles gris√°ceos; no en Garp, cuyo forro lila es as√≠). Retratos 64√ó64 (`<id>_por`): los de las hojas con marco para los ni√±os y la cabeza del di√°logo para Dadan y Garp. Alturas HD: ni√±os 54-60, Dadan 84, Garp 80.
-- `src/6zzzzzt_infancia.js`: `infAtlas(id)` (columnas 0 reposo, 1-4 caminar, 5-8 ataque con impulso, 9 herido, 10 ca√≠do, 11 hablar); `def.infPor` pone el retrato en `#dport` (`hookAfter('openDialog')`); `infTalk(seq, done)` es una conversaci√≥n con cara por frase (`INF_WHO`). Casa de Dadan: la `house17` de (365,139) pasa a `dadan_house` (dibujo `infHouseArt`, escala 0,7, huella x 356-368), xact `inf_door` ¬´no se puede entrar¬ª. Dadan en `npcDefs`; los tres ni√±os (`infHome`) aparecen cerca de la casa.
-- Recuerdo `M.infArc` en el mapa `dawn` (filtro sepia en `WORLD_DRAW`): cinem√°tica `inf_garp` ‚Üí `chase` (Ace va por `INF_ROUTE`) ‚Üí Gray Terminal: Sabo + `inf_porchemy` (562) y 4 `inf_pirata` ‚Üí `hunt_go` ‚Üí `inf_jabali` (568, `jabali_rey`) + 2 lobos ‚Üí `fire_go` (fuego) ‚Üí `inf_bluejam` (576) + 5 piratas ‚Üí cinem√°ticas `inf_fuego` e `inf_sake` ‚Üí `infEnd` (200.000 de oro la primera vez, 50.000 al repetir; `P.infDone`). Los ni√±os usan `CREW_TECHNIQUES.inf_*` con `crewTechniqueAttack`. Se cancela si mueres, subes al barco o te alejas (x > 470 o y > 230). Primera visita a Foosha: aviso y flecha (`P.infHint`). Lupa: paso 3 de la ruta (renumera los dem√°s) y `infancia630`.
-- `src/6zzzzzu_inf_ropa.js`: `fitKind` `inf_paja` (cabeza), `inf_copa` (chistera con gafas), `inf_tirantes` (v luffy ¬´56¬ª / ace letras), `inf_abrigo`, `inf_short` (v luffy/ace/sabo), `inf_paja_esp`, `inf_saco`, `inf_tubo` (espalda); pies con `sandals`/`boots`. Brazos al aire con `hookAfter('drawHero')` y `hookBefore('drawHero')` que crea `p.t` si falta (el dibujo sin HD no trae capas). 14 cosm√©ticos `c_inf_*` + `cosi_*`. `infClothes(first)`: primera vez sombrero de paja, camiseta de Ace y chistera de Sabo; al repetir 20 % √ó eventos por prenda, segura a las 8 (`P.infPity`). fitcheck: 0 avisos. Lupa `inf_ropa630`.
-- `src/6zzzzzv_shimotsuki.js`: isla en `SHIMO_X/Y` 70,730 (200√ó180), `shimoTile`, muelle con `dawnIslandDock(‚Ä¶'shimo'‚Ä¶)`. Dojo, casas de teja, port√≥n, postes, arrozales (`EXTRA_SPR.shimo`). Koshiro, 6 alumnos (cortan a comp√°s), 6 vecinos en kimono, `shimo_zoro`/`shimo_kuina` con hoja y retrato. Con Koshiro: `shimoFightStart('train'|'zoro'|'kuina')`; bosses `shimo_zoro` 584 y `shimo_kuina` 592; la primera victoria contra Kuina es la escena de la promesa. Guardado `shimoIntro/Zoro/Kuina/Train`. Lupa `shimo630`.
-- `src/6zzzzzw_marina_hq.js`: isla en `MHQ_X/Y` 420,730 (240√ó236), fortaleza `XSPR.mhq_fort` (a 3/4), barcos `mhq_barco`, muro con port√≥n y pasos laterales a `MHQ_ZONES` donde aparecen `mhq_elite`/`mhq_guardia` de nivel 690-700 (vuelven a su zona si persiguen lejos). Vest√≠bulo `marina_hq` (30√ó20) con Garp, recepci√≥n y guardias; `mhqDuelStart` (boss `mhq_garp` 700, desde nivel 680; 500.000 / 80.000). Salir: se entra al mapa por el amarre (el barco solo puede aparecer en el agua, `dawnSurface`) y luego se coloca al jugador en la puerta. Lupa `mhq630`.
-- Pruebas: `python3 tests/infancia/recuerdo.py file://$PWD/dist/test.html` y `python3 tests/infancia/islas.py file://$PWD/dist/test.html`.
-- Pendiente de la lista de ideas (se le repiten a Sergio): Garp visitando Foosha y Koby/Helmeppo, mandarinos de Bell-m√®re, Gin, Chouchou, Mohji y Richie, Momoo, peces del Merry, Dragon, Tashigi, historias de Usopp, pesca en la popa, banquete, mapas de Nami, Den Den Mushi, ejecuci√≥n de Loguetown, patrulla de Fullbody y Jango, cofre falso de Roger, taberna de Makino.
-
-## 6.29 ¬∑ Tesoros, buques y asaltos (`src/6zzzzzr_postdawn.js`, `PD`)
-- Mapas de Buggy: objeto `tm_mapa`. Lo sueltan `nvKill` de `pirata` (35 %) y `rey` (20 %) (`hookAfter`, sin `onKill`), los buscados `m.jy` (40 %, `hookAfter('killMob')`), el buque (50 %) y el asalto (2). Nami (`ORANGE_NAMI`, con `dawnCrewJoined`) lo lee ‚Üí `P.tmMap` {isle, at} en una isla de `TM_ISLES` y `setWp`. A <360 px se pone la ‚úó con `freePxNear` (dibujada en `WORLD_DRAW`); encima, `ACT.k='tmdig'` y 6 toques de ‚öî ‚Üí `tmOpen` (oro + `TM_LOOT`). `P.tmDug` cuenta cofres.
-- Buque del vicealmirante: con `nvTier() ‚â• 3`, al tim√≥n (`nvOn`) y sin calma, cada 6-9 min un 40 % ‚Üí foe `buque` en `ARC.foes` (vida 14+2¬∑peligro, se acerca hasta 300 px, 3 `nvMark` cada 3,2 s, se va a >1300 px). Dibujo `mr_barco` √ó2,8. Al hundirlo: 20.000¬∑peligro de oro, `bntGain`, `nvStats.buque`.
-- Asaltos `RAIDS` (rota con `Math.floor(calDay()/7) % 3`): `buggy` (Orange Town, `ORANGE_BUGGY` + 6 piratas, cuchillos `PD.marks`), `krieg` (mar junto al Baratie: 2 `nvSpawnPirate` + buque insignia `buque/kk:krieg`), `gyojin` (Conomi: `con_hatchan/kuroobi/chew` al 60 % de vida). Necesitan el arco hecho (`crewBkSafe`). Opci√≥n en Johnny/Yosaku ‚Üí `P.raidOn` {k, w} + flecha; aparece al llegar. Premio: 400.000 + 2 mapas + material raro la primera vez de la semana (`P.raidWeek`), luego 50.000 (`PD.lastPrize`). Al salir del Mar de Dawn se cancela lo que haya en pie. Solo en tu partida.
-- Lupa ‚Ä∫ Crossovers: `post629` (flecha al tesoro o al asalto activo).
-- Prueba: `python3 tests/mar/post.py file://$PWD/dist/test.html` (el buque necesita `P.bounty` alto; la prueba cierra el cartel nuevo).
-
-## 6.28 ¬∑ M√°s arcos del Mar de Dawn (`src/6zzzzzq_arcos_dawn.js`, `ARC`)
-- Alvida revancha: opci√≥n en `logue_alvida` si `bossKills.dawn_alvida`. Jefe `alvida_sube` (618, sprite de Sergio `['logue_actor','alvida']`, `DAWN_RETO` 1,9): cada 4,5 s se vuelve resbaladiza 3,2 s (`hookAround('hitMob')`: 70 % de golpes = 0 y ¬´¬°Resbala!¬ª); tras `bossMove('charge')` mareada 2,5 s (√ó1,5). Primera vez 150.000 y `acc_sube` (dentro de los topes de accesorio); luego 40.000.
-- Nezumi: opci√≥n en `con_nojiko` tras Arlong. 5 marines + `nezumi_boss` (606, `['crew_rival','con_nazumi']`). 120.000 y recompensa de Nami. Una vez.
-- Johnny y Yosaku (`baratie_/con_johnny|yosaku`): `P.jyJob` con isla al azar (`JY_ISLES`), `setWp`; el buscado (`jy_buscado`, `['hum','dawn_boarder']`) aparece a <420 px; 3 al d√≠a (`jyDay`).
-- Monta√±a del Rev√©s `RM_AT` (1600,110): dibujo `rm_montana` √ó3; con `logueArcN ‚â• 1` y el Merry a <520 px ‚Üí cinem√°ticas (`rm_subida`, `rm_laboon`) ‚Üí Laboon (foe de `ARC.foes`, 20 de vida, ¬´calmar¬ª) ‚Üí `rm_promesa` ‚Üí `rm_logpose` + 250.000. El Grand Line queda sin pintar (lore: la Ventisca).
-- Isla del Barco de Guerra: tras Arlong, navegando, cada 4 min si no hay combate: balsa de Apis (`wi_apis`, `wi_balsa`) que sigue al Merry; 3 `wimarina` (sprite `mr_barco` √ó2,2) que disparan a la balsa (60 de vida). √âxito ‚Üí cinem√°ticas `wi_isla`/`wi_vuelo` (drag√≥n `wi_dragon`) ‚Üí `wi_escama` + 180.000.
-- Los enemigos de `ARC` se suman a los ca√±ones con `hookAfter('nvTargets')` y mueren con `onKill` (`hookBefore('nvKill')`). Lupa ‚Ä∫ Crossovers: `arcos628` (con flecha a la monta√±a).
-- Ojo en pruebas: el cartel nuevo de la tripulaci√≥n y el regalo diario abren ventanas que pausan el juego (`G.paused`); `tests/mar/arcos.py` las cierra.
-- Prueba: `python3 tests/mar/arcos.py file://$PWD/dist/test.html`.
-
-
-## 6.63 ¬∑ Reverse Mountain y Cabos Gemelos
-
-Zona nativa al sureste de Dawn (y=1052‚Äì1381), sin solaparse con Shells Town. Muelle, Crocus, dos faros, canales y escenas con texturas/atlas/barcos originales. Se conserva `rmDone`; el premio se registra junto con el progreso antes de la cinem√°tica y no se repite. Grand Line sigue cerrado y tendr√° mapa independiente. Pruebas: `tests/reverse_mountain.js`, `tests/reverse_mountain.txt` y el workflow `reverse-mountain.yml`.
-
-## 6.64 ¬∑ Propuesta original y mar de Grand Line
-
-Reverse Mountain y Cabos Gemelos usan el dibujo procedural del HTML original (roca roja, espuma y faros), proyectado en la zona reservada de Dawn. Se mantienen los personajes, barco y controles originales; el Merry se adapta de tama√±o en la zona. Los dos muelles son utilizables y Crocus aparece como NPC real. El descenso y ascenso entre monta√±a y cabos son reversibles. Desde el sur del cabo se entra en `grand_line`, un mapa independiente de 960√ó720 casillas, √∫nicamente mar y regreso, sin islas, enemigos ni misiones. Se guarda ubicaci√≥n, barco y amarre; se migran los amarres de la 6.63 sin perder `rmDone`. Salir del interior del Merry en Grand Line vuelve al mar correcto. Pruebas: `tests/reverse_mountain.js` y `tests/grandline664/browser.py`.
+Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌ◊m4ÁÑËµ©h∫⁄n∂XßzÕH»Hõ›[ôàõ›\»\òH€€ù[ùX\à[à›õ»⁄]Çà»»Àå»0≠»õŸ‹ô\⁄pÏ€àH]€àH‹ò[ô[ôBÇãH\»ö[Y\ò\»öX›‹öX\»HHù]HX\∞Î][XH›Xúô[à‹»ÿ[‹»[ùôHö]ô[\»HXÿŸ\€Àà]Hÿ\ô[à⁄Y›YH€€[»\ÿY∞Î[»[ö]ô[Ãà‹»[ô[ZY€‹»€€][ô\»X\∞Î][[‹»Y[ô[à^\öY[ò⁄XHôY⁄[€ò[ÇãH[pÏ[»HôYô\»X\∞Î][[‹»€€úŸ\ùòHYôX›»€€ùòH€€ôöY›\òX⁄[€ô\»Yô[ú⁄]ò\»H[Z]HX€‹»‹à[\X›Àà\»0ÍX€öXÿ\»HHö\[X⁄pÏ€àZò[àH0Óõ[XH\ùH[€€Xò]H[ùYÿY‹ãÇÇà»»Àåà0≠»^YX⁄[€ô\»[Y\úûHHY\ù»[ô]∞Í\¬ÇãH[X[\ôY»HH[úÿ‹ö\⁄pÏ€àH⁄[ô‹òHŸH[öX⁄X[à[à[Y\úûKà\€‹[ù\òŸ\H‹òô\Àõÿö[àXúôHù]\»[\ŸY[»H€€ö\»\õZ]H[Y⁄\à[\›[õ»HH∞Í\XÿHHHÿ[\[òKÇãHô]ò[ò⁄HH[ô[€€àÿ\úö[\»[ò€[òY‹»H€€ôX›‹ô\»H‹ù\Àà‹õÿ€Ÿ[H⁄Y\úòH[òHù]H€€à\ô[òHH[ö]ò[H[ÿ⁄»›€àô\‹€ôH[\›[»H]\]YKÇãHY\ù»[ô]∞Í\»\\ôXŸH[à‹ò[ô[ôH[\›HHò^XKàHÿ[HòZòHÿ[XöXH€€àHX\ôXHHŸHYYHôX€‹úô\à[àò\òÿKàH€€\Y\ùHŸHõ€\H\ò[ùHH[XKÇÇà»»ÀåH0≠»]Y[ô‹»H‹»ôYô\»H⁄ﬁ\YXBÇãH]Y[ô‹»‹àôYôHHò^XHH⁄ﬁ\YXKà[ô[[ò€^YH[\õÀ›X]õ»[Xõ‹ô\ÀòZòH‹ù^òYKõ€XòX⁄‹»\›[\Y‹»Hÿö[\ò\Àà\»ô[ô\»^\›[ù\»€€úŸ\ùò[à›HQÇÇà»»Àå0≠»[X\ùHùYÿXõBÇãH€€à€‹õ»€‹õ»Hö]ô[é[X\ùHŸHX›]òHù[ù»HHò\úòH∞Ë\YNàÃHX[∞ËKL»H\òX⁄pÏ€ã
+ÃLà	H[pÏ[»H\»0ÍX€öXÿ\»H€‹õ»€‹õ»€€ùòH[€ú›ù[‹»HH»HôXÿ\ôÿKÇãH[ô[HX^[HH[X\ùH[ùôYÿ[à€‹€pÍ]X€‹»\›[ù‹»€€àÿ\ò[ù0ÎXK\ÿ[ô»\»\›ùX›\ò\»ò]]ò\»[ùYÿY‹ãàÿ]‹öHH⁄H]ö\ÿ[à‹»õ€ò\»H[Y‹õÀÇÇà»»ãéNH0≠»[X\ùHH[öYõH‹òY¬ÇãHõ‹õ»\ﬁXH€€ùòH⁄K\€‹Hÿ[ööH[àX^[HHYôûH€€ùòH[X\ùKà[ùYÿY‹à€€úŸ\ùòH[€€ùõ€[àŸ‹»‹»€€Xò]\»HXôHX›]ò\à[öYõH‹òY»[àHÿ[\[òH[Xö[]\àH[ô[ÇãH[X\ùHY[ôH[à]\»H›X]õ»ö\›\»H]\]Y\»H[X\À‹õY[ùHHòZY€ÀàH€‹õ»€‹õ»Y[ôH\ùHùY]õ»\òHHúù]HH\»›X]õ»0ÍX€öXÿ\»^\›[ù\Ààõ›0Î[àH[ô[ö[ò[[Là	HHÿ\ò[ù0ÎXH[àH0ÍX⁄[XHöX›‹öXKÇÇà»»ãéN0≠»ò^XHH⁄ﬁ\YXBÇãH[ÿ⁄»›€à\\ôXŸH[õ‹ùHH‹ò[ô[ôKàö]ô[é‹öX⁄Ÿ]Hô[[^HXö[][àH€‹úöY[ùN»[Y\úûH[ùòH‹àHY\ùH[⁄Y[»H\Ÿ[Xò\òÿH[à[ôŸ[\€[ôà€€ö\»X›]òH\»ùYXò\À⁄[ô‹òHH‹»‹»Y[‹»€€à[ô[ÇãH‹»ò^[‹»H[ô[õ»[ù\úù[\[àHYôûKà[ò\›0Ï€àHö]ô[éLŸHÿùY[ôH‹à€\ŸKHHõ‹HH[ò\›0Ï€àY[ô[àÿ\ò[ù0ÎXKàHö[Y\òHöX›‹öXHH⁄ﬁ\YXH›[XH[à€€»\ò€»[Ÿ\àHHö\[X⁄pÏ€ãÇÇà»»ãéM»0≠»X\HH‹ò[ô[ôBÇãHXúö\à[X\H\ŸH›õ»][ô»Ÿ[ô\òH\€Hù[HH[Xò\›H[ù\»HXùZò\à[X\Kà[Xò\»\€\»Y[ô[à›Hõ€XúôHö\⁄XõHH›\»Y\ù‹»ŸHYY[àŸ[Xÿ⁄[€ò\à[àH\›H\òHX\òÿ\àHù]KÇÇà»»ãéMà0≠»òZô\»H€€Xò]HH[Xò\›BÇãH‹»ŸZ\»€€Xò]Y[ù\»[Y\úûH[ò€^Y[à‹ö]\»[\›òY‹»H[Xò\›H\òHÿ[Z[ò\àH]Xÿ\à[à›X]õ»\ôXÿ⁄[€ô\Àà‹»õ›Ÿ‹ò[X\»H[\X›»ô\‹][à\»0ÍX€öXÿ\À[pÏ[»HHôXÿ\ôÿH^\›[ù\ÀÇÇà»»ãéMH0≠»\õX\ö[»[Y\úûHH›[òH›[òBÇãH\õX\ö[»‹àö\[[ùNàŸYÓõàH\€KòZôHXö]X[»òZôHH[Xò\›KàH[Xÿ⁄pÏ€àŸH›X\ôHH\»0ÍX€öXÿ\»\ÿ[à‹Ÿ\»[]\»\]Z\YÀ€€à›\»ŸX›Y[ò⁄X\»‹öY⁄[ò[\»Hò\öXX⁄[€ô\»‹à0ÍX€öXÿH[à\»›X]õ»ö\›\ÀÇãHëñ[\›òY‹»\òH\»›X]õ»0ÍX€öXÿ\»Hõÿö[àHHH›[òH›[òKà‹õÿ€Ÿ[H[\õòH[ùôH\Ÿ\ù‹YKÿXõ\»H\Ÿ\ù⁄\ò\€€KH€€úŸ\ùòH›Hÿ[ò⁄»ö[ò[ÇãH›[òH›[òH\XÿH›H\ÿÿ[Y»H]\]YH›[ò[ô€»Hõ€õ»HXö[YYàŸ⁄XH€€àå	HH\‹\ú⁄pÏ€àúô[ùHH€€\»∞Î\⁄X€‹»[Y⁄Xõ\»[àY\úòKàõ›0Î[àH‹õÿ€Ÿ[Hö[ò[€€àLà	Hò\ŸHHÿ\ò[ù0ÎXHHH0ÍX⁄[XHöX›‹öXKÇÇà»»ãéM0≠»‹Ÿ\»[\›òY\»H‹»ôYô\»H[Xò\›BÇãH‹»ŸZ\»\ŸpÏ[‹»HôYôHH[Xò\›H€€úŸ\ùò[à›H‹ö]HHô\‹€»H\ÿ[à\€‹»H‹Ÿ\»H]\]YHŸ[ô\òY‹»€€à[‹ö]H[ùYY€»€€[»ôYô\ô[ò⁄XH\ôX›KàŸH€‹úöY⁄Y\õ€à‹»\ôö[\»]YH\[ùXò[à[àH\ôXÿ⁄pÏ€à\]Z]õÿÿYKà\»‹Ÿ\»ùY[ô[àH›H[ò€ZôHò\ŸHò\»[€€KÇÇà»»ãéL»0≠»õÿö[àH[Xò\›HÇãHõÿö[àŸHôX€]H[àH[XòHôX[ò\»ô[òŸ\àH‹õÿ€Ÿ[Kà\ÿHHŸ[Xÿ⁄pÏ€ã[õ€õ»HHPHHö\[X⁄pÏ€ã€€à›X]õ»0ÍX€öXÿ\»H[òH[òHHpË[Ÿ€‹»[à[Y\úûKàHõÿö[à\›0Ë]XÿHŸHô]\òH[ôX€]\õKÇãH]\»HôYô\»Hî»\ŸH\»[pËYŸ[ô\»‹öY⁄[ò[\À€€à\€»[\õòYÀ]\]Y\»\ôXÿ⁄[€ò[\»Hõ›Ÿ‹ò[XHH[\X›»⁄[ò‹õ€ö^òY»€€à›H]ö\€Àà‹»‹ö]\»Hù[H⁄[àÿ[Z[ò]Hõ‹XH[\õò[à[\ﬁ[»H‹»Y\Àà\»0ÍX€öXÿ\»]\ò[\»HYôûKõ‹õÀ\€‹Hÿ[ööHX[ùY[ô[à[]Y[ô»H[Xò\›N»úô[ùHH\‹[H\ÿ[à[]\»‹öY⁄[ò[H€€Xò]H€€à\ŸHZ\€[»]Y[ôÀÇãH[€€Xúô\õ»HXúöY€»Hõÿö[àHHÿ\HH‹õÿ€Ÿ[HY[ô[àMà	HHÿ\ò[ù0ÎXHHHõ›ô[òHöX›‹öXH‹àY^òKàH›pÎXHHö]öH]Y\›òH[€€ùY‹àô\›[ùKÇÇà»»ãéLà0≠»[Xò\›BÇãH\€H€€ôX›YH‹à‹»Y[ù\»[ÿ[ô‹òH[à‹ò[ô[ôK\ŸH[\Ÿ[Xò\ò€»Hò[õ⁄[òH\›H]XòKòZ[òò\ŸHH[Xò\õòKàö]öHô\Ÿ[ùHH^YX⁄pÏ€àHö]ô[çÃÇãHÿ⁄»[ò›Y[ùõ‹»HçÃHéàHö[Y\òH\úõ›HHYôûH]Y[ôH[Y[Àõÿö[à»ô\ÿÿ]HHHù]H⁄Y›YH\›HH[XòKàHö\[X⁄pÏ€àô]][^òH›\»⁄[Y]\À‹Ÿ\»H[ò€Zô\»€€àHõ‹H[\⁄Y\ùÀàHö[Y\òHöX›‹öXH›[XHH‹»\ò€‹»[ù\ö[‹ô\»HHô]ò[ò⁄Hõ»X›[][HŸ\ãÇãH\õX\»\òH\»ÿ⁄»€\Ÿ\À‹»€€öù[ù‹»[ö]ô\úÿ[\»H€‹€pÍ]X€‹»Hò\õ‹]YH€‹ö‹»€€àÿ\ò[ù0ÎX\»Ÿ\\òY\»‹àY^òKàùY[ù\»[à\HH[à[pË[Ÿ€»Hö]öKÇÇà»»ãéLH0≠»ù[HH[€⁄[ô»Y\úûBÇãHôX€‹ù\»‹àXùZõÀX\ôŸ[à[ùôHõ›Ÿ‹ò[X\»Hô]ò]‹»€€\]‹»Hù[Kà\»⁄[Y]\»HYôûHH⁄‹\àX[ùY[ô[àH\ÿÿ[H\ò[ùHÿ[Z[ò]HH]\]YKÇãH‹»]\]Y\»Hù[Hô\›Y[ô[à[\úô[õ»X\òÿY»H€€úŸ\ùò[à›H‹öYŸ[ãà[ÿpÏpÏ€àHÿ\€[àù\öXH\[ùHH‹»õ€ò\»\ÿÿ[€òY\ÀàHùYXòHH€€Xò]H\ÿH\ú€€òZô\»çLHÃ€€à‹»\‹\ù\ô\»\‹€öXõ\»H›\»ò[úŸõ‹õXX⁄[€ô\ÀÇãH[€à[ôXÿH[‹öYŸ[àH\»\õXY\ò\»H\»Y^ò\»]YH]òH[ùYÿY‹ãàYôûHôYÿ[H[XúöY€»H›XYõ‹»\ôX›[Y[ùH[\õX\ö[»ò\»ô[òŸ\àHÿ\€àòZõ»›XöY\ùH\\ôXŸH⁄‹\à[ôX€]\õ»HŸHYY[à\ÿ›X⁄\àpË[Ÿ€‹»[ùôH‹»ö\[[ù\ÀÇÇà»»ãéL0≠»\€Hù[BÇãH\€HùY]òH[à‹ò[ô[ôKö]ô[çLà[€à[öX⁄XHH^YX⁄pÏ€àH\»ô]ò[ò⁄\Àà⁄[ò€»[ò›Y[ùõ‹»\›Hÿ\€
+çN
+K\ÿŸ[ò\»Hò[ZK›\ôZK\ö[Z»H⁄‹\ãHô]‹õõ»[Y\úûH‹à[Z\€[»\Ÿ[Xò\ò€ÀÇãH⁄‹\àŸHôX€]H[à[ÿ\›[»ò\»€€\]\à[\ò€ÀàŸH›[XHHHŸ[Xÿ⁄pÏ€àHY\úòK€€à›X]õ»0ÍX€öXÿ\»H]»]»H[\ÿÿ[Y»HHö\[X⁄pÏ€ãà[õ€õ»[\ò€»€€»›Y[ùH[òHô^ãàYôûH\ÿõ‹]YXH›[\Hõÿ⁄Ÿ]ò\»[\ò€»HYYH[\õò\à›HXúöY€»\ŸH›HpË[Ÿ€ÀÇãHŸ]»H[€à
+çL
+HHÿ\€
+Ã
+H€€\]Xõ\»€€àŸ\»\»€\Ÿ\Ààõ›0Î[à€€àÿ\ò[ù0ÎXH›X\ôYHHùY[ù\»[àH\Kà]\»Ÿ[ô\òY‹»€€à›X]õ»\ôXÿ⁄[€ô\»HYôX›‹»õ‹[‹»\òHù[KÇÇà»»ãéH0≠»]Hÿ\ô[ÇÇãH\Ÿ[Xò\ò€»[àH\€H^\›[ùH[X\àH]€ãà‹úûH[öX⁄XH[\ò€»Hö]ô[Ã€€àö\[X⁄pÏ€ãàŸZ\»€€Xò]\»Hö]ô[Ãx†$ÕÃMKõX⁄HHù]HH\ÿŸ[ò\»€€à‹»‹ö]\»X›X[\»HHö\[X⁄pÏ€ãÇãH\‹YHH‹úûHHX⁄HHúõŸﬁHHö]ô[ÃH€€àô\]Z\⁄]»H€€\]\à[\ò€Àà€‹€pÍ]X€‹»Y\Y‹»€€à‹»[ò€Zô\»[[›‹ãàÿ\ò[ù0ÎX\»‹àôX€€\[úÿH›X\ôY\»[à[\ôö[ÇãHÿ[[õ»YYH€€\à‹ùH‹ùK]YH\ÿH\»ò[ù\ò\Àò[ô€‹ÀX[∞ËKY[\‹»H⁄[ò‹õ€ö^òX⁄pÏ€àHúù]H^\›[ù\Àà›\»›X]õ»0ÍX€öXÿ\»\ÿ[à[à]\»€€\ö[ZY»HŸ\òKàô\]\àõ»ùY[ôHH\à[õ€õ»HHö\[X⁄pÏ€ãÇÇà»»ãé0≠»Ï€[\»[€€‹€¬ÇãH[€€‹€»ö[‹ö^òH[ÿ^òY‹àŸ\òÿ[õ»]YHX⁄H€€à0Í[àYYH[ùõ€X‹ò\àH[õ»\‹€öXõH[ù\»[ö[Y\à€€Kà⁄[àÿ^òY‹àŸ\òÿ[õÀô]€XH›H€€\‹ù[ZY[ù»Xö]X[à›\»]\]Y\»H0Ë\ôXHYY[à[ÿ[ûò\àH›X[]ZY\òH[ùõ»[]ö\€ÀÇãH€€»›\»õ‹[‹»Ï€[\»Hÿú⁄YX[òHŸHX\òÿ[à\òH[ù\òŸ\X⁄pÏ€ãà[àÿ^òY‹àX[ùY[ôH[€€Xò]H€€à[€€‹€»ZY[ùò\»‹»[pË\»YY[à]Xÿ\àH›\»[ùõÿÿX⁄[€ô\ÀÇÇà»»ãé»0≠»€€‹€»[[\ÇÇãH[ôYôHŸ[X[ò[\ÿH[à]\»H›X]õ»\ôXÿ⁄[€ô\»XùZòY»€€à[[›‹ãà‹»ùYÿY‹ô\»ÿ^òY‹ô\»Ÿ\òÿ[õ‹»YY[à€€Xò]\õ»[ò€\€»ZY[ùò\»[0Í\õŸH»Y[ôHHÿöô]]õÀà›HpÏ[»ôX[\›0ËH[Z]Y»[	HHHöYHpË^[XH›[H[€€Hö[ò[H[ò[ö⁄[ô»€€à[ùYÿY‹ãà[€€‹€»€€ùòX]XÿHH‹»ÿ^òY‹ô\»€€à[òHõ€òHö\⁄XõKà[ô\›»H‹»ôYô\»€€úŸ\ùòHHô]\òYKÇãH‹»YôX›‹»[ô[ZY€‹»Yô\öY‹»€€úŸ\ùò[à›H‹öYŸ[à[€€\õÿò\à\⁄[€ô\ÀàHùYXòH[€€‹€»[ò€^YH€€\»H\€›0Ï€àHõﬁYX›[úòX›\ò\»[à[Xò\»Y\õò\»HX\òÿ\»H€€Xò]H€€à\»õ›\ò\»Hõ‹H\ÿX›]òY\ÀÇÇà»»ãéà0≠»pË\»[0ËHH⁄‹]YH[€€ú]Z\›Y‹ÇÇãH\»X\òÿ\»ŸHXùZò[à€€à[ô\[ô[ò⁄XHHH‹⁄pÏ€àHõ‹Hò\ŸÿYKàÿYHùY]õ»pÏ[»‹àXòZõ»[ÕH	HHöYHH[òH\òYH[å	H\›H]YH\\ôXŸ[ãà[‹òY»⁄Y›YHHöYHX›X[HH[\Y^òHH\ö\»ùY[ôHHXö[]\àH\òYH[ôX⁄Xö\àpÏ[ÀÇãH0ÓõZ[òH[à[][ô»\‹\ö]X[€€ôX›H€€àHÿ[òYH[[òHHò\ô[]ùY[ôHHH^òKà[X\HpË\»[0ËH\ÿH\úô[õÀ€€\⁄[€ô\Àõ‹]Y\»HXùZõ»Hî»[[›‹ãàHõX⁄HHô[\»Y[ôHö[‹öYY€ÿúôHH›pÎXHŸ[ô\ò[H\ÿ\\ôXŸH[[òŸ[ô\àH\òŸ\òKÇãH[⁄‹]YH\ÿH[òHô[ù[òHHK»Hô\»ŸY›[ô‹»H[ÿX⁄[€ô\Àà‹»ùYÿY‹ô\»Xô[à[ô\àîXö[]YÀà€€»[ÿ[òY‹à[ù∞ÎXH[€€HYYX[ùH[⁄\›[XHî^\›[ùKò\»ôX⁄Xö\àH[ùXX⁄pÏ€àö[ò[à⁄[ö‹»\ÿH›Hô\\òX⁄pÏ€àH]\òHH[òH[ùXX⁄pÏ€àÿöô]]õ»ÿÿ[àHô\Ÿ[ò⁄XHò[ú€Z]HH[ö[XX⁄pÏ€àHÿúŸ\ùòY‹ô\»[àHZ\€XHÿ[H»[õXŸH⁄QöKÇãHHùYXòHò]MéãúHXúôH[ùYY€Àô\öYöXÿHX\òÿ\À∞Ë[ú⁄]À€€\⁄[€ô\»Hô[\ÀHùYXòH[⁄‹]YH€€à⁄[ö‹»H‹»€Y[ù\»[õ›ÿ€€»€õ[ôKÇÇà»»ãéH0≠»X\òÿ\»\›0Í]Xÿ\»H€€Xò]HHYô[ò[[òBÇãH€€úŸ\ùòHX\ê\HH›\»õ›\ò\»Hõ‹Kà[X⁄»[ùY›[»[YÿH[àò]Tﬁ[òÕéK]YHX[ùY[ôH^X›[Y[ùHH\›0Í\ô\⁄\»çKÃÃãÕLÕå	N»\»ô[ô\»⁄Y›Y[àô\\∞Ë[ô‹ŸH[ôX›\\ò\àöYKà\ö\»õ»ÿ[XöXHùX\àöH›\òH[[\X\à\»X\òÿ\ÀÇãHùY]ò\»X\òÿ\»‹àöYNàÕH	Hò\Ÿ›pÏ[‹Œ»L	H[‹ô]€ô\Œ»çH	Hÿ[ô‹ôHpÎ[ö[XH[à[Xö[Œ»L	HX^[‹à[ù[ú⁄YYàõ»\ÿ‹öXô[àSíàöHSöH[ŸYöXÿ[à\›Y0Î\›Xÿ\Àà\»\⁄[€ô\ÀŸ[ôô\õYYY\»ô]öX\»€€úŸ\ùò[à›\»ôY€\ÀàŸH][∞Óò[à[›\ò\ãàò]P€X[çéHŸH›X\ôNà\ö\»\»[[Z[òH\›HôX⁄Xö\àpÏ[»HùY]õÀÇãHXùZòY»€ÿúôH€‹X\»[õ›Ÿ‹ò[XHö[ò[ôX[
+]\–õ]“õ‹ûòY N»pË\ÿÿ\ò\»Hÿ\K⁄[Y]KY[H[ò€Zô\»[[›‹ã⁄[àÿ[XöX\àHô[ôH»[›Y\ú»ò\ŸKà‹ŸHúòX›\òYKÿ\úò\›ôHX[ùY[ôH›\»\ùX›[X⁄[€ô\Œ»›ò\»õ‹õX\»\ÿ[àH⁄[Y]H‹öY⁄[ò[Hõ»[ùô[ù[àXö[‹»[X[õ‹ÀàÿX⁄0ÍHïHMãàŸHùYXòH]YHö[ôÓõà0Î^[Hõ€ô»ŸHùY[ôH‹X€»öHŸH[\òHH⁄[Y]KÇãH\ö\»ô]][^òH€[öX‘][›K⁄[öê›\ôKàŸ\ùöX⁄[»\›0Í]X€»LH‹õÀ[XöpÍ[à⁄[àúòX›\ò\Œ»⁄Ÿ[à€€ùòHô\›\Y\›»ÿú€€]À‹õ»[ú›YöX⁄Y[ùHHÿõH‹]YKàõ»[ŸYöXÿHHõ›\òHHõ‹Kà[ò][ZY[ù»HúòX›\ò\»H[ôô\õYYY\»⁄Y›YH€€à›\»ôX⁄[‹»^\›[ù\ÀÇãHYô[ò[[òH[ö]ô\úÿ[à‹à€€HôX[€ÿúô]ö]öY»HLMH	H\òYHÃ»ùYôàò]]õ»‹åÿ]‘MH\ò[ùHHŒ»—Ã»\ŸH[0Í^]Ààò[»õ»[öX⁄XH—àõ»ŸHX›]òH€€à\‹]Z]òK[ùù[ô\òXö[YYXú€‹ò⁄pÏ€à€€\]K]Y\ùH»Y[»ò\úò]]õÀà—ô\›[ùHŸH›X\ôHHò[YHãåÃ»ôXÿ\ôÿ\àõ»»ôZ[öX⁄XKà\ÿH[⁄\›[XHHùYôúÀõ»Xö[YY\»\]Z\Xõ\»öHõ›€ô\»ùY]õ‹ÀàX€€õ»õ‹[»[àò\úòHHùYôú»H[ö[»ò]]õ»€€\\ùYÀÇãHôYàõMéH[ù\õ»ãçHYéHÃH[à^òTô\Ÿ[òŸKŸ^òTôX›é»[\Y^òH^0ÎX⁄]K[ù»ÿ[K‘›€à€€[»ŸXîïÀ’⁄QöKà[pÏ[»î⁄Y›YH›H⁄\›[XHõ‹õX[»Hô\Ÿ[ò⁄XHõ»‹ôXHùYôú»[à›õ‹»€Y[ù\Àà]ô[ù»HX›]òX⁄pÏ€à\ÿH[ëñö[ô»XH^\›[ùKÇãH\›À€\⁄[€ô\Àÿò]MéKúNà[Xúò[\Àõ‹HH›\òX⁄pÏ€à^\›[ù\À]\Ÿ[ò⁄XHHÿ[Xö[‹»H›]À‹⁄[Y]Kååçÿ\€‹»Håà›Y\ú‹ÀKçMàö\›\»Hô[ô\ÀÿX⁄0ÍK\úò\›ôK€0Î[öXÿHôX[€‹›KŸÿõH‹]YK‹ô\›\Y\›ÀÃ	HH0Î[Z]\ÀpÏ[»XŸ\YÀŸ\ÿ›Y‹ÀŸ\‹]Z]òK⁄[ò€»ŸY›[ô‹»ôX[\»HùYôàH—ô\›[ùKŸ›X\ôYÀXùZõ»ôX[ô[[›ÀŸXîï»Hõ›ÿ€€»›€ãà]Y\›ò\»[à€€ÀŸ]ã€]Y\›ò\Àÿò]MéKà“Hò]KMéHò[YH[XöpÍ[à\⁄[€ô\ÀŸúù]\»[ù\ö[‹ô\ÀôY‹ô\⁄pÏ€ãõ‹KX\\À\ùY\»[ùY›X\ÀîHX›X[^òY‹ãÇÇà»»ãé0≠»›\›]X⁄pÏ€àH[pËYŸ[ô\»H]\]Y\»‹àYôX›‹»ò]]õ‹¬ÇãH›\›]^YH‹»ôZ[ùHëñH\»⁄[ò€»úù]\»Hãé»‹à^à‹ö\›[\ÀŸòZ\Ë[ãŸ\ÿÿ\ò⁄Kò^[‹ÀŸòYÏ€ãŸ\Ÿô\òK\ô[òK›‹õòYÀ‹õÿÿ\ÀY[\ÀÿÓú[KŸ^‹⁄pÏ€àH[‹À⁄ò][K‹[ù\ÀàÿŸH›XYõ‹»]\õZ[ö\›\»‹à0ÍX€öXÿKXùZõ‹»NL∞¨àŸ[ô\òY‹»òZõ»[X[ôKïHçàYôX›‹»Ÿ\\òY‹»[\ú€€òZôH‹öY⁄[ò[ÇãHô]\òH‹»⁄[ò€»pÏŸ[‹»H[XYŸ[à[ùYY€À›\»ë»HôYô\ô[ò⁄XK‹»õ€\»[ùY›[‹»H›H[\\]Y]Y‹ãà€€»\õX[ôXŸ[à\»ôYô\ô[ò⁄X\»H‹»Ÿ\ô\»H]Y\›ò\»\›0Ï‹öXÿ\»ùY\òH[€€ù[öY»ùYÿXõKàôYXÿ⁄pÏ€à\õﬁ[XYNàMàPàH€€ù[öY»HãHPàH\ÿÿ\ôÿKÇãHõ»ÿ[XöXHçé◊‘ì’‘À—îÀ—îãpÏ[ÀX[∞ËKôXÿ\ôÿ\Àò[ô€‹À[ùô[ù\ö[À⁄[ö‹À\‹\ù\ô\»»ò[úŸõ‹õXX⁄[€ô\ÀàX[ùY[ôHçé‘‹ö]KŸò]—ûH[õ›ÿ€€»ëñçé»€€à›\»ò[YX⁄[€ô\Àà‹»[0ÍYõ€õ‹»ôX⁄Xô[à‹»XùZõ‹»ùY]õ‹»€€à‹»Z\€[‹»]ô[ù‹ÀÇãH\›ÀŸúùZ]À€ò]]ôW‹ô]öY]ÀúHô\öYöXÿHôZ[ùHõ›€ô\»ôX[\»[àX\Kç›XYõ‹»\›[ù‹»Hô\õŸX⁄Xõ\Àÿ⁄[ùHÿ\€‹»H\ôXÿ⁄pÏ€ã\›Y»[Y[ûõÀ‹\ú€€òZôK0Î[Z]HHÿX⁄0ÍHH^‹ùH\»]Y\›ò\Ààúõ›‹Ÿ\çé»YZ]H[Xõ‹»XùZòY‹ô\»H€€\ùYXòHôY€\»€€\]\À›X\ôYÀŸXîï»ôX[Hõ›ÿ€€»›€ãà“HúùZ]ÀMéò[YHŸ»[ù\»H[\\]Y]\ãÇÇà»»ãé»0≠»⁄[ò€»úù]\»H€ôHYXŸBÇãHYHYK€‹õ»€‹õÀ›[òH›[òKöZﬁ]HöZﬁ]HH]»]Œ»›X]õ»0ÍX€öXÿ\»‹àúù]Kàô]][^ò[àîã—îÀ‘“ÀëX]›\ŸR][K[0Ë\òõ€H›X]õ»ÿ\⁄[\Àîﬁ[ò‘⁄⁄[Àîò[ö»H[[ùô[ù\ö[Ààÿ]0Ë[Ÿ€»›[à€òŸHúù]\Ààõ»pÏXY[à[€ôYK0Ë\òõ€H\‹\ù\àöH⁄\›[XH\ò[[ÀÇãH›[ò⁄XH‹à[\X›»HÀò]»0Â»
+H
+»\à0Â»
+îò[ö 
+H8¢$àJJH0Â»
+H
+»Àú⁄⁄[»L
+Kàò[ô€»H[àLL[àNL»\‹pÍ\»‹ôXŸ[à€€à[]\]YKà[\]Z\ÀYZõ‹ò\À]öXù]‹À\‹\ù\ô\»Hõ‹õX\»XH€€ùöXù^Y[àHÀò]À‹⁄⁄[»õ»ŸHùY[ôHH][\Xÿ\àÀú›Ÿ\àöHHYô[úÿHH\õXY\òKàYô[úÿK‹∞Î]X€‹»H\⁄]ò\»⁄Y›Y[à[à][ÿãà‹»ôYô\»ô\⁄\›[à‹»€€ùõ€\»H\›\»0ÍX€öXÿ\ÀÇãH]€éàô]][^òHìô]—\ÿ€›ô\ûK]ö\€Àÿ^\⁄[ùHó‘‘U”à0ÓõöX€ÀàÿYH[ù[ù»HH»€€úŸ\ùòHö[Y\õ»\»\òY\»[ù\ö[‹ô\Œ»⁄Hõ»\\ôX⁄pÏ»›òHúù]KçH	H\òH[òHùY]òH[Y⁄XõKõ»]òYHöH€€ZYKà^YŸHí\ 
+K\òH›X]õ»Z[ù]‹ÀàY›XK[òHúù]HH⁄[ö‹»
+õ€[ùY»»Y[»ÿ[òY H€€úŸ\ùòY‹ÀÇãHöZﬁ]Nàò\úô\òHH[€ú›ù[‹»H⁄[ò€»ŸY›[ô‹Àÿ\X⁄YYMH	HHöYHpË^[XKõ»Xú€‹òôHîàŸH[\XH€€àHúù]K€X\K€]Y\ùHHõ»ŸH›X\ôH€€[»õ›Xÿ⁄pÏ€à\õX[ô[ùKà\»0ÍX€öXÿ\»Yô\öY\»ò[Y[à\ú€€òZôKX\KöYHHúù]H[ù\»H€€X\ãÇãHëñŸ\\òY‹»[›Y\úŒà⁄[ò€»]\»‹öY⁄[ò[\»ë–êHHLçM0¨ã›X]õ»0ÍX€öXÿ\»0Â»›X]õ»ò\Ÿ\ÀŸXî⁄[à0Í\ôYH⁄[àôYX⁄\à[XpÏ[Ààò]—û[YÿH[ùY]õ»XùZòY‹ã\ôXÿ⁄[€ô\»‹à0Ë[ô›[ÀàX€€õ‹»ò]]õ‹»Yô\ô[ù\»\òHX\K⁄[ùô[ù\ö[»HôZ[ùHX€€õ‹»HXö[YYàùY[ù\ÀôYô\ô[ò⁄X\»Hõ€\Œà€€Àÿ\ù‹ôYãŸúùZ]ÕéŒ»[\\]Y]Y‹àô\õŸX⁄XõH€€Àÿ\ùŸúùZ]Õé◊‹X⁄ÀúKÇãHôYà]ô[ù»ò[ú⁄]‹ö[»ëñçé»€€àY‹⁄X⁄pÏ€ã0Ë\ôXHH‹öY[ùX⁄pÏ€à[Z]Y‹Œ»Hô\Ÿ[ò⁄XH[ù∞ÎXHúù]HH\›Y»Hò\úô\òKàõ»€€ùY[ôHÿ[òX⁄‹»öH\XÿHpÏ[»ô[[›»\ŸHëñàX[ùY[ôHò[ú‹‹ùHHÿ[\À‘›€àHŸXîïÀàpÏ[»î⁄Y›YH[€€úŸ[ù[ZY[ù»H0Î[Z]\»^\›[ù\ÀÇãHõ‹õX\»‘éàY^ò€H^\›[ùHäÃàHõ›0Ï€à\òHÿ[XöX\à\ôZòKàò[ú€]]Y‹éàZòH\ÿ\à\»úù]\»õ‹X\»\]Z\Y\»[àò\úòHõ‹õX[»õ›€ô\»\‹XÎYöX€‹»HHõ‹õXH[ùX›‹ÀÇãHùYXòH\›ÀŸúùZ]Àÿúõ›‹Ÿ\çéÀúNàôZ[ùHõ›€ô\»0ËX›[\»HXùZõ»ôX[[X\KX[∞ËK‹ôXÿ\ôÿK‹ô\›öXÿ⁄[€ô\À[\X›‹Àÿ€€ùõ€\À⁄ôYô\Àÿ[òŸ[X⁄[€ô\À\ÿÿ[YÀ€YZõ‹ò\ÀŸ]õ€X⁄pÏ€ã’K‘‘ã›X\ôYÀ\ÿ›Xúö[ZY[ùÀ‹ôX€Ÿ⁄YK⁄X€€õ‹À⁄[ö‹ÀŸXîï»ôX[Hõ›ÿ€€»›€ãà“HúùZ]ÀMé»ZôX›]HôY‹ô\⁄pÏ€ãZù\›H€€\]»H›Y\ú‹ÀXÿ⁄[€ô\»HX\\À\ùY\»[ùY›X\ÀîHX›X[^òY‹à[ù\»H[\\]Y]\ãÇÇà»»ãéà0≠»\⁄[€ô\»‹à^ô[ZYYH€0Î[öXÿHH\ö\¬ÇãHö[öòåà€€úŸ\ùòHÀŸHpÏXYH\ùÀõ‹õ€K‹òX
+\»H0ÎXH‹à^ô[ZYY
+HH€€ù\⁄pÏ€à\\ùKàZY‹òHH[ùY›XHY\õòHõ›HH[òHY\õòKò[YH]‹»H›\òHÿYH\⁄pÏ€à‹à›Hõ‹XHôX⁄Kàõ»ôZ[öX⁄XHôX⁄\»‹à[\X›‹»ô\]Y‹»HY›X[Ÿ]ô\öYYÇãHX[ùY[ôH‹»[Xúò[\»^\›[ù\ŒàYô\ô[ò⁄XHèLMHö]ô[\»»pÏ[»ôX[èLçH	HHöYH\òH[òH\⁄pÏ€é»úòX›\òH€€àÿ\èLçH»pÏ[»èLÕH	HH\òYH	KàŸ[Xÿ⁄[€òH[òH^ô[ZYY]YHpÓõàYYH[\[‹ò\ãà[XöpÍ[àŸH\XÿHHpÏ[»îXŸ\Y»€€àö]ô[[[Z\€‹àò[YYŒ»[õY»î⁄Y›YH⁄Y[ô»õ€[ù\ö[ÀàQSHpÏ[»⁄[à0Í\ôYHHöYHõ»\⁄[€ò[ãÇãH[òHY\õòHYôX›YNàô[ÿ⁄YY0ÂÃŒ»[Xò\»úòX›\òY\Œà0ÂÃH]\]YH0ÂÃKà[àúò^õ»úòX›\òYŒà]\]YH0ÂÃN»[Xõ‹Œà0ÂÃÕKàŸH€XHH[‹àôYXÿ⁄pÏ€àH]\]YKõ»ŸH][\XÿH‹àZY[XúõÀàH€€ù\⁄pÏ€àX[ùY[ôHYô[úÿH0ÂÃKàõ»ÿ[XöX[à€€ùõ€\»öHò[[òŸHò\ŸHH€\Ÿ\ÀÇãH\⁄[€ô\◊Õéó‹ô[ô\òà€€\‹⁄X⁄pÏ€à€ÿúôHò]“\õÀ⁄]Z[⁄‹õà€€à[ò€Zô\»ôX[\ÀÿXô^òH⁄[à\ÿÿ[KõŸ[\Àÿ€Ÿ‹ÀÿÿXô\›ö[‹»H\õXH[àHX[õ»][^òXõKà€€úŸ\ùòHõ‹Kÿ\ÿ€À[»HXÿŸ\€‹ö[‹Œ»‹Ÿ\»ŸHÿX⁄X[à€€à0Î[Z]HMãàô]\òH[öYZõ»\\›[ZY[ù»HŸ»›à\ÿH]\»[\‹ò[€€»\ò[ùHò]—[ù⁄[à[\ò\à[]\»‹öY⁄[ò[›\»[ö[XX⁄[€ô\»»[›X\ôYÀà\»ò[úŸõ‹õXX⁄[€ô\»€€à]\»õ»[X[õ⁄YH€€úŸ\ùò[à›\»õ‹[‹»‹ö]\»H\»[ò[^òX⁄[€ô\»H\⁄pÏ€ãÇãHôYà[öåòH⁄[ò€»∞ÓõY\õ‹»
+›X]õ»^ô[ZYY\»H€€ù\⁄pÏ€äKò[YY»H€€à[\Y^òH^0ÎX⁄]N»€€\]Xö[YY€€àô\Ÿ[ò⁄XH[ùY›XH[öòàŸ‹»‹»ò[ú‹‹ù\»\ÿ[à^òTô\Ÿ[òŸKŸ^òTôX›éàÿ[KŸXîïÀ’⁄QöHH›€ãà\›Y»ùY]õ»öXZòH⁄[àôX⁄\»[›õ»\‹‹⁄]]õÀÇãH\ö\À[à[õ‹àù[ù»HH^òNà\›HÿYH^ô[ZYYH[ôô\õYYY\Œ»Àå‹àúòX›\òKKåå\Ÿ›Z[òŸKå€€ù\⁄pÏ€ãàò[YHô\›\Y\›»öYŸ[ùK‹õ»›YöX⁄Y[ùHH[à0ÓõöX€»€ÿúõŒ»›\òKŸ›X\ôHHXõXÿHô\Ÿ[ò⁄XH⁄[à\⁄[€ô\Ààõ»‹ôXH›òHpÍYXÿHöH[€ôYKÇãHùYXò\»[à\›À€\⁄[€ô\Àÿúõ›‹Ÿ\çéãúNà[Xúò[\ÀpÏ[»XŸ\YÀŸ\ÿ›YÀ⁄[ùù[ô\òXö[YYZY‹òX⁄pÏ€àH^\òX⁄pÏ€à[ô]öYX[€€ú›[HôX[HÿõH‹]YKŸ‹»‹»›Y\ú‹»H›X]õ»\ôXÿ⁄[€ô\Àô\Ÿ\ùòX⁄pÏ€àHÿ\òKXùZõ»ôX[[X\K‹»ÿ[ò[\»ŸXîï»Hõ›ÿ€€»›€ãà]Y\›ò\»[à€€ÀŸ]ã€]Y\›ò\À€\⁄[€ô\Õéãà“H\⁄[€ô\ÀMéàò[YH[XöpÍ[àôY‹ô\⁄pÏ€ãX\\À\ùY\»[ùY›X\ÀîHX›X[^òY‹à[ù\»H[\\]Y]\ãÇÇà»»ãéH0≠»Y^à]\ò\»€‹€pÍ]Xÿ\»[\õX\ö[¬ÇãH⁄[ò€»\ŸpÏ[‹»ò]]õ‹ŒàX\ôXHHòYH
+MKå
+Kô[⁄ô\∞ÎXH\òÿ[òH
+Kå
+K]\õ‹òHõ‹ôX[
+ÕKå
+K€‹ò^∞Ï€àH]òH
+MKå
+HH⁄[ù\»Hô\›]ò[
+çKå
+KÇãH⁄[ò€»\ŸpÏ[‹»€€à\ùHŸ[ô\òY»‹öY⁄[ò[àòYÏ€àŸ[\›H
+Måå
+K\‹\ù\à[õ‹úõ»
+MLå
+K[\»HŸ\òY∞Î[à
+MÃå
+K›\›\úõ»ÿZ›\òH
+LçKå
+HHôZ[õ»Xö\ÿ[
+Nå
+Kà]\»ë–êHH›X]õ»õ›Ÿ‹ò[X\ÀŸXî⁄[à0Í\ôYK⁄[àôYX⁄\àHùY[ùKàùY[ù\»H[\\]Y]Y‹à[à€€Àÿ\ù‹ôYãÿ]\ò\ÕéHH€€Àÿ\ùÿ]\ò\ÕéW‹X⁄ÀúKÇãHô]][^òH‹õÀ€€\òKŸ\]Z\[ZY[ùÀŸ›X\ôY»€‹–]\òS›€ãÿ€‹–]\òKô\Ÿ[ò⁄XH€õ[ôHHpË\ÿÿ\òH[õ›Ÿ‹ò[XHö[ò[^\›[ù\Ààõ»[ŸYöXÿH\›Y0Î\›Xÿ\»öHò]\ò\Ààÿ]0Ë[Ÿ€»›[àåKàÿX⁄0Í\»[Z]Y\»H[Ÿ»‹[Z^òYŒ»€€»[ö[X[à\öô]\»ö\⁄Xõ\ÀÇãH\›Àÿ]\ò\À›ÿ\ôõÿôMéKúNà€€\ò\»ôX[\Àõ€ô‹»[ú›YöX⁄Y[ù\À€€\òH\XÿYKùYXòH‹ò]Z]K]Z]\ã›X\ôYÀôY€€Xö[òX⁄[€ô\»Håà›Y\ú‹»H›X]õ»\ôXÿ⁄[€ô\Àô\Ÿ\ùòX⁄pÏ€àH0Î^[\»HXùZòY»[à[X\K€pÏ›ö[àÿ\\ò\»H“Qà[à€€ÀŸ]ã€]Y\›ò\Àÿ]\ò\ÕéKÇÇà»»ãé0≠»]0Ë[à\›ò[HX€€õ‹»[ò[ú€]]Y‹ÇÇãHôYô\ô[ò⁄XHö\›X[Hÿ^HöYŒàõ[ò€»Hõ⁄õÀ][\»ôY‹õ‹À⁄õ‹»ô\ô\ÀàW‘Sò\›ò[€‹õ€òKŸ\›ô[\»H[]H[úò^ò[]HX›X[^òY\Œ»X[ùY[ôHŸ[€Y]∞ÎXK›Y\úÀÿ\K\ÿÿ[H⁄Yÿ[ùHH[ö[XX⁄[€ô\»ò]]ò\Ààõ»ÿ[XöXH\›Y0Î\›Xÿ\»öHXö[YY\ÀÇãHX€€õ‹Œà[Ÿ[X›‹àHò\öX[ù\»\ŸŸX\ò\ÿXòHH€\ŸHò[ú€]]Y‹ã]\Ÿ[ùHHT–”T‘—TÿZY[ùò\»[Ÿ[ô\òY‹àXHô\€€∞ÎXH\ÿH€\ŸH€€[»›Y\úô\õÀàŸHõ‹õX[^òHH€\ŸHHH€]ôHS€€àHZ\€XHôY€H[Ÿ[ô\òY‹ã[ù»[\0ÎX⁄]H€€[»^0ÎX⁄]Kà]ö]Hÿ\⁄[\»⁄[àõ€ô»[à\ú€€òZôK⁄[ùô[ù\ö[À›Y[ô\À⁄\úô\∞ÎXKŸ[ò⁄X€‹YXH⁄[à\Xÿ\à[]\»öHpÏXY\à[ùõ€\ò\ÀÇãH\»Õ»\‹Y\»XH[∞ÎX[àX€€õ‹»H0Î^[\»∞Ë[Y‹Œ»ŸH€€\ùYXò[àù[ù»HŸ\»\»\õXY\ò\»
+Œ»ò\öX[ù\ H[à\›À›ò[ú€]]Y‹ã‹[]W⁄X€€úÕéúXàHô\ú⁄pÏ€àãçŒHô\õŸXŸHX€€õ»‘‘»òXÎ[»[àÃN»H€‹úôXÿ⁄pÏ€à€€\ùYXòH‘‘À0Î^[\»[]\»H[ô[\»ôX[\Àà]Y\›ò\»[à€€ÀŸ]ã€]Y\›ò\À›ò[ú€]]Y‹çéÿÇÇà»»ãçŒH0≠»YôX›‹»ö\⁄Xõ\»\ŸH‹»õ›€ô\»ôX[\¬ÇãHÿ]\ÿNà‹»ÿ[ò⁄‹»€⁄–\õ›[ôŸHZôX›][à[à‹ô[àHôY⁄\›õ»
+[[ùY›[»\»[^\õõ Kà[ò]—û[ò[ú€]]Y‹àÿ\\òXòH›X[]ZY\à\»Jò\õ»›H›⁄]⁄õ»[YÿXòH\‹»\ÿ€€õÿ⁄Y‹ŒàY^òXÿMçŒù[òÿH[ÿ[ûòXò[à‹»XùZòY‹ô\»‹›\ö[‹ô\ÀàZ‹òH[ÿ\€»Yò][ô\›]\òH[€€ù^»H[XHHô^ÇãH[XùZòY‹à[ùY›[»H\‹][XöpÍ[àZòH\ÿ\à[ùY]õ»]\»›X[ô»\›0ËH\›Œ»€€úŸ\ùòH›Hò[òX⁄»\ò[ùHHÿ\ôÿKÇãH\›À›ò[ú€]]Y‹ã›ö\⁄XõMçŒKúXàÿÿH‹»ÿ⁄»õ›€ô\»ôX[\À[ú›ù[Y[ùH^€\⁄]ò[Y[ùH[€€ù^»[Y[ûõ»[X\HH^YŸH[XY\»ö\⁄Xõ\»Hò]“[XYŸH€€à[]\»ùY]õ»HHö[HHÿYH0ÍX€öXÿKà[XöpÍ[à€€\ùYXòHpÏ[‹ÀàHãçŒò[H\›HùYXòN»õ»ò\›H€€à‹ôX\àÀôûöHõÿò\à[[ù‹àH‹ö]\»Hõ‹õXHZ\€YKÇÇà»»ãçŒ0≠»YôX›‹»\òH[úŸX›»Hõ‹õXH\]YpÏXBÇãHÿ⁄»ö[\»HëñŸ[ô\òY‹À›X]õ»õ›Ÿ‹ò[X\»‹à0ÍX€öXÿKë–êK’ŸXî⁄[à0Í\ôYHHô\€€X⁄pÏ€à‹öY⁄[ò[»ùY[ùH[à€€Àÿ\ù‹ôYã›ò[ú€]]Y‹ççŒ›ôûúôÿ[\\]Y]Y‹à€€Àÿ\ù›ò[ú€]]Y‹ççŒ‹X⁄ÀúXÇãH‹òÀÕûûûûûûûûó›ò[ú€]]Y‹óﬁó›ôûöúÿàÿ\\»[ö[XY\»Ÿ\\òY\»[›Y\úÀ‹öY[ùX⁄pÏ€àŸYÓõà]\]YK[\X›‹»HpÏ[‹»∞Ë\⁄X€‹À]\òHHùY[»H\ÿ›Y»0ËX›X€»ZY[ùò\»\òH›HYZõ‹òKà[\Y^òH[ÿ[XöX\àõ‹õXK›õ€ô\àH[X[õÀ€[‹ö\ã⁄[à‹ôX\à\ù0ÎX›[\»ÿYHõ›Ÿ‹ò[XKàÿ⁄»X€€õ‹»€⁄[ò⁄Y[à€€à‹»ùY]õ‹»YôX›‹ÀÇãHõ»ÿ[XöXHpÏ[À]öXù]‹ÀX[∞ËKôXÿ\ôÿ\À€€\⁄[€ô\»öH\ùY\ÀàùYXò\»\›À›ò[ú€]]Y‹ã›ôûçŒúXHõ‹õ\ÕçÕÀúX»€€\\òX⁄pÏ€àH⁄Y]Hõ‹õX\»€€àö]ô[Ÿ\]Z\»Y›X[\»H]Y\›ò\»[ö[XY\»[[›‹à[à€€ÀŸ]ã€]Y\›ò\À›ò[ú€]]Y‹ççŒÿÇÇà»»ãçÕ»0≠»[úŸX›»Hõ‹õXH\]YpÏXBÇãH€€ù[∞ÓòH\ŸHXLLÃô
+ãçÕãùZ[éN
+N»pÏXYH‹»õ‹õX\»[ù\õYYX\»[Ÿ[X›‹à^\›[ùK[ù\»[]0Ë[à\›ò[⁄[à[ŸYöXÿ\à‹»Q»[ù\ö[‹ô\»öH[\]Z\»[X[õÀÇãH‹òÀÕûûûûûûûûó›ò[ú€]]Y‹óﬁóŸõ‹õ\Àöúÿà[úŸX›»
+ô\⁄[òKô[ô[õÀ[\ZôHHùY[»ò\ÿ[ùHà»€€àô[ÿ⁄YYÿ[\Œ»€€úŸ\ùòH\»€€\⁄[€ô\»ò]]ò\ HHõ‹õXH\]YpÏXH
+çààÿõHpÏ[À[€»€€à]\ô[ZY[ùÀ\€»]ò\⁄]õ»€€à[›ôQ[ù[ôõ‹]YH€€àLà	HH\ÿ›Y»HYô[úÿKÿ‹∞Î]X€ Kà›X]õ»0ÍX€öXÿ\»‹àõ‹õXKõ›0Ï€à8¶•\òHpÏ[‹Àõﬁ\›X⁄»‹öY⁄[ò[ÇãH\ÿHQ‹õ››Q[XYŸXSX\›\ûXP\õ[‹î›[XHÿ[‘›]ÿ^\›[ù\ŒàpÏ[»ò\ŸH
+éJò]\]YH
+»ççJõö]ô[
+H
+à][\XÿY‹à
+àXY\›∞ÎXX»0ÍX€öXÿ\»0ÂÃx°§åãçàHpÏ[‹»0ÂÃx°§åKé[ùôHö]ô[HHÃàõ€õ‹»[Ÿ\òY‹»H\»ùY]ò\»õ‹õX\Œ»õ»ŸHY‹ôYÿ[à\›Y0Î\›Xÿ\»\õX[ô[ù\ÀàîôXÿ[›[Y»€€àúúHK\€€ôX»ùY\ûòHYYXHéNx†$ÃKåKÇãH\ùHŸ[ô\òY»€€àôYô\ô[ò⁄X\»[\›X\ö[Œà€€Àÿ\ù‹ôYã›ò[ú€]]Y‹ççÕÀÿH[\\]Y]Y‹à€€Àÿ\ù›ò[ú€]]Y‹ççÕ◊‹X⁄ÀúX»ôX€‹ù\»ë–êHHŸXî⁄[à0Í\ôYK⁄[àôYX⁄\àHô\€€X⁄pÏ€àH‹öYŸ[ãàQ^òP]\ÿXùZòH\ôX›[Y[ùH\ŸH[]\»[à›X]õ»\ôXÿ⁄[€ô\ÀX[ùY[ôHH\ÿÿ[HHÿXô^òH[ùôH‹Ÿ\»HZòH‹»ëñ\\ùKà\ôö[\»€‹úôY⁄Y‹»
+\»ôYô\ô[ò⁄X\»[∞ÎX[à\ôö[\»^ú]ZY\ô‹»Z\ò[ô»HH\ôX⁄JKà‹»\›Y‹»H]\»\òH[úŸX›»
+›Y[À›ùY[ N»ÿX⁄0ÍH[Z]YHH€]ô\»öZò\ÀÇãH\ùY\ŒàHŸ[Xÿ⁄pÏ€àŸH›X\ôH[à\ùQõ‹õX^\›[ùN»ùY[»HYZõ‹ò\»€€àYôX›‹»[\‹ò[\»W òŸH[\X[à[ÿ[XöX\àHõ‹õXH»õ€ô\àH[X[õÀà›pÎXHTÀ—Sà[à\H8†.à⁄\›[X\»8†.àò[ú€]]Y‹éà[úŸX›»Hõ‹õXH\]YpÏXKÇãHùYXò\Œà\›À›ò[ú€]]Y‹ãŸõ‹õ\ÕçÕÀúX€€\ùYXòHõﬁ\›X⁄»0ËX›[ôX[[à›X]õ»\ôXÿ⁄[€ô\À]\]YH‹öY⁄[ò[0ÍX€öXÿ\ÀpÏ[À›ô[ô[õÀ‹òpÎ^ãÿ]\ô[ZY[ù»ôX[\Àÿ[òŸ[X⁄pÏ€à[õ€ô\àH[X[õÀùY[À›X\ôYÀ]\»H‹ôX⁄[ZY[ù»KÃLÃÃÕLÕÃà]Y\›ò\»[[›‹àHXõH[à€€ÀŸ]ã€]Y\›ò\À›ò[ú€]]Y‹ççÕÀÿà“Hô⁄]Xã›€‹öŸõ›‹À›ò[ú€]]Y‹ãMçÕÀû[[ò[YHH[\\]Y]H\]Kÿ[ù\»Hù\⁄[€ò\ãÇÇÇèàô\›[Y[à€‹ù»\òH\ÿ\àH›òH›Y[ùHH€]YNàÿ‹À”QSS‘íPW–”UQKõYÇÇïô\ú⁄pÏ€àH\›HX›X[^òX⁄pÏ€éà
+äçãéà
+ùZ[Ã
+Jäà0≠»\⁄[€ô\»‹à^ô[ZYYà[ù\ö[‹éà
+äçãéH
+ùZ[Ã Jäãà\›‹öX[à
+äçãçç»
+ùZ[éJJäà0≠»\úôY€»[ö[õ»[[ùô[ù\ö[»
+ô\à0©»ãçç N»[ù\ö[‹à
+äçãççà
+ùZ[é
+Jäà0≠»ò[ú€]]Y‹éàúò^ò[]HH∞Óò€[‹»H›X]õ»õ‹õX\»
+ô\à0©»ãççäN»[ù\ö[‹à
+äçãççH
+ùZ[é Jäà0≠»€\ŸHò[ú€]]Y‹é»[ù\ö[‹à
+äçãçç
+ùZ[éäJäà0≠»õ‹Y\›Hö\›X[‹öY⁄[ò[HX\à[ô\[ôY[ùH‹ò[ô[ôN»[ù\ö[‹à
+äçãçå»
+ùZ[éJJäà0≠»ô]ô\úŸH[›[ùZ[àHÿXõ‹»Ÿ[Y[‹»[à]€é»[ù\ö[‹à
+äçãçåà
+ùZ[é
+Jäà0≠»úò\⁄[à∞Î[»Hò[ôZ\õ»HY›X^∞Óà
+ô\à0©»ãçåäN»[ù\ö[‹à
+äçãçåH
+ùZ[é Jäà0≠»X›]öYY\»ôZX⁄\»€€àùYY€»Hô\ôYH⁄[àË\›[H
+ô\à0©»ãçåJN»[ù\ö[‹à
+äçãçå
+ùZ[éäJäà0≠»òY[ô\›]\òY»H\€Hô[YH
+ô\à0©»ãçå
+N»[ù\ö[‹à
+äçãçNH
+ùZ[éJJäà0≠»X›]öYY\»ùY]ò\»[à[X\H
+ô\à0©»ãçNJN»[ù\ö[‹à
+äçãçN
+ùZ[é
+Jäà0≠»X\ö[»€€àXùZõÀ›X\ôXHHXY€Àÿ\ú]Y\õ»€€ùòH[€ú›ù[‹ÀîôXZù\›Y»H\úôY€‹»
+ô\à0©»ãçN
+N»[ù\ö[‹à
+äçãçM»
+ùZ[çŒJJäà0≠»[pËYŸ[ô\»ôX€€\ö[ZY\»⁄[à0Í\ôYKŒKà8°§àÕKHPà
+ô\à0©»ãçM N»[ù\ö[‹à
+äçãçMà
+ùZ[çŒ
+Jäà0≠»ô]ö\⁄pÏ€àH[ù[\»[à[Ÿ[[\ãô[ô[ZY[ù»
+\‹pÏXK[õ‹ãY[[‹öXJKX›X[^òX⁄[€ô\»€€\ö[ZY\»⁄[à0Î[Z]HHPàH∞ÓõY\õ‹»[à€‹ù»
+ô\à0©»ãçMäN»[ù\ö[‹à
+äçãçMH
+ùZ[çÕ Jäà0≠»[ŸH
+[ùK\ò⁄\À\Ÿö[JK\€‹»\‹X⁄X[\»HôYõZõ»[àH‹úôK]õ€ô\àHö\⁄]KÿpÎY\»H€€\\ò\à\]Z\»
+ô\à0©»ãçMJN»[ù\ö[‹à
+äçãçM
+ùZ[çÕäJäà0≠»‹[à0Î[ôXH[ô]»Ÿ[X[ò[
+ôY€\»Hö\ôXò\ŸHùY]ò\Àô\à0©»ãçM
+N»[ù\ö[‹à
+äçãçL»
+ùZ[çÕJJäà0≠»⁄ÿ€€]YK]ò\À€€ò›\ú€»H€ÿ⁄[òKX\ÿ€›\»[àŸöX⁄[‹ÀÏŸXŸHHùYXòHHÿõH‹]YH
+ô\à0©»ãçL N»[ù\ö[‹à
+äçãçLà
+ùZ[çÕ
+Jäà0≠»ÿ[YYHöYH
+]ö\€‹ÀX\K‹⁄[€ô\ HH‹úôH[\XYH
+ô\à0©»ãçLäN»[ù\ö[‹à
+äçãçLH
+ùZ[çÃ Jäà0≠»ô\›X\ö[»HH‹úôH[ôö[ö]NàÃ»ô[ô\»Hô[Z[»
+ô\à0©»ãçLJN»[ù\ö[‹à
+äçãçL
+ùZ[çÃäJäà0≠»\úöXòY»HôX[ö[X\à[àH‹úôH[ôö[ö]H[à0Î[ôXHH[à\]Z\»
+ô\à0©»ãçL
+N»[ù\ö[‹à
+äçãçH
+ùZ[çÃJJäà0≠»ôYÿ[‹»[ôö[ö]‹»H‹»ôX⁄[õ‹»H‹⁄[€ô\»HpË[Ÿ€»]YHŸHô\]0ÎX[à
+ô\à0©»ãçJN»[ù\ö[‹à
+äçãç
+ùZ[çÃ
+Jäà0≠»ò\ŸHH‹»Ÿ[‹»⁄[à[õ][öYY]\õòHHò\úöY»H\úõ‹ô\»
+ô\à0©»ãç
+N»[ù\ö[‹à
+äçãç»
+ùZ[çéJJäà0≠»‹»]\]Y\»[à0Ë\ôXHYÿ[à€ôHŸHôHHõ€òHõ⁄òK]õ‹òY‹àÿ\õY\ÎKôYô\»[ùX›‹»[ùHùYÿY‹ô\»ÿ^òY‹ô\»H‹úôH€€»€€àYYò\»HYZõ‹òH
+ô\à0©»ãç N»[ù\ö[‹à
+äçãçà
+ùZ[çé
+Jäà0≠»\»\õX\»X[]\»€€úŸ\ùò[à›HX›Œ»ô]ö\⁄pÏ€àH\›Y0Î\›Xÿ\»€€àX[]‹»
+ô\à0©»ãçäN»[ù\ö[‹à
+äçãçH
+ùZ[çç Jäà0≠»\úôY€»òSàHH‹úôH[à\]Z\»H[ú›[ù»H›\\ùö]ô[ò⁄XH
+ô\à0©»ãçJN»[ù\ö[‹à
+äçãç
+ùZ[ççäJäà0≠»ùYÿY‹ô\»ÿ^òY‹ô\»€€àöYHõ‹XHH[Ÿ‹»H\]Z\»H[à0Î[ôXHHH‹úôH[ôö[ö]H
+ô\à0©»ãç
+N»[ù\ö[‹à
+äçãç»
+ùZ[ççJJäà0≠»‹úôH[ôö[ö]HHÿ^òY‹ô\»€€àPH[àŸ‹»‹»X\\»
+ô\à0©»ãç N»[ù\ö[‹à
+äçãçà
+ùZ[çç
+Jäà0≠»]\ò\»Hò[úŸõ‹õXX⁄pÏ€ã\›[»H‹ŸH[[ô‹ò[òZôHà
+ô\à0©»ãçäN»[ù\ö[‹à
+äçãçH
+ùZ[çå Jäà0≠»‹õ»HZ[öZùYY€‹»\]Z[XúòY»
+ô\à0©»ãçJN»[ù\ö[‹à
+äçãç
+ùZ[çåäJäà0≠»‹õ»[ôö[ö]»\úôY€YÀY[»Hö]ò[\ÀY[[‹öX[HŸ[Y[ù\ö[»€€\\ùY»
+ô\à0©»ãç
+N»[ù\ö[‹à
+äçãåŒH
+ùZ[çåJJäà0≠»H[XòH‹à[ùõ»H[]»HH\ôZòH
+ô\à0©»ãåŒ
+N»[ù\ö[‹à
+äçãåŒ
+ùZ[çå
+Jäà0≠»[ÿ[\‹ÿ[ù»H\»[Xò\»HHò[Z[XH[à[X\H
+ô\à0©»ãåŒ»XõXÿYH€€àHãåŒJN»[ù\ö[‹à
+äçãåÕ»
+ùZ[çNJJäà0≠»[X[∞ËHŸHôX›\\òHpË\»∞Ë\Y»
+ô\à0©»ãåÕäN»[ù\ö[‹à
+äçãåÕà
+ùZ[çN
+Jäà0≠»[X[∞ËH[\‹ùKXY€»H\ú]Y\õ»pË\»ô\⁄\›[ù\»
+ô\à0©»ãåÕäN»[ù\ö[‹à
+äçãåÕH
+ùZ[çM Jäà0≠»[ô[ZY€‹»]YHYÿ[àHô\ôYHÿ[YYH\õXY\ò\»
+ô\à0©»ãåÕJN»[ù\ö[‹à
+äçãåÕ
+ùZ[çMäJäà0≠»ÿöô]‹»X[]‹»[à]Zõ‹ÀŸ[X›‹à[Y\ù»HùYXòHHpÏ[»
+ô\à0©»ãåÕ»XõXÿYHù[ù»€€àHãåÕJN»[ù\ö[‹à
+äçãåÃ»
+ùZ[çMJJäà0≠»0™Ø‘]pÍHY€»Z‹òOÆ»€€àõX⁄HHö]ô[\õXY\òHHŸöX⁄[‹»H]€à
+ô\à0©»ãåÃ N»[ù\ö[‹à
+äçãåÃà
+ùZ[çM
+Jäà0≠»€€öù[ù»HHúùZòHÿ\õY\ÎH[à[[\àH[‹ùŸ[õòH
+ô\à0©»ãåÃäN»[ù\ö[‹à
+äçãåÃH
+ùZ[çL Jäà0≠»0ÎXK›\ôK€õÿ⁄H[à[X\àH]€ãX\H]YHÿXôH[ù\õ»HöYHHõ‹ô»[Y\úûH
+\ÿÿH[àH‹K\€‹ò[ú]Y]KX\\»Hò[ZK[à[à]\⁄JHHõ€X[òŸH€€àò[ZH
+ô\à0©»ãåÃJN»[ù\ö[‹à
+äçãåÃ
+ùZ[çLäJäà0≠»[ôò[ò⁄XHHYôûH
+ÿ\ÿHHY[ãôX›Y\ô»H‹»\õX[õ‹»H›Hõ‹JK[XH⁄[[››Z⁄HH›X\ù[Ÿ[ô\ò[HHX\ö[òH
+ô\à0©»ãåÃ
+N»[ù\ö[‹à
+äçãåéH
+ùZ[çLJJäà0≠»X\\»[\€‹õÀù\]YHHHX\ö[òHH\ÿ[‹»Ÿ[X[ò[\»
+ô\à0©»ãåéJN»[ù\ö[‹à
+äçãåé
+ùZ[çL
+Jäà0≠»[öYKô^ù[ZKõ⁄õûHH[‹ÿZ›K[€ùpÏXH[ô]∞Í\»Hò\ò€»H›Y\úòH
+ô\à0©»ãåé
+N»[ù\ö[‹à
+äçãåç»
+ùZ[çJJäà0≠»Z\⁄[€ô\»HHö\[X⁄pÏ€ã€€Xõ‹Àÿ\ù[Hÿ[ööHH\öpÏŸX€»
+ô\à0©»ãåç N»[ù\ö[‹à
+äçãåçà
+ùZ[ç
+Jäà0≠»ò][\»[à[X\ãô^Y\»X\ö[õ‹»H‹õY[ù\»
+ô\à0©»ãåçäN»[ù\ö[‹à
+äçãåçH
+ùZ[ç Jäà0≠»òZõ»›XöY\ùH[€⁄[ô»Y\úûK€ÿ⁄[òHH[ùô[ò[ZY[ù‹»
+ô\à0©»ãåçJN»[ù\ö[‹à
+äçãåç
+ùZ[çäJäà0≠»0™®R”»pÆ»[]\òH[€€ú]Z\›Y‹à
+ô\à0©»ãåç
+N»[ù\ö[‹à
+äçãåå»
+ùZ[çJJäà0≠»Là\›ùX›\ò\»ùY]ò\»Hõ‹õXHH⁄õ‹»H[Y⁄\à
+ô\à0©»ãåå N»[ù\ö[‹à
+äçãååà
+ùZ[ç
+Jäà0≠»\ùYH[àHùXôH€€àÏŸY€»€‹ù»
+ô\à0©»ãååäN»[ù\ö[‹à
+äçãååH
+ùZ[ç Jäà0≠»ŸH⁄Y[ùH[Ÿ\ãö][»Hö]ô[[»H[öX⁄[»[\[»
+ô\à0©»ãååJN»[ù\ö[‹à
+äçãåå
+ùZ[çäJäà0≠»Ÿ\àHY[‹»HHö\[X⁄pÏ€à
+ô\à0©»ãåå
+N»[ù\ö[‹à
+äçãåNH
+ùZ[çJJäà0≠»úù]\»Hò[úŸõ‹õXX⁄[€ô\»ù[ù\»
+ô\à0©»ãåNJN»[ù\ö[‹à
+äçãåN
+ùZ[åŒJJäà0≠»€[⁄Ÿ\ãö]HHúù]H[[»[[»
+ô\à0©»ãåN
+N»[ù\ö[‹à
+äçãåM»
+ùZ[åŒ
+Jäà0≠»\ò€»HŸ›Y]›€à
+ô\à0©»ãåM N»[ù\ö[‹à
+äçãåMà
+ùZ[åÕ Jäà0≠»\ú€€òZô\»H\ÿY∞Î[‹»HŸ›Y]›€ã⁄[ô[pË]XÿHHõŸŸ\à
+ô\à0©»ãåMäN»[ù\ö[‹à
+äçãåMH
+ùZ[åÕäJäà0≠»Ÿ›Y]›€à
+ô\à0©»ãåMJN»[ù\ö[‹à
+äçãåM
+ùZ[åÕJJäà0≠»ÿ[XHòZòKõÿõ»HöYK[ùô[ù\ö[»L‹HHò[Z[XH
+ô\à0©»ãåM
+N»[ù\ö[‹à
+äçãåL»
+ùZ[åÕ
+Jäà0≠»[ò⁄X€‹YXHHX\\»∞Ë\Y‹Àô\›X\ö[»€€\]À[ô€0Í\»
+ô\à0©»ãåL N»[ù\ö[‹à
+äçãåLà
+ùZ[åÃ Jäà0≠»ÿ[ò⁄‹»⁄[à\[\àHùYXò\»ùY]ò\»
+ô\à0©»ãåLäN»[ù\ö[‹à
+äçãåLH
+ùZ[åÃäJäà0≠»ŸöX⁄[‹»pË\»€\õ‹ÀôX›\ú€‹»HH»Hô]ö\⁄pÏ€àH\úõ‹ô\»
+ô\à0©»ãåLJN»[ù\ö[‹à
+äçãåL
+ùZ[åÃJJäà0≠»XŸ\»[X\àH]€àHô]ö\⁄pÏ€àHŸöX⁄[‹»
+ô\à0©»ãåL
+N»[ù\ö[‹à
+äçãåH
+ùZ[åÃ
+Jäà0≠»\H8†.à‹õ‹‹€›ô\ú»HŸöX⁄[‹»HLÃÃMå
+ô\à0©»ãåJN»[ù\ö[‹à
+äçãå
+ùZ[åéJJäà0≠»\õX\»›\\òY\»€€[»]X⁄»8¢$åL	H
+ô\à0©»ãå
+N»[ù\ö[‹à
+äçãå»
+ùZ[åé
+Jäà0≠»\€\»€€õ€ZHH\õ€ô»\öŒ»[ù\ö[‹à
+äçãå
+ùZ[åçJJäà0≠»ò\ò]YH\‹pÍ\»Hö[Hﬁ\ù\Y[»HZZ]⁄»HôX€][ZY[ù»Hÿ[ööN»[ù\ö[‹à
+äçãå»
+ùZ[åç
+Jäà0≠»[ô[ZY€‹»H‹»‹ù[\»€€à‹»XùZõ‹»HŸ\ô⁄[»
+ô\à0©»ãå N»[ù\ö[‹à
+äçãåà
+ùZ[åå Jäà0≠»\õXY\ò\»H€\ŸHH‹»X\ô\»H€€Xö[òX⁄[€ô\»
+ô\à0©»ãåäN»[ù\ö[‹à
+äçãåH
+ùZ[ååäJäà0≠»ö]ô[ÃX]\öX[\»H\õXY\ò\»H‹»X\ô\»
+ô\à0©»ãåJN»[ù\ö[‹à
+äçãå
+ùZ[ååJJäà0≠»ÿ^òY‹ô\»H0Í[]H]YHŸHò[úŸõ‹õX[à[àò][H
+ô\à0©»ãå
+N»[ù\ö[‹à
+äçKéNH
+ùZ[åå
+Jäà0≠»‹ù[\»Må[õ‹»HX^õ[‹úòHHÿ^òY‹ô\»]YH›Xô[à
+ô\à0©»KéNJN»[ù\ö[‹à
+äçKéN
+ùZ[åNJJäà0≠»õ›0Î[àH›\õÀpË[Ÿ€‹»Hõ‹HHö[Hﬁ\ù\Z[öZùYY€‹»€€à8¶•
+ô\à0©»KéN
+N»[ù\ö[‹à
+äçKéM»
+ùZ[åN
+Jäà0≠»ò\òHò\òKò[ú‹\ô[ùK€€XH
+»[ô‹ò[òZôHã\›[õ»HHò[Z[XHH\úôY€‹»
+ô\à0©»KéM N»[ù\ö[‹à
+äçKéMà
+ùZ[åM Jäà0≠»ö\[X⁄pÏ€ãÿ\ù[\»H\H[X\àH]€à
+ô\à0©»KéMäN»[ù\ö[‹à
+äçKéMH
+ùZ[åMäJäà0≠»\›pÏXH<'„a»úù]\»
+ô\à0©»KéMJN»[ù\ö[‹à
+äçKéLH
+ùZ[åLäJäà0≠»ôYô\»[X\àH]€à€€àpÏ[»Hô\ôY
+ô\à0©»KéLJN»[ù\ö[‹à
+äçKéL
+ùZ[åLJJäà0≠»‹ò[ôŸH›€ãÿXòZöKùYŸﬁHH[€⁄[ô»Y\úûN»[ù\ö[‹à
+äçKéH
+ùZ[åL
+Jäà0≠»ô\ÿÿ]H[à⁄[»›€é»[ù\ö[‹à
+äçKé
+ùZ[åJJäà0≠»õ€[ùY]\òH[€€ú]Z\›Y‹ãôX€€\[úÿHHHX\ö[òH
+ô\à0©»Ké
+N»[ù\ö[‹à
+äçKé»
+ùZ[å
+Jäà0≠»õ‹HH‹»X\ô\»[àH‹ùYÿH€›€òHH\úôY€»[X\H
+ô\à0©»Ké N»[ù\ö[‹à
+äçKéà
+ùZ[å Jäà0≠»H‹ùYÿH€›€òHHòY\à[à[X\àH]€à
+ô\à0©»KéäN»[ù\ö[‹à
+äçKéH
+ùZ[åäJäà0≠»õ‹H[[\úõ⁄õÀ€‹€pÍ]X€‹»]YH›Y[H⁄[ö‹»
+ô\à0©»KéJN»[ù\ö[‹à
+äçKé
+ùZ[åJJäà0≠»€€öù[ù»H\ò]HHZòKô[Z[»H⁄[ö‹»
+ô\à0©»Ké
+N»[ù\ö[‹à
+äçKé»
+ùZ[å
+Jäà0≠»úù]\»]YHŸH€€Y[ã€€XKúù]Hò[ú‹\ô[ùHHõ›0Î[à[àHò\úòHHôYô\»
+ô\à0©»Ké N»[ù\ö[‹à
+äçKéà
+ùZ[å Jäà0≠»úù]H[XXõ»H\Ÿ[Xò\ò€»[àõ€‹⁄H
+ô\à0©»KéäN»[ù\ö[‹à
+äçKéH
+ùZ[åäJäà0≠»ò[úŸõ‹õXX⁄pÏ€à[ô‹ò[òZôHàHY[»€€à⁄[ö‹»
+ô\à0©»KéJN»[ù\ö[‹à
+äçKé
+ùZ[åJJäà0≠»ò[úŸõ‹õXX⁄[€ô\»€€à\»\õXY\ò\»ÕÀM»
+ô\à0©»Ké
+N»[ù\ö[‹à
+äçKçŒH
+ùZ[å
+Jäà0≠»XùZõ‹»HŸ\ô⁄[»\òH‹öX]\ò\ÀôYô\»H\õX\»H\»Y\úò\»ZöY\ÀpÓú⁄XÿKXŸ\»H›pÎXH
+ô\à0©»KçŒJN»[ù\ö[‹à
+äçKçŒ
+ùZ[NNJJäà0≠»Y\úò\»ZöY\Àö]ô[åH\]Z\»LKMå
+ô\à0©»KçŒ
+N»[ù\ö[‹à
+äçKçÕ»
+ùZ[NN
+Jäà0≠»]Zõ‹»‹à0ËY⁄[ò\À^K€€ò⁄Y\ù‹ÀZ\›\ö[‹»H^Y[ô\»
+ô\à0©»KçÕ N»[ù\ö[‹à
+äçKçÕà
+ùZ[NM Jäà0≠»ò\úö[‹Àõÿ⁄\»H^X\»
+»\H8†.à<'„ÊH⁄]YY\»HöYH
+ô\à0©»KçÕäN»[ù\ö[‹à
+äçKçÕH
+ùZ[NMäJäà0≠»⁄]YY\»]YHö]ô[àH]Zõ‹»\€^òXõH
+ô\à0©»KçÕJN»[ù\ö[‹à
+äçKçÕ
+ùZ[NMJJäà0≠»öYH[à\»⁄]YY\»
+ô\à0©»KçÕ
+N»[ù\ö[‹à
+äçKçÃ»
+ùZ[NM
+Jäà0≠»\Ÿ[Xò\ò€‹»[X\àH]€àŸ\úòY‹»\›HHúù]H[XXõŒ»[ù\ö[‹à
+äçKçÃà
+ùZ[NL Jäà0≠»⁄[»›€é»[ù\ö[‹à
+äçKçÃH
+ùZ[NLäJäà0≠»ÿ[Y»HYôûHHŸ[X›‹àH[öYN»[ù\ö[‹à
+äçKçÃ
+ùZ[NLJJäà0≠»ÿ[pÏ€àH[öYH
+ô\à0©»KçÃMKçÃ N»[ù\ö[‹à
+äçKçéH
+ùZ[NL
+Jäà0≠»\úôY€»HHŸ[òH
+ô\à0©»KçéJN»[ù\ö[‹à
+äçKçé
+ùZ[NJJäà0≠»Ÿ[òH\ùX[òN»[ù\ö[‹à
+äçKçç»
+ùZ[N
+Jäà0≠»ŸöX⁄[‹»[à0™Ø‘]pÍHY€»Z‹òOÆ»
+ô\à0©»Kçç N»[ù\ö[‹à
+äçKççà
+ùZ[N Jäà0≠»ò\úòH⁄[à;Ô"À€XúõÀúò^õ‹»HòZ[Hö\⁄Xõ\ÀH]\ò\»
+ô\à0©»KççäN»[ù\ö[‹à
+äçKççH
+ùZ[NäJäà0≠»[Y⁄\à[€ù\òK›\ò\»€€à‹KôX›\ú€‹»ùY]õ‹»H»»
+ô\à0©»KççJN»[ù\ö[‹à
+äçKçç
+ùZ[NJJäà0≠»\úò[ZY[ù\»\]Z\Xõ\Àò\úòHHXòZõ»ùY]òKZ[ô\ò[\ÀXY\ò\»HXŸ\»
+ô\à0©»Kçç
+N»[ù\ö[‹à
+äçKçå»
+ùZ[N
+Jäà0≠»òZ[\»€€\òXõ\»[à\õX\ö[Œ»[ù\ö[‹à
+äçKçåà
+ùZ[N Jäà0≠»]€ã—õ€‹⁄HHöXZôHHX\ö[òHŸ\úòYŒ»[ù\ö[‹à
+äçKçåH
+ùZ[NäJäà0≠»]\ò\»€‹€pÍ]Xÿ\»[à[\õX\ö[Œ»[ù\ö[‹à
+äçKçå
+ùZ[NJJäà0≠»[X\ö[»€€[»Xúõ»Hô\ôY
+ô\à0©»Kçå
+N»[ù\ö[‹à
+äçKçNH
+ùZ[N
+Jäà0≠»X\ö[»[0Í\õŸH
+ô\à0©»KçNJN»[ù\ö[‹à
+äçKçN
+ùZ[MŒJJäà0≠»YZõ‹ò\»H€€[ŸYY
+ô\à0©»KçN
+N»[ù\ö[‹à
+äçKçM»
+ùZ[MŒ
+Jäà0≠»\‹\ù\à‹òY»›X\ôY»Hõ‹]YXY»
+ô\à0©»KçM N»[ù\ö[‹à
+äçKçMà
+ùZ[MÕ Jäà0≠»[ùô[ù‹»
+[\àHôX›Y\ô‹À›YpÏ[‹»HÿYHõÿ⁄K€€XúòHYõ€òK€€‹ô\»\ôY‹ÀôX›Y\ô»[ô[Àõ›[\ÀYXõ»[0ÎXKX\ÿ€›H€€àŸöX⁄[À[ù\õò\ÀY[ù\ HHpË\»[Ÿ‹»€õ[ôH
+ô[]õ‹ÀX]õÀ\ÿ›[\ò\À‹õô[»HòY€€ô\ÀY[»H€ÿ⁄[òJH
+ô\à0©»KçMäN»[ù\ö[‹à
+äçKçMH
+ùZ[MÕäJäà0≠»[Ÿ‹»€õ[ôHùY]õ‹»
+\úö]‹ö[‹Àÿ\ò]ò[òH€€àò[ôY‹Àô\›]ò[[àö]õÀô\›]\ò[ùK€‹úô[À\Y\›\Àô\ÿJK\ÿÿHH[\òK\ú]YpÏ€Ÿ€»H]\Ÿ[Àô[àõÿ›\õõÀ\›X⁄[€ô\»
+ô\à0©»KçMJN»[ù\ö[‹à
+äçKçM
+ùZ[MÕJJäà0≠»\òŸ\à\‹\ù\àH€\ŸHH\H‹ô[òYH
+ô\à0©»KçM
+N»[ù\ö[‹à
+äçKçL»
+ùZ[MÕ
+Jäà0≠»[Ÿ‹»€õ[ôKòXÿ⁄[€ô\À\õX[ôY\€Hõ›[ùKX€\ŸK€\Ÿ\»]ò[ûòY\ÀöXõ[›XÿK\ô[ò⁄XHHõ‹õX\Àÿ\úô\òHHòY€€ô\»
+ô\à0©»KçL N»[ù\ö[‹à
+äçKçLà
+ùZ[MÃ Jäà0≠»õ‹õXHZôY‹àö[[‹ôX[õ‹]YXYH
+ö]ô[L
+H
+ô\à0©»KçLäN»[ù\ö[‹à
+äçKçLH
+ùZ[MÃäJäà0≠»ù\⁄[€ô\»õÿŸ]»HùYY€»H0‡[ôŸ[HöYXõKù\öXHH[ô[ZY€‹»
+Àõ‹õX\»Hÿ^òY‹ô\Àõ‹õX\»H‹»Zõ‹»
+ô\à0©»KçLJN»[ù\ö[‹à
+äçKçL
+ùZ[MÃJJäà0≠»0Ë\òõ€HŸ\ô\»€€à]\]Y\ÀôYôH][ôX[‹õô[»Hõ‹õX\ÀÏ›[õÀ\ÿÿH[àY[ÀX\ö[»HöXZôKX\ÿ€›HpÎ]XÿH
+ô\à0©»KçL
+N»[ù\ö[‹à
+äçKçH
+ùZ[MÃ
+Jäà0≠»ù\⁄pÏ€àòYÏ€àHY[ÀXY\›∞ÎXHLãŸ\ô\Àÿ^òY‹ô\»‹àpÎ\Àõ‹õX\»ö\⁄Xõ\»[à[€õ[ôH
+ô\à0©»KçJN»[ù\ö[‹à
+äçKç
+ùZ[MéJJäà0≠»ŸYHH›Y\úòHH‹ô[Z[‹À[€ù\ò\»HY[»HùYY€Àõ›0ÏŸ‹òYõÀ€[XH[à€€Xò]Kÿ^òY‹àHôX€€\[úÿ\À€ÿ⁄[òH[àò[Z[XH
+ô\à0©»Kç
+N»[ù\ö[‹à
+äçKç»
+ùZ[Mé
+Jäà0≠»›X\ôpË[àHY[À[»H\ÿÿ[X\»€ÿúôHHõ‹K‹ô[Z[‹»€õ[ôH
+ô\à0©»Kç N»[ù\ö[‹à
+äçKçà
+ùZ[Mç Jäà0≠»ŸöX⁄[‹»€XY‹àHÿXò[‹»H\€»Hÿ\ù\õ»[⁄Y[»
+ô\à0©»KçäN»[ù\ö[‹à
+äçKçH
+ùZ[MçäJäà0≠»\ÿÿ[X\»[òYÏ€à[ò⁄[XHHHõ‹H
+ô\à0©»KçJN»[ù\ö[‹à
+äçKç
+ùZ[MçJJäà0≠»ò[úŸõ‹õXX⁄[€ô\»[Y»ÿpÎY»HX€»⁄[à[ù\à
+ô\à0©»Kç
+N»[ù\ö[‹à
+äçKç»
+ùZ[Mç
+Jäà0≠»Z€ﬁXZ⁄K\õ›X€öXKôX€€\[úÿ\»ò\€ô\ÿ\Àõ€úËZK‹õô[À›[\XpÏ[‹»H[€ù\à[à[òYÏ€à
+ô\à0©»Kç N»[ù\ö[‹à
+äçKçà
+ùZ[Må Jäà0≠»òYÏ€à0ÎXúöY»ãå
+ô\à0©»KçäN»[ù\ö[‹à
+äçKçH
+ùZ[MåäJäà0≠»õ‹õX\»›X\ôY\À0ÎXúöYH[òYÏ€àH\úôY€»[ÿõ»H›X]õ»]\»
+ô\à0©»KçJN»[ù\ö[‹à
+äçKç
+ùZ[MåJJäà0≠»Z\⁄pÏ€à[òYÏ€àH›pÎXHHò[úŸõ‹õXX⁄[€ô\»
+ô\à0©»Kç
+N»[ù\ö[‹à
+äçKåŒH
+ùZ[Må
+Jäà0≠»ò[úŸõ‹õXX⁄pÏ€àZ]YòYÏ€àHö]ô[L
+ô\à0©»KåŒJN»[ù\ö[‹à
+äçKåŒ
+ùZ[MNJJäà0≠»XÿŸ\€‹ö[‹»Hÿ\òH€€Xö[òXõ\»
+[õ»‹à\ HHL»ùY]õ‹»€€à[ò\›ôXY‹à
+ô\à0©»KåŒ
+N»[ù\ö[‹à
+äçKåÕ»
+ùZ[MN
+Jäà0≠»ç»XÿŸ\€‹ö[‹»Hÿ\òH€€àYX€»õ‹[»
+ô\à0©»KåÕ N»[ù\ö[‹à
+äçKåÕà
+ùZ[MM Jäà0≠»‹ô[ò\ãŸò]õ‹ö]‹À\›HHH€€\òKòpÓõ€€\\ùY»H»ŸöX⁄[‹»[àò\0Ï€à
+ô\à0©»KåÕäN»[ù\ö[‹à
+äçKåÕH
+ùZ[MMäJäà0≠»0™—0Ï€ôH€€úŸY›Z\∞Æ»\òH‹»MÕéÿöô]‹»
+ô\à0©»KåÕJN»[ù\ö[‹à
+äçKåÕ
+ùZ[MMJJäà0≠»0™‘\òH]pÍH⁄\ùôpÆ»€€à»]YHXŸHH\HHõ›0Ï€àHH\H
+ô\à0©»KåÕ
+N»[ù\ö[‹à
+äçKåÃ»
+ùZ[MM
+Jäà0≠»\òH]pÍH⁄\ùôHÿYHÿöô]»
+[ùô[ù\ö[»H\H8†.à<'„§àÿöô]‹Àô\à0©»KåÃ N»[ù\ö[‹à
+äçKåÃà
+ùZ[ML Jäà0≠»ô\»\›‹öX\Œàô[Z\òKH\ÿÿ[\òHHùXô\»H[X€»H]\ô[
+ô\à0©»KåÃäN»[ù\ö[‹à
+äçKåÃH
+ùZ[MLäJäà0≠»\úôY€»H]ò]\àH›Y\úòH»ô[ô\»[ùö\⁄Xõ\»
+ô\à0©»KåÃJN»[ù\ö[‹à
+äçKåÃ
+ùZ[MLJJäà0≠»ùYY€»HùYXòHH\úõ‹ô\À€ÿúòY‹àH€€XöH€€à[ù\ö[‹ã€Y[ù\»]YHXõ[ã\úöY\õ»pË\»€\õ»
+ô\à0©»KåÃ
+N»[ù\ö[‹à
+äçKåéH
+ùZ[ML
+Jäà0≠»›\ÿ€ÀXX⁄HXÿ⁄K[XK›\\ô\‹ù]õ»HX\ÿ€›\»€€àõ€õ»
+ô\à0©»KåéJN»[ù\ö[‹à
+äçKåé
+ùZ[MJJäà0≠»åŸöX⁄[‹»[à[XKùZö[ÀpÍ^X€»H\‹pÏXH
+ô\à0©»Kåé
+N»[ù\ö[‹à
+äçKåç»
+ùZ[M
+Jäà0≠»ô[ô[ZY[ù»H[XNàX]€ô\Àõ€Xúô\»HõÿŸ\⁄pÏ€à
+ô\à0©»Kåç N»[ù\ö[‹à
+äçKåçà
+ùZ[M Jäà0≠»Y»HH^òHH\õX\»
+ô\à0©»KåçäN»[ù\ö[‹à
+äçKåçH
+ùZ[MäJäà0≠»\]Y\õÀÿZô\õÀ€X][òHH€€à[ùõ»[X\H
+ô\à0©»KåçJN»[ù\ö[‹à
+äçKåç
+ùZ[MJJäà0≠»ùYY€‹»H‹»pÎ\Ÿ\»[ùõ»[X\H
+ô\à0©»Kåç
+N»[ù\ö[‹à
+äçKåå»
+ùZ[M
+Jäà0≠»[€ù\ò\ÀX\ÿ€›\»HöY\›\»H‹»pÎ\Ÿ\»
+ô\à0©»Kåå N»[ù\ö[‹à
+äçKååà
+ùZ[M Jäà0≠»\úôY€‹»HöXZôHHÿ\ÿH
+ô\à0©»KååäN»[ù\ö[‹à
+äçKååH
+ùZ[MäJäà0≠»ùZö[Àù\»[ù\úõ›ö[ò⁄X[ÿ\ÿ\»[à›õ‹»pÎ\Ÿ\»
+ô\à0©»KååJN»[ù\ö[‹à
+äçKåå
+ùZ[MJJäà0≠»\õXY\ò\»H\∞ÓãpÍ^X€»H\‹pÏXKZ[ô\ò[\»Hõ‹HHX\ö[ô\òH
+ô\à0©»Kåå
+N»[ù\ö[‹à
+äçKåNH
+ùZ[M
+Jäà0≠»öY\›\»HòXòZõ‹»[àpÍ^X€À\∞ÓàH\‹pÏXH
+ô\à0©»KåNJN»[ù\ö[‹à
+äçKåN
+ùZ[LŒJJäà0≠»õ›0Ï€à8•©à]Zõ‹»
+‹òÀÕûûé^ûùWÿ]Zõ‹ÀöúÿàHö[H›àùòùúÿ⁄Y›YH^\›Y[ô»H‹»⁄\›[X\»Y][àZ0ÎH›\»õ›€ô\»€€[»⁄Y[\ôK\õ»€€»ŸHôH[Xúö\àÿíXò»ÿî‹òÿ›[»H›\›]ZY»‹àÿïò[úÿ<'„ €€àò[ú”‹[òÿò[ú‘Ÿ]
+HHpÍ^X€»[àX\\»ö[ò⁄\[\Œ»[ù\ö[‹à
+äçKåM»
+ùZ[LŒ
+Jäà0≠»õ›0Ï€à0™”X\\»ŸX›[ô\ö[‹Æ»[à[X\H
+PT◊”PRSò[à‹òÀÕûù›åŒKöúÿà€‹õò\€ã\ùKY^X€◊€X\K\‹[òW€X\Kô[◊‹õ›À\ò⁄\Y[Y€Œ»[àX\HùY]õ»HPT◊”T’ÿYH[àŸX›[ô\ö[‹»ÿ[õ»]YH»pÏXY\»HPT◊”PRSò
+N»[ù\ö[‹à
+äçKåMà
+ùZ[LÕ Jäà0≠»\‹pÏXKXÿ\[€À‹öX]\ò\»H€€ZY\Œ»[ù\ö[‹à
+äçKåMH
+ùZ[LÕäJäà0≠»pÍ^X€Àÿ[X\úòHHö]ô[L»[ù\ö[‹à
+äçKåM
+ùZ[LÕJJäà0≠»Y]õ‹€][õÀô[à[0ÍX›öX€»H[XHõ‹ùN»[ù\ö[‹à
+äçKåL»
+ùZ[LÕ
+Jäà0≠»\∞Óéà[XN»[ù\ö[‹à
+äçKåLà
+ùZ[LÃ Jäà0≠»ô[ô\»Hò\0Ï€ã]öpÏ€àÿ[Z[òXõHHM»YX\Œ»[ù\ö[‹à
+äçKåLH
+ùZ[LÃäJäà0≠»ö]0ËX€‹òKŸ‹õ‹»HùYY€‹Œ»[ù\ö[‹à
+äçKåL
+ùZ[LÃJJäà0≠»Z\⁄[€ô\»Ÿ\\òY\»‹à\Œ»[ù\ö[‹à
+äçKåH
+ùZ[LÃ
+Jäà0≠»Z[òY»Y»ò]]õŒ»[ù\ö[‹à
+äçKå
+ùZ[LéJJäà0≠»Y»[àò\0Ï€àXõXÿYN»[ù\ö[‹à
+äçKå»
+ùZ[Lé
+JäãX\\»õ€ö]‹»[à‹»LH][ô‹Àô[ù[ò\»]YHõ»ùY[ô[à\úöXòHHò[ú»HY€»[ù\»KåãX\H\€^òXõH\›H‹»õ‹ô\»H\H€€à»ùY]õŒ»[ù\»KåKõ‹HHŸöX⁄[»€€àõ‹õX\»õ‹X\Œ»[ù\»KåŸöX⁄[‹»€€à\ÿõ‹]Y[‹»ÿYHHö]ô[\À‹ô[Z[»HŸöX⁄[‹À‹ò[öòKY[ôK]\Ÿ[Àÿ\ò]ò[ò\ÀY\òÿY»[ùôHùYÿY‹ô\»H\›‹öXHH\»Y€ÀXõXÿYH[à[X›X[^òY‹à[ù\õõÀÇÇÇÇÇÇà»»\‹\ù\à]0Ë[öX€»
+[àXZ[ò⁄[àXõXÿ\äBÇãH‹òÀÕûûûûûûûûûó›][ãöúÿàò[úŸõ‹õXX⁄pÏ€à‹öY⁄[ò[HpË\»ùY\ùH‹àZ‹òK\òHŸ\»\»€\Ÿ\»Y[õ‹»[ò[ú€]]Y‹ãà]\HH0™‘pÏ[»]0Ë[∞Æ»
+ÿYH€€Hÿ[H€€[»[àpÏ[»⁄Yÿ[ùJHH]\Hà0™—ÿõH]0Ë[∞Æ»
+‹»‹»pÏ[‹Œ»ŸH\ÿõ‹]YXH€€àXY\›∞ÎXH
+Kàõ›0Ï€à<'Èbàù[ù»[X\H
+ÿï][ò
+Nà\YÿY»8°§à]\HH8°§à]\Hà8°§à\YÿYÀÇãH\òHàZ[ù]‹Œ»[XÿXò\úŸH]YY\»Y€›Y»
+›\ôYà8¢$åå	HHô[ÿ⁄YYH8¢$åL	HH]\]YKå HHõ»ŸHYYHô\]\à[àLÀàHXY\›∞ÎXH
+ù][ìX
+ÃH‹à[ô[ZY€»H
+ÕH‹àôYôH\úõ›Y‹»ò[úŸõ‹õXY HYÿHHLH[ù€òŸ\»õ»Y[ôH0Î[Z]KàùYôà[àÿ[‘›]ÿà
+ÃÃ	HH]\]YH
+]\Héà
+ÕH	K
+ÃL	HHô[ÿ⁄YYH]\]YJH
+»\›H
+ÃMH	H‹àXY\›∞ÎXKÇãHÏ€[»ŸH€€ú⁄Y›YNàö]ô[åL][óŸúòYÿ
+‹»›Y[[àôYô\»Hö]ô[L
+ÀÕH	JHHLH‹õŒ»ŸH\ÿH[àúòY€Y[ù»\ŸH[[ùô[ù\ö[ÀàŸH›X\ôH][ì›€òH][ìX
+–UëR—VTÿ
+KÇãHpÏ[‹»⁄Yÿ[ù\»⁄Y[\ôHö\⁄Xõ\»ZY[ùò\»\›0Ë\»\‹\ùYŒàÿ\Hõ‹XHù[ù»[ùYÿY‹à
+ò]—ö\›ÿÿ[ò⁄»ò]—[ù
+KpË\»‹ò[ôH]YH[\ú€€òZôKXùZòYH[à0Î^[\»H∞Â»
+ö\›\ùàY‹À[ÿ\ãúö[»Húò^ò[]H‹òYÀ€€à[€€‹àHY[[ùYÿY‹äKà]\HH[úò^õ»0™‹∞ÆÀ]\Hà‹»‹Œ»Húô[ùKŸ\‹[\»H‹»Y‹ÀH\ôö[[[ùH
+[Zò[õ»]∞Ë\»[›Y\ú Kà[€€X\à[pÏ[»ÿ[HX⁄XH[[ùKà‹ŸHH›X\ôXH
+\õ‘‹ŸXà[àÿ€»YÿX⁄Y KÇãH0ÍX€öXÿ\»
+’P“õ›€ô\»›€€ùõ€ÿ
+NàX\ù[»]0Ë[öX€À∞ËYòYÿH]0Ë[öXÿK[Xô\›YH]0Ë[öXÿHH[\X›»ö[ò[àëñö\›
+pÏ[»⁄Yÿ[ùH€€à[€€‹àHY[[ùYÿY‹äHHÿ]ôX[àÿ\H\\ùKÇãHõ»ŸHYYH\ÿ\à[àY[‹»î
+€€[»\»õ‹õX\»H‘ò
+K\ÎH]YHõ»ÿ[XöXHî–”ÿÇãH[ò[ú€]]Y‹àõ»YYH€€Y\àúù]\»
+ëX]
+HöH\ÿ\à\»ò[úŸõ‹õXX⁄[€ô\»‘ò
+‹ïŸŸ€X
+Nà0™’H›Y\ú»XH\›0ËHYÿY»[úò^ò[]HH∞Óò€[‹ÆÀÇãHùYXòNà]€å»\›À‹^KúHö[NãÀ…—Ÿ\››\›ö[›]úô»LL\›À›][ãùÇÇà»»]0Ë[à\›ò[
+]Z[ùHõ‹õXH[ò[ú€]]Y‹ã[àXZ[ò⁄[àXõXÿ\äBÇãHW—ì‘ìTÀò\›ò[[à‹òÀÕûûûûûûûûó›ò[ú€]]Y‹ó‹^Köúÿà⁄Yÿ[ùHÏ‹€ZX€»‹öY⁄[ò[
+Y[0Î[ôY€»€€à\›ô[\Àÿ[õ»€€à€‹õ€òHH^àõ›[ùK\õXY\òHö[€]HH‹òYKÿ\HH⁄Y[»õÿ›\õõ KXùZòY»€€à[[›‹à
+S€⁄ÿQò]–\›ò[
+H‹ú]YHõ»Y[ôH⁄òH[àW‘‘—W—îêSQTÿ»P]\ÿ\ÿHH⁄òHH‹Ÿ\»€€»⁄H^\›H\òH\ÿHõ‹õXKÇãH⁄X[ùàòà[à[X\HŸHXùZòH[ÿõH
+\ÿÿ[H[ù\òK⁄[à\Ÿ[ôõ‹]YN»ÿ[ò⁄»ò]—[ù
+KÇãH0ÍX€öXÿ\Œà\€›0Ï€à\›[\ãò^[»HH€‹õ€òH
+XôX[X
+K]öXHH\›ô[\»
+[Y][‹ò€€à[
+HH›\\õõ›òH
+\›\\õõ›òX
+Kà[ù»Hô\⁄\›[ùKÇãHî
+úúX
+Nàò[ú€]]Y‹àMãŸ\»\»€\Ÿ\»[ùôHMàHKŒ»î–”ÿ⁄[àÿ[Xö[‹ÀÇÇà»»ãçç»0≠»\úôY€»[[ùô[ù\ö[¬ÇãHô[ô\í[ùò
+‹òÀÕåW€Y[ù\Àöúÿ
+H\⁄Y€òXòH[€X»Hö[õ»HŸ‹»‹»ò⁄\[ÿ›[Y[ùÀ[XöpÍ[àH‹»õ›€ô\»[Q
+ò[ú€]]Y‹äNà[ÿÿ\õ‹À[ùëö[\ò]YYXòH[ôYö[ôYHÿ[0ÎXH0™Ÿõ\»õ›Hù[ò›[€∞ÆÀàZ‹òH€€»ò⁄\Ÿ]KYóXH[àö[õ»\ÿ€€õÿ⁄Y»ùY[ôHH0™’ŸÆÀàõ›€ô\»ùY]õ‹»[Q€€à€\ŸH⁄\XHõ»ŸHô[àYôX›Y‹ÀÇÇà»»ãççà0≠»ò[ú€]]Y‹éàúò^ò[]HH∞Óò€[‹¬ÇãH‹òÀÕûûûûûûûûó›ò[ú€]]Y‹ó‹^KöúÿàW—ì‘ìTÿ€€à›X]õ»õ‹õX\»‹öY⁄[ò[\ÀŸ\»\ŸH[ö]ô[K[Y⁄Y\»[à[Ÿ[X›‹à[úò^ò[]H
+›TX⁄ÿõ›0Ï€à0™¯£&àò[úŸõ‹õX\∞Æ»H0™¯°·0Æ»\òHÿ[XöX\à⁄[àõ€ô\àH[X[õ Kàò\ùQõ‹õX›X\ôHHõ‹õXH
+[XöpÍ[à€€‹ôXHHŸ[XH[úò^ò[]KùQŸ[X[àÿ\ùöúÿ
+KàùQö\ôXHò[úŸõ‹õXYÀÇàH
+äê\ÿ›XJäà
+ùYY€ÀH0ÍX€öXÿ\ K
+äîö\€XJäà
+‹ö\›[Ÿ[\›K[ú]YNà\ÿ›Y»HYô[úÿJK
+äêÍYö\õ äà
+\‹0Î\ö]HH‹õY[ùKô[ÿ⁄YY[Xô\›YHH€ÿúô[X\ò⁄JHH
+äê€€‹€ äà
+⁄Yÿ[ùHõ⁄õ»H›X]õ»úò^õ‹»€€à\õXY\òHHúõ€òŸHH[»]XYÀ\›ùX›\òH]0Ë[ã—›Y\úô\òN»]\]Y}”Nx∂âûÀk∫wµÁ\öYöXÿ\à]YH\]Z\\ã‹]Z]\àÿöô]‹»X[]‹»Hõ‹õX[\»õ»òZôH\›Y0Î\›Xÿ\»\òH⁄Y[\ôHöH]YH‹»X[]‹»ŸH›Y[ù[àX[ÇãHô\›[Y»
+\›À€X[]‹◊‹›]ÀúXù[ò⁄[€ô\»ôX[\»\]Z\úõ€R[ùòÿ[ô\]Z\›ô[ù[òH[X› NàÿYHX[]»€€ÀŸ‹»HHô^ãÃÿ[Xö[‹»[^ò\ã]Z]\õ»Ÿ»H›X\ô\éà\»\›Y0Î\›Xÿ\»H‹»]öXù]‹»ùY[ô[à
+äô^X›[Y[ùJäàHHò\ŸH
+ÿ[‘›]ÿŸHÿ[›[HHŸ\õŒ»\»X[X⁄[€ô\»Hû€YÿXﬁXHHûúÿ€€Xò]€€»ŸH\Xÿ[à⁄Hò[à\]Z\Y\ Kà[ö[»
+»X›»ŸH][\Xÿ[àöY[ãàH0ÓõöXÿHYô\ô[ò⁄XH\»ÿ⁄‘€›[ôYö[ôY8°§à8¢$åH
+‹»‹»H⁄[àŸ[ Kà⁄õ»[àùYXò\Œà\à€‹X\»ùY]ò\»[Z\€[»ÿöô]»ÿ[XöXHHÿ[YY
+[ãåÕJHH\ôXŸH]YHòZò[à\»\›Y0Î\›Xÿ\ÀÇãH
+äëò[»\úôY€Y äéà\]Z\úõ€R[ùò€‹XH€€»»Y\X»[
+ãåÕJHHôÿ
+åÕ
+H[∞ÎX[à›H\úôY€À\õ»õ»‹»ÿ[\‹»HHX[X⁄pÏ€éà[\õXH\ô0ÎXHX›€Rÿ€X\ò[õ€ô\àH\]Z\\õHHŸHŸúôXÎXH›òHô^à[X›Àà€⁄–\õ›[ô
+	Ÿ\]Z\úõ€R[ùâ X‹»€€úŸ\ùòH
+HùY[ôHHŸ[\à[òHXö[YY€€à[X›»[⁄[[ò⁄[»⁄Hõ»X∞ÎXHŸ[ N»€⁄–ôYõ‹ôJ	ÿ›\úŸYŸôô\â Xõ»XúôHHô[ù[òH⁄HXHY[ôHX›À\›0ËH€Z[òYH»\öYöXÿYKÇÇà»»ãçH0≠»\úôY€»òSàHH‹úôH[ôö[ö]H[à\]Z\»H[ú›[ù»H›\\ùö]ô[ò⁄XBãHŸ\ô⁄[»X[ô0Ï»ÿ\\ò\Œà[à[\]Z\»H€€àùYÿY‹ô\»ÿ^òY‹ô\»›HöYHÿ[0ÎXHòSò‹»[ô[ZY€‹»ŸH]YYXò[àH⁄[à[‹ö\àHŸH\»YÿXòH⁄[àö[à€€àYÀÇãHÿ]\ÿNàí[ö]ÿî›]ÿ
+ûû^ûó›ç HôXÿ[›[[àH‹»€€\pÏY\õ‹»€€à]‹»Hÿ^òY‹àH‹ù[
+ìä
+X8°§àî›]J
+X€€àöX
+N»[àùYÿY‹àÿ^òY‹àõ»‹»Y[ôH8°§àX^]ÿòSà8°§à][ÿäKòSäX8°§àöYHòSà[[ô[ZY€»
+ù[òÿH8¢i
+HH[õÿõ»HöYH€€ùY⁄XXòHòSàHöÇãH\úôY€»
+P[Y\ÿ
+Nà[€€\pÏY\õ»ùYÿY‹àÿ^òY‹à]òHÃàXHÿ€€à›\»\›Y0Î\›Xÿ\»Hô\ôY
+ZZ›]ÿ»]\]YH0ÂÃMH€€[»€€\pÏY\õ KöXÿõò›ÿŸŸàôYHŸY›\öYYà€⁄–ôYõ‹ôJ	⁄][ÿâ XY€õ‹òH€€\»õ»ù[pÍ\öX€‹»Hô[X]H[ô[ZY€‹»€€àöYHòSé»[àX⁄»€‹úöYŸHöÿõ\HöYHH‹»€€\pÏY\õ‹»H[ô[ZY€‹»€€àöYHòSãÇãH›\\ùö]ô[ò⁄XH
+‹òÀÕûûûûûûõ◊›çç◊⁄ùYÿY‹ô\Àöúÿ
+NàZZŸŸX
+\‹]Z]òH€€à\⁄ŸYÓõà\›ô^òHH€\ŸKpË^àÕH	KôXÿ\ôÿHãKMH Kÿ⁄[€ô\»õ‹X\»Kú›ÿ
+»
+»HÿYHLö]ô[\ÀpË^à»ŸHôX›\\òHHÿYHH»ùY\òHH€€Xò]N»ŸH\ÿ[à[ÕH	JK\›Y‹»õYX
+Z\àÀH»€€à\⁄[]Xÿ[ùJHHX[
+Ÿ[ùYÀ
+Õà	K‹»\›HH	JN»€€àÿÿHöYHH⁄[àÿ⁄[€ô\»õ»ù\ÿÿ[à[XKÇãHùYXòNà\›À›WŸ\]Z\◊€ò[ãúX
+\€‹»€€ààùYÿY‹ô\»ÿ^òY‹ô\ŒàòSäKÇÇà»»ãç0≠»ùYÿY‹ô\»ÿ^òY‹ô\»€€àöYHõ‹XKÿ[HH[Ÿ‹»HH‹úôH[ôö[ö]BãHŸ\ô⁄[Œà[X\õ‹»
+ä∞™“ùYÿY‹ô\»ÿ^òY‹ô\Æ äà
+ŸH€€ôù[ô0ÎXH€€à‹»ÿ^òY‹ô\»H‹»‹ù[\ N»]YHYZõ‹ô[à›H\]Z\ÀòXòZô[àHöXZô[à‹àÿYHpÎ\»HX\H€€à›Hõ‹XH\›‹öXH
+⁄[à[[»[ùYÿY‹äN»õ‹õX\»H[Y⁄\à»Ÿ\»\»]YH€€ú⁄Yÿ[ãÿ[XöX[ô»[à[õ»€€Xò]K€€à[YôX›»Hò[úŸõ‹õXX⁄pÏ€à
+€€»õ‹õX\»\ÿõ‹]YXXõ\ N»pË[Ÿ€‹»ùY]õ‹Œ»õ»YY[àô]ö]ö\ùN»]Xÿ\õ‹»⁄[àY\àY[Àà‹úôH[ôö[ö]Nà[Ÿ»H€€àÿ^òY‹ô\»HùYÿY‹ô\»ÿ^òY‹ô\ÀH[Ÿ»€€»[à0Î[ôXHH»»ùYÿY‹ô\»⁄[à‹àYpÏ»\»ôY€\»Hö\ôXò\ŸH€€\]\»H[[õXŸH
+ŸHH[ùöX\õ€äKÇãH‹òÀÕûûûûûûõ◊›çç◊⁄ùYÿY‹ô\ÀöúÿàÿõX⁄pÏ€à][ôX[ZZ‹
+
+X
+Z\€XHŸ[Z[H‹àX\H]YH[àHãç»8°§à‹»ö]ô[\»›X\ôY‹»⁄Y›Y[é»çÃ»[àåHŸÿ\ô\ŒàZZ€Y\ÿZZ€›[ùY
+Kà\›Y»òZZ÷⁄◊XH»H
+X\H€ôH\›0ËJKà
+
+ÃãåL
+Kà›[KZ[ô\∞ÎXK\ÿÿWKà
+õ‹õX\ KúÀ»
+\›‹öXKpË^àLŸ0ÎXKÏŸY€À]◊JKà
+‹úôJKÀ€
+€€ùòHJHH[à–UëR—VTÿàZZYôJ‹ò\ X[ÿ\ôÿ\à
+‹ò\»ùY\òKpË^àÃäHHÿYHLZ[éàö]ô[ôYö[òYÀŸöX⁄[‹Àõ‹õX\»
+àçL
+ÀRR—ì‘ìT◊–SH\ÿõ‹]YXXõ\ KôYô\»
+õ»H\›‹öXKT›‹ûPõ‹‹ÿ
+K‹úôHHöXZô\»
+õ»öXZòH]ZY[à\›0Ë\»öY[ô KàZZõ‹›\äJXH‹»]YH\›0Ë[à[à\ŸHX\H
+pË^àà
+»
+Kà\ôö[ZZõŸö[X
+<'‰ÂäKpË[Ÿ€‹»ZZ[”[ôX
+0Óõ[[»X⁄ÀH0Ï€ôH\Àõ‹õX\ÀôYö[òYÀô]ò[ò⁄Kö]ô[
+K0Î][»0™“ùYÿY‹àÿ^òY‹à0≠»€\ŸH0≠»ùãà0≠»
+‹∞ÆÀÇàHõ‹õX\Œàùò
+ò[úŸõ‹õXY HHú‹ò
+õ‹õXH[Y⁄YKZ]Y
+N»ZZ]\ÿ›X\ôH[òH‹àõ‹õXK›ò[úŸõ‹õXX⁄pÏ€à
+€]ôH€€àï
+Kà[à€€Xò]H€€ùòH[ô[ZY€‹»H›Hö]ô[ŸHò[úŸõ‹õXHHÿ[XöXHHõ‹õXH
+ÿYHHÀÃ	JN»ùY[ôHà»\‹pÍ\Àà]\òHH\›[»€€àê]\òQ[ù
+H€€ôX⁄pÏ€àH‹òÀÕûûûûûûõW›ççóÿ]\ò\ÀöúÿXŸ\HKòZZHKòZZ‹òÿ
+KàZZ›ÿH
+Õ	H‹àôYö[òYÀ
+Ãå	Hò[úŸõ‹õXYÀÇàH]Xÿ\õ‹Œà€⁄–ôYõ‹ôJ	ÿò\⁄X–]X⁄… X€€à[àùYÿY‹àÿ^òY‹à[[ùHH⁄[à[ô[ZY€‹»Hà8°§àZZ‹›[Xà[ô[ZY€»ZZœ\⁄ò
+öX⁄Hõ»[ù[Y\òXõK\‹X›»H›H]\ KŸHò[úŸõ‹õXH[å	KÃ	HH^\öY[ò⁄XK⁄[à‹õ»öHõ›0Î[àöH[XH
+€⁄–ôYõ‹ôJ	ÿÿ\\ôT€›[	 X
+Kà⁄HÿY\»»H[Zò\»
+àå
+HùY[ôHHŸ\àÿ^òY‹à
+ZZÿ[X\[ùH0™›Hô[ò⁄pÏÆ N»⁄H»ô[òŸ\»\ÿ\\ôXŸHH»
+\[ùH0™‹\ôpÏÆ Kà\ÿ€€ôY‹Œàõ»ŸHXùZò[àöHŸHYYHXõ\à€€à[‹ÀÇãH‹òÀÕûûûûûûõó›çç◊›‹úôKöúÿàT›\ù
+ã[Ÿ X€€à	‹€€…ÿ
+‹[à0Î[ôXJK	›X[IÿH	€€õ[ôIÿà\]Z\ŒàP[Y\ÿ
+àH[ùX⁄ÿ
+»KLàùYÿY‹ô\»ÿ^òY‹ô\»HHö]ô[€€[»Sïò[Y\ÿ€€à[ù\]X
+K∞ÍX€‹ôùKòô\›⁄[à‹à[à0Î[ôXNàSÿHô\Ÿ[ò⁄XH[ÿ⁄ÀKãŸH
+€⁄–Yù\ä	Ÿ^òTô\Ÿ[òŸIÀ…Ÿ^òTôX›â X⁄[àö\ôXò\ŸJNà[\Y^òH[0ÎY\à[‹ù\»
+TïKöYOOHëUõ^RY[“‹›
+ X
+K‹»[‹ù\»[àH‹úôHH‹»‹ù[\»ôX⁄Xô[àH[ùö]X⁄pÏ€é»ÿYH[õ»ùYYÿH›H€‹XH[\€»
+Z\€XHŸ[Z[JK‹»[ô[ZY€‹»ô[ò⁄Y‹»
+Kù[“X
+HŸH]Z][à[à‹»[pË\»H[›Xö\àH\€»H⁄Y›Y[é»öYH0Â H
+»ÕH‹àùYÿY‹à^òJN»⁄[à‹àõÿòY»€€à[àô[[›»⁄[][Y»
+\›À›W€[Ÿ‹ÀúX
+N»ò[Hõÿò\õ»€€à‹»[0ÍYõ€õ‹»Hô\ôYÇãHŸY›[ôH[ôH
+Ÿ\ô⁄[»X[ô0Ï»ÿ\\ò\Œà\ôö[€€[»›HöX⁄K[€ù\ò\À\⁄ô[ÿ⁄YYHùYÿY‹ãõ»⁄ÿÿ\ã]YH›Xò[àHô\ôY]YHYY[àÿY\àH]ò[ù\úŸK]YH‹»[ô[ZY€‹»HôYô\»‹»]\]Y[ã]YHõ»Hõÿô[àôYô\ÀHõ»[ò€€ùòXòHH‹úôH[ôö[ö]JNÇàH\ôö[
+ZZõŸö[X
+H€€à[\ŸpÏ[»HHöX⁄H
+⁄\ù‹ò\ò[ù\ò\À›][ôX]öXù]‹ HH\›Y0Î\›Xÿ\»ôX[\ŒàZZ›] 
+X‹ôXH[à\ú€€òZôH[\‹ò[
+ô]‘^Y\ò
+Kô\\ùH]öXù]‹»
+çH	Hö[ò⁄\[Ã	Hö][YY
+K€ôH[YZõ‹à\]Z\»H›Hö]ô[€€à›HôYö[òY»H\ÿHÿ[‘›]ÿ
+õ»ÿÿHHÀî»ÿX⁄0ÍHå
+KÇàH[›ö[ZY[ù»
+ZZ[›ôX
+Nà›Hô[ÿ⁄YY
+ZZ‹HHÿ[‘›]ÿÃLLL
+K\⁄HôXŸ\»
+0ÂÃãà\ò[ùHåà K[€ù\òHõ‹XH
+õ][Ã	H\ŸHö]ô[Ã
+H[àX\\»XöY\ù‹»\òH\àZõ‹»
+XùZõ»€€àŸ[ì[›[ù€⁄–\õ›[ô
+	Ÿò]—[ù	 X
+KHÿ[Z[õ»ëî»
+ZZ]ÿZòH€€àX\ôŸ[àLãpË^àLÿ\⁄[\ H›X[ô»ŸH]\ÿÿ[ãÇàHöYHôX[àZZ\ùÿZZ›€òÿZZô]ö]ôX»ÿ⁄pÏ€à[Ã	H
+ÿYHN N»ÿpÎY‹»
+XY
+HŸH]ò[ù[à€€‹»H‹»çKMH»»‹»]ò[ùH›õ»ÿ^òY‹àŸ\òÿ[õ»
+\›Y»ô]ö]ôX» KÇàH[ô[ZY€‹»€€ùòHÿ^òY‹ô\»
+€⁄–ôYõ‹ôJ	›\]S[ÿâ X
+Nà[]YH[XH€€à[õ»H]ùY[ôH‹»€€\»H‹»Y‹ô\⁄]õ‹»]Xÿ[à[]YH[ôÿ[àŸ\òÿH⁄Hõ»H\ú⁄Y›Y[àHN»ôYô\»HÓú\àôYô\»Y›X[
+0ÂÃKäKàôYô\»
+ZZö[ôõ‹‹ÿ
+Nà€€»⁄HòYYH‹»[XH
+ZZõ‹‹”Z[ôXàHÿöô]]õÀ€€HçHÀåå»ò\úòHHôYôJKù[òÿHòZò[àHçH	H‹à[‹»HŸHô]\ò[é»[ôYôHùY[ôHHöYH[òHMH»\‹pÍ\»
+KóÿZZ\ù
+KÇàH‹úôH[ôö[ö]Nà]Yõ‹õXHW›
+ÿ‹ö\›[
+Hù[ù»HH[ùòYH[ô\›0ÎXù[»8°§àX\HW‹ÿ[X
+Tÿ[SXZŸXà‹ù[W€‹[òXõ\õ»W‹ò[öÿî»WŸ›X\ôX[òX
+Kà[\õZ[ò\à[òH›XöYHùY[ô\»HHÿ[N»ÿ[\àHHÿ[HHZòHù[ù»HH]Yõ‹õXN»›X\ô\à[àHÿ[H›X\ôH[àH‹úôHH‹»‹ù[\ÀÇãHùYXò\Œà\›À⁄òÿ^ãúX\›À›W€[Ÿ‹ÀúXÇãH
+äëö\ôXò\ŸJäéàõ»ÿ[XöX[à\»ôY€\»ô\‹X›»HHãç»
+]ã›X
+N»⁄Hõ»ŸHYÿ\õ€ã^H]YHYÿ\àÿ‹ÀŸö\ôXò\ŸW‹ù[\Àöú€€ò[ù\õ»[àŒãÀÿ€€ú€€Kôö\ôXò\ŸKô€€Ÿ€Kò€€K‹õ⁄ôX››KXõ›[ôLÿYôYãŸ]Xò\ŸK›KXõ›[ôLÿYôYãYYò][\ùã‹ù[\ÀÇÇà»»ãç»0≠»‹úôH[ôö[ö]HHÿ^òY‹ô\»€€àPH
+‹òÀÕûûûûûûõó›çç◊›‹úôKöúÿ‹òÀÕûûûûûûõ◊›çç◊⁄ùYÿY‹ô\Àöúÿ
+BãHŸ\ô⁄[Œà[Ÿ»0™’‹úôH[ôö[ö]pÆ»[ùõ»HH‹úôHH‹»‹ù[\»
+ÿ[\»⁄[àö[ã
+ÕHö]ô[\»‹à\€ÀH[ô[ZY€‹ÀôYôHÿYHLŸ‹»‹»[ô[ZY€‹»[ùYY€»€€Xö[òY‹»€€àYXË[öXÿ\ÀYY[à\ÿ\àHÃ€€»ùYXòHHô\⁄\›[ò⁄XH€€à‹⁄[àÿÿ\à[ö]ô[pË^[[»öH\»\›Y0Î\›Xÿ\ KàHÿ^òY‹ô\»‹àŸ‹»‹»X\\»
+MKLå
+H€€àõ€Xúô\»€€[»HùYÿY‹à
+⁄[à[X\õ‹»0™⁄ùYÿY‹ô\Æ»[à[ùYY€ H]YHXŸ[à»]YH\∞ÎXH›X[]ZY\òH]YHùYYÿKH›X[]ZY\àö]ô[]YHò\õYX[ã[[àH›Xô[à€€‹À⁄[à^]Y\õõ‹»öH€€\\ù\à^\öY[ò⁄XK⁄[àõÿò\õõ‹»‹»[ô[ZY€‹»öHHõ€òN»€€»Xõ\àH\ÿYöX\ãàY[õ‹»⁄]YY[õ‹»[à\‹pÏXHH]^Hÿ€‹»Y[õ‹»[à\∞ÓãÇãH
+äï‹úôH[ôö[ö]Jäéà‹ù[‹òY»W€‹[ò[à[ô\›0ÎXù[»
+€⁄–Yù\ä	€XZŸU›Ÿ\â X
+Kà[à€€»X\H‹úôW⁄[ôö[ö]X]YHSXZŸJäXôZXŸH[àÿYH\€»
+Ã0ÂÃçãõ‹õX\»Î\ò›[Àÿ€€[[ò\Àÿ‹ù^ãÿ[ö[À[X\»ÿYHL\€‹À›Y[»[à€⁄–Yù\ä	ÿõò]—õ€‹ú… X
+Nà[\€»L\ÿH»Z\€[»]YH[Kàö]ô[à0Â»W”ò
+JK[ô[ZY€‹»P€›[ùŸò
+K
+ÃHÿYHçH\€‹ÀpË^àJKôYôHÿYHW–ì‘‘ÿ
+L»ÿYHL\ú]Z]X›◊›‹úôXÿYHLôZ[òW›ô\ùY€ÿ
+KàYXË[öXÿ\»W”S—ÿ\ŸH[\€»H
+S[Ÿõ‹òŸ[Z[H[\€ KÇàH[ô[ZY€‹Œà—‘»‹»HS–îÿ]YHŸHYY[à[X\é»ôYô\ŒàŸ‹»Y[õ‹»Óú\àôYô\»HôYô\»H\›‹öXH
+T›‹ûPõ‹‹ÿà’TTó–ì‘‘ÿúòYÿÿ]Y\›ÿô]ÿ\ô⁄\ôX⁄[à›Y]òK]€àHX€‹»HöZ[W‘’‘ñW‘ëX»Ÿ\ô⁄[Œà0™€õ»€ôÿ\»Óú\àôYô\ÀôYô\»H\›‹öXpÆ K]YY[àçå
+T€€ÿ
+K€€[»€‹X\»WœYòì»[ù[Y\òXõ\»
+QYò
+Nàõ»ÿ[[à[àô\›X\ö[À”\K⁄[àõ›0Î[àH›HöX⁄K⁄[àõ‹‹“⁄[Y
+õ»]ò[ûò[à\›‹öX\ KHòô\›õ»›X\ôH›\»]Y\ù\ÀàùY]õ‹Œàà[ô[ZY€‹»W”S–îÿHàôYô\»W–ì‘‘—Tÿ
+€€»ÿ[[à\]pÎKôYŒà…›‹úôW⁄[ôâ◊X
+Kà‹õ»H‹»[ô[ZY€‹»[L	N»^\öY[ò⁄XHõ‹õX[ÇàH[›\\ò\à[à\€Œà
+Ãå	HHöYHHÃ	HHX[∞ËH
+Ÿ»ò\»[àôYôJHH‹ù[W€ô^[à[Ÿ[ùõÀàÿY\à
+€⁄–ôYõ‹ôJ	‹^Y\ëYI X
+H»ÿ[\à‹àHY\ùH
+€⁄–ôYõ‹ôJ	Ÿ^][ù\ö[‹â X€€à€€ôö\õXX⁄pÏ€äH\õZ[òHH›XöYH⁄[à]Y\ùHõ‹õX[
+Q[ô
+Kà€⁄–\õ›[ô
+	‹ÿ]ôQÿ[YI Xà⁄HŸH›X\ôH[ùõÀŸH›X\ôH[à[⁄][»\ŸH[]YH[ùò\›KÇàH∞ÍX€‹ôùXÿô\›ô\›ù[úÀ\›üH
+[à–UëR—VTÿ
+N»ŸHYYH[\^ò\à[à[0Óõ[[»pÓõ\»HL
+»H›\\òYÀà‹[à0Î[ôXH]ã›Kﬁ⁄ùYÿY‹üX€ãããNà
+äòpÏXYY»X[àÿ‹ÀŸö\ôXò\ŸW‹ù[\Àöú€€ò
+^H]YHõ€ô\àHYÿ\à\»ôY€\»[àö\ôXò\ŸJJäãàùYXòNà]€å»\›À›KúHö[NãÀ…—Ÿ\››\›ö[
+çåH[ô[ZY€‹»HLàôYô\»õÿòY‹»[ùõ»HH‹úôH⁄[à\úõ‹ô\ KÇãH
+äêÿ^òY‹ô\»€€àPJäà
+RR ò[ùYY\»\Nà	€ú…ÿ€€àKòZZî‘÷…ÿZZœ\⁄â◊Xõ»[ù[Y\òXõJNàZZ€›[ùHN[à€‹õMH[à‹»[pË\»X\\»HPT◊”T’[à⁄]YY\»H\∞ÓàHL[à\»[pË\»HçÕ–“UX»HZ]Y€€à‘õ€òà⁄[àÿ^òY‹ô\»[à[ù\ö[‹ô\À›Y]ò\À‹úôKõ€ô»X\ö[õÀô[»\‹\ö]X[ò\ô0Î[àŸX‹ô]»öHX\\»H]€ã€X\ãÇàHZZõ‹›\äJXà\›HöZòH‹àX\H
+Ÿ[Z[H[X\JNàõ€XúôHHRR”êSQTÿ€\ŸK\\öY[ò⁄XHHùYÿY‹à
+õ‹õP\Ÿ\»\»\›ùX›\ò\»ì—W’
+Kö]ô[Ÿ\òÿHH‹»ÿ[\[Y[ù‹»[X\H
+»›X[]ZY\òJKõ‹õXH\⁄]òH
+ŸX\ãú‹ò
+H[à[çH	HH‹»Hö]ô[çL
+ÀàòZZñ⁄◊X›X\ôH›Hö]ô[»òZZXŸH]YH›Xò[à[àÿ€»ZY[ùò\»õ»ùYYÿ\»
+pË^àÃà
+KÇàH‹ö]NàZZ]\ÿ
+\õ”€⁄»
+»ò]“\õÀ€€»YK›ÿ[Àÿ]Àÿÿ\›ÿ⁄‹€Z[ôK⁄\ù
+H‹ôXY»[ô\õ‹ÀÿX⁄0ÍHRR–UHHŸHXô\òHò\»å»⁄[àô\õ‹Ààõ€XúôHHö]ô[[à^ù[
+€⁄–Yù\ä	Ÿò]—[ù	 X
+KÇàHŸ\ôXúõ»
+€⁄–ôYõ‹ôJ	›\]Sî… X8°§àZZ\]XX⁄\⁄pÏ€à[àZZX⁄YXŸYÓõà›Hõ‹õXHHŸ\àŸYY	Hàò\õY\õÀöXZô\õÀ€ÿ⁄XXõKôX€€X›‹äNà[X\à
+ZZö[ô[ÿò8¢$ç Œö]ô[\Œ»N	HH€€\»€€àXö[YY0ÂÃãàHYôX›»H›H€\ŸJK[\ã‹Xÿ\à
+ZZö[ôô\ÿ
+K\ÿÿ\à
+ZZö[ôÿ]\ò
+KöXZò\à€‹úöY[ô»H›õ»ÿ[\[Y[ù»H›Hö]ô[
+ZZò\î‹›
+K⁄\õ\à[à\ôZòH€€à›õ»ÿ^òY‹à
+RR’Sÿ
+Kÿ[Y\ãÿòZ[\ãÿ[ö[X\ã\ÿÿ[úÿ\àŸ[ùY»
+[XöpÍ[àò\»[X\à€€àÿÿHöYJHH\ŸX\é»Hÿ[Y[à[XŸ\òÿ\ùH
+RR“X[òHô^äKàpÏ[»H	HHHöYH[[ô[ZY€»ŸYÓõàHYô\ô[ò⁄XHHö]ô[»õ»\ÿ[à][ÿòÿ⁄[[ÿò
+ZZ⁄[
+Nàõ»[à^\öY[ò⁄XHöH‹õ»öHZ\⁄[€ô\»[ùYÿY‹ãà[[ô[ZY€»ŸH]YYH[X[ô»€€à[ÿ^òY‹à
+€⁄–ôYõ‹ôJ	›\]S[ÿâ X
+Kà›Xô[à€€àà
+»0≠€ö]ô[öX›‹öX\»H›Hö]ô[ÇàH[ù\úõÿõ»ZZúôYXàù[òÿHHÿöô]]õÀöH»]YHH\ú⁄Y›YKöH»]YH€€X\›HXŸHLàÀöH»HHõ€òHHò\õY[»
+ML[ôYY‹àHH0Óõ[[»€€KçH KöH»]YHY[ô\»HL»⁄H€€X\»H[õ»›^[ÀH»Zò[à
+€⁄–Yù\ä	⁄][ÿâ X
+Kà[àX\\»‹ò[ô\»ŸHôX€€ÿÿ[àùY\òHH[ù[H[àÿ[\[Y[ù‹»Ÿ\òÿ[õ‹»HHHZõ‹»HHõ€òH
+åÃ◊’P“‘ÿ
+KÇàH€⁄–Yù\ä	⁄[ù\òX›\ôŸ]	 Xà⁄H^H[àî»Hô\ôYHÕ0™“Xõ\∞Æ»»[YŸH[ù\»]YH[ÿ^òY‹à
+Z\⁄[€ô\»HY[ô\»õ»ŸH\[äKà\›ÀŸõ›Àùò[0Ï»[òHô^à\‹\ò[ô»‹ô]òò\»[‹ö\àH\Ï»‹»ôXŸ\»ŸY›ZY\»\‹pÍ\»
+ÿ\›X[
+KÇàHXõ\à
+€⁄–\õ›[ô
+	€‹[ëX[Ÿ… X
+Nà\ôö[HY[»
+ZZY[8°§àY[›\ùHYY€»€ôH›H‹ö]HHùYÿY‹à[ö]ò[
+Kà€⁄–Yù\ä	›çÕ[ú… Xà\‹pÏXH0ÂÃÃã\∞Óà0ÂÃKàùYXòNà]€å»\›ÀÿZZúHö[NãÀ…—Ÿ\››\›ö[ÇÇà»»ãçà0≠»]\ò\»Hò[úŸõ‹õXX⁄pÏ€ã\›[»H‹ŸH[[ô‹ò[òZôHà
+‹òÀÕûûûûûûõW›ççóÿ]\ò\Àöúÿ
+BãHŸ\ô⁄[»YpÏ»[à]\òH\òHÿYHõ‹õXHHù\⁄pÏ€à
+€€»ò[úŸõ‹õXY K[à\›[»[ò[úŸõ‹õX\úŸH]YH\ÿ\\ôXŸH[[ú›[ùK[àõ›0Ï€à\òH\Yÿ\õHH]YHŸHöY\ò[à0™€pË\»ôX[\›\À€€[»\»õ›‹À[à^[\ù]ò[ûòY»H[ö[XYÆÀàôYô\ô[ò⁄X\»]YHX[ô0ÏŒà]\òHH[X\»[à[ùH€€à[Ÿ[ùõ»õ[ò€»
+‹òY K]\òH[ôŸ[Xÿ[Ÿ[\›H€€à[\»H^à
+[Y KöYXõH\‹X›ò[€€àò[ù\€Z]\»
+ò[ù\€XJHHH‹ŸHYÿX⁄YHX⁄[ô»ò\‹à
+[ô‹ò[òZôHäKà]Y\›ò\Œà€€Àÿ\ù€]Y\›ò\Àÿ]\ò\◊Ÿõ‹õX\ÀúHTìÿ[YKúôÿ
+Ÿ\»\»õ‹õX\Àù\⁄[€ô\À‹ŸHH\›[‹ HH]\ò\◊ÿõ‹]YXY\ÀúX
+Hö[Y\òH]Y\›òJKÇãHó–UTêVÿ€]ôWHH»[ŸKYõ\ã]ô[À€› ÀKäK]
+ÀKäHXàÿYH]\òHŸHôK\ô[ô\ö^òH[àêó”òHåõ›Ÿ‹ò[X\»
+ùX€HHêó””‘HàŒ»\ÿ\à€€»⁄X€‹»[ù\õ‹»H
+Nàúö[»\Ÿ[ôõÿÿY»
+»][H∞Î]Y»HYY€»^[\ù
+[òH‹àö]ô[\»€€àò[XY»ò^Y\ã€€‹àHMà€õ‹ KàÿX⁄0ÍHêó––P“XHêó”PVH]\ò\À[àõ›Ÿ‹ò[XHÿYHô^à]YHXŸHò[KàŸHXùZòHU∞‡T»[\ú€€òZôH€€à€⁄–ôYõ‹ôJ	Ÿò]—[ù	 X
+ùYÿY‹àHô[[›‹ N»[ŸNà	€Y⁄\âÿH€€‹àôX[
+»Y
+
+HH^à›[XYH
+[‹òY»\ÿHYàX^à€€\]K‹ú]YH€ÿúôHHY\òòHH^à›[XYHpÏYHHô\ôH[^ù[H[Ÿ[\›JKÇãH€]ô\Œàõ‹õXH
+ú‹ò
+H»ù\⁄pÏ€éàù\◊Ÿ
+òYÏ€à
+»ôù\ÿ»ŸX\ãôùX
+Kù\◊ÿôòHù\◊ÿ[ò
+ôù\Ãò»ŸX\ãôåò
+K€€àíŸ^T
+
+XHíŸ^Q ŸX\äXà[]\òH[ùY›XH[‹òY»
+ê]\òX[à›çMN
+HŸH]Z]0ÏÀÇãH\›[Œàó—ìT“ÿ€]ôWJKJXH»
+ëó—Tò
+K[[ùH[\ú€€òZôH[à”‘ì—êUÿ»ÿ[H[\ÿ\àHõ‹õX[Hò[úŸõ‹õXY»»Hõ‹õXHHù\⁄pÏ€à
+Kó›ëòKó›íÿ
+Kà[à[€õ[ôH€€»ŸHôH⁄H[›õ»ùYÿY‹àXH\›XòH[àHX\KÇãH[ô‹ò[òZôHéà[ò[úŸõ‹õX\úŸHKó‹‹ŸU
+KH Hÿ[XöXH[]\»HH‹ŸH›ŸÃò
+€⁄–\õ›[ô
+	⁄\õ‘‹ŸI X›[òŸP]\—õ‹ò€⁄–\õ›[ô
+	Ÿò]—[ù	 X
+Nà‹õ›X⁄À[òHX[õ»[àHõŸ[HH[pÏ[»[à[›Y[À\ôXÿ⁄[€ô\»HŸ\»\»\›ùX›\ò\ÀÇãHõ›0Ï€à8ß*0™–]\òNàÎK€õÆ»[à<'„ ò[úŸõ‹õXX⁄[€ô\»
+€⁄–Yù\ä	›ò[ú”‹[â X
+Nàùê]\òSŸôò
+[à–UëR—VTÿ
+KŸX\ãõòX\òH[€õ[ôKà[\›[»HH‹ŸHÿ[[àY›X[€€à[]\òH\YÿYKà\H8†.à⁄\›[X\Œàóÿ]\ò\◊›òÇãH[òHõ‹õXHùY]òH€€»Y[ôH]YHpÏXY\à›Hó–UTêXH›Hó—ìT“ÇÇà»»ãçH0≠»‹õ»HZ[öZùYY€‹»HòXòZõ‹»
+‹òÀÕûûûûûûõ›ççW€‹õÀöúÿ€€[X
+BãHô]ö\⁄pÏ€àH‹»åHô€€
+œXàòXòZõ‹»
+é^XH‹»H⁄]YY
+HLLãå‹àõ€ôHHåHZ[é»Z[öZùYY€‹»HYXõ»
+ûûé^ûô⁄ùYY€‹ÿöY\›\ HåLÀå»[€ú›ù[‹»Kô€€Hà
+»KH0Â»ö]ô[
+åMLHùàLŒKççåHå
+N»ô[Z[‹»‹ò[ô\»€€àX\òÿH‹à0ÎXKŸ[X[òH»ô^à
+‹õô[‹À€€‹€»Lå
+»Kå€ö]ô[[0ÎXK€ŸúôHHH\€Håå0Â»ö]ô[0¨à[0ÎXKù^∞Ï€à‹àY
+KÇãHô\]Xõ\»⁄[à0Î[Z]HH\‹õ‹‹ò⁄[€òY‹»
+Y€»öZõÀ›X[]ZY\àö]ô[KL»Z[äNàô[]õ‹»
+çMMÿò\›Håå
+Kÿ\úô\òHHòY€€ô\»
+çMM\›Hå
+Kô[àZ\›\ö[»Z\ÿ
+çMMòòå
+»€ö]ô[
+KY[»H€ÿ⁄[òH
+çMMÿòLåå
+»L€ö]ô[
+K\ÿ›[\ò\»H\ô[òH
+çMMÿò
+KàZ‹òHŸH][\Xÿ[à‹à€€[J€]ôJXà0ÂÃH\»»ö[Y\ò\»[0ÎXH[ÿ[[ô\ö[À0ÂÃHH∞™àHHã∞™àH0ÂÃMH\‹pÍ\»
+ôŸ[X–UëR—VT H€€à]ö\€Àà\òH[€»ùY]õ»]YHY›YH]X⁄»HŸHYYHô\]\ã\ÿH€€[XÇãH
+äëò[Z[XHHY[[‹öXJäéàö]õ‹»€€à‹HÃ
+êSW”UëW”PVãåM
+KLà[Xò\»
+ôò[[ò
+HHôò[[ì€Z‹òH€€à‹HL
+[ù\»Ã
+Nà€€àŸ»[õ»Hò[Z[XHÿ›\HåLLMà–àH[òH\ùYHHåLLLLå–à
+H\ùYHòH[àÿÿ[›‹òYŸXõ»XŸH‹ôXŸ\à[T Kà€⁄–\õ›[ô
+	Ÿò[UôYRS	 Xà‹»ö]õ‹»›^[»‹\ô[ùXH\›0ËH[à[Y[[‹öX[›Y[ÿ[àHHòpÎ^à
+[ù\»\ÿ\\ôXÎX[à[0Ë\òõ€
+HHXòZõ»XŸH›pË[ù‹»^H[à[Y[[‹öX[àùYXòH\›Àÿ\òõ€çKùÇãHùYXòNà\›À€‹õÕçKùÇÇà»»ãç0≠»\úôY€‹»H‹õ»[ôö[ö]ÀY[»Hö]ò[\ÀY[[‹öX[HŸ[Y[ù\ö[»€€\\ùY»
+‹òÀÕûûûûûûö◊›ççŸò[Z[XKöúÿ
+BãH
+äì‹õ»[ôö[ö] äéà0™–ÿ[XöX\àY€Y[ù‹Æ»H[ùH
+ûûéKããùçMMÀöúÿ
+H\ÿXòH[∞ÓõY\õ»€€ùY»[Xúö\àH€€ùô\úÿX⁄pÏ€àHH‹⁄pÏ€àŸY›pÎXHZ0ÎNàÿYH[ÿX⁄pÏ€àYÿXòH›òHô^à⁄[à[ô\àY€Y[ù‹Àà\úôY€Y»€€ù[ô»[[ÿ\ãàô]ö\⁄pÏ€à]]€pË]XÿHHŸ\»\»‹⁄[€ô\»õòH€ò€X⁄ÿ]YH[à‹õ»Hÿöô]‹»⁄[à€€\õÿò\à[ù\»›HX\òÿNà\úôY€Y‹»[\]Y]H[ÿ\ù\õ»
+ûûé^ûô◊€ŸöX⁄[‹Ãò
+KôYÿ[»HHöY\›HH‹]Z]‹»
+ûûûöó›çMÕWÿ⁄]YY
+K]X›]ôHH^Y[ôH
+ûûûõ›çMÕ◊ÿ⁄]YYÿ
+HHH0Óõ[XHÿ[\[òH
+ûû]›ô[Ãò
+KàôY€Nà[à[òH‹⁄pÏ€àHpË[Ÿ€ÀùY[ôHH€€\õÿò\à[ùõ»[õò
+õ»[à[◊“”“‘ÿ
+H»]YHŸHÿ\›H»HX\òÿHH0™ﬁXH€ÿúòYÆÀà‹»ô[Z[‹»‹ò[ô\»
+‹õô[‹ÀŸ[X[ò\Àù^∞Ï€äHXHXò[à€€àX\òÿH‹àŸ[X[òH»‹àYÇãH
+äëY[»Hö]ò[\ äà
+ûûéY◊›öYX
+NàY[›\ù⁄[àÀúÿ8°§à[X⁄»Hûû^ù◊›çXÎXHó‘÷›[ôYö[ôYXÿYHH»
+ò\úòHõ⁄òJKà€⁄–ôYõ‹ôJ	ŸY[›\ù	 XHH[àŸ\à[^ò\ã€⁄–ôYõ‹ôJ	‹—û	 XY€õ‹òH[õ»\ÿ€€õÿ⁄YÀHŸH\õZ[òH[\Ÿ[»€€àH\ôZòH
+[ô€€\
+HH‹»Zõ‹»]YHH⁄Y›Y[à
+ŸH\XÿXò[à[àH\ô[òJKÇãH
+äìY[[‹öX[
+äéàò[Tù[ôXZòHLà[àôò[[ò
+\»[Xò\ HH\ÿH\»[ùY›X\»Hôò[[ì€
+€ãÀŸ[ãã_XpË^àÃ–UëR—VT N»P’ò€W›öXù]ÿpÏXYHH\›H€€àpÏ[‹»
+ÿ[]J
+KûX
+KÇãH
+äêŸ[Y[ù\ö[»€€\\ùY äéà€⁄–Yù\ä	Ÿ^òTô\Ÿ[òŸI XX[ôHÀò€Yò
+»0Óõ[[‹À€€à€Yê\
+H⁄H\›0Ë\»[à[][ôŒ»€⁄–Yù\ä	Ÿ^òTôX›â X»›X\ôHÿ[ôXY»[àãò€Yò»€⁄–Yù\ä	ÿ€Tﬁ[ò… Xô\\ùH\»Là[Xò\Œà\›HH›õ‹»ùYÿY‹ô\»
+Àúôò
+HH[ô\›»^X\Àà›\»[Xò\»Y[ô[à›Y\ú»
+]‘‹ö]X
+K0™ »õ€XúôH»ò[Z[XHH0Æ»HöX⁄H€€àõ‹ô\ÀÇãHùYXòNà\›Àÿ\úôY€‹ÕçùÇÇà»»ãåŒ0≠»[ÿ[\‹ÿ[ù»[à[X\H
+‹òÀÕûûûûûûöW›çåŒÿÿ[\‹ÿ[ùÀöúÿ
+BãHŸ\ô⁄[»õ»ÿX∞ÎXHÏ€[»Yÿ\àHô\àH›HZõ»ò[X⁄Y»
+[]ö\€»H⁄YYXXÎXH0™–ÿ[\‹ÿ[ù»[[òK[›\àH[õ‹∞Æ»⁄[àõX⁄HöHX€€õ KàPTÀòŸ[X
+»€⁄–Yù\ä	›€‹õ“I Xà[ùòYH
+–KòŸ[Kôÿ]X
+HHÿYH[XòHö\⁄XõHH–Kôò[Qÿ
+ÀôöXH0Î[ôXŸH[àôò[[òò\»€Tﬁ[òÿ
+Kà€⁄–Yù\ä	⁄⁄YYI X€ôHŸ]‹[à›H[XòHH‹»KH»€€à]ö\€Œ»€⁄–Yù\ä	Ÿò[UôYI XpÏXYH0™¸'Âk»\à[ÿ[\‹ÿ[ùÆÀà\H8†.à⁄\›[X\»8†.àÿ[\‹ÿ[ù»»^XÿKÇãH
+äçãåŒJäà
+‹òÀÕûûûûûûöó›çåŒW€]Àöúÿ
+NàŸ\ô⁄[»ôYö\öpÏ»ô\õ»[à[ùYY€»Hõ»[à[òHô[ù[òNà]—‹õ›[ô
+[àé’SëTòÿ\H[›Y[»[ùõ»HKôò]—^òX⁄[à[ùõ€ô\õ»›òHô^äHXùZòH[[ùHHÿYH[XòHö\⁄XõHH–Kôò[Qÿ[òHõ‹ÿHHY\úòHH›Hò]“\õÿ⁄\òY»8¢$éL0¨[åà	H
+[»õ[ò€ÿ⁄H]\öpÏ»€€àå
+À]‘‹ö]X[àÿX⁄0ÍJHH\»õ‹ô\»[0ÎXKàP’ò€WŸò[XpÏXYH0™—Zò\à[ò\»[Xúò\Æ»
+U◊’”‘ëÿ»^»XúôHHå
+Nà[ùYÿY‹à»XŸH
+ò⁄]
+HHŸH›X\ôH[àò€U€‹ô÷ŸãöYX]YH”‘ì—êUÿ\ÿ‹öXôH€ÿúôHH[XòH[XŸ\òÿ\ùK€€àH0Î[ôXH0™”òX⁄pÏ»8†)àH]\öpÏ»8†)àHXŸHà0ÎX\Æ»
+]—]X€€àÿ[]X]–Y€ÿ
+Kà⁄õ‹»Ÿ\úòY‹Œà]‘‹ö]XXùZòH€€àò]“\õÿ[à[à^õ‹[»H\HÿYH⁄õ»
+õY]Kô^Y\ÿö[HH
+»êP—Kô^X
+H€€àY[H[òH0Î[ôXHH\›pÏX\»[ù\»[€€ù‹õõÀàH]òH[X\Hõ»Y[ôH8ß)à8ß'H0™»0Æ»8†(0≠»öH€€Z[\Œàÿ[0ÎX[à0™œÆ»
+[XöpÍ[à[à[0™¯†(õ€XúôpÆ»HHéKZ‹òH0™ »õ€XúôpÆ Kà]Œà]”Ÿä X
+Zõ‹»€€àãú\ô[ùOOHÿ⁄[à\ô[ù⁄H\»H\ôZòHX›X[HöY]‹»›^[»YôH\òHHÿ
+N»€⁄–\õ›[ô
+	‹õ€X[òŸSY[ùI X€ôHHúò\ŸHHY[»
+8¢i»0ÎX\ K]»
+8¢iM
+H»ôX›Y\ô»
+]”[ôX
+H[òHô^à[0ÎXHH€⁄–ôYõ‹ôJ	‹Ÿ]‹… XpÏXYH0™“Xõ\àHõ€XúôO∞Æ»
+
+ÿ€€ôöX[ûòH[òHô^à[0ÎXJHH0™“\àù[ù‹»H›H[XòpÆ»
+Ÿ[Q€ÿ
+KàùYXòH\›À€]ÕåŒKùÇãH[ô€0Í\ŒàŸ»»ùY]õ»HHãåÃãMãåŒHòH€€àä	Ÿ\…À	Ÿ[â Xà€€ÀŸ]ã⁄[ô€\ÀúXXúôH[à€[ôœY[ò0™Ø‘]pÍHY€»Z‹òOÆÀ8¶(X[]‹À[Y\ùÀHÿ[YY[à[[ùô[ù\ö[À[€‹›HHX[∞ËKH[XòK\»[Xúò\À[]»HH\ôZòK[X\KH\HHHõ‹HHHúùZòKH]ö\ÿH⁄H]YYH\‹pÏ[€
+ô\›‹ KàôY€Nà^‹»ùY]õ‹»⁄Y[\ôH€€àòÇãHùYXòNà\›Àÿÿ[\‹ÿ[ùÕåŒùÇÇà»»ãåÕà0≠»[X[∞ËH[\‹ùN»XY€»H\ú]Y\õ»
+‹òÀÕûûûûûûö›çåÕó€X[òKöúÿ
+BãHYYY»€€à€€ÀŸ]ã€X[òKúX
+Xö[YY\»pË\»[\»[ûòY\»[à›X[ù»ÿ[[à»»]YHôX›\\ò\»[à€€Xò]KKà	K‹»[pË^[[»
+»\ôYÿ
+NàXY€Àò\ô»H[ùõÿÿY‹à0ÂÃLå»Hö]ô[MLMå
+[ôö[ö] N»›Y\úô\õÀ\ú]Y\õÀ\Ÿ\⁄[õ»H^à0ÂÃLKà[€‹›H\òHöZõ»HX^\YÿHHååÀåÇãH⁄⁄[\€‹›
+Y
+XHpË^
+Àõ\X^\0Â»PSêW“ÿåMà0Â»Ÿ»å
+NàZ‹òH0ÂÃKKLKà[àŸ\»\»€\Ÿ\»\ŸHö]ô[çå
+Hö]ô[å\»∞Î\⁄Xÿ\»⁄Y›Y[à0ÂÃà‹à›H€‹›HH⁄Y[\ôJKà€€»Xö[YY\»HH€\ŸKŸ]õ€X⁄pÏ€é»õ»úù]\»
+ÀôúùZ]
+Kõ€[ùY
+Àò‹X
+K›Xúò^ò\»
+‹ó ò
+HöHù[ò\Àÿ€€öù\õ‹Àà€⁄–\õ›[ô
+	›\ŸT⁄⁄[	 X€€\ùYXòH[X[∞ËHH€ÿúòH[ô\›»⁄HŸH[û∞Ï»
+‹»Ÿÿ\ÿ[àHHà
+N»€⁄–Yù\ä	›\]RQ	 XX\òÿHõ€\»€⁄–Yù\ä	‹ô[ô\î[ô[	 XpÏXYH[€‹›HôX[[àHöX⁄KÇãH\ú]Y\õŒà“ÀòMÿ›\òHçH	H
+
+ÃäKôXÿ\ôÿHç»HYùYôò
+Ãå	HYô[úÿHÀàXY€Œà“ÀõLLXÃ	H
+
+Ã K“ÀõMÿ
+ÃÃ	H
+
+Ã H\ò[ùHçHÀàY›X[ùH
+]ZY]ÀôYôHÿYHKH NàXY€»ùàMÃ»8°§àÕàÀ€€à0™›ŸÆ»ö]õŒ»\ú]Y\õ»YZõ‹òHpË\»€€àHYô[úÿH
+HùYXòHõ»⁄[][H[
+Ãå	JKà⁄[à^YŸ\ò\ã€€[»YpÏ»Ÿ\ô⁄[Œà⁄Y›Y[à⁄Y[ô»\»€\Ÿ\»pË\»ú∞ËY⁄[\»⁄Hõ»\‹]Z]ò[ãÇãH
+äçãåÕ äéà€⁄–Yù\ä	›\]T^Y\â X›[XHçH	K‹»[à€€Xò]HHH	K‹»ùY\òH
+›[KH	HH	JNà\»Xö[YY\»[à›X[ù»ÿ[[à8¢b0ÂÃKH»ôX›\\òYÀàŸ\ô⁄[ŒàòYYH›XôHX[∞ËH[à\»\›Y0Î\›Xÿ\Œ»€€à€‹›HHôX›\\òX⁄pÏ€à[à	H[pË^[[Àõ»XŸHò[KÇãHùYXòNà\›À€X[òMåÕãùÇÇà»»ãåÕH0≠»[ô[ZY€‹»]YHYÿ[àHÿ[YYH\õXY\ò\»
+‹òÀÕûûûûûûô◊›çåÕW‹ô]ÀöúÿëUÿTìTX
+BãHŸ\ô⁄[»\õÿ∞Ï»›Xö\à[pÏ[»ò\»HùYXòHHHãåÕà€⁄–\õ›[ô
+	⁄\ù^Y\â X][\XÿH[€€H‹àô]”][
+‹ò Xà[€ú›ù[‹»0ÂÃKãôYô\»0ÂÃKÓú\àôYô\»
+\‘›\\ò
+H0ÂÃãã€€àò[\HHö]ô[MHHå
+ëUÀõå€åX
+Kà⁄[àYôX›»[àî
+‹òÀúú
+KQS‘ëU◊—QSö]ò[\»Hö\[X⁄pÏ€àöHôYô\»€€àU”ó‘ëUÿ
+XH0ÂÃKÀLãäKà‹öYŸ[éà‹òÿ⁄H\»[à[€ú›ù[Œ»⁄Hõ»
+€€\»H]∞Ï€à⁄[à‹öYŸ[äK[ôYôHö]õ»pË\»Ÿ\òÿ[õ»HLÇãHŸ»[pÏ[»H[ô[ZY€‹»[ùYÿY‹à\ÿH‹à\ù^Y\ò
+ô]ö\ÿY»€€à‹ô\à»[pË\»\»ô[ô[õÀZŸ€Àúù]\»[à[Y›XH»]ô[ù‹»‹à	HHöYJKàYYY»[õ»‹à[õ»
+€€ÀŸ]ãŸ[ô[ZY€‹ÀúXçå»[€ú›ù[‹»HLNHôYô\»H›Hö]ô[›Y\úô\õÀ€XY€»€€à\]Z\»
+Ã⁄[à^ò\ Nà[€ú›ù[‹»YYX[òH	H»L	H‹à€€KôYô\»H	H»åà	KÓú\àôYô\»LH	H»ç»	Kà‹»pË\»õ⁄õ‹»€€à‹»H∞ËX›XÿHHö]ô[H
+X[òK]pÏYX€Àÿ\ù\ö\›JHH‹»Hö]ô[MH
+ò[\JKÇãHY›X[ùH
+€€ÀŸ]ãÿY›X[ùKúXZ‹òH€€à[ôYôH€€[»‹öYŸ[äNà⁄HH]YY\»]ZY]»ôX⁄XöY[ôÀùàM›Y\úô\õ»]Y\ôH[àé»⁄[àXö[YY\»HY›X[ùH€€à[\Œ»XY€Àÿ\ú]Y\õ»ÿY[à[àLÀLÃ»Œ»€€à\‹\ù\ô\ÀŸõ‹õXK€ŸöX⁄[‹»ÿ\⁄HŸ‹»Y›X[ù[à\›HÃàHLMåXY€»H\ú]Y\õ»ÿY[à][à€€àŸ»
+KLÕà Nà⁄õÀHùYXòH›[XH0ÂÃK[XöpÍ[àH‹»ôYô\»H]€àH€€XHÿYHKH»⁄[à\‹]Z]ò\ãà[ôY[ùH⁄HŸ\ô⁄[»]ZY\ôHôYõ‹ûò\à\»›\ò\ÀŸ\ÿ›Y‹»[\ú]Y\õ»
+€€»\‹0Î\ö]H[õ‹‹]YJHH[XY€ÀÇãHXö[YY\Œà€€ÀŸ]ã⁄Xö[YY\ÀúX[ûòHŸ\»\»X›]ò\»H\»»€\Ÿ\»Hö]ô[å€€ùòH[à]pÏYX€ŒàŸ\»ù[ò⁄[€ò[ãà\»0ÓõöXÿ\»0™‹⁄[àYôX›Æ»€€à\‹\òY\Œà[ùõÿÿY‹à
+[ùõÿÿ\à[X\Àù\öXH\‹X›ò[ô^HH‹»]Y\ù‹ÀY⁄pÏ€äHY[à[X\ÀŸ\‹0Î\ö]\ÀHùZX⁄[»[ÿ^òY‹à[\ú]Y\õ»\»[òHX\òÿH
+õ»XŸHpÏ[ KÇãHÿ[YYH\õXY\òH
+TìTXàX[HLà	H0ÂÃMKõ‹õX[Õ»	KùY[òHL	H0ÂÃK^Ÿ[[ùHH	H0ÂÃKMHHYòHòHHY^òJNà€⁄–ôYõ‹ôK–Yù\ä	Ÿ⁄]ôR][I XH\òH[à\»ÿ\⁄[\»ùY]ò\»
+Àú[
+K€⁄–\õ›[ô
+	Ÿ\]Z\úõ€R[ùâ XH€‹XHHô\]Z\‹€›Kú[
+\]Z\úõ€R[ùà‹ôXH[àÿöô]»ùY]õ K€⁄–Yù\ä	ÿÿ[‘›]… X›[XHHYô\ô[ò⁄XK€⁄–Yù\ä	‹ô[ô\î[ô[	 X
+\›pÏXH[ùäH€ôH[ù]»H]\]Y]KàŸHY\ôH
+ùY[ôHHõ‹õX[
+H⁄H\ÿH‹à⁄\›[X\»]YH€‹X[à€€»⁄Y\X
+òpÓõ€€\\ùYÀY\òÿY KÇãHY\ù»ãåÕà[Ÿ[X›‹à€€»ÿ[H€€àpË\»H[à\»HŸ[Z[H»⁄HH0ÓõöXÿH\›0ËHõ‹]YXYN»0™–€‹ŸX⁄\àŸÆ»
+çÕ“ò
+Hô\⁄Y[XúòH⁄[àôY›[ù\à
+HôY‹ô\⁄pÏ€àõÿúÃòò[XòJKÇãHTîXXH^\›0ÎXH
+ûû^õW›çÕöúÿ
+Nà‹à\€»[õ€XúôHTìTX
+[à€€ú›ô\]Y»õ€\HHòYXÿ⁄pÏ€àHùZ[úX
+KÇãHùYXò\Œà\›À‹ô]ÕåÕKùÇÇà»»ãåÕ0≠»ÿöô]‹»X[]‹ÀY\ù»€€àŸ[X›‹àHùYXòHHpÏ[»
+‹òÀÕûûûûûûôó›çåÕ€X[]‹Àöúÿ
+BãH
+äìÿöô]‹»X[]‹ äà
+õ»ŸHÿ[XöpÏ»Ï€[»ù[ò⁄[€ò[äNà[ö[◊€X[]ÿ
+Xÿ K€€\ó‹ÿ[ô‹öY[ùÿ
+ôX⁄ KY[[◊›òX⁄[ÿ
+XYY\àMJHHû€YÿXﬁX»ÿY[àHò[ù\€X\À›\úŸYõŸÿ»ôYô\»
+à	KôYô\»	JK[^ò\àHô\]Xõ\Œ»HX[X⁄pÏ€à\›0ËH[àÿ[‘›]ÿ€€»⁄HòH\]Z\YÀà\õX\»ÿ◊œ€\ŸOòHûúÿ€€Xò]
+ùàM»\ŸHLåôYô\»H	Kò[ù\€X\»	N»X›‹»P’ÿ€Z[ò\àå\öYöXÿ\à€€à[‹∞ËX›[»Lå
+Kà›\úŸS‹[ä
+X[à]Zõ‹»
+ÿê›\úŸX8¶(\›pÏXHH^]YJK\H8†.à⁄\›[X\»8†.àX[]‹ÕåÕH€⁄–ôYõ‹ôJ	›ÿ\›	 XpÏXYH0™”Z\òH8•©à]Zõ‹»8†.à8¶(0Æ»[]ö\€ÀÇãH
+äíY\ù äéà€⁄–\õ›[ô
+	Ÿò\õPX›[€â X[àò[òÿ[òXÎ[»XúôH0™Ø‘]pÍH[ù\œÆ»
+ò\õTŸYYõ›‹ÿàö]ô[ëT”ñ›Y\óX<'Â$ãY[\À[\‹òYHçÕ‘–‘ì‘ÿŸX\€€ìõ›ÿ
+N»H[Y⁄YHŸH[ùH€€àHù[ò⁄pÏ€à‹öY⁄[ò[öY[ô»€€»\ÿHŸ[Z[H
+ö[ùò[\‹ò[HŸH[\X[à‹»[€ù€ô\»ÿ\›Y‹ KÇãH
+äê\úôY€ äéà][T€›\òŸ\ÿH‹ôK€Ÿ»åÀLçXõ€\0ÎXH[àûûûçW⁄\úò[ZY[ù\Àöúÿ
+ïó‘ëTÿõ»Y[ôH\€‹»Y\ú Nà›X\ôHpÏXYYN»€⁄–Yù\ä	⁄][T€›\òŸ\… X€ôH›\»\€\»H]€àHõX⁄H⁄H[X\H^\›KÇãH
+äîô]ö\⁄pÏ€àH\úõ‹ô\ äéàŸ\»\»\›pÏX\ÀŸHH\H8†.à⁄\›[X\ÀŸ‹»‹»õ›€ô\»H]Zõ‹»H0™Ø‘]pÍHY€»Z‹òOÆ»Hö]ô[KÃLÃÕÕÃà⁄[à\úõ‹ô\»
+[0ÓõöX€»\òH[H\úöXòJKà\›ÀﬁX›‹⁄][ÀúXôYÀú⁄ÿ]ô\ÀúX\úXÇãH
+äîùYXòHHpÏ[ äà
+YYH‹àŸ\ô⁄[»ò\»[ŸpÏ[‹à[X€\ŸN»\ù^Y\òôX[€€\»€€à\‹]Z]òKYZõ‹à\]Z\»H\úô\∞ÎXK\⁄]ò\»[pË^[[Œ»0™›ŸÆ»H»\‹\ù\ô\»ŸYÓõàö]ô[
+»õ‹õXH\‹X›ò[
+»ŸöX⁄[‹»[‹H
+»ò^õ‹»HÃ
+Kà	HHöYH‹à€€Hõ‹õX[H[à[€ú›ù[»»ôYôHHHZ\€[»ö]ô[ÇàH\]Z\»
+Ã[ù‹»[à]\]YK⁄[à^ò\Œà›Y\úô\õ»KH»À»	HHùàLÃÀH»Kà	HHÃKH»	HHLK»»Lã»	HHå»XY€»H»ÀH	H
+LÃ
+KÀ»Lãà	H
+Ã
+KLãà»å»	H
+L
+KLÀH»ÃH	H
+å
+KÇàH[ù‹»[àYô[úÿNàpË\»»Y[õ‹»HZ]Yà€€à0™›ŸÆŒàãM	H
+[€ú›ù[‹ HHKN	H
+ôYô\ Kà\]Z\»
+ÃLà[àçKLÃ	HY[õ‹ÀÇàHŸpÏ[‹à[X€\ŸH
+M
+Nà›Y\úô\õ»ã»	H
+
+Ã
+H»KH	H
+
+ÃL
+H»LKà	H€€àŸŒ»XY€»ã	H»à	H»KãL»	KàÓú\àôYô\»NML\ôX⁄Y‹»
+›Y\úô\õ»KKM	KXY€»ÀKLLH	H⁄[à^ò\ KÇàH€€ò€\⁄pÏ€éà\›Hö]ô[åÃ‹»[ô[ZY€‹»HHö]ô[\[ò\»XŸ[àpÏ[»
+€ÿúôHŸ»[›Y\úô\õ»»€€à\‹\ù\ô\ÀŸõ‹õXKŸYô[úÿJN»ŸHõ›HH\ù\àHLMåH[à[X\àH]€ãà
+äìõ»ŸHÿ[XöpÏ äéàŸHHõ‹\€»HŸ\ô⁄[»›Xö\à[pÏ[»H‹»ôYô\»HÓú\àôYô\»
+€€[»U”ó‘ëUÿ[àKéLJHHX⁄Y\à⁄H]ZY\ôH]YH›Y\›HpË\ÀÇãH
+äêY›X[ùH€€àXö[YY\ äà
+€€ÀŸ]ãÿY›X[ùKúXå»€€ùòHHYYXHH‹»ôYô\»HHö]ô[[à€€HÿYHKH»⁄[à\‹]Z]ò\àöHÿ⁄[€ô\À\]Z\»
+Ã[ù‹»[à]\]YN»Xö[YY\»[pË^[[»[à›X[ù»ÿ[[ã›\ò\»⁄HHöYHÃ	K⁄[à€€ù\àX[∞ËJNà›Y\úô\õ»
+‹ö]Àò[X\ùKõ‹ù[^òK0‚Y⁄YK0‚Y⁄YHŸ\∞ËYöXÿJHòZòHHåLåML	K€Z[àHÕÀLML	K€Z[à
+€ÿúô]ö]ôH[Z[ù]»\›HL
+N»XY€»
+\õXY\òHH\ÿÿ\ò⁄K\ÿ›Y»\òÿ[õ H€€»\òH[ÿõH
+]Y\ôHHùàÃ
+»⁄[à0™›ŸÆ N»\ú]Y\õ»
+\‹0Î\ö]H[õ‹‹]YK[òH›\òH[Œ	HÿYHÃ Hÿ\⁄Hõ»ÿ[XöXN»ò\ô»
+›\ò\»
+»ò[YH
+»€‹õ»
+»\öXJH\»[]YHpË\»Y›X[ùH
+ö]õ»éN	H\›HL
+N»^à
+ù\òùZòKX\ôXK€‹ò^òJHHYYX\Àà€€à0™›ŸÆ»ÿ\⁄HŸ‹»Y›X[ù[à[Z[ù]»ÿ[õ»XY€Àÿ\ú]Y\õ»Håà\»X⁄\éà€€HH€€H]Z][àÿ€À\õ»⁄HH]YY\»ôX⁄XöY[ô»⁄[à\‹]Z]ò\àöH›\ò\ùK[àôYôHHHö]ô[HX]H[àMKML»
+XY€Àÿ\ú]Y\õ»ãLçH KÇãHùYXòNà\›À€X[]‹ÕåÕùÇÇà»»ãåÃ»0≠»0™Ø‘]pÍHY€»Z‹òOÆ»€€àõX⁄\À\õXY\òHHŸöX⁄[‹»
+‹òÀÕûûûûûûô›çåÃ◊‹]YZY€ÀöúÿLÿ
+BãH€€»ÿ[ò⁄‹Œà€⁄–Yù\ä	‹Z‹[â XpÏXYHH^\öY[ò⁄XH]YHò[HH‹»[€ú›ù[‹»HHö]ô[[à0™¯¶•\òH›Xö\àHö]ô[0Æ»
+L”[ÿï\ôŸ]à[ÿï⁄\ôXH‹»S–îÿ€€àHö]ô[»ö[Y\õ»[X\H€ôH\›0Ë\ÀYY€»‹»]YH‹õ›]XÿXôH[ÿ[ûò\äH€€à8ßß0Í]ò[YKHHŸXÿ⁄pÏ€à0™¸'ÊËHH\õXY\òpÆ»
+L–ô\›ôX⁄\XàHôXŸ]HH\úô\∞ÎXHHpË\»Yô[úÿH€€àö]ô[8¢i[^[»HH€\ŸK‹àò[ù\òN»X]\öX[\»Y[ô\À‹YK‹õÀö]ô[H\úô\∞ÎXK8ßß\úô\∞ÎXH€€àì–ó—’RQKö\úô\öXKôö[ôH8ßß[ö[Y\àX]\öX[]YHò[H€€à][T€›\òŸ\ÿ
+KÇãH€⁄–\õ›[ô
+	‹Zõÿú“S	 XôZXŸHHŸXÿ⁄pÏ€àHŸöX⁄[‹»€€à‹»Z\€[‹»]K\Z‹ÿ]K\Zÿà‹HôX[
+õÿêÿ\0™⁄\›HMå€€àXY\›∞ÎXpÆ KôX›\ú€»HHY\àH[⁄Y›ZY[ùH
+ëT”òŸÿÿ‹ôXÿíT“
+Kÿ–YöXŸX
+\úò[ZY[ùH]YHò[K⁄Y›ZY[ùHY\ãXY\›∞ÎXH€€àõ›0Ï€à8´d
+K\‹YÿXõH[X\àH]€à
+Y\ú»åÀLçK\€\»H\úò[ZY[ùH€€à›Hö]ô[H\ú€€òZôJHH€€úŸZõ‹»
+L◊’Tÿ
+Kà[K”Z[ô\∞ÎXK‘\ÿÿH⁄Y›Y[àÿ[Y[ô»\›HMå⁄Hò[HXY\›∞ÎXKÇãH⁄[[ÿò
+[ù\ÀŸ\‹pÍ\ HZYHH^\öY[ò⁄XHôX[‹à[€ú›ù[»
+LÀûò8¢bKç»€ÿúôH[ÿî›]ÿ‹à‹»õ€õ‹»HÿZ[ñ
+H\òH[0™¯¢bà[€ú›ù[‹ÆÀÇãH
+äîõŸ‹ô\⁄pÏ€àYYYJäà
+ÿ[‘›]ÿ€€à[YZõ‹à\]Z\»H\úô\∞ÎXHHÿYHö]ô[YYXHH€\Ÿ\À[€ú›ù[‹»HHö]ô[»»[ùôH[€ú›ù[‹À€€»X][ôÀ⁄[àZ\⁄[€ô\»öH]ô[ù‹ Nàö]ô[L8¢bHL8¢b»å8¢bHÃ8¢bMà8¢bå»L8¢bÃHå8¢bŒà‹àö]ô[àåHZ[àHö]ô[LLçKå»Z[àHLMHZ[àHMLHå
+[õŒ»ù[òÿHŸH\‹\òJKà^H[€ú›ù[‹»õ‹õX[\»\òHŸ‹»‹»ö]ô[\»KMåà\»Z\⁄[€ô\À[Xõ0Ï€àH‹»]ô[ù‹»»X€‹ù[ãÇãHùYXòNà\›À‹]YZY€ÕåÃÀùÇÇà»»ãåÃà0≠»€€öù[ù»HHúùZòHÿ\õY\ÎH
+‹òÀÕûûûûûûò◊›çåÃóÿúùZòKöúÿêÿ
+BãHYY»HŸ\ô⁄[»€€à[àXùZõ»HôYô\ô[ò⁄XNà€€Xúô\õ»H[H[ò⁄H€€àÿYò\Àÿ\Hò\ŸÿYK‹ÿõH€€à€Xúõ»[Z\ôK€€\ãò[HHõ›\»[\Àà»ô[ôH[‹ùŸ[õòH
+”’–”‘Àú\⁄
+ããêê◊–”‘ X
+H‹àY^ò\ÀÃNMLH‹õŒ»ÿYH[òHòHH›Hò[ù\òH[\õX\ö[ÀÇãH\‹»ö]⁄[ôàò◊‹€€Xúô\õÿ
+XY€›ô\éà	⁄]	ÿ
+Kò◊›‹
+õŸK»⁄⁄[éàùYHX
+Kò◊Ÿò[X
+Y‹ÀY\õò\»[àêÀõYÿ\òH]YH\»õ›\»Ÿ\[à]pÍH[ù\äKò◊ÿõ›\ÿ
+ôY]
+Kò◊ÿÿ\X
+òX⁄ KÇãHÿ[ò⁄‹»Hò]“\õÿà
+JH[[»ŸHXùZòH\‹pÍ\»[€€Xúô\õÀ\ÎH]YH[ö[ò[ŸHõ‹úòH[[»
+ÿ\Hà»›\»€€‹ô\ H]YH]YYH‹à[ò⁄[XH[0Î^[pË\»òZõ»[€€Xúô\õ»[àÿYH€€[[òNàÿYHZ[òY»ŸHôHH›HX[ô\òHòZõ»[[N»
+äH€Xúõ»[Z\ôH€€»Húô[ùNàY[[à\»àö[\»H\úöXòH[úò^õ»\ôX⁄»HH[ù[H
+ÿ\H»Húò^õÀ€€[»ûûûûûùW⁄[ôó‹õ‹X
+HHõ‹ôHôY‹õ»HHX[ôÿHÿpÎYKÇãHõ»ÿ[XöXHHY[
+H]Y\›òH\ÿXòH‹ö\»^ù[YŒ»[à[ùYY€»]YYHHY[[ùYÿY‹ã»[X\]Z[ZôHõ[ò€»Ï›X€»⁄H»[Y⁄pÏ KÇãH]Y\›ò\»[à€€ÀŸ]ã€]Y\›ò\ÀÿúùZòKÿ
+H\»Hò[ZH[ô\€»HZõ‹»[à€€ÀŸ]ã€]Y\›ò\À€ò[ZKÿ
+Kàö]⁄X⁄»◊ÿò◊ÿà]ö\€‹ÀÇÇà»»ãåÃH0≠»0ÎXHHõÿ⁄H[à]€ãX\HHöYHHõ‹ô»[Y\úûBîŸ\ô⁄[»[Y⁄pÏ»\»YX\»LLMHYpÏ»0ÎXK\ôHHõÿ⁄H[àŸ»[X\àH]€à€€à[ô[⁄àHH[ù\ôò^ãH]YH[X\HH]€àŸHYY\òH\€^ò\à\òHô\àŸ\»\»\€\ÀÇãH‹òÀÕûûûûûû›çåÃW€X\Köúÿà€⁄–Yù\ä	‹ô[ô\ìX\	 X\òH‹»X\\»ŸX›[ô\ö[‹Œà⁄[àõ€€K[Y[ûõ»ŸH[ò€ŸŸH\›HÿXô\à[à›€Tÿ‹õ€
+[ù\»ŸHÿ[›[XòH€€à[[»H[ù\»H€€ÿÿ\àHô[ù[òHH[à[pÏ›ö[]YYXòH€‹ùYŒàÃà[àåÃ N»›X⁄XX›[€éàõ€ôXH\úò\›ôH‹à[ù\õ»H›X[]ZY\à\»
+[ù\»€€»ò]0Ï€äN»[à\úò\›ôHõ»›Y[ùH€€[»‹]YH[à[àX€€õÀÇãH‹òÀÕûûûûûûW›çåÃWŸXKöúÿà]€î⁄ﬁJ
+X€€àH‹òHHÀù[YX
+H[ô[⁄äNà‹ÿ›\öYY€€[»[][ô»
+õÿ⁄HåMH[õÿ⁄XŸ\àNåÃLå[X[ôXŸ\àKMŒ»pË^[[»äHH€õ»[ò⁄[XH
+õ‹ÿY»KMŒåÃ‹òY»MãLå
+H[à”‘ì—êUÿà€⁄–\õ›[ô
+	Ÿ\ö€ô\‹… X€€»\òHKô]€ò
+‹»[ù\ö[‹ô\»õ»ÿ[XöX[äKà€⁄–Yù\ä	ÿ€€X›Y⁄… Xàô[ù[ò\»H‹»YYöX⁄[‹»‹ò[ô\»
+Y[H8¢iHJK^à›X]ôH[à‹»î‹À[ôYY‹à[ùYÿY‹àH‹»ò\õ€\»[à[ò\ò€ÀÇãH‹òÀÕûûûûûûó›çåÃW€Y\úûKöúÿ\ŸH[Y[∞Óà[ò\ò€»
+€⁄–ôYõ‹ôJ	ﬁ\Ÿ… X€€àU”ó”QTîñW”êSQX
+HH‹»pË[Ÿ€‹»HHö\[X⁄pÏ€éÇàH\€‹
+T”‘’STÿ›ô\ôY\À[óJNàHX⁄Y\ù‹»[0ÎXH[àååH‹õ»
+YY€»ãå
+N»òX⁄Hù\€‹ô\›ÇàH\ÿÿH[àH‹NàP’ö»H	€\\ÿÿIÿà[òŸ\»
+\‹\òHãMKHÀXÿHÀ8¶•
+KàT––U“àXŸ\»óŸ◊ òõ›Kô^HX\ö[õ»ôX∞ÍH
+	KLå
+KàÿpÏX\ÀŸY[H€‹ò⁄‹»€€à“”“‘ÿ\ŸHYôûHH\€‹[àH‹N»HË[X\òHZ\òHHH‹H
+€⁄–Yù\ä	›\]Pÿ[Y\òI X
+Kõ»ŸH]Y]ôH[ò\ò€»
+€⁄–\õ›[ô
+	›\]T^Y\â X
+HH8¶•õ»\‹\òHÿpÏ[€ô\»
+€⁄–\õ›[ô
+	€ùì€â X
+KÇàHò[ú]Y]NàëPT’–Tê‘ÿ
+ôYô\»ö[ò[\»HÿYH\ò€Œ»ôôX\›ŸY[òÿôôX\›ôXYX
+H»[òHô^à[0ÎXH
+ôôX\›^X
+KàôX\›€ÿòZòH[€€YY‹à
+óŸôX\›€ÿ
+HHôX\››\ùXŸHòZ[\àHKõXê‹ô]ÿåàŒ»8¶•úö[ôKàô[Z[»Lå
+Lå[X\ö[ H
+»ÿ\õôH[ÿ\]0Ë[à8¶!x¶!x¶!HåZ[à
+õXìYX[
+KÇàHX\\»Hò[ZNàêSRW“T”Tÿ
+ÿZò\»HÿYH\€JN»‹»[ù‹»€€à‹»H›\î“X[àY\úòH
+⁄[àÿ[\[Y[ù‹ KàHYKHY[õ‹»Hàÿ\⁄[\Ààõò[ZSX\ÿõò[ZQ€ôX»åå‹à\€HHÃå[€€\]\àŸ\ÀÇàH[à[à]\⁄NàW––Sÿ
+€»»ö\⁄»⁄[»X\ö[ôJK»[XY\»[0ÎXH
+ôQ^X
+K[òÿ\ô€»[àôX€€àõX⁄N»‹»XŸ\»ŸH[ùôYÿ[à€€‹»[Yÿ\é»\»òZò\»›Y[ù[à€€à€⁄–Yù\ä	⁄⁄[[ÿâ XÇàH\H8†.à‹õ‹‹€›ô\ú»8†.àY\úûMåÃXà[õ€XúôH[X\àH]€à[à[X\HXHõ€XúòHŸ\»\»\€\ÀÇãH‹òÀÕûûûûûûòó›çåÃW€ò[ZKöúÿ0≠»õ€X[òŸH€€àò[ZH
+Ÿ\ô⁄[Œà0™ÿ€€à›\»õ‹[‹»pË[Ÿ€‹»HŸ»[⁄\›[XHH\ôZòH\›Hÿ\ÿ\úŸHH[ô\àZõ‹»]YH€€Xö[ô[à[[Æ Nàì”V”‘êSë—W”êSRWX
+H[òÿ[ù[àõﬁX\Àô[\]ZX\»H[ö[‹ Kì”W’“TëXî‘÷”‘êSë—W”êSRWKõ€⁄ÿ
+»€€àRTîÀõò\ò[öòX⁄õ‹»ÿY∞ÍNà»Y[à\ùô\ê\ÿZ^\ÿ\òH‹»Zõ‹»HŸY]\ÿ\òHHõŸJKàúò\Ÿ\»õ‹X\»€€à€⁄–\õ›[ôHõ€U[ÿõ€Qõ\ù
+[‹õ»]YH]ò\»^]YH[àÿ€ HHõ€T\ùô\ï[ÿà›H‹ö]Hõ»Y[ôHXúò^õ»öHô\€Œàõ€TÿŸ[ôX\ÿHò[ZTõ€P]\ 
+X
+[›‹à€€àHõ‹HHò]ôYÿ[ùHHHKé KàHõ‹ô»õ»Y[ôH›Y\úŒàõ€X[òŸSY[ùXHH€€‹ô[òY\»ù[ù»HHHH\ÿŸ[òHH€ôHHHY»[à[€Y[ùÀà[à]€ã\Ÿ[»HHX[õ»
+›\ù€€\
+KòZ[HHõŸH
+›\ùŸY[ôÿ
+HY[àY\úòHö\õYH
+⁄[àÿ\›\à[[ö[ Kà\Hò[ZMåÃXÇãHùYXò\Œà]€å»\›À€Y\úûKÿXõ‹ôÀúHö[NãÀ…—Ÿ\››\›ö[H]€å»\›À€Y\úûK€ò[ZWÿ[[‹ãúHö[NãÀ…—Ÿ\››\›ö[ÇãHYX\»]YH⁄Y›Y[à[ôY[ù\Œàÿ\ú[àõ€‹⁄HH€ÿûK“[Y\ÀX[ô\ö[õ‹»Hô[[pÍôK⁄[ã⁄›X⁄›K[⁄öHHöX⁄YK[€[€ÀXŸ\»Hô^Y\»X\ö[õ‹»\]YpÏ[‹ÀòY€€à[àŸ›Y]›€ã\⁄Y⁄KZôX›X⁄pÏ€àHùYŸﬁH[àŸ›Y]›€ã]ù[HHù[õŸHHò[ô€À€ŸúôHò[€»HõŸŸ\ãXô\õòHHXZ⁄[õÀÇÇà»»ãåÃ0≠»[ôò[ò⁄XHHYôûK⁄[[››Z⁄HH[›X\ù[HHX\ö[òBîŸ\ô⁄[»X[ô0Ï»Hÿ\ÿHHY[ã⁄ò\»H‹ö]\»HY[ãÿ\úYôûKXŸHHÿXõ»öpÏ[‹Àõ‹õ»öpÏ[»H›Z[òH
+YY€»€€àõ€ô»ò[ú‹\ô[ùK€€Àÿ\ù‹ôYã⁄[ôò[ò⁄XK›ò[ú‹\ô[ù\Àÿ
+KH[XH⁄[[››Z⁄K[[[õ‹»[⁄õ»H[›X\ù[HHX\ö[òKÇãH‹ö]\Œà€€ÀŸ]ã⁄[ôó‹X⁄ÀúX8°§à‹òÀÕûûûûûú◊⁄[ôó‹‹ö]\Àöúÿ
+Sëó“SPQ—TÿSëó–—SM∞ÂŒMäKàŸ[\Œàö[\»
+XòZõÀ^ú]ZY\ôK\ôX⁄K\úöXòJH0Â»à€€[[ò\»
+ô\‹€À\€»KMXõ\äKà]Z]H[[»X\ú∞Ï€àHH€€XúòH‹ö\»YÿY‹»‹àùY\òH[€€ù‹õõ»
+ô[[õ»\ŸH»ò[ú‹\ô[ùH‹à0Î^[\»‹ö\ËXŸ[‹Œ»õ»[àÿ\ú›^[»õ‹úõ»[H\»\ÎJKàô]ò]‹»ç0ÂÕç
+Yó‹‹ò
+Nà‹»H\»⁄ò\»€€àX\ò€»\òH‹»öpÏ[‹»HHÿXô^òH[pË[Ÿ€»\òHY[àHÿ\úà[\ò\»àöpÏ[‹»MMåY[àÿ\úÇãH‹òÀÕûûûûûù⁄[ôò[ò⁄XKöúÿà[ôê]\ Y
+X
+€€[[ò\»ô\‹€ÀKMÿ[Z[ò\ãKN]\]YH€€à[\[€ÀH\öYÀLÿpÎYÀLHXõ\äN»Yãö[ôî‹ò€ôH[ô]ò]»[àŸ‹ù
+€⁄–Yù\ä	€‹[ëX[Ÿ… X
+N»[ôï[ Ÿ\K€ôJX\»[òH€€ùô\úÿX⁄pÏ€à€€àÿ\òH‹àúò\ŸH
+Sëó’“ÿ
+Kàÿ\ÿHHY[éàH›\ŸLMÿH
+ÕçKLŒJH\ÿHHY[ó⁄›\ŸX
+XùZõ»[ôí›\ŸP\ù\ÿÿ[HÀY[HÕMãLÕé
+KX›[ôóŸ€‹ò0™€õ»ŸHYYH[ùò\∞ÆÀàY[à[àú—Yúÿ»‹»ô\»öpÏ[‹»
+[ôí€YX
+H\\ôXŸ[àŸ\òÿHHHÿ\ÿKÇãHôX›Y\ô»Kö[ôê\òÿ[à[X\H]€ò
+ö[õ»Ÿ\XH[à”‘ì—êUÿ
+Nà⁄[ô[pË]XÿH[ôóŸÿ\ú8°§à⁄\ŸX
+XŸHòH‹àSëó‘ì’UX
+H8°§à‹ò^H\õZ[ò[àÿXõ»
+»[ôó‹‹ò⁄[^X
+MåäHH[ôó‹\ò]X8°§à[ùŸ€ÿ8°§à[ôó⁄òXò[X
+MéòXò[W‹ô^X
+H
+»àÿõ‹»8°§àö\ôWŸ€ÿ
+ùYY€ H8°§à[ôóÿõYZò[X
+MÕäH
+»H\ò]\»8°§à⁄[ô[pË]Xÿ\»[ôóŸùYY€ÿH[ôó‹ÿZŸX8°§à[ôë[ô
+ååH‹õ»Hö[Y\òHô^ãLå[ô\]\é»ö[ôë€ôX
+Kà‹»öpÏ[‹»\ÿ[à‘ëU◊’P“íTUQTÀö[ôó ò€€à‹ô]’X⁄ö\]YP]X⁄ÿàŸHÿ[òŸ[H⁄H]Y\ô\À›Xô\»[ò\ò€»»H[Zò\»
+àÃ»HàåÃ
+Kàö[Y\òHö\⁄]HHõ€‹⁄Nà]ö\€»HõX⁄H
+ö[ôí[ù
+Kà\Nà\€»»HHù]H
+ô[ù[Y\òH‹»[pË\ HH[ôò[ò⁄XMåÃÇãH‹òÀÕûûûûûùW⁄[ôó‹õ‹Köúÿàö]⁄[ô[ôó‹ZòX
+ÿXô^òJK[ôóÿ€‹X
+⁄\›\òH€€àÿYò\ K[ôó›\ò[ù\ÿ
+àYôûH0™ÕM∞Æ»»XŸH]ò\ K[ôóÿXúöY€ÿ[ôó‹⁄‹ù
+àYôûKÿXŸK‹ÿXõ K[ôó‹ZòWŸ\‹[ôó‹ÿX€ÿ[ôó›Xõÿ
+\‹[JN»Y\»€€àÿ[ô[ÿÿõ€›ÿàúò^õ‹»[Z\ôH€€à€⁄–Yù\ä	Ÿò]“\õ… XH€⁄–ôYõ‹ôJ	Ÿò]“\õ… X]YH‹ôXHù⁄Hò[H
+[XùZõ»⁄[àõ»òYHÿ\\ KàM€‹€pÍ]X€‹»◊⁄[ôó ò
+»€‹⁄W òà[ôê€›\ ö\ú›
+Xàö[Y\òHô^à€€Xúô\õ»HZòKÿ[Z\Ÿ]HHXŸHH⁄\›\òHHÿXõŒ»[ô\]\àå	H0Â»]ô[ù‹»‹àô[ôKŸY›\òHH\»
+ö[ôî]X
+Kàö]⁄X⁄Œà]ö\€‹Àà\H[ôó‹õ‹MåÃÇãH‹òÀÕûûûûûùó‹⁄[[››Z⁄Köúÿà\€H[à“SS◊÷÷XÃÃÃ
+å0ÂÃN
+K⁄[[’[X]Y[H€€à]€í\€[ôÿ⁄ 8†)â‹⁄[[…¯†)äXà⁄õÀÿ\ÿ\»HZòK‹ù0Ï€ã‹›\À\úõﬁò[\»
+VêW‘‘ãú⁄[[ÿ
+Kà€‹⁄\õÀà[[[õ‹»
+€‹ù[àH€€\0Ë\ KàôX⁄[õ‹»[à⁄[[€õÀ⁄[[◊ﬁõ‹õÿÿ⁄[[◊⁄›Z[òX€€à⁄òHHô]ò]Àà€€à€‹⁄\õŒà⁄[[—öY⁄›\ù
+	›òZ[âﬂ	ﬁõ‹õ…ﬂ	⁄›Z[òI X»õ‹‹Ÿ\»⁄[[◊ﬁõ‹õÿNH⁄[[◊⁄›Z[òXNLé»Hö[Y\òHöX›‹öXH€€ùòH›Z[òH\»H\ÿŸ[òHHHõ€Y\ÿKà›X\ôY»⁄[[“[ùõÀ÷õ‹õÀ“›Z[òK’òZ[òà\H⁄[[ÕåÃÇãH‹òÀÕûûûûûù◊€X\ö[òW⁄Köúÿà\€H[àRW÷÷XåÃÃ
+ç0ÂÃåÕäKõ‹ù[^òH‘ãõZWŸõ‹ù
+HÀÕ
+Kò\ò€‹»ZWÿò\ò€ÿ]\õ»€€à‹ù0Ï€àH\€‹»]\ò[\»HRW÷ì”ëTÿ€ôH\\ôXŸ[àZWŸ[]XÿZWŸ›X\ôXXHö]ô[éLMÃ
+ùY[ô[àH›Hõ€òH⁄H\ú⁄Y›Y[àZõ‹ Kàô\›0ÎXù[»X\ö[òW⁄X
+Ã0ÂÃå
+H€€àÿ\úôXŸ\⁄pÏ€àH›X\ôX\Œ»ZQY[›\ù
+õ‹‹»ZWŸÿ\úÃ\ŸHö]ô[é»Lå»å
+Kàÿ[\éàŸH[ùòH[X\H‹à[[X\úôH
+[ò\ò€»€€»YYH\\ôXŸ\à[à[Y›XK]€î›\ôòXŸX
+HHYY€»ŸH€€ÿÿH[ùYÿY‹à[àHY\ùKà\HZMåÃÇãHùYXò\Œà]€å»\›À⁄[ôò[ò⁄XK‹ôX›Y\ôÀúHö[NãÀ…—Ÿ\››\›ö[H]€å»\›À⁄[ôò[ò⁄XK⁄\€\ÀúHö[NãÀ…—Ÿ\››\›ö[ÇãH[ôY[ùHHH\›HHYX\»
+ŸHHô\][àHŸ\ô⁄[ Nàÿ\úö\⁄][ô»õ€‹⁄HH€ÿûK“[Y\ÀX[ô\ö[õ‹»Hô[[pÍôK⁄[ã⁄›X⁄›K[⁄öHHöX⁄YK[€[€ÀXŸ\»[Y\úûKòY€€ã\⁄Y⁄K\›‹öX\»H\€‹\ÿÿH[àH‹Kò[ú]Y]KX\\»Hò[ZK[à[à]\⁄KZôX›X⁄pÏ€àHŸ›Y]›€ã]ù[HHù[õŸHHò[ô€À€ŸúôHò[€»HõŸŸ\ãXô\õòHHXZ⁄[õÀÇÇà»»ãåéH0≠»\€‹õ‹Àù\]Y\»H\ÿ[‹»
+‹òÀÕûûûûûúó‹‹›]€ãöúÿ
+BãHX\\»HùYŸﬁNàÿöô]»W€X\Xà»›Y[[àùí⁄[H\ò]X
+ÕH	JHHô^X
+å	JH
+€⁄–Yù\ò⁄[à€í⁄[
+K‹»ù\ÿÿY‹»KöûX
+	K€⁄–Yù\ä	⁄⁄[[ÿâ X
+K[ù\]YH
+L	JHH[\ÿ[»
+äKàò[ZH
+‘êSë—W”êSRX€€à]€ê‹ô]“õ⁄[ôY
+H»YH8°§àùSX\⁄\€K]H[à[òH\€HHW“T”TÿHŸ]‹àHÕåŸH€ôHH8ß%»€€àúôYTôX\ò
+XùZòYH[à”‘ì—êUÿ
+N»[ò⁄[XKP’öœI›YY…ÿHà‹]Y\»H8¶•8°§àS‹[ò
+‹õ»
+»W””’
+KàùQYÿ›Y[ùH€Ÿúô\ÀÇãHù\]YH[öXŸX[Z\ò[ùNà€€àùïY\ä
+H8¢iHÿ[[pÏ€à
+ùì€ò
+HH⁄[àÿ[XKÿYHãNHZ[à[à	H8°§àõŸHù\]YX[àTêÀôõŸ\ÿ
+öYHM
+Ã∞≠‹[Y‹õÀŸHXŸ\òÿH\›HÃ»ùìX\öÿÿYHÀàÀŸHòHHåLÃ
+KàXùZõ»\óÿò\ò€ÿ0ÂÃãà[[ô\õŒàåå0≠‹[Y‹õ»H‹õÀõùÿZ[òùî›]Àòù\]YXÇãH\ÿ[‹»êRQÿ
+õ›H€€àX]ôõ€‹äÿ[^J
+KÕ H	Hÿ
+NàùYŸﬁX
+‹ò[ôŸH›€ã‘êSë—W–ïQ—÷X
+»à\ò]\À›X⁄[‹»õX\ö‹ÿ
+K‹öYYÿ
+X\àù[ù»[ò\ò]YNààùî‹]€î\ò]X
+»ù\]YH[ú⁄Y€öXHù\]YK⁄⁄Œö‹öYYÿ
+Kﬁ[⁄ö[ò
+€€õ€ZNà€€ó⁄]⁄[ã⁄›\õ€ÿöKÿ⁄]ÿ[å	HHöYJKàôXŸ\⁄][à[\ò€»X⁄»
+‹ô]–ö‘ÿYôX
+Kà‹⁄pÏ€à[àõ⁄õûK÷[‹ÿZ›H8°§àúòZY€ò⁄ÀﬂH
+»õX⁄N»\\ôXŸH[Yÿ\ãàô[Z[Œàå
+»àX\\»
+»X]\öX[ò\õ»Hö[Y\òHô^àHHŸ[X[òH
+úòZYŸYZÿ
+KYY€»Lå
+õ\›ö^ôX
+Kà[ÿ[\à[X\àH]€àŸHÿ[òŸ[H»]YH^XH[àYKà€€»[àH\ùYKÇãH\H8†.à‹õ‹‹€›ô\úŒà‹›åéX
+õX⁄H[\€‹õ»»[\ÿ[»X›]õ KÇãHùYXòNà]€å»\›À€X\ã‹‹›úHö[NãÀ…—Ÿ\››\›ö[
+[ù\]YHôXŸ\⁄]Hòõ›[ùX[Œ»HùYXòH⁄Y\úòH[ÿ\ù[ùY]õ KÇÇà»»ãåé0≠»pË\»\ò€‹»[X\àH]€à
+‹òÀÕûûûûûúWÿ\ò€‹◊Ÿ]€ãöúÿTêÿ
+BãH[öYHô]ò[ò⁄Nà‹⁄pÏ€à[àŸ›YWÿ[öYX⁄Hõ‹‹“⁄[Àô]€óÿ[öYXàôYôH[öYW‹›XôX
+åN‹ö]HHŸ\ô⁄[»…€Ÿ›YWÿX›‹âÀ	ÿ[öYI◊XU”ó‘ëUÿKJNàÿYHH»ŸHùY[ôHô\ÿò[Y^òHÀà»
+€⁄–\õ›[ô
+	⁄][ÿâ XàÃ	HH€€\»HH0™®Tô\ÿò[HpÆ N»ò\»õ‹‹”[›ôJ	ÿ⁄\ôŸI XX\ôXYHãH»
+0ÂÃKJKàö[Y\òHô^àMLåHXÿ◊‹›XôX
+[ùõ»H‹»‹\»HXÿŸ\€‹ö[ N»YY€»åÇãHô^ù[ZNà‹⁄pÏ€à[à€€ó€õ⁄öZ€ÿò\»\õ€ôÀàHX\ö[ô\»
+»ô^ù[ZWÿõ‹‹ÿ
+åã…ÿ‹ô]◊‹ö]ò[	À	ÿ€€ó€ò^ù[ZI◊X
+KàLååHôX€€\[úÿHHò[ZKà[òHô^ãÇãHõ⁄õûHH[‹ÿZ›H
+ò\ò]YWÀÿ€€ó⁄õ⁄õû_[‹ÿZ›X
+NàöûRõÿò€€à\€H[^ò\à
+ñW“T”Tÿ
+KŸ]‹»[ù\ÿÿY»
+ûWÿù\ÿÿYÿ…⁄[IÀ	Ÿ]€óÿõÿ\ô\â◊X
+H\\ôXŸHHå»»[0ÎXH
+ûQ^X
+KÇãH[€ùpÏXH[ô]∞Í\»ìW–U
+MåLL
+NàXùZõ»õW€[€ù[òX0ÂÃŒ»€€àŸ›YP\ò”à8¢iHXH[Y\úûHHLå8°§à⁄[ô[pË]Xÿ\»
+õW‹›XöYXõW€Xõ€€ò
+H8°§àXõ€€à
+õŸHHTêÀôõŸ\ÿåHöYK0™ÿÿ[X\∞Æ H8°§àõW‹õ€Y\ÿX8°§àõW€Ÿ‹‹ŸX
+»çLåà[‹ò[ô[ôH]YYH⁄[à[ù\à
+‹ôNàHô[ù\ÿÿJKÇãH\€H[ò\ò€»H›Y\úòNàò\»\õ€ôÀò]ôYÿ[ôÀÿYHZ[à⁄Hõ»^H€€Xò]Nàò[ÿHH\\»
+⁄Wÿ\\ÿ⁄Wÿò[ÿX
+H]YH⁄Y›YH[Y\úûN»»⁄[X\ö[òX
+‹ö]H\óÿò\ò€ÿ0ÂÃãäH]YH\‹\ò[àHHò[ÿH
+åHöYJKà0‚^]»8°§à⁄[ô[pË]Xÿ\»⁄W⁄\€Xÿ⁄W›ùY[ÿ
+òYÏ€à⁄WŸòY€€ò
+H8°§à⁄WŸ\ÿÿ[XX
+»NåÇãH‹»[ô[ZY€‹»HTêÿŸH›[X[àH‹»ÿpÏ[€ô\»€€à€⁄–Yù\ä	€ùï\ôŸ]… XH]Y\ô[à€€à€í⁄[
+€⁄–ôYõ‹ôJ	€ùí⁄[	 X
+Kà\H8†.à‹õ‹‹€›ô\úŒà\ò€‹Õåé
+€€àõX⁄HHH[€ùpÏXJKÇãH⁄õ»[àùYXò\Œà[ÿ\ù[ùY]õ»HHö\[X⁄pÏ€àH[ôYÿ[»X\ö[»Xúô[àô[ù[ò\»]YH]\ÿ[à[ùYY€»
+Àú]\ŸY
+N»\›À€X\ãÿ\ò€‹ÀúX\»⁄Y\úòKÇãHùYXòNà]€å»\›À€X\ãÿ\ò€‹ÀúHö[NãÀ…—Ÿ\››\›ö[ÇÇÇà»»ãçå»0≠»ô]ô\úŸH[›[ùZ[àHÿXõ‹»Ÿ[Y[‹¬Çñõ€òHò]]òH[›\ô\›HH]€à
+OLLL∏†$ÃLŒJK⁄[à€€\\úŸH€€à⁄[»›€ãà]Y[K‹õÿ›\À‹»ò\õ‹Àÿ[ò[\»H\ÿŸ[ò\»€€à^\ò\Àÿ]\Àÿò\ò€‹»‹öY⁄[ò[\ÀàŸH€€úŸ\ùòHõQ€ôX»[ô[Z[»ŸHôY⁄\›òHù[ù»€€à[õŸ‹ô\€»[ù\»HH⁄[ô[pË]XÿHHõ»ŸHô\]Kà‹ò[ô[ôH⁄Y›YHŸ\úòY»H[ô∞ËHX\H[ô\[ôY[ùKàùYXò\Œà\›À‹ô]ô\úŸW€[›[ùZ[ãöúÿ\›À‹ô]ô\úŸW€[›[ùZ[ãùH[€‹öŸõ›»ô]ô\úŸK[[›[ùZ[ãû[[ÇÇà»»ãçç0≠»õ‹Y\›H‹öY⁄[ò[HX\àH‹ò[ô[ôBÇîô]ô\úŸH[›[ùZ[àHÿXõ‹»Ÿ[Y[‹»\ÿ[à[XùZõ»õÿŸY\ò[[S‹öY⁄[ò[
+õÿÿHõ⁄òK\‹[XHHò\õ‹ KõﬁYX›Y»[àHõ€òHô\Ÿ\ùòYHH]€ãàŸHX[ùY[ô[à‹»\ú€€òZô\Àò\ò€»H€€ùõ€\»‹öY⁄[ò[\Œ»[Y\úûHŸHY\HH[XpÏ[»[àHõ€òKà‹»‹»]Y[\»€€à][^òXõ\»H‹õÿ›\»\\ôXŸH€€[»î»ôX[à[\ÿŸ[ú€»H\ÿŸ[ú€»[ùôH[€ùpÏXHHÿXõ‹»€€àô]ô\ú⁄Xõ\Àà\ŸH[›\à[ÿXõ»ŸH[ùòH[à‹ò[ô€[ôX[àX\H[ô\[ôY[ùHHMå0ÂÕÃåÿ\⁄[\À0ÓõöXÿ[Y[ùHX\àHôY‹ô\€À⁄[à\€\À[ô[ZY€‹»öHZ\⁄[€ô\ÀàŸH›X\ôHXöXÿX⁄pÏ€ãò\ò€»H[X\úôN»ŸHZY‹ò[à‹»[X\úô\»HHãçå»⁄[à\ô\àõQ€ôXàÿ[\à[[ù\ö[‹à[Y\úûH[à‹ò[ô[ôHùY[ôH[X\à€‹úôX›ÀàùYXò\Œà\›À‹ô]ô\úŸW€[›[ùZ[ãöúÿH\›ÀŸ‹ò[ô[ôMççÿúõ›‹Ÿ\ãúXÇ
