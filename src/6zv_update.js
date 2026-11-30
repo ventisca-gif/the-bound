@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.00', GAME_BUILD = 322;
+const GAME_VER = '7.01', GAME_BUILD = 323;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
 {"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
 {"v": "6.99", "b": 321, "d": "2026-11-29", "es": ["Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."], "en": ["Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."]},
 {"v": "6.98", "b": 320, "d": "2026-11-29", "es": ["Jaya y Skypiea: navega con el Merry desde Mock Town al Mar Blanco, disputa ocho encuentros del 680 al 690 y enfrenta a Enel dos veces. Incluye ropa con garantía, bastón eléctrico para cada clase y mejora de tripulación al completar el arco."], "en": ["Jaya and Skypiea: sail the Merry from Mock Town into the White Sea, fight eight encounters from level 680 to 690, and face Enel twice. Includes guaranteed outfit drops, a lightning staff for every class, and a first-clear crew upgrade."]},

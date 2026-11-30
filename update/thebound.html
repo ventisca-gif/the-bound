@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.00 · Amaru jugable y armario de Skypiea</div>
+  <div class="tfoot">v7.01 · Atuendos de los jefes de Skypiea</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.00', GAME_BUILD = 322;
+const GAME_VER = '7.01', GAME_BUILD = 323;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
 {"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
 {"v": "6.99", "b": 321, "d": "2026-11-29", "es": ["Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."], "en": ["Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."]},
 {"v": "6.98", "b": 320, "d": "2026-11-29", "es": ["Jaya y Skypiea: navega con el Merry desde Mock Town al Mar Blanco, disputa ocho encuentros del 680 al 690 y enfrenta a Enel dos veces. Incluye ropa con garantía, bastón eléctrico para cada clase y mejora de tripulación al completar el arco."], "en": ["Jaya and Skypiea: sail the Merry from Mock Town into the White Sea, fight eight encounters from level 680 to 690, and face Enel twice. Includes guaranteed outfit drops, a lightning staff for every class, and a first-clear crew upgrade."]},
@@ -68137,32 +68138,86 @@ hookAround('dfTabHow',(next,k)=>{
 
 const ENEL_CLOUD=pal(['#223d68','#345f88','#6596bc','#a5daf6','#e4f8ff']);
 const ENEL_ORANGE=pal(['#4c270f','#8d4514','#c66e22','#e69735','#ffd478']);
+const ENEL_TEAL=pal(['#182d3a','#274754','#3a6370','#57818a','#82a6ad']);
+const ENEL_SASH=pal(['#100e38','#201752','#34246f','#503a9b','#7660c3']);
+
 fitKind('back','enel_drums',(p,A,s)=>{
- const yy=Math.round(A.shY+3),span=Math.round(A.tw*.48)+2;
- const offsets=A.side?[-A.d*(span+1)]:[-span,span];
- for(const shift of offsets){
-  const x=Math.round(A.cx+shift);
-  p.line(A.cx,yy+4,x,yy,s.m[1]);
-  p.ell(x,yy,3,3,s.m[1]);p.ell(x,yy,2,2,s.m[4]);
-  p.set(x,yy,s.s[1]);
+ const radius=3,top=Math.max(radius+1,Math.round(A.headTop)-1),bottom=Math.round(A.shY)+1;
+ const center=A.cx+(A.side?-A.d*5:0);
+ const span=Math.max(7,Math.round(A.tw*.60)+3);
+ const points=A.side?[[center-A.d*3,top],[center+A.d*3,top+1],[center-A.d*4,bottom],[center+A.d*2,bottom-2]]:
+  [[center-span-1,top],[center+span+1,top],[center-span-2,bottom],[center+span+2,bottom]];
+ const [tl,tr,bl,br]=points;
+ const hoop=ENEL_TEAL;
+ for(const [from,to] of [[tl,tr],[tl,bl],[tr,br],[bl,br]]){
+  p.line(...from,...to,hoop[0]);p.line(from[0],from[1]-1,to[0],to[1]-1,hoop[3]);
  }
+ p.line(A.cx,Math.round(A.shY+4),bl[0],bl[1],s.m[1]);
+ p.line(A.cx,Math.round(A.shY+4),br[0],br[1],s.m[1]);
+ for(const [x,y] of points){
+  p.ell(x,y+1,radius,radius,s.m[0]);p.ell(x,y,radius,radius,s.m[2]);p.ell(x,y,2.3,2.3,s.m[4]);
+  // Three comma-shaped marks on the visible drum face.
+  p.set(x,y-1,s.s[1]);p.set(x+1,y-1,s.s[1]);p.set(x+1,y+1,s.s[1]);
+  p.set(x+1,y+2,s.s[1]);p.set(x-1,y+1,s.s[1]);p.set(x-2,y+1,s.s[1]);
+ }
+},{float:true});
+
+fitKind('legs','enel_breeches',(p,A,s)=>{
+ const start=Math.round(A.legTop),end=Math.round(A.base)-3;
+ const hip=Math.max(3,Math.round(A.tw*.48)),cx=Math.round(A.cx),side=A.side;
+ for(let y=start;y<end;y++){
+  const u=(y-start)/Math.max(1,end-start-1);
+  const flare=side?Math.round(u<.8):Math.round(Math.sin(u*Math.PI)*3);
+  const left=cx-hip-flare+(side?A.d:0),right=cx+hip+flare-(side?0:1);
+  for(let x=left;x<=right;x++){
+   if(!side&&u>.68&&x===cx)continue;
+   const band=(y-start+1)%(Math.max(4,Math.round((end-start)*.53)))<=1;
+   const stripe=(x-left+(y-start)*2)%5;
+   const edge=x===left||x===right;
+   const color=band?(stripe===2?s.m[4]:s.s[0]):s.m[edge?1:stripe===0?1:stripe===1?4:2];
+   p.set(x,y,color);
+  }
+  const flap=Math.max(0,Math.round((1-u)*hip));
+  if(y===start){p.hl(left,y,right-left+1,ENEL_SASH[3]);continue;}
+  if(A.up){p.hl(left,y,Math.max(1,flap+1),ENEL_TEAL[2]);p.hl(right-flap,y,flap+1,ENEL_TEAL[3]);}
+  else{
+   const overlap=Math.min(right-left+1,flap+2);
+   p.hl(left,y,overlap,ENEL_TEAL[2]);p.hl(right-overlap+1,y,overlap,ENEL_TEAL[3]);
+   p.set(left+overlap-1,y,ENEL_TEAL[1]);p.set(right-overlap+1,y,ENEL_TEAL[1]);
+  }
+ }
+ p.hl(cx-hip,start,hip*2,ENEL_SASH[4]);
+ const knot=cx+(side?A.d*hip:-hip);
+ p.rect(knot-1,start-1,3,3,ENEL_SASH[2]);
+ p.line(knot,start+1,knot-(side?A.d:1),Math.min(end,A.base-3),ENEL_SASH[3]);
 });
+fitKind('feet','enel_anklets',(p,A,s)=>{
+ const y=Math.round(A.base)-4,cx=Math.round(A.cx),hip=Math.max(2,Math.round(A.tw*.35));
+ for(const x of A.side?[cx-1]:[cx-hip,cx+hip]){
+  p.hl(x-1,y,3,s.s[2]);p.hl(x-1,y+1,3,s.s[4]);p.set(x-1,y+2,s.s[3]);
+ }
+},{skin:true});
 function skyjCosmeticFit(id,slot,k,m,s,opts={}){
  const old='c_skyj_'+id+'_'+slot;
  const spec=()=>({k,m,s,cover:slot==='head'?'hat':undefined,...opts});
- if(COSM[old]){COSM[old].vis=spec;return;}
+ if(COSM[old]){
+  COSM[old].vis=spec;
+  if(opts.label){COSM[old].n=opts.label;ITEMS['cosi_'+old].n=opts.label;}
+  return;
+ }
  const n=opts.label,source=BOSSES[skyjBoss(id)].n,item='cosi_'+old;
  cosm(old,n,slot,spec,{src:'Skypiea · '+source});
  it(item,{n,t:'cos',cos:old,price:31000,rar:4,icon:['hanger']});
  SKYJ_SOURCES.set(old,skyjLoot(id,item,.16,9));
 }
 skyjCosmeticFit('enel','head','of_headwrap',SY.blanco,SY.crema);
-skyjCosmeticFit('enel','body','warpaint',SY.crema,SY.oro,{nopaint:true});
-skyjCosmeticFit('enel','legs','baggy',ENEL_ORANGE,SY.marino);
+skyjCosmeticFit('enel','body','warpaint',SY.crema,SY.oro,{nopaint:true,cuff:SY.oro,l:[SY.oro[4],SY.oro[3]]});
+skyjCosmeticFit('enel','legs','enel_breeches',ENEL_ORANGE,SY.marino);
 skyjCosmeticFit('enel','back','enel_drums',SY.oro,SY.negro,{label:L2('Tambores dorados de Enel','Enel’s golden drums')});
 skyjCosmeticFit('enelFinal','head','of_headwrap',ENEL_CLOUD,SY.blanco);
 skyjCosmeticFit('enelFinal','body','warpaint',ENEL_CLOUD,SY.celeste);
-skyjCosmeticFit('enelFinal','legs','baggy',SY.marino,ENEL_CLOUD);
+skyjCosmeticFit('enelFinal','legs','enel_breeches',ENEL_CLOUD,SY.marino);
+for(const id of ['enel','enelFinal'])skyjCosmeticFit(id,'feet','enel_anklets',SY.crema,id==='enel'?SY.oro:ENEL_CLOUD,{label:id==='enel'?L2('Tobilleras doradas de Enel','Enel’s golden anklets'):L2('Tobilleras de Amaru','Amaru anklets')});
 skyjCosmeticFit('enelFinal','back','enel_drums',ENEL_CLOUD,SY.blanco,{label:L2('Tambores de Amaru','Amaru drums')});
 for(const [id,es,en,m,s] of [
  ['bellamy','Botas de resorte de Bellamy','Bellamy’s spring boots',SY.marino,SY.oro],
@@ -68182,6 +68237,58 @@ function skyjStrikeDamage(m,key,weight,p){
  // Leave a chance to recover after a telegraph even at entry-level gear.
  const fraction=key==='raigo'?.67:m.mid===skyjBoss('enelFinal')?.56:.50;
  return Math.min(m.atk*weight,p.S.maxhp*fraction/(red*1.1));
+}
+
+// Match each wearable set to the boss sprite, with native layers and body anchors.
+const SKYJ_HENNA=pal(['#35190b','#59311c','#795238','#a47750','#d6a76c']);
+const SKYJ_WING=pal(['#657088','#8b97a9','#b9c6d5','#e1eafa','#fffaff']);
+const SKYJ_LOOKS=[
+ ['bellamy','head','of_headwrap',SY.oro,SY.marino,'Banda de Bellamy','Bellamy’s headband'],
+ ['bellamy','body','vest',SY.marino,SY.rojo,'Chaleco abierto de Bellamy','Bellamy’s open vest'],
+ ['bellamy','legs','wraps',SY.gris,SY.blanco,'Pantalón de Bellamy','Bellamy’s trousers'],
+ ['satori','head','ranger',SY.oro,SY.rojo,'Sombrero de Satori','Satori’s hat'],
+ ['satori','body','skyj_satori_robe',SY.blanco,SY.oro,'Túnica de los orbes de Satori','Satori’s orb robe'],
+ ['satori','legs','baggy',SY.blanco,SY.crema,'Bombachos de Satori','Satori’s trousers'],
+ ['satori','feet','sandals',SY.oro,SY.crema,'Sandalias de Satori','Satori’s sandals'],
+ ['shura','head','hood',SKYJ_HENNA,SY.crema,'Gorro de aviador de Shura','Shura’s flight cap'],
+ ['shura','body','coat',SKYJ_HENNA,SY.crema,'Chaqueta de aviador de Shura','Shura’s flight jacket'],
+ ['shura','legs','baggy',SY.oliva,SKYJ_HENNA,'Bombachos de Shura','Shura’s trousers'],
+ ['gedatsu','head','circlet',SY.negro,SY.morado,'Diadema de Gedatsu','Gedatsu’s circlet'],
+ ['gedatsu','body','coat',SY.morado,SY.celeste,'Chaqueta violeta de Gedatsu','Gedatsu’s violet jacket'],
+ ['gedatsu','legs','rm_pantalon',SY.morado,SY.marino,'Pantalón de Gedatsu','Gedatsu’s trousers'],
+ ['gedatsu','feet','boots',SY.morado,SY.negro,'Botas de Gedatsu','Gedatsu’s boots'],
+ ['ohm','head','shades',SY.negro,SY.gris,'Gafas oscuras de Ohm','Ohm’s dark glasses'],
+ ['ohm','body','warpaint',SY.crema,SY.oliva,'Torso y brazales de Ohm','Ohm’s top and bracers'],
+ ['ohm','legs','baggy',SY.gris,SY.oliva,'Bombachos de Ohm','Ohm’s trousers'],
+ ['wyper','head','of_headwrap',SKYJ_HENNA,SY.rojo,'Cinta de Wyper','Wyper’s headband'],
+ ['wyper','body','warpaint',SY.crema,SY.rojo,'Pintura de guerra de Wyper','Wyper’s war paint'],
+ ['wyper','legs','skyj_wyper_fringe',SKYJ_HENNA,SY.crema,'Faldellín de Wyper','Wyper’s fringe skirt'],
+ ['satori','back','wings',SKYJ_WING,SY.blanco,'Alas de Satori','Satori’s wings'],
+ ['shura','back','wings',SKYJ_WING,SY.crema,'Alas de Shura','Shura’s wings'],
+ ['gedatsu','back','wings',SKYJ_WING,SY.morado,'Alas de Gedatsu','Gedatsu’s wings'],
+ ['ohm','back','wings',SKYJ_WING,SY.gris,'Alas de Ohm','Ohm’s wings'],
+ ['wyper','back','wings',SKYJ_WING,SY.crema,'Alas shandianas de Wyper','Wyper’s Shandian wings']
+];
+fitKind('body','skyj_satori_robe',(p,a,s)=>{
+ const y0=Math.round(a.torsoTop),end=Math.min(Math.round(a.base)-3,Math.round(a.legTop)+5);
+ for(let y=y0+1;y<=end;y++){
+  const flare=Math.round(Math.sin((y-y0)/(end-y0)*Math.PI)*(a.side?2:3));
+  const x0=a.tx0-flare;
+  p.hl(x0,y,a.tw+flare*2,y===end?s.m[1]:s.m[3]);
+  if(!a.up&&(y-y0)%4===2){
+   p.ell(a.cx+(a.side?a.d*2:0),y,1.5,1.5,s.s[2]);p.set(a.cx+(a.side?a.d*2:0),y,s.s[4]);
+  }
+ }
+});
+fitKind('legs','skyj_wyper_fringe',(p,a,s)=>{
+ const top=Math.round(a.legTop),last=Math.min(Math.round(a.base)-3,top+5),w=Math.round(a.tw)+2,x=Math.round(a.cx-w/2);
+ p.hl(x,top,w,s.s[2]);
+ for(let j=0;j<w;j++)for(let y=top+1;y<=last-j%3;y++)p.set(x+j,y,s.m[j%3+1]);
+},{skin:true});
+for(const [id,slot,k,m,s,es,en] of SKYJ_LOOKS){
+ const cover=k==='hood'?'hood':k==='shades'?null:slot==='head'?'hat':undefined;
+ skyjCosmeticFit(id,slot,k,m,s,{label:L2(es,en),cover,o:m,i:s,tr:s,nopaint:id==='ohm',
+  ...(id==='wyper'&&slot==='body'?{l:[C('#7f1c1e'),C('#bd3e37')]}:{})});
 }
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
