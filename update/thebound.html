@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.02 · Expediciones del Merry y Puerto del Revés</div>
+  <div class="tfoot">v7.03 · Progresión de Dawn y Grand Line</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.02', GAME_BUILD = 324;
+const GAME_VER = '7.03', GAME_BUILD = 325;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.03","b":325,"d":"2026-11-30","es":["La ruta de Dawn y Grand Line entrega experiencia hasta nivel 700. Los jefes conservan golpes peligrosos con equipo avanzado y la tripulación deja el remate al jugador."],"en":["The Dawn and Grand Line route grants experience through level 700. Boss attacks remain dangerous against advanced gear, and the crew leaves the final blows to the player."]},
 {"v":"7.02","b":324,"d":"2026-11-29","es":["Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del Revés."],"en":["Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."]},
 {"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
 {"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
@@ -53811,7 +53812,7 @@ function crewTechniqueAttack(M,e,m,foes,live,boost=1,floor=.22){
    if(d2(e,m)>(reach+18)**2)return;
    const area=mode==='sweep'||mode==='powder';
    for(const target of area?foes:[m]){
-    if(target.dying||target.remove||target.hp<=target.maxhp*floor||dist2(target.x,target.y,m.x,m.y)>55**2)continue;
+    if(target.dying||target.remove||target.hp<=target.maxhp*maritimeCrewFloor(target,floor)||dist2(target.x,target.y,m.x,m.y)>55**2)continue;
     hitMob(target,total/hits*(target===m?1:.56),{summon:true});
    }
    burst(m.x,m.y-12,mode==='powder'?16:5,{sp:90,up:15,g:62,life:.3,c:[col,'#fff4d9']});
@@ -68856,6 +68857,93 @@ const EXP_GUIDE=()=>[
 ];
 GSIS.unshift(['exp702',L2('Expediciones del Merry','Merry expeditions'),EXP_GUIDE,()=>({m:GL_ID,loc:EXP_TIDE_SEA,t:EXP_TIDE_TITLE})]);
 LUPA_DAWN.push(['exp702',()=>L2('Expediciones del Merry','Merry expeditions'),EXP_GUIDE,()=>({m:GL_ID,loc:EXP_TIDE_SEA,t:EXP_TIDE_TITLE})]);
+
+// Maritime story rewards bridge the existing island gates. Boss levels and item gates stay independent.
+const MARITIME_STORY=[
+ [500,535,['dawn_alvida']],
+ [550,567,['shells_morgan']],
+ [567,572,['orange_cabaji','orange_buggy']],
+ [572,590,['syrup_sham','syrup_buchi','syrup_jango','syrup_kuro']],
+ [590,601,['baratie_pearl','baratie_gin','baratie_krieg']],
+ [601,610,CON_WINS],
+ [610,620,['logue_smuggler','logue_guard','logue_captain','logue_arc_smoker']],
+ [620,650,GL_PORT_FOES.map(([id])=>id)],
+ [650,670,DR_FOES.map(([id])=>id)],
+ [670,680,AL_FIGHTS.filter(([id])=>id!=='croc').map(([id])=>AL_ENEMY(id))],
+ [680,700,SKYJ_STAGES.map(([id])=>skyjBoss(id))]
+];
+const MARITIME_BOSSES=new Map();
+for(const [min,max,ids] of MARITIME_STORY)
+ for(const [i,id] of ids.entries())MARITIME_BOSSES.set(id,{min,max,checkpoint:min+Math.round((max-min)*(i+1)/ids.length)});
+for(const id of Object.keys(BOSSES)){
+ if(MARITIME_BOSSES.has(id))continue;
+ if(/^(dawn_|alvida_sube$|nezumi_boss$|jy_buscado$|inf_|shimo_|mhq_|lg_|exp_boss_|alabasta_boss_)/.test(id))
+  MARITIME_BOSSES.set(id,{optional:true});
+}
+const MARITIME_MOBS=/^(dawn_|logue_|inf_|mhq_|orange_|syrup_|baratie_|con_|lg_|shimo_)/;
+function maritimeMap(m,p){
+ return m.map===p.map&&(G.map===G.maps[m.map]||G.map?.id===m.map);
+}
+function maritimeGap(p,level){
+ let xp=-p.xp;
+ for(let lv=p.lv;lv<level;lv++)xp+=xpToNext(lv);
+ return Math.max(0,xp);
+}
+function maritimeBonus(m,p,first){
+ if(p.lv>=MAXLV||!maritimeMap(m,p)||m.summoned||m.ghost)return 0;
+ if(!m.boss){
+  if(!MARITIME_MOBS.test(m.mid)||m.lv<500||p.lv>m.lv+50)return 0;
+  return Math.round(xpToNext(p.lv)*(m.mid==='dawn_pirata'&&p.lv<550?.48:.15));
+ }
+ const row=MARITIME_BOSSES.get(m.mid);
+ if(!row)return 0;
+ if(first&&!row.optional&&p.lv>=row.min-5&&p.lv<row.checkpoint)
+  return maritimeGap(p,row.checkpoint);
+ if(p.lv>m.lv+36)return 0;
+ return Math.round(xpToNext(p.lv)*(row.optional?.55:1.05));
+}
+hookAround('killMob',(next,m)=>{
+ const p=G.P,first=!p?.bossKills?.[m.mid];
+ if(!p)return next(m);
+ if((m.dying||m.remove)&&(MARITIME_BOSSES.has(m.mid)||MARITIME_MOBS.test(m.mid)))return;
+ // The normal kill (loot, quest counters, scripted finishes) must commit before awarding catch-up XP.
+ const startLv=p.lv,startXp=p.xp,amount=maritimeBonus(m,p,first);
+ const result=next(m);
+ if(amount&&!m._maritimePaid&&m.dying&&G.P===p&&p.lv<MAXLV){
+  m._maritimePaid=true;
+  let earned=p.xp-startXp;
+  for(let lv=startLv;lv<p.lv;lv++)earned+=xpToNext(lv);
+  const shortfall=amount-earned;
+  if(shortfall>0)gainXp(Math.round(shortfall/((p.xpBT>0?1.5:1)*xpEventMul())));
+ }
+ return result;
+});
+for(const id of MARITIME_BOSSES.keys())if(!DAWN_RETO[id])DAWN_RETO[id]=1;
+function maritimeHit(base,lv,p,heavy){
+ const defense=dmgRedP(p.S.def,lv),native=base*defense/p.S.maxhp;
+ // Compress extreme builds without erasing the benefit of defence.
+ const min=heavy?.135:.075,max=heavy?.48:.31;
+ const share=clamp(native,min,max/1.1);
+ return share*p.S.maxhp/defense;
+}
+hookAround('hurtPlayer',(next,base,src)=>{
+ const p=G.P,b=src?.dawnReto||src?.orangeBoss||DAWN_RETO_SRC;
+ const id=b?.mid||src?.mid;
+ if(!p?.S?.maxhp||!MARITIME_BOSSES.has(id)||src?.pvp||base<=0)return next(base,src);
+ const lv=b?.lv||src?.lv||BOSSES[id].lv;
+ const multiplier=b?.boss?DAWN_RETO[b.mid]||1:1;
+ const heavy=src?.maritimeHeavy??(!b?.atk||base>=b.atk*1.20);
+ return next(maritimeHit(base*multiplier,lv,p,heavy)/multiplier,{...src,lv});
+});
+const maritimeCrewFloor=(m,floor)=>MARITIME_BOSSES.has(m.mid)?Math.max(floor,.34):floor;
+GSIS.unshift(['maritime703',L2('Progresión de Dawn y Grand Line','Dawn and Grand Line progression'),()=>[
+ L2('Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Villa Syrup 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.',
+ 'Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Syrup Village 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.'),
+ L2('Grand Line: Campanas 620 → Drum 650 → Alabasta 670 → Jaya y Skypiea 680. Terminar la ruta de Skypiea puede llevarte a nivel 700.',
+ 'Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Completing the Skypiea route can take you to level 700.'),
+ L2('Little Garden se mantiene como reto de nivel 700. En la primera visita, derrota a los jefes en orden para aprovechar la experiencia.',
+ 'Little Garden remains a level 700 challenge. On your first visit, defeat the bosses in order to make the most of their XP.')
+],()=>({m:'dawn',loc:DAWN_BUOY,t:L2('Mar de Dawn','Dawn Sea')})]);
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
