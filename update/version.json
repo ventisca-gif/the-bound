@@ -1,21 +1,21 @@
 {
- "build": 322,
- "ver": "7.00",
+ "build": 323,
+ "ver": "7.01",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 64118379,
- "sha256": "0b041b8503aa4d4af376b1aa30419ed17138c7dea3f77d8846b62f448823052d",
+ "size": 64125191,
+ "sha256": "5ea1a490e025f7b4e71ccb7e5f6ed376177087bc0336bd98db75ce92e56f2f23",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43010649,
- "gzSha256": "734414bec6425b1eebeada3a450dbb67c37d597e5d3c0425547f79cfda579d4e",
+ "gzSize": 43012938,
+ "gzSha256": "bbe4b92ce98aa651fddb12f9b41e86167ebfb9a2839a3835f78a24b1de49beff",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."
+   "Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."
   ],
   "en": [
-   "The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."
+   "Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."
   ]
  }
 }
