@@ -9,6 +9,7 @@ function makeGrandLine(){
  populateGrandLinePort(M);
  drPopulate(M);
  alPopulate(M);
+ jayaPopulate(M);
  M.drawMissingChunk=(g,cx,cy,ox,oy)=>glpDrawMissingChunk(M,g,cx,cy,ox,oy);M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),P.x,P.y+16,P.dir);};
  G.maps[GL_ID]=M;return M;
 }
@@ -37,7 +38,8 @@ hookAround('renderChunk',(next,M,cx,cy)=>{
  const inBellhaven=left<234&&left+CH>123&&top<409&&top+CH>316;
  const inDrum=M.drum&&left<=DR_R[2]&&left+CH>=DR_R[0]&&top<=DR_R[3]&&top+CH>=DR_R[1];
  const inAl=M.alabasta&&left<=AL_BOX[2]&&left+CH>=AL_BOX[0]&&top<=AL_BOX[3]&&top+CH>=AL_BOX[1];
- if(inBellhaven||inDrum||inAl)return finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy));
+ const inJaya=M.jaya&&left<=JAYA_BOX[2]&&left+CH>=JAYA_BOX[0]&&top<=JAYA_BOX[3]&&top+CH>=JAYA_BOX[1];
+ if(inBellhaven||inDrum||inAl||inJaya)return finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy));
  const p=new Pix(CHP,CHP);for(let y=0;y<CHP;y++)for(let x=0;x<CHP;x++){
   const px=cx*CHP+x,py=cy*CHP+y;p.set(x,y,dawnSouthernWaterPixel(px,py,false,(py&127)*128+(px&127)));
  }return p.canvas();
@@ -45,14 +47,14 @@ hookAround('renderChunk',(next,M,cx,cy)=>{
 // Disable Dawn encounters, island events and scheduled raids only while updating the empty new sea.
 // Rendering and sailing still see dawn=true, so no duplicate movement or ship systems are needed.
 hookAround('v33Tick',(next,dt)=>{
- const M=G.map;if(!M?.grandLine)return next(dt);
+ const M=G.map;if(!M?.grandLine&&!M?.skypiea)return next(dt);
  const d=M.dawn;M.dawn=0;try{return next(dt);}finally{M.dawn=d;}
 });
-hookBefore('nvOn',()=>{if(G.map?.grandLine)return HOOK_SKIP;});
-hookBefore('rmCanStart',()=>{if(G.map?.grandLine)return HOOK_SKIP;});
-hookBefore('wiCanStart',()=>{if(G.map?.grandLine)return HOOK_SKIP;});
-hookBefore('mrTick',()=>{if(G.map?.grandLine){MR.boat=null;return HOOK_SKIP;}});
-hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
+hookBefore('nvOn',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('rmCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('wiCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
+hookBefore('mrTick',()=>{if(G.map?.grandLine||G.map?.skypiea){MR.boat=null;return HOOK_SKIP;}});
+hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m===SKYJ_ID?JAYA_STREAM.slice():G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
 function rmaRegionalScale(){const P=G.P;return G.map?.rmCape?.visualV2&&P&&P.x>=1440*16&&P.x<1632*16&&P.y>=RMA_TOP*16&&P.y<(RMA_CAPE_Y+144)*16&&!merryDeck() ? .42 : 1;}
 hookAfter('dawnMerrySprite',S=>{
  if(!S||rmaRegionalScale()===1)return;
@@ -68,10 +70,10 @@ hookAfter('serializeP',(save,P)=>{
 hookAround('selvaRestoreStay',(next,P)=>{
  const S=P.rmaStay;if(!S||!['dawn',GL_ID].includes(S.m))return next(P);
  const M=S.m===GL_ID?makeGrandLine():makeDawn();
- if(S.m===GL_ID&&!S.h&&(S.b?.bellhaven||S.b?.drum||S.b?.alabasta)&&S.b.h){
+ if(S.m===GL_ID&&!S.h&&(S.b?.bellhaven||S.b?.drum||S.b?.alabasta||S.b?.jaya)&&S.b.h){
   const tx=Math.floor(S.x/16),ty=Math.floor(S.y/16);
   const i=tileAt(M,tx,ty);
-  const [x,y]=i>=0&&!SOLID_T[M.ter[i]]&&!M.solidO[i]?[S.x,S.y]:dawnPx(S.b.alabasta?AL_PIER:S.b.drum?DRUM_PIER:GL_PORT_PIER);
+  const [x,y]=i>=0&&!SOLID_T[M.ter[i]]&&!M.solidO[i]?[S.x,S.y]:dawnPx(S.b.alabasta?AL_PIER:S.b.drum?DRUM_PIER:S.b.jaya?JAYA_PIER:GL_PORT_PIER);
   P.inside=null;P.dawnHelm=null;P.dawnBoat=S.b;return {map:M,x,y};
  }
  P.dawnHelm=S.h||S.b?.h||dawnHelm('skiff',{x:P.retX,y:P.retY});
@@ -84,7 +86,7 @@ hookAround('selvaRestoreStay',(next,P)=>{
 });
 hookAfter('setMap',(_,M)=>{
  const P=G.P;if(!P||G.map!==M)return;
- if(M.grandLine){NV.foes=[];NV.shots=[];NV.marks=[];NV.storm=null;ARC.foes=[];ARC.rm=null;ARC.wi=null;MR.boat=null;return;}
+ if(M.grandLine||M.skypiea){NV.foes=[];NV.shots=[];NV.marks=[];NV.storm=null;ARC.foes=[];ARC.rm=null;ARC.wi=null;MR.boat=null;return;}
  if(!M.rmCape)return;
  const inZone=P.x>=1440*16&&P.x<1632*16&&P.y>=RMA_TOP*16&&P.y<(RMA_CAPE_Y+144)*16;
  if(P._rmaRestoreFoot){const S=P._rmaRestoreFoot;delete P._rmaRestoreFoot;P.dawnBoat=S.b;P.dawnHelm=null;
@@ -116,7 +118,7 @@ hookAfter('renderMap',()=>{
  g.textAlign='center';g.textBaseline='bottom';
  g.font='bold 13px sans-serif';g.lineJoin='round';g.lineWidth=3;
  g.strokeStyle='#14283a';g.fillStyle='#fff1cd';
- for(const [name,x,y] of [[DRUM,DRUM_PIER[0],DR_R[1]-8],[AL_NAME,AL_PIER[0],AL_BOX[1]-8]]){
+ for(const [name,x,y] of [['Jaya',JAYA_PIER[0]+65,JAYA_BOX[1]-8],[DRUM,DRUM_PIER[0],DR_R[1]-8],[AL_NAME,AL_PIER[0],AL_BOX[1]-8]]){
   g.strokeText(name,x*sx,y*sy);g.fillText(name,x*sx,y*sy);
  }
  g.restore();
