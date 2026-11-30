@@ -44,10 +44,16 @@ with sync_playwright() as pw:
         rematches++;
         if(rematches>18)throw Error('too many rematches '+start);
        }
-       check(rematches>=2,'at least two rematches '+start);
+       check(rematches+ids.length>=12&&rematches+ids.length<=17,'12–17 total boss wins '+start);
        results.route.push({start,end,rematches});
       }
       check(p.lv===700,'route ends at 700');
+      p.lv=598;
+      const pearl=mock('baratie_pearl',590),krieg=mock('baratie_krieg',595);
+      check(maritimeBonus(pearl,p,false)<maritimeBonus(krieg,p,false),'lower level boss pays less');
+      const current=maritimeBonus(krieg,p,false)/xpToNext(p.lv);
+      p.lv=601;
+      check(maritimeBonus(krieg,p,false)/xpToNext(p.lv)<current,'old island pays less');
       const catalog=[...MARITIME_BOSSES].filter(([id])=>BOSSES[id]).map(([id,row])=>[id,BOSSES[id],row]);
       check(catalog.length>=55,'maritime boss catalog');
       for(const [id,d,row] of catalog){

@@ -13,8 +13,10 @@ const MARITIME_STORY=[
  [680,700,SKYJ_STAGES.map(([id])=>skyjBoss(id))]
 ];
 const MARITIME_BOSSES=new Map();
-for(const [min,max,ids] of MARITIME_STORY)
- for(const id of ids)MARITIME_BOSSES.set(id,{max,rate:Math.min(4,(max-min)/(ids.length+5))});
+for(const [min,max,ids] of MARITIME_STORY){
+ const strongest=Math.max(...ids.map(id=>BOSSES[id].lv));
+ for(const id of ids)MARITIME_BOSSES.set(id,{max,strongest,rate:Math.min(4,(max-min)/15)});
+}
 for(const id of Object.keys(BOSSES)){
  if(MARITIME_BOSSES.has(id))continue;
  if(/^(dawn_|alvida_sube$|nezumi_boss$|jy_buscado$|inf_|shimo_|mhq_|lg_|exp_boss_|alabasta_boss_)/.test(id))
@@ -33,7 +35,12 @@ function maritimeBonus(m,p,first){
  const row=MARITIME_BOSSES.get(m.mid);
  if(!row)return 0;
  if(p.lv>Math.max(m.lv+36,row.max||0))return 0;
- const rate=row.optional?.55:p.lv>=row.max?.25:Math.min(4,row.rate*(first?1.15:1));
+ const span=row.optional&&MARITIME_STORY.find(([min,max])=>m.lv>=min&&m.lv<max);
+ const end=span?span[1]:row.max;
+ const baseRate=span?Math.min(4,(span[1]-span[0])/15):row.rate??.55;
+ const strongest=span?Math.max(...span[2].map(id=>BOSSES[id].lv)):row.strongest||m.lv;
+ const rank=clamp(1-(strongest-m.lv)*.012,.88,1);
+ const rate=p.lv>=end?Math.min(.25,baseRate*.35)*rank:Math.min(4,baseRate*rank*(first?1.05:1));
  return Math.round(xpToNext(p.lv)*rate);
 }
 hookAround('killMob',(next,m)=>{
@@ -75,6 +82,6 @@ GSIS.unshift(['maritime703',L2('Progresión de Dawn y Grand Line','Dawn and Gran
  'Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Syrup Village 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.'),
  L2('Grand Line: Campanas 620 → Drum 650 → Alabasta 670 → Jaya y Skypiea 680. Repite los jefes de Skypiea para alcanzar el nivel 700.',
  'Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Replay Skypiea bosses to reach level 700.'),
- L2('Little Garden se mantiene como reto de nivel 700. Haz revanchas en la isla actual para subir de nivel. Cuando alcances el nivel de la siguiente isla, las revanchas anteriores dan menos experiencia.',
- 'Little Garden remains a level 700 challenge. Replay bosses on your current island to level up. Older rematches give less experience after you reach the next island’s level.')
+ L2('Little Garden se mantiene como reto de nivel 700. Combina unas 12 a 17 victorias contra jefes por tramo, contando la historia y las revanchas. Cuando alcances el nivel de la siguiente isla, las revanchas anteriores dan menos experiencia.',
+ 'Little Garden remains a level 700 challenge. Aim for about 12 to 17 boss victories per stretch, including story battles and rematches. Older rematches give less experience after you reach the next island’s level.')
 ],()=>({m:'dawn',loc:DAWN_BUOY,t:L2('Mar de Dawn','Dawn Sea')})]);
