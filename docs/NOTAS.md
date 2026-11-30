@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.02 · Expediciones del Merry y Puerto del Revés
+
+- El dial perdido y la inscripción de Shandora se inician en el Merry. Usopp intercepta orbes, Robin abre rutas del asedio y Conis permite elegir el destino de la réplica de la campana.
+- Revancha de Enel con carriles inclinados y conductores de grupo. Crocodile cierra una ruta con arena y el rival de Mock Town responde al estilo de ataque.
+- Puerto del Revés aparece en Grand Line al este de Jaya. La calle baja cambia con la marea y se puede recorrer en barca. La compuerta se rompe durante la pelea.
+
 ## 7.01 · Atuendos de los jefes de Skypiea
 
 - Atuendos por jefe de Jaya y Skypiea. Enel incluye el aro, cuatro tambores, faja cruzada, bombachos estampados y tobilleras. Las prendas existentes conservan su ID.

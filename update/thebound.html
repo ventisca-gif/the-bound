@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.01 · Atuendos de los jefes de Skypiea</div>
+  <div class="tfoot">v7.02 · Expediciones del Merry y Puerto del Revés</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.01', GAME_BUILD = 323;
+const GAME_VER = '7.02', GAME_BUILD = 324;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.02","b":324,"d":"2026-11-29","es":["Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del Revés."],"en":["Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."]},
 {"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
 {"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
 {"v": "6.99", "b": 321, "d": "2026-11-29", "es": ["Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."], "en": ["Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."]},
@@ -43348,7 +43349,13 @@ function dawnLandingNotice(){return L2('Para desembarcar en Foosha, Little Garde
 function dawnMarinaTalk(){return dawnLandingNotice()+' '+L2('Puedes navegar por el Mar de Dawn desde nivel 500.','You can sail the Dawn Sea at level 500.');}
 DLG_HOOKS.push((npc,opts)=>{if(npc.id==='marina')opts.push({label:L2('Islas de Dawn · Fruta del Diablo','Dawn islands · Devil Fruit'),icon:['ways'],fn:()=>typeText(dawnMarinaTalk())});if(npc.id==='dawn_shanks')opts.push({label:L2('Romance Dawn · el comienzo','Romance Dawn · the beginning'),icon:['talk'],fn:()=>typeText(L2('Esta es la primera escala de nuestra historia: Foosha, Makino, los molinos y el sueño de Luffy. Cuando se abra el viaje, nos encontrarás aquí.','This is the first stop in our story: Foosha, Makino, the windmills and Luffy’s dream. When the voyage opens, you will find us here.'))});});
 // One hard gate shared by every public arrival path: inventory or map browsing never bypasses it.
-{const old=setMap;setMap=function(M,x,y,dir){if(M?.dawn&&!DAWN_TRAVEL_OPEN&&!G.P?.dawnHelm&&!(M.grandLine&&G.P?.dawnBoat?.bellhaven)){toast(dawnLandingNotice(),'info',5);return false;}return old.apply(this,arguments);};}
+{const old=setMap;setMap=function(M,x,y,dir){
+ const berth=G.P?.dawnBoat;
+ const ashore=berth&&(M?.grandLine&&(berth.bellhaven||berth.drum||berth.alabasta||berth.jaya)
+  ||M?.skypiea&&berth.skypiea||M?.tidePort&&berth.tidePort);
+ if(M?.dawn&&!DAWN_TRAVEL_OPEN&&!G.P?.dawnHelm&&!ashore){toast(dawnLandingNotice(),'info',5);return false;}
+ return old.apply(this,arguments);
+};}
 function dawnSpawnPeople(M){
  for(const d of M.npcDefs){
   if(d.id==='dawn_luffy'&&G.P.dawnCrewJoined||d.id==='alabasta_robin'&&G.P.alabastaRobin)continue;
@@ -50597,7 +50604,7 @@ function rareDock(landing){
 }
 function dawnCrewMenu(){
  const P=G.P;
- if(!P?.dawnCrewJoined||!(G.map?.id==='dawn'||G.map?.grandLine))return;
+ if(!P?.dawnCrewJoined||!(G.map?.id==='dawn'||G.map?.grandLine||G.map?.skypiea||G.map?.tidePort))return;
  const mask=dawnCrewMask(P);
  const labels=DAWN_CREW.flatMap(([,name,role],i)=>!(dawnCrewAvailable(P)&(1<<i))?[]:[[name,role,i]]).map(([name,role,i])=>[
   name+' · '+(i===2?L2('Al timón','At the helm'):(mask&(1<<i))?L2('A tierra','Ashore'):L2('A bordo','On board'))+' · '+role,
@@ -50619,7 +50626,7 @@ XACT.rare_land=[L2('Desembarcar en la Isla de los Animales Raros','Land on the I
 XACT.rare_sail=[L2('Volver a la embarcación','Return to your ship'),'ways',()=>rareDock(false)];
 function dawnCrewAtHelm(){
  const P=G.P,H=P?.dawnHelm;
- return (G.map?.id==='dawn'||G.map?.grandLine)&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
+ return (G.map?.id==='dawn'||G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)&&P?.dawnCrewJoined&&!P.dead&&H&&H.kind!=='swim';
 }
 function dawnTalkAboard(){
  if(!dawnCrewAtHelm())return;
@@ -56792,7 +56799,7 @@ function mbGoDown() {
 function mbGoUp() {
   const P = G.P, S = P._mbTrip; if (G.fading || P.dead) return;
   transition(() => {
-    P.inside = null; P._mbTrip = null; const M = S?.m===SKYJ_ID ? makeSkypiea() : S?.m===GL_ID ? makeGrandLine() : makeDawn();
+    P.inside = null; P._mbTrip = null; const M = S?.m===EXP_TIDE_ID ? makeTidePort() : S?.m===SKYJ_ID ? makeSkypiea() : S?.m===GL_ID ? makeGrandLine() : makeDawn();
     if (S && S.h) { P.dawnHelm = S.h; setMap(M, S.x, S.y, S.dir || 'down'); }
     else { const [x, y] = dawnPx(ORANGE_QUAY); P.dawnHelm = dawnHelm('skiff', { x, y }); setMap(M, x, y, 'down'); }
     markDirty(true);
@@ -62351,14 +62358,14 @@ hookAround('renderChunk',(next,M,cx,cy)=>{
 // Disable Dawn encounters, island events and scheduled raids only while updating the empty new sea.
 // Rendering and sailing still see dawn=true, so no duplicate movement or ship systems are needed.
 hookAround('v33Tick',(next,dt)=>{
- const M=G.map;if(!M?.grandLine&&!M?.skypiea)return next(dt);
+ const M=G.map;if(!M?.grandLine&&!M?.skypiea&&!M?.tidePort)return next(dt);
  const d=M.dawn;M.dawn=0;try{return next(dt);}finally{M.dawn=d;}
 });
-hookBefore('nvOn',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
-hookBefore('rmCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
-hookBefore('wiCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea)return HOOK_SKIP;});
-hookBefore('mrTick',()=>{if(G.map?.grandLine||G.map?.skypiea){MR.boat=null;return HOOK_SKIP;}});
-hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m===SKYJ_ID?JAYA_STREAM.slice():G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
+hookBefore('nvOn',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
+hookBefore('rmCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
+hookBefore('wiCanStart',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort)return HOOK_SKIP;});
+hookBefore('mrTick',()=>{if(G.map?.grandLine||G.map?.skypiea||G.map?.tidePort){MR.boat=null;return HOOK_SKIP;}});
+hookAround('wpRoute',(next,wp)=>G.map?.grandLine&&wp.m===EXP_TIDE_ID?EXP_TIDE_SEA.slice():G.map?.grandLine&&wp.m===SKYJ_ID?JAYA_STREAM.slice():G.map?.grandLine&&wp.m!==GL_ID?GL_RETURN.slice():G.map?.rmCape&&wp.m===GL_ID?RMC_EXIT.slice():next(wp));
 function rmaRegionalScale(){const P=G.P;return G.map?.rmCape?.visualV2&&P&&P.x>=1440*16&&P.x<1632*16&&P.y>=RMA_TOP*16&&P.y<(RMA_CAPE_Y+144)*16&&!merryDeck() ? .42 : 1;}
 hookAfter('dawnMerrySprite',S=>{
  if(!S||rmaRegionalScale()===1)return;
@@ -62642,7 +62649,7 @@ V33_TICKS.push(dt=>{
     M.glpCrew={owner:P};
   }
   const boss=G.bossBar;
-  const target=boss?.map===M.id&&(GL_PORT_FOES.some(([id])=>id===boss.mid)||DR_RUN.active?.boss===boss||AL_RUN.active?.boss===boss||SKYJ_RUN.active?.boss===boss)?boss:null;
+  const target=boss?.map===M.id&&(GL_PORT_FOES.some(([id])=>id===boss.mid)||DR_RUN.active?.boss===boss||AL_RUN.active?.boss===boss||SKYJ_RUN.active?.boss===boss||EXP.run?.boss===boss)?boss:null;
   dawnCrewFollow(M,P,dt,M.glpCrew,glpDuel?GLP_DUEL_CREW:null,target);
 });
 const GLP_DUEL_BEATS = [
@@ -66932,7 +66939,7 @@ function alEnd(run){
 }
 function alStart(){
  const p=G.P;
- if(!alFoot()||p.lv<AL_LV||!p.dawnCrewJoined||AL_RUN.active)return;
+ if(EXP.run||!alFoot()||p.lv<AL_LV||!p.dawnCrewJoined||AL_RUN.active)return;
  closeDialog();
  const run=AL_RUN.active={map:G.map,owner:p,stage:0,boss:null};
  alCine(['arrival'],()=>alNext(run));
@@ -67666,7 +67673,7 @@ function skyjEnd(run){
  SKYJ_RUN.active=null;
 }
 function skyjStart(stage,scene){
- if(SKYJ_RUN.active||G.P.lv<SKYJ_LEVEL||!G.P.dawnCrewJoined)return;
+ if(EXP.run||SKYJ_RUN.active||G.P.lv<SKYJ_LEVEL||!G.P.dawnCrewJoined)return;
  closeDialog();
  const run=SKYJ_RUN.active={map:G.map,owner:G.P,stage,boss:null};
  skyjCine(scene,()=>{if(SKYJ_RUN.active===run)skyjAim(run);});
@@ -67689,7 +67696,7 @@ V33_TICKS.push(dt=>{
  const run=SKYJ_RUN.active,p=G.P,M=G.map;
  if(skyjOnIsland(p,M)&&p.dawnCrewJoined){
   if(M.glpCrew?.owner!==p){glpClearCrew(M);M.glpCrew={owner:p};}
-  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss,skyjStoryCrew(p,run));
+  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss||EXP.run?.boss,skyjStoryCrew(p,run));
  }else if(M.skypiea)glpClearCrew(M);
  if(!run)return;
  if(run.owner!==p||run.map!==M||!(skyjOnJaya(p,M)||skyjOnIsland(p,M))||run.boss?.remove&&!run.boss.dying){skyjEnd(run);return;}
@@ -67764,6 +67771,7 @@ hookAround('bossMove',(next,m,move)=>{
  m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;m.skyjMove=key;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
  const strike=(px,py,radius,time,scale=1)=>telegraph({shape:'circle',x:px,y:py,r:radius,dur:time,col:col+'60',cb:f=>{
   if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||run.finish||G.map!==run.map)return;
+  if(key==='orbs'&&expIntercept(run,f))return;
   if(skyjInsideStrike(p,f,radius))hurtPlayer(skyjStrikeDamage(m,key,mul*scale,p),{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
   skyjHitCrew(key,f,radius);
   const trial=SKYJ_TRIAL_ART[key];
@@ -68290,6 +68298,564 @@ for(const [id,slot,k,m,s,es,en] of SKYJ_LOOKS){
  skyjCosmeticFit(id,slot,k,m,s,{label:L2(es,en),cover,o:m,i:s,tr:s,nopaint:id==='ohm',
   ...(id==='wyper'&&slot==='body'?{l:[C('#7f1c1e'),C('#bd3e37')]}:{})});
 }
+
+// Post-arc encounters, the Merry's personal missions, and their rewards.
+const EXP_SITE={
+ maxim:{map:SKYJ_ID,at:[336,103],boss:skyjBoss('enel'),lv:690,title:L2('Maxim a la deriva','Drifting Maxim')},
+ sand:{map:GL_ID,at:[783,316],boss:AL_ENEMY('croc3'),lv:686,title:L2('Asedio de arena','Sand Siege')},
+ dial:{map:SKYJ_ID,at:[173,148],boss:skyjBoss('satori'),lv:682,title:L2('El dial perdido','The Missing Dial')},
+ rival:{map:GL_ID,at:[346,177],boss:skyjBoss('bellamy'),lv:684,title:L2('Duelo de Mock Town','Mock Town Duel')},
+ tide:{map:'puerto_reves',at:[65,40],boss:AL_ENEMY('one'),lv:688,title:L2('Guardián de la compuerta','Floodgate Keeper')}
+};
+const EXP_ORB_CLUE=[151,144], EXP_RUNE=[283,146], EXP_BELL=[365,93], EXP_REBUILD=[147,145];
+const EXP={run:null,peer:null};
+SAVEKEYS.push('expDial','expRobin','expSupport','expBell','expWins');
+const expId=key=>'exp_boss_'+key;
+for(const [key,site] of Object.entries(EXP_SITE)){
+ const old=BOSSES[site.boss];
+ BOSSES[expId(key)]={...old,lv:site.lv,n:key==='rival'?L2('Rival de Mock Town','Mock Town Rival'):key==='tide'?site.title:old.n,moves:['exp_'+key],drops:[]};
+ FAR.push('exp_'+key);NEAR.push('exp_'+key);
+}
+const EXP_PAL=[
+ [SY.marino,SY.oro],[SY.crema,SY.rojo],[SY.celeste,SY.oro],[SY.negro,SY.rojo],[SY.oliva,SY.celeste]
+];
+Object.keys(EXP_SITE).forEach((key,i)=>{
+ const id='c_exp_'+key,n=EXP_SITE[key].title,[m,s]=EXP_PAL[i];
+ cosm(id,n,'body',()=>({k:'coat',m,s,cuff:s}),{src:n});
+ it('cosi_'+id,{n,t:'cos',cos:id,price:0,rar:4,icon:['hanger']});
+});
+function expNear(at,r=77){return conomiNear(G.P,at,r);}
+function expSignal(at,n,map=G.map.id){
+ setWp({m:map,loc:at,t:n});
+ if(G.P.wp)G.P.wp.exp=true;
+}
+function expStart(key,session=null){
+ const p=G.P,M=G.map,site=EXP_SITE[key];
+ if(!site||EXP.run||SKYJ_RUN.active||AL_RUN.active||M.id!==site.map||p.dead||p.dawnHelm||p.lv<site.lv||!expNear(site.at,170))return false;
+ if(key==='maxim'&&!p.skyjRuns||key==='sand'&&!p.alabastaRuns||key==='dial'&&!(p.expDial>=2))return false;
+ const pos=dawnPx(site.at),[x,y]=freePxNear(M,...pos,5)||pos;
+ const m=spawnMob(expId(key),site.lv,x,y,0,null,true);
+ Object.assign(m,{state:'fight',cd:1.15,mcd:.95,noLeash:1});
+ EXP.run={key,boss:m,map:M,owner:p,last:0,ranged:0,near:0,forme:0,gate:false,session:session?.id??null,
+  leader:session?.leader??null,lane:[0,0],sweep:0,conductors:[0,0],nextSupport:0};
+ if(p.wp?.exp)p.wp=null;
+ showBoss(m);banner(site.title,session?L2('Grupo: uno combate, otro apaga los conductores.','Party: one fights, the other disables conductors.'):'');
+ return true;
+}
+function expEnd(run,won){
+ if(EXP.run!==run)return;
+ if(!won&&!run.boss.dying)run.boss.remove=true;
+ if(G.bossBar===run.boss)showBoss(null);
+ EXP.run=null;
+ if(!won)return;
+ const p=run.owner;
+ (p.expWins??={})[run.key]=1+(p.expWins[run.key]||0);
+ giveCosmetic('c_exp_'+run.key);
+ if(run.key==='dial'){
+  p.expDial=3;
+  banner(EXP_SITE.dial.title,L2('Dial recuperado. Habla con Usopp en el Merry.','Dial recovered. Talk to Usopp aboard the Merry.'));
+ }
+ markDirty(true);
+}
+hookAfter('killMob',(_,m)=>{if(EXP.run?.boss===m)expEnd(EXP.run,true);});
+V33_TICKS.push(()=>{
+ const r=EXP.run;
+ if(!r)return;
+ const p=G.P,m=r.boss;
+ if(r.map!==G.map||p!==r.owner||p.dead||p.dawnHelm||m.remove){expEnd(r,false);return;}
+ if(!r.gate&&r.key==='tide'&&m.hp<m.maxhp*.55){
+  r.gate=true;expSetTide(r.map,true);
+  banner(L2('¡Compuerta rota!','Floodgate broken!'),L2('La calle baja se inundó. Usa el paso elevado.','Low Street flooded. Take the raised walkway.'));
+ }
+});
+function expHurt(run,w){
+ const m=run.boss;
+ hurtPlayer(m.atk*w,{type:'mob',boss:true,mid:m.mid,lv:m.lv,name:m.name});
+}
+function expStrike(run,x,y,r,time,w,options={}){
+ telegraph({shape:'circle',x,y,r,dur:time,col:'#ef954775',cb:f=>{
+  if(EXP.run!==run||G.map!==run.map||run.boss.dying)return;
+  if(options.orb&&expIntercept(run,f))return;
+  const p=G.P;
+  if(dist2(p.x,p.y,f.x,f.y)<r*r)expHurt(run,w);
+  addFx({type:options.orb?'skyjLightning':'ring',trials:true,art:1,x,y,r,dur:.46,col:options.orb?'#c6f5ff':'#ffbc7c'});
+ }});
+}
+function expLine(run,x,y,angle,length,width,duration,weight,color='#c0ecff'){
+ telegraph({shape:'line',x,y,ang:angle,len:length,w:width,dur:duration,col:color+'70',cb:()=>{
+  if(EXP.run!==run||run.boss.dying)return;
+  const p=G.P,dx=p.x-x,dy=p.y-y,a=dx*Math.cos(angle)+dy*Math.sin(angle),b=dy*Math.cos(angle)-dx*Math.sin(angle);
+  if(a>=0&&a<=length&&Math.abs(b)<=width/2)expHurt(run,weight);
+  addFx({type:'bolt',x,y:y-7,x2:x+Math.cos(angle)*length,y2:y+Math.sin(angle)*length-7,dur:.24,col:color});
+ }});
+}
+function expIntercept(run,f){
+ const p=G.P;
+ if(p.expSupport!=='dial'||p.expDial!==4||G.t<run.nextSupport)return false;
+ const usopp=run.map.glpCrew?.crew?.find(e=>e?.id===SYRUP_USOPP&&!e.remove&&dist2(e.x,e.y,f.x,f.y)<230**2);
+ if(!usopp)return false;
+ run.nextSupport=G.t+13;
+ usopp.dir=dirFromVec(f.x-usopp.x,f.y-usopp.y);setAnim(usopp,'atk');
+ addFx({type:'line',x:usopp.x,y:usopp.y-18,x2:f.x,y2:f.y-5,dur:.25,col:'#fff0a1'});
+ addFx({type:'ring',x:f.x,y:f.y,r:28,dur:.36,col:'#b4efff'});
+ floatText(f.x,f.y-24,L2('¡Orbe interceptado!','Orb intercepted!'),'#aaeaff');
+ return true;
+}
+function expForm(p){return p.srF||tmActive(p)||goroAmaruActive(p)||p.gfusen>G.t;}
+hookAround('hitMob',(next,m,base,src)=>{
+ const r=EXP.run;
+ if(r?.key!=='rival'||m!==r.boss||src?.summon||src?.chain)return next(m,base,src);
+ const p=G.P;
+ if(dist2(p.x,p.y,m.x,m.y)>86**2)r.ranged++;else r.near++;
+ if(expForm(p))r.forme++;
+ const guarded=(r.guardUntil||0)>G.t;
+ return next(m,guarded?base*.8:base,src);
+});
+hookAround('bossMove',(next,m,move)=>{
+ const r=EXP.run,p=G.P;
+ if(r?.boss!==m||move!=='exp_'+r.key)return next(m,move);
+ setAnim(m,'atk');mobFace(m,p.x-m.x,p.y-m.y);
+ r.sweep++;
+ const [x,y]=dawnPx(EXP_SITE[r.key].at);
+ if(r.key==='maxim'){
+  const slope=r.sweep%2?-.17:.17,edge=r.sweep%2?x-173:x+174;
+  const angle=r.sweep%2?slope:Math.PI+slope;
+  const now=G.t,disabled=r.conductors.some(t=>t>now);
+  m.busyT=1.65;
+  expLine(r,edge,y-50,angle,346,34,.92,1.42);
+  expLine(r,edge,y+64,angle,346,34,1.35,1.54);
+  if(!disabled)expStrike(r,p.x,p.y,47,1.56,1.88);
+  else floatText(m.x,m.y-62,L2('Raigo interrumpido','Raigo interrupted'),'#9ef3b2');
+ }else if(r.key==='sand'){
+  const off=r.sweep%2?56:-56;
+  expStrike(r,x+off,y,57,.89,1.63);expStrike(r,x-off,y+42,56,1.34,1.75);m.busyT=1.47;
+  r.sand={x:x+off,y,end:G.t+3.7};
+  const robin=r.map.glpCrew?.crew?.find(e=>e?.id===AL_ROBIN&&!e.remove&&dist2(e.x,e.y,r.sand.x,r.sand.y)<180**2);
+  if(p.expSupport==='robin'&&p.expRobin===3&&robin&&G.t>=r.nextSupport){
+   r.sand.end=G.t;r.nextSupport=G.t+18;
+   floatText(robin.x,robin.y-39,L2('¡Ruta despejada!','Route cleared!'),'#f1b9ed');
+   addFx({type:'ring',x:x+off,y,r:56,dur:.4,col:'#efaaed'});
+  }
+ }else if(r.key==='dial'){
+  expStrike(r,p.x,p.y,40,.92,1.2,{orb:true});expStrike(r,p.x+(r.sweep%2?54:-54),p.y+23,36,1.34,1.4,{orb:true});m.busyT=1.44;
+ }else if(r.key==='rival'){
+  if(r.forme>=3){r.forme=0;r.guardUntil=G.t+2.2;
+   floatText(m.x,m.y-55,L2('Guardia · 2 s','Guard · 2 s'),'#ffda9b');
+   expStrike(r,m.x,m.y,49,.89,1.36);m.busyT=1.18;
+  }else if(r.ranged>r.near+2){
+   r.ranged=0;floatText(m.x,m.y-55,L2('Avance bajo cobertura','Cover rush'),'#ffda9b');
+   const angle=Math.atan2(p.y-m.y,p.x-m.x),map=G.map;
+   expLine(r,m.x,m.y,angle,142,30,.82,1.5);
+   addFx({type:'ring',x:m.x,y:m.y,r:29,dur:.72,col:'#f5d89d',tick:.70,cbTick:f=>{
+    if(EXP.run!==r||G.map!==map||m.dying||f.dashed)return;
+    f.dashed=true;for(let i=0;i<7;i++)moveEnt(map,m,Math.cos(angle)*7,Math.sin(angle)*7);
+   }});
+   m.busyT=.95;
+  }else {expStrike(r,p.x,p.y,30,.92,1.37);m.busyT=1.02;}
+ }else{
+  const d=r.gate?57:42;
+  expStrike(r,p.x,p.y,d,.9,r.gate?1.63:1.28);
+  if(r.gate)expLine(r,x-118,y+32,0,232,29,1.32,1.45,'#a8edff');
+  m.busyT=1.48;
+ }
+ m.skyjStrikeAt=G.t+.9;sfx('cast');
+});
+
+// Local and remote players use the same expedition identity and two physical stations.
+const EXP_CONDUCTORS=[[325,101],[347,105]];
+function expPartySend(verb,run,station){
+ if(!run?.session||!PARTY.id)return;
+ nfxPush({k:'exp702',v:verb,s:run.session,j:station});
+ netPresence(true);
+}
+function expMaximStart(){
+ if(!PARTY.id||!partyNear().length)return expStart('maxim');
+ if(PARTY.id===NET.myId){
+  const id=NET.myId+'-'+Math.floor(G.t*100).toString(36);
+  if(!expStart('maxim',{id,leader:NET.myId}))return false;
+  expPartySend('offer',EXP.run);return true;
+ }
+ if(EXP.peer?.until>G.t&&EXP.peer.leader===PARTY.id)
+  return expStart('maxim',{id:EXP.peer.id,leader:EXP.peer.leader});
+ toast(L2('El líder debe iniciar la revancha en el Maxim.','The party leader must start the rematch on the Maxim.'),'info');
+ return false;
+}
+function expConductor(index){
+ const r=EXP.run;
+ if(r?.key!=='maxim'||!r.session||!expNear(EXP_CONDUCTORS[index],65)||(r.conductors[index]||0)>G.t)return;
+ r.conductors[index]=G.t+9;
+ expPartySend('switch',r,index);
+ floatText(...dawnPx(EXP_CONDUCTORS[index]),L2('Apagado · 9 s','Offline · 9 s'),'#9ff9bd');
+}
+hookAround('nfxPlay',(next,r,e)=>{
+ if(e?.k!=='exp702')return next(r,e);
+ const p=G.P;
+ if(!p||p.dead||!PARTY.id||r.pt!==PARTY.id||r.map!==SKYJ_ID||p.map!==SKYJ_ID||e.m!==SKYJ_ID||
+  typeof e.s!=='string'||!e.s.startsWith(PARTY.id+'-')||!/^[-a-z0-9]{3,24}$/.test(e.s))return;
+ if(e.v==='offer'&&r.id===PARTY.id&&dist2(r.x,r.y,...dawnPx(EXP_SITE.maxim.at))<380**2){
+  EXP.peer={id:e.s,leader:r.id,until:G.t+4};
+  return;
+ }
+ const run=EXP.run,index=e.j;
+ if(e.v!=='switch'||run?.key!=='maxim'||run.session!==e.s||!Number.isInteger(index)||index<0||index>1||
+  dist2(r.x,r.y,...dawnPx(EXP_CONDUCTORS[index]))>96**2)return;
+ run.sweepOff=G.t;
+ run.conductors[index]=G.t+9;
+});
+V33_TICKS.push(()=>{
+ const r=EXP.run;
+ if(r?.session&&r.leader===NET.myId&&G.t>(r.last||0)+1){
+  r.last=G.t;expPartySend('offer',r);
+ }
+});
+XACT.exp_conductor0=[L2('Apagar conductor oeste','Disable west conductor'),'ways',()=>expConductor(0)];
+XACT.exp_conductor1=[L2('Apagar conductor este','Disable east conductor'),'ways',()=>expConductor(1)];
+XACT.exp_maxim=[L2('Iniciar revancha del Maxim','Start the Maxim rematch'),'sword',expMaximStart];
+XACT.exp_sand=[L2('Iniciar asedio de arena','Start Sand Siege'),'sword',()=>expStart('sand')];
+XACT.exp_rival=[L2('Desafiar al rival','Challenge the rival'),'sword',()=>expStart('rival')];
+XACT.exp_dial=[L2('Recuperar el dial de Satori','Recover Satori’s dial'),'sword',()=>expStart('dial')];
+XACT.exp_tide=[L2('Enfrentar al Guardián','Fight the Keeper'),'sword',()=>expStart('tide')];
+XACT.exp_clue=[L2('Examinar huellas y fragmentos de dial','Examine footprints and dial fragments'),'ways',()=>{
+ const p=G.P;if(!skyjOnIsland()||p.expDial!==1||!expNear(EXP_ORB_CLUE))return;
+ p.expDial=2;markDirty(true);expSignal(EXP_SITE.dial.at,EXP_SITE.dial.title);
+ toast(L2('Un fragmento de la Prueba de los Orbes. Sigue hacia Upper Yard.','A fragment from the Ordeal of Orbs. Head into Upper Yard.'),'quest');
+}];
+XACT.exp_inscription=[L2('Copiar la inscripción de Shandora','Copy Shandora’s inscription'),'ways',()=>{
+ const p=G.P;if(!skyjOnIsland()||p.expRobin!==1||!expNear(EXP_RUNE))return;
+ p.expRobin=2;markDirty(true);toast(L2('Inscripción copiada. Enséñasela a Robin en el Merry.','Inscription copied. Show Robin aboard the Merry.'),'quest');
+}];
+function expChooseBell(mode){
+ const p=G.P;
+ if(!p.skyjRuns||p.expBell||!skyjOnIsland())return;
+ p.expBell=mode;expCelebrate(G.map);giveCosmetic('c_exp_bell');markDirty(true);
+ toast(mode==='merry'?L2('Réplica instalada bajo cubierta.','Replica installed below deck.'):L2('Campana restaurada en la plaza.','Bell restored in the square.'),'quest');
+}
+cosm('c_exp_bell',L2('Abrigo de la campana','Bell coat'),'body',()=>({k:'coat',m:SY.celeste,s:SY.oro}),{src:'Shandora'});
+it('cosi_c_exp_bell',{n:L2('Abrigo de la campana','Bell coat'),t:'cos',cos:'c_exp_bell',price:0,rar:4,icon:['hanger']});
+DLG_HOOKS.push((npc,opts)=>{
+ const p=G.P;
+ if((npc.aboard||G.map?.id==='merry_bajo')&&npc.id===SYRUP_USOPP&&p.skyjRuns){
+  opts.push({label:L2('El dial perdido','The Missing Dial'),icon:['ways'],fn:()=>{
+   closeDialog();
+   if(!p.expDial){p.expDial=1;markDirty(true);}
+   if(p.expDial===3){p.expDial=4;p.expSupport='dial';markDirty(true);}
+   if(p.expDial===4){
+    toast(L2('Usopp usará el dial si va contigo a tierra.','Usopp uses the dial when in your shore party.'),'info');return;
+   }
+   expSignal(p.expDial===1?EXP_ORB_CLUE:EXP_SITE.dial.at,EXP_SITE.dial.title,SKYJ_ID);
+  }});
+  if(p.expDial===4)opts.push({label:p.expSupport==='dial'?L2('Apoyo de Usopp: retirar Dial','Usopp support: remove Dial'):L2('Apoyo de Usopp: equipar Dial','Usopp support: equip Dial'),icon:['ways'],fn:()=>{
+   p.expSupport=p.expSupport==='dial'?null:'dial';markDirty(true);closeDialog();
+  }});
+ }
+ if((npc.aboard||G.map?.id==='merry_bajo')&&npc.id===AL_ROBIN&&p.skyjRuns){
+  opts.push({label:L2('La inscripción de Shandora','Shandora’s inscription'),icon:['ways'],fn:()=>{
+   closeDialog();
+   if(p.expRobin===2){
+    p.expRobin=3;p.expSupport='robin';giveCosmetic('c_exp_bell');markDirty(true);
+    toast(L2('Robin ha descifrado la inscripción.','Robin deciphered the inscription.'),'quest');
+   }else if(p.expRobin!==3){
+    p.expRobin=1;markDirty(true);expSignal(EXP_RUNE,L2('Inscripción de Shandora','Shandora inscription'),SKYJ_ID);
+   }else toast(L2('La inscripción ya está en el cuaderno de Robin.','The inscription is in Robin’s notebook.'),'info');
+  }});
+  if(p.expRobin===3)opts.push({label:p.expSupport==='robin'?L2('Apoyo de Robin: retirar','Robin support: remove'):L2('Apoyo de Robin: abrir paso','Robin support: clear passage'),icon:['ways'],fn:()=>{
+   p.expSupport=p.expSupport==='robin'?null:'robin';markDirty(true);closeDialog();
+  }});
+ }
+ if(npc.id==='skyj_conis'&&p.skyjRuns&&!p.expBell){
+  opts.push({label:L2('Restaurar la campana en Angel Island','Restore the bell on Angel Island'),icon:['ways'],fn:()=>{closeDialog();expChooseBell('plaza');}});
+  opts.push({label:L2('Instalar una réplica en el Merry','Install a replica aboard the Merry'),icon:['ways'],fn:()=>{closeDialog();expChooseBell('merry');}});
+ }
+ if(npc.id==='skyj_conis'&&p.skyjRuns)opts.push({label:L2('Marcar la revancha del Maxim','Mark the Maxim rematch'),icon:['ways'],fn:()=>{closeDialog();expSignal(EXP_SITE.maxim.at,EXP_SITE.maxim.title,SKYJ_ID);}});
+ if(npc.id==='alabasta_vivi'&&p.alabastaRuns)opts.push({label:L2('Marcar el asedio de arena','Mark Sand Siege'),icon:['ways'],fn:()=>{closeDialog();expSignal(EXP_SITE.sand.at,EXP_SITE.sand.title,GL_ID);}});
+});
+function expRegionalAction(){
+ const p=G.P,r=EXP.run;
+ if(!p||p.dead||p.dawnHelm)return null;
+ if(r?.key==='maxim'&&r.session){
+  const i=EXP_CONDUCTORS.findIndex((at,j)=>expNear(at,65)&&r.conductors[j]<=G.t);
+  return i<0?null:'exp_conductor'+i;
+ }
+ if(r||SKYJ_RUN.active||AL_RUN.active)return null;
+ if(skyjOnIsland()){
+  if(p.expDial===1&&expNear(EXP_ORB_CLUE))return 'exp_clue';
+  if(p.expRobin===1&&expNear(EXP_RUNE))return 'exp_inscription';
+  if(p.expDial>=2&&p.lv>=682&&expNear(EXP_SITE.dial.at))return 'exp_dial';
+  if(p.skyjRuns&&p.lv>=690&&expNear(EXP_SITE.maxim.at))return 'exp_maxim';
+ }
+ if(alFoot()&&p.alabastaRuns&&p.lv>=686&&expNear(EXP_SITE.sand.at))return 'exp_sand';
+ if(skyjOnJaya()&&p.lv>=684&&expNear(EXP_SITE.rival.at))return 'exp_rival';
+ if(G.map?.tidePort&&p.lv>=688&&expNear(EXP_SITE.tide.at))return 'exp_tide';
+ return null;
+}
+hookAround('interactTarget',(next,...args)=>{
+ const key=expRoofAction()||expTideAction()||expRegionalAction();
+ return key?{kind:'xact',label:XACT[key][0],icon:XACT[key][1],o:{xact:key}}:next(...args);
+});
+
+hookAround('moveEnt',(next,M,e,dx,dy)=>{
+ const r=EXP.run,b=r?.sand;
+ if(e===G.P&&b?.end>G.t&&M===r.map){
+  const inside=(x,y)=>((x-b.x)/50)**2+((y-b.y)/29)**2<1;
+  if(!inside(e.x,e.y)&&inside(e.x+dx,e.y+dy))return false;
+ }
+ return next(M,e,dx,dy);
+});
+
+function expCelebrate(M){
+ if(!M?.skypiea||G.P?.expBell!=='plaza')return;
+ for(const [id,at] of [['skyj_celebrant1',[144,144]],['skyj_celebrant2',[149,148]],['skyj_celebrant3',[152,145]]]){
+  if(!G.ents.some(e=>e.map===M.id&&e.id===id&&!e.remove))
+   spawnNPC(id,...dawnPx(at),M.id,{face:'down',scene:true,expCelebrant:true});
+ }
+}
+for(const [i,src] of ['skyj_angel','skyj_pagaya','skyj_beret'].entries()){
+ const def=NPCS[src];
+ NPCS['skyj_celebrant'+(i+1)]={...def,atlas:()=>getAtlas('exp:celebrant:'+src,()=>buildAtlas(def.look,['idle','walk','cheer'],drawHero)),n:L2('Vecino de Angel Island','Angel Island resident'),
+  lines:[L2('Ya podemos volver a tocar la campana desde la plaza.','We can ring the bell from the square again.')]};
+}
+hookAfter('setMap',(_,M)=>{if(M===G.map)expCelebrate(M);});
+V33_TICKS.push(dt=>{
+ if(!G.map?.skypiea||G.P?.expBell!=='plaza')return;
+ for(const e of G.ents)if(e.map===G.map.id&&e.expCelebrant){
+  setAnim(e,'cheer',true);stepAnim(e,dt,2.5);
+ }
+});
+
+// Puerto del Revés: walk the low streets, then sail or take the raised roofs at high tide.
+const EXP_TIDE_ID='puerto_reves', EXP_TIDE_TITLE=L2('Puerto del Revés','Inside-Out Port');
+const EXP_TIDE_SEA=[641,172], EXP_TIDE_ENTRY=[16,47], EXP_TIDE_BERTH=[22,47];
+const EXP_TIDE_WEST=[33,46], EXP_TIDE_EAST=[72,46], EXP_TIDE_ROOF=[69,34];
+const EXP_TIDE_CHANNEL=[36,42,69,49];
+SAVEKEYS.push('expTideStay');
+function makeTidePort(){
+ if(G.maps[EXP_TIDE_ID])return G.maps[EXP_TIDE_ID];
+ const w=96,h=72,N=w*h;
+ const M={id:EXP_TIDE_ID,w,h,I:(x,y)=>y*w+x,ter:new Uint8Array(N),lvl:new Uint8Array(N),
+  reg:new Uint8Array(N),flags:new Uint8Array(N),chunks:new Map(),tidePort:true,dawn:1,overviewMinimap:true,
+  music:'town',dark:0,camps:[],bossAt:[],halos:[],temples:[],exit:{x:-9,y:-9},dawnData:{pois:[]}};
+ initMapObjs(M);
+ skyjLand(M,[16,16,88,64],52,41,31,23,T.SAND,T.GRASS);
+ skyjSetRoad(M,[EXP_TIDE_BERTH,[36,46],[51,46],[72,46],[73,34],[62,34],[63,40],[35,40],[32,46]],T.COBBLE);
+ rectTer(M,22,45,28,49,T.PLANK);
+ rectTer(M,34,39,72,41,T.COBBLE);
+ rectTer(M,38,32,73,34,T.BRIDGE);
+ rectTer(M,70,34,73,46,T.BRIDGE);
+ rectTer(M,33,34,36,46,T.BRIDGE);
+ rectTer(M,33,33,39,35,T.BRIDGE);
+ for(const [x,y] of [[39,28],[49,27],[58,28],[67,27],[44,53],[55,55],[64,52]])
+  addBuilding(M,x,y,6,5,{style:'puerto',roof:'blue',box:true});
+ const [a,b,c,d]=EXP_TIDE_CHANNEL;
+ rectTer(M,a,b,c,d,T.COBBLE);
+ for(let y=32;y<=40;y++)M.ter[M.I(64,y)]=T.PLANK;
+ M.expTide=false;M.expNextTide=G.t+105;
+ M.drawMissingChunk=(g,cx,cy,ox,oy)=>{
+  for(let y=cy*CH;y<Math.min(M.h,(cy+1)*CH);y++)for(let x=cx*CH;x<Math.min(M.w,(cx+1)*CH);x++){
+   g.fillStyle=GLP_FAST_TERRAIN[M.ter[M.I(x,y)]]||'#9a8265';
+   g.fillRect(x*16-ox,y*16-oy,16,16);
+  }
+ };
+ M.drawExtra=(cx,cy)=>{
+  const p=G.P;
+  if(p.dawnHelm)dawnShipSprite(cx,cy,dawnSprite('boat'),p.x,p.y+16,p.dir);
+ };
+ G.maps[M.id]=M;return M;
+}
+function expSetTide(M,high){
+ if(!M.tidePort||high===M.expTide)return;
+ M.expTide=high;
+ rectTer(M,...EXP_TIDE_CHANNEL,high?T.DEEP:T.COBBLE);
+ M.chunks.clear();delete MAP_OV[M.id];
+ const p=G.P;
+ if(G.map!==M||!p||p.dead)return;
+ const tx=p.x>>4,ty=p.y>>4;
+ if(p.dawnHelm&&!dawnSurface(M,p.x,p.y,18)){
+  p.dawnHelm=null;p.dawnBoat={tidePort:true};
+  [p.x,p.y]=dawnPx(EXP_TIDE_WEST);
+ }else if(high&&!p.dawnHelm&&M.ter[tileAt(M,tx,ty)]===T.DEEP){
+  [p.x,p.y]=dawnPx(tx<52?EXP_TIDE_WEST:EXP_TIDE_EAST);
+ }
+ const boss=EXP.run?.boss;
+ if(high&&EXP.run?.map===M&&boss&&M.ter[tileAt(M,boss.x>>4,boss.y>>4)]===T.DEEP){
+  [boss.x,boss.y]=dawnPx(EXP_SITE.tide.at);
+ }
+ updateCamera(0,true);
+}
+function expTideShift(M,at){
+ if(G.fading)return;
+ transition(()=>{
+  const p=G.P,[x,y]=dawnPx(at);
+  if(!dawnSurface(M,x,y,18))return;
+  p.dawnHelm=dawnHelm('skiff',{x,y});p.dawnBoat=null;
+  setMap(M,x,y,'right');markDirty(true);
+ });
+}
+function expTideBoat(launch,at,target){
+ const p=G.P,M=G.map;
+ if(!M.tidePort||!expNear(at,82)||G.fading)return;
+ if(launch){
+  const [x,y]=dawnPx(target);
+  if(!dawnSurface(M,x,y,18))return;
+  p.dawnHelm=dawnHelm('skiff',{x,y});p.dawnBoat=null;p.x=x;p.y=y;
+ }else {
+  p.dawnHelm=null;p.dawnBoat={tidePort:true};[p.x,p.y]=dawnPx(target);
+ }
+ p.dir='right';updateCamera(0,true);markDirty(true);
+}
+const EXP_TIDE_WATER_W=[38,46],EXP_TIDE_WATER_E=[67,46];
+XACT.exp_tide_enter=[L2('Navegar a Puerto del Revés','Sail to Inside-Out Port'),'ways',()=>expTideShift(makeTidePort(),EXP_TIDE_ENTRY)];
+XACT.exp_tide_leave=[L2('Regresar a Grand Line','Return to Grand Line'),'ways',()=>expTideShift(makeGrandLine(),EXP_TIDE_SEA)];
+XACT.exp_tide_land=[L2('Desembarcar en el muelle','Land at the pier'),'ways',()=>expTideBoat(false,EXP_TIDE_ENTRY,EXP_TIDE_BERTH)];
+XACT.exp_tide_sea=[L2('Embarcar hacia Grand Line','Board for Grand Line'),'ways',()=>expTideBoat(true,EXP_TIDE_BERTH,EXP_TIDE_ENTRY)];
+XACT.exp_tide_west=[L2('Tomar la barca por Calle Baja','Take the skiff along Low Street'),'ways',()=>expTideBoat(true,EXP_TIDE_WEST,EXP_TIDE_WATER_W)];
+XACT.exp_tide_east=[L2('Embarcar por el este','Board from the east side'),'ways',()=>expTideBoat(true,EXP_TIDE_EAST,EXP_TIDE_WATER_E)];
+XACT.exp_tide_ladder=[L2('Amarrar y subir a los tejados','Tie up and climb to the roofs'),'ways',()=>expTideBoat(false,EXP_TIDE_WATER_E,EXP_TIDE_ROOF)];
+XACT.exp_tide_away=[L2('Amarrar en el lado oeste','Tie up on the west side'),'ways',()=>expTideBoat(false,EXP_TIDE_WATER_W,EXP_TIDE_WEST)];
+XACT.exp_tide_wait=[L2('Esperar el cambio de marea','Wait for the tide to change'),'ways',()=>{
+ const M=G.map;if(!M.tidePort||EXP.run||!expNear(EXP_TIDE_BERTH))return;
+ expSetTide(M,!M.expTide);M.expNextTide=G.t+105;
+ banner(EXP_TIDE_TITLE,M.expTide?L2('Marea alta','High tide'):L2('Marea baja','Low tide'));
+}];
+function expTideAction(){
+ const p=G.P,M=G.map;
+ if(p.dead||G.fading)return null;
+ if(M?.grandLine&&p.dawnHelm?.kind==='skiff'&&!merryDeck()&&p.lv>=688&&expNear(EXP_TIDE_SEA,85))return 'exp_tide_enter';
+ if(!M?.tidePort)return null;
+ if(p.dawnHelm){
+  if(expNear(EXP_TIDE_ENTRY,35))return 'exp_tide_land';
+  if(p.x<15*16&&expNear([11,47],58))return 'exp_tide_leave';
+  if(M.expTide&&expNear(EXP_TIDE_WATER_E,50))return 'exp_tide_ladder';
+  if(M.expTide&&expNear(EXP_TIDE_WATER_W,45))return 'exp_tide_away';
+  return null;
+ }
+ if(!EXP.run&&expNear(EXP_TIDE_BERTH,26))return 'exp_tide_sea';
+ if(!EXP.run&&expNear([25,47],25))return 'exp_tide_wait';
+ if(M.expTide&&expNear(EXP_TIDE_WEST,44))return 'exp_tide_west';
+ if(M.expTide&&expNear(EXP_TIDE_EAST,44))return 'exp_tide_east';
+ return null;
+}
+hookAround('makeInterior',(next,id)=>id===EXP_TIDE_ID?makeTidePort():next(id));
+hookAround('renderChunk',(next,M,cx,cy)=>M.tidePort
+ ?finishChunk(M,cx,cy,chunkPixels(mapData(M),cx,cy)):next(M,cx,cy));
+hookAround('wpRoute',(next,wp)=>G.map?.tidePort&&wp.m!==EXP_TIDE_ID?EXP_TIDE_BERTH.slice():next(wp));
+hookAfter('serializeP',(save,p)=>{
+ const trip=p._mbTrip;
+ const source=p.map===EXP_TIDE_ID?{x:p.x,y:p.y,h:p.dawnHelm}:p.map==='merry_bajo'&&trip?.m===EXP_TIDE_ID?trip:null;
+ if(source)save.expTideStay={x:source.x,y:source.y,helm:source.h,high:!!G.maps[EXP_TIDE_ID]?.expTide};
+ else delete save.expTideStay;
+ return save;
+});
+hookAround('selvaRestoreStay',(next,p)=>{
+ const s=p.expTideStay;
+ if(!s)return next(p);
+ const map=makeTidePort();expSetTide(map,!!s.high);
+ let x=s.x,y=s.y;
+ const tile=tileAt(map,x>>4,y>>4);
+ const canSail=s.helm&&dawnSurface(map,x,y,18);
+ if(!canSail&&(tile<0||blockedFor(map,x>>4,y>>4,-1)))[x,y]=dawnPx(EXP_TIDE_BERTH);
+ p.dawnHelm=canSail?s.helm:null;p.dawnBoat=canSail?null:{tidePort:true};p.inside=null;
+ return {map,x,y};
+});
+MAPW_LIST.push({id:EXP_TIDE_ID,n:EXP_TIDE_TITLE,mk:()=>makeTidePort(),how:L2('Nivel 688. Rumbo al este de Jaya con el Merry.','Level 688. Sail east of Jaya aboard the Merry.')});
+hookAfter('otherPOI',(rows,M)=>{
+ if(M.grandLine)rows.push({c:'ship',x:EXP_TIDE_SEA[0],y:EXP_TIDE_SEA[1],t:EXP_TIDE_TITLE});
+ if(M.tidePort)rows.push({c:'ship',x:22,y:47,t:L2('Muelle de las mareas','Tide Pier')},
+  {c:'boss',x:65,y:40,t:EXP_SITE.tide.title},{c:'inn',x:69,y:34,t:L2('Pasaje de los tejados','Rooftop Passage')});
+ if(M.skypiea&&G.P?.skyjRuns)rows.push({c:'boss',x:336,y:103,t:EXP_SITE.maxim.title});
+ if(M.grandLine&&G.P?.alabastaRuns)rows.push({c:'boss',x:783,y:316,t:EXP_SITE.sand.title});
+ return rows;
+});
+V33_TICKS.push(()=>{
+ const M=G.map;
+ if(M?.tidePort&&!EXP.run&&!G.fading&&G.t>M.expNextTide){
+  expSetTide(M,!M.expTide);M.expNextTide=G.t+105;
+  banner(EXP_TIDE_TITLE,M.expTide?L2('Marea alta','High tide'):L2('Marea baja','Low tide'));
+ }
+});
+WORLD_DRAW.push((cx,cy)=>{
+ const p=G.P,M=G.map;
+ if(!p)return;
+ const bell=M.skypiea&&p.expBell==='plaza'?EXP_REBUILD:M.id==='merry_bajo'&&p.expBell==='merry'?[19,10]:null;
+ if(bell){
+  const [x,y]=dawnPx(bell);
+  if(x>=cx-75&&x<=cx+VW+75&&y>=cy-75&&y<=cy+VH+75){
+   skyjProp(ctx,'shandoraBell',x-cx,y-cy,p.expBell==='merry'?47:83);
+   if(p.expBell==='plaza'){
+    for(let i=0;i<8;i++)ctx.drawImage(textSprite(i%2?'♪':'♫','#ffdb85'),
+     x-cx+Math.cos(G.t+i*2)*56,y-cy-83+Math.sin(G.t*1.6+i*1.4)*18);
+   }
+  }
+ }
+ if(M.skypiea&&EXP.run?.key==='maxim'){
+  const [x,y]=dawnPx(EXP_SITE.maxim.at),lift=Math.sin(G.t*2.8)*17;
+  ctx.save();ctx.strokeStyle='#e6be69';ctx.lineWidth=3;
+  for(const n of [-94,98]){ctx.beginPath();ctx.moveTo(x-cx-176,y-cy+n-lift);ctx.lineTo(x-cx+176,y-cy+n+lift);ctx.stroke();}
+  ctx.restore();
+ }
+ if(M.skypiea&&EXP.run?.key==='maxim'&&EXP.run.session)for(const [i,at] of EXP_CONDUCTORS.entries()){
+  const [x,y]=dawnPx(at),off=EXP.run.conductors[i]>G.t;
+  ctx.fillStyle='#2c415b';ctx.fillRect(x-cx-6,y-cy-22,12,23);
+  ctx.fillStyle=off?'#a4fac3':'#b8deff';ctx.fillRect(x-cx-4,y-cy-28,8,8);
+  ctx.drawImage(textSprite(off?'✓':'⚡',off?'#ade9bd':'#d4f1ff'),x-cx-8,y-cy-46);
+ }
+ if(M.tidePort&&p.dawnHelm&&p.x>18*16&&M.expTide){
+  ctx.drawImage(textSprite(L2('Marea alta','High tide'),'#aeefff'),Math.round(p.x-cx-31),Math.round(p.y-cy-62));
+ }
+ if(M.grandLine&&p.dawnHelm&&p.lv>=688){
+  const [x,y]=dawnPx(EXP_TIDE_SEA);
+  if(x>=cx-90&&x<=cx+VW+90&&y>=cy-90&&y<=cy+VH+90){
+   ctx.strokeStyle='#79dbd6';ctx.beginPath();ctx.ellipse(x-cx,y-cy,22,11,0,0,7);ctx.stroke();
+   ctx.drawImage(textSprite(EXP_TIDE_TITLE,'#e3f7a8'),x-cx-52,y-cy-42);
+  }
+ }
+ if(M.grandLine&&EXP.run?.sand?.end>G.t){
+  const {x,y}=EXP.run.sand;
+  ctx.fillStyle='#d8ae6e88';ctx.beginPath();ctx.ellipse(x-cx,y-cy,52,29,0,0,7);ctx.fill();
+  ctx.strokeStyle='#f4c480';ctx.lineWidth=2;ctx.stroke();
+ }
+});
+
+const EXP_ROOF_STORE='reves_almacen',EXP_ROOF_ENTRY=[69,34],EXP_STORE_EXIT=[9,11];
+function expRoofStore(){
+ if(G.maps[EXP_ROOF_STORE])return G.maps[EXP_ROOF_STORE];
+ const w=19,h=14,N=w*h,id=EXP_ROOF_STORE;
+ const M={id,w,h,I:(x,y)=>y*w+x,ter:new Uint8Array(N).fill(T.IWALL),lvl:new Uint8Array(N),reg:new Uint8Array(N),flags:new Uint8Array(N),
+ chunks:new Map(),music:'town',dark:.2,camps:[],bossAt:[],halos:[],temples:[],exit:{x:-9,y:-9}};
+ initMapObjs(M);rectTer(M,1,2,w-2,h-2,T.FLOOR);
+ for(const [x,y] of [[3,4],[5,4],[14,4],[16,5]])addObj(M,'barrel',x,y);
+ G.maps[id]=M;return M;
+}
+function expRoofAction(){
+ if(G.P.dead||G.fading||G.P.dawnHelm||EXP.run)return null;
+ if(G.map.tidePort&&G.map.expTide&&expNear(EXP_ROOF_ENTRY,42))return 'exp_roof_store';
+ if(G.map.id===EXP_ROOF_STORE&&expNear(EXP_STORE_EXIT,47))return 'exp_roof_return';
+ return null;
+}
+XACT.exp_roof_store=[L2('Entrar al almacén por el tejado','Enter the warehouse from the roof'),'ways',()=>{
+ if(expRoofAction()!=='exp_roof_store')return;
+ transition(()=>{setMap(expRoofStore(),...dawnPx(EXP_STORE_EXIT),'up');markDirty(true);});
+}];
+XACT.exp_roof_return=[L2('Volver al tejado','Return to the roof'),'ways',()=>{
+ if(expRoofAction()!=='exp_roof_return')return;
+ transition(()=>{
+  G.P.dawnBoat={tidePort:true};setMap(makeTidePort(),...dawnPx(EXP_ROOF_ENTRY),'down');markDirty(true);
+ });
+}];
+hookAround('makeInterior',(next,id)=>id===EXP_ROOF_STORE?expRoofStore():next(id));
+hookAfter('serializeP',(save,p)=>{
+ if(p.map===EXP_ROOF_STORE){
+  const [x,y]=dawnPx(EXP_ROOF_ENTRY);save.expTideStay={x,y,helm:null,high:true};
+ }
+});
+
+const EXP_GUIDE=()=>[
+ L2('Tras Skypiea: inicia El dial perdido con Usopp y La inscripción de Shandora con Robin, a bordo del Merry. Puedes elegir el apoyo que quieres llevar.','After Skypiea, start The Missing Dial with Usopp and Shandora’s Inscription with Robin aboard the Merry. Choose which support to take ashore.'),
+ L2('Conis marca la revancha del Maxim y te deja elegir dónde recordar la campana. Vivi marca el Asedio de arena después de Alabasta.','Conis marks the Maxim rematch and lets you choose where to remember the bell. Vivi marks Sand Siege after Alabasta.'),
+ L2('En grupo, inicia el Maxim como líder. El compañero se une allí y puede apagar cualquiera de los conductores durante nueve segundos.','In a party, the leader starts Maxim. Teammates join there and can disable either conductor for nine seconds.'),
+ L2('El rival de Mock Town observa tus ataques. Puerto del Revés está al este de Jaya. En el muelle puedes esperar el cambio de marea.','The Mock Town rival observes your attacks. Inside-Out Port is east of Jaya. Wait at the pier for the tide to change.')
+];
+GSIS.unshift(['exp702',L2('Expediciones del Merry','Merry expeditions'),EXP_GUIDE,()=>({m:GL_ID,loc:EXP_TIDE_SEA,t:EXP_TIDE_TITLE})]);
+LUPA_DAWN.push(['exp702',()=>L2('Expediciones del Merry','Merry expeditions'),EXP_GUIDE,()=>({m:GL_ID,loc:EXP_TIDE_SEA,t:EXP_TIDE_TITLE})]);
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
