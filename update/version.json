@@ -1,21 +1,21 @@
 {
- "build": 325,
- "ver": "7.03",
+ "build": 326,
+ "ver": "7.04",
  "date": "2026-11-30",
  "file": "thebound.html",
- "size": 64160174,
- "sha256": "3cbdce28daf6d1985d3e1961c635738ce8aebb8564d1d4b0ff33296f638630b2",
+ "size": 64160908,
+ "sha256": "a007f98aee6e861e92b5c3eeba264104b5babca6e0806051d0c5dd3b5181b852",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43025683,
- "gzSha256": "5e4477bff75ed4942673a2eaa89c92535902710bab2b2a348b4375bc59771a53",
+ "gzSize": 43026123,
+ "gzSha256": "b0883f79d934603d2bbdbfb14ed96f9d2e4a44dd286b1d5d28dd63ff2d0d5eda",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "La ruta de Dawn y Grand Line entrega experiencia hasta nivel 700. Los jefes conservan golpes peligrosos con equipo avanzado y la tripulación deja el remate al jugador."
+   "Las victorias de Dawn y Grand Line dan experiencia gradual. Combina unas 12 a 17 victorias de historia y revancha para llegar al nivel de la siguiente isla."
   ],
   "en": [
-   "The Dawn and Grand Line route grants experience through level 700. Boss attacks remain dangerous against advanced gear, and the crew leaves the final blows to the player."
+   "Dawn and Grand Line boss victories grant gradual experience. Earn about 12 to 17 story and rematch wins to reach the next island’s level."
   ]
  }
 }
