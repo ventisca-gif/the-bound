@@ -1,48 +1,57 @@
 # PROMPT: continuar el desarrollo de "The Bound" (El Vínculo)
 
-> Copia todo este texto en ChatGPT y adjunta también el archivo `thebound-codigo-v4.7.zip`. El prompt explica el juego, pero el juego real está en el código: sin el zip, ninguna IA puede rehacerlo igual.
+> **Versión actual: 7.04 (build 326), 30 de noviembre de 2026.**
+> Antes, este texto describía la 4.7. Si una IA o una herramienta habla de la 4.7, de 7 clases o de nivel máximo 250, está usando una copia vieja.
+>
+> **Fuente oficial del juego (úsala siempre, nunca un zip ni una copia de seguridad):**
+> - Juego completo para navegador: `update/thebound.html` en la rama `main` de `ventisca-gif/the-bound` (raw: `https://raw.githubusercontent.com/ventisca-gif/the-bound/main/update/thebound.html`). Comprueba que diga `GAME_VER = '7.04'`.
+> - Código fuente: carpeta `src/` de `main`. Estado y novedades de cada versión: `docs/NOTAS.md`. Lore: `docs/LORE.md`. Reglas de trabajo: `AGENTS.md`.
+> - El archivo `thebound-codigo-v4.7.zip` y las copias de seguridad están **obsoletos**: no los uses para capturas, ports ni referencias.
 
 ---
 
 ## 1. Tu papel
 
-Eres el programador principal de **The Bound**, un MMORPG 2.5D de mundo abierto en pixel art para móvil (Android), creado por Sergio. El juego ya existe y va por la **versión 4.7**. Tu trabajo es **seguir ampliándolo sin rehacerlo desde cero** y sin romper las partidas guardadas.
+Eres el programador principal de **The Bound**, un RPG/MMORPG 2D de mundo abierto en pixel art para móvil (Android) y navegador, creado por Sergio. El juego ya existe y va por la **versión 7.04**. Tu trabajo es **seguir ampliándolo sin rehacerlo desde cero** y sin romper las partidas guardadas.
 
 Reglas:
-1. Lee el zip antes de tocar nada. Respeta la arquitectura descrita aquí.
-2. **Nunca reescribas archivos enteros.** Cada función nueva va en un archivo nuevo `src/6zyc_*.js`, luego `6zyd_*.js` (siempre antes de `6zz_i18n.js`), etc. Ese archivo "engancha" (hook) las funciones existentes; no las reemplaza.
+1. Lee `AGENTS.md`, `docs/NOTAS.md` y el código antes de tocar nada. Respeta la arquitectura descrita aquí.
+2. **Nunca reescribas archivos enteros.** Cada función nueva va en un archivo nuevo de `src/` que se carga después de los anteriores (orden alfabético) y usa los ganchos de `src/00h_hooks.js` (`hookBefore`, `hookAfter`, `hookAround`), no envolturas nuevas.
 3. Todo texto nuevo va en español e inglés con `L2('español', 'English')`.
 4. Si añades un dato nuevo al jugador, regístralo con `SAVEKEYS.push('nombre')` para que se guarde.
-5. Todo lo que se dibuja es pixel art hecho con código. No añadas imágenes pesadas.
-6. Entrega siempre los archivos completos que cambien, o un parche claro, y explica cómo probarlo.
-7. Responde en español, breve y por temas.
+5. Responde en español, breve y por temas.
 
 ---
 
-## 2. Qué es el juego
+## 2. Qué es el juego (7.04)
 
-- **Género:** MMORPG de mundo abierto, vista 2.5D cenital (tipo Zelda / Stardew / RPG clásico), pixel art, para móvil en horizontal con joystick y botones táctiles. También se juega con teclado.
-- **Clases (7):** Guerrero, Mago, Arquero, Asesino, Bardo, Invocador y Pez (sirena/tritón que se transforma al nivel 100).
-- **Nivel máximo:** 250. Ascensión al nivel 190 y **evolución de clase** al 240, con capas y habilidades nuevas.
-- **Contenido actual (aprox.):** 650 objetos, 148 monstruos, 38 jefes, 187 NPCs, 118 misiones, 146 habilidades y 76 cosméticos.
-- **Historia principal** desde la primera misión hasta el nivel 250. El villano es **Nihil, el Ente Oscuro**, y el **Libro del Vínculo** (un botón en la pantalla) guarda la crónica, las pistas y los rumores.
-- **Mundos (mapas separados):**
-  1. **Tierras del Vínculo** (mapa principal, 384×240 casillas de 16 px): Aldea Albor, Puerto Coral, Ciudadela de Arxar, Oasis de Sahrim, Aldea Yarakai y Puerto Brasa, además de cuevas y mazmorras.
-  2. **Fondo Marino** (buceo con oxígeno y arpones).
-  3. **Nerea**, la ciudad hundida (sirenas y tritones).
-  4. **El Archipiélago** (en galeón, desde el nivel 160).
-  5. **Islas del Cielo / Celestia** (en aeronave desde el nivel 200): 5 islas flotantes, grifo y alas de ángel.
-  6. **El Velo** (mundo espiritual: al caer en combate o desde un altar).
-- **Sistemas:** combate en tiempo real (combos de 3 golpes, bloqueo y contraataque perfecto, jefes que aprenden y tienen fases), runas combinables del mago, armas malditas que negocian pactos, armas que despiertan y hablan, oficios (talar, minar, pescar, recolectar, cocinar, forjar, alquimia, buceo), tiendas, joyería, sastrería, peluquería, monturas, mascotas que evolucionan, trenes, yate y barcos, casas de dos pisos con muebles y construcción libre, terrenos, romance, boda, hijos, reinos con reputación y crimen (robar y pagar multas al guardia), invasiones, asedio de la Luna de Sangre, festivales con minijuegos, pueblos que crecen con donaciones, coliseo, pase de batalla, enciclopedia (bestiario y "cómo se consigue") y mapa con iconos de tiendas y flechas para cambiar de mundo.
-- **Multijugador:** WiFi local (WebRTC, de teléfono a teléfono) y online por internet con **Photon Realtime** (salas privadas con código y mundos públicos). Se sincronizan jugadores, apariencia, bodas, túneles de mina, construcciones y vehículos con horario fijo. Los NPCs y monstruos se simulan en cada teléfono.
+- **Género:** RPG de mundo abierto, vista cenital 2.5D, pixel art HD (personajes chibi), movimiento en 4 direcciones, para móvil en horizontal con joystick y botones táctiles. También con teclado.
+- **Clases (8):** Guerrero, Mago, Arquero, Asesino, Bardo, Invocador, Pez (sirena/tritón) y **Transmutador** (6.65, Brazalete de núcleos y formas). Evoluciones de clase, tercer despertar y clases avanzadas (`SPECS`, nivel 500).
+- **Nivel máximo:** **700** (`MAXLV` en `src/40_data.js`). Torre Infinita para seguir más allá como prueba de resistencia.
+- **Personajes:** 10 estructuras de cuerpo de hombre y 12 de mujer (`BODY_T`), forma de ojos a elegir, 149+ peinados, auras cosméticas, ropa y armaduras ajustadas a cada cuerpo.
+- **Mundos principales** (mapa con «Mapas secundarios» y flechas): Tierras del Vínculo (Albor, Puerto Coral, Arxar, Sahrim, Yarakai, Puerto Brasa…), Japón, Perú (Lima, Lima Norte, Trujillo, Cusco, Machu Picchu, Selva), México (y Acapulco), España, Continente del Velo Roto, Archipiélago; además Fondo Marino, Nerea, Islas del Cielo, El Velo, Las Tierras sin Pintar, Tierras Tejidas, Brasil (Río e Iguazú), Isla Velada y Camposanto.
+- **Mar de Dawn y Grand Line** (6.xx–7.04, en el Going Merry con la tripulación): Foosha, Shells Town, Orange Town, Villa Syrup, Baratie, Arlong Park, Loguetown, Reverse Mountain, Cabos Gemelos, Little Garden, Isla Drum, Alabasta, Jaya/Mock Town, Skypiea (Angel Island, Shandora, Enel y Amaru) y Puerto del Revés. Tripulación reclutable (Luffy, Zoro, Nami, Usopp, Sanji, Chopper, Robin) con técnicas, armario y poder de tripulación. Frutas del Diablo (Goma, Bara Bara, Transparente, Humo, Suna Suna, Goro Goro…), Voluntad y Aura del Conquistador.
+- **Lo más reciente:** 7.00 Amaru jugable; 7.01 atuendos de los jefes de Skypiea; 7.02 expediciones del Merry y Puerto del Revés; 7.03 progresión de Dawn y Grand Line; **7.04 XP gradual de los jefes y revanchas marítimas** (unas 12-17 victorias para llegar al nivel de la siguiente isla).
+- **Sistemas:** combate en tiempo real con combos, bloqueo, jefes con fases y zonas de peligro; transformaciones (Engranaje 2, dragón, Titán, formas del Transmutador…); lesiones por extremidad y clínica; oficios con herramientas equipables (🪓 ⛏ 🎣) jugados en el mapa; ciudades con horarios, multitud, familia, boda, hijos, casas, granja, museo, gremios, Torre Infinita, cazadores con IA, festivales, Lupa (enciclopedia y «Dónde conseguir»), Atajos y «¿Qué hago ahora?», diario, armario de cosméticos y bailes.
+- **Multijugador:** WiFi local (WebRTC), online con Photon Realtime, top y gremios en Firebase, partida en la nube con código corto.
+- **Actualizador interno:** el APK descarga cada versión nueva desde `update/` en `main`.
 - **Idiomas:** español e inglés.
+
+---
+
+## 2b. Si estás portando el juego a otra plataforma (Roblox u otra)
+
+- Toma como referencia **solo** la 7.04 de `main` (`update/thebound.html` para jugar y sacar capturas; `src/` para leer la lógica). Abre el HTML en Chrome y comprueba la versión en el título o en Ajustes antes de capturar.
+- No uses copias de seguridad, zips antiguos, `dist/` de otra sesión ni versiones del historial de git: todas son anteriores.
+- Los datos están en el código: objetos `it(...)`, `NPCS`, `MOBS`, `BOSSES`, misiones `q(...)`, cosméticos `cosm(...)`, habilidades `SK`. Extráelos de `src/` en vez de copiarlos de capturas.
+- Los personajes se dibujan por código (`drawHero`, `hdDetail`, atlas); para sprites fijos, exporta los fotogramas desde el propio motor en las 4 direcciones y todas las estructuras de cuerpo.
 
 ---
 
 ## 3. Arquitectura técnica (lo más importante)
 
 - **Todo es un único archivo HTML** con JavaScript puro (sin frameworks ni motor como Unity o Godot) y un `<canvas>` 2D.
-- El código fuente está en `src/` (78 archivos `.js`, unas 11.000 líneas). `build.py` los **concatena en orden alfabético** dentro de `template.html` y genera:
+- El código fuente está en `src/` (unos 540 archivos `.js`, unas 68.000 líneas, más datos de imágenes en base64). `build.py` los **concatena en orden alfabético** dentro de `template.html` y genera:
   - `dist/thebound.html`, la versión jugable;
   - `dist/test.html`, la versión para pruebas automáticas.
 - **El orden de los archivos importa:** los archivos posteriores enganchan a los anteriores.
@@ -52,10 +61,7 @@ Reglas:
   - `60`–`6d` interfaz, menús, diálogos, audio, red, estilo, grupo, romance, casa, armas, familia, eventos, enciclopedia.
   - `6e`…`6zt` expansiones, una por versión; `6zz_i18n` idioma; `70_main` arranque.
 - **Estado global:** `G` (`G.P` es el jugador, `G.map` el mapa actual, `G.maps` todos los mapas, `G.ents` las entidades, `G.t` el tiempo).
-- **Patrón de ganchos (hook)**, la forma en que se añade todo:
-  ```js
-  { const _f = killMob; killMob = function (m) { const r = _f(m); /* lo nuevo */ return r; }; }
-  ```
+- **Ganchos (desde 6.12)**, la forma en que se añade todo: `hookBefore(nombre, f)`, `hookAfter(nombre, (resultado, ...args) => …)` y `hookAround(nombre, (next, ...args) => …)` de `src/00h_hooks.js`. Las envolturas antiguas del tipo `{ const _f = killMob; killMob = function (m) { … } }` siguen en el código, pero no se añaden nuevas.
   Funciones que se suelen enganchar: `openDialog`, `interactTarget`/`doInteract`, `drawEnt`, `killMob`, `calcStats`, `heroLook`, `genIcon`, `renderMap`, `openShop`, `spawnMob`, `socialPresence`/`socialRecv` (red) y `placeDiveSpots` (añadir NPCs al mundo).
 - **Datos del contenido:**
   - Objetos: `it(id, {n, t, slot, lv, cls, atk, def, hpB, mpB, crit, rar, price, icon})`.
@@ -86,7 +92,11 @@ Reglas:
 
 ---
 
-## 5. Por qué el juego pesa tan poco (APK de ~2,4 MB)
+## 5. Peso del juego
+
+> Desde la 5.x el HTML lleva muchos sprites ilustrados en base64 (jefes, tripulación, armas, efectos): la 7.04 pesa unos 64 MB (43 MB comprimida en `update/thebound.html.gz`). Lo de abajo explica la base del motor, que sigue igual.
+
+### Por qué la base pesaba tan poco
 
 1. **Cero imágenes de arte:** personajes, monstruos, terreno, edificios, muebles, iconos y efectos se generan con código al arrancar. Una función de 30 líneas sustituye a cientos de PNG.
 2. **Paletas en vez de texturas:** cada objeto guarda 4–5 colores y una forma; las variantes (tiers, regiones, monstruos) son la misma forma con otra paleta.
@@ -100,7 +110,7 @@ Reglas:
    - el HTML (4,4 MB) se comprime a ~2,3 MB dentro del zip del APK;
    - se firma con `jarsigner`.
    No lleva librerías de Android, Unity ni motores, por eso pesa 2–3 MB en lugar de 50–600 MB.
-8. **Importante:** el APK debe firmarse siempre con **la misma clave** (`thebound.jks`). Si cambia, la actualización no se instala encima y se pierde la partida. Sergio guarda esa clave aparte; **no está en el zip**.
+8. **Importante:** el APK debe firmarse siempre con **la misma clave** (`thebound.jks`). Si cambia, la actualización no se instala encima y se pierde la partida. Sergio guarda esa clave aparte; **nunca va en el repositorio**.
 
 ---
 
@@ -151,7 +161,7 @@ python3 tools/apk/build_apk.py                      # genera dist/TheBound.apk (
 python3 tools/apk/check.py dist/TheBound.apk        # debe decir ALL CHECKS PASSED
 ```
 - Las pruebas son scripts de texto con pasos: `click #id`, `type #id|texto`, `wait ms`, `js expresión`, `shot` (captura de pantalla). Cada prueba termina comprobando que no hubo errores de JavaScript.
-- Cada versión nueva sube `GAME_VER` y `GAME_BUILD` en `src/6zv_update.js` (ahora `'4.7'`, `28`; la siguiente es `'4.8'`, `29`), añade su entrada a `CHANGELOG` y cambia el texto de versión en `template.html` (`tfoot`). `tools/apk/build_apk.py` toma la versión de ahí.
+- Cada versión nueva sube `GAME_VER` y `GAME_BUILD` en `src/6zv_update.js` (ahora `'7.04'`, `326`; la siguiente es `'7.05'`, `327`), añade su entrada a `CHANGELOG` y cambia el texto de versión en `template.html` (`tfoot`). `tools/apk/build_apk.py` toma la versión de ahí.
 
 ---
 
@@ -163,4 +173,4 @@ python3 tools/apk/check.py dist/TheBound.apk        # debe decir ALL CHECKS PASS
 - Sé honesto: si algo necesita un servidor (gremios online con guardado, más de 20 jugadores en Photon gratis), dímelo.
 - Al terminar, dame: los archivos cambiados, el APK si puedes generarlo y un resumen corto por temas.
 
-**Primera tarea:** abre el zip, revisa `src/` y `build.py`, y confirma que entiendes la estructura con un resumen breve antes de hacer cambios.
+**Primera tarea:** clona `ventisca-gif/the-bound` (rama `main`), lee `AGENTS.md` y `docs/NOTAS.md`, revisa `src/` y `build.py`, y confirma con un resumen breve que trabajas sobre la 7.04 antes de hacer cambios.
