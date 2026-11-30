@@ -52,32 +52,86 @@ hookAround('dfTabHow',(next,k)=>{
 
 const ENEL_CLOUD=pal(['#223d68','#345f88','#6596bc','#a5daf6','#e4f8ff']);
 const ENEL_ORANGE=pal(['#4c270f','#8d4514','#c66e22','#e69735','#ffd478']);
+const ENEL_TEAL=pal(['#182d3a','#274754','#3a6370','#57818a','#82a6ad']);
+const ENEL_SASH=pal(['#100e38','#201752','#34246f','#503a9b','#7660c3']);
+
 fitKind('back','enel_drums',(p,A,s)=>{
- const yy=Math.round(A.shY+3),span=Math.round(A.tw*.48)+2;
- const offsets=A.side?[-A.d*(span+1)]:[-span,span];
- for(const shift of offsets){
-  const x=Math.round(A.cx+shift);
-  p.line(A.cx,yy+4,x,yy,s.m[1]);
-  p.ell(x,yy,3,3,s.m[1]);p.ell(x,yy,2,2,s.m[4]);
-  p.set(x,yy,s.s[1]);
+ const radius=3,top=Math.max(radius+1,Math.round(A.headTop)-1),bottom=Math.round(A.shY)+1;
+ const center=A.cx+(A.side?-A.d*5:0);
+ const span=Math.max(7,Math.round(A.tw*.60)+3);
+ const points=A.side?[[center-A.d*3,top],[center+A.d*3,top+1],[center-A.d*4,bottom],[center+A.d*2,bottom-2]]:
+  [[center-span-1,top],[center+span+1,top],[center-span-2,bottom],[center+span+2,bottom]];
+ const [tl,tr,bl,br]=points;
+ const hoop=ENEL_TEAL;
+ for(const [from,to] of [[tl,tr],[tl,bl],[tr,br],[bl,br]]){
+  p.line(...from,...to,hoop[0]);p.line(from[0],from[1]-1,to[0],to[1]-1,hoop[3]);
  }
+ p.line(A.cx,Math.round(A.shY+4),bl[0],bl[1],s.m[1]);
+ p.line(A.cx,Math.round(A.shY+4),br[0],br[1],s.m[1]);
+ for(const [x,y] of points){
+  p.ell(x,y+1,radius,radius,s.m[0]);p.ell(x,y,radius,radius,s.m[2]);p.ell(x,y,2.3,2.3,s.m[4]);
+  // Three comma-shaped marks on the visible drum face.
+  p.set(x,y-1,s.s[1]);p.set(x+1,y-1,s.s[1]);p.set(x+1,y+1,s.s[1]);
+  p.set(x+1,y+2,s.s[1]);p.set(x-1,y+1,s.s[1]);p.set(x-2,y+1,s.s[1]);
+ }
+},{float:true});
+
+fitKind('legs','enel_breeches',(p,A,s)=>{
+ const start=Math.round(A.legTop),end=Math.round(A.base)-3;
+ const hip=Math.max(3,Math.round(A.tw*.48)),cx=Math.round(A.cx),side=A.side;
+ for(let y=start;y<end;y++){
+  const u=(y-start)/Math.max(1,end-start-1);
+  const flare=side?Math.round(u<.8):Math.round(Math.sin(u*Math.PI)*3);
+  const left=cx-hip-flare+(side?A.d:0),right=cx+hip+flare-(side?0:1);
+  for(let x=left;x<=right;x++){
+   if(!side&&u>.68&&x===cx)continue;
+   const band=(y-start+1)%(Math.max(4,Math.round((end-start)*.53)))<=1;
+   const stripe=(x-left+(y-start)*2)%5;
+   const edge=x===left||x===right;
+   const color=band?(stripe===2?s.m[4]:s.s[0]):s.m[edge?1:stripe===0?1:stripe===1?4:2];
+   p.set(x,y,color);
+  }
+  const flap=Math.max(0,Math.round((1-u)*hip));
+  if(y===start){p.hl(left,y,right-left+1,ENEL_SASH[3]);continue;}
+  if(A.up){p.hl(left,y,Math.max(1,flap+1),ENEL_TEAL[2]);p.hl(right-flap,y,flap+1,ENEL_TEAL[3]);}
+  else{
+   const overlap=Math.min(right-left+1,flap+2);
+   p.hl(left,y,overlap,ENEL_TEAL[2]);p.hl(right-overlap+1,y,overlap,ENEL_TEAL[3]);
+   p.set(left+overlap-1,y,ENEL_TEAL[1]);p.set(right-overlap+1,y,ENEL_TEAL[1]);
+  }
+ }
+ p.hl(cx-hip,start,hip*2,ENEL_SASH[4]);
+ const knot=cx+(side?A.d*hip:-hip);
+ p.rect(knot-1,start-1,3,3,ENEL_SASH[2]);
+ p.line(knot,start+1,knot-(side?A.d:1),Math.min(end,A.base-3),ENEL_SASH[3]);
 });
+fitKind('feet','enel_anklets',(p,A,s)=>{
+ const y=Math.round(A.base)-4,cx=Math.round(A.cx),hip=Math.max(2,Math.round(A.tw*.35));
+ for(const x of A.side?[cx-1]:[cx-hip,cx+hip]){
+  p.hl(x-1,y,3,s.s[2]);p.hl(x-1,y+1,3,s.s[4]);p.set(x-1,y+2,s.s[3]);
+ }
+},{skin:true});
 function skyjCosmeticFit(id,slot,k,m,s,opts={}){
  const old='c_skyj_'+id+'_'+slot;
  const spec=()=>({k,m,s,cover:slot==='head'?'hat':undefined,...opts});
- if(COSM[old]){COSM[old].vis=spec;return;}
+ if(COSM[old]){
+  COSM[old].vis=spec;
+  if(opts.label){COSM[old].n=opts.label;ITEMS['cosi_'+old].n=opts.label;}
+  return;
+ }
  const n=opts.label,source=BOSSES[skyjBoss(id)].n,item='cosi_'+old;
  cosm(old,n,slot,spec,{src:'Skypiea · '+source});
  it(item,{n,t:'cos',cos:old,price:31000,rar:4,icon:['hanger']});
  SKYJ_SOURCES.set(old,skyjLoot(id,item,.16,9));
 }
 skyjCosmeticFit('enel','head','of_headwrap',SY.blanco,SY.crema);
-skyjCosmeticFit('enel','body','warpaint',SY.crema,SY.oro,{nopaint:true});
-skyjCosmeticFit('enel','legs','baggy',ENEL_ORANGE,SY.marino);
+skyjCosmeticFit('enel','body','warpaint',SY.crema,SY.oro,{nopaint:true,cuff:SY.oro,l:[SY.oro[4],SY.oro[3]]});
+skyjCosmeticFit('enel','legs','enel_breeches',ENEL_ORANGE,SY.marino);
 skyjCosmeticFit('enel','back','enel_drums',SY.oro,SY.negro,{label:L2('Tambores dorados de Enel','Enel’s golden drums')});
 skyjCosmeticFit('enelFinal','head','of_headwrap',ENEL_CLOUD,SY.blanco);
 skyjCosmeticFit('enelFinal','body','warpaint',ENEL_CLOUD,SY.celeste);
-skyjCosmeticFit('enelFinal','legs','baggy',SY.marino,ENEL_CLOUD);
+skyjCosmeticFit('enelFinal','legs','enel_breeches',ENEL_CLOUD,SY.marino);
+for(const id of ['enel','enelFinal'])skyjCosmeticFit(id,'feet','enel_anklets',SY.crema,id==='enel'?SY.oro:ENEL_CLOUD,{label:id==='enel'?L2('Tobilleras doradas de Enel','Enel’s golden anklets'):L2('Tobilleras de Amaru','Amaru anklets')});
 skyjCosmeticFit('enelFinal','back','enel_drums',ENEL_CLOUD,SY.blanco,{label:L2('Tambores de Amaru','Amaru drums')});
 for(const [id,es,en,m,s] of [
  ['bellamy','Botas de resorte de Bellamy','Bellamy’s spring boots',SY.marino,SY.oro],

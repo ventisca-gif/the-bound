@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.01 · Atuendos de los jefes de Skypiea
+
+- Atuendos por jefe de Jaya y Skypiea. Enel incluye el aro, cuatro tambores, faja cruzada, bombachos estampados y tobilleras. Las prendas existentes conservan su ID.
+
 ## 7.00 · Amaru jugable
 
 - Con Goro Goro a nivel 680, Amaru se activa junto a la barra rápida: 30 de maná, 10 s de duración, +12 % al daño de las técnicas de Goro Goro contra monstruos y 45 s de recarga.

@@ -168,6 +168,13 @@ with sync_playwright() as pw:
       }finally{hitMob=hit;pvpCircle=pvp;target.remove=true;}
       p._goroUntil=G.t-.01;
       check(!goroAmaruActive(p),'Amaru expires');
+      for(const [key] of SKYJ_STAGES){
+       const loot=SKYJ_LOOT.get(skyjBoss(key)).filter(r=>ITEMS[r.id].cos);
+       check(loot.length>=4&&loot.every(r=>r.pity===9),'individual cosmetic drops '+key);
+      }
+      const enel=heroLook('guerrero',normApp(p.app),{},{
+       legs:'c_skyj_enel_legs',back:'c_skyj_enel_back',feet:'c_skyj_enel_feet'}, {});
+      check(enel.bot.k==='enel_breeches'&&enel.back.k==='enel_drums'&&enel.feet.k==='enel_anklets','Enel wardrobe uses native pieces');
       const fit=fitCheck('c_skyj_');
       check(fit.stats.draws>1000&&!fit.issues.some(i=>!i.base),'all regional outfits fit all bodies');
       const aid=SHELLS_CAST_IDS.luffy;
