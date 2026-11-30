@@ -1,21 +1,21 @@
 {
- "build": 323,
- "ver": "7.01",
+ "build": 324,
+ "ver": "7.02",
  "date": "2026-11-29",
  "file": "thebound.html",
- "size": 64125191,
- "sha256": "5ea1a490e025f7b4e71ccb7e5f6ed376177087bc0336bd98db75ce92e56f2f23",
+ "size": 64155258,
+ "sha256": "1ec0410423244435c1d8e93dbf495c1ca76047dda25da2b370a747d8bf12a744",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43012938,
- "gzSha256": "bbe4b92ce98aa651fddb12f9b41e86167ebfb9a2839a3835f78a24b1de49beff",
+ "gzSize": 43023459,
+ "gzSha256": "803de34d4e1eae3b79582fb87426097217893cc50508fa3fde2e1e380c211d5b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."
+   "Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del Revés."
   ],
   "en": [
-   "Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."
+   "Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."
   ]
  }
 }
