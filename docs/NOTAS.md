@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.03 · Progresión de Dawn y Grand Line
+
+- Las primeras victorias de la ruta marítima cubren los saltos entre niveles de acceso. Little Garden sigue como desafío al nivel 700. Los enemigos comunes marítimos tienen experiencia regional.
+- El daño de jefes marítimos conserva efecto contra configuraciones defensivas y limita picos por impacto. Las técnicas de la tripulación dejan la última parte del combate al jugador.
+
 ## 7.02 · Expediciones del Merry y Puerto del Revés
 
 - El dial perdido y la inscripción de Shandora se inician en el Merry. Usopp intercepta orbes, Robin abre rutas del asedio y Conis permite elegir el destino de la réplica de la campana.

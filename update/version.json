@@ -1,21 +1,21 @@
 {
- "build": 324,
- "ver": "7.02",
- "date": "2026-11-29",
+ "build": 325,
+ "ver": "7.03",
+ "date": "2026-11-30",
  "file": "thebound.html",
- "size": 64155258,
- "sha256": "1ec0410423244435c1d8e93dbf495c1ca76047dda25da2b370a747d8bf12a744",
+ "size": 64160174,
+ "sha256": "3cbdce28daf6d1985d3e1961c635738ce8aebb8564d1d4b0ff33296f638630b2",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43023459,
- "gzSha256": "803de34d4e1eae3b79582fb87426097217893cc50508fa3fde2e1e380c211d5b",
+ "gzSize": 43025683,
+ "gzSha256": "5e4477bff75ed4942673a2eaa89c92535902710bab2b2a348b4375bc59771a53",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del Revés."
+   "La ruta de Dawn y Grand Line entrega experiencia hasta nivel 700. Los jefes conservan golpes peligrosos con equipo avanzado y la tripulación deja el remate al jugador."
   ],
   "en": [
-   "Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."
+   "The Dawn and Grand Line route grants experience through level 700. Boss attacks remain dangerous against advanced gear, and the crew leaves the final blows to the player."
   ]
  }
 }

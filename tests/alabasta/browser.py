@@ -130,7 +130,11 @@ with sync_playwright() as playwright:
       p.alabastaRuns++;
       alCheck(crewPowerInfo(p).bonus===bonus,'repeat does not increase bonus');
       alCheck(Object.keys(CLASSES).every(cls=>ITEMS['al_weapon_'+cls]),'all classes receive a weapon');
-      alCheck(canEquip('al_56_body')&&itemSources('al_56_body')[0][0].includes('Crocodile'),'level gate and source');
+      alCheck(p.lv>=680&&!canEquip('al_56_body')&&itemSources('al_56_body')[0][0].includes('Crocodile'),'Crocodile reward is equippable after the first clear');
+      const clearLevel=p.lv;
+      p.lv=679;
+      alCheck(Boolean(canEquip('al_56_body')),'level 680 armor cannot be equipped at 679');
+      p.lv=clearLevel;
       const all=[...fitCheck(':55').issues,...fitCheck(':56').issues,...fitCheck('c_al_').issues];
       alCheck(!all.some(i=>!i.base),'armor and cosmetic body fit '+JSON.stringify(all.slice(0,1)));
       const boat=p.dawnBoat;

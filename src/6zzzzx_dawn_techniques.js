@@ -86,7 +86,7 @@ function crewTechniqueAttack(M,e,m,foes,live,boost=1,floor=.22){
    if(d2(e,m)>(reach+18)**2)return;
    const area=mode==='sweep'||mode==='powder';
    for(const target of area?foes:[m]){
-    if(target.dying||target.remove||target.hp<=target.maxhp*floor||dist2(target.x,target.y,m.x,m.y)>55**2)continue;
+    if(target.dying||target.remove||target.hp<=target.maxhp*maritimeCrewFloor(target,floor)||dist2(target.x,target.y,m.x,m.y)>55**2)continue;
     hitMob(target,total/hits*(target===m?1:.56),{summon:true});
    }
    burst(m.x,m.y-12,mode==='powder'?16:5,{sp:90,up:15,g:62,life:.3,c:[col,'#fff4d9']});
