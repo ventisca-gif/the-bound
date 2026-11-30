@@ -128,3 +128,5 @@ A petición de Sergio se prepara Villa Foosha de One Piece: Shanks y su tripulac
 **Alabasta (6.92).** Arco del crossover de Grand Line. Vivi lleva a la tripulación de Nanohana a Alubarna. Crocodile derrota a Luffy en el desierto, Robin lo rescata y el enfrentamiento final ocurre en la tumba real. La expedición se puede repetir.
 
 **Robin (6.93).** Tras la victoria final, Robin puede unirse a la tripulación del Merry, que conserva los recuerdos del poneglyph de Alabasta.
+
+**Jaya y Skypiea (v6.98).** Arco crossover posterior a Alabasta. Cricket indica la corriente ascendente y el Merry llega al Mar Blanco. La tripulación explora Upper Yard y Shandora, Enel eleva el Maxim y la campana deja oír su sonido desde Jaya. Skypiea tiene su propio mapa independiente de Celestia.

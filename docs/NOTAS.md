@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.98 · Jaya y Skypiea
+
+- Mock Town aparece al norte de Grand Line. Nivel 680, Cricket y Bellamy habilitan la corriente; el Merry entra por la Puerta del Cielo y desembarca en Angel Island. Conis activa las pruebas, Shandora y los dos duelos con Enel.
+- Los rayos de Enel no interrumpen a Luffy. El bastón de nivel 690 se obtiene por clase, y la ropa y el bastón tienen garantía. La primera victoria de Skypiea suma un solo arco al poder de la tripulación.
+
 ## 6.97 · Mapa de Grand Line
 
 - Abrir el mapa desde otro mundo genera Isla Drum y Alabasta antes de dibujar el mapa. Ambas islas tienen su nombre visible y sus puertos se pueden seleccionar en la lista para marcar la ruta.

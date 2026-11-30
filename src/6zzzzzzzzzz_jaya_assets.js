@@ -1,0 +1,1 @@
+const SKYJ_BITMAPS={};
