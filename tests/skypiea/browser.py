@@ -17,7 +17,7 @@ with sync_playwright() as pw:
     page.locator('#ccName').fill('Ventisca')
     page.locator('#ccGo').click()
     page.locator('#introOk').click()
-    page.wait_for_function("SKYJ_READY.every(key=>SKYJ_IMAGES[key])&&SKYJ_IMAGES.gate&&SKYJ_IMAGES.lightning")
+    page.wait_for_function("SKYJ_READY.every(key=>SKYJ_IMAGES[key])&&SKYJ_IMAGES.gate&&SKYJ_IMAGES.lightning&&SKYJ_IMAGES.trials")
     page.evaluate("""() => {
       window.check=(ok,msg)=>{if(!ok)throw Error(msg)};
       const M=makeGrandLine(),p=G.P,[x,y]=dawnPx(JAYA_MOOR);
@@ -90,13 +90,14 @@ with sync_playwright() as pw:
           const r=SKYJ_RUN.active,m=r.boss,p=G.P,[key,,lv]=SKYJ_STAGES[stage];
           check(m.mid===skyjBoss(key)&&m.lv===lv,'correct fight '+stage);
           check(m.atlas.dawnPixels,'generated enemy art');
-          for(const move of m.def.moves){
+          const moves=stage>=6?[...m.def.moves.slice(1),m.def.moves[0]]:m.def.moves;
+          for(const move of moves){
             G.fx=[];bossMove(m,move);
             const f=G.fx.find(x=>x.type==='tele'&&x.cb);
             check(f,'attack telegraph '+move);
             f.cb(f);
             for(const effect of G.fx)if(effect.type==='skyjLightning')effect.t=.12;
-            check(G.fx.some(x=>x.type==='skyjLightning'),'attack effect '+move);
+            check(G.fx.some(x=>x.type==='skyjLightning'&&Boolean(x.trials)===!SKYJ_ELECTRIC.has(move.slice(5))),'attack effect '+move);
           }
           if(stage===7){
             const id='skyj_staff_'+p.cls;

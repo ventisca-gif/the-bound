@@ -313,6 +313,7 @@ const SKYJ_MOVES={
  raigo:[106,1.65,2.05,3,true,'#89b7ff']
 };
 const SKYJ_ELECTRIC=new Set(['bolt','dragon','raigo']);
+const SKYJ_TRIAL_ART={spring:0,springRing:0,orbs:1,impact:2,flame:3,rope:4,cloud:5,iron:6,ironRing:6,staff:7};
 const SKYJ_MOVE_NAMES={
  spring:'Salto elástico',springRing:'Rebote de resorte',orbs:'Orbes sorpresa',impact:'Dial de Impacto',
  flame:'Lanza de fuego',rope:'Nubes de cuerda',cloud:'Nubes pantanosas',iron:'Hoja de hierro',
@@ -349,7 +350,8 @@ hookAround('bossMove',(next,m,move)=>{
   if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||G.map!==run.map)return;
   if(skyjInsideStrike(p,f,r))hurtPlayer(m.atk*mul,{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
   skyjHitCrew(key,f,r);
-  addFx({type:'skyjLightning',x,y,r,art,col,plain:!SKYJ_ELECTRIC.has(key),dur:.67});
+  const trial=SKYJ_TRIAL_ART[key];
+  addFx({type:'skyjLightning',x,y,r,art:trial??art,col,trials:trial!==undefined,dur:.67});
   addFx({type:'ring',x,y,r,dur:.45,col});
   burst(x,y,18,{sp:120,up:42,life:.45,g:120,c:[col,'#ffffff']});
  }});
@@ -453,14 +455,14 @@ function skyjActorAtlas(key){
 hookAround('mobAtlasFor',(next,art)=>art?.[0]==='skyj_actor'?skyjActorAtlas(art[1]):next(art));
 hookAround('drawFx',(next,f,cx,cy)=>{
  if(f.type!=='skyjLightning')return next(f,cx,cy);
- const x=f.x-cx,y=f.y-cy,art=SKYJ_IMAGES.lightning;
- if(!art||f.plain){
+ const x=f.x-cx,y=f.y-cy,art=SKYJ_IMAGES[f.trials?'trials':'lightning'];
+ if(!art){
   ctx.save();ctx.strokeStyle=f.col;ctx.globalAlpha=1-f.t/f.dur;ctx.lineWidth=3;
   ctx.beginPath();ctx.ellipse(x,y,f.r*.87,f.r*.46,0,0,7);ctx.stroke();ctx.restore();return;
  }
- const size=f.r*(f.art===3?2.35:2.04);
+ const size=f.r*(!f.trials&&f.art===3?2.35:2.04);
  ctx.save();ctx.globalAlpha=Math.min(1,(1-f.t/f.dur)*1.55);
- ctx.drawImage(art,f.art*192,0,192,192,x-size/2,y-size*(f.art===0?.94:.64),size,size);
+ ctx.drawImage(art,(f.art%4)*192,Math.floor(f.art/4)*192,192,192,x-size/2,y-size*(!f.trials&&f.art===0?.94:.60),size,size);
  ctx.restore();
 });
 hookAround('genIcon',(next,spec)=>{
