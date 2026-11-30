@@ -130,3 +130,5 @@ A petición de Sergio se prepara Villa Foosha de One Piece: Shanks y su tripulac
 **Robin (6.93).** Tras la victoria final, Robin puede unirse a la tripulación del Merry, que conserva los recuerdos del poneglyph de Alabasta.
 
 **Jaya y Skypiea (v6.98).** Arco crossover posterior a Alabasta. Cricket indica la corriente ascendente y el Merry llega al Mar Blanco. La tripulación explora Upper Yard y Shandora, Enel eleva el Maxim y la campana deja oír su sonido desde Jaya. Skypiea tiene su propio mapa independiente de Celestia.
+
+**El Rifle Dorado (v6.99).** En el cierre de Skypiea, Enel encierra el brazo de Luffy en una bola de oro y adopta su forma Amaru. En el juego, el héroe ayuda a derrotarlo y da la señal a Luffy para golpear la campana de Shandora con el Rifle Dorado.

@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 6.99 · Amaru y el Rifle Dorado
+
+- Zoro apoya contra Ohm, Usopp y Sanji en Maxim y Luffy contra Amaru. El jugador conserva el control en todos los combates y debe activar el Rifle Dorado en la campana al debilitar a Enel.
+- Amaru tiene un atlas de cuatro vistas y ataques de palmas, tormenta y Raigo. La Goro Goro tiene arte nuevo para la fruta y las cuatro técnicas existentes. Botín de Enel final al 12 % y garantía en la décima victoria.
+
 ## 6.98 · Jaya y Skypiea
 
 - Mock Town aparece al norte de Grand Line. Nivel 680, Cricket y Bellamy habilitan la corriente; el Merry entra por la Puerta del Cielo y desembarca en Angel Island. Conis activa las pruebas, Shandora y los dos duelos con Enel.

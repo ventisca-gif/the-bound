@@ -17,11 +17,11 @@ with sync_playwright() as pw:
     page.locator('#ccName').fill('Ventisca')
     page.locator('#ccGo').click()
     page.locator('#introOk').click()
-    page.wait_for_function("SKYJ_READY.every(key=>SKYJ_IMAGES[key])&&SKYJ_IMAGES.gate&&SKYJ_IMAGES.lightning&&SKYJ_IMAGES.trials")
+    page.wait_for_function("SKYJ_READY.every(key=>SKYJ_IMAGES[key])&&SKYJ_IMAGES.gate&&SKYJ_IMAGES.lightning&&SKYJ_IMAGES.trials&&SKYJ_IMAGES.amaruAction&&SKYJ_IMAGES.goroFx&&SKYJ_IMAGES.goroFruit")
     page.evaluate("""() => {
       window.check=(ok,msg)=>{if(!ok)throw Error(msg)};
       const M=makeGrandLine(),p=G.P,[x,y]=dawnPx(JAYA_MOOR);
-      p.lv=679;p.dawnCrewJoined=1;p.dawnCrewAshore=1;
+      p.lv=679;p.dawnCrewJoined=1;p.syrupUsopp=1;p.baratieSanji=1;p.dawnCrewAshore=1;
       p.dawnHelm=dawnHelm('skiff',{x,y});setMap(M,x,y,'right');
       check(M.jaya&&M.drum&&M.alabasta&&dawnSurface(M,x,y,18),'complete Grand Line');
       check(skyjDockKey()==='skyj_lock','level gate');
@@ -99,9 +99,12 @@ with sync_playwright() as pw:
             for(const effect of G.fx)if(effect.type==='skyjLightning')effect.t=.12;
             check(G.fx.some(x=>x.type==='skyjLightning'&&Boolean(x.trials)===!SKYJ_ELECTRIC.has(move.slice(5))),'attack effect '+move);
           }
+          if(stage===4)check(skyjStoryCrew(p,r)&2,'Zoro joins the Ohm fight');
+          if(stage===6)check((skyjStoryCrew(p,r)&24)===24,'Usopp and Sanji at Maxim');
           if(stage===7){
+            check(m.atlas.fw===116&&m.atlas.frames.cast===2,'large Amaru atlas and separate casting frame');
             const id='skyj_staff_'+p.cls;
-            p.skyjPity={[id]:7};check(ITEMS[id]?.lv===690,'class staff');
+            p.skyjPity={[id]:7,[SKYJ_GORO]:9};check(ITEMS[id]?.lv===690,'class staff');
             check(Object.keys(CLASSES).every(cls=>SKYJ_STAVES.has('skyj_staff_'+cls)),'all classes');
           }
           if(stage===6){
@@ -119,8 +122,16 @@ with sync_playwright() as pw:
         if stage in (1,5,6,7):
             page.screenshot(path=str(out/f'combate-{stage}.png'))
         page.evaluate("hitMob(SKYJ_RUN.active.boss,1e12,{})")
-        if stage in (5,6,7):
-            scene({5:'shandora.png',6:'maxim.png',7:'campana.png'}[stage])
+        if stage in (3,5,6):
+            scene({3:'duelo-zoro.png',5:'shandora.png',6:'maxim.png'}[stage])
+        if stage == 7:
+            page.evaluate("""() => {
+              check(SKYJ_RUN.active.finish&&!G.P.skyjRuns,'victory awaits player signal');
+              [G.P.x,G.P.y]=dawnPx(SKYJ_FINALE_AT);updateCamera(0,true);
+              check(interactTarget()?.o.xact==='skyj_gold_finish','accessible finisher prompt');
+              XACT.skyj_gold_finish[2]();
+            }""")
+            scene('campana.png')
     page.evaluate("""() => {
       const p=G.P,id='skyj_staff_'+p.cls;
       check(p.skyjRuns===1&&drOwned(p,id),'clear and guaranteed staff');
@@ -129,7 +140,19 @@ with sync_playwright() as pw:
       p.skyjRuns=2;check(crewPowerInfo(p).bonus===bonus,'no repeated bonus');
       check(!fitCheck('c_skyj_').issues.some(i=>!i.base),'cosmetics fit all bodies');
       check(skyjOnIsland()&&!p.dawnHelm,'ordinary shore state');
-      p.equip.weapon={id};
+      check(countItem(SKYJ_GORO)===1,'guaranteed fruit drop');
+      dfEat(SKYJ_GORO);
+    }""")
+    page.locator('#modal').get_by_text('Comérmela',exact=False).click()
+    page.evaluate("""() => {
+      const p=G.P,id='skyj_staff_'+p.cls;
+      check(p.fruit==='goro'&&DFS.goro.length===4&&DFS.goro.every(s=>p.skills[s]===dfRank()),'eat fruit and unlock four ranked skills');
+      for(const s of DFS.goro){
+       check(df683Power({S:{atk:200,skillP:15}},s,10)>df683Power({S:{atk:100,skillP:0}},s,1),'native attack/rank/skill scaling '+s);
+       G.fx=[];df683Cast(s);
+       check(G.fx.some(f=>f.type==='df683'&&f.id===s),'four cast effects '+s);
+      }
+      p.acts=[];p.equip.weapon={id};
       check(gearTiers(p).skyjStaff&&heroLook(p.cls,normApp(p.app),gearTiers(p),{}).weapon.k==='staff','native wielded staff');
       const [x,y]=dawnPx(SKYJ_STAGES[1][3]),m=spawnMob(skyjBoss('satori'),682,x,y,0,null,true);
       G.fx=[];hitMob(m,1,{});

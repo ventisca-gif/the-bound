@@ -255,8 +255,7 @@ function rareClearActors(M){
  for(const e of [S.gaimon,...S.animals,...(S.crew||[])])if(e)e.remove=true;
  S.animals=[];S.gaimon=null;S.crew=null;S.trail=null;S.lastTrail=0;S.crewOwner=null;
 }
-function dawnCrewFollow(M,P,dt,S=M.rare,blockedIds=null,encounterTarget=null){
- const mask=dawnCrewMask(P);
+function dawnCrewFollow(M,P,dt,S=M.rare,blockedIds=null,encounterTarget=null,mask=dawnCrewMask(P)){
  const points=S.trail||(S.lastTrail=G.t,S.trail=[[P.x,P.y]]);
  if(dist2(P.x,P.y,...points[0])>=8**2){
   points.unshift([P.x,P.y]);S.lastTrail=G.t;

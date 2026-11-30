@@ -10,7 +10,7 @@ const SKYJ_STAGES=[
  ['ohm','Ohm',685,[256,157],['iron','ironRing']],
  ['wyper','Wyper',686,[268,112],['impact','cloud']],
  ['enel','Enel · Maxim',688,[321,111],['bolt','dragon','staff']],
- ['enelFinal','Enel · Raigo',690,[359,91],['raigo','dragon','staff']]
+ ['enelFinal','Enel · Amaru',690,[359,91],['amaruPalm','amaruStorm','raigo']]
 ];
 const SKYJ_CAST={
  cricket:['Mont Blanc Cricket','m',HAIRS.rubio,SY.verde,'guard',426,179],
@@ -108,7 +108,7 @@ hookAfter('otherPOI',(out,M)=>{
   {c:'inn',x:426,y:179,t:'Mont Blanc Cricket'},{c:'ship',x:JAYA_STREAM[0],y:JAYA_STREAM[1],t:L2('Corriente ascendente del Merry','Merry’s Knock Up Stream')});
  if(M.skypiea)out.push({c:'ship',x:74,y:145,t:L2('Puerta del Cielo','Heaven’s Gate')},
   {c:'ship',x:113,y:145,t:'Angel Island'},{c:'inn',x:173,y:148,t:'Upper Yard'},{c:'inn',x:283,y:146,t:'Shandora'},
-  {c:'boss',x:359,y:91,t:'Enel · Raigo (690)'});
+  {c:'boss',x:359,y:91,t:'Enel · Amaru (690)'});
  return out;
 });
 hookAround('mapOverview',(next,M)=>{
@@ -274,7 +274,7 @@ V33_TICKS.push(dt=>{
  const run=SKYJ_RUN.active,p=G.P,M=G.map;
  if(skyjOnIsland(p,M)&&p.dawnCrewJoined){
   if(M.glpCrew?.owner!==p){glpClearCrew(M);M.glpCrew={owner:p};}
-  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss);
+  dawnCrewFollow(M,p,dt,M.glpCrew,null,run?.boss,skyjStoryCrew(p,run));
  }else if(M.skypiea)glpClearCrew(M);
  if(!run)return;
  if(run.owner!==p||run.map!==M||!(skyjOnJaya(p,M)||skyjOnIsland(p,M))||run.boss?.remove&&!run.boss.dying){skyjEnd(run);return;}
@@ -297,9 +297,9 @@ hookAfter('killMob',(_,m)=>{
  }
  run.stage++;
  if(run.stage>=SKYJ_STAGES.length){
-  p.skyjRuns=(p.skyjRuns||0)+1;skyjEnd(run);markDirty(true);skyjCine('bell');return;
+  p.skyjRuns=(p.skyjRuns||0)+1;skyjEnd(run);markDirty(true);return;
  }
- const scene=run.stage===6?'ruins':run.stage===7?'rematch':null;
+ const scene=run.stage===4?'ohm':run.stage===6?'ruins':run.stage===7?'rematch':null;
  if(scene)skyjCine(scene,()=>{if(SKYJ_RUN.active===run)skyjAim(run);});
  else skyjAim(run);
 });
@@ -310,18 +310,19 @@ const SKYJ_MOVES={
  cloud:[51,1.15,1.56,2,true,'#aee7f1'],iron:[56,.7,1.67,1,false,'#c0e9fa'],
  ironRing:[71,1.19,1.53,2,true,'#e2ecf3'],bolt:[60,.88,1.75,0,true,'#7fc7ff'],
  dragon:[77,1.12,1.87,1,true,'#a0e5ff'],staff:[48,.73,1.69,2,false,'#ffd48c'],
+ amaruPalm:[60,.76,1.72,2,false,'#a7f0ff'],amaruStorm:[49,1.04,1.53,0,true,'#afcaff'],
  raigo:[106,1.65,2.05,3,true,'#89b7ff']
 };
-const SKYJ_ELECTRIC=new Set(['bolt','dragon','raigo']);
+const SKYJ_ELECTRIC=new Set(['bolt','dragon','raigo','amaruPalm','amaruStorm']);
 const SKYJ_TRIAL_ART={spring:0,springRing:0,orbs:1,impact:2,flame:3,rope:4,cloud:5,iron:6,ironRing:6,staff:7};
 const SKYJ_MOVE_NAMES={
  spring:'Salto elástico',springRing:'Rebote de resorte',orbs:'Orbes sorpresa',impact:'Dial de Impacto',
  flame:'Lanza de fuego',rope:'Nubes de cuerda',cloud:'Nubes pantanosas',iron:'Hoja de hierro',
- ironRing:'Cerca de hierro',bolt:'El Thor',dragon:'Kiten',staff:'Golpe de bastón',raigo:'Raigo'
+ ironRing:'Cerca de hierro',bolt:'El Thor',dragon:'Kiten',staff:'Golpe de bastón',raigo:'Raigo',amaruPalm:L2('Palmas de Amaru','Amaru Palms'),amaruStorm:L2('Tormenta de Amaru','Amaru Storm')
 };
 for(const [key,[,,,,ranged]] of Object.entries(SKYJ_MOVES))(ranged?FAR:NEAR).push('skyj_'+key);
 for(const [i,[id,n,lv,,moves]] of SKYJ_STAGES.entries())
- BOSSES[skyjBoss(id)]={n,lv,art:['skyj_actor',id==='enelFinal'?'enel':id],
+ BOSSES[skyjBoss(id)]={n,lv,art:['skyj_actor',id==='enelFinal'?'amaru':id],
   hp:77+i*3.5,atk:4.23+i*.085,def:4.02+i*.085,spd:87+i*1.35,r:35,
   moves:moves.map(m=>'skyj_'+m),drops:[],where:i?'Skypiea':'Jaya'};
 
@@ -345,16 +346,23 @@ hookAround('bossMove',(next,m,move)=>{
  const run=SKYJ_RUN.active,key=move.startsWith('skyj_')?move.slice(5):null,a=SKYJ_MOVES[key];
  if(!a||run?.boss!==m)return next(m,move);
  const p=G.P,[r,dur,mul,art,ranged,col]=a,x=ranged?p.x:m.x,y=ranged?p.y:m.y;
- m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
- telegraph({shape:'circle',x,y,r,dur,col:col+'60',cb:f=>{
-  if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||G.map!==run.map)return;
-  if(skyjInsideStrike(p,f,r))hurtPlayer(m.atk*mul,{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
-  skyjHitCrew(key,f,r);
+ m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;m.skyjMove=key;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
+ const strike=(px,py,radius,time,scale=1)=>telegraph({shape:'circle',x:px,y:py,r:radius,dur:time,col:col+'60',cb:f=>{
+  if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||run.finish||G.map!==run.map)return;
+  if(skyjInsideStrike(p,f,radius))hurtPlayer(m.atk*mul*scale,{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
+  skyjHitCrew(key,f,radius);
   const trial=SKYJ_TRIAL_ART[key];
-  addFx({type:'skyjLightning',x,y,r,art:trial??art,col,trials:trial!==undefined,dur:.67});
-  addFx({type:'ring',x,y,r,dur:.45,col});
-  burst(x,y,18,{sp:120,up:42,life:.45,g:120,c:[col,'#ffffff']});
+  addFx({type:'skyjLightning',x:px,y:py,r:radius,art:trial??art,col,trials:trial!==undefined,dur:.67});
+  addFx({type:'ring',x:px,y:py,r:radius,dur:.45,col});
+  burst(px,py,18,{sp:120,up:42,life:.45,g:120,c:[col,'#ffffff']});
  }});
+ if(key==='amaruPalm'){
+  const [dx,dy]=DIRV[m.dir];strike(x+dx*47,y+dy*39,r,dur);
+ }else if(key==='amaruStorm'){
+  strike(x-54,y-19,r,dur);
+  strike(x+54,y+19,r,dur+.31,.89);
+  m.busyT+=.31;
+ }else strike(x,y,r,dur);
  floatText(m.x,m.y-55,SKYJ_MOVE_NAMES[key],col);sfx('cast');
 });
 hookBefore('drawEnt',e=>{
@@ -394,7 +402,7 @@ for(const cls of Object.keys(CLASSES)){
 function skyjDrops(m){
  const p=G.P,counts=p.skyjPity??={};
  for(const {id,ch,pity} of SKYJ_LOOT.get(m.mid)||[]){
-  if((ITEMS[id].cls&&ITEMS[id].cls!==p.cls)||drOwned(p,id))continue;
+  if((ITEMS[id].cls&&ITEMS[id].cls!==p.cls)||drOwned(p,id)||(id==='df683_goro'&&p.fruit==='goro'))continue;
   const count=counts[id]=Math.min(pity,(counts[id]|0)+1);
   if(count<pity&&Math.random()>=Math.min(1,ch*dropEventMul()))continue;
   if(giveItem(id,1,true)){delete counts[id];lootFx(m.x,m.y,id);}
@@ -425,31 +433,35 @@ function skyjGuide(){
  return [L2('Jaya (nivel 680): desembarca en Mock Town. Recupera el oro con Cricket y navega en el Merry a la corriente al este.','Jaya (level 680): land in Mock Town. Help Cricket recover the gold, then sail the Merry east to the stream.'),
   L2('Cruza la Puerta del Cielo y desembarca en Angel Island. Conis inicia las pruebas. Tras ganar los dos duelos de Enel, el primer cierre mejora a la tripulación.','Cross Heaven’s Gate and land at Angel Island. Conis starts the trials. Winning both Enel fights gives the crew a bonus on the first clear.'),
   ...SKYJ_STAGES.map(([id,n,lv,,moves])=>n+' · '+lv+' · '+moves.map(k=>SKYJ_MOVE_NAMES[k]).join(', ')+' — '+
-   (id==='enelFinal'?L2('Bastón de tu clase: 22%, garantía 8. ','Your class staff: 22%, guaranteed by 8. '):'')+
+   (id==='enelFinal'?L2('Bastón de tu clase: 22%, garantía 8. Goro Goro: 12%, garantía 10. ','Your class staff: 22%, guaranteed by 8. Goro Goro: 12%, guaranteed by 10. '):'')+
    L2('Ropa: 16% por pieza, garantía 9.','Clothes: 16% per piece, guaranteed by 9.'))];
 }
 GSIS.unshift(['skypiea','☁ Jaya y Skypiea',skyjGuide,()=>({loc:JAYA_MOOR,m:GL_ID,t:'Jaya'} )]);
 LUPA_DAWN.push(['skypiea',()=>L2('Jaya y Skypiea','Jaya and Skypiea'),skyjGuide,()=>({loc:JAYA_MOOR,m:GL_ID,t:'Jaya'})]);
 
-const SKYJ_IMAGES={},SKYJ_ATLASES=new Map(),SKYJ_READY=['enel','wyper','bellamy','satori','shura','gedatsu','ohm'];
+const SKYJ_IMAGES={},SKYJ_ATLASES=new Map(),SKYJ_READY=['amaru','enel','wyper','bellamy','satori','shura','gedatsu','ohm'];
 for(const [key,src] of Object.entries(SKYJ_BITMAPS))a47Load(src,im=>{
  SKYJ_IMAGES[key]=im;
- SKYJ_ATLASES.delete(key);
- for(const e of G.ents)if(e.def?.art?.[0]==='skyj_actor'&&e.def.art[1]===key)e.atlas=skyjActorAtlas(key);
+ const actor=key==='amaruAction'?'amaru':key;
+ SKYJ_ATLASES.delete(actor);
+ for(const e of G.ents)if(e.def?.art?.[0]==='skyj_actor'&&e.def.art[1]===actor)e.atlas=skyjActorAtlas(actor);
 });
 function skyjActorAtlas(key){
  if(SKYJ_ATLASES.has(key))return SKYJ_ATLASES.get(key);
  const im=SKYJ_IMAGES[key],idx={...DAWN_ALT_ANIMS,cast:6};
  if(!im)return getAtlas('skyj:boss:'+key,()=>buildAtlas(LK({g:'m',hair:HAIRS.negro,main:SY.oro,outfit:'guard'}),['idle','walk','atk','hurt','cast']));
- const dirs=[0,2,3,1],n=im.height/192;
- const atlas=dawnPixelAtlas(82,84,idx,12,(g,col,row)=>{
+ const amaru=key==='amaru',action=amaru&&SKYJ_IMAGES.amaruAction;
+ const dirs=[0,2,3,1],w=amaru?116:82,h=amaru?118:84;
+ if(action)idx.cast=12;
+ const atlas=dawnPixelAtlas(w,h,idx,action?14:12,(g,col,row)=>{
   const dir=dirs[row],sign=dir===2?-1:dir===3?1:0;
   const source=col===2?1:col===4?2:col===7||col===8?3:0;
-  const srcRow=n===4?source:n===2&&source===3?1:0;
-  const sway=n<4&&source===1?-1:n<4&&source===2?1:0;
   const dash=source===3?sign*3:0;
-  g.drawImage(im,dir*192,srcRow*192,192,192,8+dash+sway,9-Math.abs(sway),148,148);
+  const useAction=action&&(col===8||col===13),sourceRow=useAction?(col===13?1:0):source;
+  const size=w*2-16;
+  g.drawImage(useAction?action:im,dir*192,sourceRow*192,192,192,8+dash,9,size,size);
  });
+ if(action)atlas.frames={atk:4,cast:2};
  SKYJ_ATLASES.set(key,atlas);return atlas;
 }
 hookAround('mobAtlasFor',(next,art)=>art?.[0]==='skyj_actor'?skyjActorAtlas(art[1]):next(art));
