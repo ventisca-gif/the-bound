@@ -29,28 +29,39 @@ with sync_playwright() as pw:
        return reward;
       };
       for(const [start,end,ids] of MARITIME_STORY){
-       let pirates=0;
-       while(p.lv<start&&p.lv<550){xp(mock('dawn_pirata',500,false),false);pirates++; if(pirates>100)throw Error('pirate gap');}
        check(p.lv>=start,'unlocked '+start);
        for(const id of ids){
         const d=BOSSES[id],before=p.lv,n=xp(mock(id,d.lv),true);
-        results.route.push({name:d.n,start:before,end:p.lv,xp:n,pirates});pirates=0;
+        check(p.lv-before<=4,'no large first victory jump '+id);
+        results.route.push({name:d.n,start:before,end:p.lv,xp:n});
        }
-       check(p.lv===end,'expected level '+end+', observed '+p.lv);
+       check(p.lv<end,'first clear alone did not unlock '+end);
+       let rematches=0;
+       while(p.lv<end){
+        const id=ids[rematches%ids.length],d=BOSSES[id],before=p.lv;
+        xp(mock(id,d.lv),false);
+        check(p.lv-before<=4,'no large repeat jump '+id);
+        rematches++;
+        if(rematches>18)throw Error('too many rematches '+start);
+       }
+       check(rematches>=2,'at least two rematches '+start);
+       results.route.push({start,end,rematches});
       }
       check(p.lv===700,'route ends at 700');
       const catalog=[...MARITIME_BOSSES].filter(([id])=>BOSSES[id]).map(([id,row])=>[id,BOSSES[id],row]);
       check(catalog.length>=55,'maritime boss catalog');
       for(const [id,d,row] of catalog){
        const st=mobStats(d,d.lv,true);
-       results.enemies.push({id,name:d.n,where:d.where||'',lv:d.lv,hp:st.hp,atk:st.atk,def:st.def,baseXP:Math.round(st.xp*1.6),next:row.checkpoint||null});
+       results.enemies.push({id,name:d.n,where:d.where||'',lv:d.lv,hp:st.hp,atk:st.atk,def:st.def,baseXP:Math.round(st.xp*1.6),next:row.max||null});
       }
       results.common=[...new Set(world.camps.filter(c=>c.lv>=500).map(c=>c.mob)),...Object.keys(MOBS).filter(id=>MARITIME_MOBS.test(id))].filter((id,i,a)=>a.indexOf(id)===i);
       p.lv=500;p.xp=0;
       const a=spawnMob('dawn_alvida',500,p.x+32,p.y,0,null,true);
-      killMob(a);check(p.lv>=535,'real kill rewards Alvida XP');
+      killMob(a);check(p.lv>=502&&p.lv<=504,'real kill rewards gradual Alvida XP');
       const earned=p.xp;
       killMob(a);check(p.xp===earned,'no duplicate payout');
+      const b=spawnMob('dawn_alvida',500,p.x+32,p.y,0,null,true),before=p.lv;
+      killMob(b);check(p.lv>before&&p.lv-before<=4,'real Alvida rematch still pays XP');
       for(const cls of Object.keys(CLASSES)){
        const C=CLASSES[cls];
        for(const mode of ['equilibrado','fuerza','defensa','maldito']){

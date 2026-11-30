@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.03', GAME_BUILD = 325;
+const GAME_VER = '7.04', GAME_BUILD = 326;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.04","b":326,"d":"2026-11-30","es":["Las victorias de Dawn y Grand Line dan experiencia gradual. Haz revanchas contra los jefes de la isla para llegar al nivel de la siguiente."],"en":["Dawn and Grand Line boss victories grant gradual experience. Replay island bosses to reach the next island’s level."]},
 {"v":"7.03","b":325,"d":"2026-11-30","es":["La ruta de Dawn y Grand Line entrega experiencia hasta nivel 700. Los jefes conservan golpes peligrosos con equipo avanzado y la tripulación deja el remate al jugador."],"en":["The Dawn and Grand Line route grants experience through level 700. Boss attacks remain dangerous against advanced gear, and the crew leaves the final blows to the player."]},
 {"v":"7.02","b":324,"d":"2026-11-29","es":["Misiones de Usopp y Robin, revanchas de Enel y Crocodile, rival adaptativo de Mock Town, conductores cooperativos del Maxim, la campana restaurada y Puerto del Revés."],"en":["Usopp and Robin missions, Enel and Crocodile rematches, the adaptive Mock Town rival, cooperative Maxim conductors, the restored bell and Inside-Out Port."]},
 {"v": "7.01", "b": 323, "d": "2026-11-29", "es": ["Cosméticos de Jaya y Skypiea basados en los atuendos de cada jefe. Enel tiene cuatro tambores, bombachos estampados, faja cruzada y tobilleras doradas."], "en": ["Jaya and Skypiea cosmetics based on each boss outfit. Enel has four drums, patterned trousers, a layered sash, and gold anklets."]},
