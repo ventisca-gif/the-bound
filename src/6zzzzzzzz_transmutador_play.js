@@ -759,7 +759,7 @@ hookAfter('updatePlayer', dt => {
 function tmBtnAct(button, fn) {
   // pointerdown like the game's action buttons: a HUD redraw between finger down and up can never swallow the tap.
   let last = 0;
-  button.addEventListener('pointerdown', ev => { ev.preventDefault(); ev.stopPropagation(); last = performance.now(); fn(); });
+  button.addEventListener('pointerdown', ev => { ev.preventDefault(); ev.stopPropagation(); fn(); last = performance.now(); });
   button.addEventListener('click', ev => { ev.stopPropagation(); if (performance.now() - last > 600) fn(); });
 }
 const tmSetText = (el, text) => { if (el.textContent !== text) el.textContent = text; };
