@@ -56,8 +56,9 @@ with sync_playwright() as pw:
        for(const mode of ['equilibrado','fuerza','defensa','maldito']){
         const lv=690,app={...p.app,asc:1,evo:cls,tmForm:'coloso'};
         const profile={...p,cls,lv,app,equip:{},skills:{},trz:{lv:50},evo:EVO[cls]?cls:null,spec:SPECS[cls]?.[0]?.[0],
-         sr:cls==='transmutador'?null:'dragon',srF:cls==='transmutador'?0:1,tmFire:cls==='transmutador',
-         dawnCrewAshore:3,drumRuns:1,alabastaRuns:1,skyjRuns:1};
+         titanOwn:cls!=='transmutador',titanM:100,titanOn:cls==='transmutador'?0:2,tmFire:cls==='transmutador',
+         sr:null,srF:0,
+         dawnCrewJoined:3,dawnCrewAshore:3,drumRuns:1,alabastaRuns:1,skyjRuns:1};
         profile.attr=Object.fromEntries(Object.keys(C.base).map(k=>[k,Math.floor(C.base[k]+C.grow[k]*(lv-1))]));
         profile.attr[mode==='fuerza'?'str':mode==='defensa'?'vit':C.main]+=mode==='equilibrado'?2*(lv-1):3*(lv-1);
         if(mode==='equilibrado')profile.attr.vit+=lv-1;
@@ -68,10 +69,12 @@ with sync_playwright() as pw:
          const item=(cursed.length?cursed:items.filter(i=>!i.leg&&!i.curse)).sort((a,b)=>vals(b)-vals(a))[0];
          if(item)profile.equip[slot]={id:item.id,up:10};
         }
+        G.P=profile;
         calcStats(profile);
+        G.P=p;
         const crewIds=[SHELLS_CAST_IDS.luffy,SHELLS_CAST_IDS.zoro];
         const crew=crewIds.map(id=>syrupCrewStats(profile,id,690));
-        check(crew.every(a=>a.boost>0),'crew '+cls);
+        check(crew.every(a=>a.boost>0)&&dawnCrewMask(profile)===3,'crew '+cls);
         const tests=results.enemies.map(e=>{
          const red=dmgRedP(profile.S.def,e.lv);
          return [e.id,Math.round(100*maritimeHit(e.atk,e.lv,profile,false)*red/profile.S.maxhp),
