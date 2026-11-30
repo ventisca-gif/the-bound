@@ -74,6 +74,10 @@ function makeSkypiea(){
  skyjLand(M,[162,79,302,203],232,140,69,60,T.SNOW,T.GRASS);
  skyjLand(M,[292,62,380,146],336,104,42,37,T.SNOW,T.COBBLE);
  skyjSetRoad(M,[SKYJ_PIER,[149,145],[173,148],[205,117],[210,176],[256,157],[268,112],[283,146],[321,111],[359,91]],T.COBBLE);
+ for(let y=78;y<=122;y++)for(let x=303;x<=375;x++){
+  const d=Math.hypot((x-340)/38,(y-100)/22);
+  if(d<1&&M.ter[M.I(x,y)]!==T.DEEP)M.ter[M.I(x,y)]=d>.90?T.COBBLE:T.PLANK;
+ }
  rectTer(M,121,143,131,147,T.PLANK);
  rectTer(M,67,154,81,157,T.SNOW);
  rectTer(M,75,151,81,155,T.PLANK);
@@ -84,6 +88,13 @@ function makeSkypiea(){
  for(const id of ['amazon','conis','pagaya','ganfall','aisa','noland','beret','angel']){
   const [,,,,x,y]=SKYJ_CAST[id];M.npcDefs.push({id:'skyj_'+id,x,y,face:'down'});
  }
+ M.drawMissingChunk=(g,cx,cy,ox,oy)=>{
+  for(let ty=cy*CH;ty<Math.min((cy+1)*CH,M.h);ty++)for(let tx=cx*CH;tx<Math.min((cx+1)*CH,M.w);tx++){
+   const t=M.ter[M.I(tx,ty)];
+   g.fillStyle=t===T.DEEP?'#b6e5f4':t===T.SNOW?'#dceef7':GLP_FAST_TERRAIN[t]||'#95b88c';
+   g.fillRect(tx*16-ox,ty*16-oy,16,16);
+  }
+ };
  M.drawExtra=(cx,cy)=>{const P=G.P;if(P.dawnHelm)dawnShipSprite(cx,cy,dawnMerrySprite()||dawnSprite('boat'),P.x,P.y+16,P.dir);};
  G.maps[SKYJ_ID]=M;
  return M;
