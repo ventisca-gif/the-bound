@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v6.99 · Amaru y la campana de Shandora</div>
+  <div class="tfoot">v7.00 · Amaru jugable y armario de Skypiea</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11972,7 +11972,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '6.99', GAME_BUILD = 321;
+const GAME_VER = '7.00', GAME_BUILD = 322;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11980,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.00", "b": 322, "d": "2026-11-29", "es": ["La Goro Goro desbloquea Amaru desde nivel 680. Sus técnicas reciben un bono temporal contra monstruos. Enel y Amaru tienen conjuntos cosméticos distintos, y los jefes de Skypiea conservan avisos y golpes esquivables."], "en": ["The Rumble-Rumble Fruit unlocks Amaru at level 680. Its techniques gain a temporary damage bonus against monsters. Enel and Amaru have separate cosmetic sets, and Skypiea bosses keep telegraphed, dodgeable attacks."]},
 {"v": "6.99", "b": 321, "d": "2026-11-29", "es": ["Enel se transforma en Amaru. Tras la batalla, activa el Rifle Dorado de Luffy junto a la campana de Shandora. Enel final suelta la Goro Goro, con sprite y efectos de sus cuatro técnicas."], "en": ["Enel transforms into Amaru. After the fight, trigger Luffy’s Golden Rifle at Shandora’s bell. Final Enel drops the Rumble-Rumble Fruit, with new art for the fruit and all four techniques."]},
 {"v": "6.98", "b": 320, "d": "2026-11-29", "es": ["Jaya y Skypiea: navega con el Merry desde Mock Town al Mar Blanco, disputa ocho encuentros del 680 al 690 y enfrenta a Enel dos veces. Incluye ropa con garantía, bastón eléctrico para cada clase y mejora de tripulación al completar el arco."], "en": ["Jaya and Skypiea: sail the Merry from Mock Town into the White Sea, fight eight encounters from level 680 to 690, and face Enel twice. Includes guaranteed outfit drops, a lightning staff for every class, and a first-clear crew upgrade."]},
 {"v": "6.97", "b": 319, "d": "2026-11-29", "es": ["El mapa de Grand Line muestra Isla Drum y Alabasta incluso antes de navegar. Sus puertos se pueden seguir con la flecha dorada."], "en": ["The Grand Line map shows Drum Island and Alabasta before sailing there. Follow their ports with the golden arrow."]},
@@ -62833,15 +62834,15 @@ function df683Ready(P){return dfNewCombatReady(P)&&!P.spect&&!P.ghost&&!P.job&&!
 hookBefore('useSkill',slot=>{const P=G.P,id=P?.slots?.[slot],D=DF683_IDS[id];if(D&&(P.fruit!==D.kind||!df683Ready(P)||G.paused))return HOOK_SKIP;});
 // Reuse the native casting path: ownership, mana, cooldowns and learned rank remain authoritative.
 hookAround('dfCast',(next,id)=>{const D=DF683_IDS[id];if(!D)return next(id);if(G.P?.fruit===D.kind&&df683Ready(G.P))df683Cast(id);});
-function df683Circle(M,x,y,r,dmg,control={}){
- dfNewHitCircle(M,x,y,r,dmg,m=>m.boss?{}:control);
+function df683Circle(M,x,y,r,dmg,control={},monsterMul=1){
+ dfNewHitCircle(M,x,y,r,dmg*monsterMul,m=>m.boss?{}:control);
  pvpCircle(x,y,r,dmg);
 }
-function df683Sweep(M,x,y,a,length,width,dmg,control={}){
+function df683Sweep(M,x,y,a,length,width,dmg,control={},monsterMul=1){
  const dx=Math.cos(a),dy=Math.sin(a);
  // Share the same shape for monsters and consenting PvP targets.
  for(const m of G.ents){if(!dfNewMob(m,M))continue;const px=m.x-x,py=m.y-y,along=px*dx+py*dy,across=px*dy-py*dx;
-  if(along>=-8&&along<=length+(m.rad||6)&&Math.abs(across)<=width+(m.rad||6))hitMob(m,dmg,m.boss?{}:control);
+  if(along>=-8&&along<=length+(m.rad||6)&&Math.abs(across)<=width+(m.rad||6))hitMob(m,dmg*monsterMul,m.boss?{}:control);
  }
  if(pvpOn())for(const r of pvpTargets()){const px=r.x-x,py=r.y-y,along=px*dx+py*dy,across=px*dy-py*dx;if(along>=-8&&along<=length+7&&Math.abs(across)<=width+7)pvpHit(r,dmg);}
 }
@@ -62856,11 +62857,12 @@ function df683Cast(id){
  const angle=target?Math.atan2(target.y-y,target.x-x):Math.atan2(dy,dx);
  if(target)P.dir=dirFromVec(target.x-x,target.y-y);
  const tx=target?.x??x+Math.cos(angle)*75,ty=target?.y??y+Math.sin(angle)*75;
+ const monsterMul=kind==='goro'&&goroAmaruActive(P)?GORO_AMARU.bonus:1;
  const valid=()=>G.P===P&&G.map===M&&P.fruit===kind&&df683Ready(P);
  const later=(t,fn)=>delayAct(t,()=>{if(valid())fn();});
  const burstAt=(px,py,n=9)=>burst(px,py-8,n,{sp:85,up:22,g:50,life:.35,c:DF683[kind].colors});
- const line=(length,width,delay,control={},visual='line')=>{const len=df683Line(M,x,y,angle,length);df683Effect(id,x,y,width,.65,{angle,length:len,mode:visual,delay});later(delay,()=>{df683Sweep(M,x,y,angle,len,width,damage,control);burstAt(x+Math.cos(angle)*len,y+Math.sin(angle)*len);sfx('hit');});};
- const area=(r,delay,control={},hits=1,interval=.55,dur=delay+(hits-1)*interval+.45)=>{df683Effect(id,tx,ty,r,dur,{mode:'area',delay});for(let i=0;i<hits;i++)later(delay+i*interval,()=>{df683Circle(M,tx,ty,r,damage,control);burstAt(tx,ty,i%2?5:9);sfx('hit');});};
+ const line=(length,width,delay,control={},visual='line')=>{const len=df683Line(M,x,y,angle,length);df683Effect(id,x,y,width,.65,{angle,length:len,mode:visual,delay});later(delay,()=>{df683Sweep(M,x,y,angle,len,width,damage,control,monsterMul);burstAt(x+Math.cos(angle)*len,y+Math.sin(angle)*len);sfx('hit');});};
+ const area=(r,delay,control={},hits=1,interval=.55,dur=delay+(hits-1)*interval+.45)=>{df683Effect(id,tx,ty,r,dur,{mode:'area',delay});for(let i=0;i<hits;i++)later(delay+i*interval,()=>{df683Circle(M,tx,ty,r,damage,control,monsterMul);burstAt(tx,ty,i%2?5:9);sfx('hit');});};
  setAnim(P,'cast');P.busy=.32;
  switch(id){
  case 'doru_gota':line(152,18,.22,{slow:1.5});break;
@@ -67761,14 +67763,17 @@ hookAround('bossMove',(next,m,move)=>{
  m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;m.skyjMove=key;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
  const strike=(px,py,radius,time,scale=1)=>telegraph({shape:'circle',x:px,y:py,r:radius,dur:time,col:col+'60',cb:f=>{
   if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||run.finish||G.map!==run.map)return;
-  if(skyjInsideStrike(p,f,radius))hurtPlayer(m.atk*mul*scale,{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
+  if(skyjInsideStrike(p,f,radius))hurtPlayer(skyjStrikeDamage(m,key,mul*scale,p),{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
   skyjHitCrew(key,f,radius);
   const trial=SKYJ_TRIAL_ART[key];
   addFx({type:'skyjLightning',x:px,y:py,r:radius,art:trial??art,col,trials:trial!==undefined,dur:.67});
   addFx({type:'ring',x:px,y:py,r:radius,dur:.45,col});
   burst(px,py,18,{sp:120,up:42,life:.45,g:120,c:[col,'#ffffff']});
  }});
- if(key==='amaruPalm'){
+ if(key==='ironRing'||key==='orbs'){
+  strike(x,y,r,dur);
+  strike(x+(p.x>=m.x?-63:63),y+29,r*.72,dur+.41,.70);m.busyT+=.41;
+ }else if(key==='amaruPalm'){
   const [dx,dy]=DIRV[m.dir];strike(x+dx*47,y+dy*39,r,dur);
  }else if(key==='amaruStorm'){
   strike(x-54,y-19,r,dur);
@@ -68077,6 +68082,107 @@ hookAround('drawEnt',(next,e,cx,cy)=>{
  e.anim='cast';e.af=G.t>=e.skyjStrikeAt-.08?1:0;
  try{return next(e,cx,cy);}finally{e.anim=original;e.af=frame;}
 });
+
+// Temporary overlay of the existing player body, with a monster-only fruit bonus.
+const GORO_AMARU={level:680,seconds:10,recharge:45,mana:30,bonus:1.12};
+const goroAmaruReady=p=>p?.fruit==='goro'&&p.lv>=GORO_AMARU.level&&df683Ready(p)&&!pvpActive();
+const goroAmaruActive=p=>goroAmaruReady(p)&&p._goroMap===G.map&&p._goroUntil>G.t;
+const GORO_AMARU_DESC=L2('Amaru al nivel 680: +12 % de daño de Goro Goro contra monstruos durante 10 s. Cuesta 30 de maná y recarga en 45 s.',
+ 'Amaru at level 680: +12% Goro Goro damage against monsters for 10 s. Costs 30 mana, 45 s cooldown.');
+DFR.goro.desc+=' '+GORO_AMARU_DESC;
+ITEMS.df683_goro.d+=' '+GORO_AMARU_DESC;
+function goroAmaruActivate(){
+ const p=G.P,d=GORO_AMARU;
+ if(G.paused||G.fading||CINE.on||!goroAmaruReady(p)||p._goroCooldown>G.t)return false;
+ if(p.mp<d.mana){toast(L2('Necesitas 30 de maná.','You need 30 mana.'),'warn');return false;}
+ p.mp-=d.mana;p._goroCooldown=G.t+d.recharge;p._goroUntil=G.t+d.seconds;p._goroMap=G.map;
+ setAnim(p,'cast');addFx({type:'skyjLightning',x:p.x,y:p.y,r:40,art:2,dur:.65,col:'#abf3ff'});
+ sfx('cast');uiDirty.hud=true;return true;
+}
+hookAfter('dfClearNewEffects',(_,p)=>{if(p){p._goroUntil=0;p._goroMap=null;}});
+hookAfter('setMap',(_,map)=>{
+ const p=G.P;
+ if(p?._goroMap&&map!==p._goroMap){p._goroMap=null;p._goroUntil=0;}
+});
+hookAround('drawEnt',(next,e,cx,cy)=>{
+ if(e!==G.P||!goroAmaruActive(e)||!SKYJ_IMAGES.amaru)return next(e,cx,cy);
+ const atlas=e.atlas,anim=e.anim,af=e.af,atlP=e._atlP;
+ e.atlas=skyjActorAtlas('amaru');e._atlP=false;
+ if(e.atlas.idx[anim]===undefined)e.anim='idle';
+ if(e.anim==='cast')e.af=Math.min(1,af|0);
+ try{return next(e,cx,cy);}finally{Object.assign(e,{atlas,anim,af,_atlP:atlP});}
+});
+let goroAmaruButton=null;
+V33_TICKS.push(()=>{
+ const p=G.P;
+ if(p?._goroUntil&&(!goroAmaruReady(p)||p._goroUntil<=G.t)){p._goroUntil=0;p._goroMap=null;}
+ if(p?.fruit!=='goro'){if(goroAmaruButton)goroAmaruButton.hidden=true;return;}
+ if(!goroAmaruButton){
+  const bar=document.getElementById('hotbar');if(!bar)return;
+  const b=document.createElement('button');b.type='button';b.className='hb';b.id='hbGoroAmaru';
+  b.title=GORO_AMARU_DESC;b.setAttribute('aria-label','Amaru');
+  b.style.cssText='background:linear-gradient(#244e75,#102b50);color:#d9f8ff;font-weight:bold';
+  b.onclick=goroAmaruActivate;bar.append(b);goroAmaruButton=b;
+ }
+ goroAmaruButton.hidden=false;
+ goroAmaruButton.disabled=!goroAmaruReady(p)||p._goroCooldown>G.t;
+ const n=goroAmaruActive(p)?Math.ceil(p._goroUntil-G.t):Math.max(0,Math.ceil((p._goroCooldown||0)-G.t));
+ const label=p.lv<GORO_AMARU.level?'680':n?n+'s':'⚡';
+ if(goroAmaruButton.textContent!==label)goroAmaruButton.textContent=label;
+});
+hookAround('dfTabHow',(next,k)=>{
+ const r=next(k);
+ return k==='goro'&&r?{...r,extra:[r.extra,GORO_AMARU_DESC].filter(Boolean).join(' ')}:r;
+});
+
+const ENEL_CLOUD=pal(['#223d68','#345f88','#6596bc','#a5daf6','#e4f8ff']);
+const ENEL_ORANGE=pal(['#4c270f','#8d4514','#c66e22','#e69735','#ffd478']);
+fitKind('back','enel_drums',(p,A,s)=>{
+ const yy=Math.round(A.shY+3),span=Math.round(A.tw*.48)+2;
+ const offsets=A.side?[-A.d*(span+1)]:[-span,span];
+ for(const shift of offsets){
+  const x=Math.round(A.cx+shift);
+  p.line(A.cx,yy+4,x,yy,s.m[1]);
+  p.ell(x,yy,3,3,s.m[1]);p.ell(x,yy,2,2,s.m[4]);
+  p.set(x,yy,s.s[1]);
+ }
+});
+function skyjCosmeticFit(id,slot,k,m,s,opts={}){
+ const old='c_skyj_'+id+'_'+slot;
+ const spec=()=>({k,m,s,cover:slot==='head'?'hat':undefined,...opts});
+ if(COSM[old]){COSM[old].vis=spec;return;}
+ const n=opts.label,source=BOSSES[skyjBoss(id)].n,item='cosi_'+old;
+ cosm(old,n,slot,spec,{src:'Skypiea · '+source});
+ it(item,{n,t:'cos',cos:old,price:31000,rar:4,icon:['hanger']});
+ SKYJ_SOURCES.set(old,skyjLoot(id,item,.16,9));
+}
+skyjCosmeticFit('enel','head','of_headwrap',SY.blanco,SY.crema);
+skyjCosmeticFit('enel','body','warpaint',SY.crema,SY.oro,{nopaint:true});
+skyjCosmeticFit('enel','legs','baggy',ENEL_ORANGE,SY.marino);
+skyjCosmeticFit('enel','back','enel_drums',SY.oro,SY.negro,{label:L2('Tambores dorados de Enel','Enel’s golden drums')});
+skyjCosmeticFit('enelFinal','head','of_headwrap',ENEL_CLOUD,SY.blanco);
+skyjCosmeticFit('enelFinal','body','warpaint',ENEL_CLOUD,SY.celeste);
+skyjCosmeticFit('enelFinal','legs','baggy',SY.marino,ENEL_CLOUD);
+skyjCosmeticFit('enelFinal','back','enel_drums',ENEL_CLOUD,SY.blanco,{label:L2('Tambores de Amaru','Amaru drums')});
+for(const [id,es,en,m,s] of [
+ ['bellamy','Botas de resorte de Bellamy','Bellamy’s spring boots',SY.marino,SY.oro],
+ ['shura','Botas del jinete del cielo','Sky Rider’s boots',SY.crema,SY.rojo],
+ ['ohm','Botas de la prueba del hierro','Iron Trial boots',SY.gris,SY.blanco],
+ ['wyper','Sandalias de Wyper','Wyper’s sandals',SY.crema,SY.verde]
+])skyjCosmeticFit(id,'feet',id==='wyper'?'sandals':'boots',m,s,{label:L2(es,en)});
+for(const [boss,es,en] of [
+ ['enel',['Pañuelo blanco de Enel','Torso de Enel','Bombachos de Enel'],['Enel’s white headwrap','Enel’s top','Enel’s billowing trousers']],
+ ['enelFinal',['Pañuelo de Amaru','Torso de Amaru','Bombachos de Amaru'],['Amaru’s headwrap','Amaru’s top','Amaru’s billowing trousers']]
+])for(const [i,slot] of ['head','body','legs'].entries()){
+ const id='c_skyj_'+boss+'_'+slot,n=L2(es[i],en[i]);
+ COSM[id].n=n;ITEMS['cosi_'+id].n=n;
+}
+function skyjStrikeDamage(m,key,weight,p){
+ const red=dmgRedP(p.S.def,m.lv);
+ // Leave a chance to recover after a telegraph even at entry-level gear.
+ const fraction=key==='raigo'?.67:m.mid===skyjBoss('enelFinal')?.56:.50;
+ return Math.min(m.atk*weight,p.S.maxhp*fraction/(red*1.1));
+}
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;

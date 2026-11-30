@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.00 · Amaru jugable
+
+- Con Goro Goro a nivel 680, Amaru se activa junto a la barra rápida: 30 de maná, 10 s de duración, +12 % al daño de las técnicas de Goro Goro contra monstruos y 45 s de recarga.
+- Enel de Maxim y Amaru entregan cosméticos distintos con garantía, usando las estructuras nativas del jugador. Satori y Ohm avisan dos zonas de peligro.
+
 ## 6.99 · Amaru y el Rifle Dorado
 
 - Zoro apoya contra Ohm, Usopp y Sanji en Maxim y Luffy contra Amaru. El jugador conserva el control en todos los combates y debe activar el Rifle Dorado en la campana al debilitar a Enel.

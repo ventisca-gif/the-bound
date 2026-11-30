@@ -349,14 +349,17 @@ hookAround('bossMove',(next,m,move)=>{
  m.busyT=dur+.24;m.skyjStrikeAt=G.t+dur;m.skyjMove=key;mobFace(m,p.x-m.x,p.y-m.y);setAnim(m,'atk');
  const strike=(px,py,radius,time,scale=1)=>telegraph({shape:'circle',x:px,y:py,r:radius,dur:time,col:col+'60',cb:f=>{
   if(SKYJ_RUN.active!==run||run.boss!==m||m.dying||m.remove||run.finish||G.map!==run.map)return;
-  if(skyjInsideStrike(p,f,radius))hurtPlayer(m.atk*mul*scale,{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
+  if(skyjInsideStrike(p,f,radius))hurtPlayer(skyjStrikeDamage(m,key,mul*scale,p),{type:'mob',mid:m.mid,boss:true,lv:m.lv,name:m.name,slow:['rope','cloud'].includes(key)?1.35:0});
   skyjHitCrew(key,f,radius);
   const trial=SKYJ_TRIAL_ART[key];
   addFx({type:'skyjLightning',x:px,y:py,r:radius,art:trial??art,col,trials:trial!==undefined,dur:.67});
   addFx({type:'ring',x:px,y:py,r:radius,dur:.45,col});
   burst(px,py,18,{sp:120,up:42,life:.45,g:120,c:[col,'#ffffff']});
  }});
- if(key==='amaruPalm'){
+ if(key==='ironRing'||key==='orbs'){
+  strike(x,y,r,dur);
+  strike(x+(p.x>=m.x?-63:63),y+29,r*.72,dur+.41,.70);m.busyT+=.41;
+ }else if(key==='amaruPalm'){
   const [dx,dy]=DIRV[m.dir];strike(x+dx*47,y+dy*39,r,dur);
  }else if(key==='amaruStorm'){
   strike(x-54,y-19,r,dur);
