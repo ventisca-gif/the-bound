@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.05 · Dial del Transmutador
+
+- El Brazalete de núcleos muestra un dial circular, previsualiza la forma con el atlas del juego y recorre la lista completa con flechas. La transformación se confirma por separado.
+
 ## 7.04 · Revanchas de Dawn y Grand Line
 
 - La XP de los jefes se entrega de forma gradual, con revanchas hasta llegar al nivel de la siguiente isla.

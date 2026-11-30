@@ -63,9 +63,19 @@ with sync_playwright() as playwright:
             page.wait_for_function('d => G.P.dir === d && G.P.anim === "idle"', arg=direction)
 
     page.wait_for_function('G.P?.cls === "transmutador"')
+    def select_form(form):
+        for _ in range(page.evaluate('TM_FORM_IDS.length')):
+            option = page.locator(f'[data-core-form="{form}"]')
+            if option.count():
+                option.click()
+                page.locator('.core-confirm').click()
+                return
+            page.locator('.core-next').click()
+        raise AssertionError(f'Form not available: {form}')
+
     human = page.evaluate('G.P.equip.weapon.id')
     page.locator('#tmControls button').first.click()
-    page.locator('[data-tmf="ascua"]').click()
+    select_form('ascua')
     page.wait_for_function('tmActive(G.P) && G.P.atlas === tmAtlas()')
     check_joystick('ascua')
     assert page.locator('#tmControls button img').count() == 5
@@ -78,7 +88,7 @@ with sync_playwright() as playwright:
     for form in ['prisma', 'cefiro', 'coloso']:
         page.evaluate('G.P.busy = 0')
         page.locator('#tmControls [data-tm-swap]').click()
-        page.locator(f'[data-tmf="{form}"]').click()
+        select_form(form)
         page.wait_for_function('(f) => tmFormId(G.P) === f && tmActive(G.P) && G.P.atlas === tmAtlas()', arg=form)
         check_joystick(form)
         for i in range(4):
