@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.04 · Revanchas de Dawn y Grand Line
+
+- La XP de los jefes se entrega de forma gradual, con revanchas hasta llegar al nivel de la siguiente isla.
+
 ## 7.03 · Progresión de Dawn y Grand Line
 
 - Las primeras victorias de la ruta marítima cubren los saltos entre niveles de acceso. Little Garden sigue como desafío al nivel 700. Los enemigos comunes marítimos tienen experiencia regional.

@@ -1,6 +1,6 @@
-// Maritime story rewards bridge the existing island gates. Boss levels and item gates stay independent.
+// Maritime boss experience supports rematches between the existing island gates.
 const MARITIME_STORY=[
- [500,535,['dawn_alvida']],
+ [500,550,['dawn_alvida']],
  [550,567,['shells_morgan']],
  [567,572,['orange_cabaji','orange_buggy']],
  [572,590,['syrup_sham','syrup_buchi','syrup_jango','syrup_kuro']],
@@ -13,8 +13,10 @@ const MARITIME_STORY=[
  [680,700,SKYJ_STAGES.map(([id])=>skyjBoss(id))]
 ];
 const MARITIME_BOSSES=new Map();
-for(const [min,max,ids] of MARITIME_STORY)
- for(const [i,id] of ids.entries())MARITIME_BOSSES.set(id,{min,max,checkpoint:min+Math.round((max-min)*(i+1)/ids.length)});
+for(const [min,max,ids] of MARITIME_STORY){
+ const strongest=Math.max(...ids.map(id=>BOSSES[id].lv));
+ for(const id of ids)MARITIME_BOSSES.set(id,{max,strongest,rate:Math.min(4,(max-min)/15)});
+}
 for(const id of Object.keys(BOSSES)){
  if(MARITIME_BOSSES.has(id))continue;
  if(/^(dawn_|alvida_sube$|nezumi_boss$|jy_buscado$|inf_|shimo_|mhq_|lg_|exp_boss_|alabasta_boss_)/.test(id))
@@ -24,11 +26,6 @@ const MARITIME_MOBS=/^(dawn_|logue_|inf_|mhq_|orange_|syrup_|baratie_|con_|lg_|s
 function maritimeMap(m,p){
  return m.map===p.map&&(G.map===G.maps[m.map]||G.map?.id===m.map);
 }
-function maritimeGap(p,level){
- let xp=-p.xp;
- for(let lv=p.lv;lv<level;lv++)xp+=xpToNext(lv);
- return Math.max(0,xp);
-}
 function maritimeBonus(m,p,first){
  if(p.lv>=MAXLV||!maritimeMap(m,p)||m.summoned||m.ghost)return 0;
  if(!m.boss){
@@ -37,10 +34,14 @@ function maritimeBonus(m,p,first){
  }
  const row=MARITIME_BOSSES.get(m.mid);
  if(!row)return 0;
- if(first&&!row.optional&&p.lv>=row.min-5&&p.lv<row.checkpoint)
-  return maritimeGap(p,row.checkpoint);
- if(p.lv>m.lv+36)return 0;
- return Math.round(xpToNext(p.lv)*(row.optional?.55:1.05));
+ if(p.lv>Math.max(m.lv+36,row.max||0))return 0;
+ const span=row.optional&&MARITIME_STORY.find(([min,max])=>m.lv>=min&&m.lv<max);
+ const end=span?span[1]:row.max;
+ const baseRate=span?Math.min(4,(span[1]-span[0])/15):row.rate??.55;
+ const strongest=span?Math.max(...span[2].map(id=>BOSSES[id].lv)):row.strongest||m.lv;
+ const rank=clamp(1-(strongest-m.lv)*.012,.88,1);
+ const rate=p.lv>=end?Math.min(.25,baseRate*.35)*rank:Math.min(4,baseRate*rank*(first?1.05:1));
+ return Math.round(xpToNext(p.lv)*rate);
 }
 hookAround('killMob',(next,m)=>{
  const p=G.P,first=!p?.bossKills?.[m.mid];
@@ -79,8 +80,8 @@ const maritimeCrewFloor=(m,floor)=>MARITIME_BOSSES.has(m.mid)?Math.max(floor,.34
 GSIS.unshift(['maritime703',L2('Progresión de Dawn y Grand Line','Dawn and Grand Line progression'),()=>[
  L2('Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Villa Syrup 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.',
  'Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Syrup Village 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.'),
- L2('Grand Line: Campanas 620 → Drum 650 → Alabasta 670 → Jaya y Skypiea 680. Terminar la ruta de Skypiea puede llevarte a nivel 700.',
- 'Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Completing the Skypiea route can take you to level 700.'),
- L2('Little Garden se mantiene como reto de nivel 700. En la primera visita, derrota a los jefes en orden para aprovechar la experiencia.',
- 'Little Garden remains a level 700 challenge. On your first visit, defeat the bosses in order to make the most of their XP.')
+ L2('Grand Line: Campanas 620 → Drum 650 → Alabasta 670 → Jaya y Skypiea 680. Repite los jefes de Skypiea para alcanzar el nivel 700.',
+ 'Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Replay Skypiea bosses to reach level 700.'),
+ L2('Little Garden se mantiene como reto de nivel 700. Combina unas 12 a 17 victorias contra jefes por tramo, contando la historia y las revanchas. Cuando alcances el nivel de la siguiente isla, las revanchas anteriores dan menos experiencia.',
+ 'Little Garden remains a level 700 challenge. Aim for about 12 to 17 boss victories per stretch, including story battles and rematches. Older rematches give less experience after you reach the next island’s level.')
 ],()=>({m:'dawn',loc:DAWN_BUOY,t:L2('Mar de Dawn','Dawn Sea')})]);
