@@ -1,21 +1,23 @@
 {
- "build": 335,
- "ver": "7.13",
+ "build": 336,
+ "ver": "7.14",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 66299715,
- "sha256": "4517d8a2943657491dd0668f190647be37ddbddafa5c47d05896bb3d5b5326c0",
+ "size": 66310248,
+ "sha256": "5f6519c958e8bc1cf16a75bcae9603b34f2728cb9c17a82a7f051e2c14426211",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44613346,
- "gzSha256": "33612df1d97f5b7e195823f54238bf5257a9db768f14dd31c426a5b69918e0d3",
+ "gzSize": 44616754,
+ "gzSha256": "e41e5f5440151ca732cad34f06fee1f90cc25a010cbd358bce3d5c47f897bfd7",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El pasto del mundo principal tiene matas de hojas, manchas de tierra y luciérnagas, con los colores de cada zona."
+   "El pasto con matas y luciérnagas llega a todos los mapas con pasto, también a los países y la selva.",
+   "Árboles con más relieve y frutales: manzanos, limoneros, naranjos y plataneras dan su fruta al talarlos. Rocas con luz suave y pasto al pie."
   ],
   "en": [
-   "Grass in the main world now has leafy tufts, dirt patches and fireflies, tinted to each region."
+   "Tufted grass and fireflies now appear on every grassy map, including the countries and the jungle.",
+   "Trees with more depth and fruit trees: apple, lemon, orange and banana trees drop their fruit when chopped. Rocks with soft light and grass at their base."
   ]
  }
 }
