@@ -1,5 +1,13 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.10 · Jefes rediseñados y marcas que se quedan
+
+- Sergio mandó diseños nuevos para cuatro jefes que se veían como óvalos del generador de bestias: `arquitecto_torre`, `monarca_vacio`, `reina_vertigo` y `telar_viviente`.
+  - Referencia original: `tools/art/ref/jefes710/jefes_rediseno.png` (fondo verde y nombre arriba de cada uno). Empaquetador: `python3 tools/art/jefes710_pack.py` (quita el verde, recorta sin la etiqueta, reduce a HD = 2 × el ancho base y escribe `src/6zzzzzzzzzz_v710_a_jefes_data.js` en WebP sin pérdida, ~370 KB).
+  - `src/6zzzzzzzzzz_v710_b_jefes.js`: igual que el Titán Carmesí, una imagen por jefe con fotogramas generados (respirar, caminar, golpe con aplastamiento, daño con destello) y capa HD `atlas.hi`. La Reina flota más. Marca `art[4].hi = 'v710:<id>'` y `hookAround('mobAtlasFor')`. Mientras carga la imagen se usa el dibujo antiguo. No cambian vida, daño, movimientos ni botín.
+  - Para cambiar o añadir un jefe con dibujo: añádelo a `JEFES` del empaquetador (recorte y ancho base) y vuelve a ejecutarlo.
+- Marcas de combate (6.85): Sergio quiere que no se borren al morir ni al curarse, solo con Iris. Ahora se guardan en `P.marks685` (0..4, en `SAVEKEYS`). Solo suben con golpes (`battleHpLevel685` según la vida, con la tirada de 60 % de siempre) y bajan a 0 únicamente con `battleClean685` (Iris, 100 de oro, o al curar lesiones con `injCure`). `battleLevel685` devuelve el valor guardado. La ropa rasgada sigue su regla de antes (se arregla con la vida). Las fracturas (`P.inj`) ya no se borraban al morir.
+
 ## 7.09 · Efectos compartidos
 
 - Sergio: los efectos solo salen al lanzar (así se queda); que los vean los demás en el multijugador local y en el online; quitar el círculo del transmutador («no tiene nada que ver»).
