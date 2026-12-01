@@ -34,8 +34,9 @@ function v716Suelo(M, x, cx, cy) {
   const blob = (X, Y, rx, ry, c, a) => { for (let yy = -ry; yy <= ry; yy++) for (let xx = -rx; xx <= rx; xx++) if ((xx * xx) / (rx * rx) + (yy * yy) / (ry * ry) <= 1) put(X + xx, Y + yy, c, a); };
   const tt = (gx, gy) => { const i = tileAt(M, gx, gy); return i < 0 ? -1 : M.ter[i]; }, land = t => t >= 0 && t !== T.WATER && t !== T.DEEP && t !== T.FALL && t !== T.LAVA && t !== T.VOID;
   for (let ty = -1; ty < 9; ty++) for (let tx = -1; tx < 9; tx++) {
-    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || (M.solidO && M.solidO[i])) continue;
+    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || (M.solidO && M.solidO[i])) continue; const tex = typeof v717Tex === 'function' && v717Tex(M, i);
     const t = M.ter[i], ox = tx * 16, oy = ty * 16, r1 = h(gx, gy, 101), r2 = h(gx, gy, 102), px = ox + 2 + Math.floor(h(gx, gy, 103) * 10), py = oy + 2 + Math.floor(h(gx, gy, 104) * 10);
+    if (tex && !(M.ter[i] === T.WATER || M.ter[i] === T.DEEP)) continue;
     if (t === T.SAND) {
       if (r1 < 0.32) spr(r2 < 0.6 ? 'seca' : 'seca2', V716.pal.seca, px, py);
       if (r2 < 0.22) { const c = [170, 156, 132]; put(px + 5, py + 8, c); put(px + 6, py + 8, [130, 118, 100]); put(px + 5, py + 7, [206, 196, 176]); }
@@ -99,6 +100,7 @@ function v716HD(M, cv, cx, cy) {
     for (let xx = -r; xx <= r + 1; xx++) put(X + xx, Y + r + 1, D, 0.8); put(X - r, Y - r, [255, 255, 255], 0.5); };
   for (let ty = 0; ty < 8; ty++) for (let tx = 0; tx < 8; tx++) {
     const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0) continue;
+    if (typeof v717Tex === 'function' && v717Tex(M, i) && M.ter[i] !== T.WATER && M.ter[i] !== T.DEEP) continue;
     const t = M.ter[i], ox = tx * 32, oy = ty * 32, solid = M.solidO && M.solidO[i];
     const grass = t === T.GRASS || (M.lg && t === T.FLOOR && M.lg[i] === 0);
     if (grass && !solid) {
