@@ -77,3 +77,61 @@ WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.ter || (typeof OPT !
     const r = v713h(tx, ty, 211); if (r > 0.18) continue; const ph = (G.t * 0.9 + r * 37) % 3; if (ph > 1) continue; const a = Math.sin(ph * Math.PI), X = Math.round(tx * 16 + 3 + v713h(tx, ty, 212) * 10 - cx), Y = Math.round(ty * 16 + 3 + v713h(tx, ty, 213) * 10 - cy);
     ctx.globalAlpha = a * 0.9; ctx.fillRect(X, Y, 1, 1); if (a > 0.5) { ctx.globalAlpha = (a - 0.5) * 1.4; ctx.fillRect(X - 1, Y, 3, 1); ctx.fillRect(X, Y - 1, 1, 3); } }
   ctx.restore(); ctx.globalAlpha = 1; });
+
+// ---------- suelo HD: el bloque se guarda al doble de resolución con detalles finos (como las referencias) ----------
+// El bloque normal (128 px) se amplía ×2 y se le pintan briznas finas, granos de arena, brillos de nieve, ondas y
+// espuma en el agua, grietas y piedritas con píxeles de medio tamaño. Se hace una vez al guardar el bloque
+// (hookAround storeChunk) y se dibuja con su tamaño normal (render usa CHP × CHP). Sin HD (HDS 1) o en modo
+// optimizado se queda el bloque normal.
+function v716HD(M, cv, cx, cy) {
+  const S = cv.width * 2, H = mkCanvas(S, S), x = H.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(cv, 0, 0, S, S);
+  const im = x.getImageData(0, 0, S, S), d = im.data, h = v713h;
+  const put = (X, Y, c, a = 1) => { if (X < 0 || Y < 0 || X >= S || Y >= S) return; const i = (Y * S + X) * 4; d[i] += (c[0] - d[i]) * a; d[i + 1] += (c[1] - d[i + 1]) * a; d[i + 2] += (c[2] - d[i + 2]) * a; };
+  const get = (X, Y) => { X = Math.max(0, Math.min(S - 1, X)); Y = Math.max(0, Math.min(S - 1, Y)); const i = (Y * S + X) * 4; return [d[i], d[i + 1], d[i + 2]]; };
+  const sc = (c, k, add = 0) => [Math.min(255, c[0] * k + add), Math.min(255, c[1] * k + add), Math.min(255, c[2] * k + add * 0.7)];
+  const tt = (gx, gy) => { const i = tileAt(M, gx, gy); return i < 0 ? -1 : M.ter[i]; }, wet = t => t === T.WATER || t === T.DEEP;
+  const n3 = TEX.n3, nb = (X, Y) => { const fx = (cx * 256 + X) / 2, fy = (cy * 256 + Y) / 2, x0 = Math.floor(fx), y0 = Math.floor(fy), ax = fx - x0, ay = fy - y0, q = (u, v) => n3[((v & 127) * 128) + (u & 127)];
+    return (q(x0, y0) * (1 - ax) + q(x0 + 1, y0) * ax) * (1 - ay) + (q(x0, y0 + 1) * (1 - ax) + q(x0 + 1, y0 + 1) * ax) * ay; };
+  for (let Y = 0; Y < S; Y++) for (let X = 0; X < S; X++) { const ti = tileAt(M, cx * 8 + (X >> 5), cy * 8 + (Y >> 5)); if (ti < 0) continue; const t0 = M.ter[ti];
+    if (t0 === T.CWALL || t0 === T.IWALL || t0 === T.FACE || t0 === T.VOID) continue; const k = 0.9 + 0.2 * nb(X, Y), i = (Y * S + X) * 4; d[i] *= k; d[i + 1] *= k; d[i + 2] *= k; }
+  const peb = (X, Y, b, big) => { const L = sc(b, 1.35, 22), M2 = sc(b, 1.05, 6), D = sc(b, 0.55); const r = big ? 2 : 1;
+    for (let yy = -r; yy <= r; yy++) for (let xx = -r - 1; xx <= r + 1; xx++) { if (Math.abs(xx) + Math.abs(yy) > r + 1) continue; put(X + xx, Y + yy, yy < 0 || xx < 0 ? L : M2, 1); }
+    for (let xx = -r; xx <= r + 1; xx++) put(X + xx, Y + r + 1, D, 0.8); put(X - r, Y - r, [255, 255, 255], 0.5); };
+  for (let ty = 0; ty < 8; ty++) for (let tx = 0; tx < 8; tx++) {
+    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0) continue;
+    const t = M.ter[i], ox = tx * 32, oy = ty * 32, solid = M.solidO && M.solidO[i];
+    const grass = t === T.GRASS || (M.lg && t === T.FLOOR && M.lg[i] === 0);
+    if (grass && !solid) {
+      for (let k = 0; k < 16; k++) {   // briznas finas: raíz oscura, punta clara y brillo
+        const X = ox + Math.floor(h(gx, gy, 300 + k) * 31), Y = oy + 4 + Math.floor(h(gx, gy, 320 + k) * 27), L = 5 + Math.floor(h(gx, gy, 340 + k) * 7), lean = h(gx, gy, 360 + k) < 0.5 ? -1 : 1, b = get(X, Y);
+        for (let j = 0; j < L; j++) { const f = j / L, c = f < 0.35 ? sc(b, 0.72) : f < 0.8 ? sc(b, 1.18, 8) : sc(b, 1.38, 26); put(X + (j > L * 0.55 ? lean : 0) + (j > L * 0.85 ? lean : 0), Y - j, c, 0.9); }
+      }
+      for (let k = 0; k < 4; k++) { const X = ox + Math.floor(h(gx, gy, 380 + k) * 32), Y = oy + Math.floor(h(gx, gy, 390 + k) * 32); put(X, Y, sc(get(X, Y), 1.3, 20), 0.6); }
+    } else if (t === T.SAND && !solid) {
+      for (let k = 0; k < 26; k++) { const X = ox + Math.floor(h(gx, gy, 400 + k) * 32), Y = oy + Math.floor(h(gx, gy, 430 + k) * 32), b = get(X, Y); put(X, Y, k % 3 ? sc(b, 1.12, 10) : sc(b, 0.82), 0.7); }
+      if (h(gx, gy, 465) < 0.35) peb(ox + 4 + Math.floor(h(gx, gy, 466) * 24), oy + 4 + Math.floor(h(gx, gy, 467) * 24), [178, 160, 128], h(gx, gy, 468) < 0.3);
+      if (h(gx, gy, 460) < 0.55) { const X = ox + 4 + Math.floor(h(gx, gy, 461) * 18), Y = oy + 6 + Math.floor(h(gx, gy, 462) * 20); for (let j = 0; j < 9; j++) { const yy = Y + Math.round(Math.sin(j * 0.6) * 1); put(X + j, yy, sc(get(X + j, yy), 1.22, 16), 0.9); put(X + j, yy + 1, sc(get(X + j, yy + 1), 0.78), 0.8); } }
+    } else if (t === T.SNOW && !solid) {
+      for (let k = 0; k < 5; k++) { const X = ox + Math.floor(h(gx, gy, 470 + k) * 32), Y = oy + Math.floor(h(gx, gy, 480 + k) * 32); put(X, Y, [255, 255, 255], 0.95); if (k < 2) { put(X - 1, Y, [255, 255, 255], 0.5); put(X + 1, Y, [255, 255, 255], 0.5); put(X, Y - 1, [255, 255, 255], 0.5); put(X, Y + 1, [255, 255, 255], 0.5); } }
+      for (let k = 0; k < 10; k++) { const X = ox + Math.floor(h(gx, gy, 490 + k) * 32), Y = oy + Math.floor(h(gx, gy, 500 + k) * 32); put(X, Y, [150, 180, 220], 0.45); }
+      if (h(gx, gy, 505) < 0.4) { const X = ox + 6 + Math.floor(h(gx, gy, 506) * 20), Y = oy + 8 + Math.floor(h(gx, gy, 507) * 18); for (let yy = -3; yy <= 3; yy++) for (let xx = -6; xx <= 6; xx++) { const q = xx * xx / 36 + yy * yy / 9; if (q > 1) continue; put(X + xx, Y + yy, yy > 1 ? [170, 196, 230] : yy < -1 ? [255, 255, 255] : [236, 244, 255], 0.85); } }
+    } else if (wet(t)) {
+      for (let k = 0; k < 4; k++) { const X = ox + Math.floor(h(gx, gy, 510 + k) * 24), Y = oy + 2 + Math.floor(h(gx, gy, 520 + k) * 28), L = 5 + Math.floor(h(gx, gy, 530 + k) * 7); for (let j = 0; j < L; j++) { put(X + j, Y, [220, 242, 255], j === 0 || j === L - 1 ? 0.25 : 0.55); put(X + j, Y + 1, [10, 30, 70], 0.18); } }
+      for (const [dx, dy] of [[0, -1], [0, 1], [-1, 0], [1, 0]]) { const n = tt(gx + dx, gy + dy); if (n < 0 || wet(n) || n === T.FALL || n === T.BRIDGE) continue;
+        for (let k = 0; k < 32; k++) { const w = h(gx * 5 + k, gy * 3 + dx + dy * 2, 540), off = 1 + Math.floor(w * 3), X = dx ? (dx < 0 ? ox + off : ox + 31 - off) : ox + k, Y = dy ? (dy < 0 ? oy + off : oy + 31 - off) : oy + k;
+          put(X, Y, [255, 255, 255], 0.6); if (w > 0.7) { const X2 = dx ? X + (dx < 0 ? 3 : -3) : X, Y2 = dy ? Y + (dy < 0 ? 3 : -3) : Y; put(X2, Y2, [230, 246, 255], 0.5); } } }
+    } else if ((t === T.ASH || t === T.DUSK || t === T.STONE || t === T.DIRT || t === T.COBBLE || t === T.MUD) && !solid) {
+      for (let k = 0; k < 14; k++) { const X = ox + Math.floor(h(gx, gy, 550 + k) * 32), Y = oy + Math.floor(h(gx, gy, 570 + k) * 32), b = get(X, Y); put(X, Y, k % 2 ? sc(b, 1.2, 12) : sc(b, 0.75), 0.6); }
+      if (h(gx, gy, 580) < 0.45) peb(ox + 4 + Math.floor(h(gx, gy, 581) * 24), oy + 4 + Math.floor(h(gx, gy, 582) * 24), sc(get(ox + 16, oy + 16), 1.1), h(gx, gy, 583) < 0.35);
+      if (t === T.DUSK && h(gx, gy, 590) < 0.3) { const X = ox + Math.floor(h(gx, gy, 591) * 30), Y = oy + Math.floor(h(gx, gy, 592) * 30); put(X, Y, [230, 190, 255], 0.9); put(X + 1, Y, [180, 120, 240], 0.6); }
+    }
+  }
+  x.putImageData(im, 0, 0); return H;
+}
+hookAround('storeChunk', (next, M, k, cv) => {
+  const r = next(M, k, cv);
+  try { if (HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) && cv && cv.width === CHP) { const e = M.chunks.get(k); if (e && e.cv === cv) e.cv = v716HD(M, cv, k % 4096, Math.floor(k / 4096)); } } catch (e) { if (typeof errOnce === 'function') errOnce('v716 hd', e); }
+  return r;
+});
+// 7.16: Isla Brasa con el pasto verde oscuro de la selva (Yarakai sigue igual de oscura)
+GRASSP.volcan = GRASSP.selva.slice(); GP.volcan = pal(GRASSP.volcan);
