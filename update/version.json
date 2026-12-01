@@ -1,23 +1,21 @@
 {
- "build": 328,
- "ver": "7.06",
- "date": "2026-11-30",
+ "build": 329,
+ "ver": "7.07",
+ "date": "2026-12-01",
  "file": "thebound.html",
- "size": 64180609,
- "sha256": "dc1c1b36eb43b09bed75a0504a1693d8f3e24e40bfdc93c4fa7344c72930a586",
+ "size": 64180172,
+ "sha256": "b23c00ed10054ea84b8fc048cf3a3563f260f847cacd52afe5fc0ab610ba4523",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43033329,
- "gzSha256": "6c903df8652f43ef40d01a6b92e03b7c8ce7a8d06be04688555b8747f98a502c",
+ "gzSize": 43033190,
+ "gzSha256": "d5802cc00c1f3c95936fd28bbcfd28404aedf53a844f9396c11e86d038786172",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Céfiro gana entre 30 y 50 % de velocidad. El mural de Mael recupera color, el puente tiene dos reparaciones y el Brazalete tiene pruebas de poses y núcleos decorativos.",
-   "La salida familiar deja un cuadro en casa. Usopp ayuda a apagar conductores del Maxim en solitario."
+   "Se quitó el aro de runas que giraba alrededor del héroe con armaduras avanzadas y le tapaba la cara. Las armaduras se ven limpias."
   ],
   "en": [
-   "Zephyr gains 30–50% movement speed. Mael’s mural regains colour, the bridge has two repair options, and the Bracelet has pose trials and decorative cores.",
-   "The family outing leaves a picture at home. Usopp helps disable Maxim conductors in solo play."
+   "Removed the rune ring that orbited the hero with advanced armour and covered their face. Armour now looks clean."
   ]
  }
 }

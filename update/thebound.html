@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.06 · El mural de Mael</div>
+  <div class="tfoot">v7.07 · Armaduras sin aro</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -8827,10 +8827,7 @@ for (const [id, n, col] of ISLE_MATS) it(id, { n, t: 'mat', stack: true, price: 
 for (const t of [17, 18]) { const mats = t === 17 ? [['escama_mutante', 6], ['branquia_ajolote', 4], ['cristal_lava', 4]] : [['ancla_maldita', 6], ['reliquia_antigua', 5], ['cristal_lava', 6]];
   for (const s of ['h', 'b', 'l', 'f']) RECIPES.push({ id: `r_${s}_${t}`, job: 'herreria', out: `${s}_${t}`, n: 1, lv: TIER[t].lv, jlv: 1, gold: 20000 * (t - 15), mats, cat: 'armadura' });
   for (const c in WBASE) RECIPES.push({ id: `r_w_${c}_${t}`, job: 'herreria', out: `w_${c}_${t}`, n: 1, lv: TIER[t].lv, jlv: 1, gold: 30000 * (t - 15), mats, cat: 'arma' }); }
-// tiers 16+: radiant runes orbit the hero so the new armour reads at a glance
-{ const _de = drawEnt; drawEnt = function (e, cx, cy) { _de(e, cx, cy); if (e.type !== 'player' && e.type !== 'remote') return; const g = e.type === 'player' ? gearTiers(e) : e.gear; const t = g && g.body; if (!(t >= 16)) return; const col = ['#8ab0ff', '#9ad04a', '#ffe070'][t - 16], n = t - 13;
-  for (let k = 0; k < n; k++) { const a = G.t * 1.6 + k * Math.PI * 2 / n, x = e.x - cx + Math.cos(a) * 13, y = e.y - cy - 16 - (e.z || 0) + Math.sin(a) * 5; ctx.fillStyle = col; ctx.globalAlpha = Math.sin(a) > 0 ? 1 : 0.5; ctx.fillRect(Math.round(x) - 1, Math.round(y) - 2, 3, 5); ctx.fillRect(Math.round(x) - 2, Math.round(y), 5, 1); } ctx.globalAlpha = 1;
-  if (t >= 18 && Math.random() < 0.2) part(e.x + (Math.random() - 0.5) * 14, e.y - 4, { z: 2, vz: 18, life: 0.9, c: '#ffe070', s: 1 }); }; }
+// 7.07: se quitaron las runas que orbitaban al héroe con armaduras de tier 16+ (con tiers altos formaban un aro que tapaba la cara).
 // ---------- 30 new creatures: a flexible beast generator ----------
 function genBeast(kind, cols, sc = 1, extra) { const c = pal(cols), eye = C(extra && extra.eye || '#0a0a10'), white = C('#ffffff'), big = { crab: [40, 30], axo: [40, 28], lizard: [42, 28], toad: [34, 30], beetle: [36, 28], golem: [36, 40], wisp: [26, 32], harpy: [40, 36], shroom: [28, 32], spider2: [44, 30] }[kind] || [36, 30];
   const fw = Math.round(big[0] * sc), fh = Math.round(big[1] * sc);
@@ -11972,7 +11969,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.06', GAME_BUILD = 328;
+const GAME_VER = '7.07', GAME_BUILD = 329;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11980,6 +11977,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.07","b":329,"d":"2026-12-01","es":["Se quitó el aro de runas que giraba alrededor del héroe con armaduras avanzadas y le tapaba la cara. Las armaduras se ven limpias."],"en":["Removed the rune ring that orbited the hero with advanced armour and covered their face. Armour now looks clean."]},
 {"v":"7.06","b":328,"d":"2026-11-30","es":["Céfiro gana entre 30 y 50 % de velocidad. El mural de Mael recupera color, el puente tiene dos reparaciones y el Brazalete tiene pruebas de poses y núcleos decorativos.","La salida familiar deja un cuadro en casa. Usopp ayuda a apagar conductores del Maxim en solitario."],"en":["Zephyr gains 30–50% movement speed. Mael’s mural regains colour, the bridge has two repair options, and the Bracelet has pose trials and decorative cores.","The family outing leaves a picture at home. Usopp helps disable Maxim conductors in solo play."]},
 {"v":"7.05","b":327,"d":"2026-11-30","es":["El Brazalete de núcleos del Transmutador tiene un dial circular con vista previa, flechas y confirmación de forma."],"en":["The Transmutator Core Bracelet has a circular dial with a preview, arrows, and form confirmation."]},
 {"v":"7.04","b":326,"d":"2026-11-30","es":["Las victorias de Dawn y Grand Line dan experiencia gradual. Combina unas 12 a 17 victorias de historia y revancha para llegar al nivel de la siguiente isla."],"en":["Dawn and Grand Line boss victories grant gradual experience. Earn about 12 to 17 story and rematch wins to reach the next island’s level."]},

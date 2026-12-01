@@ -17,10 +17,7 @@ for (const [id, n, col] of ISLE_MATS) it(id, { n, t: 'mat', stack: true, price: 
 for (const t of [17, 18]) { const mats = t === 17 ? [['escama_mutante', 6], ['branquia_ajolote', 4], ['cristal_lava', 4]] : [['ancla_maldita', 6], ['reliquia_antigua', 5], ['cristal_lava', 6]];
   for (const s of ['h', 'b', 'l', 'f']) RECIPES.push({ id: `r_${s}_${t}`, job: 'herreria', out: `${s}_${t}`, n: 1, lv: TIER[t].lv, jlv: 1, gold: 20000 * (t - 15), mats, cat: 'armadura' });
   for (const c in WBASE) RECIPES.push({ id: `r_w_${c}_${t}`, job: 'herreria', out: `w_${c}_${t}`, n: 1, lv: TIER[t].lv, jlv: 1, gold: 30000 * (t - 15), mats, cat: 'arma' }); }
-// tiers 16+: radiant runes orbit the hero so the new armour reads at a glance
-{ const _de = drawEnt; drawEnt = function (e, cx, cy) { _de(e, cx, cy); if (e.type !== 'player' && e.type !== 'remote') return; const g = e.type === 'player' ? gearTiers(e) : e.gear; const t = g && g.body; if (!(t >= 16)) return; const col = ['#8ab0ff', '#9ad04a', '#ffe070'][t - 16], n = t - 13;
-  for (let k = 0; k < n; k++) { const a = G.t * 1.6 + k * Math.PI * 2 / n, x = e.x - cx + Math.cos(a) * 13, y = e.y - cy - 16 - (e.z || 0) + Math.sin(a) * 5; ctx.fillStyle = col; ctx.globalAlpha = Math.sin(a) > 0 ? 1 : 0.5; ctx.fillRect(Math.round(x) - 1, Math.round(y) - 2, 3, 5); ctx.fillRect(Math.round(x) - 2, Math.round(y), 5, 1); } ctx.globalAlpha = 1;
-  if (t >= 18 && Math.random() < 0.2) part(e.x + (Math.random() - 0.5) * 14, e.y - 4, { z: 2, vz: 18, life: 0.9, c: '#ffe070', s: 1 }); }; }
+// 7.07: se quitaron las runas que orbitaban al héroe con armaduras de tier 16+ (con tiers altos formaban un aro que tapaba la cara).
 // ---------- 30 new creatures: a flexible beast generator ----------
 function genBeast(kind, cols, sc = 1, extra) { const c = pal(cols), eye = C(extra && extra.eye || '#0a0a10'), white = C('#ffffff'), big = { crab: [40, 30], axo: [40, 28], lizard: [42, 28], toad: [34, 30], beetle: [36, 28], golem: [36, 40], wisp: [26, 32], harpy: [40, 36], shroom: [28, 32], spider2: [44, 30] }[kind] || [36, 30];
   const fw = Math.round(big[0] * sc), fh = Math.round(big[1] * sc);
