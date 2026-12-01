@@ -1,21 +1,21 @@
 {
- "build": 334,
- "ver": "7.12",
+ "build": 335,
+ "ver": "7.13",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 66295108,
- "sha256": "ae7f664654658a9b579b2f4e2629b6a8ac183d4f3d77d9a3472486b61106ce88",
+ "size": 66299715,
+ "sha256": "4517d8a2943657491dd0668f190647be37ddbddafa5c47d05896bb3d5b5326c0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44611648,
- "gzSha256": "86a7323d836589cac32a2419de02fee935fe3ae307925915143bfe1696e15731",
+ "gzSize": 44613346,
+ "gzSha256": "33612df1d97f5b7e195823f54238bf5257a9db768f14dd31c426a5b69918e0d3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Los 92 jefes y enemigos rediseñados ahora caminan y atacan con su propio dibujo: patas que dan pasos, brazos y armas que golpean, alas que se baten, colas que se mecen y miran hacia donde caminan."
+   "El pasto del mundo principal tiene matas de hojas, manchas de tierra y luciérnagas, con los colores de cada zona."
   ],
   "en": [
-   "The 92 redesigned bosses and enemies now walk and attack with their own art: stepping legs, striking arms and weapons, flapping wings, swaying tails, and they face where they walk."
+   "Grass in the main world now has leafy tufts, dirt patches and fireflies, tinted to each region."
   ]
  }
 }
