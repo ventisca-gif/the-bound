@@ -1,5 +1,13 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.06 · El mural de Mael
+
+- El puente blanco se repara con seis troncos y tres piedras o con dos tintes mágicos. La elección queda en la partida. Quienes ya visitaron las Tierras sin Pintar pueden seguir cruzando.
+- El mural de la entrada muestra un panel por encargo principal completado de Mael. El pedestal del Brazalete usa las poses originales de cada forma y expone los núcleos obtenidos en el ensayo.
+- La salida familiar empieza a unos pasos de una casa propia y deja un cuadro al completar las tres paradas.
+- Usopp apaga un conductor a petición en la revancha solitaria del Maxim. En grupo se usan las estaciones y los mensajes de sesión existentes.
+- Céfiro gana +30–50 % de velocidad de movimiento según el nivel.
+
 ## 7.05 · Dial del Transmutador
 
 - El Brazalete de núcleos muestra un dial circular, previsualiza la forma con el atlas del juego y recorre la lista completa con flechas. La transformación se confirma por separado.

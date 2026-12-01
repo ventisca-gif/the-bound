@@ -79,7 +79,7 @@ const TM_FORMS = {
   },
   cefiro: {
     n: ['Céfiro', 'Zephyr'], role: ['Velocidad de tormenta', 'Storm speed'], gem: ['#c89a10', '#fff2a0'], col: '#ffe14a',
-    buff: g => ({ atk: tmLerp(0.04, 0.14, g), def: tmLerp(0, 0.05, g), hp: 0, spd: tmLerp(0.15, 0.30, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.10,
+    buff: g => ({ atk: tmLerp(0.04, 0.14, g), def: tmLerp(0, 0.05, g), hp: 0, spd: tmLerp(0.30, 0.50, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.10,
     punch: 0.62, swipe: ['#3a8aff', '#ffe14a', '#ffffff'],
     techs: [
       { n: ['Estela relámpago', 'Lightning trail'], icon: '⚡', cd: 4, mp: 0.05, m: 2.0, sim: { k: 'dash', hits: 1, f: 0.8 }, run: c => c.cefiroDash() },

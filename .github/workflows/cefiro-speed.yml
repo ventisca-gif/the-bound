@@ -1,0 +1,37 @@
+name: Validate Céfiro movement
+on:
+  pull_request:
+    branches: [main]
+    paths: ['src/6zzzzzzzz_transmutador_play.js', 'tests/transmutador/cefiro_speed.py', '.github/workflows/cefiro-speed.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cefiro-velocidad-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'chatgpt/cefiro-velocidad'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the game
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor /tmp/tmdial705
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          python3 build.py
+      - name: Verify Céfiro and the Transmutador controls
+        run: |
+          python3 tests/transmutador/cefiro_speed.py "file://$PWD/dist/test.html"
+          python3 tests/transmutador/browser.py "file://$PWD/dist/test.html"
