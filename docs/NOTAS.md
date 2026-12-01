@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.14 · Bosques frutales
+
+- Pasto de la 7.13 en todos los mapas: `hookAround('finishChunk')` (bloques normales y del worker) y `hookAfter('renderChunk')` para los mapas que pintan sus bloques con su propio renderChunk (`M.lima`: Lima, México, España, Trujillo, Cusco; `M.jp`: Japón; `M.selva`). `v713IsG`: `T.GRASS` o, en mapas con `M.lg`, `T.FLOOR` con `lg = 0`. Luciérnagas donde haya bastante pasto a la vista (`v713Grassy`).
+- `src/6zzzzzzzzzz_v714_arboles.js` (Sergio mandó una captura retocada como referencia): `hookAfter('genTree')` y `hookAfter('genRock')` retocan el dibujo (brillo arriba de cada mata, sombra debajo, +18 % de saturación; en pinos y rocas solo el contorno). Rocas: luz arriba a la izquierda, sombra abajo y pasto al pie (no en nieve ni obsidiana). Frutales `V714_FRUTA` (3 de cada 4 variantes): roble → manzana_roja, abedul → ig_limon, caoba → naranja_nieve, palma → ig_platano; fruta en la copa y caída al pie, y `hookAround('updateJob')` la entrega al talar.
+
 ## 7.13 · Pasto vivo
 
 - `src/6zzzzzzzzzz_v713_pasto.js`: en el pasto (`T.GRASS`) del mundo principal, oscurece el fondo con `TEX.n3`, pinta matas de hojas (4 formas `V713_TUFTS`, sombra/hoja/brillo según el color de cada píxel) y manchas de tierra, todo determinista por casilla. Se aplica en `M.decorate` con `hookAfter('decorateWorld')`, antes de las decoraciones de siempre; vale también para los bloques del worker porque `finishChunk` llama a `decorate`. Luciérnagas en `WORLD_DRAW` (solo en el mundo, no en modo optimizado).
