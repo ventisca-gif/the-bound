@@ -1,21 +1,23 @@
 {
- "build": 327,
- "ver": "7.05",
+ "build": 328,
+ "ver": "7.06",
  "date": "2026-11-30",
  "file": "thebound.html",
- "size": 64167748,
- "sha256": "a4ae3e49cf469cd675d8fe389abdc63eb44b1b4d4d80de3c7bdba1e19be2801e",
+ "size": 64180609,
+ "sha256": "dc1c1b36eb43b09bed75a0504a1693d8f3e24e40bfdc93c4fa7344c72930a586",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43028701,
- "gzSha256": "631359f8c0d55f19f112932745dbea695ff7bf4f86adcc524e7644c666747c88",
+ "gzSize": 43033329,
+ "gzSha256": "6c903df8652f43ef40d01a6b92e03b7c8ce7a8d06be04688555b8747f98a502c",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El Brazalete de núcleos del Transmutador tiene un dial circular con vista previa, flechas y confirmación de forma."
+   "Céfiro gana entre 30 y 50 % de velocidad. El mural de Mael recupera color, el puente tiene dos reparaciones y el Brazalete tiene pruebas de poses y núcleos decorativos.",
+   "La salida familiar deja un cuadro en casa. Usopp ayuda a apagar conductores del Maxim en solitario."
   ],
   "en": [
-   "The Transmutator Core Bracelet has a circular dial with a preview, arrows, and form confirmation."
+   "Zephyr gains 30–50% movement speed. Mael’s mural regains colour, the bridge has two repair options, and the Bracelet has pose trials and decorative cores.",
+   "The family outing leaves a picture at home. Usopp helps disable Maxim conductors in solo play."
   ]
  }
 }
