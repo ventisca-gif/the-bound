@@ -1,5 +1,15 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.08 · Efectos mágicos
+
+- Sergio mandó portadas de referencia (círculos mágicos bajo los magos, rayos con brillo) y pidió eso en el juego para todas las clases. Archivo `src/6zzzzzzzzzz_v708_vfx.js`, solo ganchos y solo visual (no toca daño, alcance ni tiempos):
+  - `hookAround('useSkill')`: si la habilidad se lanzó (empezó la recarga), círculo `v8c` en el suelo que sigue al jugador. Sale en las habilidades «mágicas» (`V8FX.castK`: buff, heal, shield, nova, rain, field, meteor, vortex, summon…) y en `proj`/`blink` de las clases lanzadoras (`V8FX.casters`). `hookAfter('basicAttack')`: círculo pequeño en el golpe básico de mago, invocador, bardo, transmutador y pez.
+  - Diseño por clase (`V8FX.style`): hexagrama (mago), pentagrama (invocador), notas (bardo), flechas (arquero), espadas (guerrero), púas (asesino), alquimia (transmutador), ondas (pez). El color sale de la clase (`V8FX.pal`) o del elemento de la habilidad (`V8FX.art`: fuego, hielo, veneno, alma, notas, oscuro…).
+  - `hookAround('drawFx')`: `bolt` (con `col`) en capas de brillo con ramas y chispas, `slash` en media luna con barrido y filo blanco, `ring` como onda con destellos, `boom` con gradiente y rayos, `beam` como columna de luz, y los `field` del jugador (marcados en `hookAround('addFx')` mientras se lanza la habilidad) con anillo de runas. Los campos de los monstruos (con `cbTick`) no cambian.
+  - `hookBefore('drawProj')`: halo (`glowSprite`) bajo los proyectiles mágicos (`V8_GLOW`); flechas, dagas y piedras no.
+  - Las líneas de color se dibujan sin luz aditiva (si no, el fuego se ve amarillo sobre el pasto); solo el halo y los destellos usan `lighter`. Detalles de 0,5 px = 1 píxel HD. Con `OPT.on` se dibuja una versión ligera.
+- Pendiente posible: que los demás jugadores del online también vean los círculos (hoy solo los ve quien lanza).
+
 ## 7.07 · Armaduras sin aro
 
 - Sergio pidió quitar para siempre el efecto de runas que giraban alrededor del héroe con armaduras de tier 16+ (envoltura de `drawEnt` en `src/6w_archipelago.js`). Con tiers altos dibujaba `t − 13` runas (37 o más a tier 50) y formaban un aro borroso sobre la cara. Se borró la envoltura entera, junto con las chispas de tier 18+. `capas_ref.json`: `drawEnt` 69 → 68.

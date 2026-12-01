@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.07', GAME_BUILD = 329;
+const GAME_VER = '7.08', GAME_BUILD = 330;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.08","b":330,"d":"2026-12-01","es":["Las habilidades se ven mejor: círculos mágicos con runas bajo los magos, invocadores, bardos y demás clases al lanzar, rayos con brillo y chispas, tajos en media luna, ondas, explosiones y columnas de luz más detalladas, y proyectiles mágicos con halo. El daño y los tiempos no cambian."],"en":["Skills look better: rune magic circles under mages, summoners, bards and every class when casting, glowing lightning with sparks, crescent slashes, more detailed shockwaves, explosions and light pillars, and haloed magic projectiles. Damage and timings are unchanged."]},
 {"v":"7.07","b":329,"d":"2026-12-01","es":["Se quitó el aro de runas que giraba alrededor del héroe con armaduras avanzadas y le tapaba la cara. Las armaduras se ven limpias."],"en":["Removed the rune ring that orbited the hero with advanced armour and covered their face. Armour now looks clean."]},
 {"v":"7.06","b":328,"d":"2026-11-30","es":["Céfiro gana entre 30 y 50 % de velocidad. El mural de Mael recupera color, el puente tiene dos reparaciones y el Brazalete tiene pruebas de poses y núcleos decorativos.","La salida familiar deja un cuadro en casa. Usopp ayuda a apagar conductores del Maxim en solitario."],"en":["Zephyr gains 30–50% movement speed. Mael’s mural regains colour, the bridge has two repair options, and the Bracelet has pose trials and decorative cores.","The family outing leaves a picture at home. Usopp helps disable Maxim conductors in solo play."]},
 {"v":"7.05","b":327,"d":"2026-11-30","es":["El Brazalete de núcleos del Transmutador tiene un dial circular con vista previa, flechas y confirmación de forma."],"en":["The Transmutator Core Bracelet has a circular dial with a preview, arrows, and form confirmation."]},
