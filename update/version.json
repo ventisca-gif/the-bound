@@ -1,23 +1,21 @@
 {
- "build": 332,
- "ver": "7.10",
+ "build": 333,
+ "ver": "7.11",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 64579856,
- "sha256": "f54bc5646aa69bb60f69db2a1c9daba61b5e65a9c107b9072af92d0b670d9591",
+ "size": 66270623,
+ "sha256": "29b79c9efc17c4db6072c4329def70849c23407e51a04bcfc52a27065a6b1911",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43326508,
- "gzSha256": "83a0c0e02cd03bbdf4c3ce4b027bcac198a75123f64f54de1a41199a09d763c5",
+ "gzSize": 44604130,
+ "gzSha256": "acfff6b7c08a1c6b6cb8288c1fb21cb585223cd972f290c00d840f820efb7da6",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El Arquitecto de la Torre, el Monarca del Vacío, la Reina del Vértigo y el Telar Viviente estrenan diseño.",
-   "Los rasguños, moretones y la sangre en el labio ya no se borran al recuperar vida ni al morir: se quedan hasta que Iris, en Albor, te cure."
+   "35 jefes y 57 enemigos estrenan diseño: el Rey Slime, Ignaroth, el Kraken, el Ent Anciano, el Desatado, el Señor del Eclipse, Tifón, los enemigos del cielo, de Ixtal y de la Escalera, y muchos más."
   ],
   "en": [
-   "The Tower Architect, the Void Monarch, the Vertigo Queen and the Living Loom get new designs.",
-   "Scratches, bruises and the lip blood no longer vanish when you heal or die: they stay until Iris in Albor treats you."
+   "35 bosses and 57 enemies get new designs: the Slime King, Ignaroth, the Kraken, the Elder Ent, the Unbound, the Eclipse Lord, Typhoon, the sky, Ixtal and Stairway enemies, and many more."
   ]
  }
 }
