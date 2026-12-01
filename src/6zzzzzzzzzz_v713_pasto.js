@@ -63,6 +63,7 @@ function v713Pasto(M, x, cx, cy) {
     }
   }
   x.putImageData(img, 0, 0);
+  if (typeof v716Suelo === 'function') v716Suelo(M, x, cx, cy);
 };
 // luciérnagas (no en modo optimizado)
 function v713Grassy(M, cx, cy) { if (M === G.world) return true; if (M._v713g && M._v713g.t > G.t - 1) return M._v713g.v; let n = 0;
