@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.15', GAME_BUILD = 337;
+const GAME_VER = '7.16', GAME_BUILD = 338;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.16","b":338,"d":"2026-12-01","es":["Arena nueva en el Desierto de Sahrim y en los desiertos de Perú y México, nieve con volumen en los Picos Helados y agua profunda con reflejos. La orilla tiene espuma y el agua destellos."],"en":["New sand in the Sahrim Desert and the Peru and Mexico deserts, fuller snow on the Frozen Peaks and deep water with reflections. Shores have foam and the water sparkles."]},
 {"v":"7.15","b":337,"d":"2026-12-01","es":["Las luciérnagas solo salen al atardecer y de noche."],"en":["Fireflies only come out at dusk and at night."]},
 {"v":"7.14","b":336,"d":"2026-12-01","es":["El pasto con matas y luciérnagas llega a todos los mapas con pasto, también a los países y la selva.","Árboles con más relieve y frutales: manzanos, limoneros, naranjos y plataneras dan su fruta al talarlos. Rocas con luz suave y pasto al pie."],"en":["Tufted grass and fireflies now appear on every grassy map, including the countries and the jungle.","Trees with more depth and fruit trees: apple, lemon, orange and banana trees drop their fruit when chopped. Rocks with soft light and grass at their base."]},
 {"v":"7.13","b":335,"d":"2026-12-01","es":["El pasto del mundo principal tiene matas de hojas, manchas de tierra y luciérnagas, con los colores de cada zona."],"en":["Grass in the main world now has leafy tufts, dirt patches and fireflies, tinted to each region."]},

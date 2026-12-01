@@ -43,13 +43,14 @@ const v713sh = (c, k) => [Math.min(255, c[0] * k), Math.min(255, c[1] * k), Math
 // pasto normal (T.GRASS) o el pasto de los mapas de países, que guardan su suelo en M.lg (código 0 = pasto)
 function v713IsG(M, i) { return M.ter[i] === T.GRASS || (M.lg && M.ter[i] === T.FLOOR && M.lg[i] === 0); }
 function v713Pasto(M, x, cx, cy) {
+  if (typeof v717Pinta === 'function') v717Pinta(M, x, cx, cy);
   const img = x.getImageData(0, 0, 128, 128), d = img.data;
   const px = (X, Y) => { const i = (Y * 128 + X) * 4; return [d[i], d[i + 1], d[i + 2]]; };
   const put = (X, Y, c) => { if (X < 0 || Y < 0 || X > 127 || Y > 127) return; const i = (Y * 128 + X) * 4; d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; };
-  for (let Y = 0; Y < 128; Y++) for (let X = 0; X < 128; X++) { const gx = cx * 8 + (X >> 4), gy = cy * 8 + (Y >> 4), ii = tileAt(M, gx, gy); if (ii < 0 || !v713IsG(M, ii)) continue;
+  for (let Y = 0; Y < 128; Y++) for (let X = 0; X < 128; X++) { const gx = cx * 8 + (X >> 4), gy = cy * 8 + (Y >> 4), ii = tileAt(M, gx, gy); if (ii < 0 || !v713IsG(M, ii) || (typeof v717Tex === 'function' && v717Tex(M, ii))) continue;
     const i = (Y * 128 + X) * 4, n = 0.76 + 0.16 * TEX.n3[Y * 128 + X]; d[i] *= n * 0.92; d[i + 1] *= n; d[i + 2] *= n * 0.9; }
   for (let ty = -1; ty < 9; ty++) for (let tx = -1; tx < 9; tx++) {
-    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || !v713IsG(M, i) || (M.solidO && M.solidO[i])) continue;
+    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || !v713IsG(M, i) || (M.solidO && M.solidO[i]) || (typeof v717Tex === 'function' && v717Tex(M, i))) continue;
     for (let k = 0; k < 2; k++) {
       const r = v713h(gx, gy, 11 + k); if (r > (k ? 0.22 : 0.58)) continue;
       const t = V713_TM[Math.floor(v713h(gx, gy, 21 + k) * V713_TM.length)], ox = tx * 16 + Math.floor(v713h(gx, gy, 31 + k) * 14) - 3, oy = ty * 16 + Math.floor(v713h(gx, gy, 41 + k) * 14) - 2;
@@ -63,6 +64,7 @@ function v713Pasto(M, x, cx, cy) {
     }
   }
   x.putImageData(img, 0, 0);
+  if (typeof v716Suelo === 'function') v716Suelo(M, x, cx, cy);
 };
 // luciérnagas (no en modo optimizado)
 function v713Grassy(M, cx, cy) { if (M === G.world) return true; if (M._v713g && M._v713g.t > G.t - 1) return M._v713g.v; let n = 0;

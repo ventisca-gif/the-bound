@@ -1,21 +1,21 @@
 {
- "build": 337,
- "ver": "7.15",
+ "build": 338,
+ "ver": "7.16",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 66310661,
- "sha256": "a71adf930eba0fb2f8408c44e7b3ae132fa7808d359eb53568a31944fa3ada8d",
+ "size": 66458567,
+ "sha256": "d6ea3da253b0569945bc28c6ee2da933754cb20da4a27a6dfeec8a8c192dd67b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44616954,
- "gzSha256": "b1b492f15a570b040e52bf3b5750145b0c4ea930fc857c3bc5829ae4384dc440",
+ "gzSize": 44720605,
+ "gzSha256": "f88a4a1e2a84dcf4e2c68c0e6320d09b3f0d14844fee05306c23eb2675cd5e95",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Las luciérnagas solo salen al atardecer y de noche."
+   "Arena nueva en el Desierto de Sahrim y en los desiertos de Perú y México, nieve con volumen en los Picos Helados y agua profunda con reflejos. La orilla tiene espuma y el agua destellos."
   ],
   "en": [
-   "Fireflies only come out at dusk and at night."
+   "New sand in the Sahrim Desert and the Peru and Mexico deserts, fuller snow on the Frozen Peaks and deep water with reflections. Shores have foam and the water sparkles."
   ]
  }
 }

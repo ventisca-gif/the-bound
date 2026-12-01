@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.16 · Arena, nieve y mar
+
+- Texturas de ChatGPT (`tools/art/ref/biomas/v2/`, 64 × 64, a partir del collage de biomas que aprobó Sergio). La v1 (recortes del collage) quedó descartada: borrosa y con patrón repetido. Empaquetador `python3 tools/art/biomas717_pack.py` → `src/6zzzzzzzzzz_v717_a_biomas_data.js`.
+- Sergio eligió **solo** arena del desierto, agua profunda y nieve (`V717_MAP` en `src/6zzzzzzzzzz_v717_b_biomas.js`): nieve en todo el mundo y en otros mapas (salvo `espiritual`), arena de la región `desierto` y de los mapas `ln_desierto` (Perú) y `mx_desierto` (México), agua profunda en el mundo y en los mares (`V717_MARES`). La textura se repite alineada al mundo, sustituye el suelo dentro de la casilla y se mezcla en los 3 px del borde. Se pinta al principio de `v713Pasto`. **El pasto normal no cambia** (Sergio).
+- `src/6zzzzzzzzzz_v716_suelos.js` (`V716.solo = true`): detalles solo en arena (matas secas, piedritas, huesos), nieve (montoncitos, cristales, ramitas) y agua (espuma en la orilla). Suelo HD: los bloques se guardan a 256 px (`hookAround('storeChunk')`; `render` dibuja los bloques con tamaño `CHP × CHP`, también en `mas_alla`). Sombreado y detalles HD solo en arena, nieve y agua; fuera de eso el bloque solo se amplía. No en modo optimizado. Destellos del agua en `WORLD_DRAW`. Otros suelos, pasto e Isla Brasa: probados y descartados por Sergio, quedan desactivados.
+
 ## 7.15 · Noches de luciérnagas
 
 - Sergio: de día aburren. Las luciérnagas (`src/6zzzzzzzzzz_v713_pasto.js`) salen de 17:30 a 6:30, con plena intensidad de 19:00 a 5:00 (`nf`), según `G.time` (también en mapas que no son el mundo).

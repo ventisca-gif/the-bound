@@ -96,7 +96,7 @@ function makeAlla() {
     }
     g.restore();
   };
-  M.drawMissingChunk=(g,rx,ry,cx,cy)=>{const c=storeChunk(M,ry*4096+rx,renderChunk(M,rx,ry));g.drawImage(c,rx*CHP-cx,ry*CHP-cy);};
+  M.drawMissingChunk=(g,rx,ry,cx,cy)=>{const c=storeChunk(M,ry*4096+rx,renderChunk(M,rx,ry));g.drawImage(c,rx*CHP-cx,ry*CHP-cy,CHP,CHP);};
   M.drawExtra=(cx,cy)=>{const x=46*16+8-cx,y=9*16+8-cy;if(x>-130&&x<VW+130&&y>0&&y<VH+155)allaSanctuary(ctx,x,y);};
   G.maps[ALLA_ID]=M;
   spawnNPC('alla_vigilia',ALLA_SHRINE[0]*16+8,ALLA_SHRINE[1]*16+8,ALLA_ID,{face:'down',wander:0});
