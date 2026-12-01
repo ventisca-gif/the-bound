@@ -7,6 +7,7 @@
 //  agua: espuma blanca en la orilla y, al dibujar, destellos que titilan.
 // Lo llama v713Pasto al final (mismo bloque y mismos ganchos de finishChunk/renderChunk).
 const V716 = {
+  solo: true,   // 7.17: Sergio solo quiso arena, nieve y agua; el resto de suelos (pasto incluido) no se toca
   spr: {
     seca: [`.a...a.`, `.ab.ba.`, `..bab..`, `.bbcbb.`, `..ccc..`],
     seca2: [`a..a`, `.ab.`, `bab.`, `.cc.`],
@@ -45,7 +46,7 @@ function v716Suelo(M, x, cx, cy) {
       if (r1 < 0.3) { blob(px + 4, py + 6, 5, 2, [176, 196, 226], 0.45); blob(px + 3, py + 4, 4, 2, [252, 254, 255], 0.9); }
       else if (r1 < 0.48) spr(r2 < 0.6 ? 'hielo' : 'hielo2', V716.pal.hielo, px, py);
       else if (r1 < 0.54) spr('rama', V716.pal.rama, px, py);
-    } else if (t === T.ASH) {
+    } else if (V716.solo && t !== T.WATER && t !== T.DEEP) { /* 7.17: solo arena, nieve y agua */ } else if (t === T.ASH) {
       const reg = M.isWorld && REGIONS[M.reg[i]] ? REGIONS[M.reg[i]].k : '', vol = reg === 'volcan' || reg === 'nhar' || !M.isWorld;
       if (vol && r1 < 0.2) { let X = px, Y = py; const n = 5 + Math.floor(r2 * 6); for (let k = 0; k < n; k++) { put(X, Y, [255, 120, 30]); put(X, Y - 1, [255, 200, 90], 0.6); X += h(gx, k, 7) < 0.5 ? 1 : 0; Y += h(gx, k, 8) < 0.6 ? 1 : 0; X += k % 2; } }
       else if (r1 < 0.45) spr('seca2', V716.pal.quemada, px, py);
@@ -94,7 +95,7 @@ function v716HD(M, cv, cx, cy) {
   const n3 = TEX.n3, nb = (X, Y) => { const fx = (cx * 256 + X) / 2, fy = (cy * 256 + Y) / 2, x0 = Math.floor(fx), y0 = Math.floor(fy), ax = fx - x0, ay = fy - y0, q = (u, v) => n3[((v & 127) * 128) + (u & 127)];
     return (q(x0, y0) * (1 - ax) + q(x0 + 1, y0) * ax) * (1 - ay) + (q(x0, y0 + 1) * (1 - ax) + q(x0 + 1, y0 + 1) * ax) * ay; };
   for (let Y = 0; Y < S; Y++) for (let X = 0; X < S; X++) { const ti = tileAt(M, cx * 8 + (X >> 5), cy * 8 + (Y >> 5)); if (ti < 0) continue; const t0 = M.ter[ti];
-    if (t0 === T.CWALL || t0 === T.IWALL || t0 === T.FACE || t0 === T.VOID) continue; const k = 0.9 + 0.2 * nb(X, Y), i = (Y * S + X) * 4; d[i] *= k; d[i + 1] *= k; d[i + 2] *= k; }
+    if (t0 !== T.SAND && t0 !== T.SNOW && t0 !== T.WATER && t0 !== T.DEEP) continue; const k = 0.9 + 0.2 * nb(X, Y), i = (Y * S + X) * 4; d[i] *= k; d[i + 1] *= k; d[i + 2] *= k; }
   const peb = (X, Y, b, big) => { const L = sc(b, 1.35, 22), M2 = sc(b, 1.05, 6), D = sc(b, 0.55); const r = big ? 2 : 1;
     for (let yy = -r; yy <= r; yy++) for (let xx = -r - 1; xx <= r + 1; xx++) { if (Math.abs(xx) + Math.abs(yy) > r + 1) continue; put(X + xx, Y + yy, yy < 0 || xx < 0 ? L : M2, 1); }
     for (let xx = -r; xx <= r + 1; xx++) put(X + xx, Y + r + 1, D, 0.8); put(X - r, Y - r, [255, 255, 255], 0.5); };
@@ -103,7 +104,7 @@ function v716HD(M, cv, cx, cy) {
     if (typeof v717Tex === 'function' && v717Tex(M, i) && M.ter[i] !== T.WATER && M.ter[i] !== T.DEEP) continue;
     const t = M.ter[i], ox = tx * 32, oy = ty * 32, solid = M.solidO && M.solidO[i];
     const grass = t === T.GRASS || (M.lg && t === T.FLOOR && M.lg[i] === 0);
-    if (grass && !solid) {
+    if (grass && !solid && !V716.solo) {
       for (let k = 0; k < 16; k++) {   // briznas finas: raíz oscura, punta clara y brillo
         const X = ox + Math.floor(h(gx, gy, 300 + k) * 31), Y = oy + 4 + Math.floor(h(gx, gy, 320 + k) * 27), L = 5 + Math.floor(h(gx, gy, 340 + k) * 7), lean = h(gx, gy, 360 + k) < 0.5 ? -1 : 1, b = get(X, Y);
         for (let j = 0; j < L; j++) { const f = j / L, c = f < 0.35 ? sc(b, 0.72) : f < 0.8 ? sc(b, 1.18, 8) : sc(b, 1.38, 26); put(X + (j > L * 0.55 ? lean : 0) + (j > L * 0.85 ? lean : 0), Y - j, c, 0.9); }
@@ -122,7 +123,7 @@ function v716HD(M, cv, cx, cy) {
       for (const [dx, dy] of [[0, -1], [0, 1], [-1, 0], [1, 0]]) { const n = tt(gx + dx, gy + dy); if (n < 0 || wet(n) || n === T.FALL || n === T.BRIDGE) continue;
         for (let k = 0; k < 32; k++) { const w = h(gx * 5 + k, gy * 3 + dx + dy * 2, 540), off = 1 + Math.floor(w * 3), X = dx ? (dx < 0 ? ox + off : ox + 31 - off) : ox + k, Y = dy ? (dy < 0 ? oy + off : oy + 31 - off) : oy + k;
           put(X, Y, [255, 255, 255], 0.6); if (w > 0.7) { const X2 = dx ? X + (dx < 0 ? 3 : -3) : X, Y2 = dy ? Y + (dy < 0 ? 3 : -3) : Y; put(X2, Y2, [230, 246, 255], 0.5); } } }
-    } else if ((t === T.ASH || t === T.DUSK || t === T.STONE || t === T.DIRT || t === T.COBBLE || t === T.MUD) && !solid) {
+    } else if (!V716.solo && (t === T.ASH || t === T.DUSK || t === T.STONE || t === T.DIRT || t === T.COBBLE || t === T.MUD) && !solid) {
       for (let k = 0; k < 14; k++) { const X = ox + Math.floor(h(gx, gy, 550 + k) * 32), Y = oy + Math.floor(h(gx, gy, 570 + k) * 32), b = get(X, Y); put(X, Y, k % 2 ? sc(b, 1.2, 12) : sc(b, 0.75), 0.6); }
       if (h(gx, gy, 580) < 0.45) peb(ox + 4 + Math.floor(h(gx, gy, 581) * 24), oy + 4 + Math.floor(h(gx, gy, 582) * 24), sc(get(ox + 16, oy + 16), 1.1), h(gx, gy, 583) < 0.35);
       if (t === T.DUSK && h(gx, gy, 590) < 0.3) { const X = ox + Math.floor(h(gx, gy, 591) * 30), Y = oy + Math.floor(h(gx, gy, 592) * 30); put(X, Y, [230, 190, 255], 0.9); put(X + 1, Y, [180, 120, 240], 0.6); }
@@ -135,5 +136,3 @@ hookAround('storeChunk', (next, M, k, cv) => {
   try { if (HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) && cv && cv.width === CHP) { const e = M.chunks.get(k); if (e && e.cv === cv) e.cv = v716HD(M, cv, k % 4096, Math.floor(k / 4096)); } } catch (e) { if (typeof errOnce === 'function') errOnce('v716 hd', e); }
   return r;
 });
-// 7.16: Isla Brasa con el pasto verde oscuro de la selva (Yarakai sigue igual de oscura)
-GRASSP.volcan = GRASSP.selva.slice(); GP.volcan = pal(GRASSP.volcan);

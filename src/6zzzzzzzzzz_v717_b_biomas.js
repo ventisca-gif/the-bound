@@ -4,20 +4,27 @@
 // textura no se pintan las matas, flores ni detalles HD de 7.13-7.16 (la textura ya los trae).
 const V717 = { px: {}, ready: false, n: 0 };
 // [tipo de suelo, región (o '*' para todas), textura]
-const V717_MAP = [   // Sergio: el pasto normal no cambia (valle, costa, bosque, llanuras, colinas, pantano, arxar, ruinas, países)
-  ['GRASS', 'volcan', 'brasa-pasto'], ['GRASS', 'selva', 'yarakai-pasto'], ['GRASS', 'cristal', 'cristalino-suelo'], ['GRASS', 'tejidas', 'tejidas-suelo'],
-  ['SNOW', '*', 'picos-nieve'], ['ASH', '*', 'nhar-basalto'], ['DUSK', '*', 'eclipse-suelo'], ['SAND', 'desierto', 'sahrim-arena'], ['DEEP', '*', 'coral-agua-profunda'],
-];
+// Sergio eligió solo arena del desierto, agua profunda y nieve; el resto de los suelos queda como estaba.
+const V717_MAP = [['SNOW', '*', 'picos-nieve'], ['SAND', 'desierto', 'sahrim-arena'], ['DEEP', '*', 'coral-agua-profunda']];
+// otros mapas: desiertos de Perú y México (toda su arena), nieve y mar abierto
+const V717_DESIERTOS = new Set(['ln_desierto', 'mx_desierto']), V717_MARES = new Set(['dawn', 'grand_line', 'archipielago', 'puerto_reves', 'brasil', 'selva']), V717_SIN_NIEVE = new Set(['espiritual']);
 function v717Tex(M, i) {
-  if (!V717.ready || !M || !M.isWorld) return null; const t = M.ter[i], rk = REGIONS[M.reg[i]] ? REGIONS[M.reg[i]].k : '';
+  if (!V717.ready || !M || !M.ter) return null; const t = M.ter[i];
+  if (!M.isWorld) {
+    if (t === T.SAND && V717_DESIERTOS.has(M.id)) return V717.px['sahrim-arena'] || null;
+    if (t === T.SNOW && !V717_SIN_NIEVE.has(M.id)) return V717.px['picos-nieve'] || null;
+    if (t === T.DEEP && V717_MARES.has(M.id)) return V717.px['coral-agua-profunda'] || null;
+    return null;
+  }
+  const rk = REGIONS[M.reg[i]] ? REGIONS[M.reg[i]].k : '';
   for (const [tn, r, k] of V717_MAP) if (T[tn] === t && (r === '*' || r === rk)) return V717.px[k] || null;
   return null;
 }
 for (const k in (typeof V717_SRC === 'object' ? V717_SRC : {})) { V717.n++; const im = new Image(); im.onload = () => {
   const c = mkCanvas(64, 64), x = c.getContext('2d'); x.drawImage(im, 0, 0); V717.px[k] = x.getImageData(0, 0, 64, 64).data;
-  if (Object.keys(V717.px).length === V717.n) { V717.ready = true; for (const id in G.maps) { const M = G.maps[id]; if (M && M.isWorld && M.chunks) M.chunks.clear(); } } }; im.src = V717_SRC[k]; }
+  if (Object.keys(V717.px).length === V717.n) { V717.ready = true; for (const id in G.maps) { const M = G.maps[id]; if (M && M.chunks) M.chunks.clear(); } } }; im.src = V717_SRC[k]; }
 function v717Pinta(M, x, cx, cy) {
-  if (!V717.ready || !M.isWorld) return; const img = x.getImageData(0, 0, 128, 128), d = img.data;
+  if (!V717.ready || !M.ter) return; const img = x.getImageData(0, 0, 128, 128), d = img.data;
   for (let Y = 0; Y < 128; Y++) for (let X = 0; X < 128; X++) {
     const wx = cx * 128 + X, wy = cy * 128 + Y, tx = wx >> 4, ty = wy >> 4, i = tileAt(M, tx, ty); if (i < 0) continue; const P = v717Tex(M, i); if (!P) continue;
     const fx = wx & 15, fy = wy & 15, e = Math.min(fx, fy, 15 - fx, 15 - fy);
