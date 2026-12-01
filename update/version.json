@@ -1,21 +1,21 @@
 {
- "build": 329,
- "ver": "7.07",
+ "build": 330,
+ "ver": "7.08",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 64180172,
- "sha256": "b23c00ed10054ea84b8fc048cf3a3563f260f847cacd52afe5fc0ab610ba4523",
+ "size": 64199402,
+ "sha256": "8f3df945ad13b7aa200822fd9a7d7f7263e6fceea2ecdd1ac6b15f4ea37d1b23",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43033190,
- "gzSha256": "d5802cc00c1f3c95936fd28bbcfd28404aedf53a844f9396c11e86d038786172",
+ "gzSize": 43039767,
+ "gzSha256": "9ebfb93c2b8c8c18ceb67cc0fbc131c68e227b1f8f1059e4d77fa8dec1e82b70",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Se quitó el aro de runas que giraba alrededor del héroe con armaduras avanzadas y le tapaba la cara. Las armaduras se ven limpias."
+   "Las habilidades se ven mejor: círculos mágicos con runas bajo los magos, invocadores, bardos y demás clases al lanzar, rayos con brillo y chispas, tajos en media luna, ondas, explosiones y columnas de luz más detalladas, y proyectiles mágicos con halo. El daño y los tiempos no cambian."
   ],
   "en": [
-   "Removed the rune ring that orbited the hero with advanced armour and covered their face. Armour now looks clean."
+   "Skills look better: rune magic circles under mages, summoners, bards and every class when casting, glowing lightning with sparks, crescent slashes, more detailed shockwaves, explosions and light pillars, and haloed magic projectiles. Damage and timings are unchanged."
   ]
  }
 }
