@@ -1,21 +1,21 @@
 {
- "build": 330,
- "ver": "7.08",
+ "build": 331,
+ "ver": "7.09",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 64199402,
- "sha256": "8f3df945ad13b7aa200822fd9a7d7f7263e6fceea2ecdd1ac6b15f4ea37d1b23",
+ "size": 64203904,
+ "sha256": "06d971e7d4c32fb7cb4840cac3bc387bfa915a45ad0347b7c4f965215ba1c657",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43039767,
- "gzSha256": "9ebfb93c2b8c8c18ceb67cc0fbc131c68e227b1f8f1059e4d77fa8dec1e82b70",
+ "gzSize": 43041395,
+ "gzSha256": "358fbec498ab8fccc3230a60c8a9047da6be95b3a37350e05ffe31f7b368a018",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Las habilidades se ven mejor: círculos mágicos con runas bajo los magos, invocadores, bardos y demás clases al lanzar, rayos con brillo y chispas, tajos en media luna, ondas, explosiones y columnas de luz más detalladas, y proyectiles mágicos con halo. El daño y los tiempos no cambian."
+   "En el multijugador local y en el online ves los círculos mágicos y los efectos de las habilidades de los demás jugadores. El transmutador ya no muestra círculo."
   ],
   "en": [
-   "Skills look better: rune magic circles under mages, summoners, bards and every class when casting, glowing lightning with sparks, crescent slashes, more detailed shockwaves, explosions and light pillars, and haloed magic projectiles. Damage and timings are unchanged."
+   "In local and online multiplayer you see other players' magic circles and skill effects. The Transmutator no longer shows a circle."
   ]
  }
 }
