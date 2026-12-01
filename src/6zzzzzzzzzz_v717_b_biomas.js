@@ -1,13 +1,12 @@
-// ================= 7.17: TEXTURAS DE BIOMAS (prueba) =================
+// ================= 7.17: TEXTURAS DE BIOMAS (tools/art/ref/biomas/v2) =================
 // Texturas de 64 × 64 (V717_SRC) que se repiten alineadas al mundo sobre el suelo de cada bioma. Sustituyen el
 // color del suelo en el interior de cada casilla y se mezclan en los 3 px del borde con el suelo vecino. Donde hay
 // textura no se pintan las matas, flores ni detalles HD de 7.13-7.16 (la textura ya los trae).
 const V717 = { px: {}, ready: false, n: 0 };
 // [tipo de suelo, región (o '*' para todas), textura]
-const V717_MAP = [
-  ['GRASS', 'arxar', 'arxar-pasto'], ['GRASS', 'volcan', 'brasa-pasto'], ['GRASS', 'selva', 'yarakai-pasto'], ['GRASS', 'cristal', 'cristalino-suelo'],
-  ['GRASS', 'ruinas', 'vael-suelo'], ['GRASS', 'tejidas', 'tejidas-suelo'], ['SNOW', '*', 'picos-nieve'], ['ASH', '*', 'nhar-basalto'], ['DUSK', '*', 'eclipse-suelo'],
-  ['SAND', 'desierto', 'sahrim-arena'], ['SAND', '*', 'coral-arena'], ['WATER', '*', 'coral-agua-somera'], ['DEEP', '*', 'coral-agua-profunda'],
+const V717_MAP = [   // Sergio: el pasto normal no cambia (valle, costa, bosque, llanuras, colinas, pantano, arxar, ruinas, países)
+  ['GRASS', 'volcan', 'brasa-pasto'], ['GRASS', 'selva', 'yarakai-pasto'], ['GRASS', 'cristal', 'cristalino-suelo'], ['GRASS', 'tejidas', 'tejidas-suelo'],
+  ['SNOW', '*', 'picos-nieve'], ['ASH', '*', 'nhar-basalto'], ['DUSK', '*', 'eclipse-suelo'], ['SAND', 'desierto', 'sahrim-arena'], ['DEEP', '*', 'coral-agua-profunda'],
 ];
 function v717Tex(M, i) {
   if (!V717.ready || !M || !M.isWorld) return null; const t = M.ter[i], rk = REGIONS[M.reg[i]] ? REGIONS[M.reg[i]].k : '';
