@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.13 · Pasto vivo
+
+- `src/6zzzzzzzzzz_v713_pasto.js`: en el pasto (`T.GRASS`) del mundo principal, oscurece el fondo con `TEX.n3`, pinta matas de hojas (4 formas `V713_TUFTS`, sombra/hoja/brillo según el color de cada píxel) y manchas de tierra, todo determinista por casilla. Se aplica en `M.decorate` con `hookAfter('decorateWorld')`, antes de las decoraciones de siempre; vale también para los bloques del worker porque `finishChunk` llama a `decorate`. Luciérnagas en `WORLD_DRAW` (solo en el mundo, no en modo optimizado).
+- Medido: generar un bloque ~2-4 ms con y sin matas (dentro del ruido); luciérnagas +0,03 ms por fotograma.
+
 ## 7.12 · Bestiario en movimiento
 
 - Sergio pidió caminata y ataque para los 92 rediseños con su propio sprite. Animación por recortes (sin pintar píxeles): `src/6zzzzzzzzzz_v712_a_rigs.js` (`V712_RIG`, una ficha por id con partes `leg`/`arm`/`wing`/`tail`/`head`/`orb`, polígono en píxeles de la imagen, articulación y opciones; `k` blob/float/still; `f` hacia dónde mira; `sh` quita la sombra verde pintada; `cut` borra una zona) y `src/6zzzzzzzzzz_v712_b_animacion.js` (`v712Atlas`, `hookAround('v711Atlas')`).
