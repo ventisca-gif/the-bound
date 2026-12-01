@@ -1,5 +1,9 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.15 · Noches de luciérnagas
+
+- Sergio: de día aburren. Las luciérnagas (`src/6zzzzzzzzzz_v713_pasto.js`) salen de 17:30 a 6:30, con plena intensidad de 19:00 a 5:00 (`nf`), según `G.time` (también en mapas que no son el mundo).
+
 ## 7.14 · Bosques frutales
 
 - Pasto de la 7.13 en todos los mapas: `hookAround('finishChunk')` (bloques normales y del worker) y `hookAfter('renderChunk')` para los mapas que pintan sus bloques con su propio renderChunk (`M.lima`: Lima, México, España, Trujillo, Cusco; `M.jp`: Japón; `M.selva`). `v713IsG`: `T.GRASS` o, en mapas con `M.lg`, `T.FLOOR` con `lg = 0`. Luciérnagas donde haya bastante pasto a la vista (`v713Grassy`).

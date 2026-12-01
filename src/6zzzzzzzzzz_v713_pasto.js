@@ -68,9 +68,11 @@ function v713Pasto(M, x, cx, cy) {
 function v713Grassy(M, cx, cy) { if (M === G.world) return true; if (M._v713g && M._v713g.t > G.t - 1) return M._v713g.v; let n = 0;
   for (let j = 0; j < 3; j++) for (let k = 0; k < 3; k++) { const i = tileAt(M, Math.floor((cx + VW * (k + 0.5) / 3) / 16), Math.floor((cy + VH * (j + 0.5) / 3) / 16)); if (i >= 0 && v713IsG(M, i)) n++; }
   M._v713g = { t: G.t, v: n >= 4 }; return n >= 4; }
-WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.ter || (typeof OPT !== 'undefined' && OPT.on) || !v713Grassy(M, cx, cy)) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
+WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.ter || (typeof OPT !== 'undefined' && OPT.on) || !v713Grassy(M, cx, cy)) return;
+  // 7.15: solo al atardecer y de noche (Sergio: de día aburre); aparecen y se van poco a poco
+  const hr = (G.time / 60) % 24, nf = hr >= 19 || hr < 5 ? 1 : hr >= 17.5 ? (hr - 17.5) / 1.5 : hr < 6.5 ? (6.5 - hr) / 1.5 : 0; if (nf <= 0) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
   for (let k = 0; k < 28; k++) { const sx = v713h(k, 1, 5) * VW, sy = v713h(k, 2, 5) * VH, t = G.t * 0.6 + k, x = (sx + Math.sin(t * 0.7) * 10 + VW) % VW, y = sy + Math.cos(t * 0.9) * 6, a = 0.45 + 0.55 * Math.sin(t * 2.3);
-    if (a < 0.1) continue; const g = glowSprite(4, k % 3 ? 'rgba(255,220,90,0.9)' : 'rgba(255,150,50,0.9)'); ctx.globalAlpha = a * 0.8; ctx.drawImage(g, Math.round(x - 4), Math.round(y - 4)); ctx.fillStyle = '#fff4b0'; ctx.fillRect(Math.round(x), Math.round(y), 1, 1); }
+    if (a < 0.1) continue; const g = glowSprite(4, k % 3 ? 'rgba(255,220,90,0.9)' : 'rgba(255,150,50,0.9)'); ctx.globalAlpha = a * 0.8 * nf; ctx.drawImage(g, Math.round(x - 4), Math.round(y - 4)); ctx.fillStyle = '#fff4b0'; ctx.fillRect(Math.round(x), Math.round(y), 1, 1); }
   ctx.restore(); ctx.globalAlpha = 1; });
 // 7.14: en todos los mapas con pasto (países, islas, casas…), no solo el mundo principal. finishChunk se usa para
 // todos los bloques de todos los mapas (también los del worker); el pasto va antes de las decoraciones propias.

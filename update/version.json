@@ -1,23 +1,21 @@
 {
- "build": 336,
- "ver": "7.14",
+ "build": 337,
+ "ver": "7.15",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 66310248,
- "sha256": "5f6519c958e8bc1cf16a75bcae9603b34f2728cb9c17a82a7f051e2c14426211",
+ "size": 66310661,
+ "sha256": "a71adf930eba0fb2f8408c44e7b3ae132fa7808d359eb53568a31944fa3ada8d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44616754,
- "gzSha256": "e41e5f5440151ca732cad34f06fee1f90cc25a010cbd358bce3d5c47f897bfd7",
+ "gzSize": 44616954,
+ "gzSha256": "b1b492f15a570b040e52bf3b5750145b0c4ea930fc857c3bc5829ae4384dc440",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El pasto con matas y luciérnagas llega a todos los mapas con pasto, también a los países y la selva.",
-   "Árboles con más relieve y frutales: manzanos, limoneros, naranjos y plataneras dan su fruta al talarlos. Rocas con luz suave y pasto al pie."
+   "Las luciérnagas solo salen al atardecer y de noche."
   ],
   "en": [
-   "Tufted grass and fireflies now appear on every grassy map, including the countries and the jungle.",
-   "Trees with more depth and fruit trees: apple, lemon, orange and banana trees drop their fruit when chopped. Rocks with soft light and grass at their base."
+   "Fireflies only come out at dusk and at night."
   ]
  }
 }
