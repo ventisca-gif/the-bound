@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.09 · Efectos compartidos
+
+- Sergio: los efectos solo salen al lanzar (así se queda); que los vean los demás en el multijugador local y en el online; quitar el círculo del transmutador («no tiene nada que ver»).
+- `V8FX.noCircle` (transmutador): nunca círculo, ni en golpe básico ni en habilidades. No lo vuelvas a añadir.
+- Red (`src/6zzzzzzzzzz_v708_vfx.js`, `V8NET`): el WiFi local y el online usan la misma presencia, así que basta con `hookAfter('extraPresence')` y `hookAfter('extraRecv')`. Al lanzar (`v8NetStart`) se anotan durante 0,7 s el círculo y hasta 8 efectos (`slash`, `ring`, `boom`, `beam`, `bolt`, `field`) en `o.v8 = { s, c, f }` (se envía 1,5 s). Quien recibe valida todo (colores con expresión regular, números acotados, distancia ≤ 260 px del jugador, mismo mapa y ≤ 420 px de ti) y los dibuja con `v8r: 1`. Los efectos remotos no llevan `cbTick`: no hacen daño. Lo que ya estaba en curso al conectarte no se repite.
+- Prueba: dos navegadores, presencias reales de A pasadas a B con `upsertRemote` (mago, bardo, transmutador).
+
 ## 7.08 · Efectos mágicos
 
 - Sergio mandó portadas de referencia (círculos mágicos bajo los magos, rayos con brillo) y pidió eso en el juego para todas las clases. Archivo `src/6zzzzzzzzzz_v708_vfx.js`, solo ganchos y solo visual (no toca daño, alcance ni tiempos):

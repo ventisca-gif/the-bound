@@ -25,7 +25,8 @@ const V8FX = {
   style: { mago: 'hex', invocador: 'pent', bardo: 'note', arquero: 'chev', guerrero: 'sword', asesino: 'spike', transmutador: 'alch', pez: 'wave' },
   // habilidades que se lanzan "con magia": dejan círculo aunque sea de una clase cuerpo a cuerpo
   castK: new Set(['buff', 'heal', 'shield', 'nova', 'rain', 'field', 'meteor', 'vortex', 'summon', 'army', 'kingsoul', 'sumbuff', 'concert', 'skyfall', 'beams', 'mark']),
-  casters: new Set(['mago', 'invocador', 'bardo', 'transmutador', 'pez'])
+  casters: new Set(['mago', 'invocador', 'bardo', 'pez']),
+  noCircle: new Set(['transmutador'])   // 7.09: Sergio — el círculo de alquimia no tiene nada que ver con el transmutador
 };
 const v8lq = () => typeof OPT !== 'undefined' && OPT.on;
 const v8h = v => Math.round(v * 2) / 2;   // medio píxel = 1 píxel HD
@@ -91,7 +92,8 @@ function v8CircleFx(f, cx, cy) {
   v8Circle(x, y, f.r, f.pal, f.style, G.t + (f.seed || 0), a, s);
 }
 function v8AddCircle(P, e, r, dur) {
-  if (!P || !G.map) return; const pal = v8palFor(P, e);
+  if (!P || !G.map || V8FX.noCircle.has(P.cls)) return; const pal = v8palFor(P, e);
+  if (P === G.P) v8NetCircle(pal, V8FX.style[P.cls] || 'hex', r, dur);
   addFx({ type: 'v8c', ground: true, x: P.x, y: P.y, follow: P, r, dur, pal, style: V8FX.style[P.cls] || 'hex', seed: Math.random() * 10 });
 }
 
@@ -173,11 +175,11 @@ hookAround('drawFx', (next, f, cx, cy) => {
   return next(f, cx, cy);
 });
 // los campos que crea el jugador llevan anillo de runas con su color
-hookAround('addFx', (next, f, ...a) => { if (f && f.type === 'field' && !f.cbTick && G.P && G.P._v8cast) f.v8 = G.P._v8cast; return next(f, ...a); });
+hookAround('addFx', (next, f, ...a) => { if (f && f.type === 'field' && !f.cbTick && G.P && G.P._v8cast) f.v8 = G.P._v8cast; if (f && !f.v8r) v8NetFx(f); return next(f, ...a); });
 // círculo bajo el lanzador al usar una habilidad que sí se lanzó (gastó maná y empezó la recarga)
 hookAround('useSkill', (next, slot, ...a) => {
   const P = G.P, id = P && P.slots && P.slots[slot], s = id && SK[id], before = id ? (P.cds[id] || 0) : 1;
-  if (s) P._v8cast = v8palFor(P, s.eff);
+  if (s && before <= 0) { P._v8cast = v8palFor(P, s.eff); v8NetStart(); }
   let r; try { r = next(slot, ...a); } finally { if (P) P._v8cast = null; }
   if (!s || before > 0 || !((P.cds[id] || 0) > 0)) return r;
   const e = s.eff || {}, magic = V8FX.castK.has(e.k) || (V8FX.casters.has(P.cls) && (e.k === 'proj' || e.k === 'blink'));
@@ -189,3 +191,45 @@ hookAfter('basicAttack', () => { const P = G.P; if (!P || !V8FX.casters.has(P.cl
 // halo de luz bajo los proyectiles mágicos (las flechas y piedras no brillan)
 const V8_GLOW = { fire: 'rgba(255,120,40,0.55)', meteor: 'rgba(255,120,40,0.6)', ice: 'rgba(150,220,255,0.5)', note: 'rgba(255,208,64,0.45)', soul: 'rgba(90,176,255,0.55)', orb: 'rgba(110,150,255,0.55)', poison: 'rgba(110,230,80,0.45)', dark: 'rgba(170,80,240,0.5)', evil: 'rgba(170,80,240,0.5)', arcane: 'rgba(170,110,255,0.55)', eclipse: 'rgba(176,112,255,0.5)', storm: 'rgba(170,230,255,0.55)' };
 hookBefore('drawProj', (e, cx, cy) => { const c = e && V8_GLOW[e.art]; if (!c) return; const r = v8lq() ? 7 : 10, g = glowSprite(r, c); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.drawImage(g, Math.round(e.x - cx - r), Math.round(e.y - cy - e.z - r)); ctx.restore(); });
+
+// ---------- 7.09: los demás jugadores también ven los efectos (WiFi local y online) ----------
+// El WiFi local y el online por internet usan la misma presencia (netPresence → extraPresence / extraRecv). Durante
+// 0,7 s después de lanzar una habilidad se anotan sus efectos (círculo, tajos, rayos, ondas, explosiones, columnas y
+// campos) y van en la presencia como `v8`. Quien lo recibe los dibuja sobre ese jugador. Solo son imagen: los efectos
+// remotos no llevan cbTick ni daño. Se descartan los que llegan de otro mapa o de lejos.
+const V8NET = { seq: 0, rec: null, types: new Set(['slash', 'ring', 'boom', 'beam', 'bolt', 'field']) };
+function v8NetStart() { const P = G.P; V8NET.rec = { s: ++V8NET.seq, t: G.t, x: P.x, y: P.y, c: null, f: [] }; }
+function v8NetCircle(pal, style, r, dur) { if (!V8NET.rec || G.t - V8NET.rec.t > 0.3) v8NetStart(); V8NET.rec.c = [pal, style, Math.round(r), Math.round(dur * 10)]; }
+const v8n = v => Math.round(v * 100) / 100;
+function v8NetFx(f) {
+  const R = V8NET.rec, P = G.P; if (!R || !P || G.t - R.t > 0.7 || R.f.length >= 8 || !V8NET.types.has(f.type) || f.cbTick || f.ground && f.type !== 'field') return;
+  if (Math.hypot((f.x || 0) - P.x, (f.y || 0) - P.y) > 220) return;
+  const col = typeof f.col === 'string' ? f.col.slice(0, 32) : '';
+  const a = [f.type, Math.round(f.x), Math.round(f.y), v8n(f.dur || 0.3), col];
+  if (f.type === 'slash') a.push(v8n(f.ang || 0), v8n(f.arc || 2), Math.round(f.r || 20));
+  else if (f.type === 'bolt') a.push(Math.round(f.x2), Math.round(f.y2));
+  else if (f.type !== 'beam') a.push(Math.round(f.r || 20));
+  R.f.push(a);
+}
+hookAfter('extraPresence', (_, o) => { const R = V8NET.rec; if (!R || G.t - R.t > 1.5 || (!R.c && !R.f.length)) return; o.v8 = { s: R.s, c: R.c, f: R.f }; });
+const V8FX_COLRE = /^(#[0-9a-fA-F]{3,8}|rgba?\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*(,\s*[\d.]+\s*)?\))$/;
+const v8num = (v, lo, hi, d) => { v = +v; return Number.isFinite(v) ? clamp(v, lo, hi) : d; };
+hookAfter('extraRecv', (_, r, pr) => {
+  const V = pr && pr.v8, P = G.P; if (!r || !P) return;
+  if (!V || typeof V !== 'object' || !(+V.s > 0)) { if (r.v8s === undefined) r.v8s = 0; return; }
+  const s = +V.s; if (r.v8s === undefined) { r.v8s = s; r.v8n = 99; return; }   // lo que ya estaba en curso al conectar no se repite
+  if (s < r.v8s) return; if (s > r.v8s) { r.v8s = s; r.v8n = 0; r.v8c = 0; }
+  if (r.map !== P.map || Math.hypot(r.x - P.x, r.y - P.y) > 420) { r.v8n = 99; r.v8c = 1; return; }
+  if (!r.v8c && Array.isArray(V.c) && Array.isArray(V.c[0])) { r.v8c = 1; const pal = V.c[0].slice(0, 3).map(String); if (pal.length === 3 && pal.every(c => V8FX_COLRE.test(c)))
+    addFx({ type: 'v8c', ground: true, x: r.x, y: r.y, follow: r, r: v8num(V.c[2], 8, 40, 20), dur: v8num(V.c[3], 3, 15, 9) / 10, pal, style: Object.values(V8FX.style).includes(V.c[1]) ? V.c[1] : 'hex', seed: Math.random() * 10, v8r: 1 }); }
+  const L = Array.isArray(V.f) ? V.f.slice(0, 8) : [];
+  for (let i = r.v8n || 0; i < L.length; i++) { const a = L[i]; if (!Array.isArray(a) || !V8NET.types.has(a[0])) continue;
+    const x = v8num(a[1], -1e6, 1e6, r.x), y = v8num(a[2], -1e6, 1e6, r.y); if (Math.hypot(x - r.x, y - r.y) > 260) continue;
+    const f = { type: a[0], x, y, dur: v8num(a[3], 0.05, a[0] === 'field' ? 8 : 2, 0.3), v8r: 1 }; if (V8FX_COLRE.test(a[4] || '')) f.col = a[4];
+    if (a[0] === 'slash') { f.ang = v8num(a[5], -10, 10, 0); f.arc = v8num(a[6], 0.2, 7, 2); f.r = v8num(a[7], 4, 120, 20); }
+    else if (a[0] === 'bolt') { f.x2 = v8num(a[5], x - 300, x + 300, x); f.y2 = v8num(a[6], y - 300, y + 300, y); if (!f.col) f.col = '#bfefff'; }
+    else if (a[0] !== 'beam') f.r = v8num(a[5], 4, 140, 20);
+    if (a[0] === 'field') { f.ground = true; f.col = f.col || '#a040e0'; }   // sin cbTick: solo se ve, no hace daño
+    addFx(f); }
+  r.v8n = Math.max(r.v8n || 0, L.length);
+});
