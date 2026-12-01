@@ -10,11 +10,14 @@ const maelBridgeCosts = {
 function maelRestoreBridge(method) {
   const p = G.P, cost = maelBridgeCosts[method];
   if (p.dead || p.maelBridge || !p.quests.done.vr6 || !cost) return false;
-  if (cost.some(([id, quantity]) => countItem(id) < quantity)) {
+  if (cost.some(([id, quantity]) => bkHave(id) < quantity)) {
     toast(L2('Te faltan materiales para el puente.', 'You need more materials for the bridge.'), 'warn');
     return false;
   }
-  for (const [id, quantity] of cost) takeItem(id, quantity);
+  for (const [id, quantity] of cost) {
+    if (id === 'log') takeLogs(quantity);
+    else takeItem(id, quantity);
+  }
   p.maelBridge = method;
   markDirty(true);
   banner(L2('Puente restaurado', 'Bridge restored'), method === 'wood'
@@ -96,7 +99,7 @@ function outingDoor(p) {
 }
 function outingStart() {
   const p = G.P, door = outingDoor(p), partner = p.spouse || p.partner;
-  const children = (p.kids || []).filter(k => !k.house && !k.away);
+  const children = (p.kids || []).filter(k => !k.house && !k.explore && !k.away);
   if (!door || (!NPCS[partner] && !children.length) || actBusy()) return;
   const points = outingSites(door);
   if (points.length !== 3 || new Set(points.map(String)).size !== 3) return;
@@ -104,7 +107,7 @@ function outingStart() {
   if (NPCS[partner]) {
     const [x, y] = dawnPx(points[0]);
     const npc = spawnNPC(partner, x, y, G.map.id, {scene: true, noTag: true, outingActor: true});
-    if (npc) actors.push(npc);
+    if (npc) { npc.type = 'outingActor'; actors.push(npc); }
   }
   for (const k of children) {
     const [x, y] = dawnPx(points[0]);
@@ -117,13 +120,12 @@ function outingStart() {
   IT_CACHE = null;
   mgHud(L2('Salida familiar · seguid las tres marcas', 'Family outing · follow the three markers'));
 }
-function outingStop() {
+hookBefore('actEnd', () => {
+  if (ACT.k !== 'outing706') return;
   for (const actor of ACT.actors) actor.remove = true;
   ACT.actors = null;
-  actEnd();
   IT_CACHE = null;
-}
-hookBefore('setMap', () => { if (ACT.k === 'outing706') outingStop(); });
+});
 const activityNear = (at, radius = 34) => !!at && dist2(G.P.x, G.P.y, ...dawnPx(at)) < radius ** 2;
 
 const ACTIVITY_ACTIONS = {
@@ -156,7 +158,7 @@ V33_TICKS.push(dt => {
   const a = ACT, p = G.P;
   if (a.k === 'bracelet706' && (a.owner !== p || a.map !== G.map || p.dead || !activityNear(braceletAt, 115))) actEnd();
   if (a.k !== 'outing706') return;
-  if (a.owner !== p || a.map !== G.map || p.dead) { outingStop(); return; }
+  if (a.owner !== p || a.map !== G.map || p.dead) { actEnd(); return; }
   const [x, y] = dawnPx(a.points[a.step]);
   for (const [i, actor] of a.actors.entries()) npcStep(actor, p.x - 15 - i * 10, p.y + 10 + i * 5, 64, dt);
   if (dist2(p.x, p.y, x, y) >= 23 ** 2) return;
@@ -166,7 +168,7 @@ V33_TICKS.push(dt => {
     return;
   }
   p.familyOuting = {house: a.house, day: calDay()};
-  outingStop();
+  actEnd();
   markDirty(true);
   banner(L2('Recuerdo del paseo', 'Outing keepsake'), L2('El cuadro ya está en casa.', 'The picture is now hanging at home.'));
 });

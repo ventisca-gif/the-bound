@@ -26,9 +26,9 @@ with sync_playwright() as playwright:
       [p.x,p.y] = [gx,gy];
       check(interactTarget().kind === 'sp_gate', 'existing bridge entry');
       check(!maelRestoreBridge('wood'), 'check materials before repair');
-      p.inv.push({id:'log',q:6},{id:'piedra',q:3});
-      const beforeWood=countItem('log'),beforeStone=countItem('piedra');
-      check(maelRestoreBridge('wood') && countItem('log') === beforeWood-6 && countItem('piedra') === beforeStone-3, 'wood route');
+      giveItem('log1',6); giveItem('piedra',3);
+      const beforeWood=logCount(),beforeStone=countItem('piedra');
+      check(maelRestoreBridge('wood') && logCount() === beforeWood-6 && countItem('piedra') === beforeStone-3, 'wood route');
       p.inv.push({id:'tinte',q:2});
       check(!maelRestoreBridge('ink') && countItem('tinte') === 2, 'no second debit');
       check(loadLocal().maelBridge === 'wood', 'wood persisted');
@@ -105,9 +105,9 @@ with sync_playwright() as playwright:
       G.remote.clear(); PARTY.id=''; expEnd(run,false);
     }""")
     page.reload()
-    page.wait_for_function("loadLocal()?.familyOuting")
+    page.locator(".tslot [data-slot]").click()
+    page.wait_for_function("G.P?.familyOuting")
     page.evaluate("""() => {
-      startGame(loadLocal(), false);
       const p=G.P;
       if (p.maelMural!==5 || p.maelBridge!=='ink' || !p.braceletTrials.cefiro || !p.homes[p.familyOuting.house])
         throw Error('progress lost on reload');
@@ -116,10 +116,65 @@ with sync_playwright() as playwright:
       if (G.map.id!==p.familyOuting.house) throw Error('own house unavailable');
       const [x,y]=dawnPx([Math.floor(home.w/2),1]);
       WORLD_DRAW.find(f=>f.toString().includes('activityFrame'))(x-40,y-40);
-      const pixel=[...ctx.getImageData(31,35,1,1).data].join(',');
+      const pixel=[...ctx.getImageData(31*HDS,35*HDS,1,1).data].join(',');
       if(pixel!=='146,206,211,255')throw Error('keepsake frame did not render: '+pixel);
     }""")
     page.wait_for_timeout(500)
     assert not page.locator("#errlog").is_visible(), page.locator("#errlog").text_content()
+    assert not errors, errors
+
+    guest = browser.new_page(viewport={"width": 960, "height": 480})
+    guest.on("pageerror", lambda error: errors.append(str(error)))
+    guest.goto(sys.argv[1])
+    guest.locator("#tNew").click()
+    guest.locator('[data-c="transmutador"]').click()
+    guest.locator("#ccName").fill("Invitado")
+    guest.locator("#ccGo").click()
+    if guest.locator("#introOk").is_visible():
+        guest.locator("#introOk").click()
+    guest.wait_for_function("G.P?.cls === 'transmutador'")
+    setup = """role => {
+      closeModal();
+      const p=G.P, map=makeSkypiea();
+      p.lv=690; p.skyjRuns=1; p.dawnBoat={skypiea:true};
+      setMap(map,...dawnPx(EXP_SITE.maxim.at),'down');
+      // Exchange real presence packets across pages without requiring ICE in CI.
+      window.testPackets=[];
+      const link={open:false,ids:new Set()};
+      const channel={send:data=>window.testPackets.push(data)};
+      RTC.role=role; RTC.links=[link];
+      bindDc(link,channel);
+      window.testChannel=channel;
+      channel.onopen();
+    }"""
+
+    def relay(sender, receiver):
+        packets = sender.evaluate("window.testPackets.splice(0)")
+        receiver.evaluate(
+            "packets => packets.forEach(data => window.testChannel.onmessage({data}))",
+            packets,
+        )
+
+    page.evaluate(setup, "host")
+    guest.evaluate(setup, "guest")
+    relay(page, guest)
+    guest.evaluate("netPresence(true)")
+    relay(guest, page)
+    for client in (page, guest):
+        assert client.evaluate("partyNear().length === 1")
+    assert page.evaluate("expMaximStart() && !!EXP.run.session && !EXP.run.soloCrew")
+    relay(page, guest)
+    assert guest.evaluate("EXP.peer?.until > G.t")
+    assert guest.evaluate("expMaximStart() && !!EXP.run.session && !EXP.run.soloCrew")
+    guest.evaluate("""() => {
+      [G.P.x,G.P.y]=dawnPx(EXP_CONDUCTORS[1]);
+      netPresence(true);
+    }""")
+    relay(guest, page)
+    # upsertRemote interpolates coordinates on the next game frame.
+    page.wait_for_function("partyNear().some(r=>dist2(r.x,r.y,...dawnPx(EXP_CONDUCTORS[1])) < 80**2)")
+    guest.evaluate("expConductor(1)")
+    relay(guest, page)
+    assert page.evaluate("EXP.run?.conductors[1] > G.t")
     assert not errors, errors
     print("OK: mural, bridge, bracelet, family save, solo support and party conductors")
