@@ -1,21 +1,21 @@
 {
- "build": 333,
- "ver": "7.11",
+ "build": 334,
+ "ver": "7.12",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 66270623,
- "sha256": "29b79c9efc17c4db6072c4329def70849c23407e51a04bcfc52a27065a6b1911",
+ "size": 66295108,
+ "sha256": "ae7f664654658a9b579b2f4e2629b6a8ac183d4f3d77d9a3472486b61106ce88",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44604130,
- "gzSha256": "acfff6b7c08a1c6b6cb8288c1fb21cb585223cd972f290c00d840f820efb7da6",
+ "gzSize": 44611648,
+ "gzSha256": "86a7323d836589cac32a2419de02fee935fe3ae307925915143bfe1696e15731",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "35 jefes y 57 enemigos estrenan diseño: el Rey Slime, Ignaroth, el Kraken, el Ent Anciano, el Desatado, el Señor del Eclipse, Tifón, los enemigos del cielo, de Ixtal y de la Escalera, y muchos más."
+   "Los 92 jefes y enemigos rediseñados ahora caminan y atacan con su propio dibujo: patas que dan pasos, brazos y armas que golpean, alas que se baten, colas que se mecen y miran hacia donde caminan."
   ],
   "en": [
-   "35 bosses and 57 enemies get new designs: the Slime King, Ignaroth, the Kraken, the Elder Ent, the Unbound, the Eclipse Lord, Typhoon, the sky, Ixtal and Stairway enemies, and many more."
+   "The 92 redesigned bosses and enemies now walk and attack with their own art: stepping legs, striking arms and weapons, flapping wings, swaying tails, and they face where they walk."
   ]
  }
 }
