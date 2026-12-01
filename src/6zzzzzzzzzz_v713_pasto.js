@@ -40,14 +40,16 @@ L..MLMLM..L
 const V713_TM = V713_TUFTS.map(s => s.split('\n').map(r => [...r]));
 const v713h = (x, y, s) => { let n = (x * 374761393 + y * 668265263 + s * 2147483647) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
 const v713sh = (c, k) => [Math.min(255, c[0] * k), Math.min(255, c[1] * k), Math.min(255, c[2] * k)];
+// pasto normal (T.GRASS) o el pasto de los mapas de países, que guardan su suelo en M.lg (código 0 = pasto)
+function v713IsG(M, i) { return M.ter[i] === T.GRASS || (M.lg && M.ter[i] === T.FLOOR && M.lg[i] === 0); }
 function v713Pasto(M, x, cx, cy) {
   const img = x.getImageData(0, 0, 128, 128), d = img.data;
   const px = (X, Y) => { const i = (Y * 128 + X) * 4; return [d[i], d[i + 1], d[i + 2]]; };
   const put = (X, Y, c) => { if (X < 0 || Y < 0 || X > 127 || Y > 127) return; const i = (Y * 128 + X) * 4; d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; };
-  for (let Y = 0; Y < 128; Y++) for (let X = 0; X < 128; X++) { const gx = cx * 8 + (X >> 4), gy = cy * 8 + (Y >> 4), ii = tileAt(M, gx, gy); if (ii < 0 || M.ter[ii] !== T.GRASS) continue;
+  for (let Y = 0; Y < 128; Y++) for (let X = 0; X < 128; X++) { const gx = cx * 8 + (X >> 4), gy = cy * 8 + (Y >> 4), ii = tileAt(M, gx, gy); if (ii < 0 || !v713IsG(M, ii)) continue;
     const i = (Y * 128 + X) * 4, n = 0.76 + 0.16 * TEX.n3[Y * 128 + X]; d[i] *= n * 0.92; d[i + 1] *= n; d[i + 2] *= n * 0.9; }
   for (let ty = -1; ty < 9; ty++) for (let tx = -1; tx < 9; tx++) {
-    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || M.ter[i] !== T.GRASS || M.solidO[i]) continue;
+    const gx = cx * 8 + tx, gy = cy * 8 + ty, i = tileAt(M, gx, gy); if (i < 0 || !v713IsG(M, i) || (M.solidO && M.solidO[i])) continue;
     for (let k = 0; k < 2; k++) {
       const r = v713h(gx, gy, 11 + k); if (r > (k ? 0.22 : 0.58)) continue;
       const t = V713_TM[Math.floor(v713h(gx, gy, 21 + k) * V713_TM.length)], ox = tx * 16 + Math.floor(v713h(gx, gy, 31 + k) * 14) - 3, oy = ty * 16 + Math.floor(v713h(gx, gy, 41 + k) * 14) - 2;
@@ -63,8 +65,20 @@ function v713Pasto(M, x, cx, cy) {
   x.putImageData(img, 0, 0);
 };
 // luciérnagas (no en modo optimizado)
-WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || M !== G.world || (typeof OPT !== 'undefined' && OPT.on)) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
+function v713Grassy(M, cx, cy) { if (M === G.world) return true; if (M._v713g && M._v713g.t > G.t - 1) return M._v713g.v; let n = 0;
+  for (let j = 0; j < 3; j++) for (let k = 0; k < 3; k++) { const i = tileAt(M, Math.floor((cx + VW * (k + 0.5) / 3) / 16), Math.floor((cy + VH * (j + 0.5) / 3) / 16)); if (i >= 0 && v713IsG(M, i)) n++; }
+  M._v713g = { t: G.t, v: n >= 4 }; return n >= 4; }
+WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.ter || (typeof OPT !== 'undefined' && OPT.on) || !v713Grassy(M, cx, cy)) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
   for (let k = 0; k < 28; k++) { const sx = v713h(k, 1, 5) * VW, sy = v713h(k, 2, 5) * VH, t = G.t * 0.6 + k, x = (sx + Math.sin(t * 0.7) * 10 + VW) % VW, y = sy + Math.cos(t * 0.9) * 6, a = 0.45 + 0.55 * Math.sin(t * 2.3);
     if (a < 0.1) continue; const g = glowSprite(4, k % 3 ? 'rgba(255,220,90,0.9)' : 'rgba(255,150,50,0.9)'); ctx.globalAlpha = a * 0.8; ctx.drawImage(g, Math.round(x - 4), Math.round(y - 4)); ctx.fillStyle = '#fff4b0'; ctx.fillRect(Math.round(x), Math.round(y), 1, 1); }
   ctx.restore(); ctx.globalAlpha = 1; });
-hookAfter('decorateWorld', (_, M) => { const d0 = M.decorate; M.decorate = (x, cx, cy) => { try { v713Pasto(M, x, cx, cy); } catch (e) { if (typeof errOnce === 'function') errOnce('v713 pasto', e); } if (d0) d0(x, cx, cy); }; });
+// 7.14: en todos los mapas con pasto (países, islas, casas…), no solo el mundo principal. finishChunk se usa para
+// todos los bloques de todos los mapas (también los del worker); el pasto va antes de las decoraciones propias.
+hookAround('finishChunk', (next, M, cx, cy, px) => {
+  if (!M || !M.ter) return next(M, cx, cy, px);
+  const d0 = M.decorate; M.decorate = (x, a, b) => { try { v713Pasto(M, x, a, b); } catch (e) { if (typeof errOnce === 'function') errOnce('v713 pasto', e); } if (d0) d0(x, a, b); };
+  try { return next(M, cx, cy, px); } finally { M.decorate = d0; }
+});
+// los mapas de países (Lima, México, España, Trujillo, Cusco: M.lima; Japón: M.jp) y la selva pintan sus bloques con
+// su propio renderChunk, sin finishChunk: ahí el pasto se añade sobre el bloque ya pintado
+hookAfter('renderChunk', (cv, M, cx, cy) => { if (!cv || !M || !(M.lima || M.jp || M.selva)) return; try { v713Pasto(M, cv.getContext('2d'), cx, cy); } catch (e) { if (typeof errOnce === 'function') errOnce('v713 pasto país', e); } });
