@@ -1,5 +1,10 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.07 · Armaduras sin aro
+
+- Sergio pidió quitar para siempre el efecto de runas que giraban alrededor del héroe con armaduras de tier 16+ (envoltura de `drawEnt` en `src/6w_archipelago.js`). Con tiers altos dibujaba `t − 13` runas (37 o más a tier 50) y formaban un aro borroso sobre la cara. Se borró la envoltura entera, junto con las chispas de tier 18+. `capas_ref.json`: `drawEnt` 69 → 68.
+- No vuelvas a añadir efectos que orbiten o tapen al personaje solo por llevar una armadura.
+
 ## 7.06 · El mural de Mael
 
 - El puente blanco se repara con seis troncos y tres piedras o con dos tintes mágicos. La elección queda en la partida. Quienes ya visitaron las Tierras sin Pintar pueden seguir cruzando.
