@@ -43,6 +43,7 @@ function expStart(key,session=null){
 }
 function expEnd(run,won){
  if(EXP.run!==run)return;
+ if(run.soloCrew)run.soloCrew.remove=true;
  if(!won&&!run.boss.dying)run.boss.remove=true;
  if(G.bossBar===run.boss)showBoss(null);
  EXP.run=null;
@@ -57,11 +58,23 @@ function expEnd(run,won){
  markDirty(true);
 }
 hookAfter('killMob',(_,m)=>{if(EXP.run?.boss===m)expEnd(EXP.run,true);});
-V33_TICKS.push(()=>{
+V33_TICKS.push(dt=>{
  const r=EXP.run;
  if(!r)return;
  const p=G.P,m=r.boss;
  if(r.map!==G.map||p!==r.owner||p.dead||p.dawnHelm||m.remove){expEnd(r,false);return;}
+ if(r.soloCrew&&!r.soloCrew.remove){
+  const crew=r.soloCrew;
+  if(r.soloStation!==undefined){
+   const i=r.soloStation,[x,y]=dawnPx(EXP_CONDUCTORS[i]);
+   npcStep(crew,x,y,112,Math.min(dt,.05));
+   if(dist2(crew.x,crew.y,x,y)<9**2){
+    r.soloStation=undefined;r.nextSupport=G.t+24;
+    expDisableConductor(r,i);
+    setAnim(crew,'cheer',true);
+   }
+  }
+ }
  if(!r.gate&&r.key==='tide'&&m.hp<m.maxhp*.55){
   r.gate=true;expSetTide(r.map,true);
   banner(L2('¡Compuerta rota!','Floodgate broken!'),L2('La calle baja se inundó. Usa el paso elevado.','Low Street flooded. Take the raised walkway.'));
@@ -168,7 +181,13 @@ function expPartySend(verb,run,station){
  netPresence(true);
 }
 function expMaximStart(){
- if(!PARTY.id||!partyNear().length)return expStart('maxim');
+ if(!PARTY.id||!partyNear().length){
+  if(!expStart('maxim'))return false;
+  const p=G.P,r=EXP.run;
+  r.soloCrew=spawnNPC(SYRUP_USOPP,p.x-18,p.y+10,r.map.id,{scene:true,noTag:true});
+  banner(EXP_SITE.maxim.title,L2('Pide a Usopp que apague un conductor cercano.','Ask Usopp to disable a nearby conductor.'));
+  return true;
+ }
  if(PARTY.id===NET.myId){
   const id=NET.myId+'-'+Math.floor(G.t*100).toString(36);
   if(!expStart('maxim',{id,leader:NET.myId}))return false;
@@ -181,9 +200,12 @@ function expMaximStart(){
 }
 function expConductor(index){
  const r=EXP.run;
- if(r?.key!=='maxim'||!r.session||!expNear(EXP_CONDUCTORS[index],65)||(r.conductors[index]||0)>G.t)return;
+ if(r?.key!=='maxim'||!expNear(EXP_CONDUCTORS[index],65)||(r.conductors[index]||0)>G.t)return;
+ if(r.session){expDisableConductor(r,index);expPartySend('switch',r,index);return;}
+ if(r.soloCrew&&!r.soloCrew.remove&&r.soloStation===undefined&&r.nextSupport<=G.t)r.soloStation=index;
+}
+function expDisableConductor(r,index){
  r.conductors[index]=G.t+9;
- expPartySend('switch',r,index);
  floatText(...dawnPx(EXP_CONDUCTORS[index]),L2('Apagado · 9 s','Offline · 9 s'),'#9ff9bd');
 }
 hookAround('nfxPlay',(next,r,e)=>{
@@ -209,6 +231,8 @@ V33_TICKS.push(()=>{
 });
 XACT.exp_conductor0=[L2('Apagar conductor oeste','Disable west conductor'),'ways',()=>expConductor(0)];
 XACT.exp_conductor1=[L2('Apagar conductor este','Disable east conductor'),'ways',()=>expConductor(1)];
+XACT.exp_usopp0=[L2('Pedir ayuda a Usopp en el conductor oeste','Ask Usopp for help at the west conductor'),'ways',()=>expConductor(0)];
+XACT.exp_usopp1=[L2('Pedir ayuda a Usopp en el conductor este','Ask Usopp for help at the east conductor'),'ways',()=>expConductor(1)];
 XACT.exp_maxim=[L2('Iniciar revancha del Maxim','Start the Maxim rematch'),'sword',expMaximStart];
 XACT.exp_sand=[L2('Iniciar asedio de arena','Start Sand Siege'),'sword',()=>expStart('sand')];
 XACT.exp_rival=[L2('Desafiar al rival','Challenge the rival'),'sword',()=>expStart('rival')];
@@ -271,9 +295,10 @@ DLG_HOOKS.push((npc,opts)=>{
 function expRegionalAction(){
  const p=G.P,r=EXP.run;
  if(!p||p.dead||p.dawnHelm)return null;
- if(r?.key==='maxim'&&r.session){
+ if(r?.key==='maxim'&&(r.session||r.soloCrew)){
+  if(!r.session&&(r.soloCrew.remove||r.soloStation!==undefined||r.nextSupport>G.t))return null;
   const i=EXP_CONDUCTORS.findIndex((at,j)=>expNear(at,65)&&r.conductors[j]<=G.t);
-  return i<0?null:'exp_conductor'+i;
+  return i<0?null:(r.session?'exp_conductor':'exp_usopp')+i;
  }
  if(r||SKYJ_RUN.active||AL_RUN.active)return null;
  if(skyjOnIsland()){

@@ -1,0 +1,67 @@
+name: Validate and package The Bound 7.06
+on:
+  pull_request:
+    branches: [main]
+    paths: ['src/6zzzzzzzzzz_v706_activities.js', '.github/workflows/mael-706.yml']
+permissions:
+  contents: write
+concurrency:
+  group: the-bound-706-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.number == 323
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build The Bound
+        run: |
+          pip install playwright pillow
+          mkdir -p tools/i18n/vendor
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          python3 build.py
+      - name: Verify gameplay and saves
+        run: |
+          python3 tests/transmutador/activities706.py "file://$PWD/dist/test.html"
+          python3 tests/transmutador/cefiro_speed.py "file://$PWD/dist/test.html"
+          python3 tests/transmutador/browser.py "file://$PWD/dist/test.html"
+          python3 tests/transmutador/dial705.py "file://$PWD/dist/test.html"
+          python3 tests/saves.py "file://$PWD/dist/test.html" ${{ github.event.pull_request.base.sha }}
+      - name: Verify the updater and prepare its files
+        run: |
+          python3 tests/upd.py "file://$PWD/dist/test.html" /tmp/updater.png > /tmp/updater.log
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          log = Path('/tmp/updater.log').read_text()
+          result = json.loads(log[log.index('{'):])
+          assert result['frame'] and result['gz_used'] and result['gz_fallback'], result
+          assert result['child_gold'] == 4321 and result['child_build'] == result['apk_build'] + 1, result
+          assert result['rollback_build'] == result['apk_build'] and result['timeout_title'] and not result['timeout_frame'], result
+          assert result['needs_apk'] and not result['errs'], result
+          PY
+          python3 tools/dev/release.py --no-build
+      - name: Commit verified update files to the PR
+        env:
+          TARGET_BRANCH: ${{ github.event.pull_request.head.ref }}
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch origin "$TARGET_BRANCH"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED_HEAD"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Package verified The Bound 7.06 update'
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
