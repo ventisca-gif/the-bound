@@ -31,7 +31,7 @@ with sync_playwright() as p:
     page.wait_for_function("draws686>0")
     page.screenshot(path=str(out/"marcas.png"))
     page.evaluate("""()=>{
-      const P=G.P;P.hp=P.S.maxhp*.90;battleSync685();need686(battleLevel685()===0,'healing');
+      const P=G.P;P.hp=P.S.maxhp*.90;battleSync685();need686(battleLevel685()===3,'7.10: marks stay after healing');P.hp=P.S.maxhp;battleSync685();need686(battleLevel685()===3,'7.10: marks stay at full HP');battleClean685();need686(battleLevel685()===0,'7.10: Iris clears marks');
       const M=makeSpirit();setMap(M,23*16,22*16,'up');
       need686(G.ents.some(e=>e.id==='alla_guia'&&e.map===M.id),'guide');
       for(const candle of M.braz)candle.lit=0;
