@@ -1,4 +1,4 @@
-"""Exercise 7.06 interactions, independent save slots, and Maxim party messages."""
+"""Exercise 7.06 interactions, persistent saves, and Maxim party messages."""
 import shutil
 import sys
 
@@ -55,7 +55,7 @@ with sync_playwright() as playwright:
       check(loadLocal().braceletTrials.cefiro && !ACT.k, 'decorative core persisted');
 
       const door = G.world.doors.find(d => HOUSES[d.to] && !isUpper(d.to));
-      (p.homes ??= {})[door.to] = {};
+      (p.homes ??= {})[door.to] = {floor:0,f:{bed:'bed',table:'table',deco1:'plant'}};
       p.partner = Object.keys(ROM).find(k => NPCS[k]);
       setMap(G.world, ...dawnPx([door.x,door.y+2]), 'down');
       doInteract();
@@ -87,6 +87,7 @@ with sync_playwright() as playwright:
       check(solo.soloCrew.remove, 'Usopp cleanup');
 
       PARTY.id=NET.myId='leader';
+      [p.x,p.y]=dawnPx(EXP_SITE.maxim.at);
       const peer={id:'peer',pt:'leader',map:SKYJ_ID,x:p.x,y:p.y};
       G.remote.set('peer',peer);
       check(expMaximStart() && EXP.run.session && !EXP.run.soloCrew, 'party gets native session');
@@ -113,6 +114,10 @@ with sync_playwright() as playwright:
       const home=makeHome(p.familyOuting.house);
       setMap(home,home.exit.x*16+8,(home.exit.y-1)*16+8,'up');
       if (G.map.id!==p.familyOuting.house) throw Error('own house unavailable');
+      const [x,y]=dawnPx([Math.floor(home.w/2),1]);
+      WORLD_DRAW.find(f=>f.toString().includes('activityFrame'))(x-40,y-40);
+      const pixel=[...ctx.getImageData(31,35,1,1).data].join(',');
+      if(pixel!=='146,206,211,255')throw Error('keepsake frame did not render: '+pixel);
     }""")
     page.wait_for_timeout(500)
     assert not page.locator("#errlog").is_visible(), page.locator("#errlog").text_content()
