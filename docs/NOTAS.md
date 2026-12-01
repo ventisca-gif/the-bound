@@ -1,5 +1,13 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.11 · Bestiario renovado
+
+- Sergio mandó diseños para 92 jefes y enemigos que se dibujaban con generadores de código. Referencias en `tools/art/ref/enemigos711/` (y `tamanos_actuales.json`, lo que medía cada uno antes). Empaquetador: `python3 tools/art/enemigos711_pack.py [--muestra carpeta]`. Quita el fondo verde con textura rellenando desde los bordes de cada casilla (solo verde apagado y parecido al borde, así no borra el verde de los dibujos), quita las líneas de la cuadrícula, reduce sin agrandar y escribe `src/6zzzzzzzzzz_v711_a_enemigos_data.js` (WebP sin pérdida, ~1,2 MB).
+- `src/6zzzzzzzzzz_v711_b_enemigos.js`: igual que la 7.10, para `BOSSES` y `MOBS`, con `atlas.frames` (hace falta para los jefes `hum`) y flotación según `def.fly`. Tamaño: lado mayor = 1,15 × el de antes, jefes 64-150 px (humanoides mínimo 70), enemigos 30-64 px.
+- Casillas con nombre equivocado en las hojas de Sergio (resuelto en `HOJAS`): «Murciélago de Hielo» era el slime de esporas; «Araña de la Cumbre» es la Arpía de la Cumbre (se usa el pájaro); «Imador» y «Hongo Espectral» no se usan (el Imitador es un cofre y el Huargo un lobo). Sin diseño todavía: `alma_antigua`, `murci_hielo`, `imitador` y `huargo_espectral`. Porchemy (One Piece) conserva el dibujo de su escena.
+- Las hojas con caminatas y ataques en miniatura (unos 25 px por cuadro) no se usaron: son demasiado pequeñas y cada cuadro es distinto. Para usarlas haría falta cada cuadro grande y del mismo diseño.
+- Para añadir más: añade la hoja a `tools/art/ref/enemigos711/` y su entrada en `HOJAS` (franja sin la etiqueta, cortes de casillas e ids) y vuelve a ejecutar el empaquetador.
+
 ## 7.10 · Jefes rediseñados y marcas que se quedan
 
 - Sergio mandó diseños nuevos para cuatro jefes que se veían como óvalos del generador de bestias: `arquitecto_torre`, `monarca_vacio`, `reina_vertigo` y `telar_viviente`.
