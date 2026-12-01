@@ -111,7 +111,13 @@ def shrink(img, w2, h2):
     pm = arr.copy(); pm[..., :3] *= pm[..., 3:4]
     o = np.asarray(Image.fromarray((pm * 255).astype(np.uint8)).resize((w2, h2), Image.LANCZOS)).astype(np.float32) / 255
     al = o[..., 3:4]; rgb = np.where(al > 0, o[..., :3] / np.maximum(al, 1e-4), 0); al = np.where(al < 0.14, 0, al)
-    return Image.fromarray((np.dstack([rgb, al]).clip(0, 1) * 255).astype(np.uint8))
+    out = (np.dstack([rgb, al]).clip(0, 1) * 255).astype(np.uint8)
+    # restos de la línea de la cuadrícula: fila/columna del borde casi llena y medio transparente
+    for _ in range(3):
+        for sl in ((-1, slice(None)), (0, slice(None)), (slice(None), 0), (slice(None), -1)):
+            a = out[sl][..., 3]
+            if (a > 0).mean() > 0.6 and np.median(a[a > 0]) < 170: out[sl] = 0
+    return Image.fromarray(out)
 
 
 def target(info):

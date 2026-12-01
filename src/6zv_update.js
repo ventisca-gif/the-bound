@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.11', GAME_BUILD = 333;
+const GAME_VER = '7.12', GAME_BUILD = 334;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.12","b":334,"d":"2026-12-01","es":["Los 92 jefes y enemigos rediseñados ahora caminan y atacan con su propio dibujo: patas que dan pasos, brazos y armas que golpean, alas que se baten, colas que se mecen y miran hacia donde caminan."],"en":["The 92 redesigned bosses and enemies now walk and attack with their own art: stepping legs, striking arms and weapons, flapping wings, swaying tails, and they face where they walk."]},
 {"v":"7.11","b":333,"d":"2026-12-01","es":["35 jefes y 57 enemigos estrenan diseño: el Rey Slime, Ignaroth, el Kraken, el Ent Anciano, el Desatado, el Señor del Eclipse, Tifón, los enemigos del cielo, de Ixtal y de la Escalera, y muchos más."],"en":["35 bosses and 57 enemies get new designs: the Slime King, Ignaroth, the Kraken, the Elder Ent, the Unbound, the Eclipse Lord, Typhoon, the sky, Ixtal and Stairway enemies, and many more."]},
 {"v":"7.10","b":332,"d":"2026-12-01","es":["El Arquitecto de la Torre, el Monarca del Vacío, la Reina del Vértigo y el Telar Viviente estrenan diseño.","Los rasguños, moretones y la sangre en el labio ya no se borran al recuperar vida ni al morir: se quedan hasta que Iris, en Albor, te cure."],"en":["The Tower Architect, the Void Monarch, the Vertigo Queen and the Living Loom get new designs.","Scratches, bruises and the lip blood no longer vanish when you heal or die: they stay until Iris in Albor treats you."]},
 {"v":"7.09","b":331,"d":"2026-12-01","es":["En el multijugador local y en el online ves los círculos mágicos y los efectos de las habilidades de los demás jugadores. El transmutador ya no muestra círculo."],"en":["In local and online multiplayer you see other players' magic circles and skill effects. The Transmutator no longer shows a circle."]},

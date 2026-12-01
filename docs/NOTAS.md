@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.12 · Bestiario en movimiento
+
+- Sergio pidió caminata y ataque para los 92 rediseños con su propio sprite. Animación por recortes (sin pintar píxeles): `src/6zzzzzzzzzz_v712_a_rigs.js` (`V712_RIG`, una ficha por id con partes `leg`/`arm`/`wing`/`tail`/`head`/`orb`, polígono en píxeles de la imagen, articulación y opciones; `k` blob/float/still; `f` hacia dónde mira; `sh` quita la sombra verde pintada; `cut` borra una zona) y `src/6zzzzzzzzzz_v712_b_animacion.js` (`v712Atlas`, `hookAround('v711Atlas')`).
+- Máscaras binarias (sin bordes suavizados) para que no haya rendijas. El cuerpo conserva debajo lo que tapan las partes que se mueven poco; solo los brazos que giran > 35° se quitan del cuerpo. Las filas izquierda/derecha se voltean según `f`. Destello de golpe/daño solo sobre la silueta.
+- Para añadir un rediseño nuevo: dibujo en el empaquetador de la 7.11 y su ficha en `V712_RIG` (si no tiene ficha, usa la animación simple de la 7.11).
+- Arreglo en el empaquetador: un filtro de líneas grises borraba columnas de sprites oscuros (no llegó a publicarse). Las líneas de la cuadrícula se quitan solo en los bordes tras reducir.
+
 ## 7.11 · Bestiario renovado
 
 - Sergio mandó diseños para 92 jefes y enemigos que se dibujaban con generadores de código. Referencias en `tools/art/ref/enemigos711/` (y `tamanos_actuales.json`, lo que medía cada uno antes). Empaquetador: `python3 tools/art/enemigos711_pack.py [--muestra carpeta]`. Quita el fondo verde con textura rellenando desde los bordes de cada casilla (solo verde apagado y parecido al borde, así no borra el verde de los dibujos), quita las líneas de la cuadrícula, reduce sin agrandar y escribe `src/6zzzzzzzzzz_v711_a_enemigos_data.js` (WebP sin pérdida, ~1,2 MB).
