@@ -1,21 +1,23 @@
 {
- "build": 331,
- "ver": "7.09",
+ "build": 332,
+ "ver": "7.10",
  "date": "2026-12-01",
  "file": "thebound.html",
- "size": 64203904,
- "sha256": "06d971e7d4c32fb7cb4840cac3bc387bfa915a45ad0347b7c4f965215ba1c657",
+ "size": 64579856,
+ "sha256": "f54bc5646aa69bb60f69db2a1c9daba61b5e65a9c107b9072af92d0b670d9591",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 43041395,
- "gzSha256": "358fbec498ab8fccc3230a60c8a9047da6be95b3a37350e05ffe31f7b368a018",
+ "gzSize": 43326508,
+ "gzSha256": "83a0c0e02cd03bbdf4c3ce4b027bcac198a75123f64f54de1a41199a09d763c5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "En el multijugador local y en el online ves los círculos mágicos y los efectos de las habilidades de los demás jugadores. El transmutador ya no muestra círculo."
+   "El Arquitecto de la Torre, el Monarca del Vacío, la Reina del Vértigo y el Telar Viviente estrenan diseño.",
+   "Los rasguños, moretones y la sangre en el labio ya no se borran al recuperar vida ni al morir: se quedan hasta que Iris, en Albor, te cure."
   ],
   "en": [
-   "In local and online multiplayer you see other players' magic circles and skill effects. The Transmutator no longer shows a circle."
+   "The Tower Architect, the Void Monarch, the Vertigo Queen and the Living Loom get new designs.",
+   "Scratches, bruises and the lip blood no longer vanish when you heal or die: they stay until Iris in Albor treats you."
   ]
  }
 }
