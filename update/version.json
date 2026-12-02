@@ -1,33 +1,31 @@
 {
- "build": 339,
- "ver": "7.17",
+ "build": 340,
+ "ver": "7.18",
  "date": "2026-12-02",
  "file": "thebound.html",
- "size": 66517278,
- "sha256": "64c8b85d4a1c8baaffd4d108adeb7387e6cd9941204add5c5511d4d38f0965ba",
+ "size": 66551447,
+ "sha256": "614566539e693e75ec8cc42c7217a556aa96541b35ea0b6299707bd4a7491d32",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44741388,
- "gzSha256": "1413484af34c43157d59d961ce666aeb89c740cee37d91dad44daa77dbb05411",
+ "gzSize": 44753638,
+ "gzSha256": "c8e7c91e3faeb2df055965ee077e58f87ae3edcc34a7d9959a7dc65b13b33f86",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El mundo tiene más vida: huellas en la nieve, la arena y el barro (tuyas, de monstruos, aldeanos, cazadores y otros jugadores) que se borran solas.",
-   "Bandadas de pájaros que se van volando si te acercas o peleas, y vuelven después. Animalitos que huyen: conejos, ardillas, ranas en el pantano, lagartijas en el desierto y liebres blancas en la nieve.",
-   "Peces que saltan del agua con salpicadura: donde saltan pican antes.",
-   "Sacude los manzanos, limoneros, naranjos y plataneras con ⚔: animación nueva para todos los cuerpos, ropa y armaduras; caen frutas y el árbol tarda en recargarse.",
-   "De noche hay fogatas con viajeros junto a los caminos: siéntate para recuperarte más rápido y escucha un rumor que marca el mapa (cofre escondido, monstruo raro o banco de peces).",
-   "Encuentros en el camino: un mercader con el carro roto, un niño perdido que llevar al pueblo o un aventurero herido. Dan oro y regalos y no se repiten seguidos.",
-   "Viento visible: hojas que vuelan, pasto que se mece y árboles que se doblan. En tormenta caen ramas (esquívalas o recógelas como leña)."
+   "Clima con consecuencias: después de la lluvia quedan charcos que reflejan el cielo y salpican al pisarlos, el barro mojado frena un poco y al salir el sol aparece un arcoíris.",
+   "Estaciones visibles: copas naranjas en otoño, árboles en flor en primavera y nieve en las copas en invierno. En invierno los ríos se congelan y se pueden cruzar caminando.",
+   "Constelaciones: de noche, en un sitio alto y sin lluvia, pulsa ⚔ para mirar las estrellas. Hay 12 constelaciones (3 por estación) en Bitácora › ✨ Cielo, con el título «Astrónomo».",
+   "Caravana de Mirela: cada día de la semana está en un pueblo distinto (de 7:00 a 20:00) con objetos raros que cambian cada semana.",
+   "Rastreo: a veces aparecen huellas frescas de un monstruo. Síguelas hasta su guarida y vence al Alfa (título «Rastreador» con 5).",
+   "Ecos del mundo: los aldeanos recuerdan lo que hiciste (el niño que llevaste a casa, el mercader, el cofre, los Alfas, las estrellas)."
   ],
   "en": [
-   "The world feels more alive: footprints in snow, sand and mud (yours, monsters', villagers', hunters' and other players') that fade away.",
-   "Bird flocks fly off when you get close or fight, and come back later. Little critters run away: rabbits, squirrels, frogs in the swamp, lizards in the desert and white hares in the snow.",
-   "Fish jump out of the water with a splash: they bite sooner where they jump.",
-   "Shake apple, lemon, orange and banana trees with ⚔: new animation for every body, outfit and armour; fruit falls and the tree takes a while to refill.",
-   "At night there are campfires with travellers by the roads: sit down to recover faster and hear a rumour that marks your map (hidden chest, rare monster or fish school).",
-   "Road encounters: a merchant with a broken cart, a lost child to take back to town or an injured adventurer. They give gold and gifts and do not repeat back to back.",
-   "Visible wind: flying leaves, swaying grass and bending trees. In storms branches fall (dodge them or pick them up as firewood)."
+   "Weather with consequences: after rain there are puddles that reflect the sky and splash when stepped on, wet mud slows you a little and a rainbow appears when the sun comes out.",
+   "Visible seasons: orange treetops in autumn, blossoming trees in spring and snow on the treetops in winter. In winter rivers freeze and can be crossed on foot.",
+   "Constellations: at night, somewhere high and without rain, press ⚔ to stargaze. There are 12 constellations (3 per season) in Journal › ✨ Sky, with the «Astronomer» title.",
+   "Mirela's caravan: each weekday she is in a different town (7:00 to 20:00) with rare items that change every week.",
+   "Tracking: sometimes fresh monster tracks appear. Follow them to the den and beat the Alpha («Tracker» title with 5).",
+   "World echoes: villagers remember what you did (the child you took home, the merchant, the chest, the Alphas, the stars)."
   ]
  }
 }

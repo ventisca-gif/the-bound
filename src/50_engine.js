@@ -27,7 +27,7 @@ function tileAt(M, tx, ty) { if (tx < 0 || ty < 0 || tx >= M.w || ty >= M.h) ret
 function blockedFor(M, tx, ty, L) {
   const i = tileAt(M, tx, ty); if (i < 0) return true; const t = M.ter[i];
   if (M.rail && M.rail[i] && !M.solidO[i]) return false;
-  if (SOLID_T[t] || M.solidO[i]) return true;
+  if ((SOLID_T[t] && !(M.ice && M.ice[i])) || M.solidO[i]) return true;   // 7.18: M.ice = ríos helados en invierno
   if (t === T.STAIRS || L < 0) return false;
   return M.lvl[i] !== L;
 }
