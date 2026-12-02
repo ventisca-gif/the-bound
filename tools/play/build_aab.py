@@ -64,7 +64,8 @@ def main():
     assert b'user-scalable=no' in html and b'PLAY_EDITION' in html, 'dist/play_test.html no es la edición Play Store (python3 build.py --play)'
     with tempfile.TemporaryDirectory() as td:
         os.makedirs(os.path.join(td, 'res', 'drawable'))
-        shutil.copy(os.path.join(ROOT, 'tools', 'apk', 'icon.png'), os.path.join(td, 'res', 'drawable', 'icon.png'))
+        ic = os.path.join(ROOT, 'tools', 'play', 'icon.png')   # ícono propio de Play Store (el del APK original no cambia)
+        shutil.copy(ic if os.path.isfile(ic) else os.path.join(ROOT, 'tools', 'apk', 'icon.png'), os.path.join(td, 'res', 'drawable', 'icon.png'))
         man = os.path.join(td, 'AndroidManifest.xml')
         open(man, 'w', encoding='utf-8').write(MANIFEST.format(pkg=PKG, vc=vc, vn=vn, min=MIN_SDK, target=TARGET_SDK, act=ACTIVITY))
         flat = os.path.join(td, 'res.zip')
