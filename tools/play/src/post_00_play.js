@@ -43,3 +43,15 @@ for (const k of ['rickshaw', 'sakero', 'sado', 'ceramica', 'jardinero', 'barquer
 // nivel máximo 600 (sin Mar de Dawn no hay contenido de 600 a 700): sin recetas de nivel mayor
 if (typeof RECIPES !== 'undefined') for (let i = RECIPES.length - 1; i >= 0; i--) if ((RECIPES[i].lv || 0) > MAXLV) RECIPES.splice(i, 1);
 hookBefore('initPlayerRuntime', P => { if (P && P.lv > MAXLV) { P.lv = MAXLV; P.xp = 0; } if (P && P.jobs) for (const k in P.jobs) if (typeof JOBS !== 'undefined' && !JOBS[k]) delete P.jobs[k]; });
+// sin apuestas de ningún tipo (con «apuestas simuladas» la clasificación por edades salía 18+ y Corea la rechazaba):
+// apuestas del torneo del Coliseo de Cazadores (Corredor Gin), apuestas en los duelos de jugadores (Lanista / Modos
+// online), apuestas de la carrera de caracoles del festival y la lotería mexicana. Los textos van en reemplazos.txt.
+hookBefore('spawnNPC', id => (id === 'tp_apuestas' || id === 'mx_loteria') ? HOOK_SKIP : undefined);
+hookBefore('betOpen', () => HOOK_SKIP);
+hookBefore('fsLoteria', () => HOOK_SKIP);
+hookAfter('tourMenu', () => { for (const b of document.querySelectorAll('#modal [data-tb]')) { const l = b.closest('.slist'); if (!l) { b.remove(); continue; } const h = l.previousElementSibling; if (h && h.tagName === 'H4') h.remove(); l.remove(); } });
+if (typeof FEST_GAMES !== 'undefined') delete FEST_GAMES.apuesta;
+if (typeof CUL !== 'undefined') delete CUL.loteria;
+if (typeof GSIS !== 'undefined') for (let i = GSIS.length - 1; i >= 0; i--) if (/apuesta|loteria|lotería/i.test(String(GSIS[i][0]) + String(GSIS[i][1]))) GSIS.splice(i, 1);
+// cualquier opción de diálogo que quede para apostar (p. ej. «Apostar en los duelos de jugadores» del Lanista)
+DLG_HOOKS.push((npc, opts) => { for (let i = opts.length - 1; i >= 0; i--) if (/apost|apuesta|loter[ií]a|\bbet\b/i.test(String(opts[i] && opts[i].label))) opts.splice(i, 1); });
