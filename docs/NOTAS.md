@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.19 · Nube segura
+
+- Límite de **2 dispositivos por código** de nube (Sergio eligió esta opción frente a un PIN). Cada app guarda un identificador (`thebound.devid`, `nubeDev()`), así que el APK original y la edición Play Store en el mismo móvil cuentan como 2.
+- Servidor: `tools/nube/supabase.sql` (completo y re-ejecutable, no borra partidas): tabla `cloud_devices` y funciones `tb_save_upload2`, `tb_save_download2` (devuelve `'LIMIT'`), `tb_save_devices`, `tb_save_release` (el dueño, con su secreto, libera todos menos el suyo) y `tb_save_leave`. La `tb_save_download` antigua solo sirve para códigos que aún no usa ningún dispositivo con la 7.19 (así las versiones viejas no se saltan el límite). Probado en PostgreSQL 16 ejecutando el script dos veces.
+- Juego (`src/6zzzzzj_nube.js`): usa las funciones nuevas y, si el proyecto aún no las tiene (HTTP 404), las de la 6.22. Botón «Liberar dispositivos» en ☁ Nube y entrada en la Lupa.
+- **Pendiente de Sergio:** pegar el SQL en Supabase › SQL Editor (proyecto `pwlifmvuvisvdtukrdot`) y pulsar Run.
+
 ## Clave del APK original (2 dic 2026)
 
 - La clave antigua (creada con la 4.3) se perdió: no estaba en ningún entorno ni en el repositorio. Un amigo de Sergio con la 4.5 no podía actualizar («La descarga llegó dañada»): el actualizador de la 4.5x rechaza `version.json` si `size` ≥ 40 MB (el juego pesa ~66 MB; el límite actual es 150 MB).

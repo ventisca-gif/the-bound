@@ -19,6 +19,11 @@ async function nubeRpc(fn, body) {
   if (!r.ok) throw new Error('http ' + r.status);
   return r.json();
 }
+// 7.19: cada móvil (y cada app: APK original o edición Play Store) tiene un identificador; un código lo usan como mucho 2.
+// Si el proyecto de Supabase aún no tiene las funciones nuevas (tools/nube/supabase.sql), se usan las de la 6.22.
+function nubeDev() { let d = ''; try { d = storage.get('thebound.devid') || ''; } catch (e) { } if (!/^[A-Za-z0-9]{16,40}$/.test(d)) { d = nubeRand(24).replace(/[^A-Za-z0-9]/g, 'X'); try { storage.set('thebound.devid', d); } catch (e) { } } return d; }
+function nubeLabel() { return typeof PLAY_EDITION !== 'undefined' && PLAY_EDITION ? 'Play Store' : 'APK'; }
+const nubeOld = e => /http 404/.test(String(e && e.message || e));
 const nubeStoreKey = () => 'thebound.nube.' + (ACC ? accId(ACC) : '_guest');
 function nubeGet() { try { return JSON.parse(storage.get(nubeStoreKey()) || 'null'); } catch (e) { return null; } }
 function nubeSet(o) { storage.set(nubeStoreKey(), JSON.stringify(o)); }
@@ -28,6 +33,7 @@ function nubeErr(e) {
   const m = String(e && (e.message || e.code) || e);
   if (m === 'none') return L2('No hay ninguna partida con ese código.', 'There is no save with that code.');
   if (m === 'fmt') return L2('El código tiene 8 letras y números (por ejemplo K7QF-92MX).', 'The code has 8 letters and digits (for example K7QF-92MX).');
+  if (m === 'limit') return L2('Este código ya se usa en 2 dispositivos. El dueño puede liberarlos en «Nube» › «Liberar dispositivos».', 'This code is already used on 2 devices. Its owner can free them in “Cloud” › “Free devices”.');
   if (m === 'empty') return L2('No hay héroes guardados que subir.', 'There are no saved heroes to upload.');
   return L2('No se pudo conectar con la nube. Revisa tu internet e inténtalo otra vez.', 'Could not reach the cloud. Check your internet and try again.');
 }
@@ -44,7 +50,8 @@ async function nubeUpload() {
   let c = nubeGet();
   for (let t = 0; t < 4; t++) {
     if (!c) c = { code: nubeRand(8), secret: nubeRand(24) };
-    const r = await nubeRpc('tb_save_upload', { p_code: c.code, p_secret: c.secret, p_data: data, p_ver: String(typeof GAME_VER !== 'undefined' ? GAME_VER : '') });
+    const body = { p_code: c.code, p_secret: c.secret, p_data: data, p_ver: String(typeof GAME_VER !== 'undefined' ? GAME_VER : '') };
+    let r; try { r = await nubeRpc('tb_save_upload2', Object.assign({ p_device: nubeDev(), p_label: nubeLabel() }, body)); } catch (e) { if (!nubeOld(e)) throw e; r = await nubeRpc('tb_save_upload', body); }
     if (r === 'new' || r === 'ok') { c.at = Date.now(); nubeSet(c); NUBE.last = Date.now(); return c; }
     if (r === 'taken') { c = null; continue; }   // código ya usado por otro móvil (casi imposible): se crea otro
     throw new Error(String(r));
@@ -54,7 +61,8 @@ async function nubeUpload() {
 async function nubeDownload(code) {
   code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (!/^[A-Z2-9]{8}$/.test(code)) throw 'fmt';
-  const txt = await nubeRpc('tb_save_download', { p_code: code });
+  let txt; try { txt = await nubeRpc('tb_save_download2', { p_code: code, p_device: nubeDev(), p_label: nubeLabel() }); } catch (e) { if (!nubeOld(e)) throw e; txt = await nubeRpc('tb_save_download', { p_code: code }); }
+  if (txt === 'LIMIT') throw 'limit';
   if (!txt) throw 'none';
   return unpackCode(txt);
 }
@@ -87,10 +95,10 @@ hookAround('accBarHTML', next => {
     const c = nubeGet();
     return `<div class="accForm"><b>${L2('Partida en la nube', 'Cloud save')}</b>
       <small class="hint">${c ? L2('Tu código: ', 'Your code: ') + '<b style="font-size:1.25em;letter-spacing:.08em">' + nubeFmt(c.code) + '</b>' : L2('Sube tus héroes y te damos un código de 8 letras para recuperarlos en cualquier móvil.', 'Upload your heroes and get an 8-letter code to restore them on any phone.')}</small>
-      <div class="row"><button class="btn gold sm" id="nubeUp">${c ? L2('Actualizar copia', 'Update backup') : L2('Subir a la nube', 'Upload to cloud')}</button>${c ? `<button class="btn sm" id="nubeCopy">${L2('Copiar código', 'Copy code')}</button>` : ''}</div>
+      <div class="row"><button class="btn gold sm" id="nubeUp">${c ? L2('Actualizar copia', 'Update backup') : L2('Subir a la nube', 'Upload to cloud')}</button>${c ? `<button class="btn sm" id="nubeCopy">${L2('Copiar código', 'Copy code')}</button><button class="btn sm" id="nubeFree">${L2('Liberar dispositivos', 'Free devices')}</button>` : ''}</div>
       <input id="nubeC" maxlength="12" placeholder="${L2('Código (ej. K7QF-92MX)', 'Code (e.g. K7QF-92MX)')}" autocapitalize="characters" autocomplete="off" style="text-transform:uppercase">
       <div class="row"><button class="btn sm" id="nubeDown">${L2('Bajar de la nube', 'Download from cloud')}</button><button class="btn sm" id="accX">${L2('Cerrar', 'Close')}</button></div>
-      <small id="accMsg" class="hint">${L2('Guarda el código en tus notas. Quien lo tenga puede bajar tu partida: no lo compartas.', 'Keep the code in your notes. Anyone who has it can download your save: don’t share it.')}</small></div>`;
+      <small id="accMsg" class="hint">${L2('Guarda el código en tus notas. Se puede usar en 2 dispositivos como máximo (por ejemplo, el APK y la versión de Play Store): no lo compartas.', 'Keep the code in your notes. It works on 2 devices at most (for example, the APK and the Play Store version): don’t share it.')}</small></div>`;
   }
   const h = next();
   return accUI ? h : h.replace(/<\/div>\s*$/, `<button class="btn sm" id="nubeOpen">${L2('Nube', 'Cloud')}</button></div>`);
@@ -102,6 +110,9 @@ hookAfter('accWire', () => {
   on('#accX', () => { accUI = null; refreshTitle(); });
   on('#nubeUp', () => { if (NUBE.busy) return; NUBE.busy = true; msg(L2('Subiendo…', 'Uploading…'));
     nubeUpload().then(c => { NUBE.busy = false; refreshTitle(); msg(L2('¡Listo! Tu código es ', 'Done! Your code is ') + nubeFmt(c.code)); }).catch(e => { NUBE.busy = false; msg(nubeErr(e)); }); });
+  on('#nubeFree', () => { const c = nubeGet(); if (!c || NUBE.busy) return; NUBE.busy = true; msg(L2('Liberando…', 'Freeing…'));
+    nubeRpc('tb_save_release', { p_code: c.code, p_secret: c.secret, p_keep: nubeDev() }).then(n => { NUBE.busy = false; msg(n >= 0 ? L2('Listo: tu código vuelve a estar libre para 1 dispositivo más (se quitaron ', 'Done: your code is free for 1 more device (removed ') + n + ').' : nubeErr('bad')); })
+      .catch(e => { NUBE.busy = false; msg(nubeOld(e) ? L2('La nube aún no tiene el límite de dispositivos.', 'The cloud does not have the device limit yet.') : nubeErr(e)); }); });
   on('#nubeCopy', () => { const c = nubeGet(); if (!c) return; try { navigator.clipboard.writeText(nubeFmt(c.code)).then(() => msg(L2('¡Código copiado!', 'Code copied!')), () => msg(nubeFmt(c.code))); } catch (e) { msg(nubeFmt(c.code)); } });
   on('#nubeDown', () => { if (NUBE.busy) return; const code = ($('#nubeC') || {}).value || ''; NUBE.busy = true; msg(L2('Buscando…', 'Searching…'));
     nubeDownload(code).then(d => { NUBE.busy = false; const r = nubeApply(d, code.toUpperCase().replace(/[^A-Z0-9]/g, '')); if (r.ask || r.err) { msg(r.ask || r.err); return; } toast(r.ok, 'quest', 6); })
@@ -131,5 +142,6 @@ if (typeof GSIS !== 'undefined') GSIS.push(['nube', L2('Partida en la nube (cód
   L2('En el título toca «Nube» (o en Opciones › Partida, «Subir a la nube»): tus héroes se guardan en internet y recibes un código de 8 letras, por ejemplo K7QF-92MX.', 'On the title screen tap “Cloud” (or Options › Game, “Upload to cloud”): your heroes are saved online and you get an 8-letter code, for example K7QF-92MX.'),
   L2('En otro móvil: título › «Nube», escribe el código y «Bajar de la nube». Vuelven todos los héroes de esa cuenta.', 'On another phone: title › “Cloud”, type the code and “Download from cloud”. Every hero of that account comes back.'),
   L2('Con código, la copia se actualiza sola cada 10 minutos de juego. Guarda el código en tus notas y no lo compartas.', 'Once you have a code, the backup updates itself every 10 minutes of play. Keep the code in your notes and don’t share it.'),
+  L2('Un código sirve en 2 dispositivos como máximo (el tuyo cuenta como uno; el APK y la versión de Play Store cuentan por separado). Si cambias de móvil o alguien copió tu código, toca «Liberar dispositivos» en el móvil donde lo creaste.', 'A code works on 2 devices at most (yours counts as one; the APK and the Play Store version count separately). If you change phones or someone copied your code, tap “Free devices” on the phone where you created it.'),
   L2('Necesita internet. Funciona en la app; en la versión de claude.ai no.', 'Needs internet. Works in the app; not in the claude.ai version.')
 ]]);
