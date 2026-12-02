@@ -1,0 +1,37 @@
+// ================= EDICIÓN PLAY STORE: ajustes finales =================
+// Sin Japón (sus archivos base quedan como motor de Perú, México y España, pero el mapa no se puede abrir), sin One
+// Piece (Mar de Dawn, Grand Line, Skypiea, Puerto del Revés y sus interiores), sin frutas del diablo, Engranaje 2 ni
+// Transmutador. Los archivos quitados están en tools/play/excluir.txt.
+const PLAY_SIN_MAPAS = new Set(['japon', 'jp_osore', 'jp_live_in', 'jp_acuario_in', 'jp_onsen_in', 'jp_nekocafe_in', 'jp_kimono_in', 'jp_comics_in',
+  'dawn', 'grand_line', 'skypiea', 'puerto_reves', 'tortuga', 'alvida_deck', 'marina_deck', 'merry_bajo', 'logue_armeria', 'marina_hq']);
+const PLAY_LUPA_FUERA = /^(jp|japon|dawn|crew|tripul|fruta|frutas|df|tm|transmut|gear|engranaje|logue|merry|alab|jaya|sky|drum|grand|op_|cross|voluntad|haki|shanks|nami|luffy|baratie|conomi|syrup|orange|shells|alvida|infancia|marina)/i;
+function playMapaFuera(M) { return !M || (M.id && (PLAY_SIN_MAPAS.has(M.id) || /^jp_/.test(M.id))); }
+// nunca se entra a un mapa quitado, aunque algo (aeródromo, festival, casa, mapa) intente llevarte
+hookBefore('setMap', M => { if (playMapaFuera(M)) { try { toast(L2('Ese lugar no está en esta versión.', 'That place is not in this version.'), 'warn'); } catch (e) { } return HOOK_SKIP; } });
+hookBefore('goJapan', () => HOOK_SKIP);
+// listas del mapa del mundo y de la Lupa
+if (typeof MAPW_LIST !== 'undefined') for (let i = MAPW_LIST.length - 1; i >= 0; i--) if (PLAY_SIN_MAPAS.has(MAPW_LIST[i].id) || /^jp_/.test(MAPW_LIST[i].id)) MAPW_LIST.splice(i, 1);
+if (typeof MAPW_MAIN !== 'undefined') for (let i = MAPW_MAIN.length - 1; i >= 0; i--) if (PLAY_SIN_MAPAS.has(MAPW_MAIN[i])) MAPW_MAIN.splice(i, 1);
+if (typeof GSIS !== 'undefined') for (let i = GSIS.length - 1; i >= 0; i--) if (PLAY_LUPA_FUERA.test(String(GSIS[i][0]))) GSIS.splice(i, 1);
+// partidas importadas (nube) de la versión completa: sin clase, mapa, objetos ni fruta que ya no existen
+hookBefore('initPlayerRuntime', P => {
+  if (!P) return;
+  if (!CLASSES[P.cls]) P.cls = 'guerrero';
+  if (PLAY_SIN_MAPAS.has(P.map) || /^jp_/.test(P.map || '')) { P.map = 'world'; P.inside = null; P.x = 0; P.y = 0; P.playMoved = 1; }
+  if (Array.isArray(P.inv)) P.inv = P.inv.filter(s => s && ITEMS[s.id]);
+  if (P.equip) for (const k in P.equip) if (P.equip[k] && !ITEMS[P.equip[k].id]) P.equip[k] = null;
+  if (P.tEq) for (const k in P.tEq) if (P.tEq[k] && !ITEMS[P.tEq[k]]) P.tEq[k] = null;
+  P.fruit = null; P.fruits = null;
+  if (P.cos && typeof COSM !== 'undefined') for (const k in P.cos) if (P.cos[k] && P.cos[k] !== 'base' && !COSM[P.cos[k]]) delete P.cos[k];
+  if (Array.isArray(P.slots) && typeof SK !== 'undefined') P.slots = P.slots.map(id => id && SK[id] ? id : null);
+});
+// tras cargar una partida que estaba en un mapa quitado, aparece en la aldea de Albor
+hookAfter('initPlayerRuntime', (r, P) => { if (P && P.playMoved) { delete P.playMoved; try { const T0 = TOWNS.find(t => t.k === 'albor') || TOWNS[0]; P.x = Math.round((T0.x0 + T0.x1) / 2) * 16 + 8; P.y = Math.round((T0.y0 + T0.y1) / 2) * 16 + 8; } catch (e) { } } });
+// romances y otras listas que apuntan a personajes quitados (Nami y compañía)
+if (typeof ROM !== 'undefined') for (const k of Object.keys(ROM)) if (!NPCS[k]) delete ROM[k];
+// peinados con nombre de personaje de anime: mismo dibujo, nombre propio
+{ const R = { 'Flequillo Rukia': ['Flequillo partido', 'Parted fringe'], 'Sailor Moon': ['Coletas de moño', 'Bun twin tails'], 'Frieren': ['Coletas de maga', 'Mage twin tails'],
+    'Kanna': ['Melena con adornos', 'Adorned bob'], 'Zero Two': ['Melena larga con cuernos', 'Long horned hair'], 'Senku': ['Erizado de inventor', 'Inventor spikes'],
+    'Yuichiro': ['Desordenado oscuro', 'Dark messy'], '2B': ['Bob con cinta', 'Ribbon bob'], 'Lina': ['Melena de hechicera', 'Sorceress mane'] };
+  for (const A of [typeof HS_F !== 'undefined' ? HS_F : [], typeof HS_M !== 'undefined' ? HS_M : []]) for (const h of A) { if (!h || typeof h.n !== 'string') continue;
+    const [base, det] = h.n.split(' · '); const k = Object.keys(R).find(x => base === x); if (k) h.n = L2(R[k][0], R[k][1]) + (det ? ' · ' + L2('detallado', 'detailed') : ''); } }

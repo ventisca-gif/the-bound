@@ -1,5 +1,17 @@
-import glob, os, re, sys
+import glob, os, re, sys, fnmatch
 src = sorted(glob.glob('src/*.js'))
+# Edición Play Store (python3 build.py --play): versión aparte, sin Japón, One Piece, frutas, Transmutador ni actualizador.
+# Quita los archivos de tools/play/excluir.txt y añade tools/play/src/ (pre_*.js al principio, post_*.js antes de
+# zz_hooks_fin.js). Escribe dist/play.html y dist/play_test.html; no toca dist/thebound.html, dist/test.html ni update/.
+PLAY = '--play' in sys.argv
+if PLAY:
+    pats = [l.strip() for l in open('tools/play/excluir.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    quit_ = [f for f in src if any(fnmatch.fnmatch(os.path.basename(f), p) for p in pats)]
+    src = [f for f in src if f not in quit_]
+    pre_ = sorted(glob.glob('tools/play/src/pre_*.js')); post_ = sorted(glob.glob('tools/play/src/post_*.js'))
+    i0 = next(i for i, f in enumerate(src) if os.path.basename(f) > '00h_hooks.js'); src[i0:i0] = pre_
+    iz = next(i for i, f in enumerate(src) if os.path.basename(f) == 'zz_hooks_fin.js'); src[iz:iz] = post_
+    print('edición Play Store:', len(quit_), 'archivos fuera')
 js = '\n'.join(open(f, encoding='utf-8').read() for f in src)
 # ---- idioma inglés (v3.6): cada texto traducible se convierte en (LANG_EN ? "inglés" : "español") con tools/i18n/tr.js ----
 import json, shutil, subprocess, tempfile
@@ -20,6 +32,14 @@ if not bufandin: print('AVISO: falta assets/bufandin.b64 (está en el repositori
 js = pre + js.replace('__BUFANDIN_PNG__', bufandin)
 assert '</script' not in js.lower(), 'script close tag inside js'
 tpl = open('template.html', encoding='utf-8').read()
+# Edición Play Store: reemplazos de texto (tools/play/reemplazos.txt, una línea «viejo => nuevo») en el juego y la plantilla
+if PLAY and os.path.exists('tools/play/reemplazos.txt'):
+    nrep = 0
+    for l in open('tools/play/reemplazos.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l.strip() or l.startswith('#') or ' => ' not in l: continue
+        a, b = l.split(' => ', 1); nrep += js.count(a) + tpl.count(a); js = js.replace(a, b); tpl = tpl.replace(a, b)
+    print('reemplazos de texto:', nrep)
 # fuente Pixelify Sans (SIL OFL, assets/PixelifySans-OFL.txt) incrustada para que la APK sin internet se vea igual que el artefacto
 FONT_SYS = '/mnt/skills/examples/canvas-design/canvas-fonts/PixelifySans-Medium.ttf'
 if not os.path.exists('assets/pixelify.b64') and os.path.exists(FONT_SYS):
@@ -35,9 +55,10 @@ sdk = open(SDK, encoding='utf-8').read() if os.path.exists(SDK) else ''
 if not sdk: print('AVISO: falta', SDK, '-> la APK se compila SIN online por internet (pide el archivo a Sergio)')
 assert '</script' not in sdk.lower()
 os.makedirs('dist', exist_ok=True)
-open('dist/thebound.html', 'w', encoding='utf-8').write(out.replace('<!--__PHOTON__-->', ''))
+OUTN = 'play' if PLAY else 'thebound'
+open('dist/' + OUTN + '.html', 'w', encoding='utf-8').write(out.replace('<!--__PHOTON__-->', ''))
 out = out.replace('<!--__PHOTON__-->', ('<script>' + sdk + '</script>') if sdk else '')
 # test page with doctype wrapper (simulating the artifact skeleton)
 test = '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>' + out + '</body></html>'
-open('dist/test.html', 'w', encoding='utf-8').write(test)
+open('dist/' + ('play_test' if PLAY else 'test') + '.html', 'w', encoding='utf-8').write(test)
 print('files', len(src), 'js bytes', len(js), 'html bytes', len(out))
