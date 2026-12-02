@@ -55,3 +55,5 @@ if (typeof CUL !== 'undefined') delete CUL.loteria;
 if (typeof GSIS !== 'undefined') for (let i = GSIS.length - 1; i >= 0; i--) if (/apuesta|loteria|lotería/i.test(String(GSIS[i][0]) + String(GSIS[i][1]))) GSIS.splice(i, 1);
 // cualquier opción de diálogo que quede para apostar (p. ej. «Apostar en los duelos de jugadores» del Lanista)
 DLG_HOOKS.push((npc, opts) => { for (let i = opts.length - 1; i >= 0; i--) if (/apost|apuesta|loter[ií]a|\bbet\b/i.test(String(opts[i] && opts[i].label))) opts.splice(i, 1); });
+// 1.0.3: partidas guardadas con la 1.0.0–1.0.2, cuando la vida podía quedar en NaN (dfNewAbsorb vacía): se repara al cargar
+hookAfter('initPlayerRuntime', (r, P) => { if (!P) return; try { if (!isFinite(P.hp) || P.hp == null) P.hp = (P.S && P.S.maxhp) || 100; if (!isFinite(P.mp) || P.mp == null) P.mp = (P.S && P.S.maxmp) || 50; } catch (e) { } });

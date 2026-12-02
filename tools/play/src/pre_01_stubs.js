@@ -1,21 +1,21 @@
 // Edición Play Store: generado por tools/play/stubs.py. Funciones de archivos quitados que el juego aún nombra;
 // no hacen nada (devuelven undefined).
-function baraDodge() { }   // 6zzzz6_buggy_rewards.js
+function baraDodge() { return false; }   // 6zzzz6_buggy_rewards.js
 function buggyGloveBasic() { }   // 6zzzz6_buggy_rewards.js
 function crate() { }   // 6zzzzzzz_v663_reference.js
 function dawnHelm() { }   // 6zzzd_dawn_ships.js
-function dawnPx() { }   // 6zzzd_dawn_ships.js
-function dfNewAbsorb() { }   // 6zzzzh_dawn_fruits.js
+function dawnPx(p) { return [(p && p[0] || 0) * 16 + 8, (p && p[1] || 0) * 16 + 8]; }   // 6zzzd_dawn_ships.js
+function dfNewAbsorb(P, src, d) { return d; }   // 6zzzzh_dawn_fruits.js
 function ease() { }   // 6zzzzl_v597_frutas2.js
 function lighthouse() { }   // 6zzzzzzz_v663_reference.js
 function makeDawn() { }   // 6zzz2_dawn_map.js
 function palm() { }   // 6zzzzzzz_v663_reference.js
 function pdDay() { }   // 6zzzzzr_postdawn.js
-function rmSkin() { }   // 6zzzx_v587_ropa_mar.js
+function rmSkin(A, s) { const S = (s && s.sk) || (A && A.sk) || SKINS[0]; return Array.from(S).map(c => typeof c === "string" ? C(c) : c); }   // 6zzzx_v587_ropa_mar.js
 function terrain() { }   // 6zzzzzzz_v663_reference.js
-function tmActive() { }   // 6zzzzzzzz_transmutador_play.js
-function tmFormId() { }   // 6zzzzzzzz_transmutador_play.js
-function tmFormName() { }   // 6zzzzzzzz_transmutador_play.js
+function tmActive() { return false; }   // 6zzzzzzzz_transmutador_play.js
+function tmFormId() { return null; }   // 6zzzzzzzz_transmutador_play.js
+function tmFormName() { return ""; }   // 6zzzzzzzz_transmutador_play.js
 // variables de archivos quitados: quedan sin valor (undefined)
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
