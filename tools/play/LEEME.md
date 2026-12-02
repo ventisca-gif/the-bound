@@ -1,6 +1,6 @@
 # The Bound · edición Play Store
 
-Versión aparte del juego para publicar en Play Store. **No sustituye a la versión de amigos**: la versión normal
+Versión aparte del juego para publicar en Play Store. **No sustituye al APK original (o de amigos)**: la versión normal
 (`python3 build.py`, `dist/thebound.html`, `dist/test.html`, `update/` y el APK `com.thebound.game` con su actualizador)
 sigue igual y con todo su contenido. Nunca cambies el actualizador ni el APK original por esta edición.
 
