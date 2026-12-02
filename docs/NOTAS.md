@@ -10,6 +10,8 @@
 - Decisiones de Sergio: se quedan Perú, México, España, Brasil y las transformaciones originales; fuera Japón (con sus idols Miku, Teto, Ado, Neru), todo One Piece, frutas, Engranaje 2/4, Transmutador y actualizador; paquete nuevo; peinados de anime renombrados.
 - Pendiente: nivel máximo (sin Dawn no hay 620-700), quitar en Japón los oficios/ropa/peces que salgan en otros sitios, y el empaquetado AAB para Play Store.
 
+- **1.0.1** (versionCode 2): sin apuestas de ningún tipo (con «apuestas simuladas» IARC daba 18+ y Corea rechazaba): fuera Corredor Gin y apuestas del torneo del Coliseo, apuestas de duelos (Lanista/Modos online), carrera de caracoles con apuestas del festival y lotería mexicana (Don Chencho). En `post_00_play.js` y textos en `reemplazos.txt`. Firmada con la clave de subida de Play (la guarda Sergio; nunca en el repo). Ficha: política de privacidad en `privacidad.html` (GitHub Pages).
+
 ## 7.18 · El mundo responde
 
 - Todo en `src/6zzzzzzzzzz_v719_mundo.js`. De las ideas de Sergio se quitaron las mascotas callejeras: ya existen los gatos callejeros domesticables (`6zz9zzf_mundo.js`). El mercader ambulante de eventos (Zoltan) sigue igual; la caravana es otra cosa (ruta fija).

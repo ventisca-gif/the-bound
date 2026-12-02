@@ -1,3 +1,24 @@
 # Edición Play Store: «texto viejo => texto nuevo», en el juego y en template.html (se aplica en python3 build.py --play)
-<div class="tfoot">v7.18 · El mundo responde</div> => <div class="tfoot">v1.0.0</div>
+<div class="tfoot">v7.18 · El mundo responde</div> => <div class="tfoot">v1.0.1</div>
 const MAXLV = 700; => const MAXLV = 600;
+# sin apuestas (la clasificación por edades subía a 18 por «apuestas simuladas»): textos
+L2('Torneos y apuestas', 'Tournaments and bets') => L2('Torneos', 'Tournaments')
+ y para apostar. => .
+ and for betting. => .
+cámbiala en el puesto del festival y juega a las apuestas (2 fichas). => cámbiala en el Taller del artesano del festival.
+trade it at the festival stall and play the bets (2 tokens). => trade it at the festival workshop.
+ y apuestas en la carrera de caracoles. => .
+ and snail race betting. => .
+, ranking del Coloso y apuestas del Coliseo. =>  y ranking del Coloso.
+, Colossus ranking and Coliseum bets. =>  and Colossus ranking.
+Coloso, apuestas, torneo de dragones => Coloso, torneo de dragones
+Colossus, bets, dragon => Colossus, dragon
+La lotería y la piñata siguen en su ventana. => La piñata sigue en su ventana.
+Lotería and piñata stay in their window. => The piñata stays in its window.
+Lotería con Don Chencho en el Zócalo. Piñata => Piñata
+Lotería with Don Chencho in the Zócalo. Piñata => Piñata
+${btn('bet', '🎟', 'Apuestas del Coliseo', 'Coliseum bets')}</div> => </div>
+fsSp(M, 'mx_loteria', Z.cx - 6, Z.cy + 6); fsPoi(M, 'pefun', Z.cx - 6, Z.cy + 6, L2('Lotería mexicana (evento)', 'Mexican lotería (event)')); => /* sin lotería en la edición Play Store */
+, ['apuesta', '🎲 ' + L2('Apuestas de la carrera de caracoles', 'Snail race betting'), L2('Apuesta fichas a un caracol', 'Bet tokens on a snail')]] => ]
+antes de la cena. Apuesta lo que quieras. => antes de la cena. Ya lo verás.
+before dinner. Bet anything. => before dinner. You will see.
