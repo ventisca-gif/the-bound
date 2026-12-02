@@ -10,6 +10,16 @@
 - Decisiones de Sergio: se quedan Perú, México, España, Brasil y las transformaciones originales; fuera Japón (con sus idols Miku, Teto, Ado, Neru), todo One Piece, frutas, Engranaje 2/4, Transmutador y actualizador; paquete nuevo; peinados de anime renombrados.
 - Pendiente: nivel máximo (sin Dawn no hay 620-700), quitar en Japón los oficios/ropa/peces que salgan en otros sitios, y el empaquetado AAB para Play Store.
 
+## 7.18 · El mundo responde
+
+- Todo en `src/6zzzzzzzzzz_v719_mundo.js`. De las ideas de Sergio se quitaron las mascotas callejeras: ya existen los gatos callejeros domesticables (`6zz9zzf_mundo.js`). El mercader ambulante de eventos (Zoltan) sigue igual; la caravana es otra cosa (ruta fija).
+- **Charcos** (solo mundo): `V719.wet` sube con lluvia/tormenta y se seca en ~160 s; casillas de tierra, adoquín y barro (7 %) o pasto (2 %) por hash (`v719Puddle`). Reflejan el cielo, ondas con lluvia, salpican al pisarlos. **Barro mojado**: `hookAround('moveEnt')` frena al jugador a 0,82. **Arcoíris** 75 s al parar la lluvia de día (`drawPost`).
+- **Estaciones visibles**: `hookAfter('objSprite')` devuelve copias de la copa recoloreadas por estación (caché `WeakMap` por sprite): otoño naranja/rojo/amarillo, primavera flores, invierno nieve en el borde de arriba y verde apagado; verano igual. Sin palma, pino nevado ni ceniza. **Ríos helados**: en invierno `G.world.ice` marca el agua poco profunda de los ríos (`riverMask`, sin desierto, volcán, selva ni Nhar) y `blockedFor` (motor) la deja pasar; al deshelar te saca a la orilla.
+- **Constelaciones** `V719_CONS` (12, 3 por estación, diseños propios): ⚔ «Mirar las estrellas» de 20:00 a 4:30 sin lluvia en casilla alta (`lvl ≥ 1` o Picos/Arxar/Colinas/Cristal, fuera de pueblos). Trabajo `v719sky` 4,2 s con el cielo dibujado en `WORLD_DRAW`. Guardado `P.v719.st`. Títulos nuevos en `TITLES`: «Astrónomo» (12) y «Rastreador» (5 Alfas). Pestaña de la Bitácora ✨ Cielo (álbum, Alfas, ruta de la caravana).
+- **Caravana de Mirela** (`v719_carav`): `V719_RUTA` lun Albor, mar Puerto Coral, mié Arxar, jue Sahrim, vie Yarakai, sáb Puerto Brasa, dom Albor; 7:00-20:00 cerca del centro con su carro. Vende 6 objetos raros (rar ≥ 3, ≤ 6000 de oro, sin trofeos) que cambian cada semana (`PE_SELL`).
+- **Rastreo**: cada 6-9 min en el mundo (fuera de pueblos y sin pelea) huellas de un campamento de tu nivel a 16-40 casillas. Se ven las siguientes al acercarte; en la guarida sale un Alfa (élite ×5 de vida, ×8 de oro) con 2 acompañantes. `P.v719.alfa`.
+- **Ecos**: `v719Mem(k, {n, town})` guarda los últimos 12 hechos (encuentros y cofre de 7.17, Alfas, constelaciones, caravana). `hookAround('dialogMenu')` cambia el saludo: el pueblo del niño siempre lo recuerda; los demás, un 30 %, durante 21 días.
+
 ## 7.17 · Vida en el mundo
 
 - Todo en `src/6zzzzzzzzzz_v718_vida.js` (prefijo v718 porque v717 ya lo usan los biomas). Sergio pidió las 8 ideas juntas y que las huellas también las dejen cazadores con IA y otros jugadores.

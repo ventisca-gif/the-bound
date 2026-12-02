@@ -293,7 +293,7 @@ function v718Rumor(C) { const M = G.map, P = G.P, S = v718Save(), opts = ['ch', 
 function v718Say(n, s) { toast('🔥 ' + n + ': «' + s + '»', 'quest', 4); sfx('talk'); }
 function v718OpenChest() { const P = G.P, S = v718Save(); if (!S.ch) return; const ch = S.ch; S.ch = null;   // primero se borra: no se puede cobrar dos veces
   if (P.wp && Math.abs(P.wp.x * 16 - ch.x) < 20 && Math.abs(P.wp.y * 16 - ch.y) < 20) P.wp = null;
-  burst(ch.x, ch.y - 6, 14, { sp: 50, up: 60, g: 140, life: 0.8, c: ['#ffd860', '#fff0a0', '#c89030'] }); v718Gold(80 + (P.lv || 1) * 10, L2('¡Encontraste el cofre del rumor!', 'You found the rumoured chest!')); v718Gift(); v718Gift(); }
+  burst(ch.x, ch.y - 6, 14, { sp: 50, up: 60, g: 140, life: 0.8, c: ['#ffd860', '#fff0a0', '#c89030'] }); v718Gold(80 + (P.lv || 1) * 10, L2('¡Encontraste el cofre del rumor!', 'You found the rumoured chest!')); if (typeof v719Mem === 'function') v719Mem('cofre'); v718Gift(); v718Gift(); }
 function v718DrawChest(cx, cy) { const ch = ((G.P && G.P.v718) || {}).ch; if (!ch || !G.map || !G.map.isWorld) return; const s = v718Scr(ch.x, ch.y, cx, cy); if (!s) return; const [x, y] = s;
   ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(x - 6, y + 1, 12, 2); ctx.fillStyle = '#5a3418'; ctx.fillRect(x - 6, y - 7, 12, 8); ctx.fillStyle = '#8a5428'; ctx.fillRect(x - 5, y - 6, 10, 2); ctx.fillRect(x - 5, y - 3, 10, 3);
   ctx.fillStyle = '#d8b040'; ctx.fillRect(x - 6, y - 4, 12, 1); ctx.fillRect(x - 1, y - 5, 2, 3); if (Math.sin(G.t * 4) > 0.7) { ctx.fillStyle = '#fff6c0'; ctx.fillRect(x + 3, y - 8, 1, 1); } }
@@ -328,11 +328,11 @@ function v718EncLive(M, E, dt) { const P = G.P, e = E.e;
     else if (e.anim !== 'idle') setAnim(e, 'idle');
     const T0 = TOWNS.find(t => t.k === E.town), tx = e.x / 16, ty = e.y / 16;
     if (T0 && tx >= T0.x0 && tx <= T0.x1 && ty >= T0.y0 && ty <= T0.y1) { E.st = 'done'; burst(e.x, e.y - 20, 10, { sp: 30, up: 40, g: 40, life: 1, c: ['#ff7aa0', '#ffb0c8'] });
-      v718Gold(30 + (P.lv || 1) * 5, L2('¡' + e.def.n + ' encontró a su mamá! Te da las gracias con un abrazo.', e.def.n + ' found their mum! They thank you with a hug.')); v718Gift(); setTimeout(() => { if (V718.enc === E) v718EncOff(); }, 2500); } }
+      v718Gold(30 + (P.lv || 1) * 5, L2('¡' + e.def.n + ' encontró a su mamá! Te da las gracias con un abrazo.', e.def.n + ' found their mum! They thank you with a hug.')); v718Gift(); if (typeof v719Mem === 'function') v719Mem('nino', { n: e.def.n, town: E.town }); setTimeout(() => { if (V718.enc === E) v718EncOff(); }, 2500); } }
   if (E.st === 'leave') { E.lt = (E.lt || 0) + dt; e.dir = 'right'; if (e.anim !== 'walk') setAnim(e, 'walk'); stepAnim(e, dt, 8); moveEnt(M, e, 30 * dt, 0); if (E.lt > 4) v718EncOff(); } }
 function v718FixTick(J, dt) { const P = G.P; J.t += dt; if (Math.floor(J.t / 0.5) !== Math.floor((J.t - dt) / 0.5)) { sfx('forge'); burst(J.x, J.y - 4, 4, { sp: 30, up: 30, g: 120, life: 0.5, c: ['#8a6436', '#c0c0c8'] }); }
   if (J.t < 2) return; P.job = null; setAnim(P, 'idle'); const E = V718.enc; if (!E || E.type !== 'merc') return; E.st = 'leave';
-  v718Gold(40 + (P.lv || 1) * 6, L2('¡Rueda arreglada! ' + E.e.def.n + ' te paga y te regala algo de su carro.', 'Wheel fixed! ' + E.e.def.n + ' pays you and gives you something from the cart.')); v718Gift(); }
+  v718Gold(40 + (P.lv || 1) * 6, L2('¡Rueda arreglada! ' + E.e.def.n + ' te paga y te regala algo de su carro.', 'Wheel fixed! ' + E.e.def.n + ' pays you and gives you something from the cart.')); v718Gift(); if (typeof v719Mem === 'function') v719Mem('merc', { n: E.e.def.n }); }
 DLG_HOOKS.push((npc, opts) => { if (!npc || !npc.v718camp || G.P.emote === 'sit') return;
   opts.push({ label: L2('Sentarse junto al fuego', 'Sit by the fire'), icon: ['talk'], fn: () => { closeDialog(); const C = V718.campAt, P = G.P; if (C && dist2(C.x, C.y, P.x, P.y) > 34 * 34) { P.x = C.x; P.y = C.y + 26; P.dir = 'up'; } doEmote('sit'); V718.sitT = 0; } }); });
 DLG_HOOKS.push((npc, opts) => { const E = V718.enc; if (!npc || !npc.v718enc || !E || E.e !== npc || E.st !== 'wait') return; const P = G.P;
@@ -343,9 +343,9 @@ DLG_HOOKS.push((npc, opts) => { const E = V718.enc; if (!npc || !npc.v718enc || 
       P.wp = { x: (T0.x0 + T0.x1) / 2, y: (T0.y0 + T0.y1) / 2, t: T0.n, m: 'world' }; toast(L2(npc.def.n + ' te sigue. Llévalo a ' + T0.n + '.', npc.def.n + ' follows you. Take them to ' + T0.n + '.'), 'quest', 3); } }); }
   if (E.type === 'herido') { const pot = ['pocion5', 'pocion4', 'pocion3', 'pocion2', 'pocion1', 'elixir'].find(k => ITEMS[k] && countItem(k) > 0);
     if (pot) opts.push({ label: L2('Darle una poción (', 'Give a potion (') + ITEMS[pot].n + ')', icon: ['potion'], fn: () => { if (E.st !== 'wait' || countItem(pot) < 1) return; E.st = 'leave'; takeItem(pot, 1); closeDialog(); sfx('potion');
-      v718Gold(70 + (P.lv || 1) * 9, L2('«¡Me salvaste!» ' + npc.def.n + ' te recompensa.', '«You saved me!» ' + npc.def.n + ' rewards you.')); v718Gift(); } });
+      v718Gold(70 + (P.lv || 1) * 9, L2('«¡Me salvaste!» ' + npc.def.n + ' te recompensa.', '«You saved me!» ' + npc.def.n + ' rewards you.')); v718Gift(); if (typeof v719Mem === 'function') v719Mem('herido', { n: npc.def.n }); } });
     opts.push({ label: L2('Vendarle las heridas', 'Bandage the wounds'), icon: ['talk'], fn: () => { if (E.st !== 'wait') return; E.st = 'leave'; closeDialog();
-      v718Gold(25 + (P.lv || 1) * 3, L2(npc.def.n + ' se levanta, agradecido.', npc.def.n + ' gets up, grateful.')); } }); } });
+      v718Gold(25 + (P.lv || 1) * 3, L2(npc.def.n + ' se levanta, agradecido.', npc.def.n + ' gets up, grateful.')); if (typeof v719Mem === 'function') v719Mem('herido', { n: npc.def.n }); } }); } });
 // un «?» encima de quien necesita ayuda
 WORLD_DRAW.push((cx, cy) => { const E = V718.enc; if (!E || E.st !== 'wait' || !E.e || E.e.map !== (G.map && G.map.id)) return; const s = v718Scr(E.e.x + 11, E.e.y - 32 + Math.sin(G.t * 4) * 1.5, cx, cy); if (!s) return;
   const t = textSprite('?', '#ffe060', '#3a2000'); ctx.drawImage(t, s[0] - (t.width >> 1), s[1]); });
