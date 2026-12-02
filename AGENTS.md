@@ -45,7 +45,7 @@ Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/exclui
 - Para publicar una versión: sube `GAME_VER`/`GAME_BUILD`, añade su entrada al principio de `CHANGELOG` (español e inglés), actualiza el pie `tfoot` de `template.html` y ejecuta `python3 tools/dev/release.py`. Sube `update/` a la rama `main`: los teléfonos leen `update/version.json` en raw.githubusercontent.com. Desde la 6.56 `update/` lleva `thebound.html` y `thebound.html.gz` (descarga comprimida); sube siempre los dos.
 - Sergio autoriza fusionar siempre: al terminar una versión, abre el pull request a `main` y fusiónalo tú mismo sin preguntar.
 - Sube `UPD_MIN_APK` solo si cambia la parte Android (`tools/apk/`). Entonces hay que instalar el APK nuevo a mano.
-- Firma el APK siempre con la clave de siempre (`THEBOUND_KEYSTORE` y `THEBOUND_SIGNING_PASSWORD`). Nunca la subas al repositorio ni generes otra.
+- Firma el APK con la clave del APK original (`THEBOUND_KEYSTORE` y `THEBOUND_SIGNING_PASSWORD`). Nunca la subas al repositorio. La clave antigua (de la 4.3) se perdió; el 2 de diciembre de 2026 Sergio aprobó crear una clave nueva (alias `thebound`), que guarda él (Drive). Los APK firmados con ella no se instalan encima de los antiguos: hay que desinstalar antes (guardar la partida en la nube o con código). Quien ya tiene el juego sigue actualizándose por el actualizador sin reinstalar. Si Sergio no puede dar la clave, pregúntale antes de crear otra.
 - Prueba del actualizador: `python3 tests/upd.py file://$PWD/dist/test.html out.png`.
 
 ## PvP

@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## Clave del APK original (2 dic 2026)
+
+- La clave antigua (creada con la 4.3) se perdió: no estaba en ningún entorno ni en el repositorio. Un amigo de Sergio con la 4.5 no podía actualizar («La descarga llegó dañada»): el actualizador de la 4.5x rechaza `version.json` si `size` ≥ 40 MB (el juego pesa ~66 MB; el límite actual es 150 MB).
+- Sergio aprobó crear una **clave nueva** (alias `thebound`, PKCS12, RSA 2048) y cambiar la regla de `AGENTS.md`. La guarda **Sergio** (archivo `thebound.jks` + contraseña); nunca va al repositorio. Primer APK con ella: **7.18** (build 340).
+- Consecuencia: un APK con la clave nueva no se instala encima de uno con la antigua; hay que desinstalar antes (guardar la partida en la nube o con código). Quien ya tiene el juego se sigue actualizando por `update/` sin reinstalar.
+
 ## Edición Play Store (en progreso, sin publicar)
 
 - Tres versiones: **APK original** (o de amigos; completa, con franquicias y actualizador de GitHub), **port de Roblox** (aparte, no está aquí) y **Play Store** (100 % legal, sin franquicias). Ver AGENTS.md.
