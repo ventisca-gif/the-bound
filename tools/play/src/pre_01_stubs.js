@@ -1,0 +1,25 @@
+// Edición Play Store: generado por tools/play/stubs.py. Funciones de archivos quitados que el juego aún nombra;
+// no hacen nada (devuelven undefined).
+function baraDodge() { }   // 6zzzz6_buggy_rewards.js
+function buggyGloveBasic() { }   // 6zzzz6_buggy_rewards.js
+function crate() { }   // 6zzzzzzz_v663_reference.js
+function dawnHelm() { }   // 6zzzd_dawn_ships.js
+function dawnPx() { }   // 6zzzd_dawn_ships.js
+function dfNewAbsorb() { }   // 6zzzzh_dawn_fruits.js
+function ease() { }   // 6zzzzl_v597_frutas2.js
+function lighthouse() { }   // 6zzzzzzz_v663_reference.js
+function makeDawn() { }   // 6zzz2_dawn_map.js
+function palm() { }   // 6zzzzzzz_v663_reference.js
+function pdDay() { }   // 6zzzzzr_postdawn.js
+function rmSkin() { }   // 6zzzx_v587_ropa_mar.js
+function terrain() { }   // 6zzzzzzz_v663_reference.js
+function tmActive() { }   // 6zzzzzzzz_transmutador_play.js
+function tmFormId() { }   // 6zzzzzzzz_transmutador_play.js
+function tmFormName() { }   // 6zzzzzzzz_transmutador_play.js
+// variables de archivos quitados: quedan sin valor (undefined)
+var CREW_DUEL;   // 6zzzzzh_crew_poder.js
+var DAWN_RETO;   // 6zzzzb_dawn_reto.js
+var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
+var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
+var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
+var jpGuestShow;   // 6zz9zh_teto_concierto.js

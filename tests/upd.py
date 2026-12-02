@@ -112,6 +112,9 @@ with sync_playwright() as p:
         shot(pg)
     # 4) relanzar: sigue en la versión nueva y ya no avisa
     pg.goto(U); pg.wait_for_timeout(6500)
+    # el juego relanzado (66 MB) puede tardar más en cargar dentro del marco: se espera hasta que esté listo
+    try: pg.frame_locator('#otaFrame').locator('#tUpdMsg').wait_for(state='attached', timeout=30000)
+    except Exception: pass
     fr = pg.frames[1] if len(pg.frames) > 1 else None
     res['relaunch_build'] = fr.evaluate('GAME_BUILD') if fr else None
     res['relaunch_msg'] = fr.evaluate("document.getElementById('tUpdMsg').textContent") if fr else None

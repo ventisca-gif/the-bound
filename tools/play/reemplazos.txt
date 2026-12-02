@@ -1,0 +1,3 @@
+# Edición Play Store: «texto viejo => texto nuevo», en el juego y en template.html (se aplica en python3 build.py --play)
+<div class="tfoot">v7.17 · Vida en el mundo</div> => <div class="tfoot">v1.0.0</div>
+const MAXLV = 700; => const MAXLV = 600;
