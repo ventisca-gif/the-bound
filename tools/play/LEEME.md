@@ -1,0 +1,16 @@
+# The Bound · edición Play Store
+
+Versión aparte del juego para publicar en Play Store. **No sustituye a la versión de amigos**: la versión normal
+(`python3 build.py`, `dist/thebound.html`, `dist/test.html`, `update/` y el APK `com.thebound.game` con su actualizador)
+sigue igual y con todo su contenido. Nunca cambies el actualizador ni el APK original por esta edición.
+
+- Compilar: `python3 tools/play/stubs.py && python3 build.py --play` → `dist/play.html` y `dist/play_test.html`.
+- No se copia el código: `build.py --play` deja fuera los archivos de `tools/play/excluir.txt` y añade `tools/play/src/`
+  (`pre_*.js` al principio, `post_*.js` antes de `zz_hooks_fin.js`). `tools/play/reemplazos.txt` cambia textos.
+- Fuera: Japón (sus archivos base quedan porque Perú, México y España usan su dibujo; el mapa se bloquea), las idols
+  crossover (Miku, Teto, Ado, Neru), todo One Piece (Mar de Dawn, Grand Line, Skypiea, Puerto del Revés, Loguetown,
+  tripulación…), frutas del diablo, Engranaje 2 y 4, clase Transmutador y el actualizador interno.
+- Se quedan: Perú, México, España, Brasil y las transformaciones originales.
+- Peinados con nombre de anime: mismo dibujo, otro nombre (`post_00_play.js`).
+- Paquete propio para Play Store (no `com.thebound.game`), versión `PLAY_VER`/`PLAY_BUILD` en `tools/play/src/pre_02_version.js`.
+- Partidas importadas de la nube: se limpian clase, mapa, objetos y fruta que no existen en esta edición.

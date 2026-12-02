@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## Edición Play Store (en progreso, sin publicar)
+
+- Sergio va a publicar en Play Store una versión aparte. **La versión de amigos (APK `com.thebound.game`, actualizador, `update/`) no se toca nunca por esta edición.** Ver `tools/play/LEEME.md`.
+- `python3 tools/play/stubs.py && python3 build.py --play` → `dist/play.html`. La compilación normal sale idéntica (comprobado byte a byte).
+- Decisiones de Sergio: se quedan Perú, México, España, Brasil y las transformaciones originales; fuera Japón (con sus idols Miku, Teto, Ado, Neru), todo One Piece, frutas, Engranaje 2/4, Transmutador y actualizador; paquete nuevo; peinados de anime renombrados.
+- Pendiente: nivel máximo (sin Dawn no hay 620-700), quitar en Japón los oficios/ropa/peces que salgan en otros sitios, y el empaquetado AAB para Play Store.
+
 ## 7.16 · Arena, nieve y mar
 
 - Texturas de ChatGPT (`tools/art/ref/biomas/v2/`, 64 × 64, a partir del collage de biomas que aprobó Sergio). La v1 (recortes del collage) quedó descartada: borrosa y con patrón repetido. Empaquetador `python3 tools/art/biomas717_pack.py` → `src/6zzzzzzzzzz_v717_a_biomas_data.js`.

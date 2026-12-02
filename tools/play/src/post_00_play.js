@@ -35,3 +35,5 @@ if (typeof ROM !== 'undefined') for (const k of Object.keys(ROM)) if (!NPCS[k]) 
     'Yuichiro': ['Desordenado oscuro', 'Dark messy'], '2B': ['Bob con cinta', 'Ribbon bob'], 'Lina': ['Melena de hechicera', 'Sorceress mane'] };
   for (const A of [typeof HS_F !== 'undefined' ? HS_F : [], typeof HS_M !== 'undefined' ? HS_M : []]) for (const h of A) { if (!h || typeof h.n !== 'string') continue;
     const [base, det] = h.n.split(' · '); const k = Object.keys(R).find(x => base === x); if (k) h.n = L2(R[k][0], R[k][1]) + (det ? ' · ' + L2('detallado', 'detailed') : ''); } }
+// los cazadores con IA no se transforman en formas quitadas (Engranaje 2 = 'vapor')
+if (typeof AIH_FORMS_ALL !== 'undefined') for (let i = AIH_FORMS_ALL.length - 1; i >= 0; i--) if (!SR[AIH_FORMS_ALL[i]]) AIH_FORMS_ALL.splice(i, 1);
