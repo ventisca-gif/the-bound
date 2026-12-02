@@ -37,3 +37,9 @@ if (typeof ROM !== 'undefined') for (const k of Object.keys(ROM)) if (!NPCS[k]) 
     const [base, det] = h.n.split(' · '); const k = Object.keys(R).find(x => base === x); if (k) h.n = L2(R[k][0], R[k][1]) + (det ? ' · ' + L2('detallado', 'detailed') : ''); } }
 // los cazadores con IA no se transforman en formas quitadas (Engranaje 2 = 'vapor')
 if (typeof AIH_FORMS_ALL !== 'undefined') for (let i = AIH_FORMS_ALL.length - 1; i >= 0; i--) if (!SR[AIH_FORMS_ALL[i]]) AIH_FORMS_ALL.splice(i, 1);
+// oficios que solo existen en Japón: fuera de las listas (no se puede llegar a Japón)
+for (const k of ['rickshaw', 'sakero', 'sado', 'ceramica', 'jardinero', 'barquero', 'mensajero', 'takoyaki', 'hanabi']) {
+  if (typeof JOBS !== 'undefined') delete JOBS[k]; if (typeof JOB_GUIDE !== 'undefined') delete JOB_GUIDE[k]; }
+// nivel máximo 600 (sin Mar de Dawn no hay contenido de 600 a 700): sin recetas de nivel mayor
+if (typeof RECIPES !== 'undefined') for (let i = RECIPES.length - 1; i >= 0; i--) if ((RECIPES[i].lv || 0) > MAXLV) RECIPES.splice(i, 1);
+hookBefore('initPlayerRuntime', P => { if (P && P.lv > MAXLV) { P.lv = MAXLV; P.xp = 0; } if (P && P.jobs) for (const k in P.jobs) if (typeof JOBS !== 'undefined' && !JOBS[k]) delete P.jobs[k]; });
