@@ -29,7 +29,14 @@ for f in out:
         if m.group(1) not in fn: vr[m.group(1)] = os.path.basename(f)
 vnames = sorted(k for k in vr if k in used and k not in kdefs and not re.fullmatch(r'[a-z]{1,8}', k))
 lines = ['// Edición Play Store: generado por tools/play/stubs.py. Funciones de archivos quitados que el juego aún nombra;', '// no hacen nada (devuelven undefined).']
-lines += [f'function {k}() {{ }}   // {fn[k]}' for k in names]
+# las que el juego usa por su resultado no pueden devolver undefined (p. ej. dfNewAbsorb: con undefined la vida era NaN)
+BODY = {
+    'dfNewAbsorb': '(P, src, d) { return d; }',
+    'dawnPx': '(p) { return [(p && p[0] || 0) * 16 + 8, (p && p[1] || 0) * 16 + 8]; }',
+    'rmSkin': '(A, s) { const S = (s && s.sk) || (A && A.sk) || SKINS[0]; return Array.from(S).map(c => typeof c === "string" ? C(c) : c); }',
+    'baraDodge': '() { return false; }', 'tmActive': '() { return false; }', 'tmFormId': '() { return null; }', 'tmFormName': '() { return ""; }',
+}
+lines += [f'function {k}{BODY.get(k, "() { }")}   // {fn[k]}' for k in names]
 lines += ['// variables de archivos quitados: quedan sin valor (undefined)'] + [f'var {k};   // {vr[k]}' for k in vnames]
 open('tools/play/src/pre_01_stubs.js', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print(len(names), 'funciones vacías,', len(vnames), 'variables')
