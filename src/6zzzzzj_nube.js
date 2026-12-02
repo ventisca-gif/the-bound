@@ -66,6 +66,19 @@ async function nubeDownload(code) {
   if (!txt) throw 'none';
   return unpackCode(txt);
 }
+// 7.20: guía de la nube (en el título, ☁ Nube › ¿Cómo funciona?, y en la Lupa). Sergio: «me enreda»; aquí todo junto.
+const NUBE_GUIA = () => {
+  const play = typeof PLAY_EDITION !== 'undefined' && PLAY_EDITION, otra = play ? L2('la versión APK', 'the APK version') : L2('la versión de Play Store', 'the Play Store version');
+  return [
+    L2('☁ «Subir a la nube» guarda en internet todos los héroes de la cuenta abierta (o los de invitado) y te da un código de 8 letras, por ejemplo K7QF-92MX. Con código, la copia se actualiza sola cada 10 minutos de juego.', '☁ “Upload to cloud” saves every hero of the open account (or the guest ones) online and gives you an 8-letter code, for example K7QF-92MX. Once you have a code, the backup updates itself every 10 minutes of play.'),
+    L2('📲 En otro móvil, o en ', '📲 On another phone, or in ') + otra + L2(': título › «Nube», escribe el código y «Bajar de la nube». Vuelven tus héroes y tu cuenta (entra con su contraseña de siempre). No hace falta crear otra cuenta: el código la trae.', ': title › “Cloud”, type the code and “Download from cloud”. Your heroes and your account come back (log in with its usual password). No need to create another account: the code brings it.'),
+    L2('🔒 Un código sirve en 2 dispositivos como máximo. El móvil donde lo creaste cuenta como uno. La versión APK y la de Play Store son apps distintas y cuentan por separado, aunque estén en el mismo móvil. Si un tercero intenta bajarla, le sale «Este código ya se usa en 2 dispositivos».', '🔒 A code works on 2 devices at most. The phone where you created it counts as one. The APK and the Play Store version are different apps and count separately, even on the same phone. If a third device tries to download it, it gets “This code is already used on 2 devices”.'),
+    L2('🔓 ¿Cambiaste de móvil o alguien copió tu código? En el móvil donde lo creaste: «Nube» › «Liberar dispositivos». Quedan libres todos menos el tuyo.', '🔓 Changed phones or someone copied your code? On the phone where you created it: “Cloud” › “Free devices”. All of them are freed except yours.'),
+    L2('🧩 Cada app guarda su propia partida. Bajar un código en la otra app hace una copia: la tuya no cambia, y solo el móvil que creó el código puede actualizar la copia de la nube.', '🧩 Each app keeps its own save. Downloading a code in the other app makes a copy: yours does not change, and only the phone that created the code can update the cloud copy.'),
+    L2('🛡 La versión de Play Store no tiene contenido de franquicias y su nivel máximo es 600. Si bajas ahí una partida de la versión APK, se queda sin esos objetos y como mucho en nivel 600, pero solo en esa copia: tu partida de la APK sigue igual.', '🛡 The Play Store version has no franchise content and its level cap is 600. If you download an APK save there, it loses those items and stays at level 600 at most, but only in that copy: your APK save stays the same.'),
+    L2('⭐ Regla fácil: usa como principal el código creado en la versión APK. No bajes en la APK un código creado en la de Play Store, o cambiarías tu partida completa por la recortada.', '⭐ Easy rule: use the code created in the APK version as your main one. Do not download in the APK a code created in the Play Store version, or you would replace your full save with the trimmed one.'),
+    L2('🤫 No compartas tu código: es como la llave de tu partida.', '🤫 Don’t share your code: it is like the key to your save.')];
+};
 // mete lo bajado en este móvil; devuelve el texto para el jugador (o lanza un error)
 let NUBE_REPLACE = '';
 function nubeApply(d, code) {
@@ -91,13 +104,14 @@ function nubeApply(d, code) {
 
 // ---------- pantalla de título: botón ☁ Nube en la barra de cuenta ----------
 hookAround('accBarHTML', next => {
+  if (accUI === 'nubeHelp') return `<div class="accForm" style="max-height:60vh;overflow:auto;text-align:left"><b>${L2('¿Cómo funciona la nube?', 'How does the cloud work?')}</b>${NUBE_GUIA().map(t => `<small class="hint" style="display:block;margin:.35em 0;text-align:left">${esc(t)}</small>`).join('')}<div class="row"><button class="btn sm gold" id="nubeBack">${L2('Volver', 'Back')}</button></div></div>`;
   if (accUI === 'nube') {
     const c = nubeGet();
     return `<div class="accForm"><b>${L2('Partida en la nube', 'Cloud save')}</b>
       <small class="hint">${c ? L2('Tu código: ', 'Your code: ') + '<b style="font-size:1.25em;letter-spacing:.08em">' + nubeFmt(c.code) + '</b>' : L2('Sube tus héroes y te damos un código de 8 letras para recuperarlos en cualquier móvil.', 'Upload your heroes and get an 8-letter code to restore them on any phone.')}</small>
       <div class="row"><button class="btn gold sm" id="nubeUp">${c ? L2('Actualizar copia', 'Update backup') : L2('Subir a la nube', 'Upload to cloud')}</button>${c ? `<button class="btn sm" id="nubeCopy">${L2('Copiar código', 'Copy code')}</button><button class="btn sm" id="nubeFree">${L2('Liberar dispositivos', 'Free devices')}</button>` : ''}</div>
       <input id="nubeC" maxlength="12" placeholder="${L2('Código (ej. K7QF-92MX)', 'Code (e.g. K7QF-92MX)')}" autocapitalize="characters" autocomplete="off" style="text-transform:uppercase">
-      <div class="row"><button class="btn sm" id="nubeDown">${L2('Bajar de la nube', 'Download from cloud')}</button><button class="btn sm" id="accX">${L2('Cerrar', 'Close')}</button></div>
+      <div class="row"><button class="btn sm" id="nubeDown">${L2('Bajar de la nube', 'Download from cloud')}</button><button class="btn sm" id="nubeHelp">${L2('¿Cómo funciona?', 'How does it work?')}</button><button class="btn sm" id="accX">${L2('Cerrar', 'Close')}</button></div>
       <small id="accMsg" class="hint">${L2('Guarda el código en tus notas. Se puede usar en 2 dispositivos como máximo (por ejemplo, el APK y la versión de Play Store): no lo compartas.', 'Keep the code in your notes. It works on 2 devices at most (for example, the APK and the Play Store version): don’t share it.')}</small></div>`;
   }
   const h = next();
@@ -108,6 +122,8 @@ hookAfter('accWire', () => {
   const on = (id, f) => { const b = $(id); if (b) b.onclick = f; };
   on('#nubeOpen', () => { accUI = 'nube'; NUBE_REPLACE = ''; refreshTitle(); });
   on('#accX', () => { accUI = null; refreshTitle(); });
+  on('#nubeHelp', () => { accUI = 'nubeHelp'; refreshTitle(); });
+  on('#nubeBack', () => { accUI = 'nube'; refreshTitle(); });
   on('#nubeUp', () => { if (NUBE.busy) return; NUBE.busy = true; msg(L2('Subiendo…', 'Uploading…'));
     nubeUpload().then(c => { NUBE.busy = false; refreshTitle(); msg(L2('¡Listo! Tu código es ', 'Done! Your code is ') + nubeFmt(c.code)); }).catch(e => { NUBE.busy = false; msg(nubeErr(e)); }); });
   on('#nubeFree', () => { const c = nubeGet(); if (!c || NUBE.busy) return; NUBE.busy = true; msg(L2('Liberando…', 'Freeing…'));
@@ -138,10 +154,4 @@ hookAfter('saveGame', () => {
 });
 
 // ---------- Lupa ----------
-if (typeof GSIS !== 'undefined') GSIS.push(['nube', L2('Partida en la nube (código corto)', 'Cloud save (short code)'), () => [
-  L2('En el título toca «Nube» (o en Opciones › Partida, «Subir a la nube»): tus héroes se guardan en internet y recibes un código de 8 letras, por ejemplo K7QF-92MX.', 'On the title screen tap “Cloud” (or Options › Game, “Upload to cloud”): your heroes are saved online and you get an 8-letter code, for example K7QF-92MX.'),
-  L2('En otro móvil: título › «Nube», escribe el código y «Bajar de la nube». Vuelven todos los héroes de esa cuenta.', 'On another phone: title › “Cloud”, type the code and “Download from cloud”. Every hero of that account comes back.'),
-  L2('Con código, la copia se actualiza sola cada 10 minutos de juego. Guarda el código en tus notas y no lo compartas.', 'Once you have a code, the backup updates itself every 10 minutes of play. Keep the code in your notes and don’t share it.'),
-  L2('Un código sirve en 2 dispositivos como máximo (el tuyo cuenta como uno; el APK y la versión de Play Store cuentan por separado). Si cambias de móvil o alguien copió tu código, toca «Liberar dispositivos» en el móvil donde lo creaste.', 'A code works on 2 devices at most (yours counts as one; the APK and the Play Store version count separately). If you change phones or someone copied your code, tap “Free devices” on the phone where you created it.'),
-  L2('Necesita internet. Funciona en la app; en la versión de claude.ai no.', 'Needs internet. Works in the app; not in the claude.ai version.')
-]]);
+if (typeof GSIS !== 'undefined') GSIS.push(['nube', L2('Partida en la nube: cómo funciona', 'Cloud save: how it works'), () => NUBE_GUIA().concat([L2('Necesita internet. Funciona en la app; en la versión de claude.ai no.', 'Needs internet. Works in the app; not in the claude.ai version.')])]);

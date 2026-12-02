@@ -59,7 +59,7 @@ function hourNow() { return (G.time / 60) % 24; }
 function lifeUpdate(e, dt) {
   const P = G.P, Lf = e.life, M = G.world, h = hourNow(), cel = celebOf(Lf.town);
   const near = P.map === e.map && dist2(e.x, e.y, P.x, P.y) < 40 * 40;
-  if (near && !e.scene) { e.dir = dirFromVec(P.x - e.x, P.y - e.y); if (e.anim !== 'cheer' && e.anim !== 'dance') setAnim(e, 'idle', true); e.wt = null; if (!e.greeted) { e.greeted = 1; if (Math.random() < 0.5) { e.chat = pick2(['¡Hola!', '¡Buenas, aventurero!', '¡Hola, ' + P.name + '!']); e.chatT = G.t; } } stepAnim(e, dt, 2); return; }
+  if (near && !e.scene) { e.dir = dirFromVec(P.x - e.x, P.y - e.y); if (e.anim !== 'cheer' && e.anim !== 'dance') setAnim(e, 'idle', true); e.wt = null; if (!e.greeted) { e.greeted = 1; if (Math.random() < 0.5) { e.chat = pick2(['¡Hola!', '¡Buenas, aventurero!', (P.name ? '¡Hola, ' + P.name + '!' : '¡Hola, viajero!')]); e.chatT = G.t; } } stepAnim(e, dt, 2); return; }
   if (!near) e.greeted = 0;
   Lf.t -= dt;
   const plazaPx = () => { const pz = townPlaza(Lf.town); return { x: pz[0] * 16 + 8 + (Math.random() - 0.5) * 70, y: pz[1] * 16 + 8 + (Math.random() - 0.5) * 40 }; };
