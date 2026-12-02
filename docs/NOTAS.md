@@ -1,5 +1,12 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.20 · Guía de la nube
+
+- `NUBE_GUIA()` en `src/6zzzzzj_nube.js`: guía ES/EN (código, 2 dispositivos, liberar, apps separadas, copia y no sobrescritura, Play Store sin franquicias y nivel 600, regla «el código principal es el de la APK»). Se ve en el título (☁ Nube › ¿Cómo funciona?) y en la Lupa; el texto cambia según la edición (`PLAY_EDITION`).
+- `src/6zzzzzzzzzz_v720_arreglos.js`: **Copiar** (polyfill de `navigator.clipboard.writeText` con textarea + `execCommand('copy')`, el WebView bloqueaba el portapapeles) y **Top repetido**: `P.tbid` en `SAVEKEYS` (va en la partida, la nube y el código), `hookAfter('hrsDevice')` usa el `tbid` del héroe invitado en vez del id por instalación, y `hookAfter('hrsRows')` junta filas con mismo nombre+clase+nivel o mismo aspecto+clase+nivel (nivel ≥ 10).
+- Arreglado «¡Hola, undefined!» de los aldeanos en el título (`6h_towns.js`, sin jugador cargado).
+- Edición Play Store **1.0.4** (versionCode 5): límite de dispositivos de la 7.19 y esta guía.
+
 ## 7.19 · Nube segura
 
 - Límite de **2 dispositivos por código** de nube (Sergio eligió esta opción frente a un PIN). Cada app guarda un identificador (`thebound.devid`, `nubeDev()`), así que el APK original y la edición Play Store en el mismo móvil cuentan como 2.

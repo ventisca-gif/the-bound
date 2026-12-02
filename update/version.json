@@ -1,21 +1,27 @@
 {
- "build": 341,
- "ver": "7.19",
+ "build": 342,
+ "ver": "7.20",
  "date": "2026-12-02",
  "file": "thebound.html",
- "size": 66554628,
- "sha256": "37fa7f0dde7c77e4f35eae8b1a979ef69ce1302505b760df22d3f5908acaba3e",
+ "size": 66561948,
+ "sha256": "abe739072e8245afcd1a66098edb54890ce4108444a9f6c2d4010537b5e690f0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44755372,
- "gzSha256": "5e5e81c4bbc0ba2d7cccb8d135e7d5f10608e2e91aa46f668af34df01af910a7",
+ "gzSize": 44758758,
+ "gzSha256": "b9f45272472b0176f886df72d1e9612031cf79900d3fb00ee76c4249baebf0c4",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Partida en la nube más segura: un código sirve en 2 dispositivos como máximo (por ejemplo, el APK y la versión de Play Store). Si alguien copia tu código no podrá clonar tu partida. Si cambias de móvil, toca «Nube» › «Liberar dispositivos» en el móvil donde creaste el código."
+   "Guía de la nube: en el título, «Nube» › «¿Cómo funciona?» (y en la Lupa) explica el código, el límite de 2 dispositivos, cómo liberar dispositivos y qué pasa al llevar tu partida entre la versión APK y la de Play Store.",
+   "Arreglado: un aldeano del título decía «¡Hola, undefined!».",
+   "Arreglado: el botón «Copiar» (código de cuenta, nube y otros) no copiaba en la app de Android.",
+   "Arreglado: en el Top el mismo jugador salía repetido (al reinstalar o jugar como invitado). Ahora cada héroe tiene su propio identificador y las filas repetidas se juntan."
   ],
   "en": [
-   "Safer cloud saves: a code works on 2 devices at most (for example, the APK and the Play Store version). If someone copies your code they cannot clone your save. If you change phones, tap “Cloud” › “Free devices” on the phone where you created the code."
+   "Cloud guide: on the title screen, “Cloud” › “How does it work?” (and in the Magnifier) explains the code, the 2-device limit, how to free devices and what happens when you move your save between the APK and the Play Store version.",
+   "Fixed: a villager on the title screen said “Hi, undefined!”.",
+   "Fixed: the “Copy” button (account code, cloud and others) did not copy in the Android app.",
+   "Fixed: the same player appeared several times in the Top (after reinstalling or playing as a guest). Each hero now has its own ID and repeated rows are merged."
   ]
  }
 }
