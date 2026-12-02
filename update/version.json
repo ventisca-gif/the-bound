@@ -1,21 +1,33 @@
 {
- "build": 338,
- "ver": "7.16",
- "date": "2026-12-01",
+ "build": 339,
+ "ver": "7.17",
+ "date": "2026-12-02",
  "file": "thebound.html",
- "size": 66458567,
- "sha256": "d6ea3da253b0569945bc28c6ee2da933754cb20da4a27a6dfeec8a8c192dd67b",
+ "size": 66517278,
+ "sha256": "64c8b85d4a1c8baaffd4d108adeb7387e6cd9941204add5c5511d4d38f0965ba",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44720605,
- "gzSha256": "f88a4a1e2a84dcf4e2c68c0e6320d09b3f0d14844fee05306c23eb2675cd5e95",
+ "gzSize": 44741388,
+ "gzSha256": "1413484af34c43157d59d961ce666aeb89c740cee37d91dad44daa77dbb05411",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Arena nueva en el Desierto de Sahrim y en los desiertos de Perú y México, nieve con volumen en los Picos Helados y agua profunda con reflejos. La orilla tiene espuma y el agua destellos."
+   "El mundo tiene más vida: huellas en la nieve, la arena y el barro (tuyas, de monstruos, aldeanos, cazadores y otros jugadores) que se borran solas.",
+   "Bandadas de pájaros que se van volando si te acercas o peleas, y vuelven después. Animalitos que huyen: conejos, ardillas, ranas en el pantano, lagartijas en el desierto y liebres blancas en la nieve.",
+   "Peces que saltan del agua con salpicadura: donde saltan pican antes.",
+   "Sacude los manzanos, limoneros, naranjos y plataneras con ⚔: animación nueva para todos los cuerpos, ropa y armaduras; caen frutas y el árbol tarda en recargarse.",
+   "De noche hay fogatas con viajeros junto a los caminos: siéntate para recuperarte más rápido y escucha un rumor que marca el mapa (cofre escondido, monstruo raro o banco de peces).",
+   "Encuentros en el camino: un mercader con el carro roto, un niño perdido que llevar al pueblo o un aventurero herido. Dan oro y regalos y no se repiten seguidos.",
+   "Viento visible: hojas que vuelan, pasto que se mece y árboles que se doblan. En tormenta caen ramas (esquívalas o recógelas como leña)."
   ],
   "en": [
-   "New sand in the Sahrim Desert and the Peru and Mexico deserts, fuller snow on the Frozen Peaks and deep water with reflections. Shores have foam and the water sparkles."
+   "The world feels more alive: footprints in snow, sand and mud (yours, monsters', villagers', hunters' and other players') that fade away.",
+   "Bird flocks fly off when you get close or fight, and come back later. Little critters run away: rabbits, squirrels, frogs in the swamp, lizards in the desert and white hares in the snow.",
+   "Fish jump out of the water with a splash: they bite sooner where they jump.",
+   "Shake apple, lemon, orange and banana trees with ⚔: new animation for every body, outfit and armour; fruit falls and the tree takes a while to refill.",
+   "At night there are campfires with travellers by the roads: sit down to recover faster and hear a rumour that marks your map (hidden chest, rare monster or fish school).",
+   "Road encounters: a merchant with a broken cart, a lost child to take back to town or an injured adventurer. They give gold and gifts and do not repeat back to back.",
+   "Visible wind: flying leaves, swaying grass and bending trees. In storms branches fall (dodge them or pick them up as firewood)."
   ]
  }
 }

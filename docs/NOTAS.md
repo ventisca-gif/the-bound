@@ -10,6 +10,19 @@
 - Decisiones de Sergio: se quedan Perú, México, España, Brasil y las transformaciones originales; fuera Japón (con sus idols Miku, Teto, Ado, Neru), todo One Piece, frutas, Engranaje 2/4, Transmutador y actualizador; paquete nuevo; peinados de anime renombrados.
 - Pendiente: nivel máximo (sin Dawn no hay 620-700), quitar en Japón los oficios/ropa/peces que salgan en otros sitios, y el empaquetado AAB para Play Store.
 
+## 7.17 · Vida en el mundo
+
+- Todo en `src/6zzzzzzzzzz_v718_vida.js` (prefijo v718 porque v717 ya lo usan los biomas). Sergio pidió las 8 ideas juntas y que las huellas también las dejen cazadores con IA y otros jugadores.
+- **Sacudir** (⚔ junto a un árbol frutal de 7.14, sin monstruos a 90 px ni pelea en 4 s): animación nueva `shake` del héroe (`ANIMS.shake = [49, 2]`, en `HERO_ANIMS` y `NET_ANIMS`) hecha con `hookAround('heroPose')`, así vale para las 22 estructuras, toda ropa, armadura y arma. Trabajo `P.job.kind = 'v718shake'` (1,6 s, `hookBefore('updateJob')`), la copa se sacude (`treeSway` en `src/50_engine.js`, nuevo y enganchable), caen 2-4 frutas y el árbol se recarga en 4 min (`o.v718t`). Los teléfonos con 7.16 lo ven quieto (ANIMS sin `shake` → idle).
+- **Huellas** en nieve, arena y barro (`V718_FP`): jugador, monstruos (patitas; los que vuelan no), NPC, cazadores IA (`e.aih`, son NPC), aliados de caza y `G.remote`. Máx. 260 (90 en optimizado), duran 10-20 s. Dibujo en `V8_UNDER` (a ras de suelo).
+- **Pájaros**: 1-2 bandadas de día cerca del jugador (color según suelo: nieve, arena, ciudad, pasto, cuervos). Se asustan si te acercas (54 px), peleas cerca, pasa un monstruo/NPC caminando o un jugador; vuelven a los 18-32 s.
+- **Peces que saltan** en el agua visible; los «bancos» fijos (`v713h(tx>>2, ty>>2, 97) < 0.22`) y el banco del rumor saltan más. Pescar donde saltaron (25 s) espera la mitad; en el banco del rumor un 35 % (`hookAfter('startFishing')`).
+- **Animalitos** (`V718_CRIT`): conejo/ardilla en pasto, rana en barro o junto al agua, lagartija en arena, liebre en nieve. Huyen y se esconden. Al sacudir un árbol a veces salta una ardilla.
+- **Fogatas** de noche (19:30-5:30) junto a `roadPaths` del mundo (`v718Sites`, una cada ~40 casillas, fuera de pueblos y puentes): 2 viajeros sentados (pose `sit` nueva para NPC con `hookAround('poseFor')`). Sentarse (⚔ en la fogata o «Sentarse junto al fuego» en el diálogo): +5 %/s de vida y maná, y a los 3 s un rumor por noche (`P.v718.rn`): cofre (`P.v718.ch`, ⚔ «Abrir»: oro y 2 regalos), monstruo élite en un campamento de tu nivel (`P.v718.el`, aparece al llegar a 12 casillas) o banco de peces (`P.v718.fs`, 2 días). Marcan la flecha guía con `P.wp`. Luz en `collectLights`.
+- **Encuentros** de día en el camino (cada ~3-5 min fuera de pueblos): mercader con el carro roto (arreglar la rueda 2 s), niño perdido (te sigue hasta el pueblo más cercano) o aventurero herido (poción o vendas). Nunca el mismo tipo seguido (`P.v718.last`), nombres que rotan, recompensa una sola vez (el estado cambia antes de pagar). «?» encima.
+- **Viento** según el clima (tormenta 1, viento 0,85, lluvia 0,4, nieve 0,25) y ráfagas suaves: hojas y rachas (`drawPost`), copas que se doblan, puntas del pasto de 7.13 que se mecen (se guardan al pintar cada bloque, `hookAfter('v713Pasto')`). En tormenta caen ramas con sombra de aviso (quitan 3 % y nunca matan) que se recogen como `log1`.
+- Guardado: `P.v718` (en `SAVEKEYS`). Es contenido original: también entra en la edición Play Store.
+
 ## 7.16 · Arena, nieve y mar
 
 - Texturas de ChatGPT (`tools/art/ref/biomas/v2/`, 64 × 64, a partir del collage de biomas que aprobó Sergio). La v1 (recortes del collage) quedó descartada: borrosa y con patrón repetido. Empaquetador `python3 tools/art/biomas717_pack.py` → `src/6zzzzzzzzzz_v717_a_biomas_data.js`.

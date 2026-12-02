@@ -22,6 +22,7 @@ function moveInput() {
   const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } return [x, y];
 }
 // ---------- maps ----------
+function treeSway(d) { return Math.sin(G.t * 1.3 + d.px * 0.07) * 0.6; }   // 7.17: el viento y el sacudir lo cambian con hookAround
 function tileAt(M, tx, ty) { if (tx < 0 || ty < 0 || tx >= M.w || ty >= M.h) return -1; return ty * M.w + tx; }
 function blockedFor(M, tx, ty, L) {
   const i = tileAt(M, tx, ty); if (i < 0) return true; const t = M.ter[i];
@@ -177,7 +178,7 @@ function render() {
         const tr = objSprite(d), x = Math.round(d.px - tr.ax - cx), y = Math.round(d.py - tr.ay - cy);
         if (x > VW || y > VH || x + tr.w < 0 || y + tr.h < 0) continue;
         ctx.drawImage(tr.trunk, x, y);
-        const lean = clamp(Math.round((d.px - pcx) * 0.022 + Math.sin(G.t * 1.3 + d.px * 0.07) * 0.6), -5, 5), leanY = clamp(Math.round((d.py - pcy) * 0.008), -2, 2);
+        const lean = clamp(Math.round((d.px - pcx) * 0.022 + treeSway(d)), -5, 5), leanY = clamp(Math.round((d.py - pcy) * 0.008), -2, 2);
         const behind = P.y < d.py - 2 && P.y > d.py - tr.h + 10 && Math.abs(P.x - d.px) < tr.w * 0.42 && P.map === M.id;
         if (behind) ctx.globalAlpha = 0.5; ctx.drawImage(tr.canopy, x + lean, y + leanY); ctx.globalAlpha = 1;
         if (d.hit > 0) { d.hit -= 1 / 60; }
