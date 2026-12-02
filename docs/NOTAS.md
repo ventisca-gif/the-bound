@@ -2,6 +2,9 @@
 
 ## Edición Play Store (en progreso, sin publicar)
 
+- Tres versiones: **amigos** (completa, con franquicias y actualizador de GitHub), **port de Roblox** (aparte, no está aquí) y **Play Store** (100 % legal, sin franquicias). Ver AGENTS.md.
+- 2026-12-02: AAB `dist/TheBound-play.aab` (com.thebound.play 1.0.0, API 36, sin firmar). La cuenta de desarrollador de Sergio espera la verificación de identidad de Google (días). Falta la clave de subida (propia de Play, no la del APK de amigos) y lo que pide Play Console (privacidad, seguridad de datos, clasificación, ficha, prueba cerrada).
+
 - Sergio va a publicar en Play Store una versión aparte. **La versión de amigos (APK `com.thebound.game`, actualizador, `update/`) no se toca nunca por esta edición.** Ver `tools/play/LEEME.md`.
 - `python3 tools/play/stubs.py && python3 build.py --play` → `dist/play.html`. La compilación normal sale idéntica (comprobado byte a byte).
 - Decisiones de Sergio: se quedan Perú, México, España, Brasil y las transformaciones originales; fuera Japón (con sus idols Miku, Teto, Ado, Neru), todo One Piece, frutas, Engranaje 2/4, Transmutador y actualizador; paquete nuevo; peinados de anime renombrados.
