@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.21 · Temas de interfaz</div>
+  <div class="tfoot">v7.22 · Menos lag</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -4863,8 +4863,16 @@ function frameImage() {
   }
   return p.canvas().toDataURL();
 }
+// 7.22: el atlas de iconos como blob: (dirección corta). Con la data: de ~560 KB, cada icono con posición distinta
+// (estilo en línea) obligaba a Chrome a procesar la URL entera al calcular estilos: ~5 ms por icono en el móvil
+// (Mapa 1,2 s y Oficios 1,7 s la primera vez con CPU ×4). Si blob falla, se queda la data: de siempre.
+function iconCssUrl() { if (ICON.blob && ICON.blobSrc === ICON.url) return ICON.blob;
+  try { const u = ICON.url, i = u.indexOf(','), bin = atob(u.slice(i + 1)), a = new Uint8Array(bin.length); for (let k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k);
+    if (ICON.blob) URL.revokeObjectURL(ICON.blob); const b = ICON.blob = URL.createObjectURL(new Blob([a], { type: 'image/png' })); ICON.blobSrc = u;
+    const im = new Image(); im.onerror = () => { if (ICON.blob !== b) return; ICON.blob = null; document.documentElement.style.setProperty('--icons', `url(${ICON.url})`); }; im.src = b;
+    return b; } catch (e) { return ICON.url; } }
 function setupHUD() {
-  document.documentElement.style.setProperty('--icons', `url(${ICON.url})`);
+  document.documentElement.style.setProperty('--icons', `url(${iconCssUrl()})`);
   document.documentElement.style.setProperty('--frame', `url(${frameImage()})`);
   $('#hbChar').innerHTML = iconHTML(['sword', 3], 26); $('#hbBag').innerHTML = iconHTML(['bag'], 26); $('#hbBook').innerHTML = iconHTML(['book'], 26); $('#hbPot').innerHTML = iconHTML(['potion', '#e02838'], 26) + '<em id="potN">0</em>';
   $('#bAtk').innerHTML = iconHTML(['atk'], 40); $('#bDash').innerHTML = iconHTML(['run'], 24); $('#bMenu').innerHTML = iconHTML(['gear'], 20); $('#bMap').innerHTML = iconHTML(['map'], 20);
@@ -6312,7 +6320,9 @@ function kidAtk(k) { let w = 0; if (k.equip && k.equip.weapon && ITEMS[k.equip.w
 // ---------- house: spawn kids & crib baby ----------
 function homeFamily(M) {
   const P = G.P; P.kids = P.kids || [];
-  for (const k of P.kids) { if (k.follow) continue; const st = kidStage(k); if (st === 0) continue; kidEnt(k, M.id, (6 + Math.random() * 4) * 16, (5 + Math.random() * 2) * 16); }
+  // 7.22: como mucho 10 a la vez (7 en modo optimizado); con familias enormes se turnan cada día (famWalkPool)
+  const max = typeof famWalkMax === 'function' ? famWalkMax() + 2 : 10, list = typeof famWalkPool === 'function' ? famWalkPool(P) : P.kids.filter(k => !k.follow && kidStage(k) !== 0);
+  for (const k of list.slice(0, max)) kidEnt(k, M.id, (6 + Math.random() * 4) * 16, (5 + Math.random() * 2) * 16);
 }
 function babyInCrib(id) { const P = G.P; return (P.kids || []).some(k => kidStage(k) === 0); }
 // ---------- family event ----------
@@ -8570,13 +8580,27 @@ function openPlot(p) { const P = G.P; openModal((LANG_EN ? `<h2>${iconHTML(['hou
 // ---------- the family lives its own life: strolls in town by day, home at night ----------
 const FAM_W = [];
 function famHomeTown() { const P = G.P; for (const id of Object.keys(P.homes || {})) { const tk = HOUSES[id] && HOUSES[id].plot ? id.split('_')[1] : townOfInterior(id); if (tk && TOWNS.find(t => t.k === tk)) return tk; } return null; }
-let _famT = 0; function familyTick(dt) { _famT += dt; if (_famT < 2) return; _famT = 0; const P = G.P; if (!P || P.ghost || !G.map) return; plotTick();
+// 7.22: con muchos hijos, nietos y bisnietos salían todos a la vez y cada uno armaba su sprite en el mismo fotograma
+// (36 familiares = 5 s congelado con CPU ×4). Ahora pasean como mucho FAM_WALK_MAX (menos en modo optimizado), salen de
+// uno en uno (FAM_Q, uno cada 0,15 s) y se turnan: el grupo cambia cada día y uno vuelve a casa y sale otro cada minuto.
+const FAM_Q = []; let _famT = 0, _famQT = 0;
+function famWalkMax() { return (typeof OPT !== 'undefined' && OPT.on) || (typeof OPT_LOWMEM !== 'undefined' && OPT_LOWMEM) ? 5 : 8; }
+function famWalkPool(P) { const d = calDay(), hk = k => { let h = d * 7919; for (const c of String(k.id)) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
+  return (P.kids || []).filter(k => !k.follow && !k.explore && kidStage(k) !== 0).sort((a, b) => hk(a) - hk(b)); }
+function famWalkQueue(k, X, Y) { FAM_Q.push(() => { if (k.follow || FAM_W.some(e => e.kid === k && !e.remove)) return; const e = kidEnt(k, 'world', X - 20 + Math.random() * 40, Y + 16); e.famWalk = 1; FAM_W.push(e); }); }
+function familyTick(dt) { if (FAM_Q.length) { _famQT += dt; if (_famQT >= 0.15) { _famQT = 0; try { FAM_Q.shift()(); } catch (e) { } } }
+  _famT += dt; if (_famT < 2) return; _famT = 0; const P = G.P; if (!P || P.ghost || !G.map) return; plotTick();
   const h = hourNow(), day = h >= 8 && h < 18, tk = famHomeTown(), t = tk && TOWNS.find(t => t.k === tk); const near = t && G.map.isWorld && P.x / 16 > t.x0 - 12 && P.x / 16 < t.x1 + 12 && P.y / 16 > t.y0 - 12 && P.y / 16 < t.y1 + 12;
-  if (!(day && near)) { if (FAM_W.length) { for (const e of FAM_W) e.remove = true; FAM_W.length = 0; } return; }
-  if (FAM_W.length) { if (Math.random() < 0.08) { const e = pick(FAM_W); e.chat = pick([(LANG_EN ? "What a nice day for a walk!" : '¡Qué buen día para pasear!'), (LANG_EN ? "Hi, darling!" : '¡Hola, cariño!'), (LANG_EN ? "I'll be home by nightfall." : 'Volveré a casa al anochecer.'), (LANG_EN ? "Look, the market!" : '¡Mira, el mercado!'), (LANG_EN ? "Shall we eat together later?" : '¿Comemos juntos luego?')]); e.chatT = G.t - 2; } return; }
-  const [px, py] = townPlaza(tk), X = px * 16 + 8, Y = py * 16 + 40, compId = COMP && COMP.e ? COMP.e.id : null;
+  if (!(day && near)) { FAM_Q.length = 0; if (FAM_W.length) { for (const e of FAM_W) e.remove = true; FAM_W.length = 0; } return; }
+  const [px, py] = townPlaza(tk), X = px * 16 + 8, Y = py * 16 + 40;
+  if (FAM_W.length || FAM_Q.length) { for (let i = FAM_W.length - 1; i >= 0; i--) if (FAM_W[i].remove) FAM_W.splice(i, 1);
+    if (Math.random() < 0.08 && FAM_W.length) { const e = pick(FAM_W); e.chat = pick([(LANG_EN ? "What a nice day for a walk!" : '¡Qué buen día para pasear!'), (LANG_EN ? "Hi, darling!" : '¡Hola, cariño!'), (LANG_EN ? "I'll be home by nightfall." : 'Volveré a casa al anochecer.'), (LANG_EN ? "Look, the market!" : '¡Mira, el mercado!'), (LANG_EN ? "Shall we eat together later?" : '¿Comemos juntos luego?')]); e.chatT = G.t - 2; }
+    if (!FAM_Q.length && Math.random() < 1 / 30) { const out = famWalkPool(P).filter(k => !FAM_W.some(e => e.kid === k)), kw = FAM_W.filter(e => e.type === 'kid');   // turno: uno vuelve a casa y sale otro
+      if (out.length && kw.length) { const e = pick(kw); e.remove = true; FAM_W.splice(FAM_W.indexOf(e), 1); famWalkQueue(pick(out), X, Y); } }
+    return; }
+  const compId = COMP && COMP.e ? COMP.e.id : null;
   if (P.partner && NPCS[P.partner] && relKey(compId || '') !== P.partner) { const e = spawnNPC(P.partner, X + 30, Y, 'world', { wander: 6, L: t.lvl }); if (e) { e.famWalk = 1; FAM_W.push(e); } }
-  for (const k of P.kids || []) { if (k.follow || kidStage(k) === 0) continue; const e = kidEnt(k, 'world', X - 20 + Math.random() * 40, Y + 16); e.famWalk = 1; FAM_W.push(e); } }
+  for (const k of famWalkPool(P).slice(0, famWalkMax())) famWalkQueue(k, X, Y); }
 DLG_HOOKS.push((npc, opts) => { if (!npc.famWalk) return; opts.unshift({ label: (LANG_EN ? "Let's go home together" : 'Volvamos juntos a casa'), icon: ['house'], fn: () => { typeText((LANG_EN ? "Okay! I'll wait for you there ♥" : '¡Vale! Te espero allí ♥')); npc.goal = { x: npc.x + 120, y: npc.y + 80, then: 'vanish' }; } }); });
 
 // ================= NEREA, THE SUNKEN CITY: merfolk, their queen & story, aquatic gear, sea currents · PET BONDS & EVOLUTION =================
@@ -11970,7 +11994,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.21', GAME_BUILD = 343;
+const GAME_VER = '7.22', GAME_BUILD = 344;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -11978,6 +12002,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.22","b":344,"d":"2026-12-03","es":["Menos lag en las ventanas: el Inventario, el Mapa, Oficios, Habilidades y Atajos se abren mucho más rápido la primera vez (el Mapa tardaba más de 1 segundo en móviles medianos; ahora, una décima).","Menos lag con familias grandes: con muchos hijos, nietos y bisnietos el juego se congelaba unos segundos al llegar a tu pueblo, porque salían todos a pasear a la vez. Ahora pasean hasta 8 a la vez (5 en modo optimizado), salen de uno en uno y se turnan: cada día sale otro grupo y cada minuto uno vuelve a casa y sale otro. En casa hay hasta 10 a la vez y en la fiesta familiar 12 descendientes con sus parejas."],"en":["Less lag in menus: Inventory, Map, Jobs, Skills and Shortcuts open much faster the first time (the Map took over 1 second on mid-range phones; now a tenth of that).","Less lag with big families: with many children, grandchildren and great-grandchildren the game froze for a few seconds when you reached your town, because they all went out for a walk at once. Now up to 8 walk at a time (5 in optimized mode), they come out one by one and take turns: a different group each day, and every minute one goes home and another comes out. At home up to 10 at a time, and 12 descendants with their partners at the family party."]},
 {"v":"7.21","b":343,"d":"2026-12-03","es":["Temas de interfaz: en Opciones › Interfaz elige Clásica, Dofus, Reino Celestial, Fuego Dracónico o Arcano Neón. Cambian barras, botones, iconos, minimapa, joystick y ventanas. Se guarda en tu móvil.","Con el tema Dofus, el inventario se abre como ficha de Características + Inventario: tu personaje grande sobre un pedestal, el equipo a los lados, pestañas por categoría y atributos para repartir con «+». Toca un objeto para usarlo o equiparlo."],"en":["Interface themes: in Options › Interface pick Classic, Dofus, Celestial Realm, Dragon Fire or Arcane Neon. Bars, buttons, icons, minimap, joystick and windows change. Saved on your phone.","With the Dofus theme the inventory opens as a Characteristics + Inventory sheet: your character big on a pedestal, gear on the sides, category tabs and attributes to spend with “+”. Tap an item to use or equip it."]},
 {"v":"7.20","b":342,"d":"2026-12-02","es":["Guía de la nube: en el título, «Nube» › «¿Cómo funciona?» (y en la Lupa) explica el código, el límite de 2 dispositivos, cómo liberar dispositivos y qué pasa al llevar tu partida entre la versión APK y la de Play Store.","Arreglado: un aldeano del título decía «¡Hola, undefined!».","Arreglado: el botón «Copiar» (código de cuenta, nube y otros) no copiaba en la app de Android.","Arreglado: en el Top el mismo jugador salía repetido (al reinstalar o jugar como invitado). Ahora cada héroe tiene su propio identificador y las filas repetidas se juntan."],"en":["Cloud guide: on the title screen, “Cloud” › “How does it work?” (and in the Magnifier) explains the code, the 2-device limit, how to free devices and what happens when you move your save between the APK and the Play Store version.","Fixed: a villager on the title screen said “Hi, undefined!”.","Fixed: the “Copy” button (account code, cloud and others) did not copy in the Android app.","Fixed: the same player appeared several times in the Top (after reinstalling or playing as a guest). Each hero now has its own ID and repeated rows are merged."]},
 {"v":"7.19","b":341,"d":"2026-12-02","es":["Partida en la nube más segura: un código sirve en 2 dispositivos como máximo (por ejemplo, el APK y la versión de Play Store). Si alguien copia tu código no podrá clonar tu partida. Si cambias de móvil, toca «Nube» › «Liberar dispositivos» en el móvil donde creaste el código."],"en":["Safer cloud saves: a code works on 2 devices at most (for example, the APK and the Play Store version). If someone copies your code they cannot clone your save. If you change phones, tap “Cloud” › “Free devices” on the phone where you created the code."]},
@@ -22524,12 +22549,13 @@ XACT.hs_down = [L2('Bajar', 'Go down'), 'run', o => { const n = o.fl - 1; const 
 // =====================================================================================
 // FIESTA FAMILIAR: toda la familia en tu casa (en el salón si lo tienes), con música, baile y comida
 // =====================================================================================
-let FIESTA = null;
+let FIESTA = null; const FIESTA_MAX = 12;   // 7.22: con familias enormes, 12 descendientes (y sus parejas) en la fiesta
 function famParty() { const P = G.P, home = Object.keys(P.homes || {})[0]; if (!home) { toast(L2('Necesitas una casa para la fiesta.', 'You need a house for the party.'), 'warn'); return; } const cost = 3000; if (P.gold < cost) { toast(L2('La fiesta cuesta 3.000 de oro.', 'The party costs 3,000 gold.'), 'warn'); return; }
   if (P.fiestaD === calDay()) { toast(L2('Ya hubo fiesta hoy. ¡Mañana otra!', 'There was a party today already. Another one tomorrow!'), 'info'); return; } P.gold -= cost; P.fiestaD = calDay();
   const M = hFloors(home) >= 3 ? makeFloor(home, 3) : makeInterior(home); P.retX = P.retX || P.x; transition(() => { P.inside = home; setMap(M, (M.w >> 1) * 16, (M.h - 3) * 16, 'up'); famPartyStart(M); }); }
 function famPartyStart(M) { const P = G.P, ents = [], cx = (M.w >> 1) * 16, cy = (M.h >> 1) * 16; let i = 0; const spot = () => { const a = i++ * 0.9, r = 34 + (i % 3) * 14; return [cx + Math.cos(a) * r * 1.4, cy + Math.sin(a) * r * 0.7]; };
-  for (const k of P.kids || []) { if (k.explore) continue; let e = G.ents.find(q => q.type === 'kid' && q.kid === k && !q.remove && q.map === M.id); if (!e) { const [x, y] = spot(); e = kidEnt(k, M.id, x, y); e.fam = 1; e.famOf = k; } ents.push(e);
+  const all = (P.kids || []).filter(k => !k.explore), list = all.filter(k => k.follow).concat(famWalkPool(P), all.filter(k => !k.follow && kidStage(k) === 0)).slice(0, FIESTA_MAX);   // 7.22: tope de invitados
+  for (const k of list) { let e = G.ents.find(q => q.type === 'kid' && q.kid === k && !q.remove && q.map === M.id); if (!e) { const [x, y] = spot(); e = kidEnt(k, M.id, x, y); e.fam = 1; e.famOf = k; } ents.push(e);
     if (k.spouse) { const [x, y] = spot(); const s = kidEnt({ id: k.spouse.id, name: k.spouse.name, g: k.spouse.g, app: k.spouse.app, born: -999, cls: 'bardo', equip: {} }, M.id, x, y); s.fam = 1; s.famOf = k; s.scale = 1; ents.push(s); } }
   for (const k of [P.partner, P.partner2]) { const e = k && comp2Npc(k); if (e && !(COMP && COMP.e === e) && !(COMP2 && COMP2.e === e)) { const [x, y] = spot(); e.fiestaHome = { m: e.map, x: e.x, y: e.y }; e.map = M.id; e.x = x; e.y = y; ents.push(e); } }
   FIESTA = { t: 0, dur: 45, ents, M: M.id }; banner('🎉 ' + L2('¡Fiesta familiar!', 'Family party!'), (ents.length + 1) + L2(' en la fiesta', ' at the party')); sfx('level'); P.fiestas = (P.fiestas || 0) + 1; }
