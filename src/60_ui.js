@@ -16,8 +16,16 @@ function frameImage() {
   }
   return p.canvas().toDataURL();
 }
+// 7.22: el atlas de iconos como blob: (dirección corta). Con la data: de ~560 KB, cada icono con posición distinta
+// (estilo en línea) obligaba a Chrome a procesar la URL entera al calcular estilos: ~5 ms por icono en el móvil
+// (Mapa 1,2 s y Oficios 1,7 s la primera vez con CPU ×4). Si blob falla, se queda la data: de siempre.
+function iconCssUrl() { if (ICON.blob && ICON.blobSrc === ICON.url) return ICON.blob;
+  try { const u = ICON.url, i = u.indexOf(','), bin = atob(u.slice(i + 1)), a = new Uint8Array(bin.length); for (let k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k);
+    if (ICON.blob) URL.revokeObjectURL(ICON.blob); const b = ICON.blob = URL.createObjectURL(new Blob([a], { type: 'image/png' })); ICON.blobSrc = u;
+    const im = new Image(); im.onerror = () => { if (ICON.blob !== b) return; ICON.blob = null; document.documentElement.style.setProperty('--icons', `url(${ICON.url})`); }; im.src = b;
+    return b; } catch (e) { return ICON.url; } }
 function setupHUD() {
-  document.documentElement.style.setProperty('--icons', `url(${ICON.url})`);
+  document.documentElement.style.setProperty('--icons', `url(${iconCssUrl()})`);
   document.documentElement.style.setProperty('--frame', `url(${frameImage()})`);
   $('#hbChar').innerHTML = iconHTML(['sword', 3], 26); $('#hbBag').innerHTML = iconHTML(['bag'], 26); $('#hbBook').innerHTML = iconHTML(['book'], 26); $('#hbPot').innerHTML = iconHTML(['potion', '#e02838'], 26) + '<em id="potN">0</em>';
   $('#bAtk').innerHTML = iconHTML(['atk'], 40); $('#bDash').innerHTML = iconHTML(['run'], 24); $('#bMenu').innerHTML = iconHTML(['gear'], 20); $('#bMap').innerHTML = iconHTML(['map'], 20);

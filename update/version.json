@@ -1,23 +1,23 @@
 {
- "build": 343,
- "ver": "7.21",
+ "build": 344,
+ "ver": "7.22",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66589098,
- "sha256": "b512cc6bcd5604ccbcc0a2c5f92eb415495357a8fc0265e7daff99987714a298",
+ "size": 66593418,
+ "sha256": "d36bf603a6708d585963be03f133acc7637f7ca2eec9cf564bbe723a0575094b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44767807,
- "gzSha256": "72d89411241e9a4821665b3ffeb3fd3ae40060772541b03d2d48d87f169719ba",
+ "gzSize": 44770715,
+ "gzSha256": "138c0ae0fcc3d2d825ed0a9c439c04915dccb4ed0cbb5bdaeb3ccfb51036fc72",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Temas de interfaz: en Opciones › Interfaz elige Clásica, Dofus, Reino Celestial, Fuego Dracónico o Arcano Neón. Cambian barras, botones, iconos, minimapa, joystick y ventanas. Se guarda en tu móvil.",
-   "Con el tema Dofus, el inventario se abre como ficha de Características + Inventario: tu personaje grande sobre un pedestal, el equipo a los lados, pestañas por categoría y atributos para repartir con «+». Toca un objeto para usarlo o equiparlo."
+   "Menos lag en las ventanas: el Inventario, el Mapa, Oficios, Habilidades y Atajos se abren mucho más rápido la primera vez (el Mapa tardaba más de 1 segundo en móviles medianos; ahora, una décima).",
+   "Menos lag con familias grandes: con muchos hijos, nietos y bisnietos el juego se congelaba unos segundos al llegar a tu pueblo, porque salían todos a pasear a la vez. Ahora pasean hasta 8 a la vez (5 en modo optimizado), salen de uno en uno y se turnan: cada día sale otro grupo y cada minuto uno vuelve a casa y sale otro. En casa hay hasta 10 a la vez y en la fiesta familiar 12 descendientes con sus parejas."
   ],
   "en": [
-   "Interface themes: in Options › Interface pick Classic, Dofus, Celestial Realm, Dragon Fire or Arcane Neon. Bars, buttons, icons, minimap, joystick and windows change. Saved on your phone.",
-   "With the Dofus theme the inventory opens as a Characteristics + Inventory sheet: your character big on a pedestal, gear on the sides, category tabs and attributes to spend with “+”. Tap an item to use or equip it."
+   "Less lag in menus: Inventory, Map, Jobs, Skills and Shortcuts open much faster the first time (the Map took over 1 second on mid-range phones; now a tenth of that).",
+   "Less lag with big families: with many children, grandchildren and great-grandchildren the game froze for a few seconds when you reached your town, because they all went out for a walk at once. Now up to 8 walk at a time (5 in optimized mode), they come out one by one and take turns: a different group each day, and every minute one goes home and another comes out. At home up to 10 at a time, and 12 descendants with their partners at the family party."
   ]
  }
 }
