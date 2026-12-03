@@ -321,12 +321,16 @@ function kitStars(st) { if (st.m === 'tabla') { const per = st.tt / st.tok.lengt
   if (st.B > 0.5) s = Math.min(s, 2); if (st.B > 0.8) s = 1; return s; }
 function kitBurnt(st) { if (st.m === 'tabla') return false; if (st.B >= 1 || st.out) return true; if (st.m === 'parrilla') return st.meat.filter(p => p.c[0] > 1.12 || p.c[1] > 1.12).length * 2 > st.meat.length; return st.D > 1.12; }
 function kitGive(id, n) { if (giveItem(id, n, true)) return ''; const F = cocD().fr; F[id] = (F[id] || 0) + n; return L2(' (a la nevera: bolsa llena)', ' (to the fridge: bag full)'); }
+// 7.27: la exp. de la cocina de casa es una parte de lo que pide el siguiente nivel (antes llegar a Cocina 20 pedía ~250 platos).
+// 3★ de nivel 3 ≈ 4 platos por nivel; 1★ de nivel 1 ≈ 7. Nunca menos que la fórmula de la 7.26.
+function kitXp(t, s, bonus) { const P = G.P, J = P && P.jobs && P.jobs.cocina, lv = J ? J.lv : 1, need = jobXpToNext(lv); return Math.round(Math.max(10 + t * 14 + s * 8, need * (0.08 + t * 0.025 + s * 0.03)) * (1 + (bonus || 0) / 100)); }
+function kitJobBar(g, x, y, w) { const P = G.P, J = P && P.jobs && P.jobs.cocina; if (!J) return; const need = jobXpToNext(J.lv), f = J.lv >= JOBMAX ? 1 : Math.min(1, J.xp / need); ckBox(g, x, y, w, 9, '#1a120c', '#5a4030'); g.fillStyle = '#ffb040'; g.fillRect(x + 1, y + 1, Math.round((w - 2) * f), 7); ckT(g, L2('Cocina', 'Cooking') + ' ' + J.lv + (J.lv >= JOBMAX ? ' · MAX' : ' · ' + Math.floor(f * 100) + '%'), x + w / 2, y + 5, { al: 'center', sz: 6, c: '#ffffff' }); }
 function kitFinish(kind) { const st = KIT.st; if (!st || st.done) return; st.done = 1; const d = st.d, c = cocD(), KB = st.KB, nm = L2(d[1], d[2]); let R;
   if (kind === 'fire') { c.nf++; c.nb++; const K = cocK(KIT.base); K.fire = Date.now(); kitGive('coc_quemado', 1); gainJobXp('cocina', 4); cocLog('🔥 ' + L2('¡Se incendió la cocina haciendo ', 'The kitchen caught fire making ') + nm + '!'); sfx('boom'); R = { fire: 1 }; }
   else if (kitBurnt(st)) { c.nb++; const note = kitGive('coc_quemado', 1); gainJobXp('cocina', 5); cocLog('💨 ' + nm + L2(' se quemó.', ' got burnt.')); sfx('hurt'); R = { burnt: 1, items: [['coc_quemado', 1]], note }; }
   else { const s = kitStars(st), O = ofi(), first = !O.cook[d[0]]; O.cook[d[0]] = (O.cook[d[0]] || 0) + 1; c.n++; if (s === 3) c.np++; c.best[d[0]] = Math.max(c.best[d[0]] || 0, s);
     const items = s === 3 ? [['plp_' + d[0], 1], ['pl_' + d[0], 1]] : s === 2 ? [['pl_' + d[0], 2]] : [['pl_' + d[0], 1]]; if (Math.random() < KB.extra) items.push(['pl_' + d[0], 1]);
-    let note = ''; for (const [id, n] of items) note = kitGive(id, n) || note; const xp = Math.round((10 + d[7] * 14 + s * 8) * (1 + KB.xp / 100)); gainJobXp('cocina', xp);
+    let note = ''; for (const [id, n] of items) note = kitGive(id, n) || note; const xp = kitXp(d[7], s, KB.xp); gainJobXp('cocina', xp);
     cocLog((first ? '📖 ' + L2('Primera vez: ', 'First time: ') : '🍽 ') + nm + ' ' + '★'.repeat(s) + (s === 3 ? L2(' ¡perfecto!', ' perfect!') : '')); cocRewards(); sfx(s === 3 ? 'level' : 'coin');
     R = { s, items, xp, first, note }; }
   KIT.res = Object.assign({ d }, R); markDirty(true); setTimeout(() => { if (KIT.st === st) { KIT.mode = 'res'; CK.fx = []; } }, R.fire ? 300 : 650); }
@@ -339,6 +343,7 @@ function kitResDraw(g, W, H) { const R = KIT.res; kitBg(g, W, H, 0.6); kitTop(g,
   else { if (R.first) ckT(g, '📖 ' + L2('¡Receta nueva!', 'New recipe!'), W / 2, 36, { al: 'center', sz: 7, c: '#ffd040' }); ckT(g, L2(d[1], d[2]), W / 2, 110, { al: 'center', sz: 10, max: pw - 10 }); ckStars(g, R.s, W / 2, 124, 12);
     ckT(g, [L2('Un poco crudo o pasado', 'A bit under or overdone'), L2('¡Rico!', 'Tasty!'), L2('¡Perfecto!', 'Perfect!')][R.s - 1] + ' · +' + R.xp + ' ' + L2('exp. de Cocina', 'Cooking XP'), W / 2, 138, { al: 'center', sz: 7, c: '#ffe08a' });
     let ix = W / 2 - R.items.length * 22 / 2; for (const [id, n] of R.items) { ckIco(g, ITEMS[id].icon, ix + 2, 148, 16); ckT(g, '×' + n, ix + 18, 162, { sz: 6 }); ix += 22; } ckT(g, plTxt(d, R.s === 3) + (R.note || ''), W / 2, 176, { al: 'center', sz: 6, c: '#c8b8a0', max: pw - 10 }); }
+  kitJobBar(g, W / 2 - 60, H - 50, 120);
   const bw = (pw - 24) / 3, again = cocCan(d, base); ckBtn(g, px + 6, H - 36, bw, 22, '🍳 ' + L2('Otra vez', 'Again'), () => kitStart(d), { dis: !again, c: '#d8602a', sz: 7 }); ckBtn(g, px + 12 + bw, H - 36, bw, 22, '📖 ' + L2('Recetas', 'Recipes'), () => { KIT.mode = 'book'; KIT.st = null; }, { c: '#6a4a32', sz: 7 }); ckBtn(g, px + 18 + bw * 2, H - 36, bw, 22, L2('Salir', 'Exit'), () => ckClose(), { c: '#5a4030', sz: 7 }); }
 // ---------- limpiar la cocina después de un incendio ----------
 function kitCleanInit() { const W = CK.W || 400, H = CK.H || 240; KIT.cl = { blobs: [], n0: 0 }; for (let k = 0; k < 54; k++) KIT.cl.blobs.push({ x: 20 + Math.random() * (W - 40), y: 30 + Math.random() * (H - 70), r: 10 + Math.random() * 16, a: 1 }); KIT.cl.n0 = KIT.cl.blobs.length; }
