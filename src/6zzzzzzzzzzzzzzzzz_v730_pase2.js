@@ -457,7 +457,7 @@ function w30Render(B) {
     src = own ? (on ? '⭐ ' + L2('Lo llevas puesto', 'You are using it') : '✓ ' + L2('Lo tienes', 'You own it')) : '🔒 ' + L2(`Tienda del Portal (Torre de los Portales): ${w[2]} esencias · también sale en cofres de portal`, `Portal Shop (Portal Tower): ${w[2]} essences · also in portal chests`);
     acts = own ? `<button class="w28b g" id="w30use">${on ? L2('Quitar', 'Remove') : L2('Usar', 'Use')}</button>` : `<button class="w28b ${ess >= w[2] ? 'g' : ''}" id="w30buy" ${ess >= w[2] ? '' : 'disabled'}>💠 ${L2('Comprar', 'Buy')} (${ess}/${w[2]})</button>`; } }
   if (sel && sel.startsWith('fx:')) { const k = sel.slice(3), D = WFX[k]; if (D) { const own = P.wfxOwn.includes(k), on = P.wfx === k; nm = '✨ ' + D.n;
-    src = own ? (on ? '⭐ ' + L2('Activo en tu arma', 'Active on your weapon') : '✓ ' + L2('Lo tienes', 'You own it')) : '🔒 ' + L2('Se consigue: ', 'How to get: ') + WFX_SRC;
+    src = own ? (on ? '⭐ ' + L2('Activo en tu arma', 'Active on your weapon') : '✓ ' + L2('Lo tienes', 'You own it')) : '🔒 ' + L2('Se consigue: ', 'How to get: ') + (D.src || WFX_SRC);
     acts = own ? `<button class="w28b g" id="w30fx">${on ? L2('Quitar', 'Remove') : L2('Usar', 'Use')}</button>` : `<button class="w28b p" id="w30how">🧭 ${L2('Cómo conseguirlo', 'How to get it')}</button>`; } }
   B.innerHTML = `<div class="wdwrap w28 w30"><div class="frame w28L"><div class="w28prev"><canvas id="w30cv" width="120" height="96"></canvas></div><div class="w28nm">${esc(nm)}</div><div class="w28src">${src}</div><div class="w28acts">${acts}<button class="w28b" id="w30clr">${L2('Quitar prueba', 'Stop trying')}</button></div></div>
     <div class="frame w28R">${w28TabsHTML()}<div class="w28grid w30g"><h4 class="w30h">⚔ ${L2('Aspectos de arma · Torre de los Portales', 'Weapon looks · Portal Tower')} <small>${P.wskins.length}/${WSKINS.length} · 💠 ${ess}</small></h4>${skins}<h4 class="w30h">✨ ${L2('Efectos de arma · para cualquier arma', 'Weapon effects · for any weapon')} <small>${P.wfxOwn.length}/${Object.keys(WFX).length}</small></h4>${fxs}</div></div></div>`;
@@ -468,7 +468,7 @@ function w30Render(B) {
   if (g('#w30use')) g('#w30use').onclick = () => { const t = +sel.slice(3); wskinSet(P.wskin === t ? null : t); sfx('equip'); renderPanel(); };
   if (g('#w30buy')) g('#w30buy').onclick = () => { const t = +sel.slice(3), w = WSKINS.find(x => x[0] === t); if (!w || P.wskins.includes(t) || countItem('esencia_portal') < w[2]) return; takeItem('esencia_portal', w[2]); P.wskins.push(t); sfx('coin'); wskinSet(t); toast('⚔ ' + w[1], 'quest'); renderPanel(); };
   if (g('#w30fx')) g('#w30fx').onclick = () => { const k = sel.slice(3); wfxSet(P.wfx === k ? null : k); sfx('equip'); renderPanel(); };
-  if (g('#w30how')) g('#w30how').onclick = () => { toast('🧭 ' + WFX_SRC, 'info', 5); sfx('ui'); };
+  if (g('#w30how')) g('#w30how').onclick = () => { toast('🧭 ' + ((WFX[(W30.sel || '').slice(3)] || {}).src || WFX_SRC), 'info', 5); sfx('ui'); };
   g('#w30clr').onclick = () => { W30.sel = null; sfx('ui'); renderPanel(); };
   W30.t = W30.t || 0;
 }
