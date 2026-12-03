@@ -131,7 +131,7 @@ const SY_SETS = [
     ['c_sy_buchi_capa', 'Capa blanca', 'White cape', 'back', () => ({ k: 'cape', o: SY.crema, i: SY.blanco, tr: SY.crema }), 24000]]],
   ['ninos', '🥕 ' + L2('Piratas Pequeños', 'Little Pirates'), [
     ['c_sy_ninjin_gorra', 'Gorra roja', 'Red cap', 'head', () => ({ k: 'cap', m: SY.rojo, cover: 'hat' }), 6000],
-    ['c_sy_piman_gorro', 'Gorro verde', 'Green bucket hat', 'head', () => ({ k: 'of_bucket', m: SY.verde, cover: 'hat' }), 6000],
+    ['c_sy_piman_gorro', 'Gorro verde', 'Green bucket hat', 'head', () => ({ k: 'of_bucket', m: SY.verde, s: SY.verde, cover: 'hat' }), 6000],
     ['c_sy_tama_casco', 'Casco amarillo de explorador', 'Yellow explorer helmet', 'head', () => ({ k: 'of_hardhat', m: SY.amarillo, cover: 'hat' }), 6000],
     ['c_sy_ninos_tir', 'Camiseta con tirantes', 'Tee with suspenders', 'body', () => ({ k: 'sy_tirantes', m: SY.crema, t: SY.verde }), 8000],
     ['c_sy_ninos_corto', 'Pantalón corto de aventura', 'Adventure shorts', 'legs', () => ({ k: 'sy_corto', m: SY.marron }), 8000]]]
