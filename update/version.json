@@ -1,25 +1,31 @@
 {
- "build": 346,
- "ver": "7.24",
+ "build": 347,
+ "ver": "7.25",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66603727,
- "sha256": "62a786687c80ebaad371930c8763c2c954581d89e8cb0b285de2fb57f7e70339",
+ "size": 66625734,
+ "sha256": "60cb130b47a3de72e6ed405682e049ce003cbcb92df67f321c111605f25e48db",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44775432,
- "gzSha256": "7f13d387b95e071c15e70ba3c38a495a2392cee590bb7437d1ee094aa9450c47",
+ "gzSize": 44784070,
+ "gzSha256": "13f33b68ffbbfd55546e5dbf8cb5e22143cc1672289380c09fa4d1f190f65456",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Animación más viva: al caminar los brazos se balancean más y, de perfil, el cuerpo se inclina un poco en cada paso (en todos los cuerpos, ropas y también en los aldeanos).",
-   "A veces sale un poco de polvo al pisar.",
-   "Golpes más claros: al recibir daño tu personaje retrocede un poco con un temblor y saltan chispas; los monstruos también retroceden al golpearlos."
+   "Menos botones en combate: tus 4 habilidades ahora van en dos páginas de 2. Toca ⟳ para ver las otras dos (en PC, Tab). Los gestos (carita) están en la página 2.",
+   "Construir en el mapa se movió a ▦ Atajos (🔨). Mientras construyes, el martillo vuelve a salir para terminar.",
+   "Bloquear ahora se ve: tu personaje se cubre con los brazos y aparece una barrera de luz delante.",
+   "Hechizos del mago más vistosos: Inferno (círculo de runas y columna de fuego), Nova Helada (pilares de luz y picos de hielo), Lluvia de Meteoros (zona marcada y meteoros con estela) y Escudo Arcano (esfera de runas). El daño no cambia.",
+   "Armas legendarias en la tienda del portal (solo el dibujo, 30 ✦): Espada Astral, Báculo del Fénix y Arco Aurora, con brillo.",
+   "Arreglo: los botones de atacar, esquivar, gestos y bloquear podían quedarse sin dibujo al volver a la interfaz Clásica."
   ],
   "en": [
-   "Livelier animation: arms swing more when walking and, from the side, the body leans a little on each step (every body type, outfit and villagers too).",
-   "Sometimes a little dust puffs up when you step.",
-   "Clearer hits: when you take damage your character recoils with a small shake and sparks; monsters also recoil when you hit them."
+   "Fewer combat buttons: your 4 skills now sit on two pages of 2. Tap ⟳ to see the other two (Tab on PC). Emotes (smiley) are on page 2.",
+   "Building on the map moved to ▦ Shortcuts (🔨). While building, the hammer shows up again so you can finish.",
+   "Blocking now shows: your character guards with their arms and a light barrier appears in front.",
+   "Flashier mage spells: Inferno (rune circle and fire pillar), Frost Nova (light pillars and ice spikes), Meteor Rain (marked area and trailing meteors) and Arcane Shield (rune sphere). Damage is unchanged.",
+   "Legendary weapons in the portal shop (art only, 30 ✦): Astral Sword, Phoenix Staff and Aurora Bow, with a glow.",
+   "Fix: the attack, dodge, emote and block buttons could lose their icon when switching back to the Classic interface."
   ]
  }
 }

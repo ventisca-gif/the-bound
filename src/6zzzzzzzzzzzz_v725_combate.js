@@ -154,3 +154,14 @@ hookAround('drawEnt', (next, e, cx, cy) => {
   finally { e.atlas = A0; e.anim = an0; e.af = f0; }
   try { v725Barrier(e, cx, cy); } catch (x) { } return r; });
 function v725Spark(P) { const c = { astral: ['#9af8ff', '#ffffff'], fenix: ['#ffb040', '#fff0a0'], aurora: ['#80ffd0', '#ff80d0'] }[P.wlook]; if (!c) return; part(P.x + (Math.random() - 0.5) * 14, P.y - 6 - Math.random() * 18, { vy: -6, vz: 0, life: 0.5, c: c[Math.random() < 0.5 ? 0 : 1], s: 1 }); }
+
+// ---------- arreglo: botones de combate sin icono (Sergio: «hay iconos vacíos: la carita, el dash y el parry») ----------
+// Con un tema guardado (7.21), uitApply corre al cargar antes de que estos botones tengan icono y guarda su contenido
+// vacío como «original»; al volver a Clásica lo restauraba vacío. Si un botón queda sin dibujo, vuelve su icono de siempre.
+const V725_DEF = { bAtk: [['atk'], 40], bDash: [['run'], 24], bEmo: [['emote'], 24], bBlk: [['shield', '#a0d0ff'], 22, '<i class="cdv"></i>'], bBld: [['hammer'], 24], bSkPg: null };
+function v725Drawn(h) { return /<svg|background-position|<img/.test(h || ''); }
+function v725FixIcons() { for (const id in V725_DEF) { const D = V725_DEF[id], b = document.getElementById(id); if (!b || !D || ICON.keys[iconKey(D[0])] === undefined) continue;
+  const html = iconHTML(D[0], D[1]) + (D[2] || '');
+  if (b.dataset.uitO != null && !v725Drawn(b.dataset.uitO)) b.dataset.uitO = html;   // el «original» guardado por el tema
+  if (!v725Drawn(b.innerHTML)) { b.innerHTML = html; b.dataset.ic = 1; } } }
+let V725_FIXT = 0; V33_TICKS.push(dt => { V725_FIXT += dt || 0.016; if (V725_FIXT < 0.5) return; V725_FIXT = 0; try { v725FixIcons(); } catch (e) { } });
