@@ -4,7 +4,7 @@
 
 **Tres versiones (no confundir):** APK original o «de amigos» (`com.thebound.game`, actualizador de GitHub, con franquicias) · Port de Roblox (aparte) · Edición Play Store (`com.thebound.play`, 100 % legal). Lo original (sin franquicias) que se añade al APK original entra solo en Play Store al armarla; lo que tenga franquicias va a `tools/play/excluir.txt` o `reemplazos.txt`. Sergio es hombre; trato en español.
 
-**APK original:** última versión **7.22 · Menos lag** (build 344), publicada por el actualizador. Novedades recientes: 7.22 menos lag (ventanas y familias grandes), 7.17 vida en el mundo, 7.18 el mundo responde, 7.19 nube segura (2 dispositivos por código), 7.20 guía de la nube + arreglos (Copiar en Android, top repetido), 7.21 temas (Clásica por defecto + Dofus, Reino Celestial, Fuego Dracónico, Arcano Neón; con Dofus el inventario es la ficha Características + Inventario). La interfaz **Clásica** debe seguir existiendo y es la predeterminada (Sergio).
+**APK original:** última versión **7.23 · Pasto más suave** (build 345), publicada por el actualizador. Novedades recientes: 7.23 pasto B, 7.22 menos lag (ventanas y familias grandes), 7.17 vida en el mundo, 7.18 el mundo responde, 7.19 nube segura (2 dispositivos por código), 7.20 guía de la nube + arreglos (Copiar en Android, top repetido), 7.21 temas (Clásica por defecto + Dofus, Reino Celestial, Fuego Dracónico, Arcano Neón; con Dofus el inventario es la ficha Características + Inventario). La interfaz **Clásica** debe seguir existiendo y es la predeterminada (Sergio).
 - **Clave del APK original: nueva** (la de la 4.3 se perdió). Alias `thebound`. Está en el Drive de Sergio (carpeta «The Bound – claves», ver abajo); bájala para armar un APK (`THEBOUND_KEYSTORE`, `THEBOUND_SIGNING_PASSWORD`, `python3 tools/apk/build_apk.py`). Nunca en el repo. El APK 7.18 ya se armó con ella; para instalarla encima de un APK viejo hay que desinstalar antes (guardar en la nube). Las Releases de GitHub están vacías (el botón «Descargar APK» del juego no tiene archivo): se puede subir uno ahí.
 - **Nube (Supabase, proyecto `pwlifmvuvisvdtukrdot`):** Sergio ya ejecutó `tools/nube/supabase.sql` (límite de 2 dispositivos activo). El script se puede repetir sin borrar partidas. Para pegarlo desde el móvil hay que activar «Sitio de escritorio» (si no, el editor añade paréntesis).
 
@@ -17,6 +17,14 @@
 - En Play Store ya no hay apuestas (lotería, Coliseo, duelos, caracoles) ni nada de franquicias; `stubs.py` da valor a funciones que el juego usa por su resultado (p. ej. `dfNewAbsorb`, causa del bug de inmortalidad). En línea comparte servidores con el APK original (decisión de Sergio).
 - **Pendientes pedidos/aceptados para más adelante:** actualización obligatoria en Play Store antes de producción; anuncios con recompensa opcionales (AdMob); guardado con Google Play Juegos; más ideas del mundo (pesca en el hielo, mareas, festivales de estación, nidos, niebla matinal, clima que cambia a los monstruos).
 
+
+## 7.23 · Pasto más suave (`src/6zzzzzzzzzz_v723_pasto.js`)
+
+Sergio: «el pasto normal verde es muy saturado» (comparando con RPG de píxeles de Play Store). Vio tres muestras dibujadas con el motor (actual, B suave, C oliva) y eligió **B** para todos los mapas con pasto «y demás».
+- `v723Rgb`: solo verdes (tono 55-175°, a medias en los bordes; S < 0,12 no se toca): saturación × 0,72, tono 4° hacia el amarillo; por encima de 0,5 de saturación se frena más (las matas HD de 7.16 eran verde neón, S = 1). Caché de colores.
+- Suelo: `hookAfter('storeChunk')` sobre el bloque definitivo (después del HD de `v716HD`, también del worker y de los países), solo en casillas `v713IsG`, una vez por lienzo (`cv.v723`). También las puntas del pasto que se mece (`M._v718g`). ~1 ms por bloque HD.
+- Vegetación: `genTree`, `genBush`, `genSapling`, `genReeds`, `genHerb` (hookAfter) y las entradas de `EXTRA_SPR` con nombre de planta (flowerbed, flowerpot, hedge, auroraflower, rainflower, rareFern).
+- Pendiente aceptado por Sergio, con muestra antes: paso 2 animación de personajes, paso 3 interfaces (HUD más limpio, menos nombres flotando), paso 4 efectos (números de daño, subir de nivel, transiciones).
 
 ## 7.22 · Menos lag (ventanas y familias grandes)
 
