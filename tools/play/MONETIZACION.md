@@ -8,7 +8,7 @@
 >   **dispositivo de prueba** en AdMob.
 
 Esta guía es para Sergio. Explica qué cuentas crear, dónde, cuánto cuesta y en qué orden. Lo técnico ya está hecho en el
-juego (`tools/play/android`, `tools/play/src/post_10_tienda.js`). Solo afecta a la edición Play Store
+juego (`tools/play/android`, `src/6zzzzzzzzzzzzzzzzzz_v731_tienda.js`, compartida con el APK original desde la 7.31; allí todo es gratis). Solo afecta a la edición Play Store
 (`com.thebound.play`). El APK original de amigos no cambia y sigue sin tienda.
 
 > Las pantallas de Google cambian de nombre a veces. Si un menú no está exactamente donde dice la guía, busca la palabra
@@ -212,5 +212,5 @@ Todo está en Play Console › The Bound › **Política › Contenido de la app
   respuestas llegan a `window.tbPlayEv(tipo, json)`: `prices`, `owned`, `bought`, `buyPending`, `buyCancel`, `buyFail`,
   `reward`, `adDone`, `adSkip`, `adFail`, `adReady` y `billing`.
 - **Probar en el navegador:** `dist/play_test.html?tbsim=1` simula compras y anuncios.
-- **Producto nuevo:** añádelo a `SHOP` en `post_10_tienda.js`, a `products` en `monetizacion.json` y créalo en Play
+- **Producto nuevo:** añádelo a `SHOP` en `src/6zzzzzzzzzzzzzzzzzz_v731_tienda.js` (y su precio de referencia en `TBP_REF`), a `products` en `monetizacion.json` y créalo en Play
   Console con el mismo ID.

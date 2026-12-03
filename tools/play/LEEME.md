@@ -7,7 +7,7 @@ sigue igual y con todo su contenido. Nunca cambies el actualizador ni el APK ori
 - Compilar: `python3 tools/play/stubs.py && python3 build.py --play` → `dist/play.html` y `dist/play_test.html`.
 - AAB (desde la 1.0.12): `python3 tools/play/build_gradle.py --sdk <SDK de Android> --firmar` (proyecto Gradle en
   `tools/play/android`, con Google Play Billing, AdMob y el aviso de consentimiento UMP). La tienda del juego está en
-  `tools/play/src/post_10_tienda.js` (Pase › 🛒 Tienda). Cuentas, cobros y productos: `tools/play/MONETIZACION.md`.
+  `src/6zzzzzzzzzzzzzzzzzz_v731_tienda.js` (Pase › 🛒 Tienda; compartida desde la 7.31: en el APK original todo sale gratis, `TBP_FREE`). Cuentas, cobros y productos: `tools/play/MONETIZACION.md`.
   `build_aab.py` (dex hecho a mano, sin compras ni anuncios) queda como reserva.
 - No se copia el código: `build.py --play` deja fuera los archivos de `tools/play/excluir.txt` y añade `tools/play/src/`
   (`pre_*.js` al principio, `post_*.js` antes de `zz_hooks_fin.js`). `tools/play/reemplazos.txt` cambia textos.

@@ -1,29 +1,25 @@
 {
- "build": 352,
- "ver": "7.30",
+ "build": 353,
+ "ver": "7.31",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66972939,
- "sha256": "e1feb8e100c35d5f1bb6c930afcbe30dbc1235dc9d173f42ec821193b2745005",
+ "size": 66995452,
+ "sha256": "fba48023c9832c880922c42d594d1f8bbc8f568cabf71229786dfe2be054fc38",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44877262,
- "gzSha256": "be4d252b0d59ed0e9de1a5bfc5e1fc947a652135bf9abc84585d4509c1b10779",
+ "gzSize": 44884350,
+ "gzSha256": "139de5e11a43957574fc171607296173d6651ee96b330aab5c731ee9cead9358",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "❄ Pase de Batalla 2 · Temporada de Invierno: 60 niveles con ropa navideña para todas las partes del cuerpo (Papá Noel, Mamá Noel, elfo y elfa, reno, jerséis, nieve, hada de hielo), el conjunto Carmesí con aureola y alas demoníacas, 6 bailes nuevos y 7 efectos de arma. El Pase 1 sigue: ahora tiene pestañas.",
-   "🛷 Recompensas finales del pase 2: el reno de nariz roja y el Trineo Volador, monturas que vuelan y dejan una estela de luces. 5 gestos navideños con efectos (lanzar regalos, nevada, árbol de luces, muérdago, luces de fiesta) que también ven los demás; los bailes navideños llevan nieve, cascabeles o estrellas.",
-   "⏳ Los dos pases duran 55 días (hasta el 27 de enero de 2027). Los PB valen para los dos a la vez. Al terminar, las recompensas que faltan se bloquean; lo que ya ganaste se queda.",
-   "⚔ Armario › Armas: los aspectos de arma de la Torre de los Portales (se pueden poner y comprar con esencias desde ahí) y los efectos de arma, que valen para cualquier arma, salen al atacar y se ven en línea.",
-   "💃 Todos los bailes mueven los brazos con codo: con los brazos arriba las manos salen junto a la cabeza en vez de quedarse en la barbilla."
+   "🛒 Tienda nueva en Pase › Tienda: el Pase Dorado de Invierno (una fila dorada encima del Pase 2 con 12 recompensas y el Trineo Real Dorado) y el Pack Fundador (efecto de arma Tajo Real, Capa del Fundador, título Fundador y 5.000 de oro).",
+   "🎁 En esta versión todo es gratis: pulsa «Gratis» y lo recibes al momento. Debajo sale el precio que tendrá en Google Play.",
+   "⚡ Recompensas diarias sin anuncios: PB ×2 durante 30 minutos (2 al día) y una bolsa de oro (3 al día), con «Reclamar»."
   ],
   "en": [
-   "❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes for every body part (Santa, Mrs. Claus, elves, reindeer, sweaters, snow, ice fairy), the Crimson set with halo and demon wings, 6 new dances and 7 weapon effects. Pass 1 stays: it now has tabs.",
-   "🛷 Final rewards of pass 2: the red-nosed reindeer and the Flying Sleigh, flying mounts that leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) that others see too; Christmas dances carry snow, bells or stars.",
-   "⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.",
-   "⚔ Wardrobe › Weapons: Portal Tower weapon looks (equip and buy them with essences there) and weapon effects, which work with any weapon, show when attacking and are seen online.",
-   "💃 All dances move the arms with elbows: with arms up the hands show beside the head instead of stopping at the chin."
+   "🛒 New shop in Pass › Shop: the Winter Golden Pass (a golden row on top of Pass 2 with 12 rewards and the Royal Golden Sleigh) and the Founder Pack (Royal Slash weapon effect, Founder Cape, Founder title and 5,000 gold).",
+   "🎁 In this version everything is free: tap «Free» and you get it right away. Below it you can see the price it will have on Google Play.",
+   "⚡ Daily rewards with no ads: PB ×2 for 30 minutes (2 a day) and a bag of gold (3 a day), with «Claim»."
   ]
  }
 }
