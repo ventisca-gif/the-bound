@@ -1,25 +1,23 @@
 {
- "build": 353,
- "ver": "7.31",
+ "build": 354,
+ "ver": "7.32",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66995452,
- "sha256": "fba48023c9832c880922c42d594d1f8bbc8f568cabf71229786dfe2be054fc38",
+ "size": 67013067,
+ "sha256": "ae02570ca2e0ae059e7f4678fdf48389f4db7256cbcd92c1bc8110d5efca85ce",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44884350,
- "gzSha256": "139de5e11a43957574fc171607296173d6651ee96b330aab5c731ee9cead9358",
+ "gzSize": 44890574,
+ "gzSha256": "6509eea8098a4cc31cf369d306d7b226ba0c0411563cc36741d646435dbd7890",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛒 Tienda nueva en Pase › Tienda: el Pase Dorado de Invierno (una fila dorada encima del Pase 2 con 12 recompensas y el Trineo Real Dorado) y el Pack Fundador (efecto de arma Tajo Real, Capa del Fundador, título Fundador y 5.000 de oro).",
-   "🎁 En esta versión todo es gratis: pulsa «Gratis» y lo recibes al momento. Debajo sale el precio que tendrá en Google Play.",
-   "⚡ Recompensas diarias sin anuncios: PB ×2 durante 30 minutos (2 al día) y una bolsa de oro (3 al día), con «Reclamar»."
+   "Pase Dorado · Invierno con ropa rediseñada, dos estilos Carmesí y dos navideños, bastones, auras y efectos de arma.",
+   "Pack Fundador con atuendo imperial y Espada del Fundador. Trineo HD se suma al Trineo Real Dorado en el nivel 60."
   ],
   "en": [
-   "🛒 New shop in Pass › Shop: the Winter Golden Pass (a golden row on top of Pass 2 with 12 rewards and the Royal Golden Sleigh) and the Founder Pack (Royal Slash weapon effect, Founder Cape, Founder title and 5,000 gold).",
-   "🎁 In this version everything is free: tap «Free» and you get it right away. Below it you can see the price it will have on Google Play.",
-   "⚡ Daily rewards with no ads: PB ×2 for 30 minutes (2 a day) and a bag of gold (3 a day), with «Claim»."
+   "Golden Winter Pass with redesigned clothes, two Crimson and two Christmas styles, staff skins, auras and weapon effects.",
+   "Founder Pack gains imperial regalia and the Founder Sword. The HD Sleigh joins the Royal Golden Sleigh at level 60."
   ]
  }
 }
