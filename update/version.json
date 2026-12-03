@@ -1,21 +1,25 @@
 {
- "build": 345,
- "ver": "7.23",
+ "build": 346,
+ "ver": "7.24",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66599183,
- "sha256": "a4c11c26b5d13a07773a6008871cc80134f1a831623e3f475c6d9f1a8185dad1",
+ "size": 66603727,
+ "sha256": "62a786687c80ebaad371930c8763c2c954581d89e8cb0b285de2fb57f7e70339",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44773320,
- "gzSha256": "91749d3dec8d6a995a7c22df431f744253ac7f26ec967cab6a2e58850871f959",
+ "gzSize": 44775432,
+ "gzSha256": "7f13d387b95e071c15e70ba3c38a495a2392cee590bb7437d1ee094aa9450c47",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Pasto más suave: el verde del pasto era muy intenso. Ahora es un verde más natural y cálido en todos los mapas con pasto (Tierras del Vínculo, Perú, México, España, Japón, islas y casas), y también los árboles, arbustos, setos y macizos de flores, para que todo combine. Los personajes y edificios resaltan más."
+   "Animación más viva: al caminar los brazos se balancean más y, de perfil, el cuerpo se inclina un poco en cada paso (en todos los cuerpos, ropas y también en los aldeanos).",
+   "A veces sale un poco de polvo al pisar.",
+   "Golpes más claros: al recibir daño tu personaje retrocede un poco con un temblor y saltan chispas; los monstruos también retroceden al golpearlos."
   ],
   "en": [
-   "Softer grass: the grass green was very intense. It is now a more natural, warmer green on every map with grass (Lands of the Bound, Peru, Mexico, Spain, Japan, islands and houses), and so are trees, bushes, hedges and flower beds, so everything matches. Characters and buildings stand out more."
+   "Livelier animation: arms swing more when walking and, from the side, the body leans a little on each step (every body type, outfit and villagers too).",
+   "Sometimes a little dust puffs up when you step.",
+   "Clearer hits: when you take damage your character recoils with a small shake and sparks; monsters also recoil when you hit them."
   ]
  }
 }
