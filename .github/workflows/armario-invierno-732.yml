@@ -1,0 +1,46 @@
+name: Package The Bound 7.32
+on:
+  push:
+    branches: [codex/armario-invierno-732]
+    paths: ['src/6zzzzzzzzzzzzzzzzzzz_v732_inviernoshop.js']
+permissions:
+  contents: write
+concurrency:
+  group: the-bound-732
+  cancel-in-progress: true
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build the original updater
+        run: |
+          mkdir -p tools/i18n/vendor
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          python3 tools/dev/release.py
+          python3 - <<'PY'
+          import gzip, hashlib, json
+          from pathlib import Path
+          d = Path('update')
+          meta = json.loads((d / 'version.json').read_text())
+          html = (d / 'thebound.html').read_bytes()
+          gz = (d / 'thebound.html.gz').read_bytes()
+          assert meta['build'] == 354 and meta['ver'] == '7.32'
+          assert gzip.decompress(gz) == html
+          assert meta['size'] == len(html) and meta['gzSize'] == len(gz)
+          assert hashlib.sha256(html).hexdigest() == meta['sha256']
+          assert hashlib.sha256(gz).hexdigest() == meta['gzSha256']
+          PY
+      - name: Push the updater package to the same branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Package The Bound 7.32 updater'
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
