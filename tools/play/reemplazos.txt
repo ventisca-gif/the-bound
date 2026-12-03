@@ -1,5 +1,5 @@
 # Edición Play Store: «texto viejo => texto nuevo», en el juego y en template.html (se aplica en python3 build.py --play)
-<div class="tfoot">v7.20 · Guía de la nube</div> => <div class="tfoot">v1.0.4</div>
+<div class="tfoot">v7.21 · Temas de interfaz</div> => <div class="tfoot">v1.0.4</div>
 const MAXLV = 700; => const MAXLV = 600;
 # sin apuestas (la clasificación por edades subía a 18 por «apuestas simuladas»): textos
 L2('Torneos y apuestas', 'Tournaments and bets') => L2('Torneos', 'Tournaments')
@@ -22,3 +22,4 @@ fsSp(M, 'mx_loteria', Z.cx - 6, Z.cy + 6); fsPoi(M, 'pefun', Z.cx - 6, Z.cy + 6,
 , ['apuesta', '🎲 ' + L2('Apuestas de la carrera de caracoles', 'Snail race betting'), L2('Apuesta fichas a un caracol', 'Bet tokens on a snail')]] => ]
 antes de la cena. Apuesta lo que quieras. => antes de la cena. Ya lo verás.
 before dinner. Bet anything. => before dinner. You will see.
+dofus: { n: () => 'Dofus', => dofus: { n: () => L2('Bosque Antiguo', 'Ancient Grove'),

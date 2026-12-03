@@ -1,27 +1,23 @@
 {
- "build": 342,
- "ver": "7.20",
- "date": "2026-12-02",
+ "build": 343,
+ "ver": "7.21",
+ "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66561948,
- "sha256": "abe739072e8245afcd1a66098edb54890ce4108444a9f6c2d4010537b5e690f0",
+ "size": 66589098,
+ "sha256": "b512cc6bcd5604ccbcc0a2c5f92eb415495357a8fc0265e7daff99987714a298",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44758758,
- "gzSha256": "b9f45272472b0176f886df72d1e9612031cf79900d3fb00ee76c4249baebf0c4",
+ "gzSize": 44767807,
+ "gzSha256": "72d89411241e9a4821665b3ffeb3fd3ae40060772541b03d2d48d87f169719ba",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Guía de la nube: en el título, «Nube» › «¿Cómo funciona?» (y en la Lupa) explica el código, el límite de 2 dispositivos, cómo liberar dispositivos y qué pasa al llevar tu partida entre la versión APK y la de Play Store.",
-   "Arreglado: un aldeano del título decía «¡Hola, undefined!».",
-   "Arreglado: el botón «Copiar» (código de cuenta, nube y otros) no copiaba en la app de Android.",
-   "Arreglado: en el Top el mismo jugador salía repetido (al reinstalar o jugar como invitado). Ahora cada héroe tiene su propio identificador y las filas repetidas se juntan."
+   "Temas de interfaz: en Opciones › Interfaz elige Clásica, Dofus, Reino Celestial, Fuego Dracónico o Arcano Neón. Cambian barras, botones, iconos, minimapa, joystick y ventanas. Se guarda en tu móvil.",
+   "Con el tema Dofus, el inventario se abre como ficha de Características + Inventario: tu personaje grande sobre un pedestal, el equipo a los lados, pestañas por categoría y atributos para repartir con «+». Toca un objeto para usarlo o equiparlo."
   ],
   "en": [
-   "Cloud guide: on the title screen, “Cloud” › “How does it work?” (and in the Magnifier) explains the code, the 2-device limit, how to free devices and what happens when you move your save between the APK and the Play Store version.",
-   "Fixed: a villager on the title screen said “Hi, undefined!”.",
-   "Fixed: the “Copy” button (account code, cloud and others) did not copy in the Android app.",
-   "Fixed: the same player appeared several times in the Top (after reinstalling or playing as a guest). Each hero now has its own ID and repeated rows are merged."
+   "Interface themes: in Options › Interface pick Classic, Dofus, Celestial Realm, Dragon Fire or Arcane Neon. Bars, buttons, icons, minimap, joystick and windows change. Saved on your phone.",
+   "With the Dofus theme the inventory opens as a Characteristics + Inventory sheet: your character big on a pedestal, gear on the sides, category tabs and attributes to spend with “+”. Tap an item to use or equip it."
   ]
  }
 }
