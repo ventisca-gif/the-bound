@@ -22,4 +22,4 @@ fsSp(M, 'mx_loteria', Z.cx - 6, Z.cy + 6); fsPoi(M, 'pefun', Z.cx - 6, Z.cy + 6,
 , ['apuesta', '🎲 ' + L2('Apuestas de la carrera de caracoles', 'Snail race betting'), L2('Apuesta fichas a un caracol', 'Bet tokens on a snail')]] => ]
 antes de la cena. Apuesta lo que quieras. => antes de la cena. Ya lo verás.
 before dinner. Bet anything. => before dinner. You will see.
-dofus: { n: () => 'Dofus', => dofus: { n: () => L2('Bosque Antiguo', 'Ancient Grove'),
+'Dofus', d: => L2('Bosque Antiguo', 'Ancient Grove'), d:
