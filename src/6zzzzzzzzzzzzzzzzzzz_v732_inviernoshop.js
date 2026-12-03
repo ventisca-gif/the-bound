@@ -21,15 +21,24 @@ if (TBP_FREE) {
     p.set(x-1,y,v[2]); p.set(x+1,y,v[2]); p.set(x,y-1,v[3]); p.set(x,y+1,v[3]); p.set(x,y,v[4]);
   };
   fitKind('head','shop_diadem',(p,A,s) => {
-    const x=Math.round(A.hx), y=Math.round(A.headTop)+(s.floating?-2:1);
+    const x=Math.round(A.hx), y=Math.round(A.headTop)+1;
     const width=A.side?4:6;
     for(let dx=-width;dx<=width;dx++){
       const k=Math.abs(dx), yy=y+(k>=4?1:0);
       p.set(x+dx,yy,s.m[k===width?1:3]);
       if(k===2||k===width-1) p.set(x+dx,yy-1,s.m[2]);
     }
-    if(!A.up || s.floating) star(p,x+(A.side?A.d*2:0),y-1,s.gem||s.m);
+    if(!A.up) star(p,x+(A.side?A.d*2:0),y-1,s.gem||s.m);
   });
+  fitKind('head','shop_starhalo',(p,A,s) => {
+    const x=Math.round(A.hx), y=Math.round(A.headTop)-2, width=A.side?4:6;
+    for(let dx=-width;dx<=width;dx++){
+      const edge=Math.abs(dx)>=width-1;
+      p.set(x+dx,y+(edge?1:0),s.m[edge?4:3]);
+      if(!edge) p.set(x+dx,y+2,s.m[2]);
+    }
+    star(p,x+(A.side?2*A.d:3),y-1,s.m);
+  },{float:true});
   fitKind('head','shop_noel',(p,A,s) => {
     FITK.head.nv_santa.raw(p,A,s);
     star(p,A.hx+(A.side?A.d*2:0),A.headTop,gold);
@@ -59,7 +68,7 @@ if (TBP_FREE) {
   dre('c_pd_falda',outfit('skirt',champagne,gold,{nvd:['fur_hem','hemchk']}));
   dre('c_pd_botas',outfit('boots',ivory,gold,{nvd:['fur_top','hemchk']}));
   dre('c_pd_capa',{...cape(navy,gold,ivory),pdStitch:'constellation'});
-  dre('c_pd_halo',{k:'shop_diadem',m:gold,floating:true});
+  dre('c_pd_halo',{k:'shop_starhalo',m:gold});
   dre('c_pd_alas',wing(champagne,{pdStitch:'angel'}));
   dre('c_pf_capa',{...cape(violet,gold,gold),pdStitch:'founder'});
 
