@@ -256,20 +256,136 @@ hookAfter('socialPresence', (r, o) => { const P = G.P; if (P && P.wfx && WFX[P.w
 hookAfter('socialRecv', (x, r, pr) => { r.wfx = typeof pr.wf === 'string' && Object.prototype.hasOwnProperty.call(WFX, pr.wf) ? pr.wf : null; });
 function wfxIcon(k, size) { const D = WFX[k], c = D.c; return `<span class="w30fx" style="width:${size}px;height:${size}px;background:radial-gradient(circle at 35% 40%,${c[4]} 0,${c[2]} 30%,${c[1]} 60%,transparent 72%)"></span>`; }
 
+// ---------- monturas navideñas: reno de nariz roja y trineo volador (recompensas finales del pase 2) ----------
+SAVEKEYS.push('nvEmo');
+const NV_PLAY = typeof PLAY_EDITION !== 'undefined' && PLAY_EDITION;
+MOUNTS.nv_reno = { n: NV_PLAY ? L2('Reno Farolito', 'Little Lantern Reindeer') : L2('Rodolfo, el reno', 'Rodolfo the Reindeer'), sp: 2.0, fly: 1, nv: 'reno', pass2: 1, col: ['#3a2010', '#6a3e1e', '#9a6232', '#c8925a'], mane: '#e8d8b8' };
+MOUNTS.nv_trineo = { n: L2('Trineo Volador', 'Flying Sleigh'), sp: 2.25, fly: 1, nv: 'trineo', pass2: 1, col: ['#3a2010', '#6a3e1e', '#9a6232', '#c8925a'], mane: '#e8d8b8' };
+const NVM = { b: ['#3a2010', '#6a3e1e', '#9a6232', '#c8925a'].map(h => C(h)), be: C('#e8d0a8'), an: C('#d8c0a0'), anD: C('#8a6a4a'), nose: C('#ff2a2a'), noseH: C('#ffb0a0'), eye: C('#0a0a10'),
+  red: NVP.rojo, gold: NVP.oro, sack: NVR('#8a5a2a') };
+// reno mirando a la izquierda (x0 = desplazamiento, s = escala del cuerpo)
+function nvReindeerSide(p, x0, y0, f, big) {
+  const B = NVM.b, sc = big ? 1 : 0.72, leg = [0, 2, 0, -2][f % 4], L = (x, y) => [x0 + x * sc, y0 + y * sc];
+  const [bx, by] = L(20, 16); p.ball(bx, by, 13 * sc, 6 * sc, [B[0], B[1], B[2], B[2]]); const [ux, uy] = L(20, 19); p.ball(ux, uy, 8 * sc, 2.4 * sc, [NVM.be, NVM.be, NVM.be, NVM.be]);
+  for (const [x, o] of [[10, leg], [14, -leg], [26, -leg], [30, leg]]) { const [lx, ly] = L(x + o * 0.4, 20); p.rect(Math.round(lx), Math.round(ly), 2, Math.round(9 * sc), B[1]); p.rect(Math.round(lx), Math.round(ly + 8 * sc), 2, 2, B[0]); }
+  const [n0x, n0y] = L(9, 12), [n1x, n1y] = L(5, 4), [n2x, n2y] = L(2, 6), [n3x, n3y] = L(7, 15); p.poly([[n0x, n0y], [n1x, n1y], [n2x, n2y], [n3x, n3y]], B[2]);
+  const [hx, hy] = L(3, 6); p.ball(hx, hy, 4.4 * sc + 0.6, 3.4 * sc + 0.4, [B[1], B[2], B[2], B[3]]);
+  const [ex, ey] = L(2, 5); p.set(Math.round(ex), Math.round(ey), NVM.eye);
+  const [nx, ny] = L(-1, 7); p.ball(nx, ny, 1.6, 1.4, [NVM.nose, NVM.nose, NVM.nose, NVM.noseH]);
+  // astas
+  const [ax, ay] = L(5, 2); const a = Math.round(ax), b = Math.round(ay);
+  for (let i = 0; i < 5; i++) p.set(a + Math.round(i * 0.4), b - i, NVM.an); p.set(a + 2, b - 4, NVM.an); p.set(a + 3, b - 5, NVM.an); p.set(a - 1, b - 3, NVM.an); p.set(a - 2, b - 4, NVM.an); p.set(a + 1, b - 2, NVM.anD);
+  // collar rojo con cascabeles
+  const [cx, cy] = L(8, 11); p.line(Math.round(cx) - 1, Math.round(cy) - 2, Math.round(cx) + 2, Math.round(cy) + 3, NVM.red[2]); p.set(Math.round(cx) + 1, Math.round(cy) + 2, NVM.gold[4]); p.set(Math.round(cx), Math.round(cy) + 1, NVM.gold[3]);
+  const [tx, ty] = L(33, 12); p.rect(Math.round(tx), Math.round(ty), 2, 2, C('#f4f0e8'));
+  return [bx, by];
+}
+function nvReindeerFront(p, cx, y0, f, up, big) {
+  const B = NVM.b, sc = big ? 1 : 0.8, leg = [0, 1, 0, -1][f % 4];
+  p.ball(cx, y0 + 10 * sc, 7 * sc, 8 * sc, [B[0], B[1], B[2], B[2]]); for (const [x, o] of [[-5, leg], [3, -leg]]) p.rect(Math.round(cx + x * sc), Math.round(y0 + 15 * sc), 2, Math.round(7 * sc + o), B[1]);
+  if (!up) { p.ball(cx, y0 + 2 * sc, 4.5 * sc, 5 * sc, [B[1], B[2], B[2], B[3]]); p.set(Math.round(cx - 2), Math.round(y0 + 1 * sc), NVM.eye); p.set(Math.round(cx + 2), Math.round(y0 + 1 * sc), NVM.eye); p.ball(cx, y0 + 5 * sc, 1.6, 1.5, [NVM.nose, NVM.nose, NVM.nose, NVM.noseH]); p.hl(Math.round(cx - 4 * sc), Math.round(y0 + 8 * sc), Math.round(8 * sc), NVM.red[2]); p.set(Math.round(cx), Math.round(y0 + 9 * sc), NVM.gold[4]); }
+  else p.rect(Math.round(cx) - 1, Math.round(y0 + 16 * sc), 2, 3, C('#f4f0e8'));
+  for (const sg of [-1, 1]) { const a = Math.round(cx + sg * 3 * sc), b = Math.round(y0 - 2 * sc); for (let i = 0; i < 4; i++) p.set(a + sg * Math.round(i * 0.5), b - i, NVM.an); p.set(a + sg * 2, b - 4, NVM.an); p.set(a + sg * 3, b - 3, NVM.an); p.set(a - sg, b - 3, NVM.an); }
+}
+hookAround('genMount', (next, k, dir, f) => {
+  const D = MOUNTS[k]; if (!D || !D.nv) return next(k, dir, f);
+  return spr('mntnv' + k + dir + f, () => {
+    const side = dir === 'left' || dir === 'right', up = dir === 'up';
+    if (D.nv === 'reno') {
+      const p = new Pix(side ? 46 : 26, 36);
+      if (side) { nvReindeerSide(p, 6, 10, f, true); p.rect(21, 19, 9, 2, NVM.red[2]); p.hl(21, 21, 9, NVM.gold[3]); p.set(25, 22, NVM.gold[4]); }
+      else nvReindeerFront(p, 13, 8, f, up, true);
+      p.outline(OUTL); return { c: p.canvas(), ax: side ? 26 : 13, ay: 33 };
+    }
+    // trineo
+    if (side) {
+      const p = new Pix(66, 40), R = NVM.red, G1 = NVM.gold, bob = f % 2;
+      nvReindeerSide(p, 0, 14 + bob, f, false);
+      p.line(20, 22 + bob, 33, 25, G1[2]); p.line(20, 24 + bob, 33, 27, G1[1]);
+      // saco de regalos atrás
+      p.ball(57, 13, 6, 6, NVM.sack); p.rect(55, 6, 4, 2, G1[3]); p.rect(51, 9, 4, 4, NVP.verde[3]); p.hl(51, 11, 4, G1[4]); p.rect(60, 8, 3, 3, NVP.azul[3]);
+      // cuerpo del trineo
+      for (let y = 18; y <= 32; y++) { const t = (y - 18) / 14, x0 = Math.round(34 - Math.sin(t * Math.PI) * 4 + (y > 28 ? (y - 28) : 0)), x1 = 63 - (y < 21 ? 21 - y : 0); for (let x = x0; x <= x1; x++) p.set(x, y, x === x0 ? R[4] : x >= x1 - 1 ? R[1] : (y === 18 ? R[4] : (x + y) % 9 === 0 ? R[2] : R[3])); }
+      p.hl(32, 18, 30, G1[4]); p.hl(34, 30, 28, G1[3]); for (let x = 40; x < 60; x += 6) p.set(x, 24, G1[4]);
+      // patines dorados
+      p.hl(30, 36, 34, G1[3]); p.hl(30, 37, 34, G1[1]); p.set(29, 35, G1[3]); p.set(28, 34, G1[3]); p.set(28, 33, G1[4]); p.set(29, 32, G1[3]); p.vl(38, 33, 3, G1[2]); p.vl(56, 33, 3, G1[2]);
+      p.outline(OUTL); return { c: p.canvas(), ax: 46, ay: 35 };
+    }
+    const p = new Pix(36, 48), R = NVM.red, G1 = NVM.gold;
+    if (up) { p.ball(18, 10, 7, 6, NVM.sack); p.rect(16, 3, 4, 2, G1[3]); p.rect(10, 8, 4, 4, NVP.verde[3]); p.rect(23, 7, 4, 4, NVP.azul[3]); }
+    for (let y = 16; y <= 33; y++) for (let x = 3; x <= 32; x++) { if ((y < 18 && (x < 5 || x > 30))) continue; p.set(x, y, x === 3 ? R[4] : x === 32 ? R[1] : y === 16 ? R[4] : (x + y) % 9 === 0 ? R[2] : R[3]); }
+    p.hl(3, 16, 30, G1[4]); p.hl(3, 31, 30, G1[3]); p.set(17, 23, G1[4]); p.set(18, 23, G1[4]); p.set(17, 24, G1[3]); p.set(18, 24, G1[3]);
+    for (const x of [5, 29]) { p.vl(x, 34, 3, G1[2]); p.set(x, 37, G1[3]); }
+    if (!up) nvReindeerFront(p, 18, 34, f, false, false);
+    p.outline(OUTL); return { c: p.canvas(), ax: 18, ay: 33 };
+  });
+});
+// estela de chispas al volar
+V33_TICKS.push(() => { const P = G.P; if (!P || !P.mount || !MOUNTS[P.mount] || !MOUNTS[P.mount].nv || !mountOf(P) || Math.random() > 0.45) return;
+  const bk = P.dir === 'left' ? 18 : P.dir === 'right' ? -18 : 0, by = P.dir === 'up' ? 10 : P.dir === 'down' ? -6 : 0; part(P.x + bk + (Math.random() - 0.5) * 8, P.y + by, { z: 10 + Math.random() * 8, vz: -4, life: 0.8, c: ['#ffd040', '#ffffff', '#ff4040', '#7ae07a'][(Math.random() * 4) | 0], s: 1 }); });
+function nvGiveMount(k) { const P = G.P; P.mounts = P.mounts || []; if (!MOUNTS[k] || P.mounts.includes(k)) return; P.mounts.push(k); P.lastMount = k; if (typeof mountBtn === 'function') mountBtn(); markDirty(true); }
+// en el establo no se venden: se indica que son del pase
+hookAfter('openModal', () => { document.querySelectorAll('#modal [data-egg]').forEach(b => { const D = MOUNTS[b.dataset.egg]; if (D && D.pass2) { const sp = document.createElement('span'); sp.className = 'hint'; sp.textContent = (G.P.mounts || []).includes(b.dataset.egg) ? L2('Tuyo', 'Yours') : L2('Pase de Batalla 2', 'Battle Pass 2'); b.replaceWith(sp); } }); });
+function nvMountImg(k) { try { const s = genMount(k, 'left', 0); return `<img class="p2mt" src="${s.c.toDataURL()}" alt="">`; } catch (e) { errOnce('nvmt', e); return iconHTML(['star', '#ffd040'], 30); } }
+
+// ---------- gestos navideños (con efectos; los ven los demás en línea) ----------
+const NV_EMO = {
+  regalos: { n: L2('Lanzar regalos', 'Throw gifts'), a: 'cheer', t: 2.2, ic: '🎁' },
+  nevada: { n: L2('Nevada mágica', 'Magic snowfall'), a: 'wave', t: 2.8, ic: '❄' },
+  arbol: { n: L2('Árbol de luces', 'Tree of lights'), a: 'cheer', t: 3, ic: '🎄' },
+  muerdago: { n: L2('Muérdago', 'Mistletoe'), a: 'cheer', t: 2.6, ic: '💋' },
+  fuegos: { n: L2('Luces de fiesta', 'Party lights'), a: 'cheer', t: 2.4, ic: '✨' },
+};
+function nvEmoGive(k) { const P = G.P; if (!NV_EMO[k]) return; P.nvEmo = Array.isArray(P.nvEmo) ? P.nvEmo : []; if (!P.nvEmo.includes(k)) P.nvEmo.push(k); markDirty(true); }
+function nvEmoFx(e, k) { const D = NV_EMO[k]; if (!D) return; addFx({ type: 'nvemo', k, x: e.x, y: e.y, dur: D.t, seed: Math.random() * 9 }); if (k === 'regalos') sfx('coin'); else if (k === 'fuegos') sfx('cast'); }
+function nvEmoDo(k) { const P = G.P; if (!P || P.dead || P.job || P.fishing || !(P.nvEmo || []).includes(k) || !NV_EMO[k]) return; doEmote(NV_EMO[k].a); P.emoteT = NV_EMO[k].t; P._neSeq = (P._neSeq || 0) + 1; P._neK = k; nvEmoFx(P, k); netPresence(true); }
+function nvGift(c, x, y, col, rib) { c.fillStyle = col; c.fillRect(Math.round(x) - 3, Math.round(y) - 3, 6, 5); c.fillStyle = rib; c.fillRect(Math.round(x) - 1, Math.round(y) - 3, 2, 5); c.fillRect(Math.round(x) - 3, Math.round(y) - 1, 6, 1); c.fillRect(Math.round(x) - 2, Math.round(y) - 5, 2, 2); c.fillRect(Math.round(x), Math.round(y) - 5, 2, 2); }
+function nvEmoDraw(f, cx, cy) {
+  const c = WFX_CTX, x = Math.round(f.x - cx), y = Math.round(f.y - cy), T = f.t, k = T / f.dur;
+  c.save(); c.globalAlpha = k > 0.85 ? (1 - k) / 0.15 : 1;
+  if (f.k === 'regalos') { const cols = [['#d81828', '#ffd040'], ['#1e8a3a', '#ffffff'], ['#2a5aa8', '#ffd040'], ['#e05a8a', '#ffffff'], ['#e8b830', '#d81828']]; f.pop = f.pop || [];
+    for (let i = 0; i < 5; i++) { const t0 = i * 0.18, u = clamp((T - t0) / 0.9, 0, 1); if (T < t0) continue; const a = -Math.PI / 2 + (i - 2) * 0.55 + Math.sin(f.seed + i) * 0.1, dist = 44 * u, gx = x + Math.cos(a) * dist * 1.1, gy = y + Math.sin(a + Math.PI / 2) * 6 * u - 18 - Math.sin(u * Math.PI) * 30 + u * 18;
+      if (u < 1) nvGift(c, gx, gy, cols[i][0], cols[i][1]); else if (!f.pop[i]) { f.pop[i] = 1; burst(f.x + Math.cos(a) * 48, f.y, 10, { sp: 40, up: 50, g: 80, life: 0.9, c: [cols[i][0], cols[i][1], '#ffffff'] }); } } }
+  else if (f.k === 'nevada') { c.fillStyle = 'rgba(240,248,255,0.85)'; for (const [dx, r] of [[-8, 6], [0, 8], [9, 6]]) { c.beginPath(); c.ellipse(x + dx, y - 52, r, r * 0.6, 0, 0, 7); c.fill(); }
+    if (Math.random() < 0.7) part(f.x + (Math.random() - 0.5) * 50, f.y + (Math.random() - 0.5) * 16, { z: 44, vz: -18, g: 0, vx: (Math.random() - 0.5) * 8, life: 2, c: Math.random() < 0.5 ? '#ffffff' : '#c8f0ff', s: Math.random() < 0.3 ? 2 : 1 }); }
+  else if (f.k === 'arbol') { const g = Math.min(1, T / 0.5), tx = x + 18, base = y; const h = Math.round(30 * g);
+    c.fillStyle = '#6a3e1e'; c.fillRect(tx - 1, base - 4, 3, 4); for (let i = 0; i < 3; i++) { const w = (12 - i * 3) * g, yy = base - 4 - i * h / 3.4; c.fillStyle = i % 2 ? '#1e8a3a' : '#145c2a'; c.beginPath(); c.moveTo(tx - w, yy); c.lineTo(tx + w + 1, yy); c.lineTo(tx + 0.5, yy - h / 2.4); c.closePath(); c.fill(); }
+    const L = ['#ff4040', '#ffd040', '#40a0ff', '#ff60c0', '#7ae07a']; for (let i = 0; i < 9; i++) { const yy = base - 6 - (i * 3) * g, xx = tx + Math.round(Math.sin(i * 2.3 + f.seed) * (10 - i) * g * 0.8); if (((T * 6 + i) | 0) % 2) { c.fillStyle = L[i % 5]; c.fillRect(xx, yy, 2, 2); } }
+    c.fillStyle = '#ffd040'; const sy = base - 4 - h - 1; c.fillRect(tx - 1, sy - 1, 3, 3); c.fillRect(tx, sy - 3, 1, 7); c.fillRect(tx - 3, sy, 7, 1); }
+  else if (f.k === 'muerdago') { const yy = y - 54 + Math.sin(T * 4) * 1.5; c.fillStyle = '#1e8a3a'; c.beginPath(); c.ellipse(x - 4, yy, 4, 2, -0.5, 0, 7); c.fill(); c.beginPath(); c.ellipse(x + 4, yy, 4, 2, 0.5, 0, 7); c.fill(); c.fillStyle = '#d81828'; c.fillRect(x - 1, yy - 1, 2, 2); c.fillRect(x + 1, yy + 1, 2, 2); c.fillStyle = '#e8b830'; c.fillRect(x, yy - 6, 1, 5);
+    if (Math.random() < 0.18) burst(f.x + (Math.random() - 0.5) * 10, f.y - 34, 1, { sp: 10, up: 30, g: -20, life: 1.1, c: ['#ff5a8a', '#ffb0c8', '#d81828'] }); }
+  else if (f.k === 'fuegos') { const cols = ['#ff4040', '#7ae07a', '#ffd040', '#40a0ff', '#ff60c0']; f.b = f.b || [];
+    for (let i = 0; i < 4; i++) { const t0 = i * 0.45, u = (T - t0) / 0.7; if (u < 0 || u > 1) continue; const bx = x + Math.sin(f.seed + i * 2.1) * 26, by = y - 50 - (i % 2) * 10, r = 4 + u * 16; if (!f.b[i]) { f.b[i] = 1; sfx('ui'); }
+      c.globalAlpha = 1 - u; for (let j = 0; j < 10; j++) { const a = j / 10 * Math.PI * 2 + i; c.fillStyle = cols[(i + j) % 5]; c.fillRect(Math.round(bx + Math.cos(a) * r), Math.round(by + Math.sin(a) * r * 0.8), 2, 2); } c.globalAlpha = 1; } }
+  c.restore();
+}
+hookBefore('drawFx', (f, cx, cy) => { if (f && f.type === 'nvemo') { nvEmoDraw(f, cx, cy); return HOOK_SKIP; } });
+hookAfter('socialPresence', (r, o) => { const P = G.P; if (P && P._neSeq && NV_EMO[P._neK]) o.ne = [P._neK, P._neSeq]; });
+hookAfter('socialRecv', (x, r, pr) => { const a = pr.ne; if (!Array.isArray(a) || !Object.prototype.hasOwnProperty.call(NV_EMO, a[0])) return; const sq = +a[1] || 0; if (r._neSeq === undefined) { r._neSeq = sq; return; } if (sq !== r._neSeq) { r._neSeq = sq; if (G.P && r.map === G.P.map) nvEmoFx(r, a[0]); } });
+hookAfter('emoPopHTML', h => { const P = G.P, own = (P && P.nvEmo || []).filter(k => NV_EMO[k]); if (!own.length) return h + `<b>❄ ${L2('Gestos navideños', 'Christmas gestures')}</b><small>${L2('Se consiguen en el Pase de Batalla 2.', 'Get them in Battle Pass 2.')}</small>`;
+  return h + `<b>❄ ${L2('Gestos navideños', 'Christmas gestures')}</b><div class="emorow">${own.map(k => `<button class="btn sm" data-nve="${k}">${NV_EMO[k].ic} ${esc(NV_EMO[k].n)}</button>`).join('')}</div>`; });
+hookAfter('toggleEmoPop', () => { const pop = document.getElementById('emoPop'); if (!pop || pop.hidden) return; pop.querySelectorAll('[data-nve]').forEach(b => b.onclick = () => { pop.hidden = true; nvEmoDo(b.dataset.nve); }); });
+// los bailes navideños llevan su propio efecto
+const NV_DFX = { villancico: ['#ffffff', '#c8f0ff'], campanas: ['#ffd040', '#fff0a0'], reno: ['#ff4040', '#ffd040'], patinaje: ['#c8f0ff', '#ffffff', '#8ad0f0'], bola: ['#ffffff', '#e8f0ff'], estrella: ['#ffd040', '#ffffff', '#ff60c0'] };
+function nvDanceFx(e, dt) { const cols = NV_DFX[e.dk]; if (!cols || Math.random() > dt * 6) return; const snow = e.dk === 'villancico' || e.dk === 'patinaje' || e.dk === 'bola';
+  part(e.x + (Math.random() - 0.5) * 30, e.y + (Math.random() - 0.5) * 8, snow ? { z: 40, vz: -14, g: 0, vx: (Math.random() - 0.5) * 6, life: 1.8, c: cols[(Math.random() * cols.length) | 0], s: 1 } : { z: 20 + Math.random() * 14, vz: 14, g: -6, life: 0.9, c: cols[(Math.random() * cols.length) | 0], s: Math.random() < 0.3 ? 2 : 1 }); }
+hookAfter('updatePlayer', (r, dt) => { const P = G.P; if (P && P.anim === 'dance' && P.dk && NV_DFX[P.dk]) nvDanceFx(P, dt || 0.016); });
+hookAfter('updateRemotes', (r, dt) => { const P = G.P; if (!P || !G.remote) return; for (const e of G.remote.values()) if (e.map === P.map && e.anim === 'dance' && e.dk && NV_DFX[e.dk]) nvDanceFx(e, dt || 0.016); });
+
 // ---------- pase 2: recompensas ----------
 const PASS2_LV = 60, PASS2_XP = 500;
 const PR2 = [
-  ['gold', 800], ['cos', 'c_nv_gorro_noel'], ['dance', 'villancico'], ['item', 'pocion2', 5], ['cos', 'c_nv_jersey_reno'], ['wfx', 'caramelo'], ['cos', 'c_nv_pantalon_noel'], ['gold', 2000], ['cos', 'c_nv_botas_noel'], ['cos', 'c_nv_traje_noel'],
-  ['dance', 'campanas'], ['cos', 'c_nv_gorro_lana'], ['item', 'piedra1', 3], ['cos', 'c_nv_orejeras'], ['cos', 'c_nv_jersey_arbol'], ['wfx', 'luces'], ['cos', 'c_nv_gorro_elfo'], ['cos', 'c_nv_tunica_elfo'], ['cos', 'c_nv_mallas_elfo'], ['cos', 'c_nv_zapatos_elfo'],
-  ['gold', 4000], ['dance', 'reno'], ['cos', 'c_nv_astas'], ['cos', 'c_nv_reno_traje'], ['cos', 'c_nv_pantalon_reno'], ['cos', 'c_nv_pezunas'], ['item', 'piedra2', 2], ['wfx', 'escarcha'], ['cos', 'c_nv_gorro_elfa'], ['cos', 'c_nv_vestido_elfa'],
-  ['cos', 'c_nv_falda_elfa'], ['gold', 8000], ['dance', 'patinaje'], ['cos', 'c_nv_abrigo_nieve'], ['cos', 'c_nv_botas_nieve'], ['cos', 'c_nv_capa_copos'], ['cos', 'c_nv_corona_acebo'], ['item', 'pocion3', 10], ['cos', 'c_nv_gorro_mama'], ['cos', 'c_nv_vestido_noel'],
-  ['cos', 'c_nv_falda_noel'], ['cos', 'c_nv_capa_noel'], ['wfx', 'estrella'], ['gold', 15000], ['dance', 'bola'], ['cos', 'c_nv_saco'], ['cos', 'c_nv_tiara_copo'], ['cos', 'c_nv_vestido_hielo'], ['cos', 'c_nv_alas_hielo'], ['wfx', 'aurora'],
-  ['item', 'piedra3', 2], ['dance', 'estrella'], ['gold', 25000], ['wfx', 'sombra'], ['cos', 'c_cr_botas'], ['cos', 'c_cr_pantalon'], ['cos', 'c_cr_tunica'], ['cos', 'c_cr_alas'], ['cos', 'c_cr_aureola'], ['wfx', 'carmesi'],
+  ['gold', 800], ['cos', 'c_nv_gorro_noel'], ['dance', 'villancico'], ['emo', 'nevada'], ['cos', 'c_nv_jersey_reno'], ['wfx', 'caramelo'], ['cos', 'c_nv_pantalon_noel'], ['gold', 2000], ['cos', 'c_nv_botas_noel'], ['cos', 'c_nv_traje_noel'],
+  ['dance', 'campanas'], ['cos', 'c_nv_gorro_lana'], ['emo', 'arbol'], ['cos', 'c_nv_orejeras'], ['cos', 'c_nv_jersey_arbol'], ['wfx', 'luces'], ['cos', 'c_nv_gorro_elfo'], ['cos', 'c_nv_tunica_elfo'], ['cos', 'c_nv_mallas_elfo'], ['cos', 'c_nv_zapatos_elfo'],
+  ['gold', 4000], ['dance', 'reno'], ['cos', 'c_nv_astas'], ['cos', 'c_nv_reno_traje'], ['cos', 'c_nv_pantalon_reno'], ['cos', 'c_nv_pezunas'], ['emo', 'muerdago'], ['wfx', 'escarcha'], ['cos', 'c_nv_gorro_elfa'], ['cos', 'c_nv_vestido_elfa'],
+  ['cos', 'c_nv_falda_elfa'], ['gold', 8000], ['dance', 'patinaje'], ['cos', 'c_nv_abrigo_nieve'], ['cos', 'c_nv_botas_nieve'], ['cos', 'c_nv_capa_copos'], ['cos', 'c_nv_corona_acebo'], ['emo', 'fuegos'], ['cos', 'c_nv_gorro_mama'], ['cos', 'c_nv_vestido_noel'],
+  ['cos', 'c_nv_falda_noel'], ['cos', 'c_nv_capa_noel'], ['wfx', 'estrella'], ['wfx', 'sombra'], ['dance', 'bola'], ['cos', 'c_nv_saco'], ['cos', 'c_nv_tiara_copo'], ['cos', 'c_nv_vestido_hielo'], ['cos', 'c_nv_alas_hielo'], ['wfx', 'aurora'],
+  ['cos', 'c_cr_botas'], ['dance', 'estrella'], ['emo', 'regalos'], ['cos', 'c_cr_pantalon'], ['cos', 'c_cr_tunica'], ['cos', 'c_cr_alas'], ['cos', 'c_cr_aureola'], ['wfx', 'carmesi'], ['mnt', 'nv_reno'], ['mnt', 'nv_trineo'],
 ];
-function pr2Name(r) { return r[0] === 'wfx' ? L2('Efecto de arma: ', 'Weapon effect: ') + WFX[r[1]].n : r[0] === 'dance' ? L2('Baile: ', 'Dance: ') + DANCES[r[1]].n : r[0] === 'gold' ? fmt(r[1]) + L2(' oro', ' gold') : prName(r); }
+function pr2Name(r) { return r[0] === 'mnt' ? L2('Montura: ', 'Mount: ') + MOUNTS[r[1]].n : r[0] === 'emo' ? L2('Gesto: ', 'Gesture: ') + NV_EMO[r[1]].n : r[0] === 'item' && ITEMS[r[1]] ? ITEMS[r[1]].n + (r[2] > 1 ? ' ×' + r[2] : '') : r[0] === 'wfx' ? L2('Efecto de arma: ', 'Weapon effect: ') + WFX[r[1]].n : r[0] === 'dance' ? L2('Baile: ', 'Dance: ') + DANCES[r[1]].n : r[0] === 'gold' ? fmt(r[1]) + L2(' oro', ' gold') : prName(r); }
 function pass2State() { const P = G.P; P.pass2 = P.pass2 && typeof P.pass2 === 'object' ? P.pass2 : { xp: 0, lv: 0 }; P.pass2.lv = clamp(P.pass2.lv | 0, 0, PASS2_LV); P.pass2.xp = Math.max(0, +P.pass2.xp || 0); return P.pass2; }
 function grantPass2(lv) { const r = PR2[lv - 1], P = G.P; if (!r) return;
-  if (r[0] === 'gold') P.gold += r[1]; else if (r[0] === 'dance') { danceCollection(P); if (!P.dances.includes(r[1])) P.dances.push(r[1]); } else if (r[0] === 'cos') giveCosmetic(r[1], true); else if (r[0] === 'wfx') wfxGive(r[1], true); else if (ITEMS[r[1]]) giveItem(r[1], r[2] || 1, true);
+  if (r[0] === 'gold') P.gold += r[1]; else if (r[0] === 'dance') { danceCollection(P); if (!P.dances.includes(r[1])) P.dances.push(r[1]); } else if (r[0] === 'cos') giveCosmetic(r[1], true); else if (r[0] === 'wfx') wfxGive(r[1], true); else if (r[0] === 'mnt') nvGiveMount(r[1]); else if (r[0] === 'emo') nvEmoGive(r[1]); else if (ITEMS[r[1]]) giveItem(r[1], r[2] || 1, true);
   banner('❄ ' + L2('Pase 2 · nivel ', 'Pass 2 · level ') + lv, pr2Name(r)); sfx('level'); markDirty(true); }
 function pass2Xp(n) { if (!G.P || passLocked(2)) return; const S = pass2State(); if (S.lv >= PASS2_LV) return; S.xp += n; while (S.lv < PASS2_LV && S.xp >= PASS2_XP) { S.xp -= PASS2_XP; S.lv++; grantPass2(S.lv); } if (S.lv >= PASS2_LV) S.xp = 0; uiDirty.hud = true; }
 // los PB valen para los dos pases; acabada la temporada ya no suben
@@ -286,15 +402,17 @@ function p2Bind(B) { B.querySelectorAll('[data-p2t]').forEach(b => b.onclick = (
 function p2Thumb(r) {
   if (r[0] === 'cos' && COSM[r[1]]) { const sl = COSM[r[1]].slot; return `<img class="p2im" data-sl="${sl}" data-th="${r[1]}" alt="">`; }
   if (r[0] === 'wfx') return wfxIcon(r[1], 34);
+  if (r[0] === 'mnt') return nvMountImg(r[1]);
+  if (r[0] === 'emo') return `<span class="p2emo">${NV_EMO[r[1]].ic}</span>`;
   return iconHTML(r[0] === 'dance' ? ['note', '#ff7ab0'] : prIcon(r), 30);
 }
 function p2Render(B) {
   const P = G.P, S = pass2State(), S1 = passState(), lock = passLocked(2), sel = P2UI.sel >= 0 ? PR2[P2UI.sel] : null;
   const ms = S1.ms.map(m => { const t = PM[m.i]; return `<div class="p2ms"><b>${esc(msText(m))}</b><small>${Math.min(m.p, t[2])}/${t[2]} · +${t[3]} PB</small><div class="bar xp"><i style="width:${(100 * Math.min(1, m.p / t[2])).toFixed(0)}%"></i></div></div>`; }).join('');
-  const track = PR2.map((r, i) => { const lv = i + 1, got = S.lv >= lv; return `<div role="button" class="p2c ${got ? 'got' : ''} ${lv === S.lv + 1 ? 'next' : ''} ${r[0] === 'wfx' ? 'fx' : ''} ${lv % 10 === 0 ? 'big' : ''} ${P2UI.sel === i ? 'sel' : ''}" data-p2c="${i}"><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb(r)}</div><span>${esc(pr2Name(r))}</span>${got ? '<i>✓</i>' : lock ? '<i>🔒</i>' : ''}</div>`; }).join('');
+  const track = PR2.map((r, i) => { const lv = i + 1, got = S.lv >= lv; return `<div role="button" class="p2c ${got ? 'got' : ''} ${lv === S.lv + 1 ? 'next' : ''} ${r[0] === 'wfx' ? 'fx' : r[0] === 'mnt' ? 'mnt' : ''} ${lv % 10 === 0 ? 'big' : ''} ${P2UI.sel === i ? 'sel' : ''}" data-p2c="${i}"><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb(r)}</div><span>${esc(pr2Name(r))}</span>${got ? '<i>✓</i>' : lock ? '<i>🔒</i>' : ''}</div>`; }).join('');
   const pct = S.lv >= PASS2_LV ? 100 : (100 * S.xp / PASS2_XP);
   let det = '';
-  if (sel) { const got = S.lv > P2UI.sel; det = `<div class="p2det"><div class="p2th big">${p2Thumb(sel)}</div><div><b>${esc(pr2Name(sel))}</b><small>${L2('Nivel ', 'Level ')}${P2UI.sel + 1} · ${got ? '✓ ' + L2('Conseguido', 'Earned') : lock ? '🔒 ' + L2('Temporada terminada', 'Season over') : L2('Sube el pase para conseguirlo', 'Level up the pass to get it')}</small></div>${sel[0] === 'cos' || sel[0] === 'wfx' ? `<button class="btn sm gold" id="p2try">👁 ${L2('Probar en el armario', 'Try in wardrobe')}</button>` : sel[0] === 'dance' ? `<button class="btn sm gold" id="p2dz" ${P.dances.includes(sel[1]) ? '' : 'disabled'}>💃 ${L2('Bailar', 'Dance')}</button>` : ''}</div>`; }
+  if (sel) { const got = S.lv > P2UI.sel; det = `<div class="p2det"><div class="p2th big">${p2Thumb(sel)}</div><div><b>${esc(pr2Name(sel))}</b><small>${L2('Nivel ', 'Level ')}${P2UI.sel + 1} · ${got ? '✓ ' + L2('Conseguido', 'Earned') : lock ? '🔒 ' + L2('Temporada terminada', 'Season over') : L2('Sube el pase para conseguirlo', 'Level up the pass to get it')}</small></div>${sel[0] === 'cos' || sel[0] === 'wfx' ? `<button class="btn sm gold" id="p2try">👁 ${L2('Probar en el armario', 'Try in wardrobe')}</button>` : sel[0] === 'emo' ? `<button class="btn sm gold" id="p2emo" ${(P.nvEmo || []).includes(sel[1]) ? '' : 'disabled'}>${NV_EMO[sel[1]].ic} ${L2('Usar', 'Use')}</button>` : sel[0] === 'mnt' ? `<button class="btn sm gold" id="p2mnt" ${(P.mounts || []).includes(sel[1]) ? '' : 'disabled'}>🛷 ${L2('Montar', 'Ride')}</button>` : sel[0] === 'dance' ? `<button class="btn sm gold" id="p2dz" ${P.dances.includes(sel[1]) ? '' : 'disabled'}>💃 ${L2('Bailar', 'Dance')}</button>` : ''}</div>`; }
   B.innerHTML = `<div class="frame passw p2w">${p2TabsHTML()}
     <div class="p2hero"><div class="p2snow"></div><div class="p2ttl"><b>❄ ${L2('Pase de Batalla 2', 'Battle Pass 2')}</b><span>${L2('Temporada de Invierno', 'Winter Season')}</span><small class="${lock ? 'p2end' : ''}">${passLeftTxt(2)}</small></div>
       <div class="p2lv"><div class="p2num">${S.lv}<small>/${PASS2_LV}</small></div><div class="bar xp big"><i style="width:${pct.toFixed(1)}%"></i></div><small>${S.lv >= PASS2_LV ? L2('¡Pase completado!', 'Pass complete!') : lock ? L2('Ya no se ganan PB', 'No more PB') : S.xp + '/' + PASS2_XP + ' PB'}</small></div></div>
@@ -305,6 +423,8 @@ function p2Render(B) {
   B.querySelectorAll('[data-p2c]').forEach(c => c.onclick = () => { const i = +c.dataset.p2c; P2UI.sel = P2UI.sel === i ? -1 : i; sfx('ui'); renderPanel(); });
   const tb = B.querySelector('#p2try'); if (tb) tb.onclick = () => { const r = sel; if (r[0] === 'cos') { wdMode = 'cos'; wdSlot = COSM[r[1]].slot; W28.sel = r[1]; W28.sets = false; } else { wdMode = 'wpn'; W30.sel = 'fx:' + r[1]; } panelTab = 'wardrobe'; renderPanel(); sfx('ui'); };
   const dz = B.querySelector('#p2dz'); if (dz) dz.onclick = () => { closePanel(); doDance(sel[1]); };
+  const be = B.querySelector('#p2emo'); if (be) be.onclick = () => { closePanel(); nvEmoDo(sel[1]); };
+  const bm = B.querySelector('#p2mnt'); if (bm) bm.onclick = () => { closePanel(); const P2 = G.P; if (typeof mountRide === 'function' && P2.mount) mountRide(sel[1]); else { P2.lastMount = sel[1]; if (!P2.mount) toggleMount(); } };
   B.querySelectorAll('img.p2im').forEach(im => W28_Q.push(im)); if (!W28_RUN) w28Pump();
   const nx = B.querySelector(P2UI.sel >= 0 ? '.p2c.sel' : '.p2c.next'); if (nx) setTimeout(() => nx.scrollIntoView({ block: 'nearest', inline: 'center' }), 30);
 }
@@ -374,7 +494,7 @@ hookAround('drawWardrobePreview', (next, dt) => { if (wdMode === 'wpn') { w30Pre
 .p2ttl{position:relative;display:flex;flex-direction:column}.p2ttl b{font-size:1.25em;color:#fff;text-shadow:0 2px 0 #0a1830}.p2ttl span{color:#ffd27a}.p2ttl small{color:#d0e8ff}.p2ttl .p2end{color:#ff9a9a}
 .p2lv{position:relative;min-width:40%;text-align:center}.p2num{font-size:1.9em;color:#fff;line-height:1}.p2num small{font-size:.5em;color:#d0e8ff}.p2lv small{color:#d0e8ff}
 .p2track{display:flex;gap:.4em;overflow-x:auto;padding:.4em .1em .6em}.p2c{position:relative;flex:none;width:84px;display:flex;flex-direction:column;align-items:center;gap:2px;background:#16263c;border:2px solid #3a5a80;border-radius:.5em;padding:4px 3px;font-size:.66em;text-align:center;color:#d8e8ff;cursor:pointer;line-height:1.1}
-.p2c small{color:#9ad8ff}.p2c span{max-height:2.3em;overflow:hidden}.p2c>i{position:absolute;top:2px;right:4px;font-style:normal;color:#7ae07a}.p2c.got{background:#1a3a2a;border-color:#7ae07a}.p2c.next{border-color:#ffd040;box-shadow:0 0 0 2px #ffd04066}.p2c.big{border-color:#ff6a6a;background:#3a1a24}.p2c.fx{background:#2a1a3a;border-color:#c080ff}.p2c.sel{outline:2px solid #fff}
+.p2c small{color:#9ad8ff}.p2c span{max-height:2.3em;overflow:hidden}.p2c>i{position:absolute;top:2px;right:4px;font-style:normal;color:#7ae07a}.p2c.got{background:#1a3a2a;border-color:#7ae07a}.p2c.next{border-color:#ffd040;box-shadow:0 0 0 2px #ffd04066}.p2c.big{border-color:#ff6a6a;background:#3a1a24}.p2c.fx{background:#2a1a3a;border-color:#c080ff}.p2c.mnt{background:#3a2a10;border-color:#ffd040;box-shadow:0 0 6px #ffd04088}.p2mt{image-rendering:pixelated;max-height:44px}.p2emo{font-size:26px;line-height:1}.p2c.sel{outline:2px solid #fff}
 .p2th{width:62px;height:46px;display:flex;align-items:center;justify-content:center;background:#0c1626;border-radius:4px}.p2th.big{width:86px;height:64px;flex:none}.p2th img{image-rendering:pixelated;max-width:100%;max-height:100%}
 .p2det{display:flex;gap:.6em;align-items:center;background:#16263c;border:2px solid #9ad8ff;border-radius:.5em;padding:.4em;margin:.3em 0}.p2det b{color:#fff;display:block}.p2det small{color:#c8d8f0}.p2det>div:nth-child(2){flex:1}
 .p2mss{display:grid;grid-template-columns:repeat(auto-fill,minmax(14em,1fr));gap:.4em}.p2ms{background:#16263c;border:2px solid #3a5a80;border-radius:.5em;padding:.35em}.p2ms b{display:block;font-size:.85em}.p2ms small{color:#9ad8ff;font-size:.75em}
@@ -386,7 +506,15 @@ hookAround('drawWardrobePreview', (next, dt) => { if (wdMode === 'wpn') { w30Pre
 
 if (typeof GSIS !== 'undefined') GSIS.unshift(['v730_pase2', '❄ ' + L2('Pase de Batalla 2 y efectos de arma (7.30)', 'Battle Pass 2 and weapon effects (7.30)'), () => [
   L2('❄ Pase de Batalla 2 · Temporada de Invierno: 60 niveles con ropa navideña (Papá Noel, Mamá Noel, elfo y elfa, reno, jerséis, hada de hielo), el conjunto Carmesí, 6 bailes nuevos y 7 efectos de arma. Ábrelo en el Pase con la pestaña ❄.', '❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.'),
+  L2('🛷 Recompensas finales del pase 2: ' + MOUNTS.nv_reno.n + ' y el Trineo Volador, monturas que vuelan (también sobre el agua) y dejan una estela de luces. 5 gestos navideños con efectos (lanzar regalos, nevada, árbol de luces, muérdago, luces de fiesta) en el botón de gestos; los bailes navideños llevan nieve, cascabeles o estrellas.', '🛷 Final rewards of pass 2: ' + MOUNTS.nv_reno.n + ' and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.'),
   L2('⏳ Los dos pases duran 55 días (hasta el 27 de enero de 2027). Los PB valen para los dos a la vez. Al terminar, las recompensas que faltan se bloquean; lo que ganaste se queda.', '⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.'),
   L2('⚔ Armario › Armas: los aspectos de arma de la Torre de los Portales (también se compran ahí con esencias) y los efectos de arma, que valen para cualquier arma y se ven en línea.', '⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.'),
   L2('💃 Todos los bailes mueven los brazos con codo; con los brazos arriba las manos salen junto a la cabeza.', '💃 All dances move the arms with elbows; with arms up the hands show beside the head.'),
 ]]);
+
+// v7.30: textos de las misiones del pase en inglés (sirven a los dos pases)
+const PM_EN = { 'Derrota {n} enemigos': 'Defeat {n} enemies', 'Derrota {n} enemigos de élite': 'Defeat {n} elite enemies', 'Derrota a un jefe': 'Defeat a boss',
+  'Tala {n} árboles': 'Chop {n} trees', 'Mina {n} vetas': 'Mine {n} veins', 'Recolecta {n} hierbas': 'Gather {n} herbs', 'Pesca {n} peces': 'Catch {n} fish',
+  'Fabrica {n} objetos': 'Craft {n} items', 'Completa {n} misión': 'Complete {n} quest', 'Habla con {n} personas': 'Talk to {n} people', 'Baila una vez': 'Dance once',
+  'Derrota {n} enemigos en una cueva': 'Defeat {n} enemies in a cave', 'Viaja {n} vez en tren': 'Ride the train {n} time', 'Excava {n} montículos': 'Dig {n} mounds', 'Cosecha {n} veces': 'Harvest {n} times' };
+hookAfter('msText', (r, m) => { if (!LANG_EN || !m || !PM[m.i]) return; const t = PM[m.i], en = PM_EN[t[4]]; return en ? en.replace('{n}', t[2]) : undefined; });
