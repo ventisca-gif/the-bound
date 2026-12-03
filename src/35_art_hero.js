@@ -188,7 +188,8 @@ function drawHero(p, L, dir, anim, f) {
   const drawArm = (sx, sy, dx, dy, back) => { TG(3);
 
     if(ps.danceJoints){
-      const aw=B.aw,alen=B.al*1.08,tx=sx+dx,ty=sy+B.al+dy;
+      // 7.30: con los brazos arriba la mano llega por encima de la cabeza (al lado, no tapada por ella)
+      const aw=B.aw,upA=Math.max(0,-(B.al+dy)),lift2=Math.min(upA,B.hry*1.2),sg2=sx<cx?-1:1,k2=Math.min(1,upA/5),wantX=cx+sg2*(B.hrx+1)-(sg2>0?0:aw-1),tx0b=sx+dx,tx=upA>0&&!side?(sg2>0?Math.max(tx0b,lerp(tx0b,wantX,k2)):Math.min(tx0b,lerp(tx0b,wantX,k2))):tx0b,ty=sy+B.al+dy-lift2,alen=B.al*1.08+lift2*1.6;
       let vx=tx-sx,vy=ty-sy,dd=Math.hypot(vx,vy)||1;
       const reach=Math.min(alen*.985,Math.max(1.4,dd));vx=vx/dd*reach;vy=vy/dd*reach;dd=reach;
       const hx2=sx+vx,hy2=sy+vy,half=alen*.5,lift=Math.sqrt(Math.max(0,half*half-dd*dd*.25));
