@@ -281,7 +281,7 @@ h2,h3{text-shadow:0 2px 0 #2a0e04}
 /* título */
 .logo canvas{display:block;margin:0 auto;width:min(92vw,calc(var(--lw) * 1px * var(--ls)));image-rendering:pixelated;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
 .tbtn{position:relative;border:3px solid #ffc848;background:linear-gradient(#b0281e 0%,#7a1410 55%,#4a0a08 100%);box-shadow:0 0 0 2px #2a0604,0 0 14px rgba(255,170,50,.45),inset 0 2px 0 rgba(255,200,160,.35);color:#ffe9a0;text-shadow:0 2px 0 #3a0604,0 0 6px rgba(255,200,90,.4)}
-.tbtn::before,.tbtn::after{content:'◆';position:absolute;top:50%;transform:translateY(-50%);color:#ffd860;font-size:.8em;text-shadow:0 0 6px rgba(255,200,80,.8)}.tbtn::before{left:.6em}.tbtn::after{right:.6em}
+.tbtn::before,.tbtn::after{content:'\25C6';position:absolute;top:50%;transform:translateY(-50%);color:#ffd860;font-size:.8em;text-shadow:0 0 6px rgba(255,200,80,.8)}.tbtn::before{left:.6em}.tbtn::after{right:.6em}
 .tbtn small{color:#ffd8b0}
 .tbtn.sm::before,.tbtn.sm::after{display:none}
 .tcred{font-size:.85em;color:#ffd890;letter-spacing:.12em;text-shadow:0 2px 0 #000,0 0 8px rgba(255,170,60,.5)}
@@ -369,7 +369,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
 <div id="hud" hidden>
   <div id="tl"><div class="pframe"><canvas id="pcv" width="52" height="52"></canvas></div><div class="pbars"><div class="lvtag" id="lvtag">Lv. 1</div><div class="bar hp" id="hpbar"><i></i><span id="shbar"></span><b id="hpT"></b></div><div class="bar mp" id="mpbar"><i></i><b id="mpT"></b></div><div class="bar xp" id="xpbar"><i></i></div></div></div>
   <div id="buffs"></div>
-  <button id="tracker" hidden><span class="ex">!</span><div><b id="trT"></b><small id="trD"></small></div><span class="chev">›</span></button>
+  <button id="tracker" hidden><span class="ex">!</span><div><b id="trT"></b><small id="trD"></small></div><span class="chev">&#x203A;</span></button>
   <div id="goldbox"><i class="ico" style="width:0;height:0"></i><span id="goldT">0</span> oro</div>
   <div id="tr"><div id="mmwrap"><canvas id="mm" width="96" height="96"></canvas><span class="north">N</span></div><div id="zone"></div><div class="trbtns"><button class="mini" id="bOnline" hidden title="Jugadores en línea"></button><button class="mini" id="bChat" hidden title="Chat"></button><button class="mini" id="bMap" title="Mapa"></button><button class="mini" id="bMenu" title="Menú"></button></div></div>
   <div id="joy"><div id="knob"></div></div>
@@ -381,15 +381,15 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div id="chatlog"></div>
   <form id="chatbox" hidden onsubmit="event.preventDefault();sendChat()"><input id="chatin" maxlength="80" autocomplete="off" placeholder="Escribe un mensaje"><button class="btn gold sm">Enviar</button></form>
 </div>
-<div id="panel" hidden><div id="ptabs"></div><button class="pclose" onclick="closePanel()" aria-label="Cerrar">✕</button><div id="pbody"></div></div>
+<div id="panel" hidden><div id="ptabs"></div><button class="pclose" onclick="closePanel()" aria-label="Cerrar">&#x2715;</button><div id="pbody"></div></div>
 <div id="dialog" class="frame" hidden><canvas id="dport" width="52" height="52"></canvas><div class="dtext"><b id="dname"></b><small id="dtitle"></small><p id="dmsg"></p></div><div class="dopts" id="dopts"></div></div>
 <div id="modal" class="modal" hidden><div id="mbody" class="frame"></div></div>
 <div id="title" hidden>
   <div class="logo"><span class="t1">The Bound</span><span class="t2">EL VÍNCULO</span></div>
-  <div class="chain">◆</div>
+  <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
-  <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.25 · Combate más limpio y vistoso</div>
+  <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
+  <div class="tfoot">v7.26 · Cocina de casa y caja del súper</div>
 </div>
 <div id="errlog" hidden></div>
 <!--__PHOTON__-->

@@ -43,6 +43,7 @@ Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/exclui
 
 - La versión del juego y del APK está en `src/6zv_update.js` (`GAME_VER`, `GAME_BUILD`). `tools/apk/build_apk.py` la lee de ahí.
 - Para publicar una versión: sube `GAME_VER`/`GAME_BUILD`, añade su entrada al principio de `CHANGELOG` (español e inglés), actualiza el pie `tfoot` de `template.html` y ejecuta `python3 tools/dev/release.py`. Sube `update/` a la rama `main`: los teléfonos leen `update/version.json` en raw.githubusercontent.com. Desde la 6.56 `update/` lleva `thebound.html` y `thebound.html.gz` (descarga comprimida); sube siempre los dos.
+- La página debe tener solo caracteres Latin-1 (`build.py` escapa el JS y tiene un `assert`): el actualizador la guarda como texto en IndexedDB y con un solo carácter > U+00FF ocupa el doble y falla (límite ~133 MB). En `template.html` usa `&#x…;` (o `\XXXX` en CSS) para los símbolos.
 - Sergio autoriza fusionar siempre: al terminar una versión, abre el pull request a `main` y fusiónalo tú mismo sin preguntar.
 - Sube `UPD_MIN_APK` solo si cambia la parte Android (`tools/apk/`). Entonces hay que instalar el APK nuevo a mano.
 - Firma el APK con la clave del APK original (`THEBOUND_KEYSTORE` y `THEBOUND_SIGNING_PASSWORD`). Nunca la subas al repositorio. La clave antigua (de la 4.3) se perdió; el 2 de diciembre de 2026 Sergio aprobó crear una clave nueva (alias `thebound`), que guarda él (Drive). Los APK firmados con ella no se instalan encima de los antiguos: hay que desinstalar antes (guardar la partida en la nube o con código). Quien ya tiene el juego sigue actualizándose por el actualizador sin reinstalar. Si Sergio no puede dar la clave, pregúntale antes de crear otra.
@@ -58,6 +59,7 @@ Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/exclui
 ## Trabajos y actividades
 
 - Los oficios y actividades se juegan dentro del mapa (joystick, ⚔, NPCs y objetos en el mundo), nunca en ventanas/modales. Solo la lotería y la piñata pueden usar ventana. Usa el estado `ACT` de `src/6zz9zzzz_enjuego.js`.
+- Excepción pedida por Sergio (7.26): la cocina de casa y la caja del supermercado se juegan a pantalla entera, con el dedo, en el lienzo `CK` de `src/6zzzzzzzzzzzzz_v726b_pantalla.js` (`ckOpen(pantalla)`, botones con `ckBtn`, mano con `ckHand`). Un oficio nuevo a pantalla entera solo si Sergio lo pide; usa ese mismo lienzo, no ventanas HTML.
 
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 

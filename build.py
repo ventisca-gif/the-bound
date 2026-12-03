@@ -48,12 +48,20 @@ fnt = open('assets/pixelify.b64').read().strip() if os.path.exists('assets/pixel
 tpl = tpl.replace('/*__FONT__*/', ("@font-face{font-family:'Pixelify Sans';src:url(data:font/ttf;base64," + fnt + ") format('truetype');font-weight:400 700;font-display:block}") if fnt else '')
 land = open('assets/ui_land.b64').read().strip() if os.path.exists('assets/ui_land.b64') else ''
 if land: tpl = tpl.replace('--land:none;', '--land:url(data:image/png;base64,' + land + ');', 1)
+# 7.26: solo caracteres Latin-1 en la página. Chrome guarda en IndexedDB a 2 bytes por carácter los textos que tienen
+# algún carácter > U+00FF, y el actualizador guarda así la página descargada: pasó del límite (~133 MB) y fallaba.
+# Con escapes \uXXXX (pares sustitutos para emojis) el texto se guarda a 1 byte por carácter; el juego se ve igual.
+def _u16(m):
+    b = m.group().encode('utf-16-le'); return ''.join('\\u%02x%02x' % (b[i + 1], b[i]) for i in range(0, len(b), 2))
+assert not re.search(r'\\[^\x00-\xff]', js), 'barra invertida antes de un carácter no Latin-1'
+js = re.sub(r'[^\x00-\xff]', _u16, js)
 out = tpl.replace('/*__GAME__*/', js)
 # Photon Realtime SDK (online por internet) solo en la APK/test: el artefacto de claude.ai bloquea servidores externos
 SDK = 'vendor/photon-realtime-4.3.2.js'  # npm photon-realtime 4.3.2 (Exit Games) sin el final para Node (require('ws')/module.exports)
 sdk = open(SDK, encoding='utf-8').read() if os.path.exists(SDK) else ''
 if not sdk: print('AVISO: falta', SDK, '-> la APK se compila SIN online por internet (pide el archivo a Sergio)')
 assert '</script' not in sdk.lower()
+assert not re.search(r'[^\x00-\xff]', out + sdk), 'carácter no Latin-1 en la plantilla o el SDK (usa &#x...; o \\XXXX en CSS)'
 os.makedirs('dist', exist_ok=True)
 OUTN = 'play' if PLAY else 'thebound'
 open('dist/' + OUTN + '.html', 'w', encoding='utf-8').write(out.replace('<!--__PHOTON__-->', ''))
