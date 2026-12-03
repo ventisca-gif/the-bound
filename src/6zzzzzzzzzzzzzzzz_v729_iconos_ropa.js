@@ -194,3 +194,8 @@ const W29_LOOK = {
 };
 for (const [T, base] of [[W29_PANTS, null], [W29_FEET, null]]) for (const id in T) { const o = T[id]; W29_LOOK[id] = v => Object.assign(v, { s: w29Ramp(o.s), deco: o.deco }, o.m ? { m: w29Ramp(o.m) } : {}); }
 for (const id in W29_LOOK) { const c = COSM[id]; if (!c) continue; const old = c.vis, f = W29_LOOK[id]; c.vis = function () { const v = old ? old.apply(this, arguments) : {}; const r = f(Object.assign({}, v)); return r || v; }; }
+
+if (typeof GSIS !== 'undefined') GSIS.unshift(['v729_iconos_ropa', '🎨 ' + L2('Iconos y ropa sin repetir (7.29)', 'Icons and clothes without repeats (7.29)'), () => [
+  L2('🎨 Guerrero, mago, arquero, bardo, invocador y pez tienen 85 iconos de habilidad nuevos: ya no hay dos iguales en una clase (el asesino se arregló en la 7.28).', '🎨 Warrior, mage, archer, bard, summoner and fish have 85 new skill icons: no two are the same within a class (the assassin was fixed in 7.28).'),
+  L2('👢 43 prendas que se veían igual que otra tienen ahora sus colores y un detalle propio: botas con puño de peluche, estrella, cordones o suela de plataforma; pantalones con raya, rodilleras o cinturón; Corona Volcánica, Corona de Rosas Azules, Aureola Dorada doble, peineta flamenca, alas de cada color...', '👢 43 pieces that looked like another now have their own colours and detail: boots with fur cuff, star, laces or platform sole; trousers with stripe, knee pads or belt; Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb, wings in different colours...'),
+]]);
