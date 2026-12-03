@@ -1,5 +1,12 @@
 # The Bound (Play Store) · Cómo cobrar: guía paso a paso
 
+> **Estado (3 de diciembre de 2026):**
+> - Hecho: perfil de pagos de Play en Perú, creado en sergiodcf150 (falta verificar el depósito pequeño).
+> - Hecho: AdMob creado con thebound.soporte@gmail.com, país Perú (editor `pub-7616210220840446`), con la app y el bloque
+>   recompensado ya puestos en el juego.
+> - Siguiente: subir la **1.0.13** a la prueba cerrada, crear los dos productos (paso 4) y añadir tu teléfono como
+>   **dispositivo de prueba** en AdMob.
+
 Esta guía es para Sergio. Explica qué cuentas crear, dónde, cuánto cuesta y en qué orden. Lo técnico ya está hecho en el
 juego (`tools/play/android`, `tools/play/src/post_10_tienda.js`). Solo afecta a la edición Play Store
 (`com.thebound.play`). El APK original de amigos no cambia y sigue sin tienda.
@@ -96,7 +103,7 @@ juego (`tools/play/android`, `tools/play/src/post_10_tienda.js`). Solo afecta a 
 
 Google **no deja crear productos** hasta que subes una versión con el permiso de compras.
 
-1. Yo te paso un AAB **1.0.12** firmado, con la tienda y los anuncios de prueba.
+1. Yo te paso el AAB firmado (ahora la **1.0.13**, con la tienda y tus anuncios reales).
 2. En Play Console › The Bound › **Prueba › Prueba cerrada** (donde ya subes las 1.0.x) › **Crear versión** → sube el
    AAB → **Guardar › Revisar › Enviar a revisión**. Si quieres probarla antes de la revisión, súbela también a
    **Prueba interna**, que no espera.
