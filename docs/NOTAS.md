@@ -1,5 +1,11 @@
 # The Bound: notas para continuar en otro chat
 
+## 7.21 · Temas de interfaz
+
+- `src/6zzzzzzzzzz_v721_temas.js`: `UIT` (dofus, celeste, fuego, arcano) + «clasica» (sin cambios). `SETTINGS.uiTheme` (por móvil), botones en Opciones › Interfaz (`hookAfter('renderOpts')`). Solo CSS (`uitCss`, marcos SVG `uitFrame` en border-image) e iconos SVG propios en bAtk/bDash/bBlk/bBld/bEmo (se restauran con «Clásica»). bAct y bPos conservan sus iconos de contexto.
+- Tema Dofus: `hookBefore('openPanel')` cambia el inventario por `uitFicha()` (Características + Inventario): equipo real, atributos con «+» (`P.apts`), pestañas por categoría; tocar un objeto abre el inventario de siempre con ese objeto (`invSel`), tocar equipo abre Personaje (`eqSel`); «Vista de lista» abre el clásico. Diseño propio inspirado en el estilo que mandó Sergio; sin gráficos de Dofus.
+- Edición Play Store: el tema se llama «Bosque Antiguo» (`reemplazos.txt`), sin la marca.
+
 ## 7.20 · Guía de la nube
 
 - `NUBE_GUIA()` en `src/6zzzzzj_nube.js`: guía ES/EN (código, 2 dispositivos, liberar, apps separadas, copia y no sobrescritura, Play Store sin franquicias y nivel 600, regla «el código principal es el de la APK»). Se ve en el título (☁ Nube › ¿Cómo funciona?) y en la Lupa; el texto cambia según la edición (`PLAY_EDITION`).
