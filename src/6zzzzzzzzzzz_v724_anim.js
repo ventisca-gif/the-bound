@@ -2,7 +2,8 @@
 // Sergio vio las muestras (caminata y golpe) y dijo: «me gusta así, pero el polvo que salga poco y a veces ni salga,
 // y sin el destello blanco».
 //  · Caminata: mismos 4 cuadros, mismo orden y mismo ritmo (regla de AGENTS.md); solo cambian las poses. Los brazos
-//    se balancean más, contrarios a la pierna; el pie que pasa se levanta un poco; de perfil, la cabeza se adelanta
+//    se balancean más, contrarios a la pierna (los pies como antes: levantarlos más hacía flotar las botas en las
+//    estructuras de piernas cortas, lo avisó fitcheck); de perfil, la cabeza se adelanta
 //    1 px en cada pisada. Sirve para todas las estructuras de BODY_T y para los NPC (drawHero y drawHumanoid usan poseFor).
 //  · Polvo: a veces, al pisar caminando (pocas nubecitas, partículas aparte del sprite). Nada en el agua ni montado.
 //  · Golpes: al recibir daño (jugador) o al golpear (monstruos que no son jefes), retroceso visual corto hacia atrás
@@ -12,12 +13,10 @@ hookAfter('poseFor', (ps, dir, anim, f) => {
   if (anim !== 'walk' || !ps) return; f = f | 0;
   if (dir === 'left' || dir === 'right') {
     const s = [-3, 0, 3, 0][f] || 0;
-    ps.lfy = f === 1 ? -2 : 0; ps.rfy = f === 3 ? -2 : 0;
-    ps.lax = -s * 1.3; ps.rax = s * 1.3; ps.lay = s > 0 ? -2 : 0; ps.ray = s < 0 ? -2 : 0; ps.lean = f % 2 === 0 ? 1 : 0;
+    ps.lax = -s; ps.rax = s; ps.lay = s > 0 ? -1 : 0; ps.ray = s < 0 ? -1 : 0; ps.lean = f % 2 === 0 ? 1 : 0;
   } else {
     const a = f === 0 ? 1 : f === 2 ? -1 : 0, b = f === 1 ? 1 : f === 3 ? -1 : 0;
-    ps.lfy = a < 0 ? -2 : b < 0 ? -1 : 0; ps.rfy = a > 0 ? -2 : b > 0 ? -1 : 0;
-    ps.lay = a > 0 ? 3 : a < 0 ? -3 : b ? 1 : 0; ps.ray = a ? -ps.lay : 1; ps.lax = a > 0 ? -1 : a < 0 ? 1 : 0; ps.rax = -ps.lax;
+    ps.lay = a > 0 ? 2 : a < 0 ? -2 : b ? 1 : 0; ps.ray = a ? -ps.lay : 1;
   }
 });
 // polvo al pisar: solo en los cuadros de apoyo (0 y 2), y casi siempre no
