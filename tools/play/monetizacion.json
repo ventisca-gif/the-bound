@@ -1,7 +1,10 @@
 {
-  "_leeme": "IDs públicos (no son secretos). Mientras admob_app_id y rewarded_unit estén vacíos se usan los anuncios de PRUEBA de Google. Cuando Sergio cree su cuenta de AdMob, pega aquí sus IDs y pon ads_test en false. Los productos deben existir con el mismo ID en Play Console > Monetizar > Productos > Productos de compra única.",
-  "admob_app_id": "",
-  "rewarded_unit": "",
-  "ads_test": true,
-  "products": ["pase_dorado_invierno", "pack_fundador"]
+  "_leeme": "IDs públicos (no son secretos) de la cuenta de AdMob de Sergio (thebound.soporte, país Perú, editor pub-7616210220840446). Con ads_test en true, o sin IDs, se usan los anuncios de PRUEBA de Google. Los productos deben existir con el mismo ID en Play Console > Monetizar > Productos > Productos de compra única.",
+  "admob_app_id": "ca-app-pub-7616210220840446~7003572099",
+  "rewarded_unit": "ca-app-pub-7616210220840446/2334358482",
+  "ads_test": false,
+  "products": [
+    "pase_dorado_invierno",
+    "pack_fundador"
+  ]
 }
