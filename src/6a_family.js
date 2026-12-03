@@ -67,7 +67,9 @@ function kidAtk(k) { let w = 0; if (k.equip && k.equip.weapon && ITEMS[k.equip.w
 // ---------- house: spawn kids & crib baby ----------
 function homeFamily(M) {
   const P = G.P; P.kids = P.kids || [];
-  for (const k of P.kids) { if (k.follow) continue; const st = kidStage(k); if (st === 0) continue; kidEnt(k, M.id, (6 + Math.random() * 4) * 16, (5 + Math.random() * 2) * 16); }
+  // 7.22: como mucho 10 a la vez (7 en modo optimizado); con familias enormes se turnan cada día (famWalkPool)
+  const max = typeof famWalkMax === 'function' ? famWalkMax() + 2 : 10, list = typeof famWalkPool === 'function' ? famWalkPool(P) : P.kids.filter(k => !k.follow && kidStage(k) !== 0);
+  for (const k of list.slice(0, max)) kidEnt(k, M.id, (6 + Math.random() * 4) * 16, (5 + Math.random() * 2) * 16);
 }
 function babyInCrib(id) { const P = G.P; return (P.kids || []).some(k => kidStage(k) === 0); }
 // ---------- family event ----------

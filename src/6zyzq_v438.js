@@ -114,12 +114,13 @@ XACT.hs_down = [L2('Bajar', 'Go down'), 'run', o => { const n = o.fl - 1; const 
 // =====================================================================================
 // FIESTA FAMILIAR: toda la familia en tu casa (en el salón si lo tienes), con música, baile y comida
 // =====================================================================================
-let FIESTA = null;
+let FIESTA = null; const FIESTA_MAX = 12;   // 7.22: con familias enormes, 12 descendientes (y sus parejas) en la fiesta
 function famParty() { const P = G.P, home = Object.keys(P.homes || {})[0]; if (!home) { toast(L2('Necesitas una casa para la fiesta.', 'You need a house for the party.'), 'warn'); return; } const cost = 3000; if (P.gold < cost) { toast(L2('La fiesta cuesta 3.000 de oro.', 'The party costs 3,000 gold.'), 'warn'); return; }
   if (P.fiestaD === calDay()) { toast(L2('Ya hubo fiesta hoy. ¡Mañana otra!', 'There was a party today already. Another one tomorrow!'), 'info'); return; } P.gold -= cost; P.fiestaD = calDay();
   const M = hFloors(home) >= 3 ? makeFloor(home, 3) : makeInterior(home); P.retX = P.retX || P.x; transition(() => { P.inside = home; setMap(M, (M.w >> 1) * 16, (M.h - 3) * 16, 'up'); famPartyStart(M); }); }
 function famPartyStart(M) { const P = G.P, ents = [], cx = (M.w >> 1) * 16, cy = (M.h >> 1) * 16; let i = 0; const spot = () => { const a = i++ * 0.9, r = 34 + (i % 3) * 14; return [cx + Math.cos(a) * r * 1.4, cy + Math.sin(a) * r * 0.7]; };
-  for (const k of P.kids || []) { if (k.explore) continue; let e = G.ents.find(q => q.type === 'kid' && q.kid === k && !q.remove && q.map === M.id); if (!e) { const [x, y] = spot(); e = kidEnt(k, M.id, x, y); e.fam = 1; e.famOf = k; } ents.push(e);
+  const all = (P.kids || []).filter(k => !k.explore), list = all.filter(k => k.follow).concat(famWalkPool(P), all.filter(k => !k.follow && kidStage(k) === 0)).slice(0, FIESTA_MAX);   // 7.22: tope de invitados
+  for (const k of list) { let e = G.ents.find(q => q.type === 'kid' && q.kid === k && !q.remove && q.map === M.id); if (!e) { const [x, y] = spot(); e = kidEnt(k, M.id, x, y); e.fam = 1; e.famOf = k; } ents.push(e);
     if (k.spouse) { const [x, y] = spot(); const s = kidEnt({ id: k.spouse.id, name: k.spouse.name, g: k.spouse.g, app: k.spouse.app, born: -999, cls: 'bardo', equip: {} }, M.id, x, y); s.fam = 1; s.famOf = k; s.scale = 1; ents.push(s); } }
   for (const k of [P.partner, P.partner2]) { const e = k && comp2Npc(k); if (e && !(COMP && COMP.e === e) && !(COMP2 && COMP2.e === e)) { const [x, y] = spot(); e.fiestaHome = { m: e.map, x: e.x, y: e.y }; e.map = M.id; e.x = x; e.y = y; ents.push(e); } }
   FIESTA = { t: 0, dur: 45, ents, M: M.id }; banner('🎉 ' + L2('¡Fiesta familiar!', 'Family party!'), (ents.length + 1) + L2(' en la fiesta', ' at the party')); sfx('level'); P.fiestas = (P.fiestas || 0) + 1; }

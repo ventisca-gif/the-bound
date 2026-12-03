@@ -50,11 +50,25 @@ function openPlot(p) { const P = G.P; openModal(`<h2>${iconHTML(['house'], 22)} 
 // ---------- the family lives its own life: strolls in town by day, home at night ----------
 const FAM_W = [];
 function famHomeTown() { const P = G.P; for (const id of Object.keys(P.homes || {})) { const tk = HOUSES[id] && HOUSES[id].plot ? id.split('_')[1] : townOfInterior(id); if (tk && TOWNS.find(t => t.k === tk)) return tk; } return null; }
-let _famT = 0; function familyTick(dt) { _famT += dt; if (_famT < 2) return; _famT = 0; const P = G.P; if (!P || P.ghost || !G.map) return; plotTick();
+// 7.22: con muchos hijos, nietos y bisnietos salían todos a la vez y cada uno armaba su sprite en el mismo fotograma
+// (36 familiares = 5 s congelado con CPU ×4). Ahora pasean como mucho FAM_WALK_MAX (menos en modo optimizado), salen de
+// uno en uno (FAM_Q, uno cada 0,15 s) y se turnan: el grupo cambia cada día y uno vuelve a casa y sale otro cada minuto.
+const FAM_Q = []; let _famT = 0, _famQT = 0;
+function famWalkMax() { return (typeof OPT !== 'undefined' && OPT.on) || (typeof OPT_LOWMEM !== 'undefined' && OPT_LOWMEM) ? 5 : 8; }
+function famWalkPool(P) { const d = calDay(), hk = k => { let h = d * 7919; for (const c of String(k.id)) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
+  return (P.kids || []).filter(k => !k.follow && !k.explore && kidStage(k) !== 0).sort((a, b) => hk(a) - hk(b)); }
+function famWalkQueue(k, X, Y) { FAM_Q.push(() => { if (k.follow || FAM_W.some(e => e.kid === k && !e.remove)) return; const e = kidEnt(k, 'world', X - 20 + Math.random() * 40, Y + 16); e.famWalk = 1; FAM_W.push(e); }); }
+function familyTick(dt) { if (FAM_Q.length) { _famQT += dt; if (_famQT >= 0.15) { _famQT = 0; try { FAM_Q.shift()(); } catch (e) { } } }
+  _famT += dt; if (_famT < 2) return; _famT = 0; const P = G.P; if (!P || P.ghost || !G.map) return; plotTick();
   const h = hourNow(), day = h >= 8 && h < 18, tk = famHomeTown(), t = tk && TOWNS.find(t => t.k === tk); const near = t && G.map.isWorld && P.x / 16 > t.x0 - 12 && P.x / 16 < t.x1 + 12 && P.y / 16 > t.y0 - 12 && P.y / 16 < t.y1 + 12;
-  if (!(day && near)) { if (FAM_W.length) { for (const e of FAM_W) e.remove = true; FAM_W.length = 0; } return; }
-  if (FAM_W.length) { if (Math.random() < 0.08) { const e = pick(FAM_W); e.chat = pick(['¡Qué buen día para pasear!', '¡Hola, cariño!', 'Volveré a casa al anochecer.', '¡Mira, el mercado!', '¿Comemos juntos luego?']); e.chatT = G.t - 2; } return; }
-  const [px, py] = townPlaza(tk), X = px * 16 + 8, Y = py * 16 + 40, compId = COMP && COMP.e ? COMP.e.id : null;
+  if (!(day && near)) { FAM_Q.length = 0; if (FAM_W.length) { for (const e of FAM_W) e.remove = true; FAM_W.length = 0; } return; }
+  const [px, py] = townPlaza(tk), X = px * 16 + 8, Y = py * 16 + 40;
+  if (FAM_W.length || FAM_Q.length) { for (let i = FAM_W.length - 1; i >= 0; i--) if (FAM_W[i].remove) FAM_W.splice(i, 1);
+    if (Math.random() < 0.08 && FAM_W.length) { const e = pick(FAM_W); e.chat = pick(['¡Qué buen día para pasear!', '¡Hola, cariño!', 'Volveré a casa al anochecer.', '¡Mira, el mercado!', '¿Comemos juntos luego?']); e.chatT = G.t - 2; }
+    if (!FAM_Q.length && Math.random() < 1 / 30) { const out = famWalkPool(P).filter(k => !FAM_W.some(e => e.kid === k)), kw = FAM_W.filter(e => e.type === 'kid');   // turno: uno vuelve a casa y sale otro
+      if (out.length && kw.length) { const e = pick(kw); e.remove = true; FAM_W.splice(FAM_W.indexOf(e), 1); famWalkQueue(pick(out), X, Y); } }
+    return; }
+  const compId = COMP && COMP.e ? COMP.e.id : null;
   if (P.partner && NPCS[P.partner] && relKey(compId || '') !== P.partner) { const e = spawnNPC(P.partner, X + 30, Y, 'world', { wander: 6, L: t.lvl }); if (e) { e.famWalk = 1; FAM_W.push(e); } }
-  for (const k of P.kids || []) { if (k.follow || kidStage(k) === 0) continue; const e = kidEnt(k, 'world', X - 20 + Math.random() * 40, Y + 16); e.famWalk = 1; FAM_W.push(e); } }
+  for (const k of famWalkPool(P).slice(0, famWalkMax())) famWalkQueue(k, X, Y); }
 DLG_HOOKS.push((npc, opts) => { if (!npc.famWalk) return; opts.unshift({ label: 'Volvamos juntos a casa', icon: ['house'], fn: () => { typeText('¡Vale! Te espero allí ♥'); npc.goal = { x: npc.x + 120, y: npc.y + 80, then: 'vanish' }; } }); });
