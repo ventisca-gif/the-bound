@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.23 · Pasto más suave</div>
+  <div class="tfoot">v7.24 · Animación más viva</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11994,7 +11994,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.23', GAME_BUILD = 345;
+const GAME_VER = '7.24', GAME_BUILD = 346;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12002,6 +12002,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.24","b":346,"d":"2026-12-03","es":["Animación más viva: al caminar los brazos se balancean más y, de perfil, el cuerpo se inclina un poco en cada paso (en todos los cuerpos, ropas y también en los aldeanos).","A veces sale un poco de polvo al pisar.","Golpes más claros: al recibir daño tu personaje retrocede un poco con un temblor y saltan chispas; los monstruos también retroceden al golpearlos."],"en":["Livelier animation: arms swing more when walking and, from the side, the body leans a little on each step (every body type, outfit and villagers too).","Sometimes a little dust puffs up when you step.","Clearer hits: when you take damage your character recoils with a small shake and sparks; monsters also recoil when you hit them."]},
 {"v":"7.23","b":345,"d":"2026-12-03","es":["Pasto más suave: el verde del pasto era muy intenso. Ahora es un verde más natural y cálido en todos los mapas con pasto (Tierras del Vínculo, Perú, México, España, Japón, islas y casas), y también los árboles, arbustos, setos y macizos de flores, para que todo combine. Los personajes y edificios resaltan más."],"en":["Softer grass: the grass green was very intense. It is now a more natural, warmer green on every map with grass (Lands of the Bound, Peru, Mexico, Spain, Japan, islands and houses), and so are trees, bushes, hedges and flower beds, so everything matches. Characters and buildings stand out more."]},
 {"v":"7.22","b":344,"d":"2026-12-03","es":["Menos lag en las ventanas: el Inventario, el Mapa, Oficios, Habilidades y Atajos se abren mucho más rápido la primera vez (el Mapa tardaba más de 1 segundo en móviles medianos; ahora, una décima).","Menos lag con familias grandes: con muchos hijos, nietos y bisnietos el juego se congelaba unos segundos al llegar a tu pueblo, porque salían todos a pasear a la vez. Ahora pasean hasta 8 a la vez (5 en modo optimizado), salen de uno en uno y se turnan: cada día sale otro grupo y cada minuto uno vuelve a casa y sale otro. En casa hay hasta 10 a la vez y en la fiesta familiar 12 descendientes con sus parejas."],"en":["Less lag in menus: Inventory, Map, Jobs, Skills and Shortcuts open much faster the first time (the Map took over 1 second on mid-range phones; now a tenth of that).","Less lag with big families: with many children, grandchildren and great-grandchildren the game froze for a few seconds when you reached your town, because they all went out for a walk at once. Now up to 8 walk at a time (5 in optimized mode), they come out one by one and take turns: a different group each day, and every minute one goes home and another comes out. At home up to 10 at a time, and 12 descendants with their partners at the family party."]},
 {"v":"7.21","b":343,"d":"2026-12-03","es":["Temas de interfaz: en Opciones › Interfaz elige Clásica, Dofus, Reino Celestial, Fuego Dracónico o Arcano Neón. Cambian barras, botones, iconos, minimapa, joystick y ventanas. Se guarda en tu móvil.","Con el tema Dofus, el inventario se abre como ficha de Características + Inventario: tu personaje grande sobre un pedestal, el equipo a los lados, pestañas por categoría y atributos para repartir con «+». Toca un objeto para usarlo o equiparlo."],"en":["Interface themes: in Options › Interface pick Classic, Dofus, Celestial Realm, Dragon Fire or Arcane Neon. Bars, buttons, icons, minimap, joystick and windows change. Saved on your phone.","With the Dofus theme the inventory opens as a Characteristics + Inventory sheet: your character big on a pedestal, gear on the sides, category tabs and attributes to spend with “+”. Tap an item to use or equip it."]},
@@ -71208,6 +71209,50 @@ for (const fn of ['genTree', 'genBush', 'genSapling', 'genReeds', 'genHerb']) ho
 // plantas dibujadas en EXTRA_SPR (macizos de flores, setos, macetas…): son propiedades, no funciones globales
 if (typeof EXTRA_SPR !== 'undefined') for (const k of Object.keys(EXTRA_SPR)) if (/flower|bush|hedge|plant|fern|vine|ivy|grass|tuft|maceta|planta|seto|arbust/i.test(k) && typeof EXTRA_SPR[k] === 'function') {
   const f = EXTRA_SPR[k]; EXTRA_SPR[k] = function () { return v723Sprite(f.apply(this, arguments)); }; }
+
+// ================= 7.24: ANIMACIÓN MÁS VIVA (paso 2 que aprobó Sergio con muestras) =================
+// Sergio vio las muestras (caminata y golpe) y dijo: «me gusta así, pero el polvo que salga poco y a veces ni salga,
+// y sin el destello blanco».
+//  · Caminata: mismos 4 cuadros, mismo orden y mismo ritmo (regla de AGENTS.md); solo cambian las poses. Los brazos
+//    se balancean más, contrarios a la pierna (los pies como antes: levantarlos más hacía flotar las botas en las
+//    estructuras de piernas cortas, lo avisó fitcheck); de perfil, la cabeza se adelanta
+//    1 px en cada pisada. Sirve para todas las estructuras de BODY_T y para los NPC (drawHero y drawHumanoid usan poseFor).
+//  · Polvo: a veces, al pisar caminando (pocas nubecitas, partículas aparte del sprite). Nada en el agua ni montado.
+//  · Golpes: al recibir daño (jugador) o al golpear (monstruos que no son jefes), retroceso visual corto hacia atrás
+//    con un temblor; el jugador además suelta una chispa naranja. Es solo dibujo: la posición real no cambia.
+//    El parpadeo de antes (flash) se queda como estaba; no se añade el destello blanco de la muestra.
+hookAfter('poseFor', (ps, dir, anim, f) => {
+  if (anim !== 'walk' || !ps) return; f = f | 0;
+  if (dir === 'left' || dir === 'right') {
+    const s = [-3, 0, 3, 0][f] || 0;
+    ps.lax = -s; ps.rax = s; ps.lay = s > 0 ? -1 : 0; ps.ray = s < 0 ? -1 : 0; ps.lean = f % 2 === 0 ? 1 : 0;
+  } else {
+    const a = f === 0 ? 1 : f === 2 ? -1 : 0, b = f === 1 ? 1 : f === 3 ? -1 : 0;
+    ps.lay = a > 0 ? 2 : a < 0 ? -2 : b ? 1 : 0; ps.ray = a ? -ps.lay : 1;
+  }
+});
+// polvo al pisar: solo en los cuadros de apoyo (0 y 2), y casi siempre no
+const V724_DUST = ['#d8c8a0', '#c8b48a', '#e6dcc0'];
+hookAfter('updatePlayer', () => { try {
+  const P = G.P; if (!P || P.dead || P.riding || P.swim || P.anim !== 'walk') { if (P) P.v724f = -1; return; }
+  const f = P.af | 0; if (f === P.v724f) return; P.v724f = f;
+  if ((f !== 0 && f !== 2) || Math.random() > 0.22 || (typeof OPT !== 'undefined' && OPT.on && Math.random() < 0.5)) return;
+  const back = P.dir === 'left' ? 1 : P.dir === 'right' ? -1 : 0, fx = P.x + back * 4 + (back ? 0 : (f ? 2 : -2)), n = 1 + (Math.random() < 0.5 ? 1 : 0);
+  for (let k = 0; k < n; k++) part(fx + (Math.random() - 0.5) * 3, P.y - 1, { vx: back * (6 + Math.random() * 6) + (Math.random() - 0.5) * 6, vy: -2 - Math.random() * 3, vz: 4, life: 0.32 + Math.random() * 0.12, c: V724_DUST[k % 3], s: 2 });
+} catch (e) { if (typeof errOnce === 'function') errOnce('v724 polvo', e); } });
+// retroceso visual
+function v724Kick(e, sx, sy) { let dx = e.x - sx, dy = e.y - sy; const L = Math.hypot(dx, dy); if (!(L > 0.1)) { dx = e.dir === 'left' ? 1 : e.dir === 'right' ? -1 : 0; dy = e.dir === 'up' ? 1 : e.dir === 'down' ? -1 : 0; } else { dx /= L; dy /= L; } e.v724kb = { t: G.t, dx, dy }; }
+hookAfter('hurtPlayer', (r, base, src) => { try { const P = G.P; if (!P || P.lastHurt !== G.t) return;
+  const s = src && typeof src.x === 'number' ? src : null; v724Kick(P, s ? s.x : P.x, s ? s.y : P.y);
+  burst(P.x - P.v724kb.dx * 5, P.y - 14 - P.v724kb.dy * 4, 5, { c: ['#ffd27a', '#ffb040', '#ff9a30'], sp: 45, life: 0.22, s: 1 });
+} catch (e) { if (typeof errOnce === 'function') errOnce('v724 golpe', e); } });
+hookAfter('hitMob', (r, m) => { try { if (r > 0 && m && !m.boss && G.P) v724Kick(m, G.P.x, G.P.y); } catch (e) { } });
+hookAround('drawEnt', (next, e, cx, cy) => {
+  const k = e && e.v724kb; if (!k) return next(e, cx, cy);
+  const t = G.t - k.t; if (t < 0 || t > 0.3) { e.v724kb = null; return next(e, cx, cy); }
+  const u = 1 - t / 0.3, amp = 3 * u * u, sh = t < 0.1 ? ((t * 60) | 0) % 2 ? 1 : -1 : 0;
+  return next(e, cx - Math.round(k.dx * amp) - sh, cy - Math.round(k.dy * amp));
+});
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
