@@ -1,23 +1,21 @@
 {
- "build": 344,
- "ver": "7.22",
+ "build": 345,
+ "ver": "7.23",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66593418,
- "sha256": "d36bf603a6708d585963be03f133acc7637f7ca2eec9cf564bbe723a0575094b",
+ "size": 66599183,
+ "sha256": "a4c11c26b5d13a07773a6008871cc80134f1a831623e3f475c6d9f1a8185dad1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44770715,
- "gzSha256": "138c0ae0fcc3d2d825ed0a9c439c04915dccb4ed0cbb5bdaeb3ccfb51036fc72",
+ "gzSize": 44773320,
+ "gzSha256": "91749d3dec8d6a995a7c22df431f744253ac7f26ec967cab6a2e58850871f959",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Menos lag en las ventanas: el Inventario, el Mapa, Oficios, Habilidades y Atajos se abren mucho más rápido la primera vez (el Mapa tardaba más de 1 segundo en móviles medianos; ahora, una décima).",
-   "Menos lag con familias grandes: con muchos hijos, nietos y bisnietos el juego se congelaba unos segundos al llegar a tu pueblo, porque salían todos a pasear a la vez. Ahora pasean hasta 8 a la vez (5 en modo optimizado), salen de uno en uno y se turnan: cada día sale otro grupo y cada minuto uno vuelve a casa y sale otro. En casa hay hasta 10 a la vez y en la fiesta familiar 12 descendientes con sus parejas."
+   "Pasto más suave: el verde del pasto era muy intenso. Ahora es un verde más natural y cálido en todos los mapas con pasto (Tierras del Vínculo, Perú, México, España, Japón, islas y casas), y también los árboles, arbustos, setos y macizos de flores, para que todo combine. Los personajes y edificios resaltan más."
   ],
   "en": [
-   "Less lag in menus: Inventory, Map, Jobs, Skills and Shortcuts open much faster the first time (the Map took over 1 second on mid-range phones; now a tenth of that).",
-   "Less lag with big families: with many children, grandchildren and great-grandchildren the game froze for a few seconds when you reached your town, because they all went out for a walk at once. Now up to 8 walk at a time (5 in optimized mode), they come out one by one and take turns: a different group each day, and every minute one goes home and another comes out. At home up to 10 at a time, and 12 descendants with their partners at the family party."
+   "Softer grass: the grass green was very intense. It is now a more natural, warmer green on every map with grass (Lands of the Bound, Peru, Mexico, Spain, Japan, islands and houses), and so are trees, bushes, hedges and flower beds, so everything matches. Characters and buildings stand out more."
   ]
  }
 }

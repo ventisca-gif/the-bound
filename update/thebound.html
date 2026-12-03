@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">◆</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">⟲</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">⟳</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.22 · Menos lag</div>
+  <div class="tfoot">v7.23 · Pasto más suave</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11994,7 +11994,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.22', GAME_BUILD = 344;
+const GAME_VER = '7.23', GAME_BUILD = 345;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12002,6 +12002,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.23","b":345,"d":"2026-12-03","es":["Pasto más suave: el verde del pasto era muy intenso. Ahora es un verde más natural y cálido en todos los mapas con pasto (Tierras del Vínculo, Perú, México, España, Japón, islas y casas), y también los árboles, arbustos, setos y macizos de flores, para que todo combine. Los personajes y edificios resaltan más."],"en":["Softer grass: the grass green was very intense. It is now a more natural, warmer green on every map with grass (Lands of the Bound, Peru, Mexico, Spain, Japan, islands and houses), and so are trees, bushes, hedges and flower beds, so everything matches. Characters and buildings stand out more."]},
 {"v":"7.22","b":344,"d":"2026-12-03","es":["Menos lag en las ventanas: el Inventario, el Mapa, Oficios, Habilidades y Atajos se abren mucho más rápido la primera vez (el Mapa tardaba más de 1 segundo en móviles medianos; ahora, una décima).","Menos lag con familias grandes: con muchos hijos, nietos y bisnietos el juego se congelaba unos segundos al llegar a tu pueblo, porque salían todos a pasear a la vez. Ahora pasean hasta 8 a la vez (5 en modo optimizado), salen de uno en uno y se turnan: cada día sale otro grupo y cada minuto uno vuelve a casa y sale otro. En casa hay hasta 10 a la vez y en la fiesta familiar 12 descendientes con sus parejas."],"en":["Less lag in menus: Inventory, Map, Jobs, Skills and Shortcuts open much faster the first time (the Map took over 1 second on mid-range phones; now a tenth of that).","Less lag with big families: with many children, grandchildren and great-grandchildren the game froze for a few seconds when you reached your town, because they all went out for a walk at once. Now up to 8 walk at a time (5 in optimized mode), they come out one by one and take turns: a different group each day, and every minute one goes home and another comes out. At home up to 10 at a time, and 12 descendants with their partners at the family party."]},
 {"v":"7.21","b":343,"d":"2026-12-03","es":["Temas de interfaz: en Opciones › Interfaz elige Clásica, Dofus, Reino Celestial, Fuego Dracónico o Arcano Neón. Cambian barras, botones, iconos, minimapa, joystick y ventanas. Se guarda en tu móvil.","Con el tema Dofus, el inventario se abre como ficha de Características + Inventario: tu personaje grande sobre un pedestal, el equipo a los lados, pestañas por categoría y atributos para repartir con «+». Toca un objeto para usarlo o equiparlo."],"en":["Interface themes: in Options › Interface pick Classic, Dofus, Celestial Realm, Dragon Fire or Arcane Neon. Bars, buttons, icons, minimap, joystick and windows change. Saved on your phone.","With the Dofus theme the inventory opens as a Characteristics + Inventory sheet: your character big on a pedestal, gear on the sides, category tabs and attributes to spend with “+”. Tap an item to use or equip it."]},
 {"v":"7.20","b":342,"d":"2026-12-02","es":["Guía de la nube: en el título, «Nube» › «¿Cómo funciona?» (y en la Lupa) explica el código, el límite de 2 dispositivos, cómo liberar dispositivos y qué pasa al llevar tu partida entre la versión APK y la de Play Store.","Arreglado: un aldeano del título decía «¡Hola, undefined!».","Arreglado: el botón «Copiar» (código de cuenta, nube y otros) no copiaba en la app de Android.","Arreglado: en el Top el mismo jugador salía repetido (al reinstalar o jugar como invitado). Ahora cada héroe tiene su propio identificador y las filas repetidas se juntan."],"en":["Cloud guide: on the title screen, “Cloud” › “How does it work?” (and in the Magnifier) explains the code, the 2-device limit, how to free devices and what happens when you move your save between the APK and the Play Store version.","Fixed: a villager on the title screen said “Hi, undefined!”.","Fixed: the “Copy” button (account code, cloud and others) did not copy in the Android app.","Fixed: the same player appeared several times in the Top (after reinstalling or playing as a guest). Each hero now has its own ID and repeated rows are merged."]},
@@ -71162,6 +71163,51 @@ hookBefore('openPanel', tab => { if (UIT_BYPASS || uitCur() !== 'dofus' || tab !
  .ugrid{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(3.1em,1fr));gap:.3em;align-content:start}.ugrid .uslot{width:100%;height:auto;aspect-ratio:1}
  .ufoot{display:flex;justify-content:space-between;font:800 .95em sans-serif;color:#ffd23a}
  @media (orientation:portrait){.uitF{flex-direction:column}.uwin.ul{flex:0 0 auto;max-height:42%}.ubody{flex-direction:column}.ubag{width:auto;flex:1}}`; document.head.appendChild(st); }
+
+// ================= 7.23: PASTO MÁS SUAVE (muestra B que eligió Sergio) =================
+// Sergio: «el pasto normal verde es muy saturado». Vio tres muestras dibujadas con el motor (actual, B suave, C oliva)
+// y eligió la B para todos los mapas con pasto (mundo, países, islas y casas) «y demás».
+// Una sola conversión de color, solo en los verdes: saturación × 0,72 y el tono 4° hacia el amarillo (más cálido);
+// por encima de 0,5 de saturación (verdes neón) se frena más, para que ninguna mata quede chillona.
+// Fuera del verde (tierra, flores, agua, piedra) no cambia nada; en los bordes del verde se aplica a medias.
+//  · Suelo: sobre cada bloque ya guardado (storeChunk, después del HD de 7.16), solo en las casillas de pasto
+//    (v713IsG), con sus matas y detalles. También las puntas del pasto que se mece (M._v718g de 7.18).
+//  · Vegetación: árboles, arbustos, retoños, juncos y hierbas (genTree, genBush, genSapling, genReeds, genHerb) y las
+//    plantas de EXTRA_SPR (macizos de flores, setos, macetas…).
+const V723_S = 0.72, V723_H = 4, V723_C = new Map();
+function v723Rgb(r, g, b) {
+  const key = (r << 16) | (g << 8) | b; let o = V723_C.get(key); if (o !== undefined) return o;
+  const R = r / 255, Gg = g / 255, B = b / 255, mx = Math.max(R, Gg, B), mn = Math.min(R, Gg, B), L = (mx + mn) / 2; let H = 0, S = 0;
+  if (mx !== mn) { const d = mx - mn; S = L > 0.5 ? d / (2 - mx - mn) : d / (mx + mn); H = (mx === R ? (Gg - B) / d + (Gg < B ? 6 : 0) : mx === Gg ? (B - R) / d + 2 : (R - Gg) / d + 4) * 60; }
+  const w = S < 0.12 ? 0 : H < 55 || H > 175 ? 0 : H < 75 ? (H - 55) / 20 : H > 155 ? (175 - H) / 20 : 1;
+  if (w <= 0) o = key; else {
+    let S2 = S * (1 - (1 - V723_S) * w); if (S2 > 0.5) S2 = 0.5 + (S2 - 0.5) * (1 - 0.65 * w);   // los verdes neón (matas HD) se frenan más
+    const H2 = H - V723_H * w, a = S2 * Math.min(L, 1 - L);
+    const f = n => { const k = (n + H2 / 30) % 12; return Math.round((L - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))) * 255); };
+    o = (f(0) << 16) | (f(8) << 8) | f(4); }
+  if (V723_C.size > 60000) V723_C.clear(); V723_C.set(key, o); return o;
+}
+function v723Data(d, mask) { for (let i = 0, p = 0; i < d.length; i += 4, p++) { if (d[i + 3] === 0 || (mask && !mask[p])) continue; const o = v723Rgb(d[i], d[i + 1], d[i + 2]); d[i] = o >> 16; d[i + 1] = (o >> 8) & 255; d[i + 2] = o & 255; } }
+function v723Canvas(cv) { if (!cv || !cv.getContext || !cv.width || !cv.height) return; const x = cv.getContext('2d'), img = x.getImageData(0, 0, cv.width, cv.height); v723Data(img.data); x.putImageData(img, 0, 0); }
+// suelo: el bloque ya terminado (pasto de 7.13, matas, flores y detalles), solo en sus casillas de pasto
+function v723Chunk(cv, M, cx, cy) { if (!cv || !cv.getContext || !M || !M.ter) return; try {
+  const W = cv.width, Hh = cv.height, ts = W / 8, mask = new Uint8Array(W * Hh); let any = 0;
+  for (let ty = 0; ty < 8; ty++) for (let tx = 0; tx < 8; tx++) { const i = tileAt(M, cx * 8 + tx, cy * 8 + ty); if (i < 0 || !v713IsG(M, i)) continue; any = 1;
+    for (let y = ty * ts; y < ty * ts + ts; y++) mask.fill(1, y * W + tx * ts, y * W + tx * ts + ts); }
+  if (!any) return; const x = cv.getContext('2d'), img = x.getImageData(0, 0, W, Hh); v723Data(img.data, mask); x.putImageData(img, 0, 0);
+  const tips = M._v718g && M._v718g.get(cx + ',' + cy); if (tips && !tips.v723) { tips.v723 = 1; for (let k = 0; k < tips.length; k += 6) { const o = v723Rgb(tips[k + 2], tips[k + 3], tips[k + 4]); tips[k + 2] = o >> 16; tips[k + 3] = (o >> 8) & 255; tips[k + 4] = o & 255; } }
+} catch (e) { if (typeof errOnce === 'function') errOnce('v723 pasto', e); } }
+// el bloque definitivo: storeChunk lo guarda (también los del worker y los países) y, en HD, 7.16 lo cambia por la
+// versión al doble con sus propias matas (v716HD); se filtra ese, una sola vez
+hookAfter('storeChunk', (r, M, k, cv) => { const e = M && M.chunks && M.chunks.get(k), c = e && e.cv || cv; if (!c || c.v723) return; c.v723 = 1; v723Chunk(c, M, k % 4096, Math.floor(k / 4096)); });
+// vegetación: los generadores devuelven un lienzo o un objeto con lienzos (copa, tronco, c…); cada lienzo una vez
+const V723_DONE = new WeakSet();
+function v723Sprite(r) { try { const one = c => { if (c && c.getContext && !V723_DONE.has(c)) { V723_DONE.add(c); v723Canvas(c); } };
+  if (r && r.getContext) one(r); else if (r && typeof r === 'object') for (const k in r) one(r[k]); } catch (e) { if (typeof errOnce === 'function') errOnce('v723 planta', e); } return r; }
+for (const fn of ['genTree', 'genBush', 'genSapling', 'genReeds', 'genHerb']) hookAfter(fn, r => { v723Sprite(r); });
+// plantas dibujadas en EXTRA_SPR (macizos de flores, setos, macetas…): son propiedades, no funciones globales
+if (typeof EXTRA_SPR !== 'undefined') for (const k of Object.keys(EXTRA_SPR)) if (/flower|bush|hedge|plant|fern|vine|ivy|grass|tuft|maceta|planta|seto|arbust/i.test(k) && typeof EXTRA_SPR[k] === 'function') {
+  const f = EXTRA_SPR[k]; EXTRA_SPR[k] = function () { return v723Sprite(f.apply(this, arguments)); }; }
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
