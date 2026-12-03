@@ -1,31 +1,35 @@
 {
- "build": 347,
- "ver": "7.25",
+ "build": 348,
+ "ver": "7.26",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66625734,
- "sha256": "60cb130b47a3de72e6ed405682e049ce003cbcb92df67f321c111605f25e48db",
+ "size": 66824221,
+ "sha256": "ef1f640d15ede27f827b1aee699ae1d532009aad6483d069eed6827230c74e0d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44784070,
- "gzSha256": "13f33b68ffbbfd55546e5dbf8cb5e22143cc1672289380c09fa4d1f190f65456",
+ "gzSize": 44828901,
+ "gzSha256": "60f37f7ed2e7c1aa20cffd1fc8c7c17c5a88ad44d444fa30b559d0f5f6f2c92e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Menos botones en combate: tus 4 habilidades ahora van en dos páginas de 2. Toca ⟳ para ver las otras dos (en PC, Tab). Los gestos (carita) están en la página 2.",
-   "Construir en el mapa se movió a ▦ Atajos (🔨). Mientras construyes, el martillo vuelve a salir para terminar.",
-   "Bloquear ahora se ve: tu personaje se cubre con los brazos y aparece una barrera de luz delante.",
-   "Hechizos del mago más vistosos: Inferno (círculo de runas y columna de fuego), Nova Helada (pilares de luz y picos de hielo), Lluvia de Meteoros (zona marcada y meteoros con estela) y Escudo Arcano (esfera de runas). El daño no cambia.",
-   "Armas legendarias en la tienda del portal (solo el dibujo, 30 ✦): Espada Astral, Báculo del Fénix y Arco Aurora, con brillo.",
-   "Arreglo: los botones de atacar, esquivar, gestos y bloquear podían quedarse sin dibujo al volver a la interfaz Clásica."
+   "🍳 Cocina de casa a pantalla entera: en todas tus casas toca la encimera o la olla de la cocina. Arrastras los ingredientes con el dedo, prendes el fuego con la perilla y ves tu mano moviendo la sartén, volteando la carne en la parrilla, removiendo la olla, horneando o cortando en la tabla.",
+   "🔥 La comida se puede quemar y, si te descuidas, sale fuego: tápalo con la tapa (o el extintor del horno). Si no llegas, se incendia la cocina y hay que limpiarla frotando el hollín.",
+   "📖 100 recetas: 43 nuevas de casa (arroz chaufa, bistec a lo pobre, pollo a la brasa, carapulcra, adobo, tallarines verdes, lasaña, pizza casera, brownie, pie de limón…), casi todas con 4 o 5 ingredientes, y 5 recetas secretas que se descubren en 🧪 Combinar. Las 50 de las hogueras también se hacen en casa.",
+   "🥓 Ingredientes nuevos: lomo de res, cerdo, cordero, pavo, pato, chorizo, tocino, ajo, mantequilla, aceite, frijoles, fideos, pimiento, champiñones, crema, harina, chocolate y espinaca.",
+   "🧊 Nevera en cada casa: guarda ingredientes sin ocupar la bolsa, lista de compras con lo que te falta (y botón para pedirlo a domicilio) y notas. 📚 La alacena es el libro de cocina: todas las recetas, tus ingredientes y productos y el diario del cocinero.",
+   "🛠 Mejoras de la casa: horno (4.000) y cocinas de gas, acero y chef (más zona perfecta, quema más lento, más experiencia, plato extra y rociadores). Recompensas por platos hechos en casa: oro, Pañuelo de cocina, Delantal y recetas secretas.",
+   "💳 Caja del súper a pantalla entera (MERCAPLAZA, VERDEMÁS y ahora también la konbini de Japón): arrastra los productos por el lector, pesa la fruta, embolsa (lo frágil arriba) y da el vuelto con monedas y billetes.",
+   "Todo explicado en Lupa › Sistemas › 🍳 Cocina de casa y caja del súper."
   ],
   "en": [
-   "Fewer combat buttons: your 4 skills now sit on two pages of 2. Tap ⟳ to see the other two (Tab on PC). Emotes (smiley) are on page 2.",
-   "Building on the map moved to ▦ Shortcuts (🔨). While building, the hammer shows up again so you can finish.",
-   "Blocking now shows: your character guards with their arms and a light barrier appears in front.",
-   "Flashier mage spells: Inferno (rune circle and fire pillar), Frost Nova (light pillars and ice spikes), Meteor Rain (marked area and trailing meteors) and Arcane Shield (rune sphere). Damage is unchanged.",
-   "Legendary weapons in the portal shop (art only, 30 ✦): Astral Sword, Phoenix Staff and Aurora Bow, with a glow.",
-   "Fix: the attack, dodge, emote and block buttons could lose their icon when switching back to the Classic interface."
+   "🍳 Full-screen home kitchen: in all your houses tap the kitchen counter or pot. Drag ingredients with your finger, light the fire with the knob and watch your hand shake the pan, flip meat on the grill, stir the pot, bake or chop on the board.",
+   "🔥 Food can burn and, if you are careless, catch fire: cover it with the lid (or the oven extinguisher). Too slow and the kitchen catches fire and has to be cleaned by scrubbing the soot.",
+   "📖 100 recipes: 43 new home ones (chaufa fried rice, steak a lo pobre, rotisserie chicken, carapulcra, adobo, green noodles, lasagna, homemade pizza, brownie, lemon pie…), almost all with 4 or 5 ingredients, and 5 secret recipes discovered in 🧪 Combine. The 50 campfire dishes can be made at home too.",
+   "🥓 New ingredients: beef sirloin, pork, lamb, turkey, duck, chorizo, bacon, garlic, butter, oil, beans, noodles, bell pepper, mushrooms, cream, flour, chocolate and spinach.",
+   "🧊 Fridge in every house: stores ingredients without using bag space, a shopping list with what you lack (and a button to order it) and notes. 📚 The shelf is the cookbook: every recipe, your ingredients and products and the chef's diary.",
+   "🛠 House upgrades: oven (4,000) and gas, steel and chef's kitchens (wider perfect zone, slower burning, more XP, extra dish and sprinklers). Rewards for home-cooked dishes: gold, Kitchen headscarf, Apron and secret recipes.",
+   "💳 Full-screen supermarket till (MERCAPLAZA, VERDEMÁS and now also the konbini in Japan): drag items over the scanner, weigh the fruit, bag them (fragile on top) and give change with coins and notes.",
+   "Everything is explained in Magnifier › Systems › 🍳 Home kitchen and supermarket till."
   ]
  }
 }
