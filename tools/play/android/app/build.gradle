@@ -1,0 +1,28 @@
+// Edición Play Store (com.thebound.play). Solo la usa tools/play/build_gradle.py; el APK original no cambia.
+plugins { id 'com.android.application' }
+def P = { String k, String d -> project.hasProperty(k) ? project.property(k).toString() : d }
+android {
+    namespace 'com.thebound.game'          // la actividad sigue llamándose com.thebound.game.MainActivity
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.thebound.play'
+        minSdk 24
+        targetSdk 36
+        versionCode P('tbVersionCode', '1').toInteger()
+        versionName P('tbVersionName', '1.0')
+        // IDs de AdMob: de tools/play/monetizacion.json (sin poner = los de PRUEBA de Google)
+        manifestPlaceholders = [admobAppId: P('tbAdmobAppId', 'ca-app-pub-3940256099942544~3347511713')]
+        buildConfigField 'String', 'REWARDED_UNIT', '"' + P('tbRewardedUnit', 'ca-app-pub-3940256099942544/5224354917') + '"'
+        buildConfigField 'String', 'PRODUCTS', '"' + P('tbProducts', '') + '"'
+        buildConfigField 'boolean', 'ADS_TEST', P('tbAdsTest', 'true')
+    }
+    buildFeatures { buildConfig true }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources { noCompress += ['html'] }
+}
+dependencies {
+    implementation 'com.android.billingclient:billing:9.1.0'
+    implementation 'com.google.android.gms:play-services-ads:25.5.0'
+    implementation 'com.google.android.ump:user-messaging-platform:4.0.0'
+}
