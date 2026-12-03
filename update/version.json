@@ -1,27 +1,29 @@
 {
- "build": 349,
- "ver": "7.27",
+ "build": 350,
+ "ver": "7.28",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 66844789,
- "sha256": "1f6dbbec722dc6e33c5edc19617bcac13bf3e04d2f795a78638538627210acb4",
+ "size": 66869725,
+ "sha256": "8d86294b01ccd67ddd54bb3df18f31aeca96b131e39c9e226f2225b39975e0bb",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44836058,
- "gzSha256": "30d078423ac4c391bf4e62f57fe2ee2568dd287ff60f8f6f1f24f7e95a82a932",
+ "gzSize": 44844876,
+ "gzSha256": "0b3657153d67edd2ac4d3fea38da5f86c46c111b703f42efc80c3d62c5e6e5c5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🪑 Mover muebles: en tu casa toca 🪑 (arriba) o Decorar › «Mover muebles» y arrastra cualquier mueble con el dedo: encimera, olla, alacena, baúl, escritorio, mesa, sillas, barriles, nevera, horno y los de Decorar. Se guarda donde lo dejes.",
-   "🍽 Platos en la mano: en el Inventario, «Llevar en la mano». Lo ves en tus manos y los demás también; ⚔ te lo comes o, si hay un jugador pegado a ti, se lo das.",
-   "🎁 Online: «Dar a un amigo» manda un plato a cualquier jugador conectado. Y cuando alguien cocina, los demás ven una sartén sobre su cabeza.",
-   "⭐ La cocina de casa sube de nivel mucho más rápido (unos 4 a 7 platos por nivel) y muestra la barra de Cocina al terminar. Con la cocina abierta el mapa de detrás no se dibuja: va más fluida."
+   "👕 Armario nuevo: vista previa grande que puedes girar, pestañas con dibujo (Cabeza, Torso, Piernas, Pies, Espalda, Auras, Cara, Títulos, Bailes y Estilista) y todas las prendas en cuadrícula con su miniatura.",
+   "👁 Pruébate cualquier prenda antes de tenerla: las que te faltan salen en gris con 🔒 y «Cómo conseguirlo» te dice de dónde salen. Filtros Todo / Tengo / Me falta y buscador.",
+   "💾 Conjuntos: guarda lo que llevas en una percha y póntelo de un toque; el tinte está ahí mismo.",
+   "🗡 Asesino: las 21 habilidades tienen iconos nuevos, uno distinto para cada una.",
+   "🐞 Arreglado el «Gorro verde» que daba error al dibujarse."
   ],
   "en": [
-   "🪑 Move furniture: in your house tap 🪑 (top) or Decorate › \"Move furniture\" and drag any furniture with your finger: counter, pot, cupboard, chest, desk, table, chairs, barrels, fridge, oven and the Decorate ones. It stays where you leave it.",
-   "🍽 Dishes in hand: in the Inventory, \"Carry in hand\". You see it in your hands and so do others; ⚔ eats it or, if a player is right next to you, gives it to them.",
-   "🎁 Online: \"Give to a friend\" sends a dish to any online player. And when someone cooks, the others see a frying pan over their head.",
-   "⭐ The home kitchen levels up much faster (about 4 to 7 dishes per level) and shows the Cooking bar when you finish. With the kitchen open the map behind is not drawn: it runs smoother."
+   "👕 New wardrobe: big preview you can turn, picture tabs (Head, Torso, Legs, Feet, Back, Auras, Face, Titles, Dances and Stylist) and every piece in a grid with its thumbnail.",
+   "👁 Try on any piece before you own it: missing ones are grey with 🔒 and \"How to get it\" tells you where they come from. All / Owned / Missing filters and search.",
+   "💾 Outfits: save what you wear on a hanger and put it on with one tap; the dye is right there.",
+   "🗡 Assassin: the 21 skills have new icons, a different one for each.",
+   "🐞 Fixed the \"Green bucket hat\" that errored when drawn."
   ]
  }
 }
