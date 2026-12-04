@@ -199,6 +199,16 @@ p{margin:.3em 0;line-height:1.4}.hint{color:var(--muted);font-size:.9em}.sub{col
 .opts textarea{width:100%;min-height:4em;font:inherit;font-size:13px;background:#140d0a;color:var(--text);border:1px solid var(--gold-lo);border-radius:.3em;box-sizing:border-box}
 /* dialog */
 #dialog{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(.5em + env(safe-area-inset-bottom,0px));width:min(52em,calc(100vw - 1.2em - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.85fr);gap:.6em;align-items:start;box-sizing:border-box;max-height:70vh}
+
+#dialogArt{position:fixed;z-index:14;left:max(2vw,calc((100vw - 52em)/2 + 1em));bottom:var(--dialog-art-bottom,30dvh);width:min(38vw,410px);height:min(48dvh,390px);object-fit:contain;object-position:left bottom;image-rendering:pixelated;pointer-events:none}
+body:has(#modal:not([hidden])) #dialogArt{visibility:hidden}
+body:has(#modal:not([hidden])) #dialog.dialog-illustrated{z-index:auto}
+#dialogArt.dialog-art-scene{bottom:calc(.5em + env(safe-area-inset-bottom,0px))}
+#dialog.dialog-illustrated{z-index:15;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);max-height:clamp(116px,30dvh,230px);overflow:hidden}
+#dialog.dialog-illustrated #dport{display:none}
+#dialog.dialog-illustrated .dopts,#dialog.dialog-illustrated #dmsg{max-height:calc(clamp(116px,30dvh,230px) - 2em);overflow:auto}
+@media(max-width:640px){#dialog.dialog-illustrated .dopts{grid-column:auto}}
+
 #dport{width:5.5em;height:5.5em;image-rendering:pixelated;background:radial-gradient(#3a2c20,#140d0a 72%);border:2px solid var(--gold);border-radius:.4em}
 .dtext{min-width:0}.dtext b{color:#ffe08a;font-size:1.1em}.dtext small{color:var(--muted);margin-left:.4em}
 #dmsg{min-height:3.6em;line-height:1.45;cursor:pointer;max-height:42vh;overflow:auto}
@@ -382,7 +392,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <form id="chatbox" hidden onsubmit="event.preventDefault();sendChat()"><input id="chatin" maxlength="80" autocomplete="off" placeholder="Escribe un mensaje"><button class="btn gold sm">Enviar</button></form>
 </div>
 <div id="panel" hidden><div id="ptabs"></div><button class="pclose" onclick="closePanel()" aria-label="Cerrar">&#x2715;</button><div id="pbody"></div></div>
-<div id="dialog" class="frame" hidden><canvas id="dport" width="52" height="52"></canvas><div class="dtext"><b id="dname"></b><small id="dtitle"></small><p id="dmsg"></p></div><div class="dopts" id="dopts"></div></div>
+<img id="dialogArt" alt="" hidden><div id="dialog" class="frame" hidden><canvas id="dport" width="52" height="52"></canvas><div class="dtext"><b id="dname"></b><small id="dtitle"></small><p id="dmsg"></p></div><div class="dopts" id="dopts"></div></div>
 <div id="modal" class="modal" hidden><div id="mbody" class="frame"></div></div>
 <div id="title" hidden>
   <div class="logo"><span class="t1">The Bound</span><span class="t2">EL VÍNCULO</span></div>
