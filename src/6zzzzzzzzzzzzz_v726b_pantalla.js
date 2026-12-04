@@ -228,7 +228,8 @@ function kitGrillDraw(g, W, H, st) { const x = W / 2, y = 166; ckR(g, x - 88, y 
   if (st.fire) kitFireDraw(g, W / 2, y, 60, st);
   kitKnob(g, W / 2 - Math.min(110, W * 0.26), H - 32, st);
   ckBtn(g, W - 84, H - 34, 78, 22, '🍽 ' + L2('Emplatar', 'Plate up'), () => kitFinish(), { dis: !st.meat.every(p => p.c[0] >= 0.3 && p.c[1] >= 0.3) || !!st.fire, c: '#2a8a4a' }); }
-function kitHeatAt(st, x) { const W = CK.W; return st.heat * Math.max(0, 1 - 0.55 * Math.abs(x - W / 2) / 84); }
+function kitGrillRadius(W) { return Math.min(144, W * .37); }
+function kitHeatAt(st, x) { const W = CK.W; return st.heat * Math.max(0, 1 - 0.55 * Math.abs(x - W / 2) / kitGrillRadius(W)); }
 // ---------- horno ----------
 function kitOvenDraw(g, W, H, st) { const x0 = W / 2 - 92, x1 = W / 2 + 92; ckBox(g, x0, 70, x1 - x0, 136, '#3a3a44', '#0a0a0e'); ckR(g, x0 + 2, 72, x1 - x0 - 4, 24, '#2a2a32'); const dx = x1 - 26, dy = 84;
   g.fillStyle = '#d8d8e0'; g.strokeStyle = '#111'; g.beginPath(); g.arc(dx, dy, 10, 0, 7); g.fill(); g.stroke(); const a = -2.36 + (st.temp / 250) * 4.71; g.strokeStyle = '#c8302a'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(dx, dy); g.lineTo(dx + Math.cos(a) * 8, dy + Math.sin(a) * 8); g.stroke(); g.lineWidth = 1;
@@ -277,7 +278,7 @@ function kitCookMove(st, x, y) { if (!st || st.done) return; const W = CK.W;
   if (st.lid.drag) { st.lid.x = x; st.lid.y = y; return; }
   if (st.ph === 'prep') { if (st.holding) { st.holding.x = x; st.holding.y = y; } return; }
   if (st.m === 'sarten' && st.pan.grab) { const p = st.pan, nx = ckCl(x + p.off, W / 2 - 110, W / 2 + 110), dx = nx - p.x; p.x = nx; st.shk += Math.abs(dx); if (Math.abs(dx) > 3) for (const q of st.pieces) if (q.z <= 0 && Math.random() < 0.35) q.vz = 40 + Math.random() * 50; }
-  else if (st.m === 'parrilla' && st.holding) { const p = st.holding; p.x = ckCl(x + p.ox, W / 2 - 74, W / 2 + 74); p.y = ckCl(y + p.oy, 146, 180); }
+  else if (st.m === 'parrilla' && st.holding) { const p = st.holding; const reach = kitGrillRadius(W) - 18; p.x = ckCl(x + p.ox, W / 2 - reach, W / 2 + reach); p.y = ckCl(y + p.oy, 146, 180); }
   else if (st.m === 'horno' && st.dial) kitDial(st, x, y);
   else if (st.m === 'olla' && st.spoon) { const cx = W / 2, cy = 152; st.spoon.x = ckCl(x, cx - 46, cx + 46); st.spoon.y = ckCl(y, cy - 12, cy + 12); const a = Math.atan2((st.spoon.y - cy) / 14, (st.spoon.x - cx) / 50); let da = a - st.ang; while (da > Math.PI) da -= 6.283; while (da < -Math.PI) da += 6.283; st.ang = a; st.acc = (st.acc || 0) + Math.abs(da); }
   else if (st.m === 'tabla' && st.stroke && !st.stroke.cut && st.board) { const s = st.stroke, b = st.board; if (y - s.y > 22 && x > b.ix - 4 && x < b.ix + b.s + 4) { s.cut = 1; kitCut(st, Math.round((s.x + x) / 2)); } } }
