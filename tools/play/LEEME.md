@@ -11,6 +11,9 @@ sigue igual y con todo su contenido. Nunca cambies el actualizador ni el APK ori
   `build_aab.py` (dex hecho a mano, sin compras ni anuncios) queda como reserva.
 - No se copia el código: `build.py --play` deja fuera los archivos de `tools/play/excluir.txt` y añade `tools/play/src/`
   (`pre_*.js` al principio, `post_*.js` antes de `zz_hooks_fin.js`). `tools/play/reemplazos.txt` cambia textos.
+- Franquicias: `python3 tools/play/franquicias.py file://$PWD/dist/play_test.html` busca los nombres de `franquicias.txt` en lo
+  que se ve (NPCs, cosméticos, objetos, jefes, misiones, peinados, títulos, mapas). Debe decir 0 antes de cada AAB.
+  Lo que comparte archivo con lo original se renombra en `src/post_30_sin_franquicias.js` (Neru, materiales del Mar de Dawn).
 - Solo en Play (1.0.16): `post_20_npc_motor.js` dibuja con el motor (`drawHero`) los 59 NPCs que tenían otro estilo de
   pixel art (cazadores 0–39, monarcas, Vigías y góticos). El APK original no cambia.
 - Fuera: Japón (sus archivos base quedan porque Perú, México y España usan su dibujo; el mapa se bloquea), las idols

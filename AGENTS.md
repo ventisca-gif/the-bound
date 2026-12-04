@@ -11,6 +11,8 @@ The Bound es un RPG 2D de mundo abierto con movimiento en cuatro direcciones.
 2. **Port de Roblox**: lo hizo Sergio aparte; no está en este repositorio.
 3. **Edición Play Store** (`python3 tools/play/stubs.py && python3 build.py --play`, AAB `com.thebound.play` con `tools/play/build_gradle.py` desde la 1.0.12: compras de Google Play y anuncios con recompensa de AdMob, ver `tools/play/MONETIZACION.md`): **100 % legal, sin franquicias ni contenido de terceros**. Ver `tools/play/LEEME.md`.
 
+Antes de armar cada AAB de Play pasa `python3 tools/play/franquicias.py file://$PWD/dist/play_test.html`: debe decir 0 avisos. Si se añade una franquicia nueva al APK original, añade sus nombres a `tools/play/franquicias.txt`; lo que comparta archivo con lo original se renombra en `tools/play/src/post_30_sin_franquicias.js` o con `tools/play/reemplazos.txt`.
+
 Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/excluir.txt` si cae en un archivo que Play Store usa). **Nunca** cambies el actualizador, el APK original ni su clave por culpa de la edición Play Store. Antes de tocar `build.py`, comprueba que `python3 build.py` sigue saliendo idéntico.
 
 ## Sprites, ropa y efectos de ataque
