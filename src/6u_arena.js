@@ -22,9 +22,16 @@ function genMount(k, dir, f) { return spr('mnt' + k + dir + f, () => { const D =
 function mountOf(e) { return e.type === 'player' ? (G.P.mount && G.P.map && !G.P.map.startsWith('tren_') && !G.P.map.startsWith('yate_') && G.P.map !== 'submarino' && G.P.map !== 'nerea' && G.map && (G.map.isWorld) ? G.P.mount : null) : e.mt && MOUNTS[e.mt] ? e.mt : null; }
 { const _de = drawEnt; drawEnt = function (e, cx, cy) { const k = (e.type === 'player' || e.type === 'remote') ? mountOf(e) : null; if (!k) return _de(e, cx, cy); const D = MOUNTS[k], mv = e.anim === 'walk', f = mv ? Math.floor(G.t * 10) % 4 : D.fly ? Math.floor(G.t * 5) % 4 : 0, s = genMount(k, e.dir, f), fz = D.fly ? 14 + Math.sin(G.t * 3) * 3 : 0;
   ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(Math.round(e.x - cx), Math.round(e.y - cy), 15, 5, 0, 0, 7); ctx.fill();
-  const x = Math.round(e.x - cx), y = Math.round(e.y - cy - fz); if (e.dir === 'right') { ctx.save(); ctx.translate(x, 0); ctx.scale(-1, 1); ctx.drawImage(s.c, -s.ax, y - s.ay + 6); ctx.restore(); } else if (e.dir !== 'up') ctx.drawImage(s.c, x - s.ax, y - s.ay + 6);
-  const a0 = e.anim, z0 = e.z, f0 = e.af; if (a0 === 'walk' || a0 === 'idle') { e.anim = 'sit'; e.af = 0; } e.z = (z0 || 0) + 12 + fz; try { _de(e, cx, cy); } finally { e.anim = a0; e.z = z0; e.af = f0; }
-  if (e.dir === 'up') ctx.drawImage(s.c, x - s.ax, y - s.ay + 6); if (mv && !D.fly && Math.random() < 0.3) part(e.x + (Math.random() - 0.5) * 16, e.y, { vz: 10, life: 0.5, c: '#a89070', s: 2 }); }; }
+  const x = Math.round(e.x - cx), y = Math.round(e.y - cy - fz);
+  const drawMountLayer = layer => {
+    if (e.dir === 'right') {
+      ctx.save(); ctx.translate(x, 0); ctx.scale(-1, 1);
+      ctx.drawImage(layer, -s.ax, y - s.ay + 6); ctx.restore();
+    } else ctx.drawImage(layer, x - s.ax, y - s.ay + 6);
+  };
+  if (e.dir !== 'up' || s.foreground) drawMountLayer(s.c);
+  const a0 = e.anim, z0 = e.z, f0 = e.af; if (a0 === 'walk' || a0 === 'idle') { e.anim = 'sit'; e.af = 0; } e.z = (z0 || 0) + (s.rideZ ?? 12) + fz; try { _de(e, cx, cy); } finally { e.anim = a0; e.z = z0; e.af = f0; }
+  if (s.foreground) drawMountLayer(s.foreground); else if (e.dir === 'up') drawMountLayer(s.c); if (mv && !D.fly && Math.random() < 0.3) part(e.x + (Math.random() - 0.5) * 16, e.y, { vz: 10, life: 0.5, c: '#a89070', s: 2 }); }; }
 { const _cs = calcStats; calcStats = function (P) { const r = _cs(P); if (P === G.P && P.S && mountOf(P)) P.S.spd *= MOUNTS[P.mount].sp; if (P === G.P && P.S && P.map === 'coliseo') arenaCompress(P.S); return r; }; }
 { const _me = moveEnt; moveEnt = function (M, e, dx, dy) { if (e === G.P && G.P.mount && MOUNTS[G.P.mount] && MOUNTS[G.P.mount].fly && mountOf(e) && M.isWorld) { e.x = clamp(e.x + dx, 16, M.w * 16 - 16); e.y = clamp(e.y + dy, 16, M.h * 16 - 16); e.L = M.lvl[M.I(Math.floor(e.x / 16), Math.floor(e.y / 16))] || 0; return true; } return _me(M, e, dx, dy); }; }
 function toggleMount() { const P = G.P; P.mounts = P.mounts || []; if (!P.mounts.length) { toast('Aún no tienes montura. Cómprala en un establo.', 'info'); return; } if (!G.map.isWorld) { toast('Aquí no puedes montar', 'warn'); return; }

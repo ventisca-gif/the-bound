@@ -330,18 +330,4 @@ if (TBP_FREE) {
     if(t==='skin') return V732_SHOP_SKINS[id].n;
     if(t==='aura') return COS_AURAS[id].n;
   });
-  hookBefore('p2Thumb',r => {
-    if(r[0]==='skin'||r[0]==='aura') return HOOK_SKIP;
-  });
-  const shopArt=new Map();
-  hookAfter('p2Thumb',(result,[t,id]) => {
-    if(t==='aura') return '<span class="p2emo">'+(id==='pd_brasa_aura'?'✦':'❄')+'</span>';
-    if(t!=='skin') return;
-    if(!shopArt.has(id)){
-      const p=new Pix(30,30);
-      drawWeapon(p,{shopSkin:id},6,25,-Math.PI/4);
-      shopArt.set(id,p.canvas().toDataURL());
-    }
-    return '<img class="p2mt" src="'+shopArt.get(id)+'" alt="">';
-  });
 }
