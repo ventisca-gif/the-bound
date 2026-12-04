@@ -1,23 +1,23 @@
 {
- "build": 354,
- "ver": "7.32",
+ "build": 355,
+ "ver": "7.33",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 67013376,
- "sha256": "609fa24fa241774332c91658935de836e6f62539f870815cf2ecedc7f15b51dc",
+ "size": 67138379,
+ "sha256": "8b747ab3ee10ae97f54bf75d24b34f85ee8718c9db2d4e8edfe1ab03e771d415",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44890621,
- "gzSha256": "71e87a356be9cf2a4e37652294934a86db556771b43e02a214b9f604ac502f23",
+ "gzSize": 44942700,
+ "gzSha256": "71830c39e4b766188f31ade1d3ca10468fa716ec09e9b5c3843489aea3e59ce3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Pase Dorado · Invierno con ropa rediseñada, dos estilos Carmesí y dos navideños, bastones, auras y efectos de arma.",
-   "Pack Fundador con atuendo imperial y Espada del Fundador. Trineo HD se suma al Trineo Real Dorado en el nivel 60."
+   "Miniaturas de ropa, auras y aspectos corregidas en Pase Dorado · Invierno y Pack Fundador.",
+   "Arte de la lámina aplicado al vestuario. Trineo HD redibujado, animado y ajustado al asiento del jugador."
   ],
   "en": [
-   "Golden Winter Pass with redesigned clothes, two Crimson and two Christmas styles, staff skins, auras and weapon effects.",
-   "Founder Pack gains imperial regalia and the Founder Sword. The HD Sleigh joins the Royal Golden Sleigh at level 60."
+   "Fixed clothing, aura and weapon thumbnails in the Golden Winter Pass and Founder Pack.",
+   "Illustrated wardrobe textures and a newly animated HD Sleigh with adjusted rider seating."
   ]
  }
 }
