@@ -1,0 +1,65 @@
+# Edición Play Store: nombres de franquicias que NO pueden verse en el juego (uno por línea).
+# Lo comprueba tools/play/franquicias.py. Si añades una franquicia nueva al APK original, añade aquí sus nombres.
+# Vocaloid / idols reales
+Miku
+Hatsune
+Teto
+Kasane
+Neru
+Akita
+Ado
+# One Piece
+One Piece
+Luffy
+Zoro
+Nami
+Sanji
+Usopp
+Chopper
+Shanks
+Buggy
+Arlong
+Going Merry
+Orange Town
+Mar de Dawn
+Dawn Sea
+Grand Line
+Skypiea
+Loguetown
+Garp
+Kuina
+Koby
+Nojiko
+Gaimon
+Kureha
+Hiriluk
+Dalton
+Dorry
+Brogy
+Vivi
+Crocodile
+Smoker
+Tashigi
+Mihawk
+Krieg
+Zeff
+Kuro
+Kaya
+Bellamy
+Enel
+Wyper
+Baratie
+Alabasta
+Drum
+# anime
+Goku
+Naruto
+Pikachu
+Pokémon
+Frieren
+Zero Two
+Sailor Moon
+Senku
+Kanna
+Rukia
+Yuichiro
