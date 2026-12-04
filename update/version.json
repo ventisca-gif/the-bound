@@ -1,27 +1,23 @@
 {
- "build": 357,
- "ver": "7.35",
+ "build": 358,
+ "ver": "7.36",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 67261463,
- "sha256": "38a9174d04a5599d8b534c92719b0469f8da6b80a8885d608cf17910ce49230d",
+ "size": 67726797,
+ "sha256": "d65d68e47dc44c8e050a6213be35fbba36ac173d0e7e441ec977e4ba10f35c8d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 45003089,
- "gzSha256": "7daa56254f5a34d1137f7a9eed7b8b32c90ecc8c49a964e70ed6102f0f576368",
+ "gzSize": 45337105,
+ "gzSha256": "d3f099e2e65634e9a682672440b47b434a1553466ea0f3e5ab91e7a410a49821",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏷 Arreglado: en Armario › Títulos no se podía elegir ningún título y no salía el título Fundador.",
-   "🛷 En los trineos y en Rodolfo tu personaje ahora va sentado: el frente del trineo (o la cabeza del reno) le tapa las piernas, en las cuatro direcciones.",
-   "🛒 Tienda: el Pase Dorado y el Pack Fundador ya no se pueden reclamar en esta versión (son de la versión de Google Play); se ven con su precio y puedes tocar cada recompensa para verla en el armario. Lo que ya reclamaste se queda. Se ve tu nivel del Pase 2 y un 🔒 en las recompensas que aún no alcanzas.",
-   "💰 La bolsa de oro diaria da mucho más: 1.500 + 80 por nivel (igual que entregar una caravana)."
+   "La cocina tiene dos estilos pixel art. Cambia entre Motor e Ilustrado desde la barra superior.",
+   "Arte nuevo para las 100 recetas y los 54 ingredientes y productos, visible al preparar, cocinar, emplatar y consultar el recetario."
   ],
   "en": [
-   "🏷 Fixed: in Wardrobe › Titles no title could be selected and the Founder title did not show.",
-   "🛷 On the sleighs and on Rodolfo your character now sits: the front of the sleigh (or the reindeer head) covers the legs, in all four directions.",
-   "🛒 Shop: the Golden Pass and Founder Pack can no longer be claimed in this version (they belong to the Google Play version); they show their price and you can tap each reward to preview it in the wardrobe. What you already claimed stays. Your Pass 2 level shows, with a 🔒 on rewards you have not reached yet.",
-   "💰 The daily bag of gold gives much more: 1,500 + 80 per level (same as delivering a caravan)."
+   "The kitchen now has two pixel-art styles. Switch between Engine and Illustrated in the top bar.",
+   "New artwork for all 100 recipes and 54 ingredients and products, visible while prepping, cooking, plating, and browsing recipes."
   ]
  }
 }
