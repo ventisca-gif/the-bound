@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.37', GAME_BUILD = 359;
+const GAME_VER = '7.38', GAME_BUILD = 360;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.38","b":360,"d":"2026-12-04","es":["Lía tiene retratos HD en tienda, romance, regalos y besos. El retrato se alinea sobre el borde izquierdo del diálogo."],"en":["Lía has HD portraits for shop dialogue, romance, gifts and kisses. The portrait is aligned above the left edge of the dialogue box."]},
 {"v":"7.37","b":359,"d":"2026-12-03","es":["Horno y parrilla grandes, con aparatos completos y distintos en los modos Motor e Ilustrado."],"en":["Full-size ovens and grills with distinct equipment in Engine and Illustrated mode."]},
 {"v":"7.36","b":358,"d":"2026-12-04","es":["La cocina tiene dos estilos pixel art. Cambia entre Motor e Ilustrado desde la barra superior.","Arte nuevo para las 100 recetas y los 54 ingredientes y productos, visible al preparar, cocinar, emplatar y consultar el recetario."],"en":["The kitchen now has two pixel-art styles. Switch between Engine and Illustrated in the top bar.","New artwork for all 100 recipes and 54 ingredients and products, visible while prepping, cooking, plating, and browsing recipes."]},
 {"v":"7.35","b":357,"d":"2026-12-04","es":["🏷 Arreglado: en Armario › Títulos no se podía elegir ningún título y no salía el título Fundador.","🛷 En los trineos y en Rodolfo tu personaje ahora va sentado: el frente del trineo (o la cabeza del reno) le tapa las piernas, en las cuatro direcciones.","🛒 Tienda: el Pase Dorado y el Pack Fundador ya no se pueden reclamar en esta versión (son de la versión de Google Play); se ven con su precio y puedes tocar cada recompensa para verla en el armario. Lo que ya reclamaste se queda. Se ve tu nivel del Pase 2 y un 🔒 en las recompensas que aún no alcanzas.","💰 La bolsa de oro diaria da mucho más: 1.500 + 80 por nivel (igual que entregar una caravana)."],"en":["🏷 Fixed: in Wardrobe › Titles no title could be selected and the Founder title did not show.","🛷 On the sleighs and on Rodolfo your character now sits: the front of the sleigh (or the reindeer head) covers the legs, in all four directions.","🛒 Shop: the Golden Pass and Founder Pack can no longer be claimed in this version (they belong to the Google Play version); they show their price and you can tap each reward to preview it in the wardrobe. What you already claimed stays. Your Pass 2 level shows, with a 🔒 on rewards you have not reached yet.","💰 The daily bag of gold gives much more: 1,500 + 80 per level (same as delivering a caravan)."]},
