@@ -118,7 +118,7 @@ let bitTab = 'hoy';
 const BIT_TABS = [['hoy', '📌', L2('Hoy', 'Today')], ['logros', '🏆', L2('Logros', 'Achievements')], ['cartas', '🃏', L2('Cartas', 'Cards')], ['album', '📷', L2('Álbum', 'Album')], ['mascota', '🐾', L2('Mascota', 'Pet')], ['buzon', '✉', L2('Buzón', 'Mailbox')], ['marcos', '🖼', L2('Marcos', 'Frames')]];
 function openBitacora(tab) { const P = G.P; if (!P || P.dead) return; if (tab) bitTab = tab; if (!BIT_TABS.some(t => t[0] === bitTab)) bitTab = 'hoy'; SETTINGS.lastW = 'b:' + bitTab; saveSettings(); bitBadge = true;
   const b = BIT(), nR = bitReady().length, nM = b.mail.filter(m => !m.r).length;
-  const tabs = `<div class="btabs">${BIT_TABS.map(([k, ic, n]) => `<button class="btab ${bitTab === k ? 'on' : ''}" data-bt="${k}">${ic} <span>${n}</span>${k === 'logros' && nR ? `<i class="bdot">${nR}</i>` : k === 'buzon' && nM ? `<i class="bdot">${nM}</i>` : k === 'mascota' && b.px && Date.now() >= b.px.end ? '<i class="bdot">!</i>' : ''}</button>`).join('')}</div>`;
+  const tabs = `<div class="btabs">${BIT_TABS.map(([k, ic, n]) => `<button class="btab ${bitTab === k ? 'on' : ''}" data-bt="${k}" aria-label="${esc(n)}" aria-pressed="${bitTab === k}">${ic} <span>${esc(n)}</span>${k === 'logros' && nR ? `<i class="bdot">${nR}</i>` : k === 'buzon' && nM ? `<i class="bdot">${nM}</i>` : k === 'mascota' && b.px && Date.now() >= b.px.end ? '<i class="bdot">!</i>' : ''}</button>`).join('')}</div>`;
   let body = ''; try { body = (BIT_RENDER[bitTab] || BIT_RENDER.hoy)(); } catch (e) { console.warn(e); body = `<p class="hint">${esc(String(e.message || e))}</p>`; }
   openModal(`<h2>📖 ${L2('Bitácora del aventurero', 'Adventurer’s logbook')}</h2>${tabs}<div class="bbody">${body}</div><div class="row"><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div>`, 'party bitm');
   $('#mclose').onclick = closeModal; $$('#modal [data-bt]').forEach(x => x.onclick = () => openBitacora(x.dataset.bt));
@@ -329,10 +329,18 @@ body.photo #hud>*:not(#joy){opacity:0;pointer-events:none}body.photo #hud #joy{o
 .phflash{position:fixed;inset:0;background:#fff;z-index:99;animation:phf .4s ease-out forwards;pointer-events:none}@keyframes phf{to{opacity:0}}
 .pframe.frb{box-shadow:0 0 0 2px var(--frc),0 0 10px 2px var(--frc)}
 .pframe.fr-arcoiris{animation:frrb 3s linear infinite}@keyframes frrb{0%{box-shadow:0 0 0 2px #ff5a5a,0 0 10px 2px #ff5a5a}33%{box-shadow:0 0 0 2px #5ad06a,0 0 10px 2px #5ad06a}66%{box-shadow:0 0 0 2px #5a8aff,0 0 10px 2px #5a8aff}100%{box-shadow:0 0 0 2px #ff5a5a,0 0 10px 2px #ff5a5a}}
-.modal.bitm .frame{max-width:min(96vw,44em)}
+.modal.bitm #mbody{display:flex;flex-direction:column;width:min(96vw,68em);max-width:100%;max-height:calc(100dvh - 1em - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:hidden}
+.modal.bitm .bbody{max-height:66dvh;min-height:0}
+.modal.bitm .btabs,.modal.bitm #mbody>.row{flex-shrink:0}
+.bv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:.5em}
+.bcard.bv-card{display:grid;grid-template-columns:4.25em minmax(0,1fr);gap:.55em}
+.bv-face{height:5.55em;overflow:hidden;align-self:start}
+.bv-face img{width:100%;height:100%;object-fit:contain;object-position:bottom;image-rendering:pixelated}
+.bv-info{display:flex;flex-direction:column;align-items:flex-start;gap:.2em;min-width:0}
+.bv-info .btn{white-space:normal;text-align:left}
 .btabs{display:flex;flex-wrap:wrap;gap:.25em;margin-bottom:.5em}.btab{position:relative;flex:1 1 auto;padding:.35em .5em;border-radius:.45em;border:2px solid #5a4320;background:#1a110c;color:#f3e6c8;font:inherit;font-size:.82em;white-space:nowrap}.btab.on{border-color:#ffd040;background:#3a2a14;color:#ffe08a}
 .btab .bdot{position:absolute;right:-.35em;top:-.45em;min-width:1.2em;height:1.2em;border-radius:1em;background:#e8303a;color:#fff;font-style:normal;font-size:.72em;display:grid;place-items:center}
-@media (max-width:640px){.btab span{display:none}}
+@media (max-width:640px){.btab:not([data-bt="vinculos"]) span{display:none}}
 .bbody{max-height:56vh;overflow:auto;display:flex;flex-direction:column;gap:.4em}
 .bcard{background:#1a110c;border:1px solid #5a4320;border-radius:.5em;padding:.45em .6em;display:flex;flex-direction:column;gap:.25em;align-items:flex-start}.bcard b{color:#ffe9a0}.bcard small{color:var(--muted)}
 .bcard.story{border-color:#ffd23a}.bcard.ready{border-color:#ffd040;box-shadow:0 0 8px rgba(255,208,64,.35)}.bcard.wx{border-color:#7ab0ff}

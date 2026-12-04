@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.39', GAME_BUILD = 361;
+const GAME_VER = '7.40', GAME_BUILD = 362;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.40","b":362,"d":"2026-12-04","es":["La Bitácora amplía su ventana y estrena Vínculos: consulta personajes, confianza y cariño, y activa la flecha dorada si la ruta está disponible.","Los 46 personajes tienen poses nuevas de alegría, sonrojo y beso cariñoso."],"en":["The expanded logbook now has a Bonds tab for characters, trust, affection, and the golden arrow when a route is available.","All 46 characters have new joy, blush, and affectionate-kiss poses."]},
 {"v":"7.39","b":361,"d":"2026-12-04","es":["Retratos ilustrados para las opciones de romance, con expresiones de charla, oficio, regalo, sonrojo, alegría y beso.","El beso cariñoso estrena respuestas más tiernas."],"en":["Illustrated romance portraits for greetings, occupations, gifts, blushing, joy and kisses.","The affectionate kiss now has gentler responses."]},
 {"v":"7.38","b":360,"d":"2026-12-04","es":["Lía tiene retratos HD en tienda, romance, regalos y besos. El retrato se alinea sobre el borde izquierdo del diálogo."],"en":["Lía has HD portraits for shop dialogue, romance, gifts and kisses. The portrait is aligned above the left edge of the dialogue box."]},
 {"v":"7.37","b":359,"d":"2026-12-03","es":["Horno y parrilla grandes, con aparatos completos y distintos en los modos Motor e Ilustrado."],"en":["Full-size ovens and grills with distinct equipment in Engine and Illustrated mode."]},

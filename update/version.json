@@ -1,23 +1,23 @@
 {
- "build": 361,
- "ver": "7.39",
+ "build": 362,
+ "ver": "7.40",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 81493991,
- "sha256": "28a26f01c40577fce969ac9c82b7fad804fbc95b572baeaaedf4b33fad25b530",
+ "size": 85583699,
+ "sha256": "59a402d036e7da1372598ebcc1e5d353b72342e1b24f348a614f8e46ab8fbbe0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 55765956,
- "gzSha256": "66c900d96d828c9ead1f47d3fa6f8e5ad20b168f81c928aaa8bb14bf10b98cac",
+ "gzSize": 58859419,
+ "gzSha256": "36faa0d80b3400c05e64d105e097697d9623b0bdb53bb2a4ddfdf89c59ad99e3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Retratos ilustrados para las opciones de romance, con expresiones de charla, oficio, regalo, sonrojo, alegría y beso.",
-   "El beso cariñoso estrena respuestas más tiernas."
+   "La Bitácora amplía su ventana y estrena Vínculos: consulta personajes, confianza y cariño, y activa la flecha dorada si la ruta está disponible.",
+   "Los 46 personajes tienen poses nuevas de alegría, sonrojo y beso cariñoso."
   ],
   "en": [
-   "Illustrated romance portraits for greetings, occupations, gifts, blushing, joy and kisses.",
-   "The affectionate kiss now has gentler responses."
+   "The expanded logbook now has a Bonds tab for characters, trust, affection, and the golden arrow when a route is available.",
+   "All 46 characters have new joy, blush, and affectionate-kiss poses."
   ]
  }
 }
