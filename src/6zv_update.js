@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.33', GAME_BUILD = 355;
+const GAME_VER = '7.34', GAME_BUILD = 356;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.34","b":356,"d":"2026-12-03","es":["Efectos ilustrados y animados para las armas del Pase Dorado y del Pack Fundador.","Tres auras invernales rediseñadas detrás del personaje, con nuevas miniaturas de los efectos."],"en":["Illustrated animated weapon effects for the Golden Pass and Founder Pack.","Three redesigned winter auras behind the character, with new effect thumbnails."]},
 {"v":"7.33","b":355,"d":"2026-12-03","es":["Miniaturas de ropa, auras y aspectos corregidas en Pase Dorado · Invierno y Pack Fundador.","Arte de la lámina aplicado al vestuario. Trineo HD redibujado, animado y ajustado al asiento del jugador."],"en":["Fixed clothing, aura and weapon thumbnails in the Golden Winter Pass and Founder Pack.","Illustrated wardrobe textures and a newly animated HD Sleigh with adjusted rider seating."]},
 {"v":"7.32","b":354,"d":"2026-12-03","es":["Pase Dorado · Invierno con ropa rediseñada, dos estilos Carmesí y dos navideños, bastones, auras y efectos de arma.","Pack Fundador con atuendo imperial y Espada del Fundador. Trineo HD se suma al Trineo Real Dorado en el nivel 60."],"en":["Golden Winter Pass with redesigned clothes, two Crimson and two Christmas styles, staff skins, auras and weapon effects.","Founder Pack gains imperial regalia and the Founder Sword. The HD Sleigh joins the Royal Golden Sleigh at level 60."]},
 {"v":"7.31","b":353,"d":"2026-12-03","es":["🛒 Tienda nueva en Pase › Tienda: el Pase Dorado de Invierno (una fila dorada encima del Pase 2 con 12 recompensas y el Trineo Real Dorado) y el Pack Fundador (efecto de arma Tajo Real, Capa del Fundador, título Fundador y 5.000 de oro).","🎁 En esta versión todo es gratis: pulsa «Gratis» y lo recibes al momento. Debajo sale el precio que tendrá en Google Play.","⚡ Recompensas diarias sin anuncios: PB ×2 durante 30 minutos (2 al día) y una bolsa de oro (3 al día), con «Reclamar»."],"en":["🛒 New shop in Pass › Shop: the Winter Golden Pass (a golden row on top of Pass 2 with 12 rewards and the Royal Golden Sleigh) and the Founder Pack (Royal Slash weapon effect, Founder Cape, Founder title and 5,000 gold).","🎁 In this version everything is free: tap «Free» and you get it right away. Below it you can see the price it will have on Google Play.","⚡ Daily rewards with no ads: PB ×2 for 30 minutes (2 a day) and a bag of gold (3 a day), with «Claim»."]},

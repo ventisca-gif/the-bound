@@ -1,23 +1,23 @@
 {
- "build": 355,
- "ver": "7.33",
+ "build": 356,
+ "ver": "7.34",
  "date": "2026-12-03",
  "file": "thebound.html",
- "size": 67138379,
- "sha256": "8b747ab3ee10ae97f54bf75d24b34f85ee8718c9db2d4e8edfe1ab03e771d415",
+ "size": 67258710,
+ "sha256": "908f50db48c8a7b64a46843ff14f4af8d65cf4ec42261d9e0ca62111dbeaba07",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 44942700,
- "gzSha256": "71830c39e4b766188f31ade1d3ca10468fa716ec09e9b5c3843489aea3e59ce3",
+ "gzSize": 45002030,
+ "gzSha256": "3570ea9dec2b5a893ee78be673f5f3ee4ac6c01e8836df389a2ca5e296f2c886",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Miniaturas de ropa, auras y aspectos corregidas en Pase Dorado · Invierno y Pack Fundador.",
-   "Arte de la lámina aplicado al vestuario. Trineo HD redibujado, animado y ajustado al asiento del jugador."
+   "Efectos ilustrados y animados para las armas del Pase Dorado y del Pack Fundador.",
+   "Tres auras invernales rediseñadas detrás del personaje, con nuevas miniaturas de los efectos."
   ],
   "en": [
-   "Fixed clothing, aura and weapon thumbnails in the Golden Winter Pass and Founder Pack.",
-   "Illustrated wardrobe textures and a newly animated HD Sleigh with adjusted rider seating."
+   "Illustrated animated weapon effects for the Golden Pass and Founder Pack.",
+   "Three redesigned winter auras behind the character, with new effect thumbnails."
   ]
  }
 }
