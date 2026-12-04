@@ -389,7 +389,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.31 · Tienda</div>
+  <div class="tfoot">v7.32 · Armario de Invierno</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11995,7 +11995,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.31', GAME_BUILD = 353;
+const GAME_VER = '7.32', GAME_BUILD = 354;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12003,6 +12003,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.32","b":354,"d":"2026-12-03","es":["Pase Dorado · Invierno con ropa rediseñada, dos estilos Carmesí y dos navideños, bastones, auras y efectos de arma.","Pack Fundador con atuendo imperial y Espada del Fundador. Trineo HD se suma al Trineo Real Dorado en el nivel 60."],"en":["Golden Winter Pass with redesigned clothes, two Crimson and two Christmas styles, staff skins, auras and weapon effects.","Founder Pack gains imperial regalia and the Founder Sword. The HD Sleigh joins the Royal Golden Sleigh at level 60."]},
 {"v":"7.31","b":353,"d":"2026-12-03","es":["\ud83d\uded2 Tienda nueva en Pase \u203a Tienda: el Pase Dorado de Invierno (una fila dorada encima del Pase 2 con 12 recompensas y el Trineo Real Dorado) y el Pack Fundador (efecto de arma Tajo Real, Capa del Fundador, título Fundador y 5.000 de oro).","\ud83c\udf81 En esta versión todo es gratis: pulsa «Gratis» y lo recibes al momento. Debajo sale el precio que tendrá en Google Play.","\u26a1 Recompensas diarias sin anuncios: PB ×2 durante 30 minutos (2 al día) y una bolsa de oro (3 al día), con «Reclamar»."],"en":["\ud83d\uded2 New shop in Pass \u203a Shop: the Winter Golden Pass (a golden row on top of Pass 2 with 12 rewards and the Royal Golden Sleigh) and the Founder Pack (Royal Slash weapon effect, Founder Cape, Founder title and 5,000 gold).","\ud83c\udf81 In this version everything is free: tap «Free» and you get it right away. Below it you can see the price it will have on Google Play.","\u26a1 Daily rewards with no ads: PB ×2 for 30 minutes (2 a day) and a bag of gold (3 a day), with «Claim»."]},
 {"v":"7.30","b":352,"d":"2026-12-03","es":["\u2744 Pase de Batalla 2 · Temporada de Invierno: 60 niveles con ropa navideña para todas las partes del cuerpo (Papá Noel, Mamá Noel, elfo y elfa, reno, jerséis, nieve, hada de hielo), el conjunto Carmesí con aureola y alas demoníacas, 6 bailes nuevos y 7 efectos de arma. El Pase 1 sigue: ahora tiene pestañas.","\ud83d\udef7 Recompensas finales del pase 2: el reno de nariz roja y el Trineo Volador, monturas que vuelan y dejan una estela de luces. 5 gestos navideños con efectos (lanzar regalos, nevada, árbol de luces, muérdago, luces de fiesta) que también ven los demás; los bailes navideños llevan nieve, cascabeles o estrellas.","\u23f3 Los dos pases duran 55 días (hasta el 27 de enero de 2027). Los PB valen para los dos a la vez. Al terminar, las recompensas que faltan se bloquean; lo que ya ganaste se queda.","\u2694 Armario \u203a Armas: los aspectos de arma de la Torre de los Portales (se pueden poner y comprar con esencias desde ahí) y los efectos de arma, que valen para cualquier arma, salen al atacar y se ven en línea.","\ud83d\udc83 Todos los bailes mueven los brazos con codo: con los brazos arriba las manos salen junto a la cabeza en vez de quedarse en la barbilla."],"en":["\u2744 Battle Pass 2 · Winter Season: 60 levels with Christmas clothes for every body part (Santa, Mrs. Claus, elves, reindeer, sweaters, snow, ice fairy), the Crimson set with halo and demon wings, 6 new dances and 7 weapon effects. Pass 1 stays: it now has tabs.","\ud83d\udef7 Final rewards of pass 2: the red-nosed reindeer and the Flying Sleigh, flying mounts that leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) that others see too; Christmas dances carry snow, bells or stars.","\u23f3 Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.","\u2694 Wardrobe \u203a Weapons: Portal Tower weapon looks (equip and buy them with essences there) and weapon effects, which work with any weapon, show when attacking and are seen online.","\ud83d\udc83 All dances move the arms with elbows: with arms up the hands show beside the head instead of stopping at the chin."]},
 {"v":"7.29","b":351,"d":"2026-12-03","es":["\ud83c\udfa8 85 iconos de habilidad nuevos para guerrero, mago, arquero, bardo, invocador y pez: cada habilidad tiene su propio dibujo y ya no hay dos iguales en una clase.","\ud83d\udc62 43 prendas que se veían igual que otra tienen ahora sus colores y un detalle propio (botas con peluche, estrellas, cordones o plataforma; pantalones con raya, rodilleras o cinturón).","\ud83d\udc51 Corona Volcánica con llamas, Corona de Rosas Azules, Aureola Dorada doble, peineta flamenca y alas de Satori, Shura, Gedatsu, Ohm y Wyper de colores distintos."],"en":["\ud83c\udfa8 85 new skill icons for warrior, mage, archer, bard, summoner and fish: each skill has its own drawing and no two are the same within a class.","\ud83d\udc62 43 pieces that looked like another now have their own colours and detail (boots with fur, stars, laces or platform; trousers with stripe, knee pads or belt).","\ud83d\udc51 Flaming Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb and Satori, Shura, Gedatsu, Ohm and Wyper wings in different colours."]},
@@ -43217,7 +43218,7 @@ function cosAuraPaintPreview(cv,A,id,time,dir){
  const P=G.P;if(!P)return r;cosAuraState(P);const chips=B.querySelector('.wdL .chips');if(chips){const b=document.createElement('button');b.className='chip'+(aura?' on':'');b.dataset.waura='1';b.textContent='\u2726 '+L2('Auras','Auras');b.onclick=()=>{wdMode='aura';WDA.preview=P.cosAura;sfx('ui');renderPanel();};chips.appendChild(b);if(aura)chips.querySelectorAll('[data-wm],[data-wt],[data-wfa]').forEach(el=>el.classList.remove('on'));}
  const cv=B.querySelector('#wdPrev');if(cv&&(aura||P.cosAura)){cv.width=192;cv.height=176;cv.classList.add('cosAuraPreview');}
  if(!aura)return r;const R=B.querySelector('.wdR'),hint=B.querySelector('.wdL .hint');if(hint)hint.textContent=L2('Prueba las auras, cómpralas con tu oro y equípalas cuando quieras. Son solo cosméticas y se ven en el online.','Preview auras, buy them with your gold and equip them any time. They are cosmetic only and visible online.');
- R.innerHTML=`<div class="caHead"><h3>\u2726 ${L2('Auras','Auras')} <small>${P.cosAuraOwn.length}/${Object.keys(COS_AURAS).length}</small></h3><span>${iconHTML(['coin'],18)} <b>${fmt(P.gold)}</b> ${L2('oro','gold')}</span><button class="btn sm" id="caNone">${L2('Quitar aura','Remove aura')}</button></div><p class="hint">${L2('«Ver» permite probar un aura sin gastar oro. Cada compra es permanente para este personaje.','Preview lets you try an aura without spending gold. Each purchase is permanent for this character.')}</p><div class="caGrid">${Object.entries(COS_AURAS).map(([id,D])=>{const own=P.cosAuraOwn.includes(id),on=P.cosAura===id;return `<article class="caCard ${on?'equipped':''}"><h4>${esc(D.n)}</h4><canvas width="192" height="176" data-cac="${id}" aria-label="${esc(D.n)}"></canvas><p>${esc(D.d)}</p><small>${own?L2('En tu colección','In your collection'):fmt(D.pr)+' '+L2('oro','gold')}</small><div class="row"><button class="btn sm" data-cap="${id}">${L2('Ver','Preview')}</button><button class="btn gold sm" data-cab="${id}" ${on?'disabled':''}>${on?L2('Equipada \u2713','Equipped \u2713'):own?L2('Equipar','Equip'):L2('Comprar y equipar','Buy and equip')}</button></div></article>`;}).join('')}</div><p id="caStatus" class="hint">${WDA.preview&&WDA.preview!==P.cosAura?L2('Vista previa: ','Preview: ')+esc(COS_AURAS[WDA.preview]?.n||''):P.cosAura?L2('Equipada: ','Equipped: ')+esc(COS_AURAS[P.cosAura].n):L2('No llevas aura.','No aura equipped.')}</p>`;
+ R.innerHTML=`<div class="caHead"><h3>\u2726 ${L2('Auras','Auras')} <small>${P.cosAuraOwn.length}/${Object.keys(COS_AURAS).length}</small></h3><span>${iconHTML(['coin'],18)} <b>${fmt(P.gold)}</b> ${L2('oro','gold')}</span><button class="btn sm" id="caNone">${L2('Quitar aura','Remove aura')}</button></div><p class="hint">${L2('«Ver» permite probar un aura sin gastar oro. Cada compra es permanente para este personaje.','Preview lets you try an aura without spending gold. Each purchase is permanent for this character.')}</p><div class="caGrid">${Object.entries(COS_AURAS).map(([id,D])=>{const own=P.cosAuraOwn.includes(id),on=P.cosAura===id;return `<article class="caCard ${on?'equipped':''}"><h4>${esc(D.n)}</h4><canvas width="192" height="176" data-cac="${id}" aria-label="${esc(D.n)}"></canvas><p>${esc(D.d)}</p><small>${own?L2('En tu colección','In your collection'):esc(D.source||fmt(D.pr)+' '+L2('oro','gold'))}</small><div class="row"><button class="btn sm" data-cap="${id}">${L2('Ver','Preview')}</button><button class="btn gold sm" data-cab="${id}" ${on||D.source&&!own?'disabled':''}>${on?L2('Equipada \u2713','Equipped \u2713'):own?L2('Equipar','Equip'):D.source?L2('Bloqueada','Locked'):L2('Comprar y equipar','Buy and equip')}</button></div></article>`;}).join('')}</div><p id="caStatus" class="hint">${WDA.preview&&WDA.preview!==P.cosAura?L2('Vista previa: ','Preview: ')+esc(COS_AURAS[WDA.preview]?.n||''):P.cosAura?L2('Equipada: ','Equipped: ')+esc(COS_AURAS[P.cosAura].n):L2('No llevas aura.','No aura equipped.')}</p>`;
  R.querySelectorAll('[data-cap]').forEach(b=>b.onclick=()=>{WDA.preview=b.dataset.cap;sfx('ui');const st=R.querySelector('#caStatus');st.textContent=L2('Vista previa: ','Preview: ')+COS_AURAS[WDA.preview].n;});
  R.querySelectorAll('[data-cab]').forEach(b=>b.onclick=()=>{if(cosAuraBuy(b.dataset.cab))renderPanel();});R.querySelector('#caNone').onclick=()=>{cosAuraEquip(null);renderPanel();};return r;
 };}
@@ -43232,7 +43233,7 @@ function cosAuraPaintPreview(cv,A,id,time,dir){
 };}
 if(typeof GSIS!=='undefined')GSIS.unshift(['cos_auras','\u2726 '+L2('Auras cosméticas','Cosmetic auras'),()=>[
  L2('Armario \u203a Auras: efectos cosméticos, oro como moneda y colección permanente por personaje. Usa «Ver» para probar sin pagar.','Wardrobe \u203a Auras: cosmetic effects, bought with gold and permanently collected per character. Use Preview to try without paying.'),
- ...Object.values(COS_AURAS).map(D=>D.n+': '+fmt(D.pr)+' '+L2('oro','gold')+'.'),
+ ...Object.values(COS_AURAS).map(D=>D.n+': '+esc(D.source||fmt(D.pr)+' '+L2('oro','gold'))+'.'),
  L2('Se adaptan a todas las estructuras femeninas y masculinas y al fotograma final del pelo y la ropa. Puedes equipar una o quitarla. No cambian tus estadísticas; se ven en multijugador.','They adapt to all female and male bodies and the final hair and clothing frame. Equip one or remove it. No stat changes; visible in multiplayer.')],()=>null]);
 {const st=document.createElement('style');st.textContent='.caHead{display:flex;gap:.6em;align-items:center;flex-wrap:wrap}.caHead h3{margin:.2em 0;flex:1}.caGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em}.caCard{border:1px solid #886740;border-radius:.55em;background:rgba(16,11,24,.65);padding:.6em;min-width:0}.caCard.equipped{border:2px solid #f4cc76}.caCard h4{margin:0;font-size:1em}.caCard canvas{display:block;width:100%;height:auto;image-rendering:pixelated}.caCard p{font-size:.8em;min-height:2.6em;margin:.3em 0}.caCard small{display:block;color:#ebca86;margin:.3em 0}.caCard .row{display:flex;gap:.3em;flex-wrap:wrap}.caCard .btn{white-space:normal;font-size:.75em;padding:.3em .55em}.wdL #wdPrev.cosAuraPreview{width:min(100%,13em);height:auto;aspect-ratio:12/11}@media(max-width:900px){.caGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:470px){.caGrid{grid-template-columns:1fr}.caCard canvas{max-width:12em;margin:auto}}';document.head.appendChild(st);}
 
@@ -73149,17 +73150,19 @@ function w30Atlas(P, tier) {
 function w30Render(B) {
   const P = G.P; P.wskins = P.wskins || []; P.wfxOwn = Array.isArray(P.wfxOwn) ? P.wfxOwn : [];
   const sel = W30.sel, ess = countItem('esencia_portal');
-  const skins = WSKINS.map(([t, n, c]) => { const own = P.wskins.includes(t), on = P.wskin === t, id = 'sk:' + t; return `<div role="button" class="w28c ${own ? '' : 'lock'} ${on ? 'on' : ''} ${sel === id ? 'sel' : ''}" data-w30="${id}"><canvas class="w30sk" width="40" height="40" data-t="${t}"></canvas><span>${esc(n)}</span><i>${own ? (on ? '\u2b50' : '\u2713') : '\ud83d\udd12'}</i></div>`; }).join('');
+  const specialSkins = typeof V732_SHOP_SKINS === 'undefined' ? {} : V732_SHOP_SKINS;
+  const availableSkins = WSKINS.concat(Object.entries(specialSkins).map(([id, skin]) => [+id, skin.n, null]));
+  const skins = availableSkins.map(([t, n, c]) => { const own = P.wskins.includes(t), on = P.wskin === t, id = 'sk:' + t; return `<div role="button" class="w28c ${own ? '' : 'lock'} ${on ? 'on' : ''} ${sel === id ? 'sel' : ''}" data-w30="${id}"><canvas class="w30sk" width="40" height="40" data-t="${t}"></canvas><span>${esc(n)}</span><i>${own ? (on ? '\u2b50' : '\u2713') : '\ud83d\udd12'}</i></div>`; }).join('');
   const fxs = Object.keys(WFX).map(k => { const own = P.wfxOwn.includes(k), on = P.wfx === k, id = 'fx:' + k; return `<div role="button" class="w28c ${own ? '' : 'lock'} ${on ? 'on' : ''} ${sel === id ? 'sel' : ''}" data-w30="${id}"><div class="w30fxb">${wfxIcon(k, 40)}</div><span>${esc(WFX[k].n)}</span><i>${own ? (on ? '\u2b50' : '\u2713') : '\ud83d\udd12'}</i></div>`; }).join('');
   let nm = L2('Tu arma', 'Your weapon'), src = L2('Toca un aspecto o un efecto para verlo. Los efectos valen para cualquier arma y los ven tus amigos en línea.', 'Tap a look or an effect to preview it. Effects work with any weapon and your friends see them online.'), acts = '';
-  if (sel && sel.startsWith('sk:')) { const t = +sel.slice(3), w = WSKINS.find(x => x[0] === t); if (w) { const own = P.wskins.includes(t), on = P.wskin === t; nm = '\u2694 ' + w[1];
-    src = own ? (on ? '\u2b50 ' + L2('Lo llevas puesto', 'You are using it') : '\u2713 ' + L2('Lo tienes', 'You own it')) : '\ud83d\udd12 ' + L2(`Tienda del Portal (Torre de los Portales): ${w[2]} esencias · también sale en cofres de portal`, `Portal Shop (Portal Tower): ${w[2]} essences · also in portal chests`);
-    acts = own ? `<button class="w28b g" id="w30use">${on ? L2('Quitar', 'Remove') : L2('Usar', 'Use')}</button>` : `<button class="w28b ${ess >= w[2] ? 'g' : ''}" id="w30buy" ${ess >= w[2] ? '' : 'disabled'}>\ud83d\udca0 ${L2('Comprar', 'Buy')} (${ess}/${w[2]})</button>`; } }
+  if (sel && sel.startsWith('sk:')) { const t = +sel.slice(3), w = availableSkins.find(x => x[0] === t); if (w) { const own = P.wskins.includes(t), on = P.wskin === t; nm = '\u2694 ' + w[1];
+    src = own ? (on ? '\u2b50 ' + L2('Lo llevas puesto', 'You are using it') : '\u2713 ' + L2('Lo tienes', 'You own it')) : '\ud83d\udd12 ' + (specialSkins[t]?.source || L2(`Tienda del Portal (Torre de los Portales): ${w[2]} esencias · también sale en cofres de portal`, `Portal Shop (Portal Tower): ${w[2]} essences · also in portal chests`));
+    acts = own ? `<button class="w28b g" id="w30use">${on ? L2('Quitar', 'Remove') : L2('Usar', 'Use')}</button>` : specialSkins[t] ? '' : `<button class="w28b ${ess >= w[2] ? 'g' : ''}" id="w30buy" ${ess >= w[2] ? '' : 'disabled'}>\ud83d\udca0 ${L2('Comprar', 'Buy')} (${ess}/${w[2]})</button>`; } }
   if (sel && sel.startsWith('fx:')) { const k = sel.slice(3), D = WFX[k]; if (D) { const own = P.wfxOwn.includes(k), on = P.wfx === k; nm = '\u2728 ' + D.n;
     src = own ? (on ? '\u2b50 ' + L2('Activo en tu arma', 'Active on your weapon') : '\u2713 ' + L2('Lo tienes', 'You own it')) : '\ud83d\udd12 ' + L2('Se consigue: ', 'How to get: ') + (D.src || WFX_SRC);
     acts = own ? `<button class="w28b g" id="w30fx">${on ? L2('Quitar', 'Remove') : L2('Usar', 'Use')}</button>` : `<button class="w28b p" id="w30how">\ud83e\udded ${L2('Cómo conseguirlo', 'How to get it')}</button>`; } }
   B.innerHTML = `<div class="wdwrap w28 w30"><div class="frame w28L"><div class="w28prev"><canvas id="w30cv" width="120" height="96"></canvas></div><div class="w28nm">${esc(nm)}</div><div class="w28src">${src}</div><div class="w28acts">${acts}<button class="w28b" id="w30clr">${L2('Quitar prueba', 'Stop trying')}</button></div></div>
-    <div class="frame w28R">${w28TabsHTML()}<div class="w28grid w30g"><h4 class="w30h">\u2694 ${L2('Aspectos de arma · Torre de los Portales', 'Weapon looks · Portal Tower')} <small>${P.wskins.length}/${WSKINS.length} · \ud83d\udca0 ${ess}</small></h4>${skins}<h4 class="w30h">\u2728 ${L2('Efectos de arma · para cualquier arma', 'Weapon effects · for any weapon')} <small>${P.wfxOwn.length}/${Object.keys(WFX).length}</small></h4>${fxs}</div></div></div>`;
+    <div class="frame w28R">${w28TabsHTML()}<div class="w28grid w30g"><h4 class="w30h">\u2694 ${Object.keys(specialSkins).length ? L2('Aspectos de arma', 'Weapon looks') : L2('Aspectos de arma · Torre de los Portales', 'Weapon looks · Portal Tower')} <small>${P.wskins.length}/${availableSkins.length} · \ud83d\udca0 ${ess}</small></h4>${skins}<h4 class="w30h">\u2728 ${L2('Efectos de arma · para cualquier arma', 'Weapon effects · for any weapon')} <small>${P.wfxOwn.length}/${Object.keys(WFX).length}</small></h4>${fxs}</div></div></div>`;
   w28BindTabs(B);
   B.querySelectorAll('[data-w30]').forEach(b => b.onclick = () => { W30.sel = W30.sel === b.dataset.w30 ? null : b.dataset.w30; W30.t = 0; sfx('ui'); renderPanel(); });
   B.querySelectorAll('canvas.w30sk').forEach(cv => { try { const A = w30Atlas(P, +cv.dataset.t), x = cv.getContext('2d'); x.imageSmoothingEnabled = false; const fw = A.fw, fh = A.fh; x.drawImage(A.img, (A.idx.atk + 1) * fw, 0, fw, fh, (40 - fw) / 2, 40 - fh, fw, fh); } catch (e) { errOnce('w30sk', e); } });
@@ -73355,8 +73358,8 @@ function tdRender(B) {
   const ads = Object.keys(AD_PL).map(pl => { const A = AD_PL[pl], left = adLeft(pl), on = pl === 'pb' && pbLeft;
     return `<div class="tdad"><span class="tdic">${A.ic}</span><div><b>${A.n}${pl === 'gold' ? ' · +' + fmt(adGoldAmt()) : ''}</b><small>${on ? L2('Activo: quedan ', 'Active: ') + pbLeft + L2(' min', ' min left') + ' · ' : ''}${L2('Hoy: ', 'Today: ')}${Math.max(0, left)}/${A.max}</small></div>
       <button class="btn sm gold" data-tdad="${pl}" ${!can || left <= 0 || TBP.busy ? 'disabled' : ''}>${left <= 0 ? '\ud83c\udfac ' + L2('Mañana', 'Tomorrow') : TBP_FREE ? '\ud83c\udf81 ' + L2('Reclamar', 'Claim') : '\ud83c\udfac ' + L2('Ver anuncio', 'Watch ad')}</button></div>`; }).join('');
-  const pdCards = PD_TRACK.map(([lv, t, id]) => { const got = pdOwn && S2.lv >= lv; return `<div class="p2c tdg ${got ? 'got' : ''} ${t === 'mnt' ? 'mnt big' : ''}"><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb([t, id])}</div><span>${esc(shopRewardName([t, id]))}</span>${got ? '<i>\u2713</i>' : pdOwn ? '' : '<i>\u2605</i>'}</div>`; }).join('');
-  const pfCards = PF_ITEMS.map(r => `<div class="p2c tdg ${pfOwn ? 'got' : ''}"><div class="p2th">${r[0] === 'tit' ? '<span class="p2emo">\ud83c\udff7</span>' : p2Thumb(r)}</div><span>${esc(shopRewardName(r))}</span>${pfOwn ? '<i>\u2713</i>' : ''}</div>`).join('');
+  const pdCards = PD_TRACK.map(([lv, t, id], i) => { const got = pdOwn && S2.lv >= lv; return `<div class="p2c tdg ${got ? 'got' : ''} ${t === 'mnt' ? 'mnt big' : ''}" ${TBP_FREE ? 'data-td-pd='+i : ''}><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb([t, id])}</div><span>${esc(shopRewardName([t, id]))}</span>${got ? '<i>\u2713</i>' : pdOwn ? '' : '<i>\u2605</i>'}</div>`; }).join('');
+  const pfCards = PF_ITEMS.map((r, i) => `<div class="p2c tdg ${pfOwn ? 'got' : ''}" ${TBP_FREE ? 'data-td-pf='+i : ''}><div class="p2th">${r[0] === 'tit' ? '<span class="p2emo">\ud83c\udff7</span>' : p2Thumb(r)}</div><span>${esc(shopRewardName(r))}</span>${pfOwn ? '<i>\u2713</i>' : ''}</div>`).join('');
   const buyBtn = (id, own, off) => own ? `<span class="tdown">\u2713 ${L2('Comprado', 'Purchased')}</span>` : off ? `<span class="tdown off">\ud83d\udd12 ${L2('Temporada terminada', 'Season over')}</span>` : TBP_FREE ? `<div class="tdfree"><button class="btn gold tdbuy" data-tdbuy="${id}">\ud83c\udf81 ${L2('Gratis', 'Free')}</button><small>${L2('En Google Play: ', 'On Google Play: ')}${TBP_REF[id]}</small></div>`
     : `<button class="btn gold tdbuy" data-tdbuy="${id}" ${!can || TBP.busy ? 'disabled' : ''}>${L2('Comprar', 'Buy')} · ${esc(tdPrice(id))}</button>`;
   B.innerHTML = `<div class="frame passw p2w tdw">
@@ -73365,7 +73368,7 @@ function tdRender(B) {
     ${can ? '' : `<p class="tdnote">${L2('Las compras y los anuncios funcionan en la app de Google Play.', 'Purchases and ads work in the Google Play app.')}</p>`}
     ${info.test ? `<p class="tdnote">${L2('Modo de prueba: los anuncios son de prueba de Google.', 'Test mode: ads are Google test ads.')}</p>` : ''}
     <h3>${TBP_FREE ? '\ud83c\udf81 ' + L2('Recompensas diarias', 'Daily rewards') : '\ud83c\udfac ' + L2('Recompensas por anuncio', 'Ad rewards')}</h3><p class="tdsub">${TBP_FREE ? L2('En Google Play se consiguen viendo un anuncio corto; aquí, sin anuncios.', 'On Google Play you get these by watching a short ad; here, no ads.') : L2('Opcionales: tú eliges cuándo ver un anuncio corto.', 'Optional: you choose when to watch a short ad.')}</p><div class="tdads">${ads}</div>
-    <div class="tdbox gold"><div class="tdhd"><div><b>\u2605 ${SHOP.pase_dorado_invierno.n}</b><small>${L2('Una fila dorada encima del Pase 2: 12 recompensas exclusivas cada 5 niveles, con el Trineo Real Dorado al final. Recibes al momento las de los niveles que ya tienes.', 'A golden row on top of Pass 2: 12 exclusive rewards every 5 levels, ending with the Royal Golden Sleigh. You get the ones for levels you already have right away.')}</small><small>${passLeftTxt(2)}</small></div>${buyBtn('pase_dorado_invierno', pdOwn, lock2)}</div>
+    <div class="tdbox gold"><div class="tdhd"><div><b>\u2605 ${SHOP.pase_dorado_invierno.n}</b><small>${TBP_FREE ? L2('Colecciones doradas, Carmesí y Navidad cada 5 niveles. Al nivel 60 recibes el Trineo Real Dorado y Trineo HD.', 'Golden, Crimson and Christmas collections every 5 levels. Get the Royal Golden Sleigh and HD Sleigh at level 60.') : L2('Una fila dorada encima del Pase 2: 12 recompensas exclusivas cada 5 niveles, con el Trineo Real Dorado al final. Recibes al momento las de los niveles que ya tienes.', 'A golden row on top of Pass 2: 12 exclusive rewards every 5 levels, ending with the Royal Golden Sleigh. You get the ones for levels you already have right away.')}</small><small>${passLeftTxt(2)}</small></div>${buyBtn('pase_dorado_invierno', pdOwn, lock2)}</div>
       <div class="p2track tdtrack">${pdCards}</div></div>
     <div class="tdbox royal"><div class="tdhd"><div><b>\ud83d\udc51 ${SHOP.pack_fundador.n}</b><small>${L2('Para quien quiera apoyar el juego desde el principio.', 'For those who want to support the game from the start.')}</small></div>${buyBtn('pack_fundador', pfOwn, false)}</div>
       <div class="p2track tdtrack">${pfCards}</div></div>
@@ -73405,6 +73408,354 @@ if (typeof GSIS !== 'undefined') GSIS.unshift(['play_tienda', '\ud83d\uded2 ' + 
   L2('\u2728 Todo es de aspecto: no da ventaja en combate ni en PvP. Lo que ya era gratis sigue gratis.', '\u2728 Everything is cosmetic: no advantage in combat or PvP. What was free stays free.'),
   TBP_FREE ? L2('\ud83c\udf81 En esta versión todo es gratis y sin anuncios; en Google Play esto se paga o se consigue con anuncios.', '\ud83c\udf81 In this version everything is free with no ads; on Google Play these are paid or earned with ads.') : L2('\u27f3 Las compras las guarda Google: al reinstalar o cambiar de teléfono vuelven solas o con «Restaurar compras».', '\u27f3 Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".'),
 ]]);
+
+// v7.32 · Colecciones de la tienda del APK original.
+const V732_SHOP_SKINS = {};
+if (TBP_FREE) {
+  const ramp = (...colors) => colors.map(color => C(color));
+  const gold = ramp('#452522','#88502c','#bc823e','#f4c970','#ffedb1');
+  const navy = ramp('#10162d','#1c294c','#2b3d68','#506290','#899fc4');
+  const champagne = ramp('#71525a','#ab8279','#d7ac8d','#f3d3a4','#fff3cd');
+  const ivory = ramp('#42475c','#828d9f','#bccdd6','#e0e9ea','#fff5e3');
+  const violet = ramp('#21122d','#3f2059','#653c8c','#9e63ba','#dda0ec');
+  const ash = ramp('#100f19','#282531','#46414a','#6b5960','#99765f');
+  const ember = ramp('#42121e','#8e272b','#e74c26','#ff9d40','#fff09d');
+  const berry = ramp('#340e24','#741931','#a72d43','#d84b61','#ffa4a0');
+  const pine = ramp('#11282b','#194841','#27795e','#55a577','#a7dfab');
+
+  const outfit = (k,m,s,extra={}) => ({k,m,s,r:s,cuff:s,band:s,...extra});
+  const cape = (o,i,emb) => ({k:'cape',o,i,tr:i,emb});
+  const wing = (o, extra={}) => ({k:'wings',o,...extra});
+  const dre = (id, visual) => { COSM[id].vis = () => visual; };
+  const star = (p,x,y,v) => {
+    x=Math.round(x); y=Math.round(y);
+    p.set(x-1,y,v[2]); p.set(x+1,y,v[2]); p.set(x,y-1,v[3]); p.set(x,y+1,v[3]); p.set(x,y,v[4]);
+  };
+  fitKind('head','shop_diadem',(p,A,s) => {
+    const x=Math.round(A.hx), y=Math.round(A.headTop)+1;
+    const width=A.side?4:6;
+    for(let dx=-width;dx<=width;dx++){
+      const k=Math.abs(dx), yy=y+(k>=4?1:0);
+      p.set(x+dx,yy,s.m[k===width?1:3]);
+      if(k===2||k===width-1) p.set(x+dx,yy-1,s.m[2]);
+    }
+    if(!A.up) star(p,x+(A.side?A.d*2:0),y-1,s.gem||s.m);
+  });
+  fitKind('head','shop_starhalo',(p,A,s) => {
+    const x=Math.round(A.hx), y=Math.round(A.headTop)-2, width=A.side?4:6;
+    for(let dx=-width;dx<=width;dx++){
+      const edge=Math.abs(dx)>=width-1;
+      p.set(x+dx,y+(edge?1:0),s.m[edge?4:3]);
+      if(!edge) p.set(x+dx,y+2,s.m[2]);
+    }
+    star(p,x+(A.side?2*A.d:3),y-1,s.m);
+  },{float:true});
+  fitKind('head','shop_noel',(p,A,s) => {
+    FITK.head.nv_santa.raw(p,A,s);
+    star(p,A.hx+(A.side?A.d*2:0),A.headTop,gold);
+  });
+  fitKind('head','shop_holly',(p,A,s) => {
+    FITK.head.nv_holly.raw(p,A,s);
+    for(const dx of A.side?[A.d*3]:[-4,0,4]) {
+      p.set(Math.round(A.hx+dx),Math.round(A.headTop),berry[4]);
+      p.set(Math.round(A.hx+dx-1),Math.round(A.headTop+1),pine[4]);
+    }
+  });
+  fitKind('head','shop_obsidian',(p,A,s) => {
+    const x=Math.round(A.hx), y=Math.round(A.headTop);
+    for(let dx=-6;dx<=6;dx++){
+      const h=Math.abs(dx), tip=h<2?4:h<4?2:h<6?3:1;
+      for(let j=0;j<tip;j++) p.set(x+dx,y-j,s.m[j===tip-1?3:1]);
+      if(h===0||h===4) p.set(x+dx,y-tip+1,s.gem[3]);
+    }
+    star(p,x,y-2,s.gem);
+  });
+
+  dre('c_pd_gorro',{k:'shop_noel',m:gold,band:ivory,cover:'hat'});
+  dre('c_pd_jersey',outfit('sweater',navy,gold,{pdStitch:'stars'}));
+  dre('c_pd_abrigo',outfit('coat',ivory,gold,{pdStitch:'royal',nvd:['fur_top','fur_hem']}));
+  dre('c_pd_vestido',outfit('dress',champagne,gold,{pdStitch:'gala',nvd:['fur_hem','belt']}));
+  dre('c_pd_pantalon',outfit('pants',navy,gold,{nvd:['trim']}));
+  dre('c_pd_falda',outfit('skirt',champagne,gold,{nvd:['fur_hem','hemchk']}));
+  dre('c_pd_botas',outfit('boots',ivory,gold,{nvd:['fur_top','hemchk']}));
+  dre('c_pd_capa',{...cape(navy,gold,ivory),pdStitch:'constellation'});
+  dre('c_pd_halo',{k:'shop_starhalo',m:gold});
+  dre('c_pd_alas',wing(champagne,{pdStitch:'angel'}));
+  dre('c_pf_capa',{...cape(violet,gold,gold),pdStitch:'founder'});
+
+  const prefix = (id,source,rows) => rows.map(([suffix,es,en,slot,visual]) => {
+    const key='c_'+id+'_'+suffix;
+    cosm(key,L2(es,en),slot,()=>visual,source);
+    return key;
+  });
+  const pdFire = (id, es, en, concept) => prefix(id,PDC,[
+    ['head',(LANG_EN ? "Halo " : 'Aureola ')+es,en+' Halo','head',{k:concept?'shop_obsidian':'nv_crimhalo',m:concept?ash:ember,gem:ember}],
+    ['body','Coraza '+es,en+' Chestplate','body',outfit('plate',ash,ember,{pdStitch:concept?'lava':'motorfire'})],
+    ['legs','Calzas '+es,en+' Leggings','legs',outfit('greaves',ash,ember,{pdStitch:concept?'lava':'motorfire'})],
+    ['feet',(LANG_EN ? "Boots " : 'Botas ')+es,en+' Boots','feet',outfit('sabatons',ash,ember,{pdStitch:concept?'lava':'motorfire'})],
+    ['back','Alas '+es,en+' Wings','back',wing(ash,{demon:1,pdStitch:concept?'volcano':'ember'})]
+  ]);
+  const pdSnow = (id, es, en, concept) => prefix(id,PDC,[
+    ['head','Corona '+es,en+' Wreath','head',{k:'shop_holly',m:pine}],
+    ['body','Coraza '+es,en+' Chestplate','body',outfit('plate',ivory,berry,{pdStitch:concept?'holly':'motorwinter'})],
+    ['legs','Calzas '+es,en+' Leggings','legs',outfit('greaves',concept?pine:berry,ivory,{pdStitch:'ribbon'})],
+    ['feet',(LANG_EN ? "Boots " : 'Botas ')+es,en+' Boots','feet',outfit('sabatons',berry,ivory,{pdStitch:'ribbon'})],
+    ['back','Capa '+es,en+' Cape','back',{...cape(pine,berry,ivory),pdStitch:'snowflake'}]
+  ]);
+  const founder = prefix('pf_regalia',PFC,[
+    ['head','Diadema del Fundador','Founder Diadem','head',{k:'shop_diadem',m:gold,gem:violet}],
+    ['body','Túnica del Fundador','Founder Tunic','body',outfit('coat',violet,gold,{pdStitch:'royal'})],
+    ['legs','Pantalón del Fundador','Founder Trousers','legs',outfit('pants',navy,gold,{nvd:['trim']})],
+    ['feet','Botas del Fundador','Founder Boots','feet',outfit('boots',violet,gold,{nvd:['trim','hemchk']})]
+  ]);
+  const fireArt = pdFire('pd_ascua','Carmesí de Obsidiana','Obsidian Crimson',true);
+  const fireMotor = pdFire('pd_brasa','Carmesí de Brasas','Ember Crimson',false);
+  const snowArt = pdSnow('pd_acebo','de Acebo','Holly',true);
+  const snowMotor = pdSnow('pd_caramelo','de Caramelo','Candy Cane',false);
+
+  function drawStitch(p,A,V,slot) {
+    if(!V?.pdStitch || !V.m) return;
+    const top=slot==='body'?A.torsoTop:slot==='feet'?A.base-5:A.legTop;
+    const bottom=slot==='body'?A.legTop-1:slot==='feet'?A.base+1:A.base-2;
+    const M=w29Mask(p,A,V.m,top,bottom);
+    const mask=new Set(M.map(([x,y])=>y*p.w+x));
+    const at=(x,y,col)=>{if(mask.has(y*p.w+x))p.set(x,y,col);};
+    const cx=Math.round(A.cx), base=Math.round(top), side=A.side||A.up;
+    for(const [x,y] of M) {
+      const row=y-base, dx=Math.abs(x-cx), k=V.pdStitch;
+      if(k==='stars' && (x*11+y*7)%17===0) at(x,y,gold[side?2:4]);
+      if(k==='royal' && (dx===2||row===Math.round(A.th)-3)) at(x,y,gold[dx===2?3:2]);
+      if(k==='gala' && ((x+2*y)%9===0||row===1)) at(x,y,gold[row===1?3:2]);
+      if((k==='lava'||k==='motorfire') && (row===1+Math.floor(dx*.66)||(!side&&row===4&&dx<=1))) at(x,y,ember[dx<2?4:dx<4?3:2]);
+      if((k==='holly'||k==='motorwinter') && row===1+Math.floor(dx*.55)) at(x,y,berry[dx===0?4:2]);
+      if(k==='ribbon' && row%3===1) at(x,y,ivory[dx%2?2:3]);
+    }
+    if(!side && ['holly','motorwinter'].includes(V.pdStitch)) at(cx,base+3,pine[4]);
+  }
+  hookAfter('drawHero',(result,p,L) => {
+    const A=p.meta;
+    if(!A || A.torsoTop==null) return;
+    drawStitch(p,A,L.top,'body'); drawStitch(p,A,L.bot,'legs'); drawStitch(p,A,L.feet,'feet');
+    const B=L.back;
+    if(!B?.pdStitch || !B.o) return;
+    const cx=Math.round(A.cx), top=Math.round(A.torsoTop);
+    const colors=new Set(B.o), type=B.pdStitch;
+    for(let y=top-5;y<=A.base+1;y++) for(let x=cx-16;x<=cx+16;x++){
+      if(!colors.has(p.get(x,y))) continue;
+      const dx=Math.abs(x-cx), row=y-top;
+      if(type==='constellation' && (x*5+y*7)%17===0) p.set(x,y,ivory[4]);
+      if(type==='founder' && A.up && ((dx===Math.abs(row-6)&&dx<5)||(dx<2&&row===8))) p.set(x,y,gold[4]);
+      if(type==='snowflake' && A.up && ((dx===0&&row>=1&&row<=7)||(row===4&&dx<5)||(dx===Math.abs(row-4)&&dx<=3))) p.set(x,y,ivory[4]);
+      if((type==='volcano'||type==='ember') && dx>4 && (row===Math.round(dx*.42)-3 || (type==='volcano' && row===dx%5+1))) p.set(x,y,ember[dx%3+2]);
+      if(type==='angel' && dx>4 && (dx+row*2)%7===0) p.set(x,y,ivory[4]);
+    }
+  });
+
+  const skin = (id,es,en,kind,source) => { V732_SHOP_SKINS[id]={n:L2(es,en),kind,source:source.src}; };
+  skin(101,'Bastón Navideño','Christmas Staff','staff',PDC);
+  skin(102,'Bastón de Caramelo','Candy Cane Staff','staff',PDC);
+  skin(103,'Espada del Fundador','Founder Sword','sword',PFC);
+  hookAfter('cleanGear',(clean,raw) => {
+    const id=Number(raw?.weapon);
+    if(V732_SHOP_SKINS[id]) clean.weapon=id;
+  });
+  hookAfter('heroLook',(L,cls,app,gear) => {
+    const data=V732_SHOP_SKINS[gear?.weapon];
+    if(data && L.weapon) L.weapon={...L.weapon,k:data.kind,shopSkin:gear.weapon,tier:1,ws:null,av:null};
+  });
+  hookBefore('drawWeapon',(p,W,hx,hy,ang) => {
+    const id=W?.shopSkin;
+    if(!V732_SHOP_SKINS[id]) return;
+    const dot=(d,o,c)=>p.set(Math.round(hx+Math.cos(ang)*d-Math.sin(ang)*o),Math.round(hy+Math.sin(ang)*d+Math.cos(ang)*o),c);
+    if(id===103){
+      for(let d=2;d<=15;d++){
+        dot(d,0,violet[d%4===0?4:2]); dot(d,-1,gold[4]); dot(d,1,gold[d===15?4:2]);
+        if(d<13) dot(d,2,ash[0]);
+      }
+      dot(16,0,gold[4]);
+      for(let o=-4;o<=4;o++) dot(1+Math.floor(Math.abs(o)/3),o,gold[Math.abs(o)===4?3:4]);
+      for(let d=-4;d<=0;d++) dot(d,0,d===-4?gold[4]:violet[1]);
+    }else{
+      for(let d=-7;d<=12;d++){
+        const stripe=Math.floor((d+7)/3)%2, ink=stripe?berry:ivory;
+        dot(d,-1,berry[0]); dot(d,0,ink[4]); dot(d,1,id===101?ink[2]:berry[1]);
+      }
+      [[13,0],[14,1],[15,2],[15,3],[14,4],[13,5],[12,5],[11,5]].forEach(([d,o],i)=>{
+        const ink=i%4<2?ivory:berry;
+        dot(d,o+1,berry[0]); dot(d,o,ink[4]); dot(d-1,o,ink[2]);
+      });
+      for(const [d,o] of [[8,0],[9,-1],[9,0],[9,1],[10,0]]) dot(d,o,pine[d===9&&o===0?4:2]);
+      if(id===101) for(const [d,o] of [[10,-2],[11,-1],[11,0],[11,1],[12,-1]]) dot(d,o,gold[4]);
+    }
+    return HOOK_SKIP;
+  });
+
+  const FX = {
+    pd_brasa: ['Brasas de Obsidiana','Obsidian Embers',['#3b1526','#a0262f','#ed5024','#ffb13d','#fff0aa']],
+    pd_acebo: ['Estela de Acebo','Holly Trail',['#17382f','#288165','#a5deb0','#ffcf73','#fff8df']],
+    pd_caramelo: ['Copos y Caramelo','Snow and Candy',['#3d254b','#b22853','#f77b91','#b6efff','#ffffff']]
+  };
+  for(const [id,[es,en,c]] of Object.entries(FX)) WFX[id]={n:L2(es,en),c,pc:c.slice(2),n2:3,src:PDC.src};
+  WFX.dorado.c=['#4a2d2f','#ad6940','#ffd275','#ffedba','#fffef2'];
+  WFX.real.c=['#271035','#632987','#b75fff','#ffc66b','#fff6ce'];
+  WFX.real.pc=['#d7a0ff','#ffd878','#fff9e6'];
+
+  function festiveAura(id,es,en,fire,dense) {
+    const color=fire?'#ffad5a':'#c5f6ff';
+    COS_AURAS[id]={n:L2(es,en),d:PDC.src,pr:Infinity,source:PDC.src};
+    COS_AURA_FX.themes[id]={name:es,color};
+    AURA2[id]=(x,M,t) => {
+      const rx=Math.max(24,M.bodyW*.7), base=M.maxY+3;
+      const dot=(a,b,col,s=2)=>{x.fillStyle=col;x.fillRect(Math.round(a),Math.round(b),s,s);};
+      for(let i=0;i<13;i++){
+        const a=i*Math.PI*2/13+t*.85;
+        dot(M.cx+Math.cos(a)*rx,base+Math.sin(a)*7,i%3===0?'#ffd879':fire?'#f26139':'#9be9c7');
+      }
+      for(let i=0;i<(dense?9:6);i++){
+        const px=M.cx+(i%2?-1:1)*(rx+Math.sin(t*2+i)*5), py=base-((i*.187+t*.32)%1)*(M.bodyH+6);
+        if(fire){dot(px,py,color);dot(px,py+2,'#cc421f',1);}
+        else if(dense || i%2===0) A2flake(x,px,py,color);
+        else dot(px,py,color);
+      }
+    };
+  }
+  festiveAura('pd_acebo_aura','Navidad de Acebo','Holly Christmas',false,true);
+  festiveAura('pd_caramelo_aura','Nevada de Caramelo','Candy Snowfall',false,false);
+  festiveAura('pd_brasa_aura','Brasas Carmesí','Crimson Embers',true,true);
+
+  MOUNTS.pd_trineo_hd={...MOUNTS.nv_trineo,n:L2('Trineo HD','HD Sleigh'),pass2:1};
+  const sleighArt=new Map();
+  hookAfter('genMount',(base,id,dir,f) => {
+    if(id!=='pd_trineo_hd') return;
+    const key=dir+':'+f;
+    if(sleighArt.has(key)) return sleighArt.get(key);
+    const c=mkCanvas(base.c.width,base.c.height), x=c.getContext('2d');
+    x.drawImage(base.c,0,0);
+    const side=dir==='left'||dir==='right';
+    const tile=(a,b,w,h,color)=>{x.fillStyle=color;x.fillRect(a,b,w,h);};
+    const box=(a,b,w,h,body,ribbon)=>{
+      tile(a,b+1,w,h-1,'#371827'); tile(a+1,b,w-2,h-1,body);
+      tile(a+Math.floor(w/2),b,1,h,ribbon); tile(a+1,b+1,w-2,1,ribbon);
+    };
+    if(side){
+      box(50,10,7,8,'#36734c','#f9d46a'); box(57,7,7,10,'#a63749','#fff0ad'); box(47,14,6,5,'#8473bc','#ffda81');
+      tile(31,18,31,1,'#fff0a7'); tile(32,35,31,1,'#ffe481');
+      for(let i=0;i<4;i++){tile(39+i*6,23,2,4,'#ffe092');tile(38+i*6,24,4,2,'#ffe092');}
+      tile(28,30,2,3,'#f3bf58'); tile(26,29,3,2,'#fff0b2');
+    }else{
+      if(dir==='up'){box(10,6,7,8,'#5b9b5a','#ffd66e'); box(20,4,8,11,'#ab4254','#fff0ad');}
+      tile(5,16,26,1,'#fff0ad');
+      for(let i=0;i<3;i++){tile(10+i*7,22,2,4,'#ffe392');tile(9+i*7,23,4,2,'#ffe392');}
+    }
+    const art={...base,c};
+    sleighArt.set(key,art);
+    return art;
+  });
+
+  PD_TRACK.push(
+    ...fireArt.map((id,i)=>[10+i*5,'cos',id]),
+    ...snowArt.map((id,i)=>[15+i*5,'cos',id]),
+    ...fireMotor.map((id,i)=>[30+i*5,'cos',id]),
+    ...snowMotor.map((id,i)=>[35+i*5,'cos',id]),
+    [25,'skin',101],[45,'skin',102],[30,'wfx','pd_acebo'],[35,'aura','pd_acebo_aura'],
+    [50,'wfx','pd_brasa'],[55,'aura','pd_brasa_aura'],[55,'wfx','pd_caramelo'],
+    [60,'aura','pd_caramelo_aura'],[60,'mnt','pd_trineo_hd']
+  );
+  PD_TRACK.sort((a,b)=>a[0]-b[0]);
+  PF_ITEMS.splice(2,0,...founder.map(id=>['cos',id]),['skin',103]);
+
+  function giveDigital(P,t,id) {
+    const prop={cos:'wardrobe',wfx:'wfxOwn',mnt:'mounts',skin:'wskins',aura:'cosAuraOwn'}[t];
+    if(!prop) return false;
+    P[prop]=Array.isArray(P[prop])?P[prop]:[];
+    if(P[prop].includes(id)) return false;
+    if(t==='cos') giveCosmetic(id,true);
+    else if(t==='wfx') wfxGive(id,true);
+    else if(t==='mnt'){
+      const old=P.lastMount;
+      nvGiveMount(id);
+      if(old) P.lastMount=old;
+    }else P[prop].push(id);
+    return true;
+  }
+  hookAround('pdGrant',(_next,upTo,quiet) => {
+    const P=G.P;
+    if(!P || !shopOwns('pase_dorado_invierno')) return 0;
+    let n=0;
+    for(const [lv,t,id] of PD_TRACK){
+      if(lv>upTo || !giveDigital(P,t,id)) continue;
+      n++;
+      if(!quiet) banner('\u2605 '+L2('Pase Dorado · nivel ','Golden Pass · level ')+lv,shopRewardName([t,id]));
+    }
+    if(n) markDirty(true);
+    return n;
+  });
+  hookBefore('shopGive',r => {
+    if(['skin','aura'].includes(r[0])){
+      giveDigital(G.P,r[0],r[1]);
+      return HOOK_SKIP;
+    }
+  });
+  function restoreShopLooks(P) {
+    if(P!==G.P || !(P?.shopOwn || []).length) return;
+    if(shopOwns('pase_dorado_invierno')) pdGrant(pass2State().lv,true);
+    if(shopOwns('pack_fundador')){
+      let changed=false;
+      for(const [type,id] of PF_ITEMS) if(giveDigital(P,type,id)) changed=true;
+      if(changed) markDirty(true);
+    }
+  }
+  hookAfter('startGame',() => { restoreShopLooks(G.P); });
+  hookAfter('shopGrant',() => { restoreShopLooks(G.P); });
+  hookBefore('tdRender',() => { restoreShopLooks(G.P); });
+  hookAfter('tdRender',(_,B) => {
+    for(const card of B.querySelectorAll('[data-td-pd],[data-td-pf]')){
+      const r=card.dataset.tdPd==null ? PF_ITEMS[+card.dataset.tdPf] : PD_TRACK[+card.dataset.tdPd].slice(1);
+      const [type,id]=r;
+      if(!['cos','skin','aura','wfx'].includes(type)) continue;
+      card.tabIndex=0;
+      card.setAttribute('role','button');
+      card.addEventListener('keydown',event=>{
+        if(event.key==='Enter'||event.key===' '){event.preventDefault();card.click();}
+      });
+      card.addEventListener('click',()=>{
+        if(type==='cos'){
+          wdMode='cos'; wdSlot=COSM[id].slot; W28.sel=id; W28.sets=false;
+        }else if(type==='aura'){
+          wdMode='aura'; WDA.preview=id;
+        }else{
+          wdMode='wpn'; W30.sel=(type==='skin'?'sk:':'fx:')+id;
+        }
+        panelTab='wardrobe';
+        renderPanel();
+      });
+    }
+  });
+  hookBefore('cosAuraBuy',id => {
+    if(COS_AURAS[id]?.source && !(G.P?.cosAuraOwn||[]).includes(id)) {
+      toast(COS_AURAS[id].source,'info');
+      return HOOK_SKIP;
+    }
+  });
+  hookAfter('shopRewardName',(result,[t,id]) => {
+    if(t==='skin') return V732_SHOP_SKINS[id].n;
+    if(t==='aura') return COS_AURAS[id].n;
+  });
+  hookBefore('p2Thumb',r => {
+    if(r[0]==='skin'||r[0]==='aura') return HOOK_SKIP;
+  });
+  const shopArt=new Map();
+  hookAfter('p2Thumb',(result,[t,id]) => {
+    if(t==='aura') return '<span class="p2emo">'+(id==='pd_brasa_aura'?'\u2726':'\u2744')+'</span>';
+    if(t!=='skin') return;
+    if(!shopArt.has(id)){
+      const p=new Pix(30,30);
+      drawWeapon(p,{shopSkin:id},6,25,-Math.PI/4);
+      shopArt.set(id,p.canvas().toDataURL());
+    }
+    return '<img class="p2mt" src="'+shopArt.get(id)+'" alt="">';
+  });
+}
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;
