@@ -1,5 +1,8 @@
 # Edición Play Store: archivos de src/ que no entran (patrones). Ver build.py --play y tools/play/LEEME.md.
 # Japón: los archivos base (japon*.js) se quedan porque Perú, México y España usan su dibujo; el mapa se bloquea en
+64_rom_portraits_idol_*.js
+64_rom_portraits_jp_*.js
+64_rom_portraits_orange_nami.js
 # tools/play/src. Fuera: Ado, Teto y Hatsune Miku (crossovers).
 6zz9zd_miku.js
 6zz9zg_teto_*.js
