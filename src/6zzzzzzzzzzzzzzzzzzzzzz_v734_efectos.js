@@ -1,5 +1,5 @@
 // 7.34 · Sprites ilustrados para los efectos de los dos paquetes.
-if (TBP_FREE) {
+{   // desde la 7.35 vale para las dos ediciones (antes solo APK original)
   const art = {};
   for (const [id, [width, height, packed]] of Object.entries(V734_FX_PIXELS)) {
     const canvas = mkCanvas(width, height);

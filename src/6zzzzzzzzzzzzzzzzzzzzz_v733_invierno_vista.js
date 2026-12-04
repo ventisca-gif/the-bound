@@ -1,5 +1,5 @@
 // 7.33 · Píxeles de la lámina de invierno y vistas de las recompensas.
-if (TBP_FREE) {
+{   // desde la 7.35 vale para las dos ediciones (antes solo APK original)
   const decoded=new Map(), icons=new Map(), sledFrames=new Map();
   const art=id=>{
     if(!WINTER_PX[id]) return null;
