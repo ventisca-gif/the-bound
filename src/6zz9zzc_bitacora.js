@@ -333,7 +333,7 @@ body.photo #hud>*:not(#joy){opacity:0;pointer-events:none}body.photo #hud #joy{o
 .modal.bitm .bbody{max-height:66dvh;min-height:0}
 .modal.bitm .btabs,.modal.bitm #mbody>.row{flex-shrink:0}
 .bv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:.5em}
-.bv-card{display:grid;grid-template-columns:4.25em minmax(0,1fr);gap:.55em}
+.bcard.bv-card{display:grid;grid-template-columns:4.25em minmax(0,1fr);gap:.55em}
 .bv-face{height:5.55em;overflow:hidden;align-self:start}
 .bv-face img{width:100%;height:100%;object-fit:contain;object-position:bottom;image-rendering:pixelated}
 .bv-info{display:flex;flex-direction:column;align-items:flex-start;gap:.2em;min-width:0}
