@@ -1,0 +1,26 @@
+name: Package The Bound 7.36
+on:
+  push:
+    branches: [codex/cocina-pixel-736]
+    paths: ['src/*v736*']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          mkdir -p tools/i18n/vendor
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          python3 tools/dev/release.py
+          python3 -c "import gzip,json,hashlib,pathlib; p=pathlib.Path('update'); m=json.loads((p/'version.json').read_text()); a=(p/'thebound.html').read_bytes(); g=(p/'thebound.html.gz').read_bytes(); assert m['build']==358 and gzip.decompress(g)==a and hashlib.sha256(a).hexdigest()==m['sha256'] and hashlib.sha256(g).hexdigest()==m['gzSha256']"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          git commit -m 'Package The Bound 7.36 updater'
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
