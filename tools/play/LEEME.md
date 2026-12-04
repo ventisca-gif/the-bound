@@ -11,6 +11,8 @@ sigue igual y con todo su contenido. Nunca cambies el actualizador ni el APK ori
   `build_aab.py` (dex hecho a mano, sin compras ni anuncios) queda como reserva.
 - No se copia el código: `build.py --play` deja fuera los archivos de `tools/play/excluir.txt` y añade `tools/play/src/`
   (`pre_*.js` al principio, `post_*.js` antes de `zz_hooks_fin.js`). `tools/play/reemplazos.txt` cambia textos.
+- Solo en Play (1.0.16): `post_20_npc_motor.js` dibuja con el motor (`drawHero`) los 59 NPCs que tenían otro estilo de
+  pixel art (cazadores 0–39, monarcas, Vigías y góticos). El APK original no cambia.
 - Fuera: Japón (sus archivos base quedan porque Perú, México y España usan su dibujo; el mapa se bloquea), las idols
   crossover (Miku, Teto, Ado, Neru), todo One Piece (Mar de Dawn, Grand Line, Skypiea, Puerto del Revés, Loguetown,
   tripulación…), frutas del diablo, Engranaje 2 y 4, clase Transmutador y el actualizador interno.
