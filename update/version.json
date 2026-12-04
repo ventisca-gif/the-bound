@@ -3,12 +3,12 @@
  "ver": "7.40",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 85583693,
- "sha256": "21f0dd9d482004c5ee57ebdce994ea63e471f833f307b286b0746720884d9203",
+ "size": 85583699,
+ "sha256": "59a402d036e7da1372598ebcc1e5d353b72342e1b24f348a614f8e46ab8fbbe0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 58859426,
- "gzSha256": "e6783d6d0163ccd6f72abb7ccaf74b3fe1468090d881a303a623eb2f9426dba7",
+ "gzSize": 58859419,
+ "gzSha256": "36faa0d80b3400c05e64d105e097697d9623b0bdb53bb2a4ddfdf89c59ad99e3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
