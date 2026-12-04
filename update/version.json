@@ -1,23 +1,21 @@
 {
- "build": 358,
- "ver": "7.36",
- "date": "2026-12-04",
+ "build": 359,
+ "ver": "7.37",
+ "date": "2026-12-03",
  "file": "thebound.html",
- "size": 67726797,
- "sha256": "d65d68e47dc44c8e050a6213be35fbba36ac173d0e7e441ec977e4ba10f35c8d",
+ "size": 67857784,
+ "sha256": "0a4656cec9699582200dfb287efe47aac9db837a1749b552939813b2099081c0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 45337105,
- "gzSha256": "d3f099e2e65634e9a682672440b47b434a1553466ea0f3e5ab91e7a410a49821",
+ "gzSize": 45435426,
+ "gzSha256": "4f6782727af92fe7e82e781461b8d645f004fa00f568e47779e1a54d933370b4",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "La cocina tiene dos estilos pixel art. Cambia entre Motor e Ilustrado desde la barra superior.",
-   "Arte nuevo para las 100 recetas y los 54 ingredientes y productos, visible al preparar, cocinar, emplatar y consultar el recetario."
+   "Horno y parrilla grandes, con aparatos completos y distintos en los modos Motor e Ilustrado."
   ],
   "en": [
-   "The kitchen now has two pixel-art styles. Switch between Engine and Illustrated in the top bar.",
-   "New artwork for all 100 recipes and 54 ingredients and products, visible while prepping, cooking, plating, and browsing recipes."
+   "Full-size ovens and grills with distinct equipment in Engine and Illustrated mode."
   ]
  }
 }
