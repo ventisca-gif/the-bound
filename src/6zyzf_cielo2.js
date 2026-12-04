@@ -151,7 +151,7 @@ function atlasHeadTop(A) { if (!A) return 0; const k = A.img && (A.img.src || A.
 function romKiss2(npc) { const k = relKey(npc.id), R = rel(k), P = G.P;
   romScene(npc, 'kiss', () => { const fresh = cdLeft(R, 'ck2', 180) <= 0; if (fresh) { R.ck2 = Date.now(); addRel(k, 8, 30, npc.x, npc.y - 40); } P.z = 0; npc.z = 0;
     for (let i = 0; i < 3; i++) setTimeout(() => burst((G.P.x + npc.x) / 2, npc.y - 26, 14, { sp: 50, up: 60, g: 20, life: 1.2, c: ['#ff4a7a', '#ff9ac0', '#ffffff'] }), i * 200);
-    toast(nick(k) + ': ' + pick([L2('Me tiemblan las piernas… ♥', 'My knees are shaking… ♥'), L2('No pares nunca ♥', 'Never stop ♥'), L2('Eso ha sido… otra cosa ♥', 'That was… something else ♥')]), 'loot', 4); });
+    toast(nick(k) + ': ' + pick([L2('Qué bonito estar contigo ♥', 'It’s lovely being with you ♥'), L2('Te quiero mucho ♥', 'I care about you so much ♥'), L2('Me has hecho sonreír ♥', 'You made me smile ♥')]), 'loot', 4); });
   const S = SCENE; if (!S) return; S.deep = 1; S.dur = 4.2;
   // se acercan más y el más bajo se pone de puntillas hasta igualar la altura de las caras
   const side = P.x < npc.x ? -1 : 1, px = npc.x + side * 13; if (!blockedFor(G.map, Math.floor(px / 16), Math.floor(npc.y / 16), P.L)) P.x = px;
@@ -159,7 +159,7 @@ function romKiss2(npc) { const k = relKey(npc.id), R = rel(k), P = G.P;
 { const _us = sceneUpdate; sceneUpdate = function (dt) { const S = SCENE; if (S && S.deep) { const P = G.P, e = S.e, k = Math.min(1, S.t / 0.6); P.z = S.zP * k + Math.sin(S.t * 3) * 0.4; e.z = S.zN * k; if (S.t > S.dur - 0.05) { P.z = 0; e.z = 0; }
     if (Math.random() < 0.08) part((P.x + e.x) / 2 + (Math.random() - 0.5) * 6, Math.min(P.y, e.y) - 28, { vz: 18, life: 0.9, c: '#ff8ab0', s: 2 }); } return _us(dt); }; }
 { const _rm = romanceMenu; romanceMenu = function (npc, msg) { const so = setOpts; setOpts = function (opts) { const k = relKey(npc.id), R = rel(k); const i = opts.findIndex(o => o && typeof o.label === 'string' && /Dar un beso|Give a kiss/.test(o.label));
-      if (i >= 0) opts.splice(i + 1, 0, R.a >= 800 && R.t >= 600 ? { label: L2('Beso francés ♥', 'French kiss ♥'), icon: ['heart', '#ff3a6a'], fn: () => romKiss2(npc) } : { label: '<i class="lk">🔒</i> ' + L2('Beso francés', 'French kiss') + ' <small>· ' + L2('Amor 8 y Confianza 6', 'Love 8 and Trust 6') + '</small>', cls: 'locked', fn: () => typeText(L2('Todavía no…', 'Not yet…')) });
+      if (i >= 0) opts.splice(i + 1, 0, R.a >= 800 && R.t >= 600 ? { label: L2('Beso cariñoso ♥', 'Affectionate kiss ♥'), icon: ['heart', '#ff3a6a'], fn: () => romKiss2(npc) } : { label: '<i class="lk">🔒</i> ' + L2('Beso cariñoso', 'Affectionate kiss') + ' <small>· ' + L2('Amor 8 y Confianza 6', 'Love 8 and Trust 6') + '</small>', cls: 'locked', fn: () => typeText(L2('Todavía no…', 'Not yet…')) });
       return so.apply(this, arguments); };
     try { return _rm.apply(this, arguments); } finally { setOpts = so; } }; }
 

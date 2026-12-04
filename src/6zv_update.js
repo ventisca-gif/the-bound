@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.38', GAME_BUILD = 360;
+const GAME_VER = '7.39', GAME_BUILD = 361;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.39","b":361,"d":"2026-12-04","es":["Retratos ilustrados para las opciones de romance, con expresiones de charla, oficio, regalo, sonrojo, alegría y beso.","El beso cariñoso estrena respuestas más tiernas."],"en":["Illustrated romance portraits for greetings, occupations, gifts, blushing, joy and kisses.","The affectionate kiss now has gentler responses."]},
 {"v":"7.38","b":360,"d":"2026-12-04","es":["Lía tiene retratos HD en tienda, romance, regalos y besos. El retrato se alinea sobre el borde izquierdo del diálogo."],"en":["Lía has HD portraits for shop dialogue, romance, gifts and kisses. The portrait is aligned above the left edge of the dialogue box."]},
 {"v":"7.37","b":359,"d":"2026-12-03","es":["Horno y parrilla grandes, con aparatos completos y distintos en los modos Motor e Ilustrado."],"en":["Full-size ovens and grills with distinct equipment in Engine and Illustrated mode."]},
 {"v":"7.36","b":358,"d":"2026-12-04","es":["La cocina tiene dos estilos pixel art. Cambia entre Motor e Ilustrado desde la barra superior.","Arte nuevo para las 100 recetas y los 54 ingredientes y productos, visible al preparar, cocinar, emplatar y consultar el recetario."],"en":["The kitchen now has two pixel-art styles. Switch between Engine and Illustrated in the top bar.","New artwork for all 100 recipes and 54 ingredients and products, visible while prepping, cooking, plating, and browsing recipes."]},

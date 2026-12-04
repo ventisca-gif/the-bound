@@ -1,21 +1,23 @@
 {
- "build": 360,
- "ver": "7.38",
+ "build": 361,
+ "ver": "7.39",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 69212205,
- "sha256": "fcfe94ecba325dd438990286bcef4d2b498a0c5ea4350115ebe6a4c3d1e3c428",
+ "size": 81493991,
+ "sha256": "28a26f01c40577fce969ac9c82b7fad804fbc95b572baeaaedf4b33fad25b530",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 46454590,
- "gzSha256": "93f43d1fc4f78ae1e8fa1e3805a7b3fc28bf01ff7a2f25840e4584f8bffd8d74",
+ "gzSize": 55765956,
+ "gzSha256": "66c900d96d828c9ead1f47d3fa6f8e5ad20b168f81c928aaa8bb14bf10b98cac",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Lía tiene retratos HD en tienda, romance, regalos y besos. El retrato se alinea sobre el borde izquierdo del diálogo."
+   "Retratos ilustrados para las opciones de romance, con expresiones de charla, oficio, regalo, sonrojo, alegría y beso.",
+   "El beso cariñoso estrena respuestas más tiernas."
   ],
   "en": [
-   "Lía has HD portraits for shop dialogue, romance, gifts and kisses. The portrait is aligned above the left edge of the dialogue box."
+   "Illustrated romance portraits for greetings, occupations, gifts, blushing, joy and kisses.",
+   "The affectionate kiss now has gentler responses."
   ]
  }
 }

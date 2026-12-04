@@ -74,14 +74,14 @@ function romTalk(npc) {
   if (cdLeft(R, 'ct', 120) > 0) { romanceMenu(npc, line); return; }
   R.ct = Date.now(); addRel(k, 12, R.a >= 100 ? 3 : 0, npc.x, npc.y - 36); romanceMenu(npc, line);
 }
-const FLIRTS = ['¿Siempre brillas así o solo cuando llego yo?', 'Si fueras una poción, serías una de amor.', 'He cruzado medio mundo y nada se compara contigo.', '¿Tienes un mapa? Me pierdo en tu mirada.', 'Hoy el día está precioso... pero tú más.', 'Derroto jefes sin miedo, pero contigo me tiemblan las piernas.'];
+const FLIRTS = ['¿Siempre brillas así o solo cuando llego yo?', 'Si fueras una poción, serías una de amor.', 'He cruzado medio mundo y nada se compara contigo.', '¿Tienes un mapa? Me pierdo en tu mirada.', 'Hoy el día está precioso... pero tú más.', L2('Después de tantas aventuras, lo que más me alegra es verte.', 'After all those adventures, seeing you is what makes me happiest.')];
 function romFlirt(npc) {
   const P = G.P, k = relKey(npc.id), D = ROM[k], R = rel(k), cd = cdLeft(R, 'cf', 150);
   if (cd > 0) { romanceMenu(npc, pick(['Jeje... ya me lo has dicho antes.', '¡Para, que me pongo roj' + gx(D, 'a', 'o') + '!']) + ' (vuelve en ' + fmtTime(cd) + ')'); return; }
   R.cf = Date.now(); const charm = Math.min(0.15, Object.keys(P.cos || {}).length * 0.04);
   const ch = clamp(0.38 + R.t / 2200 + R.a / 2600 + charm, 0.1, 0.95), say = '«' + pick(FLIRTS) + '»\n';
   if (Math.random() < ch) { const g = 18 + Math.floor(Math.random() * 15); addRel(k, 4, g, npc.x, npc.y - 36); for (let i = 0; i < 4; i++) setTimeout(() => floatText(npc.x + (Math.random() - 0.5) * 12, npc.y - 40, '♥', '#ff7ab0'), i * 120); sfx('quest');
-    romanceMenu(npc, say + pick(hearts(R.a) < 3 ? ['¡Jaja! Qué cosas dices...', 'Eres muy direct' + gx(D, 'o', 'o') + ', ¿no? Me gusta.', '¿Eso se lo dices a todo el mundo?'] : hearts(R.a) < 7 ? ['Me haces sonrojar...', 'Tonto... bueno, no pares.', 'Llevo todo el día esperando a que vinieras.'] : ['Tú siempre sabes qué decir ♥', 'Y tú eres lo mejor que me ha pasado.', 'Ven aquí, anda ♥']));
+    romanceMenu(npc, say + pick(hearts(R.a) < 3 ? ['¡Jaja! Qué cosas dices...', 'Eres muy direct' + gx(D, 'o', 'o') + ', ¿no? Me gusta.', '¿Eso se lo dices a todo el mundo?'] : hearts(R.a) < 7 ? ['Me haces sonrojar...', L2('Qué lindo detalle. Me has alegrado el día.', 'What a sweet thing to say. You made my day.'), 'Llevo todo el día esperando a que vinieras.'] : ['Tú siempre sabes qué decir ♥', 'Y tú eres lo mejor que me ha pasado.', 'Ven aquí, anda ♥']));
   } else { addRel(k, 0, -5, npc.x, npc.y - 36); sfx('hurt'); romanceMenu(npc, say + pick(['Eh... ¿perdona?', 'Mejor sigue con tus misiones, aventurer' + (LANG_EN ? '' : P.app && P.app.g === 'f' ? 'a' : 'o') + '.', 'Ahora estoy ocupad' + gx(D, 'a', 'o') + '...', 'Jaja, no. Inténtalo otro día.'])); }
 }
 // ---------- gifts ----------
@@ -121,7 +121,7 @@ function romHug(npc) {
 }
 function romKiss(npc) {
   const k = relKey(npc.id), R = rel(k);
-  romScene(npc, 'kiss', () => { const fresh = cdLeft(R, 'ck', 120) <= 0; if (fresh) { R.ck = Date.now(); addRel(k, 5, 20, npc.x, npc.y - 40); } burst((G.P.x + npc.x) / 2, npc.y - 24, 16, { sp: 50, up: 50, g: 30, life: 1, c: ['#ff7ab0', '#ffc0d8', '#ffffff'] }); toast(nick(k) + ': ' + pick(['♥ ...', 'Me has dejado sin palabras ♥', 'Otra vez... ♥']), 'loot', 4); });
+  romScene(npc, 'kiss', () => { const fresh = cdLeft(R, 'ck', 120) <= 0; if (fresh) { R.ck = Date.now(); addRel(k, 5, 20, npc.x, npc.y - 40); } burst((G.P.x + npc.x) / 2, npc.y - 24, 16, { sp: 50, up: 50, g: 30, life: 1, c: ['#ff7ab0', '#ffc0d8', '#ffffff'] }); toast(nick(k) + ': ' + pick([L2('Qué momento tan bonito ♥', 'What a lovely moment ♥'), 'Me has dejado sin palabras ♥', L2('Siempre me haces sonreír ♥', 'You always make me smile ♥')]), 'loot', 4); });
 }
 function romPropose(npc) {
   const P = G.P, k = relKey(npc.id);
