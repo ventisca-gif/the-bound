@@ -65,7 +65,12 @@ function romTalk(npc) {
     : h < 5 ? ['¡Hola otra vez! Me alegra verte.', '¿Qué tal tus aventuras? Cuéntame algo.', 'Ya sabes que me encantan ' + D.taste + ', ¿eh?', 'Contigo el día se pasa volando.']
     : h < 8 ? ['¡Por fin llegas! Te estaba esperando.', 'Eres de las personas en quien más confío.', 'A veces pienso en ti cuando estás de viaje...', '¿Te quedas un rato? Me gusta tu compañía.']
     : ['Mi persona favorita del mundo ♥', 'Cada vez que vuelves, sonrío sin querer.', 'Contigo me siento en casa.', 'Prométeme que tendrás cuidado ahí fuera.'];
-  const line = pick(lines);
+  const line = k === 'lia' && dialogIsPartner(npc) ? pick([
+    L2('Me alegra verte, amor. ¿Cómo te fue hoy?', 'Glad to see you, love. How was your day?'),
+    L2('Cada vez que me miras así, me haces sonrojar.', 'Every time you look at me like that, I blush.'),
+    L2('Te quiero. Quédate un ratito más conmigo.', 'I love you. Stay with me a little longer.'),
+    L2('Ten cuidado ahí fuera, cariño. Te espero en casa.', 'Take care out there, darling. I’ll be waiting at home.')
+  ]) : pick(lines);
   if (cdLeft(R, 'ct', 120) > 0) { romanceMenu(npc, line); return; }
   R.ct = Date.now(); addRel(k, 12, R.a >= 100 ? 3 : 0, npc.x, npc.y - 36); romanceMenu(npc, line);
 }
