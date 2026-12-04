@@ -13,13 +13,13 @@ SAVEKEYS.push('shopOwn', 'pdGot', 'pbx', 'adDay');
 
 const TBP = { prices: {}, billing: false, ad: false, busy: null, msg: '' };
 const TBP_SIM = /[?&]tbsim=1\b/.test(location.search);
-const TBP_FREE = typeof PLAY_EDITION === 'undefined';   // APK original: todo gratis
+const TBP_FREE = typeof PLAY_EDITION === 'undefined';   // APK original: sin pagos ni anuncios (7.35: paquetes bloqueados, solo en Google Play)
 const TBP_REF = { pase_dorado_invierno: 'S/ 12.99', pack_fundador: 'S/ 7.99' };   // precio en Google Play (Perú), solo para mostrarlo
 function tbpHas() { return TBP_FREE || typeof TBPlay !== 'undefined' || TBP_SIM; }
 function tbpInfo() { if (TBP_FREE) return {}; try { return typeof TBPlay !== 'undefined' ? JSON.parse(TBPlay.info()) : { billing: TBP_SIM, ad: TBP_SIM, test: true }; } catch (e) { return {}; } }
 function tbpCall(fn, arg) {
-  if (TBP_FREE) {   // versión de amigos: se recibe al momento, sin pagos ni anuncios
-    if (fn === 'buy') shopGrant(arg, false); else if (fn === 'showAd') adReward(arg);
+  if (TBP_FREE) {   // versión de amigos: recompensas diarias sin anuncios; los paquetes no se pueden reclamar (7.35)
+    if (fn === 'buy') toast('🔒 ' + L2('Este paquete solo está en la versión de Google Play.', 'This pack is only in the Google Play version.'), 'info', 4); else if (fn === 'showAd') adReward(arg);
     TBP.busy = null; if (typeof panelTab !== 'undefined' && panelTab === 'pass' && P2UI.tab === 3 && !$('#panel').hidden) renderPanel(); return;
   }
   if (typeof TBPlay !== 'undefined') { try { arg === undefined ? TBPlay[fn]() : TBPlay[fn](arg); } catch (e) { errOnce('tbp ' + fn, e); } return; }
@@ -57,6 +57,7 @@ MOUNTS.pd_trineo = { n: L2('Trineo Real Dorado', 'Royal Golden Sleigh'), sp: 2.2
 hookBefore('genMount', k => { if (k === 'pd_trineo' && !NVM._red) { NVM._red = NVM.red; NVM.red = PDP.blanco; } });
 hookAfter('genMount', (r, k) => { if (k === 'pd_trineo' && NVM._red) { NVM.red = NVM._red; NVM._red = null; } });
 TITLES.push(['t_fundador', L2('Fundador', 'Founder'), 'oro', P => (P.shopOwn || []).includes('pack_fundador'), L2('Pack Fundador de la tienda.', 'Founder Pack from the shop.')]);
+TIT_ID.t_fundador = TITLES[TITLES.length - 1];   // 7.35: sin esto la lista de títulos fallaba y no se podía elegir ninguno
 
 const PD_TRACK = [[5, 'cos', 'c_pd_gorro'], [10, 'wfx', 'dorado'], [15, 'cos', 'c_pd_jersey'], [20, 'cos', 'c_pd_abrigo'], [25, 'cos', 'c_pd_vestido'], [30, 'cos', 'c_pd_pantalon'],
   [35, 'cos', 'c_pd_falda'], [40, 'cos', 'c_pd_botas'], [45, 'cos', 'c_pd_capa'], [50, 'cos', 'c_pd_halo'], [55, 'cos', 'c_pd_alas'], [60, 'mnt', 'pd_trineo']];
@@ -94,7 +95,8 @@ const AD_PL = {
   pb: { ic: '⚡', n: L2('PB ×2 durante 30 min', 'PB ×2 for 30 min'), max: 2 },
   gold: { ic: '💰', n: L2('Bolsa de oro', 'Bag of gold'), max: 3 },
 };
-function adGoldAmt() { return Math.round(200 + ((G.P && G.P.lv) || 1) * 15); }
+// 7.35: igual que entregar una caravana (1500 + nivel × 80); antes 200 + nivel × 15 era muy poco (una victoria del Coliseo da 2000 + nivel × 60)
+function adGoldAmt() { return Math.round(1500 + ((G.P && G.P.lv) || 1) * 80); }
 function adDay() { const P = G.P, d = new Date().toDateString(); if (!P.adDay || P.adDay.d !== d) P.adDay = { d, n: {} }; return P.adDay; }
 function adLeft(pl) { return AD_PL[pl].max - (adDay().n[pl] || 0); }
 function pbBoostOn() { return G.P && G.P.pbx > Date.now(); }
@@ -135,17 +137,17 @@ function tdRender(B) {
   const ads = Object.keys(AD_PL).map(pl => { const A = AD_PL[pl], left = adLeft(pl), on = pl === 'pb' && pbLeft;
     return `<div class="tdad"><span class="tdic">${A.ic}</span><div><b>${A.n}${pl === 'gold' ? ' · +' + fmt(adGoldAmt()) : ''}</b><small>${on ? L2('Activo: quedan ', 'Active: ') + pbLeft + L2(' min', ' min left') + ' · ' : ''}${L2('Hoy: ', 'Today: ')}${Math.max(0, left)}/${A.max}</small></div>
       <button class="btn sm gold" data-tdad="${pl}" ${!can || left <= 0 || TBP.busy ? 'disabled' : ''}>${left <= 0 ? '🎬 ' + L2('Mañana', 'Tomorrow') : TBP_FREE ? '🎁 ' + L2('Reclamar', 'Claim') : '🎬 ' + L2('Ver anuncio', 'Watch ad')}</button></div>`; }).join('');
-  const pdCards = PD_TRACK.map(([lv, t, id], i) => { const got = pdOwn && S2.lv >= lv; return `<div class="p2c tdg ${got ? 'got' : ''} ${t === 'mnt' ? 'mnt big' : ''}" ${TBP_FREE ? 'data-td-pd='+i : ''}><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb([t, id])}</div><span>${esc(shopRewardName([t, id]))}</span>${got ? '<i>✓</i>' : pdOwn ? '' : '<i>★</i>'}</div>`; }).join('');
-  const pfCards = PF_ITEMS.map((r, i) => `<div class="p2c tdg ${pfOwn ? 'got' : ''}" ${TBP_FREE ? 'data-td-pf='+i : ''}><div class="p2th">${r[0] === 'tit' ? '<span class="p2emo">🏷</span>' : p2Thumb(r)}</div><span>${esc(shopRewardName(r))}</span>${pfOwn ? '<i>✓</i>' : ''}</div>`).join('');
-  const buyBtn = (id, own, off) => own ? `<span class="tdown">✓ ${L2('Comprado', 'Purchased')}</span>` : off ? `<span class="tdown off">🔒 ${L2('Temporada terminada', 'Season over')}</span>` : TBP_FREE ? `<div class="tdfree"><button class="btn gold tdbuy" data-tdbuy="${id}">🎁 ${L2('Gratis', 'Free')}</button><small>${L2('En Google Play: ', 'On Google Play: ')}${TBP_REF[id]}</small></div>`
+  const pdCards = PD_TRACK.map(([lv, t, id], i) => { const got = pdOwn && S2.lv >= lv; return `<div class="p2c tdg ${got ? 'got' : ''} ${t === 'mnt' ? 'mnt big' : ''}" data-td-pd="${i}"><small>${L2('Nv.', 'Lv.')}${lv}</small><div class="p2th">${p2Thumb([t, id])}</div><span>${esc(shopRewardName([t, id]))}</span>${got ? '<i>✓</i>' : pdOwn ? '<i>🔒</i>' : '<i>★</i>'}</div>`; }).join('');
+  const pfCards = PF_ITEMS.map((r, i) => `<div class="p2c tdg ${pfOwn ? 'got' : ''}" data-td-pf="${i}"><div class="p2th">${r[0] === 'tit' ? '<span class="p2emo">🏷</span>' : p2Thumb(r)}</div><span>${esc(shopRewardName(r))}</span>${pfOwn ? '<i>✓</i>' : ''}</div>`).join('');
+  const buyBtn = (id, own, off) => own ? `<span class="tdown">✓ ${L2('Comprado', 'Purchased')}</span>` : off ? `<span class="tdown off">🔒 ${L2('Temporada terminada', 'Season over')}</span>` : TBP_FREE ? `<div class="tdfree"><span class="tdown off">🔒 ${L2('Solo en Google Play', 'Google Play only')}</span><small>${TBP_REF[id]}</small></div>`
     : `<button class="btn gold tdbuy" data-tdbuy="${id}" ${!can || TBP.busy ? 'disabled' : ''}>${L2('Comprar', 'Buy')} · ${esc(tdPrice(id))}</button>`;
   B.innerHTML = `<div class="frame passw p2w tdw">
     <div class="tdhero"><b>🛒 ${L2('Tienda', 'Shop')}</b><small>${L2('Todo lo que se juega sigue gratis. Las compras son solo de aspecto: no dan ventaja en combate ni en PvP.', 'Everything you play stays free. Purchases are cosmetic only: no advantage in combat or PvP.')}</small></div>
-    ${TBP_FREE ? `<p class="tdnote">🎁 ${L2('Versión de amigos: aquí todo es gratis. Así se ve la tienda de Google Play, con el precio que tendrá allí cada cosa.', 'Friends version: everything here is free. This is how the Google Play shop looks, with the price each thing will have there.')}</p>` : ''}
+    ${TBP_FREE ? `<p class="tdnote">🔒 ${L2('Versión de amigos: los paquetes solo se compran en la versión de Google Play (con su precio debajo). Toca una recompensa para verla en el armario. Las recompensas diarias sí son gratis aquí.', 'Friends version: the packs can only be bought in the Google Play version (price below). Tap a reward to preview it in the wardrobe. Daily rewards are free here.')}</p>` : ''}
     ${can ? '' : `<p class="tdnote">${L2('Las compras y los anuncios funcionan en la app de Google Play.', 'Purchases and ads work in the Google Play app.')}</p>`}
     ${info.test ? `<p class="tdnote">${L2('Modo de prueba: los anuncios son de prueba de Google.', 'Test mode: ads are Google test ads.')}</p>` : ''}
     <h3>${TBP_FREE ? '🎁 ' + L2('Recompensas diarias', 'Daily rewards') : '🎬 ' + L2('Recompensas por anuncio', 'Ad rewards')}</h3><p class="tdsub">${TBP_FREE ? L2('En Google Play se consiguen viendo un anuncio corto; aquí, sin anuncios.', 'On Google Play you get these by watching a short ad; here, no ads.') : L2('Opcionales: tú eliges cuándo ver un anuncio corto.', 'Optional: you choose when to watch a short ad.')}</p><div class="tdads">${ads}</div>
-    <div class="tdbox gold"><div class="tdhd"><div><b>★ ${SHOP.pase_dorado_invierno.n}</b><small>${TBP_FREE ? L2('Colecciones doradas, Carmesí y Navidad cada 5 niveles. Al nivel 60 recibes el Trineo Real Dorado y Trineo HD.', 'Golden, Crimson and Christmas collections every 5 levels. Get the Royal Golden Sleigh and HD Sleigh at level 60.') : L2('Una fila dorada encima del Pase 2: 12 recompensas exclusivas cada 5 niveles, con el Trineo Real Dorado al final. Recibes al momento las de los niveles que ya tienes.', 'A golden row on top of Pass 2: 12 exclusive rewards every 5 levels, ending with the Royal Golden Sleigh. You get the ones for levels you already have right away.')}</small><small>${passLeftTxt(2)}</small></div>${buyBtn('pase_dorado_invierno', pdOwn, lock2)}</div>
+    <div class="tdbox gold"><div class="tdhd"><div><b>★ ${SHOP.pase_dorado_invierno.n}</b><small>${L2('Colecciones doradas, Carmesí y Navidad cada 5 niveles del Pase 2. Al nivel 60 recibes el Trineo Real Dorado y el Trineo HD. Recibes al momento las de los niveles que ya tienes.', 'Golden, Crimson and Christmas collections every 5 levels of Pass 2. Get the Royal Golden Sleigh and HD Sleigh at level 60. You get the ones for levels you already have right away.')}</small><small>${L2('Tu Pase 2: nivel ', 'Your Pass 2: level ')}${S2.lv} · ${passLeftTxt(2)}</small></div>${buyBtn('pase_dorado_invierno', pdOwn, lock2)}</div>
       <div class="p2track tdtrack">${pdCards}</div></div>
     <div class="tdbox royal"><div class="tdhd"><div><b>👑 ${SHOP.pack_fundador.n}</b><small>${L2('Para quien quiera apoyar el juego desde el principio.', 'For those who want to support the game from the start.')}</small></div>${buyBtn('pack_fundador', pfOwn, false)}</div>
       <div class="p2track tdtrack">${pfCards}</div></div>
@@ -183,5 +185,5 @@ hookAfter('updateHUD', () => { const b = document.querySelector('.p2hero small')
 if (typeof GSIS !== 'undefined') GSIS.unshift(['play_tienda', '🛒 ' + L2('Tienda y anuncios', 'Shop and ads'), () => [
   L2('🛒 En Pase › Tienda: anuncios opcionales (PB ×2 durante 30 minutos y bolsa de oro, con límite diario), el Pase Dorado de Invierno (una fila dorada encima del Pase 2) y el Pack Fundador.', '🛒 In Pass › Shop: optional ads (PB ×2 for 30 minutes and a bag of gold, with a daily limit), the Winter Golden Pass (a golden row on top of Pass 2) and the Founder Pack.'),
   L2('✨ Todo es de aspecto: no da ventaja en combate ni en PvP. Lo que ya era gratis sigue gratis.', '✨ Everything is cosmetic: no advantage in combat or PvP. What was free stays free.'),
-  TBP_FREE ? L2('🎁 En esta versión todo es gratis y sin anuncios; en Google Play esto se paga o se consigue con anuncios.', '🎁 In this version everything is free with no ads; on Google Play these are paid or earned with ads.') : L2('⟳ Las compras las guarda Google: al reinstalar o cambiar de teléfono vuelven solas o con «Restaurar compras».', '⟳ Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".'),
+  TBP_FREE ? L2('🔒 En esta versión los paquetes solo se ven (se compran en Google Play); las recompensas diarias son gratis y sin anuncios.', '🔒 In this version the packs can only be previewed (they are bought on Google Play); daily rewards are free with no ads.') : L2('⟳ Las compras las guarda Google: al reinstalar o cambiar de teléfono vuelven solas o con «Restaurar compras».', '⟳ Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".'),
 ]]);

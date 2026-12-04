@@ -287,6 +287,10 @@ function nvReindeerFront(p, cx, y0, f, up, big) {
   else p.rect(Math.round(cx) - 1, Math.round(y0 + 16 * sc), 2, 3, C('#f4f0e8'));
   for (const sg of [-1, 1]) { const a = Math.round(cx + sg * 3 * sc), b = Math.round(y0 - 2 * sc); for (let i = 0; i < 4; i++) p.set(a + sg * Math.round(i * 0.5), b - i, NVM.an); p.set(a + sg * 2, b - 4, NVM.an); p.set(a + sg * 3, b - 3, NVM.an); p.set(a - sg, b - 3, NVM.an); }
 }
+// 7.35: el jinete va sentado: la parte delantera de la montura (desde la fila «belt») se dibuja encima de sus piernas
+// (drawEnt de 6u_arena.js usa s.foreground y s.rideZ). x0/x1 limitan las columnas (de lado, solo el trineo, no el reno).
+function nvSeat(o, belt, rideZ, x0, x1) { const c = o.c, fg = mkCanvas(c.width, c.height), g = fg.getContext('2d'); x0 = x0 || 0; x1 = x1 == null ? c.width : x1;
+  g.drawImage(c, x0, belt, x1 - x0, c.height - belt, x0, belt, x1 - x0, c.height - belt); o.foreground = fg; o.rideZ = rideZ; return o; }
 hookAround('genMount', (next, k, dir, f) => {
   const D = MOUNTS[k]; if (!D || !D.nv) return next(k, dir, f);
   return spr('mntnv' + k + dir + f, () => {
@@ -295,7 +299,8 @@ hookAround('genMount', (next, k, dir, f) => {
       const p = new Pix(side ? 46 : 26, 36);
       if (side) { nvReindeerSide(p, 6, 10, f, true); p.rect(21, 19, 9, 2, NVM.red[2]); p.hl(21, 21, 9, NVM.gold[3]); p.set(25, 22, NVM.gold[4]); }
       else nvReindeerFront(p, 13, 8, f, up, true);
-      p.outline(OUTL); return { c: p.canvas(), ax: side ? 26 : 13, ay: 33 };
+      p.outline(OUTL); const o = { c: p.canvas(), ax: side ? 26 : 13, ay: 33 };
+      return side ? o : nvSeat(o, up ? 14 : 10, 9); // de frente/espalda la cabeza o la grupa del reno tapan las piernas
     }
     // trineo
     if (side) {
@@ -309,7 +314,7 @@ hookAround('genMount', (next, k, dir, f) => {
       p.hl(32, 18, 30, G1[4]); p.hl(34, 30, 28, G1[3]); for (let x = 40; x < 60; x += 6) p.set(x, 24, G1[4]);
       // patines dorados
       p.hl(30, 36, 34, G1[3]); p.hl(30, 37, 34, G1[1]); p.set(29, 35, G1[3]); p.set(28, 34, G1[3]); p.set(28, 33, G1[4]); p.set(29, 32, G1[3]); p.vl(38, 33, 3, G1[2]); p.vl(56, 33, 3, G1[2]);
-      p.outline(OUTL); return { c: p.canvas(), ax: 46, ay: 35 };
+      p.outline(OUTL); return nvSeat({ c: p.canvas(), ax: 46, ay: 35 }, 21, 3, 27);
     }
     const p = new Pix(36, 48), R = NVM.red, G1 = NVM.gold;
     if (up) { p.ball(18, 10, 7, 6, NVM.sack); p.rect(16, 3, 4, 2, G1[3]); p.rect(10, 8, 4, 4, NVP.verde[3]); p.rect(23, 7, 4, 4, NVP.azul[3]); }
@@ -317,7 +322,7 @@ hookAround('genMount', (next, k, dir, f) => {
     p.hl(3, 16, 30, G1[4]); p.hl(3, 31, 30, G1[3]); p.set(17, 23, G1[4]); p.set(18, 23, G1[4]); p.set(17, 24, G1[3]); p.set(18, 24, G1[3]);
     for (const x of [5, 29]) { p.vl(x, 34, 3, G1[2]); p.set(x, 37, G1[3]); }
     if (!up) nvReindeerFront(p, 18, 34, f, false, false);
-    p.outline(OUTL); return { c: p.canvas(), ax: 18, ay: 33 };
+    p.outline(OUTL); return nvSeat({ c: p.canvas(), ax: 18, ay: 33 }, 20, 3);
   });
 });
 // estela de chispas al volar

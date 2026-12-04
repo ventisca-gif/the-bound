@@ -1,6 +1,6 @@
 // v7.32 · Colecciones de la tienda del APK original.
 const V732_SHOP_SKINS = {};
-if (TBP_FREE) {
+{   // desde la 7.35 vale para las dos ediciones (antes solo APK original)
   const ramp = (...colors) => colors.map(color => C(color));
   const gold = ramp('#452522','#88502c','#bc823e','#f4c970','#ffedb1');
   const navy = ramp('#10162d','#1c294c','#2b3d68','#506290','#899fc4');
