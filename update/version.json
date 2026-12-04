@@ -1,21 +1,21 @@
 {
- "build": 359,
- "ver": "7.37",
- "date": "2026-12-03",
+ "build": 360,
+ "ver": "7.38",
+ "date": "2026-12-04",
  "file": "thebound.html",
- "size": 67857784,
- "sha256": "0a4656cec9699582200dfb287efe47aac9db837a1749b552939813b2099081c0",
+ "size": 69212205,
+ "sha256": "fcfe94ecba325dd438990286bcef4d2b498a0c5ea4350115ebe6a4c3d1e3c428",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 45435426,
- "gzSha256": "4f6782727af92fe7e82e781461b8d645f004fa00f568e47779e1a54d933370b4",
+ "gzSize": 46454590,
+ "gzSha256": "93f43d1fc4f78ae1e8fa1e3805a7b3fc28bf01ff7a2f25840e4584f8bffd8d74",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Horno y parrilla grandes, con aparatos completos y distintos en los modos Motor e Ilustrado."
+   "Lía tiene retratos HD en tienda, romance, regalos y besos. El retrato se alinea sobre el borde izquierdo del diálogo."
   ],
   "en": [
-   "Full-size ovens and grills with distinct equipment in Engine and Illustrated mode."
+   "Lía has HD portraits for shop dialogue, romance, gifts and kisses. The portrait is aligned above the left edge of the dialogue box."
   ]
  }
 }

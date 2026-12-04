@@ -33,10 +33,16 @@ function liaDialoguePose(text, npc) {
   return 'greeting';
 }
 
-new ResizeObserver(() => {
+function positionDialogArt() {
   const panel = $('#dialog');
-  if (!panel.hidden) $('#dialogArt').style.setProperty('--dialog-art-bottom', (window.innerHeight - panel.getBoundingClientRect().top - 2) + 'px');
-}).observe($('#dialog'));
+  if (panel.hidden) return;
+  const bounds = panel.getBoundingClientRect();
+  const art = $('#dialogArt');
+  art.style.setProperty('--dialog-art-left', (bounds.left + 8) + 'px');
+  art.style.setProperty('--dialog-art-bottom', (window.innerHeight - bounds.top - 2) + 'px');
+}
+new ResizeObserver(positionDialogArt).observe($('#dialog'));
+window.addEventListener('resize', positionDialogArt);
 
 hookBefore('openDialog', npc => { dialogPortrait(npc); });
 hookBefore('closeDialog', () => { dialogPortrait(null); });
