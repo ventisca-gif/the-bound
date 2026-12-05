@@ -322,7 +322,7 @@ function atlasRender(B) {
   stage.querySelectorAll('[data-atlas-zoom]').forEach(b => b.onclick = () => {
     const direction = Number(b.dataset.atlasZoom);
     if (!direction) { reset(); return; }
-    if (direction > 0 && ATLAS.zoom < 1.05) {
+    if (direction > 0 && (ATLAS.zoom < 2.5 || !placeAt(width / 2, height / 2))) {
       const [, x, y, w, h] = ATLAS_PLACES[ATLAS.id];
       ATLAS.x = x + w / 2;
       ATLAS.y = y + h / 2;
