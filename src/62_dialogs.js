@@ -15,7 +15,16 @@ function typeText(s, cb) { const el = $('#dmsg'); clearInterval(typeTimer); let 
 // asi desaparecen las opciones de una sola vez (regalos, recompensas) y no se pueden repetir.
 let dlgOptGen = 0, dlgMenuGen = -1;
 function setOpts(opts) { const gen = ++dlgOptGen; $('#dopts').innerHTML = opts.map((o, i) => `<button class="dopt ${o.cls || ''}" data-i="${i}">${o.icon ? iconHTML(o.icon, 18) : ''}<span>${o.label}</span></button>`).join(''); $$('#dopts .dopt').forEach(b => b.onclick = () => { if (gen !== dlgOptGen) return; sfx('ui'); const d0 = dlg, o = opts[+b.dataset.i]; if (!o || typeof o.fn !== 'function') return; o.fn(); try { if (gen === dlgOptGen && dlgMenuGen === gen && dlg && dlg === d0 && !$('#dialog').hidden) dialogMenu(null, true); } catch (e) { } }); }
-function showLines(lines, done) { let k = 0; const next = () => { if (k >= lines.length) { done(); return; } const line = lines[k++]; setOpts([]); typeText(line, () => setOpts([{ label: k < lines.length ? 'Continuar ›' : 'Continuar ›', fn: next }])); }; next(); }
+function showLines(lines, done) {
+  const pages = Array.isArray(lines) ? lines : lines ? [lines] : [];
+  let k = 0;
+  const next = () => {
+    if (k >= pages.length) { done(); return; }
+    setOpts([]);
+    typeText(pages[k++], () => setOpts([{ label: L2('Continuar ›', 'Continue ›'), fn: next }]));
+  };
+  next();
+}
 function dialogMenu(greet, keepText) {
   const P = G.P, npc = dlg.npc, def = npc.def, opts = [];
   for (const id in P.quests.active) { const Q = QD(id); if (!Q.board && questReady(id) && sameNpc(turnInNpc(Q), npc.id)) opts.push({ label: '<b class="q">?</b> Completar: ' + esc(Q.n), cls: 'quest', fn: () => showLines(Q.done || ['¡Bien hecho!'], () => { completeQuest(id); dialogMenu(); }) }); }
@@ -114,7 +123,20 @@ function updateReel(dt) {
 }
 // ---------- death & ending ----------
 function showDeath() { const P = G.P; const town = TOWNS.find(t => t.k === (P.lastTown || 'albor')); openModal(`<div class="death"><h1>Has caído</h1><p>La marca del Vínculo te devuelve a la vida... pero algo de tu experiencia se pierde en el camino.</p><button class="btn gold big" id="rev">Revivir en ${esc(town ? town.n : 'Aldea Albor')}</button></div>`, 'deathm'); $('#rev').onclick = () => { closeModal(); revive(); }; }
-function showEnding(ch2) { const P = G.P; openModal(`<div class="ending"><h1>The Bound</h1>${ch2 ? '<p>El Señor del Eclipse cae y su sombra se deshace en mil estrellas. Sobre Sahrim, por primera vez en mil años, amanece.</p><p>Los dos continentes celebran al guardián que cerró el sello y apagó el eclipse. El Vínculo está completo.</p><p class="hint">Fin del Capítulo II. Sigue mejorando tu equipo hasta +10, completa el bestiario y reúne todos los cosméticos de los jefes.</p>' : '<p>Los siete fragmentos brillan en tus manos. El Desatado se desvanece entre cadenas de luz y el sello se cierra para siempre.</p><p>Desde hoy, la marca de tu mano ya no es una carga: es una promesa. Eres el nuevo guardián del Vínculo.</p><p class="hint">Fin del Capítulo I. Pero al este del mar, un eclipse que no termina cubre el continente de Sahrim... Habla con la Capitana Marina al llegar al nivel 95.</p>'}<div class="stats">${statLine('Nivel', P.lv)}${statLine('Enemigos derrotados', fmt(P.stats.kills || 0))}${statLine('Caídas', P.stats.deaths || 0)}</div><button class="btn gold big" id="endok">Seguir jugando</button></div>`, 'endm'); $('#endok').onclick = () => closeModal(); }
+function showEnding(ch2) {
+  const P = G.P;
+  const lines = ch2 ? [
+    L2("El Señor del Eclipse cae y el sol vuelve a Sahrim. La sombra del Desatado se disipa.", "The Eclipse Lord falls and the sun returns to Sahrim. The Unbound’s shadow fades."),
+    L2("Los dos continentes celebran tu victoria. En tu mano, la marca todavía arde.", "Both continents celebrate your victory. The mark on your hand still burns."),
+    L2("Fin del capítulo II. Al llegar al nivel 142, habla con Omar en el Oasis de Sahrim.", "End of Chapter II. At level 142, speak to Omar at the Sahrim Oasis."),
+  ] : [
+    L2("Los siete fragmentos brillan. Las cadenas de luz vuelven a cerrar la prisión del Desatado.", "The seven shards shine. Chains of light close the Unbound’s prison again."),
+    L2("La marca en tu mano es una promesa. Ahora eres guardián del Vínculo.", "The mark on your hand is a promise. You are now a guardian of the Bond."),
+    L2("Fin del capítulo I. Un eclipse cubre Sahrim. Habla con la Capitana Marina al llegar al nivel 95.", "End of Chapter I. An eclipse covers Sahrim. Speak to Captain Marina at level 95."),
+  ];
+  openModal(`<div class="ending"><h1>The Bound</h1><p>${lines[0]}</p><p>${lines[1]}</p><p class="hint">${lines[2]}</p><div class="stats">${statLine(L2('Nivel', 'Level'), P.lv)}${statLine(L2('Enemigos derrotados', 'Enemies defeated'), fmt(P.stats.kills || 0))}${statLine(L2('Caídas', 'Deaths'), P.stats.deaths || 0)}</div><button class="btn gold big" id="endok">${L2('Seguir jugando', 'Keep playing')}</button></div>`, 'endm');
+  $('#endok').onclick = closeModal;
+}
 // ---------- chat ----------
 function openChat() { if (!netOnline()) { toast('El chat necesita conexión multijugador', 'warn'); return; } const box = $('#chatbox'); box.hidden = false; const i = $('#chatin'); i.value = ''; i.focus(); }
 function sendChat() { const i = $('#chatin'); const t = i.value.replace(/[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁠-⁯]/g, '').trim().slice(0, 80); $('#chatbox').hidden = true; i.blur(); if (!t) return; netChat(t); }

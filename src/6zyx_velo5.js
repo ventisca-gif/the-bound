@@ -15,10 +15,10 @@ function curMapId() { const M = G.map; return !M ? 'world' : M.isWorld ? 'world'
 const vrDoor = () => { const Z = VR_ZONES[4]; return [Z.c[0] + 14, Z.c[1] + 6]; };
 function wpRoute(wp) { const cur = curMapId(), m = wp.m || 'world';
   if (cur === m) return [wp.x, wp.y];
-  if (cur === 'world') return m === 'velo_roto' || m === 'jardin_sonrisa' ? VR_WPOS.portal : null;
+  if (cur === 'world' && (m === 'velo_roto' || m === 'jardin_sonrisa')) return VR_WPOS.portal;
   if (cur === 'velo_roto') return m === 'jardin_sonrisa' ? vrDoor() : [VR_GATE[0], VR_GATE[1] + 3];
   if (cur === 'jardin_sonrisa') return [12, 35];
-  return null; }
+  return storyMapWaypoint(wp); }
 function setWp(d) { const P = G.P; if (!d || !d.loc) return; P.wp = { x: d.loc[0], y: d.loc[1], t: d.t, m: d.m || 'world' }; const r = wpRoute(P.wp), far = curMapId() !== P.wp.m;
   toast(L2('La flecha dorada te lleva a: ', 'The golden arrow leads to: ') + d.t + (far && r ? L2(' (primero a la entrada)', ' (first to the entrance)') : ''), 'info', 3); markDirty(); }
 { const _gt = guideTarget; guideTarget = function () { const P = G.P; if (P && P.wp) { if (!P.wp.m) P.wp.m = WP_M[Math.round(P.wp.x * 10) / 10 + ',' + Math.round(P.wp.y * 10) / 10] || 'world';

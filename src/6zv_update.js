@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.44', GAME_BUILD = 366;
+const GAME_VER = '7.45', GAME_BUILD = 367;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.45","b":367,"d":"2026-12-05","es":["La Historia del Vínculo reúne la campaña y sus epílogos. El prólogo, los diálogos y las crónicas aclaran el Sello, los guardianes y a Nihil.","Misiones de historia muestra el siguiente encargo, sus requisitos y la flecha dorada. Se corrigieron textos en español e inglés."],"en":["The Story of the Bond brings the campaign and its epilogues together. The prologue, dialogue and chronicles clarify the Seal, its guardians and Nihil.","Story Quests now shows the next quest, its requirements and the golden arrow. Spanish and English text fixes."]},
 {"v":"7.44","b":366,"d":"2026-12-05","es":["El atlas estrena un mar de olas pixeladas, aguas más oscuras en la capa sumergida y un vacío negro para las dimensiones."],"en":["The atlas gains an ocean with pixel waves, darker water for its submerged layer, and a black void for the dimensions."]},
 {"v":"7.43","b":365,"d":"2026-12-05","es":["Un atlas interactivo reúne las Tierras del Vínculo, las rutas marítimas, el cielo, las zonas submarinas y las dimensiones.","Arrastra y amplía el atlas para consultar zonas, puntos, niveles y accesos. Los países se consultan desde su propio selector."],"en":["An interactive atlas brings together the Lands of the Bound, sea routes, sky, underwater areas, and dimensions.","Drag and zoom the atlas to see areas, points of interest, levels, and routes. Countries have their own selector."]},
 {"v":"7.42","b":364,"d":"2026-12-04","es":["Cinco citas ilustradas con Miku, Teto, Ado, Neru y Nami, con historias propias y un final opcional en primera persona.","Neru se suma a Relación y a la sección Vínculos de la Bitácora."],"en":["Five illustrated dates with Miku, Teto, Ado, Neru and Nami, each with its own story and an optional first-person ending.","Neru joins Relationships and the Bonds logbook."]},
