@@ -40,10 +40,13 @@ const cdLeft = (R, key, sec) => Math.max(0, sec - (Date.now() - (R[key] || 0)) /
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const gx = (D, f, m) => LANG_EN ? '' : D.g === 'f' ? f : m;
 // ---------- dialog sub-menu ----------
+const ROM_DATE_OPTIONS = {};
 function romanceMenu(npc, msg) {
   const P = G.P, k = relKey(npc.id), D = ROM[k], R = rel(k), nm = nick(k), partner = P.partner === k, comp = COMP && relKey(COMP.e.id) === k;
   const lock = (label, need) => ({ label: '<i class="lk">🔒</i> ' + label + ' <small>· ' + need + '</small>', cls: 'locked', fn: () => typeText('Aún no. Necesitas ' + need + ' con ' + nm + '.') });
   const opts = [];
+  const date = ROM_DATE_OPTIONS[k]?.(npc, R);
+  if (date) opts.push(date);
   opts.push({ label: 'Charlar con cariño', icon: ['talk'], fn: () => romTalk(npc) });
   opts.push(R.t >= 100 ? { label: 'Coquetear', icon: ['heart', '#ff5a8a'], fn: () => romFlirt(npc) } : lock('Coquetear', 'Confianza 1'));
   opts.push({ label: 'Hacer un regalo', icon: ['bouquet'], fn: () => openGift(npc) });

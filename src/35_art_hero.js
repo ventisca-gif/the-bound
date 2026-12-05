@@ -115,7 +115,7 @@ function drawHero(p, L, dir, anim, f) {
       for (let y = legTop; y < bot; y++) {
         const isFoot = y >= bot - footRows, k = y - legTop; let P;
         if (isFoot) { P = FT.k === 'sandals' ? ((y + xx) % 2 ? SK : FT.m) : FT.m; }
-        else if (BOT.k === 'shorts' && k >= 3) P = SK; else if (BOT.k === 'skirt' && k >= 1) P = SK; else P = BOT.m;
+        else if (BOT.k === 'shorts' && k >= (BOT.bik ? 1 : 3)) P = SK; else if (BOT.k === 'skirt' && k >= 1) P = SK; else P = BOT.m;
         for (let i = 0; i < lw; i++) { let c = back ? P[1] : P[i === 0 ? 3 : i === lw - 1 ? 1 : 2]; if (!isFoot && P === BOT.m) { if ((BOT.k === 'greaves' || BOT.k === 'leathp') && k === 3) c = (BOT.k === 'greaves' ? BOT.m : BOT.s)[back ? 2 : 4]; if (BOT.k === 'wraps' && k % 2 === 1) c = BOT.s[1]; if (BOT.k === 'baggy' && y === bot - footRows - 1) c = P[1]; } if (isFoot && FT.k === 'sabatons' && y === bot - footRows) c = FT.m[back ? 2 : 4]; if (isFoot && y === bot - 1) c = FT.m[back ? 0 : 1]; p.set(xx + i, y, c); }
       }
       if (side) { p.set(xx + (dir === 'left' ? -1 : lw), bot - 1, FT.m[1]); }

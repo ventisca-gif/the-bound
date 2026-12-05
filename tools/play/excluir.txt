@@ -120,3 +120,7 @@
 
 # Actualizador interno: la edición Play Store se actualiza por la tienda (versión en tools/play/src/pre_02_version.js)
 6zv_update.js
+
+# Citas ilustradas y cosmético de Lía del APK original
+6zz9ab_date_art*.js
+6zz9ac_date_scenes.js

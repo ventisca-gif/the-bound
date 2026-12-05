@@ -1,23 +1,23 @@
 {
- "build": 362,
- "ver": "7.40",
+ "build": 363,
+ "ver": "7.41",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 85583699,
- "sha256": "59a402d036e7da1372598ebcc1e5d353b72342e1b24f348a614f8e46ab8fbbe0",
+ "size": 86471932,
+ "sha256": "cd87cf971b38ccbbaddb7b7ebd8182e0ef7200415ab1693ac6b3319ff23183e2",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 58859419,
- "gzSha256": "36faa0d80b3400c05e64d105e097697d9623b0bdb53bb2a4ddfdf89c59ad99e3",
+ "gzSize": 59529962,
+ "gzSha256": "08614951d004dc3968399f4727645cb20a9523f5c01aad8702216b418d704baf",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "La Bitácora amplía su ventana y estrena Vínculos: consulta personajes, confianza y cariño, y activa la flecha dorada si la ruta está disponible.",
-   "Los 46 personajes tienen poses nuevas de alegría, sonrojo y beso cariñoso."
+   "Citas ilustradas a pantalla completa con Lía en Puerto Coral, Nora en la posada, Hugo en la fragua y Maile en Puerto Esmeralda.",
+   "Camina de la mano de Lía hasta el atardecer y consigue su bikini negro con aros dorados para el Armario."
   ],
   "en": [
-   "The expanded logbook now has a Bonds tab for characters, trust, affection, and the golden arrow when a route is available.",
-   "All 46 characters have new joy, blush, and affectionate-kiss poses."
+   "Full-screen illustrated dates with Lía at Coral Port, Nora at the inn, Hugo at the forge, and Maile at Emerald Port.",
+   "Walk hand in hand with Lía until sunset and unlock her gold-ringed black bikini for the Wardrobe."
   ]
  }
 }
