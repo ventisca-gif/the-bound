@@ -1,23 +1,23 @@
 {
- "build": 364,
- "ver": "7.42",
- "date": "2026-12-04",
+ "build": 365,
+ "ver": "7.43",
+ "date": "2026-12-05",
  "file": "thebound.html",
- "size": 87732784,
- "sha256": "c6a4632c3535d80e2584eb36b637e6927c3a688e6cc43bc5aa0a39e852e7bfac",
+ "size": 87843893,
+ "sha256": "05bfa53007408baa806b8cd850fbe4862a04d8ef4711716e78799e6be8874f0b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60478040,
- "gzSha256": "a3bb5f2a3b9960ca84444b47d20a427d2710301c89ad88f8ee2b4d44a7eb9b40",
+ "gzSize": 60547507,
+ "gzSha256": "934039600993cf88add86b8ba3877467df4f9167e6bb93edae140cb606659678",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Cinco citas ilustradas con Miku, Teto, Ado, Neru y Nami, con historias propias y un final opcional en primera persona.",
-   "Neru se suma a Relación y a la sección Vínculos de la Bitácora."
+   "Un atlas interactivo reúne las Tierras del Vínculo, las rutas marítimas, el cielo, las zonas submarinas y las dimensiones.",
+   "Arrastra y amplía el atlas para consultar zonas, puntos, niveles y accesos. Los países se consultan desde su propio selector."
   ],
   "en": [
-   "Five illustrated dates with Miku, Teto, Ado, Neru and Nami, each with its own story and an optional first-person ending.",
-   "Neru joins Relationships and the Bonds logbook."
+   "An interactive atlas brings together the Lands of the Bound, sea routes, sky, underwater areas, and dimensions.",
+   "Drag and zoom the atlas to see areas, points of interest, levels, and routes. Countries have their own selector."
   ]
  }
 }
