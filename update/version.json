@@ -1,21 +1,23 @@
 {
- "build": 366,
- "ver": "7.44",
+ "build": 367,
+ "ver": "7.45",
  "date": "2026-12-05",
  "file": "thebound.html",
- "size": 87845835,
- "sha256": "7fe6cd02433f8ec3b1727ea6e9ab2c21c1a34fcbf6a386656cbdc33d1caed2dc",
+ "size": 87864233,
+ "sha256": "ae9701dff01f447c66bb75177685d0c4a7a114a547d7245df8babb443c8af024",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60548299,
- "gzSha256": "3488d053d11bb07236eeebefe8972187140fcb2370d35e346035cef62e2a21a4",
+ "gzSize": 60556862,
+ "gzSha256": "f5ed68199ce06fe1bda941a720f0d19ed07f2c1c8224a44cf5f3d5788f89246b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "El atlas estrena un mar de olas pixeladas, aguas más oscuras en la capa sumergida y un vacío negro para las dimensiones."
+   "La Historia del Vínculo reúne la campaña y sus epílogos. El prólogo, los diálogos y las crónicas aclaran el Sello, los guardianes y a Nihil.",
+   "Misiones de historia muestra el siguiente encargo, sus requisitos y la flecha dorada. Se corrigieron textos en español e inglés."
   ],
   "en": [
-   "The atlas gains an ocean with pixel waves, darker water for its submerged layer, and a black void for the dimensions."
+   "The Story of the Bond brings the campaign and its epilogues together. The prologue, dialogue and chronicles clarify the Seal, its guardians and Nihil.",
+   "Story Quests now shows the next quest, its requirements and the golden arrow. Spanish and English text fixes."
   ]
  }
 }
