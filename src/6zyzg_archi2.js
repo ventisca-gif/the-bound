@@ -11,7 +11,21 @@ fitKind('body', 'swim', (p, A, s) => { if (!s.bik || !A.sk) return; const { tx0,
     else if (y >= top0 && y <= top1 && (!up || y === top0 + 1)) p.set(x, y, m[y === top0 ? 3 : 2]);
     else p.set(x, y, SKc[x === tx0 || x === R ? 1 : 2]); }
   if (!up && !side) { p.set(cx - 1, top1, m[1]); p.set(cx, top1, SKc[1]); p.set(cx - 1, ty + Math.round(th * 0.62), SKc[1]); }
-  if (!up) for (let x = tx0 + 1; x < R; x += 3) p.set(x, bot0, m[4]); }, { skin: true });
+  if (!up) for (let x = tx0 + 1; x < R; x += 3) p.set(x, bot0, m[4]);
+  if (!s.halter) return;
+  const middle = clamp(cx, tx0 + 1, R - 1), neck = Math.max(1, Math.floor(tw / 4));
+  if (side) {
+    const chest = clamp(middle + A.d, tx0, R);
+    p.line(middle, ty, chest, top0 + 1, m[1]);
+    if (!up) p.set(chest, top0 + 1, s.halter);
+  } else {
+    p.line(middle - neck, ty, middle, top0 + 1, m[1]);
+    p.line(middle + neck, ty, middle, top0 + 1, m[1]);
+    if (!up) p.set(middle, top0 + 1, s.halter);
+  }
+  p.set(tx0 + 1, bot0, s.halter);
+  p.set(R - 1, bot0, s.halter);
+}, { skin: true });
 const BIKINIS = [['c_bikini_rojo', L2('Bikini Rojo', 'Red Bikini'), CLOTH.rojo], ['c_bikini_azul', L2('Bikini Azul', 'Blue Bikini'), CLOTH.azul], ['c_bikini_flores', L2('Bikini de Flores', 'Flower Bikini'), P5(['#8a1a4a', '#d0306a', '#ff6a9a', '#ffd040', '#fff4b0'])], ['c_bikini_negro', L2('Bikini Negro', 'Black Bikini'), CLOTH.negro], ['c_bikini_blanco', L2('Bikini Blanco', 'White Bikini'), CLOTH.blanco]];
 for (const [id, n, col] of BIKINIS) cosm(id, n, 'body', () => ({ k: 'swim', bik: 1, m: col, s: col }), { src: L2('Ailani · Puerto Esmeralda', 'Ailani · Emerald Port') });
 const BEACH_SHOP = [...BIKINIS.map(b => [b[0], 12000]), ['c_hawaiana', 9000], ['c_hawaiana_roja', 9000], ['c_bermuda', 7000], ['c_pareo', 7000], ['c_banador', 8000], ['c_banador_rojo', 8000]];

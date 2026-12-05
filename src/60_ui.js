@@ -49,6 +49,13 @@ function setupHUD() {
 }
 function onKey(e) {
   if (!G.P || !$('#title').hidden) return;
+  if (typeof CINE !== 'undefined' && CINE.on && CINE.illustrated) {
+    if (e.code === 'Escape') cineEnd();
+    else if (!e.repeat && (e.code === 'KeyE' || (['Enter', 'Space'].includes(e.code) && !e.target?.closest('#cine button')))) {
+      e.preventDefault(); cineNext();
+    }
+    return;
+  }
   if (e.code === 'Escape') { if (!$('#panel').hidden) closePanel(); else if (!$('#modal').hidden) closeModal(); else if (!$('#dialog').hidden) closeDialog(); else openPanel('opts'); return; }
   if (!$('#panel').hidden || !$('#modal').hidden || !$('#dialog').hidden) { if ((e.code === 'KeyE' || e.code === 'Space') && reel.on) reel.hold = true; return; }
   const m = { KeyI: 'inv', KeyB: 'inv', KeyC: 'char', KeyK: 'skills', KeyQ: 'quest', KeyM: 'map', KeyO: 'jobs' }[e.code]; if (m) { openPanel(m); return; }

@@ -77,7 +77,7 @@ function loopBody(ts) {
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden && G.P && !G.P.ghost) saveGame(true); try { if (AC) { if (document.hidden) AC.suspend(); else AC.resume(); } } catch (e) { } });
 // Android app: the system back button/gesture closes the open window, or opens the menu (never quits by accident)
-window.onAndroidBack = () => { if (!$('#modal').hidden && G.P) { closeModal(); return; } if (!$('#panel').hidden) { closePanel(); return; } if (!$('#dialog').hidden) { closeDialog(); return; } if (!$('#chatbox').hidden) { $('#chatbox').hidden = true; return; } if (G.P && !G.P.dead) openPanel('opts'); };
+window.onAndroidBack = () => { if (typeof CINE !== 'undefined' && CINE.on && CINE.illustrated) { cineEnd(); return; } if (!$('#modal').hidden && G.P) { closeModal(); return; } if (!$('#panel').hidden) { closePanel(); return; } if (!$('#dialog').hidden) { closeDialog(); return; } if (!$('#chatbox').hidden) { $('#chatbox').hidden = true; return; } if (G.P && !G.P.dead) openPanel('opts'); };
 addEventListener('pagehide', () => { if (G.P && !G.P.ghost) saveGame(true); });
 window.addEventListener('error', e => { if (e.error) errShow(e.error); else { const el = document.getElementById('errlog'); if (el) { el.hidden = false; el.textContent = 'Error: ' + (e.message || e.error); } } });
 (function start() { const go = () => { const h = window.claude && window.claude.hot; if (h && h.ready) { try { h.ready(d => boot(d || {})); return; } catch (e) { } } boot((h && h.data) || {}); }; if (typeof tbStart === 'function') tbStart(go); else go(); })();
