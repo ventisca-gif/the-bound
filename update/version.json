@@ -1,23 +1,23 @@
 {
- "build": 363,
- "ver": "7.41",
+ "build": 364,
+ "ver": "7.42",
  "date": "2026-12-04",
  "file": "thebound.html",
- "size": 86471932,
- "sha256": "cd87cf971b38ccbbaddb7b7ebd8182e0ef7200415ab1693ac6b3319ff23183e2",
+ "size": 87732784,
+ "sha256": "c6a4632c3535d80e2584eb36b637e6927c3a688e6cc43bc5aa0a39e852e7bfac",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59529962,
- "gzSha256": "08614951d004dc3968399f4727645cb20a9523f5c01aad8702216b418d704baf",
+ "gzSize": 60478040,
+ "gzSha256": "a3bb5f2a3b9960ca84444b47d20a427d2710301c89ad88f8ee2b4d44a7eb9b40",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Citas ilustradas a pantalla completa con Lía en Puerto Coral, Nora en la posada, Hugo en la fragua y Maile en Puerto Esmeralda.",
-   "Camina de la mano de Lía hasta el atardecer y consigue su bikini negro con aros dorados para el Armario."
+   "Cinco citas ilustradas con Miku, Teto, Ado, Neru y Nami, con historias propias y un final opcional en primera persona.",
+   "Neru se suma a Relación y a la sección Vínculos de la Bitácora."
   ],
   "en": [
-   "Full-screen illustrated dates with Lía at Coral Port, Nora at the inn, Hugo at the forge, and Maile at Emerald Port.",
-   "Walk hand in hand with Lía until sunset and unlock her gold-ringed black bikini for the Wardrobe."
+   "Five illustrated dates with Miku, Teto, Ado, Neru and Nami, each with its own story and an optional first-person ending.",
+   "Neru joins Relationships and the Bonds logbook."
   ]
  }
 }
