@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.41', GAME_BUILD = 363;
+const GAME_VER = '7.42', GAME_BUILD = 364;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.42","b":364,"d":"2026-12-04","es":["Cinco citas ilustradas con Miku, Teto, Ado, Neru y Nami, con historias propias y un final opcional en primera persona.","Neru se suma a Relación y a la sección Vínculos de la Bitácora."],"en":["Five illustrated dates with Miku, Teto, Ado, Neru and Nami, each with its own story and an optional first-person ending.","Neru joins Relationships and the Bonds logbook."]},
 {"v":"7.41","b":363,"d":"2026-12-04","es":["Citas ilustradas a pantalla completa con Lía en Puerto Coral, Nora en la posada, Hugo en la fragua y Maile en Puerto Esmeralda.","Camina de la mano de Lía hasta el atardecer y consigue su bikini negro con aros dorados para el Armario."],"en":["Full-screen illustrated dates with Lía at Coral Port, Nora at the inn, Hugo at the forge, and Maile at Emerald Port.","Walk hand in hand with Lía until sunset and unlock her gold-ringed black bikini for the Wardrobe."]},
 {"v":"7.40","b":362,"d":"2026-12-04","es":["La Bitácora amplía su ventana y estrena Vínculos: consulta personajes, confianza y cariño, y activa la flecha dorada si la ruta está disponible.","Los 46 personajes tienen poses nuevas de alegría, sonrojo y beso cariñoso."],"en":["The expanded logbook now has a Bonds tab for characters, trust, affection, and the golden arrow when a route is available.","All 46 characters have new joy, blush, and affectionate-kiss poses."]},
 {"v":"7.39","b":361,"d":"2026-12-04","es":["Retratos ilustrados para las opciones de romance, con expresiones de charla, oficio, regalo, sonrojo, alegría y beso.","El beso cariñoso estrena respuestas más tiernas."],"en":["Illustrated romance portraits for greetings, occupations, gifts, blushing, joy and kisses.","The affectionate kiss now has gentler responses."]},

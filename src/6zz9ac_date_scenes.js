@@ -54,33 +54,36 @@ function romDateReady(npc, relation) {
   return dialogIsPartner(npc) || (relation.t >= 400 && relation.a >= 300);
 }
 
-for (const [id, date] of Object.entries(ROM_DATES)) {
+function registerRomDate(id, date) {
+  const ready = date.ready || romDateReady;
   ROM_DATE_OPTIONS[id] = (npc, relation) => {
-    const available = romDateReady(npc, relation);
-    const need = L2('Confianza 4 y cariño 3', 'Trust 4 and affection 3');
+    const available = ready(npc, relation);
+    const need = date.need?.() || L2('Confianza 4 y cariño 3', 'Trust 4 and affection 3');
     return {
       label: esc(date.name()) + (available ? '' : ' <small>· ' + esc(need) + '</small>'),
       icon: ['heart', '#ef92aa'],
       cls: available ? 'romo' : 'locked',
       fn: () => {
-        if (romDateReady(npc, rel(id))) romDatePlay(npc, date);
+        if (ready(npc, rel(id))) (date.play || romDatePlay)(npc, date);
         else typeText(L2('Me gustaría conocerte un poco más antes. ', 'I’d like us to know each other a little better first. ') + need);
       }
     };
   };
 }
 
+for (const [id, date] of Object.entries(ROM_DATES)) registerRomDate(id, date);
+
 const DATE_IMAGES = new Map();
-function romDateImage(key) {
+function romDateImage(key, source = ROM_DATE_ART[key]) {
   if (!DATE_IMAGES.has(key)) {
     const art = new Image();
-    art.src = ROM_DATE_ART[key];
+    art.src = source;
     DATE_IMAGES.set(key, art);
   }
   return DATE_IMAGES.get(key);
 }
 
-function romDatePaint(x, w, h, t, bg, actor) {
+function romDateBackdrop(x, w, h, bg) {
   x.fillStyle = '#211923';
   x.fillRect(0, 0, w, h);
   if (bg.naturalWidth) {
@@ -88,6 +91,10 @@ function romDatePaint(x, w, h, t, bg, actor) {
     const bw = bg.naturalWidth * scale, bh = bg.naturalHeight * scale;
     x.drawImage(bg, (w - bw) * .5, (h - bh) * .5, bw, bh);
   }
+}
+
+function romDatePaint(x, w, h, t, bg, actor) {
+  romDateBackdrop(x, w, h, bg);
   if (actor?.naturalWidth) {
     const bottom = h - Math.min(h * .37, 150);
     const scale = Math.min((bottom - 12) / actor.naturalHeight, w * .88 / actor.naturalWidth);

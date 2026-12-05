@@ -17,6 +17,7 @@ function bitCharacterRoute(id) {
   const route = (loc, m, t) => loc && map !== 'world' && toExit() || target(loc, m, t);
 
   if (id.startsWith('idol_') || id.startsWith('jp_')) {
+    if (id === 'jp_neru' && map === 'jp_live_in') return toExit();
     if (map === 'jp_live_in' && (id.startsWith('jp_') || IDOLS.some(I => 'idol_' + I.k === id))) {
       return note('Vuelve a la zona de saludo después del concierto.', 'Return to the meet-and-greet area after the concert.');
     }

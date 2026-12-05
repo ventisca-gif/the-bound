@@ -202,10 +202,11 @@ function cinePlay(list, done, illustrated = false) {
         + '#cineH{display:block;color:#e8c070;font-size:1.1em;margin-bottom:.15em}#cineH:empty{display:none}#cineX{position:absolute;top:calc(.6em + env(safe-area-inset-top,0px));right:max(.8em,env(safe-area-inset-right,0px));opacity:.85}';
       document.head.appendChild(st); }
     $('#cineX').onclick = e => { e.stopPropagation(); cineEnd(); };
-    $('#cineNext').onclick = e => { e.stopPropagation(); cineNext(); };
+    $('#cineNext').onclick = e => { e.stopPropagation(); cineNext(true); };
     ov.onclick = () => cineNext(); }
   CINE.illustrated = illustrated; CINE.painted = null;
   ov.classList.toggle('cine-illustrated', illustrated);
+  $('#cineX').textContent = '⏭ ' + L2('Saltar', 'Skip');
   const nextButton = $('#cineNext');
   nextButton.hidden = !illustrated;
   ov.hidden = false; CINE.cv = $('#cineC');
@@ -219,8 +220,9 @@ function cinePlay(list, done, illustrated = false) {
   G.paused = true; try { sfx('ui'); } catch (e) { }
   cancelAnimationFrame(CINE.raf); CINE.raf = requestAnimationFrame(cineFrame);
 }
-function cineNext() { const sc = CINE.list[CINE.i]; if (!sc) return; const shown = Math.floor(CINE.t / 0.035);
+function cineNext(confirm = false) { const sc = CINE.list[CINE.i]; if (!sc || CINE.t < (sc.advanceAt || 0)) return; const shown = Math.floor(CINE.t / 0.035);
   if (shown < sc.txt.length) { CINE.t = sc.txt.length * 0.035 + 0.01; return; }   // primero completa el texto
+  if (sc.confirm && !confirm) return;
   CINE.i++; CINE.t = 0; CINE.txtN = -1; if (CINE.i >= CINE.list.length) cineEnd(false, true); }
 function cineEnd(silent, completed = false) { CINE.on = false; CINE.illustrated = false; cancelAnimationFrame(CINE.raf); const ov = $('#cine'); if (ov) ov.hidden = true;
   G.paused = !$('#panel').hidden || !$('#modal').hidden || !$('#dialog').hidden; const d = CINE.done; CINE.done = null; if (d && !silent) try { d(completed); } catch (e) { } }
@@ -241,7 +243,10 @@ function cineFrame(now) {
       const loaded = sc.paint(x, CINE.cv.width, CINE.cv.height, CINE.t);
       if (loaded && CINE.t >= .32) CINE.painted = sc;
     }
-    if (CINE.txtN < 0) $('#cineNext').textContent = sc.next || (CINE.i + 1 === CINE.list.length ? L2('Terminar', 'Finish') : L2('Continuar', 'Continue'));
+    if (CINE.txtN < 0) {
+      $('#cineNext').textContent = sc.next || (CINE.i + 1 === CINE.list.length ? L2('Terminar', 'Finish') : L2('Continuar', 'Continue'));
+      $('#cineX').textContent = sc.confirm ? L2('Ahora no', 'Not now') : '⏭ ' + L2('Saltar', 'Skip');
+    }
   } else {
     x.save(); try { (CN_SC[sc.s] || CN_SC.libro)(x, CINE.t, k, sc.ch); } catch (e) { cnR(x, '#000', 0, 0, CN_W, CN_H); } x.restore();
     const fa = Math.max(0, 1 - CINE.t / 0.5, (CINE.t - (D - 0.5)) / 0.5); if (fa > 0) { x.globalAlpha = Math.min(1, fa); cnR(x, '#000', 0, 0, CN_W, CN_H); x.globalAlpha = 1; }
