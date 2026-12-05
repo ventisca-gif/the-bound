@@ -128,3 +128,6 @@
 # Citas de invitadas de Akihabara y del Mar de Dawn
 6zz9ab_guest_date_art*.js
 6zzzzzzzzzzzzzzzzzzz_v742_guest_dates.js
+
+# Rutas marítimas del atlas del APK original
+6zzzzzzzzzzzzzzzzzzzz_v743_atlas_mares.js
