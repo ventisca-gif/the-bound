@@ -1,23 +1,21 @@
 {
- "build": 365,
- "ver": "7.43",
+ "build": 366,
+ "ver": "7.44",
  "date": "2026-12-05",
  "file": "thebound.html",
- "size": 87843893,
- "sha256": "05bfa53007408baa806b8cd850fbe4862a04d8ef4711716e78799e6be8874f0b",
+ "size": 87845835,
+ "sha256": "7fe6cd02433f8ec3b1727ea6e9ab2c21c1a34fcbf6a386656cbdc33d1caed2dc",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60547507,
- "gzSha256": "934039600993cf88add86b8ba3877467df4f9167e6bb93edae140cb606659678",
+ "gzSize": 60548299,
+ "gzSha256": "3488d053d11bb07236eeebefe8972187140fcb2370d35e346035cef62e2a21a4",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Un atlas interactivo reúne las Tierras del Vínculo, las rutas marítimas, el cielo, las zonas submarinas y las dimensiones.",
-   "Arrastra y amplía el atlas para consultar zonas, puntos, niveles y accesos. Los países se consultan desde su propio selector."
+   "El atlas estrena un mar de olas pixeladas, aguas más oscuras en la capa sumergida y un vacío negro para las dimensiones."
   ],
   "en": [
-   "An interactive atlas brings together the Lands of the Bound, sea routes, sky, underwater areas, and dimensions.",
-   "Drag and zoom the atlas to see areas, points of interest, levels, and routes. Countries have their own selector."
+   "The atlas gains an ocean with pixel waves, darker water for its submerged layer, and a black void for the dimensions."
   ]
  }
 }

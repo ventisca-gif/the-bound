@@ -1,9 +1,9 @@
 // Las coordenadas del atlas son cartográficas. Las rutas y el detalle usan los mapas originales.
 const ATLAS_LAYERS = {
-  sky: { title: ['Cielo', 'Sky'], y: 0, h: 154, colors: ['#203d58', '#8ac1db'] },
-  land: { title: ['Superficie', 'Surface'], y: 154, h: 292, colors: ['#152b37', '#c5a778'] },
-  sea: { title: ['Bajo el mar', 'Under the sea'], y: 446, h: 154, colors: ['#0b253c', '#6bc9e4'] },
-  veil: { title: ['Dimensiones', 'Dimensions'], y: 600, h: 154, colors: ['#211a32', '#b79add'] },
+  sky: { title: ['Cielo', 'Sky'], y: 0, h: 154, colors: ['#213b55', '#a9cde2'], backdrop: ['#16283e', '#365d79'] },
+  land: { title: ['Superficie', 'Surface'], y: 154, h: 292, colors: ['#184365', '#efd3a2'], backdrop: ['#205985', '#123655'] },
+  sea: { title: ['Bajo el mar', 'Under the sea'], y: 446, h: 154, colors: ['#0f2d4b', '#87cfec'], backdrop: ['#102e4f', '#081422'] },
+  veil: { title: ['Dimensiones', 'Dimensions'], y: 600, h: 154, colors: ['#040407', '#c1b0da'], backdrop: ['#08070d', '#020204'] },
 };
 const ATLAS_W = 1220, ATLAS_H = 754;
 const ATLAS_PLACES = {
@@ -39,6 +39,33 @@ const ATLAS_LORE = {
 const ATLAS = { detail: false, id: 'world', zoom: 1, x: ATLAS_W / 2, y: ATLAS_H / 2 };
 const ATLAS_NAMES = {};
 const ATLAS_IMAGES = new Map();
+
+// Dos texturas pequeñas compartidas por todas las escalas del atlas.
+const ATLAS_TEXTURES = new Map();
+function atlasTexture(voidLayer) {
+  if (ATLAS_TEXTURES.has(voidLayer)) return ATLAS_TEXTURES.get(voidLayer);
+  const w = 432, h = 248, canvas = mkCanvas(w, h), ctx = canvas.getContext('2d');
+  if (voidLayer) {
+    for (let i = 0; i < 36; i++) {
+      const x = Math.floor(mapHash(i, 0, 19) * w), y = Math.floor(mapHash(i, 1, 19) * h);
+      ctx.fillStyle = i % 9 ? '#262333' : '#554b66';
+      ctx.fillRect(x, y, i % 9 ? 1 : 2, 1);
+    }
+  } else {
+    for (let i = 0; i < 110; i++) {
+      const x = Math.floor(mapHash(i, 0, 43) * (w - 33)), y = Math.floor(mapHash(i, 1, 43) * (h - 4));
+      const len = 4 + Math.floor(mapHash(i, 2, 43) * 17);
+      ctx.fillStyle = i % 8 ? '#80c5ee26' : '#9bd8f753';
+      ctx.fillRect(x + 2, y, len, 1);
+      ctx.fillRect(x + len + 2, y + 1, 2, 1);
+      ctx.fillStyle = '#061d3460';
+      ctx.fillRect(x + 5, y + 2, len, 1);
+      if (i % 8 === 0) ctx.fillRect(x + len + 11, y + 2, 5, 1);
+    }
+  }
+  ATLAS_TEXTURES.set(voidLayer, canvas);
+  return canvas;
+}
 
 function atlasName(entry) {
   return ATLAS_NAMES[entry.id] ? L2(...ATLAS_NAMES[entry.id]) : entry.n;
@@ -114,6 +141,8 @@ function atlasRender(B) {
   </div>`;
   const cvs = B.querySelector('#atlasCanvas'), ctx = cvs.getContext('2d');
   const stage = cvs.parentElement, select = B.querySelector('#atlasPlace'), info = B.querySelector('#atlasInfo');
+  const waves = ctx.createPattern(atlasTexture(false), 'repeat');
+  const voidDust = ctx.createPattern(atlasTexture(true), 'repeat');
   let scale = 1, scaleX = 1, width = 1, height = 1, frame = 0;
 
   function selectPlace(entry, focus) {
@@ -162,40 +191,40 @@ function atlasRender(B) {
     ATLAS.x = bound(chartWidth, width / scaleX, ATLAS.x);
     ATLAS.y = bound(ATLAS_H, height / scale, ATLAS.y);
     ctx.setTransform(density, 0, 0, density, 0, 0);
-    ctx.fillStyle = '#101b29';
-    ctx.fillRect(0, 0, width, height);
     const sx = x => width / 2 + (x - ATLAS.x) * scaleX;
     const sy = y => height / 2 + (y - ATLAS.y) * scale;
-    const left = sx(0), right = sx(chartWidth);
+    const left = sx(0);
     for (const [id, layer] of Object.entries(ATLAS_LAYERS)) {
-      const y = sy(layer.y), h = layer.h * scale;
-      if (y + h < 0 || y > height) continue;
-      ctx.fillStyle = layer.colors[0];
-      ctx.fillRect(left, y, right - left, h);
-      ctx.lineWidth = 1;
-      ctx.strokeStyle = layer.colors[1] + '1e';
-      ctx.beginPath();
-      for (let x = left + 24 * scaleX; x < right; x += 48 * scaleX) { if (x >= 0 && x <= width) { ctx.moveTo(x, y); ctx.lineTo(x, y + h); } }
-      for (let row = 0; row < layer.h; row += 24) {
-        const yy = sy(layer.y + row);
-        ctx.moveTo(left, yy);
-        ctx.lineTo(right, yy);
+      const y = sy(layer.y), end = sy(layer.y + layer.h);
+      const top = id === 'sky' ? 0 : Math.max(0, y);
+      const bottom = id === 'veil' ? height : Math.min(height, end);
+      if (bottom <= top) continue;
+      const gradient = ctx.createLinearGradient(0, y, 0, end);
+      gradient.addColorStop(0, layer.backdrop[0]);
+      gradient.addColorStop(1, layer.backdrop[1]);
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, top, width, bottom - top);
+
+      const texture = id === 'veil' ? voidDust : id === 'sky' ? null : waves;
+      if (texture) {
+        const dx = Math.round(left), dy = Math.round(y);
+        ctx.save();
+        ctx.translate(dx, dy);
+        ctx.globalAlpha = id === 'sea' ? .26 : 1;
+        ctx.fillStyle = texture;
+        ctx.fillRect(-dx, top - dy, width, bottom - top);
+        ctx.restore();
       }
-      ctx.stroke();
-      ctx.fillStyle = layer.colors[1] + '88';
-      ctx.fillRect(left, y, right - left, 1);
-      ctx.textAlign = 'left';
-      if (left + 12 < width && left + 12 >= 0 && y >= 0) {
-        drawLabel(L2(...layer.title).toUpperCase(), left + 12, y + Math.max(10, 20 * scale), layer.colors[1], 'bold 11px "Pixelify Sans", monospace');
+
+      if (id === 'land' || id === 'sea') {
+        ctx.fillStyle = id === 'land' ? '#9ed9ee54' : '#76c3ee27';
+        ctx.fillRect(0, top, width, 1);
+        ctx.fillStyle = '#05172336';
+        ctx.fillRect(0, top + 1, width, 3);
       }
-      if (id === 'sea') {
-        ctx.strokeStyle = '#75c7e64d';
-        ctx.setLineDash([5, 8]);
-        ctx.beginPath();
-        ctx.moveTo(left, y + 4);
-        ctx.lineTo(right, y + 4);
-        ctx.stroke();
-        ctx.setLineDash([]);
+      if (y >= 0) {
+        ctx.textAlign = 'left';
+        drawLabel(L2(...layer.title).toUpperCase(), Math.max(12, left + 12), y + Math.max(12, 20 * scale), layer.colors[1], 'bold 11px "Pixelify Sans", monospace');
       }
     }
     for (const entry of places) {
@@ -219,7 +248,7 @@ function atlasRender(B) {
       if (a > width || a + dw < 0 || b > height || b + dh + 12 < 0) continue;
       const chosen = entry.id === ATLAS.id;
       const art = entry.id === 'world' ? mmBase : ATLAS_IMAGES.get(entry.id);
-      ctx.fillStyle = '#102033';
+      ctx.fillStyle = ATLAS_LAYERS[layer].colors[0] + 'e6';
       ctx.fillRect(a, b, dw, dh);
       if (art && (art.complete === undefined || art.naturalWidth)) {
         // Mantener la proporción del terreno y conservar el presupuesto de píxeles al acercar.
@@ -330,8 +359,11 @@ function atlasRender(B) {
     zoomAt(ATLAS.zoom * (direction > 0 ? 1.48 : 1 / 1.48));
   });
   B.querySelectorAll('[data-atlas-layer]').forEach(b => b.onclick = () => {
-    const layer = ATLAS_LAYERS[b.dataset.atlasLayer];
-    ATLAS.x = chartWidth / 2;
+    const key = b.dataset.atlasLayer, layer = ATLAS_LAYERS[key];
+    const areas = places.map(e => ATLAS_PLACES[e.id]).filter(box => box[0] === key);
+    const left = Math.min(...areas.map(box => box[1]));
+    const right = Math.max(...areas.map(box => box[1] + box[3]));
+    ATLAS.x = (left + right) / 2;
     ATLAS.y = layer.y + layer.h / 2;
     ATLAS.zoom = 2.1;
     schedule();
@@ -405,7 +437,7 @@ hookAround('renderMap', (next, B) => {
 .atlas-head{justify-content:space-between;flex-wrap:wrap;min-height:30px}
 .atlas-head>b{font-size:1.12em;color:#ffe3a5}
 .atlas-fields select{max-width:min(24vw,230px);min-height:28px;padding:1px 4px;background:#211c2a;border:1px solid #68516b;color:#f1dfbf;border-radius:5px;font:inherit;font-size:.85em}
-.atlas-stage{position:relative;flex:1 1 0;min-height:100px;overflow:hidden;background:#101b29;border:1px solid #554866;border-radius:6px}
+.atlas-stage{position:relative;flex:1 1 0;min-height:100px;overflow:hidden;background:#173a57;border:1px solid #554866;border-radius:6px}
 #atlasCanvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
 #atlasCanvas:active{cursor:grabbing}
 .atlas-layers,.atlas-tools{display:flex;gap:4px}
