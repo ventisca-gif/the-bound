@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.47 · Ocaso de Albor</div>
+  <div class="tfoot">v7.48 · Temple del Vínculo</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12651,7 +12651,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.47', GAME_BUILD = 369;
+const GAME_VER = '7.48', GAME_BUILD = 370;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12659,6 +12659,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.48","b":370,"d":"2026-12-06","es":["Temple del Vínculo ayuda a las transformaciones de menor ataque a resistir contra monstruos y jefes al 60 % de vida o menos. Consulta la reducción de tu forma en Transformaciones."],"en":["Resolve of the Bond helps lower-attack transformations withstand monsters and bosses at 60% HP or below. Check your form\u2019s damage reduction under Transformations."]},
 {"v":"7.47","b":369,"d":"2026-12-06","es":["Ocaso de Albor es un estilo nuevo para la interfaz. Elige tu estilo en Ajustes o al crear un héroe.","Las misiones de historia muestran los retratos de sus enemigos y jefes en español e inglés."],"en":["Albor Dusk is a new interface style. Pick your style in Settings or when creating a hero.","Story quests show portraits of their enemies and bosses in Spanish and English."]},
 {"v":"7.46","b":368,"d":"2026-12-05","es":["Mira guía la primera habilidad de cada clase y el Brazalete del Transmutador. Oficios del Valle destaca las herramientas y la forja deja listo el acceso al Rey Slime.","La Enciclopedia abre en páginas y carga sus retratos por partes. Se pulieron los textos del inicio, Relaciones, Habilidades, Pases y Tienda."],"en":["Mira guides each class to its first skill and shows the Transmutador\u2019s Core Bracelet. Valley Trades highlights the tools, and forging prepares you to face the Slime King.","The encyclopedia opens in pages and loads portraits in batches. Polished onboarding, Relationships, Skills, Passes and Shop text."]},
 {"v":"7.45","b":367,"d":"2026-12-05","es":["La Historia del Vínculo reúne la campaña y sus epílogos. El prólogo, los diálogos y las crónicas aclaran el Sello, los guardianes y a Nihil.","Misiones de historia muestra el siguiente encargo, sus requisitos y la flecha dorada. Se corrigieron textos en español e inglés."],"en":["The Story of the Bond brings the campaign and its epilogues together. The prologue, dialogue and chronicles clarify the Seal, its guardians and Nihil.","Story Quests now shows the next quest, its requirements and the golden arrow. Spanish and English text fixes."]},
@@ -75914,6 +75915,67 @@ function bondStoryHTML(P) {
     ${BOND_STORY.map(([id, title, text]) => !id || done[id] || bondStorySpoilers
       ? `<details class="gd"${id ? '' : ' open'}><summary><b>${esc(title)}</b></summary><p class="lorep">${esc(text)}</p></details>`
       : `<p class="cron-l">${L2('Capítulo por descubrir', 'Chapter yet to discover')}</p>`).join('')}`;
+}
+
+// Bonificación de ataque fija por fase activa. La defensa del Temple se basa en la fase,
+// sin contar equipo, críticos, vida robada, maestría ni poderes temporales.
+const TEMPLE_ATK = {
+  lobo: { 1: 22, 2: 22 },
+  fantasma: { 1: 12 },
+  dragon: { 1: 16, 2: 32, 3: 26 },
+  alado: { 1: 24, 2: 30 },
+  eco: { 1: 25, 2: 31 },
+  hielo: { 1: 16, 2: 32, 3: 26 },
+  vapor: { 1: 45 },
+  fus_dh: { 1: 24, 2: 42, 3: 34 },
+};
+const TEMPLE_HP = 0.60;
+
+function templeFormBonus(P) {
+  if (P?.cls === 'transmutador' || !P?.srF || !P.sr) return null;
+  const phase = P.srF;
+  if (P.sr === 'vampiro' && phase === 1) return isNight() ? 25 : 15;
+  const key = trKeyP(P);
+  const fusion = key?.startsWith('fus_') && FUS2[key.slice(4)];
+  if (fusion) {
+    const stages = key === 'fus_bf' ? { 1: 1, 2: 3, 3: 2 } : { 1: 1, 2: 2 };
+    const attack = fusion.st[stages[phase]];
+    return attack === undefined ? null : Math.round((attack - 1) * 100);
+  }
+  return TEMPLE_ATK[key]?.[phase] ?? null;
+}
+
+function templeReduction(P) {
+  const attack = templeFormBonus(P);
+  return attack === null ? 0 : clamp(Math.round((35 - attack) * 0.40), 0, 10);
+}
+
+if (typeof PLAY_EDITION === 'undefined') {
+  hookAround('hurtPlayer', (next, base, src) => {
+    const P = G.P;
+    if (!P?.S?.maxhp || P.hp > P.S.maxhp * TEMPLE_HP || P.dead || P.ifr > 0 ||
+        G.paused || src?.pvp || !srOk()) return next(base, src);
+    const pct = templeReduction(P);
+    return next(pct ? base * (1 - pct / 100) : base, src);
+  });
+
+  hookAfter('transOpen', () => {
+    const P = G.P, frame = $('#modal .frame'), firstCard = frame?.querySelector('.gsrc');
+    if (!P || P.cls === 'transmutador' || !firstCard || frame.querySelector('#templeForm')) return;
+    const pct = templeReduction(P);
+    const subtitle = !P.srF
+      ? L2('Activa una transformación compatible para ver su reducción.', 'Activate a supported transformation to see its reduction.')
+      : pct
+      ? L2(`Tu forma actual reduce el daño recibido un ${pct} %.`, `Your current form reduces damage taken by ${pct}%.`)
+      : L2('Tu forma actual no recibe esta reducción.', 'Your current form does not gain this reduction.');
+    const note = document.createElement('p');
+    note.id = 'templeForm';
+    note.className = 'hint';
+    note.innerHTML = `<b>${L2('Temple del Vínculo', 'Resolve of the Bond')}</b> · ${esc(subtitle)}<br>
+      ${L2('Funciona contra enemigos y jefes al 60 % de vida o menos. Las formas con menos ataque reciben más protección (hasta 10 %).',
+        'Works against enemies and bosses at 60% HP or below. Forms with less attack gain more protection (up to 10%).')}`;
+    firstCard.before(note);
+  });
 }
 
 // 7.33 · Píxeles de la lámina de invierno y vistas de las recompensas.
