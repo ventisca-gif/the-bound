@@ -398,8 +398,8 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="logo"><span class="t1">The Bound</span><span class="t2">EL VÍNCULO</span></div>
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
-  <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.46 · Primeros pasos en Albor</div>
+  <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
+  <div class="tfoot">v7.47 · Ocaso de Albor</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -5182,11 +5182,11 @@ function renderQuests(B) {
   let list;
   if (qFilt === 'done') list = (done.length || oldDone.length) ? `<div class="qdone">${done.map((d, i) => `<button class="qi qc-${d.c} ${qDoneSel === 'l' + i ? 'sel' : ''}" data-qd="l${i}"><span class="ex">\u2713</span><div><b>${esc(d.n)}</b><small>${QCAT[d.c] ? QCAT[d.c][0] : ''}${d.d ? ' · ' + esc(d.d) : ''}</small></div></button>`).join('')}${oldDone.map(id => `<button class="qi qc-${questCat(QUESTS[id])} ${qDoneSel === id ? 'sel' : ''}" data-qd="${id}"><span class="ex">\u2713</span><div><b>${esc(QUESTS[id].n)}</b><small>${QCAT[questCat(QUESTS[id])][0]}</small></div></button>`).join('')}</div>` : `<p class="hint">${L2('Todavía no has completado ninguna misión.', 'You have not completed any quest yet.')}</p>`;
   else list = act.length ? cats.map(c => { const ids = act.filter(id => questCat(QD(id)) === c), fold = qFilt === 'all' && F[c]; return `<h3 class="qcat qc-${c} fold" data-qfold="${c}">${qFilt === 'all' ? (fold ? '\u25b8 ' : '\u25be ') : ''}${QCAT[c][1]} <span class="pill">${ids.length}</span></h3>` + (fold ? '' : ids.length ? ids.map(item).join('') : `<p class="hint qnone">${c === 'story' ? L2('Ninguna activa ahora.', 'None active right now.') : c === 'side' ? L2('Habla con personajes con <b class="exc">!</b> para conseguir más.', 'Talk to characters with <b class="exc">!</b> to get more.') : L2('Tablón del gremio y encargos de oficio (tala, pesca, minería\u2026).', 'Guild board and trade jobs (logging, fishing, mining\u2026).')}</p>`); }).join('') : (LANG_EN ? "<p class=\"hint\">You have no active quests. Look for characters with <b class=\"exc\">!</b> above their head.</p>" : '<p class="hint">No tienes misiones activas. Busca personajes con <b class="exc">!</b> sobre la cabeza.</p>');
-  let det = '';
+  let det = '', portraitQuest = null;
   if (qFilt === 'done') { const d = qDoneSel && qDoneSel[0] === 'l' ? done[+qDoneSel.slice(1)] : qDoneSel && QUESTS[qDoneSel] ? { id: qDoneSel, n: QUESTS[qDoneSel].n, c: questCat(QUESTS[qDoneSel]) } : null;
-    if (d) { const Q = QUESTS[d.id], R = (Q && Q.rew) || {}; det = `<h2>\u2713 ${esc(d.n)}</h2><p class="sub">${QCAT[d.c] ? QCAT[d.c][1] : ''}${d.d ? ' · ' + L2('Completada el ', 'Completed on ') + esc(d.d) : ''}</p>${Q ? `<p>${esc(Q.desc)}</p>` : ''}<h3>${L2('Lo que ganaste', 'What you earned')}</h3><div class="rew">${(d.xp || R.xp) ? `<span>${fmt(d.xp || R.xp)} XP</span>` : ''}${(d.g || R.gold) ? `<span>${iconHTML(['coin'], 14)} ${fmt(d.g || R.gold)}</span>` : ''}${(R.items || []).filter(([id]) => ITEMS[id]).map(([id, n]) => `<span>${iconHTML(ITEMS[id].icon, 16)} ${esc(ITEMS[id].n)}${n > 1 ? ' ×' + n : ''}</span>`).join('')}</div>${Q && Q.offer ? `<h3>${L2('Lo que te contaron', 'What they told you')}</h3>${[].concat(Q.offer).map(l => `<p class="hint">«${esc(l)}»</p>`).join('')}` : ''}${Q && Q.done ? `<h3>${L2('Cómo terminó', 'How it ended')}</h3>${[].concat(Q.done).map(l => `<p class="hint">«${esc(l)}»</p>`).join('')}` : ''}`; }
+    if (d) { const Q = QUESTS[d.id], R = (Q && Q.rew) || {}; portraitQuest = Q; det = `<h2>\u2713 ${esc(d.n)}</h2><p class="sub">${QCAT[d.c] ? QCAT[d.c][1] : ''}${d.d ? ' · ' + L2('Completada el ', 'Completed on ') + esc(d.d) : ''}</p>${Q ? `<p>${esc(Q.desc)}</p>` : ''}<h3>${L2('Lo que ganaste', 'What you earned')}</h3><div class="rew">${(d.xp || R.xp) ? `<span>${fmt(d.xp || R.xp)} XP</span>` : ''}${(d.g || R.gold) ? `<span>${iconHTML(['coin'], 14)} ${fmt(d.g || R.gold)}</span>` : ''}${(R.items || []).filter(([id]) => ITEMS[id]).map(([id, n]) => `<span>${iconHTML(ITEMS[id].icon, 16)} ${esc(ITEMS[id].n)}${n > 1 ? ' ×' + n : ''}</span>`).join('')}</div>${Q && Q.offer ? `<h3>${L2('Lo que te contaron', 'What they told you')}</h3>${[].concat(Q.offer).map(l => `<p class="hint">«${esc(l)}»</p>`).join('')}` : ''}${Q && Q.done ? `<h3>${L2('Cómo terminó', 'How it ended')}</h3>${[].concat(Q.done).map(l => `<p class="hint">«${esc(l)}»</p>`).join('')}` : ''}`; }
     else det = `<p class="hint">${L2('Elige una misión para releerla y ver lo que ganaste.', 'Pick a quest to reread it and see what you earned.')}</p>`; }
-  else if (qSel && cats.includes(questCat(QD(qSel)))) { const Q = QD(qSel), R = Q.rew, r = questReady(qSel), tn = turnInNpc(Q); det = (LANG_EN ? `<h2>${esc(Q.n)}</h2><p class="sub">${({ story: L2('Misión de historia (principal)', 'Story quest (main)'), side: L2('Misión secundaria', 'Side quest'), work: L2('Misión de trabajo', 'Work quest') })[questCat(Q)]} · Turn in: ${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</p>${r ? `<p class="qrdy big">\u2728 ${L2('¡Lista para entregar! Ve con ', 'Ready to turn in! Go to ')}<b>${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</b>${esc(npcPlace(tn))}.</p>` : ''}<p>${esc(Q.desc)}</p><h3>Objectives</h3><ul class="objs">${Q.obj.map((o, i) => `<li class="${objCount(Q, i) >= (o.n || 1) ? 'ok' : ''}">${esc(objText(Q, i))}</li>`).join('')}</ul>
+  else if (qSel && cats.includes(questCat(QD(qSel)))) { const Q = QD(qSel), R = Q.rew, r = questReady(qSel), tn = turnInNpc(Q); portraitQuest = Q; det = (LANG_EN ? `<h2>${esc(Q.n)}</h2><p class="sub">${({ story: L2('Misión de historia (principal)', 'Story quest (main)'), side: L2('Misión secundaria', 'Side quest'), work: L2('Misión de trabajo', 'Work quest') })[questCat(Q)]} · Turn in: ${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</p>${r ? `<p class="qrdy big">\u2728 ${L2('¡Lista para entregar! Ve con ', 'Ready to turn in! Go to ')}<b>${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</b>${esc(npcPlace(tn))}.</p>` : ''}<p>${esc(Q.desc)}</p><h3>Objectives</h3><ul class="objs">${Q.obj.map((o, i) => `<li class="${objCount(Q, i) >= (o.n || 1) ? 'ok' : ''}">${esc(objText(Q, i))}</li>`).join('')}</ul>
     <h3>Step-by-step guide</h3><ol class="guide">${questGuide(qSel).map(g => `<li>${g}</li>`).join('')}</ol>
     <h3>Rewards</h3><div class="rew">${R.xp ? `<span>${fmt(R.xp)} XP</span>` : ''}${R.gold ? `<span>${iconHTML(['coin'], 14)} ${fmt(R.gold)}</span>` : ''}${(R.items || []).map(([id, n]) => `<span>${iconHTML(ITEMS[id].icon, 16)} ${esc(ITEMS[id].n)}${n > 1 ? ' ×' + n : ''}</span>`).join('')}</div>
     <div class="row">${r ? `<button class="btn gold qgo" id="qgo">\u279c ${L2('Ir a entregar', 'Go turn in')}</button>` : ''}<button class="btn ${r ? '' : 'gold'}" id="qtrack">${P.track === qSel ? (LANG_EN ? "Tracking \u2713" : 'Siguiendo \u2713') : (LANG_EN ? "Track on screen" : 'Seguir en pantalla')}</button><button class="btn" id="qmap">Show on map</button>${!Q.main ? `<button class="btn danger" id="qab">${qAbandon === qSel ? (LANG_EN ? "Sure? Abandon" : '¿Seguro? Abandonar') : (LANG_EN ? "Abandon" : 'Abandonar')}</button>` : ''}</div>` : `<h2>${esc(Q.n)}</h2><p class="sub">${({ story: L2('Misión de historia (principal)', 'Story quest (main)'), side: L2('Misión secundaria', 'Side quest'), work: L2('Misión de trabajo', 'Work quest') })[questCat(Q)]} · Entrega: ${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</p>${r ? `<p class="qrdy big">\u2728 ${L2('¡Lista para entregar! Ve con ', 'Ready to turn in! Go to ')}<b>${esc(NPCS[tn] ? NPCS[tn].n : 'Kael')}</b>${esc(npcPlace(tn))}.</p>` : ''}<p>${esc(Q.desc)}</p><h3>Objetivos</h3><ul class="objs">${Q.obj.map((o, i) => `<li class="${objCount(Q, i) >= (o.n || 1) ? 'ok' : ''}">${esc(objText(Q, i))}</li>`).join('')}</ul>
@@ -5199,6 +5199,9 @@ function renderQuests(B) {
   const storyPanel = qFilt === 'all' || qFilt === 'story';
   const storyHelp = storyPanel ? `<div class="row"><button class="btn sm" id="qStoryBook">${L2('Historia del Vínculo', 'Story of the Bond')}</button></div>${storyContinueHTML(P)}` : '';
   B.innerHTML = `<div class="qwrap"><div class="frame qL">${tabs}${storyHelp}${list}${avail ? `<h3>${L2('Disponibles (las más cercanas primero)', 'Available (nearest first)')}</h3><p class="hint qnone">${L2('Toca una para ver dónde está en el mapa.', 'Tap one to see where it is on the map.')}</p>${avail}` : ''}${qFilt === 'all' ? (LANG_EN ? `<h3>Adventurer's guide</h3>${GUIDE.map((g, i) => `<details class="gd"${i === 0 && !act.length ? ' open' : ''}><summary>${esc(g[0])}</summary><p>${g[1]}</p></details>`).join('')}` : `<h3>Guía del aventurero</h3>${GUIDE.map((g, i) => `<details class="gd"${i === 0 && !act.length ? ' open' : ''}><summary>${esc(g[0])}</summary><p>${g[1]}</p></details>`).join('')}`) : ''}</div><div class="frame qR">${det || (LANG_EN ? "<p class=\"hint\">Select a quest.</p>" : '<p class="hint">Selecciona una misión.</p>')}</div></div>`;
+  const detail = B.querySelector('.qR');
+  renderStoryEnemies(detail, portraitQuest, P.cls);
+  uitAlborQuests(B);
   const storyBook = $('#qStoryBook');
   if (storyBook) storyBook.onclick = () => openBook('historia');
   const followStory = $('#qcontinue');
@@ -6274,6 +6277,7 @@ const CC = { cls: 'guerrero', name: '', app: normApp(DEF_APP) };
 let ccAtlas = null, ccT = 0, ccDir = 0, ccAnimI = 0;
 const CC_ANIMS = ['walk', 'atk', 'cast', 'dance', 'cheer', 'idle'];
 function openCreate() {
+  if ($('#create').hidden) $('#ccUi').innerHTML = uitCreateHTML();
   $('#tmain').hidden = true; $('#create').hidden = false; $('#title').classList.add('creating');
   const cl = Object.keys(CLASSES);
   $('#ccClasses').innerHTML = cl.map(k => `<button class="ccls ${CC.cls === k ? 'on' : ''}" data-c="${k}"><b style="color:${CLASSES[k].color}">${CLASSES[k].n}</b></button>`).join('') + `<p class="ccdesc">${esc(CLASSES[CC.cls].desc)}</p>`;
@@ -6283,7 +6287,7 @@ function openCreate() {
   const n = $('#ccName'); n.value = CC.name; n.oninput = () => { CC.name = n.value; n.classList.remove('bad'); };
   $('#ccRotL').onclick = () => { ccDir = (ccDir + 3) % 4; ccT = 0; }; $('#ccRotR').onclick = () => { ccDir = (ccDir + 1) % 4; ccT = 0; };
   $('#ccAnim').onclick = () => { ccAnimI = (ccAnimI + 1) % CC_ANIMS.length; ccT = 0; $('#ccAnim').textContent = { walk: (LANG_EN ? "Walk" : 'Caminar'), atk: (LANG_EN ? "Attack" : 'Atacar'), cast: (LANG_EN ? "Spell" : 'Hechizo'), dance: (LANG_EN ? "Dance" : 'Bailar'), cheer: (LANG_EN ? "Cheer" : 'Celebrar'), idle: (LANG_EN ? "Idle" : 'Quieto') }[CC_ANIMS[ccAnimI]]; };
-  $('#ccGo').onclick = () => { const nm = (CC.name || '').replace(/[^\p{L}\p{N} _-]/gu, '').trim().slice(0, 14); if (nm.length < 2) { n.focus(); n.classList.add('bad'); $('#ccMsg').textContent = (LANG_EN ? "Type a name with at least 2 letters." : 'Escribe un nombre de al menos 2 letras.'); return; } const old = loadLocal(); if (old && !$('#ccGo').dataset.ok) { $('#ccGo').dataset.ok = 1; $('#ccMsg').textContent = (LANG_EN ? `This will replace ${old.name}'s save (level ${old.lv}). Tap again to confirm.` : `Esto reemplazará la partida de ${old.name} (nivel ${old.lv}). Toca de nuevo para confirmar.`); return; } storage.del(slotKey(SLOT)); startGame(null, true, nm); };
+  $('#ccGo').onclick = () => { const nm = (CC.name || '').replace(/[^\p{L}\p{N} _-]/gu, '').trim().slice(0, 14); if (nm.length < 2) { n.focus(); n.classList.add('bad'); $('#ccMsg').textContent = (LANG_EN ? "Type a name with at least 2 letters." : 'Escribe un nombre de al menos 2 letras.'); return; } const old = loadLocal(); if (old && !$('#ccGo').dataset.ok) { $('#ccGo').dataset.ok = 1; $('#ccMsg').textContent = (LANG_EN ? `This will replace ${old.name}'s save (level ${old.lv}). Tap again to confirm.` : `Esto reemplazará la partida de ${old.name} (nivel ${old.lv}). Toca de nuevo para confirmar.`); return; } uitSet($('#ccUiTheme').value); storage.del(slotKey(SLOT)); startGame(null, true, nm); };
   $('#ccBack').onclick = () => { $('#create').hidden = true; $('#tmain').hidden = false; $('#title').classList.remove('creating'); };
   ccAtlas = buildHeroAtlas(heroLook(CC.cls, CC.app, { weapon: 1 }, {}, {}));
 }
@@ -12222,9 +12226,10 @@ EVO_CLS.forEach((c, i) => { const E = EVO[c], C_ = CLASSES[c] ? CLASSES[c].n : c
   EVO_STEPS[c].forEach((ob, k) => { const id = 'evo_' + c + '_' + (k + 1); q(id, { n: E.n + ' ' + ['I', 'II', 'III'][k], giver: 'evo_' + c, lv: 240, pre: k ? 'evo_' + c + '_' + k : 'q41', cls: c, desc: [L2('Primera prueba: demuestra tu dominio en Celestia.', 'First trial: prove your mastery in Celestia.'), L2('Segunda prueba: un guardián del cielo debe caer ante ti.', 'Second trial: a guardian of the sky must fall before you.'), L2('Última prueba: tu propia sombra. Tiene tus mismas armas.', 'Final trial: your own shadow. It has your same weapons.')][k], obj: [ob], rew: { xp: 8000000, gold: 300000 }, offer: [L2('Tu hilo es fuerte, pero aún no ha despertado.', 'Your thread is strong, but it hasn\'t awakened yet.'), L2('Bien. Ahora algo más difícil.', 'Good. Now something harder.'), L2('Esta es la prueba que nadie pasa a la primera.', 'This is the trial nobody passes on the first try.')][k], done: k === 2 ? L2('Has despertado. Eres ', 'You have awakened. You are ') + E.n + '.' : L2('Lo has hecho bien.', 'Well done.') }); NPCS['evo_' + c].quests.push(id); }); });
 { const _co = canOffer; canOffer = function (id) { const Q = QUESTS[id]; if (Q && Q.cls && Q.cls !== G.P.cls) return false; return _co(id); }; }
 function evoCheckRunes() { const P = G.P; if ((P.runes || []).length >= 6) questEvent('flag', { f: 'runas6' }); }
+function storyShadowDef() { return { n: L2('Tu Sombra', 'Your Shadow'), art: ['hum', 'serafin_umbrio'], reg: [], lv: [240, 250], hp: 4, atk: 2.4, def: 2, spd: 70, ai: 'aggro', fam: 'sombra', drops: [] }; }
 DLG_HOOKS.push((npc, opts) => { const P = G.P; if (!npc.id.startsWith('evo_')) return; const c = npc.id.slice(4); if (c !== P.cls) { opts.unshift({ label: L2('¿Qué enseñas?', 'What do you teach?'), icon: ['talk'], fn: () => typeText(L2('Enseño a los de clase ', 'I teach those of the class ') + (CLASSES[c] ? CLASSES[c].n : c) + L2('. Su evolución: ', '. Their evolution: ') + EVO[c].n + '. ' + EVO[c].pas) }); return; }
   if (c === 'mago') evoCheckRunes();
-  if (P.quests.active['evo_' + c + '_3'] && !questReady('evo_' + c + '_3')) opts.unshift({ label: L2('Enfrentarme a mi sombra', 'Face my shadow'), icon: ['sword:3'], fn: () => { closeDialog(); if (G.ents.some(m => m.shadowDuel && !m.dying && !m.remove)) return; MOBS.sombra_propia = MOBS.sombra_propia || { n: L2('Tu Sombra', 'Your Shadow'), art: ['hum', 'serafin_umbrio'], reg: [], lv: [240, 250], hp: 4, atk: 2.4, def: 2, spd: 70, ai: 'aggro', fam: 'sombra', drops: [] }; const m = spawnMob('sombra_propia', P.lv + 2, P.x + 50, P.y, 0, null, false); m.map = P.map; m.shadowDuel = c; m.elite = 1; m.name = L2('Sombra de ', 'Shadow of ') + P.name; m.maxhp = m.hp = m.hp * 6; m.aggroR = 300; banner(L2('Tu propia sombra', 'Your own shadow'), L2('Usa el bloqueo perfecto: aprende igual que los jefes', 'Use the perfect block: it learns just like bosses')); } });
+  if (P.quests.active['evo_' + c + '_3'] && !questReady('evo_' + c + '_3')) opts.unshift({ label: L2('Enfrentarme a mi sombra', 'Face my shadow'), icon: ['sword:3'], fn: () => { closeDialog(); if (G.ents.some(m => m.shadowDuel && !m.dying && !m.remove)) return; MOBS.sombra_propia = MOBS.sombra_propia || storyShadowDef(); const m = spawnMob('sombra_propia', P.lv + 2, P.x + 50, P.y, 0, null, false); m.map = P.map; m.shadowDuel = c; m.elite = 1; m.name = L2('Sombra de ', 'Shadow of ') + P.name; m.maxhp = m.hp = m.hp * 6; m.aggroR = 300; banner(L2('Tu propia sombra', 'Your own shadow'), L2('Usa el bloqueo perfecto: aprende igual que los jefes', 'Use the perfect block: it learns just like bosses')); } });
   if (P.evo === c) opts.unshift({ label: L2('Mi evolución', 'My evolution'), icon: ['star', '#ffd040'], fn: () => typeText(EVO[c].n + ': ' + EVO[c].pas) }); });
 { const _km = killMob; killMob = function (m) { const r = _km(m); if (m && m.shadowDuel) questEvent('flag', { f: 'duelo_' + m.shadowDuel }); if (G.P && G.P.cls === 'mago') evoCheckRunes(); return r; }; }
 { const _qd = completeQuest; completeQuest = function (id) { const r = _qd.apply(this, arguments); const m = /^evo_(\w+)_3$/.exec(id); if (m && m[1] === G.P.cls) { const P = G.P; P.evo = P.cls; P.app = Object.assign({}, P.app, { evo: P.cls }); refreshLook(); calcStats(P); banner(L2('¡EVOLUCIÓN!', 'EVOLUTION!'), EVO[P.cls].n + ' · ' + L2('2 habilidades nuevas y una pasiva', '2 new skills and a passive')); P.spts = (P.spts || 0) + 2; questEvent('flag', { f: 'evolucion' }); sfx('level'); G.shake = 8; markDirty(true); } return r; }; }
@@ -12646,7 +12651,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.46', GAME_BUILD = 368;
+const GAME_VER = '7.47', GAME_BUILD = 369;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12654,6 +12659,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v":"7.47","b":369,"d":"2026-12-06","es":["Ocaso de Albor es un estilo nuevo para la interfaz. Elige tu estilo en Ajustes o al crear un héroe.","Las misiones de historia muestran los retratos de sus enemigos y jefes en español e inglés."],"en":["Albor Dusk is a new interface style. Pick your style in Settings or when creating a hero.","Story quests show portraits of their enemies and bosses in Spanish and English."]},
 {"v":"7.46","b":368,"d":"2026-12-05","es":["Mira guía la primera habilidad de cada clase y el Brazalete del Transmutador. Oficios del Valle destaca las herramientas y la forja deja listo el acceso al Rey Slime.","La Enciclopedia abre en páginas y carga sus retratos por partes. Se pulieron los textos del inicio, Relaciones, Habilidades, Pases y Tienda."],"en":["Mira guides each class to its first skill and shows the Transmutador\u2019s Core Bracelet. Valley Trades highlights the tools, and forging prepares you to face the Slime King.","The encyclopedia opens in pages and loads portraits in batches. Polished onboarding, Relationships, Skills, Passes and Shop text."]},
 {"v":"7.45","b":367,"d":"2026-12-05","es":["La Historia del Vínculo reúne la campaña y sus epílogos. El prólogo, los diálogos y las crónicas aclaran el Sello, los guardianes y a Nihil.","Misiones de historia muestra el siguiente encargo, sus requisitos y la flecha dorada. Se corrigieron textos en español e inglés."],"en":["The Story of the Bond brings the campaign and its epilogues together. The prologue, dialogue and chronicles clarify the Seal, its guardians and Nihil.","Story Quests now shows the next quest, its requirements and the golden arrow. Spanish and English text fixes."]},
 {"v":"7.44","b":366,"d":"2026-12-05","es":["El atlas estrena un mar de olas pixeladas, aguas más oscuras en la capa sumergida y un vacío negro para las dimensiones."],"en":["The atlas gains an ocean with pixel waves, darker water for its submerged layer, and a black void for the dimensions."]},
@@ -72087,6 +72093,7 @@ function uitFrame(m1, m2, gem, bg, spiral) { const s = `<svg xmlns='http://www.w
 ${[[0, 0, 0], [96, 0, 90], [96, 96, 180], [0, 96, 270]].map(([x, y, r]) => `<g transform='translate(${x} ${y}) rotate(${r})'>${spiral ? `<path d='M3 20 Q3 3 20 3' fill='none' stroke='${m2}' stroke-width='2.5'/><path d='M9 15 q0-6 6-6 q4 0 4 4 q0 3-3 3 q-2 0-2-2' fill='none' stroke='${m2}' stroke-width='1.6'/>` : `<path d='M2 20 Q2 2 20 2 L26 2 Q14 6 10 14 Q8 18 2 26z' fill='url(#m)'/><circle cx='11' cy='11' r='4.2' fill='url(#g)' stroke='${m1}' stroke-width='1.2'/>`}</g>`).join('')}</svg>`;
   return `url("data:image/svg+xml,${encodeURIComponent(s)}")`; }
 const UIT = {
+  albor: { n: () => L2('Ocaso de Albor', 'Albor Dusk'), d: () => L2('Ciruela, oro antiguo y celeste', 'Plum, antique gold and teal') },
   dofus: { n: () => 'Dofus', d: () => L2('Oliva y verde lima, con ficha de personaje', 'Olive and lime, with character sheet'), flat: 1, m1: '#2a2b20', m2: '#8a8c74', gem: '#b8e02a', bg: '#22241a', glass: 'radial-gradient(circle at 50% 30%,#3e4030,#141510 75%)', ring: 'linear-gradient(#6e7058,#2a2b20)', ic: '#d8ff5a', icAtk: '#1a2004', glow: '', hp: ['#ff7a6a', '#d8282a', '#7a0a0a'], mp: ['#7ad8ff', '#1a8ae0', '#0a3a7a'], text: '#e8e4d0', title: '#ffd23a', atk: 'radial-gradient(circle at 50% 30%,#d8ff5a,#6a8a08 75%)', acc: '#b8e02a', acc2: '#d8ff5a', accInk: '#1a2004' },
   celeste: { n: () => L2('Reino Celestial', 'Celestial Realm'), d: () => L2('Oro pulido y zafiro', 'Polished gold and sapphire'), m1: '#7a5a1c', m2: '#ffe7a0', gem: '#4fb3ff', bg: 'rgba(14,16,30,.9)', glass: 'radial-gradient(circle at 50% 30%,#2b3558,#0c0f1e 72%)', ring: 'conic-gradient(from 210deg,#6b4a12,#fff1b8,#b8862e,#fff1b8,#6b4a12,#e8c56a,#6b4a12)', ic: '#fff4cf', glow: '#ffd36a', hp: ['#ff7b6b', '#c4122a', '#5c0610'], mp: ['#8fd2ff', '#1d68e0', '#0a2563'], text: '#fff4cf', title: '#ffe7a0', atk: 'radial-gradient(circle at 50% 30%,#3a5cb8,#101c48 72%)', acc: '#e8c56a', acc2: '#fff1b8', accInk: '#2a1a04' },
   fuego: { n: () => L2('Fuego Dracónico', 'Dragon Fire'), d: () => L2('Cobre, brasas y gemas rojas', 'Copper, embers and red gems'), m1: '#3a1006', m2: '#ff9a4a', gem: '#ff3b1f', bg: 'rgba(20,8,6,.9)', glass: 'radial-gradient(circle at 50% 30%,#4a1810,#120504 72%)', ring: 'conic-gradient(from 180deg,#2a0a04,#ff8a3a,#7a1a08,#ffd27a,#7a1a08,#ff8a3a,#2a0a04)', ic: '#ffe2b8', glow: '#ff6a2a', hp: ['#ff9a5a', '#e0281a', '#5a0804'], mp: ['#8fd2ff', '#1d68e0', '#0a2563'], text: '#ffe2b8', title: '#ffb86a', atk: 'radial-gradient(circle at 50% 30%,#d2361a,#4a0a04 72%)', acc: '#ff8a3a', acc2: '#ffd27a', accInk: '#2a0a04' },
@@ -72127,9 +72134,9 @@ function uitCss(t) { const F = uitFrame(t.m1, t.m2, t.gem, t.bg, t.flat), dark =
  .slot{border:2px solid #000!important;border-radius:.5em!important;background:${t.glass}!important;box-shadow:inset 0 0 0 1px ${t.m2}55,inset 0 2px 6px rgba(0,0,0,.7)!important}
  .slot.sel{box-shadow:inset 0 0 0 2px ${t.acc2},0 0 10px ${t.acc}99!important}
  #panel{background:radial-gradient(ellipse at 50% 0,${t.m1}cc,#06050a 70%)!important}`; }
-function uitCur() { const k = SETTINGS.uiTheme; return UIT[k] ? k : 'clasica'; }
+function uitCur() { const k = SETTINGS.uiTheme; return Object.hasOwn(UIT, k) ? k : 'clasica'; }
 const UIT_BTN = { bAtk: 'sword', bDash: 'run', bBlk: 'shield', bBld: 'hammer', bEmo: 'smile' };
-function uitApply() { const k = uitCur(), t = UIT[k]; let st = document.getElementById('uitCss');
+function uitApply() { const k = uitCur(), t = k === 'albor' ? null : UIT[k]; uitAlborApply(k === 'albor'); let st = document.getElementById('uitCss');
   if (!t) { if (st) st.remove(); for (const id in UIT_BTN) { const b = document.getElementById(id); if (b && b.dataset.uitO != null) { b.innerHTML = b.dataset.uitO; delete b.dataset.uitO; delete b.dataset.uit; } } return; }
   if (!st) { st = document.createElement('style'); st.id = 'uitCss'; document.head.appendChild(st); } if (st.dataset.k !== k) { st.textContent = uitCss(t); st.dataset.k = k; }
   for (const id in UIT_BTN) { const b = document.getElementById(id); if (!b || (b.dataset.uit === k && b.querySelector('svg[data-uit]'))) continue; if (b.dataset.uitO == null) b.dataset.uitO = b.innerHTML;
@@ -72137,13 +72144,30 @@ function uitApply() { const k = uitCur(), t = UIT[k]; let st = document.getEleme
 V33_TICKS.push(() => { const T_ = V33_TICKS._uit = (V33_TICKS._uit || 0) + 1; if (T_ % 20 === 1) uitApply(); });
 setTimeout(() => { try { uitApply(); } catch (e) { } }, 0);
 
+function uitOptions() {
+  return [['clasica', L2('Clásica', 'Classic'), L2('La de siempre', 'The usual one')],
+    ...Object.keys(UIT).map(k => [k, UIT[k].n(), UIT[k].d()])];
+}
+function uitSet(k) {
+  if (k !== 'clasica' && !Object.hasOwn(UIT, k)) return;
+  SETTINGS.uiTheme = k;
+  saveSettings();
+  uitApply();
+}
+function uitCreateHTML() {
+  const current = uitCur();
+  return `<label class="cc-interface" for="ccUiTheme"><span>${L2('¿Qué interfaz prefieres?', 'Which interface do you prefer?')}</span>
+    <select id="ccUiTheme">${uitOptions().map(([k, n]) => `<option value="${k}" ${k === current ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select></label>
+    <small class="cc-interface-hint">${L2('Puedes cambiarla después en Ajustes \u203a Interfaz.', 'You can change this later in Settings \u203a Interface.')}</small>`;
+}
+
 // Opciones \u203a Interfaz
 hookAfter('renderOpts', (_r, B) => { if (!B || !B.querySelector || B.querySelector('#oUit')) return; const fr = B.querySelector('.frame.opts') || B.querySelector('.frame'); if (!fr) return;
   const sec = document.createElement('div'); sec.id = 'oUit';
-  const opts = [['clasica', L2('Clásica', 'Classic'), L2('La de siempre', 'The usual one')]].concat(Object.keys(UIT).map(k => [k, UIT[k].n(), UIT[k].d()]));
-  sec.innerHTML = `<h3>${L2('Interfaz', 'Interface')}</h3><div class="row wrap" style="gap:.4em">${opts.map(([k, n, d]) => `<button class="btn ${uitCur() === k ? 'gold' : ''}" data-uit="${k}" title="${esc(d)}">${esc(n)}</button>`).join('')}</div><p class="hint">${L2('Cambia el aspecto de botones, barras y ventanas. Se guarda en este móvil.', 'Changes the look of buttons, bars and windows. Saved on this phone.')}</p>`;
+  const opts = uitOptions();
+  sec.innerHTML = `<h3>${L2('Interfaz', 'Interface')}</h3><div class="row wrap" style="gap:.4em">${opts.map(([k, n, d]) => `<button class="btn ${uitCur() === k ? 'gold' : ''}" data-uit="${k}" aria-pressed="${uitCur() === k}" title="${esc(d)}">${esc(n)}</button>`).join('')}</div><p class="hint">${L2('Cambia el aspecto de botones, barras y ventanas. Se guarda en este móvil.', 'Changes the look of buttons, bars and windows. Saved on this phone.')}</p>`;
   fr.insertBefore(sec, fr.firstChild);
-  sec.querySelectorAll('[data-uit]').forEach(b => b.onclick = () => { SETTINGS.uiTheme = b.dataset.uit; saveSettings(); uitApply(); sfx('ui'); renderPanel(); }); });
+  sec.querySelectorAll('[data-uit]').forEach(b => b.onclick = () => { uitSet(b.dataset.uit); sfx('ui'); renderPanel(); }); });
 
 // ---------- tema Dofus: ficha de Características + Inventario (en vez del inventario de lista) ----------
 let UIT_BYPASS = false, UIT_CAT = 'all';
@@ -72210,6 +72234,214 @@ hookBefore('openPanel', tab => { if (UIT_BYPASS || uitCur() !== 'dofus' || tab !
  .ugrid{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(3.1em,1fr));gap:.3em;align-content:start}.ugrid .uslot{width:100%;height:auto;aspect-ratio:1}
  .ufoot{display:flex;justify-content:space-between;font:800 .95em sans-serif;color:#ffd23a}
  @media (orientation:portrait){.uitF{flex-direction:column}.uwin.ul{flex:0 0 auto;max-height:42%}.ubody{flex-direction:column}.ubag{width:auto;flex:1}}`; document.head.appendChild(st); }
+
+// Ocaso de Albor comparte el selector y los controles de los otros temas.
+const ALBOR_MARKS = {
+  story: ['.1111111..','121222221.','..1222221.','..1233321.','..1222221.','..1233321.','..1222221.','..1222221.','.111111111','.122222221','..1111111.'],
+  side: ['....11....','...1221...','..122221..','.12222221.','1222332221','.12222221.','..122221..','...1221...','....11....'],
+  work: ['..11111...','.1222221..','...112221.','.....12221','....11122.','...121.11.','..121.....','.121......','.11.......'],
+  dash: ['11...11...','121..121..','.121..121.','..121..121','..121..121','.121..121.','121..121..','11...11...'],
+  pin: ['..11111..','.1222221.','122111221','121...121','122111221','.1222221.','..12221..','...121...','....1....']
+};
+function alborMark(kind) {
+  const cells = ALBOR_MARKS[kind];
+  const colors = kind === 'story' ? ['#825430','#edc486','#6b452c'] :
+    kind === 'work' ? ['#527353','#b9d19e','#34634d'] : ['#427780','#a4d8da','#2f4e5c'];
+  const icon = document.createElement('canvas');
+  icon.width = cells[0].length;
+  icon.height = cells.length;
+  icon.className = 'tb-symbol';
+  icon.setAttribute('aria-hidden', 'true');
+  const ctx = icon.getContext('2d');
+  cells.forEach((row, y) => [...row].forEach((cell, x) => {
+    if (cell === '.') return;
+    ctx.fillStyle = colors[Number(cell) - 1];
+    ctx.fillRect(x, y, 1, 1);
+  }));
+  return icon;
+}
+
+function uitAlborApply(active) {
+  document.body.classList.toggle('uit-albor', active);
+  if (!active) return;
+  const dash = $('#bDash'), marker = $('#tracker .ex');
+  if (dash && !dash.querySelector('.tb-symbol')) dash.append(alborMark('dash'));
+  if (marker && !marker.querySelector('.tb-symbol')) marker.append(alborMark('story'));
+}
+
+function uitAlborQuests(B) {
+  if (uitCur() !== 'albor') return;
+  const tabs = B.querySelector('.qtabs');
+  const title = document.createElement('h2');
+  title.className = 'tb-journal-title';
+  title.append(alborMark('story'), L2('Misiones', 'Quests'));
+  tabs.before(title);
+  const labels = {
+    story: L2('Historia', 'Story'),
+    side: L2('Secundarias', 'Side quests'),
+    work: L2('Trabajo', 'Work')
+  };
+  tabs.querySelectorAll('.qc-story,.qc-side,.qc-work').forEach(tab => {
+    const key = tab.dataset.qf, count = tab.textContent.match(/\s\d+$/)?.[0] || '';
+    tab.replaceChildren(alborMark(key), labels[key] + count);
+  });
+  B.querySelector('#qmap')?.prepend(alborMark('pin'));
+}
+
+{ const style = document.createElement('style'); style.textContent = `
+
+body:not(.uit-albor) #hud .tb-symbol {display:none;}
+.cc-interface {display:flex;flex-direction:column;gap:4px;color:#f4e4ca;}
+.cc-interface select {color:#f4e4ca;background:#251c2b;border:1px solid #ab885a;border-radius:4px;padding:5px;min-height:32px;font:inherit;}
+.cc-interface-hint {display:block;color:var(--muted);font-size:.78em;margin-top:3px;}
+#ccUi {margin-bottom:3px;}
+.story-enemies {margin:8px 0 12px;}
+.story-enemies h3 {margin:0 0 5px;}
+.story-enemy-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,168px),1fr));gap:7px;}
+.story-enemy {display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;align-items:center;margin:0;padding:5px 9px;border:1px solid #68543f;border-radius:4px;background:linear-gradient(118deg,#463345,#2b2234 46%,#211b2a);color:#f3e3ca;min-height:64px;}
+.story-enemy canvas {width:82px;height:82px;image-rendering:pixelated;}
+.story-enemy b,.story-enemy small {display:block;overflow-wrap:anywhere;}
+.story-enemy small {color:#d6bd9d;margin-top:2px;}
+body.uit-albor {
+  --tb-ink:#1b1621;
+  --tb-deep:#131018;
+  --tb-raised:#272031;
+  --tb-line:#63503f;
+  --tb-gold:#ebc182;
+  --tb-paper:#f6ebda;
+  --tb-muted:#baadbf;
+  --tb-teal:#9dd6d7;
+  --tb-green:#bdd49f;
+}
+body.uit-albor #hud #tl {
+  left:calc(16px + env(safe-area-inset-left,0px)); top:calc(14px + env(safe-area-inset-top,0px)); padding:7px 11px 7px 7px; gap:11px; align-items:center;
+  background:#17131deb; border:1px solid var(--tb-line); box-shadow:0 3px 0 #120d13;
+}
+body.uit-albor #hud .pframe {
+  width:56px; height:56px; border:1px solid var(--tb-gold); border-image:none; padding:2px;
+  background:#3a2831; box-shadow:inset 0 0 0 1px #1b141e;
+}
+body.uit-albor #hud .pframe canvas {background:radial-gradient(#4e394e,#221a2a);}
+body.uit-albor #hud .pbars {gap:4px;}
+body.uit-albor #hud .lvtag {border:0; padding:0; background:none; color:var(--tb-paper); font-size:12px; letter-spacing:.04em;}
+body.uit-albor #hud .pbars .bar {width:142px; border:1px solid #554050; background:#2c202b; border-radius:3px;}
+body.uit-albor #hud .pbars .bar b {font-size:10px;}
+body.uit-albor #hud .bar.hp i {background:linear-gradient(#e37a87,#aa404e);}
+body.uit-albor #hud .bar.mp i {background:linear-gradient(#8dc8d5,#448d9f);}
+body.uit-albor #hud .bar.xp i {background:#c4a674;}
+body.uit-albor #hud #tracker:not([hidden]) {
+  left:calc(16px + env(safe-area-inset-left,0px)); top:calc(100px + env(safe-area-inset-top,0px)); min-width:225px; max-width:255px; gap:9px; padding:8px 10px;
+  border:1px solid #857051; border-left:3px solid var(--tb-gold); border-image:none;
+  background:#1b1621ee; box-shadow:0 3px 0 #120d13; border-radius:3px;
+}
+body.uit-albor #tracker .ex {display:grid; place-items:center; position:relative; font-size:0; color:transparent; padding:0; width:26px; height:29px;}
+body.uit-albor #tracker .tb-symbol {position:absolute;width:22px;height:22px;}
+body.uit-albor #tracker b {color:var(--tb-gold);}
+body.uit-albor #tracker small {color:var(--tb-paper);}
+body.uit-albor #hud #tr {right:calc(17px + env(safe-area-inset-right,0px)); top:calc(14px + env(safe-area-inset-top,0px)); gap:6px;}
+body.uit-albor #hud #mmwrap {border:2px solid var(--tb-gold); box-shadow:0 0 0 3px #1d1523,0 5px 8px #120d13b0;}
+body.uit-albor #hud #zone,body.uit-albor #hud #goldbox {border:1px solid var(--tb-line); background:#1b1621e8; color:var(--tb-paper); border-radius:3px;}
+body.uit-albor #hud #joy {width:8em;height:8em; border:2px solid #c3a578a0; background:#1b162150; box-shadow:0 0 0 2px #261c2ba6;}
+body.uit-albor #hud #knob {background:radial-gradient(#564359,#201727);border-color:#dbc39f;}
+body.uit-albor #hud #hotbar {padding:5px; border:1px solid var(--tb-line); background:#17121bdd; border-radius:5px; gap:5px;}
+body.uit-albor #hud #hotbar .hb {background:linear-gradient(#302636,#1c1723);border:1px solid #785f59; border-radius:3px;}
+body.uit-albor #hud #acts .rb {border:2px solid #90785f; box-shadow:0 0 0 2px #1c1520,0 3px 6px #100d12b0; background:radial-gradient(circle at 40% 30%,#453448,#211a2b 75%);}
+body.uit-albor #hud #acts #bAtk {border-color:var(--tb-gold); background:radial-gradient(circle at 40% 30%,#604933,#2d2231 80%);}
+body.uit-albor #hud #acts #bDash {border-color:#8ebdc2; background:radial-gradient(circle at 40% 30%,#3e6268,#232c39 80%);}
+body.uit-albor #bDash > .ico {display:none;}
+body.uit-albor .tb-symbol {width:19px;height:19px;image-rendering:pixelated;object-fit:contain; flex-shrink:0;pointer-events:none;}
+body.uit-albor #bDash .tb-symbol {width:24px;height:24px;position:relative;}
+
+body.uit-albor #panel {
+  color:var(--tb-paper); padding:calc(12px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(15px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:radial-gradient(ellipse at 74% 8%,#332638,#17131d 74%);
+}
+body.uit-albor #ptabs {margin-bottom:4px; gap:6px;}
+body.uit-albor #ptabs .tab,body.uit-albor .pclose {background:#241d2a;color:var(--tb-muted);border:1px solid #614d55;box-shadow:none;}
+body.uit-albor #ptabs .tab.on {color:var(--tb-gold);border-color:#b28a61;background:#423030;}
+body.uit-albor .qwrap {max-width:1200px;margin:6px auto;grid-template-columns:minmax(290px, .82fr) minmax(0,1.65fr);gap:14px;}
+body.uit-albor .qwrap>.frame {
+  border:1px solid var(--tb-line);border-image:none;background:#1e1926; box-shadow:0 4px 0 #110d15,inset 0 0 0 3px #271e2e;
+  padding:14px 16px; border-radius:6px; text-shadow:none;
+}
+body.uit-albor .qwrap h2 {color:var(--tb-paper);}
+body.uit-albor .qwrap h3 {color:var(--tb-paper); margin-top:12px;}
+body.uit-albor .qwrap p {line-height:1.38;}
+body.uit-albor .tb-journal-title {display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:25px;}
+body.uit-albor .tb-journal-title .tb-symbol {width:24px;height:24px;}
+body.uit-albor .qtabs {display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;}
+body.uit-albor .qtab {
+  display:inline-flex;align-items:center;gap:5px; min-height:34px; padding:4px 7px; background:#2b2333;color:var(--tb-paper);
+  border:1px solid #554658;border-radius:4px;font-size:.83em;
+}
+body.uit-albor .qtab .tb-symbol {width:14px;height:14px;}
+body.uit-albor .qtab.qc-story {color:var(--tb-gold);}
+body.uit-albor .qtab.qc-side {color:var(--tb-teal);}
+body.uit-albor .qtab.qc-work {color:var(--tb-green);}
+body.uit-albor .qtab.on {background:#473636;border-color:#b59368;box-shadow:inset 0 -2px 0 var(--tb-gold);}
+body.uit-albor .qL .qi {padding:10px;background:#2b2331;}
+body.uit-albor .qL .qi.sel {background:#463536;border-color:#bc996a;}
+body.uit-albor .qcat.qc-story {color:var(--tb-gold);}
+body.uit-albor .qcat.qc-side {color:var(--tb-teal);}
+body.uit-albor .qcat.qc-work {color:var(--tb-green);}
+body.uit-albor .qR .sub,body.uit-albor .qwrap .hint,body.uit-albor .qL .qi small {color:var(--tb-muted);}
+body.uit-albor .qwrap .btn {min-height:35px;border:1px solid #6c5362;background:#2d2334;color:var(--tb-paper);box-shadow:none;}
+body.uit-albor .qwrap #qmap {display:inline-flex;align-items:center;gap:6px;order:-1;border-color:#8db7bb;background:#2d484d;color:#e1f0e9;}
+body.uit-albor .qwrap .rew span {border-color:#625245;background:#302732;color:#f1d3a1;}
+@media(max-width:660px){
+body.uit-albor .qwrap {grid-template-columns:1fr;}
+body.uit-albor #hud #tl {left:calc(8px + env(safe-area-inset-left,0px));top:calc(8px + env(safe-area-inset-top,0px));}
+body.uit-albor #hud #tracker:not([hidden]) {left:calc(8px + env(safe-area-inset-left,0px));top:calc(88px + env(safe-area-inset-top,0px)); min-width:0; max-width:205px;}
+body.uit-albor #hud .pbars .bar {width:100px;}
+body.uit-albor #hud .pframe {width:45px;height:45px;}
+}
+body.uit-albor #hud #bBit,body.uit-albor #hud #bHub {background:#1b1621ee;color:var(--tb-paper);border:1px solid #857051;box-shadow:0 2px 0 #120d13;border-radius:3px;}
+body.uit-albor #hud #bossbar {padding:7px 11px;background:#1b1621e8;border:1px solid #815346;border-radius:4px;}
+body.uit-albor #hud #bossbar b {color:#f6c3b6;}
+body.uit-albor #hud #bossbar .bar {height:10px;border:1px solid #a27462;border-radius:2px;background:#32212c;}
+body.uit-albor #hud #bossbar .bar i {background:linear-gradient(#e18480,#b14c55);}
+`; document.head.appendChild(style); }
+
+// Los retratos salen de la definición del objetivo, con el mismo dibujo que usa el combate.
+function storyEnemyTargets(Q, cls) {
+  if (!Q || (!Q.main && !Q.id?.startsWith('evo_'))) return [];
+  const objectives = Q.id === 'q42' ? EVO_STEPS[cls] || [] : Q.obj;
+  return objectives.flatMap(o => {
+    if (o.t === 'boss' && BOSSES[o.b]) return [{ def: BOSSES[o.b], boss: true }];
+    if (o.t === 'kill' && o.m && MOBS[o.m]) return [{ def: MOBS[o.m], count: o.n || 1 }];
+    if (o.t === 'kill' && o.fam) {
+      return Object.values(MOBS).filter(m => m.fam === o.fam).map(def => ({ def, count: o.n || 1 }));
+    }
+    if (o.t === 'flag' && o.f?.startsWith('duelo_')) return [{ def: storyShadowDef() }];
+    return [];
+  });
+}
+
+function renderStoryEnemies(detail, Q, cls) {
+  const targets = storyEnemyTargets(Q, cls);
+  if (!detail || !targets.length) return;
+  const gallery = document.createElement('section');
+  gallery.className = 'story-enemies';
+  gallery.innerHTML = `<h3>${L2('Enemigos de esta misión', 'Enemies in this quest')}</h3>
+    <div class="story-enemy-grid">${targets.map(({ def, boss, count }) => {
+      const level = Array.isArray(def.lv) ? def.lv.join('\u2013') : def.lv;
+      return `<figure class="story-enemy"><canvas width="96" height="96" aria-hidden="true"></canvas>
+        <figcaption><b>${esc(def.n)}</b><small>${boss ? L2('Jefe', 'Boss') + ' · ' : ''}
+        ${L2('Nv.', 'Lv.')} ${level}${count > 1 ? ' · ×' + count : ''}</small></figcaption></figure>`;
+    }).join('')}</div>`;
+  detail.querySelector('.sub')?.after(gallery);
+  let i = 0;
+  bestChunk([...gallery.querySelectorAll('canvas')], canvas => {
+    const def = targets[i++].def;
+    const atlas = mobAtlasFor(def.art);
+    if (!atlas?.img) return;
+    const ctx = canvas.getContext('2d');
+    const scale = Math.min((canvas.width - 8) / atlas.fw, (canvas.height - 8) / atlas.fh);
+    const w = Math.round(atlas.fw * scale), h = Math.round(atlas.fh * scale);
+    ctx.imageSmoothingEnabled = false;
+    atlasBlit(ctx, atlas, atlas.idx.idle || 0, 0, Math.floor((canvas.width - w) / 2), Math.floor((canvas.height - h) / 2), w, h);
+  });
+}
 
 // ================= 7.23: PASTO MÁS SUAVE (muestra B que eligió Sergio) =================
 // Sergio: «el pasto normal verde es muy saturado». Vio tres muestras dibujadas con el motor (actual, B suave, C oliva)

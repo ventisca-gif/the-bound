@@ -1,23 +1,23 @@
 {
- "build": 368,
- "ver": "7.46",
- "date": "2026-12-05",
+ "build": 369,
+ "ver": "7.47",
+ "date": "2026-12-06",
  "file": "thebound.html",
- "size": 87868895,
- "sha256": "140b1fb057124f2ff9d67f2289608c81ef3170b12ab2f1f3ccd022ea0d121b42",
+ "size": 87883401,
+ "sha256": "45e24a613606a912a5cae15bb2d701ad0a9f3c5e7e074ca45cd25432752cc26c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60559366,
- "gzSha256": "d4be1e0cec8a0e0e93f0636c4e3a91a0999ea47291cde98997f41a5519e8eed8",
+ "gzSize": 60563433,
+ "gzSha256": "0a629d36613b464063313ea49f27275c990920b66a0f4bf4db69d80bc139a614",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Mira guía la primera habilidad de cada clase y el Brazalete del Transmutador. Oficios del Valle destaca las herramientas y la forja deja listo el acceso al Rey Slime.",
-   "La Enciclopedia abre en páginas y carga sus retratos por partes. Se pulieron los textos del inicio, Relaciones, Habilidades, Pases y Tienda."
+   "Ocaso de Albor es un estilo nuevo para la interfaz. Elige tu estilo en Ajustes o al crear un héroe.",
+   "Las misiones de historia muestran los retratos de sus enemigos y jefes en español e inglés."
   ],
   "en": [
-   "Mira guides each class to its first skill and shows the Transmutador’s Core Bracelet. Valley Trades highlights the tools, and forging prepares you to face the Slime King.",
-   "The encyclopedia opens in pages and loads portraits in batches. Polished onboarding, Relationships, Skills, Passes and Shop text."
+   "Albor Dusk is a new interface style. Pick your style in Settings or when creating a hero.",
+   "Story quests show portraits of their enemies and bosses in Spanish and English."
   ]
  }
 }
