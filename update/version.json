@@ -1,23 +1,21 @@
 {
- "build": 369,
- "ver": "7.47",
+ "build": 370,
+ "ver": "7.48",
  "date": "2026-12-06",
  "file": "thebound.html",
- "size": 87883401,
- "sha256": "45e24a613606a912a5cae15bb2d701ad0a9f3c5e7e074ca45cd25432752cc26c",
+ "size": 87886477,
+ "sha256": "254ce2115a15b971dd169e8bfe056d5ca3aafe9fe90e983e825c0d83a27c3572",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60563433,
- "gzSha256": "0a629d36613b464063313ea49f27275c990920b66a0f4bf4db69d80bc139a614",
+ "gzSize": 60564917,
+ "gzSha256": "b47a087a0ef47959ce174a6b0ff1ea469cf522997177c3117f2001da0c90b981",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Ocaso de Albor es un estilo nuevo para la interfaz. Elige tu estilo en Ajustes o al crear un héroe.",
-   "Las misiones de historia muestran los retratos de sus enemigos y jefes en español e inglés."
+   "Temple del Vínculo ayuda a las transformaciones de menor ataque a resistir contra monstruos y jefes al 60 % de vida o menos. Consulta la reducción de tu forma en Transformaciones."
   ],
   "en": [
-   "Albor Dusk is a new interface style. Pick your style in Settings or when creating a hero.",
-   "Story quests show portraits of their enemies and bosses in Spanish and English."
+   "Resolve of the Bond helps lower-attack transformations withstand monsters and bosses at 60% HP or below. Check your form’s damage reduction under Transformations."
   ]
  }
 }
