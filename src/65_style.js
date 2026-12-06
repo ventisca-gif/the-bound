@@ -44,6 +44,7 @@ const CC = { cls: 'guerrero', name: '', app: normApp(DEF_APP) };
 let ccAtlas = null, ccT = 0, ccDir = 0, ccAnimI = 0;
 const CC_ANIMS = ['walk', 'atk', 'cast', 'dance', 'cheer', 'idle'];
 function openCreate() {
+  if ($('#create').hidden) $('#ccUi').innerHTML = uitCreateHTML();
   $('#tmain').hidden = true; $('#create').hidden = false; $('#title').classList.add('creating');
   const cl = Object.keys(CLASSES);
   $('#ccClasses').innerHTML = cl.map(k => `<button class="ccls ${CC.cls === k ? 'on' : ''}" data-c="${k}"><b style="color:${CLASSES[k].color}">${CLASSES[k].n}</b></button>`).join('') + `<p class="ccdesc">${esc(CLASSES[CC.cls].desc)}</p>`;
@@ -53,7 +54,7 @@ function openCreate() {
   const n = $('#ccName'); n.value = CC.name; n.oninput = () => { CC.name = n.value; n.classList.remove('bad'); };
   $('#ccRotL').onclick = () => { ccDir = (ccDir + 3) % 4; ccT = 0; }; $('#ccRotR').onclick = () => { ccDir = (ccDir + 1) % 4; ccT = 0; };
   $('#ccAnim').onclick = () => { ccAnimI = (ccAnimI + 1) % CC_ANIMS.length; ccT = 0; $('#ccAnim').textContent = { walk: 'Caminar', atk: 'Atacar', cast: 'Hechizo', dance: 'Bailar', cheer: 'Celebrar', idle: 'Quieto' }[CC_ANIMS[ccAnimI]]; };
-  $('#ccGo').onclick = () => { const nm = (CC.name || '').replace(/[^\p{L}\p{N} _-]/gu, '').trim().slice(0, 14); if (nm.length < 2) { n.focus(); n.classList.add('bad'); $('#ccMsg').textContent = 'Escribe un nombre de al menos 2 letras.'; return; } const old = loadLocal(); if (old && !$('#ccGo').dataset.ok) { $('#ccGo').dataset.ok = 1; $('#ccMsg').textContent = `Esto reemplazará la partida de ${old.name} (nivel ${old.lv}). Toca de nuevo para confirmar.`; return; } storage.del(slotKey(SLOT)); startGame(null, true, nm); };
+  $('#ccGo').onclick = () => { const nm = (CC.name || '').replace(/[^\p{L}\p{N} _-]/gu, '').trim().slice(0, 14); if (nm.length < 2) { n.focus(); n.classList.add('bad'); $('#ccMsg').textContent = 'Escribe un nombre de al menos 2 letras.'; return; } const old = loadLocal(); if (old && !$('#ccGo').dataset.ok) { $('#ccGo').dataset.ok = 1; $('#ccMsg').textContent = `Esto reemplazará la partida de ${old.name} (nivel ${old.lv}). Toca de nuevo para confirmar.`; return; } uitSet($('#ccUiTheme').value); storage.del(slotKey(SLOT)); startGame(null, true, nm); };
   $('#ccBack').onclick = () => { $('#create').hidden = true; $('#tmain').hidden = false; $('#title').classList.remove('creating'); };
   ccAtlas = buildHeroAtlas(heroLook(CC.cls, CC.app, { weapon: 1 }, {}, {}));
 }

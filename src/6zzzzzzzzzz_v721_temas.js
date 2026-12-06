@@ -22,6 +22,7 @@ function uitFrame(m1, m2, gem, bg, spiral) { const s = `<svg xmlns='http://www.w
 ${[[0, 0, 0], [96, 0, 90], [96, 96, 180], [0, 96, 270]].map(([x, y, r]) => `<g transform='translate(${x} ${y}) rotate(${r})'>${spiral ? `<path d='M3 20 Q3 3 20 3' fill='none' stroke='${m2}' stroke-width='2.5'/><path d='M9 15 q0-6 6-6 q4 0 4 4 q0 3-3 3 q-2 0-2-2' fill='none' stroke='${m2}' stroke-width='1.6'/>` : `<path d='M2 20 Q2 2 20 2 L26 2 Q14 6 10 14 Q8 18 2 26z' fill='url(#m)'/><circle cx='11' cy='11' r='4.2' fill='url(#g)' stroke='${m1}' stroke-width='1.2'/>`}</g>`).join('')}</svg>`;
   return `url("data:image/svg+xml,${encodeURIComponent(s)}")`; }
 const UIT = {
+  albor: { n: () => L2('Ocaso de Albor', 'Albor Dusk'), d: () => L2('Ciruela, oro antiguo y celeste', 'Plum, antique gold and teal') },
   dofus: { n: () => 'Dofus', d: () => L2('Oliva y verde lima, con ficha de personaje', 'Olive and lime, with character sheet'), flat: 1, m1: '#2a2b20', m2: '#8a8c74', gem: '#b8e02a', bg: '#22241a', glass: 'radial-gradient(circle at 50% 30%,#3e4030,#141510 75%)', ring: 'linear-gradient(#6e7058,#2a2b20)', ic: '#d8ff5a', icAtk: '#1a2004', glow: '', hp: ['#ff7a6a', '#d8282a', '#7a0a0a'], mp: ['#7ad8ff', '#1a8ae0', '#0a3a7a'], text: '#e8e4d0', title: '#ffd23a', atk: 'radial-gradient(circle at 50% 30%,#d8ff5a,#6a8a08 75%)', acc: '#b8e02a', acc2: '#d8ff5a', accInk: '#1a2004' },
   celeste: { n: () => L2('Reino Celestial', 'Celestial Realm'), d: () => L2('Oro pulido y zafiro', 'Polished gold and sapphire'), m1: '#7a5a1c', m2: '#ffe7a0', gem: '#4fb3ff', bg: 'rgba(14,16,30,.9)', glass: 'radial-gradient(circle at 50% 30%,#2b3558,#0c0f1e 72%)', ring: 'conic-gradient(from 210deg,#6b4a12,#fff1b8,#b8862e,#fff1b8,#6b4a12,#e8c56a,#6b4a12)', ic: '#fff4cf', glow: '#ffd36a', hp: ['#ff7b6b', '#c4122a', '#5c0610'], mp: ['#8fd2ff', '#1d68e0', '#0a2563'], text: '#fff4cf', title: '#ffe7a0', atk: 'radial-gradient(circle at 50% 30%,#3a5cb8,#101c48 72%)', acc: '#e8c56a', acc2: '#fff1b8', accInk: '#2a1a04' },
   fuego: { n: () => L2('Fuego Dracónico', 'Dragon Fire'), d: () => L2('Cobre, brasas y gemas rojas', 'Copper, embers and red gems'), m1: '#3a1006', m2: '#ff9a4a', gem: '#ff3b1f', bg: 'rgba(20,8,6,.9)', glass: 'radial-gradient(circle at 50% 30%,#4a1810,#120504 72%)', ring: 'conic-gradient(from 180deg,#2a0a04,#ff8a3a,#7a1a08,#ffd27a,#7a1a08,#ff8a3a,#2a0a04)', ic: '#ffe2b8', glow: '#ff6a2a', hp: ['#ff9a5a', '#e0281a', '#5a0804'], mp: ['#8fd2ff', '#1d68e0', '#0a2563'], text: '#ffe2b8', title: '#ffb86a', atk: 'radial-gradient(circle at 50% 30%,#d2361a,#4a0a04 72%)', acc: '#ff8a3a', acc2: '#ffd27a', accInk: '#2a0a04' },
@@ -62,9 +63,9 @@ function uitCss(t) { const F = uitFrame(t.m1, t.m2, t.gem, t.bg, t.flat), dark =
  .slot{border:2px solid #000!important;border-radius:.5em!important;background:${t.glass}!important;box-shadow:inset 0 0 0 1px ${t.m2}55,inset 0 2px 6px rgba(0,0,0,.7)!important}
  .slot.sel{box-shadow:inset 0 0 0 2px ${t.acc2},0 0 10px ${t.acc}99!important}
  #panel{background:radial-gradient(ellipse at 50% 0,${t.m1}cc,#06050a 70%)!important}`; }
-function uitCur() { const k = SETTINGS.uiTheme; return UIT[k] ? k : 'clasica'; }
+function uitCur() { const k = SETTINGS.uiTheme; return Object.hasOwn(UIT, k) ? k : 'clasica'; }
 const UIT_BTN = { bAtk: 'sword', bDash: 'run', bBlk: 'shield', bBld: 'hammer', bEmo: 'smile' };
-function uitApply() { const k = uitCur(), t = UIT[k]; let st = document.getElementById('uitCss');
+function uitApply() { const k = uitCur(), t = k === 'albor' ? null : UIT[k]; uitAlborApply(k === 'albor'); let st = document.getElementById('uitCss');
   if (!t) { if (st) st.remove(); for (const id in UIT_BTN) { const b = document.getElementById(id); if (b && b.dataset.uitO != null) { b.innerHTML = b.dataset.uitO; delete b.dataset.uitO; delete b.dataset.uit; } } return; }
   if (!st) { st = document.createElement('style'); st.id = 'uitCss'; document.head.appendChild(st); } if (st.dataset.k !== k) { st.textContent = uitCss(t); st.dataset.k = k; }
   for (const id in UIT_BTN) { const b = document.getElementById(id); if (!b || (b.dataset.uit === k && b.querySelector('svg[data-uit]'))) continue; if (b.dataset.uitO == null) b.dataset.uitO = b.innerHTML;
@@ -72,13 +73,30 @@ function uitApply() { const k = uitCur(), t = UIT[k]; let st = document.getEleme
 V33_TICKS.push(() => { const T_ = V33_TICKS._uit = (V33_TICKS._uit || 0) + 1; if (T_ % 20 === 1) uitApply(); });
 setTimeout(() => { try { uitApply(); } catch (e) { } }, 0);
 
+function uitOptions() {
+  return [['clasica', L2('Clásica', 'Classic'), L2('La de siempre', 'The usual one')],
+    ...Object.keys(UIT).map(k => [k, UIT[k].n(), UIT[k].d()])];
+}
+function uitSet(k) {
+  if (k !== 'clasica' && !Object.hasOwn(UIT, k)) return;
+  SETTINGS.uiTheme = k;
+  saveSettings();
+  uitApply();
+}
+function uitCreateHTML() {
+  const current = uitCur();
+  return `<label class="cc-interface" for="ccUiTheme"><span>${L2('¿Qué interfaz prefieres?', 'Which interface do you prefer?')}</span>
+    <select id="ccUiTheme">${uitOptions().map(([k, n]) => `<option value="${k}" ${k === current ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select></label>
+    <small class="cc-interface-hint">${L2('Puedes cambiarla después en Ajustes › Interfaz.', 'You can change this later in Settings › Interface.')}</small>`;
+}
+
 // Opciones › Interfaz
 hookAfter('renderOpts', (_r, B) => { if (!B || !B.querySelector || B.querySelector('#oUit')) return; const fr = B.querySelector('.frame.opts') || B.querySelector('.frame'); if (!fr) return;
   const sec = document.createElement('div'); sec.id = 'oUit';
-  const opts = [['clasica', L2('Clásica', 'Classic'), L2('La de siempre', 'The usual one')]].concat(Object.keys(UIT).map(k => [k, UIT[k].n(), UIT[k].d()]));
-  sec.innerHTML = `<h3>${L2('Interfaz', 'Interface')}</h3><div class="row wrap" style="gap:.4em">${opts.map(([k, n, d]) => `<button class="btn ${uitCur() === k ? 'gold' : ''}" data-uit="${k}" title="${esc(d)}">${esc(n)}</button>`).join('')}</div><p class="hint">${L2('Cambia el aspecto de botones, barras y ventanas. Se guarda en este móvil.', 'Changes the look of buttons, bars and windows. Saved on this phone.')}</p>`;
+  const opts = uitOptions();
+  sec.innerHTML = `<h3>${L2('Interfaz', 'Interface')}</h3><div class="row wrap" style="gap:.4em">${opts.map(([k, n, d]) => `<button class="btn ${uitCur() === k ? 'gold' : ''}" data-uit="${k}" aria-pressed="${uitCur() === k}" title="${esc(d)}">${esc(n)}</button>`).join('')}</div><p class="hint">${L2('Cambia el aspecto de botones, barras y ventanas. Se guarda en este móvil.', 'Changes the look of buttons, bars and windows. Saved on this phone.')}</p>`;
   fr.insertBefore(sec, fr.firstChild);
-  sec.querySelectorAll('[data-uit]').forEach(b => b.onclick = () => { SETTINGS.uiTheme = b.dataset.uit; saveSettings(); uitApply(); sfx('ui'); renderPanel(); }); });
+  sec.querySelectorAll('[data-uit]').forEach(b => b.onclick = () => { uitSet(b.dataset.uit); sfx('ui'); renderPanel(); }); });
 
 // ---------- tema Dofus: ficha de Características + Inventario (en vez del inventario de lista) ----------
 let UIT_BYPASS = false, UIT_CAT = 'all';
