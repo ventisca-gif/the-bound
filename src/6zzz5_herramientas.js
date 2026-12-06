@@ -143,7 +143,14 @@ function potLeft(id) { const P = G.P, g = potGroup(ITEMS[id]); return g ? Math.m
 const HB_SLOTS = [['hbAxe', 'tala'], ['hbPot', null], ['hbPick', 'mineria'], ['hbRod', 'pesca'], ['hbFree', null], ['hbBag', null], ['hbChar', null], ['hbBook', null]];
 function hbIcon(spec) { return iconHTML(spec, 24); }
 function hbRefresh() { const P = G.P; if (!P || !$('#hbAxe')) return;
-  for (const [bid, job] of [['hbAxe', 'tala'], ['hbPick', 'mineria'], ['hbRod', 'pesca']]) { const b = $('#' + bid), id = eqTool(job), key = (id || '-') + (HB2.near[job] ? 1 : 0); if (b.dataset.k === key) continue; b.dataset.k = key;
+  const training = P.quests.active.q2;
+  const next = training && QUESTS.q2.obj.find((o, i) => (training.p[i] || 0) < o.n);
+  for (const [bid, job] of [['hbAxe', 'tala'], ['hbPick', 'mineria'], ['hbRod', 'pesca']]) {
+    const b = $('#' + bid), id = eqTool(job), guide = next?.job === job;
+    const key = (id || '-') + (HB2.near[job] ? 1 : 0) + (guide ? 'q' : '');
+    if (b.dataset.k === key) continue;
+    b.dataset.k = key;
+    b.classList.toggle('tutorial-tool', guide);
     b.innerHTML = hbIcon(id ? ITEMS[id].icon : [{ tala: 'axe', mineria: 'pick', pesca: 'rod' }[job], 2]) + (id ? `<em>${ITEMS[id].power}</em>` : '<em class="hbx">!</em>'); b.classList.toggle('off', !id); b.classList.toggle('near', !!(id && HB2.near[job])); }
   const pt = $('#hbPot'), pid = P.potion && countItem(P.potion) ? P.potion : null, pk = 'p' + (pid || '');
   if (pt && pt.dataset.k !== pk) { pt.dataset.k = pk; const ex = pt.querySelector('.pcd'); pt.innerHTML = hbIcon(pid ? ITEMS[pid].icon : ['potion', '#e02838']) + '<em id="potN">0</em>'; if (ex) pt.appendChild(ex); }
@@ -176,6 +183,7 @@ function hbSetup() { const bar = $('#hotbar'); if (!bar || $('#hbAxe')) return;
 { const st = document.createElement('style'); st.textContent = `body.hb8 #hotbar{gap:.28em;padding:.25em .35em}body.hb8 #hotbar .hb{width:3.05em;height:3.05em}body.hb8 #hotbar .hb .ico{transform:scale(.95)}
 #hotbar .hb.off>.ico{opacity:.45;filter:grayscale(.6)}#hotbar .hb .hbx{color:#ff6a5a}#hotbar .hbplus{font:bold 1.5em Verdana,sans-serif;color:#ffd040;text-shadow:0 1px 0 #000}
 #hotbar .hb.near{box-shadow:0 0 0 2px var(--ink),0 0 .55em .2em #ffd040;animation:hbGlow 1s ease-in-out infinite alternate}@keyframes hbGlow{from{filter:brightness(1)}to{filter:brightness(1.35)}}
+#hotbar .hb.tutorial-tool{outline:2px solid #ffd966;outline-offset:1px}
 #hotbar .hb{position:relative}#hotbar .hb .pcd{position:absolute;inset:0;border-radius:inherit;background:conic-gradient(rgba(0,0,0,.65) var(--a),transparent 0);display:flex;align-items:center;justify-content:center;color:#fff;font:bold 1em Verdana,sans-serif;text-shadow:0 1px 0 #000;pointer-events:none}
 @media (orientation:landscape){body.hb8 #hotbar{transform:translateX(calc(-50% - 4.6em))}}@media (orientation:portrait){body.hb8 #hotbar .hb{width:2.6em;height:2.6em}}
 .slot .teq{position:absolute;top:1px;right:3px;color:#7aff8a;font:bold 10px Verdana,sans-serif;text-shadow:0 1px 0 #000;pointer-events:none}`; document.head.appendChild(st); }

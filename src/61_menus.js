@@ -63,6 +63,8 @@ function betterThanEquipped(id) { const it = ITEMS[id], cur = G.P.equip[it.slot]
 function skillDesc(id, r) { const s = SK[id], v = skillVal(id, Math.max(1, r)); return s.d.replace(/\{(\w+)\}/g, (_, k) => v[k] !== undefined ? (+v[k]).toFixed(v[k] % 1 ? 1 : 0) : '?'); }
 function renderSkills(B) {
   const P = G.P, br = BR[P.cls], ids = Object.keys(SK).filter(k => SK[k].cls === P.cls);
+  if (!ids.includes(skSel)) skSel = null;
+  const points = P.spts + (P.spts === 1 ? L2(' punto', ' point') : L2(' puntos', ' points'));
   const col = b => ids.filter(k => SK[k].b === b).sort((a, c) => SK[a].row - SK[c].row).map(k => { const s = SK[k], r = P.skills[k] || 0, can = !canLearn(k); const locked = P.lv < s.req || (s.pre && !P.skills[s.pre]); return `<button class="node ${r ? 'has' : ''} ${locked ? 'locked' : ''} ${skSel === k ? 'sel' : ''} ${can ? 'can' : ''} ${s.type}" data-k="${k}">${iconHTML(s.icon, 28)}<em>${r}/${s.max}</em>${s.type === 'pas' ? '<i class="pas">P</i>' : ''}</button>`; }).join('<div class="link"></div>');
   const slots = P.slots.map((id, i) => `<button class="sslot" data-i="${i}">${id ? iconHTML(SK[id].icon, 24) : '<span>' + (i + 1) + '</span>'}</button>`).join('');
   let det = '<p class="hint">Toca una habilidad para ver sus detalles. Ganas 1 punto por nivel.</p>';
@@ -71,9 +73,10 @@ function renderSkills(B) {
     <p>${esc(skillDesc(skSel, r || 1))}</p>${r && r < s.max ? `<p class="next">Siguiente rango: ${esc(skillDesc(skSel, r + 1))}</p>` : ''}
     ${s.type === 'act' ? `<div class="stats">${statLine('Maná', s.mp)}${statLine('Recarga', s.cd + ' s')}</div>` : ''}
     <div class="req ${P.lv < s.req ? 'bad' : ''}">Requiere nivel ${s.req}${s.pre ? ' · ' + SK[s.pre].n : ''}</div>
+    ${!P.quests.done.q1 && s.req === 1 && s.type === 'act' && !r ? `<p class="hint">${L2('Aprende la habilidad para colocarla en la primera casilla libre.', 'Learn the skill to put it in the first free slot.')}${P.cls === 'invocador' ? ' ' + L2('Derrota al primer Slime Verde del encargo de Mira para capturar un alma que puedas invocar.', 'Defeat the first Green Slime in Mira’s quest to capture a soul you can summon.') : ''}</p>` : ''}
     <div class="row"><button class="btn gold" id="learn" ${why ? 'disabled' : ''}>${why || (r ? 'Mejorar (+1)' : 'Aprender')}</button></div>
     ${s.type === 'act' && r ? `<p class="hint">Equipar en ranura:</p><div class="row">${[0, 1, 2, 3].map(i => `<button class="btn sm" data-eqs="${i}">${i + 1}${P.slots[i] === skSel ? ' ✓' : ''}</button>`).join('')}</div>` : ''}`; }
-  B.innerHTML = `<div class="skwrap"><div class="frame skL"><div class="skhead"><span class="pill big">${P.spts} puntos</span><div class="sslots">${slots}</div></div><div class="tree">${br.map((n, b) => `<div class="bcol"><h3>${n}</h3>${col(b)}</div>`).join('')}</div></div><div class="frame skR">${det}</div></div>${soulsHTML()}`; bindSouls(B);
+  B.innerHTML = `<div class="skwrap"><div class="frame skL"><div class="skhead"><span class="pill big">${points}</span><div class="sslots">${slots}</div></div><div class="tree">${br.map((n, b) => `<div class="bcol"><h3>${n}</h3>${col(b)}</div>`).join('')}</div></div><div class="frame skR">${det}</div></div>${soulsHTML()}`; bindSouls(B);
   $$('.node').forEach(b => b.onclick = () => { skSel = b.dataset.k; renderPanel(); sfx('ui'); });
   const l = $('#learn'); if (l) l.onclick = () => { learnSkill(skSel); renderPanel(); };
   $$('[data-eqs]').forEach(b => b.onclick = () => { const i = +b.dataset.eqs; const prev = P.slots.indexOf(skSel); if (prev >= 0) P.slots[prev] = null; P.slots[i] = skSel; uiDirty.hud = true; sfx('equip'); renderPanel(); });
@@ -151,12 +154,13 @@ function renderQuests(B) {
 }
 let qAbandon = null;
 // ---------- bestiary ----------
-let bSel = null, bReg = 'all';
+let bSel = null, bReg = 'all', bPage = 0;
+const BEST_PAGE_SIZE = 48;
 const AI_N = { passive: 'Pacífico', aggro: 'Agresivo', ranged: 'A distancia', charge: 'Embiste' };
 const BEST_MINI = new Map(); let BEST_TOK = 0;
 // retratos que pinta otra capa con los dibujos de Sergio (r133 / r143): aquí no se tocan
 // trabajo por trozos: lo que cabe en 8 ms al momento y el resto en los fotogramas siguientes; devuelve una promesa
-function bestChunk(items, fn) { let i = 0; return new Promise(res => { const step = () => { const t0 = performance.now(); while (i < items.length && performance.now() - t0 < 8) { const it = items[i++]; if (!it || it.isConnected === false) continue; try { fn(it); } catch (e) { } } if (i < items.length) requestAnimationFrame(step); else res(); }; step(); }); }
+function bestChunk(items, fn) { let i = 0; return new Promise(res => { const step = () => { const t0 = performance.now(); while (i < items.length && performance.now() - t0 < 8) { const it = items[i++]; if (!it || it.isConnected === false) continue; try { fn(it); } catch (e) { } } if (i < items.length) requestAnimationFrame(step); else res(); }; if (items.length) requestAnimationFrame(step); else res(); }); }
 const BEST_OWN = id => (typeof R133_OF !== 'undefined' && R133_OF.has(id)) || (typeof R143_OF !== 'undefined' && R143_OF.has(id));
 function renderBestiary(B) {
   const P = G.P, best = P.best || {};
@@ -170,8 +174,16 @@ function renderBestiary(B) {
   const inReg = e => bReg === 'all' || (bReg === 'cueva' && e.def.cave) || (bReg === 'dawn' && isDawn(e)) || (/^lv\d+$/.test(bReg) && (l => { const s = +bReg.slice(2); return s === 600 ? l >= 600 : l >= s && l < s + 100; })(lv0(e))) || (e.boss ? bossRegion(e.bid) === bReg : (e.def.reg || []).includes(bReg));
   const list = entries.filter(inReg).sort((a, b) => (a.boss - b.boss) || ((a.def.lv[0] || a.def.lv) - (b.def.lv[0] || b.def.lv)));
   const known = entries.filter(e => e.kills > 0).length;
-  if (!bSel || !entries.find(e => e.id === bSel)) bSel = list[0] && list[0].id;
-  const cur = entries.find(e => e.id === bSel);
+  const paged = B.id === 'encMobs';
+  const lastPage = Math.max(0, Math.ceil(list.length / BEST_PAGE_SIZE) - 1);
+  bPage = clamp(bPage, 0, lastPage);
+  const visible = paged ? list.slice(bPage * BEST_PAGE_SIZE, (bPage + 1) * BEST_PAGE_SIZE) : list;
+  const cur = visible.find(e => e.id === bSel) || visible[0];
+  bSel = cur?.id || null;
+  const pageControls = paged && lastPage > 0 ? `<div class="row">
+    <button class="btn sm" data-bpage="-1" ${bPage === 0 ? 'disabled' : ''}>‹ ${L2('Anterior', 'Previous')}</button>
+    <span class="pill" aria-live="polite">${bPage + 1}/${lastPage + 1}</span>
+    <button class="btn sm" data-bpage="1" ${bPage === lastPage ? 'disabled' : ''}>${L2('Siguiente', 'Next')} ›</button></div>` : '';
   const row = e => `<button class="bst ${bSel === e.id ? 'sel' : ''} ${e.kills ? '' : 'unk'} ${e.boss ? 'boss' : ''}" data-b="${e.id}"><canvas width="32" height="32" data-bc="${e.id}"></canvas><span><b>${e.kills ? esc(e.def.n) : '???'}</b><small>${e.boss ? 'Jefe · ' : ''}Nv. ${Array.isArray(e.def.lv) ? e.def.lv[0] + '–' + e.def.lv[1] : e.def.lv}</small></span></button>`;
   let det = '<p class="hint">Derrota enemigos para registrarlos.</p>';
   if (cur) { const D = cur.def, lv = Array.isArray(D.lv) ? Math.round((D.lv[0] + D.lv[1]) / 2) : D.lv, st = mobStats(D, lv, cur.boss); const k = cur.kills;
@@ -181,8 +193,9 @@ function renderBestiary(B) {
     det = `<div class="bhead"><canvas id="bBig" width="96" height="96"></canvas><div><h2>${k ? esc(D.n) : '???'}</h2><p class="sub">${cur.boss ? 'Jefe' : AI_N[D.ai] || ''} · Nivel ${Array.isArray(D.lv) ? D.lv[0] + '–' + D.lv[1] : D.lv}</p><p class="sub">${esc(where)}</p></div></div>
       <div class="stats">${statLine('Derrotados', fmt(k))}${k ? statLine('Vida (nv. ' + lv + ')', fmt(st.hp)) + statLine('Ataque', fmt(st.atk)) + statLine('Defensa', fmt(st.def)) + statLine('Experiencia', fmt(cur.boss ? Math.round(st.xp * 1.6) : st.xp)) : ''}${D.poison ? statLine('Efecto', 'Veneno') : D.burn ? statLine('Efecto', 'Quemadura') : ''}</div>
       <h3>Botín</h3><div class="rew bdrops">${drops}${extra}</div>${k && k < 5 && !cur.boss ? '<p class="hint">Derrota 5 para conocer las probabilidades de botín.</p>' : ''}${!k ? '<p class="hint">Aún no lo has derrotado. Búscalo en ' + esc(where || 'el mundo') + '.</p>' : ''}`; }
-  B.innerHTML = `<div class="bwrap"><div class="frame bL"><div class="chips"><button class="chip ${bReg === 'all' ? 'on' : ''}" data-br="all">Todos</button>${regs.map(R => `<button class="chip ${bReg === R.k ? 'on' : ''}" data-br="${R.k}">${esc(R.n)}</button>`).join('')}</div><p class="hint">Registrados: ${known}/${entries.length}</p><div class="blist">${list.map(row).join('')}</div></div><div class="frame bR">${det}</div></div>`;
-  $$('[data-br]', B).forEach(b => b.onclick = () => { bReg = b.dataset.br; bSel = null; sfx('ui'); renderPanel(); });
+  B.innerHTML = `<div class="bwrap"><div class="frame bL"><div class="chips"><button class="chip ${bReg === 'all' ? 'on' : ''}" data-br="all">Todos</button>${regs.map(R => `<button class="chip ${bReg === R.k ? 'on' : ''}" data-br="${R.k}">${esc(R.n)}</button>`).join('')}</div><p class="hint">Registrados: ${known}/${entries.length}</p>${pageControls}<div class="blist">${visible.map(row).join('')}</div></div><div class="frame bR">${det}</div></div>`;
+  $$('[data-br]', B).forEach(b => b.onclick = () => { bReg = b.dataset.br; bSel = null; bPage = 0; sfx('ui'); renderPanel(); });
+  $$('[data-bpage]', B).forEach(b => b.onclick = () => { bPage += Number(b.dataset.bpage); bSel = null; sfx('ui'); renderPanel(); });
   $$('[data-b]', B).forEach(b => b.onclick = () => { bSel = b.dataset.b; sfx('ui'); renderPanel(); });
   const drawMob = (cv, e, big) => { const A = mobAtlasFor(e.def.art); const x = cv.getContext('2d'); x.imageSmoothingEnabled = false; const s = Math.min(cv.width / A.fw, cv.height / A.fh) * (big ? 1 : 1.1); x.clearRect(0, 0, cv.width, cv.height); if (!e.kills) x.filter = 'brightness(0)'; x.drawImage(A.img, A.idx.idle * A.fw, 0, A.fw, A.fh, (cv.width - A.fw * s) / 2, cv.height - A.fh * s, A.fw * s, A.fh * s); x.filter = 'none'; };
   // 6.13: los retratos se dibujaban todos de golpe (~260 sprites, 2 s al abrir). Ahora se guardan ya dibujados (BEST_MINI)
@@ -190,15 +203,19 @@ function renderBestiary(B) {
   const byId = new Map(entries.map(e => [e.id, e])), cvs = $$('[data-bc]', B), tok = ++BEST_TOK;
   const drawMini = (cv, e) => { const key = e.id + (e.kills ? '' : ':?'); let c = BEST_MINI.get(key); if (!c) { c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; drawMob(c, e); BEST_MINI.set(key, c); } const x = cv.getContext('2d'); x.clearRect(0, 0, cv.width, cv.height); x.drawImage(c, 0, 0); };
   let bi = 0; const step = () => { if (tok !== BEST_TOK) return; const t0 = performance.now(); while (bi < cvs.length && performance.now() - t0 < 8) { const cv = cvs[bi++]; const id = cv.dataset.bc, e = cv.isConnected && byId.get(id); if (e && !BEST_OWN(id)) drawMini(cv, e); } if (bi < cvs.length) requestAnimationFrame(step); };
-  step();
-  const bb = $('#bBig'); if (bb && cur) drawMob(bb, cur, true);
+  const bb = B.querySelector('#bBig');
+  requestAnimationFrame(() => {
+    if (tok !== BEST_TOK || !bb?.isConnected || $('#panel').hidden && paged) return;
+    if (cur && !BEST_OWN(cur.id)) drawMob(bb, cur, true);
+    step();
+  });
 }
 function bossRegion(id) { const b = G.world.bosses.find(x => x.id === id); return b ? (regionAt(b.x, b.y) || {}).k : null; }
 const GUIDE = [
   ['Primeros pasos', 'Habla con los personajes que tienen <b>!</b> sobre la cabeza para recibir misiones. La misión que sigues aparece arriba a la izquierda y la <b>flecha dorada</b> alrededor de tu héroe apunta al objetivo (también en el minimapa). Cuando aparece <b>?</b> sobre alguien, vuelve a hablarle para cobrar la recompensa.'],
   ['Combate', 'Toca la <b>espada</b> para atacar (mantén pulsado para atacar seguido). El botón del <b>corredor</b> esquiva y te hace invulnerable un instante. Las habilidades se colocan en los botones redondos: aprende una en Habilidades y toca un botón vacío <b>+</b>.'],
   ['Subir de nivel', 'Ganas experiencia al derrotar enemigos, completar misiones y trabajar en los oficios. Cada nivel da puntos de <b>atributo</b> (Personaje) y de <b>habilidad</b>. Busca zonas acordes a tu nivel: el mapa muestra el rango de cada región. El nivel máximo es ' + MAXLV + '.'],
-  ['Oficios', 'Lleva <b>hacha</b>, <b>caña</b> y <b>pico</b> en la mochila (te los regala la Anciana Mira) y pulsa el botón de acción frente a un árbol, el agua o una veta. Los materiales mejores piden más nivel de oficio y mejor herramienta. Herrería, alquimia, cocina y joyería se hacen en las ciudades.'],
+  [L2('Oficios', 'Trades'), L2('Mira te da el <b>hacha</b>, la <b>caña</b> y el <b>pico</b>. Usa sus casillas en la barra inferior junto a un árbol, al agua o a una veta. Los materiales mejores requieren más nivel de oficio y mejores herramientas.', 'Mira gives you an <b>axe</b>, a <b>rod</b> and a <b>pickaxe</b>. Use their slots on the bottom bar near a tree, water or an ore vein. Better materials require higher trade levels and better tools.')],
   ['Equipo y forja', 'En la herrería se forjan armas, cascos, armaduras, grebas y botas. Cada pieza pide nivel, oro y a veces materiales. Todo lo que equipas se ve en tu personaje. En el <b>Armario</b> puedes ponerte cosméticos encima sin perder estadísticas.'],
   ['Viajar', 'Toca las <b>piedras de viaje</b> para activarlas; después puedes viajar entre ellas desde el mapa. Para llegar a otras tierras habla con la capitana Marina en Puerto Coral.'],
   ['Morir y guardar', 'Si caes, reapareces en la última ciudad y pierdes un poco de oro. La partida se guarda sola; descansar en la posada también guarda.'],

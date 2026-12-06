@@ -51,7 +51,8 @@ function captureSoul(m) {
   const P = G.P; if (P.cls !== 'invocador' || m.ghost || !soulDef(m)) return; P.souls = P.souls || [];
   const W = wInfo(P), ch = m.boss ? 1 : m.elite ? 0.6 : 0.2 + (pasSum('soulP') + (W.t || 0)) / 100;
   if (W.t) { const h = Math.round(P.S.maxhp * (1 + Math.floor(W.t / 5)) / 100); P.hp = Math.min(P.S.maxhp, P.hp + h); }
-  if (Math.random() > ch) return;
+  const firstTutorialSoul = !P.souls.length && P.quests.active.q1 && m.mid === 'slime_v';
+  if (!firstTutorialSoul && Math.random() > ch) return;
   const s = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), mid: m.mid, lv: m.lv, el: m.elite ? 1 : 0, b: m.boss ? 1 : 0 };
   P.souls.push(s); if (P.souls.length > SOUL_MAX) { P.souls.sort((a, b) => soulPower(b) - soulPower(a)); const out = P.souls.pop(); P.soulSet = (P.soulSet || []).filter(x => x !== out.id); }
   addFx({ type: 'bolt', x: m.x, y: m.y - 12, x2: P.x, y2: P.y - 14, dur: 0.35, col: '#7ac8ff' }); burst(P.x, P.y - 14, 8, { sp: 30, up: 30, g: -20, life: 0.6, c: ['#5ab0ff', '#d0f0ff'] });
