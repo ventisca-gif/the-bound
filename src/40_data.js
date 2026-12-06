@@ -137,7 +137,11 @@ const ACCS = [['acc_gel', 'Amuleto de Gel', { hpB: 120, def: 6 }, 8, 1], ['acc_b
   ['acc_vael', 'Corona de Vael', { crit: 10, atk: 90, def: 30 }, 60, 3], ['acc_hielo', 'Corazón de Escarcha', { def: 120, hpB: 1500 }, 74, 3], ['acc_dragon', 'Escama de Ignaroth', { atk: 220, crit: 8, hpB: 1000 }, 86, 4], ['acc_vinculo', 'Sello del Vínculo', { atk: 400, def: 200, hpB: 4000, mpB: 600, crit: 15 }, 98, 4],
   ['acc_insignia', 'Insignia Real', { def: 10, hpB: 100, spdB: 4 }, 9, 1], ['acc_cobre', 'Anillo de Cobre', { atk: 6 }, 5, 0], ['acc_plata', 'Anillo de Plata', { atk: 30, crit: 2 }, 30, 1], ['acc_mithril', 'Anillo de Mithril', { atk: 80, crit: 4, hpB: 400 }, 50, 2]];
 for (const [id, n, st, lv, rar] of ACCS) it(id, Object.assign({ n, t: 'acc', slot: 'acc', lv, price: 40 * lv * (rar + 1), icon: ['ring', rar], rar }, st));
-for (let k = 1; k <= 8; k++) it('frag' + k, { n: 'Fragmento del Vínculo ' + ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][k - 1], t: 'quest', stack: false, price: 0, icon: ['frag', k], rar: 4 });
+for (let k = 1; k <= 8; k++) {
+  const numeral = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][k - 1];
+  const name = k === 8 ? L2('Eco del Sello', 'Echo of the Seal') : L2('Fragmento del Sello ', 'Shard of the Seal ') + numeral;
+  it('frag' + k, { n: name, t: 'quest', stack: false, price: 0, icon: ['frag', k], rar: 4 });
+}
 // ---------- recipes ----------
 const RECIPES = []; // {id, job, out, n, lv (player lv), jlv (job lv), gold, mats:[[id,n]]}
 const TMATS = [null, [], [['ore1', 3]], [['ore2', 4], ['log2', 2]], [['ore2', 6], ['log3', 2], ['colmillo', 2]], [['ore3', 6], ['log3', 3], ['garra', 2]], [['ore4', 6], ['log4', 3], ['colmilloorco', 3]], [['ore5', 7], ['log5', 3], ['ecto', 3]], [['ore6', 7], ['log6', 3], ['nucleo', 2]], [['ore7', 6], ['log6', 4], ['cristalhielo', 3]], [['ore7', 9], ['log7', 4], ['escama', 2]], [['ore7', 12], ['log7', 6], ['escama', 4], ['esencia', 4]], [['ore8', 10], ['log8', 5], ['aguijon', 4]], [['ore9', 10], ['log9', 5], ['pieljaguar', 4], ['savia', 2]], [['ore10', 12], ['log10', 6], ['prisma', 4], ['polvoestelar', 2]], [['ore11', 14], ['log11', 6], ['esenciaeclipse', 5], ['ojovacio', 2]]];

@@ -172,15 +172,15 @@ function cnChapter(ch) {
 // prólogo: toda la historia en frases cortas
 function cnPrologue() { return [
   ['lienzo', L2('Antes de todo, solo había un Lienzo negro, infinito y en silencio.', 'Before everything, there was only a black Canvas, endless and silent.'), L2('El Libro del Vínculo', 'The Book of the Bond')],
-  ['nihil', L2('Ese silencio era alguien: Nihil, una conciencia que no quería ser vista.', 'That silence was someone: Nihil, a mind that did not want to be seen.')],
+  ['nihil', L2("Nihil era la conciencia del Lienzo. Cuando los Tejedores pintaron sobre él, vio que su mundo podía cambiar por voluntad ajena.", "Nihil was the mind of the Canvas. When the Weavers painted over it, Nihil saw that someone else could change its world.")],
   ['tejedores', L2('Llegaron los Tejedores y pintaron el mundo casilla a casilla. Por eso todo está hecho de cuadraditos.', 'The Weavers came and painted the world square by square. That is why everything is made of little squares.')],
   ['vinculo', L2('Ataron cada vida con un hilo de luz: el Vínculo. El hilo de los héroes llega al otro lado del cristal… hasta ti.', 'They tied every life with a thread of light: the Bond. The heroes\' thread reaches the other side of the glass… to you.')],
   ['celestia', L2('Vivían en Celestia, cinco islas sobre las nubes, donde el Gran Telar hilaba cada vida nueva.', 'They lived in Celestia, five islands above the clouds, where the Great Loom spun every new life.')],
   ['alados', L2('Del hilo sobrante nacieron los Alados, guardianes del cielo.', 'From the spare thread the Winged were born, guardians of the sky.')],
-  ['guerra', L2('Nihil susurró al Tejedor Aurel: «Te están mirando». Aurel cortó su hilo y se convirtió en el Desatado.', 'Nihil whispered to the Weaver Aurel: "They are watching you." Aurel cut his thread and became the Unbound.')],
+  ['guerra', L2("Hace ocho mil años, Nihil hizo que Aurel dudara de si sus decisiones eran suyas: «Te están mirando». Aurel cortó su hilo y se convirtió en el Desatado.", "Eight thousand years ago, Nihil made Aurel doubt whether his choices were his own: “They are watching you.” Aurel cut his thread and became the Unbound.")],
   ['sello', L2('Los Tejedores gastaron su luz en encerrarlo con un Sello de siete fragmentos. Siete guardianes los custodiaron… y se torcieron.', 'The Weavers spent their light locking him away with a Seal of seven shards. Seven guardians kept them… and were twisted.')],
   ['origen', L2('El último Tejedor guardó su luz en un hilo vacío, en Albor: «Para quien venga del otro lado». Alguien lo tocó. Ese hilo eres tú.', 'The last Weaver kept his light in an empty thread, in Albor: "For whoever comes from the other side." Someone touched it. That thread is you.')],
-  ['corona', L2('Ahora Nihil ha subido a la Corona del Cielo para deshacer el mundo. Solo un hilo que llegue al otro lado puede pararlo.', 'Now Nihil has climbed to the Crown of the Sky to undo the world. Only a thread that reaches the other side can stop it.')],
+  ['corona', L2("En la Corona del Cielo, Nihil quiere usar el Gran Telar para deshacer todo hilo que alguien pueda sostener. Un hilo que llega al otro lado puede detenerlo.", "In the Crown of the Sky, Nihil wants to use the Great Loom to unravel every thread someone else could hold. A thread reaching beyond the glass can stop it.")],
   ['heroe', L2('Mientras alguien juegue, el Lienzo no volverá a quedarse negro.', 'As long as someone keeps playing, the Canvas will never go black again.')],
 ].map(([s, txt, title]) => ({ s, txt, title: title || '' })); }
 

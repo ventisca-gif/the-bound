@@ -110,7 +110,15 @@ function objText(Q, i) {
   switch (o.t) { case 'kill': return 'Derrota ' + (o.m ? MOBS[o.m].n : famName(o.fam)) + pr; case 'boss': return 'Derrota a ' + BOSSES[o.b].n + pr; case 'talk': return 'Habla con ' + NPCS[o.npc].n + pr; case 'item': return 'Consigue ' + ITEMS[o.it].n + pr; case 'job': return (o.job === 'pesca' ? 'Pesca' : o.job === 'tala' ? 'Tala' : o.job === 'mineria' ? 'Mina' : 'Recolecta') + (o.tier ? ' (nivel ' + o.tier + '+)' : '') + pr; case 'craft': return 'Fabrica ' + (ITEMS[o.it] ? ITEMS[o.it].n : 'un arma') + pr; case 'level': return 'Alcanza el nivel ' + n; }
   return '';
 }
-function famName(f) { return { slime: 'slimes', lobo: 'lobos', hongo: 'hongos', cangrejo: 'cangrejos', goblin: 'goblins', bandido: 'bandidos', orco: 'orcos', esqueleto: 'esqueletos', fantasma: 'espectros' }[f] || f; }
+function famName(f) {
+  const names = {
+    slime: 'slimes', lobo: L2('lobos', 'wolves'), hongo: L2('hongos', 'mushrooms'),
+    cangrejo: L2('cangrejos', 'crabs'), goblin: 'goblins', bandido: L2('bandidos', 'bandits'),
+    orco: L2('orcos', 'orcs'), esqueleto: L2('esqueletos', 'skeletons'),
+    fantasma: L2('espectros', 'wraiths'), marino: L2('criaturas marinas', 'sea creatures'),
+  };
+  return names[f] || f;
+}
 // ---------- minimap ----------
 let mmBase = null;
 function buildMinimapBase() {
