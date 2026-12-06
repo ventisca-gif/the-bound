@@ -175,10 +175,10 @@ function passEvent(k, a) {
 // ---------- panels ----------
 function renderPass(B) {
   const P = G.P, S = passState(); P.dances = P.dances || ['clasico'];
-  const ms = S.ms.map(m => { const t = PM[m.i]; return `<div class="srow"><div class="sn"><b>${esc(msText(m))}</b><small>${Math.min(m.p, t[2])}/${t[2]} · +${t[3]} PB</small><div class="bar xp"><i style="width:${(100 * Math.min(1, m.p / t[2])).toFixed(0)}%"></i></div></div></div>`; }).join('');
+  const ms = S.ms.map(m => { const t = PM[m.i]; return `<div class="srow"><div class="sn"><b>${esc(msText(m))}</b><small>${Math.min(m.p, t[2])}/${t[2]} · +${t[3]}${L2(' PB', ' BP')}</small><div class="bar xp"><i style="width:${(100 * Math.min(1, m.p / t[2])).toFixed(0)}%"></i></div></div></div>`; }).join('');
   const track = PR.map((r, i) => { const lv = i + 1, got = S.lv >= lv; return `<div class="pr ${got ? 'got' : ''} ${lv === S.lv + 1 ? 'next' : ''} ${r[0] === 'pet' ? 'pet' : ''}"><small>Nv.${lv}</small>${iconHTML(prIcon(r), 24)}<span>${esc(prName(r))}</span>${got ? '<b>✓</b>' : ''}</div>`; }).join('');
   const dances = Object.keys(DANCES).map(k => `<button class="btn sm ${P.dances.includes(k) ? '' : 'dim'}" data-dz="${k}" ${P.dances.includes(k) ? '' : 'disabled'}>${esc(DANCES[k].n)}${P.dances.includes(k) ? '' : ' 🔒'}</button>`).join('');
-  B.innerHTML = `<div class="frame passw"><div class="phead"><h3>Pase de Batalla · Temporada del Volcán</h3><div class="pl"><b>Nivel ${S.lv}/${PASS_LV}</b><div class="bar xp big"><i style="width:${S.lv >= PASS_LV ? 100 : (100 * S.xp / PASS_XP).toFixed(1)}%"></i></div><small>${S.lv >= PASS_LV ? '¡Pase completado!' : S.xp + '/' + PASS_XP + ' PB'}</small></div></div>
+  B.innerHTML = `<div class="frame passw"><div class="phead"><h3>Pase de Batalla · Temporada del Volcán</h3><div class="pl"><b>Nivel ${S.lv}/${PASS_LV}</b><div class="bar xp big"><i style="width:${S.lv >= PASS_LV ? 100 : (100 * S.xp / PASS_XP).toFixed(1)}%"></i></div><small>${S.lv >= PASS_LV ? '¡Pase completado!' : S.xp + '/' + PASS_XP + L2(' PB', ' BP')}</small></div></div>
     <p class="hint">Ganas puntos del pase (PB) jugando: derrotando enemigos, con misiones de la historia, oficios y pesca, y sobre todo completando las misiones del pase. Las recompensas se reciben solas al subir de nivel.</p>
     <h3>Misiones del pase</h3><div class="slist">${ms}</div><h3>Recompensas</h3><div class="ptrack">${track}</div><h3>Tus bailes</h3><div class="row wrap">${dances}</div></div>`;
   $$('[data-dz]', B).forEach(b => b.onclick = () => { closePanel(); doDance(b.dataset.dz); });

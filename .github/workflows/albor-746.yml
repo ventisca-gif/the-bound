@@ -1,0 +1,46 @@
+name: Package The Bound 7.46
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/albor-746.yml']
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'release-746-albor'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify the update
+        run: |
+          mkdir -p tools/i18n/vendor
+          npm pack acorn@8.14.0
+          tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > tools/i18n/vendor/acorn.js
+          python3 tools/dev/release.py
+          python3 - <<'PY'
+          import gzip, hashlib, json
+          from pathlib import Path
+          root = Path('update')
+          m = json.loads((root / 'version.json').read_bytes())
+          assert (m['ver'], m['build']) == ('7.46', 368)
+          html, gz = [(root / m[k]).read_bytes() for k in ('file', 'gz')]
+          assert gzip.decompress(gz) == html
+          assert len(html) == m['size'] and hashlib.sha256(html).hexdigest() == m['sha256']
+          assert len(gz) == m['gzSize'] and hashlib.sha256(gz).hexdigest() == m['gzSha256']
+          PY
+      - name: Add the update to the release branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add update/thebound.html update/thebound.html.gz update/version.json
+          git commit -m 'Package The Bound 7.46 update'
+          git push origin HEAD:refs/heads/release-746-albor

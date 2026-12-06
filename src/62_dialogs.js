@@ -30,6 +30,25 @@ function dialogMenu(greet, keepText) {
   for (const id in P.quests.active) { const Q = QD(id); if (!Q.board && questReady(id) && sameNpc(turnInNpc(Q), npc.id)) opts.push({ label: '<b class="q">?</b> Completar: ' + esc(Q.n), cls: 'quest', fn: () => showLines(Q.done || ['¡Bien hecho!'], () => { completeQuest(id); dialogMenu(); }) }); }
   for (const id of (def.quests || [])) if (canOffer(id)) { const Q = QUESTS[id]; opts.push({ label: '<b class="q">!</b> ' + esc(Q.n) + (Q.main ? ' <i>(historia)</i>' : ''), cls: 'quest', fn: () => showLines(Q.offer, () => offerQuest(id)) }); }
   for (const id in P.quests.active) { const Q = QD(id); if (!Q.board && !questReady(id) && sameNpc(turnInNpc(Q), npc.id) && Q.prog) opts.push({ label: '… ' + esc(Q.n), fn: () => showLines(Q.prog, () => dialogMenu()) }); }
+  if (npc.id === 'mira' && !P.quests.done.q1) {
+    if (P.cls === 'transmutador' && typeof tmPickOpen === 'function') {
+      opts.unshift({ label: L2('Probar el Brazalete de núcleos', 'Try the Core Bracelet'), icon: ['star', '#8ed344'], fn: () => {
+        closeDialog();
+        tmPickOpen(true);
+        toast(L2('Elige una forma, toca Transformar y prueba su primera técnica.', 'Choose a form, tap Transform, then try its first technique.'), 'info', 6);
+      } });
+    } else if (!P.slots.some(id => SK[id]?.type === 'act')) {
+      const skill = Object.values(SK).find(s => s.cls === P.cls && s.type === 'act' && s.req === 1 && !s.pre && !s.fruit);
+      if (skill && (P.skills[skill.id] || !canLearn(skill.id))) opts.unshift({
+        label: L2('Tu primera habilidad', 'Your first skill') + ' · ' + esc(skill.n), icon: skill.icon,
+        fn: () => {
+          skSel = skill.id;
+          openPanel('skills');
+          if (P.skills[skill.id] && !P.slots.includes(skill.id)) toast(L2('Elige una casilla para equipar tu habilidad.', 'Choose a slot to equip your skill.'), 'info');
+        },
+      });
+    }
+  }
   const town = P.inside ? townOfInterior(P.inside) : 'albor';
   if (def.shop === 'store') { opts.push({ label: 'Comprar', icon: ['coin'], fn: () => openShop('store', town) }); opts.push({ label: 'Vender', icon: ['bag'], fn: () => openShop('sell', town) }); }
   if (def.shop === 'smith') { opts.push({ label: 'Forjar armas y armaduras', icon: ['anvil'], fn: () => openCraft('herreria', town) }); opts.push({ label: 'Mejorar equipo (+1 a +10)', icon: ['stone', '#8ad0ff'], fn: () => openUpgrade() }); opts.push({ label: 'Vender', icon: ['bag'], fn: () => openShop('sell', town) }); }

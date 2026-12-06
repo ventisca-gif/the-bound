@@ -1,23 +1,23 @@
 {
- "build": 367,
- "ver": "7.45",
+ "build": 368,
+ "ver": "7.46",
  "date": "2026-12-05",
  "file": "thebound.html",
- "size": 87864233,
- "sha256": "ae9701dff01f447c66bb75177685d0c4a7a114a547d7245df8babb443c8af024",
+ "size": 87868895,
+ "sha256": "140b1fb057124f2ff9d67f2289608c81ef3170b12ab2f1f3ccd022ea0d121b42",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60556862,
- "gzSha256": "f5ed68199ce06fe1bda941a720f0d19ed07f2c1c8224a44cf5f3d5788f89246b",
+ "gzSize": 60559366,
+ "gzSha256": "d4be1e0cec8a0e0e93f0636c4e3a91a0999ea47291cde98997f41a5519e8eed8",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "La Historia del Vínculo reúne la campaña y sus epílogos. El prólogo, los diálogos y las crónicas aclaran el Sello, los guardianes y a Nihil.",
-   "Misiones de historia muestra el siguiente encargo, sus requisitos y la flecha dorada. Se corrigieron textos en español e inglés."
+   "Mira guía la primera habilidad de cada clase y el Brazalete del Transmutador. Oficios del Valle destaca las herramientas y la forja deja listo el acceso al Rey Slime.",
+   "La Enciclopedia abre en páginas y carga sus retratos por partes. Se pulieron los textos del inicio, Relaciones, Habilidades, Pases y Tienda."
   ],
   "en": [
-   "The Story of the Bond brings the campaign and its epilogues together. The prologue, dialogue and chronicles clarify the Seal, its guardians and Nihil.",
-   "Story Quests now shows the next quest, its requirements and the golden arrow. Spanish and English text fixes."
+   "Mira guides each class to its first skill and shows the Transmutador’s Core Bracelet. Valley Trades highlights the tools, and forging prepares you to face the Slime King.",
+   "The encyclopedia opens in pages and loads portraits in batches. Polished onboarding, Relationships, Skills, Passes and Shop text."
   ]
  }
 }

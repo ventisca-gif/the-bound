@@ -13,7 +13,7 @@ for (const [id, item] of Object.entries(ITEMS)) {
   const newId = id.replace('guerrero', 'transmutador');
   ITEMS[newId] = { ...item, id: newId, cls: 'transmutador' };
   const recipe = RECIPES.find(r => r.out === id);
-  if (recipe) RECIPES.push({ ...recipe, id: recipe.id + '_tm', out: newId });
+  if (recipe) RECIPES.push({ ...recipe, id: recipe.id + '_tm', out: newId, cls: 'transmutador' });
 }
 hookAfter('newPlayer', P => {
   if (P.cls === 'transmutador') { P.app.tmOutfit = true; P.app.tmForm = 'ascua'; }
