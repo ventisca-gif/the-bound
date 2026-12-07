@@ -13,6 +13,8 @@ The Bound es un RPG 2D de mundo abierto con movimiento en cuatro direcciones.
 
 Antes de armar cada AAB de Play pasa `python3 tools/play/franquicias.py file://$PWD/dist/play_test.html`: debe decir 0 avisos. Si se añade una franquicia nueva al APK original, añade sus nombres a `tools/play/franquicias.txt`; lo que comparta archivo con lo original se renombra en `tools/play/src/post_30_sin_franquicias.js` o con `tools/play/reemplazos.txt`.
 
+Las últimas versiones de cada edición y la tabla de diferencias están al principio de `docs/NOTAS.md`: compruébalas siempre. Play tampoco lleva contenido que suba la edad (p. ej. las citas ilustradas con bikini de la 7.41/7.42).
+
 Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/excluir.txt` si cae en un archivo que Play Store usa). **Nunca** cambies el actualizador, el APK original ni su clave por culpa de la edición Play Store. Antes de tocar `build.py`, comprueba que `python3 build.py` sigue saliendo idéntico.
 
 ## Sprites, ropa y efectos de ataque
