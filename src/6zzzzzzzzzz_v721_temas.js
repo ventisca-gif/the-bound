@@ -65,8 +65,10 @@ function uitCss(t) { const F = uitFrame(t.m1, t.m2, t.gem, t.bg, t.flat), dark =
  #panel{background:radial-gradient(ellipse at 50% 0,${t.m1}cc,#06050a 70%)!important}`; }
 function uitCur() { const k = SETTINGS.uiTheme; return Object.hasOwn(UIT, k) ? k : 'clasica'; }
 const UIT_BTN = { bAtk: 'sword', bDash: 'run', bBlk: 'shield', bBld: 'hammer', bEmo: 'smile' };
-function uitApply() { const k = uitCur(), t = k === 'albor' ? null : UIT[k]; uitAlborApply(k === 'albor'); let st = document.getElementById('uitCss');
-  if (!t) { if (st) st.remove(); for (const id in UIT_BTN) { const b = document.getElementById(id); if (b && b.dataset.uitO != null) { b.innerHTML = b.dataset.uitO; delete b.dataset.uitO; delete b.dataset.uit; } } return; }
+function uitApply() { const k = uitCur(), t = k === 'albor' ? null : UIT[k]; let st = document.getElementById('uitCss');
+  // Albor pone su símbolo DESPUÉS de devolver los botones originales (antes se borraba al restaurar y el dash quedaba vacío)
+  if (!t) { if (st) st.remove(); for (const id in UIT_BTN) { const b = document.getElementById(id); if (b && b.dataset.uitO != null) { b.innerHTML = b.dataset.uitO; delete b.dataset.uitO; delete b.dataset.uit; } } uitAlborApply(k === 'albor'); return; }
+  uitAlborApply(false);
   if (!st) { st = document.createElement('style'); st.id = 'uitCss'; document.head.appendChild(st); } if (st.dataset.k !== k) { st.textContent = uitCss(t); st.dataset.k = k; }
   for (const id in UIT_BTN) { const b = document.getElementById(id); if (!b || (b.dataset.uit === k && b.querySelector('svg[data-uit]'))) continue; if (b.dataset.uitO == null) b.dataset.uitO = b.innerHTML;
     b.dataset.uit = k; b.innerHTML = uitSvg(UIT_BTN[id], id === 'bAtk' && t.icAtk ? t.icAtk : t.ic, t.glow).replace('<svg ', '<svg data-uit="1" '); } }

@@ -111,7 +111,7 @@ body.uit-albor #hud #hotbar .hb {background:linear-gradient(#302636,#1c1723);bor
 body.uit-albor #hud #acts .rb {border:2px solid #90785f; box-shadow:0 0 0 2px #1c1520,0 3px 6px #100d12b0; background:radial-gradient(circle at 40% 30%,#453448,#211a2b 75%);}
 body.uit-albor #hud #acts #bAtk {border-color:var(--tb-gold); background:radial-gradient(circle at 40% 30%,#604933,#2d2231 80%);}
 body.uit-albor #hud #acts #bDash {border-color:#8ebdc2; background:radial-gradient(circle at 40% 30%,#3e6268,#232c39 80%);}
-body.uit-albor #bDash > .ico {display:none;}
+body.uit-albor #bDash:has(.tb-symbol) > .ico {display:none;}
 body.uit-albor .tb-symbol {width:19px;height:19px;image-rendering:pixelated;object-fit:contain; flex-shrink:0;pointer-events:none;}
 body.uit-albor #bDash .tb-symbol {width:24px;height:24px;position:relative;}
 
