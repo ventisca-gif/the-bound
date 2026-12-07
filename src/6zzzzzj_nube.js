@@ -104,7 +104,7 @@ function nubeApply(d, code) {
 
 // ---------- pantalla de título: botón ☁ Nube en la barra de cuenta ----------
 hookAround('accBarHTML', next => {
-  if (accUI === 'nubeHelp') return `<div class="accForm" style="max-height:60vh;overflow:auto;text-align:left"><b>${L2('¿Cómo funciona la nube?', 'How does the cloud work?')}</b>${NUBE_GUIA().map(t => `<small class="hint" style="display:block;margin:.35em 0;text-align:left">${esc(t)}</small>`).join('')}<div class="row"><button class="btn sm gold" id="nubeBack">${L2('Volver', 'Back')}</button></div></div>`;
+  if (accUI === 'nubeHelp') return `<div class="accForm" style="max-height:60vh;overflow:auto;text-align:left"><b style="flex:none">${L2('¿Cómo funciona la nube?', 'How does the cloud work?')}</b>${NUBE_GUIA().map(t => `<small class="hint" style="display:block;flex:none;margin:.35em 0;line-height:1.4;text-align:left">${esc(t)}</small>`).join('')}<div class="row" style="flex:none"><button class="btn sm gold" id="nubeBack">${L2('Volver', 'Back')}</button></div></div>`;
   if (accUI === 'nube') {
     const c = nubeGet();
     return `<div class="accForm"><b>${L2('Partida en la nube', 'Cloud save')}</b>

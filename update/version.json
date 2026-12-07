@@ -1,25 +1,31 @@
 {
- "build": 371,
- "ver": "7.49",
+ "build": 372,
+ "ver": "7.50",
  "date": "2026-12-07",
  "file": "thebound.html",
- "size": 88521572,
- "sha256": "84d63859508d2511763c0807069ef3673446a16ff07d90905654e308c9572b20",
+ "size": 88801319,
+ "sha256": "c9ec26cd13e63cbb57c63c7e8d4553e7ed48c9cff046383942780dcc29583538",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61045035,
- "gzSha256": "59042790f141d86baf04d271699be49d6db446f9c0810f79387471968817da3f",
+ "gzSize": 61246611,
+ "gzSha256": "1d6608b753dc0e94aa6292258e12d80f2dc9b2eaaefcb37d10766bdd763f38b6",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Iconos nuevos para las 146 habilidades de las 7 clases y sus evoluciones: cada una tiene su propio dibujo con marco dorado, también en los botones del combate.",
-   "Cada bolsa de oro de la tienda (anuncio o «Reclamar») da mucho más: el 60 % del regalo diario.",
-   "Arreglado el botón de esquivar, que se quedaba sin icono al pasar de un tema de color a Ocaso de Albor."
+   "Torre de los Portales renovada: suelo de piedra con alfombra y runas, tablón con el mapa de la torre y un botón 🏛 en ▦ Atajos para ir a cualquier nivel.",
+   "Mazmorras de 3 tramos: cada portal empieza con dos caminos cortos de escenarios distintos (cristal, magma, cripta, hongos, hielo, ruinas o raíces) antes de la sala del jefe. El portal del fondo de cada camino se abre al derrotar a sus enemigos.",
+   "Tres salas nuevas en la torre con todos los modos online y un NPC para cada uno: Torneos y Guerra, Gremios y Encuentros, Oficios y Festejos.",
+   "Iconos pintados redondos para los botones de técnica del arma (uno por tipo de arma: Tajo Cruzado, Estocada Larga, Siega…), posturas y parry.",
+   "Arreglado: el tajo de las armas salía encima del personaje con una segunda arma dibujada; ahora sale delante, en la dirección del golpe.",
+   "Arreglado: la guía «¿Cómo funciona la nube?» del título tenía las líneas montadas unas sobre otras."
   ],
   "en": [
-   "New icons for all 146 skills of the 7 classes and their evolutions: each one has its own art with a golden frame, also on the combat buttons.",
-   "Each bag of gold in the shop (ad or «Claim») gives much more: 60% of the daily gift.",
-   "Fixed the dodge button losing its icon when switching from a colour theme to Albor Dusk."
+   "Portal Tower revamped: stone floor with carpet and runes, a board with the tower map and a 🏛 button in ▦ Shortcuts to go there at any level.",
+   "3-stretch dungeons: every portal starts with two short paths of different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) before the boss room. The portal at the end of each path opens when you defeat its enemies.",
+   "Three new tower halls with every online mode and an NPC for each one: Tournaments and War, Guilds and Gatherings, Trades and Feasts.",
+   "Round painted icons for the weapon technique buttons (one per weapon type: Cross Slash, Long Thrust, Reap…), stances and parry.",
+   "Fixed: the weapon slash appeared on top of the character with a second weapon drawn; now it appears in front, in the direction of the hit.",
+   "Fixed: the “How does the cloud work?” guide on the title screen had its lines overlapping."
   ]
  }
 }
