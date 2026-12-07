@@ -53,3 +53,9 @@ Salida: `out/bNNN.tsv`, una línea por id: `id<TAB>pt<TAB>ja<TAB>tr<TAB>fr<TAB>d
 - bearer (of the mark): portador(a) · 印の持ち主 · işaret taşıyıcısı · porteur / porteuse · Träger(in)
 - shards (story): fragmentos · 欠片 · parçalar · éclats · Splitter
 - Nhar (Seal at Nhar): o Selo de Nhar · Nharの封印 · Nhar Mührü · le Sceau de Nhar · das Siegel von Nhar
+- the Canvas (lore): a Tela · キャンバス · Tuval · la Toile · die Leinwand
+- Ventisca (creator): keep "Ventisca" in all languages
+- Great Loom: Grande Tear · 大織機 · Büyük Tezgâh · Grand Métier · Großer Webstuhl
+- the Winged: os Alados · 翼ある者たち · Kanatlılar · les Ailés · die Geflügelten
+- Cloud Stairway: Escadaria das Nuvens · 雲の階段 · Bulut Merdiveni · Escalier des Nuages · Wolkentreppe
+- Book of the Bond: Livro do Vínculo · 絆の書 · Bağ Kitabı · Livre du Lien · Buch des Bandes
