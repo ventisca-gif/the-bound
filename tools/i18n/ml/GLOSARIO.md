@@ -49,3 +49,7 @@ Salida: `out/bNNN.tsv`, una línea por id: `id<TAB>pt<TAB>ja<TAB>tr<TAB>fr<TAB>d
 - Ember Island / Ember Port: Ilha das Brasas / Porto das Brasas · 燃えさし島 / 燃えさし港 · Kor Adası / Kor Limanı · Île des Braises / Port des Braises · Gluteninsel / Gluthafen
 - Battle Pass (BP): Passe de batalha (PB) · バトルパス (BP) · Savaş bileti (BP) · Passe de combat (PC) · Battle Pass (BP)
 - pet: mascote · ペット · evcil hayvan · familier · Haustier
+- the mark (of the Bond): a marca · 印 · işaret · la marque · das Mal
+- bearer (of the mark): portador(a) · 印の持ち主 · işaret taşıyıcısı · porteur / porteuse · Träger(in)
+- shards (story): fragmentos · 欠片 · parçalar · éclats · Splitter
+- Nhar (Seal at Nhar): o Selo de Nhar · Nharの封印 · Nhar Mührü · le Sceau de Nhar · das Siegel von Nhar
