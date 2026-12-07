@@ -1,190 +1,199 @@
-8227	We share the hall today. Every artist needs space and every audience its moment.
-8228	Do you also hear the rain as if it had a rhythm?
-8229	If you see me in the little outfit, do not laugh: it is comfortable for walks.
-8230	Thank you for listening to the very last note.
-8231	blue flowers and crystals
-8232	STELLA☆LINK hall, Akihabara (Japan), blue rose corner
-8233	Ado · game style
-8234	Today I do not want to sing for a full hall. I want to sing softly for you. ♥
-8235	Your hand makes no sound, but when you give it to me everything becomes quiet.
-8236	I rehearsed how to say I missed you. When I saw you I forgot the words.
-8237	When the concert ends, shall we go home together?
-8238	If our family were a song, I would want to hear it every morning.
-8239	I do not need spotlights when you smile like that. ♥
-8240	End the current performance or say goodbye to Ado before the concert.
-8241	Ado is performing. End her show with Akane.
-8242	End Ado concert
-8243	Watch Ado · Blue rose
-8244	Talk about the next concert
-8245	Akane reserves this same stage for me. The others perform first; when my turn comes, there will be space to hear my voice.
-8246	Ado waits on the right side of STELLA☆LINK in Akihabara, Japan. Talk to Akane for her 90-second show on the existing stage.
-8247	Her detailed design is the default. As your partner her Wardrobe also includes the small style. She shares trust, love, gifts, walks, hugs, kisses, carrying, marriage and family.
-8248	The Ado hairstyle is appended to both catalogs and fits all five bodies. Original or custom dye. Children mix both parents hair, eyes and skin.
-8249	That was not in rehearsal… You made me blush.
-8250	If you say it while looking at me like that, I will forget the chorus.
-8251	Stay a little longer. I do not want this conversation to end yet.
-8252	Give me a little time. I would rather get to know you slowly.
-8253	The blue rose
-8254	It reminds me that being different can also be beautiful.
-8255	You do not need to bring me an impossible rose. Coming back to say hello is enough.
-8256	After the stage
-8257	I take off my shoes, make something warm and stop counting beats.
-8258	I find it hard to sleep right after singing. Will you walk with me?
-8259	Her dream family
-8260	A house where nobody is afraid of singing off key. That is how I imagine it.
-8261	If we have children someday, I want to hear their own songs. They do not have to sing like me.
-8262	Equipped appearance
-8263	Front, left, right and back
-8264	GOLD
-8265	Fine timber: your Woodcutting goods are worth 20% more
-8266	Streak: 15% double goods in the workshop
-8267	Nuggets: 6% chance to find gold when mining
-8268	Pure metal: Mining goods worth 20% more
-8269	Giant fish on the wall
-8270	Fish market: Fishing goods worth 20% more
-8271	Coins in the net: 6% chance of gold
-8272	Masterpiece: garden in a bottle
-8273	Apothecary: Herbalism goods worth 20% more
-8274	Box of nails
-8275	Guild seal: Smithing goods worth 20% more
-8276	Secret formula: Alchemy goods worth 20% more
-8277	Box of biscuits
-8278	Regulars: Cooking goods worth 20% more
-8279	Tips: 6% chance of gold when cooking
-8280	Collectors: Digging goods worth 20% more
-8281	Buried treasure: 6% chance of gold
-8282	Farmers market: Farming goods worth 20% more
-8283	Maker's mark: Jewelcrafting goods worth 20% more
-8284	Haute couture: Tailoring goods worth 20% more
-8285	Ship in a bottle
-8286	Reef treasure: 6% chance of gold
-8287	Sea collector: Diving goods worth 20% more
-8288	Portrait of the queen
-8289	Keepsake: 
-8290	Cap: 
-8291	Uniform: 
-8292	Shoes: 
-8293	+10% XP in this job
-8294	Pricier keepsakes: goods worth 20% more
-8295	Tips: 6% chance of gold while working
-8296	Requires Cooking 
-8297	Crafted good: sell it, gift it, use it for orders or put it in your shop.
-8298	Double!
-8299	+0.1% attack (max +1% with 10 jobs)
-8300	…and 
-8301	 more unlocks (see Jobs).
-8302	Good
-8303	Clothing
-8304	Perk
-8305	Dish
-8306	guild unlocks
-8307	Guild Clerk
-8308	Crafters Guild
-8309	Every job has its reward. Even the humblest one.
-8310	Looking for work? I have fresh orders every day.
-8311	Guild orders
-8312	Crafts workshop
-8313	Job masteries
-8314	Worth
-8315	Goods from every job. They sell well and are used for orders and your shop. Furniture and clothes: Workbench and Wardrobe.
-8316	Each rank raises the job cap by 10 levels (up to 105) and gives +15% XP for that job. Woodcutting, Mining, Fishing and Farming have their own masters.
-8317	View
-8318	Three new orders every day. They pay more than the shop and give job XP.
-8319	job XP
-8320	Deliver
-8321	Wool
-8322	Honey jar
-8323	Black truffle
-8324	Guild medal
-8325	Already collected today. Come back tomorrow.
-8326	Collect: 
-8327	Your shop counter
-8328	Your shop
-8329	Put goods on sale: neighbours come by and buy on their own, even while you are away. Crafted goods and dishes sell at nearly full value (the rest at 60%). Trading sells faster.
-8330	You sold
-8331	items since your last visit.
-8332	In the till
-8333	On sale
-8334	each
-8335	Nothing on sale.
-8336	Your inventory
-8337	Stock
-8338	Artisan
-8339	Raise a job to level 50.
-8340	Grand Master Artisan
-8341	Raise a job to level 75.
-8342	Pride of the Guild
-8343	Have 10 jobs at level 50.
-8344	Neighbourhood Grocer
-8345	Sell 100 items in your shop.
-8346	Museum Patron
-8347	Complete an Albor Museum collection.
-8348	Crafts Champion
-8349	Win 5 crafts tournaments.
-8350	Fish of the realms
-8351	Finds and relics
-8352	Gems and sea treasures
-8353	Craft masterpieces
-8354	Farm pantry
-8355	Museum statue: 
-8356	Curator Elvira
-8357	Albor Museum
-8358	Albor was an observatory. Now we keep what the world makes with its hands.
-8359	Someone will see every piece you donate tomorrow.
-8360	Museum collections
-8361	Donate one of each piece to complete a collection. When complete: gold, a title and a statue for your home.
-8362	Reward
-8363	Gold border: you have it and can donate it.
-8364	Collection complete!
-8365	Short route (Albor - Port)
-8366	Desert route
-8367	Five realms route
-8368	Caravan on the road
-8369	Back in
-8370	minutos (cuenta aunque no juegues).
-8371	minutes (it counts even while you are away).
-8372	The caravan is back!
-8373	You earned
-8374	Great
-8375	Trade caravan
-8376	Choose crafted goods, dishes or farm goods and a route. The caravan sells them far away and comes back with more gold; on long routes, sometimes with something rare.
-8377	You have no goods.
-8378	Cargo value
-8379	rare chance
-8380	Send
-8381	The caravan has left!
-8382	 bought 
-8383	Purchase received: 
-8384	The offer was gone. Your gold is refunded.
-8385	The seller did not answer. Your gold is refunded.
-8386	Player market
-8387	Post offers and players connected with you (WiFi or online) can buy them. Gold changes hands only when the seller delivers.
-8388	You are not connected to anyone: your offers will show once you connect.
-8389	Other players’ offers
-8390	Nobody is selling right now.
-8391	Your offers
-8392	Offer
-8393	Fair price
-8394	Order sent to the seller…
-8395	Brok Deepdelve
-8396	Apprentice Tomi
-8397	Tournament over
-8398	Your score
-8399	Prize
-8400	Crafts tournament
-8401	Today's challenge
-8402	You have 2 minutes to work as much as you can at that job. Beat the three guild rivals to win the medal; your connected friends also appear on the board.
-8403	Start!
-8404	Go! Work at 
-8405	I get nervous before every show. A gentle sound in the dressing room calms me… would you bring me a little bell?
-8406	Sora is always late to rehearsals. Can you go and fetch her?
-8407	I want the stage to shine like never before. An opened geode full of crystals would be perfect.
-8408	Let's shine together, always!
-8409	I want a feather fan for the sky song. Celestia feathers are the best!
-8410	Mei says I can't dance and fan at the same time. Go tell her I can!
-8411	The cloud cup… they say whoever wins it never stops dreaming. Will you help?
-8412	The sky is our stage. And you are part of my favourite crowd.
-8413	I'm one hundred percent hungry! Bread with homemade jam and I'm full of energy again.
-8414	Yuzu keeps the group’s sweets. Ask her if she’ll let us have one… or two.
-8415	STELLA☆LINK's birthday is soon. We need a huge box of biscuits!
-8416	Energy at one hundred! And thanks to you, one hundred and one.
+8712	Today: the most important things (story, quests to turn in with a «Go» button, daily quest, nearly-done achievements, pet, shop, mailbox and special weather).
+8713	Achievements: 
+8714	 fun achievements with titles, portrait frames and furniture. Frames: change your portrait border.
+8715	Album: group photos with pose and frame. Pet: send it exploring for 10, 30 or 60 minutes. Mailbox: notes, gifts and visits to the houses of other online players.
+8716	Next to the Logbook, the ↩ button opens the last window you used. In the inventory, «🧹 Sell junk» sells all gear you no longer need at once.
+8717	Visiting other players’ houses
+8718	Logbook › Mailbox › Write to an online player › «Ask to visit their house». If they accept, their house arrives in your mailbox: «Enter now» (from outdoors).
+8719	You see their house as they have it (furniture, floor and walls). You are visiting: you can’t move or use their things. Leave through the door to go back.
+8720	Bonds
+8721	Exit outside
+8722	Return to the meet-and-greet area after the concert.
+8723	Look for the character in Shibuya.
+8724	The flight to Tokyo requires level 
+8725	Complete The Airship to reach the Sky Isles.
+8726	Look for the character on their island.
+8727	Open the Broken Veil portal through its quests.
+8728	Broken Veil portal
+8729	Follow Mael’s story and defeat the Blank Canvas.
+8730	Bridge to the Unpainted Lands
+8731	The galleon to the Archipelago requires level 160.
+8732	Look for the character in Emerald Port.
+8733	Galleon to the Archipelago
+8734	Coral Port galleon
+8735	Talk to Nami in the Going Merry dining room.
+8736	Follow the Dawn Sea story to Orange Town.
+8737	The voyage to the Dawn Sea requires level 500.
+8738	Marina · Dawn Sea
+8739	Acquainted
+8740	Yet to meet
+8741	The arrow becomes available in an area with a route.
+8742	Trust
+8743	Affection
+8744	Find
+8745	Characters with bonds
+8746	Meet them, chat and give gifts. The golden arrow shows the way when a route is available.
+8747	Storm Fish
+8748	Shooting star dust
+8749	New card! 
+8750	Card: 
+8751	Every enemy and boss is a card: they drop when defeated (bosses more often), your pet brings them and you win them in duels. Play at any town’s Game hall. Fire beats Plant, Plant beats Water and Water beats Fire (+3).
+8752	cards
+8753	Duels won
+8754	Element
+8755	Name
+8756	You need at least 5 cards. Defeat enemies or send your pet exploring.
+8757	Card duel
+8758	You won the duel!
+8759	Draw.
+8760	You lost. Next time!
+8761	Your hand: pick a card
+8762	The rival shows their card at the same time. Fire > Plant > Water > Fire gives +3.
+8763	Give up
+8764	You win the round
+8765	You lose the round
+8766	Tie
+8767	No more duel prizes today (10 per day). It still counts for the achievement!
+8768	Duel won!
+8769	Game Hall Host
+8770	Welcome to the Game hall! Cards, cooking, races and team fishing.
+8771	You don’t gain strength here: you gain fun… and some gold.
+8772	Cooking contest
+8773	Mount race
+8774	Team fishing (3 min)
+8775	Strawberries
+8776	Honey
+8777	Chili
+8778	Crab
+8779	Mushrooms
+8780	Chestnuts
+8781	Cheese
+8782	Potatoes
+8783	sweet
+8784	spicy
+8785	seafood
+8786	forest
+8787	homestyle
+8788	Today the judges want a
+8789	 dish.
+8790	Pick 3 ingredients
+8791	Start cooking!
+8792	Leave
+8793	Cooking point
+8794	Press «Serve!» when the needle is in the green zone. You get 3 stirs (the best counts).
+8795	Point: 
+8796	The judges taste your dish
+8797	Theme
+8798	Judges
+8799	Player votes
+8800	Best rival
+8801	Nearby players see your dish and can vote for it. Result in
+8802	You won the contest!
+8803	Another cook wins this time.
+8804	See result now
+8805	Chef Bertrand
+8806	Grandma Rosa
+8807	Critic Lucien
+8808	A masterpiece!
+8809	Really tasty.
+8810	It is edible…
+8811	Is this food?
+8812	You win the cooking contest!
+8813	The judges pick another cook.
+8814	Get on your mount to race (mount button).
+8815	No room for the race here.
+8816	Mount race!
+8817	Go through the 8 rings and back to the first. Dodge the barrels. Time to beat: 
+8818	Barrel! +2 s
+8819	You win the race!
+8820	Finish!
+8821	the record was 
+8822	Race abandoned.
+8823	3 minutes. Everyone fishing at the same time nearby adds up. Goal: 8 fish per player.
+8824	Storm Fish!
+8825	It only bites in storms. Worth a lot of gold.
+8826	Team goal reached!
+8827	Time is up. So close!
+8828	 voted for your dish.
+8829	❤ Vote dish
+8830	Build snowman
+8831	You voted for the dish of 
+8832	The Old Fish order (1/3)
+8833	A rich customer wants a fish dinner. First we need to fish.
+8834	A gentleman from Arxar ordered a fish dinner… and I can’t do it alone!
+8835	Catch 8 fish and we continue.
+8836	Got the fish yet?
+8837	Great! Now they need cooking: talk to Nora.
+8838	The Old Fish order (2/3)
+8839	Nora needs sardines and firewood for the oven.
+8840	Tomás sent you? Bring me 4 sardines and 5 oak logs for the oven.
+8841	No sardines, no dinner.
+8842	Smells wonderful! Take it to Tomás.
+8843	The Old Fish order (3/3)
+8844	Take the dinner to Tomás so he can deliver it.
+8845	Take the dinner to Tomás
+8846	Hurry, it’s getting cold.
+8847	The customer paid triple! Here, your share and a flower vase.
+8848	Furniture for the wedding (1/3)
+8849	Greta is making a bookshelf as a wedding gift.
+8850	My niece is getting married and I want to give her a bookshelf. I need 10 oak logs.
+8851	Logs are missing.
+8852	Good wood! Now we need nails: Bruno, the smith.
+8853	Furniture for the wedding (2/3)
+8854	Bruno will make the nails if you bring him copper.
+8855	Nails for Greta? Bring me 6 copper and I’ll forge them.
+8856	No copper, no nails.
+8857	Here you go. May it be a lovely wedding!
+8858	Furniture for the wedding (3/3)
+8859	Help Greta cut the boards.
+8860	Chop trees for the boards
+8861	With the nails we only need boards. Let’s chop!
+8862	More boards!
+8863	It turned out beautiful! I made you one too for your house.
+8864	The farm stew (1/3)
+8865	Hugo wants to cook the harvest stew.
+8866	Every year we make the harvest stew. Help me pick vegetables!
+8867	Vegetables don’t pick themselves.
+8868	What a harvest! Nora knows which herbs go with it.
+8869	The farm stew (2/3)
+8870	Nora asks for green herb for the stew.
+8871	The secret is in the herbs. Bring me 6 green herbs.
+8872	Without herbs it tastes like water.
+8873	Perfect! Only fresh fish for the broth left.
+8874	The farm stew (3/3)
+8875	Fish for the broth and bring the stew to Hugo.
+8876	Fish for the broth
+8877	Catch 4 fish and bring the stew to Hugo. Don’t let it get cold!
+8878	The broth is waiting.
+8879	Best stew in years! Here, for your house.
+8880	Hana, the hide-and-seek girl
+8881	The neighbours are hiding on the terraces! Can you find them?
+8882	Play hide-and-seek (2 min)
+8883	No room to hide today… Come back later!
+8884	Go find them!
+8885	Hidden: 
+8886	 neighbours on the terraces. 2 minutes.
+8887	You found me!
+8888	Hot!
+8889	Warm
+8890	You found them all!
+8891	Time’s up! You found 
+8892	Cheap
+8893	Pricey
+8894	What a bargain! I’ll take one.
+8895	At this price I’d buy two… well, one.
+8896	So expensive! Well… fine.
+8897	I’ll buy it if you give me a discount.
+8898	Hmm… it’s cheaper in Arxar.
+8899	Just what I was looking for.
+8900	I’ll come back tomorrow!
+8901	🏷 Change the price: cheap sells sooner, pricey gives more gold but some customers leave or haggle.
+8902	What customers say
+8903	The Game Hall Host is in all 6 towns (pink star on the map). No strength: fun, gold and achievements.
+8904	🃏 Card duel: 5 rounds with 5 cards from your collection. Fire > Plant > Water > Fire (+3). Prize up to 10 times a day and sometimes a rival’s card.
+8905	🍳 Cooking contest: pick 3 ingredients for the day’s theme and hit the cooking point. Nearby players see your dish and can vote with the action button (+3 per vote).
+8906	🏇 Mount race: 8 rings around and barrels (+2 s). Beat the record. Other racers show on your scoreboard.
+8907	🎣 Team fishing: 3 minutes; everyone playing at the same time nearby adds up. Goal: 8 fish per player.
+8908	Hide-and-seek, chained commissions and special weather
+8909	🙈 Hide-and-seek: Hana, in Higashiyama (Japan, by the pagoda), hides 5 neighbours on the terraces. You have 2 minutes; the scoreboard says hot or cold.
+8910	🔗 Chained commissions: «The Old Fish order» (Tomás and Nora), «Furniture for the wedding» (Greta and Bruno) and «The farm stew» (Hugo and Nora). They show in Quests › Work and give furniture.

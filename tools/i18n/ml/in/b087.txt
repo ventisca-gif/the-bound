@@ -1,137 +1,156 @@
-15021	Passive · 10% chance to dodge an incoming hit by splitting apart.
-15022	Bara Bara Fruit
-15023	Buggy’s fruit. Eat it for a 10% chance to dodge each incoming hit. You can only have one fruit power.
-15024	Buggy’s Claw Gloves
-15025	Two white bladed gloves. Every class can equip them at level 570. The basic slash scales with your attributes, level and form.
-15026	Chop-Chop!
-15027	Buggy’s Shirt, Scarf and Gloves
-15028	Buggy (level 570) in Orange Town. 30% per piece, guaranteed on win 15.
-15029	Buggy in Orange Town · 
-15030	% · guaranteed by win 
-15031	Island of Rare Animals
-15032	Gaimon’s clearing
-15033	Ledge of the five chests
-15034	Footprint Lagoon
-15035	Sniper
-15036	Nami lent me a map of the Sandora. There’s a note I want to show you.
-15037	I can clear a path from here. Let me know before you run in among the guards.
-15038	In ruins it pays to look down first. The inscriptions may be under your feet.
-15039	I’ll check the medicine kit before we sail.
-15040	Be careful. I’m right behind you with the medicine kit.
-15041	Tell me if you get hit. That’s what I’m here for!
-15042	Dinner is in the galley. If Luffy asks for dessert, tell him it is still cooling.
-15043	I’ll cover you. After that, let’s find somewhere quiet to cook.
-15044	The All Blue is out there. Imagine what we could cook with fish from all four seas.
-15045	The great Captain Usopp is keeping watch! If you spot a strange sail, tell me before you get close.
-15046	I’m keeping my spare stones well away from the galley. Luffy might eat them by mistake.
-15047	I can cover you from here with my slingshot. Try to give me a clear shot.
-15048	I’m a little scared of what’s next. Curious too. I guess that’s what being a pirate feels like.
-15049	Look at those sails! On the Merry we can keep sailing until we run out of map.
-15050	Zoro says to save our supplies. But sailing makes me hungry, too!
-15051	I’ll watch the deck. Nami has the heading. That way we all get there in one piece.
-15052	When we dock, let me know if you want me ashore with you.
-15053	I’ll read the chart and the wind. You take the helm. Shall I mark the next pier?
-15054	Tell me before you change heading. I’m not drawing the same coastline twice.
-15055	All four of us are going! I bet someone in those woods needs our help.
-15056	I saw a tiger with a trunk! Zoro, did you see it too?
-15057	I’ll bring up the rear. If we get split up, the guy in the hat can ask for directions.
-15058	The tracks lead to the lagoon. Something came through here recently.
-15059	I’ll mark the route. The boat stays tied up where we can see it from the pier.
-15060	The chests are on dry ground. Let’s take the trail up to the ledge.
-15061	You need the Devil Fruit to go ashore.
-15062	Defeat Morgan in Shells Town first.
-15063	Zoro is waiting for the duel with Cabaji in Orange Town.
-15064	Defeat Buggy by the big top in Orange Town.
-15065	Talk to Nami near Orange Town’s market to gather the crew.
-15066	Follow the path to the forest clearing
-15067	At the helm
-15068	Ashore
-15069	On board
-15070	There are three shore slots. Send someone aboard first.
-15071	Dawn Sea crew
-15072	Choose who goes ashore with you. The others stay on the boat. Everyone rides aboard while sailing.
-15073	Rare Animals route closed
-15074	Land on the Island of Rare Animals
-15075	Crew aboard
-15076	Who would you like to speak with?
-15077	I’ve marked the mooring. Follow the golden arrow and approach from open water.
-15078	It’s marked on the chart now. Follow the golden arrow.
-15079	Talk to the crew
-15080	Manage crew
-15081	Talk to Gaimon in the forest clearing first.
-15082	The chest is empty.
-15083	Empty chest
-15084	You checked all five. Return to Gaimon.
-15085	Chests checked
-15086	Check the chest
-15087	Guardian of the rare animals
-15088	Hold it! If you’re here for the animals, you’ll have to get past me. Did you see a tiger with a trunk on the way?
-15089	I got stuck in this box twenty years ago. The animals have kept me company ever since.
-15090	The animal watches you curiously.
-15091	Replay Gaimon’s story
-15092	Talk about the animals
-15093	Luffy made a good offer. But someone has to stay and look after all these hungry mouths.
-15094	Tell him about the chests
-15095	Gaimon: All five empty? Twenty years staring at that ledge… Guess I was guarding the wrong treasure.
-15096	Luffy: Come with us, then! There are loads of islands to see.
-15097	Gaimon: Thanks, kid. But I’ve already found my family here. Take care out at sea.
-15098	Gaimon’s story is complete
-15099	Ask about the ledge
-15100	Look for the five chests
-15101	Follow the trail on the right to the ledge. I left five chests up there. Tell me what’s inside.
-15102	Gather the crew
-15103	Nami: There’s an island of strange animals east of here. If we go together, I’ll chart the course.
-15104	Luffy: All right! Zoro, Nami and you. Our next trip is aboard the Going Merry!
-15105	Zoro: I’ll bring the swords. You keep Luffy from eating the supplies.
-15106	Crew gathered
-15107	Going Merry · Nami joins as navigator
-15108	Mark the next destination
-15109	Talk about the next stop
-15110	Talk about the adventure
-15111	Safe travels, friends. If you come by again, you know where to find me.
-15112	Follow this route in order: Morgan in Shells Town, Cabaji and Buggy in Orange Town. Then talk to Nami near the market.
-15113	Sail east from Orange Town and land with the Devil Fruit. Bring Luffy, Zoro and Nami together, or leave crew members aboard.
-15114	When Nami joins, your boat becomes the Going Merry. Talk to the crew while sailing: Nami can mark the next mooring.
-15115	Talk to Gaimon, check all five chests on the ledge and return to tell him what you found.
-15116	Dawn Sea · Foosha, Little Garden, Shells Town, Orange Town and Rare Animals
-15117	Level 500: sail from Coral Port. Bring a Devil Fruit. For Rare Animals, defeat Buggy and gather your crew with Nami.
-15118	Syrup Village
-15119	Syrup Village Pier
-15120	Kaya’s Manor
-15121	Cat Brothers’ Slope
-15122	Pendulum Woods
-15123	Captain Kuro’s Terrace
-15124	Pasture Cottages
-15125	Hilltop Cottages
-15126	Syrup Village sharpshooter
-15127	Nobody usually listens to me. This time I saw a ship dousing its lights off the coast.
-15128	Hilltop manor
-15129	Usopp always tells me what lies beyond the hill. Today he came to warn me about something that really frightens him.
-15130	Steward and ship designer
-15131	I recognize that bow. I designed the Going Merry so any crew could sail it with confidence.
-15132	Usopp Pirates
-15133	If the captain tells us to hide, I’ll find a safe way out for Kaya.
-15134	I can get a warning to the village. Nobody will spot me through the pasture.
-15135	There’s a shortcut behind the trees. Come this way!
-15136	Meshi · village eatery
-15137	Usopp shouts about pirates every morning. Today he didn’t even stop to catch his breath.
-15138	The north slope is an easy walk, but two fellows with claws came down it this morning.
-15139	At dusk I saw a ring glint between the trees. I’ve shut my door early ever since.
-15140	Syrup Village pier
-15141	The sea goes quiet before dawn here. A ship without lanterns can get right up to the rocks.
-15142	Follow the road to the village and find Usopp.
-15143	Syrup Village landing closed
-15144	You need the Devil Fruit.
-15145	Gather your crew and finish Gaimon’s story on the Island of Rare Animals.
-15146	Land at Syrup Village
-15147	Return to the Going Merry
-15148	Zoro and the Cat Brothers
-15149	Nami and Usopp protect Kaya
-15150	Luffy and you versus Kuro
-15151	Sham is quick. Buchi isn’t, but watch where he lands.
-15152	Nami, don’t look at the ring! I’ll cut him off.
-15153	I’ll draw him out of the shadows. You hit him when he stops.
-15154	Usopp: Kaya, the steward you call Klahadore is Captain Kuro. Tonight he plans to take command of the ship again.
-15155	Kaya: I found a letter from you beside his charts, Usopp. Now I understand why he kept asking about the roads.
-15156	Merry: I’ll get Kaya to the children if the road closes. You head for the north slope.
-15157	Usopp: The man who serves Kaya met someone from the ship. I heard them talking about striking before sunrise.
+15362	Gloves with ten long blades. Every class at level 580. Each attack is two quick swipes; every fourth attack, “Silent Step”: you dash through enemies in a line (×1.8) untouchable.
+15363	Silent Step
+15364	Butler’s round glasses
+15365	Kuro’s face accessory (Wardrobe › 👓 Face).
+15366	Butler’s round glasses (Wardrobe › 👓 Face)
+15367	Kuro is back on the terrace (rematch)
+15368	Pirates are coming! …This time it’s no joke, I swear on my eight thousand followers.
+15369	Kaya’s butler talked to a man in a hat on the beach. They’re planning something for her inheritance.
+15370	Nobody believes me because I lie every morning. I know. That’s why I have to stop them myself.
+15371	My legs are shaking, but from excitement! I’ll cover the slope with my slingshot.
+15372	If Kaya wakes up tomorrow knowing nothing about this, we’ll have won.
+15373	Nobody in the village will know what happened. I’ll keep shouting lies in the morning… and that’s fine.
+15374	I want to be a brave warrior of the sea. Got room on the ship for someone like that?
+15375	Klahadore has cared for me for three years. Usopp says terrible things about him… I don’t want to believe them.
+15376	Usopp’s stories are the only thing that gets me out of this room.
+15377	Merry is hurt. He told me the butler… that Klahadore… It can’t be.
+15378	If it’s true, I’ll ask him to leave this house myself.
+15379	I’m going to study medicine. When Usopp comes back, I want to be able to heal his whole crew.
+15380	Merry’s ship is my gift. Please take care of it.
+15381	Mr Klahadore pushes his glasses up with his palm. I never saw him truly smile.
+15382	Miss Kaya feels better whenever that long-nosed boy comes to tell her stories.
+15383	He attacked me with claws… It was him. Protect the young lady, I beg you.
+15384	I designed the Going Merry, a caravel with a ram’s head. May it carry you far.
+15385	I keep the clothes of everyone who passed through this island. If you want a keepsake, just ask.
+15386	Usopp Pirates, fall in! …Well, there are three of us.
+15387	Today the captain didn’t laugh at his own lie. That scares me.
+15388	We went to find the captain in the woods and there was a man with a pendulum. Don’t look at it!
+15389	The captain is going to sea. Now the Usopp Pirates will protect the village.
+15390	I saw huge cat prints on the north slope. Fat cat, skinny cat!
+15391	One, two… Jango! If he counts to three, cover your eyes.
+15392	Kaya can go out to the garden now. That was us! …and a bit you.
+15393	I know every shortcut. The one through the trees goes straight to the manor.
+15394	The butler had claws! Ten blades! He runs faster than the wind.
+15395	I kept a piece of the slope as a trophy. It’s a rock, but it’s historic.
+15396	Usopp shouts “pirates” every morning. Today his voice really trembled.
+15397	Last night there were noises on the slope. Usopp said it was a joke… again.
+15398	They say Usopp is leaving. The village will be very quiet in the mornings.
+15399	Two clawed fellows came down the slope. A fat one and one with an eared hat.
+15400	Something huge rolled down the slope and broke on the rocks. Nobody wants to go out.
+15401	The slope is quiet again. Only scratches are left on the stones.
+15402	A ring on a string… I saw it glint in the trees. I fell asleep in my chair.
+15403	Today my hens keep counting “one, two”. Someone’s behind this.
+15404	I found a broken pendulum in the woods. I buried it, just in case.
+15405	A ship with a cat flag and no lanterns is behind the rocks. I don’t like it.
+15406	The Black Cat Pirates landed on the north slope. Not the south, luckily!
+15407	The cat ship left without its captain. And you’re taking the ram-headed one.
+15408	Kuro (Syrup Village)
+15409	Syrup Village: Kuro’s loot and clothes
+15410	Kuro drops the Cat Claws (all-class weapon, 20%, guaranteed by win 10), his round glasses and his tailcoat, trousers and shoes (30% each, guaranteed by win 12). Rematch: talk to Kaya after the story.
+15411	Cat Claws: each attack is two quick swipes and every fourth attack is “Silent Step”, a line slash through enemies (×1.8) while untouchable.
+15412	Merry (Kaya’s manor) sells the whole island’s clothes piece by piece: Lady of the Manor, Pendulum Hypnotist, Ram Steward, Nimble Cat, Heavy Cat and Little Pirates. Kuro’s set once you have beaten him.
+15413	Hypnotist’s heart glasses: Wardrobe › 👓 Face (4,500 gold).
+15414	Obsidian Sentinel
+15415	Portal Swordsman
+15416	Black Crystal Spider
+15417	Crystal Lizard
+15418	Sunken Wraith
+15419	Sunken City Toad
+15420	Guardian Crab
+15421	Forge Beetle
+15422	Forge Golem
+15423	Shadow Hunter
+15424	Throne Harpy
+15425	Throne Guardian
+15426	Obsidian Castellan
+15427	Black Crystal Queen
+15428	Sunken City Leviathan
+15429	The Forge God
+15430	The Last Bearer
+15431	Obsidian Fortress
+15432	Black Crystal Garden
+15433	Sunken Portal City
+15434	Fallen God’s Forge
+15435	Throne of the Last Portal
+15436	Cave
+15437	Hall fortress
+15438	Pillared great hall
+15439	Cathedral
+15440	Throne room
+15441	The unrivalled champion
+15442	Obsidian scales
+15443	Nobody hears her steps
+15444	Arrows that freeze the air
+15445	She sings and storms fall
+15446	Weaves portals with his fingers
+15447	Paints spells in the air
+15448	Howls before every portal
+15449	Dragon-shaped flames
+15450	Flies over the portals
+15451	Her reflection strikes first
+15452	Summons golems of light
+15453	A lute of eternal ice
+15454	Runs through the smoke
+15455	Transformation!
+15456	Portal Tower: portals 400-600 and hunters
+15457	New portals (Tower Antechamber or the 🌀 button): Obsidian Fortress (400), Black Crystal Garden (450), Sunken Portal City (500), Fallen God’s Forge (550) and Throne of the Last Portal (600). They have more enemies per group.
+15458	Each dungeon has its own shape: hall fortress, ring with a central chamber, pillared great hall, cathedral with chapels, throne room or cave.
+15459	Hunters now level up to the cap: by fighting with you (more with bosses), +2 when a portal closes, and they train on their own every day (low-level ones faster).
+15460	14 elite hunters (level 400-600) with high-tier armour and transformations wait in the Antechamber. They only join you if their level is no more than 20 above yours.
+15461	Coral Palm Log
+15462	Rare Fruit Tree Log
+15463	Seastone
+15464	King Tree Log
+15465	Ore from the Dawn Sea islands. Used to forge the sea armours (level 620-700).
+15466	Wood from the Dawn Sea islands.
+15467	of the Desert Dancer
+15468	Dancer’s Turban
+15469	Coin Top
+15470	Silk Harem Pants
+15471	Dancer’s Sandals
+15472	of the Serpent Empress
+15473	Empress’s Hairpins
+15474	Scaled Gown
+15475	Serpent Skirt
+15476	Purple Silk Shoes
+15477	of the Black-Coat Captain
+15478	Captain’s Tricorn
+15479	Captain’s Greatcoat
+15480	Captain’s Trousers
+15481	Captain’s Boots
+15482	of the Sea King’s Kimono
+15483	Sea Kasa Hat
+15484	Red Rope-Belted Kimono
+15485	Sea Geta
+15486	of the Future Suit
+15487	Future Headphones
+15488	Future Bodysuit
+15489	Future Leggings
+15490	Future Boots
+15491	Sea armour (Dawn Sea). Any class. Forged with ores and woods from the Dawn islands.
+15492	Sea materials and armours
+15493	New ores and woods on the Dawn islands (they respawn after 5 seconds): Coralite and Coral Palm (Foosha, Shells Town, Orange Town), Nacrite and Rare Fruit Tree (Shells, Orange, Rare Animals, Syrup Village), Seastone and King Tree (Rare Animals and Syrup Village).
+15494	Tools: Coralite (620), Nacrite (650) and Seastone (680) pickaxes and axes, at the Forge.
+15495	Sea armours (any class), at the Forge: Desert Dancer (620), Serpent Empress (640), Black-Coat Captain (660), Sea King’s Kimono (680) and Future Suit (700).
+15496	White Sea Vice Admiral
+15497	Storm Navigator
+15498	Overseas Sharpshooter
+15499	White Shadow Agent
+15500	Ghost Ship Gentleman
+15501	Winter Doctor
+15502	Sea Karate Master
+15503	of the Desert Pirate
+15504	Sand Tricorn
+15505	Red Coin Top
+15506	Sand Boots
+15507	of the Kimono Empress
+15508	Jade Hairpins
+15509	Purple Rope Kimono
+15510	Slit Red Skirt
+15511	of the Future Captain
+15512	Star Captain’s Coat
+15513	Black Future Boots
+15514	of the Sea King’s Dancer
+15515	Jade Coin Top
+15516	Sea Sandals
+15517	of the Future Serpent

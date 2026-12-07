@@ -1,158 +1,206 @@
-13516	Permanent purchase for this character. Preview spends no gold. Your existing dances are kept.
-13517	In your collection ✓
-13518	Owned ✓
-13519	Wardrobe dances
-13520	Wardrobe › Dances: ten new dances, free preview and permanent purchase with existing gold.
-13521	Use them in the existing gestures and dances button. They work with all five female and five male bodies, your hair and clothing, in four directions; visible online.
-13522	Aurorite Ore
-13523	Cloud Tree Log
-13524	Ceruleite Ore
-13525	Aurora Willow Log
-13526	Veilite Ore
-13527	Veiled Oak Log
-13528	Quilla Ore
-13529	Vinicunca Quartz
-13530	Palo Santo Log
-13531	Fire Opal
-13532	Ahuehuete Log
-13533	Weaverite Ore
-13534	Loom Tree Log
-13535	Sky Isles (Celestia)
-13536	Altavela, the Celestial Continent
-13537	North Lima (Peru) · hills
-13538	Cusco (Peru) · mountains
-13539	 Axe
-13540	 Pickaxe
-13541	 Rod
-13542	Eye of Nhar
-13543	New tool: equip it in the bag to use it.
-13544	axe
-13545	pickaxe
-13546	Equip an 
-13547	 in the bag (tap the tool › Equip).
-13548	You have no 
-13549	: ask Old Mira for one, buy it at the shop or craft it at the smithy.
-13550	Get close to water (river, lake or sea) and tap the rod.
-13551	No tree nearby: walk up to one and tap the axe.
-13552	No ore vein nearby: walk up to an ore rock and tap the pickaxe.
-13553	You need a better tool (power 
-13554	Equip an axe in the bag, walk up to a tree and tap the 🪓 slot on the bottom bar.
-13555	Equip a pickaxe in the bag, walk up to an ore vein and tap the ⛏ slot on the bottom bar.
-13556	Equip a rod in the bag, walk up to water and tap the 🎣 slot on the bottom bar (tap again when it bites and hold to reel in).
-13557	Still eating: 
-13558	Potion cooling down: 
-13559	None left: 
-13560	 (long-press to change)
-13561	Free slot
-13562	Choose what you want at hand: food, potions, books, kites, bait… or a tool to swap quickly. Long-press the slot to change it again.
-13563	You have no consumables or tools.
-13564	Clear slot
-13565	Axe: chop
-13566	Pickaxe: mine
-13567	Rod: fish
-13568	Equipped weapon · Character
-13569	In the free slot
-13570	Put in the free slot
-13571	High-level veins and trees
-13572	Worms
-13573	Bait: 10 min of faster fishing, +20% Fishing XP and bigger fish. Also the bait seller's currency.
-13574	Golden bait
-13575	Fine bait: 15 min of much faster fishing, +40% Fishing XP and more high-level fish.
-13576	: bait on (
-13577	Old Anselmo
-13578	Dock bait seller
-13579	With good bait even the wariest fish bites. Bring me worms and I'll trade you rare fish for your aquarium.
-13580	Bait
-13581	Aquarium fish
-13582	You also find worms when chopping trees and digging mounds.
-13583	Old Anselmo, bait seller
-13584	You have 
-13585	Use the bait from the bag before fishing.
-13586	Bait and fish
-13587	Mining (pickaxe power 
-13588	Woodcutting (axe power 
-13589	, job level 
-13590	 (enter that map once to get the arrow)
-13591	Peru (Lima coast, North Lima, Trujillo)
-13592	Cusco and the Andes
-13593	Mexico (coast, Xochimilco)
-13594	rivers
-13595	lakes
-13596	the Crystal Forest
-13597	the Eclipse Lands
-13598	the frozen Peaks
-13599	the volcano
-13600	lava (Fireproof Rod or better)
-13601	Nhar
-13602	Fishing (rod power 
-13603	Old Anselmo, the bait seller in Puerto Coral (gold or worms)
-13604	Old Anselmo, the bait seller in Puerto Coral
-13605	When chopping trees (15%) and digging mounds (25%)
-13606	🪱 Fishing bait (use it before fishing) and Old Anselmo's currency for aquarium fish.
-13607	🪱 Fine fishing bait: faster, more XP and higher-level fish for 15 min.
-13608	Tools, bottom bar, new ores and fish
-13609	🪓 Axes, ⛏ pickaxes and 🎣 rods are equipped in the bag: tap the tool › Equip (the one you wear shows an «E»).
-13610	▦ Bottom bar: axe · potion · pickaxe · rod · ★ free slot · bag · your weapon (Character) · quests. A slot glows when a tree, vein or water is next to you.
-13611	⚔ no longer chops, mines or fishes: walk up and tap the tool slot. To fish, tap the rod again when it bites and hold to reel in. On PC: Z axe, X pickaxe, C rod, V free slot.
-13612	★ Free slot: tap to use what you set (food, bait, book…); long-press to pick something else.
-13613	🧪 Potions: 30 s cooldown between uses (healing, mana and tonics are separate). The quick potion can be any of them.
-13614	⛏ 7 new ores and 🪵 7 new woods (job level 78-114): Aurorite and Cloud Tree (Celestia), Ceruleite and Aurora Willow (Altavela), Veilite and Veiled Oak (Broken Veil), Quilla and Queñua (North Lima, Peru), Vinicunca Quartz and Palo Santo (Cusco, Peru), Fire Opal and Ahuehuete (Mexico), Weaverite and Loom Tree (Broken Veil, very rare).
-13615	⚒ 7 new axes, 7 pickaxes and 7 rods at the smithy (level 170-450). Each pickaxe opens the next ore, which makes the following pickaxe.
-13616	📈 Woodcutting, Mining and Fishing now go up to level 120 (+30 with mastery).
-13617	🐟 40 new fish (level 12-18) in the world, Peru, Mexico and Japan: they appear in the bestiary and go in the aquarium. 🎣 Old Anselmo, on the Puerto Coral dock, sells worms and golden bait (faster fishing, more XP and bigger fish) and trades fish for gold or worms.
-13618	Your mounts
-13619	Choose which one to ride. Other players see the one you ride.
-13620	flies
-13621	vehicle
-13622	Riding
-13623	Choose a mount
-13624	🐴 If you own several mounts, the mount button opens the list: pick the one you want (or switch without getting off). Other players see the one you ride.
-13625	🧪 Potions: 30 s cooldown and heal at most 40% of your HP (elixir 60%). Dishes and drinks: 20 s cooldown and at most 25%.
-13626	⛏ High-level veins and trees grow back after 3 s in the same spot.
-13627	Crystal frost
-13628	Ice crystals growing from the ground and swirling snowflakes.
-13629	Crimson pact
-13630	Two red ribbons spiralling around the body and drops of light.
-13631	Shadow smoke
-13632	Black smoke rising from your feet with purple embers.
-13633	Rainbow prism
-13634	Seven-colour arcs rising like the Vinicunca mountain.
-13635	Will-o'-wisps
-13636	Ghostly flames circling you and leaving a trail.
-13637	New auras and clearer dances
-13638	✦ Wardrobe › Auras: 5 new auras bought with gold and equipped in the same place: 
-13639	💃 While dancing, arms are drawn over your clothes with an outline: the movement shows with any outfit.
-13640	▦ Bottom bar: axe · potion · pickaxe · rod · bag · your weapon. Quests are still in the top tracker and the Logbook.
-13641	Equip an axe (Bag › Equip), walk up to a tree and tap the 🪓 slot below.
-13642	Equip a pickaxe, walk up to an ore vein and tap the ⛏ slot below.
-13643	Equip a rod, walk up to water and tap 🎣; when it bites, tap again and hold to reel in.
-13644	See how in 🔍 Magnifier › Jobs.
-13645	equipped: 
-13646	no tool equipped!
-13647	Take me
-13648	See in Magnifier
-13649	Start with Woodcutting, Mining and Fishing
-13650	Next job
-13651	You finished every job!
-13652	Jobs in «What do I do now?»
-13653	▦ Shortcuts › What do I do now?: new jobs section. First Woodcutting, Mining and Fishing (with your equipped tool and the 🪓 ⛏ 🎣 slots); when they reach their cap it moves to the next job, one by one, up to all 68.
-13654	➜ Take me sets the golden arrow where to practise it; 🔍 See in Magnifier opens that job's guide.
-13655	Peruvian Amazon
-13656	Aguaje Airstrip · return to Lima
-13657	Aguaje Port · Shipibo-Konibo community
-13658	Forest Tambo · Ashaninka community
-13659	Lupuna Forest
-13660	Mist Lookout
-13661	Forest Waterfall
-13662	Communities
-13663	Amazonian landmarks
-13664	In Lima, buy your ticket to the Amazon at Jorge Chávez Airport for 10,000 gold and board at Gate 2.
-13665	Shipibo-Konibo teacher
-13666	We use our language at home and at school. I can teach you two words for the river and the land.
-13667	Port artisan
-13668	I make kené, a Shipibo-Konibo art of geometric designs used on textiles, ceramics and other surfaces. Each artist makes her own choices when drawing it.
-13669	Try the aguaje at the market. We use its pulp to make aguajina, a drink we serve well chilled.
-13670	Lake biologist
-13671	When the river drops, oxbow lakes such as Mirror Lake remain. Look for birds from the shore viewpoint and give the water some space.
-13672	Port carpenter
-13673	I tighten the boards before the high-water season. The stilts keep the floor above the mud when the water rises.
+13969	▦ Shortcuts › 🧺 Daily life: 📝 shopping list with arrow, 📦 Rescue bag (what did not fit in the bag), 🤝 favour of the day and 🔔 alerts (crop ready, children's finds, dinner time, favours and nutters).
+13970	Photo mode: ⏱ 3 s timer (the bar hides) and 👨‍👩‍👧 family photo for the wall.
+13971	 people know you now: they greet you by name.
+13972	 you are one of them: 10% off at the stalls.
+13973	We set up the altar with marigolds!
+13974	Today those who left come to visit us.
+13975	Have you tried the bread of the dead?
+13976	Catrina Lupe
+13977	Long live Inti, father Sun!
+13978	At Saqsaywaman they celebrate the Sun festival.
+13979	Today all Cusco dances!
+13980	Sinchi, the festival Inca
+13981	National Holidays
+13982	Long live Peru!
+13983	Today there is a parade and a pollada in the neighbourhood.
+13984	Put on the red and white!
+13985	Don Patricio
+13986	Marinera Contest
+13987	Trujillo dances marinera all January!
+13988	Look how they wave the handkerchief.
+13989	Doña Libertad
+13990	San Fermín
+13991	One of January, two of February…!
+13992	Red scarf and white clothes, that is San Fermín!
+13993	Fermín the lad
+13994	April Fair
+13995	Let's go dance sevillanas at the marquee!
+13996	Lanterns, frills and rebujito.
+13997	Rocío the flamenca
+13998	Bread of the dead
+13999	Sweet bread with sugar bones. Only on the Day of the Dead.
+14000	Cold dish of Cusco's Corpus and Inti Raymi.
+14001	Festival gift
+14002	! Take 
+14003	 gold and something tasty for the party.
+14004	Today is 
+14005	! Find 
+14006	 in the square.
+14007	Closed · opens at 7:00
+14008	I am closed, friend. Come back early tomorrow. If you are hungry, look for a night stall or a 24-hour one.
+14009	Open 24 hours
+14010	We never close here. Drop by anytime!
+14011	 gold (-10%)
+14012	Neighbour's price for you!
+14013	Teacher
+14014	Motorbike taxi driver
+14015	Tamale seller
+14016	Mechanic
+14017	Hi! I am in a hurry, but tell me.
+14018	Asleep at home
+14019	On the way to work
+14020	Working
+14021	Having lunch in the square
+14022	Going home
+14023	Resting at the front door
+14024	What are you doing now?
+14025	It is my birthday today! 
+14026	I get up at 7, work from 8 to 18 (lunch at 1 in the square) and by 10 at night I am asleep. Follow me if you like!
+14027	Give a birthday present
+14028	So sweet of you to remember… Bring me something tasty and we celebrate!
+14029	Thank you so much! Have some gold (
+14030	). You are family now!
+14031	It is 
+14032	's birthday today! The party is in the square.
+14033	Night watchman
+14034	Night patrol
+14035	Police officer
+14036	Neighbourhood police
+14037	Local police officer
+14038	Local Police
+14039	Relax, we patrol the neighbourhood at night.
+14040	If a nutter bothers you, shout and we come.
+14041	Stop right there!
+14042	Easy, easy!
+14043	We got you!
+14044	Reward for 
+14045	 nutter
+14046	 calmed
+14047	Thanks for helping us keep the peace. Take 
+14048	 gold from the council.
+14049	Street kitty
+14050	Adopted in the city. +5% job experience.
+14051	Adopted in the city. +10% gold from favours, festivals and night watch rewards.
+14052	It has grown fond of you! Pet it again to adopt it.
+14053	Adopt the cat
+14054	Adopt the dog
+14055	It lives with you now! Find it in the Pets tab.
+14056	Early surfer
+14057	At 6 the sea is like a mirror. Best time!
+14058	After surfing, a juice on the boardwalk.
+14059	Don Teodoro
+14060	Dawn fisherman
+14061	Fresh fish, straight from the sea. Only until 8.
+14062	Don Chepe
+14063	Reed boat fisherman
+14064	We go out on reed boats like two thousand years ago. Want some fish?
+14065	Fruit seller
+14066	Seed seller
+14067	Juice seller
+14068	Corn seller
+14069	Greengrocer
+14070	Delicatessen
+14071	Horchata seller
+14072	Saturday market
+14073	Saturdays only! Everything fresh.
+14074	It is Saturday: market in the square until 14:00!
+14075	Their job
+14076	While at home (not on an expedition) they earn gold and materials of your job level. They keep it for you.
+14077	 now works in 
+14078	I gave my family what I earned working.
+14079	! All good?
+14080	! Thanks for the other day.
+14081	CLOSED
+14082	Cities
+14083	reputation 
+14084	Favours, calmed nutters, birthdays, festivals and petting animals raise your reputation. At 5 people greet you by name; at 10, -10% at that city's stalls. Market: Saturdays 7 to 14. Stalls close 22 to 7 (some open 24 hours).
+14085	Living cities (5.75)
+14086	☔ When it rains half the people take shelter and the rest open umbrellas; in summer more people come out.
+14087	🎉 Festivals: Day of the Dead (Mexico, November), Inti Raymi (Cusco, June), National Holidays (Lima, North Lima and Trujillo, July), Marinera Contest (Trujillo, January), San Fermín (Spain, July) and April Fair (Spain, April). Garlands, more people, typical food and a daily gift from the host in the square.
+14088	🚗 Rush hour 7:00-9:30 and 17:00-20:30 (combis shouting); late at night there are hardly any cars or pedestrians.
+14089	🔒 Stalls close from 22:00 to 7:00; some are open 24 hours (they tell you).
+14090	🗓 Three named neighbours per city (baker, teacher, motorbike taxi…) go from home to work, have lunch in the square at 1 and go home. You can follow them. Every few days one has a birthday: party in the square 18:00-21:30; give them food (gold and reputation).
+14091	👮 From 21:00 to 5:30 night watchmen or police patrol with a torch. If a nutter appears, they run to help. Talk to them to collect the reward for calmed nutters.
+14092	🐾 Pet the same cat or dog on 3 different days and you can adopt it: Street kitty (+5% job exp.) or Firulais (+10% gold from favours and rewards).
+14093	🌅 From 5:00 to 8:00: surfers on the Costa Verde (Lima) and fishermen with fresh fish in Lima and Huanchaco.
+14094	🧺 Saturdays 7:00-14:00: market in the square with 4 stalls (fruit, bread, seasonal seeds and drinks).
+14095	💼 Grown-up children: when you talk to them choose their job (woodcutting, mining, fishing or farming). While at home they earn gold and materials; pick them up with «Collect».
+14096	😊 Reputation per city (▦ Shortcuts › 🧺 › 🏙 Cities): at 5 they greet you by name; at 10, -10% at the stalls.
+14097	Hop on the combi (
+14098	You cannot pay the fare.
+14099	Hop on, there is room at the back! Tap ⚔ to get off wherever you like.
+14100	Off you get!
+14101	Fares, fares!
+14102	Room at the back!
+14103	Move along!
+14104	You closed your stall.
+14105	Jogger
+14106	An early runner
+14107	Morning! Five kilometres before work.
+14108	Bohemian painter
+14109	Paints at night
+14110	Lamplight is the best for painting.
+14111	Shall I paint your portrait? Another day, then.
+14112	Criollo musician
+14113	Guitar and cajón
+14114	♪ And here goes the first one… ♪
+14115	Sweets and snacks
+14116	Sweets, gum, biscuits, at your service!
+14117	Craftsman
+14118	Altarpieces and weaving
+14119	This altarpiece took me a month. Look at the detail!
+14120	Andean musician
+14121	Panpipes and charango
+14122	♪ The condor passes… ♪
+14123	Night serenade
+14124	Ay, ay, ay, ay, sing and do not cry!
+14125	Organ grinder
+14126	A coin for the barrel organ, young one.
+14127	Street musician
+14128	Accordion
+14129	♪ Madrid, Madrid, Madrid… ♪
+14130	Flamenco guitarist
+14131	Olé! This bulería is for you.
+14132	smells great!
+14133	the Peruvian team
+14134	Go Peru!
+14135	El Tri
+14136	Viva México!
+14137	La Roja
+14138	Let's get them!
+14139	 plays at 20:00! The whole neighbourhood is watching.
+14140	 won! A honking caravan across the city.
+14141	Newspaper boy
+14142	Extra, extra!
+14143	Extra, extra! Read today's news!
+14144	Word is that 
+14145	. Host: 
+14146	's birthday (18:00, square).
+14147	 plays at 20:00 today.
+14148	Power cuts announced for tonight.
+14149	Wedding in the square at 11:00.
+14150	Christening in the square at 11:00.
+14151	Nothing happened today… how odd!
+14152	Buy the newspaper (10 gold)
+14153	Ten coins, young one.
+14154	The Bond Daily
+14155	Beachgoer
+14156	So hot! Beach all day today.
+14157	The towels!
+14158	Run, it is raining!
+14159	My parasol!
+14160	The bride
+14161	Wedding in the square
+14162	I am getting married today! Thanks for coming.
+14163	The groom
+14164	I am so nervous!
+14165	The baby's mum
+14166	Christening in the square
+14167	Today we christen our baby. Would you be the godparent?
+14168	A wedding in the square! You are invited.
+14169	A christening in the square! They want you as godparent.
+14170	Throw rice at the couple
+14171	Long live the couple! Here, from the banquet: bread and salad.
+14172	Be godparent (100 gold)
+14173	No worries, your affection is enough.
+14174	Thank you! Their middle name will be «

@@ -1,115 +1,168 @@
-11949	That tube is not glowing
-11950	Grab a shell
-11951	Hanabi!
-11952	Shell of the asked colour (crates) → glowing tube (⚔).
-11953	Beautiful!
-11954	Wrong colour
-11955	 perfect · 
-11956	 wrong colour
-11957	It fizzled
-11958	no shell
-11959	Prune the bonsai
-11960	You already pruned it today. Come back tomorrow.
-11961	Bonsai level 
-11962	Your bonsai grows
-11963	Boat fishing tournament (vs 3 fishers)
-11964	There was already a tournament today. Come back tomorrow.
-11965	Kenji
-11966	Aiko
-11967	Daichi
-11968	Tournament!
-11969	Whoever catches most wins (big ones are worth 3). Sell at the pier at the end.
-11970	Tournament: place 
-11971	Your points: 
-11972	 · best rival: 
-11973	Birthday cake
-11974	From a birthday party. Can be gifted.
-11975	It's a birthday today!
-11976	: congratulate them (talk to them) and bring a gift.
-11977	You already congratulated them today.
-11978	They share their cake with you (+1 Birthday cake).
-11979	Happy birthday!
-11980	Your family climbs onto your back!
-11981	New in 5.43 (Japan, bonsai, tournament, birthdays, dragon riding)
-11982	🐙 Takoyaki cook (Dōtonbori, Osaka): 9-hole griddle; batter → flip (yellow) → plate (golden). Serve 6 or 8-ball orders before the customer tires.
-11983	🎆 River fireworks master (Asakusa): take the shell of the colour the glowing tube asks for and light it with ⚔.
-11984	🎁 The 5 Japan jobs give +0.1% defense (level 20), +0.1% crit (40) and rewards: frames (Sakura, Great Wave, Tokyo Neon, Red lantern, Hanabi, Golden koi, Golden dragon) at level 15/50, pets (white kitsune, crane, shiba, tanuki, maneki-neko) at 30 and mounts (Nara deer, Golden kirin: take them to the stable) at 50.
-11985	🌳 Bonsai: place a zen Bonsai in your home and prune it once a day. It grows (faster with gardener 30+) and at levels 3, 6, 10 and 15 gives a lantern, sand, a pond and a torii.
-11986	🏆 Boat fishing tournament: talk to the Asakusa boat fisher (once a day). You compete against Kenji, Aiko and Daichi; big ones are worth 3. Prizes for the top 3.
-11987	🎂 Birthdays: your kids have a birthday every calendar year since they were born, and your partners have their day. That day you get a notice: talk to them to congratulate them (cake and gold) and they love your gifts.
-11988	🐉 Dragon riding: in the four-legged dragon form, your partner and kids who are with you (up to 2) ride on your back.
-11989	Winged Form
-11990	Broken halo, eyes of light and little wings. +5% attack and +3% speed. Form: feathered wings (one grey, fallen), +24% attack. Full form: big wings and falling feathers, +30% attack, +14% defense and HP, +14% speed and +5 dodge. Level 230.
-11991	Full form
-11992	Brisa's quests (Magnifier › Subraces) and the feather ritual: 
-11993	Unpainted Echo
-11994	Sketch Form
-11995	Ink drops and sketch marks on the cheeks. +5% attack and +3% crit. Form: sketch-paper skin and canvas eyes, +25% attack. Full form: all black and white like a drawing, ink outline and brush strokes, +31% attack, +14% defense and HP, +10% speed and +5 dodge. Level 360.
-11996	Mael's quests (Magnifier › Subraces) and the brush ritual: 
-11997	Five feathers of light ahead: {m}% each.
-11998	Dawn Flash
-11999	A burst of light: {m}% damage around you and you heal 8% HP.
-12000	You dive through enemies: {m}% damage.
-12001	Sky Flight
-12002	Ink Wave
-12003	A cone of ink: {m}% damage and slows.
-12004	Smudge
-12005	You erase yourself and reappear further on: {m}% damage to whoever you cross.
-12006	Sharp Pages
-12007	You throw 4 pages in a fan: {m}% each.
-12008	Final Sketch
-12009	You draw a circle and erase it: {m}% damage around you and enemies are stunned 1 s.
-12010	 again: full form
-12011	A fallen feather
-12012	Nilo found in the Book a feather of light that falls without touching the ground. Go and talk to Brisa, the winged architect, north of Albor.
-12013	Talk to Brisa (north of Albor)
-12014	Look! In the Book a feather of light is falling… and it never reaches the bottom.
-12015	That is Winged business. Brisa will know what it means.
-12016	Brisa is by the marble steps north of Albor.
-12017	A feather from a fallen Winged One. It has chosen you.
-12018	Feathers for a thread
-12019	In the Thread War half the Winged fell. Their feathers are still in the sky. Bring 12 Dawn Feathers and 8 Broken Halos (not used: they are the offering).
-12020	Bring 12 Dawn Feathers
-12021	Gather 8 Broken Halos
-12022	When a Winged One falls, their halo breaks and their song is lost. But the feathers remember.
-12023	Bring me feathers and broken halos from the sky isles.
-12024	Sky isles (Celestia): Celestial Garden and temples.
-12025	Good. Now we must free the one who will not fall all the way.
-12026	The corrupted archangel
-12027	Seraviel, the Corrupted Archangel of the Celestial Garden, holds the song of the fallen. Defeat Seraviel.
-12028	Seraviel did not fall: he clung to the light until he broke inside. Free him and his song will be yours.
-12029	Celestial Garden, on the sky isles.
-12030	Listen… can you hear it? Whenever you like we will do the feather ritual (talk to me again).
-12031	A colourless stroke
-12032	On your page of the Book there is a pencil stroke the Ventisca has not painted. Go see Mael, the Painter of the Border (Unpainted Lands).
-12033	Talk to Mael (Unpainted Lands)
-12034	Your drawing in the Book has a grey line that was not there before… like a sketch.
-12035	Mael paints the edge of the world. She will know.
-12036	Mael is in the Unpainted Lands, past the bridge east of Albor.
-12037	The Ventisca sketches before painting. She left you a sketch.
-12038	Ink for the sketch
-12039	Mael needs Living Ink to trace your sketch so the Blank Canvas does not erase it: bring 12 (not used: they are the offering) and 4 Pure Pigments.
-12040	Gather 12 Living Inks
-12041	Bring 4 Pure Pigments
-12042	A sketch is what exists before colour. If I trace it with living ink, you will be able to become a drawing whenever you like… and come back.
-12043	Unpainted creatures drop Living Ink and Pure Pigment.
-12044	Good. Now the echo that copies you has to stop.
-12045	The one who draws you
-12046	The Echo of the Vanquished is made of memories of what you defeated. Defeat the Echo of the Vanquished so your sketch is yours alone.
-12047	While that echo exists, the Canvas can copy your sketch. Break it.
-12048	The Echo of the Vanquished roams the Unpainted Lands.
-12049	Done. Whenever you like we will do the brush ritual (talk to me again).
-12050	Nilo is looking for you in Albor: a feather of light falls on your page of the Book.
-12051	Nilo is looking for you in Albor: there is a colourless stroke on your page of the Book.
-12052	Feather ritual (Fallen Winged)
-12053	Brush ritual (Unpainted Echo)
-12054	1. Level 230: Nilo (Albor) tells you. Quest «A fallen feather»: talk to Brisa, north of Albor.
-12055	2. «Feathers for a thread»: 12 Dawn Feathers and 8 Broken Halos (sky isles).
-12056	3. «The corrupted archangel»: defeat Seraviel in the Celestial Garden.
-12057	4. Feather ritual with Brisa: 8 Broken Halos + 200,000 gold.
-12058	The Winged were born from the Great Loom's spare thread. In the Thread War half of them fell: their halos broke and their song was lost, but their feathers stayed in the sky. Seraviel clung to the light until he broke inside. When you free him, Brisa weaves a fallen Winged One's feathers into your thread: that is why you wear a broken halo and a grey wing. You are not a Winged One: you carry their borrowed song.
-12059	1. Level 360: Nilo (Albor) tells you. Quest «A colourless stroke»: talk to Mael in the Unpainted Lands.
-12060	2. «Ink for the sketch»: 12 Living Inks and 4 Pure Pigments.
-12061	3. «The one who draws you»: defeat the Echo of the Vanquished.
-12062	4. Brush ritual with Mael: 12 Living Inks + 200,000 gold.
-12063	The Ventisca sketches before painting: everything that exists was first a sketch. At the edge of the world, the Blank Canvas wants to erase those sketches and draws echoes of what you defeated. Mael traces with Living Ink the sketch of you the Ventisca left on your page, so the Canvas cannot copy it: that way you can become a drawing whenever you like and then get your colour back. It does not come from Nihil's silence: it is the Ventisca's line before colour.
+12313	Prey scent
+12314	+15% monster gold
+12315	Pack fury
+12316	+12% damage below half HP
+12317	Lunar regeneration
+12318	recover 1% HP every 3 s
+12319	Mist body
+12320	−10% damage taken
+12321	Veil touch
+12322	your hits slow
+12323	Ethereal step
+12324	+8 dodge
+12325	steal 3% of damage as HP
+12326	Child of the night
+12327	+12% damage at night
+12328	Bat wings
+12329	+8% speed
+12330	Scale skin
+12331	−8% damage taken
+12332	Ember heart
+12333	+5 crit
+12334	Dragon hoard
+12335	Song of light
+12336	Light feathers
+12337	Dawn judgement
+12338	+10% damage to bosses
+12339	Prior sketch
+12340	+6 dodge
+12341	Erasing ink
+12342	Copy of the vanquished
+12343	+10% monster experience
+12344	Glacial armour
+12345	Slowing cold
+12346	Cold blood
+12347	Frost scales
+12348	−12% damage taken
+12349	Icy breath
+12350	Two-element hoard
+12351	+20% monster gold
+12352	 ⚡ Powers (transformed): 
+12353	Lima hunter
+12354	Trujillo hunter
+12355	Mexico hunter
+12356	Spain hunter
+12357	Japan hunter
+12358	There are beasts here too that have grown too strong. Check the posters.
+12359	Marks are worth the same as with Vera, in Albor.
+12360	Three targets a day nearby. Accept and follow the red arrow. Marks add up with Vera's (Albor).
+12361	Redeem with any hunter
+12362	Redeem marks
+12363	The thread that learns
+12364	The last Weaver did not leave a finished thread in Albor: they left an empty thread, with no shape of its own, to be finished by whoever touched it. That is why your thread does not just carry what it receives: it learns it. When something from another living being brushes it —Ignaroth's ember, the wolf's blood, a Winged One's feather, the Golem's cold, a sketch's ink—, your thread copies its pattern the way a weaver learns a stitch just by watching. And since it has no shape of its own, it does not merely imitate it: it weaves it better, because it does not have to fight what it already was. That is how you gain forms and powers their owners never had, and why two learned patterns can be knotted into one (fusion). The Weavers feared something like this: a learning thread could end up like Aurel and want to cut itself. But your thread has two ends, and the other is held by someone on the other side of the glass. As long as someone holds it, everything you learn will be yours and will not unravel you.
+12365	New chapter in the Chronicles of the Bond (talk to Elder Mira).
+12366	1. Get the dragon and the Ice Guardian.
+12367	2. Raise both to mastery 12 by defeating enemies while transformed (2 points per monster, 15 per boss; 150 per rank).
+12368	3. Level 500. In 🌀 Transformations › Fusions: «Use the fusion».
+12369	Fusion, mastery 12 and powers
+12370	🐉❄ Ice Dragon fusion (🌀 Transformations › Fusions): dragon and Ice Guardian at mastery 12 and level 500. Half +10%, Hybrid +24%, 2.0 +34%, Full +42% attack: the strongest form. Always sky-blue hair.
+12371	📈 Mastery: forms now go up to rank 12 and twice as fast (2 points per monster, 4 per elite, 15 per boss; 150 points per rank).
+12372	⚡ Powers (while transformed): 
+12373	★ Bounty hunters also in Lima, Trujillo, Mexico, Spain and Japan (each country's posters; marks add up).
+12374	🌐 Online: other players now see your transformation (it did not show before).
+12375	Ice Dragon · Hybrid
+12376	Ice Dragon · Full
+12377	Ice Dragon · 2.0
+12378	 attack
+12379	Moon Claws
+12380	Three moonlight slashes on the enemy.
+12381	Veil Chains
+12382	Soul chains rise from the ground and bind (1 s stun).
+12383	Six bats bite and give you back HP.
+12384	A cone of fire in front of you.
+12385	Dawn Spear
+12386	A spear of light falls from the sky onto the enemy.
+12387	Final Stroke
+12388	A giant ink brushstroke that cuts through everything.
+12389	Ice Stakes
+12390	Ice stakes erupt in a line to the enemy and slow.
+12391	Glacial Breath
+12392	An icy dragon breath with shards: cone damage and slows.
+12393	Get a transformation first.
+12394	Power tree
+12395	Free points: 
+12396	Each mastery rank from 3 gives a point. Works only while transformed.
+12397	now ×
+12398	Triggers on hit: 
+12399	damage 
+12400	Learn (2 ★)
+12401	Reset points
+12402	Arctic cod
+12403	Char
+12404	Crystal fish
+12405	Aurora fish
+12406	Frozen Lake King
+12407	Golden Frost Fish
+12408	Caught in a hole in the frozen lake of the Frozen Peaks. Sells well.
+12409	Ice fishing
+12410	When the float sinks, tap ⚔. Then tap ⚔ with the marker in the green zone (3 times). Move the joystick to leave.
+12411	Hoy no picaron…
+12412	Nothing bit today…
+12413	You stop fishing
+12414	No catch
+12415	BITE! ⚔
+12416	Gone…
+12417	waiting…
+12418	Diary
+12419	One postcard for each country and world you visit. Complete the diary for a prize: «Globetrotter» title, «Postcard» frame and 1,000,000 gold. 
+12420	Postcard
+12421	Complete the Travel diary.
+12422	Travel diary complete!
+12423	«Globetrotter» title, «Postcard» frame and 1,000,000 gold.
+12424	Power tree and 5.50 news
+12425	🌳 Power tree (▦ Shortcuts › 🌳): each mastery rank from 3 gives a point. Raise each form's 3 powers (×1.5 and ×2) and learn its attack power, which triggers on hit and has its own drawing: 
+12426	🎣 Ice fishing: holes in the frozen lake of the Frozen Peaks. Float sinks → ⚔, then ⚔ with the marker on green 3 times. 6 fish; the Golden Frost Fish is very rare.
+12427	🗺 Travel diary (Logbook › Diary): one postcard per country and world. Complete it: «Globetrotter» title, «Postcard» frame and 1,000,000 gold.
+12428	✨ Pets: new Mythic evolution (bond 600) after Baby, Adult and Legendary: bigger, golden aura, crown and +9% attack and HP in total. Bond grows by fighting and gathering together.
+12429	Loom Colossus
+12430	Golden Plains (weekends)
+12431	Colossus Fragment
+12432	A piece of the Loom Colossus, made of loose threads. Sells very well.
+12433	Herald of the Colossus
+12434	On weekends, the Loom's loose threads gather here and form a colossus. Every hero in the world strikes it at once.
+12435	World boss! Every hero against it: your damage counts for the ranking.
+12436	Colossus defeated!
+12437	 gold · 3 Colossus Fragments
+12438	The ranking needs internet.
+12439	Top 10 against the Colossus
+12440	«Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
+12441	It is here today! Go north of here, to the Golden Plains.
+12442	It appears on Saturdays and Sundays in the Golden Plains.
+12443	You can defeat it once a day. All your damage adds to the weekly ranking; the week's top 10 win the «Colossus» frame, a title and 1,000,000 gold.
+12444	Your damage this week: 
+12445	This week
+12446	Nobody yet.
+12447	Last week
+12448	Could not reach the ranking.
+12449	Colossus ranking
+12450	Colossus
+12451	Forms champion
+12452	Threadbreaker
+12453	Finish in the weekly top 10 against the Loom Colossus.
+12454	Forms Champion
+12455	Finish in the top 3 of a Transformation Tournament season.
+12456	Forms tournament: 
+12457	victory against 
+12458	defeat against 
+12459	The tournament needs internet.
+12460	Forms Tournament top 3!
+12461	«Forms champion» frame, title and 2,000,000 gold.
+12462	Transformation tournament
+12463	Turn on duel mode (PvP) online and fight another player: it only counts if you are both transformed (any form). Whoever downs the other wins. A season lasts a month; the top 3 win the «Forms champion» frame, a title and 2,000,000 gold.
+12464	Your season: 
+12465	This season
+12466	Last season
+12467	Could not reach the tournament.
+12468	Forms tournament
+12469	Go down to the basement
+12470	Basement
+12471	Workshop and trophy room of your bosses
+12472	Go up to the house
+12473	defeated 
+12474	 times
+12475	World boss, tournament and basement
+12476	🌐 Loom Colossus: Saturdays and Sundays in the Golden Plains. Once a day; your damage adds to the online weekly ranking (Ulrich, the herald). The top 10 win the «Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
+12477	🏆 Transformation tournament (🌀 Transformations › Forms tournament): online PvP duels where both of you are transformed. Monthly season; the top 3 win a frame, title and 2,000,000 gold.
+12478	🏚 Basement: in your house, the ▼ stairs lead to the basement with a workbench, smithing and a trophy room with every boss you have defeated.
+12479	Fire Sketch
+12480	The dragon drawn in ink on paper, with the flames in orange. Half +11%, Hybrid +25%, 2.0 +35%, Full +43% attack: 1% more than the Ice Dragon. Fixed fire hair. 5 powers.

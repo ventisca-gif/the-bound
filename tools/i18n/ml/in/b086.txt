@@ -1,154 +1,138 @@
-14867	Your will grows
-14868	You awakened the Conqueror's Aura: put it in a slot (Skills).
-14869	Your aura reaches further and knocks out stronger foes.
-14870	New wanted poster! Bounty: 
-14871	Conqueror's Aura
-14872	You unleash your will: a red wave with black lightning knocks enemies out depending on your rank and drops the weakest ones.
-14873	Conqueror's Aura!
-14874	Shanks smiles
-14875	Resists!
-14876	Fainted: 
-14877	stunned: 
-14878	No fighting at the Gluttonous Turtle: here we eat.
-14879	Wave of {0} tiles: knocks out for {1} s the foes up to your level +{2}; drops those of level {3} or less. Bosses resist{4}. Cooldown {5} s.
-14880	 (from rank 8 they are stunned briefly)
-14881	You come to!
-14882	You faint!
-14883	Your will (rank 
-14884	) cannot withstand Shanks's aura. At rank 6 you resist it.
-14885	Your will holds!
-14886	WANTED
-14887	DEAD OR ALIVE
-14888	Danger 
-14889	Will rank 
-14890	NAVY
-14891	Nobody has put a bounty on you yet. Defeat enemies and the Navy will notice you.
-14892	New wanted poster!
-14893	Your wanted poster
-14894	The bounty rises when you defeat enemies (more with bosses and marines). The more dangerous you are, the more often the Navy hunts you in the Dawn Sea and on the islands.
-14895	Look at the wanted poster
-14896	Will
-14897	It rises by defeating enemies (+1, bosses +25).
-14898	Max rank.
-14899	The Conqueror's Aura awakens at 150 will.
-14900	Bounty: 
-14901	danger 
-14902	See poster
-14903	Navy private
-14904	Navy captain
-14905	Navy investigator
-14906	Navy · island patrol
-14907	I am looking for a dangerous pirate. Have you seen them?
-14908	A Navy ship spotted you! It wants to board you. Flee or let them catch you.
-14909	You left the Navy ship behind.
-14910	Patrol defeated
-14911	The Navy will take a while to return… and your poster goes up.
-14912	Hey… have you seen this pirate?
-14913	The marine takes a good look at you… and recognises your face from the poster!
-14914	A Navy patrol found you!
-14915	A marine is asking about you on the island…
-14916	They bought it
-14917	Lie: "No, I haven't seen them"
-14918	"Alright… thanks. If you see them, tell the Navy."
-14919	"It's you! The face on the poster!"
-14920	"It's me. Any problem?"
-14921	"Everyone, get them!"
-14922	Navy deck
-14923	Navy boarding!
-14924	Defeat every marine to get your boat back.
-14925	Defeat the marines first.
-14926	Boarding repelled!
-14927	gold · back to your boat (stern)
-14928	The Navy captured you: you pay 
-14929	 gold in fines and your bounty drops 10%.
-14930	Navy ship
-14931	Will, Aura and bounty
-14932	👑 Will: rises by defeating enemies (+1, bosses +25). Ranks 0-10 (150, 500, 1,200, 2,500, 4,500, 7,500, 12,000, 18,000, 26,000, 36,000). Shown in Skills.
-14933	Conqueror's Aura (rank 1+): put it in a slot in Skills. A red wave with black lightning that knocks out foes up to your level + 4 per rank and drops very weak ones. Bosses resist until rank 8. Shanks never falls.
-14934	Shanks uses it too: if your will is below rank 6, you faint for a few seconds.
-14935	📜 Bounty: rises with any defeated enemy (level × 60; bosses × 3,000; marines × 400). Each danger level (1M, 5M, 20M, 60M, 150M, 400M, 1,000M) brings a new poster with your face. See it in Skills or on the posters in Foosha and the Gluttonous Turtle.
-14936	⚓ The Navy (Dawn Sea, from danger 1): their ships chase you at sea; if they catch you they board you and you fight on their deck (win and get back to your boat with gold). On the islands a marine asks about you: you can lie (easier with a low bounty and high will) or fight. From danger 4 there are ambushes. If they beat you, you pay 10% of your gold and your bounty drops 10%. Nobody fights at the Gluttonous Turtle.
-14937	153rd Branch courtyard, Shells Town
-14938	Shells Town rescue
-14939	Bring his three swords. I will untie him.
-14940	All three swords are mine. With them, I can fight.
-14941	Axe-Hand Morgan
-14942	Thanks for bringing the swords and fighting with us! Without you, we’d still be in that courtyard. Now, who’s hungry?
-14943	I asked Zoro to come along. All three swords included, of course! I’ll save you a spot up front in our next fight.
-14944	You got my swords back and held your ground when the axe came down. Thanks. Next time we fight together, I’ll watch your back.
-14945	The guy with the hat is already talking about food. Tell him to wait until I find the docks.
-14946	His swords must be nearby!
-14947	This whole base answers to me!
-14948	Level 550 · Luffy and Zoro fight beside you
-14949	Pick up Zoro’s three swords
-14950	That’s it! Bring them to the cross.
-14951	Bring the swords to the cross
-14952	Talk to Zoro
-14953	Hand the swords to Luffy
-14954	My three swords. They left them west of the courtyard.
-14955	I will untie the ropes!
-14956	Three Sword Style
-14957	Gum-Gum Gatling!
-14958	Gum-Gum Pistol!
-14959	Keep going, you can do this!
-14960	Marines! Seal the courtyard!
-14961	Navy reinforcements!
-14962	Two marines enter the courtyard
-14963	By order of the captain!
-14964	Axe charge
-14965	Ground slam
-14966	Axe sweep
-14967	We did it! Thanks for staying to fight.
-14968	Zoro is free · Morgan defeated
-14969	Thanks for getting my swords. I’ve got your back in the next fight.
-14970	Land at Shells Town with the Devil Fruit and go up to the 153rd Branch courtyard. Recover the three swords on the west side and take them to Luffy at the cross.
-14971	Luffy frees Zoro. Fight level-550 Morgan alongside them. Dodge his axe and handle the reinforcements when he calls them.
-14972	Replay Zoro’s rescue
-14973	Orange Town · Wharf
-14974	Orange Town Market
-14975	Cabaji Duel Square
-14976	Buggy’s Big Top
-14977	Harbor of colorful rooftops
-14978	You need a Devil Fruit to land in Orange Town. The Mute Spinner (level 600) can drop one.
-14979	Land at Orange Town
-14980	Dawn Sea · Foosha, Little Garden, Shells Town and Orange Town
-14981	Talk to Marina in Coral Port at level 500 or higher. Bring a Devil Fruit to land in Orange Town, south of Foosha.
-14982	Cabaji Duel Square, Orange Town
-14983	Buggy’s Big Top, Orange Town
-14984	Orange Town lookout
-14985	Stay by the edge of the street. You can spot the pirates coming from the market before they see you.
-14986	The acrobat patrols the square on a single wheel. If you head to the big top, watch the ground: those feet still belong to Buggy.
-14987	Leave the knives to me! When he comes apart, get close to his boots.
-14988	Zoro’s already at the square! Let’s back him up.
-14989	Let’s go to the base in Shells Town first! We still have to face Morgan.
-14990	That acrobat had good balance. Now let’s get the one who sent him.
-14991	When the guy on one wheel charges, let him go past. I’ll cut off his escape.
-14992	Morgan is still in Shells Town. We’ll come back when that’s settled.
-14993	Now that was a good hit! Think we can find something to eat now?
-14994	Two fights and you’re still standing. When you’re ready to sail again, there’s room with us.
-14995	Done with my acrobat? Now the real show begins.
-14996	Three swords against one wheel. Let’s see if you can keep up.
-14997	Level 567 · Fight alongside Zoro
-14998	Level 570 · Face the captain with Luffy
-14999	Replay Orange Town’s story
-15000	Join Zoro’s duel
-15001	Buggy rematch
-15002	Face Buggy
-15003	Aim for his feet!
-15004	I can still fight!
-15005	One-wheel charge!
-15006	Spinning tops
-15007	Saber sweep
-15008	My hands are going for a little walk!
-15009	Knife fan
-15010	Clown kick
-15011	Good fight. To the big top, before that clown gets away.
-15012	Cabaji defeated · Find Buggy’s Big Top
-15013	We sent him flying! Thanks for fighting with us again.
-15014	I saw him split right off his boots. Good call going after them.
-15015	Buggy defeated · The harbor is free
-15016	He split apart!
-15017	I cut him. Why is he still smiling?
-15018	Sail south from Foosha. You’ll need the Devil Fruit at Orange Town’s wharf. Look for Nami near the market.
-15019	After defeating Morgan, talk to Zoro at the square to challenge Cabaji (567). Then head for Buggy’s Big Top (570). When Buggy splits, his feet stay on the ground.
-15020	Your body can split when struck. Each incoming hit has a <b>10%</b> chance to be dodged automatically.
+15224	What would you like to talk about?
+15225	Flame-Flame
+15226	Control fire with four attacks. Activate temporary Logia to disperse ordinary monsters’ physical hits.
+15227	Flower-Flower
+15228	Sprout arms at a distance. Use grabs, area strikes and a barrier that pushes enemies back.
+15229	A frontal sweep of fire that burns enemies it hits.
+15230	Four quick shots. The burst can hit an enemy more than once.
+15231	Raise a pillar at the target’s position. It hits four times and burns on the final hit.
+15232	Charge a fire sphere for a second, then detonate it at the marked spot.
+15233	Six seconds. Disperses up to three physical hits from ordinary monsters. Bosses, elemental damage, water and PvP pierce the form.
+15234	Arms briefly pin down the targeted enemy. Bosses resist the hold.
+15235	Six arms strike around the target and slow ordinary enemies.
+15236	A wave of arms sweeps the ground ahead and pushes ordinary enemies back.
+15237	Form a barrier that pushes nearby enemies back and absorbs up to 22% of your max HP for five seconds.
+15238	Power: {m}% per hit.
+15239	You need to be on dry land.
+15240	FLOWER WALL
+15241	LOGIA
+15242	Appeared on 
+15243	 · 4 minutes remaining
+15244	Appeared nearby · 4 minutes remaining
+15245	Fruit
+15246	Flame-Flame and Flower-Flower
+15247	Both fruits occasionally appear in the Dawn Sea for four minutes. The alert names the island and the map marks the spot. You must already have landing access.
+15248	Eat them from your inventory. Equip techniques in Skills › Fruit. You can only have one fruit power at a time.
+15249	Shanks removes Flame-Flame at Will rank 2 and Flower-Flower at Will rank 1. If you already won his duel, he can remove either power.
+15250	Fruits
+15251	Paramecia
+15252	Logia
+15253	Mute Spinner · level 600 · Woven Lands (outside the Dawn Sea)
+15254	 each time you defeat her · guaranteed by win 
+15255	It is also the key to the Dawn Sea landings: it stays valid even if you eat it.
+15256	Buggy · level 570 · Orange Town (Dawn Sea)
+15257	 each time you defeat him · guaranteed by win 
+15258	First defeat Cabaji with Luffy and Zoro; then Buggy waits in his tent.
+15259	It appears on its own on dry land in the Dawn Sea, near you
+15260	12% every 45 s while you walk on an island · lasts 4 min
+15261	A notice and an arrow appear. It does not spawn if you carry it or ate it.
+15262	It appears on a Dawn Sea island: Foosha, Shells Town, Orange Town, Island of Rare Animals or Syrup Village
+15263	13% every 45 s in the Dawn Sea (on land or by boat) · lasts 4 min
+15264	You need the landing permit. The notice names the island and the map marks it. Rare Animals and Syrup Village count once the story lets you reach them with the crew. Shanks removes it at Will rank 
+15265	Rubber body: your melee hits stretch your arm with the weapon.
+15266	Invisibility: enemies lose sight of you and your first hit deals more damage.
+15267	No techniques.
+15268	Devil Fruits
+15269	Every fruit in the game, the power it gives and how to get it. You can only hold one power at a time; Shanks (Foosha) removes it. With an eaten fruit you lose HP underwater.
+15270	 · rank 
+15271	You have not eaten any fruit yet.
+15272	Eaten
+15273	In your bag
+15274	Not found
+15275	at most 
+15276	 wins left
+15277	One is out right now on 
+15278	a nearby island
+15279	Mark on the map
+15280	Destination marked: 
+15281	Back up in 15 s
+15282	I’m not done yet!
+15283	New wanted poster for 
+15284	Crew of 
+15285	New poster for 
+15286	Poster of 
+15287	Your crew’s bounty rises when you beat the Dawn Sea story bosses together (more for whoever leads the fight) and, if they sail with you, with every Dawn enemy.
+15288	Whole crew
+15289	No crew yet: follow the Dawn Sea story (Shells Town).
+15290	Poster
+15291	Crew bounties
+15292	You: 
+15293	Story route
+15294	1. Level 500: boat from Captain Marina and Alvida’s galleon.
+15295	2. Devil Fruit (landing key): Mute Spinner, Woven Lands.
+15296	3. Shells Town: rescue Zoro and beat Morgan (550) with Luffy and Zoro.
+15297	4. Orange Town: Cabaji (567) and Buggy (570); Nami joins and the boat becomes the Going Merry.
+15298	5. Island of Rare Animals: help Gaimon with the five chests.
+15299	6. Syrup Village: Sham and Buchi (with Zoro), Jango (with Nami and Usopp) and Kuro (580, with Luffy); Usopp joins.
+15300	7. Level 600: duel with Shanks in Foosha (Gear 2, Straw Pirate set and his clothes).
+15301	Crew and bounties
+15302	In story fights you are joined by: Luffy and Zoro (Morgan, Cabaji, Buggy), Zoro (Sham and Buchi), Nami and Usopp (Jango) and Luffy (Kuro). If a crewmate falls, they get back up after 15 s with a third of their HP.
+15303	Each one has a bounty and a poster: it rises when you beat the story bosses together (more for whoever leads the fight) and with every Dawn enemy while they sail with you. See them in Skills › Will or in your poster › 🏴‍☠️ Crew.
+15304	Dawn Sea bosses hit hard even with awakenings and transformations: dodge their marked attacks.
+15305	Every fruit, its power and its chance are in the menu › 🍇 Fruits.
+15306	Crossovers
+15307	Rubber + Gear 2
+15308	+12% crit and +30% crit damage
+15309	Chop-Chop: Cannon
+15310	You detach your fist and fire it in a straight line (170 px): it pierces every enemy, {m}% damage.
+15311	Chop-Chop: Festival
+15312	You split apart for 3 s: your pieces spin around you and hit everything nearby 10 times ({m}% each). While split you take 40% less damage.
+15313	Chop-Chop: Hopping Feet
+15314	Your legs detach and stomp the target 4 times ({m}% each); the last stomp stuns ordinary enemies.
+15315	Chop-Chop: Flying Blades
+15316	Your body comes apart and each piece flies with a knife at a different enemy (up to 5): {m}% damage each.
+15317	You vanish, appear behind the nearest enemy and strike: {m}% damage and 0.6 s stun on ordinary foes. You stay invisible for 1.5 s.
+15318	Mirror Veil
+15319	A transparent wave: {m}% damage around you, ordinary enemies lose your trail and for 4 s you take 35% less damage.
+15320	Passive · 10% dodge by splitting. Techniques in Skills › Fruit.
+15321	No enemy nearby.
+15322	Simple life
+15323	Will never reach level 500: has a personal cap. Retires at 65 and lives to 82-98.
+15324	Accepts their fate
+15325	Can reach 500 but does not seek a longer life: retires at 65 and dies of old age (82-98).
+15326	Cure for old age
+15327	At 60 they find the cure for old age: retires at 200 and lives to 260-300.
+15328	Follows you to 500
+15329	Will not retire until reaching level 500 with you (or turning 120) and lives to 122-138.
+15330	 reached their limit: level 
+15331	 found the cure for old age
+15332	Will live until 
+15333	 years old.
+15334	You cannot call your family in the Dawn Sea: they wait at home.
+15335	cap level 
+15336	retires at 
+15337	on reaching 500
+15338	lives to 
+15339	From level 
+15340	 they only level up fighting with you. No descendant goes past level 
+15341	Each descendant has a fate: 🌾 simple life (never reaches 500), 🕯 accepts their fate (65 / 82-98), ⚗ cure for old age (200 / 260-300) or ⭐ follows you to 500. Nobody goes past 500 and from 300 they only level up with you. Those who pass rest in the Dawn Graveyard, south of Albor.
+15342	Your family’s fate
+15343	No descendant goes past level 500. From 300 they only level up fighting with you; before that also with their job and expeditions.
+15344	In the Dawn Sea (islands, ships and the turtle) you cannot call your family: they wait at home and rejoin you when you leave.
+15345	Merry · Kaya’s manor (Syrup Village, Dawn Sea)
+15346	Kuro (level 580) in Syrup Village: 30% per piece, guaranteed by win 12. Afterwards Merry sells it too.
+15347	Clawed Butler
+15348	Lady of the Manor
+15349	Yellow cardigan and white dress
+15350	White skirt with pale blue stripes
+15351	Pendulum Hypnotist
+15352	Navy greatcoat with gold trim
+15353	Ram Steward
+15354	Tailcoat with grey waistcoat
+15355	Nimble Cat
+15356	Heavy Cat
+15357	Open vest and yellow sash
+15358	Little Pirates
+15359	Tee with suspenders
+15360	See the Syrup Village clothes
+15361	Cat Claws

@@ -1,179 +1,190 @@
-14048	 gold from the council.
-14049	Street kitty
-14050	Adopted in the city. +5% job experience.
-14051	Adopted in the city. +10% gold from favours, festivals and night watch rewards.
-14052	It has grown fond of you! Pet it again to adopt it.
-14053	Adopt the cat
-14054	Adopt the dog
-14055	It lives with you now! Find it in the Pets tab.
-14056	Early surfer
-14057	At 6 the sea is like a mirror. Best time!
-14058	After surfing, a juice on the boardwalk.
-14059	Don Teodoro
-14060	Dawn fisherman
-14061	Fresh fish, straight from the sea. Only until 8.
-14062	Don Chepe
-14063	Reed boat fisherman
-14064	We go out on reed boats like two thousand years ago. Want some fish?
-14065	Fruit seller
-14066	Seed seller
-14067	Juice seller
-14068	Corn seller
-14069	Greengrocer
-14070	Delicatessen
-14071	Horchata seller
-14072	Saturday market
-14073	Saturdays only! Everything fresh.
-14074	It is Saturday: market in the square until 14:00!
-14075	Their job
-14076	While at home (not on an expedition) they earn gold and materials of your job level. They keep it for you.
-14077	 now works in 
-14078	I gave my family what I earned working.
-14079	! All good?
-14080	! Thanks for the other day.
-14081	CLOSED
-14082	Cities
-14083	reputation 
-14084	Favours, calmed nutters, birthdays, festivals and petting animals raise your reputation. At 5 people greet you by name; at 10, -10% at that city's stalls. Market: Saturdays 7 to 14. Stalls close 22 to 7 (some open 24 hours).
-14085	Living cities (5.75)
-14086	☔ When it rains half the people take shelter and the rest open umbrellas; in summer more people come out.
-14087	🎉 Festivals: Day of the Dead (Mexico, November), Inti Raymi (Cusco, June), National Holidays (Lima, North Lima and Trujillo, July), Marinera Contest (Trujillo, January), San Fermín (Spain, July) and April Fair (Spain, April). Garlands, more people, typical food and a daily gift from the host in the square.
-14088	🚗 Rush hour 7:00-9:30 and 17:00-20:30 (combis shouting); late at night there are hardly any cars or pedestrians.
-14089	🔒 Stalls close from 22:00 to 7:00; some are open 24 hours (they tell you).
-14090	🗓 Three named neighbours per city (baker, teacher, motorbike taxi…) go from home to work, have lunch in the square at 1 and go home. You can follow them. Every few days one has a birthday: party in the square 18:00-21:30; give them food (gold and reputation).
-14091	👮 From 21:00 to 5:30 night watchmen or police patrol with a torch. If a nutter appears, they run to help. Talk to them to collect the reward for calmed nutters.
-14092	🐾 Pet the same cat or dog on 3 different days and you can adopt it: Street kitty (+5% job exp.) or Firulais (+10% gold from favours and rewards).
-14093	🌅 From 5:00 to 8:00: surfers on the Costa Verde (Lima) and fishermen with fresh fish in Lima and Huanchaco.
-14094	🧺 Saturdays 7:00-14:00: market in the square with 4 stalls (fruit, bread, seasonal seeds and drinks).
-14095	💼 Grown-up children: when you talk to them choose their job (woodcutting, mining, fishing or farming). While at home they earn gold and materials; pick them up with «Collect».
-14096	😊 Reputation per city (▦ Shortcuts › 🧺 › 🏙 Cities): at 5 they greet you by name; at 10, -10% at the stalls.
-14097	Hop on the combi (
-14098	You cannot pay the fare.
-14099	Hop on, there is room at the back! Tap ⚔ to get off wherever you like.
-14100	Off you get!
-14101	Fares, fares!
-14102	Room at the back!
-14103	Move along!
-14104	You closed your stall.
-14105	Jogger
-14106	An early runner
-14107	Morning! Five kilometres before work.
-14108	Bohemian painter
-14109	Paints at night
-14110	Lamplight is the best for painting.
-14111	Shall I paint your portrait? Another day, then.
-14112	Criollo musician
-14113	Guitar and cajón
-14114	♪ And here goes the first one… ♪
-14115	Sweets and snacks
-14116	Sweets, gum, biscuits, at your service!
-14117	Craftsman
-14118	Altarpieces and weaving
-14119	This altarpiece took me a month. Look at the detail!
-14120	Andean musician
-14121	Panpipes and charango
-14122	♪ The condor passes… ♪
-14123	Night serenade
-14124	Ay, ay, ay, ay, sing and do not cry!
-14125	Organ grinder
-14126	A coin for the barrel organ, young one.
-14127	Street musician
-14128	Accordion
-14129	♪ Madrid, Madrid, Madrid… ♪
-14130	Flamenco guitarist
-14131	Olé! This bulería is for you.
-14132	smells great!
-14133	the Peruvian team
-14134	Go Peru!
-14135	El Tri
-14136	Viva México!
-14137	La Roja
-14138	Let's get them!
-14139	 plays at 20:00! The whole neighbourhood is watching.
-14140	 won! A honking caravan across the city.
-14141	Newspaper boy
-14142	Extra, extra!
-14143	Extra, extra! Read today's news!
-14144	Word is that 
-14145	. Host: 
-14146	's birthday (18:00, square).
-14147	 plays at 20:00 today.
-14148	Power cuts announced for tonight.
-14149	Wedding in the square at 11:00.
-14150	Christening in the square at 11:00.
-14151	Nothing happened today… how odd!
-14152	Buy the newspaper (10 gold)
-14153	Ten coins, young one.
-14154	The Bond Daily
-14155	Beachgoer
-14156	So hot! Beach all day today.
-14157	The towels!
-14158	Run, it is raining!
-14159	My parasol!
-14160	The bride
-14161	Wedding in the square
-14162	I am getting married today! Thanks for coming.
-14163	The groom
-14164	I am so nervous!
-14165	The baby's mum
-14166	Christening in the square
-14167	Today we christen our baby. Would you be the godparent?
-14168	A wedding in the square! You are invited.
-14169	A christening in the square! They want you as godparent.
-14170	Throw rice at the couple
-14171	Long live the couple! Here, from the banquet: bread and salad.
-14172	Be godparent (100 gold)
-14173	No worries, your affection is enough.
-14174	Thank you! Their middle name will be «
-14175	». You are family now!
-14176	Pickpocket
-14177	You caught the pickpocket! You get back 
-14178	 gold (with a tip).
-14179	Ha! Thanks for the wallet!
-14180	A pickpocket stole 
-14181	 gold! Catch them within 40 s.
-14182	The pickpocket escaped into the crowd…
-14183	You will not catch me!
-14184	Excuse me, excuse me!
-14185	Open my market stall
-14186	FOR RENT!
-14187	Bring crops, seeds, fish, wood or ore to sell.
-14188	Your stall is open! Neighbours come to buy. Tap ⚔ to close.
-14189	You sold 
-14190	 thing
-14191	 things
-14192	The market closed.
-14193	You left the stall.
-14194	You sold everything!
-14195	I will take the 
-14196	So fresh!
-14197	A discount? Oh, fine!
-14198	Classmate
-14199	Albor School
-14200	Break time! Want to play ball?
-14201	Teacher Clara
-14202	Your children behave very well. And they learn so fast!
-14203	Hi! It is break time!
-14204	Break time! Your children play in the Albor school yard.
-14205	Cock-a-doodle-doo!
-14206	chirp, chirp…
-14207	Today in the cities
-14208	🌙 Late night: few people, nutters, night watch and closed stalls.
-14209	🌅 Morning: joggers, newspaper boys, fishermen and people going to work.
-14210	☀ Daytime: busy streets, Saturday market and pickpockets about.
-14211	🌆 Evening: night vendors, musicians and the match if the team plays.
-14212	It is Saturday: market 7:00-14:00 in every square.
-14213	's birthday at 18:00.
-14214	Match at 20:00.
-14215	Power cut tonight (20:00-1:00).
-14216	Wedding or christening in the square at 11:00.
-14217	Enter a city to see today's birthdays, matches, power cuts and weddings.
-14218	People's schedules
-14219	Lima, North Lima, Trujillo, Cusco, Machu Picchu, Mexico and Spain follow the clock: busy by day, empty late at night, everyone out on Sundays. Spain: siesta 14:30-17 and late dinner. When it rains half take shelter; more people in summer; many more during festivals.
-14220	Traffic: rush hour 7:00-9:30 and 17:00-20:30; hardly any cars late at night.
-14221	Night: nutters, watchmen and power cuts
-14222	22:00-5:00: nutters looking for a fight (their strength adapts to yours). 21:00-5:30: watchmen or police with torches who run to help; talk to them to collect the reward for calmed nutters.
-14223	Some nights there is a power cut (20:00-1:00): everything dark, candles in the windows and more nutters (⚡).
-14224	Night vendors (19:00-4:00) with a lantern: anticuchos, picarones, emoliente, tacos, churros. Regular stalls close 22:00-7:00 (some open 24 hours).
-14225	Neighbours, rumours and favours
-14226	3 named neighbours per city go from home to work, lunch in the square at 1 and go home. Ask them «What are you doing now?». Birthdays: party 18:00-21:30, give them food.
+14486	Cora
+14487	Dyer
+14488	My dyes come from the marsh. Careful with the frogs: they burst into dye!
+14489	Got Loose Threads? I'll trade twenty for one Threadite. That way you don't have to mine as much.
+14490	Brother Lino
+14491	Scholar of the Loom
+14492	I have counted four knots that will not come undone. Something lives in each: the Moth Queen, the Blind Knot, the Runaway Spinning Wheel and, in the mill, the Mute Spinner.
+14493	The Spinner is no god and no Weaver: she is a dream of Nihil that got tangled in a spindle. She wants to unravel this land and return it to the Canvas.
+14494	As long as someone is watching, Nihil's dreams are only dreams. That is why we need you here.
+14495	Apprentice winder
+14496	I wind up the threads that come loose! If you see a yarnball jumping, it's not a toy.
+14497	The Moth Queen lives to the south, in the Yarnball Wood. At night her wings glow!
+14498	Brígida
+14499	Thread miner
+14500	Here the rocks have threads inside. Threadite in the meadow, Dyestone in the wood, Spindle Silver in the marsh and Silkstone in the mill.
+14501	Each needs a better pickaxe: the Threadite, Dyestone, Spindle Silver and Silkstone ones are forged from the previous ore and wood.
+14502	Woven Lands forge
+14503	Trade 20 Loose Threads for 1 Threadite
+14504	You need more threads. The creatures here drop them when they fall.
+14505	Deal! Threadite fresh out of the dye.
+14506	Thread!
+14507	Snip!
+14508	wool
+14509	It sews itself up!
+14510	Small Yarnball
+14511	Bound!
+14512	The knot comes undone
+14513	Woven Lands and level 600 (5.78)
+14514	The level cap rises to 600. South of Sahrim and Yarakai (and east of Nhar) there is a new region: the Woven Lands (level 500 to 600). Reach it from the Sahrim and Yarakai station platforms, which lead down to the sea.
+14515	Zones: Cotton Meadow (500-528), Yarnball Wood (520-552), Dye Marsh (545-578) and Broken Spinning Mill (572-600). At the Thread Camp you will find Ovidia, Master Hilario (forge), Cora, Brother Lino, Pip and Brígida.
+14516	New ores: Threadite (meadow), Dyestone (wood), Spindle Silver (marsh) and Silkstone (mill), each with its own pickaxe (14 to 17). Woods: Cotton Tree, Spinner Willow, Yarnball Oak and Silk Ceiba.
+14517	New level 505 to 600 gear (7 tiers): armour with a different design for each class and 49 new weapons. Forged with Master Hilario using the ores and what the four bosses drop.
+14518	Obsidian Colossus
+14519	Frost Bastion
+14520	Root Guardian
+14521	Gear Colossus
+14522	Prismatic Aegis
+14523	Phoenix Paladin
+14524	Aurora Champion
+14525	Winter Sage
+14526	Root Druid
+14527	Ash Pyromancer
+14528	Aurora Archmage
+14529	Storm Falcon
+14530	Glacier Hunter
+14531	Old Forest Ranger
+14532	Clockwork Marksman
+14533	Rainbow Archer
+14534	Ember Wing
+14535	Dawn Arrow
+14536	Ice Edge
+14537	Moss Shadow
+14538	Dawn Eclipse
+14539	Golden Symphony
+14540	Winter Ballad
+14541	Oak Troubadour
+14542	Music Box Maestro
+14543	Crystal Song
+14544	Phoenix Hymn
+14545	Aurora Choir
+14546	Lord of Pacts
+14547	Frost Pactbinder
+14548	Root Hierophant
+14549	Soul Clockmaker
+14550	Prism Seer
+14551	Ash Priest
+14552	Aurora Oracle
+14553	Abyssal Leviathan
+14554	Mangrove Turtle
+14555	Brass Nautilus
+14556	Prismatic Pearl
+14557	Volcano Fish
+14558	Aurora Whale
+14559	of the Legacy
+14560	of Eternal Frost
+14561	of the Ancestral Root
+14562	of the Gear of Time
+14563	of the Veiled Prism
+14564	of the Ash Phoenix
+14565	of the Divine Aurora
+14566	Obsidian Greatsword
+14567	Glacier Greatsword
+14568	Living Root Blade
+14569	Geared Sword
+14570	Prismatic Blade
+14571	Phoenix Sword
+14572	Sword of the Divine Dawn
+14573	Staff of Constellations
+14574	Frost Sceptre
+14575	Ancestral Root Staff
+14576	Hourglass Staff
+14577	Burning Ash Staff
+14578	Aurora Staff
+14579	Storm Bow
+14580	Icicle Bow
+14581	Living Branch Bow
+14582	Clockwork Bow
+14583	Rainbow Bow
+14584	Ember Bow
+14585	Dawn Bow
+14586	Crimson Daggers
+14587	Ice Fangs
+14588	Moss Thorns
+14589	Spring Blades
+14590	Mirror Shards
+14591	Ash Claws
+14592	Dawn Eclipse Daggers
+14593	Ice Harp
+14594	Oak Lute
+14595	Clockspring Lute
+14596	Crystal Lute
+14597	Phoenix Lute
+14598	Aurora Harp
+14599	Scythe of Pacts
+14600	Frost Scythe
+14601	Root Scythe
+14602	Pendulum Scythe
+14603	Prismatic Scythe
+14604	Ash Scythe
+14605	Oracle's Scythe
+14606	Narwhal Fins
+14607	Mangrove Fins
+14608	Brass Fins
+14609	Prism Nacre Fins
+14610	Magma Fins
+14611	Aurora Whale Fins
+14612	Armour of the Woven Lands. Each class wears it with its own design. 
+14613	Weapon of the Woven Lands (
+14614	Bites in the dye ponds of the Woven Lands.
+14615	Next: forge 
+14616	 with Master Hilario
+14617	Next: raise 
+14618	 to level 
+14619	Reach the Thread Camp
+14620	Take the train to Sahrim or Yarakai Station and walk south down the platform. Touch the camp waystone.
+14621	You can already get 
+14622	You can't handle the new resources yet. 
+14623	You have the best!
+14624	Next boss: 
+14625	Gear 
+14626	 to forge it.
+14627	Forge it with Master Hilario: 
+14628	level 500-600
+14629	Master Hilario (forge)
+14630	Woven Lands: level 505-600 forge
+14631	Master Hilario (Thread Camp) forges 7 tiers of armour and weapons. Each tier needs new ores and a boss's remains:
+14632	The armour is the same piece for every class, but each class wears it with its own design. Weapons are different for each class.
+14633	Woven Lands: ores, woods, fish and tools
+14634	Job level 
+14635	pickaxe 
+14636	axe 
+14637	rod 
+14638	Zones: Threadite and Cotton Tree in the Cotton Meadow, Dyestone and Yarnball Oak in the Yarnball Wood, Spindle Silver and Spinner Willow in the Dye Marsh, Silkstone and Silk Ceiba in the Broken Spinning Mill. Fish bite in the dye ponds.
+14639	Each new pickaxe, axe and rod is forged with Master Hilario using the previous level's ore and wood (the first one, with Weaverite and Loom Tree). Equip it in the bag and use its slot on the bar.
+14640	▦ Shortcuts › What do I do now? › Woven Lands tells you which tool is next and takes you to the vein, tree or pond you can already use.
+14641	Brígida, miner
+14642	Woven Lands: the four bosses
+14643	Defeat them in order; each drops what the next tier's forge needs. The arrow leads to the next one you haven't defeated.
+14644	Gear 2
+14645	Flushed cheeks and a wisp of steam. +6% attack, +6% speed and +4% HP. Gear 2: pale red skin, steam rising from the whole body and an afterimage when running, +45% attack (the strongest, just above the fusions), +25% speed, +6% HP and +4% defence. With melee weapons, your arm stretches with the weapon and hits at range. Level 600.
+14646	Defeat the Runaway Spinning Wheel (Woven Lands) and Shanks in Foosha Village (still closed: the Devil Fruit is needed). Then Shanks performs the ritual: 
+14647	Boiling Fist
+14648	Five lightning-fast punches ahead: {m}% each.
+14649	Steam Step
+14650	You vanish into steam and pass through enemies: {m}% damage.
+14651	Rain of Fists
+14652	Ten hits around you in one second: {m}% each.
+14653	Boiling Burst
+14654	The steam bursts: {m}% damage around you and enemies are stunned for 1 s.
+14655	Racing blood
+14656	Off-beat strike
+14657	Against the strongest
+14658	+45% attack and +25% speed
+14659	Defeat Shanks (level 600)
+14660	Shanks
+14661	Foosha Village (Dawn), by talking to him at level 600
+14662	Pressure!
+14663	Show him you control your blood.
+14664	Shanks: "Not yet. Come back when you are ready."
+14665	You are ready!
+14666	Talk to Shanks for the Gear 2 ritual.
+14667	Gear 2 · am I ready?
+14668	You already control it. Don't let the steam cloud your sight.
+14669	Your blood can't take that pace yet. Come back at level 
+14670	Your thread hasn't spun that fast yet. They say there is a spinning wheel in the Woven Lands that never stops: defeat the Runaway Spinning Wheel and come back.
+14671	I can feel it: your blood is already boiling. But boiling is not enough, you have to control it. Show me.
+14672	Duel with Shanks (level 600)
+14673	Gear 2 (transformation, level 600)
+14674	Half: flushed cheeks and a wisp of steam. Gear 2: pale red skin, steam rising from the whole body and an afterimage when running. The strongest form for now, just above the fusions: +45% attack and +25% speed. With a sword, daggers or scythe your arm stretches with the weapon and hits at range.
+14675	How to get it: level 600, defeat the Runaway Spinning Wheel (Woven Lands) and defeat Shanks in Foosha Village: he tells you if you are ready and then performs the ritual (3 Spinning Wheel Gears and 200,000 gold).

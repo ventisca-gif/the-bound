@@ -1,125 +1,148 @@
-14412	Concerts, moves and strikes
-14413	Concerts some nights (20:00-23:00) on a stage by the square: get close and tap ⚔ to dance (+1 reputation once per concert).
-14414	Once a week a new neighbour moves in (moving truck, 10:00-17:00). Welcome them with food (+2 reputation). Then they live with their own routine (up to 3 per city).
-14415	Combi strike some days (6:00-20:00): no combis and people walk.
-14416	With 25 reputation in a city talk to its mayor (9:00-17:00, in the square): «Distinguished Neighbour» title and a bronze statue of you in the square.
-14417	City mysteries
-14418	Each city has a theft to solve (the Cathedral bell in Lima, the mariachi's sombrero in Mexico, the town hall key in Spain…). Talk to whoever asks for help in the square (8:00-20:00), follow the arrow to the 2 clues and the witness, look closely at the 3 suspects and accuse the culprit. Reward: gold, +5 reputation and the «Detective» frame (half if you miss).
-14419	investigating 
-14420	not started
-14421	Use the Logbook photo mode with an animal nearby: 11 species (cats, dogs, pigeons, llamas, fireflies and butterflies). See it in ▦ Shortcuts › 🧺 › 📷 Wildlife. Complete: «Wildlife photographer» frame and 20,000 gold.
-14422	Your eatery
-14423	From 12:00 to 15:00, by each city's square there is a «For rent!» spot (500 gold a day). Open it with ⚔: neighbours arrive and order a dish you have in your bag. Walk up and serve with ⚔: they pay double and, if you take less than 15 s, they tip. Cook with your crops beforehand.
-14424	Urban legends
-14425	Some nights (1:00-4:00) a legend appears: La Llorona (Mexico), the lady of the bridge (Lima), the Tunche's whistle (North Lima), the goblin of Chan Chan (Trujillo), the damned one of the Andes (Cusco) and the Holy Company (Spain). Help it find what it lost before dawn: gold and a page in your diary.
-14426	Your adopted pet's tricks
-14427	Kitty or Firulais learn while they are with you: 30 min → sits and greets; 90 min → fetches things (fish or food, every 8 min); 180 min → digs for treasure (gold and sometimes an ancient coin, every 15 min).
-14428	Taxi, concerts, mysteries and legends (5.77)
-14429	Everything is explained in the Magnifier › 🏙 Cities & life.
-14430	Woven Lands
-14431	Cotton Meadow
-14432	Yarnball Wood
-14433	Dye Marsh
-14434	Broken Spinning Mill
-14435	Thread Camp
-14436	Cotton Tree Log
-14437	Spinner Willow Log
-14438	Spindle Silver
-14439	Yarnball Oak Log
-14440	Silk Ceiba Log
-14441	Ore from the Woven Lands. Used to forge level 505-600 gear with Master Hilario.
-14442	Wood from the Woven Lands.
-14443	of 
-14444	Axe 
-14445	Pickaxe 
-14446	Rod 
-14447	A thread that came loose from the Great Loom. Dropped by Woven Lands creatures. Cora trades 20 for one Threadite.
-14448	Silk dust that never fades. Dropped by the Moth Queen.
-14449	A knot so tight no one knows how to undo it. Dropped by The Blind Knot.
-14450	It keeps spinning in your hand. Dropped by the Runaway Spinning Wheel.
-14451	Thread of Silence
-14452	A black thread that makes no sound when it falls. Dropped by the Mute Spinner.
-14453	When it falls it unravels into two small yarnballs.
-14454	Drops silk dust that slows you.
-14455	Charges and leaves you bleeding.
-14456	Sews itself back together once when defeated.
-14457	Shoots webs that bind your feet.
-14458	Rolls and leaves a thread trail that slows.
-14459	Its wool stops the first three hits.
-14460	Hides in the tapestry: its first swipe deals double.
-14461	Leaves dye puddles that poison.
-14462	Bursts into dye when it falls: get away!
-14463	Strikes twice in a row.
-14464	Snips: sometimes hits very hard and makes you bleed.
-14465	Appears behind you.
-14466	Sews up the wounds of nearby creatures.
-14467	Pulls a thread and drags you towards it.
-14468	The Moth Queen
-14469	The Blind Knot
-14470	The Runaway Spinning Wheel
-14471	The Mute Spinner
-14472	Ring of silk dust (slows you), rain, field, moths and blink.
-14473	The Binding: drags you to it and binds your feet before crushing you.
-14474	The Spin: two crowns of thread spinning out in every direction.
-14475	Unravel (four threads closing in on you) and Silence (drains mana and slows you).
-14476	Ovidia
-14477	Thread Watcher
-14478	Welcome to the Thread Camp. The Dawn Watchers sent me to watch over this land the day it rose from the sea.
-14479	When the Great Loom came loose, its loose threads fell everywhere. Some raise storms. These fell into the southern sea and wove themselves, until they became land.
-14480	The Ventisca painted it cotton and pink. But what is woven without a Weaver sometimes goes wrong: Nihil's dreams seep into the blind knots.
-14481	To the west, the Cotton Meadow. To the south, the Yarnball Wood. To the east, the Dye Marsh and the Broken Spinning Mill. The further east, the stronger (level 500 to 600).
-14482	Master Hilario
-14483	Thread smith
-14484	A hero's thread learns the pattern of whatever it touches. I do the same with metal: I weave it with threads that remember.
-14485	Bring me Threadite, Dyestone, Spindle Silver or Silkstone and the remains of the bosses, and I'll forge you level 505 to 600 armour and weapons. Each class with its own design.
-14486	Cora
-14487	Dyer
-14488	My dyes come from the marsh. Careful with the frogs: they burst into dye!
-14489	Got Loose Threads? I'll trade twenty for one Threadite. That way you don't have to mine as much.
-14490	Brother Lino
-14491	Scholar of the Loom
-14492	I have counted four knots that will not come undone. Something lives in each: the Moth Queen, the Blind Knot, the Runaway Spinning Wheel and, in the mill, the Mute Spinner.
-14493	The Spinner is no god and no Weaver: she is a dream of Nihil that got tangled in a spindle. She wants to unravel this land and return it to the Canvas.
-14494	As long as someone is watching, Nihil's dreams are only dreams. That is why we need you here.
-14495	Apprentice winder
-14496	I wind up the threads that come loose! If you see a yarnball jumping, it's not a toy.
-14497	The Moth Queen lives to the south, in the Yarnball Wood. At night her wings glow!
-14498	Brígida
-14499	Thread miner
-14500	Here the rocks have threads inside. Threadite in the meadow, Dyestone in the wood, Spindle Silver in the marsh and Silkstone in the mill.
-14501	Each needs a better pickaxe: the Threadite, Dyestone, Spindle Silver and Silkstone ones are forged from the previous ore and wood.
-14502	Woven Lands forge
-14503	Trade 20 Loose Threads for 1 Threadite
-14504	You need more threads. The creatures here drop them when they fall.
-14505	Deal! Threadite fresh out of the dye.
-14506	Thread!
-14507	Snip!
-14508	wool
-14509	It sews itself up!
-14510	Small Yarnball
-14511	Bound!
-14512	The knot comes undone
-14513	Woven Lands and level 600 (5.78)
-14514	The level cap rises to 600. South of Sahrim and Yarakai (and east of Nhar) there is a new region: the Woven Lands (level 500 to 600). Reach it from the Sahrim and Yarakai station platforms, which lead down to the sea.
-14515	Zones: Cotton Meadow (500-528), Yarnball Wood (520-552), Dye Marsh (545-578) and Broken Spinning Mill (572-600). At the Thread Camp you will find Ovidia, Master Hilario (forge), Cora, Brother Lino, Pip and Brígida.
-14516	New ores: Threadite (meadow), Dyestone (wood), Spindle Silver (marsh) and Silkstone (mill), each with its own pickaxe (14 to 17). Woods: Cotton Tree, Spinner Willow, Yarnball Oak and Silk Ceiba.
-14517	New level 505 to 600 gear (7 tiers): armour with a different design for each class and 49 new weapons. Forged with Master Hilario using the ores and what the four bosses drop.
-14518	Obsidian Colossus
-14519	Frost Bastion
-14520	Root Guardian
-14521	Gear Colossus
-14522	Prismatic Aegis
-14523	Phoenix Paladin
-14524	Aurora Champion
-14525	Winter Sage
-14526	Root Druid
-14527	Ash Pyromancer
-14528	Aurora Archmage
-14529	Storm Falcon
-14530	Glacier Hunter
-14531	Old Forest Ranger
-14532	Clockwork Marksman
-14533	Rainbow Archer
-14534	Ember Wing
-14535	Dawn Arrow
-14536	Ice Edge
+14827	The shore is too steep to climb out here. Try Foosha's coast.
+14828	You climb out soaking wet
+14829	Jump into the water
+14830	Swim
+14831	Climb into the boat
+14832	Climb out of the water
+14833	You were sinking... a waiter from the Gluttonous Turtle throws you a lifebuoy.
+14834	Showcase and reception · waiter shift
+14835	Kitchen · dish of the day
+14836	Way out to sea
+14837	Floating restaurant on a giant turtle near Foosha in the Dawn Sea (level 500, sail from Coral Port with Captain Marina). No Devil Fruit needed.
+14838	Bring your boat (or swim) to the stern dock and press "Board". Inside: Pirate Bar, Shell Garden with a fountain, Terrace with parasols, Great Dining Room, Reception with the giant food showcase and Kitchen.
+14839	🍽 Waiter shift (talk to Madame Perla): 90 s; take plates at the pass with ⚔ and bring them to the tables showing 🍽. Gives gold, tips and Restaurant job experience.
+14840	🍲 Chef Brígida serves the dish of the day: 500 gold, full health and mana.
+14841	🏊 Swimming: in the boat press ⚔ (or "Jump into the water") and from the shore "Swim". You are slower than the boat; get back to your boat, climb onto the turtle or come ashore on Foosha's coast (needs the Devil Fruit, like landing). If you ate a fruit the sea drags you down: you lose health and get rescued with a lifebuoy.
+14842	Marea the dressmaker · The Gluttonous Turtle (Dawn Sea)
+14843	Swordsman
+14844	Swordsman's black headscarf
+14845	Button tee and green belly band
+14846	Swordsman's black trousers
+14847	Swordsman's black boots
+14848	Three katanas at the hip
+14849	Sharpshooter
+14850	Sharpshooter's headscarf and goggles
+14851	Brown overall bib with white sash
+14852	Brown overall trousers
+14853	Sharpshooter's canvas bag
+14854	Navigator
+14855	White tee with blue stripes
+14856	Navigator's orange miniskirt
+14857	Navigator's sandals
+14858	Black double-breasted jacket and tie
+14859	Black suit trousers
+14860	Black dress shoes
+14861	cosmetic, wear it from the Wardrobe. 
+14862	Marea the dressmaker
+14863	Sea clothes, piece by piece: the swordsman, the sharpshooter, the navigator and the cook. Try them on!
+14864	See the sea clothes
+14865	Marea the dressmaker · sea clothes
+14866	👕 Marea the dressmaker (reception, by the door) sells the sea clothes piece by piece as cosmetics: Swordsman (headscarf, tee with green band, trousers, boots and three katanas), Sharpshooter (headscarf with goggles, bib, trousers and bag), Navigator (striped tee, miniskirt and sandals) and Cook (double-breasted jacket, trousers and shoes).
+14867	Your will grows
+14868	You awakened the Conqueror's Aura: put it in a slot (Skills).
+14869	Your aura reaches further and knocks out stronger foes.
+14870	New wanted poster! Bounty: 
+14871	Conqueror's Aura
+14872	You unleash your will: a red wave with black lightning knocks enemies out depending on your rank and drops the weakest ones.
+14873	Conqueror's Aura!
+14874	Shanks smiles
+14875	Resists!
+14876	Fainted: 
+14877	stunned: 
+14878	No fighting at the Gluttonous Turtle: here we eat.
+14879	Wave of {0} tiles: knocks out for {1} s the foes up to your level +{2}; drops those of level {3} or less. Bosses resist{4}. Cooldown {5} s.
+14880	 (from rank 8 they are stunned briefly)
+14881	You come to!
+14882	You faint!
+14883	Your will (rank 
+14884	) cannot withstand Shanks's aura. At rank 6 you resist it.
+14885	Your will holds!
+14886	WANTED
+14887	DEAD OR ALIVE
+14888	Danger 
+14889	Will rank 
+14890	NAVY
+14891	Nobody has put a bounty on you yet. Defeat enemies and the Navy will notice you.
+14892	New wanted poster!
+14893	Your wanted poster
+14894	The bounty rises when you defeat enemies (more with bosses and marines). The more dangerous you are, the more often the Navy hunts you in the Dawn Sea and on the islands.
+14895	Look at the wanted poster
+14896	Will
+14897	It rises by defeating enemies (+1, bosses +25).
+14898	Max rank.
+14899	The Conqueror's Aura awakens at 150 will.
+14900	Bounty: 
+14901	danger 
+14902	See poster
+14903	Navy private
+14904	Navy captain
+14905	Navy investigator
+14906	Navy · island patrol
+14907	I am looking for a dangerous pirate. Have you seen them?
+14908	A Navy ship spotted you! It wants to board you. Flee or let them catch you.
+14909	You left the Navy ship behind.
+14910	Patrol defeated
+14911	The Navy will take a while to return… and your poster goes up.
+14912	Hey… have you seen this pirate?
+14913	The marine takes a good look at you… and recognises your face from the poster!
+14914	A Navy patrol found you!
+14915	A marine is asking about you on the island…
+14916	They bought it
+14917	Lie: "No, I haven't seen them"
+14918	"Alright… thanks. If you see them, tell the Navy."
+14919	"It's you! The face on the poster!"
+14920	"It's me. Any problem?"
+14921	"Everyone, get them!"
+14922	Navy deck
+14923	Navy boarding!
+14924	Defeat every marine to get your boat back.
+14925	Defeat the marines first.
+14926	Boarding repelled!
+14927	gold · back to your boat (stern)
+14928	The Navy captured you: you pay 
+14929	 gold in fines and your bounty drops 10%.
+14930	Navy ship
+14931	Will, Aura and bounty
+14932	👑 Will: rises by defeating enemies (+1, bosses +25). Ranks 0-10 (150, 500, 1,200, 2,500, 4,500, 7,500, 12,000, 18,000, 26,000, 36,000). Shown in Skills.
+14933	Conqueror's Aura (rank 1+): put it in a slot in Skills. A red wave with black lightning that knocks out foes up to your level + 4 per rank and drops very weak ones. Bosses resist until rank 8. Shanks never falls.
+14934	Shanks uses it too: if your will is below rank 6, you faint for a few seconds.
+14935	📜 Bounty: rises with any defeated enemy (level × 60; bosses × 3,000; marines × 400). Each danger level (1M, 5M, 20M, 60M, 150M, 400M, 1,000M) brings a new poster with your face. See it in Skills or on the posters in Foosha and the Gluttonous Turtle.
+14936	⚓ The Navy (Dawn Sea, from danger 1): their ships chase you at sea; if they catch you they board you and you fight on their deck (win and get back to your boat with gold). On the islands a marine asks about you: you can lie (easier with a low bounty and high will) or fight. From danger 4 there are ambushes. If they beat you, you pay 10% of your gold and your bounty drops 10%. Nobody fights at the Gluttonous Turtle.
+14937	153rd Branch courtyard, Shells Town
+14938	Shells Town rescue
+14939	Bring his three swords. I will untie him.
+14940	All three swords are mine. With them, I can fight.
+14941	Axe-Hand Morgan
+14942	Thanks for bringing the swords and fighting with us! Without you, we’d still be in that courtyard. Now, who’s hungry?
+14943	I asked Zoro to come along. All three swords included, of course! I’ll save you a spot up front in our next fight.
+14944	You got my swords back and held your ground when the axe came down. Thanks. Next time we fight together, I’ll watch your back.
+14945	The guy with the hat is already talking about food. Tell him to wait until I find the docks.
+14946	His swords must be nearby!
+14947	This whole base answers to me!
+14948	Level 550 · Luffy and Zoro fight beside you
+14949	Pick up Zoro’s three swords
+14950	That’s it! Bring them to the cross.
+14951	Bring the swords to the cross
+14952	Talk to Zoro
+14953	Hand the swords to Luffy
+14954	My three swords. They left them west of the courtyard.
+14955	I will untie the ropes!
+14956	Three Sword Style
+14957	Gum-Gum Gatling!
+14958	Gum-Gum Pistol!
+14959	Keep going, you can do this!
+14960	Marines! Seal the courtyard!
+14961	Navy reinforcements!
+14962	Two marines enter the courtyard
+14963	By order of the captain!
+14964	Axe charge
+14965	Ground slam
+14966	Axe sweep
+14967	We did it! Thanks for staying to fight.
+14968	Zoro is free · Morgan defeated
+14969	Thanks for getting my swords. I’ve got your back in the next fight.
+14970	Land at Shells Town with the Devil Fruit and go up to the 153rd Branch courtyard. Recover the three swords on the west side and take them to Luffy at the cross.
+14971	Luffy frees Zoro. Fight level-550 Morgan alongside them. Dodge his axe and handle the reinforcements when he calls them.
+14972	Replay Zoro’s rescue
+14973	Orange Town · Wharf
+14974	Orange Town Market

@@ -1,203 +1,216 @@
-5221	of yours
-5222	HP
-5223	Expedition
-5224	They can explore the world alone: travel by train, ship or airship, fight, level up, keep loot in their own bag and gear up. Pass nearby to see them fighting.
-5225	Team up (joins you)
-5226	Come home
-5227	Go to them
-5228	Send exploring
-5229	Journal
-5230	Their bag
-5231	view only
-5232	Empty
-5233	Follow the golden arrow
-5234	Far away: 
-5235	Took the train
-5236	Boarded the galleon
-5237	Took the yacht
-5238	Flew on the airship
-5239	Crossed the portal
-5240	Getting ready
-5241	Main world, level {0} camp ({1}, {2})
-5242	{0} leaves on an expedition: {1}
-5243	Back from the expedition
-5244	{0} joins your team
-5245	{0} heads home
-5246	Equipped 
-5247	Fell in battle and is resting
-5248	Found 
-5249	Mount
-5250	Equip an axe (free from Elder Mira) and press "Chop" next to a tree. Oak and palm from level 1; pine, birch, ebony, willow… need more level and a better axe.
-5251	Logs for your house, furniture, boats and board orders.
-5252	Tree for your level
-5253	Equip a pickaxe and press "Mine" next to a vein. Higher level, better metals (copper → iron → silver → orichalcum…).
-5254	Ore for Smithing and Jewelcrafting.
-5255	Vein for your level
-5256	Walk up to a herb or flower and press "Gather".
-5257	Herbs for Alchemy and Cooking.
-5258	Herbs
-5259	Equip a rod, stand on the shore facing water and press "Fish". Tap when it bites.
-5260	Fish for Cooking and orders; rare ones are worth a lot of gold.
-5261	Fishing shore
-5262	Find dirt mounds and press "Dig".
-5263	Relics, gems and treasure to sell or for Jewelcrafting.
-5264	Mound
-5265	Talk to the diving instructor (Ember Isle) and enter the bubble spots at sea.
-5266	Pearls, coral and sunken treasure; entrance to the Seabed.
-5267	Diving spot
-5268	Buy seeds at the farm, plant them in a plot, water and harvest.
-5269	Vegetables for Cooking and steady gold.
-5270	Plot
-5271	Bring ore to the blacksmith and forge weapons, armour and tools.
-5272	Your best gear comes from here (and your kids').
-5273	Use the alchemist's cauldron with herbs.
-5274	Health, mana and buff potions.
-5275	Cook at inns with fish, vegetables and herbs.
-5276	Meals that boost attack and defence for a while.
-5277	With the jeweller, set gems into rings and amulets.
-5278	Accessories with crit, HP and mana.
-5279	Jeweller
-5280	With the tailor, sew clothes and cosmetics.
-5281	Clothes and cosmetics for you, your partner and kids.
-5282	Tailor
-5283	Jobs
-5284	Every job: your level, how it works, what it is for and the golden arrow to the nearest place to practise it at your level.
-5285	Your best job: 
-5286	How
-5287	What for
-5288	Level perks
-5289	Nearest: 
-5290	No place in the main world for your level.
-5291	Cefira, city of the Harpies
-5292	Aurelia, city of the Angels
-5293	Lumen, city of Riddles
-5294	Queen Aello
-5295	Harpy Matriarch
-5296	Harpies do not steal: we gather what the sky lets fall. If it sometimes falls from your pockets, that is your bad luck.
-5297	The angels of Aurelia call us wild. We call them boring. We are both right.
-5298	The singing harpy
-5299	I sing so the wind does not get bored. If it gets bored it leaves… and then the islands fall a little.
-5300	Will you bring me shiny crystals? I keep them in my nest. Well, my mother's.
-5301	Cloud lookout
-5302	From here I see the airship long before you do. You made a horrible landing.
-5303	Something moves at night on the Crown of the Sky. The clouds there have no shadow.
-5304	Granny Feather
-5305	Nest weaver
-5306	A well-woven nest withstands a storm. A badly woven one too, but it will not let you sleep.
-5307	When the Loom worked it gave us threads of light for nests. Now we weave with old feathers and memories.
-5308	Feather trader
-5309	Griffin, harpy, angel feathers… Angel ones cost the most because they complain when you pull them.
-5310	Warrior angel
-5311	I train at dawn. The sun up here hits differently: it looks you in the eye.
-5312	I won the Angel Race three times. A hawk took the fourth from me. Don't ask.
-5313	Healer angel
-5314	I heal wounds, colds and broken hearts. The last is hardest: they heal on their own, but late.
-5315	If you come tired, sit by the fountain. Its water came down from the first cloud.
-5316	Star reader
-5317	Stars predict nothing. They only remember. I ask them what happened and sometimes they tell me.
-5318	I have dark wings because I was born at night. Others say it is bad luck. The stars say it is not.
-5319	Master Zephyr
-5320	Angel Race judge
-5321	Can you fly? Everyone here can. The hard part is flying faster than the rest without hitting a ring.
-5322	Referee Olympia
-5323	Angelic Olympics
-5324	The Olympics have been held every day for eight thousand years. No one has ever missed one. Well, the dead.
-5325	Gate guardian
-5326	Aurelia is the last city of the angels. Once there were twelve. The Canvas swallowed the other eleven.
-5327	Oracle Vespera
-5328	Keeper of riddles
-5329	An answer is a door. A riddle is a door that asks who you are before it opens.
-5330	There are riddle stones on every island. Every day they change their question. Stones get bored too.
-5331	Sage Thales
-5332	Librarian
-5333	Lumen's library has a book for every question someone did not dare to ask.
-5334	Oracle apprentice
-5335	I am half harpy, half sage. The sage half says not to touch anything. The other half already has.
-5336	rings, gems and hearty food
-5337	flowers, herbs and potions
-5338	crystals, relics and clear nights
-5339	everything shiny and cakes
-5340	Aurelia (Sky Isles)
-5341	Cefira (Sky Isles)
-5342	Sky Isles
-5343	It’s lovely being with you ♥
-5344	I care about you so much ♥
-5345	You made me smile ♥
-5346	Affectionate kiss ♥
-5347	Affectionate kiss
-5348	Love 8 and Trust 6
-5349	Not yet…
-5350	The more you take, the bigger I get. What am I?
-5351	I have wings but am no bird; feathers but I do not fly. What am I?
-5352	A pillow
-5353	A windmill
-5354	A sleeping angel
-5355	It flies without wings, cries without eyes. What is it?
-5356	The wind
-5357	A sad harpy
-5358	Everyone treads on me, I tread on no one. Everyone asks for me, I ask for no one.
-5359	The floor
-5360	The road
-5361	The rug
-5362	Say my name and I disappear. What am I?
-5363	It has teeth but does not eat, a head but is no man.
-5364	Garlic
-5365	A key
-5366	The drier it is, the wetter it gets. What is it?
-5367	Sand
-5368	A sponge
-5369	It shines by day and hides at night; look for it in the sky, it never answers.
-5370	The moon
-5371	A star
-5372	You break me without touching or seeing me. What am I?
-5373	A promise
-5374	A mirror
-5375	I go up and down without moving.
-5376	The stairs
-5377	The tide
-5378	A balloon
-5379	It has eyes but cannot see, water but does not drink.
-5380	A potato
-5381	A well
-5382	A fish
-5383	A hundred sisters in one house, all with the same face, none speaks.
-5384	A book's pages
-5385	Pomegranate seeds
-5386	Teeth
-5387	Born in the sky, lives on land, dies in the sea.
-5388	A river
-5389	A feather
-5390	What is it that the bigger it gets, the less you see?
-5391	Darkness
-5392	A wall
-5393	Riddle solved today
-5394	Riddle stone
-5395	Come back tomorrow: the stone changes its question every day
-5396	If you fail, the stone goes quiet until tomorrow.
-5397	Correct! The stone glows. +gold, +3 Celestite, +experience
-5398	The stone dims. Tomorrow it will ask something else.
-5399	You already passed the trial today
-5400	Memorize
-5401	Round
-5402	Touch the crystals in the same order
-5403	Touch the crystal
-5404	Memory crystal
-5405	Talk to Oracle Vespera to start the trial
-5406	Not that one. The Oracle sighs: "Another time."
-5407	Trial passed!
-5408	The Oracle smiles at you
-5409	Angel Race
-5410	Race through the rings of Aurelia against the fastest angels in the sky.
-5411	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps. The better you place, the more experience.
-5412	More speed, dodge and gold; racing wings and titles.
-5413	Master Zephyr · Aurelia
-5414	Move 4% faster in the sky
-5415	+5% gold from enemies
-5416	Move 6% faster in the sky
-5417	+8% race speed and double prize
-5418	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps.
-5419	More speed, dodge and gold.
-5420	Angel Race!
-5421	Fly through the golden rings · 2 laps
-5422	Race abandoned
-5423	First place!
+5785	A whole village sank into the swamp. The tablet holds its people's last song: "May the water remember our names".
+5786	Frost mammoths came down from the peaks every winter. The last one fell asleep in the ice and still seems to dream.
+5787	The idol smiles because the first Yarakai believed the jungle was alive and had to be made to laugh to give fruit.
+5788	Anchor of the First Ship
+5789	Before there was sea near the Golden Plains, there was a ship. No one knows how it got inland… or who brought it.
+5790	Shard of the First Bond
+5791	The first thread of the Bond did not tie people together: it tied a girl to the moon. Since then the moon smiles at those who keep their promises.
+5792	Dig site: 
+5793	Brush the soil to find the pieces. You have few strokes: the numbers tell you how many pieces are around.
+5794	Pieces
+5795	The site is settling. Come back in
+5796	Excavate
+5797	History of the world
+5798	Brush strokes
+5799	Keep findings
+5800	History rebuilt!
+5801	 has rebuilt the history of: 
+5802	Archaeology
+5803	Unearth fossils and relics at 8 dig sites and rebuild the history of the world.
+5804	Find the dig sites (red ropes and a pit) next to the waystones of Vael Ruins, Desert, Hills, Swamp, Peaks, Jungle, Plains and Crystal Valley. Brush where the numbers point to pieces.
+5805	Find the dig sites next to the waystones.
+5806	Gold, experience, world stories and more brush strokes.
+5807	Dig site
+5808	+3% gold from enemies
+5809	10% of hits burn (+30% damage)
+5810	Slows enemies
+5811	12% of hits jump to another enemy
+5812	Recover 3% of damage dealt to monsters
+5813	+5% attack speed
+5814	+5% defence
+5815	Equip a weapon first
+5816	Artisan forge
+5817	Core
+5818	none
+5819	Rune
+5820	Choose the core and temper
+5821	5 ores + gold. Then temper the metal: three hits in the red zone give 3 stars.
+5822	Engrave a rune
+5823	Runes only work against monsters. They cost 3 materials and gold.
+5824	Tempering
+5825	Strike when the marker crosses the red zone (3 strikes).
+5826	Strike!
+5827	Core tempered: 
+5828	chip on
+5829	legendary
+5830	Caught
+5831	record
+5832	Not caught yet
+5833	Fish collection
+5834	Legendary fish only bite in certain weather, season and hour. You can cook them or release them so their spirit blesses you.
+5835	Cook at the campfires outside each town and next to some waystones (also at inns). The campfire pantry sells ingredients. Each kingdom has its own recipes.
+5836	Cook at campfires outside towns.
+5837	50 dishes with different effects (attack, defence, speed, crit, HP, regeneration, experience, gold or jobs). A perfect dish gives more.
+5838	Fish for Cooking and orders; 12 legendary fish that only bite in certain weather, season and hour. See them in Bestiary › Fish.
+5839	Fish and 12 legendary fish.
+5840	Use the alchemist's cauldron with herbs, or choose "Experimental alchemy" to mix ingredients and discover new potions.
+5841	Bring ore to the blacksmith to forge weapons, armour and tools. In "Artisan forge" you choose the weapon core, temper it and engrave runes.
+5842	Offensive stance
+5843	+10% attack, −10% defence
+5844	Defensive stance
+5845	+15% defence, −8% attack
+5846	Swift stance
+5847	+10% attack speed, −5% attack
+5848	Cross Slash
+5849	Long Thrust
+5850	Whirling Chop
+5851	Hammer Blow
+5852	Arcane Orb
+5853	Seismic Chord
+5854	Sea Wave
+5855	Mastery: 
+5856	+0.1% attack with this weapon
+5857	Offensive stance unlocked
+5858	Master counter: a second strike after a counter
+5859	Defensive stance unlocked
+5860	Special technique unlocked
+5861	Swift stance unlocked
+5862	Improved special technique (+50%)
+5863	Grand Master! +5% damage with this weapon
+5864	Raise your weapon mastery to 5 to unlock stances (Arxar Training Grounds).
+5865	No stance
+5866	The special technique unlocks at mastery 20.
+5867	Master counter!
+5868	Stance (hold: mastery)
+5869	mastery
+5870	Weapon mastery
+5871	Each weapon type has its own experience: earn it defeating enemies and hitting the dummies at the Arxar Training Grounds. Unlock stances, the master counter and a special technique without levelling up.
+5872	Master Brienne
+5873	Weapons Master
+5874	A weapon is not mastered with strength, but with thousands of well-placed strikes.
+5875	Hit the dummies and targets: your mastery will grow even if your level does not.
+5876	Apprentice Tomás
+5877	Training
+5878	One, two, spin! One, two, spin!
+5879	Apprentice Lía
+5880	My defensive stance can take anything.
+5881	Hit the dummy
+5882	Practice aim
+5883	Discharge!
+5884	Frozen!
+5885	Steam!
+5886	Overload!
+5887	Doused!
+5888	Thorny roots: burn them with fire
+5889	You need fire: a fire skill, a weapon with a fire rune or an explosive potion.
+5890	Open the chest
+5891	You already opened it today. The roots grow back every day.
+5892	The roots burn!
+5893	Frost crystal
+5894	While it glows, the golem regenerates.
+5895	Crystal destroyed! The golem no longer regenerates and takes more damage.
+5896	Royal shield
+5897	Blocks much of the damage. A perfect counter breaks it.
+5898	Shield broken! Vael is enraged: faster and stronger.
+5899	War drum
+5900	While it sounds, orc reinforcements arrive.
+5901	Drum broken! No more reinforcements and Gruk is stunned.
+5902	Heart root
+5903	Protects it from non-fire damage.
+5904	Heart root burnt! The Ent is stuck for a few seconds.
+5905	Sticky crown
+5906	While he wears it, his jumps stun longer.
+5907	Crown knocked off! The Slime King slows down.
+5908	BOOM, BOOM!
+5909	Healer
+5910	Electrified Blade
+5911	Symphony of Souls
+5912	Fire Rain
+5913	War Hymn
+5914	Cross Ambush
+5915	Sea Storm
+5916	Legion
+5917	Burning Shadows
+5918	Siren Song
+5919	Battle Bond
+5920	Combined technique with 
+5921	Dream herb
+5922	Dream dust
+5923	Dreamer's Amulet
+5924	Oniria
+5925	Dream Weaver
+5926	Welcome to the dream. Here Albor is backwards… and so are you.
+5927	Pass the crystal trials before you wake.
+5928	Dream shop
+5929	Dream World
+5930	Albor, but not as you remember it
+5931	You are dreaming. Pass the 3 crystal trials and wake in the bed within 8 minutes.
+5932	You wake up rested. HP and mana full.
+5933	The dream fades… You wake up in your bed.
+5934	Wake up
+5935	Dim crystal
+5936	Mirror Trial
+5937	Echo Trial
+5938	Shadow Trial
+5939	dream dust
+5940	You passed all three trials! Oniria gives you the Dreamer's Amulet.
+5941	The true one does not look at you
+5942	The true one trembles as you approach
+5943	The true one is cold
+5944	Four mirrors, a single way out. Oniria's hint
+5945	The mirror shatters into a thousand pieces. The trial goes dark.
+5946	Collect the 6 echo shards within 45 seconds!
+5947	Dream herb guarantees a dream if you sleep late at night (22:00-4:00).
+5948	The echoes fade. Trial failed.
+5949	The dream begins to fade… (1 minute)
+5950	They say whoever sleeps late at night dreams of a backwards Albor.
+5951	Climb
+5952	Rope down
+5953	Dismount to climb
+5954	You climbed! There are climbing spots on cliffs all over the world: they open shortcuts and new routes.
+5955	Ice bridge!
+5956	The ice melts: you go back to shore.
+5957	Depth 
+5958	Each level of the Depths is darker and more dangerous… and richer.
+5959	Go down to depth 
+5960	Too dangerous. You need level 
+5961	Chest of the depths
+5962	Already opened today.
+5963	Fisher
+5964	Herbalist
+5965	Will be an adult in
+5966	days: they can learn a job, marry and have their own home.
+5967	Adult life
+5968	Job
+5969	Every day they leave something from their job in your home mailbox.
+5970	Married to 
+5971	Single
+5972	Lives in 
+5973	marked on the map
+5974	You can introduce them to someone and arrange the wedding.
+5975	Grandchildren
+5976	Find a partner
+5977	Job for 
+5978	Brings: 
+5979	Brings gold
+5980	 learns the job. So proud!
+5981	A partner for 
+5982	Three villagers want to meet your child. Choose who to arrange the wedding with (costs 5,000 gold).
+5983	Wedding
+5984	They got married! They will live in 
+5985	Wedding: 
+5986	child of 
+5987	and 
+5988	You are a grandparent!
+5989	 had 
+5990	Your kids left gifts in the mailbox: 
+5991	Home of 
+5992	So happy to see you!
+5993	Stay for dinner, I made ceviche.
+5994	Will you tell me an adventure?
+5995	Grandpa/Grandma!
+5996	Your kids' home
+5997	{n} wants to learn to fish: take them to the water and catch 3 fish together
+5998	{n} got lost near {w}. Go find them!
+5999	It's {n}'s birthday! Give them a dish you cooked
+6000	{n} says there is a monster under their bed… defeat 10 enemies so they feel safe

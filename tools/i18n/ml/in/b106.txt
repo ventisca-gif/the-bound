@@ -1,173 +1,135 @@
-17765	Land at Nanohana
-17766	Talk to Vivi in Nanohana.
-17767	Alabasta · level 670
-17768	You need level 670.
-17769	Wardrobe · Alabasta
-17770	Choose what I wear. Your choice is saved for future voyages.
-17771	Match the island
-17772	Usual outfit
-17773	Alabasta outfit
-17774	Vivi: I’ll talk to Koza before the rebels reach the palace. Ace shows us a safe path to Yuba.
-17775	Sand on the straw hat
-17776	Crocodile’s hook strikes through Luffy’s side. Crocodile leaves him to sink and heads for the palace.
-17777	Robin’s hand
-17778	Robin pulls Luffy from the sand. Pell carries him to safety. Water and rest restore his strength while his friends hold back Baroque Works.
-17779	Usopp and Chopper sound the alarm. Sanji, Zoro and Nami cover the streets. Pell flies toward the tower while Vivi looks for Koza.
-17780	Water binds the sand
-17781	Luffy wets the sand to force Crocodile to take shape. Crocodile flees into the royal tomb, where Cobra and Robin are trapped.
-17782	Rain returns
-17783	Crocodile falls and Vivi’s voice finally reaches the square. The rain stops the fighting. Vivi stays in Alabasta. Robin leaves the palace and seeks the Merry.
-17784	Archaeologist aboard. Select her in Manage crew.
-17785	Invite Robin aboard
-17786	Flower-Flower techniques
-17787	Alabasta’s Poneglyph
-17788	Cobra protected his family’s secret. I’m looking for the story of the people who made those stones.
-17789	Nami and the Sandora charts
-17790	Nami: If you find a route through the dunes, tell me. Robin: Only if you come help me read the marks on the bridge.
-17791	Chopper in the library
-17792	Chopper: Can books keep medicinal plants, too? Robin: Yes. We’ll start with the ones that grow by the river.
-17793	Follow the route to 
-17794	Replay the expedition
-17795	Help Vivi
-17796	Leave the expedition
-17797	Alabasta loot
-17798	Ask about the Poneglyph
-17799	Some histories cannot be protected by locking them away. Tonight I’d rather find my own way.
-17800	Talk about Luffy
-17801	Tell him to come back with his whole crew. Everything else can wait.
-17802	Sandora Guard
-17803	Sands of Rainbase
-17804	Armor for every class.
-17805	Weapon from Alabasta.
-17806	guarantee 
-17807	Grand Line · Land at Nanohana from level 670 and talk to Vivi. Completing the expedition adds one permanent crew bonus on top of earlier arcs.
-17808	After the final victory, invite Robin at the royal tomb. She has four Flower-Flower techniques and takes one shore slot.
-17809	Desert Spada, Sables and Desert Girasole
-17810	hook
-17811	collected
-17812	LOGIA · SAND
-17813	Sand Logia: a 20% chance to evade eligible physical hits on dry land. It does not evade elemental attacks, Haki or PvP.
-17814	Crocodile can also drop it in the royal tomb.
-17815	Final Crocodile: 12% per win, guaranteed on the tenth.
-17816	Level 680. Talk to Cricket on Jaya and sail the Merry into the Knock Up Stream.
-17817	Merry’s Knock Up Stream
-17818	Heaven’s Gate
-17819	Jaya · Level 680
-17820	Level 680 required.
-17821	Land on Jaya
-17822	Return to the Merry
-17823	Ride into the sky aboard the Merry
-17824	Talk to Amazon · Heaven’s Gate
-17825	Descend through the White Sea
-17826	Land on Angel Island
-17827	The Log Pose points upward. Bellamy took the gold we found. Help me recover it and I will show you how to read the current.
-17828	You are at Heaven’s Gate. Follow the white channel to Angel Island.
-17829	Dials hold wind, sound and fire. In Upper Yard you will encounter the priests’ combat dials.
-17830	I used to protect these roads. The priests make a trial out of every path.
-17831	His Mantra is still overhead. I hear Enel near the ark, beyond the ruins.
-17832	The bell Cricket seeks is still here. Shandora never sank.
-17833	The channel from the gate to the pier is safe. On foot, follow the stone road.
-17834	We reinforced the Merry for the climb.
-17835	Look for the stream east of Jaya once Cricket is ready.
-17836	Nami: The Log Pose points at the sky. Cricket: First get the gold back from Bellamy. Then watch the current to the east.
-17837	Nami: Sails up! That wave is no wall. It is how we get up there.
-17838	Amazon records the Merry’s name. The arch opens onto the White Sea and the homes of Angel Island.
-17839	Conis: I can get the neighbors to the dock. Follow the path to the ruins before the priests close it.
-17840	Robin: This is where the city’s gold was kept. Wyper: The bell can still ring. But Enel is already starting the ark.
-17841	Luffy: Your lightning can’t hurt me! Enel melts the gold, traps Luffy’s arm and lifts the Maxim to prepare Raigo.
-17842	Shandora’s Bell
-17843	The bell rings. Below, Cricket looks up. Above, the crew reunites on the Merry.
-17844	Rematch Bellamy
-17845	Recover Cricket’s gold
-17846	Mark the Knock Up Stream
-17847	Knock Up Stream
-17848	Replay the Skypiea trials
-17849	Enter Upper Yard
-17850	Boss loot
-17851	Remember Shandora’s bell
-17852	Amaru Palms
-17853	Amaru Storm
-17854	Enel’s lightning staff
-17855	Your next hit against a monster calls lightning. Four-second cooldown.
-17856	Jaya (level 680): land in Mock Town. Help Cricket recover the gold, then sail the Merry east to the stream.
-17857	Cross Heaven’s Gate and land at Angel Island. Conis starts the trials. Winning both Enel fights gives the crew a bonus on the first clear.
-17858	Your class staff: 22%, guaranteed by 8. Goro Goro: 12%, guaranteed by 10. 
-17859	Clothes: 16% per piece, guaranteed by 9.
-17860	Jaya and Skypiea
-17861	Zoro: His sword extends like cloud. Cover me while I find a gap in the spikes.
-17862	Enel traps Luffy’s arm in a gold ball and knocks him off the Maxim. Usopp and Sanji cover Nami’s escape. Luffy comes back dragging the gold as Enel assumes Amaru form.
-17863	Luffy stretches his arm and swings the gold ball. The blow defeats Enel and rings Shandora’s bell. Far below, Cricket hears it.
-17864	Signal Luffy · Golden Rifle
-17865	Amaru defeated
-17866	Approach the bell and signal Luffy.
-17867	Enel also drops it in Skypiea.
-17868	Amaru: 12% per win, guaranteed by the tenth.
-17869	Amaru at level 680: +12% Goro Goro damage against monsters for 10 s. Costs 30 mana, 45 s cooldown.
-17870	You need 30 mana.
-17871	Enel’s golden drums
-17872	Enel’s golden anklets
-17873	Amaru anklets
-17874	Amaru drums
-17875	Ohm’s top and bracers
-17876	Drifting Maxim
-17877	Sand Siege
-17878	The Missing Dial
-17879	Mock Town Duel
-17880	Floodgate Keeper
-17881	Mock Town Rival
-17882	Party: one fights, the other disables conductors.
-17883	Dial recovered. Talk to Usopp aboard the Merry.
-17884	Floodgate broken!
-17885	Low Street flooded. Take the raised walkway.
-17886	Orb intercepted!
-17887	Raigo interrupted
-17888	Route cleared!
-17889	Guard · 2 s
-17890	Cover rush
-17891	Ask Usopp to disable a nearby conductor.
-17892	The party leader must start the rematch on the Maxim.
-17893	Offline · 9 s
-17894	Disable west conductor
-17895	Disable east conductor
-17896	Ask Usopp for help at the west conductor
-17897	Ask Usopp for help at the east conductor
-17898	Start the Maxim rematch
-17899	Start Sand Siege
-17900	Challenge the rival
-17901	Recover Satori’s dial
-17902	Fight the Keeper
-17903	Examine footprints and dial fragments
-17904	A fragment from the Ordeal of Orbs. Head into Upper Yard.
-17905	Copy Shandora’s inscription
-17906	Inscription copied. Show Robin aboard the Merry.
-17907	Replica installed below deck.
-17908	Bell restored in the square.
-17909	Bell coat
-17910	Usopp uses the dial when in your shore party.
-17911	Usopp support: remove Dial
-17912	Usopp support: equip Dial
-17913	Shandora’s inscription
-17914	Robin deciphered the inscription.
-17915	Shandora inscription
-17916	The inscription is in Robin’s notebook.
-17917	Robin support: remove
-17918	Robin support: clear passage
-17919	Restore the bell on Angel Island
-17920	Install a replica aboard the Merry
-17921	Mark the Maxim rematch
-17922	Mark Sand Siege
-17923	Angel Island resident
-17924	We can ring the bell from the square again.
-17925	Inside-Out Port
-17926	Sail to Inside-Out Port
-17927	Return to Grand Line
-17928	Land at the pier
-17929	Board for Grand Line
-17930	Take the skiff along Low Street
-17931	Board from the east side
-17932	Tie up and climb to the roofs
-17933	Tie up on the west side
-17934	Wait for the tide to change
-17935	High tide
-17936	Low tide
-17937	Level 688. Sail east of Jaya aboard the Merry.
+18312	🛠 Kitchens: Gas cooker (2,500), Steel range (9,000) and Chef's kitchen (30,000). Each gives a wider perfect zone, slower burning, more XP and sometimes an extra dish. They belong to each house.
+18313	📖 100 recipes: the 50 campfire ones, 9 guild ones and 43 new home ones (chaufa fried rice, steak a lo pobre, rotisserie chicken, carapulcra, adobo, green noodles, lasagna, homemade pizza, brownie, lemon pie…), almost all with 4 or 5 ingredients. 5 are secret: discover them in 🧪 Combine or after 25 home dishes.
+18314	🧪 Combine: pick up to 5 ingredients from your bag and fridge and press Try. If it is a recipe it gets cooked; if it is close to one, it tells you what is missing or extra.
+18315	🥓 New ingredients: beef sirloin, pork, lamb, turkey, duck, chorizo, bacon, garlic, butter, oil, beans, noodles, bell pepper, mushrooms, cream, flour, chocolate and spinach. Order them in the fridge (🛒) or at campfires; fish, vegetables and herbs come from your jobs.
+18316	🧊 Fridge (next to the kitchen): stores your ingredients without using bag space, a shopping list (recipes pinned with 📝 and single ingredients, with what is missing and a button to order it) and notes. 📚 The shelf is the cookbook: recipes, your ingredients and products, and the chef's diary with rewards (10 dishes: Kitchen headscarf; 25: secret recipes; 50: Apron; 100 and 200: gold).
+18317	💳 Supermarket till (MERCAPLAZA, VERDEMÁS and the konbini in Japan): stand behind a till and tap ⚔. Drag each item over the SCANNER; fruit and veg onto the SCALE and pick what it is; then into the BAG (heavy first, fragile 🥚 last). Then give the exact change with coins and notes. 5 customers per shift; if you are slow, they leave.
+18318	Go into your house to move the furniture
+18319	🪑 Drag any furniture with your finger to move it. Walls and doors stay.
+18320	The house furniture goes back to its place
+18321	Move furniture
+18322	New: tap 🪑 (top) to move any furniture in your house
+18323	House furniture back in place
+18324	Carrying 
+18325	 in your hand · ⚔ to eat (or give it to whoever is next to you)
+18326	You gave 
+18327	 to 
+18328	 (to your fridge)
+18329	 gave you 
+18330	Nobody is online right now
+18331	Give
+18332	It arrives right away, wherever they are. You have 
+18333	near you
+18334	Put away
+18335	Carry in hand
+18336	Give to a friend
+18337	 Dishes can be carried in your hand (Inventory › 🍽 Carry): ⚔ to eat or give it to whoever is next to you.
+18338	Move furniture and dishes in hand (7.27)
+18339	🪑 In your house tap 🪑 (top, next to the hammer) or the desk › Decorate › "Move furniture". Drag any furniture with your finger: counter, pot, cupboard, chest, desk, table, chairs, barrels, fridge, oven and the Decorate ones. The yellow outline shows what can be moved. Walls, doors and stairs stay.
+18340	↺ Desk › Decorate › "House furniture back in place" puts the house furniture back where it was.
+18341	🍽 Dishes in hand: in the Inventory tap a dish › "Carry in hand". You see it in your hands (and so do other players). ⚔ eats it; if another player is right next to you, you give it to them.
+18342	🎁 Online: "Give to a friend" in the Inventory sends the dish to any online player, wherever they are. If their bag is full, it goes to their fridge. Only dishes can be given.
+18343	🍳 When someone cooks full screen, the others see a frying pan over their head.
+18344	⭐ The home kitchen gives more XP: each dish gives a share of what the next level needs (about 4 to 7 dishes per level). The Cooking bar shows after each dish.
+18345	Gear: 
+18346	My base clothes
+18347	No pieces match that filter.
+18348	Your gear
+18349	Your base clothes
+18350	You are wearing it
+18351	You own it · tap "Wear"
+18352	How to get: 
+18353	bosses and events
+18354	Tap a piece to see it on you. Even the ones you don't have yet.
+18355	Trying on: 
+18356	you don't have it yet
+18357	Your look
+18358	Worn
+18359	Wear
+18360	Stop trying
+18361	Outfits
+18362	Hide helmet
+18363	Back to the pieces
+18364	Save what you are wearing on a hanger and put it all on with one tap. You can also dye this tab's piece here.
+18365	Owned 
+18366	New wardrobe (7.28)
+18367	👕 Menu › Wardrobe. At the top pick the tab: Head, Torso, Legs, Feet, Back, Auras, Face, Titles, Dances or Stylist.
+18368	👁 Tap any piece to see it on you in big, even the ones you don't have yet (grey with 🔒). "How to get it" tells you where it comes from.
+18369	✓ If you own it, tap "Wear" (or tap it again). ⭐ marks what you are wearing. ⟲ ⟳ turn your character.
+18370	🔎 Filter with All / Owned / Missing or search by name. "💾 Outfits" saves what you wear on a hanger and has the dye.
+18371	🗡 The 21 assassin skills have new icons, a different one for each.
+18372	Icons and clothes without repeats (7.29)
+18373	🎨 Warrior, mage, archer, bard, summoner and fish have 85 new skill icons: no two are the same within a class (the assassin was fixed in 7.28).
+18374	👢 43 pieces that looked like another now have their own colours and detail: boots with fur cuff, star, laces or platform sole; trousers with stripe, knee pads or belt; Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb, wings in different colours...
+18375	Season over · rewards locked
+18376	{0} days {1} h left
+18377	{0} h left
+18378	Battle Pass 2 · Winter
+18379	Reindeer Hop
+18380	Snowball
+18381	Crimson Crescents
+18382	Frost Edge
+18383	Candy Cane
+18384	Christmas Lights
+18385	Star Trail
+18386	Northern Lights
+18387	Shadow Cut
+18388	Weapon effect: 
+18389	Little Lantern Reindeer
+18390	Rodolfo the Reindeer
+18391	Flying Sleigh
+18392	Battle Pass 2
+18393	Throw gifts
+18394	Magic snowfall
+18395	Tree of lights
+18396	Mistletoe
+18397	Party lights
+18398	Christmas gestures
+18399	Get them in Battle Pass 2.
+18400	Mount: 
+18401	Gesture: 
+18402	Pass 2 · level 
+18403	Pass 1 · Volcano
+18404	Pass 2 · Winter
+18405	Earned
+18406	Season over
+18407	Level up the pass to get it
+18408	Try in wardrobe
+18409	Winter Season
+18410	You can no longer earn BP
+18411	The BP you earn count for both passes at once. Each pass lasts 55 days; when it ends, missing rewards are locked and the ones you have stay forever.
+18412	Pass missions
+18413	The Volcano season is over: the pass no longer levels up or gives rewards. What you earned stays.
+18414	Your weapon
+18415	Tap a look or an effect to preview it. Effects work with any weapon and your friends see them online.
+18416	You are using it
+18417	You own it
+18418	Portal Shop (Portal Tower): {0} essences · also in portal chests
+18419	Active on your weapon
+18420	Weapon looks · Portal Tower
+18421	Weapon effects · for any weapon
+18422	Battle Pass 2 and weapon effects (7.30)
+18423	❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.
+18424	🛷 Final rewards of pass 2: 
+18425	 and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.
+18426	⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.
+18427	⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.
+18428	💃 All dances move the arms with elbows; with arms up the hands show beside the head.
+18429	Defeat {n} elite enemies
+18430	Chop {n} trees
+18431	Complete {n} quest
+18432	Talk to {n} people
+18433	Defeat {n} enemies in a cave
+18434	Ride the train {n} time
+18435	Dig {n} mounds
+18436	This pack is only in the Google Play version.
+18437	Golden Pass · Winter
+18438	Founder Pack
+18439	Golden Crescents
+18440	Royal Slash
+18441	Royal Golden Sleigh
+18442	Founder
+18443	Founder Pack from the shop.
+18444	Title: 
+18445	Golden Pass · level 
+18446	You get 

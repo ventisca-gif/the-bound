@@ -1,58 +1,207 @@
-3519	The Eclipse
-3520	When you defeated the Unbound, one part of him didn't fall: his shadow. That remnant, threadless and formless, called itself the Lord of the Eclipse and gathered everyone who also wanted to stop being seen. But a shadow only exists because there is light. And the light is you… or the screen you're looking through.
-3521	The sands and the amber
-3522	The Forgotten Pharaoh of Sahrim tried to steal the heroes’ ability to rise again. He was sealed in amber. His story was recorded in two places: the crypt beneath the desert and the Forgotten Tomb in the Archipelago. Amber preserves what it traps, and the guardians of both ruins still remember the betrayal.
-3523	The winter that never ended
-3524	Beneath the Frozen Peaks, the Frost Golem's cold was left trapped without a master. Over the years it learned to take shape: snowmen with coal eyes that move when nobody is looking. Their king wears a crown of eternal ice and can't remember ever being anything but winter.
-3525	The Weavers went dark, but the world keeps growing: frozen caves appear that weren't there yesterday, new islands, houses that build themselves. The sages call it Ventisca: a voice that writes new lands every season from beyond the Canvas. Nobody has seen it. But every time the world "updates", the stones tremble a little.
-3526	The hero who weaves
-3527	There's a prophecy in Albor: when a hero's Bond is strong enough, they'll be able to weave instead of just walk. They'll raise walls, plant seeds that grow even while they sleep and build houses where there was only grass. Look around you: it has already begun.
-3528	When you close the game
-3529	Nobody knows what happens when the hero truly "sleeps": when the sky goes dark and everything stands still. Some say the world goes on without you. Others, that it freezes like amber. Elder Mira believes something else: that the world waits for you. That's why, when you come back, the crops have grown.
-3530	My grandma said the world is made of little squares of sixteen. I counted them: it's true.
-3531	If you look at the sky very closely, you can see the pixels. Don't tell anyone.
-3532	You're not entirely from here, are you? There's someone behind you. I can tell when you stand still for a long time.
-3533	When we fall, the Veil can bring us back. You seem to find the way sooner. They say your thread reaches beyond the glass.
-3534	Sometimes you move in little hops, as if someone were pushing you with a finger. Doesn't it tickle?
-3535	That number floating over your head… is it your age? For someone that old, you run really fast.
-3536	Aurel thought that if someone watched him, his choices were no longer his own. I like it when someone stops to listen… as you are doing now.
-3537	They say the Unbound cut his own thread. That's why he erases everything he touches: there's nothing left holding him.
-3538	The Slime King wasn't evil. He was a normal slime who found something shiny. It could happen to any of us.
-3539	Seven fragments, seven guardians… and one single person who gathered them all. I still don't know whether to thank you or be afraid of you.
-3540	My great-grandfather was from Vael. He said their king still sits on the throne, counting the days that never pass.
-3541	The Kraken was a king. When you fish in the abyss, don't shout at him: he still understands words.
-3542	A shadow only exists because there is light. Elder Mira said so. I think she meant you… or the glow of your screen.
-3543	Amber doesn't forget. If you go to the desert crypt, don't break the last layer unless you're ready.
-3544	My cousin climbed the Peaks and swore a snowman winked at him. He hasn't built a snowman since.
-3545	This morning there was a frozen cave where there were only rocks yesterday. My aunt says it's Ventisca's doing.
-3546	Have you noticed the world shakes a little every now and then? The sages say it's "updating".
-3547	Last night I dreamed of a name: Ventisca. It wrote mountains with its fingertips.
-3548	They say heroes can weave the world. I've already seen you put up walls… how long until you weave a dragon?
-3549	Yesterday there was no house here and today there is. Did you build it? It's tasteful… for something made of wood.
-3550	My daughter wants to be a heroine. I told her first she has to find someone on the other side who wants to play with her.
-3551	When you leave, where do we go? I count pixel sheep until you come back.
-3552	Have you saved the game? Just saying… last time the power went out.
-3553	By the way, your screen is a bit dirty. I can see your fingerprints from here.
-3554	I've been standing here all day waiting for someone to talk to me. Thanks for pressing the button.
-3555	Are they watching us?
-3556	What big fingers…
-3557	The world updated today.
-3558	Save the game!
-3559	They say Ventisca writes at night.
-3560	Do you see little squares too?
-3561	Chronicles of the Bond: "
-3562	What's the news today?
-3563	<h2>{0} Chronicles of the Bond</h2><p class="hint">{1}/{2} chapters. Villagers tell a different piece each day ("What's the news today?") and Elder Mira narrates one per day.</p>⏎    <div class="cron">{3}</div>⏎    <div class="row"><button class="btn" id="mclose">Close</button></div>
-3564	Chronicles of the Bond
-3565	Nihil, the Dark Entity
-3566	Before there were colors, there was Nihil, the mind of the Canvas. In the silence, nothing could change it. When the Weavers painted over it, Nihil remained beneath every square and watched others decide what would become of the place that had always been its own. Each gaze from beyond the glass holds a thread and lets the world keep changing. Nihil fears being at the mercy of another will. It wants to unravel the threads and return to a silence where nothing can change without it.
-3567	The Age of the Weavers
-3568	About twelve thousand years ago, the Weavers raised their home above the clouds: Celestia, five islands floating over the freshly painted world. On the highest they built the Great Loom, the machine they used to spin every new life. From there the Cloud Stairway came down to Albor, which back then was not a village but their observatory.
-3569	The Winged
-3570	From the first spare thread of the Loom the Winged were born: beings with wings of light and a halo that keeps their true name. They guarded the sky and carried messages between Celestia and the land. Archangels led them. Harpies were Winged who stayed too long inside the storms and forgot their song.
-3571	The War of the Thread
-3572	Eight thousand years ago, Nihil whispered to Aurel, “They are watching you.” It made the Weaver doubt whether his choices were his own. Aurel cut his thread and became the Unbound. The war shattered the Cloud Stairway and half the Winged fell. The Weavers imprisoned the Unbound beneath Nhar with the Seal of Seven Shards and hid Celestia behind a sea of clouds.
-3573	The Age of Kings
-3574	Five thousand years ago, the peoples of the land forgot the sky. Vael and Nerea were born, the desert Sultanate and the sea clans, the Fish folk. On the ruins of the observatory Albor was founded, and one family swore to guard the Weavers' last book without fully knowing how to read it. Elder Mira is the last of that family. This book in your hands is her copy.
-3575	The Veil
-3576	When a thread breaks it is not lost: it falls into the Veil, the Spirit World, where the guardians tie it again. That is why villagers who fall in an attack come back after a while, dazed, like someone waking from a dream. And that is why you sometimes wander there before coming back each time you fall. The Veil remembers everything the world forgot.
+3894	Guardian of Memory
+3895	"Everything the world forgets falls here, into the lake. You have remembered it again."
+3896	Guardian of the Thread
+3897	"We tie broken threads. Yours never breaks: it just stretches to the other side."
+3898	Guardian of Silence
+3899	"Nihil is awake in the Crown of the Sky. What you defeated here was only its echo. The real one awaits you up there."
+3900	Guardian spirit
+3901	The lake keeps what the world forgets.
+3902	Every loose thread is a life waiting.
+3903	Don't say its name out loud.
+3904	Soul
+3905	I was knocked down in the village… will I go back?
+3906	You crossed the Veil
+3907	From now on you can come back any time from the Veil Altar in Albor
+3908	The flames already burn: the central portal takes you back
+3909	Light the three flames to return
+3910	Cross the Veil
+3911	Pick up loose thread
+3912	The altar is cold. They say it only answers to those who have died at least once…
+3913	Loose threads: 
+3914	Go back to the Guardian of the Thread!
+3915	What was there before the colors?
+3916	A black Canvas
+3917	An ocean
+3918	What was the name of the Weaver who cut his thread?
+3919	Ignaroth
+3920	Aurel
+3921	Vael
+3922	Where is the Great Loom?
+3923	Under the sea
+3924	In the desert
+3925	On the sky islands
+3926	The trial of Memory
+3927	The answers are in the Book of the Bond.
+3928	Listen to their memory
+3929	Comfort
+3930	"Thank you… I can feel them tying me already. I'll be back in the village soon."
+3931	Talk about the past
+3932	Trial of Memory
+3933	Your memory is still weak. Read the Book of the Bond and come back.
+3934	Trial of Memory passed
+3935	Find the Guardian of the Thread in the Loom Archive (east)
+3936	Trial of the Thread
+3937	First pass the Guardian of Memory's trial, by the lake.
+3938	There are 7 loose threads around the Archive. Bring them to me and I'll tie them.
+3939	There are still threads missing. They glow golden among the shelves.
+3940	Trial of the Thread passed
+3941	The Guardian of Silence awaits in the Rift (southeast)
+3942	Trial of Silence
+3943	Not yet. The other two guardians must trust you first.
+3944	The Echo of Nihil
+3945	A nameless shadow rises from the rift
+3946	Trial of Silence passed
+3947	You have seen the truth: Nihil awaits in the Crown of the Sky
+3948	Spirit Veil
+3949	Trial of Silence (the Veil)
+3950	Winged
+3951	Seraphic
+3952	of the Eternal Dawn
+3953	Helmet 
+3954	Armor 
+3955	Greaves 
+3956	Boots 
+3957	Dawn Feather
+3958	Wind Core
+3959	Broken Halo
+3960	Star Thread
+3961	Nihil Essence
+3962	Celestite
+3963	Celestial Orichalcum
+3964	Sacred Dawn
+3965	A blade of light with a winged guard.
+3966	Crimson Judgment
+3967	Engraved with red runes that judge whoever it wounds.
+3968	Lake Penumbra
+3969	Forged in the lake of the Veil. Its edge chills the blood.
+3970	Greater Sun
+3971	Wide as a door, bright as noon.
+3972	Staff of Dawn
+3973	Zephyr Bow
+3974	Twilight Daggers
+3975	Lute of the Celestial Choir
+3976	Scythe of Judgment
+3977	Cloud Fins
+3978	Isle of Dawn
+3979	Dawn Harpy
+3980	Sylph
+3981	Young Griffin
+3982	Cloud Golem
+3983	Thunder Hummingbird
+3984	Isle of Winds
+3985	Wind Elemental
+3986	Storm Hawk
+3987	Lightning Golem
+3988	Living Cloud
+3989	Sky Beetle
+3990	Celestial Garden
+3991	Wandering Cherub
+3992	Fallen Archangel
+3993	Jade Mantis
+3994	Devouring Flower
+3995	Winged Drake
+3996	Isle of the Loom
+3997	Hollow Weaver
+3998	Loom Golem
+3999	Gold-Thread Spider
+4000	Light Moth
+4001	Winged Sentinel
+4002	Crown of the Sky
+4003	Umbral Seraph
+4004	Woven Shadow
+4005	Nihil Harpy
+4006	Umbral Colossus
+4007	Aurion, King of Griffins
+4008	Typhoon, Lord of Winds
+4009	Seraviel, Corrupted Archangel
+4010	The Living Loom
+4011	Celestina Gearwright
+4012	Airship engineer
+4013	Ships can fly too! You just have to convince them.
+4014	My grandma swore there was a port among the clouds.
+4015	Seraphina
+4016	Elder of the Winged
+4017	Eight thousand years waiting for someone from below… and you arrive by ship.
+4018	Halcyon
+4019	Winged Smith
+4020	I forge with wind and light. Iron bores me.
+4021	Nimbus
+4022	Celestial Merchant
+4023	Up here gold weighs less.
+4024	Captain Cirrus
+4025	Airship pilot
+4026	Whenever you want, we go down. The drop is the fun part.
+4027	Lys, the Last Weaver
+4028	Remnant of the Loom
+4029	I am what remains of the light that wasn't spent.
+4030	Flying on your wings
+4031	Flying on your Griffin
+4032	The Isle of Dawn
+4033	The village of the Winged is still here. Seraphina says they have spent eight thousand years looking down, waiting.
+4034	The Isle of Winds
+4035	The winds of this island used to drive the Loom. Since Nihil came up, they blow in furious circles.
+4036	The Celestial Garden
+4037	The flowers sing. The archangels tended this garden; now some trample it with empty eyes.
+4038	The Isle of the Loom
+4039	The Great Loom keeps running on its own, weaving ownerless lives. Something has woken it wrongly.
+4040	Here color falls away in pieces. Beneath it you can see the black of the Canvas… and something breathing.
+4041	Nihil, face to face
+4042	"Why do you keep watching? If you stopped playing, everything would rest." You defeated it. This time.
+4043	Hidden temple: 
+4044	"Here the first Winged slept. Its halo is still warm."
+4045	"The winds swore never to spin in circles again. They broke the promise."
+4046	"The garden remembers every name. Even Aurel's."
+4047	"An empty thread was woven here. The last Weaver wept as he carried it down to Albor."
+4048	"Beneath the Crown there is no ground: there is silence."
+4049	Mine celestite
+4050	Take the halo
+4051	Temple seal
+4052	You need a level 4 (Runic) pickaxe for celestite
+4053	The crystal is still regrowing
+4054	You already have this halo
+4055	Halo 
+4056	 · The hidden temple seal opens!
+4057	The seal is open
+4058	The seal needs 3 halos from this island: 
+4059	You already opened this temple
+4060	Cosmetic: Golden Halo (5 temples)
+4061	Hidden temple
+4062	Open the 5 hidden temples of Celestia
+4063	Seraph Wings
+4064	Winged Smith (Celestia)
+4065	Umbral Wings
+4066	The Broken Stairway
+4067	Mira finally opens the sealed pages: above the clouds, Celestia existed. To get up there you need a ship that flies. Find the engineer Celestina in Puerto Coral.
+4068	Talk to Celestina in Puerto Coral
+4069	The runes gave us the key. The book speaks of five islands above the clouds and of something stirring on the highest one.
+4070	A ship that flies? I've waited my whole life for someone to ask me that!
+4071	The Airship
+4072	Celestina needs materials for the Airship: 80 logs, 50 stone, 10 tier-8 or higher ores and 300,000 gold. Hand them to her in Puerto Coral.
+4073	Deliver the Airship materials
+4074	An oak hull, silk sails, a wind engine… and lots of gold. Bring me what I ask for and I'll take you to the sky.
+4075	Ready! And I got you something better than a seat: a Griffin to fly between the islands.
+4076	Above the Clouds
+4077	Fly to Celestia in the Airship and talk to whoever greets you on the Isle of Dawn.
+4078	Find the Winged on the Isle of Dawn
+4079	Hold on tight. The climb is the worst part… or the best.
+4080	A thread from below… at last. We were waiting for you, though we didn't know it would be you.
+4081	The King of Griffins
+4082	Aurion, King of Griffins, protected the Isle of Dawn. Nihil has whispered to him and now he attacks his own. Free him.
+4083	Aurion was our guardian. He no longer recognizes anyone.
+4084	As he fell, his eyes turned golden again. Thank you.
+4085	The Lost Halos
+4086	Each island hides a sealed temple. Gather the 3 halos of the Isle of Dawn and open its hidden temple.
+4087	Open the hidden temple of Dawn
+4088	The halos keep the names of the first Winged. Together they open what we hid.
+4089	That temple kept our memory. Now it's yours too.
+4090	The Eye of the Storm
+4091	Typhoon, Lord of Winds, has closed the way to the Loom. Defeat him on the Isle of Winds.
+4092	Without calm winds, nobody reaches the Loom.
+4093	The wind blows north again. Toward the Loom.
+4094	Wings for a Hero
+4095	Halcyon can forge you Seraph Wings to fly without a Griffin: 20 Dawn Feathers, 10 Wind Cores and 100,000 gold.
+4096	Forge the Seraph Wings
+4097	Nobody from below has worn wings in eight thousand years. Let's change that.
+4098	They suit you. Better than me, and I was born with them.
+4099	The Singing Garden
+4100	Seraviel, the archangel who tended the Celestial Garden, has fallen to Nihil. Stop him before the garden stops singing.

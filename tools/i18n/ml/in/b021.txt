@@ -1,230 +1,140 @@
-3743	Accept
-3744	If you defeat 200 enemies with the pact active, you dominate the curse: you keep most of the power and the price disappears. Oracle Ysolde can also purify it.
-3745	 sealed. Feel its power.
-3746	Curse dominated: 
-3747	You dominated the curse!
-3748	 now obeys you
-3749	Purify my cursed weapon (50,000 gold)
-3750	Purifying something so dark costs 50,000 gold in offerings.
-3751	Done. The weapon is still strong, but it won't ask you for anything in return.
-3752	Did you notice? Every strike binds us a little more.
-3753	Before you I had another owner. They never talked to me.
-3754	When you sleep, I dream of the Loom.
-3755	If you ever swap me for another… I'll understand. Sort of.
-3756	Careful! You're bleeding… and I hate my owner's blood.
-3757	Drink a potion, please!
-3758	That one's big. I love it.
-3759	Block right before the hit. Trust me.
-3760	If you repeat the same attack, it will learn. Switch it up.
-3761	At night I shine a little more. See?
-3762	That's it! One more!
-3763	I can feel myself waking up…
-3764	Your weapon has awakened and has a name: 
-3765	Help…!
-3766	I… can't… get up…
-3767	I see a blue light…
-3768	My children! Someone protect them!
-3769	 has fallen. Their soul wanders the Veil… they'll get up in 5 minutes (or help them yourself).
-3770	Thank you… I thought I wouldn't make it back.
-3771	You saved me! I won't forget it.
-3772	I saw the Veil… there were so many people waiting.
-3773	A guardian tied my thread again. What a strange dream.
-3774	I was somewhere blue and cold… I'm fine now.
-3775	Help them up
-3776	gold
-3777	Crimson Devourer
-3778	BLOOD MOON SIEGE!
-3779	 · 5 rounds · in the 4th something huge arrives
-3780	The moon is red! Everyone inside!
-3781	Hero, protect us!
-3782	They say the Devourer wakes tonight…
-3783	Round 4 of 5 · THE CRIMSON DEVOURER!
-3784	It's wrecking the town: stop it!
-3785	Crimson Herald
-3786	The Blood Moon retreats
-3787	Exclusive cosmetic: Crimson Cape
-3788	 survived the Blood Moon siege thanks to you.
-3789	The Crimson Devourer razed 
-3790	. Donate materials to rebuild it.
-3791	Round cleared! Get ready for the next one…
-3792	Crimson Cape
-3793	Survive the Blood Moon siege
-3794	You have no logs (or they're not needed)
-3795	You have no stone (or it's not needed)
-3796	 is rebuilt thanks to the donations.
-3797	 grows
-3798	Town level 
-3799	The people of 
-3800	 start new works with your donations.
-3801	The villagers build a new house
-3802	A new market stall opens
-3803	The plaza streets are paved
-3804	Another house and a craft shop
-3805	A garden with a fountain and lamps
-3806	Improve 
-3807	Town level
-3808	Each level unlocks a new quest from the foreman.
-3809	The town is maxed out!
-3810	It's wrecked: donating 10 logs rebuilds it.
-3811	Logs
-3812	Works foreman
-3813	With materials, this town could become a city.
-3814	Logs, stone and gold. Nothing more… and nothing less.
-3815	Donate to improve the town
-3816	Chop wood for the works
-3817	The works need beams. Chop 25 times and I'll pay you well.
-3818	Mine stone for the market
-3819	The new stall wants a stone floor. Mine 25 times.
-3820	Fish for the opening
-3821	We're opening the streets with a feast. Bring 15 catches.
-3822	Gather herbs for the artisan
-3823	The artisan needs dyes. Gather 15 herbs.
-3824	Fine wood for the garden
-3825	The last big project: the garden. I need 40 chops.
-3826	Works in 
-3827	Thanks! The town will remember this.
-3828	Hammer and patience! It'll be ready tomorrow.
-3829	Town Merchant
-3830	New stall
-3831	Open thanks to your donations!
-3832	Builder
-3833	Works
-3834	You paid for this house. Thanks!
-3835	Festival Token
-3836	Fair Cape
-3837	Jester Outfit
-3838	Lantern Yukata
-3839	Pink Fluffy Jacket
-3840	Champion Hat
-3841	Lantern Wings
-3842	Festival Shop
-3843	Madame Confetti
-3844	Master of Ceremonies
-3845	Step right up! Contests for everyone!
-3846	During festivals tokens are worth double.
-3847	festival tokens
-3848	You're already in a contest
-3849	Fishing contest
-3850	2 minutes: catch as much as you can · Rival record: 
-3851	Race!
-3852	Go through the 6 rings in order within 70 s
-3853	Festival lanterns (co-op)
-3854	Together with nearby players: 20 lanterns in 90 s
-3855	Catches: 
-3856	Finish! 
-3857	New record!
-3858	Record: 
-3859	Race
-3860	Lanterns lit!
-3861	You did it together
-3862	Lanterns
-3863	You win the fishing contest!
-3864	Contest over
-3865	catches
-3866	rival
-3867	Time's up
-3868	Dance contest
-3869	Tap the arrow when it reaches the golden line.
-3870	Dance score: 
-3871	The crowd goes wild!
-3872	Nice rhythm!
-3873	Needs practice…
-3874	Exclusive cosmetics. You have 
-3875	tokens
-3876	Owned
-3877	Team lanterns (co-op)
-3878	Race around town
-3879	Fishing contest (2 min)
-3880	Browse the stall
-3881	Echo of Nihil
-3882	Soldier of Vael
-3883	"My king ordered me to guard a fallen piece of sky. It shone like a star and burned like ice."
-3884	Sailor of Nerea
-3885	"We sailed upward, not forward. There was a port among the clouds… they closed it the day everything broke."
-3886	Lesser Weaver
-3887	"I was an apprentice at the Loom. Aurel was the best of all… until he stopped sleeping. He said someone was watching him from beneath the colors."
-3888	Fallen Winged
-3889	"I lost my wings in the War of the Thread. I still feel them sometimes, like an itch on my back. My people are still up there. Help them."
-3890	Child of Albor
-3891	"I played hide-and-seek in the observatory. I found a thread nobody could touch. Grandma said it was waiting for someone from very, very far away."
-3892	Desert Scribe
-3893	"I wrote the pharaoh's story in amber so no one would forget it. Now I'm the one who can't forget it."
-3894	Guardian of Memory
-3895	"Everything the world forgets falls here, into the lake. You have remembered it again."
-3896	Guardian of the Thread
-3897	"We tie broken threads. Yours never breaks: it just stretches to the other side."
-3898	Guardian of Silence
-3899	"Nihil is awake in the Crown of the Sky. What you defeated here was only its echo. The real one awaits you up there."
-3900	Guardian spirit
-3901	The lake keeps what the world forgets.
-3902	Every loose thread is a life waiting.
-3903	Don't say its name out loud.
-3904	Soul
-3905	I was knocked down in the village… will I go back?
-3906	You crossed the Veil
-3907	From now on you can come back any time from the Veil Altar in Albor
-3908	The flames already burn: the central portal takes you back
-3909	Light the three flames to return
-3910	Cross the Veil
-3911	Pick up loose thread
-3912	The altar is cold. They say it only answers to those who have died at least once…
-3913	Loose threads: 
-3914	Go back to the Guardian of the Thread!
-3915	What was there before the colors?
-3916	A black Canvas
-3917	An ocean
-3918	What was the name of the Weaver who cut his thread?
-3919	Ignaroth
-3920	Aurel
-3921	Vael
-3922	Where is the Great Loom?
-3923	Under the sea
-3924	In the desert
-3925	On the sky islands
-3926	The trial of Memory
-3927	The answers are in the Book of the Bond.
-3928	Listen to their memory
-3929	Comfort
-3930	"Thank you… I can feel them tying me already. I'll be back in the village soon."
-3931	Talk about the past
-3932	Trial of Memory
-3933	Your memory is still weak. Read the Book of the Bond and come back.
-3934	Trial of Memory passed
-3935	Find the Guardian of the Thread in the Loom Archive (east)
-3936	Trial of the Thread
-3937	First pass the Guardian of Memory's trial, by the lake.
-3938	There are 7 loose threads around the Archive. Bring them to me and I'll tie them.
-3939	There are still threads missing. They glow golden among the shelves.
-3940	Trial of the Thread passed
-3941	The Guardian of Silence awaits in the Rift (southeast)
-3942	Trial of Silence
-3943	Not yet. The other two guardians must trust you first.
-3944	The Echo of Nihil
-3945	A nameless shadow rises from the rift
-3946	Trial of Silence passed
-3947	You have seen the truth: Nihil awaits in the Crown of the Sky
-3948	Spirit Veil
-3949	Trial of Silence (the Veil)
-3950	Winged
-3951	Seraphic
-3952	of the Eternal Dawn
-3953	Helmet 
-3954	Armor 
-3955	Greaves 
-3956	Boots 
-3957	Dawn Feather
-3958	Wind Core
-3959	Broken Halo
-3960	Star Thread
-3961	Nihil Essence
-3962	Celestite
-3963	Celestial Orichalcum
-3964	Sacred Dawn
-3965	A blade of light with a winged guard.
-3966	Crimson Judgment
-3967	Engraved with red runes that judge whoever it wounds.
-3968	Lake Penumbra
-3969	Forged in the lake of the Veil. Its edge chills the blood.
-3970	Greater Sun
-3971	Wide as a door, bright as noon.
-3972	Staff of Dawn
+4331	You don't have enough gold. Come back with the money.
+4332	You owe nothing there.
+4333	theft fine
+4334	clear your name
+4335	Pay
+4336	No fines
+4337	Fines and record
+4338	Any guard collects fines from any town. Once paid, the guards there stop chasing you.
+4339	Your gold
+4340	Pay all
+4341	All your fines are paid.
+4342	Ask about fines
+4343	You're clean: no fines in any town.
+4344	Pay {0} fine ({1} gold)
+4345	Any guard collects your fines: Rolf in Albor, Darius or the guards in Arxar, and those in Puerto Coral and Sahrim (red icons on the map).
+4346	Valentina's Boutique (every town)
+4347	Midnight Knit Sweater
+4348	Baggy Brown Trousers
+4349	Crimson Sneakers
+4350	Cheek Bandage
+4351	Crimson Evening Dress
+4352	Leather Jacket
+4353	Silver and Blue Outfit
+4354	Crimson and Gold Outfit
+4355	Red Markings and Gold Outfit
+4356	Boutique Designer
+4357	Welcome, darling. Fashion is armor too.
+4358	I have new pieces… they would look wonderful on you.
+4359	A good sweater keeps you warmer than a thousand fire spells.
+4360	Browse the collection
+4361	Scarfy, the Wandering Cat
+4362	+6% speed and +4% crit. Its scarf flutters as it runs.
+4363	Dawn Wardens (when you join their camp)
+4364	Dawn Warden Coat
+4365	Dawn Warden Trousers
+4366	Dawn Warden Boots
+4367	Commander of the Dawn Wardens
+4368	This camp never fully sleeps. Someone always watches the road.
+4369	My family has waited a thousand years for a mark like yours.
+4370	We were the ones who pulled you out of the river. Mira only gave you the first coat.
+4371	From the ridge I see the whole coast. If someone shouts, I get there before the echo.
+4372	The coast crabs go wild at high tide.
+4373	Bandages, herbs and patience. That saves almost everyone.
+4374	If you get hurt, don't play the hero: come see me.
+4375	I'm the fastest in the camp! I carry messages to Albor in a heartbeat.
+4376	One day I'll have real shoulder plates, not cardboard ones.
+4377	A warden doesn't fight to win. He fights so the others get home.
+4378	I count every arrow and every loaf. Nobody goes hungry here.
+4379	A new uniform? First the oath, then the size.
+4380	Tracks don't lie. The wolves have come down from the forest.
+4381	If you get lost, follow the smoke of our campfire.
+4382	Veteran and Chronicler
+4383	I've served three Valcorde commanders. She is the first to see the mark with her own eyes.
+4384	Ask me about Edrin whenever you like. It's the story I love telling most.
+4385	Lost Girl
+4386	I followed a blue butterfly… and now I can't find my way back.
+4387	The Dawn Wardens
+4388	A thousand years ago, on a stormy night, a Coral Coast fisherman named Edrin Valcorde found a boy on the beach with a mark of light on his hand. He was the first to move the last Weaver's empty thread, but the thread was not ready yet and kept slipping through his fingers. Edrin cared for him, stood with him against the first servants of the Unbound, and watched him dissolve into light at dawn. Before he left, the boy told him: "It will move again. Let someone be awake when it does." Edrin gathered those who believed him and founded the Dawn Wardens: a camp that never fully sleeps, that helps whoever gets lost on the roads and waits for the mark. A thousand years later, his descendants pulled you out of the river and carried you to Mira.
+4389	Edrin's oath
+4390	"It will move again. Let someone be awake when it does." The Dawn Wardens have stayed awake for you for a thousand years.
+4391	Edrin was no soldier: he was a fisherman. One night he found a boy on the beach with the same mark as yours. He cared for him, fought beside him against the servants of the Unbound and watched him dissolve into light at dawn. "It will move again," the boy told him. "Let someone be awake when it does." Ever since, there has always been a Valcorde on watch. And the night you arrived, Selene was awake.
+4392	The Dawn Oath
+4393	Selene wants you to meet the Wardens before you join. Hear Torvald's story and talk to Maren.
+4394	Listen to Torvald
+4395	Talk to Maren
+4396	So you are the one with the mark. We pulled you out of the river that night… and you didn't wake for two days.
+4397	We Dawn Wardens help whoever gets lost on the roads. If you want to be one of us, first hear why we exist.
+4398	Talk to Torvald and Maren. Then come back to me.
+4399	Torvald is by the campfire and Maren next to the left tent.
+4400	Then you swear it: help without asking anything and leave no one behind.
+4401	Welcome to the Dawn Wardens. Take your uniform. If one day you don't want to wear it, put it away; you'll still be one of us.
+4402	Trapped Fishermen
+4403	The high tide has driven the crabs wild and they have some fishermen surrounded on the Coral Coast.
+4404	Recruit! From the ridge I saw three fishermen up on a rock and crabs everywhere.
+4405	Clear 6 crabs and I'll get them out of there.
+4406	The crabs are on the shore, northeast of the camp.
+4407	They're safe and dry. One of them wants to give you his best rod… I told him to keep it for his daughter.
+4408	Wolves on the Trail
+4409	A wolf pack is stalking the road between Albor and the camp. Protect the travelers.
+4410	Fresh tracks: six wolves, maybe more. They came down from the forest and wait for travelers on the Albor trail.
+4411	Drive them off before the afternoon caravan passes.
+4412	The trail runs west, toward Albor.
+4413	The caravan passed without a scratch. They never knew how close it was.
+4414	The Lost Girl
+4415	Lía, a girl from Albor, followed a butterfly and hasn't come back. Find her east of the camp.
+4416	Find Lía
+4417	Clear the slimes around her
+4418	Her mother came here crying. Lía is six and went after a blue butterfly to the east.
+4419	Find her, clear whatever scares her and tell her that her mother is waiting. I'll get blankets ready.
+4420	Lía is east of the camp, near the coast.
+4421	Lía is with her mother now, wrapped in two blankets and eating bread with honey. She says you're her hero… and that the butterfly was prettier than you.
+4422	Awake When It Happens
+4423	Selene wants to talk to you about Edrin and the thread. First, clear the area around the camp.
+4424	Tell Torvald
+4425	You've saved fishermen, travelers and a little girl in one week. Edrin would be proud.
+4426	Tonight we keep watch with you. Clear the surroundings and tell Torvald: he'll light the big fire.
+4427	Blue slimes around the camp; then talk to Torvald.
+4428	A thousand years on watch… and at last we don't wait alone. As long as there is a Warden, you will never be lost.
+4429	You joined the Dawn Wardens. Their uniform is in your wardrobe.
+4430	The story of Edrin
+4431	Ask for another uniform
+4432	Here, warden. And don't lose it this time.
+4433	Can you get back?
+4434	Yes! I follow the smoke of the Wardens' campfire. Doran taught me.
+4435	Optimized mode turned on because the game was lagging. You can turn it off in Settings.
+4436	Optimized mode: for low-end phones or lag (no weather or rain, simple effects, no HD, 30 frames per second)
+4437	You already had a Train Card: +
+4438	 credit
+4439	An active quest needs it
+4440	Cancel
+4441	All visible
+4442	Sure? Drop 
+4443	Drop 
+4444	Select
+4445	Dropped: 
+4446	Your weapon has fallen behind: −{0}% damage. Find one for your level.
+4447	Outgrown at your level: −{0}% damage
+4448	Malign Feather
+4449	Storm Gel
+4450	Aeris Core
+4451	Wyrm Scale
+4452	Broken Map Fragment
+4453	Four fragments make a map. The Altavela Archivist knows how to join them.
+4454	Map of the Tombs
+4455	Leads to a tomb of the Sky Kings. Used up when you open one.
+4456	Malign Harpy
+4457	Cloud Jellyfish
+4458	Wind Manta
+4459	Aeris Sentinel
+4460	Wandering Spark
+4461	Kaelyra, Harpy Queen
+4462	The Colossus of Aeris
+4463	Vendaval, the Storm Wyrm
+4464	City of Altavela
+4465	Nimbus Plains
+4466	Temple of Aeris
+4467	Storm Fields
+4468	Queen's Nests
+4469	Queen of Altavela
+4470	We are what remained of the Winged. We have sailed the clouds since the Loom fell.

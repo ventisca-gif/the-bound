@@ -1,163 +1,159 @@
-13885	You are home! We waited for you for dinner.
-13886	It is late at night: few people around and some nutters are looking for trouble.
-13887	Family dinner
-13888	This is delicious!
-13889	We all had dinner together at home.
-13890	More mash!
-13891	Love you!
-13892	Family dinner: full health and mana and +15% job experience for 30 min.
-13893	New family photo on your house wall
-13894	See family photos
-13895	Family photos
-13896	They are taken by themselves at the wedding, when a child is born, when they grow up and at family dinners. The last 3 hang in the living room.
-13897	day 
-13898	Family photo now
-13899	Family photo
-13900	Our wedding
-13901	I was born! My family welcomed me with lots of hugs.
-13902	 has grown up
-13903	I am grown up! Now I can fight beside my family.
-13904	I am not a baby any more: I walk and play in the garden!
-13905	Written by themselves: school, dinners, growing up and their expeditions.
-13906	Expeditions
-13907	Nothing written yet.
-13908	Their diary
-13909	You do not have a house in the world yet. Buy one by reading a «For sale» sign.
-13910	You are already home.
-13911	You cannot leave in the middle of a fight.
-13912	You cannot go home from here.
-13913	You can go home again in 
-13914	Not now: get off the vehicle first.
-13915	On the list
-13916	Add to list
-13917	The list holds 20 things at most.
-13918	Added to the list: 
-13919	You now have 
-13920	 from your list!
-13921	Crop ready
-13922	Children's expedition finds
-13923	Family dinner time
-13924	Neighbour favours
-13925	Late-night nutters
-13926	 crop
-13927	 ready to harvest
-13928	It is seven o'clock: your family is waiting for dinner at home (▦ Shortcuts › 🏠).
-13929	You need a partner or children for a family photo.
-13930	List
-13931	Favour
-13932	Alerts
-13933	Note what you are looking for. «Take me» lights the golden arrow to where you get it and tells you when you have it.
-13934	Add: type an item…
-13935	you have 
-13936	No known sources
-13937	The list is empty. You can also add from the bag (📝 Add to list).
-13938	When your bag is full, what you get is kept here (up to 80) instead of being lost.
-13939	Pick up all
-13940	Sell all
-13941	Every day a neighbour in Lima, North Lima, Trujillo, Cusco, Mexico or Spain asks you a favour (❗ above them). Bring what they ask: gold and job experience.
-13942	(you have 
-13943	Nobody has asked you anything today yet: take a walk around a city.
-13944	Favours done: 
-13945	nutters calmed: 
-13946	furry friends: 
-13947	Choose which alerts you want to see.
-13948	Daily life
-13949	Cities with a schedule (day and night)
-13950	In Lima, North Lima, Trujillo, Cusco, Machu Picchu, Mexico and Spain people follow the game clock: mornings and afternoons are busy, at dusk they go home and late at night hardly anyone is left. On Sundays everybody is out. Spain has a siesta and late dinners; in Mexico the night goes on with tacos.
-13951	Night vendors (19:00-4:00): Doña Carmen (anticuchos, Lima), Don Wilmer (North Lima), Señora Rosa (picarones, Trujillo), Mama Justina (emoliente, Cusco), Don Chuy (tacos, Mexico) and Manoli (churros, Spain). They have a lit lantern.
-13952	From 22:00 to 5:00 in those cities, sometimes a nutter comes out of an alley and picks a fight. Their strength adapts to yours (about 6-10 hits to calm them). They give experience and some gold. If you walk away or day breaks, they leave.
-13953	Rumours about you
-13954	Talk to people in cities or villages: «What is the word around here?». They comment on what you have really done (bosses beaten, your partner, your children, your level, your best job, the nutters you calmed…). When you walk by, sometimes they whisper.
-13955	Favour of the day and visits
-13956	Every day a neighbour in the cities asks for something (❗ above them): wood, ore, fish, crops or street food. Bring it: gold and job experience. If you do not know where to find it, they set the arrow. ▦ Shortcuts › 🧺 › Favour.
-13957	By day, sometimes a neighbour visits your house with a gift.
-13958	Street animals
-13959	Cats, dogs and pigeons in the cities. Pigeons fly off if you get close; cats run if you rush; dogs follow you a while. ⚔ close by to pet them. If you carry fish, the cat follows you. At night pigeons sleep and dogs lie down.
-13960	Seasonal garden
-13961	8 seasonal crops (winter cabbage, snow orange, strawberry, garden pea, watermelon, purple corn, chestnut and apple). The farmer sells the current season's. In season they grow twice as fast and yield one more; out of season, half. Harvesting one harvests every ripe plot and replants with your seeds.
-13962	Family routine
-13963	Young children go to school Monday to Friday from 8:00 to 14:00, play in the garden in the afternoon, sit at the table at 19:00 and go to bed at 22:00. If you come home at night, they welcome you.
-13964	Family dinner (living room table, 19:00-23:00, with partner or children): full health and mana and +15% job experience for 30 minutes, once a day.
-13965	Each child has a diary (📖 when you talk to them) and the last 3 family photos hang in the living room (wedding, births, growing up and dinners). Face the wall and press ⚔ to see them all.
-13966	Go home, search, alerts and list
-13967	▦ Shortcuts › 🏠 takes you home instantly (every 15 min; not mid-fight or in the Dawn Sea).
-13968	Bag: 🔎 search and ⚒ Jobs filter (tools, wood, ore, fish, seeds and crops).
-13969	▦ Shortcuts › 🧺 Daily life: 📝 shopping list with arrow, 📦 Rescue bag (what did not fit in the bag), 🤝 favour of the day and 🔔 alerts (crop ready, children's finds, dinner time, favours and nutters).
-13970	Photo mode: ⏱ 3 s timer (the bar hides) and 👨‍👩‍👧 family photo for the wall.
-13971	 people know you now: they greet you by name.
-13972	 you are one of them: 10% off at the stalls.
-13973	We set up the altar with marigolds!
-13974	Today those who left come to visit us.
-13975	Have you tried the bread of the dead?
-13976	Catrina Lupe
-13977	Long live Inti, father Sun!
-13978	At Saqsaywaman they celebrate the Sun festival.
-13979	Today all Cusco dances!
-13980	Sinchi, the festival Inca
-13981	National Holidays
-13982	Long live Peru!
-13983	Today there is a parade and a pollada in the neighbourhood.
-13984	Put on the red and white!
-13985	Don Patricio
-13986	Marinera Contest
-13987	Trujillo dances marinera all January!
-13988	Look how they wave the handkerchief.
-13989	Doña Libertad
-13990	San Fermín
-13991	One of January, two of February…!
-13992	Red scarf and white clothes, that is San Fermín!
-13993	Fermín the lad
-13994	April Fair
-13995	Let's go dance sevillanas at the marquee!
-13996	Lanterns, frills and rebujito.
-13997	Rocío the flamenca
-13998	Bread of the dead
-13999	Sweet bread with sugar bones. Only on the Day of the Dead.
-14000	Cold dish of Cusco's Corpus and Inti Raymi.
-14001	Festival gift
-14002	! Take 
-14003	 gold and something tasty for the party.
-14004	Today is 
-14005	! Find 
-14006	 in the square.
-14007	Closed · opens at 7:00
-14008	I am closed, friend. Come back early tomorrow. If you are hungry, look for a night stall or a 24-hour one.
-14009	Open 24 hours
-14010	We never close here. Drop by anytime!
-14011	 gold (-10%)
-14012	Neighbour's price for you!
-14013	Teacher
-14014	Motorbike taxi driver
-14015	Tamale seller
-14016	Mechanic
-14017	Hi! I am in a hurry, but tell me.
-14018	Asleep at home
-14019	On the way to work
-14020	Working
-14021	Having lunch in the square
-14022	Going home
-14023	Resting at the front door
-14024	What are you doing now?
-14025	It is my birthday today! 
-14026	I get up at 7, work from 8 to 18 (lunch at 1 in the square) and by 10 at night I am asleep. Follow me if you like!
-14027	Give a birthday present
-14028	So sweet of you to remember… Bring me something tasty and we celebrate!
-14029	Thank you so much! Have some gold (
-14030	). You are family now!
-14031	It is 
-14032	's birthday today! The party is in the square.
-14033	Night watchman
-14034	Night patrol
-14035	Police officer
-14036	Neighbourhood police
-14037	Local police officer
-14038	Local Police
-14039	Relax, we patrol the neighbourhood at night.
-14040	If a nutter bothers you, shout and we come.
-14041	Stop right there!
-14042	Easy, easy!
-14043	We got you!
-14044	Reward for 
-14045	 nutter
-14046	 calmed
-14047	Thanks for helping us keep the peace. Take 
+14327	You found 
+14328	Examine the clue
+14329	What happened?
+14330	Someone stole 
+14331	! There are 3 clues around the city and a witness. The suspects are in the square. Will you help me find out who did it?
+14332	My clues
+14333	No clues yet. Follow the arrow.
+14334	What did you see?
+14335	Look closely
+14336	You notice 
+14337	I solved the mystery of 
+14338	…Fine, it was me. I will give it back! (+
+14339	 gold, +5 reputation and the «Detective» frame)
+14340	Me?! It was not me! Check the clues again… (the reward is halved)
+14341	Wildlife photographer
+14342	Orange cat
+14343	Black cat
+14344	White cat
+14345	Tan dog
+14346	Black and tan dog
+14347	White dog
+14348	Grey pigeon
+14349	Dark pigeon
+14350	Firefly
+14351	Butterfly
+14352	New species in your wildlife album: 
+14353	Album complete! «Wildlife photographer» frame and 20,000 gold.
+14354	Wildlife
+14355	Take a picture with the Logbook photo mode (📷) with the animal nearby. Cats, dogs and pigeons in the cities; llamas in Cusco; fireflies at night and butterflies by day in spring and summer. Complete: «Wildlife photographer» frame and 20,000 gold.
+14356	Eatery
+14357	Fonda
+14358	Tavern
+14359	Serve 
+14360	Open my 
+14361	 (rent 500 gold)
+14362	You need dishes or food in your bag (cook with your crops).
+14363	The rent is 500 gold.
+14364	Your eatery is open! Neighbours order a dish: walk up and serve with ⚔. Fast = tip.
+14365	 dishes: 
+14366	You do not have that dish. Cook more or wait for another customer.
+14367	So fast! Delicious!
+14368	Finally! It is tasty.
+14369	Lunch time is over.
+14370	You left your eatery.
+14371	I am leaving, you are too slow!
+14372	La Llorona
+14373	Oh, my children! Have you seen my shawl?
+14374	her shawl
+14375	The lady of the bridge
+14376	I lost my fan on the bridge… without it I cannot rest.
+14377	her fan
+14378	The Tunche's whistle
+14379	Fwee, fweee… Will you give back my whistle?
+14380	its whistle
+14381	The goblin of Chan Chan
+14382	Heh heh… I dropped my clay whistle. Find it!
+14383	its clay whistle
+14384	The damned one of the Andes
+14385	I have dragged chains for centuries… Find my silver chakana and I shall rest.
+14386	its silver chakana
+14387	The Holy Company
+14388	We walk with candles… One went out. Bring us the lost candle?
+14389	the lost candle
+14390	Urban legend
+14391	A chill… 
+14392	 appears near you.
+14393	. Return it before dawn.
+14394	I will help you look
+14395	Thank you… I lost it over there. Hurry, at dawn I shall go.
+14396	Give back 
+14397	 rest in peace.
+14398	 finally rests. +
+14399	Sit and greet
+14400	Fetch things
+14401	Dig for treasure
+14402	 learned a trick: 
+14403	 brings you 
+14404	 dug up a treasure: +
+14405	Concert in the square 20:00-23:00.
+14406	Combi strike 6:00-20:00.
+14407	A new neighbour moves in today (10:00-17:00).
+14408	Tonight (1:00-4:00) they say 
+14409	 appears…
+14410	Taxi app
+14411	▦ Shortcuts › 🚕 (only shows inside a city: Lima, North Lima, Trujillo, Cusco, Mexico or Spain). Pick an area of that city; the taxi picks you up and drops you there. Price by distance. Handy during combi strikes.
+14412	Concerts, moves and strikes
+14413	Concerts some nights (20:00-23:00) on a stage by the square: get close and tap ⚔ to dance (+1 reputation once per concert).
+14414	Once a week a new neighbour moves in (moving truck, 10:00-17:00). Welcome them with food (+2 reputation). Then they live with their own routine (up to 3 per city).
+14415	Combi strike some days (6:00-20:00): no combis and people walk.
+14416	With 25 reputation in a city talk to its mayor (9:00-17:00, in the square): «Distinguished Neighbour» title and a bronze statue of you in the square.
+14417	City mysteries
+14418	Each city has a theft to solve (the Cathedral bell in Lima, the mariachi's sombrero in Mexico, the town hall key in Spain…). Talk to whoever asks for help in the square (8:00-20:00), follow the arrow to the 2 clues and the witness, look closely at the 3 suspects and accuse the culprit. Reward: gold, +5 reputation and the «Detective» frame (half if you miss).
+14419	investigating 
+14420	not started
+14421	Use the Logbook photo mode with an animal nearby: 11 species (cats, dogs, pigeons, llamas, fireflies and butterflies). See it in ▦ Shortcuts › 🧺 › 📷 Wildlife. Complete: «Wildlife photographer» frame and 20,000 gold.
+14422	Your eatery
+14423	From 12:00 to 15:00, by each city's square there is a «For rent!» spot (500 gold a day). Open it with ⚔: neighbours arrive and order a dish you have in your bag. Walk up and serve with ⚔: they pay double and, if you take less than 15 s, they tip. Cook with your crops beforehand.
+14424	Urban legends
+14425	Some nights (1:00-4:00) a legend appears: La Llorona (Mexico), the lady of the bridge (Lima), the Tunche's whistle (North Lima), the goblin of Chan Chan (Trujillo), the damned one of the Andes (Cusco) and the Holy Company (Spain). Help it find what it lost before dawn: gold and a page in your diary.
+14426	Your adopted pet's tricks
+14427	Kitty or Firulais learn while they are with you: 30 min → sits and greets; 90 min → fetches things (fish or food, every 8 min); 180 min → digs for treasure (gold and sometimes an ancient coin, every 15 min).
+14428	Taxi, concerts, mysteries and legends (5.77)
+14429	Everything is explained in the Magnifier › 🏙 Cities & life.
+14430	Woven Lands
+14431	Cotton Meadow
+14432	Yarnball Wood
+14433	Dye Marsh
+14434	Broken Spinning Mill
+14435	Thread Camp
+14436	Cotton Tree Log
+14437	Spinner Willow Log
+14438	Spindle Silver
+14439	Yarnball Oak Log
+14440	Silk Ceiba Log
+14441	Ore from the Woven Lands. Used to forge level 505-600 gear with Master Hilario.
+14442	Wood from the Woven Lands.
+14443	of 
+14444	Axe 
+14445	Pickaxe 
+14446	Rod 
+14447	A thread that came loose from the Great Loom. Dropped by Woven Lands creatures. Cora trades 20 for one Threadite.
+14448	Silk dust that never fades. Dropped by the Moth Queen.
+14449	A knot so tight no one knows how to undo it. Dropped by The Blind Knot.
+14450	It keeps spinning in your hand. Dropped by the Runaway Spinning Wheel.
+14451	Thread of Silence
+14452	A black thread that makes no sound when it falls. Dropped by the Mute Spinner.
+14453	When it falls it unravels into two small yarnballs.
+14454	Drops silk dust that slows you.
+14455	Charges and leaves you bleeding.
+14456	Sews itself back together once when defeated.
+14457	Shoots webs that bind your feet.
+14458	Rolls and leaves a thread trail that slows.
+14459	Its wool stops the first three hits.
+14460	Hides in the tapestry: its first swipe deals double.
+14461	Leaves dye puddles that poison.
+14462	Bursts into dye when it falls: get away!
+14463	Strikes twice in a row.
+14464	Snips: sometimes hits very hard and makes you bleed.
+14465	Appears behind you.
+14466	Sews up the wounds of nearby creatures.
+14467	Pulls a thread and drags you towards it.
+14468	The Moth Queen
+14469	The Blind Knot
+14470	The Runaway Spinning Wheel
+14471	The Mute Spinner
+14472	Ring of silk dust (slows you), rain, field, moths and blink.
+14473	The Binding: drags you to it and binds your feet before crushing you.
+14474	The Spin: two crowns of thread spinning out in every direction.
+14475	Unravel (four threads closing in on you) and Silence (drains mana and slows you).
+14476	Ovidia
+14477	Thread Watcher
+14478	Welcome to the Thread Camp. The Dawn Watchers sent me to watch over this land the day it rose from the sea.
+14479	When the Great Loom came loose, its loose threads fell everywhere. Some raise storms. These fell into the southern sea and wove themselves, until they became land.
+14480	The Ventisca painted it cotton and pink. But what is woven without a Weaver sometimes goes wrong: Nihil's dreams seep into the blind knots.
+14481	To the west, the Cotton Meadow. To the south, the Yarnball Wood. To the east, the Dye Marsh and the Broken Spinning Mill. The further east, the stronger (level 500 to 600).
+14482	Master Hilario
+14483	Thread smith
+14484	A hero's thread learns the pattern of whatever it touches. I do the same with metal: I weave it with threads that remember.
+14485	Bring me Threadite, Dyestone, Spindle Silver or Silkstone and the remains of the bosses, and I'll forge you level 505 to 600 armour and weapons. Each class with its own design.

@@ -1,136 +1,221 @@
-17629	Titan hammer
-17630	Titan barrage
-17631	Titan charge
-17632	Titanic Awakening · mastery 
-17633	You won the clash
-17634	You lost the clash
-17635	Clash canceled: missing opponent result.
-17636	Push!
-17637	Conqueror Clash
-17638	Cast Conqueror’s Aura near Shanks as he prepares his, or near another player with PvP enabled on both sides. The overlap window is 1.4 seconds.
-17639	Tap Push for three seconds. Whoever lands more taps wins. Ties deal no damage. Works in online rooms and over local WiFi.
-17640	Adrenaline
-17641	Adrenaline!
-17642	+20% speed and +15% attack · 5 s · 30 s cooldown
-17643	Clean scratches, bruises and lip (cosmetic)
-17644	Battle marks and adrenaline
-17645	Hits leaving you below 75% HP have a 60% chance to leave marks if none are present. Existing torn garments are preserved. Below 75% HP scratches appear; below 50%, purple bruises; below 25%, a small blood mark on the lip; below 10%, stronger marks. They stay even if you heal, drink potions or die; only Iris in Albor removes them. These marks are cosmetic only.
-17646	Iris in Albor cleans even light marks for 100 gold, alongside her usual injury and illness treatment. Marks stay clear until damage is taken again. Torn clothes still recover with HP, as before.
-17647	Adrenaline: survive a hit at 15% HP or less for a 30% chance of +20% speed and +15% attack for 5 seconds. A 30-second cooldown starts on activation. It does not resurrect or trigger on dodged or fully absorbed hits.
-17648	Quick, to the infirmary. The fever has lasted too long.
-17649	A dream can survive the winter.
-17650	The castle is north. I’ll keep the route open.
-17651	I’m a doctor. Let me examine Nami.
-17652	Drum Castle
-17653	Land on Drum Island
-17654	Find Dalton. Nami needs a doctor.
-17655	Drum · level 650
-17656	You need level 650.
-17657	Nami has a burning fever. Dalton points to the castle: Dr. Kureha lives at the summit. Luffy carries Nami while Sanji breaks a trail through the snow.
-17658	Kureha: Rest will bring Nami’s fever down. Hiriluk taught Chopper that medicine can also restore hope. King Wapol is coming to reclaim the castle.
-17659	Hiriluk’s pink snow
-17660	Nami can return to the Merry. Kureha lights the snow with Hiriluk’s dream and Luffy asks Chopper to be the crew’s doctor. Talk to Chopper at the castle to bring him along.
-17661	Follow the trail to 
-17662	Come to Drum with your crew at level 650.
-17663	Drum armor
-17664	Leave expedition
-17665	Replay the Drum arc
-17666	Begin the Drum arc
-17667	Recruit Chopper
-17668	Doctor aboard. Pick him in Crew to bring him ashore.
-17669	Luffy’s wardrobe · usual clothes
-17670	Luffy’s wardrobe · Drum coat
-17671	Doctor
-17672	Gomu Gomu no Stamp
-17673	Gomu Gomu no Rocket
-17674	Dalton’s Guard
-17675	Drum Bastion
-17676	Collected
-17677	Guaranteed in 
-17678	17% per piece. Find the pieces under Inventory → Gear.
-17679	Hood
-17680	Trousers
-17681	Winter armour for every class. Dropped by 
-17682	Lapahn Hood
-17683	Chess Hood
-17684	Kuromarimo Coat
-17685	Dalton Uniform
-17686	Wapol Mantle
-17687	Grand Line · Land at level 650 and talk to Dalton. Talk to him again to replay. Crew power only grows on the first clear.
-17688	Dalton’s Guard (650): Chessmarimo. Drum Bastion (700): Wapol. Check Inventory → Gear after looting pieces or ask Dalton about your collection.
-17689	After Nami recovers, talk to Chopper in the castle to recruit him. Select him in Crew to go ashore.
-17690	After defeating Wapol, talk to Luffy aboard the Going Merry and ask him for Luffy’s Drum Coat. It goes straight to Wardrobe → Torso.
-17691	When the volcano wakes, our duel will sound again. Look for Brogy in the jungle.
-17692	Talk to Dorry near the landing.
-17693	Land at Little Garden
-17694	Landing locked
-17695	Landing · Little Garden
-17696	Elbaf’s Duel
-17697	Dorry: The volcano gives the signal. We have fought for a hundred years. Luffy, watch how an Elbaf warrior fights.
-17698	Brogy: Gabababa! If you want to understand our duel, cross the valley and prove your strength. It will be a friendly bout.
-17699	The sabotaged barrel
-17700	Mr. 5 planted a bomb in Dorry’s drink. While Luffy tries to stop the duel, Mr. 3 and Miss Goldenweek prepare a wax trap.
-17701	Usopp: Nami, Zoro and Vivi are trapped! Karoo, bring the rope. If the wax hardens, we’ll melt it with fire.
-17702	Leaving Little Garden
-17703	Sanji returns with an Eternal Pose after fooling Mr. 0 over the snail. Dorry and Brogy clear the way with a combined strike, and Usopp promises to see them again.
-17704	Your crew grows stronger.
-17705	Rematch completed.
-17706	Follow the arrow to 
-17707	Return with your crew at level 
-17708	Replay Little Garden
-17709	Begin Little Garden
-17710	Requires completing Little Garden. Any class can equip it.
-17711	Complete Little Garden first.
-17712	In the Dawn Sea, land with a Devil Fruit and talk to Dorry. The expedition opens at level 
-17713	Replay the arc for weapons, outfits and the Wax-Wax Fruit. Crew power increases on the first completion only.
-17714	Keeper of the Threshold
-17715	Light the three flames to return. If you want to explore, I can take you to the Beyond.
-17716	Keeper of the Vigil
-17717	Your halo reflects the thread linking you to the Bond. When you wish to return, I will guide you.
-17718	The Beyond
-17719	Dawn Causeway
-17720	Travel to the Beyond
-17721	Return to the Spirit World
-17722	In the Spirit World, the Veil, a yellow arrow points to the nearest unlit flame. It disappears after lighting all three. Use the plaza portal to return to life.
-17723	Speak to Lumina in the plaza to travel to the Beyond. Follow the Dawn Causeway above the clouds to Narel at the Vigil Sanctuary. He returns you to the plaza without resetting the flames.
-17724	Luffy’s Drum Coat
-17725	Gift from Luffy on the Going Merry after defeating Wapol
-17726	Back from the castle
-17727	On the way down I thought I’d miss the snow. Now I miss the soup.
-17728	Thanks for carrying me up there, Luffy. Next time, let Sanji carry the supplies.
-17729	The route through the snow
-17730	I drew Dalton’s trail here. See the mark that says “pier”?
-17731	I see it. In my defense, the other mark looked like a pier too.
-17732	Deck watch
-17733	I’ll watch the bow. That wind is bringing snow again.
-17734	Take this cup before you go. It’s broth. Call it tea and you give it back.
-17735	The Merry’s soup
-17736	The pot is in the galley. Can you take Nami a bowl?
-17737	A high-risk mission! The captain is already on his third attempt to intercept it.
-17738	The ship’s medicine kit
-17739	I made a clasp for your medicine kit. The bandages won’t fly out if the Merry tilts.
-17740	Thanks! I saved you extra bandages. I saw where you left the slingshot stones.
-17741	The new doctor
-17742	Can I keep my medicine kit near the dining room? I’ll be able to look after everyone there.
-17743	Yes! And when you’re done, come have dinner with us. We saved you a seat.
-17744	Listen to 
-17745	Ask for the Drum coat
-17746	Here you go. You’ll find it under Wardrobe, in Torso. You’ll need it the next time it snows!
-17747	First desert duel
-17748	Explosive baseballs
-17749	Underground strikes
-17750	Ballet kick
-17751	Crown of spikes
-17752	Crossed steel blades
-17753	Water rematch
-17754	Hook, sand and poison
-17755	The war began with a lie. If we reach Alubarna in time, I can still stop it.
-17756	The kingdom is its people. If the palace must fall to save them, let it fall.
-17757	The Sandora crossing is still open. The guards are watching the north road.
-17758	I’ll watch the tower from above. If you see a signal in the sky, leave the square.
-17759	Someone is posing as royal soldiers. My men are watching the gate, not looking for a fight.
-17760	Vivi, listen. Many of us crossed the desert because we thought nobody would help us.
-17761	Crocodile is wrong about what’s in that tomb. I’m looking for something else.
-17762	If you see my brother, tell him to save some water for the road.
-17763	Yuba’s water is still here. Sometimes you just need to dig a little deeper.
-17764	Alabasta · Nanohana
+18091	Olive and lime, with character sheet
+18092	Celestial Realm
+18093	Polished gold and sapphire
+18094	Dragon Fire
+18095	Copper, embers and red gems
+18096	Arcane Neon
+18097	Purple, cyan and magic glow
+18098	The usual one
+18099	Which interface do you prefer?
+18100	You can change this later in Settings › Interface.
+18101	Changes the look of buttons, bars and windows. Saved on this phone.
+18102	Characteristics
+18103	COMBAT POWER
+18104	MP
+18105	points to spend
+18106	Details
+18107	Nothing in this category.
+18108	List view
+18109	Enemies in this quest
+18110	Other skills
+18111	Build on the map
+18112	Astral Sword
+18113	Phoenix Staff
+18114	Aurora Bow
+18115	Legendary weapon (art only)
+18116	not for your class
+18117	Legendary weapons
+18118	Wood stove
+18119	The kitchen the house comes with.
+18120	Gas cooker
+18121	Perfect zone +25%, sticks and burns 15% slower, +10% XP.
+18122	Steel range
+18123	Perfect zone +50%, burns 30% slower, +20% XP, 20% extra dish.
+18124	Chef's kitchen
+18125	Perfect zone +75%, burns 45% slower, +35% XP, 35% extra dish and sprinklers: the kitchen no longer catches fire.
+18126	Bacon and eggs
+18127	Grilled rack of lamb
+18128	Duck with rice
+18129	Cream of mushroom soup
+18130	Beans with chorizo
+18131	home kitchen only
+18132	Burnt food
+18133	You overdid the heat… At least it fills you up a bit.
+18134	Frying pan
+18135	Grill
+18136	Cutting board
+18137	Secret recipe: discover it by combining ingredients (🧪).
+18138	You need Cooking 
+18139	You need an oven (🛠 Upgrades).
+18140	You are missing ingredients.
+18141	You stored 
+18142	 ingredients in the fridge
+18143	You carry no ingredients
+18144	Store all my ingredients
+18145	Take everything
+18146	The home kitchen uses what is in the fridge plus what you carry. Fridge items take no bag space.
+18147	The fridge is empty.
+18148	Pin recipes from the cookbook (📝) or single ingredients. Here you see what you are missing.
+18149	No pinned recipes.
+18150	Order what is missing
+18151	Notes:
+18152	Home delivery: it goes straight into the fridge (a little dearer than the pantry or the supermarket).
+18153	At home
+18154	Fridge
+18155	Inside
+18156	Order
+18157	Order in the fridge
+18158	First home dish: 150 gold
+18159	10 dishes: Kitchen headscarf
+18160	25 dishes: Secret recipe book (the 5 secret recipes)
+18161	50 dishes: Home-cooking apron
+18162	100 dishes: 8,000 gold
+18163	200 dishes: 20,000 gold
+18164	Kitchen headscarf
+18165	Home kitchen: 10 dishes
+18166	Home-cooking apron
+18167	Home kitchen: 50 dishes
+18168	secret
+18169	Your ingredients (bag + fridge). Fish comes from fishing, vegetables from the garden and herbs from herbalism; meat and pantry goods from the fridge (🛒), campfires and supermarkets.
+18170	recipes
+18171	Your dishes and products
+18172	Home dishes
+18173	fires
+18174	Recipes tried
+18175	Your kitchen
+18176	oven
+18177	Rewards
+18178	Day
+18179	You have not cooked at home yet.
+18180	Cookbook
+18181	Ingredients & products
+18182	Chef's diary
+18183	Pinned to the fridge list
+18184	Removed from the list
+18185	Cook (home kitchen)
+18186	Bake
+18187	Fridge and shopping list
+18188	Cookbook and diary
+18189	Only in your house
+18190	Home kitchen
+18191	Combine
+18192	Upgrades
+18193	Lv 
+18194	Secret recipe
+18195	5 min
+18196	Cooking 
+18197	Cooked ×
+18198	Best 
+18199	 ingredients. Try them in 🧪 Combine.
+18200	Cook!
+18201	Pinned!
+18202	Removed
+18203	You have no ingredients. Order them in the fridge (🧊) or buy them at campfires and supermarkets.
+18204	At most 5 ingredients.
+18205	Ingredient mix
+18206	Try
+18207	you need Cooking 
+18208	It is the recipe for «
+18209	»! But you are missing: 
+18210	You discovered the secret recipe: 
+18211	» is baked: buy an oven in 🛠 Upgrades.
+18212	It smells like 
+18213	something secret
+18214	Missing
+18215	 ingredient(s)
+18216	Too many
+18217	That mix tastes of nothing. Try another combination.
+18218	New kitchen: 
+18219	House oven
+18220	To bake roasts, bread, pizza and desserts (15 recipes). The Cooking job's Wood oven placed in this house also counts.
+18221	You bought an oven
+18222	New oven!
+18223	Tap ✕ again to give up (you lose the ingredients).
+18224	You gave up on: 
+18225	Drag the ingredients with your finger into the cookware.
+18226	Light the fire (knob), grab the pan by the handle and shake it so nothing sticks. Plate up in the golden zone.
+18227	Tap a piece to flip it and drag it away from flare-ups. The centre is hottest.
+18228	Turn the dial to the recipe temperature, turn the tray when told and open the oven at the right moment.
+18229	Light the fire and stir in circles with your finger inside the pot: not too slow (it sticks) nor too fast (it spills).
+18230	Swipe your finger downwards over each ingredient to cut it. Mind your other hand!
+18231	low
+18232	med
+18233	high
+18234	Doneness
+18235	Lid!
+18236	FIRE! 
+18237	Sprinklers…
+18238	Use the extinguisher!
+18239	Drag the lid on top!
+18240	Put the pan over the fire
+18241	Plate up
+18242	Recipe 
+18243	Inside 
+18244	Turn the tray! 
+18245	Evenly browned!
+18246	Extinguisher
+18247	Open oven
+18248	Salt!
+18249	Seasoned!
+18250	Cuts
+18251	Let's cook!
+18252	Ouch! Your hand!
+18253	Already cut there
+18254	Done!
+18255	Put out! But the food got burnt…
+18256	One side browned more than the other.
+18257	Slower, it is spilling!
+18258	It needed salt…
+18259	 (to the fridge: bag full)
+18260	The kitchen caught fire making 
+18261	 got burnt.
+18262	 perfect!
+18263	The kitchen caught fire!
+18264	The ingredients are lost. Clean it to cook again (or buy the Chef's kitchen: it has sprinklers).
+18265	Clean
+18266	Exit
+18267	It got burnt…
+18268	Burnt food ×1
+18269	New recipe!
+18270	A bit under or overdone
+18271	Cooking XP
+18272	Again
+18273	You left the kitchen sparkling.
+18274	Kitchen clean!
+18275	Clean the kitchen
+18276	Scrub the soot with your finger · 
+18277	Pay for cleaning
+18278	Hi there, friend!
+18279	Thanks, come again!
+18280	ありがとうございました！ (Thank you!)
+18281	Fruit and veg have no barcode: put them on the scale.
+18282	Scan it first!
+18283	Fragile goes on top! It got a bit squashed.
+18284	Paying with 
+18285	That change is wrong! It was 
+18286	They got tired of waiting and left…
+18287	Half shift: +
+18288	SCANNER
+18289	SCALE
+18290	BAG
+18291	Total 
+18292	What is it?
+18293	Not that!
+18294	Pays with 
+18295	Change in tray: 
+18296	Hand over
+18297	Drag each item over the SCANNER · fruit onto the SCALE · then into the BAG (heavy first, fragile 🥚 last)
+18298	 customers served right
+18299	Cashier XP
+18300	Another shift
+18301	At home: tap the kitchen counter or pot and cook full screen (frying pan, grill, oven, pot and cutting board). Fridge with a shopping list and a cookbook on the shelf. Away from home: each town's campfires and the inns.
+18302	100 dishes with effects (attack, defence, speed, crit, HP, regeneration, XP, gold or jobs). A perfect dish (★★★) gives a ★ dish plus a normal one. Rewards for dishes made at home: gold, clothes and secret recipes.
+18303	At MERCAPLAZA and VERDEMÁS (Lima and Lima Norte) and the konbini in Japan: stand behind a till and tap ⚔. The till opens full screen: drag the items over the scanner, fruit onto the scale, bag them (heavy at the bottom, fragile on top) and give change with coins and notes.
+18304	Home kitchen and supermarket till (7.26)
+18305	🏠 All your houses have a kitchen: tap the counter or the pot and the kitchen opens full screen. Tabs: 📖 Recipes (all of them, with what you have and what you lack), 🧪 Combine and 🛠 Upgrades.
+18306	🍳 Frying pan: drag the ingredients into the pan, light the fire with the knob (low, medium, high), grab the handle and shake it so it does not stick. Plate up when the marker is in the golden zone.
+18307	🥩 Grill: tap each piece to flip it (both sides must be golden) and drag it away from flare-ups. The centre is hotter than the sides.
+18308	🍞 Oven: set the dial to the recipe temperature, turn the tray when told and open the oven at the right moment. Buy it in 🛠 Upgrades (4,000 gold) or use the Cooking job's Wood oven placed in that house.
+18309	🍲 Pot: stir in circles with your finger inside the pot (not slow, not too fast) and add the salt when the shaker shows up. 🔪 Board: swipe down over each ingredient to cut it without cutting your other hand.
+18310	🔥 If you overdo it the food burns (Burnt food). If it keeps burning it catches fire: cover it by dragging the lid (in the oven, the extinguisher). If you are too slow the kitchen catches fire: clean it by scrubbing the soot (or pay 400 gold). The Chef's kitchen has sprinklers.
+18311	⭐ Result: ★ one dish, ★★ two dishes, ★★★ a perfect dish (★, lasts longer and gives 50% more) plus a normal one. It raises your Cooking level; dishes go to your bag (to the fridge if it is full).

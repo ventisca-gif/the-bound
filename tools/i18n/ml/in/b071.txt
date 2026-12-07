@@ -1,172 +1,239 @@
-12368	3. Level 500. In 🌀 Transformations › Fusions: «Use the fusion».
-12369	Fusion, mastery 12 and powers
-12370	🐉❄ Ice Dragon fusion (🌀 Transformations › Fusions): dragon and Ice Guardian at mastery 12 and level 500. Half +10%, Hybrid +24%, 2.0 +34%, Full +42% attack: the strongest form. Always sky-blue hair.
-12371	📈 Mastery: forms now go up to rank 12 and twice as fast (2 points per monster, 4 per elite, 15 per boss; 150 points per rank).
-12372	⚡ Powers (while transformed): 
-12373	★ Bounty hunters also in Lima, Trujillo, Mexico, Spain and Japan (each country's posters; marks add up).
-12374	🌐 Online: other players now see your transformation (it did not show before).
-12375	Ice Dragon · Hybrid
-12376	Ice Dragon · Full
-12377	Ice Dragon · 2.0
-12378	 attack
-12379	Moon Claws
-12380	Three moonlight slashes on the enemy.
-12381	Veil Chains
-12382	Soul chains rise from the ground and bind (1 s stun).
-12383	Six bats bite and give you back HP.
-12384	A cone of fire in front of you.
-12385	Dawn Spear
-12386	A spear of light falls from the sky onto the enemy.
-12387	Final Stroke
-12388	A giant ink brushstroke that cuts through everything.
-12389	Ice Stakes
-12390	Ice stakes erupt in a line to the enemy and slow.
-12391	Glacial Breath
-12392	An icy dragon breath with shards: cone damage and slows.
-12393	Get a transformation first.
-12394	Power tree
-12395	Free points: 
-12396	Each mastery rank from 3 gives a point. Works only while transformed.
-12397	now ×
-12398	Triggers on hit: 
-12399	damage 
-12400	Learn (2 ★)
-12401	Reset points
-12402	Arctic cod
-12403	Char
-12404	Crystal fish
-12405	Aurora fish
-12406	Frozen Lake King
-12407	Golden Frost Fish
-12408	Caught in a hole in the frozen lake of the Frozen Peaks. Sells well.
-12409	Ice fishing
-12410	When the float sinks, tap ⚔. Then tap ⚔ with the marker in the green zone (3 times). Move the joystick to leave.
-12411	Hoy no picaron…
-12412	Nothing bit today…
-12413	You stop fishing
-12414	No catch
-12415	BITE! ⚔
-12416	Gone…
-12417	waiting…
-12418	Diary
-12419	One postcard for each country and world you visit. Complete the diary for a prize: «Globetrotter» title, «Postcard» frame and 1,000,000 gold. 
-12420	Postcard
-12421	Complete the Travel diary.
-12422	Travel diary complete!
-12423	«Globetrotter» title, «Postcard» frame and 1,000,000 gold.
-12424	Power tree and 5.50 news
-12425	🌳 Power tree (▦ Shortcuts › 🌳): each mastery rank from 3 gives a point. Raise each form's 3 powers (×1.5 and ×2) and learn its attack power, which triggers on hit and has its own drawing: 
-12426	🎣 Ice fishing: holes in the frozen lake of the Frozen Peaks. Float sinks → ⚔, then ⚔ with the marker on green 3 times. 6 fish; the Golden Frost Fish is very rare.
-12427	🗺 Travel diary (Logbook › Diary): one postcard per country and world. Complete it: «Globetrotter» title, «Postcard» frame and 1,000,000 gold.
-12428	✨ Pets: new Mythic evolution (bond 600) after Baby, Adult and Legendary: bigger, golden aura, crown and +9% attack and HP in total. Bond grows by fighting and gathering together.
-12429	Loom Colossus
-12430	Golden Plains (weekends)
-12431	Colossus Fragment
-12432	A piece of the Loom Colossus, made of loose threads. Sells very well.
-12433	Herald of the Colossus
-12434	On weekends, the Loom's loose threads gather here and form a colossus. Every hero in the world strikes it at once.
-12435	World boss! Every hero against it: your damage counts for the ranking.
-12436	Colossus defeated!
-12437	 gold · 3 Colossus Fragments
-12438	The ranking needs internet.
-12439	Top 10 against the Colossus
-12440	«Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
-12441	It is here today! Go north of here, to the Golden Plains.
-12442	It appears on Saturdays and Sundays in the Golden Plains.
-12443	You can defeat it once a day. All your damage adds to the weekly ranking; the week's top 10 win the «Colossus» frame, a title and 1,000,000 gold.
-12444	Your damage this week: 
-12445	This week
-12446	Nobody yet.
-12447	Last week
-12448	Could not reach the ranking.
-12449	Colossus ranking
-12450	Colossus
-12451	Forms champion
-12452	Threadbreaker
-12453	Finish in the weekly top 10 against the Loom Colossus.
-12454	Forms Champion
-12455	Finish in the top 3 of a Transformation Tournament season.
-12456	Forms tournament: 
-12457	victory against 
-12458	defeat against 
-12459	The tournament needs internet.
-12460	Forms Tournament top 3!
-12461	«Forms champion» frame, title and 2,000,000 gold.
-12462	Transformation tournament
-12463	Turn on duel mode (PvP) online and fight another player: it only counts if you are both transformed (any form). Whoever downs the other wins. A season lasts a month; the top 3 win the «Forms champion» frame, a title and 2,000,000 gold.
-12464	Your season: 
-12465	This season
-12466	Last season
-12467	Could not reach the tournament.
-12468	Forms tournament
-12469	Go down to the basement
-12470	Basement
-12471	Workshop and trophy room of your bosses
-12472	Go up to the house
-12473	defeated 
-12474	 times
-12475	World boss, tournament and basement
-12476	🌐 Loom Colossus: Saturdays and Sundays in the Golden Plains. Once a day; your damage adds to the online weekly ranking (Ulrich, the herald). The top 10 win the «Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
-12477	🏆 Transformation tournament (🌀 Transformations › Forms tournament): online PvP duels where both of you are transformed. Monthly season; the top 3 win a frame, title and 2,000,000 gold.
-12478	🏚 Basement: in your house, the ▼ stairs lead to the basement with a workbench, smithing and a trophy room with every boss you have defeated.
-12479	Fire Sketch
-12480	The dragon drawn in ink on paper, with the flames in orange. Half +11%, Hybrid +25%, 2.0 +35%, Full +43% attack: 1% more than the Ice Dragon. Fixed fire hair. 5 powers.
-12481	Mist Angel
-12482	Pale feathered wings, a broken halo and a mist body with no legs. Half +10%, Form +30%, Full +42% attack (like the Ice Dragon). Fixed mist hair.
-12483	First raise 
-12484	 to mastery 12 (level 500).
-12485	Fusion: 
-12486	 to transform.
-12487	Form
-12488	% attack
-12489	Burning stroke
-12490	+6 crit
-12491	Burning ink
-12492	Paper fury
-12493	Treasure sketch
-12494	Winged mist body
-12495	Song of the Veil
-12496	recover 1.5% HP every 3 s
-12497	Mist step
-12498	+10 dodge
-12499	Fire Stroke
-12500	A burning ink brushstroke: line damage and flames.
-12501	Feather Deluge
-12502	Light feathers and mist souls fall around the enemy and slow it.
-12503	Enters Fury!
-12504	Unleashed Fury
-12505	Glacial Form
-12506	Rock Form
-12507	Cyclone Form
-12508	Tide Form
-12509	Mage Form
-12510	Shadow Form
-12511	Storm Form
-12512	The hunter transforms!
-12513	Your child
-12514	 chose their form: 
-12515	New fusions, fury and hunter forms
-12516	🖌🐉 Fire Sketch (echo + dragon): +11 / +25 / +35 / +43% attack, 5 powers, «Fire Stroke» attack. 🪽👻 Mist Angel (winged + ghost): +10 / +30 / +42%, «Feather Deluge» attack. Both need the forms at mastery 12 and level 500; each fusion has its own mastery and tree (▦ Shortcuts › 🌳).
-12517	🔥 Fury: level 400+ enemies transform when below half HP (bosses at 60%): red aura, +35-40% attack and +25-30% defence.
-12518	⚔ Portal hunters: in duels they transform at 60% HP (Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm depending on their power).
-12519	👪 Each child (and grandchild, great-grandchild…) chooses a form when they grow up and transforms when fighting beside you (+25% damage).
-12520	Primordial Weaver
-12521	First Thread Form
-12522	LEVEL 1000 · cannot be obtained yet. The body turns black like the Canvas before the first colour, the hair is white thread floating like a cloud, a huge white grin and a sash in the wind. Full: the Weavers' spinning wheel turns in front as a shield. It is what the empty thread learns when it understands the Weavers themselves.
-12523	Level 1000
-12524	cannot be obtained yet.
-12525	Level 1000: cannot be obtained yet.
-12526	Living canvas
-12527	−15% damage taken
-12528	Renewing thread
-12529	recover 2% HP every 3 s
-12530	Free step
-12531	+15% speed
-12532	NOW! Ends in 
-12533	soon
-12534	Loom Eclipse
-12535	All monsters enter Fury · ×2.5 experience, gold and loot for an hour
-12536	Dawn Watchers
-12537	Children of the Blank Canvas
-12538	The faction war needs internet.
-12539	Faction war
+12785	 points in the Bon Odori
+12786	«Matsuri» frame · festivals: 
+12787	The festival has not started yet.
+12788	Live festival · Asakusa
+12789	You won the costume contest!
+12790	«Festival star» frame and 1,000,000 gold
+12791	Live festival
+12792	Every Saturday at 20:00 Lima time (Sunday 01:00 UTC), for an hour, all players gather in the festival square in Asakusa (Japan): yagura tower with lanterns, people dancing in a ring, fireworks, the Bon Odori (⚔ with the taiko) and the costume contest: vote for another player's best look. The most voted wins the «Festival star» frame and 1,000,000 gold.
+12793	festivals attended: 
+12794	Go to the festival
+12795	Costume contest
+12796	You voted for 
+12797	Vote
+12798	No other players in Japan yet.
+12799	Today's votes
+12800	Last winner: 
+12801	You need internet.
+12802	Could not vote.
+12803	The live festival starts in Asakusa! 🌐 Online modes › Festival › Go to the festival
+12804	Ramen
+12805	Stew
+12806	Cake
+12807	Humble eatery
+12808	Neighbourhood diner
+12809	Restaurant with terrace
+12810	Famous dining house
+12811	Grand restaurant of the realm
+12812	Shared restaurant
+12813	Open your restaurant and invite up to 2 online friends: the place belongs to all of you and levels up with what you serve (more tables, decoration and tips). In each shift, customers sit down and order: go to that dish's stove, press ⚔ and stay while it cooks; then take it to the table with ⚔. If a partner works in the place at the same time, you cook faster and tips go up 50%.
+12814	Partners: 
+12815	Enter the restaurant
+12816	Leave the partnership
+12817	Invite a partner (players on your map)
+12818	Invited…
+12819	No players on this map.
+12820	Open my restaurant
+12821	invites you to their restaurant
+12822	Restaurant opened!
+12823	Invitation sent.
+12824	You already have your own restaurant.
+12825	You are a partner now!
+12826	 invites you to their restaurant (🌐 Online modes › Restaurant)
+12827	Start a shift
+12828	Only partners work in this restaurant.
+12829	Shift open!
+12830	Dish stove (⚔ and wait) → customer's table (⚔).
+12831	I did not order that!
+12832	You are already carrying a dish
+12833	Go to a stove or a table
+12834	ready!
+12835	team
+12836	 gold · +
+12837	 prestige
+12838	Mail needs internet.
+12839	Mail
+12840	Inbox
+12841	You have no letters.
+12842	You can write to players you have seen online and to your guild members. It arrives even if they are offline: the Sky Courier flies it over.
+12843	Message
+12844	Hi!
+12845	Gift
+12846	Choose who to write to.
+12847	Write something or attach a gift.
+12848	Letter sent to 
+12849	The Sky Courier is already flying.
+12850	Could not send (Firebase rules not pasted?).
+12851	The Sky Courier brings you 
+12852	 letter(s) · from 
+12853	 (🌐 Online modes › Mail)
+12854	Your fighter fell…
+12855	 tokens lost
+12856	You won the bet!
+12857	 downed 
+12858	 tokens
+12859	«Bettor's eye» frame
+12860	Coliseum bets
+12861	In the Coliseum online players fight in PvP. Sit and watch and bet Coliseum tokens on a fighter: if they down another before falling, you win double; if they fall, you lose them. While betting you are a spectator: nobody can attack you. Each day you get 3 free tokens to bet. Tokens are exchanged at the Lanista's shop.
+12862	Your tokens: 
+12863	bets won: 
+12864	Bet: 
+12865	Go to the Coliseum (Arxar Citadel) to bet.
+12866	lv. 
+12867	No online fighters in the arena now.
+12868	3 daily tokens
+12869	Withdraw the bet (you lose half)
+12870	 tokens on 
+12871	You left the Coliseum: you get half of your bet back.
+12872	Bet on player duels
+12873	Spectator
+12874	 is the Loom Beast: hunt it with ⚔ together!
+12875	You hunted the Beast!
+12876	 gold · hunts: 
+12877	 escaped: the Beast won this time.
+12878	Choose an outdoor place.
+12879	You need at least one other online player on your map.
+12880	You are the Loom Beast!
+12881	Survive 150 s. ⚔ = area swipe.
+12882	Beast
+12883	hunters 
+12884	You survived!
+12885	You were hunted
+12886	The hunters take the prize.
+12887	Hunt the prey
+12888	Up to 8 players on the same map. One becomes the Loom Beast (faster, with an area swipe ⚔) and must survive 150 s; the others hunt it by hitting it with ⚔. Each hit takes a chunk of its life, whatever your level. Prizes: gold for the Beast if it escapes or for all hunters if it falls; «Beast hunter» frame.
+12889	Players on your map: 
+12890	hunts: 
+12891	escapes: 
+12892	is the Beast now
+12893	Be the Beast
+12894	Road bandit
+12895	Matsuri
+12896	Festival star
+12897	Bettor's eye
+12898	Beast hunter
+12899	Mackerel
+12900	Horse mackerel
+12901	Mahi-mahi
+12902	Bonito
+12903	Giant tuna
+12904	Colossal grouper
+12905	Giant squid
+12906	Giant deep-sea fish. Sells for a lot.
+12907	Deep-sea fish, caught with a net.
+12908	Captain Orza
+12909	Deep-sea fishing
+12910	Beyond the harbour the sea is deep and the fish are huge. Will you get on the boat?
+12911	Deep-sea fisher
+12912	Sail out on Captain Orza's boat (Puerto Coral): nets and giant fish.
+12913	Talk to Captain Orza on the Puerto Coral pier. You steer the boat with the joystick. ⚔ throws the net in front of the boat: it catches the fish in the dark patches. Sometimes a huge shadow appears: throw the net on it and the tug-of-war starts: push the joystick to the OPPOSITE side of the arrow and press ⚔ to reel in when the tension is green. If the tension hits the top, it snaps.
+12914	Deep-sea fish to sell (giants are worth a lot), gold, job experience and small perks.
+12915	Puerto Coral pier
+12916	No open sea nearby.
+12917	To the high seas!
+12918	Joystick: helm · ⚔: throw the net. Look for the dark patches.
+12919	A giant fish on board
+12920	A huge shadow under the water!
+12921	A giant took the bait!
+12922	Joystick opposite to the arrow · ⚔ on green
+12923	Empty net
+12924	The line snapped!
+12925	The giant got away
+12926	tug 
+12927	Back in port
+12928	 fish · +
+12929	Go deep-sea fishing
+12930	Moche portrait vessel
+12931	Golden tumi
+12932	Black Chimú vessel
+12933	Sipán ear ornament
+12934	Jade mask
+12935	Painted Maya vessel
+12936	Sun stone
+12937	Olmec head
+12938	Under the sand of Chan Chan there are thousand-year-old pieces. Shovel for the earth and brush for the piece: gently.
+12939	Chichén Itzá dig
+12940	Work: Archaeologist
+12941	Let's dig!
+12942	⚔ digs · if a piece appears, push the joystick toward the dust.
+12943	Stand on a square
+12944	Already dug
+12945	Nothing…
+12946	A piece!
+12947	Careful!
+12948	Too slow!
+12949	It broke…
+12950	brush 
+12951	shovel
+12952	 fragments of ancient pieces
+12953	Restoration table
+12954	Still missing fragments: 
+12955	Dig first: you need 3 fragments of the same piece.
+12956	It does not fit
+12957	Press ⚔ when the fragment is upright (mark on top).
+12958	Restored! It is now in your museum (
+12959	«Complete museum» frame
+12960	Museum of 
+12961	 pieces
+12962	Go to my museum
+12963	Museums
+12964	The pieces you restore as an Archaeologist (Chan Chan and Chichén Itzá) are shown in your museum. Online players can visit it and you theirs.
+12965	Your museum: 
+12966	fragments: 
+12967	Online players' museums
+12968	Mrs Mori's golden fan has been stolen.
+12969	the fan
+12970	A businessman's briefcase has disappeared.
+12971	the briefcase
+12972	Someone has eaten the conductor's birthday cake.
+12973	the cake
+12974	A tourist's camera is missing.
+12975	the camera
+12976	trainers
+12977	wooden sandals (geta)
+12978	high heels
+12979	green tea
+12980	jasmine perfume
+12981	ink
+12982	curry
+12983	Night train passenger
+12984	What is going on? I was just travelling…
+12985	There was already a case tonight. Come back another night.
+12986	Footprints of 
+12987	 next to the empty seat.
+12988	A forgotten handkerchief that smells of 
+12989	A piece of ticket bound for 
+12990	Mystery on the night train
+12991	Find 3 clues in the carriages and talk to the 4 passengers.
+12992	 gold · cases: 
+12993	Case failed
+12994	You got off the train: the conductor closes the case without you.
+12995	Clues 
+12996	passengers 
+12997	Examine
+12998	Clue
+12999	What happened tonight?
+13000	Anything happen at night?
+13001	By day everything is calm. At night… something strange always happens on this train. Come back when it gets dark.
+13002	It was you!
+13003	 confesses: they had 
+13004	 was innocent. The culprit was 
+13005	Look at their shoes and smell
+13006	 wears 
+13007	 and smells of 
+13008	Where are you travelling to?
+13009	I am going to 
+13010	. Any problem?
+13011	Winter cod
+13012	Cherry salmon
+13013	Summer ayu
+13014	Autumn saury
+13015	Seasonal fish: it only bites in its season.
+13016	Winter nabe
+13017	Hanami bento
+13018	Kakigōri
+13019	Roasted sweet potato
+13020	Seasonal dish: heals all HP and is loved as a gift. Only sold in its season.
+13021	Wool earmuffs (winter)
+13022	Wagasa paper parasol (spring)
+13023	Festival fox mask (summer)

@@ -1,146 +1,221 @@
-17483	Welcome. The square is ready for the banquet.
-17484	Zoro! If you want out of the square, you’ll have to get past me.
-17485	Vivi, get behind me. Someone tipped off the agents.
-17486	The party is over. We know whom you’re hiding.
-17487	We’ll see anyone trying to leave from the channel.
-17488	They call me Miss Wednesday here. I am Vivi, from Alabasta.
-17489	Zoro, what happened to the people at the banquet?
-17490	Look at the door marks. They sealed the exits.
-17491	Enough! Read the ledger. It’s the channel they want to close.
-17492	The crew returns to the investigation.
-17493	Watch the square duel
-17494	A misunderstanding in the square
-17495	Channel freed
-17496	Naira recovered the charts · 15,000 gold · Crew power increased
-17497	Chapter completed again
-17498	The second guard waits at the bell.
-17499	Wax-Wax
-17500	Ice-Ice
-17501	Rumble-Rumble
-17502	Sand-Sand
-17503	Paw-Paw
-17504	String-String
-17505	Two pulses at the candle briefly root ordinary foes.
-17506	A wax wall absorbs up to 15% of max HP from monsters for five seconds and repels nearby foes.
-17507	The Candle Champion throws a frontal punch that knocks ordinary foes back.
-17508	A frontal ice slash that slows ordinary enemies.
-17509	An ice pheasant pierces the front line and briefly freezes ordinary enemies.
-17510	Crystals at the marked point pin ordinary foes; bosses resist control.
-17511	Four frost pulses in a wide area. They slow foes without changing terrain or making sea paths.
-17512	A branching lightning bolt crosses the front line.
-17513	Mark a point and discharge a lightning pillar, briefly stunning ordinary foes.
-17514	A lightning dragon pierces every enemy along its line.
-17515	A sand blade sweeps the front line.
-17516	A tornado hits the marked area three times and slows ordinary foes.
-17517	A compressed-air paw pierces the line and pushes ordinary foes.
-17518	Six pressure bursts in the attack direction.
-17519	Push nearby foes and guard against monsters for 5 seconds, up to 15% max HP. PvP pierces this barrier.
-17520	Compress air and release a large explosion after a warning.
-17521	Five thread cuts in the attack direction.
-17522	A compressed-thread whip pierces the front line.
-17523	Threads briefly root ordinary foes at the marked point; bosses resist.
-17524	Sixteen thread tips converge in eight area impacts. A gameplay adaptation of Doflamingo’s technique.
-17525	Four 
-17526	 techniques inspired by 
-17527	. Damage uses total attack, fruit rank and skill bonus.
-17528	Power per hit: {m}% of total attack.
-17529	Dry land on accessible Dawn Sea islands.
-17530	Every 45 seconds: if no other fruit spawned, 25% to draw one of these five that you neither carry nor ate. It lasts 4 minutes.
-17531	Landing permission required. Alert and map marker. Shanks removes it at Will rank 3 or after winning his duel.
-17532	Five new fruits and their power
-17533	Damage per hit = total attack × rank-based technique multiplier × (1 + skill bonus / 100). Rank runs from 1 at level 500 to 10 at 590. Attack already includes level, attributes, equipment, upgrades and awakenings. Armour with offensive bonuses contributes through those stats.
-17534	Transformations retain their attack bonuses; subraces use the existing two-form/two-fruit technique mix. Transmutador keeps form buttons and can use fruit techniques equipped on the normal bar.
-17535	Eat from inventory. One fruit at a time. Water retains its penalty and Shanks lets you change power. Durations, areas and damage are gameplay adaptations.
-17536	Left leg
-17537	Right leg
-17538	Left arm
-17539	Right arm
-17540	Iris in Albor can heal you.
-17541	An injury has healed.
-17542	Limb fractures
-17543	Hits from enemies or players with PvP enabled can injure you when they are 15 levels higher or remove at least 25% of your maximum HP. Dodged or fully absorbed hits do not injure you.
-17544	A fracture needs a 25-level gap or a hit removing at least 35% of HP, with a 4% chance. Each arm or leg can be affected; equal injuries do not renew their duration.
-17545	Iris is in Albor by the square. Each fractured limb costs 3,000 gold; a sprain 1,200; a bruise 600. Her clinic shows the total including illnesses. Fractures also heal in 4 game days, sprains in 2 and bruises in 1.
-17546	Injuries are saved and visible both online and over local WiFi. One injured leg limps; both fractured legs drag. Fractured arms use a sling.
-17547	Use the Core Bracelet to choose between four forms (Ember, Prism, Zephyr and Colossus) that grow stronger with your level.
-17548	Fire comet
-17549	Flame fan
-17550	Magma fist
-17551	Fire crown
-17552	Ember rain
-17553	Crystal lance
-17554	Prism wall
-17555	Crystal eruption
-17556	Prism burst
-17557	Zephyr
-17558	Storm speed
-17559	Lightning trail
-17560	Thousand-blow flurry
-17561	Four-armed strength
-17562	Rock clap
-17563	Quad strike
-17564	Titan leap
-17565	Boulder rain
-17566	Astral Titan
-17567	Cosmic giant
-17568	Star stomp
-17569	Crown beam
-17570	 form
-17571	Core Bracelet · choose a form
-17572	Change form
-17573	Back to human form
-17574	⌚ Transform
-17575	Intermediate form · flight and resin
-17576	Wing gust
-17577	Small form
-17578	Intermediate form · agility and cunning
-17579	Double punch
-17580	Electric pulse
-17581	Tactical focus
-17582	Choose between seven forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.
-17583	Transmutador: Insect and Small form
-17584	Choose these intermediate forms in ⌚ Core Bracelet. Move with the joystick and attack with ⚔: both fight unarmed. Their four techniques use the existing form bar.
-17585	Insect: poisonous spit, rooting resin, a pushing wing gust and 6 s low flight. Flight boosts speed and animates the wings; it respects walls, water and map boundaries.
-17586	Small form: double punch, stunning pulse, evasive step and tactical focus with shield, defence and critical chance. Visual size does not change collision. Both scale with level, attributes, equipment and mastery, like the existing forms.
-17587	Jade bubbles and waves rising around you.
-17588	Copper gears and moving hands of light.
-17589	Shimmering green, blue and pink curtains.
-17590	Basalt rocks with glowing cracks and embers.
-17591	Lanterns, ribbons and confetti celebrating your steps.
-17592	Orange flame tails with an anime glow.
-17593	White and golden feathers with a luminous halo.
-17594	Enchanted cherry branches and pink petals.
-17595	A dark arch with spectral eyes and violet fragments.
-17596	Ten new Wardrobe auras
-17597	Wardrobe › Auras: five engine-drawn effects and five animated anime/fantasy-inspired artworks. Buy with existing gold and equip one at a time.
-17598	Cosmetic only: no damage, defence, health or bonuses. Purchases are saved per character and auras appear in multiplayer. Preview costs no gold.
-17599	Compresses the arm and releases it in a punch.
-17600	Bounces into a double kick through trails of steam.
-17601	Chains alternating punches with staggered flashes.
-17602	Charges an oversized fist and releases a shockwave.
-17603	Giant Fist
-17604	Titan Impact
-17605	Pressure Fist
-17606	Steam Bounce
-17607	Crimson Flurry
-17608	You have the Rubber Fruit. The form and techniques are still locked.
-17609	Requires finding and eating the Rubber Devil Fruit. Currently locked.
-17610	Locked techniques
-17611	Gear 4 visual demonstrations
-17612	See all four techniques in pixel art
-17613	Rubber Gears
-17614	It throbs like a clenched fist. With 8, level 610 and 500,000 gold, use it for the Titanic Awakening.
-17615	Your body is already bound to the Core Bracelet.
-17616	You already have the Titanic Awakening. Tap 🥊 to use it.
-17617	 fragments
-17618	Titanic Awakening: you still need 
-17619	Titanic Awakening!
-17620	Tap 🥊 next to the map to transform.
-17621	🥊 Titan Fist
-17622	🥊🥊 Double Titan
-17623	The Titanic Awakening cannot be used in duels.
-17624	Exhausted: you can use it again in 
-17625	You are exhausted: −20% speed for 
-17626	Mastery 40! You can now use Double Titan (tap 🥊 again).
-17627	Titanic Awakening mastered! No more time limit.
-17628	Your body is already bound to the Core Bracelet: you cannot eat fruits.
+17870	You need 30 mana.
+17871	Enel’s golden drums
+17872	Enel’s golden anklets
+17873	Amaru anklets
+17874	Amaru drums
+17875	Ohm’s top and bracers
+17876	Drifting Maxim
+17877	Sand Siege
+17878	The Missing Dial
+17879	Mock Town Duel
+17880	Floodgate Keeper
+17881	Mock Town Rival
+17882	Party: one fights, the other disables conductors.
+17883	Dial recovered. Talk to Usopp aboard the Merry.
+17884	Floodgate broken!
+17885	Low Street flooded. Take the raised walkway.
+17886	Orb intercepted!
+17887	Raigo interrupted
+17888	Route cleared!
+17889	Guard · 2 s
+17890	Cover rush
+17891	Ask Usopp to disable a nearby conductor.
+17892	The party leader must start the rematch on the Maxim.
+17893	Offline · 9 s
+17894	Disable west conductor
+17895	Disable east conductor
+17896	Ask Usopp for help at the west conductor
+17897	Ask Usopp for help at the east conductor
+17898	Start the Maxim rematch
+17899	Start Sand Siege
+17900	Challenge the rival
+17901	Recover Satori’s dial
+17902	Fight the Keeper
+17903	Examine footprints and dial fragments
+17904	A fragment from the Ordeal of Orbs. Head into Upper Yard.
+17905	Copy Shandora’s inscription
+17906	Inscription copied. Show Robin aboard the Merry.
+17907	Replica installed below deck.
+17908	Bell restored in the square.
+17909	Bell coat
+17910	Usopp uses the dial when in your shore party.
+17911	Usopp support: remove Dial
+17912	Usopp support: equip Dial
+17913	Shandora’s inscription
+17914	Robin deciphered the inscription.
+17915	Shandora inscription
+17916	The inscription is in Robin’s notebook.
+17917	Robin support: remove
+17918	Robin support: clear passage
+17919	Restore the bell on Angel Island
+17920	Install a replica aboard the Merry
+17921	Mark the Maxim rematch
+17922	Mark Sand Siege
+17923	Angel Island resident
+17924	We can ring the bell from the square again.
+17925	Inside-Out Port
+17926	Sail to Inside-Out Port
+17927	Return to Grand Line
+17928	Land at the pier
+17929	Board for Grand Line
+17930	Take the skiff along Low Street
+17931	Board from the east side
+17932	Tie up and climb to the roofs
+17933	Tie up on the west side
+17934	Wait for the tide to change
+17935	High tide
+17936	Low tide
+17937	Level 688. Sail east of Jaya aboard the Merry.
+17938	Tide Pier
+17939	Rooftop Passage
+17940	Enter the warehouse from the roof
+17941	Return to the roof
+17942	After Skypiea, start The Missing Dial with Usopp and Shandora’s Inscription with Robin aboard the Merry. Choose which support to take ashore.
+17943	Conis marks the Maxim rematch and lets you choose where to remember the bell. Vivi marks Sand Siege after Alabasta.
+17944	In a party, the leader starts Maxim. Teammates join there and can disable either conductor for nine seconds.
+17945	The Mock Town rival observes your attacks. Inside-Out Port is east of Jaya. Wait at the pier for the tide to change.
+17946	Merry expeditions
+17947	Dawn and Grand Line progression
+17948	Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Syrup Village 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.
+17949	Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Replay Skypiea bosses to reach level 700.
+17950	Little Garden remains a level 700 challenge. Aim for about 12 to 17 boss victories per stretch, including story battles and rematches. Older rematches give less experience after you reach the next island’s level.
+17951	Core Bracelet
+17952	Previous form
+17953	Next form
+17954	Transform
+17955	You need more materials for the bridge.
+17956	Bridge restored
+17957	Planks now support the crossing.
+17958	Magic dye has set the outline of the bridge.
+17959	Finish more of Mael’s quests to restore colour to the mural.
+17960	Mael’s mural
+17961	The mural regains some of the border’s colour.
+17962	Repair with planks (6 logs and 3 stones)
+17963	Set the outline (2 Magic Dyes)
+17964	The planks have split. Talk to Mael to restore the crossing.
+17965	assume this form to practise
+17966	Confirm this form on the Bracelet.
+17967	Poses
+17968	Decorative core placed on the pedestal.
+17969	Family outing · follow the three markers
+17970	Paint Mael’s mural
+17971	Practise a form on the pedestal
+17972	Practise the next pose
+17973	Go on a family outing
+17974	Family outing
+17975	Outing keepsake
+17976	The picture is now hanging at home.
+17977	Look for the action a few steps from your front door. Follow the three markers with your family and see the picture when you get home.
+17978	This tree has no ripe fruit left. Come back in 
+17979	A hidden coin fell from the leaves!
+17980	Sit down
+17981	Pick up branch
+17982	Shake
+17983	You sit by the fire: you recover HP and MP faster.
+17984	A branch fell on you!
+17985	The fish school from the rumour! They bite right away.
+17986	Good spot! Fish were jumping here: they will bite sooner.
+17987	Ines the Pilgrim
+17988	Tobias the Drover
+17989	Mara the Mapmaker
+17990	Bruno the Hunter
+17991	Lia the Minstrel
+17992	Anselmo the Fisher
+17993	Nights on the road are long. Sit down, there is fire for everyone.
+17994	They say travellers who share a fire never get lost.
+17995	Tomorrow I head to the next village. And you, where to?
+17996	Listen... hear the crickets? That is how you know no monsters are near.
+17997	Traveller by the fire
+17998	A traveller
+17999	Rumoured chest
+18000	Let me tell you a secret: a traveller buried a chest by the road. I marked it on your map.
+18001	Rumoured monster
+18002	A huge 
+18003	 prowls nearby, stronger than normal. Beat it and it will carry good loot. I marked it.
+18004	Fish school
+18005	Do you fish? I know a spot where fish jump on their own. They bite right away there. I marked it.
+18006	No rumours today, but the fire is just as warm.
+18007	I told you everything I know. Go find it!
+18008	You found the rumoured chest!
+18009	There is the monster the traveller talked about!
+18010	Don Ramiro
+18011	Doña Petra
+18012	Fausto the Peddler
+18013	Celia the Trader
+18014	Little Tomas
+18015	Anita
+18016	Little Pablo
+18017	Rosita
+18018	Garrik the Sellsword
+18019	Selene the Scout
+18020	Hugo the Squire
+18021	Nadia the Archer
+18022	Merchant in trouble
+18023	Oh, the cart wheel broke! I will never reach the market like this...
+18024	Lost child
+18025	*sniff* I got separated from my mum... I do not know the way back to town.
+18026	Injured adventurer
+18027	Some monsters ambushed me... It is not serious, but I can barely stand.
+18028	 found their mum! They thank you with a hug.
+18029	Wheel fixed! 
+18030	 pays you and gives you something from the cart.
+18031	Sit by the fire
+18032	Help fix the wheel
+18033	Take you to 
+18034	 follows you. Take them to 
+18035	Give a potion (
+18036	«You saved me!» 
+18037	 rewards you.
+18038	Bandage the wounds
+18039	 gets up, grateful.
+18040	You are the one who brought 
+18041	 back! Their mum tells everyone in town.
+18042	I heard you took a lost child home. What a good soul!
+18043	A merchant
+18044	 came by saying you fixed their cart wheel.
+18045	An adventurer
+18046	 says you helped them on the road. They owe you one.
+18047	I heard you found a chest buried by the road. Lucky you!
+18048	Was it you who hunted the Alpha 
+18049	? The hunters talk of nothing else!
+18050	They say you know the stars. Is it true you saw 
+18051	Mirela from the caravan says you are her best customer.
+18052	The river ice melted: you jump to the bank.
+18053	The Stag
+18054	The Lantern
+18055	The Owl
+18056	The Flower
+18057	The Key
+18058	The Whale
+18059	The Sword
+18060	The Archer
+18061	The Sleeping Dragon
+18062	The Scales
+18063	The Ship
+18064	New constellation: 
+18065	You know all 12 constellations! «Astronomer» title unlocked.
+18066	 again. You know the other constellations of this season: come back in another.
+18067	Astronomer
+18068	Discover the 12 constellations.
+18069	Tracker
+18070	Follow the tracks and defeat 5 Alphas.
+18071	Mirela the Caravaneer
+18072	Weekly caravan
+18073	Welcome to my caravan! Each weekday I am in a different town, and every week I bring new things.
+18074	Where will you be tomorrow?
+18075	Tomorrow you will find me in 
+18076	. My route: Albor, Coral Port, Arxar, Sahrim, Yarakai, Brasa Port and on Sunday Albor again.
+18077	Alpha 
+18078	The den! The Alpha comes out to defend its territory.
+18079	Fresh tracks of 
+18080	... Follow them to its den.
+18081	You beat the Alpha! Tracker trophy.
+18082	Stargaze
+18083	At night, somewhere high and without rain, press ⚔ to stargaze. Each season has 3 constellations.
+18084	Constellations
+18085	Alphas defeated
+18086	Sometimes you find fresh monster tracks in the world: follow them to its den.
+18087	Mirela's caravan
+18088	From 7:00 to 20:00. New rare items every week.
+18089	Albor Dusk
+18090	Plum, antique gold and teal

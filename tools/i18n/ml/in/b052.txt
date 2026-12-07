@@ -1,185 +1,197 @@
-9369	Miraflores Boardwalk
-9370	Parks on the cliff top
-9371	Jorge Chávez Airport
-9372	Rímac River
-9373	San Cristóbal Hill
-9374	Lima Main Square
-9375	Plaza Mayor · founded in 1535
-9376	Jirón de la Unión
-9377	Pedestrian shopping street
-9378	San Martín Square
-9379	Downtown Lima
-9380	Kennedy Park
-9381	The park of the cats
-9382	El Olivar Grove
-9383	Adobe pyramid · year 500
-9384	Historic Centre of Lima
-9385	City of the Kings
-9386	Towers by the sea
-9387	Offices and parks
-9388	First port
-9389	EMOLIENTE
-9390	ICE CREAM
-9391	Hot herbal drink from the Lima street carts. Restores HP and mana.
-9392	Lúcuma ice cream
-9393	Lima's favourite ice cream flavour. Heals 3,000 HP.
-9394	Chicharrón sandwich
-9395	Lima breakfast with fried sweet potato and salsa criolla. Heals 5,000 HP.
-9396	Two cookies with dulce de leche and powdered sugar. Heals 1,500 HP.
-9397	Drip coffee
-9398	Peruvian jungle coffee, dripped slowly. Restores mana.
-9399	Hey, buddy! First time in Lima?
-9400	The Main Square was founded in 1535. The City of the Kings was born here.
-9401	Have you tried ceviche yet? With its tiger's milk it is finger-licking good.
-9402	Man, what traffic! I'd better walk.
-9403	In Miraflores there is a park full of cats: Kennedy Park.
-9404	Lima drizzle does not soak you, but it leaves your hair like a sponge.
-9405	At noon they change the guard at Government Palace. With a band and everything!
-9406	From the boardwalk you can see the sea and the paragliders. Awesome!
-9407	A nice hot emoliente in the morning and you are good as new.
-9408	Larcomar? Go to the Miraflores boardwalk: it is built into the cliff.
-9409	Picarones with chancaca syrup are the best.
-9410	Go Peru! That goal on Sunday was out of this world.
-9411	Cool outfit. Where are you from? Albor? Never heard of it.
-9412	The waves on the Costa Verde are great for surfing.
-9413	The Cathedral is almost five hundred years old. Earthquakes knocked it down and it was rebuilt.
-9414	The wooden balconies downtown date from the viceroyalty.
-9415	A nice cold chicha morada, please.
-9416	They say the Ventisca painted Lima from memory, because it is home. That is why it smells of sea and anticuchos.
-9417	Okay, see you! Take care, alright?
-9418	Huaca Pucllana is older than the Incas. All made of adobe!
-9419	In the Park of Love there is a statue of a couple kissing.
-9420	There is room at the back! Arequipa, Larco, Miraflores! Hop on!
-9421	Villena Bridge spans the ravine. Below, cars drive down to the beach.
-9422	Allillanchu! (hello, in Quechua). I came from Cusco to sell my weavings.
-9423	I knitted this chullo myself with alpaca wool. It is really warm.
-9424	Sulpayki (thank you, in Quechua).
-9425	Limeño
-9426	Limeña
-9427	Andean woman
-9428	Andean man
-9429	Schoolkid
-9430	Office worker
-9431	Football fan
-9432	Lima local
-9433	Welcome to Jorge Chávez. You can buy a ticket to the Peruvian Amazon or ask for a return ticket to Albor.
-9434	Airport barista
-9435	A drip coffee before your flight? It comes from the central jungle.
-9436	Square guide
-9437	Welcome to the Main Square! Ask me anything about Lima.
-9438	Palace guard
-9439	No entry. The changing of the guard is at twelve sharp.
-9440	Standing to attention. I cannot chat while on guard.
-9441	Emoliente seller
-9442	Nice hot emoliente! With flaxseed, barley and cat's claw.
-9443	Anticucho seller
-9444	Grilled heart skewers, with potato and chili.
-9445	Picarones seller
-9446	Squash and sweet potato picarones, freshly fried. With lots of syrup?
-9447	Ceviche seller
-9448	Cart ceviche, catch of the day. Nice and spicy!
-9449	Ice-cream seller
-9450	Ice cream! Lúcuma, custard apple and strawberry. Try it!
-9451	Chicha seller
-9452	Purple-corn chicha with pineapple and cinnamon.
-9453	Shoe shiner
-9454	A shoe shine? I will leave your shoes like a mirror.
-9455	Park painter
-9456	I paint Kennedy Park every day. The cats never stay still.
-9457	Cat keeper
-9458	All the neighbours look after these kitties. Pet them gently.
-9459	Paragliding pilot
-9460	Fly with me over the Costa Verde? We land on the beach.
-9461	Surf instructor
-9462	The Costa Verde waves break left. Watch the surfers!
-9463	Huaca archaeologist
-9464	The Lima people built this pyramid with millions of adobes, like books on a shelf.
-9465	Food court cook
-9466	Peruvian food, the best in the world. What can I get you?
-9467	Larcomar barista
-9468	Coffee with a sea view. It is the best of Lima at sunset.
-9469	Larcomar ice-cream seller
-9470	Lúcuma is the flavour of Lima. If you do not try it, you have not been here.
-9471	Rosa Náutica waiter
-9472	Welcome to the restaurant over the sea. Table by the window?
-9473	Lima
-9474	Hop on! Larco!
-9475	Changing of the guard
-9476	Government Palace
-9477	Pet the cat
-9478	Meow! It purrs happily.
-9479	You petted every cat in Kennedy Park! +2,000 gold
-9480	Paraglide (
-9481	Not enough gold for the flight.
-9482	Take off!
-9483	Costa Verde
-9484	Perfect landing!
-9485	Welcome to Lima!
-9486	Jorge Chávez International Airport
-9487	Flights to Albor and the Peruvian Amazon
-9488	Ticket to Peru (Lima) · 
-9489	You already have your ticket to Lima. Wait in the lounge and board at Gate 1 when the plane arrives.
-9490	You don't have enough gold. The ticket to Lima costs 
-9491	Here is your ticket to Lima, Peru! 
-9492	Have a good trip! 
-9493	Boarding open at Gate 1.
-9494	Boarding in about 
-9495	Not enough gold, friend.
-9496	Thanks, come back soon!
-9497	Shine your shoes (50 gold)
-9498	Some other day.
-9499	Done! They shine like a mirror. Take care!
-9500	Tell me about Lima
-9501	Lima, City of the Kings
-9502	North of the square is Government Palace. Every day at noon the guard changes with a marching band.
-9503	The Cathedral and its two towers were rebuilt several times after earthquakes. Next to it is the Archbishop's Palace, with the city's finest wooden balconies.
-9504	The bronze fountain in the middle dates from 1651. It is the oldest thing in the square.
-9505	They say the Ventisca painted this Lima from memory: it is her own city, on the other side of the glass. That is why there are no monsters here, only people, food and sea.
-9506	You need a ticket. Ask for a free one at the counter on the left.
-9507	Boarding! Gate 1
-9508	Boarding in 
-9509	PERUVIAN FOOD
-9510	CAFÉ
-9511	Enter Larcomar
-9512	Shops, food and a sea view
-9513	Peruvian food
-9514	Activities (paragliding, cats, beach)
-9515	City (tap to see its map)
-9516	Jorge Chávez Airport · flights
-9517	Main Square and 1651 fountain
-9518	Government Palace (changing of the guard at 12)
-9519	Lima Cathedral
-9520	Archbishop's Palace
-9521	Lima City Hall
-9522	San Francisco Church
-9523	Kennedy Park (pet the cats)
-9524	Virgen Milagrosa Church
-9525	Park of Love
-9526	Marina Lighthouse
-9527	Paragliding (300 gold)
-9528	Villena Bridge
-9529	Larcomar (shopping centre)
-9530	Rosa Náutica (restaurant over the sea)
-9531	Stairs down to the beach
-9532	Beach and surfers
-9533	Lima · tap to see its map
-9534	Peru
-9535	Plane from Albor Aerodrome (1,000 gold). Tap Lima to see its map.
-9536	Lima, Peru
-9537	Plane from Albor Aerodrome: ticket to Lima for 1,000 gold.
-9538	MAIN SQUARE
-9539	HISTORIC CENTRE
-9540	RÍMAC RIVER
-9541	AIRPORT
-9542	PACIFIC OCEAN
-9543	KENNEDY PARK
-9544	PERU
-9545	Pacific Ocean
-9546	Open the map of Lima
-9547	Paragliding on the Costa Verde
-9548	Peru: Lima
-9549	At Albor Aerodrome (south of Albor) the ticket agent sells the ticket to Lima for 
-9550	 gold, with no minimum level. Wait in the lounge and board at Gate 1. The flight back from Lima is free.
-9551	Map › arrows › Peru: tap Lima to open the city map with all its places marked.
-9552	Lima is the largest map in the game (bigger than Japan). Historic Centre: Main Square with the bronze fountain, palms and lamps; Government Palace with the changing of the guard at noon (11:45-12:45); Cathedral; Archbishop's Palace; City Hall; arcades; pigeons that scatter; Jirón de la Unión; San Martín Square; San Francisco; San Cristóbal Hill and the Rímac River.
-9553	Miraflores: Kennedy Park with 16 cats (pet them all: +2,000 gold), boardwalk with palms, Park of Love, lighthouse, paragliding (300 gold) and Villena Bridge. Stairs go down to the Costa Verde: beach road, pebble beach, surfers and the Rosa Náutica. Larcomar is in the cliff and you can go inside: Peruvian food, coffee and ice cream.
+9895	Mount Osore (level 420-468)
+9896	Desert of the Lomas (level 410-448)
+9897	Gate from 
+9898	North Lima (Carabayllo)
+9899	Japan (by the airport)
+9900	Chihuahua (Mexico)
+9901	Level 500: sands, yokai and souls
+9902	The level cap rises to 500. From level 400 you can enter three new combat zones:
+9903	Desert of the Lomas (gate in Carabayllo, North Lima): Living Dune, Lomas Scorpion, Chancay Mummy, Sandfield Wraith, Lomas Lizard and the boss Lord of the Dunes (level 410-448).
+9904	Mount Osore (gate by the Japan airport): Hitodama, Ash Kitsune, Stone Oni, Kasa-obake, Mountain Tengu and the Oni King (level 420-468).
+9905	Desert of the Souls (gate in Chihuahua, Mexico): Calaca, Fire Scorpion, Obsidian Jaguar, Wandering Soul, Obsidian Golem and the Obsidian Coatl (level 470-500).
+9906	Coconut water
+9907	Cold coconut opened with a machete on Acapulco beach. Heals HP and mana.
+9908	Shrimp cocktail
+9909	Shrimp with sauce, lime and avocado, in a glass. Heals 5,500 HP.
+9910	Beach seller
+9911	Cold coconuts, shrimp cocktails! Come on over!
+9912	Boatman
+9913	Trip to La Roqueta
+9914	Glass-bottom boat to La Roqueta! You can see the fish and the underwater Virgin.
+9915	Swimmer
+9916	The water is lovely! Warm all year round.
+9917	At sunset the divers jump at La Quebrada. Do not miss it!
+9918	The Costera runs from end to end of the bay. All hotels and palm trees.
+9919	Take the boat to La Roqueta, a little island with a lighthouse.
+9920	I came from Mexico City by bus, five hours.
+9921	⛵ Back to the beach (free)
+9922	⛵ Boat to La Roqueta (150 gold)
+9923	Back on the beach.
+9924	You reached La Roqueta.
+9925	The bay, the Costera and the hills
+9926	La Roqueta Island
+9927	Acapulco · cliff divers
+9928	Acapulco · palm huts and sunsets
+9929	Puerto Marqués
+9930	Acapulco Costera
+9931	Hotels, palm trees and beach
+9932	Acapulco Bay
+9933	Acapulco Bay · colourful letters
+9934	La Roqueta Island (boat, 150 gold)
+9935	Chapel of Peace (hill cross)
+9936	Spain shirt (red)
+9937	Stadium shop (Spain)
+9938	Spain shirt (away)
+9939	Mexico shirt (green)
+9940	Acapulco market and Zócalo (Mexico)
+9941	Mexico shirt (white)
+9942	Football shirt. Appearance only.
+9943	Doctor Bonachón mascot head (big head and moustache)
+9944	The giant head of the mascot that dances at pharmacy doors. Wear it with the coat for the full costume. Appearance only.
+9945	Santiago de Compostela
+9946	Basque Country · Bilbao
+9947	The titanium museum and the estuary
+9948	Castile and León · Segovia
+9949	The Roman aqueduct and the castle
+9950	Catalonia · Barcelona
+9951	Plaza de España and Montjuïc
+9952	Aragon · Zaragoza
+9953	The Pilar and the Ebro
+9954	Cibeles, Gran Vía and the great stadium
+9955	Valencia
+9956	City of Arts, orange trees and paella
+9957	Dehesa and the Roman theatre of Mérida
+9958	Castile-La Mancha
+9959	Windmills and Toledo
+9960	Andalusia · Seville and Granada
+9961	Plaza de España, Giralda, Alhambra and beach
+9962	Cibeles Square
+9963	Palace of Communications and Bank of Spain
+9964	Gran Vía
+9965	Madrid · Metrópolis building
+9966	Great Stadium of Madrid
+9967	Football · footballer job
+9968	Madrid Airport
+9969	Plaza de España (Barcelona)
+9970	Venetian towers and Montjuïc
+9971	Plaza de España (Seville)
+9972	Canal, tiled bridges and towers
+9973	Málaga beach
+9974	Costa del Sol
+9975	La Mancha windmills
+9976	«They are not giants, they are windmills»
+9977	AVE · TRAIN
+9978	GREAT STADIUM OF MADRID
+9979	Hi! How are you? First time in Spain?
+9980	Cibeles is the goddess on the chariot with the lions. When the team wins, people celebrate there.
+9981	In Barcelona the Montjuïc fountains dance to music at night.
+9982	Some patatas bravas and a small beer? Any bar will give you a tapa.
+9983	Real paella is from Valencia, cooked over wood!
+9984	In La Mancha there are windmills that look like giants, like in the book.
+9985	The AVE train takes you across the country in no time.
+9986	They say the Ventisca crossed the sea and painted Spain with old stone and tiles.
+9987	Going to the stadium? If you shoot well, the coach signs you.
+9988	Okay, okay! Come on, see you.
+9989	We have dinner at ten at night here, you know?
+9990	It rains in Galicia, but the octopus is delicious.
+9991	Spaniard
+9992	Spain
+9993	Welcome to Barajas. Flights to Albor (free), Lima and Mexico City.
+9994	Waitress
+9995	A latte and a croissant before flying?
+9996	Madrid guide
+9997	Cibeles, the Palace of Communications, the Bank of Spain and Gran Vía. All this in one walk!
+9998	Coach
+9999	Can you shoot? I will test you with five penalties. Score goals and you get paid like a pro.
+10000	Goalkeeper
+10001	You will not sneak one into the top corner… or so I think.
+10002	Footballer
+10003	Pass it, pass it! Full training today.
+10004	Waiter
+10005	What can I get you? Today we have tortilla, ham and sandwiches.
+10006	Churro maker
+10007	Churros with chocolate, freshly made. For dipping!
+10008	Paella cook
+10009	Rice, lima beans, green beans, chicken and rabbit. The classic one!
+10010	Octopus cook
+10011	Fair-style octopus with paprika and olive oil, on a wooden plate.
+10012	Stadium shop
+10013	National team shirts, red and blue. To cheer in the stadium!
+10014	Flamenco dancer
+10015	Olé! Flamenco was born in Andalusia: singing, guitar and dance.
+10016	Parking attendant
+10017	The stadium car park fills up on match day. Park straight!
+10018	AVE ticket clerk
+10019	High-speed trains to every region. Where to?
+10020	Miller
+10021	Wheat was once ground with the wind. Now people come to take photos.
+10022	Saffron rice with chicken and vegetables, cooked over wood. Heals 7,000 HP.
+10023	With onion, as it should be. Heals 4,500 HP.
+10024	Churros with chocolate
+10025	For dipping in thick chocolate. Heals HP and mana.
+10026	Plate of cured ham
+10027	Cured ham sliced by hand. Heals 5,000 HP.
+10028	Cold Andalusian tomato soup. Heals HP and mana.
+10029	Nice and cold, from Valencia. Restores mana.
+10030	With paprika and olive oil. Heals 6,000 HP.
+10031	Churro shop
+10032	Tapas bar
+10033	Paella house
+10034	Octopus house
+10035	Welcome to Spain!
+10036	Madrid-Barajas Airport
+10037	Flights to Albor, Lima and Mexico City
+10038	Ticket to Spain (Madrid) · 
+10039	Here is your ticket to Spain!
+10040	Ticket to Mexico City · 
+10041	Have a good trip to Mexico!
+10042	Penalty shoot-out (footballer job)
+10043	🚄 AVE station
+10044	AVE station
+10045	High-speed trains to every region. Ticket: 250 gold.
+10046	Top left
+10047	Top centre
+10048	Top right
+10049	Bottom left
+10050	Bottom centre
+10051	Bottom right
+10052	End of the shoot-out
+10053	You scored 
+10054	 of 5 penalties
+10055	 (perfect! 500 bonus)
+10056	. You earn 
+10057	Penalty 
+10058	goals: 
+10059	Where do you shoot? Then stop the power bar in the green zone.
+10060	Shoot!
+10061	GOAL!
+10062	The keeper saves it!
+10063	Over the bar!
+10064	Too weak, the keeper catches it.
+10065	Train at the Great Stadium of Madrid: penalty shoot-outs for the coach.
+10066	Go to the Great Stadium of Madrid (north of Cibeles), talk to the coach and choose «Penalty shoot-out». Pick the corner and stop the power bar in the green zone. If the keeper does not guess it, it is a goal.
+10067	Gold for each goal and a bonus for a perfect round. No power.
+10068	Signed: you earn double
+10069	Region (tap to see the map)
+10070	Madrid-Barajas Airport (flights to Albor, Lima and Mexico)
+10071	Cibeles, Palace of Communications and Bank of Spain
+10072	Gran Vía · Metrópolis building
+10073	Great Stadium of Madrid · footballer · car park
+10074	Stadium shop · Spain and Mexico shirts
+10075	Barcelona · National Palace, fountains and Venetian towers
+10076	Seville · Plaza de España
+10077	La Giralda
+10078	The Alhambra (Granada)
+10079	Santiago Cathedral
+10080	Bilbao · titanium museum
+10081	Segovia Aqueduct
+10082	Pilar Basilica (Zaragoza)
+10083	Valencia · City of Arts
+10084	Roman theatre of Mérida
+10085	AVE station · 
+10086	Plane from Albor, Lima or Mexico (2,000 gold). Tap a region to see the map.
+10087	Spain · 10 regions
+10088	Plane from Albor, Lima or Mexico. Between regions: AVE train.
+10089	Open the map of Spain
+10090	Ticket to Spain (2,000 gold) at Albor Aerodrome and at the Lima and Mexico airports. From Madrid you fly back to Albor for free or pay for the flight to Lima or Mexico.
+10091	Map › Spain: tap a region to see the big map (bigger than Peru and Mexico). 10 regions: Galicia, Basque Country, Castile and León, Catalonia, Aragon, Madrid, Valencia, Extremadura, Castile-La Mancha and Andalusia. Travel between regions on the AVE train (250 gold).

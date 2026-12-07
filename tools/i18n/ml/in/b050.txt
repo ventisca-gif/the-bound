@@ -1,220 +1,210 @@
-8984	Underground bullet train: 13 blue metro entrances (新幹線) in Fuji, Kyoto, Akihabara, Tokyo, Shinjuku, Asakusa, Airport, Osaka, Nagasaki, Okinawa, Takayama, Higashiyama and Bay Central. Go down, wait on the platform and board when the doors open. Ticket: 5,000.
-8985	Inside the bullet train you can walk through the carriages. At each station it asks if you want to get off («Get off here»), or pick a destination.
-8986	Two bullet trains (white and blue, green and pink) circle the whole island non-stop on the coastal viaduct and the new Shinkansen Bay (east and south, with 6 bridges).
-8987	Elevated metro: a loop over Akihabara, Shinjuku, Tokyo and Asakusa. Climb the green stairs (5,000): you see the city from above and the inside of the carriage.
-8988	Plane: you now travel inside the cabin, with passengers and attendants. You land in a minute (or «Arrive now»).
-8989	Flood Fish
-8990	Paper kite
-8991	Use it outdoors when it is windy or stormy.
-8992	Fair goldfish
-8993	Cotton candy
-8994	Street food
-8995	Shooting gallery
-8996	Goldfish scooping
-8997	Kites
-8998	Use it from your bag when it is windy or stormy, outdoors. Keep it in the wind to fly it higher. Other players see it fly.
-8999	Buy kite (800)
-9000	Your record: 
-9001	Each game costs 300 gold.
-9002	Hits
-9003	Shots
-9004	Tap the target before it moves.
-9005	Prize! +
-9006	Better luck next time!
-9007	Paper net
-9008	Tap a goldfish to scoop it. Miss and the net tears a little.
-9009	You take them home in a little bag!
-9010	The net tore…
-9011	Open fog chest
-9012	Chest hidden in the fog!
-9013	Flood Fish! It only bites in the rain.
-9014	Kites are flown outdoors.
-9015	No wind today. Try another day, with wind or a storm.
-9016	Kite
-9017	Pull
-9018	Let out
-9019	Max height · +
-9020	Deer
-9021	Fox
-9022	Stray cat
-9023	Feed: 
-9024	You need some food in your bag (any food).
-9025	Already ate today
-9026	 trusts you
-9027	It will live in your house. Choose who follows you in Logbook › Pet.
-9028	Animals that trust you
-9029	Let them stay home
-9030	Deer in forests, foxes in meadows and stray cats in towns. Feed them on 3 different days.
-9031	Unpainted Lands
-9032	Kingdom railway
-9033	Plane
-9034	Yacht
-9035	Station 
-9036	Travel stamp: 
-9037	 stamps
-9038	Page complete · +
-9039	Stamps
-9040	One stamp for each town, world, bullet train station and transport. Every 10 stamps, a prize. 
-9041	Japan temple stamp rally (stamped at each temple): 
-9042	Aquarium
-9043	Stone lantern
-9044	Bamboo
-9045	Bonsai
-9046	Raked sand
-9047	Koi pond
-9048	Little red bridge
-9049	Little torii
-9050	Your aquarium
-9051	The fish you put in swim in the aquarium (your visitors see them too).
-9052	Your fish
-9053	Add
-9054	Catch something first.
-9055	Master gardener Sato
-9056	Zen gardens
-9057	A garden is never finished. It is only cared for.
-9058	Buy zen garden decor
-9059	Zen garden
-9060	Place them in your house with the Workbench (Place), like other furniture.
-9061	Fair night
-9062	Play 10 times at the night market.
-9063	Up to the clouds
-9064	Fly a kite up to 60 m.
-9065	Eyes in the fog
-9066	Open 5 chests hidden in the fog.
-9067	Flood fishing
-9068	Catch 5 Flood Fish in the rain.
-9069	Friend of animals
-9070	Win the trust of all 3 wild animals.
-9071	Full passport
-9072	Collect 30 travel stamps.
-9073	Full aquarium
-9074	Put 8 fish in your aquarium.
-9075	Night market, weather, animals, stamps, aquarium and zen garden
-9076	🏮 Night market: Saturdays and Sundays 19:00-02:00 in the square of the 6 towns (food, shooting gallery, goldfish). The kite stall opens every day.
-9077	🌧 Rain brings puddles and the Flood Fish may bite. 🌫 Fog hides chests (only visible up close). 🪁 With wind or storm, fly a kite from your bag.
-9078	🦌 Deer, foxes and stray cats: feed them on 3 different days and they will live in your house; one can follow you (Logbook › Pet).
-9079	📮 Logbook › Stamps: travel stamps for towns, worlds, stations and transports. 🐟 Aquarium: made at the Workbench. 🎋 Zen garden: master Sato, in Kyoto.
-9080	Postal worker
-9081	Deliver parcels from the Post Office to people in other towns.
-9082	Talk to the Post Office in any town: you get 3 parcels. Follow the arrow and talk to each recipient. The sooner, the bigger the tip.
-9083	Post Office
-9084	Postwoman Paula
-9085	Mail for the whole realm! Will you help me deliver?
-9086	Lucía, editor
-9087	The Bond Gazette
-9088	A good photo is worth a thousand headlines.
-9089	Flor, the nursery keeper
-9090	Flor’s Nursery
-9091	Cross flowers patiently and colours no one has seen appear.
-9092	You still have parcels to deliver: 
-9093	No mail today.
-9094	Here are 
-9095	 parcels: 
-9096	. The sooner, the bigger the tip!
-9097	Deliver parcels
-9098	Deliver parcel
-9099	My parcel! Here, 
-9100	 tip for being quick.
-9101	Round complete!
-9102	Photo commissions for the newspaper, with the Logbook photo mode.
-9103	Lucía, the editor, is in Albor. She has 3 commissions a day. Take the photo with Logbook › Album › Take a photo meeting what she asks.
-9104	Gold and published photos. No power.
-9105	A boss up close
-9106	Three monsters at once
-9107	A passing bullet train
-9108	A town at night
-9109	In the rain
-9110	With 2 more players
-9111	With your partner
-9112	The night market
-9113	A wild animal
-9114	Today’s photo commissions
-9115	Today I need: 
-9116	. Take them with the Logbook photo mode.
-9117	Photo published!
-9118	Lucía’s commissions today: 
-9119	Cross flowers at Flor’s Nursery and make bouquets to give.
-9120	At Flor’s Nursery (Albor) buy seeds, cross two flowers (takes 5 real minutes) and with 3 of a kind make a bouquet. Bouquets can be given to anyone (rare ones are worth more).
-9121	Rare flowers, bouquets and gold. No power.
-9122	Crosses in 4 minutes
-9123	Sky blue
-9124	Moon
-9125	Flower: 
-9126	Bouquet: 
-9127	Cross two flowers: in 
-9128	 minutes a new one grows (it may be a rare colour). With 3 of a kind make a bouquet to give.
-9129	Seeds
-9130	Planters
-9131	It has bloomed!
-9132	Empty.
-9133	Your flowers (pick 2 to cross)
-9134	Buy seeds.
-9135	Cross
-9136	Make bouquets (3 of a kind)
-9137	You need 3 flowers of the same colour.
-9138	Colours discovered: 
-9139	New colour: 
-9140	Nursery: cross flowers and make bouquets
-9141	Restaurant
-9142	Open your dining room at home and cook for customers.
-9143	Make the Restaurant table at the Workbench and place it in your house. Tap it: customers arrive, order dishes and you pick the 3 ingredients in order before they get tired.
-9144	Restaurant table
-9145	Open the restaurant
-9146	Rice
-9147	Egg
-9148	Veg
-9149	Meat
-9150	Sushi
-9151	Omelette
-9152	Valley stew
-9153	Fried rice
-9154	Fish gratin
-9155	Sandwich
-9156	Your restaurant
-9157	I want 
-9158	Recipe: 
-9159	So far: 
-9160	Till
-9161	Close the restaurant
-9162	That is not what I ordered!
-9163	Delicious! +
-9164	The customer got tired of waiting.
-9165	 customers served
-9166	Realm postal worker
-9167	Deliver 30 parcels.
-9168	Front page
-9169	Publish 10 commissioned photos.
-9170	Gardener of colours
-9171	Discover all 12 flower colours.
-9172	Home chef
-9173	Serve 50 customers at your restaurant.
-9174	Postal worker, photographer, florist and restaurant
-9175	📦 Postal worker: Post Office in all 6 towns (blue icon). Deliver 3 parcels; the sooner, the bigger the tip.
-9176	📷 Photographer: Lucía, in Albor, has 3 commissions a day (a boss up close, Tokyo Tower, a bullet train, a town at night…). Take them with the Logbook photo mode.
-9177	🌸 Florist: Flor’s Nursery, in Albor. Cross flowers to get 12 colours (golden, black, rainbow and moon are rare) and make bouquets to give.
-9178	🍽 Restaurant: make the Restaurant table at the Workbench, place it at home and open the dining room.
-9179	You need at least 5 cards.
-9180	Challenge sent to 
-9181	You won!
-9182	You lost.
-9183	Waiting for the card of 
-9184	You win the duel against 
-9185	Offer sent. If they don’t accept within 2 minutes, the card comes back.
-9186	The trade offer expired: your card is back.
-9187	 challenges you to a card duel (Logbook › Mailbox).
-9188	 no puede jugar ahora.
-9189	 can’t play now.
-9190	 gave up.
-9191	 offers you a card (Logbook › Mailbox).
-9192	Trade done with 
-9193	 declined the trade: your card is back.
-9194	Play with friends
-9195	Challenge
-9196	Offer card
-9197	Go online to challenge or trade cards with other players.
-9198	Pick the card you offer.
-9199	Waiting for you
-9200	 challenges you to a duel
-9201	Party at the house of 
-9202	 offers: 
-9203	Invite everyone to a party at my house
+9503	The Cathedral and its two towers were rebuilt several times after earthquakes. Next to it is the Archbishop's Palace, with the city's finest wooden balconies.
+9504	The bronze fountain in the middle dates from 1651. It is the oldest thing in the square.
+9505	They say the Ventisca painted this Lima from memory: it is her own city, on the other side of the glass. That is why there are no monsters here, only people, food and sea.
+9506	You need a ticket. Ask for a free one at the counter on the left.
+9507	Boarding! Gate 1
+9508	Boarding in 
+9509	PERUVIAN FOOD
+9510	CAFÉ
+9511	Enter Larcomar
+9512	Shops, food and a sea view
+9513	Peruvian food
+9514	Activities (paragliding, cats, beach)
+9515	City (tap to see its map)
+9516	Jorge Chávez Airport · flights
+9517	Main Square and 1651 fountain
+9518	Government Palace (changing of the guard at 12)
+9519	Lima Cathedral
+9520	Archbishop's Palace
+9521	Lima City Hall
+9522	San Francisco Church
+9523	Kennedy Park (pet the cats)
+9524	Virgen Milagrosa Church
+9525	Park of Love
+9526	Marina Lighthouse
+9527	Paragliding (300 gold)
+9528	Villena Bridge
+9529	Larcomar (shopping centre)
+9530	Rosa Náutica (restaurant over the sea)
+9531	Stairs down to the beach
+9532	Beach and surfers
+9533	Lima · tap to see its map
+9534	Peru
+9535	Plane from Albor Aerodrome (1,000 gold). Tap Lima to see its map.
+9536	Lima, Peru
+9537	Plane from Albor Aerodrome: ticket to Lima for 1,000 gold.
+9538	MAIN SQUARE
+9539	HISTORIC CENTRE
+9540	RÍMAC RIVER
+9541	AIRPORT
+9542	PACIFIC OCEAN
+9543	KENNEDY PARK
+9544	PERU
+9545	Pacific Ocean
+9546	Open the map of Lima
+9547	Paragliding on the Costa Verde
+9548	Peru: Lima
+9549	At Albor Aerodrome (south of Albor) the ticket agent sells the ticket to Lima for 
+9550	 gold, with no minimum level. Wait in the lounge and board at Gate 1. The flight back from Lima is free.
+9551	Map › arrows › Peru: tap Lima to open the city map with all its places marked.
+9552	Lima is the largest map in the game (bigger than Japan). Historic Centre: Main Square with the bronze fountain, palms and lamps; Government Palace with the changing of the guard at noon (11:45-12:45); Cathedral; Archbishop's Palace; City Hall; arcades; pigeons that scatter; Jirón de la Unión; San Martín Square; San Francisco; San Cristóbal Hill and the Rímac River.
+9553	Miraflores: Kennedy Park with 16 cats (pet them all: +2,000 gold), boardwalk with palms, Park of Love, lighthouse, paragliding (300 gold) and Villena Bridge. Stairs go down to the Costa Verde: beach road, pebble beach, surfers and the Rosa Náutica. Larcomar is in the cliff and you can go inside: Peruvian food, coffee and ice cream.
+9554	There are about 120 Lima locals in everyday clothes, Andean women and men with bowler hats and chullos, schoolkids, surfers, guards and sellers of emoliente, anticuchos, picarones, ceviche, ice cream and chicha. Also cars, taxis and honking minibuses. Your friends see the same map online.
+9555	Main Square
+9556	Vía Expresa · Metropolitano
+9557	The «trench»
+9558	Higuereta Roundabout
+9559	Gamarra · La Victoria
+9560	Textile emporium
+9561	Parks and avenues
+9562	Market and neighbourhood
+9563	Surco
+9564	MARKET
+9565	CHICKEN
+9566	Central Station
+9567	Electric Train · Line 1
+9568	Bayóvar (San Juan de Lurigancho)
+9569	Board!
+9570	arrives in 
+9571	Metropolitano card
+9572	Train card
+9573	You need the card to board (it works on the Metropolitano and the Electric Train). It costs 100 gold and comes with 100 credit. Each trip costs 
+9574	Buy card (100)
+9575	Card bought · credit 100
+9576	Not enough credit: 
+9577	. Top up at the machine.
+9578	Top up 100 (100 gold)
+9579	Top up 500 (500 gold)
+9580	 seconds. Credit: 
+9581	Top up 100
+9582	Electric Train
+9583	Credit: 
+9584	STATION 
+9585	NEXT: 
+9586	towards
+9587	doors open
+9588	Next stop
+9589	Peruvian roast chicken
+9590	A quarter chicken with fries, salad and sauces. Heals 6,000 HP.
+9591	Chaufa fried rice
+9592	Chifa fried rice with egg, spring onion and soy sauce. Heals 4,500 HP.
+9593	Wonton soup
+9594	Hot chifa broth. Restores HP and mana.
+9595	Yellow soda
+9596	Ice cold, lemon verbena flavour. Heals a little.
+9597	French bread roll
+9598	Fresh bread roll from the corner shop. Heals 500 HP.
+9599	Local man
+9600	Local woman
+9601	Have you been to Gamarra? T-shirts for five soles, well, five gold.
+9602	The Metropolitano runs along the trench. At rush hour you are packed like a sardine.
+9603	Avenues leave the Higuereta Roundabout in every direction. Careful crossing!
+9604	In Comas the hills are full of little houses. At night they look like stars.
+9605	My house is still bare brick, but next year we will paint it.
+9606	The Surquillo market sells the best fruit. Ask for custard apple.
+9607	Roast chicken on Sunday with the family, that is happiness.
+9608	The chifa on the corner makes a great chaufa.
+9609	Get off at Naranjal and take a mototaxi up the hill.
+9610	Quick, quick! I am going to miss the Metropolitano.
+9611	The minibus drops me at my front door. Well, almost.
+9612	North Lima
+9613	Chicken cook
+9614	Roast chicken with fries and sauces! A quarter or a half?
+9615	Chifa cook
+9616	The wok is red hot: chaufa rice in a minute.
+9617	What will it be, neighbour? There is warm bread.
+9618	Market seller
+9619	Come and buy! Yellow potatoes, chilli and northern lime, all fresh.
+9620	Minibus owner
+9621	I need a driver. Fancy driving the minibus? You shout, you collect and you give me my cut.
+9622	Supermarket supervisor
+9623	We are short of cashiers today. If you can add up, put on the vest.
+9624	Mototaxi driver
+9625	Want to borrow my mototaxi? In Comas everyone uses one to go up the hill.
+9626	Gamarra seller
+9627	T-shirts, jeans, jackets! Wholesale and retail.
+9628	Chicken shop
+9629	Corner shop
+9630	Metropolitano · Túpac Amaru Av.
+9631	Northern branch
+9632	The hills of North Lima
+9633	Little houses all the way up
+9634	Comas square
+9635	Where the Metropolitano ends
+9636	The largest district in Peru
+9637	Naranjal and the Mega Centro
+9638	Avenues and malls
+9639	Brick, hills and mototaxis
+9640	Minibus driver
+9641	Drive the minibus around Lima: shout «hop on!» at every stop and collect the fares.
+9642	Talk to the minibus owner (stop in central Lima or in Comas) and tap the minibus. Reach every stop, press «Hop on!» so people get on and «Fare!» to collect. Some pretend to sleep: ask them again.
+9643	Gold and job experience. No power.
+9644	Comas stop
+9645	Minibus stop
+9646	The owner gives you a bigger cut
+9647	Carry locals by mototaxi around North Lima: up and down the hills.
+9648	In North Lima, next to Naranjal station, tap the mototaxi. A local tells you where to go and an arrow guides you. Arrive fast for a tip.
+9649	Locals who pay double
+9650	Supermarket cashier
+9651	Work the till at MERCAPLAZA or VERDEMÁS: add up the shopping and give change.
+9652	Go into a supermarket and tap a till. 5 customers come: pick the right total and then the right change.
+9653	Gold for every customer served right. No power.
+9654	🚐 Drive the minibus (job)
+9655	🛺 Drive the mototaxi (job)
+9656	Drive the minibus!
+9657	Drive the mototaxi!
+9658	Follow the arrow to every stop
+9659	follow the arrow
+9660	You left the job unfinished.
+9661	End of the route
+9662	You collected 
+9663	 gold. The owner keeps 30%: you take 
+9664	Thanks, buddy! 
+9665	Stop
+9666	unpaid: 
+9667	Hop on!
+9668	Fare!
+9669	Finish route
+9670	We are here
+9671	Hop on! There is room at the back!
+9672	Fare, please! Don't pretend to sleep!
+9673	Thank you, passengers!
+9674	Getting off!
+9675	Shelf stacker
+9676	Everything you need for Peruvian cooking.
+9677	Enter 
+9678	Supermarket
+9679	Rice 1 kg
+9680	Yellow potatoes
+9681	Milk
+9682	Bread
+9683	Chicken
+9684	Eggs
+9685	Soda
+9686	Oil
+9687	Sugar
+9688	Pasta
+9689	Limes
+9690	Yellow chilli
+9691	Fresh cheese
+9692	Cookies
+9693	💳 Work the till (job)
+9694	End of shift
+9695	You served 
+9696	 of 5 customers right. Pay: 
+9697	Customer 
+9698	What is the total?
+9699	«Hey, that is not right!»
+9700	Pays with S/ 
+9701	How much change do you give?
+9702	«Thanks!»
+9703	«You gave me the wrong change!»
+9704	Metropolitano and Electric Train
+9705	Shops and markets
+9706	Jobs (minibus, mototaxi, till)
+9707	Electric Train · 
+9708	Gamarra (textile emporium)
+9709	North Lima (Comas)
+9710	Metropolitano to Naranjal or Chimpu Ocllo, or Electric Train to Bayóvar.
+9711	HIGUERETA
+9712	VÍA EXPRESA

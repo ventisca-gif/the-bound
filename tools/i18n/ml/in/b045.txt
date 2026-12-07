@@ -1,175 +1,219 @@
-8052	PRISM9 has rehearsed at six in the morning since Ruri joined. Mika still hasn't forgiven her.
-8053	There's a moon that smiles on the other side of a broken veil. It's not a manga. I wish it were.
-8054	The Okinawa aquarium has a huge whale shark. It eats plankton. I eat instant noodles. We're alike.
-8055	Tell me something
-8056	Comic shop (manga to read)
-8057	The Unpainted Lands (White Canvas)
-8058	Bridge east of Albor, after the Broken Veil (Mael's quests).
-8059	Japan: comic shop, Ruri and new hair
-8060	Comic shop (Akihabara, west side): 8 manga you read from your bag without using them up, with panels of the idols, the hero, the cats and the Ventisca (2,500 gold each). The shopkeeper tells stories and trivia about the world with «Tell me something».
-8061	Ruri, ninth member of PRISM9: she hangs around Shibuya Crossing, can be romanced (kiss and hug with her own sprite) and dances with the group at the Akihabara hall. Stylist Mio sells her Blue Corset.
-8062	New hair: «Ruri's mane» (girls) and the «Bright turquoise» colour (girls and boys), in the editor and the barber.
-8063	The Unpainted Lands map now shows in the map panel (▶ arrows).
-8064	Spiky long mane
-8065	Te-to, ra-ri-ru! [Hi! Got your penlight yet?]
-8066	Pi-po, ta-ta-tan! [When the first beat drops, look at the stage.]
-8067	La-la, te-to-mi-ku! [See you at the duet!]
-8068	Audio could not start. You can try again with Akane.
-8069	End performance
-8070	Watch Miku and Teto
-8071	Teto’s vest
-8072	Teto’s skirt
-8073	Teto’s boots
-8074	Kasane Teto · STELLA☆LINK, Akihabara
-8075	Buy my outfit · 
-8076	Where is my outfit?
-8077	You already have my outfit! Equip it from the Wardrobe.
-8078	You need more gold for the full outfit.
-8079	It looks great on you! The vest, skirt and boots are in your Wardrobe.
-8080	Virtual singer
-8081	Have Miku and Teto started? Tell me when they get to the duet.
-8082	One second, I’m replying to a message.
-8083	Neru’s vest
-8084	Neru’s bottoms
-8085	Neru’s boots
-8086	Gift from Akita Neru, Akihabara
-8087	Accept Neru’s outfit
-8088	It’s in your Wardrobe now. Take care of it!
-8089	Neon Miku
-8090	Maid Miku
-8091	Goth Teto
-8092	crystals and flowers
-8093	cakes and flowers
-8094	I saved the last beat for when you came back. ♥
-8095	Want to walk? I want my next song to start with you.
-8096	Even the city sounds different when I’m with you.
-8097	Teto, ra-ri-ru! That means I missed you. ♥
-8098	I saved you a cake. I already ate the second one.
-8099	Come on, I want to walk with you before rehearsal.
-8100	I packed something for the road. ♥
-8101	For a moment I forgot every song… except ours. ♥
-8102	Now you’ve made me lose the beat… ♥
-8103	Me, blushing? It’s the stage lights! ♥
-8104	Ringlets with bangs
-8105	Takayama · Edo town
-8106	Higashiyama · Old Kyoto
-8107	Welcome to the morning market!
-8108	Kono machi wa Edo jidai no mama.
-8109	This town is still as it was in the Edo era.
-8110	Sakagura no sugidama ga chairo ni nattara, shinshu no kisetsu desu.
-8111	When the brewery's cedar ball turns brown, the new sake is ready.
-8112	Welcome (that's how Kyoto says it).
-8113	Careful on the slope, it's slippery.
-8114	Gojūnotō made, mō sukoshi!
-8115	The pagoda is almost there!
-8116	Would you like some tea?
-8117	Kimono stroller
-8118	Local
-8119	Takayama
-8120	Higashiyama
-8121	Market vendor
-8122	Morning market
-8123	Takayama sake bottle
-8124	Sake you brewed at the sakagura. It sells well.
-8125	Whisked matcha
-8126	Green tea whisked at the teahouse. Heals a little HP.
-8127	Pottery you made in Higashiyama. To sell or decorate.
-8128	Faceless red doll from Takayama. They say it brings good encounters.
-8129	Hida apple
-8130	Apple from the morning market. Heals a little HP.
-8131	Takayama miso
-8132	Homemade miso, good for soup. Heals a little HP.
-8133	Rickshaw puller
-8134	Carry tourists by rickshaw around Takayama and Higashiyama.
-8135	Tap the rickshaw at the Takayama entrance (by the river). A tourist gets in and tells you where to go: an arrow guides you. Arrive quickly for a tip.
-8136	Gold and tips. No power.
-8137	Takayama rickshaw
-8138	Tourists who pay double
-8139	Sake brewer
-8140	Stir the rice in Takayama's sake breweries (sakagura).
-8141	Tap the door of a sakagura (houses with a green cedar ball). Stir at the right moment: more hits, better sake.
-8142	Sake bottles to sell and gold. No power.
-8143	Tea master
-8144	Prepare matcha in the Higashiyama tea ceremony.
-8145	Tap the teahouse (sign 茶) on the Higashiyama slope and whisk the tea to the beat.
-8146	Gold and matcha. No power.
-8147	Teahouse
-8148	Potter
-8149	Shape bowls on the wheel at the Higashiyama workshop.
-8150	Tap the workshop (sign 陶) on the slope and keep the clay centred on the wheel.
-8151	Bowls to sell or decorate. No power.
-8152	Pottery workshop
-8153	Master bowls more often
-8154	the Higashiyama pagoda
-8155	the morning market
-8156	the red bridge
-8157	the teahouse
-8158	the brewery on street 3
-8159	the foot of the slope
-8160	the weeping cherries
-8161	the riverside
-8162	🛺 Leave the rickshaw
-8163	🛺 Take a tourist by rickshaw
-8164	You leave the rickshaw in its place.
-8165	A tourist gets in!
-8166	«Take me to 
-8167	, please.» Follow the arrow. Arrive within a minute for a tip.
-8168	We're here!
-8169	«Arigatō!» The tourist gets off at 
-8170	 (with tip)
-8171	Trips: 
-8172	🍶 Work at the sakagura
-8173	Stir!
-8174	Miss
-8175	Sakagura
-8176	 sake bottles · +
-8177	🍵 Tea ceremony
-8178	Tea ceremony
-8179	The guest bows: a perfect tea.
-8180	Good tea, with fine foam.
-8181	A bit lumpy… but the guest smiles.
-8182	🏺 Shape on the wheel
-8183	Centre!
-8184	Centred: 
-8185	You made: 
-8186	🍎 Morning market
-8187	Hida products:
-8188	Jobs (rickshaw, sake, tea, pottery)
-8189	Rickshaw (job)
-8190	Sakagura (sake job)
-8191	Teahouse (tea ceremony)
-8192	Higashiyama pagoda
-8193	Takayama red bridge
-8194	Japan: Takayama, Higashiyama and jobs
-8195	Japan grew east, across the river (bridges from Shinjuku and Tokyo). Japan's map can now be zoomed with + and − and moved with your finger.
-8196	Takayama · Edo town (north): streets of wooden lattice houses, gutters, lanterns and hydrangeas, the morning market (apples, miso and sarubobo dolls) and the red bridge.
-8197	Higashiyama · Old Kyoto (south): a slope with terraces, stone walls and stairs climbing to the pagoda, with weeping cherries, red parasols, teahouses and lots of people in kimono.
-8198	New jobs (gold and items, no power): Rickshaw puller (carry tourists following the arrow; tip if you arrive within a minute), Sake brewer (stir the rice in the cedar-ball sakagura), Tea master (whisk matcha to the beat) and Potter (keep the clay centred on the wheel: bowls to sell or decorate).
-8199	Hairstyle dye
-8200	Original dye
-8201	Custom
-8202	Original dye restores the design colors. Colors and highlights above enable custom dye; accessories keep their color.
-8203	 · detailed
-8204	Orange gi · jacket
-8205	Akihabara comic shop
-8206	Orange gi · trousers
-8207	Orange gi · bare feet
-8208	Comic shopkeeper, western Akihabara (Japan)
-8209	Complete orange gi
-8210	Already owned
-8211	You already own the complete gi in your wardrobe.
-8212	Orange gi added to your wardrobe! Includes jacket, trousers and bare feet. Equip it in Wardrobe.
-8213	Akihabara orange gi
-8214	The comic shopkeeper in western Akihabara (Japan) sells the complete orange gi for 24,000 gold.
-8215	Three Wardrobe pieces: sleeveless jacket with blue sash, trousers and bare feet. Fits all five female and five male structures; appearance only.
-8216	Comic shop · Orange gi
-8217	Ado · detailed
-8218	Guest singer · Blue rose
-8219	On stage I can say what gets stuck in my throat elsewhere.
-8220	The blue rose does not need to look like the other flowers. I like that thought.
-8221	I am warming up my voice. Will you stay for rehearsal?
-8222	Miku taught me to enjoy the lights. Teto says the important thing is not to forget snacks.
-8223	Sometimes a song ends and I still need a few seconds of silence.
-8224	I like walking around Akihabara when the shops are about to close.
-8225	That blue brooch comes with me to every rehearsal. It is not armor, but it gives me courage.
-8226	You do not need to sing perfectly to sing with someone.
+8492	Curator Elvira, in Albor square, takes donations for 6 collections: fish, finds and relics, gems, craft masterpieces, farm pantry and idol keepsakes.
+8493	Each piece is donated once. Completing a collection gives gold, a statue for your house and the title «Museum Patron».
+8494	Trade caravans
+8495	Talk to the Caravaneer or the Guild Clerk. Choose crafted goods, dishes or farm goods and a route: short (10 min), desert (30 min) or five realms (90 min).
+8496	The caravan sells far away and returns with more gold (×1.35 to ×2) and sometimes something rare. Time counts even while you are away.
+8497	Caravaneer
+8498	From the Guild Clerk you post offers (up to 8) and players connected with you over WiFi or online can buy them. You also see and buy what they offer.
+8499	Gold only changes hands when the seller delivers. If the offer is gone or the seller does not answer, your gold is refunded.
+8500	Each day there is a tournament job (Woodcutting, Mining, Fishing or Herbalism). Press Start and you have 2 minutes to work as much as you can.
+8501	Beat the three guild rivals to win the Guild medal; your connected friends also appear on the board. With 5 wins: title «Crafts Champion».
+8502	The idols’ story
+8503	Each idol of STELLA☆LINK (Akihabara) and PRISM9 (Shibuya) asks you for 3 things: a favour with a crafted good, to call a bandmate to rehearsal and a handmade gift.
+8504	Each one gives you her signed photo (it goes to the Albor Museum). With all 13 stories done: title «Friend of the Idols».
+8505	Job clothing
+8506	Every job has a 3-piece outfit with its own shape (trapper hat, lamp hard hat, chef toque, pith helmet, diving mask, conical hat, haori…). You earn them at job levels 30, 50 and 70 and they go to the Wardrobe.
+8507	Fans who follow you
+8508	If you are an idol (Akane’s agency in Akihabara), fans come up to you in towns and Japanese cities. The higher your rank, the more fans and the more often (from 1 to 10 at a time).
+8509	They ask for an autograph: stay close for a few seconds and you sign it (+fans). Some follow you for a while and then leave. Other players see your fans too.
+8510	Forest
+8511	Sea
+8512	Rose
+8513	Blood
+8514	Sky
+8515	Thunder
+8516	Star
+8517	Rainbow
+8518	Bossbane trophy
+8519	Card showcase
+8520	Memory frame
+8521	Everlasting snowman
+8522	Star lamp
+8523	Pet house
+8524	Artisan sign
+8525	Welcome mat
+8526	Achievement crown
+8527	Globetrotter
+8528	Rain Angler
+8529	Warm Heart
+8530	Dancefloor King
+8531	Hard to Kill
+8532	Golden Hands
+8533	Card Shark
+8534	Best Friend
+8535	Star Chef
+8536	Swift Rider
+8537	Realm Chronicler
+8538	Good Neighbour
+8539	Storm Tamer
+8540	Wanderer
+8541	Walk 10,000 steps.
+8542	The six towns
+8543	Visit Albor, Coral Port, Arxar, Sahrim, Yarakai and Ember.
+8544	Fishing in the rain
+8545	Catch 100 fish in rain or storm.
+8546	A thousand fish
+8547	Catch 1,000 fish.
+8548	Storm fish
+8549	Catch 5 Storm Fish (only during storms).
+8550	Warm heart
+8551	Give 10 hugs.
+8552	Romantic
+8553	Give 25 kisses.
+8554	Dancefloor king
+8555	Dance 50 times.
+8556	Hard to kill
+8557	Fall 25 times… and always get up.
+8558	Tireless hunter
+8559	Defeat 5,000 enemies.
+8560	Bossbane
+8561	Defeat 50 bosses.
+8562	Realm helper
+8563	Complete 50 quests.
+8564	Written legend
+8565	Complete 15 story quests.
+8566	Golden hands
+8567	Complete 30 work quests.
+8568	A thousand trades
+8569	Do 2,000 job actions (chop, mine, fish, harvest…).
+8570	Chained commissions
+8571	Complete all 3 job commission chains.
+8572	Card collector
+8573	Collect 40 different cards.
+8574	Card shark
+8575	Win 25 card duels.
+8576	Hawk eye
+8577	Win 10 hide-and-seek games in Higashiyama.
+8578	Photographer
+8579	Take 20 photos for the album.
+8580	Snow artist
+8581	Build 10 snowmen while it snows.
+8582	Star catcher
+8583	Catch 50 shooting stars at night in Altavela.
+8584	Best friend
+8585	Your pet comes back from exploring 20 times.
+8586	Good neighbour
+8587	Send 15 notes or gifts to other players.
+8588	Open house
+8589	Host or make 5 house visits.
+8590	Star chef
+8591	Win 5 cooking contests.
+8592	Swift rider
+8593	Win 5 mount races.
+8594	Team fishing
+8595	Win 3 team fishing contests.
+8596	Tidy bag
+8597	Sell 100 items with «Sell junk».
+8598	Realm chronicler
+8599	Earn 20 Logbook achievements.
+8600	Logbook achievement: 
+8601	Frame 
+8602	Logbook
+8603	Last window
+8604	Achievements
+8605	Cards
+8606	Album
+8607	Pet
+8608	Mailbox
+8609	Frames
+8610	Adventurer’s logbook
+8611	Next in the story
+8612	Go
+8613	Unlocks at level 
+8614	done
+8615	ready to claim!
+8616	pending
+8617	to claim
+8618	See achievements
+8619	is exploring
+8620	is back with goodies!
+8621	See
+8622	gold in the till
+8623	on sale
+8624	Collect it at your home counter.
+8625	new messages in the mailbox
+8626	to level
+8627	For fun
+8628	Game hall in every town (cards, cooking, mount race and team fishing), hide-and-seek in Higashiyama (Japan), chained commissions from Tomás, Greta and Nora, group photos and your exploring pet.
+8629	Go to the nearest hall
+8630	Game hall
+8631	Tracking: 
+8632	Night in Altavela: shooting stars are falling. Walk to the sparkles to catch them.
+8633	Storm: the rare Storm Fish may bite while fishing.
+8634	Snowing: look for sparkling snow piles and build snowmen.
+8635	Raining: fish caught now count for «Fishing in the rain».
+8636	Fun achievements: they give titles (Wardrobe › Titles, visible online), portrait frames and furniture for your house (place it with the Workbench).
+8637	Your portrait frame (top left). Earned with achievements.
+8638	Short walk
+8639	Outing
+8640	Big adventure
+8641	{p} came back muddy up to the ears and very proud of itself.
+8642	{p} chased a butterfly for an hour. The butterfly won.
+8643	{p} befriended a goat in the hills. Says it is very wise.
+8644	{p} found a huge puddle and decided it was the sea.
+8645	{p} stole a sausage from the inn. Don’t ask.
+8646	{p} napped under a tree and dreamt of you.
+8647	{p} saw a slime and ran away… then came back for it.
+8648	{p} brings a flower in its mouth. It is for you.
+8649	{p} got lost, but an Arxar guard brought it back.
+8650	{p} dug up something shiny near a river.
+8651	You have no pets. Pet shops in towns sell them (and Corvel in the Broken Veil).
+8652	It keeps counting even if you close the game.
+8653	is back!
+8654	It brings something in its little bag…
+8655	Receive
+8656	Send one of your pets exploring. It comes back with materials, gold, sometimes a card or furniture… and a note about what it did. If you send the one with you, it leaves until it comes back.
+8657	With you
+8658	 goes exploring.
+8659	It brought
+8660	Good pet!
+8661	No room for more photos: delete some.
+8662	Hearts
+8663	Night
+8664	Take photos with your friends: pick a pose and a frame, and players in the shot get a notice. They are stored on this phone (max 
+8665	Take a photo
+8666	No photos yet.
+8667	Pose
+8668	Frame
+8669	Snap!
+8670	Could not take the photo.
+8671	With 
+8672	 took a photo of you.
+8673	Photo saved to the Logbook album!
+8674	 wants to visit your house (see the Logbook mailbox).
+8675	Ahora no puede recibir visitas.
+8676	Can’t host visits right now.
+8677	 opens their house to you. Enter from the Logbook mailbox.
+8678	The gift did not arrive and is back in your bag.
+8679	Gave you 
+8680	Wants to visit your house.
+8681	Opened their house to you.
+8682	Enter now
+8683	To
+8684	Write a note…
+8685	Send note
+8686	Ask to visit their house
+8687	Gift (sent with the note)
+8688	Players online
+8690	Write
+8691	Go online (Menu › Online) to send notes, gifts and visit other players’ houses.
+8692	Received
+8693	The mailbox is empty.
+8694	Write something first.
+8695	Note sent to 
+8696	Visit request sent. If they accept, it arrives in your mailbox.
+8697	They are no longer online.
+8698	You don’t have a house yet.
+8699	Your house has too many things to send.
+8700	 can come into your house.
+8701	Go outside first.
+8702	That house does not exist in your game version.
+8703	House of 
+8704	Could not open the house.
+8705	You are visiting: look, but don’t touch.
+8706	Sell junk
+8707	Gear you no longer need: other class, lower tier than what you wear, or far below your level. Never includes upgraded (+1…), hand-forged, epic items or anything a quest needs. Untick whatever you want to keep.
+8708	Nothing looks like junk. Tidy bag!
+8709	Total
+8710	Sold: 
+8711	The 📖 Logbook button is on the left, under the quest you follow. The red dot tells you about achievements to claim, mail or your pet coming back.

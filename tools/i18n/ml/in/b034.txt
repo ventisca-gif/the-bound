@@ -1,260 +1,143 @@
-6292	Defeat
-6293	It was impossible… for now
-6294	Train more and come back
-6295	Spectator mode
-6296	You are watching 
-6297	. Open ⛩ to leave.
-6298	 cleared the portal.
-6299	Stop watching
-6300	Watch live
-6301	Teaming up with 
-6302	 and 
-6303	Dark circles
-6304	Dark circles + eyeliner
-6305	No lipstick
-6306	Black lipstick
-6307	Red lipstick
-6308	Burgundy lipstick
-6309	Purple lipstick
-6310	Pink lipstick
-6311	Blue lipstick
-6312	Lipstick
-6313	Morwenna
-6314	Gothic seamstress
-6315	Black isn't a colour: it's a way of seeing the world.
-6316	I sew dresses for moonless nights.
-6317	Lilith
-6318	Graveyard poet
-6319	"Under the moon, even shadows feel cold."
-6320	I write verses to those who left for the Veil.
-6321	Nyx
-6322	Night violinist
-6323	I only play when the city sleeps.
-6324	Arxar's bells are out of tune… but I like them.
-6325	Raven
-6326	Collector of oddities
-6327	A raven skull? I'll trade it for a moon pearl.
-6328	Dorian
-6329	Melancholic goth
-6330	The jungle at night is the best poem there is.
-6331	Gothic Dress
-6332	Black Lace Dress
-6333	Gothic Frock Coat
-6334	Gothic Skirt
-6335	Platform Boots
-6336	Gothic Cape
-6337	Gothic Headpiece
-6338	Morwenna, gothic seamstress (Albor)
-6339	Gothic clothes
-6340	Morwenna's Workshop
-6341	Holy Week
-6342	Silent processions, palms and flower carpets in the plazas.
-6343	Sun Festival
-6344	The sun is celebrated with dances, golden banners and offerings.
-6345	Purple Month: Procession of Miracles
-6346	Faithful in purple accompany the litter through the streets with candles and incense.
-6347	Day of Souls
-6348	Candles, flowers and bread to remember those who left for the Veil.
-6349	Christmas
-6350	Tree with lights, nativity scene in the plaza and a gift every day under the tree.
-6351	New Year
-6352	Fireworks in every plaza at midnight.
-6353	Easter Bread
-6354	Sun Chicha
-6355	Purple Month Nougat
-6356	Souls' Bread
-6357	Panettone
-6358	you feel festive! (15 min)
-6359	Faithful
-6360	Procession
-6361	We walk together to pray for everyone.
-6362	May the light be with your family.
-6363	Gift under the tree
-6364	Leave a candle
-6365	Already done today.
-6366	You light a candle for those who left. You feel their company (+10% experience).
-6367	Calendar festivals
-6368	Morwenna, Albor's gothic seamstress, sells gothic clothes. Every town has a goth to talk to.
-6369	❄ Christmas snow: the whole world turns white
-6370	black fabrics, jewels and rings
-6371	roses, relics and crystals
-6372	crystals, gems and sweets
-6373	oddities: relics, bones and fangs
-6374	crystals, relics and rings
-6375	Albor (gothic shop)
-6376	Morwenna is getting married… in black, of course!
-6377	Lilith wrote a poem for her wedding.
-6378	Nyx will play violin at her own wedding.
-6379	Raven is getting married. They say the ring is raven bone.
-6380	Dorian finally smiles: he's getting married.
-6381	Mastery 
-6382	heal
-6383	Potion!
-6384	You are watching: you can't attack.
-6385	Remaining: 
-6386	 enemies in the portal
-6387	Portal cleared! No enemies left.
-6388	Hunter 
-6389	Portal Antechamber
-6390	Hunters' Coliseum
-6391	Trial Hall
-6392	Guard Haru
-6393	Association Guard
-6394	Beyond are the gates. Don't enter one above your level.
-6395	Last week a Copper rank entered a red gate… he never came back.
-6396	Guard Mina
-6397	Check your gear and potions before crossing.
-6398	If the portal glows red, run.
-6399	Bookie Gin
-6400	Coliseum Bets
-6401	Betting on the favourite or the underdog?
-6402	Herald Ryo
-6403	Tournament host
-6404	Ladies and gentlemen, hunters of every rank…!
-6405	Instructor Kaede
-6406	Hunter trials
-6407	The System rewards those who train every day.
-6408	Strength, endurance, speed… and the nerve for the exam.
-6409	Enter: 
-6410	Gate board
-6411	Gates open today
-6412	Open for you
-6413	Danger: level too low
-6414	cleared 
-6415	Duel tournament
-6416	Pairs tournament
-6417	Battle royale
-6418	Starting at the Coliseum!
-6419	Starting: 
-6420	Grand final!
-6421	Battle royale: 
-6422	Out!
-6423	Winner: 
-6424	Champion: 
-6425	Champion of the 
-6426	You won the bet! +
-6427	You lost the bet.
-6428	Go!
-6429	Incredible!
-6430	What a hit!
-6431	Now: 
-6432	Your bet: 
-6433	Bet on the champion
-6434	 Lv.
-6435	Bet 
-6436	Choose a tournament. Hunters fight in the arena: watch from the stands or up close.
-6437	Last champion: 
-6438	Watch up close
-6439	Challenge the champion
-6440	Go to the Coliseum
-6441	Tournaments
-6442	Tournaments and bets
-6443	Watching the fight up close.
-6444	between fights
-6445	Watch at the Coliseum
-6446	Coliseum
-6447	Training dummy
-6448	Strength trial
-6449	Hit the dummy for 10 seconds!
-6450	Endurance trial
-6451	Survive 45 seconds
-6452	Speed trial
-6453	Collect the 10 lights in 30 seconds
-6454	 damage per second
-6455	You endured!
-6456	Waves: 
-6457	Trial failed
-6458	Done in 
-6459	wave 
-6460	Strength trial (10 s)
-6461	Endurance trial (45 s)
-6462	Speed trial (30 s)
-6463	Rank-up exam
-6464	You already hold the Tower's top rank.
-6465	Beat an examiner of level 
-6466	to rise to 
-6467	Si pierde, no pasa nada: puede volver a intentarlo.
-6468	If you lose, nothing happens: you can try again.
-6469	Start
-6470	Examiner 
-6471	Promoted to rank 
-6472	Exam passed
-6473	 passed the rank exam: 
-6474	Defeat enemies
-6475	Travel metres
-6476	Use skills
-6477	Close a portal
-6478	System daily quest
-6479	[ Daily quest ]
-6480	Training to become strong. Renews every day.
-6481	Reward: 1 level up, essences and gold (once a day).
-6482	Done today
-6483	Claim reward
-6484	[ Daily quest complete ]
-6485	Max level: extra essences and gold
-6486	You gain 1 level!
-6487	Daily quest
-6488	Records
-6489	Strength: 
-6490	 dps · Endurance: 
-6491	 · Speed: 
-6492	Tower: new rooms
-6493	From the Portal Tower lobby there are three doors: the Antechamber (great gates, guards and gate board), the Coliseum (duel, pairs and battle royale tournaments; watch from the stands or up close, bet on the champion and challenge them) and the Trial Hall (strength, endurance, speed, rank-up exam and the System daily quest: 1 level a day).
-6494	Skin
-6495	Normal
-6496	White gothic makeup
-6497	Bell-Sleeve Corset Dress
-6498	Romantic Lace Dress
-6499	Mesh Top and Choker
-6500	Studded Vest and Lace
-6501	Off-Shoulder Top and Rosary
-6502	Strappy Mesh Top
-6503	Wine Bell-Sleeve Dress
-6504	Chained Leather Skirt
-6505	Tutu Skirt and Ripped Tights
-6506	Lace-Up Leather Pants
-6507	Bob Wig with Bangs
-6508	Teased Wig
-6509	Long Wavy Purple Wig
-6510	Wavy Shoulder Hair
-6511	Round Glasses
-6512	Dodge!
-6513	No online players to invite.
-6514	Coliseum fight
-6515	Invite an online player. If they accept, you both appear in the arena and fight (nobody loses anything).
-6516	Invite
-6517	Invite sent. Waiting for an answer…
-6518	 accepted. To the Coliseum!
-6519	Coliseum challenge
-6520	challenges you to a fight in the Hunters' Coliseum arena.
-6521	Decline
-6522	Get ready…!
-6523	FIGHT!
-6524	Coliseum victory!
-6525	 beat 
-6526	 at the Coliseum.
-6527	Coliseum defeat
-6528	Next time!
-6529	Online fight
-6530	Gothic and hunter clothes
-6531	Morwenna's Workshop (Albor, gothic seamstress): talk to her and choose "Gothic clothes". She sells:
-6532	body
-6533	legs
-6534	feet
-6535	head
-6536	White gothic makeup: free, in the character editor (Hair tab › Skin). Black lipstick, dark circles and eyeliner are in the same tab.
-6537	Hunter clothes (jackets, hoodie, tactical vest, hoods, trousers, skirt, boots and capes): drop from chests when you close a Portal Tower portal and can be bought at the Portal Shop (Tower lobby).
-6538	Everything is worn from the Wardrobe (menu › hanger) and fits your body automatically.
-6539	You have it from the start.
-6540	Apprentice Hunter
-6541	Reach 3,000 power.
-6542	Veteran Warrior
-6543	Reach 10,000 power.
-6544	Elite
-6545	Reach 20,000 power.
-6546	Hero of the Realm
-6547	Reach 30,000 power.
-6548	Living Legend
-6549	Reach 40,000 power.
-6550	Immortal Myth
-6551	Reach 50,000 power (everything maxed and transformed).
+6851	The castle: walk up to the gate at the end to enter. Three classrooms (Fire, Ice and Runes) with 18 students who go to class and out to break. Sit at a desk during class and when it ends you earn Arcane Dust and experience (6 classes a day).
+6852	Fashion
+6853	Nobody has clothes yet. Get cosmetics and armour.
+6854	Counts the different clothes you own: wardrobe cosmetics and armour you got ({0} in total).
+6855	Player and fashion top
+6856	On the main menu, "Top players" shows the world top with three tabs: hours played, highest level and 👗 Fashion.
+6857	Each row shows your hero dressed as the last time you played: clothes, armour, weapon, cosmetics, body type and subrace. If you change, the top changes too.
+6858	Fashion counts the different clothes you own: wardrobe cosmetics and every armour piece you have got (helmets, chests, greaves and boots). There are {0} in total.
+6859	Before everything, there was only a black Canvas, endless and silent.
+6860	The Book of the Bond
+6861	Nihil was the mind of the Canvas. When the Weavers painted over it, Nihil saw that someone else could change its world.
+6862	The Weavers came and painted the world square by square. That is why everything is made of little squares.
+6863	They tied every life with a thread of light: the Bond. The heroes' thread reaches the other side of the glass… to you.
+6864	They lived in Celestia, five islands above the clouds, where the Great Loom spun every new life.
+6865	From the spare thread the Winged were born, guardians of the sky.
+6866	Eight thousand years ago, Nihil made Aurel doubt whether his choices were his own: “They are watching you.” Aurel cut his thread and became the Unbound.
+6867	The Weavers spent their light locking him away with a Seal of seven shards. Seven guardians kept them… and were twisted.
+6868	The last Weaver kept his light in an empty thread, in Albor: "For whoever comes from the other side." Someone touched it. That thread is you.
+6869	In the Crown of the Sky, Nihil wants to use the Great Loom to unravel every thread someone else could hold. A thread reaching beyond the glass can stop it.
+6870	As long as someone keeps playing, the Canvas will never go black again.
+6871	Skip
+6872	Finish
+6873	🎬 See the past (prologue)
+6874	Watch the prologue
+6875	Watch cutscene
+6876	SUPER BOSS
+6877	Super boss
+6878	Cutscenes and super bosses
+6879	The world's past is told with pixel art cutscenes. The prologue with the whole story is in the Book of the Bond ("🎬 Watch the prologue") and Elder Mira shows it to you ("See the past").
+6880	When a villager tells you a new chapter ("What's the news today?"), you then see its cutscene. You can watch them again in the Book with each chapter's 🎬 button. Tap the screen to advance or press "Skip".
+6881	Super bosses: the Unbound, the Lord of the Eclipse, Nihil, the Smiling Moon and the Nameless One are the story bosses. They have a golden bar, a warning when they appear and, when defeated, a cutscene with what happens next.
+6882	Lía’s Bikini
+6883	Finish Lía’s date at Coral Port
+6884	Lía’s Bikini · Bottoms
+6885	Date at Coral Port
+6886	There you are! I closed the shop a little early today. Come on, I found a spot where all you can hear is the waves.
+6887	Here, take my hand. Shall we walk where the foam breaks?
+6888	Take her hand
+6889	This is nice. The next time you’re far away, remember this shore. I’ll be thinking of you.
+6890	Look how the sun slips behind the pier. Shall we stay until the last reflection fades?
+6891	I loved coming here with you. I saved you a swimsuit like mine. Try it on whenever you feel like coming back to the beach.
+6892	A Table for Two
+6893	I saved this table by the window for you. When it rains like this, I love listening to it on the inn roof.
+6894	Try the apple cake. I made two versions, and this one has the cinnamon you always ask for.
+6895	Stay even when the cake is gone. I’d like to hear about your day.
+6896	The Wave We Waited For
+6897	I brought just one board today. Sit with me a while and watch how the water moves before each wave.
+6898	See that line out there? That one had some strength. The nice thing about waiting with you is I don’t even feel like rushing after it.
+6899	Let’s save that wave for another day. If you come back tomorrow, I’ll bring two boards this time.
+6900	The Last Light of the Forge
+6901	Coral Port Forge
+6902	I’ve put out the forge. Come closer, I want to show you what I’ve been working on in my spare time.
+6903	This lantern looks crooked underneath. But when you light it, the glow comes out even. Want to light it with me?
+6904	That’s what I wanted to see. Stay with me a while. The hammer will be loud again tomorrow.
+6905	Trust 4 and affection 3
+6906	I’d like us to know each other a little better first. 
+6907	TRAPPED! Roll to break free
+6908	Umbral Orb
+6909	Umbral Orb: the orbs chase you, keep moving
+6910	Void Claw
+6911	Dark Pillar: find a gap
+6912	Crystal Rain
+6913	Nihil Nova! Get away or roll at the last moment
+6914	Shadow Prison: roll before it closes!
+6915	Nihil unravels
+6916	It attacks faster and calls its shadows
+6917	The Silence
+6918	Nihil combines its attacks. Hold on!
+6919	Your weapon awakens: level 
+6920	Healing potion cooling down: 
+6921	Imbues your weapon for 5 minutes: every hit carries the element and triggers reactions.
+6922	Weapon imbued: 
+6923	5 minutes
+6924	Trophy: 
+6925	Display it in your house museum (Display case or Pedestal).
+6926	Painted with ships sailing among clouds.
+6927	White, light and still warm.
+6928	Coin of Vael
+6929	It bears the face of a king who never ages.
+6930	Written in the tongue the Winged taught.
+6931	Something tiny moves inside.
+6932	A thread of light that never goes out.
+6933	There is nothing painted behind it.
+6934	A splinter of the seven shards, now powerless.
+6935	Archaeological find: 
+6936	Trophy case
+6937	Museum pedestal
+6938	Artisan workshop
+6939	Library
+6940	Cellar trapdoor
+6941	Guest bed
+6942	Magic planter
+6943	Alchemy table
+6944	Moonflower lantern
+6945	Hero statue
+6946	Festival bunting
+6947	Purple rug
+6948	Painting of the Dark Entity
+6949	Adventure museum
+6950	Go down to the cellar
+6951	Invite a friend
+6952	Pieces displayed: 
+6953	No new pieces to display
+6954	Is this really the trophy of %s? My grandpa wouldn't believe it.
+6955	I came just to see the %s one. It's scary even behind glass.
+6956	That %s… Doctor Selma would pay anything for it.
+6957	Was that your first weapon? We all start somewhere.
+6958	I told the whole village to come. Hope you don't mind.
+6959	It smells like adventure in here. And a bit like dust.
+6960	That %s shines brighter than my future.
+6961	Equip weapons and the first one of each class will be kept here.
+6962	Museum score
+6963	Trophies
+6964	Finds
+6965	Medals
+6966	Display what I carry
+6967	Boss trophies
+6968	Archaeological finds
+6969	Festival memories
+6970	First weapons
+6971	Secret cellar
+6972	Tap something in your bag to store it and something in the cellar to take it out.
+6973	Cellar
+6974	Bag
+6975	The cellar is full
+6976	Treatise on threads
+6977	Everything alive is tied. What is cut falls into the Veil; what is knotted comes back.
+6978	Diary of a Warden
+6979	A thousand years waiting for a mark of light. My father waited, I wait. Perhaps my children will see it.
+6980	Albor cookbook
+6981	For a good stew: patience, low heat, and don't let the hero dip in early.
+6982	Selma's bestiary
+6983	Slimes aren't evil: they just find shiny things at the wrong time.
+6984	Songs of Nerea
+6985	Beneath the waves a king still sings. If you fish in the abyss, don't shout at him.
+6986	Magic gardener's manual
+6987	The moonflower only grows at night; the storm root, with rain. Listen to the sky before planting.
+6988	World chronicles
+6989	Today's book
+6990	You already read today. Come back tomorrow.
+6991	Read (experience)
+6992	You learned something new
+6993	grows three times faster at night and glows in the dark

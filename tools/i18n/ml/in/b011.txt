@@ -1,245 +1,257 @@
-1951	Flowers for someone special?
-1952	Hugo the Page
-1953	Page
-1954	I'm carrying a very important message! … I think.
-1955	Carpet merchant
-1956	My carpets have seen more of the world than you.
-1957	A good deal is like water: scarce and precious.
-1958	Dancer
-1959	I dance under the oasis stars every festival night.
-1960	Water carrier
-1961	The oasis water is a gift from the ancients.
-1962	Elder Yusuf
-1963	Desert sage
-1964	The sand keeps secrets the wind uncovers.
-1965	I saw a huge scorpion! … Well, medium-sized.
-1966	Hunter
-1967	The jaguar is the guardian spirit of Yarakai.
-1968	Weaver
-1969	I weave the colors of the jungle into every blanket.
-1970	See this pattern? It tells my grandma's story.
-1971	The monkeys stole my fruit again!
-1972	Elder Amaru
-1973	Totem keeper
-1974	The totems listen. Speak to them with respect.
-1975	River fisherwoman
-1976	The river brings fish and news.
-1977	Good morning!
-1978	How's it going?
-1979	Nice day.
-1980	Ha, ha, ha.
-1981	Did you hear?
-1982	No way!
-1983	Hmm…
-1984	The bread smells so good!
-1985	Hello!
-1986	Hi there, adventurer!
-1987	Hi, 
-1988	Harvest Festival
-1989	Albor celebrates the harvest with dances and fresh bread.
-1990	Sea Day
-1991	The sailors honor the sea with lanterns.
-1992	Crown Day
-1993	The Citadel celebrates its King with banners.
-1994	Night of Lanterns
-1995	The oasis lights up with a thousand lanterns.
-1996	Jaguar Ritual
-1997	Yarakai dances around the sacred fire.
-1998	Wedding in 
-1999	Getting married today: 
-2000	Grand wedding: 
-2001	Birthday of 
-2002	Today 
-2003	 has a birthday! There's cake for everyone.
-2004	Flower Day
-2005	The streets fill with flowers for spring.
-2006	Bride
-2007	Newlywed
-2008	It's the happiest day of my life!
-2009	Thanks for coming to our wedding!
-2010	Groom
-2011	I married the best person in the world!
-2012	Have a slice of cake, it's on the house.
-2013	 gives you a slice of birthday cake!
-2014	The newlyweds give you a bouquet of flowers!
-2015	Festive spirit! +8% attack and speed for 10 min
-2016	They give you flowers for Flower Day!
-2017	Thanks for coming to my party!
-2018	Happy birthday, 
-2019	Long live the newlyweds!
-2020	Happy 
-2021	The flowers are so pretty!
-2022	Light axe: you chop 15% faster
-2023	Expert woodcutter: +10% chance of a double log
-2024	Forest treasure: 5% chance to find gold among the roots
-2025	Sure strike: you mine 15% faster
-2026	Jeweler's eye: 4% chance to get a gem
-2027	Rich vein: +10% chance of double ore
-2028	Green hands: +10% chance of a double herb
-2029	Herbalist: 6% chance of a superior herb
-2030	Patience: fish bite sooner
-2031	Sunken chest: 6% chance to fish up a chest with gold
-2032	Efficient forge: −15% gold when forging
-2033	Perfect temper: 10% chance to get a material back
-2034	Double distillation: 15% chance of an extra potion
-2035	Alchemical savings: −15% gold
-2036	Extra portion: 15% chance of an extra dish
-2037	Thrifty chef: −15% gold
-2038	Fine polish: −15% gold
-2039	Spare gem: 10% chance to get a material back
-2040	Fine thread: −15% gold
-2041	Scraps: 10% chance to get a material back
-2042	Quick shovel: you dig 15% faster
-2043	Archaeologist: +10% chance of a double find
-2044	Fertilizer: sometimes +1 extra harvest
-2045	Seedbed: +15% chance to get seeds back
-2046	Lv.
-2047	You found a gem!
-2048	You got an extra one!
-2049	You get back 1 
-2050	A sunken chest! +
-2051	Help me!
-2052	You're down! Someone can revive you…
-2053	 revived you!
-2054	You got back up!
-2055	I can't get you up!
-2056	<b>Down</b><span></span><button class="btn sm">Give up</button>
-2057	 s · your partner, your kids, your pet or a friend can revive you
-2058	Revive
-2059	Reviving 
-2060	You revived 
-2061	Battle pass
-2062	Sunglasses
-2063	Beach Hat
-2064	Swimsuit
-2065	Hawaiian Shirt
-2066	Red Hawaiian Shirt
-2067	Red Swim Trunks
-2068	Tropical Sarong
-2069	Beach Shorts
-2070	Flip-flops
-2071	Gala Armor
-2072	Astral Robe
-2073	Ranger Leather
-2074	Crimson Shadow
-2075	Star Jacket
-2076	Mantle of Souls
-2077	Summer Dress
-2078	Gala Dress
-2079	Gala Suit
-2080	Obsidian Armor
-2081	Aurora Robe
-2082	Butterfly Wings
-2083	Phoenix Wings
-2084	Sky Wings
-2085	Rainbow Cape
-2086	Galaxy Cape
-2087	Fox Ears
-2088	Volcanic Crown
-2089	Sun Tiara
-2090	Tropical Bandana
-2091	Golden Halo
-2092	Horse Dance
-2093	Hip-Hop Step
-2094	Black Cat
-2095	+5% critical chance.
-2096	Loyal Dog
-2097	Bites your enemies (25% of your attack).
-2098	Clever Fox
-2099	+12% gold from enemies.
-2100	Wise Owl
-2101	+8% experience.
-2102	Hopping Bunny
-2103	+8% movement speed.
-2104	Little Slime
-2105	Heals you 1.5% health every 5 seconds.
-2106	Shield Turtle
-2107	+8% defense.
-2108	Fishing Penguin
-2109	Fish bite sooner and sometimes it catches an extra one for you.
-2110	Thieving Raccoon
-2111	15% chance of extra material when chopping, mining or gathering.
-2112	Baby Dragon
-2113	Spits fireballs at your enemies (40% of your attack).
-2114	Glowing Fairy
-2115	Lights up the night and the caves, and regenerates mana.
-2116	Baby Phoenix
-2117	If you fall, it revives you instantly (once every 10 minutes). +5% attack.
-2118	New pet: 
-2119	! Equip it in the Pets tab
-2120	+1 Raccoon
-2121	Dance: 
-2122	Pet: 
-2123	Defeat a boss
-2124	Dance once
-2125	Battle pass: level 
-2126	Pass quest complete: 
-2127	 BP)
-2128	+1 Penguin
-2129	 BP
-2130	<div class="pr {0} {1} {2}"><small>Lv.{3}</small>{4}<span>{5}</span>{6}</div>
-2131	<div class="frame passw"><div class="phead"><h3>Battle Pass · Volcano Season</h3><div class="pl"><b>Level {0}/{1}</b><div class="bar xp big"><i style="width:{2}%"></i></div><small>{3}</small></div></div>⏎    <p class="hint">You earn pass points (BP) by playing: defeating enemies, story quests, trades and fishing, and above all completing the pass quests. Rewards are given automatically when you level up.</p>⏎    <h3>Pass quests</h3><div class="slist">{4}</div><h3>Rewards</h3><div class="ptrack">{5}</div><h3>Your dances</h3><div class="row wrap">{6}</div></div>
-2132	Pass complete!
-2133	<b class="ok2">With you</b>
-2134	Yours
-2135	Battle Pass reward
-2136	Albor pet shop · 
-2137	Store
-2138	Take
-2139	<div class="frame"><h3>Pets {0}/{1}</h3><p class="hint">Your pet follows you everywhere, and your friends see it in multiplayer too. Each one helps in a different way.</p><div class="petgrid">{2}</div></div>
-2140	<small>Empty</small>
-2141	<div class="frame grim"><h3>{0} Grimoire of Souls · {1}/{2}</h3><p class="hint">Every enemy you defeat may leave its soul (elites 60%, bosses 100%). Pick up to 3 souls: they'll be your blue spirits when you use Summon Souls. Their strength depends on the enemy's level and rank.</p>⏎    <div class="sslots3">{3}{4}{5}</div><div class="soulgrid big">{6}</div></div>
-2142	<div class="soul {0} {1}"><canvas width="40" height="40" data-sc="{2}"></canvas><b>{3}</b><small>Lv.{4}{5} · strength {6}%</small><div class="row"><button class="btn sm {7}" data-seq="{8}">{9}</button><button class="btn sm" data-srel="{10}">Release</button></div></div>
-2143	Remove
-2144	<p class="hint">You don't have any souls yet.</p>
-2145	Are you sure?
-2146	Pet keeper
-2147	Every pet has its talent! Choose with your heart.
-2148	Baby dragons and phoenixes are only for the most dedicated adventurers.
-2149	Adopt a pet
-2150	<small>It's already yours</small>
-2151	<h2>{0} Adopt a pet</h2><div class="slist">{1}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
-2152	Volcanic Salamander
-2153	Ash Bat
-2154	Ember Slime
-2155	Ember Spirit
-2156	Obsidian Golem
-2157	Ember Scorpion
-2158	Volcano Pirate
-2159	Volcano Heart
-2160	Volcanus, Fire Titan
-2161	Pearl
-2162	Black Pearl
-2163	Red Coral
-2164	Iridescent Shell
-2165	Fireproof Rod
-2166	Sea Pearl Necklace
-2167	Clownfish
-2168	Betta Fish
-2169	Sturgeon
-2170	Parrotfish
-2171	Barracuda
-2172	Stingray
-2173	Sailfish
-2174	Giant Squid
-2175	Ember Fish
-2176	Magma Eel
-2177	Obsidian Fish
-2178	Lava Dragon
-2179	Diving
-2180	Dive at the bubble spots in the sea: pearls, corals and sunken treasures. Ember Island has the best ones.
-2181	Strong lungs: you dive 20% faster
-2182	Pearl eye: +5% chance of a Black Pearl
-2183	Ember Port Shopkeeper
-2184	Aloha! Everything you need to survive the volcano.
-2185	Volcanic Blacksmith
-2186	Here the volcano's fire tempers the best steel in the world.
-2187	The best views of the volcano… from a hammock.
-2188	Fire Alchemist
-2189	Volcanic ash works miracles in potions.
-2190	Diving Shop
-2191	Have you dived among the island's corals? It's another world!
-2192	Captain Iolani
-2193	Yacht Captain
-2194	My yacht, the «Southern Star», is the biggest ship on the sea.
-2195	Every day I carry passengers between Coral Port and the island.
+2240	Relaxed! +10% defense and +5% attack for 10 min
+2241	Health and mana restored
+2242	You've arrived at Ember Island on the yacht «Southern Star»
+2243	The volcano is erupting!
+2244	Dodge the lava rocks
+2245	Dive
+2246	Hot springs
+2247	Train Card
+2248	Rechargeable card to travel by train. Each trip costs 100 credit.
+2249	North Station
+2250	Crystal Station
+2251	West Station
+2252	Jungle Station
+2253	Ember Station
+2254	Forest Station
+2255	Albor Station
+2256	Coast Station
+2257	Sahrim Station
+2258	Yarakai Station
+2259	You got hit by the train! Don't stand on the tracks.
+2260	Traveler
+2261	Once I fell asleep and went around the whole world three times on this train.
+2262	Trader
+2263	I carry spices from Sahrim to Arxar. The train is faster than any caravan.
+2264	Grandma
+2265	When I was a girl, the steam train was the big novelty. It still excites me!
+2266	Student
+2267	I'm going to the Mages' Tower. I read on the train, it's very quiet.
+2268	Adventurer
+2269	From the window I saw the Frost Golem. Huge!
+2270	Crossing the sea by train over the bridge is beautiful at sunset.
+2271	Did you know the train crosses all of Ember Island? You can see the volcano.
+2272	Retired conductor
+2273	Never stand on the tracks. The train doesn't stop for anyone.
+2274	Passenger
+2275	I'm waiting for the next train.
+2276	Ticket clerk
+2277	Kingdom Railway
+2278	Welcome to the railway! The card costs 500 gold and each trip 100 credit.
+2279	For your safety, don't walk on the tracks.
+2280	Buy Train Card (500 gold)
+2281	Here's your card! I'm giving you 100 credit for your first trip.
+2282	Top up {0} (credit: {1})
+2283	Topped up. Credit: 
+2284	. Each trip costs 100.
+2285	The train has arrived at 
+2286	. Press Action to board.
+2287	Board the train
+2288	You need a Train Card. Buy it at the ticket office (500 gold).
+2289	Not enough credit. Top up your card at the ticket office.
+2291	steam
+2292	diesel
+2293	The train has already left…
+2294	You boarded the train to 
+2296	You'll get off at 
+2297	Driver Ramón
+2298	Train driver
+2299	Welcome to the cab! From here you can see the whole kingdom.
+2300	Thirty years driving this train and I never get tired of the scenery.
+2301	Steward
+2302	On-board service
+2303	Would you like something to eat? We have the best menu on rails!
+2304	Next stop in a few minutes, sir.
+2305	Stewardess
+2306	Today's cake is delicious!
+2307	If you sit by the window you'll see the whole kingdom go by.
+2308	Receptionist
+2309	Yacht «Southern Star»
+2310	Welcome aboard. The cabins are on this deck.
+2311	The restaurant is upstairs, and on the third deck we have a pool.
+2312	Chef Marcel
+2313	Yacht restaurant
+2314	High-seas cuisine! Try the catch of the day.
+2315	Lifeguard
+2316	Pool deck
+2317	No running by the pool!
+2318	First Officer Tomé
+2319	Bridge
+2320	Steady course, calm sea. The captain would be proud.
+2321	Through the telescope you can see the Ember volcano.
+2322	Order food
+2325	Stopped at 
+2326	What's the next stop?
+2327	We're at 
+2328	. We leave in 
+2329	 seconds.
+2330	Next stop: 
+2331	. We arrive in about 
+2332	Blow the whistle
+2333	Choo choo! Hehe, everyone loves it.
+2334	When do we arrive?
+2335	We're docked at 
+2336	. We set sail in 
+2337	We're sailing to 
+2338	. We'll arrive in 
+2339	We'll let you know when we reach 
+2340	Enjoy the trip
+2341	We've arrived at 
+2342	Get off through any door of the carriage
+2343	Stop: 
+2344	The doors are closed: the train is moving
+2346	Steam train
+2347	Diesel train
+2348	 · doors open
+2351	Docked at 
+2352	 · get off by the gangway (deck 1)
+2353	Sailing to 
+2354	Deck 1 · Reception and cabins
+2355	Deck 2 · Restaurant and bar
+2356	Deck 3 · Pool
+2357	Deck 4 · Bridge
+2358	Welcome aboard the «Southern Star». Explore the 4 decks.
+2359	Get off by the gangway on deck 1
+2360	We set sail for 
+2361	We're on the high seas: the gangway is closed
+2362	Taken
+2363	Go up
+2364	Go down
+2365	Look
+2366	That seat is taken
+2367	You see 
+2368	 from the port
+2369	In the distance you can see 
+2370	The volcano smokes on the horizon
+2371	The sails of Coral Port shine in the sun
+2372	Board the yacht (300 gold)
+2373	Yacht «Southern Star»: 
+2374	docked at 
+2375	 · arrives in 
+2376	The yacht hasn't arrived yet. Wait at the dock, you'll see it coming from far away.
+2377	Ember Island is dangerous: come back when you're level 140.
+2378	Basic tank
+2379	60 s of oxygen
+2380	Reinforced tank
+2381	150 s of oxygen
+2382	Professional tank
+2383	300 s · withstands the abyss pressure
+2384	Abyssal rebreather
+2385	720 s · withstands the abyss pressure
+2386	Rubber fins
+2387	You swim 25% faster
+2388	Carbon fins
+2389	You swim 50% faster
+2390	Underwater lantern
+2391	Lights up the deep areas
+2392	Abyssal spotlight
+2393	A big light for the abyss
+2394	Wooden harpoon
+2395	Shoots harpoons (60% attack)
+2396	Steel harpoon
+2397	Shoots harpoons (100% attack)
+2398	Harpoon gun
+2399	160% attack · pierces enemies
+2400	Coral Trident
+2401	3 harpoons of 240% · pierce
+2402	Oxygen
+2403	Fins
+2404	Light
+2405	Harpoon
+2406	Seahorse
+2407	Bluefin Tuna
+2408	Abyssal Anglerfish
+2409	Shark Tooth
+2410	Octopus Ink
+2411	Kraken Eye
+2412	Pink Jellyfish
+2413	Lionfish
+2414	Reef Shark
+2415	Giant Octopus
+2416	Green Moray
+2417	Giant Grouper
+2418	Giant Crab
+2419	Abyssal Jellyfish
+2420	Hammerhead Shark
+2421	Abyssal Manta Ray
+2422	Kraken, Lord of the Abyss
+2423	Coral Reef
+2424	Kelp Forest
+2425	Blue Abyss
+2426	 · pressure!
+2427	The abyss pressure empties your tank 3 times faster. You need a professional tank.
+2428	You ran out of oxygen…
+2429	Low oxygen! Find a bubble vent or swim up to the surface.
+2430	You need an oxygen tank. Buy it at Nalu's diving shop.
+2431	Welcome to the underwater world. Bubble vents refill your oxygen. Climb the buoy rope to get out.
+2432	You're back on the surface
+2433	A diver rescued you and brought you up to the surface
+2434	Open clam
+2435	Open chest
+2436	You need a harpoon to fish underwater
+2437	The school of fish got away
+2438	This chest is already empty. Come back tomorrow.
+2439	Diving instructor
+2440	Under this island there's a whole world: reefs, kelp forests and a blue abyss.
+2441	Never go down without oxygen. The bubble vents will save your life.
+2442	They say the Kraken sleeps in the deepest part of the abyss.
+2445	You bought: 
+2446	Diving gear (oxygen, fins, light, harpoons)
+2447	Go down to the underwater world
+2448	There are level 145+ creatures down there. Come back when you're stronger.
+2449	I won't let you go down without an oxygen tank. I'll sell you one right here.
+2451	Create account
+2452	Log in
+2453	Create
+2454	Your current saves will be stored inside the new account.
+2459	Playing as a guest
+2460	Save your progress with an account
+2461	Code copied!
+2462	Press and hold the text to copy it.
+2463	No free slots. Delete a hero first.
+2464	Hero imported: 
+2465	Wrong password for that account.
+2466	Account 
+2467	 imported
+2468	The code isn't valid. Check that it's complete.
+2469	The name needs at least 3 letters.
+2470	The password needs at least 4 characters.
+2471	That account name already exists on this phone.
+2472	The passwords don't match.
+2473	Account created. Welcome, 
+2474	That account doesn't exist on this phone. Create it or import it with its code.
+2475	Wrong password.
+2476	Logged in: 
+2477	Wedding Ring
+2478	Sister Celestina
+2479	Wedding officiant
+2480	Love is the strongest bond of all.
+2481	Will you marry me? (Wedding Ring)
+2482	I'd love to... but what about the ring? Jewelers and shops sell them.
+2483	I love you, but I'm not ready to get married yet. Let's spend more time together (7 hearts of love).
+2484	Let's do it in a town square, outdoors.
+2485	Yes, yes and a thousand times yes! Let's celebrate in the square of 
+2486	 right now. I'll tell the whole town!
+2487	Have dinner together
+2488	We just had dinner! Later, darling.
+2489	Romantic dinner with 
+2490	: health and mana at max, +15% attack 5 min ♥
+2491	Dance together
+2492	Anniversary gift
+2493	Tomorrow I'll have another surprise for you ♥
+2494	Happy day, my love. I saved this for you ♥
+2495	: You dance terribly, but I love you! ♥
+2496	What a lovely couple!
+2497	Oh, I'm going to cry…
+2498	That dress is beautiful!
+2499	Finally! It was about time.
+2500	It reminds me of my own wedding.
+2501	Kiss! Kiss!
+2502	Will there be cake for everyone?
+2503	I've never seen 
+2504	 this happy.
+2505	Long live love!
+2506	No work today: today we celebrate!
+2507	Lía from the shop is getting married! I'll give her flowers for life.
+2508	Nora is getting married… who'll cook at the inn now?
+2509	Greta the woodcutter traded her axe for a bouquet!
+2510	Sela the alchemist finally found her love potion.

@@ -1,134 +1,128 @@
-15830	You heal {p}% of max HP for yourself and your nearby party.
-15831	For 15 s, you and your party: +{defP}% defense.
-15832	A great heal: {p}% of max HP for you and your party.
-15833	A swift dance step that strikes ({m}%).
-15834	Increases attack speed by {aspdP}%.
-15835	For 15 s, you and your party: +{atkP}% attack and +10% attack speed.
-15836	For 15 s, you and your party: +{atkP}% attack and +25% attack speed.
-15837	Twelve notes fall from the sky on the area ({m}% each).
-15838	A storm of music: {m}% per pulse for 6 s.
-15839	A shield that absorbs {p}% of your HP; your party receives an equal heal.
-15840	For 20 s, you and your party: +{defP}% defense and +{atkP}% attack.
-15841	The final chord: {m}% damage to everything around you and stuns for 2 s.
-15842	For 8 s you play non-stop: {m}% area damage per pulse and heal the party 3% HP with each pulse.
-15843	Summons your bound souls as blue spirits (1 soul; 2 at rank 4; 3 at rank 8). They hit for {m}% of your attack depending on their strength.
-15844	+{soulP}% chance to capture souls.
-15845	Your spirits deal +{sumP}% damage.
-15846	Your spirits go into a frenzy: +{p}% damage and speed for 12 s.
-15847	A wide scythe cut: {m}% damage in front.
-15848	You spin your scythe, striking 5 times ({m}% per hit).
-15849	A deadly slash: {m}% damage (double against enemies below 30% HP).
-15850	A soul beam that steals life: {m}% damage and you heal 30% of the damage.
-15851	A mist of death: {m}% per pulse and poisons.
-15852	You curse an enemy: it takes +{p}% damage for 10 s.
-15853	Three shadows rise beside your target and strike it 4 times each ({m}% per hit in an area). They do not take summon slots.
-15854	Summons your most powerful soul (best if it is a boss) at giant size for 25 s ({m}% of your attack).
-15855	An 8-hit scythe whirlwind ({m}% each).
-15856	Your scythe reaps everything around you: {m}% damage and stuns for 1.5 s.
-15857	Blue soul fire: {m}% damage around you.
-15858	You open a portal that pulls in and damages enemies ({m}% per pulse).
-15859	A giant sword of light falls from the sky: {m}% area damage and stuns.
-15860	Fourteen rays of every colour strike the area ({m}% each).
-15861	Phoenix-shaped fire arrows fall on the area ({m}% each) and burn.
-15862	You vanish and deal 22 shadow cuts around you ({m}% each).
-15863	A fierce bite that deals {m}% attack to whatever is in front of you.
-15864	A brutal chomp: {m}% area damage and stuns for 1.5 s.
-15865	Your scales increase defense by {defP}%.
-15866	A bubble that absorbs damage equal to {p}% of your max HP (8 s).
-15867	The water heals {p}% of your HP (and your party's).
-15868	You grab the nearest enemy, drag it to you ({m}%) and stun it for 1.2 s.
-15869	A whirlpool that pulls in and hits enemies 6 times ({m}% each time).
-15870	You spin, biting everything around you 8 times ({m}% per bite).
-15871	A giant water chomp: {m}% damage in a huge arc.
-15872	A giant wave: {m}% damage around you and stuns for 1 s.
-15873	You launch yourself like a shark: {m}% damage and stun for 1 s.
-15874	You summon a huge abyssal whirlpool: 10 hits of {m}%.
-15875	A water leviathan crashes onto the area: {m}% area damage and stuns.
-15876	If you fall, you respawn in the last town and lose a little gold. The game saves itself; resting at the inn also saves.
-15877	Loguetown · Harbor
-15878	Loguetown arch
-15879	Roger’s execution square
-15880	Ipponmatsu’s arms shop
-15881	Shopping district
-15882	Marine base
-15883	Clock tower
-15884	Loguetown, the town of the beginning and the end. From the harbor, the avenue passes under the arch to Roger’s square. The arms shop is west and the market is east.
-15885	Land at Loguetown
-15886	The town of the beginning and the end
-15887	Landing · Devil Fruit required
-15888	You need the Devil Fruit landing permit.
-15889	Cargo has gone missing. An empty shipment is no use to me.
-15890	I saw shadows near the market. Look for the smugglers.
-15891	The harbor needs order. If you want to help, prove your strength in the yard.
-15892	Loguetown harbor
-15893	Smuggler
-15894	Dock lookout
-15895	Smoker · Navy captain
-15896	Harbor challenges · completed
-15897	Smoker: the harbor is in order thanks to you.
-15898	Harbor challenge 
-15899	Required level 
-15900	Harbor challenge completed 
-15901	Loguetown · the town of the beginning and the end
-15902	More than twenty years ago, this square filled with people to see the end of the most wanted man at sea.
-15903	Gol D. Roger, the Pirate King, turned himself in. He climbed this scaffold smiling, as if he were the one who had won.
-15904	Before the end, they asked him about his treasure. Roger answered the whole square: go and look for it, he had left everything in one place at sea.
-15905	The Great Pirate Era
-15906	Those words did not end a story: they started one. Since that day, thousands of pirates set sail for the Grand Line, and the scaffold still stands.
-15907	Gol D. Roger, the Pirate King, was executed here. His last words started the Great Pirate Era.
-15908	🎬 Watch the cutscene
-15909	So this is where the Pirate King died! I want to see the town from up there.
-15910	New clothes, new charts… and someone is paying for all this, right?
-15911	This shop has gunpowder, that one has rubber for my slingshot… I need to see them all!
-15912	Fresh fish from the harbor. Tonight the Merry eats like a restaurant.
-15913	Crew · Loguetown
-15914	I only have a hundred thousand berries left. Two swords that won’t break will do.
-15915	Navy sergeant
-15916	Sorry, did I step on you? Without my glasses I can’t tell anyone apart.
-15917	That swordsman carries a top-grade sword. I don’t want famous swords to end up in criminals’ hands.
-15918	Captain Smoker is watching the town. If there are pirates here, they won’t leave through the harbor.
-15919	Welcome! Swords, sabres and armour. The barrel ones are cheap… for a reason.
-15920	That boy threw the Kitetsu in the air and the sword refused to cut him. I’d never seen anything like it.
-15921	Pirate captain
-15922	Hahaha! Today the square is mine!
-15923	The fish flee when pirate ships arrive. There are many today.
-15924	Fisherwoman
-15925	They say Smoker closed the harbor. Not even fishermen leave without leave.
-15926	My grandfather watched Roger’s execution from that pier.
-15927	Vendor
-15928	Fruit, cloth and compasses! Everything a pirate needs before the Grand Line.
-15929	Pirates pay well… when they pay.
-15930	Townswoman
-15931	Loguetown is the town of the beginning and the end. Many start their voyage here.
-15932	Townsman
-15933	If you see white smoke in the street, run: it’s Captain Smoker.
-15934	When I grow up I’m going to be a pirate like Roger!
-15935	Old woman
-15936	I was in the square that day. Roger was smiling.
-15937	Passer-by
-15938	The clock tower marks the hour of every execution.
-15939	Pirate
-15940	Did you see Straw Hat’s poster? Thirty million!
-15941	Everyone who wants the One Piece passes through here.
-15942	The Navy is jumpy today. Something is going to happen in the square.
-15943	Navy guard
-15944	Hold off the Navy
-15945	You need level 600 for the Loguetown arc.
-15946	Loguetown arc
-15947	Smoker wants to catch Luffy
-15948	The Navy won this time. Talk to Luffy to try again.
-15949	Straw Hat. In my town no pirate sets sail again.
-15950	I only came to see the Pirate King’s scaffold!
-15951	Then you’ll see it from the top. White smoke!
-15952	You won the fight… but this town is mine.
-15953	Citizens of Loguetown! Behold the public execution of Straw Hat!
-15954	Zoro! Sanji! Usopp! Nami! Sorry… I think I die here!
-15955	Not a chance! Get our captain down from there!
-15956	Hold on, captain! The Navy is coming from everywhere!
-15957	The Navy surrounds the square!
-15958	Hold out for 2 minutes with your crew
-15959	This is where Roger died! And where Straw Hat dies!
-15960	Hahaha! Nobody makes it in time!
-15961	I’m going to be King of the Pirates!
-15962	Zoro: Did that lightning strike right there by luck?
-15963	Nami: A huge storm is coming! If we don’t sail now, the Navy will close the harbor.
+16176	Their attacks mark the water in red: move the ship before they land. Merry HP: 100. At 0 you sail at half speed; Usopp repairs out of combat and docking fully repairs it.
+16177	Storms: Nami tells you which way to turn. Inside it rains, the wind drags you and lightning strikes (marked in yellow). Dodge it entirely: gold and a tailwind for 3 min.
+16178	Sea Kings drop Sea King meat: Sanji cooks it into the Sea King Feast (attack, defense and speed).
+16179	Sunk: 
+16180	Navy 
+16181	pirates 
+16182	Sea Kings 
+16183	The straw hat
+16184	Luffy wants Makino to see he is keeping his promise to Shanks. Then show together that you mean it.
+16185	Visit Makino in Foosha Village
+16186	Defeat 30 marines
+16187	Win a duel against Luffy
+16188	Combined Bazooka
+16189	Kuina’s promise
+16190	Zoro tells you about Kuina and the Wado Ichimonji. He wants to know if his steel still lives up to the promise.
+16191	Score 10 or more in Cuts with Zoro (below deck on the Merry)
+16192	Ask Ipponmatsu about the Wado (Loguetown arms shop)
+16193	Win a duel against Zoro
+16194	Three-sword tornado
+16195	A letter for Kaya
+16196	Usopp wrote a letter for Kaya but he’s too embarrassed to take it himself. Will you deliver it?
+16197	Take the letter to Kaya (Syrup Village)
+16198	Score 12 or more in Aim with Usopp (below deck)
+16199	Combined fire star
+16200	The All Blue dream
+16201	Sanji wants to show Zeff he still cooks seriously aboard… with ingredients from the sea.
+16202	Talk to Zeff at the Baratie
+16203	Catch 3 fish
+16204	Cook the Sea King Feast with Sanji
+16205	Cook’s kick
+16206	Bell-mère’s tangerine trees
+16207	Nami wants to go home for a moment: Bell-mère’s tangerine grove, Nojiko and Genzo.
+16208	Visit Nojiko at the tangerine grove (Conomi Islands)
+16209	Talk to Genzo
+16210	Dodge a storm following Nami
+16211	Combined attack: 
+16212	Fill the bar by attacking and press 🤝 with 
+16213	 ashore.
+16214	Nami: tailwind
+16215	The Merry sails 10 % faster and dodged storms pay double.
+16216	No enemies nearby.
+16217	Combined attack with the crew
+16218	A fish-shaped floating restaurant is still open despite damage from a pirate fleet.
+16219	A red-nosed clown swears revenge on “some straw hat” from a lost island.
+16220	Dawn Sea fishermen urge caution: Sea Kings are coming close to trade routes.
+16221	The Navy steps up patrols in Loguetown after the latest unrest in the execution square.
+16222	A tropical storm forces Orange Town’s port to close for two days.
+16223	Wanted: two bounty hunters who “lost” their ship near the Baratie.
+16224	The Red-Haired, seen again in the Grand Line. Nobody knows where he is headed.
+16225	Syrup Village celebrates its young lady’s recovery: she is studying to become a doctor.
+16226	Dawn Sea News · day 
+16227	Your bounty: 
+16228	Highest in your crew: 
+16229	 Navy, 
+16230	 pirates, 
+16231	 Sea Kings
+16232	Arcs completed: 
+16233	The News Coo brought the newspaper! Read it in Lupa › Crossovers › Newspaper.
+16234	Crew quests
+16235	Each crewmate has a quest (ask them once they are in your crew). The golden arrow takes you to the island of each step.
+16236	Reward: combined attack “
+16237	Reward: the Merry sails 10 % faster and dodged storms pay double.
+16238	Combined attack: hitting enemies in the Dawn Sea fills the 🤝 button’s bar (30 hits). If a crewmate with a combo follows you ashore, press it (or the C key): a big area hit together (×7-9 your attack; bosses ×0.6).
+16239	Newspaper
+16240	A News Coo brings the newspaper once a day while you are in the Dawn Sea with your crew.
+16241	No newspaper has arrived yet.
+16242	Slip-Slip Mirror
+16243	Alvida’s hand mirror. They say whatever it reflects slips away.
+16244	Crocus’s gift at Twin Cape. In the Grand Line compasses don’t work: the Log Pose points from island to island. The Ventisca hasn’t painted the Grand Line yet.
+16245	Thousand-year dragon scale
+16246	The thousand-year dragon shed it when saying goodbye to Apis. It shines like the sea at dawn.
+16247	Alvida (Slip-Slip)
+16248	Rematch: Alvida with the Slip-Slip Fruit
+16249	You need level 610.
+16250	Who is the most beautiful in all the seas? Now even punches slide off my skin!
+16251	Alvida · Slip-Slip Fruit
+16252	When she shines, hits slide off: wait until she gets dizzy after charging.
+16253	Slips!
+16254	Dizzy!
+16255	Alvida defeated again!
+16256	Slip-Slip
+16257	Captain Nezumi
+16258	Talk about Nezumi
+16259	Since Nami hit him with her staff, Nezumi hasn’t set foot in the grove again.
+16260	Nezumi is back at the grove
+16261	Chu chu chu! Arlong’s money belongs to the Navy. Confiscated!
+16262	Nezumi returns to Cocoyasi
+16263	Defeat his marines and Nezumi.
+16264	Nezumi flees with a bump
+16265	gold · Nami’s bounty rises
+16266	Nami: “And don’t you dare touch Bell-mère’s tangerine trees again!”
+16267	Wanted pirate
+16268	You already have a job: 
+16269	Johnny: That’s it for today, boss! We’ll have more posters tomorrow.
+16270	Seen near 
+16271	Bounty hunting job
+16272	today
+16273	Bounty hunters? Ha! My head is worth more than you think.
+16274	captured
+16275	gold · Johnny and Yosaku keep their share
+16276	Reverse Mountain
+16277	The currents of the four seas run up the mountain and meet at the top. The Going Merry climbs with them, upstream, into the sky… and falls down the other side: the Grand Line.
+16278	Twin Cape
+16279	At the foot of the mountain, an enormous whale slams its head against the rock. Crocus, the lighthouse keeper, says it has been waiting fifty years for some pirates who promised to come back.
+16280	Laboon rams the Merry: fire with the sword button to calm it and move the ship away from its blows.
+16281	Luffy paints his crew’s flag on its head: “When we sail around the Grand Line, we’ll come back to fight again. So stop hitting the mountain.” Laboon cries… and waits.
+16282	Crocus gives you a Log Pose: in the Grand Line the compass is useless. You can now sail that sea and return, although its first islands are still to come.
+16283	Laboon awaits your return
+16284	gold · Log Pose
+16285	Girl from Warship Island
+16286	Thank you for helping me!
+16287	A girl on a raft is calling for help! The Navy is chasing her. Escort her by sinking their ships.
+16288	The Navy caught Apis’s raft… She’ll try again another day.
+16289	Warship Island
+16290	Apis takes you to her island. Ryuji, the thousand-year dragon, waits there, old and tired: he wants to return to the Lost Island of dragons. Apis doesn’t want the Navy to find him first.
+16291	With the Navy sunk, Ryuji takes flight one last time toward the horizon. Before leaving, he drops a shining scale at the feet of Apis… and her new friend.
+16292	Ryuji flies free
+16293	gold · Thousand-year dragon scale
+16294	More Dawn Sea arcs
+16295	Alvida rematch (lv. 618): talk to Alvida at the Loguetown pier (after beating her on her galleon). When she shines (“Slip-Slip”), 70 % of hits slip off; after charging she is dizzy for 2.5 s and takes 50 % more. First time: 150,000 gold and the Slip-Slip Mirror (accessory).
+16296	Nezumi (lv. 606): talk to Nojiko in Conomi after beating Arlong. Defeat his marines and Nezumi: 120,000 gold and Nami’s bounty rises.
+16297	Johnny and Yosaku (Baratie and Conomi): 3 jobs a day. The arrow takes you to the wanted pirate’s island; it appears when you get close. Gold by your level.
+16298	Reverse Mountain (after the Loguetown arc): sail the Merry to the far south-east of the sea. Calm Laboon with cannon fire. Reward: Log Pose and 250,000 gold. The Grand Line now has a navigable sea and a return route, with no islands yet.
+16299	Warship Island (after Arlong): while sailing, Apis’s raft sometimes appears, chased by the Navy. Sink 3 ships before they sink the raft. Reward: Thousand-year dragon scale and 180,000 gold.
+16300	Piece of Buggy’s map
+16301	A piece of the treasure map Buggy stole. Nami can read it: ask her and the arrow will take you to the ✗.
+16302	A piece of Buggy’s map! Nami can read it.
+16303	You already have an open map: 

@@ -1,132 +1,171 @@
-16636	Come here, navigator of my heart ♥
-16637	That’ll cost you 10,000 berries.
-16638	Excuse me? Get back to your missions.
-16639	Not now, a storm is coming.
-16640	You already told me that… cash it in another day.
-16641	I love you too ♥ …and I won’t charge you for saying it.
-16642	Tangerines on the stern tonight?
-16643	Here, for the road… and 5,000 berries. Don’t get used to it ♥
-16644	Romance with Nami
-16645	Talk to Nami (aboard, in the Merry’s dining room or when she comes ashore with you) and choose "Relationship ♥".
-16646	The whole couple system: chat, flirt, gifts (she loves jewels, treasure and rings; likes tangerines, cakes and flowers), hug, kiss, hand-in-hand walk, couple with a Promise Pendant, living at your house, wedding with a Wedding Ring, dinner, dance and anniversary.
-16647	Children: at your house with a crib, with 9 hearts of love. They mix your hair, eyes and skin with Nami’s (orange hair, brown eyes).
-16648	In the Dawn Sea she already sails with you: the hand-in-hand walk and the wedding happen on dry land (the world or your house).
-16649	Love 
-16650	married
-16651	partner
-16652	Crimson Hat with Goggles
-16653	Off-Shoulder Double Top
-16654	Tattered Layered Skirt
-16655	Laced Thigh-High Boots
-16656	Tattered Crimson Cape
-16657	Morwenna, gothic seamstress (Albor) · Crimson Witch
-16658	Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village
-16659	Max level.
-16660	for level 
-16661	monsters of your level
-16662	Take me (arrow)
-16663	Look in 🔍 Magnifier › Enemies for your level; if there are none on this map, travel to the zone above.
-16664	Armour
-16665	you already have 
-16666	in your bag: equip it (Bag › Equip).
-16667	Smithing level 
-16668	def 
-16669	no materials
-16670	Missing 
-16671	see the Magnifier
-16672	You wear the best Forge armour for your level.
-16673	Forge the one for your level at the Forge (Albor Village):
-16674	Your armour
-16675	Take me to the Forge
-16676	Trees respawn in 5 s: stay in a grove of your tier and go from one to the next.
-16677	High-tier logs are used for houses, boats, furniture and the sea armours.
-16678	Veins of your tier give more experience than low ones. If the arrow sends you far, your pickaxe can’t handle the near ones yet.
-16679	Ores are used at the Forge (weapons, armour and tools) and in Jewelcrafting.
-16680	In the Dawn Sea you can fish from any shore or from the ship; half the time a Dawn fish bites if your level is enough.
-16681	Fish are sold, cooked (food buffs) and some are asked for in board orders.
-16682	Kael’s board job orders give extra experience, and each mastery rank raises the cap by 10 levels (up to +30).
-16683	Trees
-16684	Veins
-16685	caught all over the Dawn Sea
-16686	8 per island on 
-16687	job 
-16688	character 
-16689	of tier 23-25
-16690	They respawn in 5 s.
-16691	up to 
-16692	with mastery
-16693	Your level: 
-16694	next: 
-16695	Mastery
-16696	What do I do now? (6.33)
-16697	⚔ To level up: how much experience you need, how many monsters of your level that is and where they are, with ➜ Take me (golden arrow).
-16698	🛡 Your armour: the best you can forge at the Forge for your level and class in each slot, its materials (have / need) and gold, with an arrow to the Forge and to where the missing material is.
-16699	⚒ Woodcutting, Mining and Fishing: cap 130 and up to 160 with the 3 masteries; your level’s resource and the next, which tool is missing, the Dawn Sea trees, veins and fish (tier 23-25) and a tip.
-16700	Accessory
-16701	Neck
-16702	Head (armour)
-16703	worn now: the curse is active
-16704	not worn: it does not affect you
-16705	duplicates sell for 
-16706	It is in your bag: when you equip it, it will offer a pact.
-16707	You don’t have it yet.
-16708	Purified: +15% attack, no price.
-16709	Dominated: +35% attack, no price.
-16710	dominated 
-16711	Equipped with no pact.
-16712	Cursed items and weapons
-16713	How they work
-16714	They give great power for a price. The curse is NOT permanent: it only counts while you wear the item. Take it off in your Bag (or put another item in that slot) and it’s gone. You can wear all 3 at once, each in its slot, and stack the 3 curses.
-16715	How they drop
-16716	When you defeat ghosts, the Cursed Fog spectres (world phenomenon) or any boss: 2% chance (8% for bosses). One of the three at random, and it can repeat. The helmet is a tier-15 head armour: it counts as a helmet.
-16717	cursed weapon of your class
-16718	From level 120: dropped by bosses (5%) and ghosts (0.4%). When equipped it offers a pact: Flesh (+45% attack, −30% defence), Silence (+40% attack and life steal, one skill sealed) or Wrath (+50% attack, enemies spot you earlier and hit 20% harder). After 200 defeated enemies you dominate the curse (+35% with no price), or the Oracle Ysolde purifies it for 50,000 gold (+15% with no price).
-16719	Your weapon: 
-16720	Cursed items
-16721	 · See ▦ Shortcuts › ☠
-16722	Cursed Ring (accessory, +35% attack / −20% HP), Bloody Necklace (neck, +25% crit / you lose HP in combat) and Void Helm (helmet, +60% defence / −15% speed).
-16723	They drop from ghosts, Cursed Fog spectres or bosses (2%, bosses 8%). The curse only counts while worn; take them off like any gear, and you can wear all 3.
-16724	Cursed weapons of your class (level 140): from level 120, bosses 5% and ghosts 0.4%. A pact when equipped, dominated with 200 enemies or purified by the Oracle Ysolde (50,000).
-16725	All in ▦ Shortcuts › ☠, with how many you have and which you wear.
-16726	in season: grows twice as fast and gives one more
-16727	out of season: grows at half speed
-16728	What do you plant?
-16729	Farming level 
-16730	Those needing a higher level show 🔒: raise it by harvesting.
-16731	Farming 
-16732	Dawn Sea: 8 per island on Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village (respawn in 5 s)
-16733	Poor
-16734	Excellent
-16735	quality 
-16736	Normal quality
-16737	Enemy damage and armour quality
-16738	Since 6.35 enemies of your level really hurt: monsters ×1.6, bosses ×1.8 and super bosses ×2.2 (ramps up from level 15 to 60). Use your heal, shield and defence skills, potions and dodging.
-16739	Every armour you get has a quality: Poor (12%, −5%), Normal (77%), Good (10%, +8%) or Excellent (1%, +15%) to its defence and HP. It shows in the bag with a coloured dot and in its details.
-16740	Real cost with your mana: 
-16741	You recover {p}% of your max HP and gain +20% defence for 8 s.
-16742	For 25 s: +{defP}% defence.
-16743	Mana and skills (6.36)
-16744	Each class skill costs its usual amount or a % of your max mana based on its cooldown, whichever is higher: 9 s ≈ 3%, 30 s ≈ 11%, 60 s ≈ 22%. Casting them all as soon as they are ready costs a bit more than you regain in combat: choose. Out of combat mana comes back faster.
-16745	Each skill’s card shows the real cost and the bar greys it out if you can’t afford it.
-16746	Archer: Forest Spirit heals more, recharges sooner and gives +20% defence for 8 s. Mage: Arcane Shield and Frost Armour protect more.
-16747	Since 6.37 mana regenerates faster: 1.45% per second in combat and 4% out of combat. As cost and regen are a % of your max mana, you don’t need Intelligence to cast more skills.
-16748	Dawn Graveyard · your family’s graves
-16749	The golden arrow leads to the grave of 
-16750	 (Dawn Graveyard, south of Albor). It is also on the Map.
-16751	Go to the Graveyard
-16752	On the Map (Lands of the Bound) there is a «Dawn Graveyard» category with the entrance and each relative’s grave († name). When someone passes away, the golden arrow leads to their grave; the family tree has «Go to the Graveyard».
-16753	passed away today
-16754	1 day ago
-16755	 days ago
-16756	Born 
-16757	died 
-16758	We miss you every day.
-16759	Thank you for everything you gave us.
-16760	Rest, you are home now.
-16761	Your thread is still with us.
-16762	Someday we will meet again.
-16763	I’m sure they heard you.
-16764	A few words for 
-16765	Or write your own (max 60 letters):
-16766	Your words…
-16767	Say
+17097	🍇 New Year (day 1 of the first month): Grandma Carmen gives the twelve lucky grapes in the square of Spain (+2 reputation).
+17098	🍳 Cooking contest: on Sundays 10:00-18:00 the judge waits by each city's square. Present your best dish from the bag against 3 cooks: 1st, 2nd or 3rd place give gold and reputation. Once a week.
+17099	🐾 With your pet by your side, chopping, mining, fishing or gathering sometimes brings one more. 📚 Logbook › Codex: fish, flowers and dishes.
+17100	Christmas hot chocolate in Lima, North Lima, Trujillo and Cusco (9:00-20:00).
+17101	The twelve grapes in the square of Spain.
+17102	Cooking contest in the squares (10:00-18:00).
+17103	Dye
+17104	Wear a cosmetic in this slot to dye it.
+17105	Hangers
+17106	pieces
+17107	Not enough gold for the dye.
+17108	Outfit saved on hanger 
+17109	Fashion judge
+17110	Saturday runway
+17111	Fashion is saying who you are without a word.
+17112	Saturday afternoons, to the runway!
+17113	All black
+17114	White and light
+17115	Natural green
+17116	Passion red
+17117	Sky and sea blue
+17118	Warm tones (orange and yellow)
+17119	Purple and pink
+17120	Walk the runway · theme: 
+17121	Wear some cosmetics from the Wardrobe and come back: today's theme is «
+17122	Your score: 
+17123	 · models: 
+17124	You won the runway! 
+17125	 gold. Tip: wear pieces in the theme colour (dye counts too).
+17126	Fashion runway, dye and hangers
+17127	💃 Runway: on Saturdays 16:00-20:00 the fashion judge waits by each city's square (except Machu Picchu). Each week has a colour theme; the more cosmetic pieces of that colour you wear, the more points. You compete against 3 models: gold and reputation, once a week.
+17128	🎨 Dye: Wardrobe › Cosmetics, pick the slot and a colour (5,000 gold). If you change the piece, the dye goes away. Only you see it. 👔 Hangers: save up to 3 outfits and wear them with one tap.
+17129	This week's theme: 
+17130	Fashion runway in the squares (16:00-20:00) · theme: 
+17131	Treasure floor
+17132	Merchant floor
+17133	Trap floor: dodge for 15 s!
+17134	Tower Merchant
+17135	Only takes stones
+17136	Up here gold is worthless. Stones are not.
+17137	Come in! I trade stones.
+17138	You need more stones. Come back with more.
+17139	Deal!
+17140	Your Reflection
+17141	Do you recognise yourself?
+17142	Your Reflection stepped out of the mirror!
+17143	Special floors (not online): 💰 treasure (stones without fighting), 🛒 merchant (trades stones for a Phoenix Feather or a Superior Stone) and ⚠ trap (dodge for 15 s). Every 100 floors, besides the boss, 🪞 Your Reflection appears, with your own look.
+17144	Have dinner at their place
+17145	So glad you came! Sit down, the soup is hot. Take this for your family.
+17146	Return the visit
+17147	When neighbour Marta or Tomás visits you at home, for the next 3 days they wait for you 18:00-21:00 by the square of any city. Talk to them and have dinner at their place: full HP and mana, +8 friendship, +2 reputation and food to take home.
+17148	You have a pending visit: 
+17149	Ahora no tienes visitas pendientes.
+17150	No pending visits right now.
+17151	 is waiting for you for dinner (18:00-21:00, by the square of any city).
+17152	an attack
+17153	something you didn't see coming
+17154	Defeated by: 
+17155	last hit 
+17156	It's a boss: stay out of red zones and bring potions.
+17157	It was higher level than you: level up or improve your gear.
+17158	Improve your defence (armour, upgrade stones) or dodge with the runner.
+17159	Check your gear at the smithy.
+17160	Falls
+17161	You haven't fallen since version 6.55. Keep it up!
+17162	Your last 10 falls: what defeated you and a tip.
+17163	you: Lv. 
+17164	Defence
+17165	Crit
+17166	Same as what you wear
+17167	If you wear it
+17169	Tree ahead: tap the 🪓 slot on the bottom bar to chop logs.
+17170	Ore vein: tap the ⛏ slot on the bottom bar to mine with your pickaxe.
+17173	Hide legend
+17174	Arcane guard
+17175	Forest instinct
+17176	Less damage from monsters and bosses (not in PvP)
+17177	This is how you looked that day
+17178	Aunt Luma
+17179	Night market · food
+17180	Fresh skewers under the lanterns!
+17181	Merchant Ossi
+17182	Night market · materials
+17183	What costs double by day is a bargain at night.
+17184	Grandma Fen
+17185	Night market · potions
+17186	Full-moon potions, dear.
+17187	Pía
+17188	Egg hunt
+17189	The valley hens have hidden their eggs again!
+17190	Master Ilse
+17191	Archery
+17192	Breathe, read the wind and release.
+17193	Bjorn
+17194	Sled on the lake
+17195	The track is icy and fast today!
+17196	Captain Brea
+17197	Village defence
+17198	If the gate falls, Albor falls.
+17199	Gardener Tomé
+17200	Shifting maze
+17201	My maze is never the same twice.
+17202	Astronomer Celio
+17203	Shooting stars
+17204	Every falling star brings a wish.
+17205	Painted egg
+17206	From the Albor Valley egg hunt.
+17207	Golden egg
+17208	Prize for finding all 8 eggs in one day.
+17209	Star fragment
+17210	Falls with shooting stars at night. The Albor astronomer trades them for wishes (5).
+17211	Little rascal
+17212	Lantern thief
+17213	You can't catch me!
+17214	They are stealing our lanterns! Catch the rascals
+17215	 (done today: small prize)
+17216	Stop, thief!
+17217	Five rascals with lanterns. They run from you: corner them against the stalls. When they get tired they slow down.
+17218	/5 lanterns recovered
+17219	 · the stalls give you a Golden egg
+17220	Hunt for eggs
+17221	8 eggs hidden around the valley. The radar on top tells you if you are close. 3 minutes.
+17222	🔥 Hot!
+17223	♨ Warm
+17224	❄ Cold
+17225	 eggs
+17226	Shoot 10 arrows
+17227	The sight sweeps back and forth: tap ⚔ when it crosses the target. Watch the wind.
+17228	Miss!
+17229	arrows
+17230	 · new best!
+17231	 (more than 3 rounds today)
+17232	Sled on the frozen lake
+17233	Frozen lake
+17234	Joystick: lane. ⚔: run and push. At the blue line you let go. Run behind it and tap ⚔ to sweep.
+17235	Let go!
+17236	sleds
+17237	pick a lane and ⚔
+17238	⚔ to push!
+17239	⚔ sweeps the ice
+17240	Defend the gate (4 waves)
+17241	Defend Albor!
+17242	Monsters go for the gate. If they reach it, they hit it. Between hits, ⚔ next to the gate repairs it. Hold out for 4 waves.
+17243	Albor is safe!
+17244	Gate at 
+17245	The gate fell
+17246	Try again with Captain Brea.
+17247	Enter the maze
+17248	Reach the chest in the centre. The walls move every 25 seconds. 3 minutes.
+17249	The walls move!
+17250	shift in
+17251	You reached the centre!
+17252	Time is up
+17253	A shooting star fell nearby! Look for the glow.
+17254	Open a meteor shower (5 fragments)
+17255	I need 5 star fragments. They fall at night near you, anywhere in the world.
+17256	Meteor shower!
+17257	The stars bounce and roll when they land. Catch as many as you can in 40 seconds!
+17258	 · 2 fragments
+17259	The time capsule no longer exists: you get back what you buried with the +50% (
+17260	 gold).
+17261	Night market: rascals (20:00-2:00)
+17262	Astronomer: meteor shower (at night)
+17263	World activities
+17264	🏮 Night market rascals (20:00-2:00, by the Albor square): talk to a stall and five rascals run off with lanterns. They flee from you; if you chase them long they get tired and slow down. Corner them against the stalls and touch them. 75 s.
+17265	🥚 Egg hunt (Pía, Albor): 8 eggs around the valley in 3 minutes; the radar says cold/warm/hot. The first of the day gives gold per egg and, with all 8, a Golden egg.
+17266	🏹 Archery (Master Ilse, north of Albor): 10 arrows at moving targets at 3 distances. The sight sweeps: tap ⚔ as it crosses the target and mind the wind.
+17267	🛷 Sled on the frozen lake (Bjorn, Frozen Peaks waystone): joystick for the lane, ⚔ to run and each tap pushes harder; at the blue line you let go. Run behind and tap ⚔ to sweep the ice (it slows less). 3 sleds; they can knock each other. Target: 10, 6 or 3 points.
+17268	🛡 Village defence (Captain Brea, south gate of Albor): 4 waves of monsters of your level go for the gate. Between hits, ⚔ next to the gate repairs it. If it reaches 0, you lose.
+17269	🌀 Shifting maze (Gardener Tomé, Whispering Forest): reach the chest in the centre in 3 minutes; the walls move every 25 s. The faster you arrive, the more gold.
+17270	🌠 Shooting stars: at night, in the world, a star sometimes falls near you; run to the glow to take the Star fragment. With 5, Astronomer Celio (Albor, at night) opens a 40 s meteor shower: the stars bounce and roll when they land; catch as many as you can.

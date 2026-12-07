@@ -1,108 +1,176 @@
-11841	Ignaroth's embers
-11842	Ignaroth was a Winged One before the Seal twisted him. His fire left embers in his lair. Defeat Ignaroth and gather 8 Ignaroth's Embers (not used yet: they are the ritual offering).
-11843	Gather 8 Ignaroth's Embers
-11844	When you defeated him, his ember did not go out: it stayed in your thread, asleep.
-11845	To wake it I need more of his fire. Ignaroth rises again in his volcano every so often: it is an echo, not him. Bring me 8 embers.
-11846	Ignaroth, the Crimson Dragon, drops 1 or 2 embers each time you defeat him.
-11847	Still warm. Good.
-11848	Scales for the thread
-11849	So the ember does not burn you from the inside, Corvel will weave the thread with dragon scales: bring 20 Scales and 5 Rune Crystals.
-11850	Bring 20 Dragon Scales
-11851	Bring 5 Rune Crystals
-11852	A Winged One's fire does not fit in a human thread just like that. It has to be lined.
-11853	Scales from the dragon itself and rune crystal to tie the knots.
-11854	Ignaroth drops the Scales (6 per victory); Rune Crystal comes from level 7 mining veins.
-11855	Ready. Whenever you like, we will do the ember ritual (talk to me again).
-11856	Nilo is looking for you in Albor: an ember glows on your page of the Book.
-11857	Ember ritual (Half-Dragon)
-11858	First finish Corvel's quest «Scales for the thread».
-11859	1. Level 300 and the Broken Veil story up to Oren (quest «vr2»).
-11860	2. Corvel (Hollow Tower, Broken Veil): quest «The Hooded One of the Tower», 6 Withered Blue Roses from the Knights of the Roses.
-11861	3. Blood ritual: 8 Lunar Fangs + 200,000 gold.
-11862	Fenrik, the Old Wolf, has guarded the Veil's crack for centuries. The Broken Veil's wolves carry in their fangs a wild thread that follows the moon; Corvel ties it to yours and lets you run with them.
-11863	1 and 2. Same as the wolf: level 300 and the Blue Roses quest with Corvel.
-11864	3. Blood ritual: 8 Spectral Essences + 200,000 gold.
-11865	The Veil gathers the broken threads of those who fall. Spectral Essences are bits of those threads; with them your thread learns to let go a little, like souls, and you can pass through what touches you.
-11866	3. Blood ritual: 8 Lunar Bloods + 200,000 gold.
-11867	Under the Broken Veil's Smiling Moon the night never ends. Lunar Blood keeps that night; Corvel ties it to your thread with a strong knot so the silence does not swallow you, and lets you drink from it.
-11868	1. Reach level 450: Nilo (Albor) tells you. Quest «An ember that will not go out»: talk to Corvel.
-11869	2. Quest «Ignaroth's embers»: defeat Ignaroth and gather 8 Ignaroth's Embers.
-11870	3. Quest «Scales for the thread»: 20 Dragon Scales and 5 Rune Crystals.
-11871	4. Ember ritual with Corvel: the 8 Embers + 200,000 gold. You can only have one transformation (the Clean Blood Potion removes the one you have).
-11872	Ignaroth was a Winged One and forged the Ember Blade before a Seal fragment twisted him into the Crimson Dragon. When you defeated him, his ember did not go out: it fell asleep in your thread, the empty thread the last Weaver kept. Corvel wakes it and lines it with scales so it does not burn you. That is why the dragon takes your hair colour: the fire is his, but the thread is yours.
-11873	How it adds up: each form's percentage is fixed and does not grow (for example, the dragon always gives +32% attack). But it applies on top of your stats: if you get better armour, a better sword, accessories or level up, your strength rises and that +32% is calculated on the new value. It does not count in PvP duels.
-11874	New: Half-Dragon (level 450). Pick it in the list to see the steps.
-11875	How to get it
-11876	Offering
-11877	Why (story)
-11878	How it adds up
-11879	 to transform
-11880	You have it
-11881	Corvel's quest
-11882	Form saved: you can switch any time in 🌀 Transformations.
-11883	Every form you get is kept. Choose which to use in 🌀 Transformations.
-11884	Ritual: get another form
-11885	Four-legged dragon
-11886	Tap 🐉 again: four-legged dragon
-11887	Tap 🐉 again to change back
-11888	+16% attack
-11889	Nilo and Corvel quests (Magnifier › Subraces) and the ember ritual: 
-11890	Blood ritual with Corvel in the Broken Veil (after the Blue Roses quest). Offering: 
-11891	saved
-11892	Use this form
-11893	in use
-11894	Take it off
-11895	Every form you get stays saved: choose which to use. Each keeps its rank. Locked ones come from Corvel (Magnifier › Subraces).
-11896	Your saved forms
-11897	Every transformation you get (wolf, ghost, vampire and dragon) stays saved forever. In 🌀 Transformations you choose which to use; each keeps its own skill rank.
-11898	To get the ones you are missing, talk to Corvel: «Ritual: get another form». The Clean Blood Potion only takes off the form you are wearing.
-11899	Dragon: normal → Hybrid Form (scales on the skin and big wings, +16% attack) → four-legged dragon (+32%). The wolf also has its four-legged form.
-11900	Hybrid 2.0 unlocks with the dragon form at rank 
-11901	Dragon Hybrid 2.0
-11902	+26% attack · tap 🐉 again: four-legged dragon
-11903	Tap 🐉 again
-11904	+26% attack
-11905	Hybrid 2.0
-11906	Horns, scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP and +3% crit. Hybrid: scales on the skin and big wings, +16% attack. Hybrid 2.0 (rank 5): scales on the whole face, body and torso, fangs and crest, +26% attack. Dragon: four-legged winged dragon that breathes fire, +32% attack, +15% defense, +15% HP and +12% speed. Level 450.
-11907	5. Dragon Hybrid 2.0: use the dragon form and defeat enemies while transformed until its skills reach rank 5. Then tap 🐉: normal → hybrid → hybrid 2.0 → dragon.
-11908	Unlocks with Half-Dragon at rank 5 (it rises by defeating enemies while transformed; see the rank in 🌀 Transformations).
-11909	Scales on the whole face (blended with your skin), body and torso, glowing eyes, fangs, a spiked crest and long horns, all in your hair colour. Keeps the hybrid's big wings.
-11910	+26% attack (20% more than Half-Dragon), +10% HP and +8% defense, on top of your stats: better gear gives more.
-11911	Sakura
-11912	Great Wave
-11913	Tokyo Neon
-11914	Red lantern
-11915	Hanabi
-11916	Golden koi
-11917	Golden dragon
-11918	Shiba inu
-11919	Japanese pet (bike courier, level 30).
-11920	White kitsune
-11921	Sacred shrine fox (temple gardener, level 30).
-11922	Tanuki
-11923	Mischievous Japanese raccoon dog (takoyaki cook, level 30).
-11924	Maneki-neko
-11925	Lucky cat (fireworks master, level 30).
-11926	Japanese crane
-11927	Red-crowned crane (boat fisher, level 30).
-11928	Nara deer fawn
-11929	Take it to the stable to raise it: it will be your mount.
-11930	Kirin talisman
-11931	Take it to the stable: it awakens the golden kirin, your mount.
-11932	Nara deer
-11933	Golden kirin
-11934	Gold, job experience, +0.1% defense and +0.1% crit, and Japanese rewards: portrait frames, pets and mounts.
-11935	 (Logbook › Frames)
-11936	 (Pets tab)
-11937	 (take it to the stable)
-11938	You stand behind the 9-hole griddle and move over it. ⚔ on an empty hole: pour the batter. When it glows yellow, ⚔ to flip it. When it glows golden, ⚔ to put it on the plate. Too slow and it burns (⚔ to clean it). Each customer orders 6 or 8 balls: serve them before they get tired.
-11939	Stand on a hole
-11940	Not yet
-11941	Griddle time!
-11942	⚔: batter → flip (yellow) → plate (golden).
-11943	Oishii! +
-11944	I'm leaving…
-11945	 happy customers
-11946	A well-launched hanabi is remembered all summer. The right colour, in the right tube.
-11947	By the river there are 5 tubes and 3 shell crates (red, green and blue). The glowing tube asks for a colour (shown above it). Take a shell of that colour from its crate with ⚔, run to the tube and ⚔ to load and light it before it fades. The right colour is worth double. It looks best at night.
-11948	Ese tubo no brilla
+12137	Frost ritual (Ice Guardian)
+12138	Hilde's quest
+12139	1. Level 450: Nilo (Albor) tells you. Quest «Frost in the Book»: talk to Hilde by the Frozen Grotto (Frozen Peaks).
+12140	2. «A cold with no owner»: 8 Frost Cores from the Frost Golem (1-2 per victory).
+12141	3. «The winter crown»: defeat the Eternal Winter King (Frozen Grotto) and bring 20 Eternal Ice and 5 Rune Crystals.
+12142	4. Frost ritual with Hilde: 8 Frost Cores + 200,000 gold.
+12143	5. Tap ❄: Half → Ice Form (+16%) → Crystal Form 2.0 (+26%, rank 5) → Full form (+32%). As strong as the dragon.
+12144	The Frost Golem was one of the seven guardians: the Seal fragment twisted it. When you defeated it, its cold was left without an owner under the Frozen Peaks; part of it became the Winter King and his snowmen, and part fell asleep in your thread. Hilde, of the Dawn Watchers, ties that cold to you with ice that never melts: you are not a golem, you are the one who keeps the cold so it protects instead of freezing.
+12145	Ice Guardian transformation
+12146	Forms with fur, scales or crystals (wolf, dragon and ice) show over your clothes, armour or cosmetic.
+12147	Could not reach the guild server. Check your wifi or data.
+12148	Your guild no longer exists.
+12149	You are no longer in that guild.
+12150	The tag is 2-4 letters or numbers.
+12151	Creating a guild costs 
+12152	You founded your guild!
+12153	Guild founded!
+12154	That guild is full.
+12155	You joined the guild!
+12156	joined the guild.
+12157	You left the guild.
+12158	You do not have that much gold.
+12159	 guild experience
+12160	donated 
+12161	The guild reaches level 
+12162	% experience and +
+12163	% gold from monsters
+12164	Guilds work online: connect to the internet (wifi or data) to create, search or join one.
+12165	Search guild…
+12166	members
+12167	No guilds yet. Found the first one!
+12168	Found a guild
+12169	Tag
+12170	Found guild
+12171	Members
+12172	Nobody has written yet.
+12173	Write to the guild…
+12174	Donate gold to level up the guild (10 gold = 1 experience). Each level gives every member +1% experience and gold (up to 10%). Your tag shows next to your name online.
+12175	Donate 
+12176	You donated: 
+12177	Leave the guild
+12178	Guilds
+12179	Refresh
+12180	Leave the guild?
+12181	Online guilds
+12182	▦ Shortcuts › 🛡 Guilds. They work with internet (wifi or data): offline it tells you.
+12183	Found a guild (
+12184	 gold: name, tag and emblem) or search for one and join (up to 
+12185	 members).
+12186	Donate gold to raise its level: each level gives everyone +1% monster experience and gold (up to 10%). Guild chat and member list. Your tag shows next to your name online.
+12187	Snow strengthens your ice: +10% damage
+12188	The sun strengthens your fire: +10% damage
+12189	The storm strengthens your lightning: +10% damage
+12190	Rain strengthens your water: +10% damage
+12191	Ember Drake
+12192	Your form reached rank 10: new mount (Mount button).
+12193	Bounty Hunter
+12194	Every day I hang three posters. Beasts that have grown too strong: someone has to stop them.
+12195	Hunter marks are worth more than gold. Ask me what I give for them.
+12196	Wanted: 
+12197	You found your target: 
+12198	Bounty claimed!
+12199	 gold · +1 hunter mark
+12200	«Wanted» frame
+12201	Pet: Hunting falcon
+12202	Hunter hat
+12203	Mount: Hunter's steed
+12204	Wanted
+12205	Champion guild
+12206	Hunting falcon
+12207	Vera's falcon keeps you company (12 hunter marks).
+12208	Vera the hunter (25 marks)
+12209	Hunter's steed
+12210	Earn 15 hunter marks with Vera.
+12211	Guild Champion
+12212	Win a weekly guild war.
+12213	«Wanted» posters
+12214	Three targets a day, stronger than normal. Accept the poster and follow the red arrow; defeat it to claim gold, experience and a hunter mark.
+12215	Reward: 
+12216	Accepted
+12217	Hunter marks: 
+12218	Redeem
+12219	Poster accepted: follow the red arrow.
+12220	Andean condor
+12221	Vicuña
+12222	Hummingbird
+12223	Spectacled bear
+12224	Andean cock-of-the-rock
+12225	Viscacha
+12226	Andean fox
+12227	Baby llama
+12228	White puma (rare)
+12229	Golden condor (rare)
+12230	A hummingbird fluttering beside you (photographer, level 30).
+12231	Golden Condor Feather
+12232	Prize for completing the wildlife album. Take it to the stable: the golden condor will be your flying mount.
+12233	Golden condor
+12234	The mountain is full of life… if you know how to get close without scaring it.
+12235	You enter the wildlife zone. Animals move in the grass (you will see «?» when close). Approach slowly (soft joystick): if you run, they flee. When the animal is in the viewfinder, press ⚔ for the photo: closer and centred = better photo. 4 photos per outing. Each new species goes to your album (10 species, 2 rare). Rewards: frame, hummingbird, title, and when the album is complete, the golden condor.
+12236	Machu Picchu wildlife zone (between the ruins and Aguas Calientes)
+12237	Photo safari!
+12238	Approach the animals slowly and press ⚔ with the viewfinder on them.
+12239	Blurry photo…
+12240	New!
+12241	 photos
+12242	new: 
+12243	Golden Condor Feather: take it to the stable.
+12244	Condor Eye
+12245	Raise the Wildlife photographer job to level 50.
+12246	Wildlife album
+12247	No photo
+12248	Complete the album for the Golden Condor Feather (flying mount).
+12249	See my wildlife album
+12250	Family stew
+12251	Kids' cake
+12252	Grandma's soup
+12253	Family feast
+12254	Cooked at home with your family. 
+12255	 for 30 min (stronger than normal food).
+12256	Cook with your family
+12257	You need your partner or your kids at home to cook as a family.
+12258	Stir
+12259	Oven
+12260	Serve
+12261	Family cooking!
+12262	Go to the glowing station and press ⚔ in time. Your family helps you.
+12263	Delicious! 
+12264	 · in your bag
+12265	It burnt…
+12266	Next time. 
+12267	Defeat 300 monsters together
+12268	Defeat 1,500 monsters together
+12269	Defeat 10 bosses together
+12270	Defeat 40 bosses together
+12271	Your guild won the weekly war!
+12272	«Champion guild» frame, Guild banner and 500,000 gold.
+12273	Champion guild banner
+12274	Weekly guild war (winners)
+12275	The hall needs internet.
+12276	Hall of 
+12277	Tap the ＋ spots to decorate and the board for missions.
+12278	Could not reach the guild.
+12279	Guild board
+12280	Decorate the hall
+12281	What you place is seen by every member. Paid with your gold.
+12282	Place
+12283	Offline
+12284	decorated the hall: 
+12285	This week's missions: the monsters and bosses every member defeats count. When one is done, each member claims their reward.
+12286	Guild war (this week)
+12287	Points: 1 per monster and 25 per boss. On Monday the first wins: «Champion guild» frame, Banner and 500,000 gold for every member.
+12288	No points yet this week.
+12289	Last week's winner: 
+12290	Go to the hall
+12291	Missions and war
+12292	New in 5.48
+12293	🛡 Guild hall: Shortcuts › Guilds › «Go to the hall». Decorate the ＋ spots together and check the board: shared weekly missions (monsters and bosses) and the guild war. The week's winner gets a frame, banner and 500,000 gold.
+12294	❄🐉 Mounts: Frost Wolf (Ice Guardian at rank 10) and Ember Drake (dragon at rank 10).
+12295	📷 Wildlife photographer job in Machu Picchu: approach animals slowly and take the photo with ⚔. Album of 10 species (2 rare); complete it for the golden condor.
+12296	🌦 Weather changes combat: snow → ice, sun → fire, storm → lightning, rain → water (+10% damage with your element: imbued weapon, rune or transformation).
+12297	★ Bounty hunter: Vera, in Albor Village, hangs 3 posters a day. Accept, follow the red arrow and defeat the target. Hunter marks: frame, falcon, hat and steed.
+12298	🍲 Family cooking: at home, with your partner or kids, use the stove. Go to the glowing station and press ⚔ in time. Dishes stronger than normal food (30 min).
+12299	Ice Dragon
+12300	: mastery 
+12301	First raise the dragon and the Ice Guardian to mastery 12 (level 500).
+12302	Fusion: Ice Dragon
+12303	Tap 🐉 to transform: the strongest form.
+12304	Fusion split
+12305	You need: 
+12306	both forms · 
+12307	mastery 
+12308	Use the fusion
+12309	Hybrid
+12310	Split
+12311	Fusions
+12312	Ice scales, wings, horns and tail, sky-blue hair (does not change with your hairstyle), ice eyes and icy breath. Half +10%, Hybrid +24%, 2.0 +34%, Full (four-legged ice dragon) +42% attack. The strongest form. Uses the dragon skills and counts as fire and ice for the weather.

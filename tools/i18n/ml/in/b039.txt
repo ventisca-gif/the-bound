@@ -1,109 +1,190 @@
-7190	The Great Smudge splashes ink! Watch your step…
-7191	The Warden frames you! Roll before it closes
-7192	The Canvas spreads
-7193	It erases faster and draws sketches
-7194	Everything turns white
-7195	It combines its attacks. Paint your way!
-7196	Erase! Leave the white circles
-7197	Brushstroke! The hand sweeps a strip
-7198	Sketch! It draws creatures
-7199	Blank canvas! Roll with each wave
-7200	The Painter of the Border
-7201	I follow the Ventisca's strokes. Where she hasn't reached yet, everything is blank… and something doesn't want it painted.
-7202	Every creature you defeat gives a little colour back to the border.
-7203	The Unpainted Lands
-7204	Where the Ventisca has not reached yet
-7205	The light of the Canvas
-7206	Back to the painted world
-7207	The bridge to the border
-7208	A door of white light. On the other side nothing is painted yet. Someday the Ventisca will reach this far.
-7209	A bridge that fades into white. Beyond it, the world has no colour. Mael says only someone who defeated the Smiling Moon could endure what lies beyond.
-7210	The Unfinished
-7211	The first sketch rose by itself: a half-drawn golem. If it falls, the shore gets its colour back.
-7212	A King in Draft
-7213	Someone drew Varkhul from memory, unfinished. It's an echo: what is defeated never returns the same.
-7214	The Spreading Stain
-7215	In the swamp, ink spilled and came alive. It blinds whoever steps in it.
-7216	There is a golden frame split in two. Its warden traps anyone who comes near inside an unpainted picture.
-7217	There it is. Nihil's silence, but white: what remains where no one has painted. It wants the border to stay empty forever.
-7218	Win and the Ventisca will be able to keep painting.
-7219	The Bridge to the Border
-7220	Mael, the Painter of the Border, waits by the bridge east of Albor. Cross it and see the unpainted world.
-7221	Be level 300 or higher
-7222	See where the colour ends? That's where the world ends… for now. The Ventisca paints a little more each season.
-7223	But something erases what she paints. Cross the bridge and help me.
-7224	The bridge is east of Albor.
-7225	Welcome to the border. Every creature you defeat will give it back its colour.
-7226	 (Unpainted Lands).
-7227	The colour returns. Look how the brush in the sky trembles: you have cleared the way for it.
-7228	The border breathes
-7229	The Ventisca can keep painting
-7230	Paint your thread (10 Living Ink → Stroke experience)
-7231	I need 10 drops of Living Ink. Unpainted creatures drop it.
-7232	There. Your thread has a little more colour.
-7233	Stroke 
-7234	+0.4% attack, defence and HP
-7235	The world doesn't end at the sea: it ends where colour runs out. Beyond the last village, the Ventisca has not painted yet, and the ground is a white sketch over the void. There Nihil's silence is not black: it is white, an empty canvas that wants nothing ever painted. They call it the Blank Canvas. It draws unfinished echoes of what you already defeated from memory and erases what the Ventisca paints. Mael, a painter who follows her strokes, says every creature that falls gives a little colour back to the border. And in the sky, an enormous hand keeps painting.
-7236	The edge of the world
-7237	There is a strip where the world has no colour, as if no one had finished it.
-7238	Continent at the edge of the world (level 300-350), after the Broken Veil. You enter through the white bridge east of Albor once you have defeated the Smiling Moon (quest "The Moon that Smiles"). Talk to Mael, the Painter of the Border.
-7239	Everything is colourless. Every creature you defeat gives colour back to its zone and every boss much more: at 100% the zone is painted. Zones: Sketch Shore, Plain of Strokes, Swamp of Smudges, The Broken Frame and The Blank Canvas.
-7240	Bosses: The Unfinished Golem (redraws itself and calls golems), The Draft King (waves: roll), The Great Smudge (sticky puddles and blinds you with ink), The Frame Warden (frames you: roll) and the super boss The Blank Canvas: white circles that erase (−15% attack for a few seconds), strip brushstrokes, creature sketches and waves. At 60% and 25% it gets faster and combines attacks.
-7241	Strokes: at max level, experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
-7242	Bridge to the border (east of Albor)
-7243	Erased Slug
-7244	Lime Golem
-7245	Chalk Spider
-7246	Inkless Skeleton
-7247	Unfinished Wolf
-7248	Little Nihil
-7249	Pale Fish
-7250	Canvas Specter
-7251	Hollow Knight
-7252	Mime of Silence
-7253	Repeated Shadow
-7254	Echo of the Vanquished
-7255	The Colourless Fragment
-7256	The Storm Serpent
-7257	Repeated shadow! The Echo multiplies
-7258	Crystals of the limit! Find the gap
-7259	Lightning of the Great Loom!
-7260	The Shadow that Repeats
-7261	On the shore walks a knight made of everyone you already defeated. The Canvas drew it with your memories.
-7262	The Guardian of the Limit
-7263	A colourless stone fragment floats over the plain. It marks where the painted world ends.
-7264	The Loose Threads
-7265	The Great Loom's loose threads reached this far and the Canvas drew them as a storm serpent. It is an echo of Vendaval.
-7266	Another piece of the border gets its colour back.
-7267	How to get there: finish the Broken Veil (defeat the Smiling Moon, quest "The Moon that Smiles"). Then go to the white bridge east of Albor ("Follow" button below) and talk to Mael, the Painter of the Border. Her first quest needs level 300. Tap the bridge to cross.
-7268	Max level 400. Zones: Sketch Shore (300-320), Plain of Strokes (320-345), Swamp of Smudges (330-360), The Broken Frame (360-385) and The Blank Canvas (385-400). Every creature you defeat gives its zone its colour back.
-7269	Creatures: Erased Slug, Lime Golem and Chalk Spider (Shore); Inkless Skeleton and Unfinished Wolf (Plain); Little Nihil, Pale Fish and Canvas Specter (Swamp); Hollow Knight and Mime of Silence (Frame and Canvas). They drop Living Ink.
-7270	Bosses: Echo of the Vanquished (310, Shore: splits into shadows and throws a line slash), The Unfinished Golem (318), The Colourless Fragment (320, Plain: ring of crystals, find the gap), The Draft King (340), The Storm Serpent (330, Swamp: lightning and waves, roll), The Great Smudge (355), The Frame Warden (380) and the super boss The Blank Canvas (400): white circles that erase (−15% attack), strip brushstrokes, creature sketches and waves; at 60% and 25% it combines attacks.
-7271	Mael's quests: the main chain (Golem → King → Smudge → Frame → Canvas) and three more for the bosses of her drawing (Echo, Fragment and Serpent).
-7272	Strokes: at level 400 experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
-7273	of Chalk
-7274	of the Stroke
-7275	of Lime
-7276	of the Canvas
-7277	of the Eternal Canvas
-7278	Flute-Dagger of the Empty Breath
-7279	Enchanted Bell of the Blank Hall
-7280	War Drum of the Mute Canvas
-7281	Mystic Violin of the Eternal Stroke
-7282	Lute-Sword of the Unfinished Page
-7283	Broken Wand of the Unfinished Spell
-7284	Orb of the Formless Canvas
-7285	Grimoire of the Forbidden Sketches
-7286	Runic Staff of the Primordial Line
-7287	Brush-Sceptre of the Unborn Paint
-7288	Marble Spear of the Incomplete Statue
-7289	Plaster Axe of the Broken Forms
-7290	Lime Hammer of the Lost Mould
-7291	Cracked Sword and Shield of the Unpainted Pact
-7292	Greatsword of the White Void
-7293	Ethereal Harpoon of the Paper Wreck
-7294	Shell Chakram of the Endless Spin
-7295	Tide Blade of the Sunken Drawing
-7296	Coral Sceptre of the Colourless Reefs
-7297	Pearl Trident of the Colourless Tide
-7298	Kunai of the Fleeting Sketch
+7482	Leave flowers
+7483	You leave flowers on the grave of 
+7484	Children
+7485	Great-grandchildren
+7486	Great-great-grandchildren
+7487	Generation 
+7488	 retires
+7489	 years old. They will no longer fight or work: now they enjoy life at home.
+7490	 has passed away
+7491	 years old. They rest in the Dawn Graveyard, south of Albor.
+7492	 is very old. Go see them.
+7493	 is retired: they prefer to stay home.
+7494	died at 
+7495	retired
+7496	You have no children yet.
+7497	Family tree
+7498	Your children grow older (1 year every little more than a calendar day), retire at 65 and die of old age between 82 and 98. Those who pass away rest in the Dawn Graveyard, south of Albor.
+7499	Retires at 65 and will live until 82-98.
+7500	Retire
+7501	Traveller from Brazil
+7502	Hi! First time in Albor? The inn's pastries are delicious!
+7503	Traveller from Mexico
+7504	He came to see the volcanoes of Ember Isle.
+7505	Traveller from the USA
+7506	Hey there! I heard Japan's got the best ramen in the world. Can't wait!
+7507	He can't wait to try ramen in Japan.
+7508	Traveller from France
+7509	Good morning! I'm going to Tokyo to see the cherry blossoms.
+7510	Traveller from Italy
+7511	Hi! This airport's coffee… good grief, that's no espresso.
+7512	Traveller from Germany
+7513	Good day! The flight to Japan is on time. Very good.
+7514	Traveller from Korea
+7515	Hello! When I get to Japan I'm going to karaoke!
+7516	Traveller from Argentina
+7517	They say you need level 400 to endure the trip.
+7518	Traveller from India
+7519	Namaste! Her grandma will ask for photos of the cherry trees.
+7520	Traveller from Egypt
+7521	Ahlan! In the Sahrim desert I feel at home. Though nobody there sells ice cream.
+7522	Hello! He feels at home in Sahrim.
+7523	Traveller from Peru
+7524	She is hiding ceviche for the flight.
+7525	Traveller from Canada
+7526	Sorry! Is this the line for Tokyo? Oh, sorry, sorry, you were first.
+7527	Sorry! Is this the line for Tokyo? Oh, sorry, you were first.
+7528	Ticket agent
+7529	Albor Aerodrome
+7530	Welcome to Albor Aerodrome. The flight to Japan leaves from here.
+7531	Not long ago the Ventisca began painting lands from her own world, the one on the other side of the glass. The first was Japan. Since then travellers come from many countries.
+7532	Café waiter
+7533	Aerodrome café
+7534	A coffee for the flight?
+7535	Enter the aerodrome
+7536	Flights to Japan · level 400
+7537	Ticket to Japan (Tokyo) · 
+7538	 gold · level 
+7539	Return ticket to Albor (free)
+7540	You already have your ticket. Wait in the lounge: when the plane reaches the gate, board through Gate 1.
+7541	Sorry: the flight to Japan crosses the Coral Sea and far beyond. We only let level 400 heroes board.
+7542	You don't have enough gold. The ticket costs 
+7543	Here is your ticket! 
+7544	Boarding right now: go to Gate 1.
+7545	Next boarding starts in about 
+7546	 seconds. Wait in the lounge.
+7547	Coffee (500 gold · +6% speed, 5 min)
+7548	Freshly made. Have a good trip!
+7549	Gate 1 · boarding in 
+7550	Gate 1
+7551	You need a ticket. Buy it at the counter on the left.
+7552	The plane has not reached the gate yet. Boarding in 
+7553	TOKYO · ALBOR
+7554	ALBOR · TOKYO
+7555	Boarding! Go to Gate 1
+7556	Next boarding in 
+7557	Welcome home!
+7558	Mount Fuji
+7559	Kyoto
+7560	Tokyo · Tokyo Tower
+7561	Tokyo Airport
+7562	Hello! Welcome to Japan.
+7563	Trains are always on time.
+7564	I bought figures in Akihabara!
+7565	Shall we go to karaoke? There is one in Kabukichō.
+7566	Tonkotsu is the best ramen!
+7567	The cherry blossoms are beautiful, aren't they?
+7568	Have you ever climbed Mount Fuji? It is to the northwest.
+7569	Excuse me, where is the station?
+7570	Good work (said at the end of the day).
+7571	Kinkakuji wa Kyōto ni arimasu.
+7572	The Golden Pavilion is in Kyoto, to the southwest.
+7573	Kaminarimon no chōchin wa totemo ōkii desu.
+7574	The lantern of the Thunder Gate (Asakusa) is huge.
+7575	Tōkyō Tawā no yakei wa saikō!
+7576	Tokyo Tower looks amazing at night!
+7577	Konbini no onigiri ga suki.
+7578	Shinsaku no gēmu, mō katta?
+7579	Did you already buy the new game?
+7580	Thank you very much!
+7581	Watch out for the cars.
+7582	Nice to meet you.
+7583	See you!
+7584	Thank you (in Kyoto dialect).
+7585	Welcome to Gion, the geisha district.
+7586	I am on my way to a tea gathering.
+7587	Japanese man
+7588	Japanese woman
+7589	Monk
+7590	Apprentice geisha
+7591	Kyoto geisha
+7592	Temple monk
+7593	Shrine maiden
+7594	Tokyo local
+7595	Ground staff
+7596	Thank you for flying with us. The return flight to Albor is free.
+7597	Café waitress
+7598	Would you like a coffee?
+7599	Ramen master
+7600	Welcome! The broth has been simmering for eighteen hours.
+7601	Konbini clerk
+7602	Karaoke reception
+7603	How many hours will you sing? Touch the screen to pick a song.
+7604	Arcade gamer
+7605	This game is so hard! Try the plushie machine.
+7606	Japan
+7607	Welcome to Japan
+7608	Enter the airport
+7609	Flights to Albor
+7610	Onigiri
+7611	Konbini rice ball. Heals 5,000 HP.
+7612	Green tea
+7613	Bottled green tea. Restores HP and mana.
+7614	Bento
+7615	Japanese lunch box: +15% attack for 3 minutes.
+7616	Prize from the Akihabara claw machine. So soft!
+7617	Karaoke
+7618	Ramen shop
+7619	Konbini
+7620	Arcade
+7621	+10% attack
+7622	+10% speed
+7623	+6% attack and speed
+7624	 (10 min)
+7625	Not enough gold.
+7626	Enjoy your meal! You feel full of energy.
+7627	Thank you very much! Come again.
+7628	Sakura (easy)
+7629	Neon Tokyo (normal)
+7630	Thread of light (hard)
+7631	🎤 Sing karaoke
+7632	Pick a song
+7633	Tap the button (or space) when each note reaches the circle. The better you sing, the bigger the prize!
+7634	PERFECT!
+7635	GOOD!
+7636	MISS!
+7637	You are a karaoke star!
+7638	Very well sung!
+7639	Not bad.
+7640	You need more practice…
+7641	+6% attack and speed for 10 minutes
+7642	Best score: 
+7643	🧸 Claw machine (1,000 gold)
+7644	It costs 1,000 gold.
+7645	DROP!
+7646	Prize!
+7647	Plushies won: 
+7648	So close! It slipped from the claw.
+7649	🕹 Play (500 gold)
+7650	It costs 500 gold.
+7651	WAIT…
+7652	SHOOT!
+7653	TOO EARLY!
+7654	TOO SLOW!
+7655	Game over
+7656	Hits: 
+7657	Average reaction: 
+7658	Dawn Graveyard
+7659	South of Albor (follow the stone path and cross the railway) the map has grown: there lies the Dawn Graveyard, where the Dawn Watchers and the neighbours whose thread ended rest.
+7660	Touch the monument to pay tribute to the fallen: once a day it gives +8% attack and speed for 10 minutes. The headstones tell who each one was.
+7661	When a child, grandchild or great-grandchild dies of old age, their grave appears here with their name. You can leave them flowers every day. Odila, the keeper, tells you the story of the place.
+7662	Family age and family tree
+7663	Your children, grandchildren and great-grandchildren grow older: about 9 years every 10 calendar days (a day lasts 5 minutes). At 18 they are adults, at 65 they retire and they die of old age between 82 and 98.
+7664	Retired: they no longer fight, work or go on expeditions; they stay at home. You can retire them earlier (from 55) on their sheet. The ones you already had start at 30 at most.
+7665	In ❤ Family › 🌳 Family tree you see every generation, their age and who has passed. You and your partners do not age: your thread is a hero's.
+7666	Albor Aerodrome and Japan
+7667	The Aerodrome is south of Albor, by the Graveyard. Outside you will see planes land, board and take off and passengers walking in. Inside there are travellers from many countries, a café and Gate 1.
+7668	Ticket to Japan: at the counter on the left, 
+7669	 gold and level 400. Then wait in the lounge: when a plane reaches the gate (every 40 seconds) you can board at Gate 1. The return from Tokyo is free.
+7670	Japan is the largest map in the game: Mount Fuji with the pagoda and cherry trees (northwest), Kyoto with the Golden Pavilion, the torii path and the geishas (southwest), Akihabara (north), Tokyo and its tower (centre), Shinjuku and Kabukichō (east), Asakusa with the Thunder Gate (south) and the airport (southeast).
+7671	You can enter the karaoke and the ramen shop (Kabukichō), the arcade (Akihabara) and the konbinis. Karaoke: sing by tapping on time (gold prize and +6% attack and speed). Arcade: claw machine and reflex game. Ramen: +10% for 10 minutes. Konbini: onigiri, green tea and bento.

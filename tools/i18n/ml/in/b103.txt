@@ -1,173 +1,141 @@
-17310	I am what the Veil remembers of the King of Vael before the fragment. I wanted not to die so as not to leave my people alone, and my people left so as not to see me. Thank you for bringing them back. I only tell the story.
-17311	Boatwoman Nim
-17312	Veiled Isle
-17313	Only the fog knows when the island comes down.
-17314	Alado feather
-17315	Falls from the nests of the Veiled Isle, an Altavela islet that comes down with the fog.
-17316	Read the mural
-17317	"Wake the stones in the order of the wind"
-17318	Touch rune 
-17319	The shrine of the Winds awakens
-17320	 gold · Alado feathers
-17321	The runes sing again
-17322	You already received the gift of the Winds today. Come back another foggy day.
-17323	The wind falls silent…
-17324	The island that comes down with the fog
-17325	Winged columns, runes in the language of the Winds and nests of white feathers: it is an Altavela house that came loose from its cloud.
-17326	Sail to the Veiled Isle (foggy today)
-17327	Veiled Isle: no fog today
-17328	The island only comes down on foggy days (3 out of 7). Check Magnifier › Systems for when it returns.
-17329	Back to Puerto Coral
-17330	An Altavela islet that comes down with the fog. Read the mural in the square.
-17331	Restorer of Vael
-17332	Restore the castle of Vael
-17333	Fog explorer
-17334	Awaken the shrine of the Veiled Isle
-17335	Rebuilding Vael 
-17336	 (defeat King Vael first)
-17337	Veiled Isle: boat from the harbour captain
-17338	 · foggy today
-17339	Vael restored & Veiled Isle
-17340	🏰 After defeating King Vael, Ilda of Vael waits south of the Ruins. Five works with logs (Woodcutting), stone or ore (Mining) and gold: columns and banners, gate towers, garden and fountain, a market with neighbours and the throne hall. Each work changes the ruins on the map. Once rebuilding starts, the king no longer appears in the square by himself: ask Ilda for a rematch (a memory of the Veil).
-17341	Progress 
-17342	👑 When finished, the Veil returns the king's echo: not the one you defeated, but the man he was before the fragment. New chapter in the Book, 300,000 gold and the title "Restorer of Vael".
-17343	🌫 Veiled Isle: on foggy days (3 out of 7) the Puerto Coral harbour captain takes you there. Read the mural in the square and touch the 4 runes in the order of the wind. Once per foggy day: gold and Alado feathers; the first time, 100,000 and the title "Fog explorer".
-17344	It is foggy today.
-17345	Next fog in 
-17346	 days.
-17347	Galeão Airport
-17348	Sugarloaf Mountain
-17349	Corcovado · Christ the Redeemer
-17350	Morro (favela)
-17351	Selarón Steps · Lapa
-17352	Lagoa and racecourse
-17353	Iguazu Falls
-17354	Carioca
-17355	Walker
-17356	Capoeira player
-17357	Beach footballer
-17358	Morro neighbour
-17359	Rio guide
-17360	Rio de Janeiro
-17361	Oi! Welcome to Rio!
-17362	Have you been up the Corcovado yet?
-17363	Sunset at Arpoador is the best in the world.
-17364	At the falls you get wet no matter what.
-17365	Feijoada
-17366	Black beans with meat, rice, farofa and orange. Brazil's Saturday dish.
-17367	Cheese bread
-17368	Pão de queijo: warm cheese balls from Minas Gerais.
-17369	Açaí bowl
-17370	Frozen açaí with banana and granola, the beach classic.
-17371	Cold green coconut, served with a straw on the calçadão.
-17372	Brigadeiro
-17373	Chocolate ball with sprinkles: the sweet of every Brazilian birthday.
-17374	Coxinha
-17375	Teardrop-shaped croquette filled with chicken.
-17376	Açaí seller
-17377	Beach kiosk
-17378	Feijoada bar
-17379	Viewpoint café
-17380	Brazilian food
-17381	Try it, it's delicious!
-17382	Galeão desk
-17383	Flights
-17384	Boa viagem!
-17385	Cable car (Praia Vermelha)
-17386	Sugarloaf
-17387	The view from the top is unforgettable.
-17388	Cable car (summit)
-17389	Falls boatman
-17390	Boat under the Throat
-17391	Hold on tight: the current pushes you back.
-17392	Lapa ceramist
-17393	Stairway mosaic
-17394	Every tile was brought by someone from a different country.
-17395	Bem-vindo ao Brasil!
-17396	Rio de Janeiro · Galeão Airport
-17397	Ticket to Rio de Janeiro · 
-17398	Here is your ticket to Rio! Board at Gate 1.
-17399	Fly to Spain
-17400	Fly to Mexico
-17401	Fly to Lima
-17402	Fly to Albor
-17403	Ride up the Sugarloaf
-17404	Ride down to the beach
-17405	Cable car
-17406	Going up the Sugarloaf…
-17407	Going down to Praia Vermelha…
-17408	Top of the Sugarloaf!
-17409	First time: +5,000 gold
-17410	Boat under the Devil's Throat
-17411	Joystick to steer. The current pushes you back. Reach the mist under the falls, hold for 3 s and return to the dock. ⚔ = boost.
-17412	Soaked! Back to the dock
-17413	back to the dock!
-17414	mist 
-17415	You made it!
-17416	Put the fallen tiles back on the stairs
-17417	Selarón mosaic
-17418	Pick up a fallen tile (by touching it) and carry it to a step glowing with the same colour. You can only carry one. 2 minutes.
-17419	It doesn't fit
-17420	carrying: 
-17421	find a tile
-17422	Cable car to the Sugarloaf
-17423	Boat under the falls
-17424	Brazil · Rio and Iguazu
-17425	Plane from Albor, Lima, Mexico or Spain (2,500 gold).
-17426	Brazil: Rio de Janeiro and Iguazu
-17427	✈ Ticket to Rio (2,500 gold) at the airport desks of Albor, Lima, Mexico and Spain; board at Gate 1. At Galeão, the desk flies you back.
-17428	🏖 Copacabana: seafront buildings, Avenida Atlântica, the black-and-white wave calçadão, umbrellas, kiosks (açaí, coconut, coxinha, cheese bread) and lots of people. 🚡 The Praia Vermelha cable car goes up the Sugarloaf.
-17429	⛰ Corcovado: the path climbs through the jungle to the Christ the Redeemer square (granite pedestal, escalators, green viewpoint awnings). 🏘 The morro: brick houses with blue tanks and alleys. 🧩 Lapa: the Selarón Steps and the arches; help the ceramist put the tiles back.
-17430	🌈 Iguazu Falls: walkways over the river to the Throat, mist and rainbow. 🚤 The boatman lets you pilot the boat: the current pushes back; hold 3 s in the mist and come back. 🐎 The Lagoa with the racecourse. Food: feijoada, brigadeiro, açaí, coconut water.
-17431	Reverse Mountain · East Blue
-17432	Summit of the currents
-17433	Descent to Twin Cape
-17434	Twin Cape · west pier
-17435	East lighthouse · pier
-17436	Grand Line entrance
-17437	Twin Cape lighthouse keeper
-17438	Laboon is waiting for his friends. Keep your Log Pose safe: it will guide you when you sail into the Grand Line.
-17439	Land at Twin Cape
-17440	Talk to Crocus and visit the lighthouses.
-17441	Complete the Laboon encounter
-17442	First complete the promise with Laboon.
-17443	Sail to the Grand Line
-17444	Reverse Mountain and Twin Cape
-17445	South-east of Dawn: sail through the mountain currents, complete Laboon’s promise and land at the lighthouse pier.
-17446	At the southern end of the capes you can enter the Grand Line: for now it contains only sea and a return route.
-17447	First stop: Bellhaven
-17448	Back in the Dawn Sea
-17449	Return to Twin Cape · Dawn
-17450	Descend to Twin Cape
-17451	Return to Reverse Mountain
-17452	Land at the east lighthouse
-17453	East lighthouse
-17454	Return to Twin Cape
-17455	Banquet square
-17456	Tide bell
-17457	Return to Dawn
-17458	Enter from Twin Cape. Sail east to Bellhaven (level 620), Drum Island (level 650) and Alabasta (level 670).
-17459	Grand Line · open sea
-17460	From Reverse Mountain, descend to Twin Cape. After Laboon’s promise you can sail into the Grand Line from the south.
-17461	The first stop is Bellhaven (level 620). The return marker leads back to Twin Cape.
-17462	Tide cartographer
-17463	If the bell rings twice, watch the doors, not the sky.
-17464	Harbor lamplighter
-17465	The bell used to warn ships of the rising tide.
-17466	Varda the Riveter
-17467	Grey Mast
-17468	Land at Bellhaven
-17469	First island · level 620
-17470	Landing · level 620
-17471	You need level 620 to land.
-17472	Read the banquet ledger
-17473	The guest list has your ship’s name with a price beside it.
-17474	Check the tide tables
-17475	The Riveters will close the channel at the second bell. Naira marked the way out in gold.
-17476	Investigate the bell
-17477	Find the ledger in the square and the tide tables in the east quarter.
-17478	The double bell
-17479	Naira was investigating ship ransoms for the Dawn Watch.
-17480	Replay the harbor chapter
-17481	The harbor bells ring again
-17482	Return to the square and the east quarter for the two clues.
+17729	The route through the snow
+17730	I drew Dalton’s trail here. See the mark that says “pier”?
+17731	I see it. In my defense, the other mark looked like a pier too.
+17732	Deck watch
+17733	I’ll watch the bow. That wind is bringing snow again.
+17734	Take this cup before you go. It’s broth. Call it tea and you give it back.
+17735	The Merry’s soup
+17736	The pot is in the galley. Can you take Nami a bowl?
+17737	A high-risk mission! The captain is already on his third attempt to intercept it.
+17738	The ship’s medicine kit
+17739	I made a clasp for your medicine kit. The bandages won’t fly out if the Merry tilts.
+17740	Thanks! I saved you extra bandages. I saw where you left the slingshot stones.
+17741	The new doctor
+17742	Can I keep my medicine kit near the dining room? I’ll be able to look after everyone there.
+17743	Yes! And when you’re done, come have dinner with us. We saved you a seat.
+17744	Listen to 
+17745	Ask for the Drum coat
+17746	Here you go. You’ll find it under Wardrobe, in Torso. You’ll need it the next time it snows!
+17747	First desert duel
+17748	Explosive baseballs
+17749	Underground strikes
+17750	Ballet kick
+17751	Crown of spikes
+17752	Crossed steel blades
+17753	Water rematch
+17754	Hook, sand and poison
+17755	The war began with a lie. If we reach Alubarna in time, I can still stop it.
+17756	The kingdom is its people. If the palace must fall to save them, let it fall.
+17757	The Sandora crossing is still open. The guards are watching the north road.
+17758	I’ll watch the tower from above. If you see a signal in the sky, leave the square.
+17759	Someone is posing as royal soldiers. My men are watching the gate, not looking for a fight.
+17760	Vivi, listen. Many of us crossed the desert because we thought nobody would help us.
+17761	Crocodile is wrong about what’s in that tomb. I’m looking for something else.
+17762	If you see my brother, tell him to save some water for the road.
+17763	Yuba’s water is still here. Sometimes you just need to dig a little deeper.
+17764	Alabasta · Nanohana
+17765	Land at Nanohana
+17766	Talk to Vivi in Nanohana.
+17767	Alabasta · level 670
+17768	You need level 670.
+17769	Wardrobe · Alabasta
+17770	Choose what I wear. Your choice is saved for future voyages.
+17771	Match the island
+17772	Usual outfit
+17773	Alabasta outfit
+17774	Vivi: I’ll talk to Koza before the rebels reach the palace. Ace shows us a safe path to Yuba.
+17775	Sand on the straw hat
+17776	Crocodile’s hook strikes through Luffy’s side. Crocodile leaves him to sink and heads for the palace.
+17777	Robin’s hand
+17778	Robin pulls Luffy from the sand. Pell carries him to safety. Water and rest restore his strength while his friends hold back Baroque Works.
+17779	Usopp and Chopper sound the alarm. Sanji, Zoro and Nami cover the streets. Pell flies toward the tower while Vivi looks for Koza.
+17780	Water binds the sand
+17781	Luffy wets the sand to force Crocodile to take shape. Crocodile flees into the royal tomb, where Cobra and Robin are trapped.
+17782	Rain returns
+17783	Crocodile falls and Vivi’s voice finally reaches the square. The rain stops the fighting. Vivi stays in Alabasta. Robin leaves the palace and seeks the Merry.
+17784	Archaeologist aboard. Select her in Manage crew.
+17785	Invite Robin aboard
+17786	Flower-Flower techniques
+17787	Alabasta’s Poneglyph
+17788	Cobra protected his family’s secret. I’m looking for the story of the people who made those stones.
+17789	Nami and the Sandora charts
+17790	Nami: If you find a route through the dunes, tell me. Robin: Only if you come help me read the marks on the bridge.
+17791	Chopper in the library
+17792	Chopper: Can books keep medicinal plants, too? Robin: Yes. We’ll start with the ones that grow by the river.
+17793	Follow the route to 
+17794	Replay the expedition
+17795	Help Vivi
+17796	Leave the expedition
+17797	Alabasta loot
+17798	Ask about the Poneglyph
+17799	Some histories cannot be protected by locking them away. Tonight I’d rather find my own way.
+17800	Talk about Luffy
+17801	Tell him to come back with his whole crew. Everything else can wait.
+17802	Sandora Guard
+17803	Sands of Rainbase
+17804	Armor for every class.
+17805	Weapon from Alabasta.
+17806	guarantee 
+17807	Grand Line · Land at Nanohana from level 670 and talk to Vivi. Completing the expedition adds one permanent crew bonus on top of earlier arcs.
+17808	After the final victory, invite Robin at the royal tomb. She has four Flower-Flower techniques and takes one shore slot.
+17809	Desert Spada, Sables and Desert Girasole
+17810	hook
+17811	collected
+17812	LOGIA · SAND
+17813	Sand Logia: a 20% chance to evade eligible physical hits on dry land. It does not evade elemental attacks, Haki or PvP.
+17814	Crocodile can also drop it in the royal tomb.
+17815	Final Crocodile: 12% per win, guaranteed on the tenth.
+17816	Level 680. Talk to Cricket on Jaya and sail the Merry into the Knock Up Stream.
+17817	Merry’s Knock Up Stream
+17818	Heaven’s Gate
+17819	Jaya · Level 680
+17820	Level 680 required.
+17821	Land on Jaya
+17822	Return to the Merry
+17823	Ride into the sky aboard the Merry
+17824	Talk to Amazon · Heaven’s Gate
+17825	Descend through the White Sea
+17826	Land on Angel Island
+17827	The Log Pose points upward. Bellamy took the gold we found. Help me recover it and I will show you how to read the current.
+17828	You are at Heaven’s Gate. Follow the white channel to Angel Island.
+17829	Dials hold wind, sound and fire. In Upper Yard you will encounter the priests’ combat dials.
+17830	I used to protect these roads. The priests make a trial out of every path.
+17831	His Mantra is still overhead. I hear Enel near the ark, beyond the ruins.
+17832	The bell Cricket seeks is still here. Shandora never sank.
+17833	The channel from the gate to the pier is safe. On foot, follow the stone road.
+17834	We reinforced the Merry for the climb.
+17835	Look for the stream east of Jaya once Cricket is ready.
+17836	Nami: The Log Pose points at the sky. Cricket: First get the gold back from Bellamy. Then watch the current to the east.
+17837	Nami: Sails up! That wave is no wall. It is how we get up there.
+17838	Amazon records the Merry’s name. The arch opens onto the White Sea and the homes of Angel Island.
+17839	Conis: I can get the neighbors to the dock. Follow the path to the ruins before the priests close it.
+17840	Robin: This is where the city’s gold was kept. Wyper: The bell can still ring. But Enel is already starting the ark.
+17841	Luffy: Your lightning can’t hurt me! Enel melts the gold, traps Luffy’s arm and lifts the Maxim to prepare Raigo.
+17842	Shandora’s Bell
+17843	The bell rings. Below, Cricket looks up. Above, the crew reunites on the Merry.
+17844	Rematch Bellamy
+17845	Recover Cricket’s gold
+17846	Mark the Knock Up Stream
+17847	Knock Up Stream
+17848	Replay the Skypiea trials
+17849	Enter Upper Yard
+17850	Boss loot
+17851	Remember Shandora’s bell
+17852	Amaru Palms
+17853	Amaru Storm
+17854	Enel’s lightning staff
+17855	Your next hit against a monster calls lightning. Four-second cooldown.
+17856	Jaya (level 680): land in Mock Town. Help Cricket recover the gold, then sail the Merry east to the stream.
+17857	Cross Heaven’s Gate and land at Angel Island. Conis starts the trials. Winning both Enel fights gives the crew a bonus on the first clear.
+17858	Your class staff: 22%, guaranteed by 8. Goro Goro: 12%, guaranteed by 10. 
+17859	Clothes: 16% per piece, guaranteed by 9.
+17860	Jaya and Skypiea
+17861	Zoro: His sword extends like cloud. Cover me while I find a gap in the spikes.
+17862	Enel traps Luffy’s arm in a gold ball and knocks him off the Maxim. Usopp and Sanji cover Nami’s escape. Luffy comes back dragging the gold as Enel assumes Amaru form.
+17863	Luffy stretches his arm and swings the gold ball. The blow defeats Enel and rings Shandora’s bell. Far below, Cricket hears it.
+17864	Signal Luffy · Golden Rifle
+17865	Amaru defeated
+17866	Approach the bell and signal Luffy.
+17867	Enel also drops it in Skypiea.
+17868	Amaru: 12% per win, guaranteed by the tenth.
+17869	Amaru at level 680: +12% Goro Goro damage against monsters for 10 s. Costs 30 mana, 45 s cooldown.

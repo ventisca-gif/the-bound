@@ -1,121 +1,200 @@
-12064	Fallen Winged and Unpainted Echo transformations
-12065	Strength (1-2% from the dragon): Winged form +24%, full +30% attack and more speed; Echo form +25%, full +31% attack and dodge. They are saved with your other forms in 🌀 Transformations.
-12066	Sky Mail
-12067	Paso foal
-12068	A Peruvian foal that follows you everywhere (horse tamer, level 30).
-12069	Messenger cloud
-12070	A little winged cloud that carries your letters (sky courier, level 30).
-12071	Golden Tamer
-12072	Raise the Paso horse tamer job to level 50.
-12073	Messenger of the Clouds
-12074	Raise the Sky courier job to level 50.
-12075	A Paso horse is not tamed by force: you win it with rhythm and patience.
-12076	You enter the corral and a wild colt runs back and forth. Get close: when you are near, an arrow ◀ or ▶ appears over the colt. Push the joystick that way in time and its trust rises. Miss or hesitate and it rears and runs off. Fill its trust to tame it. Three colts.
-12077	Into the corral!
-12078	Get close to the colt and follow its ◀ ▶ arrows with the joystick.
-12079	It rears!
-12080	Tamed!
-12081	 colts tamed
-12082	Letters between isles travel on the wind. Choose the right current.
-12083	You get 3 letters, each with its isle's colour. Next to the stall there are coloured wind currents: step into the one matching the letter you want to deliver and you fly to that isle (move the joystick to catch the golden feathers on the way: tip). There, deliver at the mailbox with ⚔ and come back through the white return current.
-12084	Isle of Dawn post (Celestia)
-12085	Delivered!
-12086	Sky mail!
-12087	Step into the current of the letter's colour. Deliver with ⚔ and return via the white one.
-12088	3 letters delivered
-12089	/3 letters delivered
-12090	Jobs: Tamer and Sky courier
-12091	🐎 Paso horse tamer (Trujillo, by Huanchaco): in the corral, get close to the colt and push the joystick ◀ ▶ when it asks. Miss and it rears. Tame 3 colts.
-12092	✉ Sky courier (Isle of Dawn, Celestia): step into the wind current of the letter's colour and fly to its isle (catch golden feathers with the joystick). Deliver at the mailbox with ⚔ and return via the white current.
-12093	New rewards: Marinera / Sky Mail frame (level 15), Paso foal / Messenger cloud pet (30) and Golden Tamer / Messenger of the Clouds title (50). Plus +0.1% defense (20) and crit (40).
-12094	Frost Core
-12095	The Frost Golem's cold, which never melts. Offering for the Ice Guardian transformation (level 450).
-12096	Ice Guardian
-12097	Ice Form
-12098	Crystal cheeks, ice eyes and crystals on the shoulders. +6% attack, +6% HP and +4% defence. Ice Form: ice plates on skin and clothes and an ice crown, +16% attack. Crystal Form 2.0 (rank 5): more plates and shards on the back, +26% attack. Full form: shard wings and falling frost, +32% attack, +15% defence, +15% HP and +12% speed. As strong as the dragon. Level 450.
-12099	Crystal 2.0
-12100	Hilde's quests (Magnifier › Subraces) and the frost ritual: 
-12101	Ice Lances
-12102	Five ice lances ahead: {m}% each and they slow.
-12103	A blizzard around you: {m}% damage and enemies are slowed for 3 s.
-12104	Ice Slide
-12105	You slide on the ice through enemies: {m}% damage.
-12106	Frost Prison
-12107	You freeze the ground: {m}% damage around you and enemies are frozen 1.5 s.
-12108	Crystal Form 2.0 unlocks with the Ice Guardian at rank 
-12109	Crystal Form 2.0
-12110	Full Ice Form
-12111	+32% attack
-12112	 for Crystal Form 2.0
-12113	Glacier Watcher
-12114	The Dawn Watchers do not only watch the sea. I watch the ice: under these peaks the Golem's cold still beats.
-12115	Cold is not evil. It is only alone. If someone keeps it, it protects instead of freezing.
-12116	Frost in the Book
-12117	Frost that does not melt has appeared on your page of the Book. Go and see Hilde, Glacier Watcher, by the Frozen Grotto (Frozen Peaks).
-12118	Talk to Hilde (Frozen Grotto, Frozen Peaks)
-12119	Touch your page! It is cold… and has frost that does not melt even by the fire.
-12120	Grandma Mira says it is from the Frost Golem, the guardian you defeated. Hilde, the Glacier Watcher, will know what to do.
-12121	Hilde watches the entrance of the Frozen Grotto, in the Frozen Peaks (north).
-12122	I can feel it from here: the Golem's cold has chosen you. It does not bite… if you look after it.
-12123	A cold with no owner
-12124	When the Seal fragment twisted the Frost Golem, its cold was left without an owner. Defeat its echo and gather 8 Frost Cores (not used yet: they are the ritual offering).
-12125	Gather 8 Frost Cores
-12126	The Golem rises again on the peaks every so often: it is an echo, not him. Each time it falls it drops a core of its cold.
-12127	Bring me 8. It is the cold that will protect you.
-12128	The Frost Golem drops 1 or 2 Frost Cores each time you defeat it.
-12129	Cold and whole. Good.
-12130	The winter crown
-12131	Part of the Golem's cold became the Eternal Winter King. Defeat the King in the Frozen Grotto and bring 20 Eternal Ice and 5 Rune Crystals to tie the cold to your thread.
-12132	Bring 20 Eternal Ice
-12133	The Winter King is the cold nobody kept: it became a crown and snowmen. If you defeat him, that cold belongs to someone again.
-12134	The Eternal Winter King is at the bottom of the Frozen Grotto. He and the snowmen drop Eternal Ice.
-12135	It is tied. Whenever you like we will do the frost ritual (talk to me again).
-12136	Nilo is looking for you in Albor: there is frost that will not melt on your page of the Book.
-12137	Frost ritual (Ice Guardian)
-12138	Hilde's quest
-12139	1. Level 450: Nilo (Albor) tells you. Quest «Frost in the Book»: talk to Hilde by the Frozen Grotto (Frozen Peaks).
-12140	2. «A cold with no owner»: 8 Frost Cores from the Frost Golem (1-2 per victory).
-12141	3. «The winter crown»: defeat the Eternal Winter King (Frozen Grotto) and bring 20 Eternal Ice and 5 Rune Crystals.
-12142	4. Frost ritual with Hilde: 8 Frost Cores + 200,000 gold.
-12143	5. Tap ❄: Half → Ice Form (+16%) → Crystal Form 2.0 (+26%, rank 5) → Full form (+32%). As strong as the dragon.
-12144	The Frost Golem was one of the seven guardians: the Seal fragment twisted it. When you defeated it, its cold was left without an owner under the Frozen Peaks; part of it became the Winter King and his snowmen, and part fell asleep in your thread. Hilde, of the Dawn Watchers, ties that cold to you with ice that never melts: you are not a golem, you are the one who keeps the cold so it protects instead of freezing.
-12145	Ice Guardian transformation
-12146	Forms with fur, scales or crystals (wolf, dragon and ice) show over your clothes, armour or cosmetic.
-12147	Could not reach the guild server. Check your wifi or data.
-12148	Your guild no longer exists.
-12149	You are no longer in that guild.
-12150	The tag is 2-4 letters or numbers.
-12151	Creating a guild costs 
-12152	You founded your guild!
-12153	Guild founded!
-12154	That guild is full.
-12155	You joined the guild!
-12156	joined the guild.
-12157	You left the guild.
-12158	You do not have that much gold.
-12159	 guild experience
-12160	donated 
-12161	The guild reaches level 
-12162	% experience and +
-12163	% gold from monsters
-12164	Guilds work online: connect to the internet (wifi or data) to create, search or join one.
-12165	Search guild…
-12166	members
-12167	No guilds yet. Found the first one!
-12168	Found a guild
-12169	Tag
-12170	Found guild
-12171	Members
-12172	Nobody has written yet.
-12173	Write to the guild…
-12174	Donate gold to level up the guild (10 gold = 1 experience). Each level gives every member +1% experience and gold (up to 10%). Your tag shows next to your name online.
-12175	Donate 
-12176	You donated: 
-12177	Leave the guild
-12178	Guilds
-12179	Refresh
-12180	Leave the guild?
-12181	Online guilds
-12182	▦ Shortcuts › 🛡 Guilds. They work with internet (wifi or data): offline it tells you.
-12183	Found a guild (
-12184	 gold: name, tag and emblem) or search for one and join (up to 
+12481	Mist Angel
+12482	Pale feathered wings, a broken halo and a mist body with no legs. Half +10%, Form +30%, Full +42% attack (like the Ice Dragon). Fixed mist hair.
+12483	First raise 
+12484	 to mastery 12 (level 500).
+12485	Fusion: 
+12486	 to transform.
+12487	Form
+12488	% attack
+12489	Burning stroke
+12490	+6 crit
+12491	Burning ink
+12492	Paper fury
+12493	Treasure sketch
+12494	Winged mist body
+12495	Song of the Veil
+12496	recover 1.5% HP every 3 s
+12497	Mist step
+12498	+10 dodge
+12499	Fire Stroke
+12500	A burning ink brushstroke: line damage and flames.
+12501	Feather Deluge
+12502	Light feathers and mist souls fall around the enemy and slow it.
+12503	Enters Fury!
+12504	Unleashed Fury
+12505	Glacial Form
+12506	Rock Form
+12507	Cyclone Form
+12508	Tide Form
+12509	Mage Form
+12510	Shadow Form
+12511	Storm Form
+12512	The hunter transforms!
+12513	Your child
+12514	 chose their form: 
+12515	New fusions, fury and hunter forms
+12516	🖌🐉 Fire Sketch (echo + dragon): +11 / +25 / +35 / +43% attack, 5 powers, «Fire Stroke» attack. 🪽👻 Mist Angel (winged + ghost): +10 / +30 / +42%, «Feather Deluge» attack. Both need the forms at mastery 12 and level 500; each fusion has its own mastery and tree (▦ Shortcuts › 🌳).
+12517	🔥 Fury: level 400+ enemies transform when below half HP (bosses at 60%): red aura, +35-40% attack and +25-30% defence.
+12518	⚔ Portal hunters: in duels they transform at 60% HP (Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm depending on their power).
+12519	👪 Each child (and grandchild, great-grandchild…) chooses a form when they grow up and transforms when fighting beside you (+25% damage).
+12520	Primordial Weaver
+12521	First Thread Form
+12522	LEVEL 1000 · cannot be obtained yet. The body turns black like the Canvas before the first colour, the hair is white thread floating like a cloud, a huge white grin and a sash in the wind. Full: the Weavers' spinning wheel turns in front as a shield. It is what the empty thread learns when it understands the Weavers themselves.
+12523	Level 1000
+12524	cannot be obtained yet.
+12525	Level 1000: cannot be obtained yet.
+12526	Living canvas
+12527	−15% damage taken
+12528	Renewing thread
+12529	recover 2% HP every 3 s
+12530	Free step
+12531	+15% speed
+12532	NOW! Ends in 
+12533	soon
+12534	Loom Eclipse
+12535	All monsters enter Fury · ×2.5 experience, gold and loot for an hour
+12536	Dawn Watchers
+12537	Children of the Blank Canvas
+12538	The faction war needs internet.
+12539	Faction war
+12540	Choose a side. Every monster you defeat adds 1 point (bosses 25) to your faction and to the region where you defeat it. Each week the faction with the most points wins: a frame, gold and +5% experience all next week. The map regions are painted the colour of whoever dominates.
+12541	Those who watch the dawn and protect the world's colours.
+12542	Those who believe the world deserves to start again, clean as a canvas (rivals, not enemies).
+12543	You joined!
+12544	 won the week
+12545	«Faction» frame, 400,000 gold and +5% experience this week.
+12546	your points: 
+12547	You can switch sides once a week.
+12548	Switch sides
+12549	Only once a week.
+12550	Could not connect.
+12551	Faction
+12552	Sky rider
+12553	 proposes a blood brotherhood (🌐 Online modes)
+12554	Blood brotherhood
+12555	: together, double attack.
+12556	Double attack!
+12557	Cloud cabin
+12558	Celestial garden
+12559	Fountain of light
+12560	Wind tower
+12561	Crystal portal
+12562	Your island
+12563	Island of 
+12564	Daily island chest
+12565	Cabin
+12566	It is another player's island.
+12567	You already opened the chest today.
+12568	Island chest
+12569	 gold and materials
+12570	Your floating island unlocks at level 200.
+12571	Floating island
+12572	Your own island in the sky. Upgrade it to make it grow; its chest gives gold and materials every day. Your online friends can visit it.
+12573	Upgrade to level 
+12574	Upgrade
+12575	Island maxed out!
+12576	Go to my island
+12577	Online players' islands
+12578	Visit
+12579	Missing materials or gold.
+12580	Your island has grown
+12581	Paladin
+12582	+12% defence and +8% HP
+12583	Berserker
+12584	+15% attack and +3 crit
+12585	+15% skill damage
+12586	Warlock
+12587	+10% attack and steal 3% of damage
+12588	Marksman
+12589	+8 crit and +8% attack
+12590	Ranger
+12591	+15% speed and +8 dodge
+12592	Shade
+12593	+10 dodge and +6 crit
+12594	Executioner
+12595	+12% attack and +5 crit
+12596	Troubadour
+12597	+10% defence and 1% HP every 3 s
+12598	Necromancer
+12599	+12% attack and steal 2% of damage
+12600	Soul Lord
+12601	+12% HP and +10% defence
+12602	+12% HP and +10% attack
+12603	Current
+12604	+15% speed and +6 dodge
+12605	Treatise of the Claw
+12606	Codex of the Scale
+12607	Chronicle of Breath
+12608	Book of the Fang
+12609	Mist Diary
+12610	dodge
+12611	Wind Notebook
+12612	New book in the Loom Library (▦ Shortcuts › 📚)
+12613	Passives
+12614	Advanced class
+12615	At level 500 your class chooses one of two branches.
+12616	Switch (1,000,000)
+12617	Loom Library
+12618	Books dropped by monsters (more by bosses). Each gives a small passive to all your forms while transformed.
+12619	Switching branch costs 1,000,000 gold.
+12620	 fused their form with yours: 
+12621	Dragon Race judge
+12622	Ten rings, the whole sky. Only for dragons… or for whoever rides one.
+12623	Turn into a dragon (hybrid or full) or ride the Ember Drake.
+12624	Dragon race!
+12625	Fly through the rings in order. Follow the arrow.
+12626	Race cancelled
+12627	Sky rider!
+12628	«Sky rider» frame for finishing under 60 s.
+12629	record!
+12630	best 
+12631	Start the race
+12632	Online modes
+12633	Everything played with other players. They need internet.
+12634	Next Loom Eclipse: 
+12635	all monsters in Fury, ×2.5 rewards
+12636	Your blood sibling: 
+12637	Near them: +15% damage and a double attack every 8 s.
+12638	Bond your blood with another online player: when you are close, +15% damage and a double attack every 8 s.
+12639	proposes brotherhood
+12640	Waiting…
+12641	Propose brotherhood
+12642	No players on this map right now.
+12643	Break the brotherhood
+12644	Proposal sent.
+12645	New in 5.53
+12646	🌐 Online modes (▦ Shortcuts › 🌐): guilds, faction war, forms tournament, Colossus, floating island and blood brotherhood in one place.
+12647	⚔ Faction war: Dawn Watchers vs Children of the Blank Canvas. Your monsters add to your side and their region; the map is painted the colour of whoever dominates. Weekly winner: frame, 400,000 gold and +5% experience.
+12648	🩸 Blood brotherhood: bond with another player; together, +15% damage and a double attack every 8 s.
+12649	🏝 Floating island (level 200): your island in the sky, 5 levels, daily chest; your online friends can visit it.
+12650	🌑 Loom Eclipse: some days for an hour all monsters enter Fury and give ×2.5 experience, gold and loot.
+12651	⭐ Advanced classes (level 500, ▦ Shortcuts › 📚): each class picks one of two branches (Paladin or Berserker, Archmage or Warlock…).
+12652	📚 Loom Library: 24 books dropped by monsters; each gives a small passive to all forms.
+12653	👪 Form inheritance: your children inherit your form and, as they grow, fuse it with theirs if they make a fusion (Ice Dragon, Fire Sketch or Mist Angel).
+12654	🐉 Dragon race (Altavela, judge Ignis): 10 rings in the sky, as a dragon or on the Ember Drake. Under 60 s gives the «Sky rider» frame.
+12655	Loom Guardian
+12656	Unbound Champion
+12657	Rune Weaver
+12658	Void Sorcerer
+12659	Eternal Hawk Eye
+12660	Wandering Wind
+12661	Invisible Edge
+12662	Dusk Reaper
+12663	Voice of the Loom
+12664	Echo Master
+12665	Soul Shepherd
+12666	Herald of the Veil
+12667	Living Tide
+12668	Deep Abyss
+12669	Your class awakenings
+12670	1. Ascension (level 190)
+12671	With the Oracle Ysolde: a long quest and a second hit on every attack.
+12672	2. Class evolution (level 240)
+12673	Quest «Awakening of the Bond» with your class master on the Isle of the Loom (Altavela).
+12674	3. Third awakening (level 500)
+12675	Choose one of your class's two branches.
+12676	First the Class evolution.
+12677	Reach level 500.
+12678	▦ Shortcuts › 🌐: guilds, faction war, forms tournament, Colossus ranking, floating island and blood brotherhood in one place. They need internet. It also shows the next Loom Eclipse.
+12679	Dawn Watchers vs Children of the Blank Canvas (rivals, not enemies). Choose a side in 🌐 Online modes.
+12680	Every monster adds 1 point to your side and to the region where you defeat it (bosses 25). The world map is painted the colour of whoever dominates each region.

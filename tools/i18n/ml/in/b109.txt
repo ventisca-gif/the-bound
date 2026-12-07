@@ -1,165 +1,204 @@
-18318	Go into your house to move the furniture
-18319	🪑 Drag any furniture with your finger to move it. Walls and doors stay.
-18320	The house furniture goes back to its place
-18321	Move furniture
-18322	New: tap 🪑 (top) to move any furniture in your house
-18323	House furniture back in place
-18324	Carrying 
-18325	 in your hand · ⚔ to eat (or give it to whoever is next to you)
-18326	You gave 
-18327	 to 
-18328	 (to your fridge)
-18329	 gave you 
-18330	Nobody is online right now
-18331	Give
-18332	It arrives right away, wherever they are. You have 
-18333	near you
-18334	Put away
-18335	Carry in hand
-18336	Give to a friend
-18337	 Dishes can be carried in your hand (Inventory › 🍽 Carry): ⚔ to eat or give it to whoever is next to you.
-18338	Move furniture and dishes in hand (7.27)
-18339	🪑 In your house tap 🪑 (top, next to the hammer) or the desk › Decorate › "Move furniture". Drag any furniture with your finger: counter, pot, cupboard, chest, desk, table, chairs, barrels, fridge, oven and the Decorate ones. The yellow outline shows what can be moved. Walls, doors and stairs stay.
-18340	↺ Desk › Decorate › "House furniture back in place" puts the house furniture back where it was.
-18341	🍽 Dishes in hand: in the Inventory tap a dish › "Carry in hand". You see it in your hands (and so do other players). ⚔ eats it; if another player is right next to you, you give it to them.
-18342	🎁 Online: "Give to a friend" in the Inventory sends the dish to any online player, wherever they are. If their bag is full, it goes to their fridge. Only dishes can be given.
-18343	🍳 When someone cooks full screen, the others see a frying pan over their head.
-18344	⭐ The home kitchen gives more XP: each dish gives a share of what the next level needs (about 4 to 7 dishes per level). The Cooking bar shows after each dish.
-18345	Gear: 
-18346	My base clothes
-18347	No pieces match that filter.
-18348	Your gear
-18349	Your base clothes
-18350	You are wearing it
-18351	You own it · tap "Wear"
-18352	How to get: 
-18353	bosses and events
-18354	Tap a piece to see it on you. Even the ones you don't have yet.
-18355	Trying on: 
-18356	you don't have it yet
-18357	Your look
-18358	Worn
-18359	Wear
-18360	Stop trying
-18361	Outfits
-18362	Hide helmet
-18363	Back to the pieces
-18364	Save what you are wearing on a hanger and put it all on with one tap. You can also dye this tab's piece here.
-18365	Owned 
-18366	New wardrobe (7.28)
-18367	👕 Menu › Wardrobe. At the top pick the tab: Head, Torso, Legs, Feet, Back, Auras, Face, Titles, Dances or Stylist.
-18368	👁 Tap any piece to see it on you in big, even the ones you don't have yet (grey with 🔒). "How to get it" tells you where it comes from.
-18369	✓ If you own it, tap "Wear" (or tap it again). ⭐ marks what you are wearing. ⟲ ⟳ turn your character.
-18370	🔎 Filter with All / Owned / Missing or search by name. "💾 Outfits" saves what you wear on a hanger and has the dye.
-18371	🗡 The 21 assassin skills have new icons, a different one for each.
-18372	Icons and clothes without repeats (7.29)
-18373	🎨 Warrior, mage, archer, bard, summoner and fish have 85 new skill icons: no two are the same within a class (the assassin was fixed in 7.28).
-18374	👢 43 pieces that looked like another now have their own colours and detail: boots with fur cuff, star, laces or platform sole; trousers with stripe, knee pads or belt; Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb, wings in different colours...
-18375	Season over · rewards locked
-18376	{0} days {1} h left
-18377	{0} h left
-18378	Battle Pass 2 · Winter
-18379	Reindeer Hop
-18380	Snowball
-18381	Crimson Crescents
-18382	Frost Edge
-18383	Candy Cane
-18384	Christmas Lights
-18385	Star Trail
-18386	Northern Lights
-18387	Shadow Cut
-18388	Weapon effect: 
-18389	Little Lantern Reindeer
-18390	Rodolfo the Reindeer
-18391	Flying Sleigh
-18392	Battle Pass 2
-18393	Throw gifts
-18394	Magic snowfall
-18395	Tree of lights
-18396	Mistletoe
-18397	Party lights
-18398	Christmas gestures
-18399	Get them in Battle Pass 2.
-18400	Mount: 
-18401	Gesture: 
-18402	Pass 2 · level 
-18403	Pass 1 · Volcano
-18404	Pass 2 · Winter
-18405	Earned
-18406	Season over
-18407	Level up the pass to get it
-18408	Try in wardrobe
-18409	Winter Season
-18410	You can no longer earn BP
-18411	The BP you earn count for both passes at once. Each pass lasts 55 days; when it ends, missing rewards are locked and the ones you have stay forever.
-18412	Pass missions
-18413	The Volcano season is over: the pass no longer levels up or gives rewards. What you earned stays.
-18414	Your weapon
-18415	Tap a look or an effect to preview it. Effects work with any weapon and your friends see them online.
-18416	You are using it
-18417	You own it
-18418	Portal Shop (Portal Tower): {0} essences · also in portal chests
-18419	Active on your weapon
-18420	Weapon looks · Portal Tower
-18421	Weapon effects · for any weapon
-18422	Battle Pass 2 and weapon effects (7.30)
-18423	❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.
-18424	🛷 Final rewards of pass 2: 
-18425	 and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.
-18426	⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.
-18427	⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.
-18428	💃 All dances move the arms with elbows; with arms up the hands show beside the head.
-18429	Defeat {n} elite enemies
-18430	Chop {n} trees
-18431	Complete {n} quest
-18432	Talk to {n} people
-18433	Defeat {n} enemies in a cave
-18434	Ride the train {n} time
-18435	Dig {n} mounds
-18436	This pack is only in the Google Play version.
-18437	Golden Pass · Winter
-18438	Founder Pack
-18439	Golden Crescents
-18440	Royal Slash
-18441	Royal Golden Sleigh
-18442	Founder
-18443	Founder Pack from the shop.
-18444	Title: 
-18445	Golden Pass · level 
-18446	You get 
-18447	 golden rewards already earned.
-18448	Level up Pass 2 to earn the golden rewards.
-18449	Thanks for supporting The Bound!
-18450	PB ×2 for 30 min
-18451	Bag of gold
-18452	PB ×2 active for 30 minutes
-18453	Payment pending: you will get it once it is confirmed.
-18454	Could not open the purchase. Check your connection and try again.
-18455	Watch the ad to the end to get the reward.
-18456	No ads available right now. Try again later.
-18457	Support the game
-18458	Active: 
-18459	 min left
-18460	Tomorrow
-18461	Watch ad
-18462	Purchased
-18463	Google Play only
-18464	Everything you play stays free. Purchases are cosmetic only: no advantage in combat or PvP.
-18465	Friends version: the packs can only be bought in the Google Play version (price below). Tap a reward to preview it in the wardrobe. Daily rewards are free here.
-18466	Purchases and ads work in the Google Play app.
-18467	Test mode: ads are Google test ads.
-18468	Daily rewards
-18469	Ad rewards
-18470	On Google Play you get these by watching a short ad; here, no ads.
-18471	Optional: you choose when to watch a short ad.
-18472	Golden, Crimson and Christmas collections every 5 levels of Pass 2. Get the Royal Golden Sleigh and HD Sleigh at level 60. You get the ones for levels you already have right away.
-18473	Your Pass 2: level 
-18474	For those who want to support the game from the start.
-18475	Restore purchases
-18476	Ad privacy
-18477	Looking for your purchases…
-18478	Shop and ads
-18479	🛒 In Pass › Shop: optional ads (PB ×2 for 30 minutes and a bag of gold, with a daily limit), the Winter Golden Pass (a golden row on top of Pass 2) and the Founder Pack.
-18480	✨ Everything is cosmetic: no advantage in combat or PvP. What was free stays free.
-18481	🔒 In this version the packs can only be previewed (they are bought on Google Play); daily rewards are free with no ads.
-18482	⟳ Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".
+18704	Your wedding with 
+18705	 was so lovely!
+18706	They say you came back from the other side. Your thread doesn't break, 
+18707	Hello, 
+18708	! Everyone knows you around here.
+18709	Kids play at being 
+18710	Wake up, hero.
+18711	Your thread has a long way to go and many adventures left to tell.
+18712	This is not your end yet.
+18713	The Bond pulls you back. People are waiting for your stories.
+18714	Rise, hero.
+18715	Legends fall too… that is why they rise.
+18716	The light is calling.
+18717	Your story does not end here: it just turns the page.
+18718	Towns still talk about: 
+18719	The mark of the Bond brings you back… but some of your experience is lost on the way.
+18720	Revive in 
+18721	Fame
+18722	Defeating bosses, finishing story quests, getting married and coming back from death earn fame. With fame, villagers recognise you and talk about your deeds as you pass. Ranks: Known in the village, Hero of the region, Legend of the kingdom and Living myth.
+18723	Forging the world...
+18724	Raising mountains and rivers...
+18725	Painting the towns...
+18726	Waking up the villagers...
+18728	 · last
+18729	Delete?
+18730	All slots are full
+18731	Create your hero · slot 
+18733	Welcome back
+18734	Error: 
+18735	That place is not in this version.
+18736	Bun twin tails
+18737	Mage twin tails
+18738	Adorned bob
+18739	Long horned hair
+18740	Inventor spikes
+18741	Ribbon bob
+18742	Sorceress mane
+18743	detailed
+18744	Alley singer
+18745	Gift from a singer
+18746	Loading...
+18747	Menu
+18748	Quick potion
+18749	Hold the button
+18750	Type a message
+18751	THE BOND
+18752	New game
+18753	Create your hero
+18754	Turn left
+18755	Turn right
+18756	Start adventure
+r0	Top
+r1	Bottom
+r2	Footwear
+r3	Turn
+r4	Collection {4}/{5}
+r5	invites you to their party
+r6	No
+r7	Lv.{2}
+r8	{1} · Lv.{2} · {3}
+r9	{1} · Lv.{2}{3}
+r10	Play on the same WiFi
+r11	Connect up to 4 phones without a server: one creates the room and sends the code to their friends (WhatsApp, Telegram, etc.). Each friend sends back their reply code. {0}
+r12	{0} connected{1}
+r13	1 · Send this code to your friend
+r14	2 · Paste their reply code here
+r15	Connect
+r16	TB…
+r17	2 · Send this reply code to the host
+r18	When the host pastes it, you'll connect automatically.
+r19	1 · Paste the host's room code
+r20	Generate reply
+r21	Join a room
+r22	Disconnect
+r23	No other players right now. Share the game link to play together.
+r24	Connected players
+r25	Online mode turns on when you open the game from its link in Claude.
+r26	In a party you share the experience of every enemy defeated nearby (50%), count hunting quests together, gain +10% experience per teammate and boss damage adds up between everyone.
+r27	PvP Duels
+r28	If you both turn on PvP you can fight each other. If someone falls, a friend can revive them by walking up and pressing action.
+r29	Emotes
+r30	Your party ({0}/{1})
+r31	{2} (you)
+r32	{3} · Lv.{4}
+r33	Leave party
+r34	{0} Gift for {1}
+r35	Le encantan {2}. Las flores y los pasteles gustan a casi todo el mundo; los regalos raros valen más.
+r36	You have nothing to give. Buy a Bouquet of flowers at the shops or bake a Cake.
+r37	Love
+r38	Likes: {7}
+r39	♥ Partner
+r40	is with you
+r41	It's yours
+r42	Houses
+r43	{2}. A house for you: sleep and recover, store items in the chest, change clothes and style with the wardrobe and mirror, decorate it your way and, if you have a partner, they'll live with you.
+r44	{3} {4} gold · Price:
+r45	Remove furniture
+r46	Decorate house
+r47	{0} {1} gold
+r48	Furniture you buy is yours forever and you can use it in all your houses. The wardrobe opens your cosmetics and the mirror, the stylist (hair, eyes and clothes).
+r49	Expanded house: it has a room for the kids.
+r50	Expand house · {1} gold
+r51	The expansion adds a kids' room with more space for furniture.
+r52	Tap an item to move it. The chest is the same in all your houses (max. 80).
+r53	Backpack {0}/{1}
+r54	Chest {3}/80
+r55	Passive · {0}:
+r56	Legendary:
+r57	Shall we start a family?
+r58	{0} looks at you with a smile: «I've thought about it a lot... what if we raise a little one together?»
+r59	Yes, let's start a family
+r60	A few days later...
+r61	The house fills with laughter. A new member has joined the family!
+r62	Meet the baby
+r63	Your baby
+r64	This is how they could look when they grow up: each option mixes your hair, eyes and skin with {0}'s. You can change their hairstyle later at the mirror.
+r65	Other combinations
+r66	Baby's name
+r67	{3}Child of {4} and {5}.
+r68	Change hairstyle and clothes
+r69	What do they want to be when they grow up?
+r70	You have no gear for
+r71	in your backpack.
+r72	{0}'s style
+r73	{2}{3} · ends on {4} {5}
+r74	Everything is quiet right now.
+r75	Ruled by bandits · prices +50% · defeat the Bandit Boss
+r76	Grateful · prices -15%
+r77	Trade damaged · prices +20%
+r78	Festival time! prices -25%
+r79	No news yet.
+r80	Calendar
+r81	Weather:
+r82	A game day lasts 5 minutes and each month has 7 days. Seasons change with the month: winter (Dec-Feb) with snow, spring with rain, hot summer with storms and autumn with wind and leaves. Children grow with the days.
+r83	Active events
+r84	Towns
+r85	Today in the towns
+r86	{6} · Lv. {7}
+r87	{3} · Level {4}{5}
+r88	{0} Captured souls {1}/{2}
+r89	· pick up to 3 to summon
+r90	Lv.{4}{5} · strength {6}%
+r91	Defeat enemies to capture their souls. Elite and boss souls are stronger.
+r92	Down
+r93	Lv.{3}
+r94	Battle Pass · Volcano Season
+r95	Level {0}/{1}
+r96	You earn pass points (BP) by playing: defeating enemies, story quests, trades and fishing, and above all completing the pass quests. Rewards are given automatically when you level up.
+r97	Pass quests
+r98	Your dances
+r99	Pets {0}/{1}
+r100	Your pet follows you everywhere, and your friends see it in multiplayer too. Each one helps in a different way.
+r101	{0} Grimoire of Souls · {1}/{2}
+r102	Every enemy you defeat may leave its soul (elites 60%, bosses 100%). Pick up to 3 souls: they'll be your blue spirits when you use Summon Souls. Their strength depends on the enemy's level and rank.
+r103	Release
+r104	You don't have any souls yet.
+r105	It's already yours
+r106	{0} Adopt a pet
+r107	Train {2} · Credit: {3} · Trip: 100
+r108	On the train
+r109	Destination: {0}
+r110	Get off at the next stop
+r111	{0} On-board menu
+r112	Thank you
+r113	+{2}% attack 3 min · heals {3}
+r114	Train {2} · Credit: {3} · Trip: 100. Inside you can walk through the carriages, sit down, order food and talk to the driver. We'll let you know when we arrive.
+r115	Your destination: {0}
+r116	{0} Diving gear
+r117	Upgrade your gear in order. Without a harpoon your underwater damage is halved, and without a tank you can't go down.
+r118	Account name
+r119	Password
+r120	Import account
+r121	Import
+r122	The code carries every hero in the account. Use it to move your progress to another phone or another version.
+r123	Paste the account code here
+r124	That account's password
+r125	Account code {0}
+r126	Copy
+r127	Keep it safe (notes, WhatsApp…). On another phone: "Import account", paste the code and enter your password.
+r128	Account:
+r129	Account code
+r130	Log out
+r131	Walls
+r132	Shop looted
+r133	The thieves took everything. It will have stock again in {0} day{1}. Meanwhile you can sell things to it.
+r134	{0} Tavern bar
+r135	Each drink gives an effect for 5 minutes. More than three in a row… makes you dizzy.
+r136	Kingdoms
+r137	Reputation
+r138	fine
+r139	wrecked
+r140	{0} Land in {1}
+r141	Buy the land and choose which house to build. You need gold and logs for the work. Your partner, your kids and your pet will live there, and during the day they'll go for walks around town.
+r142	{2} · {3} floor{4} · {5} logs
+r143	Bond with {0}
+r144	Stage:
+r145	· bond {2}{3}
+r146	El vínculo sube luchando y trabajando juntos y acariciándola. Con 50 aprende a buscar tesoros; con 100 y 300 evoluciona (más grande, +3% de ataque y vida por etapa).
+r147	Mount and dismount with the «Ride» button. On horseback you go much faster. Griffins and dragons only hatch from very rare eggs (1%) that bosses drop.
+r148	Speed ×{1}{2}
+r149	Hatch egg
+r150	Colosseum ranking
+r151	Wins {1} · losses {2} · best score {3}. Duels with friends: both of you enter the Colosseum (PvP turns on by itself) and fight as equals.
+r152	{2} · {3} points

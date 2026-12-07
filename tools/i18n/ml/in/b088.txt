@@ -1,106 +1,133 @@
-15158	Nami: There are two roads from the water. If we warn Kaya and cover the north slope, they can’t surprise us on both sides.
-15159	Luffy: We’re coming with you, Usopp. Show us the way.
-15160	Zoro: Two figures are coming out of the pass. I’ll take the front. Cover my flank.
-15161	Sham: The swordsman is mine. Buchi, bring me the other one.
-15162	Kaya: The children know a path through the hedge. I’ll go with them.
-15163	Nami: Usopp, draw him into the clearing. I can’t see where that ring is coming from in the trees.
-15164	Usopp: I’ll make noise on the left. Give Kaya time to get out.
-15165	Kuro: I planned this night for years. I didn’t count on a whole village listening to Usopp.
-15166	Luffy: The people here have names. He bothered to learn them.
-15167	Luffy: Let’s go. When he moves, watch his tracks.
-15168	Kaya: The village is safe. Merry and I looked over your ship. It can take you far beyond these shores.
-15169	Usopp: I’ve never been far from the village. If you have room for a sharpshooter, I want to try.
-15170	Luffy: Get aboard, Usopp! Nami, put his name on the list.
-15171	Replay Syrup Village’s story
-15172	Hear the warning
-15173	Warn Kaya
-15174	Recruit Usopp · level 580
-15175	Usopp · level 580
-15176	Crew sharpshooter. You can now select him at the pier sign.
-15177	I can still keep going.
-15178	From now on you won’t even hear my footsteps.
-15179	Pendulum
-15180	Gunpowder Star
-15181	The slope is clear
-15182	Kaya is safe
-15183	Kuro defeated
-15184	Find Nami in the woods
-15185	Meet Luffy on the terrace
-15186	Speak to Usopp at the pier
-15187	Finish Gaimon’s story and sail south to the Syrup Village pier. The Devil Fruit is still required.
-15188	Talk to Usopp in the village and warn Kaya at the manor. On the slope, Zoro faces Sham and Buchi (572). Then Nami and Usopp protect Kaya from Jango (572), and Luffy helps you against Kuro (580).
-15189	After Kuro, recruit Usopp (580) at the pier. Choose three companions ashore and keep the fourth aboard.
-15190	Dawn Sea · Foosha, Little Garden, Shells Town, Orange Town, Rare Animals and Syrup Village
-15191	Sail from Coral Port from level 500 onward. Bring a Devil Fruit. Complete Gaimon’s mission to land at Syrup Village.
-15192	Shanks left it with me so I could return it someday. So if you see me running after a hat, don’t stop me.
-15193	First I want to see who lives there. Then I’ll look for food. If those two things are in the same place, even better.
-15194	Why he asks you to fight
-15195	When someone yells “fall back,” you look to see who’s still up front. I like that. It makes me want to keep going with you.
-15196	Nami counts the oranges one by one now. I told her I’d already counted them, but she didn’t buy it.
-15197	If I hear laughter over a hill, I want to see what’s happening. If I hear Zoro say he knows the way, I want to look too, just in the other direction.
-15198	When it was time to warn the village, he looked scared down to his boots. He stayed anyway. That’s why I wanted him aboard.
-15199	The third blade changes where I can guard. The hard part is knowing when to stop attacking and let the other fighter leave an opening.
-15200	Train with me sometime. I’d like to see where you stand when two opponents come at you together.
-15201	I can take first watch. Tell me if you spot a ship. I have a hard time seeing its colors with the sun right behind it.
-15202	Following the marks
-15203	Nami left signs at the junctions. I don’t get lost. Sometimes the good roads just start behind the bad ones.
-15204	Sham and Buchi
-15205	Sham wanted me watching his hands. Buchi wanted me to forget his feet. Next time two fighters team up like that, watch the one who looks slower.
-15206	Drawing the chart
-15207	I start by marking where the water changes color. A pretty harbor isn’t much use if your keel can’t reach it.
-15208	The best part of managing the money is that we can afford spares. The worst part is that every inventory starts by asking Luffy what he opened.
-15209	Reading the wind
-15210	Watch the sails, not the compass. If the upper sail goes slack before the lower one, something changed. Then check the compass.
-15211	Getting back to the pier
-15212	Next time we land, check what’s behind you as you step off. The road never looks the same coming back.
-15213	Usopp knew a way through the hedges that wasn’t even on my chart. Sometimes the best map is the person who knows the roads.
-15214	Preparing the slingshot
-15215	I like my practice stones to weigh the same. Once I know the weight, I can worry about the wind.
-15216	I save it for when one stone won’t do. If you see the flash, I was in time. If you hear it before you see it, give me a bit more room.
-15217	Kaya and the village
-15218	I used to tell her stories to make her laugh. Now I want stories I can tell without making up the best parts.
-15219	My father went to sea before I knew what was beyond the horizon. Someday I want to ask him what he saw first.
-15220	From up there I can tell the gulls apart. The part I left out when I volunteered for lookout is that climbing down is scarier than climbing up.
-15221	Give me a clearing ahead and a tree to the side. Then I can cover you without the other guy knowing where the shot came from.
-15222	Keep talking
-15223	Say goodbye
-15224	What would you like to talk about?
-15225	Flame-Flame
-15226	Control fire with four attacks. Activate temporary Logia to disperse ordinary monsters’ physical hits.
-15227	Flower-Flower
-15228	Sprout arms at a distance. Use grabs, area strikes and a barrier that pushes enemies back.
-15229	A frontal sweep of fire that burns enemies it hits.
-15230	Four quick shots. The burst can hit an enemy more than once.
-15231	Raise a pillar at the target’s position. It hits four times and burns on the final hit.
-15232	Charge a fire sphere for a second, then detonate it at the marked spot.
-15233	Six seconds. Disperses up to three physical hits from ordinary monsters. Bosses, elemental damage, water and PvP pierce the form.
-15234	Arms briefly pin down the targeted enemy. Bosses resist the hold.
-15235	Six arms strike around the target and slow ordinary enemies.
-15236	A wave of arms sweeps the ground ahead and pushes ordinary enemies back.
-15237	Form a barrier that pushes nearby enemies back and absorbs up to 22% of your max HP for five seconds.
-15238	Power: {m}% per hit.
-15239	You need to be on dry land.
-15240	FLOWER WALL
-15241	LOGIA
-15242	Appeared on 
-15243	 · 4 minutes remaining
-15244	Appeared nearby · 4 minutes remaining
-15245	Fruit
-15246	Flame-Flame and Flower-Flower
-15247	Both fruits occasionally appear in the Dawn Sea for four minutes. The alert names the island and the map marks the spot. You must already have landing access.
-15248	Eat them from your inventory. Equip techniques in Skills › Fruit. You can only have one fruit power at a time.
-15249	Shanks removes Flame-Flame at Will rank 2 and Flower-Flower at Will rank 1. If you already won his duel, he can remove either power.
-15250	Fruits
-15251	Paramecia
-15252	Logia
-15253	Mute Spinner · level 600 · Woven Lands (outside the Dawn Sea)
-15254	 each time you defeat her · guaranteed by win 
-15255	It is also the key to the Dawn Sea landings: it stays valid even if you eat it.
-15256	Buggy · level 570 · Orange Town (Dawn Sea)
-15257	 each time you defeat him · guaranteed by win 
-15258	First defeat Cabaji with Luffy and Zoro; then Buggy waits in his tent.
-15259	It appears on its own on dry land in the Dawn Sea, near you
-15260	12% every 45 s while you walk on an island · lasts 4 min
-15261	A notice and an arrow appear. It does not spawn if you carry it or ate it.
-15262	It appears on a Dawn Sea island: Foosha, Shells Town, Orange Town, Island of Rare Animals or Syrup Village
-15263	13% every 45 s in the Dawn Sea (on land or by boat) · lasts 4 min
+15518	White Scaled Gown
+15519	Slit White Skirt
+15520	Purple Future Boots
+15521	of the Sea Classes
+15522	Sea Class Headpiece
+15523	Sea Class Garb
+15524	Sea Class Trousers
+15525	Sea Class Footwear
+15526	Level 700 sea armour. Each class wears it with its own design. 
+15527	Sea armour combination: 
+15528	. Any class.
+15529	Combinations (Forge, half the materials of each set they mix): Desert Pirate (630), Kimono Empress (645), Future Captain (660), Sea King’s Dancer (675) and Future Serpent (690).
+15530	Sea Class armour (level 700): each class with its own design — Warrior Vice Admiral, Mage Storm Navigator, Archer Sharpshooter, Assassin White Shadow Agent, Bard Ghost Ship Gentleman, Summoner Winter Doctor and Fishfolk Sea Karate Master.
+15531	Level 700: sea materials and armours
+15532	Level cap 700. The new armours are forged at the Forge with ores and woods from the Dawn Sea islands (they respawn after 5 seconds).
+15533	Materials: Coralite and Coral Palm (Foosha, Shells Town, Orange Town) · Nacrite and Rare Fruit Tree (Shells, Orange, Rare Animals, Syrup Village) · Seastone and King Tree (Rare Animals, Syrup Village). Coralite (620), Nacrite (650) and Seastone (680) tools.
+15534	Sea armours (any class): Desert Dancer 620 · Serpent Empress 640 · Black-Coat Captain 660 · Sea King’s Kimono 680 · Future Suit 700.
+15535	Combinations (half the materials of both sets): Desert Pirate 630 · Kimono Empress 645 · Future Captain 660 · Sea King’s Dancer 675 · Future Serpent 690.
+15536	Sea Class armour (700, the strongest): Warrior Vice Admiral · Mage Storm Navigator · Archer Sharpshooter · Assassin White Shadow Agent · Bard Ghost Ship Gentleman · Summoner Winter Doctor · Fishfolk Sea Karate Master.
+15537	Talk to Sanji in the galley.
+15538	Board the Baratie
+15539	Boarding locked · Baratie
+15540	You need the Devil Fruit. Defeat Kuro and recruit Usopp in Syrup Village.
+15541	Dueling deck
+15542	Baratie galley
+15543	If someone arrives hungry, I feed them first. Everything else can wait until the plate is empty.
+15544	Anyone looking for a fight can take it outside. I still have bread in the oven.
+15545	Welcome. If you came to eat, take a seat. If you came to break chairs, you know where the door is.
+15546	The copper pans go inside. I already lost one in the last storm.
+15547	I came here for a quiet lunch. Now even my fork rattles from the cannon fire.
+15548	I saw the black sail from here. Never seen a boat that small cross seas like these.
+15549	If Zoro goes into the water, I’m jumping after him. Keep a rope ready.
+15550	That plate still weighs more than my weapons. I haven’t forgotten who served it.
+15551	These shields have stopped heavier things than you.
+15552	That hull would survive a long voyage. From today it sails under my flag.
+15553	I can wait for you to draw. The sea is in no hurry today.
+15554	Zoro versus Mihawk
+15555	Duel on the deck
+15556	I came for the title you hold.
+15557	Three swords. Let’s see how much each one weighs.
+15558	You haven’t even moved from that spot!
+15559	Steel arrives sooner if your shoulder stops announcing it.
+15560	I’m going in again. Nobody come any closer.
+15561	You came this far wounded. Now you deserve to see my sword.
+15562	On my feet. I want to see it coming.
+15563	The sea is wide, Roronoa. I’ll wait for you.
+15564	Mihawk wins the duel
+15565	Johnny and Yosaku take care of Zoro. Sanji is waiting on the other deck.
+15566	I can still defend the kitchen.
+15567	I’m still on my feet!
+15568	Everyone off my deck!
+15569	Gin breaks the shield
+15570	Pearl raises his shield one last time. Gin shatters it with a tonfa and stands in front of Sanji.
+15571	Gin lowers his weapons
+15572	Gin: I was ordered to finish you. But I still remember that first spoonful. Today you can pass.
+15573	Victory
+15574	Head back to the galley and talk to Sanji.
+15575	Talk to the next rival on deck.
+15576	End the replay
+15577	Replay Baratie’s story
+15578	Bring Gin a meal
+15579	The Baratie galley
+15580	Sanji sets a hot plate in front of Gin. The pirate eats down to the last crumb.
+15581	Gin: You fed me without asking which ship I came from. I wish I could return the favor.
+15582	Zeff: A huge ship is pulling alongside. Clear the galley.
+15583	A meal for Gin
+15584	Krieg demands the restaurant. A black sail approaches the other rail.
+15585	Watch Zoro’s duel
+15586	Defend the Baratie
+15587	Invite Sanji aboard the Going Merry
+15588	Sanji joins the crew
+15589	Zeff: I kept a sharp knife and an empty place in the galley for you. Use the first. The second can wait.
+15590	Sanji: Thanks for every meal, old man. The first one I make on the Merry is for you.
+15591	Luffy: We have a cook! Does that mean we get dinner twice today?
+15592	North of Syrup Village. Defeat Kuro and recruit Usopp before boarding.
+15593	Feed Gin, witness the duel, and defend the deck from Pearl (590), Gin (592), and Don Krieg (595).
+15594	Recruit Sanji as cook after the fight. You can bring three crewmates ashore.
+15595	7. Baratie: Zoro’s duel, defense of the restaurant and Sanji joins.
+15596	Mother-of-Pearl Shield
+15597	Baratie weapon for any class. Retains your class skills.
+15598	Wardrobe cosmetic. 
+15599	Rematch · 
+15600	guaranteed after 
+15601	 wins
+15602	Guard and Cut
+15603	Automatic
+15604	Choose a preferred technique. I’ll use a different one if it’s recharging or the enemy is out of range.
+15605	Combat techniques
+15606	I’m doing the shopping next time. Luffy would bring back an empty barrel.
+15607	Defending the dining room
+15608	On deck I can stretch my legs. In the dining room even a kick has to dodge the dishes.
+15609	Dreaming of the All Blue
+15610	If four seas really meet, I want to learn what the fishermen in that port cook.
+15611	When Kuro vanishes, I wait for his next footstep. Then I throw my fist where he’s going to stop.
+15612	When to cross swords
+15613	Give me room on the way in. If they step aside I follow with a short cut to stay covered.
+15614	I can shoot from behind while you advance. Let me know if you’re changing sides.
+15615	You take the helm again.
+15616	Nami holds the course. Use the joystick to walk around the deck.
+15617	Walk the deck · Nami at the helm
+15618	Take the helm again
+15619	Ask Nami to stop
+15620	Who do you want to talk to?
+15621	Nami stopped near the shore.
+15622	Walk wherever you like. If I spot shallows ahead, I’ll stop the Merry and tell you.
+15623	Take the helm or walk the deck
+15624	Give Nami a heading
+15625	Where should I point the bow?
+15626	Conomi Islands
+15627	Bell-mère’s orchard
+15628	Land on Conomi
+15629	Find Nojiko in Cocoyashi.
+15630	Conomi · complete Baratie
+15631	Recruit Sanji and obtain a Devil Fruit to land.
+15632	Six swords! Can you keep track of six arms?
+15633	Let’s see if you can withstand the force of the water.
+15634	Run if you like. My shot will catch you.
+15635	This room is worth more than that whole village.
+15636	Bell-mère’s trees are still in the orchard. Nami has carried that promise alone for years.
+15637	The village knows about her bargain with Arlong. We kept quiet so she could still walk away.
+15638	If you go to the park, remember that his men are faster in the water.
+15639	I have orders to seize that money. How convenient that someone told us exactly where to look.
+15640	Bell-mère’s tangerines grow here. Nojiko still tends them.
+15641	When we returned, Gosa was silent. Tell Cocoyashi that people are still here.
+15642	I thought I could buy the village’s freedom. Now I know Arlong never planned to keep his word.
+15643	We’ll wait here with the villagers. Watch the pools once you pass the gate.
+15644	If someone falls in the water, we have the rope ready.
+15645	Your journey ends here.
+15646	Whenever you’re ready, we can sail. This time I chart the course.
+15647	I’ll turn the pinwheel toward the harbor. Let Nami see it from the boat.
+15648	The crew gains ground.
+15649	I tried to do it alone. Can you still help me?
+15650	Hold on to my hat. We’re going to free your village.

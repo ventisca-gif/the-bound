@@ -1,151 +1,215 @@
-12699	Powers: 
-12700	Level 450. Nilo alerts you → Hilde, by the Frozen Grotto → 8 Frost Cores (Frost Golem) → defeat the Eternal Winter King and bring 20 Eternal Ice and 5 Rune Crystals → frost ritual.
-12701	Primordial Weaver (level 1000)
-12702	It shows in 🌀 Transformations, but cannot be obtained yet: it will come when the max level rises.
-12703	Enemy fury
-12704	Level 400+ enemies enter Fury below half HP (bosses at 60%): red aura, +35-40% attack and +25-30% defence.
-12705	Portal hunters transform in duels at 60%: Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm.
-12706	Loom Colossus (world boss)
-12707	Saturdays and Sundays in the Golden Plains. Once a day; your damage adds to the online weekly ranking (talk to Ulrich). Top 10: «Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
-12708	🌀 Transformations › Forms tournament. Online PvP duels: they only count if both of you are transformed. Monthly season; top 3: frame, title and 2,000,000 gold.
-12709	House basement
-12710	In your house, the ▼ stairs lead down to the basement: workbench, smithing and a trophy room with every boss you have defeated.
-12711	Holes in the frozen lake of the Frozen Peaks. Float sinks → ⚔; then ⚔ with the marker on green 3 times. 6 new fish; the Golden Frost Fish is very rare.
-12712	Fishing hole
-12713	Travel diary
-12714	Logbook › 🗺 Diary: one postcard per country and world (Japan, Peru, Mexico, Spain, Altavela, Broken Veil, Archipelago and Unpainted Lands). Complete: «Globetrotter» title, «Postcard» frame and 1,000,000 gold.
-12715	Pets: Mythic evolution
-12716	Baby → Adult (bond 100) → Legendary (300) → Mythic (600): bigger, golden aura and crown, +9% attack and HP in total. Bond grows by fighting and gathering together.
-12717	Bounty hunters
-12718	Vera (Albor Village) and the hunters of Lima, Trujillo, Mexico, Spain and Japan hang 3 «wanted» posters a day. Accept and follow the red arrow; marks are redeemed for a frame, falcon, hat and steed.
-12719	Weather in combat
-12720	Outdoors, with your element you deal +10% damage: snow → ice, sun or heat → fire, storm → lightning, rain → water. Your element comes from the imbued weapon, the rune or the transformation (ice, dragon and fusions).
-12721	New mounts
-12722	Frost Wolf (Ice Guardian at mastery 10), flying Ember Drake (dragon at mastery 10), Golden condor (photographer album complete) and Hunter's steed (40 hunter marks).
-12723	Family cooking
-12724	At home, with your partner or kids, use the stove: go to the glowing station and press ⚔ in time. Dishes give more than normal food (30 min).
-12725	Guild hall and war
-12726	🌐 Online modes › Guilds › «Go to the hall»: decorate together and check the board (weekly missions and guild war). The winning guild: frame, banner and 500,000 gold.
-12727	Level 1000: cannot be obtained yet. It will come when the max level rises.
-12728	What the empty thread learns when it finally understands the Weavers themselves: the black of the Canvas before the first colour, the white thread and its spinning wheel.
-12729	Territory of 
-12730	no owner
-12731	Banner of 
-12732	Each town has a banner. On Saturdays and Sundays (UTC) guilds assault it: hold out next to the banner for 60 s while its defenders arrive. Each assault adds points for your guild in this town. The guild with the most points of the week owns it all next week: its flag shows on the map and its members collect the market tax every day.
-12733	Owner: 
-12734	nobody
-12735	No guild yet.
-12736	It is the weekend: you can assault!
-12737	Assaults are on Saturdays and Sundays.
-12738	You need a guild (🌐 Online modes › Guilds).
-12739	Assault the banner
-12740	Tax collected today
-12741	Collect the tax
-12742	Tax of 
-12743	You need a guild.
-12744	Only on Saturdays and Sundays.
-12745	Banner assault!
-12746	Stay by the banner for 60 s and defeat its defenders.
-12747	Banner defender
-12748	More defenders!
-12749	back to the banner!
-12750	The assault failed.
-12751	Banner assaulted!
-12752	 points for your guild · +
-12753	assaulted the banner of 
-12754	Could not save the points (offline).
-12755	Territory conquest
-12756	The banners are in every town (they show on the map). Assault: Saturdays and Sundays. Owner: the guild with the most points last week.
-12757	You can assault today!
-12758	leading: 
-12759	You looted the caravan of 
-12760	«Road bandit» frame
-12761	 looted your caravan…
-12762	Online caravans
-12763	Caravans are escorted with the towns' Caravan masters (from level 20). Online, your caravan is visible and players in bandit mode 🏴 can raid it with ⚔: if they empty it, they take the loot. You and your friends can hit bandits that prowl around a caravan. If it arrives, you get paid as usual.
-12764	Your caravan is heading to 
-12765	You are not escorting a caravan now.
-12766	online caravans: 
-12767	Bandit mode: 
-12768	on
-12769	off
-12770	successful raids: 
-12771	escorts can hit you
-12772	Stop being a bandit
-12773	Become a bandit
-12774	You cannot be a bandit while escorting a caravan.
-12775	I do not take bandits as escorts. Take off the scarf 🏴 first (🌐 Online modes › Caravans).
-12776	Live festival · 
-12777	Dance the Bon Odori
-12778	Festival: 
-12779	The live festival is every Saturday at 20:00 Lima time (Sunday 01:00 UTC). Next: 
-12780	Live festival!
-12781	Dance the Bon Odori at the tower and vote for the best costume (🌐 Online modes › Festival)
-12782	Off-beat
-12783	Bon Odori!
-12784	Stay next to the spinning lantern and press ⚔ when the taiko sounds.
-12785	 points in the Bon Odori
-12786	«Matsuri» frame · festivals: 
-12787	The festival has not started yet.
-12788	Live festival · Asakusa
-12789	You won the costume contest!
-12790	«Festival star» frame and 1,000,000 gold
-12791	Live festival
-12792	Every Saturday at 20:00 Lima time (Sunday 01:00 UTC), for an hour, all players gather in the festival square in Asakusa (Japan): yagura tower with lanterns, people dancing in a ring, fireworks, the Bon Odori (⚔ with the taiko) and the costume contest: vote for another player's best look. The most voted wins the «Festival star» frame and 1,000,000 gold.
-12793	festivals attended: 
-12794	Go to the festival
-12795	Costume contest
-12796	You voted for 
-12797	Vote
-12798	No other players in Japan yet.
-12799	Today's votes
-12800	Last winner: 
-12801	You need internet.
-12802	Could not vote.
-12803	The live festival starts in Asakusa! 🌐 Online modes › Festival › Go to the festival
-12804	Ramen
-12805	Stew
-12806	Cake
-12807	Humble eatery
-12808	Neighbourhood diner
-12809	Restaurant with terrace
-12810	Famous dining house
-12811	Grand restaurant of the realm
-12812	Shared restaurant
-12813	Open your restaurant and invite up to 2 online friends: the place belongs to all of you and levels up with what you serve (more tables, decoration and tips). In each shift, customers sit down and order: go to that dish's stove, press ⚔ and stay while it cooks; then take it to the table with ⚔. If a partner works in the place at the same time, you cook faster and tips go up 50%.
-12814	Partners: 
-12815	Enter the restaurant
-12816	Leave the partnership
-12817	Invite a partner (players on your map)
-12818	Invited…
-12819	No players on this map.
-12820	Open my restaurant
-12821	invites you to their restaurant
-12822	Restaurant opened!
-12823	Invitation sent.
-12824	You already have your own restaurant.
-12825	You are a partner now!
-12826	 invites you to their restaurant (🌐 Online modes › Restaurant)
-12827	Start a shift
-12828	Only partners work in this restaurant.
-12829	Shift open!
-12830	Dish stove (⚔ and wait) → customer's table (⚔).
-12831	I did not order that!
-12832	You are already carrying a dish
-12833	Go to a stove or a table
-12834	ready!
-12835	team
-12836	 gold · +
-12837	 prestige
-12838	Mail needs internet.
-12839	Mail
-12840	Inbox
-12841	You have no letters.
-12842	You can write to players you have seen online and to your guild members. It arrives even if they are offline: the Sky Courier flies it over.
-12843	Message
-12844	Hi!
-12845	Gift
-12846	Choose who to write to.
-12847	Write something or attach a gift.
-12848	Letter sent to 
-12849	The Sky Courier is already flying.
+13144	The first tree of Albor
+13145	Go back to the present: the Founders' Tree is waiting in the square.
+13146	«Founders» frame
+13147	Can I help?
+13148	That tree will watch the village grow. Thank you, traveller from the other side of the glass.
+13149	Find 3 seeds of light in the grass and plant them in the centre of the square. If it takes root, the tree will remember this day.
+13150	Bottles need internet.
+13151	Messages in a bottle
+13152	Stand by the sea and throw a bottle with a message. It will reach another player on some beach, and they can reply by mail. Now and then, on the shores of the world, you will see a bottle that has arrived for you.
+13153	Bottles thrown: 
+13154	read: 
+13155	Hello, stranger…
+13156	Throw into the sea
+13157	Write something.
+13158	Get close to the seashore.
+13159	The bottle drifts away on the waves…
+13160	Could not (Firebase rules not pasted?).
+13161	A bottle has washed ashore!
+13162	Open the bottle
+13163	Message in a bottle
+13164	Reply (it arrives by mail)
+13165	Reply
+13166	Reply sent to 
+13167	It is raining coins!
+13168	Collect the coins falling in the town.
+13169	Dance day
+13170	The whole town dances: dance for 10 s in the town too (dance emote).
+13171	Verse day
+13172	Neighbours speak in verse: ask them for one.
+13173	In Albor the sun is rising, and my heart is too.
+13174	If the sea sings in the port, the day is not short.
+13175	Thread by thread, colour by colour, that is how the world gets fuller.
+13176	Who walks on without a glance, never misses their chance.
+13177	A coin upon the way is worth more than a king who cannot play.
+13178	The Loom spins slow and true, and leaves no gap for you.
+13179	Town of the day: 
+13180	You danced with the town!
+13181	Speak to me in verse!
+13182	The town gives you 
+13183	 gold for listening
+13184	Your pet
+13185	 learned a job
+13186	: +15% job experience and +10% pay when working with you
+13187	Gold rain
+13188	+25% gold from monsters
+13189	+25% job experience
+13190	Lucky week
+13191	more loot from monsters
+13192	Snow all over the world
+13193	it snows all over the world
+13194	Wish granted this week: 
+13195	Wish lanterns
+13196	Release a wish lantern
+13197	Once a week release a lantern with a wish (by the altar in Albor Village). The wish most players ask for comes true for everyone all next week.
+13198	This week's wish: 
+13199	You already released your lantern: 
+13200	Wish
+13201	Go to the lantern altar in Albor Village.
+13202	Your lantern rises into the sky…
+13203	Nhar Bridge
+13204	Brasa Bridge
+13205	 is built: you can now cross on foot.
+13206	Contribute
+13207	Bridges between islands
+13208	All players build new bridges together. Each contribution costs 50,000 gold (up to 5 a day). When the goal is reached, the bridge appears for everyone and can be crossed on foot.
+13209	Your contributions today: 
+13210	You already contributed 5 times today.
+13211	Legend tapestry
+13212	Dreamer
+13213	Shadow catcher
+13214	Restored canvas
+13215	Founders
+13216	Relay master
+13217	One parcel, four posts and a headwind. Who runs with me?
+13218	Relay riders
+13219	Relay race from Albor to Puerto Coral in 3 legs (Albor → Golden Plains → Orc Hills → Puerto Coral). 1 to 4 players: each runs a leg (on foot or mounted) and, on reaching the post, the next one sets off. Alone, you run all three. Weekly ranking of the best time.
+13220	Your best time: 
+13221	Team: 
+13222	 player(s)
+13223	is organising a relay
+13224	Start in 10 s!
+13225	Leave the team
+13226	Organise a relay
+13227	Ranking
+13228	You joined. Wait for the start.
+13229	This week's relays
+13230	Your legs: 
+13231	Start in 
+13232	Parcel delivered!
+13233	record! · +
+13234	Your turn!
+13235	Take the parcel to 
+13236	Post! 
+13237	Leg 
+13238	wait for the handover
+13239	Relay race
+13240	The lost thread
+13241	Cloud
+13242	A thread fell from my Loom!
+13243	I will find it, master, even at the end of the world.
+13244	Whooo… I have it, tangled in my storms.
+13245	Cloud, will you give it back if I sing?
+13246	If you sing nicely, the knots come undone.
+13247	La la la… thread, come home!
+13248	The Loom sings again! Thank you, apprentice.
+13249	And so the tale is told, the thread is tied and whole.
+13250	The dragon's soup
+13251	Dragon
+13252	Mayor
+13253	A dragon has come to Albor!
+13254	GRRR… I am hungry… very hungry.
+13255	Hungry? Then sit down, there is soup!
+13256	Soup…? Nobody ever gave me soup.
+13257	Mister dragon, are you going to eat the village?
+13258	Now I only want another bowl. And the recipe!
+13259	Come tomorrow and learn to cook it.
+13260	And so Albor got its first winged cook!
+13261	The lighthouse cat
+13262	Lighthouse keeper
+13263	I can't see a thing! The ships will crash!
+13264	The lighthouse light has gone out!
+13265	Meow… sorry, I sat on the switch.
+13266	Cat! Move, there are ships!
+13267	Fine, but give me a fish.
+13268	Light! Thank you, lighthouse! Here, a fish for the hero!
+13269	Meow. Now that is a happy ending.
+13270	And since then the cat guards the lighthouse.
+13271	Live theatre
+13272	Albor Village stage. 1 to 3 players perform a short play: when your line comes up, press ⚔ in time (and your character does the gesture). Free roles are played by an NPC actor. Players watching vote 1 to 5 stars.
+13273	Plays performed: 
+13274	stars: 
+13275	Company: 
+13276	Act
+13277	Vote the play
+13278	Curtain up!
+13279	Choose a play
+13280	Organise
+13281	Go to the Albor Village stage.
+13282	You joined the company. Wait for the curtain.
+13283	You voted 
+13284	Your role: 
+13285	 · ⚔ when your line appears
+13286	Curtain up in 
+13287	Applause!
+13288	 lines on time
+13289	«Theatre star» frame
+13290	The end · the audience is voting…
+13291	Your line!
+13292	Sand sculptures
+13293	Sculpt in the sand
+13294	Stand on the grid
+13295	Let's sculpt!
+13296	⚔ on a square: more sand (4 times flattens it). You have 90 s.
+13297	 piles
+13298	Sculpture finished!
+13299	 gold · it enters this week's contest
+13300	The contest needs internet.
+13301	«Sand sculptor» frame
+13302	Your sculpture won last week!
+13303	Sculpt on the Puerto Coral beach (bucket and spade by the sea). Your sculpture enters this week's contest; vote for your favourite (one vote a week). The most voted wins the «Sand sculptor» frame and 800,000 gold.
+13304	No sculptures yet this week.
+13305	Vote sent!
+13306	Time sent to the Dragon tournament: 
+13307	«Sky champion» frame
+13308	Dragon tournament top 3!
+13309	Dragon tournament
+13310	Run the Dragon Race (Ignis, in Altavela) with your dragon form, the Fire Sketch or the Ember Drake. Your best time of the week enters the online ranking; while you race, others see which ring you are on. Weekly top 3: «Sky champion» frame and 1,500,000 gold.
+13311	Your best time this week: 
+13312	Onion
+13313	Hero's stew
+13314	Loom soup
+13315	Albor grill
+13316	Mushroom risotto
+13317	Cooking duel chef
+13318	In my kitchen you win with your hands, not your sword.
+13319	Judge Rosa
+13320	Judge Tomás
+13321	Judge Lin
+13322	Jury
+13323	Smells good… we'll see.
+13324	Duel kitchen
+13325	Challenge a player or chef Bruno (🌐 Online modes › Cooking duel)
+13326	Enter the duel kitchen
+13327	 challenges you to a cooking duel (🌐 Online modes › Cooking duel)
+13328	First enter the duel kitchen (chef Bruno, Albor Village).
+13329	Cooking duel!
+13330	Secret dish: 
+13331	Go to an ingredient
+13332	Now to the stove
+13333	Take it to the jury
+13334	Ready!
+13335	waiting for the rival…
+13336	«Duel chef» frame
+13337	A tie!
+13338	The winner is 
+13339	The rival wins
+13340	You lost the duel
+13341	find: 
+13342	to the stove
+13343	to the jury
+13344	Cooking duel
+13345	In chef Bruno's kitchen (Albor Village). A secret dish comes up with 4 ingredients in order: go to each ingredient (⚔), then to the stove and stay until it is ready, and take it to the jury. Whoever has more points wins (mistakes and delays subtract). You can challenge a player in the kitchen or chef Bruno.
+13346	Duels won: 
+13347	Go to the kitchen
+13348	Challenge chef Bruno
+13349	challenges you
+13350	Talk to chef Bruno in Albor Village.
+13351	Challenge sent.
+13352	Theatre star
+13353	Sand sculptor
+13354	Sky champion
+13355	Duel chef
+13356	Each boss you defeat leaves a thread of its colour. Your house has a loom: ⚔ and press ⚔ when the shuttle crosses the centre to weave each thread. The tapestry hangs above the loom and your online friends can see it (🌐 Online modes › Tapestries). 10 threads: «Legend tapestry» frame.
+13357	A dream every night
+13358	Sleeping in your bed late at night takes you into the Dream World (as before), but each night is a different dream: upside-down, pink, starry or paper. Your pet talks and there are 5 dream stars to collect (+3 dream dust). All 4 dreams: «Dreamer» frame.

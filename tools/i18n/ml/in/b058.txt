@@ -1,209 +1,189 @@
-10560	Golden Jaguar mask
-10561	Lucha libre at the Arena (Mexico City)
-10562	Catrina make-up artist
-10563	Day of the Dead
-10564	Sugar skulls sweeten the memory. Shall I paint you as a catrina?
-10565	Arena promoter
-10566	Lucha libre
-10567	Rudos against técnicos! Win the bout and you keep your rival's mask.
-10568	Xochimilco boatman
-10569	Hop on the trajinera! There is a mariachi aboard and corn on the canal.
-10570	Charro stable keeper
-10571	A fine charro horse and, if you prefer an engine, your own Beetle.
-10572	Pet shop
-10573	Xolos, chihuahuas and axolotls. All very loving!
-10574	Souvenir shop
-10575	Sombreros, piñatas and talavera so you can take Mexico home.
-10576	Day of the Dead altar
-10577	Lucha libre arena
-10578	Xochimilco trajineras
-10579	Mexican pets and souvenirs
-10580	🕯 Make the offering
-10581	Marigolds
-10582	Candles
-10583	Pan de muerto
-10584	Papel picado
-10585	Photo of a loved one
-10586	Offering complete
-10587	You already made your offering today. The candles light the way home.
-10588	Day of the Dead offering
-10589	Each thing costs 300 gold. Complete the offering (5 things) and receive a blessing.
-10590	The souls smile at you · +
-10591	The Silver Saint
-10592	Blue Lightning
-10593	Red Devil
-10594	Golden Jaguar
-10595	🤼 Wrestle at the Arena
-10596	Flying splash
-10597	You beat 
-10598	You keep their mask · +2,500 gold
-10599	 won
-10600	The rematch awaits!
-10601	crouches to grab you
-10602	stands still waiting
-10603	looks at the ropes
-10604	stares at you without blinking
-10605	Your hit!
-10606	Down you go!
-10607	Round tied
-10608	🛶 Trajinera ride (500)
-10609	Canals, chinampas and mariachi. Back in 40 seconds.
-10610	Charro stable
-10611	See pets
-10612	Wrestle (rival 
-10613	Board the trajinera (500)
-10614	See my souvenir album
-10615	Doña Pepa nougat
-10616	The October sweet with coloured sprinkles. Heals 900 HP.
-10617	Pollada plate
-10618	Fried chicken with potatoes from the neighbourhood pollada. Heals 1,200 HP.
-10619	October devotee
-10620	Every October Lima dresses in purple. Join us!
-10621	Nougat seller
-10622	Doña Pepa nougat! The good one, with fruit syrup.
-10623	Magic Water Circuit guide
-10624	Parque de la Reserva
-10625	At night the fountains dance with lights and music. Will you stay for the show?
-10626	Chalán (horse rider)
-10627	Paso horse
-10628	The Paso horse does not trot: it walks so smoothly it seems to float. It is Peru's heritage.
-10629	Alpacas, hairless dogs and guinea pigs in chullos.
-10630	Ayacucho retablos, Pucará bulls and plush alpacas.
-10631	Volleyball captain
-10632	In Comas volleyball is sacred! Can you keep the rally going?
-10633	Pollada host
-10634	Dance pollada! Buy your ticket and help the neighbourhood. Cumbia till late.
-10635	October procession (around the square)
-10636	Magic Water Circuit (at night)
-10637	Paso horse, pets and souvenirs
-10638	⛲ Watch the fountain show
-10639	Magic Water Circuit
-10640	Lights and music for 25 seconds
-10641	Volleyball and dance pollada in Comas
-10642	Volleyball in Comas
-10643	Tap «Bump!» when the ball reaches the golden zone. 3 misses and it is over.
-10644	Bump!
-10645	Rally: 
-10646	Rally 
-10647	Buy a Paso horse
-10648	Watch the show
-10649	Play volleyball
-10650	Dance cumbia at the pollada
-10651	Dance the cumbia!
-10652	Trujillo chalán
-10653	Trujillo is the land of Paso horses and marinera on horseback.
-10654	Pelican rescuer
-10655	This pelican lost its flock. Will you give it a home?
-10656	Miniature reed boats and Mochica vessels.
-10657	Huanchaco surfer
-10658	Huanchaco waves are long and good. Fancy it?
-10659	National Contest judge
-10660	Gran Chimú Coliseum
-10661	Only the best couples reach the final of the National Marinera Contest.
-10662	Paddle a reed boat
-10663	Surf in Huanchaco
-10664	National Marinera Contest (Coliseum)
-10665	Chan Chan at night: the mystery of Takaynamo
-10666	🛶 Paddle a reed boat (200)
-10667	Reed boat
-10668	Paddle out to sea. Tap «Back to shore» to get off.
-10669	Paddling
-10670	Back to shore
-10671	Back on the beach
-10672	🏆 National Marinera Contest
-10673	National Marinera Contest · Final
-10674	The hardest final: more and faster steps. Marinera clothing scores better with the judges.
-10675	National marinera champion!
-10676	Trophy for your house · +
-10677	Good contest
-10678	You need 75% to win the final. +500 gold
-10679	National Marinera Contest trophy
-10680	A relief of waves and a raft: «From the sea came Takaynamo with his court».
-10681	Fish and birds in a row: «He founded the mud city by the Moche river and called it Chan Chan».
-10682	A moon over the walls: «The Chimú worshipped the moon, which shines at night and does not burn».
-10683	A pelican with a gold collar: «Their treasure is what the sea gives every day».
-10684	Look at the relief
-10685	A relief (best read at night)
-10686	You cannot make it out in the sun. Come back at night.
-10687	The mystery of Takaynamo
-10688	Chimú headdress and +8,000 gold
-10689	Relief 
-10690	Golden Chimú headdress
-10691	Chan Chan mystery (Trujillo)
-10692	Adopt the pelican
-10693	Dance the final
-10694	Valencia fallero
-10695	We build the falla all year and burn it in one night. That is Las Fallas!
-10696	San Fermín lad
-10697	Watch out for the big-heads, they hit with bladders! Dodge them if you can.
-10698	Summer cinema usher
-10699	Tonight, open-air film and then a verbena with chotis.
-10700	Verbena chulapa
-10701	A chotis, danced on a single brick! I will teach you.
-10702	Pilgrim Office
-10703	Take your credential and stamp it in all 10 regions. When you return I will give you the Compostela.
-10704	Jerez stud farm
-10705	The Andalusian horse is noble and elegant. And if you prefer the city, a Vespa.
-10706	Lynxes, Madrid cats and plush little bulls that follow you everywhere.
-10707	Fans, guitars and paella pans for your home.
-10708	Giant King
-10709	Giant Queen
-10710	World Giant
-10711	Long live San Fermín!
-10712	Las Fallas: build and burn your falla
-10713	San Fermín (Pamplona): giants and big-heads
-10714	Summer cinema and verbena
-10715	Pilgrim Office (Camino de Santiago)
-10716	Spanish pets, Vespas and souvenirs
-10717	Stud farm: Andalusian horse and Vespa
-10718	Cardboard castle
-10719	Giant wave
-10720	Fire tree
-10721	Joker lion
-10722	Absent-minded king
-10723	Paper dragon
-10724	Rockets
-10725	Balloons
-10726	La cremà: burn your falla
-10727	Build your falla
-10728	The cremà is at night. Come back after dark.
-10729	The cremà!
-10730	Your falla burns among rockets · +6,000 gold
-10731	Your falla
-10732	Choose the piece: 
-10733	base
-10734	figure
-10735	Falla set up!
-10736	Come back at night for the cremà
-10737	Here come the big-heads!
-10738	Dodge them for 30 seconds. You have 3 lives. Use the arrows.
-10739	You escaped the big-heads!
-10740	They got you!
-10741	🎬 Watch the film
-10742	Summer cinema: «The Knight and the Dragon»
-10743	…and they became friends
-10744	The End
-10745	Applause at the summer cinema!
-10746	Camino stamp: 
-10747	The Compostela
-10748	Camino de Santiago certificate with all 10 regions stamped.
-10749	Build or burn my falla
-10750	Run from the big-heads
-10751	Watch the film
-10752	Learn the chotis
-10753	Stud farm and Vespas
-10754	Get the pilgrim credential
-10755	Credential in hand: visit all 10 regions
-10756	Receive the Compostela
-10757	See my credential (
-10758	Buen Camino!
-10759	The Compostela, its frame for your house and +25,000 gold
-10760	You already have your Compostela
-10761	Credential
-10762	Framed Compostela
-10763	Irasshaimase! Maneki-neko and darumas for luck.
-10764	Country mounts, pets and festivals
-10765	Mexico: charro horse and your own Beetle (stable by the Guadalajara stage); xoloitzcuintle, chihuahua with a tiny sombrero and axolotl (Zócalo); Day of the Dead altar in the Zócalo (full of candles at night) with catrina and catrín make-up; lucha libre at the Arena (win all 4 masks); trajinera ride through Xochimilco with mariachi.
-10766	Peru: Paso horse (Lima and El Golf in Trujillo); alpaca, hairless dog and guinea pig in a chullo; October procession around the Plaza de Armas with Doña Pepa nougat; Magic Water Circuit (colourful fountains at night). North Lima: volleyball and dance pollada in Comas (learn cumbia).
-10767	Trujillo: paddle a reed boat on the Huanchaco sea; surf in Huanchaco; pelican; National Marinera Contest at the Gran Chimú Coliseum (trophy for your house); Chan Chan at night: read the 4 reliefs and discover the legend of Takaynamo (Chimú headdress).
-10768	Spain: Andalusian horse and Vespa (stud farm by Seville's Plaza de España); lynx, plush little bull and Madrid cat (Madrid); Las Fallas in Valencia (build your falla and burn it at night); San Fermín in Pamplona with giants and big-heads; summer cinema and verbena in Madrid (chotis); Camino de Santiago: get the credential in Santiago, stamp all 10 regions and receive the Compostela.
+11027	The basket is empty
+11028	This tree is already harvested
+11029	Beat the trees!
+11030	⚔ the tree, collect nets and ground, then to the mill.
+11031	mill
+11032	 kilos to the mill
+11033	MILL
+11034	A thousand lanterns on the fair street and some always go out. Watch out for the horse carriages!
+11035	The lanterns on the Fair street keep going out. Stand under one that's out and press ⚔ with the pole to light it. Horse carriages go along the street: if one hits you, you fall and lose time. The more lanterns you keep lit, the better the pay.
+11036	Keep the Fair lit!
+11037	⚔ under an unlit lantern. Dodge the horse carriages.
+11038	Ouch!
+11039	Fair lit at 
+11040	The sheep run from you and the dog. Use it: circle around them and push them to the pen.
+11041	The sheep move away when you or your dog get close. Circle behind them and push them into the stone pen (the rectangle with the open gate). Those that get in stay inside. Pen as many as you can in 90 seconds.
+11042	Hey, hey!
+11043	To the pen!
+11044	Push the sheep with your dog into the pen. ⚔ shouts and startles them a bit.
+11045	 sheep in the pen
+11046	Spain jobs (5.28)
+11047	Mexico jobs (5.28)
+11048	Trujillo jobs (5.28)
+11049	Lima jobs (5.28)
+11050	Everything is played on the map with the joystick and ⚔, no windows. Talk to the person in charge or tap the stall sign. Each job shows on the map (Jobs) and gives gold, job experience (×3) and small perks: +0.1% damage, +0.2% defense, HP, crit, dodge or speed depending on level.
+11051	🌉 Bridge of Sighs (next to the Barranco murals): cross it without stopping within 6 seconds and make a wish (once a day).
+11052	+6% defense. House guardian since Aztec times.
+11053	+6% movement speed.
+11054	Heals you 1% HP every 5 seconds (it regenerates, like itself).
+11055	+6% max HP. Its wool keeps you warm in the puna.
+11056	+4% crit chance.
+11057	+10% job experience.
+11058	+8% gold from enemies.
+11059	+3% crit and +3% speed.
+11060	+4% defense and +3% HP.
+11061	+6% experience.
+11062	Cusco llama
+11063	«Toro Bravo» supercar
+11064	«Toro Bravo» dealership
+11065	The fastest and most expensive car in Spain. Our own design, a bull's engine. Want it?
+11066	«Toro Bravo» dealership (supercar)
+11067	Buy the supercar
+11068	Cusco chullo
+11069	Alpaca chullo (earth tones)
+11070	Cusco montera
+11071	Maroon Andean poncho
+11072	Red Chinchero poncho
+11073	Woven lliclla
+11074	Colourful pollera skirt
+11075	Turquoise pollera skirt
+11076	Embroidered vest
+11077	Cusco
+11078	Andean clothes from Cusco. Appearance only.
+11079	Cusco Main Square
+11080	Huacaypata, the heart of the Tawantinsuyu
+11081	Hatun Rumiyoc Street
+11082	The twelve-angled stone
+11083	San Blas quarter
+11084	Steep streets and artisans
+11085	The Temple of the Sun under the Santo Domingo convent
+11086	San Pedro Market
+11087	Juices, breads and fruit from all over Peru
+11088	Wanchaq Station
+11089	Andean Train and train to Machu Picchu
+11090	Giant stone walls · Inti Raymi every 24 June
+11091	White Christ
+11092	Lookout over the city
+11093	Pisac · Sacred Valley
+11094	Craft market and terraces
+11095	Terraced fortress · Sacred Valley
+11096	Circular terraces: the Inca farming lab
+11097	Vinicunca · Rainbow Mountain
+11098	5,200 metres · beware of altitude sickness!
+11099	Imperial city · 3,399 metres
+11100	Cusco region, Peru
+11101	SAN PEDRO MARKET
+11102	WANCHAQ STATION
+11103	Allinllachu! Welcome to Cusco, the navel of the world.
+11104	Drink coca tea if you are short of breath. We are at 3,399 metres here.
+11105	The best artisans work in San Blas. The doors are blue.
+11106	Have you seen the twelve-angled stone? It is on Hatun Rumiyoc, two blocks away.
+11107	My grandmother knitted my chullo in Chinchero.
+11108	The train to Machu Picchu leaves from the station. You have to get up early.
+11109	The Rainbow Mountain is over 5,000 metres. Climb slowly!
+11110	In Moray the Incas tested their crops: it is warmer at the bottom than at the top.
+11111	A photo with my little llama? Her name is Rosita.
+11112	Inca walls have no mortar and they withstand earthquakes.
+11113	What a nice chullo! Did you buy it in Pisac?
+11114	Cusqueña
+11115	Cusqueño
+11116	Visiting
+11117	How wonderful! I took a thousand photos.
+11118	I am short of breath… but it is worth it.
+11119	Where is the guide?
+11120	Main Square guide
+11121	Cusco was the capital of the Tawantinsuyu. Shall I tell you its story?
+11122	Andean Train ticket office
+11123	Andean Train to Trujillo and train to Machu Picchu (Aguas Calientes).
+11124	Llama stable herder
+11125	A riding llama: strong, stubborn and faster than a Paso horse.
+11126	Andean clothes shop
+11127	Hand-woven chullos, monteras, ponchos, llicllas and pollera skirts.
+11128	Coca tea seller
+11129	Altitude sickness? A little coca tea and it goes away, young one.
+11130	San Pedro juice seller
+11131	Mixed juice, papaya, strawberry with milk! Which one, my dear?
+11132	Girl with her little llama
+11133	A photo with Rosita? She is the prettiest llama in Cusco!
+11134	Pisac muleteer
+11135	The llamas carry loads to Ollantaytambo, but they do not like to be rushed.
+11136	Pisac dyer
+11137	Cochineal for red, q'olle for yellow, indigo for blue. The fire is everything.
+11138	Machu Picchu guide coordinator
+11139	The groups are waiting at the Guardhouse. Will you guide one?
+11140	Aguas Calientes ticket office
+11141	Train back to Cusco. Have a lovely trip!
+11142	Machu Picchu ranger
+11143	Climb Huayna Picchu slowly: the path is steep and the air is thin.
+11144	Llama
+11145	Mmmmh! (it eyes you sideways and keeps eating grass)
+11146	🪨 Look at the twelve-angled stone
+11147	Twelve corners that fit their neighbours without mortar. It was part of Inca Roca's palace.
+11148	🌱 Look at the Moray terraces
+11149	There can be up to 15 °C between the top and bottom terraces: the Incas tested their seeds here.
+11150	🏔 Photo at the Vinicunca summit
+11151	5,200 metres!
+11152	The coloured stripes are minerals: red iron, yellow sulphur, green copper. +800 gold (once a day).
+11153	Twelve-angled stone
+11154	Andean Train
+11155	Guardhouse
+11156	Temple of the Sun
+11157	Main Plaza
+11158	Temple of the Three Windows
+11159	2,720 metres · very steep Inca staircase
+11160	Machu Picchu · Main Plaza
+11161	Pachacútec's Inca city · 2,430 metres
+11162	Path up
+11163	Bends between jungle and clouds
+11164	Aguas Calientes
+11165	Machu Picchu town and train station
+11166	Historic sanctuary · Peru
+11167	The train goes down the Sacred Valley beside the Urubamba river.
+11168	Through the window: snowy peaks, puna and llamas.
+11169	Cusco (Wanchaq Station)
+11170	Machu Picchu (Aguas Calientes)
+11171	Trujillo (Terminal)
+11172	Window seat. From Lima: bus to Trujillo and the train to Cusco from here; the train to Machu Picchu leaves from Cusco.
+11173	Arriving at the station…
+11174	Climb the Inca path up to Machu Picchu.
+11175	Welcome to Cusco!
+11176	Wanchaq Station · 3,399 metres
+11177	🚆 Train to Machu Picchu or Trujillo
+11178	🚆 Train back to Cusco
+11179	🚆 Andean Train to Cusco (8,000)
+11180	Buy a ticket
+11181	Train to Cusco
+11182	Andean Train to Cusco
+11183	Buy a riding llama
+11184	Llama stable
+11185	Drink a coca tea (40)
+11186	Coca tea
+11187	Your altitude sickness goes away. For 5 minutes the altitude barely affects you.
+11188	Photo with Rosita (20)
+11189	Click!
+11190	Rosita looks lovely. So do you.
+11191	Altitude sickness! You are short of breath: rest still or drink coca tea.
+11192	Altitude
+11193	Cusco and the Sacred Valley
+11194	Andean Train from the Trujillo Terminal: 8,000 gold. (Lima → bus to Trujillo → train to Cusco)
+11195	Machu Picchu and Aguas Calientes
+11196	Train from Cusco station: 3,000 gold.
+11197	Cusco · tap to see its map
+11198	Main Square and Inca fountain
+11199	Cusco Cathedral
+11200	Church of the Society of Jesus
+11201	San Blas
+11202	Station: train to Machu Picchu and Andean Train to Trujillo
+11203	Llama stable (mount)
+11204	Andean clothes (chullos, ponchos, skirts)
+11205	Coca tea (against altitude sickness)
+11206	Pisac market
+11207	Vinicunca summit (Rainbow Mountain)
+11208	Huayna Picchu summit
+11209	Aguas Calientes station
+11210	Andean Train to Cusco (8,000)
+11211	Open the map of Cusco
+11212	Open Machu Picchu
+11213	STATION
+11214	Qosqo, the navel of the world
+11215	Legend says Manco Cápac and Mama Ocllo came out of Lake Titicaca with a golden staff and founded the city where the staff sank into the earth. Qosqo means «navel» in Quechua: it was the centre of the Tawantinsuyu, the empire of the four regions, which stretched from southern Colombia to Chile and Argentina. They say the city was shaped like a puma, with Sacsayhuamán as its head. The Main Square was Huacaypata, the great square of festivals.

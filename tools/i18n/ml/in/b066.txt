@@ -1,132 +1,94 @@
-11709	Impossible Shopkeeper (Broken Veil): 
-11710	 gold + 
-11711	Alchemy table: 
-11712	Artisan workshop: 
-11713	Quest reward «
-11714	Also dropped by: 
-11715	type
-11716	value
-11717	Sort
-11718	Favourite
-11719	★ Favourite: not sold with «Sell junk» and can't be dropped.
-11720	No longer a favourite.
-11721	★ Remove the star to drop it.
-11722	★ It is a favourite: remove the star to drop it.
-11723	Build mode
-11724	You have everything to craft 
-11725	Ready! 
-11726	Shopping list
-11727	In your list (remove)
-11728	Add to my list: I'll tell you when you have everything
-11729	My list
-11730	Your list is empty. Pick something craftable and press «📝 Add to my list».
-11731	Shared chest
-11732	Shared by all your heroes on this account on this phone. Tap an item to move it (max. 
-11733	). Quest items and ★ favourites can't go in. It saves instantly.
-11734	House chest
-11735	Quest items can't go in.
-11736	Remove the ★ star first.
-11737	The shared chest is full
-11738	Bag full
-11739	Shared chest (all your heroes)
-11740	Sand is raked like water: in calm lines and in circles around the stones.
-11741	First rake the sand garden: walk across each cell in the direction of the pattern (sideways = horizontal lines, up and down = vertical lines). Next to the stones press ⚔ to make the circles. Then prune the 3 bonsais: when a branch sprouts, walk up and press ⚔ (cutting with no branch damages it).
-11742	Circles go next to the stones
-11743	Pruned!
-11744	Cut too much!
-11745	Walk in the pattern's direction; ⚔ next to the stones for circles.
-11746	Now the bonsais!
-11747	When a branch sprouts, walk up and press ⚔.
-11748	too much
-11749	 sand · 
-11750	 branches
-11751	Row slowly, watch the ripples and be patient. The big ones pull hard.
-11752	Get in the boat and row with the joystick (it keeps gliding a bit when you let go). Look for ripples and stay still on top: the float drops by itself. When it sinks (!), press ⚔. A big fish pulls the boat: push the joystick against the arrow until the bar fills. Row back to the pier and press ⚔ to sell at the fish market before it closes.
-11753	I can't find the pond water.
-11754	A big one!
-11755	Push the joystick against the arrow.
-11756	Fish! +1
-11757	Row!
-11758	Stay still on the ripples; ⚔ when the float sinks. Sell at the pier.
-11759	The market closed
-11760	Nothing bit today.
-11761	You haven't caught anything yet.
-11762	 small · 
-11763	 big
-11764	 (market closed: half)
-11765	Big fish!
-11766	It got away…
-11767	It took the bait
-11768	sell
-11769	Pull back!
-11770	Three parcels, three doors and a clock. And watch out for taxis: they won't brake for you.
-11771	You get a bike and 3 parcels. The arrows at the screen edge and the glowing boxes mark the doors: reach each one to deliver (in any order). If a car hits you, you fall, lose time and the parcel gets dented (smaller tip). The more time left, the bigger the tip.
-11772	No parcels today.
-11773	Deliver!
-11774	Follow the arrows to the doors. Watch the cars!
-11775	Bam! −6 s
-11776	Delivered! +
-11777	/3 parcels delivered
-11778	Bag: sort, favourites, list and shared chest
-11779	⇅ Sort (top of the bag): the first tap sorts; the next ones switch between type, value and level. Favourites always go first.
-11780	☆ Favourite (when you tap an item): gives it a ★ star. Favourites are not sold with «Sell junk», are not selected in multi-select and can't be dropped.
-11781	📝 Shopping list: in Magnifier › 🎒 Items (or the bag), pick something craftable and press «Add to my list». You see how much of each material you still need and a bubble tells you when you have it all. Filter «📝 My list».
-11782	🏦 Shared chest: open your house chest and press «Shared chest». All your heroes on this account share it on this phone (60 slots). Quest items and favourites can't go in.
-11783	New jobs in Japan
-11784	🪷 Temple gardener (Kinkaku-ji garden, Kyoto): rake the sand by walking in the pattern's direction, make circles next to the stones with ⚔ and prune the bonsais when a branch sprouts. Sometimes you get sand, a bonsai or a lantern for your home.
-11785	🛶 Boat fisher (Asakusa pond, Tokyo): row with the joystick, stay still on the ripples, ⚔ when the float sinks and pull against the arrow with the big ones. Sell at the pier with ⚔ before the market closes.
-11786	🚲 Bike courier (Tokyo): 3 parcels, follow the edge arrows to the doors and dodge the cars. On the bike you go 70% faster.
-11787	They are country jobs: they level fast and give gold, job experience and small perks. They are on the Japan map (Jobs category) and in Magnifier › Jobs with the arrow.
-11788	Kinkaku-ji garden
-11789	Gold and job experience (country job). Perks: +0.1% defense and +0.1% crit.
-11790	Monocle with chain
-11791	Nose-and-moustache glasses
-11792	Lollipop in mouth
-11793	Kitty nose and whiskers
-11794	Bandage on the nose
-11795	Hearts under the eyes
-11796	Bandage on the cheek
-11797	Eyes and glasses
-11798	Nose
-11799	Mouth, moustaches and beards
-11800	Ears
-11801	Cheeks
-11802	Face
-11803	Wear one of each type at once (eyes, nose, mouth, ears and cheeks), with any hat, helmet or hairstyle. With face accessories: +0.1% crit and +0.1% defense. Other players see it.
-11804	Wearing now: 
-11805	nothing
-11806	Remove this type
-11807	worn
-11808	Tap one you don't own to buy it and put it on. Putting one on only replaces the one of the same type.
-11809	Face accessories (glasses, moustaches…)
-11810	Face accessories
-11811	Wardrobe › 👓 Face (or talk to a tailor): 
-11812	 accessories. You can wear one of each type at once (eyes, nose, mouth, ears and cheeks), with any hat, helmet or hairstyle.
-11813	Bought with gold (600 to 6,000) and kept forever. Wearing face accessories gives +0.1% crit and +0.1% defense (it does not stack). Other players see them on WiFi and online.
-11814	Ignaroth's Ember
-11815	The fire Ignaroth kept while still a Winged One. Offering for the Half-Dragon transformation (level 450).
-11816	Half-Dragon
-11817	Dragon Form
-11818	Horns, scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP and +3% crit. Hybrid Form: scales on the skin and big wings, +16% attack (10% more). Dragon: four-legged winged dragon that breathes fire, +32% attack, +15% defense, +15% HP and +12% speed. Level 450.
-11819	Ember Breath
-11820	You breathe a cone of fire: 3 blasts of {m}% that burn.
-11821	Dragon Claws
-11822	Claw swipe: {m}% damage ahead.
-11823	Wing Gust
-11824	A beat of your wings: {m}% damage around you and pushes enemies far away.
-11825	Dragon Flight
-11826	Ignaroth's ember only binds to a level 450 thread.
-11827	you are 
-11828	Ignaroth, the Crimson Dragon, drops Ignaroth's Ember. 
-11829	Half-Dragon transformation
-11830	Unlocks at level 450 in Corvel's ritual (Broken Veil): 8 Ignaroth's Embers + 200,000 gold. Ignaroth, the Crimson Dragon, drops the Ember. You can only have one transformation (the Clean Blood Potion removes it).
-11831	Half-Dragon (always): horns, cheek scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP, +3% crit.
-11832	Dragon Form (tap 🐉 at the top or in 🌀): four-legged winged dragon in your hair colour. +32% attack, +15% defense, +15% HP and +12% speed. Skills: Ember Breath, Dragon Claws, Wing Gust and Dragon Flight (they rank up by defeating enemies while transformed).
-11833	The story: Ignaroth was a Winged One before the Seal twisted him. His ember stayed in the thread of whoever defeated him, and the ritual binds it to yours.
-11834	An ember that will not go out
-11835	Nilo saw in the Book of the Bond an ember glowing inside your thread. Go to the Hollow Tower in the Broken Veil and ask Corvel.
-11836	Talk to Corvel (Hollow Tower, Broken Veil)
-11837	Look at this! On your page of the Book there is a red ember beating, as if it breathed.
-11838	Grandma Mira says it is from when you defeated Ignaroth. Corvel, from the Veil tower, knows about these things.
-11839	Corvel is at the Hollow Tower in the Broken Veil.
-11840	Yes… I can feel it from here. Old Winged fire. Sit down.
+12043	Unpainted creatures drop Living Ink and Pure Pigment.
+12044	Good. Now the echo that copies you has to stop.
+12045	The one who draws you
+12046	The Echo of the Vanquished is made of memories of what you defeated. Defeat the Echo of the Vanquished so your sketch is yours alone.
+12047	While that echo exists, the Canvas can copy your sketch. Break it.
+12048	The Echo of the Vanquished roams the Unpainted Lands.
+12049	Done. Whenever you like we will do the brush ritual (talk to me again).
+12050	Nilo is looking for you in Albor: a feather of light falls on your page of the Book.
+12051	Nilo is looking for you in Albor: there is a colourless stroke on your page of the Book.
+12052	Feather ritual (Fallen Winged)
+12053	Brush ritual (Unpainted Echo)
+12054	1. Level 230: Nilo (Albor) tells you. Quest «A fallen feather»: talk to Brisa, north of Albor.
+12055	2. «Feathers for a thread»: 12 Dawn Feathers and 8 Broken Halos (sky isles).
+12056	3. «The corrupted archangel»: defeat Seraviel in the Celestial Garden.
+12057	4. Feather ritual with Brisa: 8 Broken Halos + 200,000 gold.
+12058	The Winged were born from the Great Loom's spare thread. In the Thread War half of them fell: their halos broke and their song was lost, but their feathers stayed in the sky. Seraviel clung to the light until he broke inside. When you free him, Brisa weaves a fallen Winged One's feathers into your thread: that is why you wear a broken halo and a grey wing. You are not a Winged One: you carry their borrowed song.
+12059	1. Level 360: Nilo (Albor) tells you. Quest «A colourless stroke»: talk to Mael in the Unpainted Lands.
+12060	2. «Ink for the sketch»: 12 Living Inks and 4 Pure Pigments.
+12061	3. «The one who draws you»: defeat the Echo of the Vanquished.
+12062	4. Brush ritual with Mael: 12 Living Inks + 200,000 gold.
+12063	The Ventisca sketches before painting: everything that exists was first a sketch. At the edge of the world, the Blank Canvas wants to erase those sketches and draws echoes of what you defeated. Mael traces with Living Ink the sketch of you the Ventisca left on your page, so the Canvas cannot copy it: that way you can become a drawing whenever you like and then get your colour back. It does not come from Nihil's silence: it is the Ventisca's line before colour.
+12064	Fallen Winged and Unpainted Echo transformations
+12065	Strength (1-2% from the dragon): Winged form +24%, full +30% attack and more speed; Echo form +25%, full +31% attack and dodge. They are saved with your other forms in 🌀 Transformations.
+12066	Sky Mail
+12067	Paso foal
+12068	A Peruvian foal that follows you everywhere (horse tamer, level 30).
+12069	Messenger cloud
+12070	A little winged cloud that carries your letters (sky courier, level 30).
+12071	Golden Tamer
+12072	Raise the Paso horse tamer job to level 50.
+12073	Messenger of the Clouds
+12074	Raise the Sky courier job to level 50.
+12075	A Paso horse is not tamed by force: you win it with rhythm and patience.
+12076	You enter the corral and a wild colt runs back and forth. Get close: when you are near, an arrow ◀ or ▶ appears over the colt. Push the joystick that way in time and its trust rises. Miss or hesitate and it rears and runs off. Fill its trust to tame it. Three colts.
+12077	Into the corral!
+12078	Get close to the colt and follow its ◀ ▶ arrows with the joystick.
+12079	It rears!
+12080	Tamed!
+12081	 colts tamed
+12082	Letters between isles travel on the wind. Choose the right current.
+12083	You get 3 letters, each with its isle's colour. Next to the stall there are coloured wind currents: step into the one matching the letter you want to deliver and you fly to that isle (move the joystick to catch the golden feathers on the way: tip). There, deliver at the mailbox with ⚔ and come back through the white return current.
+12084	Isle of Dawn post (Celestia)
+12085	Delivered!
+12086	Sky mail!
+12087	Step into the current of the letter's colour. Deliver with ⚔ and return via the white one.
+12088	3 letters delivered
+12089	/3 letters delivered
+12090	Jobs: Tamer and Sky courier
+12091	🐎 Paso horse tamer (Trujillo, by Huanchaco): in the corral, get close to the colt and push the joystick ◀ ▶ when it asks. Miss and it rears. Tame 3 colts.
+12092	✉ Sky courier (Isle of Dawn, Celestia): step into the wind current of the letter's colour and fly to its isle (catch golden feathers with the joystick). Deliver at the mailbox with ⚔ and return via the white current.
+12093	New rewards: Marinera / Sky Mail frame (level 15), Paso foal / Messenger cloud pet (30) and Golden Tamer / Messenger of the Clouds title (50). Plus +0.1% defense (20) and crit (40).
+12094	Frost Core
+12095	The Frost Golem's cold, which never melts. Offering for the Ice Guardian transformation (level 450).
+12096	Ice Guardian
+12097	Ice Form
+12098	Crystal cheeks, ice eyes and crystals on the shoulders. +6% attack, +6% HP and +4% defence. Ice Form: ice plates on skin and clothes and an ice crown, +16% attack. Crystal Form 2.0 (rank 5): more plates and shards on the back, +26% attack. Full form: shard wings and falling frost, +32% attack, +15% defence, +15% HP and +12% speed. As strong as the dragon. Level 450.
+12099	Crystal 2.0
+12100	Hilde's quests (Magnifier › Subraces) and the frost ritual: 
+12101	Ice Lances
+12102	Five ice lances ahead: {m}% each and they slow.
+12103	A blizzard around you: {m}% damage and enemies are slowed for 3 s.
+12104	Ice Slide
+12105	You slide on the ice through enemies: {m}% damage.
+12106	Frost Prison
+12107	You freeze the ground: {m}% damage around you and enemies are frozen 1.5 s.
+12108	Crystal Form 2.0 unlocks with the Ice Guardian at rank 
+12109	Crystal Form 2.0
+12110	Full Ice Form
+12111	+32% attack
+12112	 for Crystal Form 2.0
+12113	Glacier Watcher
+12114	The Dawn Watchers do not only watch the sea. I watch the ice: under these peaks the Golem's cold still beats.
+12115	Cold is not evil. It is only alone. If someone keeps it, it protects instead of freezing.
+12116	Frost in the Book
+12117	Frost that does not melt has appeared on your page of the Book. Go and see Hilde, Glacier Watcher, by the Frozen Grotto (Frozen Peaks).
+12118	Talk to Hilde (Frozen Grotto, Frozen Peaks)
+12119	Touch your page! It is cold… and has frost that does not melt even by the fire.
+12120	Grandma Mira says it is from the Frost Golem, the guardian you defeated. Hilde, the Glacier Watcher, will know what to do.
+12121	Hilde watches the entrance of the Frozen Grotto, in the Frozen Peaks (north).
+12122	I can feel it from here: the Golem's cold has chosen you. It does not bite… if you look after it.
+12123	A cold with no owner
+12124	When the Seal fragment twisted the Frost Golem, its cold was left without an owner. Defeat its echo and gather 8 Frost Cores (not used yet: they are the ritual offering).
+12125	Gather 8 Frost Cores
+12126	The Golem rises again on the peaks every so often: it is an echo, not him. Each time it falls it drops a core of its cold.
+12127	Bring me 8. It is the cold that will protect you.
+12128	The Frost Golem drops 1 or 2 Frost Cores each time you defeat it.
+12129	Cold and whole. Good.
+12130	The winter crown
+12131	Part of the Golem's cold became the Eternal Winter King. Defeat the King in the Frozen Grotto and bring 20 Eternal Ice and 5 Rune Crystals to tie the cold to your thread.
+12132	Bring 20 Eternal Ice
+12133	The Winter King is the cold nobody kept: it became a crown and snowmen. If you defeat him, that cold belongs to someone again.
+12134	The Eternal Winter King is at the bottom of the Frozen Grotto. He and the snowmen drop Eternal Ice.
+12135	It is tied. Whenever you like we will do the frost ritual (talk to me again).
+12136	Nilo is looking for you in Albor: there is frost that will not melt on your page of the Book.

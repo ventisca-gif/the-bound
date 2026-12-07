@@ -1,174 +1,167 @@
-16768	Leave a few words
-16769	our granddaughter
-16770	our grandson
-16771	our daughter
-16772	our son
-16773	I can’t stop thinking about {0}… {1} years, and it still feels like yesterday we held them.
-16774	I don’t have much strength today. {0} was {1}… hold me for a moment.
-16775	I took flowers to {0} at the Dawn Graveyard. Will you come with me next time?
-16776	The house is so quiet without {0}. Sometimes I set an extra plate without noticing.
-16777	I found their toys from when they were little. I kept them in the chest, by the crib.
-16778	Odila takes good care of the grave. She says there are always fresh flowers for {0}.
-16779	Remember when {0} hid behind the crib to scare you? They laughed so much…
-16780	I dreamt of {0} today. They were at the Loom, at peace, waving at us.
-16781	{0} lived {1} happy years. That comforts me: we did well, didn’t we?
-16782	Every time I pass the railway I look towards the Graveyard and say hello to {0}.
-16783	Talk about 
-16784	Go to their grave together
-16785	Let’s go. We’ll bring flowers.
-16786	Family who pass away
-16787	Your children and grandchildren grow old and pass away. They rest in the Dawn Graveyard: at their grave you see them resting under the earth and can leave flowers. Your partner, their mother or father, talks about them (grief, mourning and memories) and you can «Talk about» them or go to the grave together.
-16788	Your partner waits at home while you fight.
-16789	Your children go home: the duel is one on one.
-16790	Family memorial
-16791	Older generations rest here. The 12 most recent have their own grave.
-16792	born in year 
-16793	died in year 
-16794	Family of 
-16795	Born in year 
-16796	Memorial and shared graveyard
-16797	Only your family’s 12 most recent graves have a body and details. Older generations go to the Memorial on the Graveyard monument («Pay tribute»): name, generation, year born and year died.
-16798	Online, other players see your 3 latest departed and you see theirs: they share up to 4 graves in your Graveyard, with their name and their family’s.
-16799	more ancestors in the Graveyard Memorial (the «Pay tribute» monument).
-16800	Reduced reward (
-16801	%): you already did it 
-16802	 times today. Tomorrow it pays in full again.
-16803	Minigame gold
-16804	The relay race, dragon race, Mystery Train cases, cooking duel and sand sculptures pay in full the first 3 times each day; the 4th to 6th pay 40% and after that 15%. The next day they pay in full again.
-16805	Transformation aura off
-16806	Transformation aura on
-16807	Transformation aura (only while transformed)
-16808	Aura: no
-16809	Aura: off
-16810	Aura: on
-16811	Transformation auras
-16812	Every form and fusion has its own animated aura behind the character, only while transformed, and its own flash when you transform that fades right away. Gear 2 crouches for a moment letting off steam.
-16813	If you don’t like it, 🌀 Transformations › «Aura: on / off» turns it off (other players won’t see it either).
-16814	Step Echo
-16815	Stair Sentinel
-16816	Vertigo Spider
-16817	Spiral Lizard
-16818	Summit Harpy
-16819	Clockwork Beetle
-16820	The Tower Architect
-16821	The Vertigo Queen
-16822	Fast enemies
-16823	Armored
-16824	Furious
-16825	Swarm
-16826	With an elite
-16827	They regenerate
-16828	Explode on death
-16829	Ilse, Tower Warden
-16830	Infinite Tower
-16831	The tower has no end. Nobody has seen the last floor… if there is one.
-16832	Climb alone, with your team of four or with your online group. The portal at the back is the entrance.
-16833	Each floor enemies gain five levels. Every ten, a boss.
-16834	Enter the Infinite Tower
-16835	Infinite Tower Hall
-16836	The portal at the back is the entrance
-16837	Teleporter · Infinite Tower
-16838	Infinite Tower leaderboard
-16839	Loading…
-16840	INFINITE TOWER
-16841	teleporter
-16842	FLOOR 
-16843	Climb to the next floor
-16844	Endless rooms. Each floor enemies gain 5 levels and 5 or more come in; every 10 floors, a boss. Every enemy in the world and the zone, cave and portal bosses show up (no super bosses or story bosses), mixed with mechanics. Climb as high as you can: if you fall or leave, the climb ends and your record goes on the leaderboard.
-16845	Your record
-16846	floor 
-16847	climbs
-16848	Start at floor 1
-16849	Start at floor 
-16850	You and 3 companions chosen from the portal hunters and player hunters of your level. Team record: floor 
-16851	no leaderboard
-16852	Climb as a team
-16853	Online (players only)
-16854	With your online group, up to 4 or up to 7 players. No leaderboard: just to see how long you last. The group leader starts; the others must be in the Portal Tower.
-16855	Online · max 4
-16856	Online · max 7
-16857	Offline: only your record is shown.
-16858	Infinite Tower · Floor 
-16859	BOSS!
-16860	New record: floor 
-16861	 cleared!
-16862	You fully recover. Go on through the portal.
-16863	You recover a little. Go on through the central portal.
-16864	Climb over
-16865	You left the tower.
-16866	You fell in the tower.
-16867	Floor cleared
-16868	you started at 
-16869	enemies
-16870	time
-16871	Online, with 
-16872	players. No leaderboard: just to see how long you last.
-16873	Team of 4 · team record: floor 
-16874	Record
-16875	Back to the Infinite Tower
-16876	Leave the Infinite Tower? The climb ends and your record is kept.
-16877	In the Portal Tower, the golden portal in the middle. Endless rooms: each floor enemies gain 5 levels and 5 or more come in (one more every 25 floors); every 10 floors there is a boss and every 50 one of the tower bosses (The Tower Architect, The Vertigo Queen).
-16878	Every enemy in the game, the zone, continent, cave and portal bosses (no super bosses or story bosses) plus 6 tower-only enemies show up, with mechanics per floor: fast, armored, furious, swarm, elite, darkness, regenerating or exploding on death. They can go past level 700: it is an endurance test.
-16879	It gives no XP, gold or items: only Upgrade Stones and, from floor 30, Superior Upgrade Stones (bosses give several). Clearing a floor heals you a little (fully after a boss). If you fall or leave, the climb ends without a normal death and your best floor goes to the leaderboard. In a team of 4 or online with your group, when you fall you are Downed for 18 s: a teammate (or your friend with the action button) can revive you, and you can also get a fallen teammate back up. You can restart at the last multiple of 10 you cleared.
-16880	You need an online group (invite someone from 🌐).
-16881	Only the group leader can start.
-16882	Online tower: your group gets the invite (max 
-16883	Your group's online tower is full.
-16884	Online Infinite Tower
-16885	started the Infinite Tower with the group (max 
-16886	On floor 
-16887	a teammate is coming to revive you
-16888	your friends can revive you (action button next to you)
-16889	Hang on, I'll get you up!
-16890	Anyone for the Veil boss? Looking for a group.
-16891	Leveling up here, good luck!
-16892	This zone gives good XP.
-16893	Almost leveling up.
-16894	Selling portal essences, ask me.
-16895	Have you tried the Infinite Tower? I'm on floor 
-16896	Relax, I won't steal your monsters.
-16897	Been here all afternoon, haha.
-16898	What weapon do you use?
-16899	That armor looks good on you.
-16900	Some woodcutting today.
-16901	Moving to the next zone when I level.
-16902	Hey!
-16903	Hi, farming too?
-16904	Heading to another zone.
-16905	Nothing left here, moving on.
-16906	Going to try further north.
-16907	Did you see this zone's boss?
-16908	Haha, yeah.
-16909	I have the forge bow.
-16910	Climbing the tower tomorrow.
-16911	Can you spare a potion?
-16912	Here.
-16913	That zone gives more gold.
-16914	Duel later?
-16915	Ok, see you.
-16916	the Lands of the Bound
-16917	Travelled to 
-16918	Reached level 
-16919	Upgraded their gear to +
-16920	Obtained the form 
-16921	Defeated 
-16922	Reached floor 
-16923	 of the Infinite Tower
-16924	Beat you in a fight
-16925	Lost a fight against you
-16926	Began their adventure in 
-16927	Player hunter
-16928	All yours!
-16929	Oh, that was yours, sorry.
-16930	It's yours.
-16931	LEVEL UP!
-16932	Finally!
-16933	Uf… me levanto solo.
-16934	Phew… getting up on my own.
-16935	Emergency potion, let's go!
-16936	Up you go!
-16937	Got you.
-16938	I owe you one.
-16939	ore
-16940	wood
-16941	This boss is for someone else, I'm out.
+17271	Ilda of Vael
+17272	Master builder
+17273	My grandparents fled Vael when the king stopped dying. Now that he rests, we can return.
+17274	Echo of the King of Vael
+17275	What the Veil remembers
+17276	I am not the king you defeated. I am what was left of him before the fragment.
+17277	Mason
+17278	Vael smith
+17279	Vael girl
+17280	Vael guard
+17281	Gardener
+17282	Vael grandfather
+17283	Vael neighbour
+17284	Stone by stone, the way my grandparents did.
+17285	Vael bread, a five-thousand-year-old recipe!
+17286	These weapons serve no dead king anymore.
+17287	Is it true you defeated the king? So brave!
+17288	Purple cloth, the colour of Vael.
+17289	I make sure nobody touches the empty throne.
+17290	Flowers grow again where there were bones.
+17291	My grandfather told me bells rang here.
+17292	Clear rubble and raise columns
+17293	Gate towers
+17294	Garden and fountain
+17295	Market and neighbours (nearby monsters leave)
+17296	Throne hall
+17297	Rematch with King Vael (a memory of the Veil)
+17298	The Veil remembers the king
+17299	Go to the centre of the square.
+17300	How is Vael doing?
+17301	Vael has bread, a market and bells again. All thanks to you.
+17302	I still need materials for this work: logs (Woodcutting), stone or ore (Mining) and gold. No rush!
+17303	Vael 
+17304	Work finished! Look how it turned out. Next: 
+17305	Vael rings again
+17306	When the dead king of Vael fell, his fragment stopped twisting the kingdom. The descendants of those who fled came back with the hero and raised columns, towers, a garden and a market. When the throne hall was finished, the Veil returned an echo: not the defeated king, but the man he was before touching the fragment. He does not reign: he tells the story so that nobody wants to stop dying again.
+17307	The king's echo
+17308	"I wanted not to die so as not to leave my people alone. And my people left so as not to see me. The fragment always gives the opposite of what you ask."
+17309	Vael is restored! Go to the throne hall: they say the Veil has returned someone. Here, 300,000 gold from the whole village.
+17310	I am what the Veil remembers of the King of Vael before the fragment. I wanted not to die so as not to leave my people alone, and my people left so as not to see me. Thank you for bringing them back. I only tell the story.
+17311	Boatwoman Nim
+17312	Veiled Isle
+17313	Only the fog knows when the island comes down.
+17314	Alado feather
+17315	Falls from the nests of the Veiled Isle, an Altavela islet that comes down with the fog.
+17316	Read the mural
+17317	"Wake the stones in the order of the wind"
+17318	Touch rune 
+17319	The shrine of the Winds awakens
+17320	 gold · Alado feathers
+17321	The runes sing again
+17322	You already received the gift of the Winds today. Come back another foggy day.
+17323	The wind falls silent…
+17324	The island that comes down with the fog
+17325	Winged columns, runes in the language of the Winds and nests of white feathers: it is an Altavela house that came loose from its cloud.
+17326	Sail to the Veiled Isle (foggy today)
+17327	Veiled Isle: no fog today
+17328	The island only comes down on foggy days (3 out of 7). Check Magnifier › Systems for when it returns.
+17329	Back to Puerto Coral
+17330	An Altavela islet that comes down with the fog. Read the mural in the square.
+17331	Restorer of Vael
+17332	Restore the castle of Vael
+17333	Fog explorer
+17334	Awaken the shrine of the Veiled Isle
+17335	Rebuilding Vael 
+17336	 (defeat King Vael first)
+17337	Veiled Isle: boat from the harbour captain
+17338	 · foggy today
+17339	Vael restored & Veiled Isle
+17340	🏰 After defeating King Vael, Ilda of Vael waits south of the Ruins. Five works with logs (Woodcutting), stone or ore (Mining) and gold: columns and banners, gate towers, garden and fountain, a market with neighbours and the throne hall. Each work changes the ruins on the map. Once rebuilding starts, the king no longer appears in the square by himself: ask Ilda for a rematch (a memory of the Veil).
+17341	Progress 
+17342	👑 When finished, the Veil returns the king's echo: not the one you defeated, but the man he was before the fragment. New chapter in the Book, 300,000 gold and the title "Restorer of Vael".
+17343	🌫 Veiled Isle: on foggy days (3 out of 7) the Puerto Coral harbour captain takes you there. Read the mural in the square and touch the 4 runes in the order of the wind. Once per foggy day: gold and Alado feathers; the first time, 100,000 and the title "Fog explorer".
+17344	It is foggy today.
+17345	Next fog in 
+17346	 days.
+17347	Galeão Airport
+17348	Sugarloaf Mountain
+17349	Corcovado · Christ the Redeemer
+17350	Morro (favela)
+17351	Selarón Steps · Lapa
+17352	Lagoa and racecourse
+17353	Iguazu Falls
+17354	Carioca
+17355	Walker
+17356	Capoeira player
+17357	Beach footballer
+17358	Morro neighbour
+17359	Rio guide
+17360	Rio de Janeiro
+17361	Oi! Welcome to Rio!
+17362	Have you been up the Corcovado yet?
+17363	Sunset at Arpoador is the best in the world.
+17364	At the falls you get wet no matter what.
+17365	Feijoada
+17366	Black beans with meat, rice, farofa and orange. Brazil's Saturday dish.
+17367	Cheese bread
+17368	Pão de queijo: warm cheese balls from Minas Gerais.
+17369	Açaí bowl
+17370	Frozen açaí with banana and granola, the beach classic.
+17371	Cold green coconut, served with a straw on the calçadão.
+17372	Brigadeiro
+17373	Chocolate ball with sprinkles: the sweet of every Brazilian birthday.
+17374	Coxinha
+17375	Teardrop-shaped croquette filled with chicken.
+17376	Açaí seller
+17377	Beach kiosk
+17378	Feijoada bar
+17379	Viewpoint café
+17380	Brazilian food
+17381	Try it, it's delicious!
+17382	Galeão desk
+17383	Flights
+17384	Boa viagem!
+17385	Cable car (Praia Vermelha)
+17386	Sugarloaf
+17387	The view from the top is unforgettable.
+17388	Cable car (summit)
+17389	Falls boatman
+17390	Boat under the Throat
+17391	Hold on tight: the current pushes you back.
+17392	Lapa ceramist
+17393	Stairway mosaic
+17394	Every tile was brought by someone from a different country.
+17395	Bem-vindo ao Brasil!
+17396	Rio de Janeiro · Galeão Airport
+17397	Ticket to Rio de Janeiro · 
+17398	Here is your ticket to Rio! Board at Gate 1.
+17399	Fly to Spain
+17400	Fly to Mexico
+17401	Fly to Lima
+17402	Fly to Albor
+17403	Ride up the Sugarloaf
+17404	Ride down to the beach
+17405	Cable car
+17406	Going up the Sugarloaf…
+17407	Going down to Praia Vermelha…
+17408	Top of the Sugarloaf!
+17409	First time: +5,000 gold
+17410	Boat under the Devil's Throat
+17411	Joystick to steer. The current pushes you back. Reach the mist under the falls, hold for 3 s and return to the dock. ⚔ = boost.
+17412	Soaked! Back to the dock
+17413	back to the dock!
+17414	mist 
+17415	You made it!
+17416	Put the fallen tiles back on the stairs
+17417	Selarón mosaic
+17418	Pick up a fallen tile (by touching it) and carry it to a step glowing with the same colour. You can only carry one. 2 minutes.
+17419	It doesn't fit
+17420	carrying: 
+17421	find a tile
+17422	Cable car to the Sugarloaf
+17423	Boat under the falls
+17424	Brazil · Rio and Iguazu
+17425	Plane from Albor, Lima, Mexico or Spain (2,500 gold).
+17426	Brazil: Rio de Janeiro and Iguazu
+17427	✈ Ticket to Rio (2,500 gold) at the airport desks of Albor, Lima, Mexico and Spain; board at Gate 1. At Galeão, the desk flies you back.
+17428	🏖 Copacabana: seafront buildings, Avenida Atlântica, the black-and-white wave calçadão, umbrellas, kiosks (açaí, coconut, coxinha, cheese bread) and lots of people. 🚡 The Praia Vermelha cable car goes up the Sugarloaf.
+17429	⛰ Corcovado: the path climbs through the jungle to the Christ the Redeemer square (granite pedestal, escalators, green viewpoint awnings). 🏘 The morro: brick houses with blue tanks and alleys. 🧩 Lapa: the Selarón Steps and the arches; help the ceramist put the tiles back.
+17430	🌈 Iguazu Falls: walkways over the river to the Throat, mist and rainbow. 🚤 The boatman lets you pilot the boat: the current pushes back; hold 3 s in the mist and come back. 🐎 The Lagoa with the racecourse. Food: feijoada, brigadeiro, açaí, coconut water.
+17431	Reverse Mountain · East Blue
+17432	Summit of the currents
+17433	Descent to Twin Cape
+17434	Twin Cape · west pier
+17435	East lighthouse · pier
+17436	Grand Line entrance
+17437	Twin Cape lighthouse keeper

@@ -1,145 +1,251 @@
-5076	The endings
-5077	Defeat the Smiling Moon: it asks if you put on its mask.
-5078	Complete the Faceless Man's story (7 syllables) and speak the true name.
-5079	The Dawn: break the mask and corruption under 60%.
-5080	The New Moon: put on the mask.
-5081	The Corrupted Heir: reach the end with 60% corruption or more.
-5082	The Garden of the Smile (secret world)
-5083	There is a door with a sleeping face in the Castle of the Smiling Moon, east of the castle.
-5084	The door only smiles when the moon truly smiles.
-5085	Go between 0:00 and 3:00 game time (check the clock). You can sleep in a bed to pass time.
-5086	Inside, the creatures do not attack… unless you hit them or stay too close: they hug very hard.
-5087	The Nameless One's name
-5088	The Nameless One cannot be beaten by fighting: you must say its name. Collect 4 pieces.
-5089	Pieces: 
-5090	A garden rabbit whispers if you get close without hitting it (action button next to it).
-5091	Ask the Impossible Shopkeeper "Do you know a name?" and read the garden stele.
-5092	The last piece is in a chest of the corrupted grove in the Forest (you need 60% corruption).
-5093	Solution: Velmira.
-5094	The Veiled Weapon
-5095	The Nameless One gives it to you when you say its name.
-5096	Equip it and defeat 300 Veil creatures: it asks you to choose Guardian or Devourer. At 1000 it fully awakens.
-5097	Defeat the Smiling Moon: eclipse crown and +8% damage at night everywhere.
-5098	Subraces: wolf, ghost or vampire
-5099	Go to the Hollow Tower Woods (south of the Broken Veil, between the Swamp and the Castle) and talk to Corvel, the Hooded One, at the tower door.
-5100	Bring him 6 Withered Blue Roses (Knights of the Blue Roses).
-5101	Choose your blood in the Ritual: wolf (8 Lunar Fangs), ghost (8 Spectral Essences) or vampire (8 Lunar Bloods) + 200,000 gold.
-5102	Tap the 🐺/👻/🦇 button at the top to transform and change back. Transformed, your 4 skills become your subrace's and rank up with every enemy.
-5103	Regret it? Corvel sells the Clean Blood Potion.
-5104	Corvel sells them for gold and Spectral Essences (chests on the Swamp islet with the lantern off).
-5105	Ilvaine lives in the Flooded Library, east of the tower. Bring her 8 Abyssal Inks.
-5106	She gives you the Eye of the Abyss; learn the others from her. Cast them with the 🔮 button.
-5107	Talk to her often: at 3 trust hearts she teaches you her mark (cosmetic), and love is possible.
-5108	Rose garden south of the tower. When he points at you, get out of the circle; the roses trap you (roll to break free).
-5109	Everything hidden in the Broken Veil. Tap one: you will see the steps and can ask for hints (one at a time, so nothing is spoiled beyond what you want).
-5110	Hint
-5111	Secrets
-5112	Broken Veil: Hollow Tower Woods
-5113	Grizzla, the Cauldron Witch (Hollow Tower, Broken Veil)
-5114	 (first to the entrance)
-5115	Bridge to the islet
-5116	Steles and pedestals
-5117	Altar 
-5118	Corrupted grove
-5119	Smiling Rabbits
-5120	Garden stele
-5121	 (tap the notice for the arrow)
-5122	Garden of the Smile (0:00-3:00)
-5123	Special area: 
-5124	Caves and events
-5125	Everything hidden in the Broken Veil. 📍 marks what comes next. Each one has the steps, hints one at a time and the golden arrow to the exact place of the step you are on.
-5126	Now go to: 
-5127	Drops:
-5128	Behaviour: 
-5129	attacks from range
-5130	charges in a line
-5131	peaceful until hit
-5132	chases you
-5133	 · Defeated: 
-5134	Every enemy in the game. Pick one to see where it appears, its loot and follow it with the golden arrow (to the nearest camp).
-5135	Subraces come from Corvel's ritual, at the Hollow Tower in the Broken Veil (quest "The Hooded One of the Tower"). You can only have one; the Clean Blood Potion removes it.
-5136	rank 
-5137	🐺 button: normal → hybrid form (fur on face and body, snout and fangs, with your clothes) → four-legged wolf → normal.
-5138	Subraces
-5139	GRABBED!
-5140	Partner
-5141	Put on your shoulders
-5142	 rides on your shoulders ♥
-5143	Brumilda
-5144	The Lamplighter
-5145	Here it is always the night before something lovely. Morning never comes… but neither does anything bad.
-5146	I light the lamps with moonfire. The Smiling Moon left us alone as long as we never put the light out.
-5147	Monsters do not enter Nochebruma. They say the Stone Watcher looks at them and they forget why they came.
-5148	Tobias
-5149	The Toymaker
-5150	I make toys from the singing pines. Children here never grow up… so they never stop playing.
-5151	Someone who delivered gifts to worlds that no longer exist left the sleigh in the square. No one dares move it.
-5152	The snowflake girl
-5153	Have you seen the Watcher? It is huge and has white eyes. It winks at me when no one is looking.
-5154	Every snowflake is a letter someone never sent. I collect them.
-5155	Carousel owner
-5156	The carousel turns by itself whenever someone in the world remembers their childhood. Today it went round three times.
-5157	Before the Veil this was an ordinary town. The tear swallowed it mid-festival and we stayed like this: always celebrating.
-5158	Brother Taper
-5159	Keeper of candles
-5160	Every candle in Nochebruma is a neighbour's name. While it burns, the Veil cannot erase it.
-5161	Outside lies the Corruption. If it weighs on you, come back: the blue snow cleans the soul a little.
-5162	The weaver
-5163	I weave red-flower quilts for the attics. They are so warm you dream in colours.
-5164	Up on the roofs the sky has painted blue stars. I painted them, so no one feels lonely at night.
-5165	The town of blue snow · no one attacks here
-5166	Look at the Watcher
-5167	A stone giant with veins of blue light peers from behind the tower. It looks at you without blinking. For a moment you forget why you came… and you feel safe.
-5168	The Watcher takes away a little corruption
-5169	Nochebruma, the town of blue snow
-5170	A snowy town north of the Broken Veil entrance. No one attacks you there and its people tell you about their world.
-5171	Look at the Stone Watcher (behind the tower): it takes away a little corruption.
-5172	 gives you a Promise Pendant. Now you can ask them to be your partner.
-5173	I like going anywhere with you.
-5174	Have I told you today that you are amazing?
-5175	Look at that beautiful sky…
-5176	When we get home, I pick dinner.
-5177	What if we get lost for a while?
-5178	Don't let go of my hand, okay?
-5179	With you even slimes are less scary.
-5180	Someday they will write songs about us.
-5181	Are you hungry? I am a little.
-5182	I love how you smile when you win.
-5183	Thank you for taking me with you.
-5184	Let's go slowly, I want to enjoy the walk.
-5185	The stars come out just for us.
-5186	At night you keep me warmer than a campfire.
-5187	I'm a little cold… hug me?
-5188	Careful! On your left!
-5189	Come on, you can do it!
-5190	No one hurts my partner!
-5191	What a hit! ♥
-5192	You're hurt! Drink a potion, please.
-5193	Don't scare me like that…
-5194	Step back a bit, I'll cover you.
-5195	Faster! Ha ha ha!
-5196	Me agarro fuerte, no me sueltes.
-5197	I'm holding on tight, don't drop me.
-5198	Everything looks so nice from up here.
-5199	This ride is the best part of the day.
-5200	I'm light, right? Say yes.
-5201	I could get used to this…
-5202	My hero ♥
-5203	Your hand is warm.
-5204	I like everyone seeing we're together.
-5205	This place gives me goosebumps… stay close.
-5206	The moon is watching us. Don't smile back.
-5207	Everything whispers here. But yours is the only voice I want to hear.
-5208	Blue snow! It's like a dream.
-5209	Shall we ride the carousel? Come on, please.
-5210	Shall we stop at a shop? Just to look…
-5211	The whole town is looking at us. Of course, we make a good couple.
-5212	{0} reaches level {1}
-5213	Reached level {0}
-5214	Our family is complete. We are so happy! ♥
-5215	Some time alone
-5216	"Our family is complete… but we can still spend some time together."
-5217	Go to bed ♥
-5218	: I love you ♥
-5219	On an expedition
-5220	Only {0} kids can follow you at once
+5534	Terrible heat comes from inside. Come back at level 290 or higher.
+5535	South of Emerald Port a temple peeks out of an islet. Read the tablet.
+5536	Turn the four statues to face where the tablet says.
+5537	Inside there are two level 300 dungeons: the Sunken Temple and the Crypt of the Sun.
+5538	The sun rises in the east and dies in the west.
+5539	The star that does not move is the north star.
+5540	Order: east, south, west, north.
+5541	Temple of Ixtal
+5542	Ixtal Jade
+5543	Solar Gold
+5544	Living Obsidian
+5545	Ixtal · Sunken Temple
+5546	Obsidian Jaguar
+5547	Jade Warrior
+5548	Feathered Serpent
+5549	Solar Beetle
+5550	Sacrificial Soul
+5551	Ixtal · Crypt of the Sun
+5552	Mummified Priest
+5553	Obsidian Spider
+5554	Black Sun Spirit
+5555	Golden Toad
+5556	Coatl Guardian
+5557	Obsidian Quetzal
+5558	Tonatiuh, Sun King of Ixtal
+5559	Back to the Archipelago
+5560	Go down to the Crypt of the Sun
+5561	A barrier of sunlight blocks the way. Defeat the Obsidian Quetzal.
+5562	Go up to the Sunken Temple
+5563	The light barrier fades: you can now go down to the Crypt of the Sun
+5564	Ixtal rests
+5565	The Sun King finally sleeps in the shade
+5566	Pink Pearl
+5567	Golden Pearl
+5568	Moon Pearl
+5569	Golden Pearl Necklace
+5570	Moon Tear
+5571	The pearl mermaid
+5572	Giant clams open when they breathe. Open them at the wrong time and they bite. I speak from experience: I am missing two scales.
+5573	There are thirty lost pearls across the seabed. They shine a little. A queen of Nerea who cried pearls instead of tears lost them.
+5574	The abyss whale passes through the dark zone. It does not bite, it only sings. If you hear it, you are on the right path.
+5575	Take the lost pearl
+5576	Lost pearl {0}/{1}
+5577	Perlina has a reward: 10 lost pearls!
+5578	All the lost pearls!
+5579	You receive the Moon Tear
+5580	Giant clam (tomorrow)
+5581	Open giant clam
+5582	This clam is shut until tomorrow
+5583	Giant clam
+5584	It opens and closes as it breathes. Press "Open" when the marker is in the green zone.
+5585	Open
+5586	The clam opens! {0}× {1} and 2 pearls
+5587	Ouch! The clam bites and shuts until tomorrow.
+5588	Perlina's pearls
+5589	Lost pearls found
+5590	Sell one for
+5591	Not enough pearls
+5592	Perlina strings you a Golden Pearl Necklace ♥
+5593	Pearls (sell and necklaces)
+5594	Coming, {p}! Nobody touches our town!
+5595	I saw the red moon from home! I'm here!
+5596	{p}, I've got your back!
+5597	Take this!
+5598	Just like you taught me, {p}!
+5599	Stay away from my family!
+5600	This one's mine!
+5601	{p}, they're hitting me hard!
+5602	I need a breather…
+5603	We did it, {p}!
+5604	Did you see me fight? Say it!
+5605	Where to now, {p}?
+5606	When I grow up I want to be like you.
+5607	Will you buy me something at the next shop?
+5608	I love adventuring with you.
+5609	Everything is a bit scary at night… but not with you.
+5610	mom
+5611	dad
+5612	Your kid comes to help you!
+5613	Your kids come to help you!
+5614	Your kids head home
+5615	Your kids
+5616	on an expedition
+5617	with you
+5618	Time played
+5619	Top players
+5620	you
+5621	Nobody in the top yet. Play for a while!
+5622	Syncing with online players…
+5623	Offline: showing the list saved on this phone.
+5624	Hours played
+5625	Highest level
+5626	You appear with your account
+5627	Log in to appear in the top with your account name.
+5628	The top is shared between players when they go online.
+5629	World top
+5630	Loading the world top…
+5631	No connection to the server: showing the last saved list.
+5632	Several families leave 
+5633	: there are empty houses.
+5634	Families return to 
+5635	A new bazaar opens in 
+5636	! Find it on the plaza board.
+5637	prosperity
+5638	Your cargo is full
+5639	Town board
+5640	News
+5641	Market
+5642	Town hall
+5643	Bazaar
+5644	THE HERALD OF
+5645	pays well
+5646	made here
+5647	carrying
+5648	Cargo
+5649	Buy cheap where it is made and sell high where it is scarce. Prices change every day, with the season and with events.
+5650	Paying well today in
+5651	You are the mayor of
+5652	since day
+5653	Taxes
+5654	citizens pay about
+5655	gold a day
+5656	Low taxes raise opinion; high taxes lower it. If your opinion drops below Neutral you lose the post.
+5657	Town coffers
+5658	They fill every day (up to 7 days). On Tribute Day (every 7 days) they pay half a day extra.
+5659	Collect
+5660	Invest in the town
+5661	Improve streets and market: +6 prosperity
+5662	Works and donations
+5663	Resign
+5664	Your standing in this town
+5665	To become mayor you must be a Hero of the town (600) and prosperity must be at least 40. You can govern 2 towns.
+5666	Run for mayor
+5667	Prosperity rises if you complete jobs here, defend the town, donate or sell the goods it needs. It drops if you ignore raids and hordes. Below 25 houses are abandoned; from 75 a bazaar opens.
+5668	Open thanks to the town's prosperity. 10% cheaper.
+5669	Prosperity
+5670	mayor: you
+5671	The mayor invests in the streets and market of 
+5672	 steps down as mayor of 
+5673	Mayor of 
+5674	The citizens have elected you
+5675	 is the new mayor of 
+5676	They say big fish bite closer to shore at night.
+5677	A traveler swore he saw blue lights in the ruins.
+5678	The tavern fills up when it rains: nobody wants to work wet.
+5679	The guards complain the bandits come back every full moon.
+5680	The blacksmith is looking for rare ore and pays without haggling.
+5681	An old woman insists the Veil is closer than ever.
+5682	Bread prices went up: the harvest was short.
+5683	The children play at being heroes with wooden swords.
+5684	Traders: in 
+5685	 they pay very well for 
+5686	Hard times: several houses are empty and people are leaving.
+5687	The town is living its best days: there is work and celebration.
+5688	Life goes on quietly in town.
+5689	Rumor: 
+5690	adventurer
+5691	 named 
+5692	 has defeated 
+5693	a boss
+5694	The Blood Moon siege was repelled in 
+5695	 fell to the Blood Moon siege.
+5696	The citizens of 
+5697	 have removed you as mayor: your standing is too low.
+5698	Tribute Day: the citizens of 
+5699	 have paid their taxes. Collect them at the board.
+5700	Tribute Day: you pay 
+5701	 gold in taxes for your house.
+5702	Tribute Day in every town.
+5703	The house is abandoned. If the town prospers, its people will come back.
+5704	 helped 
+5705	 get back up.
+5706	"You saved me once! Now it's my turn." Throws you a potion.
+5707	you are the mayor
+5708	paying well
+5709	Trade
+5710	Buy goods where they are plentiful and sell them where they are scarce. Prices change with the days, seasons and events.
+5711	Open the plaza board of any town, "Market" tab. Buy what is made there and sell it in another town that pays well (▲).
+5712	Open the plaza board of any town, "Market" tab.
+5713	More cargo, better sell prices, gold and experience.
+5714	Board of 
+5715	+2% gold from enemies
+5716	Arxar
+5717	Ember Lands
+5718	Tacacho with cecina
+5719	Seco with beans
+5720	attack
+5721	defence
+5722	speed
+5723	attack speed
+5724	crit
+5725	max HP
+5726	HP per second (% HP)
+5727	experience
+5728	gold from enemies
+5729	job experience
+5730	Cook at the campfire
+5731	roadside campfire
+5732	new
+5733	Other region
+5734	Fresh ingredients for your recipes. You catch the fish and gather the herbs yourself.
+5735	you have
+5736	Campfire
+5737	Cooking level
+5738	Each kingdom has its own recipes: they can only be cooked at campfires in their region. A perfect dish (★) gives 50% more and lasts longer.
+5739	Recipes
+5740	Pantry
+5741	Press "Serve!" when the marker is in the golden zone for a perfect dish.
+5742	Serve!
+5743	New recipe: 
+5744	 cooked 
+5745	 for the first time.
+5746	Perfect!
+5747	Tasty!
+5748	A bit burnt
+5749	Lady of the Mist
+5750	storm
+5751	fog
+5752	sunny
+5753	cloudy
+5754	snow
+5755	heat
+5756	rain
+5757	wind
+5758	sea
+5759	lake
+5760	river
+5761	swamp
+5762	jungle
+5763	oasis
+5764	Nhar Isle
+5765	LEGENDARY FISH!
+5766	 caught 
+5767	New in your collection: 
+5768	Blesses you for 20 minutes
+5769	BOOM! Hits 
+5770	BOOM! You singe your eyebrows.
+5771	Experimental alchemy
+5772	Mix 2 or 3 ingredients (herbs, monster loot, fish or cooking ingredients). Each mix always gives the same potion: find out what each one does. Some have unexpected effects.
+5773	Cauldron
+5774	empty
+5775	You have no ingredients.
+5776	Mix
+5777	Grimoire
+5778	Nothing discovered yet.
+5779	Discovered: 
+5780	 (unexpected effect!)
+5781	Vael was a queen who united the northern towns with a silver thread. Her crown broke the day the Veil first opened.
+5782	Thousands of years ago a giant serpent swam beneath the desert. Sahrim's nomads still leave water on its bones for a safe journey.
+5783	Axe of the First Orc Chief
+5784	The first orc chief did not fight to conquer: he guarded the hills from dragons. His axe was buried with him, facing the sky.

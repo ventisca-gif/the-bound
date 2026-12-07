@@ -1,99 +1,131 @@
-15964	Sanji: In the rain I saw someone in a green cloak… and then he was gone.
-15965	Luffy: Hahaha! Course for the Grand Line!
-15966	You can replay the arc by talking to Luffy in the square.
-15967	Only a hundred thousand berries? That won’t buy you a real sword, lad.
-15968	Two that hold up will do. What about the ones in that barrel?
-15969	Not that one! It’s the Sandai Kitetsu. Every one of its owners ended up dead.
-15970	Then let’s test my luck: I throw it up and hold my arm under it.
-15971	He’s crazy! …But that white sword of his, is it the Wado Ichimonji? It’s top grade.
-15972	The sword didn’t want to cut me. I’m taking it.
-15973	Take it for free… and this one too, the Yubashiri. I haven’t seen a swordsman like you in years.
-15974	Sorry… without my glasses I can’t tell anyone apart. You remind me of someone.
-15975	…Don’t look at me like that.
-15976	Enter the arms shop
-15977	Go out to the street
-15978	Loguetown arc: Smoker versus Luffy
-15979	Logia! While I’m smoke, you can’t touch me.
-15980	Smoker turns into smoke
-15981	10 s: attacks pass through him. Stay away from the rings!
-15982	Smoker (Loguetown arc, level 612): 25% per win, guaranteed by the 12th
-15983	White Hunter’s Jacket
-15984	White Hunter’s Jeans
-15985	White Hunter’s Laced Boots
-15986	Cosmetic from Smoker’s clothes. 
-15987	Seastone Jitte
-15988	A long blunt staff with a fork by the grip. The strongest weapon so far, for every class (level 612). Each attack is a sweep with a smoke trail; every fourth attack, “Seastone”: a line thrust (×1.9) that pins ordinary enemies.
-15989	Smoke-Smoke
-15990	Smoke Logia. A smoke fist, grabbing snakes, a dash as smoke and 10 s of a smoke body that lets hits pass through and hurts whoever touches you. Everything grows with your level and attack, transformations included.
-15991	A giant smoke fist flies in a line and pushes. With the smoke body active it deals 30% more.
-15992	Four smoke snakes grab enemies around the target (ordinary ones are pinned). With the smoke body, the hold lasts twice as long.
-15993	You turn into smoke and shoot forward in a line: you can’t be hit and you strike everything you cross.
-15994	Your legs turn into a smoke column that propels you: 4 s with 85% more speed, and anyone your smoke touches takes damage every 0.5 s. With the smoke body active it lasts twice as long.
-15995	Ten seconds. Ordinary monsters’ physical hits pass through you and bosses deal 30% less. Anyone right next to you takes smoke damage every 0.6 s. Water, elemental damage and PvP pierce the form.
-15996	Power: {m}% of attack.
-15997	White Launcher
-15998	White Jet!
-15999	Smoke body!
-16000	SMOKE
-16001	Smoker · level 612 · Loguetown arc (Dawn Sea); it also appears on a Dawn island
-16002	1% each time you defeat Smoker · guaranteed by win 
-16003	 · 3% every 45 s in Dawn after you defeat him
-16004	Logia: 4 techniques that grow with your level and attack. Shanks removes it at Will rank 3 (or if you won his duel).
-16005	Smoker’s fruit! Eat it from the inventory.
-16006	Smoker: Logia, loot and Smoke-Smoke Fruit
-16007	Smoker (Loguetown arc, level 612) is the strongest boss of his level. At 66% and 33% he turns into smoke for 10 s: your hits pass through him and he releases smoke rings. Back off and wait.
-16008	Loot: White Hunter’s Jacket, Jeans and Boots (25% each, guaranteed by 12), Seastone Jitte (12%, guaranteed by 10; the strongest weapon, every class) and the Smoke-Smoke Fruit (1%, guaranteed by 80). Shown above his health bar.
-16009	Smoke-Smoke: White Blow, White Snake, White Launcher and Smoke Body (10 s). With the smoke body, the Blow deals 30% more and the snakes hold twice as long. Everything depends on your level and attack, so it stacks with transformations and awakenings.
-16010	Swap the 2 fruit techniques
-16011	Devil Fruits and transformations
-16012	They stack: every fruit technique’s damage comes from your total attack, so transformations, awakenings and gear make it stronger.
-16013	Transformed and with a fruit, the bar holds 2 form techniques and 2 fruit techniques. The fruit button (next to the bar) changes which 2 fruit techniques you carry.
-16014	Bellhaven
-16015	Crew duel
-16016	Go ashore for the duel: there’s no room on deck.
-16017	Not now: finish the current fight or scene first.
-16018	Power 
-16019	Duel: 
-16020	Shishishi! I’m not gonna lose, okay?
-16021	Draw your weapon. I won’t hold back.
-16022	The great Captain Usopp accepts your challenge! …Sort of.
-16023	A cook’s legs are for fighting. His hands are for cooking.
-16024	 gives up. You won the duel!
-16025	You’re so strong! Again, again!
-16026	…Fine. Next time won’t go the same way.
-16027	I let you win! …Obviously.
-16028	Good fight. I’ll make you something to get your strength back.
-16029	 wins the duel. Come back when you’re stronger.
-16030	Crew power
-16031	It rises the first time you beat each story boss and the first time you complete each arc (replays don’t count): more HP, defense and technique damage. 
-16032	Battles: 
-16033	Arcs: 
-16034	Bonus: +
-16035	Tap a crew member to challenge them.
-16036	Challenge 
-16037	Crew power and duels
-16038	The crew (Luffy, Zoro, Nami, Usopp and Sanji) gets stronger the first time you beat each Dawn Sea story boss and the first time you complete each arc. Replaying an arc does not raise it.
-16039	Each completed arc gives +15 % and each boss beaten +2 % (all 6 arcs and 18 bosses: +126 %): more HP, defense and technique damage.
-16040	Talk to Luffy, Zoro, Usopp or Sanji ashore and choose “Challenge” for a duel at their current power (Nami doesn’t fight). Nobody dies; beating a new power level earns gold.
-16041	KO!
-16042	There is no save with that code.
-16043	The code has 8 letters and digits (for example K7QF-92MX).
-16044	This code is already used on 2 devices. Its owner can free them in “Cloud” › “Free devices”.
-16045	There are no saved heroes to upload.
-16046	Could not reach the cloud. Check your internet and try again.
-16047	the APK version
-16048	the Play Store version
-16049	☁ “Upload to cloud” saves every hero of the open account (or the guest ones) online and gives you an 8-letter code, for example K7QF-92MX. Once you have a code, the backup updates itself every 10 minutes of play.
-16050	📲 On another phone, or in 
-16051	: title › “Cloud”, type the code and “Download from cloud”. Your heroes and your account come back (log in with its usual password). No need to create another account: the code brings it.
-16052	🔒 A code works on 2 devices at most. The phone where you created it counts as one. The APK and the Play Store version are different apps and count separately, even on the same phone. If a third device tries to download it, it gets “This code is already used on 2 devices”.
-16053	🔓 Changed phones or someone copied your code? On the phone where you created it: “Cloud” › “Free devices”. All of them are freed except yours.
-16054	🧩 Each app keeps its own save. Downloading a code in the other app makes a copy: yours does not change, and only the phone that created the code can update the cloud copy.
-16055	🛡 The Play Store version has no franchise content and its level cap is 600. If you download an APK save there, it loses those items and stays at level 600 at most, but only in that copy: your APK save stays the same.
-16056	⭐ Easy rule: use the code created in the APK version as your main one. Do not download in the APK a code created in the Play Store version, or you would replace your full save with the trimmed one.
-16057	🤫 Don’t share your code: it is like the key to your save.
-16058	This phone already has the account “
-16059	”. Tap “Download” again to replace its heroes with the cloud ones.
-16060	Account “
-16061	” restored. Use its usual password if asked.
-16062	No free guest slots. Delete a hero first.
+16304	You have no pieces of Buggy’s map.
+16305	Nami: “The treasure is on 
+16306	Follow the arrow and look for the ✗ on the ground.
+16307	Where was the treasure?
+16308	Read a piece of Buggy’s map
+16309	There’s the ✗! Get close and dig.
+16310	Dig!
+16311	Press the sword button 6 times.
+16312	Buggy’s chest!
+16313	Vice admiral’s warship
+16314	Warship sunk!
+16315	gold · your bounty soars
+16316	A Navy warship! A vice admiral is coming for your head.
+16317	The warship lost sight of you.
+16318	Buggy’s revenge
+16319	Buggy returns to Orange Town with his crew. His hands and knives fly on their own (Chop-Chop): leave the circles.
+16320	Don Krieg’s fleet
+16321	What remains of Krieg’s fleet attacks the Baratie from the sea: sink the flagship and its ships with the Merry’s cannons.
+16322	Fish-men on the loose
+16323	Hatchan, Kuroobi and Chew escaped from the Navy ship and are back in Conomi. This time, all three at once.
+16324	Not yet: finish that story arc first.
+16325	Raid of the week: 
+16326	Last week’s raid is over.
+16327	Who’s laughing at my nose?! Chop-Chop: flying knives!
+16328	Six swords again! And this time there are three of us!
+16329	Krieg’s flagship
+16330	Don Krieg’s flagship! Sink the fleet.
+16331	The raid begins!
+16332	: victory!
+16333	weekly prize: 2 map pieces and a rare material
+16334	weekly prize already claimed
+16335	Treasures, warships and raids
+16336	Buggy’s maps: pirate ships (35 %), Sea Kings (20 %), Johnny and Yosaku’s wanted pirates (40 %) and warships (50 %) drop pieces. Ask Nami to read one: the arrow takes you to the island and you’ll see a red ✗; stand on it and press the sword button 6 times. Chests: gold, Coralite, Nacrite, Seastone, King Tree, pearls, Sea King meat or a dragon scale.
+16337	chests opened: 
+16338	With a bounty of danger 3 or more, a vice admiral’s warship sometimes chases you: lots of HP and 3-shot volleys. Sinking it gives lots of gold, sends your bounty soaring and may drop a map piece.
+16339	This week’s raid: 
+16340	Ask Johnny or Yosaku. First win of the week: 400,000 gold, 2 map pieces and a rare material; after that, 50,000. It changes every week of the game calendar (Buggy → Krieg → fish-men).
+16341	Mount Colubo bandit
+16342	What are you looking at? This house belongs to the Dadan bandits. Nobody gets in without permission… and you don’t have it.
+16343	Garp left me those three brats. They eat like ten bandits and break everything they touch.
+16344	I’m not crying! I got smoke in my eyes, that’s all.
+16345	Memory · Mount Colubo
+16346	Ace! Sabo! Wait for me! I’m coming too!
+16347	One day I’ll be King of the Pirates! Shishishi!
+16348	Stop following me. Crybabies don’t last in this forest.
+16349	When I turn seventeen I’m heading out to sea. And nobody is going to tell me who I have to be.
+16350	Memory · Gray Terminal
+16351	Ace and I keep a hidden treasure in the forest. It’s for our pirate ship.
+16352	I want to be free. The sea is the only place where nobody decides for you.
+16353	Vice Admiral
+16354	Bluejam pirate
+16355	Dadan’s house · closed
+16356	The Dadan bandits’ door is barred: you can’t go in.
+16357	Hey! You can’t go in there!
+16358	Vice Admiral · memory
+16359	Giant Colubo Boar
+16360	You need level 560 for the memory.
+16361	Memory of the brothers
+16362	Mount Colubo, many years ago
+16363	Another brat?! Garp, this wasn’t part of the deal!
+16364	Hi! I’m Luffy. I’m going to be King of the Pirates!
+16365	That’s Ace. He doesn’t talk to anyone. There he goes… running off again!
+16366	Wait for me, Ace! Come on, let’s follow him!
+16367	Follow Ace · Gray Terminal
+16368	The memory fades… Talk to Dadan to try again.
+16369	You left Mount Colubo: the memory fades.
+16370	Stop following me!
+16371	Ace! Who’s that? Did you bring him?
+16372	No. He followed me the whole way. He’s Garp’s grandson.
+16373	I’m Luffy! What is this place? It smells like garbage and adventure!
+16374	The Gray Terminal. We keep the treasure for our ship here… Look out! It’s Bluejam’s pirates!
+16375	So you’re the ones who stole the captain’s money! You’ll pay it back with interest!
+16376	…You didn’t cry. Not even when they hit you.
+16377	Of course not! I want to be your friend!
+16378	Hahaha. Fine. But tonight we eat whatever we hunt. There’s a huge boar in the Colubo forest.
+16379	Whoever brings it down is the oldest. Let’s go.
+16380	Hunt in the Colubo forest
+16381	There it is! It’s huge!
+16382	Colubo wolf
+16383	I brought it down! Well… a little bit!
+16384	What’s that smoke? …The Gray Terminal is burning!
+16385	Bluejam. He wants to burn it all with people still inside. Let’s go!
+16386	Gray Terminal on fire
+16387	Look who’s back. The brats who don’t know when to give up.
+16388	People live here. Put out the fire!
+16389	Luffy, stay behind me! I’m not running!
+16390	Me neither! There are three of us!
+16391	From today we are brothers
+16392	Dadan: …Those three brats will be the death of me. But they’re my brats.
+16393	The memory ends at Dadan’s house, as it began: with three cups of sake and a promise.
+16394	You can replay the memory by talking to Dadan: each time another piece of the three brothers’ clothes can drop (with pity).
+16395	story
+16396	New story: Memory of the brothers
+16397	Talk to Dadan at her house on Mount Colubo
+16398	Dadan’s house
+16399	Mount Colubo · many years ago
+16400	Garp, the Navy’s hero, climbed the mountain with his grandson and left him with the bandit Dadan. "Raise him strong," he said.
+16401	Another boy already lived in that house, Ace, who spoke to no one… and who always ran off to the Gray Terminal.
+16402	The Gray Terminal
+16403	That night the fire died out at dawn. The three boys came out of the smoke with blackened clothes and joined hands.
+16404	The sake cups
+16405	Sabo stole a bottle from Dadan. At the top of the cliff they filled three cups.
+16406	"When you share a cup of sake you become brothers. From today we are brothers!" Some day all three would set out to sea.
+16407	3. Foosha Village · Memory of the brothers (first story, before Shanks): talk to Dadan at her house on Mount Colubo. With young Luffy, Ace and Sabo: 
+16408	Dadan’s house · Memory of the brothers
+16409	Dadan’s house (Mount Colubo, Foosha Village): you can’t go in, but Dadan and the three kids are outside.
+16410	Talk to Dadan (or Luffy, Ace or Sabo) to play the memory. Level 560. It plays with a memory filter and can be replayed whenever you like.
+16411	1) Follow Ace to the Gray Terminal. 2) Sabo and the fight with Porchemy and Bluejam’s pirates. 3) Hunt the Giant Boar in the Colubo forest. 4) The Gray Terminal burns: Bluejam. 5) Sake cups cutscene.
+16412	Young Luffy, Ace and Sabo fight alongside you with their techniques. If you fall, the memory fades and you start again.
+16413	Reward: 200,000 gold the first time (50,000 on replays) and the three brothers’ clothes (see "Brothers’ clothes").
+16414	Completed 
+16415	Not completed
+16416	Memory of the brothers (Dadan’s house, Foosha Village): the first time drops the straw hat, Ace’s tank top and Sabo’s top hat; on replays, 20% per piece and guaranteed by the 8th
+16417	Straw Hat on the Back
+16418	Cosmetic from the three brothers’ clothes. 
+16419	The brothers’ clothes
+16420	Luffy: "Looks great on you! Shishishi!"
+16421	Brothers’ clothes: 20% per piece · guaranteed in 
+16422	Cosmetics (no stats), piece by piece, for every body structure. Wear them from the Wardrobe.
+16423	Shimotsuki Village
+16424	Shimotsuki · pier
+16425	Isshin Dojo gate
+16426	Isshin Dojo · master Koshiro
+16427	Rice paddies
+16428	Street of tiled houses
+16429	Shimotsuki, the village of the Isshin Dojo. From the pier, the street climbs to the dojo gate, where master Koshiro trains the children with bamboo swords. The rice paddies are to the east.
+16430	Land at Shimotsuki
+16431	The village of the Isshin Dojo
+16432	Isshin Dojo master
+16433	Welcome to the Isshin Dojo. Here the sword is learned with patience… and many bamboo strikes.
+16434	Kuina is my best student. Zoro has challenged her over two thousand times and hasn’t won once.

@@ -1,68 +1,92 @@
-11468	The broken steps
-11469	Nilo saw a woman with wings by the marble steps north of Albor. Go and talk to her.
-11470	Hey! North of the village there are some marble steps that lead nowhere. Today someone with wings was measuring them.
-11471	You go, I am too shy.
-11472	Marble steps, north of Albor.
-11473	Did Nilo send you? Good boy. Sit down, this will take a while.
-11474	A light at the Loom
-11475	Since you defeated Nihil, Nilo sees a new glowing page in the Book. Go up to the sky (airship or Cloud Stairway) and talk to Lys on the Isle of the Loom.
-11476	A page that used to be blank has appeared in the Book: a hooded man by the Loom. Mira says only Lys knows who he is.
-11477	Lys is on the Isle of the Loom (Sky Isles).
-11478	The Watchers' boy saw it before I did… Listen.
-11479	A light in the Graveyard
-11480	Odila has seen a boy-shaped light next to Edrin's grave. Go to the Dawn Graveyard, south of Albor.
-11481	You have to go to the graveyard! Odila says there is a light sitting by Edrin's grave… the founder of the Watchers!
-11482	They say you spoke a name in the Veil. Could it be that?
-11483	Dawn Graveyard, south of Albor, by the first headstone.
-11484	A Watchers' boy brought you to me. Edrin would be proud.
-11485	Nilo is looking for you in Albor: he saw something at the broken steps.
-11486	Nilo is looking for you in Albor: a new page glows in the Book.
-11487	Nilo is looking for you in Albor: there is a light in the Graveyard.
-11488	New story
-11489	When Velmira remembered his name, not all of him left. A thread of light shaped like a boy remained, sitting by Edrin Valcorde's grave in the Dawn Graveyard. Before resting he wanted to return the four faces he had borrowed: the dead king of Vael's, a lady's who waited for ships at Coral Port, a jester's from the Albor festivals, and the moon's that watched over Edrin's beach. With his face empty at last, he heard his name spoken aloud before the grave, and a candle no one had lit lit itself. Since that day Velmira is one more Dawn Watcher: the first who waited, and the only one who no longer has to wait.
-11490	The Cloud Stairway came down from Celestia to Albor and broke in the War of the Thread. Brisa, a winged architect, kept the memory of how it was made: each step carried a note of the song of the Winged, and the stairway was held up by singing. Those who forgot it were the harpies, Winged lost in the storms. You sang to them in their nests and they remembered. Then, with your empty-thread hands and the Dawn Feathers, you wove the five sections. Eight thousand years later, earth and sky are joined again by something you can walk on.
-11491	The echo of Aurel
-11492	When Nihil fell asleep again, the Loom wove a figure by itself: Aurel before he cut his thread, the Weaver who painted flowers. He is not the Unbound, who already fell: he is what the Loom remembered of him. His memories told the whole sentence Nihil whispered to him: "They are watching you… and when they stop watching, everything will be mine again." Aurel believed the gaze was a chain and cut his thread to escape. Now he knows it was what kept him alive. And he told you a secret: Nihil does not sleep peacefully, it dreams. What it dreams slips through the cracks of the world: the Broken Veil, the Blank Canvas, the echoes at the edge of the painted lands. As long as someone keeps watching —as long as someone plays— those dreams will never be more than dreams.
-11493	Velmira's candle
-11494	"Edrin taught me to fish the night before the dawn. I never knew how to thank him."
-11495	The steps of Albor
-11496	North of Albor, three marble steps rise and stop in mid-air. A musical note is carved on the first one.
-11497	Aurel's hands
-11498	"I painted flowers in the Garden. Each petal, square by square. I was happy and did not know it."
-11499	Velmira, Dawn Watcher
-11500	The first empty thread. He remembered his name, returned his faces and now keeps watch by Edrin's grave.
-11501	Winged architect. She raised the Cloud Stairway again by singing, with you laying the steps.
-11502	What the Loom remembers of Aurel before his fall. He knows Nihil dreams.
-11503	Dawn Watcher
-11504	The Cloud Stairway climbs to the sky from north of Albor.
-11505	How are you?
-11506	For the first time in a thousand years, no one has to watch me for me to exist. But I like it when you come.
-11507	What if Nihil wakes?
-11508	It will not wake as long as the world has someone to watch it. That is why Ventisca keeps painting and you are still here. Every time you come back, Nihil's dream gets a little smaller.
-11509	Stories: Velmira, the Stairway and Aurel
-11510	level 345, after saying Velmira's name in the Garden of the Smile (quest «The True Name»). Velmira appears as light in the Dawn Graveyard (south of Albor). Return the 4 masks at the altars that appear in the Ruins of Vael, Coral Port, Albor and Edrin's beach (south of the Watchers' camp). Then use Edrin's headstone (first on the left) and say the name. Reward: Velmira's half mask.
-11511	level 230, after «The Sleeping Loom». Brisa waits by the broken steps north of Albor. 1) Talk to Serafina on the Isle of Dawn. 2) Sing at 3 harpy nests on the Isle of Dawn (action button next to the nest, no fighting). 3) Weave 5 sections at the base: each one 5 Dawn Feathers (they drop on the Isle of Dawn) and 40,000 gold. You can see the sections grow toward the sky. Sections: 
-11512	When finished, the stairway (or Brisa) takes you up to the Isle of Dawn whenever you like. Reward: Diadem of the Song.
-11513	level 247, after defeating Nihil and telling Mira («After Nihil»). Lys asks you on the Isle of the Loom. The echo is by the Loom. Touch 3 knots of golden thread: Celestial Garden, Isle of Dawn and Crown of the Sky. Take his words to Lys. Reward: Aurel's Thread Cape.
-11514	How they start: when you reach the level, Nilo (young Watchers apprentice, in Albor next to Elder Mira's house) alerts you with a banner and sends you to the place with the golden arrow.
-11515	Each story opens a new chapter in the Book of the Bond (era «Today») with its cutscene 🎬, a clue and a character. The active quest has a golden arrow in the world; on the sky isles use this guide.
-11516	Velmira (Dawn Graveyard)
-11517	Cloud Stairway (north of Albor)
-11518	⚒ Gear upgrade at the blacksmith: from +1 to +4.
-11519	⚒ Gear upgrade at the blacksmith: from +5 to +7.
-11520	⚒ Gear upgrade at the blacksmith: from +8 to +10.
-11521	🏘 Donate it at a town board to repair houses and raise prosperity.
-11522	✨ Ancestral weapons: 20 stone + 5 Arcane Dust to restore their stele.
-11523	🛩 Airship: 50 stone (sky quest).
-11524	🏟 Colosseum currency: trade it at the Colosseum for prizes.
-11525	🎪 Festival currency: trade it at the festival stall and play the bets (2 tokens).
-11526	🐚 Nerea quests (seabed) ask for pearls.
-11527	📿 Perlina strings a Golden Pearl Necklace with 6 pearls, 5 pink and 3 golden.
-11528	📿 Perlina: Golden Pearl Necklace (5 pink + 6 pearls + 3 golden).
-11529	📿 Perlina: Golden Pearl Necklace (3 golden + 6 pearls + 5 pink).
-11530	🌙 Currency of the Impossible Shopkeeper (Broken Veil): items that exist nowhere else.
-11531	👻 Veil pets: 5 essences + gold.
-11532	⛩ Portal Tower currency: elixirs, potions, diamonds and hunter clothes (12 per piece).
-11533	📚 Arcane Academy: buy magic books, brooms and lessons.
-11534	✨ Ancestral weapons: 5 dust + 20 stone to restore their stele.
-11535	🎨 Give 10 drops to Mael, the Painter of the Edge: your thread gains colour (Unpainted Lands progress).
+11816	Half-Dragon
+11817	Dragon Form
+11818	Horns, scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP and +3% crit. Hybrid Form: scales on the skin and big wings, +16% attack (10% more). Dragon: four-legged winged dragon that breathes fire, +32% attack, +15% defense, +15% HP and +12% speed. Level 450.
+11819	Ember Breath
+11820	You breathe a cone of fire: 3 blasts of {m}% that burn.
+11821	Dragon Claws
+11822	Claw swipe: {m}% damage ahead.
+11823	Wing Gust
+11824	A beat of your wings: {m}% damage around you and pushes enemies far away.
+11825	Dragon Flight
+11826	Ignaroth's ember only binds to a level 450 thread.
+11827	you are 
+11828	Ignaroth, the Crimson Dragon, drops Ignaroth's Ember. 
+11829	Half-Dragon transformation
+11830	Unlocks at level 450 in Corvel's ritual (Broken Veil): 8 Ignaroth's Embers + 200,000 gold. Ignaroth, the Crimson Dragon, drops the Ember. You can only have one transformation (the Clean Blood Potion removes it).
+11831	Half-Dragon (always): horns, cheek scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP, +3% crit.
+11832	Dragon Form (tap 🐉 at the top or in 🌀): four-legged winged dragon in your hair colour. +32% attack, +15% defense, +15% HP and +12% speed. Skills: Ember Breath, Dragon Claws, Wing Gust and Dragon Flight (they rank up by defeating enemies while transformed).
+11833	The story: Ignaroth was a Winged One before the Seal twisted him. His ember stayed in the thread of whoever defeated him, and the ritual binds it to yours.
+11834	An ember that will not go out
+11835	Nilo saw in the Book of the Bond an ember glowing inside your thread. Go to the Hollow Tower in the Broken Veil and ask Corvel.
+11836	Talk to Corvel (Hollow Tower, Broken Veil)
+11837	Look at this! On your page of the Book there is a red ember beating, as if it breathed.
+11838	Grandma Mira says it is from when you defeated Ignaroth. Corvel, from the Veil tower, knows about these things.
+11839	Corvel is at the Hollow Tower in the Broken Veil.
+11840	Yes… I can feel it from here. Old Winged fire. Sit down.
+11841	Ignaroth's embers
+11842	Ignaroth was a Winged One before the Seal twisted him. His fire left embers in his lair. Defeat Ignaroth and gather 8 Ignaroth's Embers (not used yet: they are the ritual offering).
+11843	Gather 8 Ignaroth's Embers
+11844	When you defeated him, his ember did not go out: it stayed in your thread, asleep.
+11845	To wake it I need more of his fire. Ignaroth rises again in his volcano every so often: it is an echo, not him. Bring me 8 embers.
+11846	Ignaroth, the Crimson Dragon, drops 1 or 2 embers each time you defeat him.
+11847	Still warm. Good.
+11848	Scales for the thread
+11849	So the ember does not burn you from the inside, Corvel will weave the thread with dragon scales: bring 20 Scales and 5 Rune Crystals.
+11850	Bring 20 Dragon Scales
+11851	Bring 5 Rune Crystals
+11852	A Winged One's fire does not fit in a human thread just like that. It has to be lined.
+11853	Scales from the dragon itself and rune crystal to tie the knots.
+11854	Ignaroth drops the Scales (6 per victory); Rune Crystal comes from level 7 mining veins.
+11855	Ready. Whenever you like, we will do the ember ritual (talk to me again).
+11856	Nilo is looking for you in Albor: an ember glows on your page of the Book.
+11857	Ember ritual (Half-Dragon)
+11858	First finish Corvel's quest «Scales for the thread».
+11859	1. Level 300 and the Broken Veil story up to Oren (quest «vr2»).
+11860	2. Corvel (Hollow Tower, Broken Veil): quest «The Hooded One of the Tower», 6 Withered Blue Roses from the Knights of the Roses.
+11861	3. Blood ritual: 8 Lunar Fangs + 200,000 gold.
+11862	Fenrik, the Old Wolf, has guarded the Veil's crack for centuries. The Broken Veil's wolves carry in their fangs a wild thread that follows the moon; Corvel ties it to yours and lets you run with them.
+11863	1 and 2. Same as the wolf: level 300 and the Blue Roses quest with Corvel.
+11864	3. Blood ritual: 8 Spectral Essences + 200,000 gold.
+11865	The Veil gathers the broken threads of those who fall. Spectral Essences are bits of those threads; with them your thread learns to let go a little, like souls, and you can pass through what touches you.
+11866	3. Blood ritual: 8 Lunar Bloods + 200,000 gold.
+11867	Under the Broken Veil's Smiling Moon the night never ends. Lunar Blood keeps that night; Corvel ties it to your thread with a strong knot so the silence does not swallow you, and lets you drink from it.
+11868	1. Reach level 450: Nilo (Albor) tells you. Quest «An ember that will not go out»: talk to Corvel.
+11869	2. Quest «Ignaroth's embers»: defeat Ignaroth and gather 8 Ignaroth's Embers.
+11870	3. Quest «Scales for the thread»: 20 Dragon Scales and 5 Rune Crystals.
+11871	4. Ember ritual with Corvel: the 8 Embers + 200,000 gold. You can only have one transformation (the Clean Blood Potion removes the one you have).
+11872	Ignaroth was a Winged One and forged the Ember Blade before a Seal fragment twisted him into the Crimson Dragon. When you defeated him, his ember did not go out: it fell asleep in your thread, the empty thread the last Weaver kept. Corvel wakes it and lines it with scales so it does not burn you. That is why the dragon takes your hair colour: the fire is his, but the thread is yours.
+11873	How it adds up: each form's percentage is fixed and does not grow (for example, the dragon always gives +32% attack). But it applies on top of your stats: if you get better armour, a better sword, accessories or level up, your strength rises and that +32% is calculated on the new value. It does not count in PvP duels.
+11874	New: Half-Dragon (level 450). Pick it in the list to see the steps.
+11875	How to get it
+11876	Offering
+11877	Why (story)
+11878	How it adds up
+11879	 to transform
+11880	You have it
+11881	Corvel's quest
+11882	Form saved: you can switch any time in 🌀 Transformations.
+11883	Every form you get is kept. Choose which to use in 🌀 Transformations.
+11884	Ritual: get another form
+11885	Four-legged dragon
+11886	Tap 🐉 again: four-legged dragon
+11887	Tap 🐉 again to change back
+11888	+16% attack
+11889	Nilo and Corvel quests (Magnifier › Subraces) and the ember ritual: 
+11890	Blood ritual with Corvel in the Broken Veil (after the Blue Roses quest). Offering: 
+11891	saved
+11892	Use this form
+11893	in use
+11894	Take it off
+11895	Every form you get stays saved: choose which to use. Each keeps its rank. Locked ones come from Corvel (Magnifier › Subraces).
+11896	Your saved forms
+11897	Every transformation you get (wolf, ghost, vampire and dragon) stays saved forever. In 🌀 Transformations you choose which to use; each keeps its own skill rank.
+11898	To get the ones you are missing, talk to Corvel: «Ritual: get another form». The Clean Blood Potion only takes off the form you are wearing.
+11899	Dragon: normal → Hybrid Form (scales on the skin and big wings, +16% attack) → four-legged dragon (+32%). The wolf also has its four-legged form.
+11900	Hybrid 2.0 unlocks with the dragon form at rank 
+11901	Dragon Hybrid 2.0
+11902	+26% attack · tap 🐉 again: four-legged dragon
+11903	Tap 🐉 again
+11904	+26% attack
+11905	Hybrid 2.0
+11906	Horns, scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP and +3% crit. Hybrid: scales on the skin and big wings, +16% attack. Hybrid 2.0 (rank 5): scales on the whole face, body and torso, fangs and crest, +26% attack. Dragon: four-legged winged dragon that breathes fire, +32% attack, +15% defense, +15% HP and +12% speed. Level 450.
+11907	5. Dragon Hybrid 2.0: use the dragon form and defeat enemies while transformed until its skills reach rank 5. Then tap 🐉: normal → hybrid → hybrid 2.0 → dragon.

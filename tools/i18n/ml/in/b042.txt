@@ -1,189 +1,164 @@
-7556	Next boarding in 
-7557	Welcome home!
-7558	Mount Fuji
-7559	Kyoto
-7560	Tokyo · Tokyo Tower
-7561	Tokyo Airport
-7562	Hello! Welcome to Japan.
-7563	Trains are always on time.
-7564	I bought figures in Akihabara!
-7565	Shall we go to karaoke? There is one in Kabukichō.
-7566	Tonkotsu is the best ramen!
-7567	The cherry blossoms are beautiful, aren't they?
-7568	Have you ever climbed Mount Fuji? It is to the northwest.
-7569	Excuse me, where is the station?
-7570	Good work (said at the end of the day).
-7571	Kinkakuji wa Kyōto ni arimasu.
-7572	The Golden Pavilion is in Kyoto, to the southwest.
-7573	Kaminarimon no chōchin wa totemo ōkii desu.
-7574	The lantern of the Thunder Gate (Asakusa) is huge.
-7575	Tōkyō Tawā no yakei wa saikō!
-7576	Tokyo Tower looks amazing at night!
-7577	Konbini no onigiri ga suki.
-7578	Shinsaku no gēmu, mō katta?
-7579	Did you already buy the new game?
-7580	Thank you very much!
-7581	Watch out for the cars.
-7582	Nice to meet you.
-7583	See you!
-7584	Thank you (in Kyoto dialect).
-7585	Welcome to Gion, the geisha district.
-7586	I am on my way to a tea gathering.
-7587	Japanese man
-7588	Japanese woman
-7589	Monk
-7590	Apprentice geisha
-7591	Kyoto geisha
-7592	Temple monk
-7593	Shrine maiden
-7594	Tokyo local
-7595	Ground staff
-7596	Thank you for flying with us. The return flight to Albor is free.
-7597	Café waitress
-7598	Would you like a coffee?
-7599	Ramen master
-7600	Welcome! The broth has been simmering for eighteen hours.
-7601	Konbini clerk
-7602	Karaoke reception
-7603	How many hours will you sing? Touch the screen to pick a song.
-7604	Arcade gamer
-7605	This game is so hard! Try the plushie machine.
-7606	Japan
-7607	Welcome to Japan
-7608	Enter the airport
-7609	Flights to Albor
-7610	Onigiri
-7611	Konbini rice ball. Heals 5,000 HP.
-7612	Green tea
-7613	Bottled green tea. Restores HP and mana.
-7614	Bento
-7615	Japanese lunch box: +15% attack for 3 minutes.
-7616	Prize from the Akihabara claw machine. So soft!
-7617	Karaoke
-7618	Ramen shop
-7619	Konbini
-7620	Arcade
-7621	+10% attack
-7622	+10% speed
-7623	+6% attack and speed
-7624	 (10 min)
-7625	Not enough gold.
-7626	Enjoy your meal! You feel full of energy.
-7627	Thank you very much! Come again.
-7628	Sakura (easy)
-7629	Neon Tokyo (normal)
-7630	Thread of light (hard)
-7631	🎤 Sing karaoke
-7632	Pick a song
-7633	Tap the button (or space) when each note reaches the circle. The better you sing, the bigger the prize!
-7634	PERFECT!
-7635	GOOD!
-7636	MISS!
-7637	You are a karaoke star!
-7638	Very well sung!
-7639	Not bad.
-7640	You need more practice…
-7641	+6% attack and speed for 10 minutes
-7642	Best score: 
-7643	🧸 Claw machine (1,000 gold)
-7644	It costs 1,000 gold.
-7645	DROP!
-7646	Prize!
-7647	Plushies won: 
-7648	So close! It slipped from the claw.
-7649	🕹 Play (500 gold)
-7650	It costs 500 gold.
-7651	WAIT…
-7652	SHOOT!
-7653	TOO EARLY!
-7654	TOO SLOW!
-7655	Game over
-7656	Hits: 
-7657	Average reaction: 
-7658	Dawn Graveyard
-7659	South of Albor (follow the stone path and cross the railway) the map has grown: there lies the Dawn Graveyard, where the Dawn Watchers and the neighbours whose thread ended rest.
-7660	Touch the monument to pay tribute to the fallen: once a day it gives +8% attack and speed for 10 minutes. The headstones tell who each one was.
-7661	When a child, grandchild or great-grandchild dies of old age, their grave appears here with their name. You can leave them flowers every day. Odila, the keeper, tells you the story of the place.
-7662	Family age and family tree
-7663	Your children, grandchildren and great-grandchildren grow older: about 9 years every 10 calendar days (a day lasts 5 minutes). At 18 they are adults, at 65 they retire and they die of old age between 82 and 98.
-7664	Retired: they no longer fight, work or go on expeditions; they stay at home. You can retire them earlier (from 55) on their sheet. The ones you already had start at 30 at most.
-7665	In ❤ Family › 🌳 Family tree you see every generation, their age and who has passed. You and your partners do not age: your thread is a hero's.
-7666	Albor Aerodrome and Japan
-7667	The Aerodrome is south of Albor, by the Graveyard. Outside you will see planes land, board and take off and passengers walking in. Inside there are travellers from many countries, a café and Gate 1.
-7668	Ticket to Japan: at the counter on the left, 
-7669	 gold and level 400. Then wait in the lounge: when a plane reaches the gate (every 40 seconds) you can board at Gate 1. The return from Tokyo is free.
-7670	Japan is the largest map in the game: Mount Fuji with the pagoda and cherry trees (northwest), Kyoto with the Golden Pavilion, the torii path and the geishas (southwest), Akihabara (north), Tokyo and its tower (centre), Shinjuku and Kabukichō (east), Asakusa with the Thunder Gate (south) and the airport (southeast).
-7671	You can enter the karaoke and the ramen shop (Kabukichō), the arcade (Akihabara) and the konbinis. Karaoke: sing by tapping on time (gold prize and +6% attack and speed). Arcade: claw machine and reflex game. Ramen: +10% for 10 minutes. Konbini: onigiri, green tea and bento.
-7672	Cars drive on the left, stop at red lights and in front of you. If you save in Japan, you come back at the Albor Aerodrome.
-7673	Takoyaki
-7674	Fresh octopus balls from an Akihabara alley. Heals 7,000 HP.
-7675	Yakitori
-7676	Grilled skewers from a Shinjuku stall. Heals 9,000 HP.
-7677	It costs 
-7678	🐙 Takoyaki (1,200 gold)
-7679	🍢 Stall yakitori (1,500 gold)
-7680	Shibuya Crossing
-7681	Food (ramen, takoyaki, konbini)
-7682	Karaoke & arcade
-7683	Landmarks
-7684	Airport (flight to Albor)
-7685	Kabukichō karaoke
-7686	Akihabara arcade
-7687	Kabukichō ramen
-7688	tea and bento
-7689	Takoyaki stall (alley)
-7690	Yakitori stall (alley)
-7691	Tokyo Airport: free flight to Albor
-7692	Chureito Pagoda
-7693	Kinkaku-ji, the Golden Pavilion
-7694	Path of a thousand torii
-7695	Kaminarimon, the Thunder Gate
-7696	Sensō-ji Temple
-7697	Kabukichō gate
-7698	Tokyo Tower
-7699	Plane from the Aerodrome south of Albor (ticket at the counter, level 400).
-7700	Japan: streets, alleys and the great crossing
-7701	Akihabara, Shinjuku and Tokyo have streets like the real ones: narrow, tall buildings packed together, vertical signs that glow at night, shops on the ground floor, power lines between the poles and people walking on the pavements.
-7702	Alleys (yokocho): narrow passages between the buildings with red lanterns, vending machines, bikes and bins. Akihabara ones have takoyaki stalls (1,200 gold, heal 7,000) and Shinjuku ones yakitori (1,500 gold, heal 9,000).
-7703	Shibuya Crossing (in Shinjuku, by the Kabukichō gate): three giant screens with changing adverts. When every car light turns red, people cross at once from all four corners, diagonally too.
-7704	Yellow and green taxis with their roof light. Japan's map is under ▶ in the map panel, with the districts, food, fun and landmarks.
-7705	Nagasaki Slopes
-7706	Okinawa · Churaumi Aquarium
-7707	Let's shine together!
-7708	The sky is our stage.
-7709	Energy at a hundred percent!
-7710	I sing for whoever truly listens.
-7711	Thank you for coming today!
-7712	Idol dress 
-7713	STELLA☆LINK merch stand (Akihabara)
-7714	Frilly skirt 
-7715	Photo card: 
-7716	Signed photo card of 
-7717	Idol platform boots
-7718	Penlight
-7719	Light stick for cheering at concerts: adds 10% to your wotagei score.
-7720	Whale shark plushie
-7721	Souvenir from the Churaumi Aquarium in Okinawa.
-7722	Osaka griddle pancake. Heals 12,000 HP.
-7723	Breaded skewers from Shinsekai: +10% attack for 3 minutes.
-7724	Making money? (that's how Osaka says hello)
-7725	Getting by, bit by bit.
-7726	Welcome to the city of eating till you drop!
-7727	Takoyaki are hot, careful!
-7728	Hello! (in Okinawan)
-7729	Welcome to Okinawa!
-7730	Relax, everything will be fine.
-7731	The whale shark is huge!
-7732	Welcome to the city of slopes.
-7733	The night view is beautiful.
-7734	Osaka local
-7735	Okinawa local
-7736	Nagasaki local
-7737	🥞 Okonomiyaki (2,000 gold)
-7738	🍢 Kushikatsu (1,800 gold)
-7739	No double-dipping in the sauce!
-7740	⛴ Canal boat ride (2,000 gold)
-7741	It costs 2,000 gold.
-7742	Get off
-7743	Boat ride
-7744	You sailed Dōtonbori canal among neon and giant signs. +8% speed and +4% attack for 10 minutes.
+8007	Each tile sixteen by sixteen, as the Weavers did. That way the world will know it belongs.
+8008	…Is that why there's an aerodrome in Albor?
+8009	A memory is no use if nobody can go and see it.
+8010	Diary of a slime in Tokyo
+8011	Day 1. Arrived by plane. Nobody looked at me funny. Everyone here is funny.
+8012	Day 2. I tried to buy tea from a vending machine. The machine bought me.
+8013	What are you doing in there?
+8014	Being product of the month.
+8015	Day 3. Crossed Shibuya with everyone at once. Got stepped on 41 times. It was beautiful.
+8016	Day 4. Going back to Albor. At least there only heroes attack me.
+8017	The hero and the traffic light
+8018	I've beaten guardians, an Unbound and an Eclipse. Nothing scares me.
+8019	Red light.
+8020	…I'll wait.
+8021	Good. In Japan even heroes wait for green.
+8022	And why do cars brake when I stand in front of them?
+8023	Because you're the only one who brings a sword to the supermarket.
+8024	Ruri, the ninth star
+8025	PRISM has eight. I'm not looking for anyone else.
+8026	Then don't look for me. Just listen to one song.
+8027	Ruri sang with the lights off. Her voice sounded like the night over Tokyo.
+8028	…Okay. I don't cry. It's the stage smoke.
+8029	PRISM9. I like how that sounds.
+8030	Rehearsal at six. In the morning.
+8031	IN THE MORNING?!
+8032	Onsen and coffee milk
+8033	Day off. The idols go to the Fuji onsen.
+8034	Aaah… Fuji's water washes away even bad rehearsals.
+8035	The best part comes after: coffee milk.
+8036	Fruit milk. Always fruit milk.
+8037	The Great Milk War began, and lasted twenty minutes.
+8038	What if… we mix both?
+8039	Nobody ever spoke of it again.
+8040	Manga from the Akihabara comic shop. Use it to read it (it isn't used up).
+8041	Cat
+8042	The Ventisca
+8043	Did you know the world is painted in 16 by 16 tiles? The Weavers signed it that way. Look closely at the ground.
+8044	They say this Fuji is shorter than the real one so it fits whole on your… in your view. Yes, your view.
+8045	Old Mira lives in Albor. She tells one chapter of the Chronicles a day. I know them all, but no spoilers.
+8046	The king of Vael is still on his throne, dead and awake. Better than any manga villain.
+8047	Heroes get up when they fall because their thread reaches «the other side of the glass». I fall and stay down. Unfair.
+8048	Lienya, the Unpainted Goddess, was the Ventisca's first work. If you ever see her, ask for an autograph. If you survive.
+8049	The orange cat at the cat café thinks it's an idol. Don't tell it otherwise.
+8050	Tip: at the great Shibuya crossing, wait for every light to turn red. Then everyone crosses at once, even diagonally.
+8051	If you draw a «Great blessing» at Fushimi Inari's omikuji, you come out stronger. If you get «Bad luck», tie it to the tree and done.
+8052	PRISM9 has rehearsed at six in the morning since Ruri joined. Mika still hasn't forgiven her.
+8053	There's a moon that smiles on the other side of a broken veil. It's not a manga. I wish it were.
+8054	The Okinawa aquarium has a huge whale shark. It eats plankton. I eat instant noodles. We're alike.
+8055	Tell me something
+8056	Comic shop (manga to read)
+8057	The Unpainted Lands (White Canvas)
+8058	Bridge east of Albor, after the Broken Veil (Mael's quests).
+8059	Japan: comic shop, Ruri and new hair
+8060	Comic shop (Akihabara, west side): 8 manga you read from your bag without using them up, with panels of the idols, the hero, the cats and the Ventisca (2,500 gold each). The shopkeeper tells stories and trivia about the world with «Tell me something».
+8061	Ruri, ninth member of PRISM9: she hangs around Shibuya Crossing, can be romanced (kiss and hug with her own sprite) and dances with the group at the Akihabara hall. Stylist Mio sells her Blue Corset.
+8062	New hair: «Ruri's mane» (girls) and the «Bright turquoise» colour (girls and boys), in the editor and the barber.
+8063	The Unpainted Lands map now shows in the map panel (▶ arrows).
+8064	Spiky long mane
+8065	Te-to, ra-ri-ru! [Hi! Got your penlight yet?]
+8066	Pi-po, ta-ta-tan! [When the first beat drops, look at the stage.]
+8067	La-la, te-to-mi-ku! [See you at the duet!]
+8068	Audio could not start. You can try again with Akane.
+8069	End performance
+8070	Watch Miku and Teto
+8071	Teto’s vest
+8072	Teto’s skirt
+8073	Teto’s boots
+8074	Kasane Teto · STELLA☆LINK, Akihabara
+8075	Buy my outfit · 
+8076	Where is my outfit?
+8077	You already have my outfit! Equip it from the Wardrobe.
+8078	You need more gold for the full outfit.
+8079	It looks great on you! The vest, skirt and boots are in your Wardrobe.
+8080	Virtual singer
+8081	Have Miku and Teto started? Tell me when they get to the duet.
+8082	One second, I’m replying to a message.
+8083	Neru’s vest
+8084	Neru’s bottoms
+8085	Neru’s boots
+8086	Gift from Akita Neru, Akihabara
+8087	Accept Neru’s outfit
+8088	It’s in your Wardrobe now. Take care of it!
+8089	Neon Miku
+8090	Maid Miku
+8091	Goth Teto
+8092	crystals and flowers
+8093	cakes and flowers
+8094	I saved the last beat for when you came back. ♥
+8095	Want to walk? I want my next song to start with you.
+8096	Even the city sounds different when I’m with you.
+8097	Teto, ra-ri-ru! That means I missed you. ♥
+8098	I saved you a cake. I already ate the second one.
+8099	Come on, I want to walk with you before rehearsal.
+8100	I packed something for the road. ♥
+8101	For a moment I forgot every song… except ours. ♥
+8102	Now you’ve made me lose the beat… ♥
+8103	Me, blushing? It’s the stage lights! ♥
+8104	Ringlets with bangs
+8105	Takayama · Edo town
+8106	Higashiyama · Old Kyoto
+8107	Welcome to the morning market!
+8108	Kono machi wa Edo jidai no mama.
+8109	This town is still as it was in the Edo era.
+8110	Sakagura no sugidama ga chairo ni nattara, shinshu no kisetsu desu.
+8111	When the brewery's cedar ball turns brown, the new sake is ready.
+8112	Welcome (that's how Kyoto says it).
+8113	Careful on the slope, it's slippery.
+8114	Gojūnotō made, mō sukoshi!
+8115	The pagoda is almost there!
+8116	Would you like some tea?
+8117	Kimono stroller
+8118	Local
+8119	Takayama
+8120	Higashiyama
+8121	Market vendor
+8122	Morning market
+8123	Takayama sake bottle
+8124	Sake you brewed at the sakagura. It sells well.
+8125	Whisked matcha
+8126	Green tea whisked at the teahouse. Heals a little HP.
+8127	Pottery you made in Higashiyama. To sell or decorate.
+8128	Faceless red doll from Takayama. They say it brings good encounters.
+8129	Hida apple
+8130	Apple from the morning market. Heals a little HP.
+8131	Takayama miso
+8132	Homemade miso, good for soup. Heals a little HP.
+8133	Rickshaw puller
+8134	Carry tourists by rickshaw around Takayama and Higashiyama.
+8135	Tap the rickshaw at the Takayama entrance (by the river). A tourist gets in and tells you where to go: an arrow guides you. Arrive quickly for a tip.
+8136	Gold and tips. No power.
+8137	Takayama rickshaw
+8138	Tourists who pay double
+8139	Sake brewer
+8140	Stir the rice in Takayama's sake breweries (sakagura).
+8141	Tap the door of a sakagura (houses with a green cedar ball). Stir at the right moment: more hits, better sake.
+8142	Sake bottles to sell and gold. No power.
+8143	Tea master
+8144	Prepare matcha in the Higashiyama tea ceremony.
+8145	Tap the teahouse (sign 茶) on the Higashiyama slope and whisk the tea to the beat.
+8146	Gold and matcha. No power.
+8147	Teahouse
+8148	Potter
+8149	Shape bowls on the wheel at the Higashiyama workshop.
+8150	Tap the workshop (sign 陶) on the slope and keep the clay centred on the wheel.
+8151	Bowls to sell or decorate. No power.
+8152	Pottery workshop
+8153	Master bowls more often
+8154	the Higashiyama pagoda
+8155	the morning market
+8156	the red bridge
+8157	the teahouse
+8158	the brewery on street 3
+8159	the foot of the slope
+8160	the weeping cherries
+8161	the riverside
+8162	🛺 Leave the rickshaw
+8163	🛺 Take a tourist by rickshaw
+8164	You leave the rickshaw in its place.
+8165	A tourist gets in!
+8166	«Take me to 
+8167	, please.» Follow the arrow. Arrive within a minute for a tip.
+8168	We're here!
+8169	«Arigatō!» The tourist gets off at 
+8170	 (with tip)

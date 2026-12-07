@@ -1,171 +1,153 @@
-16063	 hero(es) restored as guest.
-16064	How does the cloud work?
-16065	Cloud save
-16066	Your code: 
-16067	Upload your heroes and get an 8-letter code to restore them on any phone.
-16068	Update backup
-16069	Upload to cloud
-16070	Copy code
-16071	Free devices
-16072	Code (e.g. K7QF-92MX)
-16073	Download from cloud
-16074	How does it work?
-16075	Keep the code in your notes. It works on 2 devices at most (for example, the APK and the Play Store version): don’t share it.
-16076	Uploading…
-16077	Done! Your code is 
-16078	Freeing…
-16079	Done: your code is free for 1 more device (removed 
-16080	The cloud does not have the device limit yet.
-16081	Searching…
-16082	Cloud backup ready. Your code: 
-16083	 (updates itself every 10 min).
-16084	Cloud save: how it works
-16085	Needs internet. Works in the app; not in the claude.ai version.
-16086	Titan
-16087	Dashing
-16088	Graceful
-16089	From my build
-16090	Lashes
-16091	Eye shape
-16092	Going Merry · below deck
-16093	Galley · Dining room · Lounge and hold
-16094	Go up to the deck
-16095	Go below to the galley and dining room
-16096	Captain’s meat
-16097	Sea risotto
-16098	defense
-16099	Tangerine dessert
-16100	meat
-16101	spices
-16102	rice
-16103	tangerine
-16104	milk
-16105	Pick up the 3 glowing ingredients and go to the stove.
-16106	Let’s go! The fridge won’t open itself, and the spices are by the counter.
-16107	Get to the stove
-16108	Still raw
-16109	Time’s up: Sanji finishes the dish himself… no bonus.
-16110	 and the crew hits 
-16111	% harder · 20 min
-16112	A dish worthy of the Baratie! Nobody wastes a crumb.
-16113	Not bad. Watch the fire more closely next time.
-16114	Well… it’s edible. That’s something.
-16115	Aim with Usopp
-16116	Face a bottle and press ⚔ to shoot.
-16117	Cuts with Zoro
-16118	Press ⚔ when a log is close to you.
-16119	Dodge Sanji
-16120	Leave the red circle before the kick lands.
-16121	To the stove!
-16122	Press ⚔ when the flame is in the green zone (3 times).
-16123	ingredients
-16124	Bonk!
-16125	Kick!
-16126	10 min bonus
-16127	already trained today: ¼ gold
-16128	Not bad! Though the great Captain Usopp would’ve hit them blindfolded.
-16129	Keep it up. Steel doesn’t lie.
-16130	Your feet are starting to get the rhythm.
-16131	Cook: 
-16132	Cook with Sanji
-16133	No cook aboard… Sanji joins at the Baratie.
-16134	Sailing the Going Merry (once Nami joins), talk to the crew and choose “Go below to the galley and dining room”. The ladder takes you back to the helm where you were; while you are below, Nami keeps the ship anchored.
-16135	Below: galley (stove, sink, fridge, counter and checkered table), dining room (green table and the mast) and lounge with hold (green sofa, cabinet, crates, barrels and the ram’s head). Your whole crew is there.
-16136	Cook with Sanji (talk to him or use the stove): pick up the 3 glowing ingredients and press ⚔ at the stove when the flame is in the green zone, 3 times. Captain’s meat = attack, Sea risotto = defense, Tangerine dessert = speed (+4 % to +13 %) for 20 min, and the crew hits 5-26 % harder.
-16137	No meal active.
-16138	Train in the lounge (talk to them): Usopp aim (shoot the bottles with ⚔ where you face), Zoro cuts (⚔ when a log is close) and Sanji dodge (leave the red circle). 30 s; full gold the first time each day (¼ after) and a 10 min bonus.
-16139	Records: 
-16140	The crew grows stronger the first time you complete each arc (+15 %) and the first time you beat each story boss (+2 %). Replays don’t count. More HP, defense and technique damage.
-16141	 arcs · 
-16142	 bosses · +
-16143	Duels: talk to Luffy, Zoro, Usopp or Sanji ashore and choose “Challenge”. Nobody dies, no XP or loot; gold the first time you beat each new power level. Nami doesn’t fight.
-16144	Sea King meat
-16145	A huge cut of Sea King. Sanji turns it into the Sea King Feast (Going Merry galley).
-16146	The Merry is badly damaged! You sail at half speed. Usopp patches it up out of combat and docking fully repairs it.
-16147	Nothing in range
-16148	Krieg fleet ship
-16149	Pirate ship
-16150	Remains of Don Krieg’s fleet in sight! Press the sword button to fire the cannons.
-16151	Pirate ship in sight! Press the sword button to fire the cannons.
-16152	Shark Sea King
-16153	Hammerhead Sea King
-16154	Kraken Sea King
-16155	 rises from the water! Shoot it with the sword button and move the ship when the water is marked.
-16156	Navy ship sunk! Your bounty rises.
-16157	Pirate ship sunk!
-16158	Sea King defeated! +1 Sea King meat for Sanji.
-16159	north or south
-16160	east or west
-16161	Nami: “A storm is coming! Turn 
-16162	 and stay out of the dark clouds.”
-16163	 sinks back into the depths.
-16164	Splash
-16165	Dodged!
-16166	Nami: “Nicely dodged!”
-16167	gold · tailwind 3 min
-16168	The storm moves away.
-16169	fire!
-16170	get closer
-16171	Sea King Feast
-16172	You need Sea King meat: defeat a Sea King at sea.
-16173	Sea battles
-16174	At the helm of the Going Merry (or the galleon), the sword button fires the cannons at the nearest enemy (up to ~26 tiles). The ball takes time: if the target moves, it misses. With Usopp aboard you lead the target and reload faster.
-16175	Enemies: the Navy ship that chases you depending on your bounty (now it can be sunk: +gold and your bounty rises), pirate ships (after the Baratie, remains of Don Krieg’s fleet) and Sea Kings (Shark, Hammerhead and Kraken) that rise, dive and come back.
-16176	Their attacks mark the water in red: move the ship before they land. Merry HP: 100. At 0 you sail at half speed; Usopp repairs out of combat and docking fully repairs it.
-16177	Storms: Nami tells you which way to turn. Inside it rains, the wind drags you and lightning strikes (marked in yellow). Dodge it entirely: gold and a tailwind for 3 min.
-16178	Sea Kings drop Sea King meat: Sanji cooks it into the Sea King Feast (attack, defense and speed).
-16179	Sunk: 
-16180	Navy 
-16181	pirates 
-16182	Sea Kings 
-16183	The straw hat
-16184	Luffy wants Makino to see he is keeping his promise to Shanks. Then show together that you mean it.
-16185	Visit Makino in Foosha Village
-16186	Defeat 30 marines
-16187	Win a duel against Luffy
-16188	Combined Bazooka
-16189	Kuina’s promise
-16190	Zoro tells you about Kuina and the Wado Ichimonji. He wants to know if his steel still lives up to the promise.
-16191	Score 10 or more in Cuts with Zoro (below deck on the Merry)
-16192	Ask Ipponmatsu about the Wado (Loguetown arms shop)
-16193	Win a duel against Zoro
-16194	Three-sword tornado
-16195	A letter for Kaya
-16196	Usopp wrote a letter for Kaya but he’s too embarrassed to take it himself. Will you deliver it?
-16197	Take the letter to Kaya (Syrup Village)
-16198	Score 12 or more in Aim with Usopp (below deck)
-16199	Combined fire star
-16200	The All Blue dream
-16201	Sanji wants to show Zeff he still cooks seriously aboard… with ingredients from the sea.
-16202	Talk to Zeff at the Baratie
-16203	Catch 3 fish
-16204	Cook the Sea King Feast with Sanji
-16205	Cook’s kick
-16206	Bell-mère’s tangerine trees
-16207	Nami wants to go home for a moment: Bell-mère’s tangerine grove, Nojiko and Genzo.
-16208	Visit Nojiko at the tangerine grove (Conomi Islands)
-16209	Talk to Genzo
-16210	Dodge a storm following Nami
-16211	Combined attack: 
-16212	Fill the bar by attacking and press 🤝 with 
-16213	 ashore.
-16214	Nami: tailwind
-16215	The Merry sails 10 % faster and dodged storms pay double.
-16216	No enemies nearby.
-16217	Combined attack with the crew
-16218	A fish-shaped floating restaurant is still open despite damage from a pirate fleet.
-16219	A red-nosed clown swears revenge on “some straw hat” from a lost island.
-16220	Dawn Sea fishermen urge caution: Sea Kings are coming close to trade routes.
-16221	The Navy steps up patrols in Loguetown after the latest unrest in the execution square.
-16222	A tropical storm forces Orange Town’s port to close for two days.
-16223	Wanted: two bounty hunters who “lost” their ship near the Baratie.
-16224	The Red-Haired, seen again in the Grand Line. Nobody knows where he is headed.
-16225	Syrup Village celebrates its young lady’s recovery: she is studying to become a doctor.
-16226	Dawn Sea News · day 
-16227	Your bounty: 
-16228	Highest in your crew: 
-16229	 Navy, 
-16230	 pirates, 
-16231	 Sea Kings
-16232	Arcs completed: 
-16233	The News Coo brought the newspaper! Read it in Lupa › Crossovers › Newspaper.
+16435	Isshin Dojo student
+16436	One, two! One, two! Master says a thousand cuts a day.
+16437	Zoro trains with two bamboo swords at once. He’s crazy!
+16438	Kuina never loses. Never.
+16439	Shimotsuki rice is the best in the East Blue.
+16440	Every morning you hear the shouts from the dojo. Kiai!
+16441	That green-haired boy spends all day training by the river.
+16442	Now and then boats leave the pier for Loguetown.
+16443	The stone steps climb up to the dojo gate.
+16444	Tea and rice sweets. Try them before training!
+16445	I’m going to beat Kuina. Today for sure.
+16446	Two swords aren’t enough. Some day I’ll use three.
+16447	Best student of the Isshin Dojo
+16448	Two thousand and one bouts, Zoro. Want number two thousand and two?
+16449	They say a girl can’t be the world’s greatest swordsman. We’ll see.
+16450	Isshin Dojo
+16451	Young Zoro
+16452	Dojo training
+16453	Beat four of Koshiro’s students
+16454	Practice duel · Level 
+16455	Koshiro: "Get up. The sword begins again every day."
+16456	Training cleared · +
+16457	Again! One more! …I refuse to lose to anyone but Kuina.
+16458	You have a fine sword arm. Now go face the best in the dojo.
+16459	…You beat me. Fine. But it already happens with Zoro: boys grow up and get stronger.
+16460	That’s no excuse! Promise me, Kuina! One of us will be the world’s greatest swordsman.
+16461	And what if it’s me, crybaby? …Okay. It’s a promise.
+16462	The Wado Ichimonji will be waiting for whoever keeps that promise.
+16463	You again. I like it. Come back tomorrow.
+16464	Training: four students
+16465	Practice duel with young Zoro
+16466	Duel with Kuina
+16467	Kiai! …Well, a visitor. Welcome to the Isshin Dojo.
+16468	Kuina! Today I’ll beat you for sure!
+16469	That’s what you said yesterday. And the day before. And the other two thousand days.
+16470	If you want to train with us, talk to me.
+16471	Medium island in the southwest of the Dawn Sea, below Orange Town. Land at its pier with the Devil Fruit.
+16472	Japanese village with tiled roofs, a stone wall and master Koshiro’s Isshin Dojo. The students train in the yard with bamboo swords.
+16473	Training with four students (80,000 gold the first time, then 30,000).
+16474	Practice duel with young Zoro (584).
+16475	Duel with Kuina (592): the first time, Zoro and Kuina’s promise.
+16476	Navy Headquarters
+16477	Navy HQ · pier
+16478	Headquarters gate
+16479	West restricted zone · elite marines
+16480	East restricted zone · elite marines
+16481	Navy Headquarters watches over the East Blue. The gate leads into the hall; the side passages lead to the restricted zones, patrolled by very strong elite marines.
+16482	Land at Navy HQ
+16483	Where the East Blue’s Justice keeps watch
+16484	Notice · restricted zone
+16485	Restricted zone
+16486	"No entry. Elite marines on guard." Level 690-700 marines patrol here and come back after a while: only for the strongest. They give lots of experience, gold and bounty.
+16487	HQ elite marine
+16488	HQ guard
+16489	The side passages lead to elite marine zones
+16490	Welcome to Headquarters. The gate leads into the hall.
+16491	Stay away from the sides: that’s where the elite marines are.
+16492	Vice Admiral Garp is visiting. They say he likes rice crackers.
+16493	Vice Admiral · Navy Hero
+16494	Bwahahaha! Here to enlist? I’ll make a real marine of you with my Fist of Love!
+16495	My grandson wants to be a pirate. A PIRATE! …Well, at least he’s strong.
+16496	Rice crackers? I always keep some in my pocket!
+16497	Navy receptionist
+16498	Navy Headquarters. The side zones are restricted: that’s where the elite marines train.
+16499	Vice Admiral Garp accepts training duels… if you dare.
+16500	Enter Headquarters
+16501	Main hall
+16502	Go out to the courtyard
+16503	Garp: "Come back when you’re stronger. Level 680 at least!"
+16504	Fist duel · Level 700
+16505	Garp: "Bwahaha! Nice try. Eat something and come back."
+16506	BWAHAHA! You beat me! You have the fists of a vice admiral! …Don’t tell Sengoku.
+16507	You again! I love youngsters who like a good fight!
+16508	Fist duel with Garp
+16509	Island in the south of the Dawn Sea, between Shimotsuki and Syrup Village. Land at its pier with the Devil Fruit.
+16510	White fortress with the two great arches and Navy ships. The gate leads into the hall (reception, marines and Garp).
+16511	Restricted zones on the sides (through the wall passages): level 690-700 elite marines who respawn. Lots of experience, gold and bounty.
+16512	Fist duel with Garp (700, from level 680): 500,000 gold the first time, then 80,000.
+16513	night
+16514	dawn
+16515	morning
+16516	midday
+16517	afternoon
+16518	My father, Yasopp, sails with Red-Haired Shanks. They say he can hit an ant in the eye from a hundred metres.
+16519	Kaya gave us the Going Merry. Merry, her butler, designed it.
+16520	Zoro was tied up in the Shells Town courtyard for almost a month without eating.
+16521	Sanji was the sous-chef of the Baratie, a restaurant floating on the sea.
+16522	Nami wants to draw a map of the whole world. All of it!
+16523	Luffy ate a Devil Fruit as a kid and now his body is made of rubber.
+16524	In Syrup Village I shouted every morning that pirates were coming. One day they really came.
+16525	At Reverse Mountain there’s a huge whale, Laboon, waiting for some pirates.
+16526	I have eighty thousand men under my command. They’re on holiday.
+16527	Once a golden fish the size of an island swallowed me and I came out through its nose.
+16528	I beat a Sea King with a single lead star. I didn’t even blink.
+16529	On my home island there are ants as big as elephants. I used to tame them.
+16530	I can hold my breath for three days at the bottom of the sea.
+16531	Captain Kuro begged my forgiveness on his knees and gave me his cat.
+16532	I’m the one who taught Zoro to use three swords. He used to use a spoon.
+16533	Sanji asks me for my recipes. Everything he knows, I taught him.
+16534	Want to hear a story? This one’s true… I think.
+16535	It’s true!
+16536	That’s a lie!
+16537	Bye
+16538	Well, yes! It was true. Sometimes I tell the truth, you know?
+16539	You caught me! The great Usopp… exaggerates a tiny bit.
+16540	But it was true! Nobody ever believes me…
+16541	Hahaha! You believed it! Captain Usopp strikes again.
+16542	streak reset
+16543	Another story
+16544	Usopp’s stories: true or lie?
+16545	Fishing off the stern
+16546	Press ⚔ when a float bites (6 casts)
+16547	Let’s fish! I want a fish as big as the ship!
+16548	An old boot!
+16549	It’s the captain’s boot from my story!
+16550	A BABY SEA KING!
+16551	Hahaha! It’s huge! …Let’s let it go, it’s a baby.
+16552	Too soon! It got scared.
+16553	Fishing done
+16554	 · Sanji will cook the catch
+16555	Cast
+16556	BITE
+16557	Feast waiting on the Going Merry for 
+16558	Feast!
+16559	The crew dances · press ⚔ to toast
+16560	MEAT!! Sanji, more meat!
+16561	Ladies first. Nami, your tangerine dessert.
+16562	And now the great Usopp’s chopstick dance!
+16563	…Pass me another bottle.
+16564	What a crew! Not a single berry saved… but fine, today we celebrate.
+16565	What a feast!
+16566	gold · captain’s meat ★★★ 20 min
+16567	Feast
+16568	Crew feast!
+16569	arc cleared
+16570	Foosha Village and Goa
+16571	Navy HQ
+16572	Nami notes on her map: 
+16573	Map finished: 
+16574	Nami: "Beautiful! Another island on my world map." +
+16575	The Dawn Sea map is complete!
+16576	Nami’s maps
+16577	Visit every place on each island and I’ll draw all of it. 
+16578	Bwahaha! Still sailing with my grandson? Come to Navy HQ, I’ll treat you to crackers.
+16579	Hi! Could you bring 3 Dawn Sea fish to Partys Bar? Customers keep asking for them.
+16580	Baratie here. I’m 4 Dawn fish short for today’s menu. Bring them, brat.
+16581	Aniki! There are pirates all over the Dawn Sea. Take down 12 and we’ll split the bounty!
+16582	Hey! The rare animals are nervous. Could you stop by my island and see what’s up?
+16583	It’s Kaya. How is Usopp? Stop by Syrup Village when you can, I have something for the crew.
+16584	…I’ve got you located. My men are coming for you. Let’s see how many you take down.
+16585	Task from 
+16586	Cancel task
+16587	The snail is asleep. Nobody else will call today (3 calls a day).

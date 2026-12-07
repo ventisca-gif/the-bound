@@ -1,159 +1,129 @@
-18159	10 dishes: Kitchen headscarf
-18160	25 dishes: Secret recipe book (the 5 secret recipes)
-18161	50 dishes: Home-cooking apron
-18162	100 dishes: 8,000 gold
-18163	200 dishes: 20,000 gold
-18164	Kitchen headscarf
-18165	Home kitchen: 10 dishes
-18166	Home-cooking apron
-18167	Home kitchen: 50 dishes
-18168	secret
-18169	Your ingredients (bag + fridge). Fish comes from fishing, vegetables from the garden and herbs from herbalism; meat and pantry goods from the fridge (🛒), campfires and supermarkets.
-18170	recipes
-18171	Your dishes and products
-18172	Home dishes
-18173	fires
-18174	Recipes tried
-18175	Your kitchen
-18176	oven
-18177	Rewards
-18178	Day
-18179	You have not cooked at home yet.
-18180	Cookbook
-18181	Ingredients & products
-18182	Chef's diary
-18183	Pinned to the fridge list
-18184	Removed from the list
-18185	Cook (home kitchen)
-18186	Bake
-18187	Fridge and shopping list
-18188	Cookbook and diary
-18189	Only in your house
-18190	Home kitchen
-18191	Combine
-18192	Upgrades
-18193	Lv 
-18194	Secret recipe
-18195	5 min
-18196	Cooking 
-18197	Cooked ×
-18198	Best 
-18199	 ingredients. Try them in 🧪 Combine.
-18200	Cook!
-18201	Pinned!
-18202	Removed
-18203	You have no ingredients. Order them in the fridge (🧊) or buy them at campfires and supermarkets.
-18204	At most 5 ingredients.
-18205	Ingredient mix
-18206	Try
-18207	you need Cooking 
-18208	It is the recipe for «
-18209	»! But you are missing: 
-18210	You discovered the secret recipe: 
-18211	» is baked: buy an oven in 🛠 Upgrades.
-18212	It smells like 
-18213	something secret
-18214	Missing
-18215	 ingredient(s)
-18216	Too many
-18217	That mix tastes of nothing. Try another combination.
-18218	New kitchen: 
-18219	House oven
-18220	To bake roasts, bread, pizza and desserts (15 recipes). The Cooking job's Wood oven placed in this house also counts.
-18221	You bought an oven
-18222	New oven!
-18223	Tap ✕ again to give up (you lose the ingredients).
-18224	You gave up on: 
-18225	Drag the ingredients with your finger into the cookware.
-18226	Light the fire (knob), grab the pan by the handle and shake it so nothing sticks. Plate up in the golden zone.
-18227	Tap a piece to flip it and drag it away from flare-ups. The centre is hottest.
-18228	Turn the dial to the recipe temperature, turn the tray when told and open the oven at the right moment.
-18229	Light the fire and stir in circles with your finger inside the pot: not too slow (it sticks) nor too fast (it spills).
-18230	Swipe your finger downwards over each ingredient to cut it. Mind your other hand!
-18231	low
-18232	med
-18233	high
-18234	Doneness
-18235	Lid!
-18236	FIRE! 
-18237	Sprinklers…
-18238	Use the extinguisher!
-18239	Drag the lid on top!
-18240	Put the pan over the fire
-18241	Plate up
-18242	Recipe 
-18243	Inside 
-18244	Turn the tray! 
-18245	Evenly browned!
-18246	Extinguisher
-18247	Open oven
-18248	Salt!
-18249	Seasoned!
-18250	Cuts
-18251	Let's cook!
-18252	Ouch! Your hand!
-18253	Already cut there
-18254	Done!
-18255	Put out! But the food got burnt…
-18256	One side browned more than the other.
-18257	Slower, it is spilling!
-18258	It needed salt…
-18259	 (to the fridge: bag full)
-18260	The kitchen caught fire making 
-18261	 got burnt.
-18262	 perfect!
-18263	The kitchen caught fire!
-18264	The ingredients are lost. Clean it to cook again (or buy the Chef's kitchen: it has sprinklers).
-18265	Clean
-18266	Exit
-18267	It got burnt…
-18268	Burnt food ×1
-18269	New recipe!
-18270	A bit under or overdone
-18271	Cooking XP
-18272	Again
-18273	You left the kitchen sparkling.
-18274	Kitchen clean!
-18275	Clean the kitchen
-18276	Scrub the soot with your finger · 
-18277	Pay for cleaning
-18278	Hi there, friend!
-18279	Thanks, come again!
-18280	ありがとうございました！ (Thank you!)
-18281	Fruit and veg have no barcode: put them on the scale.
-18282	Scan it first!
-18283	Fragile goes on top! It got a bit squashed.
-18284	Paying with 
-18285	That change is wrong! It was 
-18286	They got tired of waiting and left…
-18287	Half shift: +
-18288	SCANNER
-18289	SCALE
-18290	BAG
-18291	Total 
-18292	What is it?
-18293	Not that!
-18294	Pays with 
-18295	Change in tray: 
-18296	Hand over
-18297	Drag each item over the SCANNER · fruit onto the SCALE · then into the BAG (heavy first, fragile 🥚 last)
-18298	 customers served right
-18299	Cashier XP
-18300	Another shift
-18301	At home: tap the kitchen counter or pot and cook full screen (frying pan, grill, oven, pot and cutting board). Fridge with a shopping list and a cookbook on the shelf. Away from home: each town's campfires and the inns.
-18302	100 dishes with effects (attack, defence, speed, crit, HP, regeneration, XP, gold or jobs). A perfect dish (★★★) gives a ★ dish plus a normal one. Rewards for dishes made at home: gold, clothes and secret recipes.
-18303	At MERCAPLAZA and VERDEMÁS (Lima and Lima Norte) and the konbini in Japan: stand behind a till and tap ⚔. The till opens full screen: drag the items over the scanner, fruit onto the scale, bag them (heavy at the bottom, fragile on top) and give change with coins and notes.
-18304	Home kitchen and supermarket till (7.26)
-18305	🏠 All your houses have a kitchen: tap the counter or the pot and the kitchen opens full screen. Tabs: 📖 Recipes (all of them, with what you have and what you lack), 🧪 Combine and 🛠 Upgrades.
-18306	🍳 Frying pan: drag the ingredients into the pan, light the fire with the knob (low, medium, high), grab the handle and shake it so it does not stick. Plate up when the marker is in the golden zone.
-18307	🥩 Grill: tap each piece to flip it (both sides must be golden) and drag it away from flare-ups. The centre is hotter than the sides.
-18308	🍞 Oven: set the dial to the recipe temperature, turn the tray when told and open the oven at the right moment. Buy it in 🛠 Upgrades (4,000 gold) or use the Cooking job's Wood oven placed in that house.
-18309	🍲 Pot: stir in circles with your finger inside the pot (not slow, not too fast) and add the salt when the shaker shows up. 🔪 Board: swipe down over each ingredient to cut it without cutting your other hand.
-18310	🔥 If you overdo it the food burns (Burnt food). If it keeps burning it catches fire: cover it by dragging the lid (in the oven, the extinguisher). If you are too slow the kitchen catches fire: clean it by scrubbing the soot (or pay 400 gold). The Chef's kitchen has sprinklers.
-18311	⭐ Result: ★ one dish, ★★ two dishes, ★★★ a perfect dish (★, lasts longer and gives 50% more) plus a normal one. It raises your Cooking level; dishes go to your bag (to the fridge if it is full).
-18312	🛠 Kitchens: Gas cooker (2,500), Steel range (9,000) and Chef's kitchen (30,000). Each gives a wider perfect zone, slower burning, more XP and sometimes an extra dish. They belong to each house.
-18313	📖 100 recipes: the 50 campfire ones, 9 guild ones and 43 new home ones (chaufa fried rice, steak a lo pobre, rotisserie chicken, carapulcra, adobo, green noodles, lasagna, homemade pizza, brownie, lemon pie…), almost all with 4 or 5 ingredients. 5 are secret: discover them in 🧪 Combine or after 25 home dishes.
-18314	🧪 Combine: pick up to 5 ingredients from your bag and fridge and press Try. If it is a recipe it gets cooked; if it is close to one, it tells you what is missing or extra.
-18315	🥓 New ingredients: beef sirloin, pork, lamb, turkey, duck, chorizo, bacon, garlic, butter, oil, beans, noodles, bell pepper, mushrooms, cream, flour, chocolate and spinach. Order them in the fridge (🛒) or at campfires; fish, vegetables and herbs come from your jobs.
-18316	🧊 Fridge (next to the kitchen): stores your ingredients without using bag space, a shopping list (recipes pinned with 📝 and single ingredients, with what is missing and a button to order it) and notes. 📚 The shelf is the cookbook: recipes, your ingredients and products, and the chef's diary with rewards (10 dishes: Kitchen headscarf; 25: secret recipes; 50: Apron; 100 and 200: gold).
-18317	💳 Supermarket till (MERCAPLAZA, VERDEMÁS and the konbini in Japan): stand behind a till and tap ⚔. Drag each item over the SCANNER; fruit and veg onto the SCALE and pick what it is; then into the BAG (heavy first, fragile 🥚 last). Then give the exact change with coins and notes. 5 customers per shift; if you are slow, they leave.
+18575	Lys waits on the Isle of the Loom. Nihil is in the Crown of the Sky, after you open its temple in the previous quest.
+18576	The Canvas and the Bond
+18577	The Weavers painted the Canvas square by square and tied each life to the world with a thread of light: the Bond. Eight thousand years ago they used that power to forge the Seal that imprisons the Unbound. Seven guardians came to hold its seven shards. Today, Mira finds someone by the river in Albor with the mark of the Bond on their hand.
+18578	Albor, Arxar and the Unbound
+18579	Mira prepares you, and King Aldric asks you to recover the shards. The Seal’s power has twisted the Slime King, the Elder Ent, Gruk, Morgana, the King of Vael, the Frost Golem and Ignaroth. With all seven shards, you close the prison at Nhar again and become a guardian of the Bond.
+18580	Sahrim and the Eclipse
+18581	A shadow escaped from the Unbound before his prison closed. It called itself the Eclipse Lord. With Omar and Oruk you follow the corruption through the desert, Yarakai and the Crystal Valley. Your victory returns sunlight to Sahrim, but the mark on your hand still burns.
+18582	Ember Island, Nerea and the Forgotten Tomb
+18583	Volcanus awakens, and a pearl from his crater leads you to Nerea. The Kraken was the sunken city’s king. His map points to islands where the shards left a trace. In the Forgotten Tomb, you learn that the Pharaoh wanted to steal the power to rise again. The runes in his tomb give Mira the key to the sealed pages of her book.
+18584	Celestia and the War of the Thread
+18585	Celestina’s airship takes you to the Weavers’ five islands, where you meet Serafina and Lys. Aurel, one of the ancient Weavers, came to believe that whoever watched him from beyond the glass could choose for him. Nihil fed that doubt. Aurel cut his thread and became the Unbound. You carry the empty thread the last Weaver left for someone from beyond the glass.
+18586	Nihil and the Return to Albor
+18587	Nihil remembers the Canvas before color, when nothing could change it. Ever since the Weavers painted the world, Nihil has feared being at the mercy of those who can still change it. To Nihil, someone watching from beyond the glass means someone holds a thread it cannot control. It climbs to the Great Loom to unravel the world. The player holds your thread. Through that bond, you return Nihil to sleep, and Mira entrusts you with the next page of the story.
+18588	Aurel’s Echo and Nihil’s Dreams
+18589	The Loom remembers Aurel as he was before the war. His echo realizes that sharing his thread also kept him alive. Nihil is still asleep, and its dreams slip through the cracks. Brisa also remembers how to weave the old Cloud Stairway with the song of the Winged.
+18590	The Broken Veil and Velmira
+18591	Fenrik and Malvia guide you to the crack that opens into the Broken Veil. There, the Faceless Man is revealed as Velmira, the boy Edrin found a thousand years ago who moved the empty thread before you. He spent centuries wearing borrowed faces to remember himself. You can give him back his name and later accompany his light to Edrin’s grave.
+18592	Mael and the Unpainted Lands
+18593	East of Albor, Mael follows Ventisca’s strokes. Nihil’s dreams take shape there in the Blank Canvas, which erases color. Defeating its echoes of creatures and bosses brings color back to the edge. You can also discover Lienya, Ventisca’s first creation, and help her paint her world.
+18594	The campaign and its epilogues, in order. Chronicles contains the details and clues you discovered while playing.
+18595	Hide spoilers
+18596	Show future chapters (spoilers)
+18597	Chapter yet to discover
+18598	Activate a supported transformation to see its reduction.
+18599	Your current form reduces damage taken by {0}%.
+18600	Your current form does not gain this reduction.
+18601	Resolve of the Bond
+18602	Works against enemies and bosses at 60% HP or below. Forms with less attack gain more protection (up to 10%).
+18603	Art: Illustrated
+18604	Art: Engine
+18605	Crystal Gallery
+18606	Magma Tunnel
+18607	Forgotten Crypt
+18608	Mushroom Grotto
+18609	Frozen Pass
+18610	Sand Ruins
+18611	Ancient Roots
+18612	A path inside the portal. Defeat its enemies and cross the portal at the end.
+18613	Cross to the next stretch
+18614	Sealed portal · left: 
+18615	The portal is sealed: defeat the enemies on the path (left: 
+18616	Stretch 
+18617	Boss room
+18618	Path cleared!
+18619	The portal at the end is open
+18620	Next stretch
+18621	Sealed
+18622	Tower map
+18623	the 13 portals (3-stretch dungeons)
+18624	hunter tournaments
+18625	trials, rank exam and daily quest
+18626	the teleport crystal, to the south
+18627	Hall of Tournaments and War
+18628	Hall of Guilds and Gatherings
+18629	Hall of Trades and Feasts
+18630	Commander Arel
+18631	Territories
+18632	Cartographer Vela
+18633	Judge Orfeo
+18634	Lookout Brom
+18635	Tracker Nya
+18636	Tamer Ignia
+18637	Bookie Gael
+18638	Postman Pim
+18639	Aeronaut Cielo
+18640	Curator Elba
+18641	Letters in a bottle
+18642	Sailor Ola
+18643	Tapestries
+18644	Weaver Hila
+18645	Lamplighter Lumi
+18646	Director Telón
+18647	Reveller Pepa
+18648	Chef Romero
+18649	Sculptor Duna
+18650	Waitress Lía
+18651	Caravaneer Said
+18652	Mail riders
+18653	Rider Brisa
+18654	Builder Tablón
+18655	Here you play 
+18656	 with players from all over the world. Join in?
+18657	This mode is not available right now.
+18658	You are already in the Portal Tower.
+18659	Leave this room or dungeon first.
+18660	Portal Tower (7.50)
+18661	▦ Shortcuts › 🏛 takes you to the Portal Tower at any level (each portal still needs its level).
+18662	3-stretch dungeons: two paths with different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) and the boss room. The portal at the end of each path opens when you defeat its enemies.
+18663	Three new halls with the online modes, one NPC per mode: Tournaments and War, Guilds and Gatherings, Trades and Feasts. The lobby board has the tower map.
+18664	Hidden chest
+18665	 gold (guild)
+18666	That name is not allowed. Choose another one.
+18667	Your name shows as "
+18668	" to other players: it is not allowed in the rankings.
+18669	Where to heal
+18670	You have: 
+18671	You are healthy right now.
+18672	Iris, Albor’s doctor
+18673	By the Albor Village square. Heals everything at once (fractures 3,000, sprains 1,200, bruises 600, plus illnesses).
+18674	Injuries also heal on their own: bruise 1 in-game day, sprain 2 and fracture 4. Sleeping at home skips the night.
+18675	Iris (doctor)
+18676	Follow the yellow arrow to Iris.
+18677	You are hurt: tap 🩹 (next to the Logbook) to see where to heal.
+18678	With injuries, bruises or illnesses the 🩹 button appears next to the Logbook: it shows what you have, what Iris (Albor Village) charges and points the arrow to her. They also heal on their own over the days.
+18679	Back garden
+18680	Animal pen
+18681	Full farm
+18682	Expand land: 
+18683	More land to the right of the house with 32 crop plots and flowers.
+18684	Fenced pen with henhouse, cow stable and sheep (eggs, milk, cheese and wool every day).
+18685	Beehive, fish pond, greenhouse and 16 more plots.
+18686	Expand the land
+18687	The new land opens to the right of the garden. Anyone visiting your house sees it too. You can keep building on it (crops, animals and furniture).
+18688	Your land has grown
+18689	House land
+18690	In your house garden, by the right hedge, a sign lets you expand the land with gold: Back garden (30,000), Animal pen (120,000) and Full farm (350,000). Each one brings plots, animals or farm buildings and room to build. Visitors see your land too.
+18691	Known in the village
+18692	Hero of the region
+18693	Legend of the kingdom
+18694	Living myth
+18695	More and more people know your story
+18696	Are you 
+18697	? They say you defeated 
+18698	My grandpa can't believe someone took down 
+18699	Look, it's 
+18700	, who finished off 
+18701	People still tell the tale of "
+18702	". Thanks, 
+18703	At the tavern they talk about you and "

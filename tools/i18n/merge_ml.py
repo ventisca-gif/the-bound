@@ -14,14 +14,16 @@ if '--nuevos' in sys.argv:
     print('faltan', len(miss)); raise SystemExit
 K = []
 for f in sorted(glob.glob(os.path.join(M, 'keys_*.json'))): K = json.load(open(f, encoding='utf-8'))
+RUNS = []
+for f in sorted(glob.glob(os.path.join(M, 'runs_*.json'))): RUNS = json.load(open(f, encoding='utf-8'))
 bad = n = 0
 for f in sorted(glob.glob(os.path.join(M, 'out', '*.tsv'))):
     for ln, line in enumerate(open(f, encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if not line.strip(): continue
         p = line.split('\t') if '\t' in line else line.split('¦')   # «¦» vale como separador
-        if len(p) != 6 or not p[0].isdigit(): print('COLUMNAS', os.path.basename(f), ln, line[:80]); bad += 1; continue
-        k = K[int(p[0])]
+        if len(p) != 6 or not (p[0].isdigit() or (p[0][:1] == 'r' and p[0][1:].isdigit())): print('COLUMNAS', os.path.basename(f), ln, line[:80]); bad += 1; continue
+        k = RUNS[int(p[0][1:])] if p[0][0] == 'r' else K[int(p[0])]
         for l, t in zip(LG, p[1:]):
             t = t.replace('⏎', '\n').replace('⇥', '\t')
             if l == 'ja': t = jfix(t)
@@ -29,5 +31,34 @@ for f in sorted(glob.glob(os.path.join(M, 'out', '*.tsv'))):
             if k[:1] == ' ' and t[:1] != ' ': t = ' ' + t
             if k[-1:] == ' ' and t[-1:] != ' ': t = t + ' '
             D[l][k] = t; n += 1
+# textos con HTML: se arman con la traducción de cada tramo de texto (entre etiquetas y en title/placeholder/aria-label/alt)
+TAG = re.compile(r'(<[^>]*>)')
+def compose(k, Dl):
+    out = []
+    for seg in TAG.split(k):
+        if seg.startswith('<') and seg.endswith('>'):
+            def at(m):
+                v = m.group(2); c = v.strip()
+                if not c or not re.search(r'[A-Za-z]{2}', c): return m.group(0)
+                t = Dl.get(c)
+                if t is None: raise KeyError(c)
+                return '%s="%s"' % (m.group(1), v.replace(c, t))
+            out.append(re.sub(r'\b(title|placeholder|aria-label|alt)="([^"]*)"', at, seg)); continue
+        c = seg.strip()
+        if not c or not re.search(r'[A-Za-z]{2}', re.sub(r'\{\d+\}|&[a-z#0-9]+;', '', c)): out.append(seg); continue
+        t = Dl.get(c)
+        if t is None: raise KeyError(c)
+        out.append(seg.replace(c, t))
+    return ''.join(out)
+nc = 0
+for k in K:
+    if '<' not in k or not TAG.search(k): continue
+    for l in LG:
+        if k in D[l]: continue
+        try:
+            t = compose(k, D[l])
+            if vars_(t) == vars_(k): D[l][k] = t; nc += 1
+        except KeyError: pass
+print('armados con HTML', nc)
 for l in LG: json.dump(D[l], open(os.path.join(H, l + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 print('traducciones', n, 'avisos', bad, '·', ', '.join('%s %d/%d' % (l, sum(1 for k in K if k in D[l]), len(K)) for l in LG))

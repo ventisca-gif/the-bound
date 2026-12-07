@@ -1,113 +1,129 @@
-7077	Scythe of the King of Vael
-7078	The king of Vael used it to reap the days he didn't want to live. It still rests beside him on the throne.
-7079	When the Fish folk were a single clan, the Leviathan gifted them these fins. Then the sea changed it.
-7080	Shrine restored
-7081	Bearer remembered
-7082	Creator defeated: awakened
-7083	Ancestral weapon
-7084	Restore the shrine (20 stone, 5 arcane dust)
-7085	Ask about the ancestral weapon
-7086	I know that weapon… its last bearer told me about it. They said it would only awaken before whoever made it. Go and face its creator.
-7087	Restore its shrine: ancient stele 
-7088	Defeat its creator: 
-7089	Awakened
-7090	Nothing yet
-7091	level
-7092	Book chapters
-7093	Finds in the museum
-7094	Veiled Weapon: path 
-7095	Chosen subrace: 
-7096	Broken Veil ending: 
-7097	Everything you have done in the world, written down by Elder Mira.
-7098	Bosses defeated
-7099	Towns you have helped
-7100	Friends, rivals and mentors
-7101	Discoveries
-7102	Decisions and techniques
-7103	Ancestral weapons
-7104	Unsolved secrets
-7105	Useful house: furniture with functions
-7106	At the Workbench (Furniture, Decoration and Farm) there is new furniture for your house. Place it inside and tap it:
-7107	Trophy case and Pedestal: open the Adventure museum. Artisan workshop: makes Imbue essences, lanterns and statues. Library: World chronicles and one book a day with experience.
-7108	Cellar trapdoor: a secret cellar with 40 more slots. Guest bed: invite a friend to sleep over (+friendship and a gift). Magic planter: one magic seed a day. Alchemy table: elixirs from magic plants.
-7109	Adventure museum and trophies
-7110	Every boss drops its trophy the first time you defeat it (then, 10%). There is one per boss: 
-7111	At the Display case or Pedestal in your house press "Display what I carry": you see trophies with the boss drawing, archaeological finds (from digging), festival medals and your first weapon of each class.
-7112	Every day villagers visit your collection and comment on it. With 8 trophies displayed, the museum gives you your class's ancestral weapon.
-7113	They don't level with experience: they awaken by completing their story, with the weapon equipped. 1) Restore its shrine at an ancient stele. 2) Talk to whoever knew its former bearer. 3) Defeat its creator. Each step gives +12% attack.
-7114	You see them in the Book of the Bond › World, with the next step. They were forged by the seven guardians before the Seal twisted them, and by kings of the Age of Kings.
-7115	Friendships, rivals and mentors
-7116	Talk to any character and press "Friendship": one chat a day gives +8. At 20 you can propose a friendly rivalry: rival duels, and every 3 wins you learn a technique (+attack, +defence or +HP).
-7117	At 40 you are friends and can invite them to your guest bed. Mentors: Brienne, Elder Mira, Lys, Doctor Selma and Ysolde teach you their own technique at 60.
-7118	Festivals
-7119	Every 3 days there is a festival in the towns: talk to any villager. Music contest, cooking tournament, dance and race (once per festival; with 70 points you win its medal) and snail race betting.
-7120	Festival tokens are used at the Artisan workshop and for betting. Medals go to the museum.
-7121	Magic gardening
-7122	Magic seeds: from the Magic planter in your house (one a day or by buying them). Plant them in farm soil.
-7123	They react to the weather: Moonflower (night, glows in the dark), Storm Root (rain), Frost Rose (snow or cold), Solar Sunflower (clear day), Veil Mushroom (caves and the Veil) and Star Lily (clear night, rare). In their weather they grow three times faster.
-7124	At the Alchemy table they become elixirs (attack, defence, experience, healing).
-7125	Imbued weapons and reactions
-7126	Your weapon looks imbued (fire, ice, lightning or water) when you use a skill of that element, with a blacksmith rune or with an Imbue essence (5 min, made at the Workshop). Every hit carries the element and triggers reactions: water + lightning = discharge, water + ice = frozen, water + fire = extinguished.
-7127	Healing potions now have an 8 second cooldown (the button shows the countdown). Mastery and the awakened weapon level up much faster.
-7128	Nihil, the Dark Entity: where it is and how to beat it
-7129	Where it is: in Celestia, the world above the clouds, on the highest island, the Crown of the Sky (level 240-250 area, ash ground and dusk sky), a little north of the island's centre. It never appears in towns.
-7130	How to get there (golden story quests): 1) The Broken Stairway: Elder Mira sends you to the engineer Celestina in Coral Port. 2) The Airship: bring her 80 logs, 50 stone, 10 tier 10 ores and 300,000 gold. 3) Above the Clouds: fly to Celestia and reach the Isle of Dawn.
-7131	4) Cross the islands: the Griffin King (Isle of Dawn), Typhoon (Isle of Winds), Seraviel (Celestial Garden) and the Living Loom (Isle of the Loom, where Lys, the Last Weaver, is). 5) Awakening of the Bond: your class master's trial. 6) The Crown of the Sky (level 243): gather its 3 halos to open Nihil's temple. 7) Nihil (level 246): only then does it appear; before that it won't show up even if you go.
-7132	How to beat it: all its attacks are warned on the ground with a purple circle that fills up; when full, it hits. Umbral Orb (orbs that chase you: keep moving), Void Claw (leave the circle), Dark Pillar (find the gap between pillars), Crystal Rain, Nihil Nova (get away or roll right at the end) and Shadow Prison (roll before it closes or it traps you).
-7133	At 60% HP it gets faster and calls shadows; at 25% it enters "The Silence" and combines two attacks. Bring potions (8 s cooldown), elixirs and, if you can, friends.
-7134	Once defeated, it returns 10 minutes later: it drops Nihil Essence, its museum trophy and sometimes legendary weapons. The first time you beat it you see the "After Nihil" cutscene.
-7135	Nihil · Crown of the Sky (Celestia)
-7136	Academy arcane technique
-7137	Who whispered to Aurel "They are watching you"?
-7138	Morgana
-7139	The Kraken
-7140	How many islands make up Celestia?
-7141	Where do broken threads fall?
-7142	Into the sea
-7143	Into the Abyss
-7144	Into the Veil
-7145	How many shards does the Seal have?
-7146	Who keeps the Weavers' book in Albor?
-7147	Brienne
-7148	Edrin Valcorde
-7149	What did the king of Nerea become?
-7150	One of the Winged
-7151	The Winter King
-7152	Academy exam
-7153	lessons
-7154	Attend three lessons first. Then we'll talk about exams.
-7155	You already took the exam today. Review the Book of the Bond and come back tomorrow.
-7156	Exam
-7157	Correct: 
-7158	come back tomorrow
-7159	Attend 3 lessons at the Arcane Academy and talk to a teacher: "Academy exam". It is 4 questions about the world's history (everything is in the Book of the Bond).
-7160	With 3 correct answers you learn the Arcane technique (+4% attack and +4% HP), only taught there. If you fail, come back the next day.
-7161	You removed the essence from your weapon
-7162	Imbued weapon aura (fire, ice, lightning and water)
-7163	Remove the rune
-7164	Rune removed
-7165	Sketch Shore
-7166	Plain of Strokes
-7167	Swamp of Smudges
-7168	The Broken Frame
-7169	The Blank Canvas
-7170	Living Ink
-7171	Drips from unpainted creatures. Mael trades it for Strokes.
-7172	Pure Pigment
-7173	Newborn colour. Dropped by the bosses of the border.
-7174	Half-Painted Slime
-7175	Sketch Golem
-7176	Sketched Skeleton
-7177	Charcoal Wolf
-7178	Ink Smudge
-7179	Ghost Stroke
-7180	Uncoloured Knight
-7181	The Unfinished Golem
-7182	The Draft King
-7183	The Great Smudge
-7184	The Frame Warden
-7185	Zone fully painted!
-7186	painted 
-7187	ERASED!
-7188	The Unfinished Golem redraws itself!
-7189	The Draft King crosses out the ground! Roll with the wave
+7352	They don't count in duels.
+7353	Techniques: rivals, mentors and academy
+7354	Friendship: talk to any character and press "Friendship" (one chat a day, +8). At 20 propose a rivalry: every 3 rival duel wins you learn Rival's strike (+4% attack), Rival's guard (+5% defence) and Rival's stamina (+5% HP).
+7355	Mentors at 60 friendship: Brienne (+6% attack), Elder Mira (+6% HP), Lys (+3% of everything), Doctor Selma (+6% defence) and Ysolde (+4% defence, +2% attack).
+7356	Arcane Academy: after 3 lessons, pass the lore exam and learn the Arcane technique (+4% attack and HP). All together add 19% more power.
+7357	Accessories, pets, food and family
+7358	Rings and amulets: bosses drop them (each boss its own accessory) and they give attack, defence or HP. Wear the ones of your level.
+7359	Pets: they accompany you and fight; the best ones (Veil spectral pets, Corvel) give more.
+7360	Food, tonics and elixirs: feasts (+attack), strength and iron tonics, and alchemy elixirs (up to +25% attack and defence for 15 min). Healing potions have an 8 s cooldown.
+7361	Family: your partner, your adult children, Kaela and companions fight with you (they don't raise the power number, but they help a lot in combat).
+7362	Stances and imbued weapons: the offensive stance gives +10% attack and Imbue essences add elemental reactions.
+7363	Enter a game to see your power.
+7364	Your power: 
+7365	level 
+7366	Weapon: 
+7367	Average blacksmith upgrade: +
+7368	Awakened weapon: 
+7369	Subrace: 
+7370	 (transformed)
+7371	 (sin transformar: no suma)
+7372	 (untransformed: adds nothing)
+7373	Strokes: 
+7374	 (they start at level 400)
+7375	Techniques: 
+7376	Measured in the engine at level 400 (70% of attributes to the main one). Each row adds to the previous one. With everything: 83,000-119,000 depending on the class; not counting pets, rings, food or family. At level 350 with the same: 53,000-75,000.
+7377	Everything about power now has its own magnifier tab: 💪 Power (your progress, the level 400 table and every way to gain power).
+7378	Lienya, the Unpainted Goddess
+7379	TRAPPED! Roll
+7380	Void Burst: get out of the line
+7381	Circle of Oblivion: get away from the circle
+7382	Colourless Tentacles: roll if they grab you!
+7383	Colourless Rain
+7384	Vanish! She hides and bursts: get away or roll at the end
+7385	The silence breaks
+7386	Lienya vanishes and attacks faster
+7387	Colourless
+7388	She combines her attacks. Hold on, she's almost free!
+7389	The Unpainted Goddess
+7390	You carry colour. It's been so long since anyone brought colour this far.
+7391	The Ventisca drew me to watch over the border… and left without finishing me. You've finished me a little.
+7392	Paint with me. Every stroke is a piece of the world coming back.
+7393	Do you know how strange it is to see colours after so much silence? Thank you.
+7394	I used to watch you from afar. Now I can't take my eyes off you… for other reasons.
+7395	colours: gems, crystals and flowers
+7396	The Unpainted Lands (next to Mael, after defeating her)
+7397	Lienya, the Unpainted Goddess, is getting married! That night the whole border filled with colour.
+7398	She vanishes as soon as you get close…
+7399	Someone is watching you from afar…
+7400	She is watching you again…
+7401	I have watched you since you crossed the bridge. You bring colour… and colour hurts here. If you truly want to paint the border, show me. Fight me.
+7402	Lienya reveals her true form
+7403	Super boss · level 410
+7404	The silence lets her go
+7405	Lienya teaches you to paint: Artist job
+7406	Artist
+7407	Paint the colourless world at the easels of the Unpainted Lands. Lienya teaches it after you defeat her.
+7408	Defeat Lienya, the Unpainted Goddess. Then tap the easels of the Unpainted Lands: each painting gives the zone colour back (2%) and Artist experience. Each easel rests 2 minutes.
+7409	Attack, defence, HP and experience; finished paintings to sell or decorate, and sometimes Pure Pigment.
+7410	Lienya · The Unpainted Lands
+7411	Border painting
+7412	A freshly painted landscape of the border. It sells well.
+7413	Paint
+7414	An easel with a half-finished canvas. Someone started painting here… but you don't know how to continue yet.
+7415	This painting is still drying
+7416	Nobody expected it: a goddess lived at the border. The Ventisca drew her at the very beginning to watch over the edge of the world, gave her the canvas-white hair and left her unfinished. Into what remained unpainted —her skin— Nihil's silence crept in, and for centuries Lienya watched every traveller without knowing whether she wanted to be painted or for everything to be erased. She watched you from afar ever since you crossed the bridge. When you defeated her, the silence let her go: only she remained, the Ventisca's first work. Now she paints the border with you, stroke by stroke, and they say she smiles whenever she sees a new colour.
+7417	The one who watches
+7418	At the border someone watches you from afar and vanishes when you get close. White hair, night-dark skin, glowing eyes.
+7419	A discovery in the Unpainted Lands. As you roam the border, a white-haired, dark-skinned woman watches you from afar and vanishes if you get close.
+7420	Once you defeat The Blank Canvas (Mael's quest "The Blank Canvas"), she waits by the door of light in The Blank Canvas zone. Ask her who she is and she will reveal her true form.
+7421	Level 410 super boss (above the max level: very hard, bring everything and friends if you can). Attacks: Void Burst (leave the line), Circle of Oblivion (get away), Colourless Tentacles (they grab you: roll), Colourless Rain and Vanish (she hides, is immune for a moment and bursts: get away or roll at the end). At 50% she attacks faster and at 20% she combines attacks.
+7422	Once defeated, the silence lets her go: she stays next to Mael, teaches you the Artist job (paint the easels to bring colour back to the border) and you can win her heart and marry her.
+7423	Door of light · The Blank Canvas
+7424	Goddess curls
+7425	Anime silk
+7426	Drill twintails
+7427	Curly cloud
+7428	Curly ponytail
+7429	Hero spikes
+7430	Tousled curls
+7431	Wild mane
+7432	Prince fringe
+7433	Rebel wolf
+7434	Straight side part
+7435	Anime ponytail
+7436	Straight over one eye
+7437	Curls with bangs
+7438	Side waves
+7439	Two braids
+7440	Low pigtails
+7441	Messy bun
+7442	Half-up
+7443	Layered bob
+7444	Blunt bob
+7445	Short curly
+7446	Short straight
+7447	Angled bob
+7448	Long straight with bangs
+7449	Space buns
+7450	Wavy bob
+7451	Long twintails
+7452	Long anime waves
+7453	Messy anime
+7454	Odila
+7455	Graveyard keeper
+7456	Here rest the Dawn Watchers who fell defending the valley, and the neighbours whose thread was fully woven.
+7457	Heroes rise when they fall: their thread reaches the other side of the glass. Everyone else, when the Loom finishes their thread, stays here, with us.
+7458	If one day your children or grandchildren pass away, I will keep them a place by the monument. No one is forgotten in the Dawn Graveyard.
+7459	Founder of the Dawn Watchers. Found the first empty thread.
+7460	Watcher. Held back the forest wolves for a whole night.
+7461	Forged the first spears of Albor.
+7462	Watcher siblings. Fell together at the port.
+7463	Midwife of half the valley. Her thread ended at 103.
+7464	Fisher. Saved six children from the flood.
+7465	Chief watcher. Closed the South Gate with his shield.
+7466	Sang at the Albor inn.
+7467	Planted the valley's cherry trees.
+7468	Pay tribute to the fallen
+7469	To the fallen
+7470	"To those who fell so the valley would keep its colour. Their thread remains in the Loom."
+7472	You already lit a candle today. Come back tomorrow.
+7473	 years
+7474	Read the headstone
+7475	Grave of 
+7476	Born on day 
+7477	passed away on day 
+7478	years
+7479	 children
+7480	"Their thread remains in the Loom."
+7481	You left flowers today

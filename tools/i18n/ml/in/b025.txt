@@ -1,201 +1,137 @@
-4512	The Wind Tongue
-4513	Glyphs your group knows
-4514	Tombs of the Sky Kings
-4515	Tombs opened by your group
-4516	The Origin of the Storms
-4517	All 16 glyphs in the group and the 3 bosses defeated by you
-4518	Celestial Cartographer Cape
-4519	"The Origin of the Storms" research (Altavela)
-4520	Claimed
-4521	Claim
-4522	Altavela Research
-4523	Your group: 
-4524	 researchers. What each one finds adds up.
-4525	You research alone. In a group, what each one finds adds up.
-4526	Glyphs
-4527	Tombs
-4528	Maps joined
-4529	Fragments
-4530	Research completed: 
-4531	Research
-4532	Join 4 Map Fragments
-4533	Look: the edges fit. This map leads to a tomb of the Sky Kings. Open it and come back to tell me.
-4534	Feathers in the Storm
-4535	Kaelyra, the Harpy Queen, attacks the cloud fishers from her nests in the southwest.
-4536	Kaelyra was one of us. When she lost her wings in a storm she blamed the wind… and everyone who could still fly.
-4537	Her nests are on the southwest islet. You will need wings or a griffin.
-4538	The Queen's Nests, on the southwest islet.
-4539	May she rest. She too was a victim of the threads.
-4540	The Stone Heart
-4541	The Colossus of Aeris woke up and no longer orders the clouds: it breaks them. Stop it at the northern temple.
-4542	The temple of Aeris keeps the heart that holds our continent together. Its guardian has gone mad.
-4543	Go up the avenue to the Temple of Aeris.
-4544	The heart beats calmly again. Thank you, thread from outside.
-4545	Vendaval, the Storm Wyrm, grows with every lightning bolt. Defeat the wyrm in the Storm Fields.
-4546	The stelae say it: the wyrm is born from the broken threads of the Loom. If you defeat it, the storms will calm for a while.
-4547	And talk to Orelio, the Archivist. What you discover with your friends will help him understand everything.
-4548	The Storm Fields are to the east.
-4549	The sky is blue again. Altavela won't forget your name… even if we forget so many words.
-4550	Altavela (Celestial Continent)
-4551	Gate of Altavela on Celestia's Isle of Winds (level 220).
-4552	world
-4553	Celestia: 
-4554	Altavela: 
-4555	a special area
-4556	Craft
-4557	Smithy
-4558	Sold in 
-4559	Dropped by 
-4560	Mining: veins of 
-4561	Woodcutting: trees of 
-4562	Gather herbs of level 
-4563	Fish in rivers, lakes and the sea
-4564	Following
-4565	Follow
-4566	Pick something to see where to get it. "Follow" turns on the golden arrow to the place.
-4567	Drops: 
-4568	Unknown yet.
-4569	Where to get it
-4570	Turn arrow off
-4571	Search…
-4572	The golden arrow leads to: 
-4573	You arrived: 
-4574	It spits sticky slime!
-4575	Roots burst from the ground!
-4576	War drum! Roll when the wave arrives
-4577	Hex! Your steps are reversed
-4578	The ground freezes!
-4579	Eruption!
-4580	The dead king calls his soldiers!
-4581	The Dead King shields himself
-4582	Activate the 3 golden seals
-4583	IMMUNE
-4584	STUCK!
-4585	FROZEN!
-4586	Seals activated!
-4587	The Dead King is exposed
-4588	Broke free!
-4589	of the Night Wolf
-4590	Sepulchral
-4591	of the Broken Veil
-4592	Eclipsed
-4593	of the Smiling Moon
-4594	Lunar Fang
-4595	Witch-Toad Slime
-4596	Cursed Lace
-4597	Crowned Bone
-4598	Bell Wax
-4599	Moon Dust
-4600	Greatsword
-4601	Lady's Sword
-4602	Violin
-4603	Lunar Scythe
-4604	Fins 
-4605	Night Wolf Hood
-4606	Fenrik, the Old Wolf
-4607	Night Wolf Mantle
-4608	Toad Warlock
-4609	Veiled Elk
-4610	Violet Sorceress
-4611	Horned Fiend
-4612	Crimson Sorceress
-4613	Hollow Soldier
-4614	Eclipse Deacon
-4615	Lunar Herald
-4616	The Hollow Bishop
-4617	Varkhul, the Skeleton King
-4618	The King of Bells
-4619	The Smiling Moon
-4620	The Bishop prays to his dead!
-4621	His soldiers shield him! Bring them down first
-4622	A bell tolls…
-4623	One toll: waves
-4624	Two tolls: bronze roots
-4625	Three tolls: green fire
-4626	The Silence: the cathedral goes dark and doubles appear
-4627	The Last Toll
-4628	The Moon is watching you…
-4629	The Moon opens its eyes
-4630	Enemies are enraged
-4631	The Moon hides
-4632	SHIELDED!
-4633	Swamp of Lost Souls
-4634	Village of the Dead Bells
-4635	Forest of Whispers
-4636	Cathedral of the Eclipse
-4637	Castle of the Smiling Moon
-4638	The Old Wolf
-4639	I howl at a moon that is not this one. The other one… smiles.
-4640	My pack crossed the tear in the Veil long ago. I stayed to watch it.
-4641	Witch of the Roads
-4642	The ancient portal only wakes with Nihil essence. What seeps through the tear… smells the same.
-4643	There the bells ring by themselves. Don't answer when they say your name.
-4644	The last bell-ringer
-4645	I rang the village's last bell and everyone fell asleep forever. Help me silence them.
-4646	The Broken Veil
-4647	For the first time you see the sky
-4648	Go back through the portal
-4649	Ancient portal
-4650	A stone arch covered in glowing moss. It is asleep. They say an old wolf in the Whispering Forest knows how to wake it.
-4651	The portal rejects you. Come back at level 255.
-4652	The Howl of the Veil
-4653	Fenrik, the Old Wolf, says only the witch Malvia knows how to wake the ancient portal. Find her near the Gray Swamp.
-4654	Talk to Malvia
-4655	You smell of the Bond. I have waited a thousand moons for someone like you.
-4656	Behind the stone portal there is a continent born when you defeated Nihil: its silence seeped through a tear in the Veil.
-4657	Go see Malvia. Take my hood: it is cold there.
-4658	Malvia lives near the Gray Swamp, to the west.
-4659	So Fenrik sends you. Good.
-4660	Keys of Silence
-4661	Malvia needs 3 Nihil Essences to wake the ancient portal, west of the Arxar Citadel.
-4662	Bring 3 Nihil Essences
-4663	The ancient portal sleeps because no one speaks to it in its language: Nihil's silence.
-4664	Bring me 3 Nihil Essences and I will wake it. The creatures of the Crown of the Sky drop them.
-4665	Nihil Essences: Crown of the Sky, in Celestia.
-4666	It's done. The portal waits for you west of the Arxar Citadel. There you will see the sky… and the sky will see you.
-4667	Hollow Prayers
-4668	A Crown of Bones
-4669	The Moon that Smiles
-4670	The Hollow Bishop still holds mass for the dead of my village. Every prayer raises them again.
-4671	Varkhul was king of this forest. His soldiers cover him with their bodies: bring them down first.
-4672	The King of Bells announces every blow with tolls. Listen and learn. At the end he locks himself behind three seals.
-4673	The Smiling Moon is the face the silence put on so it would be looked at. When it opens its eyes, everything rages.
-4674	The village bells fall silent. Thank you.
-4675	The forest stops whispering your name.
-4676	Silence… finally a good silence.
-4677	The moon no longer smiles. Look: for the first time in a thousand years, dawn breaks.
-4678	The ancient portal awakens
-4679	West of the Arxar Citadel
-4680	When you defeated Nihil, its silence did not vanish: it seeped through a tear in the Veil and painted, on the other side, an inverted continent where it is always night and the bells ring by themselves. The Smiling Moon is the face the silence put on so that, at last, someone would look at it. Fenrik, the Old Wolf, and his pack have watched the tear ever since; the witch Malvia learned to speak to the portal in its own language. There the dead pray, the kings never lie down and the sky, for the first time, lets itself be seen.
-4681	Beyond the portal the sky can be seen, and the moon smiles at you.
-4682	The Broken Veil Continent
-4683	Ancient portal west of the Arxar Citadel (level 255, quests from Fenrik and Malvia).
-4684	Veil Power: +
-4685	% attack and health
-4686	Sepulchral Lancer
-4687	Veil Acolyte
-4688	Mimic
-4689	Dark alchemy. It only floats over the Swamp bridges when you turn your lantern off.
-4690	Eclipse Elixir
-4691	+25% attack for 3 minutes.
-4692	Silent Bell
-4693	Smiling Moon Mask
-4694	Ending "The mask" (Castle of the Smiling Moon)
-4695	First Dawn Cape
-4696	Ending "The dawn" (Castle of the Smiling Moon)
-4697	Lantern
-4698	Lantern off: look at the water…
-4699	Lantern on
-4700	Read the symbol
-4701	Touch the pedestal 
-4702	Light the altar
-4703	Open spectral chest
-4704	Carved in the stone: "The 
-4705	 step is 
-4706	". The whispers fall silent for a moment.
-4707	The whispers laugh. Something takes your shape…
-4708	The illusions fade
-4709	The path to Varkhul is open
-4710	The cathedral gate opens
-4711	The King of Bells awaits
-4712	Altars lit: 
+5017	 at the top to transform
+5018	Fur color
+5019	Swamp souls that stayed behind. Each costs 
+5020	gold and 
+5021	Already yours
+5022	Adopt
+5023	Not enough gold or essence
+5024	The Eye sees gold on your path: +15% gold for 30 min.
+5025	The Eye sees others' blood: +8% attack for 30 min.
+5026	The Eye sees you will learn something today: +12% experience for 30 min.
+5027	The Eye already looked at you today. If it looks twice, it falls in love. Come back tomorrow.
+5028	Eye of the Abyss
+5029	A huge eye opens over the enemy and stares: 500% damage and stun 1.5 s.
+5030	Floating Candles
+5031	Three candles orbit you for 10 s and shoot flames (60% each).
+5032	Ink Tide
+5033	A wave of black ink rolls forward: 280% damage, pushes and slows.
+5034	Cutting Pages
+5035	Ten pages spin out of the grimoire: 120% each and pierce.
+5036	Ilvaine's spells
+5037	Cast them with the 🔮 button (top). One equipped at a time.
+5038	Not enough gold or materials
+5039	Learn spells from Ilvaine (Flooded Library, Broken Veil)
+5040	Spells do not work in duels
+5041	Ilvaine's spell
+5042	Open the Broken Veil portal
+5043	Level 250 or higher.
+5044	Talk to Fenrik, the Old Wolf (southwest of the world).
+5045	Talk to the witch Malvia (near the Gray Swamp, to the west).
+5046	Bring 3 Nihil Essences to Malvia (dropped in the Crown of the Sky, in Celestia).
+5047	The portal is west of the Arxar Citadel. Enter at level 255.
+5048	The Swamp islet
+5049	In the Swamp of Lost Souls there is an islet with chests in the water, to the west.
+5050	La luz no deja ver algunas cosas.
+5051	The light hides some things.
+5052	Tap the lantern button to turn it off and look at the water.
+5053	With the lantern off, spectral bridges appear to the islet. The chests only open in the dark.
+5054	The illusions of the Forest of Whispers
+5055	A circle of illusions protects Varkhul. There are 3 steles and 4 pedestals.
+5056	The steles say which step comes first.
+5057	Read the three steles and touch the pedestals in the order they say. If you fail, a Mimic with your face appears.
+5058	Order: 
+5059	The Cathedral gate
+5060	The King of Bells is behind a gate.
+5061	Three green fires open the way.
+5062	Light the 3 altars of the Cathedral of the Eclipse (deacons appear each time).
+5063	The last bell
+5064	After defeating the Hollow Bishop, talk to Oren by the portal.
+5065	You can ring it or break it. The villagers will remember and it changes the ending.
+5066	Veil Corruption
+5067	It rises by itself while you are in the Veil (faster with the lantern off). Check the counter at the top.
+5068	30%: the world changes and corrupted enemies appear (they drop Corrupted Essence).
+5069	60%: purple walls open in the Forest (secret grove to the northeast), you learn the Veil Scream by tapping the counter and some characters tell you secrets.
+5070	Oren purifies it for free if you go too far.
+5071	Bosses with memory
+5072	If you beat a Veil boss almost only with skills (or almost only with basic attacks), next time it resists that damage by 30%.
+5073	Mix it up: combine skills and basic hits and it remembers nothing. Each strategy gives a different reward.
+5074	Blood moon
+5075	During the blood moon event, at night, Veil bosses come out Bloody: stronger and with more loot.
+5076	The endings
+5077	Defeat the Smiling Moon: it asks if you put on its mask.
+5078	Complete the Faceless Man's story (7 syllables) and speak the true name.
+5079	The Dawn: break the mask and corruption under 60%.
+5080	The New Moon: put on the mask.
+5081	The Corrupted Heir: reach the end with 60% corruption or more.
+5082	The Garden of the Smile (secret world)
+5083	There is a door with a sleeping face in the Castle of the Smiling Moon, east of the castle.
+5084	The door only smiles when the moon truly smiles.
+5085	Go between 0:00 and 3:00 game time (check the clock). You can sleep in a bed to pass time.
+5086	Inside, the creatures do not attack… unless you hit them or stay too close: they hug very hard.
+5087	The Nameless One's name
+5088	The Nameless One cannot be beaten by fighting: you must say its name. Collect 4 pieces.
+5089	Pieces: 
+5090	A garden rabbit whispers if you get close without hitting it (action button next to it).
+5091	Ask the Impossible Shopkeeper "Do you know a name?" and read the garden stele.
+5092	The last piece is in a chest of the corrupted grove in the Forest (you need 60% corruption).
+5093	Solution: Velmira.
+5094	The Veiled Weapon
+5095	The Nameless One gives it to you when you say its name.
+5096	Equip it and defeat 300 Veil creatures: it asks you to choose Guardian or Devourer. At 1000 it fully awakens.
+5097	Defeat the Smiling Moon: eclipse crown and +8% damage at night everywhere.
+5098	Subraces: wolf, ghost or vampire
+5099	Go to the Hollow Tower Woods (south of the Broken Veil, between the Swamp and the Castle) and talk to Corvel, the Hooded One, at the tower door.
+5100	Bring him 6 Withered Blue Roses (Knights of the Blue Roses).
+5101	Choose your blood in the Ritual: wolf (8 Lunar Fangs), ghost (8 Spectral Essences) or vampire (8 Lunar Bloods) + 200,000 gold.
+5102	Tap the 🐺/👻/🦇 button at the top to transform and change back. Transformed, your 4 skills become your subrace's and rank up with every enemy.
+5103	Regret it? Corvel sells the Clean Blood Potion.
+5104	Corvel sells them for gold and Spectral Essences (chests on the Swamp islet with the lantern off).
+5105	Ilvaine lives in the Flooded Library, east of the tower. Bring her 8 Abyssal Inks.
+5106	She gives you the Eye of the Abyss; learn the others from her. Cast them with the 🔮 button.
+5107	Talk to her often: at 3 trust hearts she teaches you her mark (cosmetic), and love is possible.
+5108	Rose garden south of the tower. When he points at you, get out of the circle; the roses trap you (roll to break free).
+5109	Everything hidden in the Broken Veil. Tap one: you will see the steps and can ask for hints (one at a time, so nothing is spoiled beyond what you want).
+5110	Hint
+5111	Secrets
+5112	Broken Veil: Hollow Tower Woods
+5113	Grizzla, the Cauldron Witch (Hollow Tower, Broken Veil)
+5114	 (first to the entrance)
+5115	Bridge to the islet
+5116	Steles and pedestals
+5117	Altar 
+5118	Corrupted grove
+5119	Smiling Rabbits
+5120	Garden stele
+5121	 (tap the notice for the arrow)
+5122	Garden of the Smile (0:00-3:00)
+5123	Special area: 
+5124	Caves and events
+5125	Everything hidden in the Broken Veil. 📍 marks what comes next. Each one has the steps, hints one at a time and the golden arrow to the exact place of the step you are on.
+5126	Now go to: 
+5127	Drops:
+5128	Behaviour: 
+5129	attacks from range
+5130	charges in a line
+5131	peaceful until hit
+5132	chases you
+5133	 · Defeated: 
+5134	Every enemy in the game. Pick one to see where it appears, its loot and follow it with the golden arrow (to the nearest camp).
+5135	Subraces come from Corvel's ritual, at the Hollow Tower in the Broken Veil (quest "The Hooded One of the Tower"). You can only have one; the Clean Blood Potion removes it.
+5136	rank 
+5137	🐺 button: normal → hybrid form (fur on face and body, snout and fangs, with your clothes) → four-legged wolf → normal.
+5138	Subraces
+5139	GRABBED!
+5140	Partner
+5141	Put on your shoulders
+5142	 rides on your shoulders ♥
+5143	Brumilda
+5144	The Lamplighter
+5145	Here it is always the night before something lovely. Morning never comes… but neither does anything bad.
+5146	I light the lamps with moonfire. The Smiling Moon left us alone as long as we never put the light out.
+5147	Monsters do not enter Nochebruma. They say the Stone Watcher looks at them and they forget why they came.
+5148	Tobias
+5149	The Toymaker
+5150	I make toys from the singing pines. Children here never grow up… so they never stop playing.
+5151	Someone who delivered gifts to worlds that no longer exist left the sleigh in the square. No one dares move it.
+5152	The snowflake girl
+5153	Have you seen the Watcher? It is huge and has white eyes. It winks at me when no one is looking.

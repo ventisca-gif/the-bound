@@ -1,158 +1,160 @@
-7398	She vanishes as soon as you get close…
-7399	Someone is watching you from afar…
-7400	She is watching you again…
-7401	I have watched you since you crossed the bridge. You bring colour… and colour hurts here. If you truly want to paint the border, show me. Fight me.
-7402	Lienya reveals her true form
-7403	Super boss · level 410
-7404	The silence lets her go
-7405	Lienya teaches you to paint: Artist job
-7406	Artist
-7407	Paint the colourless world at the easels of the Unpainted Lands. Lienya teaches it after you defeat her.
-7408	Defeat Lienya, the Unpainted Goddess. Then tap the easels of the Unpainted Lands: each painting gives the zone colour back (2%) and Artist experience. Each easel rests 2 minutes.
-7409	Attack, defence, HP and experience; finished paintings to sell or decorate, and sometimes Pure Pigment.
-7410	Lienya · The Unpainted Lands
-7411	Border painting
-7412	A freshly painted landscape of the border. It sells well.
-7413	Paint
-7414	An easel with a half-finished canvas. Someone started painting here… but you don't know how to continue yet.
-7415	This painting is still drying
-7416	Nobody expected it: a goddess lived at the border. The Ventisca drew her at the very beginning to watch over the edge of the world, gave her the canvas-white hair and left her unfinished. Into what remained unpainted —her skin— Nihil's silence crept in, and for centuries Lienya watched every traveller without knowing whether she wanted to be painted or for everything to be erased. She watched you from afar ever since you crossed the bridge. When you defeated her, the silence let her go: only she remained, the Ventisca's first work. Now she paints the border with you, stroke by stroke, and they say she smiles whenever she sees a new colour.
-7417	The one who watches
-7418	At the border someone watches you from afar and vanishes when you get close. White hair, night-dark skin, glowing eyes.
-7419	A discovery in the Unpainted Lands. As you roam the border, a white-haired, dark-skinned woman watches you from afar and vanishes if you get close.
-7420	Once you defeat The Blank Canvas (Mael's quest "The Blank Canvas"), she waits by the door of light in The Blank Canvas zone. Ask her who she is and she will reveal her true form.
-7421	Level 410 super boss (above the max level: very hard, bring everything and friends if you can). Attacks: Void Burst (leave the line), Circle of Oblivion (get away), Colourless Tentacles (they grab you: roll), Colourless Rain and Vanish (she hides, is immune for a moment and bursts: get away or roll at the end). At 50% she attacks faster and at 20% she combines attacks.
-7422	Once defeated, the silence lets her go: she stays next to Mael, teaches you the Artist job (paint the easels to bring colour back to the border) and you can win her heart and marry her.
-7423	Door of light · The Blank Canvas
-7424	Goddess curls
-7425	Anime silk
-7426	Drill twintails
-7427	Curly cloud
-7428	Curly ponytail
-7429	Hero spikes
-7430	Tousled curls
-7431	Wild mane
-7432	Prince fringe
-7433	Rebel wolf
-7434	Straight side part
-7435	Anime ponytail
-7436	Straight over one eye
-7437	Curls with bangs
-7438	Side waves
-7439	Two braids
-7440	Low pigtails
-7441	Messy bun
-7442	Half-up
-7443	Layered bob
-7444	Blunt bob
-7445	Short curly
-7446	Short straight
-7447	Angled bob
-7448	Long straight with bangs
-7449	Space buns
-7450	Wavy bob
-7451	Long twintails
-7452	Long anime waves
-7453	Messy anime
-7454	Odila
-7455	Graveyard keeper
-7456	Here rest the Dawn Watchers who fell defending the valley, and the neighbours whose thread was fully woven.
-7457	Heroes rise when they fall: their thread reaches the other side of the glass. Everyone else, when the Loom finishes their thread, stays here, with us.
-7458	If one day your children or grandchildren pass away, I will keep them a place by the monument. No one is forgotten in the Dawn Graveyard.
-7459	Founder of the Dawn Watchers. Found the first empty thread.
-7460	Watcher. Held back the forest wolves for a whole night.
-7461	Forged the first spears of Albor.
-7462	Watcher siblings. Fell together at the port.
-7463	Midwife of half the valley. Her thread ended at 103.
-7464	Fisher. Saved six children from the flood.
-7465	Chief watcher. Closed the South Gate with his shield.
-7466	Sang at the Albor inn.
-7467	Planted the valley's cherry trees.
-7468	Pay tribute to the fallen
-7469	To the fallen
-7470	"To those who fell so the valley would keep its colour. Their thread remains in the Loom."
-7471	You leave a lit candle. You feel the hand of those who came before: <b>+8% attack and speed for 10 minutes</b>.
-7472	You already lit a candle today. Come back tomorrow.
-7473	 years
-7474	Read the headstone
-7475	Grave of 
-7476	Born on day 
-7477	passed away on day 
-7478	years
-7479	 children
-7480	"Their thread remains in the Loom."
-7481	You left flowers today
-7482	Leave flowers
-7483	You leave flowers on the grave of 
-7484	Children
-7485	Great-grandchildren
-7486	Great-great-grandchildren
-7487	Generation 
-7488	 retires
-7489	 years old. They will no longer fight or work: now they enjoy life at home.
-7490	 has passed away
-7491	 years old. They rest in the Dawn Graveyard, south of Albor.
-7492	 is very old. Go see them.
-7493	 is retired: they prefer to stay home.
-7494	died at 
-7495	retired
-7496	You have no children yet.
-7497	Family tree
-7498	Your children grow older (1 year every little more than a calendar day), retire at 65 and die of old age between 82 and 98. Those who pass away rest in the Dawn Graveyard, south of Albor.
-7499	Retires at 65 and will live until 82-98.
-7500	Retire
-7501	Traveller from Brazil
-7502	Hi! First time in Albor? The inn's pastries are delicious!
-7503	Traveller from Mexico
-7504	He came to see the volcanoes of Ember Isle.
-7505	Traveller from the USA
-7506	Hey there! I heard Japan's got the best ramen in the world. Can't wait!
-7507	He can't wait to try ramen in Japan.
-7508	Traveller from France
-7509	Good morning! I'm going to Tokyo to see the cherry blossoms.
-7510	Traveller from Italy
-7511	Hi! This airport's coffee… good grief, that's no espresso.
-7512	Traveller from Germany
-7513	Good day! The flight to Japan is on time. Very good.
-7514	Traveller from Korea
-7515	Hello! When I get to Japan I'm going to karaoke!
-7516	Traveller from Argentina
-7517	They say you need level 400 to endure the trip.
-7518	Traveller from India
-7519	Namaste! Her grandma will ask for photos of the cherry trees.
-7520	Traveller from Egypt
-7521	Ahlan! In the Sahrim desert I feel at home. Though nobody there sells ice cream.
-7522	Hello! He feels at home in Sahrim.
-7523	Traveller from Peru
-7524	She is hiding ceviche for the flight.
-7525	Traveller from Canada
-7526	Sorry! Is this the line for Tokyo? Oh, sorry, sorry, you were first.
-7527	Sorry! Is this the line for Tokyo? Oh, sorry, you were first.
-7528	Ticket agent
-7529	Albor Aerodrome
-7530	Welcome to Albor Aerodrome. The flight to Japan leaves from here.
-7531	Not long ago the Ventisca began painting lands from her own world, the one on the other side of the glass. The first was Japan. Since then travellers come from many countries.
-7532	Café waiter
-7533	Aerodrome café
-7534	A coffee for the flight?
-7535	Enter the aerodrome
-7536	Flights to Japan · level 400
-7537	Ticket to Japan (Tokyo) · 
-7538	 gold · level 
-7539	Return ticket to Albor (free)
-7540	You already have your ticket. Wait in the lounge: when the plane reaches the gate, board through Gate 1.
-7541	Sorry: the flight to Japan crosses the Coral Sea and far beyond. We only let level 400 heroes board.
-7542	You don't have enough gold. The ticket costs 
-7543	Here is your ticket! 
-7544	Boarding right now: go to Gate 1.
-7545	Next boarding starts in about 
-7546	 seconds. Wait in the lounge.
-7547	Coffee (500 gold · +6% speed, 5 min)
-7548	Freshly made. Have a good trip!
-7549	Gate 1 · boarding in 
-7550	Gate 1
-7551	You need a ticket. Buy it at the counter on the left.
-7552	The plane has not reached the gate yet. Boarding in 
-7553	TOKYO · ALBOR
-7554	ALBOR · TOKYO
-7555	Boarding! Go to Gate 1
+7847	Fushimi Inari (Kyoto): a tunnel of torii one after another among the bamboo, stone foxes, ema boards and omikuji: one fortune a day for 500 gold (Great blessing = +10% attack and speed for 20 minutes).
+7848	28 new locals speak their dialect: «Mōkarimakka?» in Osaka, «Haisai!» in Okinawa.
+7849	Japan: stamp rally
+7850	There are 10 red boxes with the 印 stamp across Japan (shown on the map): Mount Fuji, Kinkaku-ji, Fushimi Inari, Asakusa, Tokyo Tower, Shibuya Crossing, STELLA☆LINK hall, Dotonbori, Churaumi Aquarium and Nagasaki.
+7851	Touch them to stamp your booklet. With all 10: 50,000 gold, 5 bentos and the title «Japan Traveller».
+7852	Shibuya stamp
+7853	Tokyo
+7854	Airport
+7855	Idol School Uniform
+7856	White Stage Dress
+7857	Fluffy Pop Jacket
+7858	Virtual Diva Outfit
+7859	Silver Star Top
+7860	Pink Fluffy Set
+7861	Robot Idol Armour
+7862	Starry Maid Dress
+7863	Stylist Mio, STELLA☆LINK hall (Akihabara, Japan)
+7864	top
+7865	skirt
+7866	boots
+7867	hair clips
+7868	Stylist Mio
+7869	Idol fashion
+7870	I have super cute idol outfits! They fit any figure.
+7871	Here is the 
+7872	! It is already in your wardrobe.
+7873	Japan: idol clothes
+7874	Stylist Mio, in the STELLA☆LINK concert hall in Akihabara (by the exit), sells 8 idol outfits. Each one includes the top, the skirt and the boots (and the star one, hair clips). They go straight to your wardrobe.
+7875	Outfits: Idol School Uniform (shirt, vest, tie and plaid skirt, gloves), White Stage Dress (frills and blue bows), Fluffy Pop Jacket, Virtual Diva Outfit (violet, detached sleeves), Silver Star Top, Pink Fluffy Set (leg warmers), Robot Idol Armour (checkered skirt) and Starry Maid Dress.
+7876	They fit every body structure, female and male. Price: 24,000 to 34,000 gold.
+7877	Japan: ideas for upcoming versions
+7878	Ideas proposed to keep expanding Japan (ask for them whenever you like):
+7879	· More places to enter: an onsen (hot springs), a cat café and a kimono shop.
+7880	· A story of their own for the STELLA☆LINK idols (quests with each one).
+7881	· Romance with the idols (woo them like other partners in the game).
+7882	Layered wolf cut
+7883	bottom
+7884	shoes
+7885	hair ornament
+7886	Virtual Diva Outfit (turquoise)
+7887	Denim Stage Corset
+7888	Starfish Tee
+7889	Boho Chain Dress
+7890	Tank Top and Ripped Shorts
+7891	Beige Trench and Crop Top
+7892	Varsity Jacket and Pleated Skirt
+7893	Denim Overalls
+7894	Y2K Tee and Sky Mini Skirt
+7895	Sakura Yukata
+7896	Indigo Yukata
+7897	Crimson Kimono
+7898	Snow Kimono
+7899	Wisteria Kimono
+7900	Bamboo Yukata
+7901	Asakusa kimono shop (Japan)
+7902	The stage is where I feel free.
+7903	jewels and rings
+7904	Did you know starfish have no brain? They still shine!
+7905	the sea, fish and cakes
+7906	I like dancing barefoot.
+7907	flowers, herbs and crystals
+7908	No fear. That's how you sing.
+7909	hearty food and hunting trophies
+7910	I talk little. I dance a lot.
+7911	relics and fine fabrics
+7912	Go go! Team PRISM, all the way!
+7913	sweets and energy drinks
+7914	Simple is beautiful too.
+7915	simple things: crops, flowers and cakes
+7916	Kawaii is a way of life!
+7917	sweets, shiny gems and flowers
+7918	Thanks for coming to see us. I saw you in the front row!
+7919	flowers, cakes and gems
+7920	crystals, flowers and rings
+7921	sweets and tasty food
+7922	mysterious relics and crystals
+7923	fruit, cakes and flowers
+7924	STELLA☆LINK hall, Akihabara (Japan)
+7925	PRISM9 performs at the Akihabara hall, every other concert.
+7926	Shibuya Crossing (Japan)
+7927	Fuji Onsen
+7928	Cat café
+7929	Kimono shop
+7930	Coffee milk
+7931	The bottle of coffee milk you drink after the onsen. Restores HP and mana.
+7932	Onsen egg
+7933	Egg cooked in the hot spring: +12% attack for 3 minutes.
+7934	Ryokan okami
+7935	Take your time. The water comes from the depths of Mount Fuji.
+7936	Cat café waitress
+7937	Be gentle with the kitties, okay?
+7938	Kimono tailor
+7939	Asakusa
+7940	Kimono wa Nihon no kokoro desu.
+7941	The kimono is the heart of Japan.
+7942	♨ Bathe in the onsen (1,000 gold)
+7943	Onsen
+7944	The hot water of Mount Fuji melts away your tiredness. Full HP and mana and +8% attack and speed for 20 minutes. Afterwards, nothing beats a coffee milk.
+7945	Neko latte
+7946	Latte with a cat drawn in the foam. Restores HP and mana.
+7947	🐱 Pet the cats
+7948	Cat therapy
+7949	The cats purr and climb onto you. You feel at peace: +5% attack and speed for 15 minutes.
+7950	Pets: 
+7951	It looks lovely on you! The 
+7952	 is in your wardrobe now, with its sandals and kanzashi.
+7953	Fuji Onsen (ryokan)
+7954	Japan: romance with the idols
+7955	You can now win the hearts of all 13 idols in Japan, like any other partner in the game («Relationship ♥» when you talk to them: gifts, dates, partner, wedding and children).
+7956	STELLA☆LINK (Hikari, Sora, Mei, Rin and Yuzu): they wait for you in the Akihabara hall, in front of the stage, when they are not performing.
+7957	PRISM9, the new group (Kira, Umi, Sena, Hana, Ryo, Mika, Jun and Nene): they hang around Shibuya Crossing and perform at the Akihabara hall every other concert. Kira debuts the «Layered wolf cut» hairstyle (also in the editor and the barber).
+7958	Each one has her own gift tastes (you'll see them on her relationship sheet).
+7959	Japan: onsen, cat café and kimonos
+7960	Fuji Onsen: a ryokan southwest of Fuji's lake. Bathing costs 1,000 gold: full HP and mana and +8% attack and speed for 20 minutes. The okami sells coffee milk and onsen eggs.
+7961	Cat café (Akihabara): go in and pet the 9 cats (+5% attack and speed for 15 minutes). The waitress sells neko lattes.
+7962	Kimono shop (Asakusa, east of Nakamise street): 6 kimonos and yukatas (sakura, indigo, crimson, snow, wisteria and bamboo) with sandals and a kanzashi hairpin, 22,000 gold each.
+7963	Stylist Mio also sells PRISM9's looks and the Virtual Diva Outfit in turquoise.
+7964	Guest virtual singer
+7965	Hi! I’m Miku. I came to Akihabara to hear the STELLA☆LINK idols.
+7966	Before I sing, I tap out the beat with my feet. Getting my twin tails to stay in time is the hard part.
+7967	I love watching the penlights come on. From the stage, the crowd looks like a sky full of stars.
+7968	If you see a turquoise light in the crowd, it might be me cheering from the floor.
+7969	Bright turquoise
+7970	Ruri's mane
+7971	My hair is the colour of the night over Tokyo. That's why I sing when the lights go out.
+7972	I'm the ninth star of PRISM9. The last to join… and the one who rehearses the most.
+7973	silver chains, crystals and blue gems
+7974	Ruri's Blue Corset
+7975	Comic shop
+7976	Comic shopkeeper
+7977	Akihabara otaku
+7978	New issues just came in! Ask me anything, I know it all.
+7979	STELLA☆LINK #1: The first concert
+7980	Akihabara, five minutes before the first concert.
+7981	What if I forget the lyrics? What if I trip? What if…?
+7982	Look at the crowd. See the penlights? Each one is someone who came for us.
+7983	And I brought candy in case someone faints!
+7984	Breathe. A song is a thread: you just have to hold on.
+7985	Three, two, one…!
+7986	Thank you, Akihabara! Let's shine together!
+7987	The cat who wanted to be an idol
+7988	Meow. (Translation: I'm tired of only being petted. I want applause.)
+7989	That night, the café's orange cat sneaked into the concert hall.
+7990	A cat on the stage?!
+7991	Meow. (Translation: the spotlight is mine.)
+7992	The crowd cheered louder than ever.
+7993	Fine, new honorary member. But rehearsals are at nine.
+7994	Meow. (Translation: I quit.)
+7995	PRISM9: Kira's zipper
+7996	We have a problem. The corset zipper won't go up.
+7997	Two minutes left!
+7998	Pull hard. No fear.
+7999	If I pull any harder I'll go on stage holding half a zipper.
+8000	Hold still. We'll tie it with a silver chain and it'll look intentional.
+8001	That night, half of Tokyo copied «the chain look».
+8002	…You're welcome, fashion.
+8003	The Ventisca draws Japan
+8004	Beyond the Canvas, the Ventisca writes new lands every season.
+8005	Today I won't paint a forest or a desert. I'll paint a memory.
+8006	A snowy mountain. Streets full of lights. Cherry trees falling like pink snow.

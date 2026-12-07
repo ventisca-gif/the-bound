@@ -1,195 +1,99 @@
-6882	Lía’s Bikini
-6883	Finish Lía’s date at Coral Port
-6884	Lía’s Bikini · Bottoms
-6885	Date at Coral Port
-6886	There you are! I closed the shop a little early today. Come on, I found a spot where all you can hear is the waves.
-6887	Here, take my hand. Shall we walk where the foam breaks?
-6888	Take her hand
-6889	This is nice. The next time you’re far away, remember this shore. I’ll be thinking of you.
-6890	Look how the sun slips behind the pier. Shall we stay until the last reflection fades?
-6891	I loved coming here with you. I saved you a swimsuit like mine. Try it on whenever you feel like coming back to the beach.
-6892	A Table for Two
-6893	I saved this table by the window for you. When it rains like this, I love listening to it on the inn roof.
-6894	Try the apple cake. I made two versions, and this one has the cinnamon you always ask for.
-6895	Stay even when the cake is gone. I’d like to hear about your day.
-6896	The Wave We Waited For
-6897	I brought just one board today. Sit with me a while and watch how the water moves before each wave.
-6898	See that line out there? That one had some strength. The nice thing about waiting with you is I don’t even feel like rushing after it.
-6899	Let’s save that wave for another day. If you come back tomorrow, I’ll bring two boards this time.
-6900	The Last Light of the Forge
-6901	Coral Port Forge
-6902	I’ve put out the forge. Come closer, I want to show you what I’ve been working on in my spare time.
-6903	This lantern looks crooked underneath. But when you light it, the glow comes out even. Want to light it with me?
-6904	That’s what I wanted to see. Stay with me a while. The hammer will be loud again tomorrow.
-6905	Trust 4 and affection 3
-6906	I’d like us to know each other a little better first. 
-6907	TRAPPED! Roll to break free
-6908	Umbral Orb
-6909	Umbral Orb: the orbs chase you, keep moving
-6910	Void Claw
-6911	Dark Pillar: find a gap
-6912	Crystal Rain
-6913	Nihil Nova! Get away or roll at the last moment
-6914	Shadow Prison: roll before it closes!
-6915	Nihil unravels
-6916	It attacks faster and calls its shadows
-6917	The Silence
-6918	Nihil combines its attacks. Hold on!
-6919	Your weapon awakens: level 
-6920	Healing potion cooling down: 
-6921	Imbues your weapon for 5 minutes: every hit carries the element and triggers reactions.
-6922	Weapon imbued: 
-6923	5 minutes
-6924	Trophy: 
-6925	Display it in your house museum (Display case or Pedestal).
-6926	Painted with ships sailing among clouds.
-6927	White, light and still warm.
-6928	Coin of Vael
-6929	It bears the face of a king who never ages.
-6930	Written in the tongue the Winged taught.
-6931	Something tiny moves inside.
-6932	A thread of light that never goes out.
-6933	There is nothing painted behind it.
-6934	A splinter of the seven shards, now powerless.
-6935	Archaeological find: 
-6936	Trophy case
-6937	Museum pedestal
-6938	Artisan workshop
-6939	Library
-6940	Cellar trapdoor
-6941	Guest bed
-6942	Magic planter
-6943	Alchemy table
-6944	Moonflower lantern
-6945	Hero statue
-6946	Festival bunting
-6947	Purple rug
-6948	Painting of the Dark Entity
-6949	Adventure museum
-6950	Go down to the cellar
-6951	Invite a friend
-6952	Pieces displayed: 
-6953	No new pieces to display
-6954	Is this really the trophy of %s? My grandpa wouldn't believe it.
-6955	I came just to see the %s one. It's scary even behind glass.
-6956	That %s… Doctor Selma would pay anything for it.
-6957	Was that your first weapon? We all start somewhere.
-6958	I told the whole village to come. Hope you don't mind.
-6959	It smells like adventure in here. And a bit like dust.
-6960	That %s shines brighter than my future.
-6961	Equip weapons and the first one of each class will be kept here.
-6962	Museum score
-6963	Trophies
-6964	Finds
-6965	Medals
-6966	Display what I carry
-6967	Boss trophies
-6968	Archaeological finds
-6969	Festival memories
-6970	First weapons
-6971	Secret cellar
-6972	Tap something in your bag to store it and something in the cellar to take it out.
-6973	Cellar
-6974	Bag
-6975	The cellar is full
-6976	Treatise on threads
-6977	Everything alive is tied. What is cut falls into the Veil; what is knotted comes back.
-6978	Diary of a Warden
-6979	A thousand years waiting for a mark of light. My father waited, I wait. Perhaps my children will see it.
-6980	Albor cookbook
-6981	For a good stew: patience, low heat, and don't let the hero dip in early.
-6982	Selma's bestiary
-6983	Slimes aren't evil: they just find shiny things at the wrong time.
-6984	Songs of Nerea
-6985	Beneath the waves a king still sings. If you fish in the abyss, don't shout at him.
-6986	Magic gardener's manual
-6987	The moonflower only grows at night; the storm root, with rain. Listen to the sky before planting.
-6988	World chronicles
-6989	Today's book
-6990	You already read today. Come back tomorrow.
-6991	Read (experience)
-6992	You learned something new
-6993	grows three times faster at night and glows in the dark
-6994	grows three times faster in rain or storms
-6995	grows three times faster in snow or cold
-6996	grows three times faster on clear days
-6997	grows three times faster while you are in caves, the Veil or the Spirit World
-6998	only sprouts under a clear night sky (three times faster); rare alchemy plant
-6999	Magic plant for alchemy.
-7000	Magic seed: 
-7001	Once a day the planter gives a magic seed. Plant them in farm soil: each grows faster in its weather.
-7002	You already collected today's seed.
-7003	Collect today's seed
-7004	+25% defence for 10 min
-7005	+20% attack for 10 min
-7006	+15% defence and +10% attack for 10 min
-7007	Heals a lot and cures poison (counts as a healing potion)
-7008	+60% experience for 15 min
-7009	+25% attack and defence for 15 min
-7010	Make
-7011	Rival's strike
-7012	Rival's guard
-7013	Rival's stamina
-7014	Brienne's lesson: steady cut
-7015	Mira's lesson: strong thread
-7016	Lys's lesson: inner loom
-7017	Selma's lesson: archaeologist's eye
-7018	Ysolde's lesson: see the blow
-7019	Rival
-7020	Mentor
-7021	Acquaintance
-7022	Stranger
-7023	Technique learned
-7024	Friendship
-7025	Thanks for stopping by. You made my day.
-7026	You again? I'm getting used to it.
-7027	Tell me something about your travels.
-7028	We already talked today. Come back tomorrow!
-7029	You've come far. Let me teach you something only I know.
-7030	Propose a friendly rivalry
-7031	Rivals? I love it. May the best one win… meaning me.
-7032	Rival duel
-7033	wins
-7034	Invite a friend (40 friendship) to stay the night: +10 friendship and a gift in the morning. Once a day.
-7035	You have no friends yet. Chat with villagers every day.
-7036	 stayed the night and left you a gift
-7037	Festival token
-7038	Won at festivals. Used at the workshop and for betting.
-7039	A festival memory. Display it in the museum.
-7040	Festival today!
-7041	Festival today in the towns: talk to any villager
-7042	Town festival
-7043	Each event can be played once per festival. With 70 points or more you win its medal (for the museum). Tokens are used at the workshop and for betting.
-7044	Tokens
-7045	Music contest
-7046	Tap when the note reaches the golden line
-7047	Cooking tournament
-7048	Pick 3 ingredients that go together
-7049	Repeat the steps shown
-7050	Tap as fast as you can
-7051	Snail race betting
-7052	Bet tokens on a snail
-7053	Play
-7054	Result
-7055	You nailed it! The crowd cheers.
-7056	Not bad. Next time, the medal.
-7057	Well… at least you had fun.
-7058	Back to the festival
-7059	Now!
-7060	Pick 3. Judges' hint: "today we want something from the garden"
-7061	Tap nonstop for 5 seconds!
-7062	Snail race
-7063	Bet 2 tokens. If your snail wins, you get 6.
-7064	Bet
-7065	You need 2 tokens
-7066	Winner
-7067	You got it! +6 tokens
-7068	Better luck next time.
-7069	Ignaroth forged it while still one of the Winged, before the Seal turned it into a dragon. A warden of Arxar wielded it.
-7070	Staff of Broken Silence
-7071	Morgana carved it to stop hearing Nihil's voice. It didn't work, but the staff learned to silence others.
-7072	Bow of the Elder Ent
-7073	Made from a branch of the Ent before it guarded any shard. Its string is a root that never snaps.
-7074	The Sahrim pharaoh's dagger: with it he tried to cut the heroes' thread. Trapped in amber, it still remembers.
-7075	Lute of the Tides
-7076	The king of Nerea played this lute before hiding his shard in the sea and becoming the Kraken.
+7253	Repeated Shadow
+7254	Echo of the Vanquished
+7255	The Colourless Fragment
+7256	The Storm Serpent
+7257	Repeated shadow! The Echo multiplies
+7258	Crystals of the limit! Find the gap
+7259	Lightning of the Great Loom!
+7260	The Shadow that Repeats
+7261	On the shore walks a knight made of everyone you already defeated. The Canvas drew it with your memories.
+7262	The Guardian of the Limit
+7263	A colourless stone fragment floats over the plain. It marks where the painted world ends.
+7264	The Loose Threads
+7265	The Great Loom's loose threads reached this far and the Canvas drew them as a storm serpent. It is an echo of Vendaval.
+7266	Another piece of the border gets its colour back.
+7267	How to get there: finish the Broken Veil (defeat the Smiling Moon, quest "The Moon that Smiles"). Then go to the white bridge east of Albor ("Follow" button below) and talk to Mael, the Painter of the Border. Her first quest needs level 300. Tap the bridge to cross.
+7268	Max level 400. Zones: Sketch Shore (300-320), Plain of Strokes (320-345), Swamp of Smudges (330-360), The Broken Frame (360-385) and The Blank Canvas (385-400). Every creature you defeat gives its zone its colour back.
+7269	Creatures: Erased Slug, Lime Golem and Chalk Spider (Shore); Inkless Skeleton and Unfinished Wolf (Plain); Little Nihil, Pale Fish and Canvas Specter (Swamp); Hollow Knight and Mime of Silence (Frame and Canvas). They drop Living Ink.
+7270	Bosses: Echo of the Vanquished (310, Shore: splits into shadows and throws a line slash), The Unfinished Golem (318), The Colourless Fragment (320, Plain: ring of crystals, find the gap), The Draft King (340), The Storm Serpent (330, Swamp: lightning and waves, roll), The Great Smudge (355), The Frame Warden (380) and the super boss The Blank Canvas (400): white circles that erase (−15% attack), strip brushstrokes, creature sketches and waves; at 60% and 25% it combines attacks.
+7271	Mael's quests: the main chain (Golem → King → Smudge → Frame → Canvas) and three more for the bosses of her drawing (Echo, Fragment and Serpent).
+7272	Strokes: at level 400 experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
+7273	of Chalk
+7274	of the Stroke
+7275	of Lime
+7276	of the Canvas
+7277	of the Eternal Canvas
+7278	Flute-Dagger of the Empty Breath
+7279	Enchanted Bell of the Blank Hall
+7280	War Drum of the Mute Canvas
+7281	Mystic Violin of the Eternal Stroke
+7282	Lute-Sword of the Unfinished Page
+7283	Broken Wand of the Unfinished Spell
+7284	Orb of the Formless Canvas
+7285	Grimoire of the Forbidden Sketches
+7286	Runic Staff of the Primordial Line
+7287	Brush-Sceptre of the Unborn Paint
+7288	Marble Spear of the Incomplete Statue
+7289	Plaster Axe of the Broken Forms
+7290	Lime Hammer of the Lost Mould
+7291	Cracked Sword and Shield of the Unpainted Pact
+7292	Greatsword of the White Void
+7293	Ethereal Harpoon of the Paper Wreck
+7294	Shell Chakram of the Endless Spin
+7295	Tide Blade of the Sunken Drawing
+7296	Coral Sceptre of the Colourless Reefs
+7297	Pearl Trident of the Colourless Tide
+7298	Kunai of the Fleeting Sketch
+7299	Lunar Shuriken of the Sketch Eclipse
+7300	Blade Fan of the Blank Wind
+7301	Inkless Kusarigama of the Circular Line
+7302	Pale Katana of the Silent Stroke
+7303	Crystal Talisman of the Colourless Bond
+7304	Ritual Bell of the Unfinished Call
+7305	Censer of the Draft Spirits
+7306	Summoning Book of the Forms to Paint
+7307	Seal Staff of the Nameless Creatures
+7308	Chalk Bow
+7309	Stroke Bow
+7310	Pale Mist Bow
+7311	Sketch Bow
+7312	Bow of the Eternal Canvas
+7313	Canvas weapon
+7314	Canvas weapons and gear (tiers 27-31)
+7315	Five weapons per class with Sergio's drawing: tiers 27 (level 360), 28 (372), 29 (384) and 30 (396) and the Eternal Canvas weapon (31, level 400). The archer carries chalk bows.
+7316	How to get them: at the blacksmith with Living Ink (dropped by Unpainted Lands creatures) and Pure Pigment (the border bosses). Border bosses also sometimes drop a weapon of your class. The Eternal Canvas weapon is only dropped by The Blank Canvas (6%).
+7317	Chalk, stroke, lime and canvas armour (27-30) at the blacksmith with the same materials. Each class wears the outfit from Sergio's concepts: the bard's coat and scarf, the mage's gold-trimmed robe, the warrior's lime plates and purple cape, the fish's scale mantle, the ninja's straps and scarf, the summoner's purple circle and the archer's cream tunic. They are worn bareheaded.
+7318	Best Canvas gear + Eternal Canvas weapon
+7319	+ everything at +10 and weapon awakened to 10
+7320	+ mastery 50
+7321	+ awakened class
+7322	+ transformed subrace (wolf)
+7323	+ 50 Strokes (max)
+7324	+ every technique
+7325	Your power now
+7326	Max power table (level 400)
+7327	What Power is and the classes
+7328	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu, in the top and the Tower crystal measures it.
+7329	It rewards defence and HP, which is why the assassin and archer show less power even though they hit very hard. It doesn't say who wins a duel.
+7330	Classes still rival each other: PvP has its own balance (measured: all between 0.95 and 1.09, even) and Strokes don't count in duels, so whoever plays more hours doesn't automatically win.
+7331	Gear (weapons and armour)
+7332	It is the base of everything. Always look for your level's tier: a weapon more than 20 levels behind loses at most 10% damage.
+7333	Tiers 22-26 in the Broken Veil (levels 262-344) and 27-30 in the Unpainted Lands (360-396), at the blacksmith with each continent's materials.
+7334	The best weapons: the Veiled Weapon (level 350, the Nameless One) and the Eternal Canvas weapon (tier 31, level 400, only dropped by The Blank Canvas, 6%).
+7335	Ancestral weapons: they awaken through their story (shrine, bearer and creator) and give +12% attack per step, up to +36%.
+7336	Upgrade weapon and armour up to +10 at the blacksmith. It is one of the biggest boosts: with everything at +10 and the awakened weapon you gain 45% more power.
+7337	Artisan forge: core (more attack, HP or mana), tempering and runes (fire, ice, lightning, life, wind or earth). One rune per weapon; it can be removed.
+7338	Your weapon gains experience with every win (more against enemies of your level) and awakens up to level 10: it glows, talks, has a name and deals more damage.
+7339	Each weapon awakens separately: if you switch, the new one starts from zero.
+7340	Weapon mastery (50)
+7341	Each weapon type has its own mastery up to 50: +0.1% attack per level and +5% at 50, plus stances, counter and a special technique.
+7342	It rises by defeating enemies (much more with high-level enemies), in duels and with one book a day from your house library.
+7343	Your class master's three trials on the Isle of the Loom (Celestia, level 240). It gives +10% attack and +8% HP and defence, plus your class's own bonus and 2 new skills.
+7344	Wolf, vampire or ghost (Broken Veil). They only add power while transformed: the wolf adds the most (about +15%), then vampire and ghost.
+7345	Their skills don't work in duels.
+7346	Veil Power (levels 251-350)
+7347	Every level above 250 gives +0.5% attack and HP, up to +50% at level 350. It is the same for every class and comes by itself as you level up.
+7348	Strokes (after level 400)
+7349	What they are: once you reach max level (400), experience no longer levels you up; it goes into Strokes, as if you kept painting your thread.
+7350	Limit: 50 Strokes. Each gives +0.4% attack, defence and HP (+20% in total). They stop at 50.
+7351	How: experience from enemies and quests at level 400 (wisdom scrolls also help), and Mael, the Painter of the Border, trades 10 Living Ink for a good chunk of Stroke.

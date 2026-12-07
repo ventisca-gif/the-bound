@@ -1,155 +1,109 @@
-14712	You can only eat one Devil Fruit at a time. To switch powers, visit Shanks in Foosha. This fruit stays in your inventory.
-14713	Your body will turn to <b>rubber</b>. You gain five new techniques, and melee hits stretch your arm.
-14714	You can turn <b>invisible</b> for six seconds.
-14715	With a fruit power, you lose HP underwater. Shanks can remove it. You keep your landing permit.
-14716	Eat it
-14717	See your techniques in Skills › Fruit
-14718	Your fruit will not let you swim! You lose HP underwater.
-14719	Shanks: Raise your Will to rank 
-14720	 or win my duel. Then I can remove this power.
-14721	Remove the fruit
-14722	Shanks: You’ll lose the fruit techniques. You can eat another fruit and swim again.
-14723	Yes, remove it
-14724	You no longer have fruit powers.
-14725	Remove my fruit
-14726	A strange fruit!
-14727	It appeared nearby. Find it before it vanishes (4 min).
-14728	Pick up the fruit
-14729	Eat it from the inventory.
-14730	sure in 
-14731	Crossover progression (Dawn, fruits and Gear 2)
-14732	1. Level 500: Captain Marina (Coral Port) gives you a boat for the Dawn Sea and you can board Alvida's galleon.
-14733	2. Devil Fruit: the Mute Spinner (level 600, Woven Lands) drops it at 5% and it is guaranteed by the 20th try (the boss bar shows how many are left). It opens the Foosha and Shells Town landings for good.
-14734	3. If you eat it: rubber body. Techniques in Skills › Fruit: Pistol, Gatling, Axe, Bazooka and Balloon; and your melee hits stretch your arm with the weapon.
-14735	4. Clear Fruit: it sometimes appears on the Dawn islands (with a warning and an arrow, 4 minutes). Eaten: 6 s invisibility.
-14736	⚠ With a fruit you cannot swim (you lose HP on the Seabed and in Nerea). The bag blocks eating another until Shanks (Foosha) removes your power.
-14737	5. Gear 2 (level 600): defeat the Runaway Spinning Wheel, land at Foosha and win the duel against Shanks; then he performs the ritual.
-14738	🎁 Every boss shows above its health bar what it drops and how likely it is.
-14739	of the Straw Pirate
-14740	Straw Pirate set: reward for the duel with Shanks in Foosha (10% per victory, guaranteed by the 15th). 5% stronger than the Divine Aurora armour. Any class.
-14741	Straw Hat
-14742	Red Pirate Vest
-14743	Pirate Shorts
-14744	Pirate Sandals
-14745	Straw Pirate set
-14746	Shanks gives it to you: "Take good care of it."
-14747	Shanks: "Challenge me again whenever you like." (set: 
-14748	guaranteed in 
-14749	full set · guaranteed in 
-14750	Rematch with Shanks
-14751	Straw Pirate set: 10%
-14752	Reward for the duel with Shanks (Foosha): 10%, guaranteed by the 15th win
-14753	Captain Marina (boat to Dawn)
-14754	6. Straw Pirate set (tier 44, level 600, any class, 5% stronger than the Divine Aurora): reward for the duel with Shanks, 10% per win and guaranteed by the 15th. After the first duel you can ask him for a rematch.
-14755	Duel with Shanks (Foosha): 30% per win, guaranteed by the 15th
-14756	Red Hair's Open Shirt
-14757	Red Hair's Knee Shorts
-14758	Red Hair's Black Cloak
-14759	Cosmetic from Shanks's clothes. 
-14760	Red Hair's clothes
-14761	Shanks: "It suits you. Look after it."
-14762	Red Hair's clothes: 30% per piece · guaranteed in 
-14763	clothes 30%
-14764	7. Red Hair's clothes (cosmetics, no stats): Open Shirt, Knee Shorts and Black Cloak. Each win against Shanks gives a 30% chance for every piece you are missing, and each one is guaranteed by the 15th win without it. Wear them from the Wardrobe.
-14765	The Gluttonous Turtle
-14766	Chef Brígida "Ladle"
-14767	Madame Perla
-14768	Tomás, waiter
-14769	Lía, waitress
-14770	Nico, waiter
-14771	Kitchen hand Ramiro
-14772	Kitchen hand Olga
-14773	Gus the rum man
-14774	Little Redbeard pirate
-14775	Breadhook pirate
-14776	Sardine-eye pirate
-14777	Storm Rose pirate
-14778	Gold-tooth pirate
-14779	Mad Anchor pirate
-14780	Foosha diner
-14781	Hungry fisherman
-14782	Dawn Sea traveller
-14783	Sailor on leave
-14784	Greedy kid
-14785	Food-critic granny
-14786	Nobody leaves my kitchen hungry, not even the pirates who don't pay!
-14787	The turtle is called Bigmouth. She carries us across the Dawn Sea while we cook.
-14788	Welcome to the Gluttonous Turtle. Table for one? If you have time, I'm one waiter short.
-14789	Coconut rum, pineapple rum or rum rum. Here pirates sign peace treaties one spoonful at a time.
-14790	Hot plate, coming through!
-14791	The back table ordered three desserts... each.
-14792	From the terrace you can see Foosha at sunset.
-14793	Seaweed soup, Bigmouth's favourite.
-14794	Seen the showcase? The meat leg is real... almost.
-14795	Yummy!
-14796	Another serving!
-14797	A toast to the sea!
-14798	That meat is huge
-14799	Waiter!
-14800	No fighting here, just eating
-14801	Ha ha ha!
-14802	I'll pay with treasure
-14803	THE GLUTTONOUS TURTLE
-14804	Floating restaurant · Pirate Bar, Garden, Terrace, Dining Room and Kitchen
-14805	Board the Gluttonous Turtle
-14806	Back to swimming
-14807	Back to your boat
-14808	Take a plate
-14809	Waiter shift!
-14810	Take plates at the pass (next to the kitchen) with ⚔ and bring them to the tables asking (🍽).
-14811	Nobody has ordered yet.
-14812	Table 
-14813	Go to the pass
-14814	Get close to a table that is ordering
-14815	Shift over
-14816	Plates served: 
-14817	Restaurant job
-14818	They got tired of waiting!
-14819	Served
-14820	carrying a plate
-14821	Work as a waiter (90 s shift)
-14822	Eat the dish of the day (500 gold)
-14823	Delicious!
-14824	Health and mana fully restored.
-14825	The Devil Fruit drags you down! You lose health in the water: get back to the boat or the shore fast.
-14826	Swimming. Get back to the boat, climb the Gluttonous Turtle's ladder or come ashore on Foosha's coast.
-14827	The shore is too steep to climb out here. Try Foosha's coast.
-14828	You climb out soaking wet
-14829	Jump into the water
-14830	Swim
-14831	Climb into the boat
-14832	Climb out of the water
-14833	You were sinking... a waiter from the Gluttonous Turtle throws you a lifebuoy.
-14834	Showcase and reception · waiter shift
-14835	Kitchen · dish of the day
-14836	Way out to sea
-14837	Floating restaurant on a giant turtle near Foosha in the Dawn Sea (level 500, sail from Coral Port with Captain Marina). No Devil Fruit needed.
-14838	Bring your boat (or swim) to the stern dock and press "Board". Inside: Pirate Bar, Shell Garden with a fountain, Terrace with parasols, Great Dining Room, Reception with the giant food showcase and Kitchen.
-14839	🍽 Waiter shift (talk to Madame Perla): 90 s; take plates at the pass with ⚔ and bring them to the tables showing 🍽. Gives gold, tips and Restaurant job experience.
-14840	🍲 Chef Brígida serves the dish of the day: 500 gold, full health and mana.
-14841	🏊 Swimming: in the boat press ⚔ (or "Jump into the water") and from the shore "Swim". You are slower than the boat; get back to your boat, climb onto the turtle or come ashore on Foosha's coast (needs the Devil Fruit, like landing). If you ate a fruit the sea drags you down: you lose health and get rescued with a lifebuoy.
-14842	Marea the dressmaker · The Gluttonous Turtle (Dawn Sea)
-14843	Swordsman
-14844	Swordsman's black headscarf
-14845	Button tee and green belly band
-14846	Swordsman's black trousers
-14847	Swordsman's black boots
-14848	Three katanas at the hip
-14849	Sharpshooter
-14850	Sharpshooter's headscarf and goggles
-14851	Brown overall bib with white sash
-14852	Brown overall trousers
-14853	Sharpshooter's canvas bag
-14854	Navigator
-14855	White tee with blue stripes
-14856	Navigator's orange miniskirt
-14857	Navigator's sandals
-14858	Black double-breasted jacket and tie
-14859	Black suit trousers
-14860	Black dress shoes
-14861	cosmetic, wear it from the Wardrobe. 
-14862	Marea the dressmaker
-14863	Sea clothes, piece by piece: the swordsman, the sharpshooter, the navigator and the cook. Try them on!
-14864	See the sea clothes
-14865	Marea the dressmaker · sea clothes
-14866	👕 Marea the dressmaker (reception, by the door) sells the sea clothes piece by piece as cosmetics: Swordsman (headscarf, tee with green band, trousers, boots and three katanas), Sharpshooter (headscarf with goggles, bib, trousers and bag), Navigator (striped tee, miniskirt and sandals) and Cook (double-breasted jacket, trousers and shoes).
+15115	Talk to Gaimon, check all five chests on the ledge and return to tell him what you found.
+15116	Dawn Sea · Foosha, Little Garden, Shells Town, Orange Town and Rare Animals
+15117	Level 500: sail from Coral Port. Bring a Devil Fruit. For Rare Animals, defeat Buggy and gather your crew with Nami.
+15118	Syrup Village
+15119	Syrup Village Pier
+15120	Kaya’s Manor
+15121	Cat Brothers’ Slope
+15122	Pendulum Woods
+15123	Captain Kuro’s Terrace
+15124	Pasture Cottages
+15125	Hilltop Cottages
+15126	Syrup Village sharpshooter
+15127	Nobody usually listens to me. This time I saw a ship dousing its lights off the coast.
+15128	Hilltop manor
+15129	Usopp always tells me what lies beyond the hill. Today he came to warn me about something that really frightens him.
+15130	Steward and ship designer
+15131	I recognize that bow. I designed the Going Merry so any crew could sail it with confidence.
+15132	Usopp Pirates
+15133	If the captain tells us to hide, I’ll find a safe way out for Kaya.
+15134	I can get a warning to the village. Nobody will spot me through the pasture.
+15135	There’s a shortcut behind the trees. Come this way!
+15136	Meshi · village eatery
+15137	Usopp shouts about pirates every morning. Today he didn’t even stop to catch his breath.
+15138	The north slope is an easy walk, but two fellows with claws came down it this morning.
+15139	At dusk I saw a ring glint between the trees. I’ve shut my door early ever since.
+15140	Syrup Village pier
+15141	The sea goes quiet before dawn here. A ship without lanterns can get right up to the rocks.
+15142	Follow the road to the village and find Usopp.
+15143	Syrup Village landing closed
+15144	You need the Devil Fruit.
+15145	Gather your crew and finish Gaimon’s story on the Island of Rare Animals.
+15146	Land at Syrup Village
+15147	Return to the Going Merry
+15148	Zoro and the Cat Brothers
+15149	Nami and Usopp protect Kaya
+15150	Luffy and you versus Kuro
+15151	Sham is quick. Buchi isn’t, but watch where he lands.
+15152	Nami, don’t look at the ring! I’ll cut him off.
+15153	I’ll draw him out of the shadows. You hit him when he stops.
+15154	Usopp: Kaya, the steward you call Klahadore is Captain Kuro. Tonight he plans to take command of the ship again.
+15155	Kaya: I found a letter from you beside his charts, Usopp. Now I understand why he kept asking about the roads.
+15156	Merry: I’ll get Kaya to the children if the road closes. You head for the north slope.
+15157	Usopp: The man who serves Kaya met someone from the ship. I heard them talking about striking before sunrise.
+15158	Nami: There are two roads from the water. If we warn Kaya and cover the north slope, they can’t surprise us on both sides.
+15159	Luffy: We’re coming with you, Usopp. Show us the way.
+15160	Zoro: Two figures are coming out of the pass. I’ll take the front. Cover my flank.
+15161	Sham: The swordsman is mine. Buchi, bring me the other one.
+15162	Kaya: The children know a path through the hedge. I’ll go with them.
+15163	Nami: Usopp, draw him into the clearing. I can’t see where that ring is coming from in the trees.
+15164	Usopp: I’ll make noise on the left. Give Kaya time to get out.
+15165	Kuro: I planned this night for years. I didn’t count on a whole village listening to Usopp.
+15166	Luffy: The people here have names. He bothered to learn them.
+15167	Luffy: Let’s go. When he moves, watch his tracks.
+15168	Kaya: The village is safe. Merry and I looked over your ship. It can take you far beyond these shores.
+15169	Usopp: I’ve never been far from the village. If you have room for a sharpshooter, I want to try.
+15170	Luffy: Get aboard, Usopp! Nami, put his name on the list.
+15171	Replay Syrup Village’s story
+15172	Hear the warning
+15173	Warn Kaya
+15174	Recruit Usopp · level 580
+15175	Usopp · level 580
+15176	Crew sharpshooter. You can now select him at the pier sign.
+15177	I can still keep going.
+15178	From now on you won’t even hear my footsteps.
+15179	Pendulum
+15180	Gunpowder Star
+15181	The slope is clear
+15182	Kaya is safe
+15183	Kuro defeated
+15184	Find Nami in the woods
+15185	Meet Luffy on the terrace
+15186	Speak to Usopp at the pier
+15187	Finish Gaimon’s story and sail south to the Syrup Village pier. The Devil Fruit is still required.
+15188	Talk to Usopp in the village and warn Kaya at the manor. On the slope, Zoro faces Sham and Buchi (572). Then Nami and Usopp protect Kaya from Jango (572), and Luffy helps you against Kuro (580).
+15189	After Kuro, recruit Usopp (580) at the pier. Choose three companions ashore and keep the fourth aboard.
+15190	Dawn Sea · Foosha, Little Garden, Shells Town, Orange Town, Rare Animals and Syrup Village
+15191	Sail from Coral Port from level 500 onward. Bring a Devil Fruit. Complete Gaimon’s mission to land at Syrup Village.
+15192	Shanks left it with me so I could return it someday. So if you see me running after a hat, don’t stop me.
+15193	First I want to see who lives there. Then I’ll look for food. If those two things are in the same place, even better.
+15194	Why he asks you to fight
+15195	When someone yells “fall back,” you look to see who’s still up front. I like that. It makes me want to keep going with you.
+15196	Nami counts the oranges one by one now. I told her I’d already counted them, but she didn’t buy it.
+15197	If I hear laughter over a hill, I want to see what’s happening. If I hear Zoro say he knows the way, I want to look too, just in the other direction.
+15198	When it was time to warn the village, he looked scared down to his boots. He stayed anyway. That’s why I wanted him aboard.
+15199	The third blade changes where I can guard. The hard part is knowing when to stop attacking and let the other fighter leave an opening.
+15200	Train with me sometime. I’d like to see where you stand when two opponents come at you together.
+15201	I can take first watch. Tell me if you spot a ship. I have a hard time seeing its colors with the sun right behind it.
+15202	Following the marks
+15203	Nami left signs at the junctions. I don’t get lost. Sometimes the good roads just start behind the bad ones.
+15204	Sham and Buchi
+15205	Sham wanted me watching his hands. Buchi wanted me to forget his feet. Next time two fighters team up like that, watch the one who looks slower.
+15206	Drawing the chart
+15207	I start by marking where the water changes color. A pretty harbor isn’t much use if your keel can’t reach it.
+15208	The best part of managing the money is that we can afford spares. The worst part is that every inventory starts by asking Luffy what he opened.
+15209	Reading the wind
+15210	Watch the sails, not the compass. If the upper sail goes slack before the lower one, something changed. Then check the compass.
+15211	Getting back to the pier
+15212	Next time we land, check what’s behind you as you step off. The road never looks the same coming back.
+15213	Usopp knew a way through the hedges that wasn’t even on my chart. Sometimes the best map is the person who knows the roads.
+15214	Preparing the slingshot
+15215	I like my practice stones to weigh the same. Once I know the weight, I can worry about the wind.
+15216	I save it for when one stone won’t do. If you see the flash, I was in time. If you hear it before you see it, give me a bit more room.
+15217	Kaya and the village
+15218	I used to tell her stories to make her laugh. Now I want stories I can tell without making up the best parts.
+15219	My father went to sea before I knew what was beyond the horizon. Someday I want to ask him what he saw first.
+15220	From up there I can tell the gulls apart. The part I left out when I volunteered for lookout is that climbing down is scarier than climbing up.
+15221	Give me a clearing ahead and a tree to the side. Then I can cover you without the other guy knowing where the shot came from.
+15222	Keep talking
+15223	Say goodbye

@@ -1,166 +1,230 @@
-3577	The origin of the hero
-3578	The last Weaver did not spend his light on the Seal. He kept it in an empty thread and hid it in Albor with a note: "For whoever comes from the other side." For thousands of years nobody could move it. Until someone, from behind the glass, put a finger on it. That thread is you. That is why you can build, why you get back up, and why Nihil fears you more than anything.
-3579	The Crown of the Sky
-3580	The Seal closed the Unbound’s prison again, but his shadow escaped during the fight. After the Eclipse fell, Nihil stopped relying on others. The barrier hiding Celestia begins to give way, and Nihil climbs to the Great Loom to unravel the threads that hold the world together. Only someone whose thread reaches beyond the glass can stop it.
-3581	After Nihil
-3582	Nihil cannot die: it is the black beneath the colors. But it can go back to sleep. With the Loom in your hands, the world keeps being written —sometimes by you, sometimes by Ventisca— and every house you raise, every seed you plant, is one more layer of color over the silence. As long as someone keeps playing, the Canvas will never go black again.
-3583	Before time
-3584	12,000 years ago
-3585	8,000 years ago
-3586	5,000 years ago
-3587	1,000 years ago
-3588	Always
-3589	Today
-3590	What is to come
-3591	The Slime King's crown
-3592	Inside its jelly something that wasn't its own was glowing: a black splinter shaped like an eye.
-3593	The Ent's roots
-3594	Its rings counted eight thousand years. The darkest one matched the War of the Thread.
-3595	Gruk's drum
-3596	Gruk played a drum painted with stairs rising up to the clouds.
-3597	Morgana's diary
-3598	"A voice without a mouth promised nobody would ever look at me again. It lied: now it watches me from inside."
-3599	The throne of Vael
-3600	The dead king whispered as he fell: "My brother warned us about the sky. We didn't listen."
-3601	The Golem's heart
-3602	Its ice core kept beating after it shattered. The cold had nowhere to go.
-3603	Ignaroth's scales
-3604	Under its scales there were burnt feathers. Ignaroth was one of the Winged before it became a dragon.
-3605	The Unbound's last words
-3606	"It wasn't me… it was the silence… it's up there… climb before it finishes unweaving…"
-3607	The mask of the Eclipse
-3608	Behind the mask there was no face: only a patch of black, unpainted Canvas.
-3609	The amber sarcophagus
-3610	Carved on the sarcophagus: a cut thread and a hand trying to tie it from outside the drawing.
-3611	The ice crown
-3612	The Winter King's crown was engraved with five islands over a sea of clouds.
-3613	The open amber
-3614	Inside the amber slept a white feather twelve thousand years old.
-3615	You have been to the other side. The souls are not afraid: they wait for someone to tie them again.
-3616	Sunken Nerea
-3617	Nerea's murals show ships sailing between clouds, not waves.
-3618	The walls repeat one sentence in the old tongue: "The empty thread waits in Albor."
-3619	The Ancient Ruins are made of the same white stone as Albor's winged statues.
-3620	The Frozen Grotto
-3621	There are figures trapped in the ice looking up, as if something had fallen from the sky.
-3622	Celestia
-3623	The islands exist. Everything Mira's book said was true.
-3624	What Elder Mira knows
-3625	"My family has kept this book for five thousand years. Some pages can only be read when you're ready."
-3626	Doctor Selma's theory
-3627	"The old tongue of Nerea, the Ruins and the desert are the same. Someone taught it to everyone at once… from above."
-3628	The Wandering Soul
-3629	"Down here we all know the name nobody says up there: Nihil. Say it three times and it looks at you."
-3630	Ysolde's vision
-3631	"I have seen your thread. It doesn't end in this world: it goes outward, toward a square light."
-3632	"Here those who made the stars watched the stars."
-3633	"The sea was the first mirror. The sky, the second. You are the third."
-3634	"Five islands, one Loom, a broken stairway. Let no one climb without a strong thread."
-3635	"Amber keeps what time wants to forget."
-3636	"Beneath the color there is a silence. Do not wake it."
-3637	"The Winged fell like a rain of feathers. Some have still not touched the ground."
-3638	"The last Weaver left an empty thread. Whoever moves it will move the world."
-3639	"When you fall, don't be afraid: the Veil will bring you back."
-3640	Ancient stele 
-3641	New clue in the Book of the Bond: 
-3642	Ask about the world's past
-3643	Read the stele
-3644	Ancient stele
-3645	Close
-3646	Chronicles
-3647	Clues
-3648	Rumors
-3649	Undiscovered chapter
-3650	Bosses
-3651	Places
-3652	Ancient steles
-3653	What they say
-3654	Souls of the Veil
-3655	Talk to villagers ("What's the news today?"): each day they tell something different and it gets written here.
-3656	Book of the Bond
-3657	Discovered
-3658	chapters
-3659	clues
-3660	The mind of the Canvas. It fears someone else deciding what its world will become. It wants back the silence it knew before there were colors.
-3661	Aurel, the Unbound
-3662	The brightest Weaver. He listened to Nihil and cut his thread.
-3663	The Weavers
-3664	They painted the world and tied it with the Bond. They went dark to seal the Unbound.
-3665	Guardians of the sky born from the Loom. They live in Celestia, above the clouds.
-3666	Last keeper of the Weavers' book. She knows more than she says.
-3667	Ventisca
-3668	The voice that writes new lands from beyond the Canvas.
-3669	You
-3670	An empty thread that someone, from the other side of the glass, decided to move.
-3671	Your cursed weapon has sealed this skill
-3672	basic attack
-3673	BLOCK
-3674	COUNTER!
-3675	GUARD BROKEN!
-3676	has learned your
-3677	: switch it up!
-3678	Phase 
-3679	It breaks the ground! Watch the cracks
-3680	Final fury! It attacks faster
-3681	Lightning
-3682	Wind
-3683	Chain
-3684	Explosion
-3685	Burning Whip
-3686	A whip of fire sweeps everything in front of you and leaves it burning.
-3687	Crystal Storm
-3688	10 ice crystals rain over the area and freeze enemies.
-3689	Chain Lightning
-3690	A bolt jumps between 6 enemies and stuns them.
-3691	A meteor falls on your target with a huge explosion.
-3692	An icy whirlwind moves forward dragging and slowing enemies.
-3693	Thunder Nova
-3694	An electric wave around you that stuns everyone.
-3695	Wind Hook
-3696	Pulls nearby enemies to you.
-3697	Solar Burst
-3698	A miniature sun: damages enemies and heals you.
-3699	Void Shackles
-3700	Shadow chains pin enemies down for 3 seconds.
-3701	Fire Tornado
-3702	A fire tornado spins around you for 4 seconds.
-3703	Frozen Prison
-3704	Locks your target in ice and deals heavy damage.
-3705	Wings of Light
-3706	Wings of light sprout from you: more speed and a shield for 8 s.
-3707	Implosion
-3708	A black point sucks enemies in and then explodes.
-3709	Scalding Steam
-3710	A cloud of steam that burns and blinds enemies.
-3711	Balance
-3712	Light and shadow strike together: cross-shaped damage that ignores half the defense.
-3713	Rune discovered!
-3714	Combine it in the Rune Grimoire
-3715	Rune Grimoire
-3716	You discovered Fire and Chain. Combine them: Burning Whip!
-3717	Pick two runes to invent a spell. You discover new runes by defeating enemies (bosses especially).
-3718	mana
-3719	Use this spell
-3720	These two runes don't react with each other. Try another combination.
-3721	Current spell
-3722	Rune spell ready: 
-3723	No target
-3724	Block (right before the hit = counter)
-3725	Rune spell (hold for the grimoire)
-3726	Hungering Blade
-3727	Whispering Staff
-3728	Nameless Bow
-3729	Pact Daggers
-3730	Lute of Lament
-3731	Thirsting Scythe
-3732	Abyssal Fins
-3733	Cursed weapon: when equipped it offers you a pact. You can purify it with the Oracle or dominate its curse.
-3734	A cursed weapon whispers to you from the ground…
-3735	Pact of Flesh
-3736	+45% attack · −30% defense
-3737	Pact of Silence
-3738	+40% attack and life steal · one skill is sealed
-3739	Pact of Wrath
-3740	+50% attack · enemies spot you from farther away and hit 20% harder
-3741	speaks to you
-3742	"I can give you power you can't imagine. But everything has a price. Choose what you give me… or take me off your hands."
+4101	Seraviel was the best of us. That's why Nihil wanted him.
+4102	His last words were your name. I don't know how he knew it.
+4103	The Sleeping Loom
+4104	Someone remains on the Isle of the Loom: Lys, the Last Weaver. Talk to her and destroy the Living Loom Nihil has awakened.
+4105	Talk to Lys on the Isle of the Loom
+4106	The Loom weaves lives. If Nihil controls it, it will weave silence.
+4107	The Loom rests. Now I can teach you to awaken your own thread.
+4108	Awakening of the Bond
+4109	To face Nihil your thread must evolve. Complete your class master's trial on the Isle of the Loom.
+4110	Evolve your class (level 240)
+4111	Each class has a master who has waited here since the War of the Thread.
+4112	Now your thread shines like a Weaver's.
+4113	Nihil's throne is sealed by its own temple. Gather the 3 halos of the Crown of the Sky and open it.
+4114	Open the hidden temple of the Crown
+4115	Nihil hides behind what it hates most: a temple full of light.
+4116	The way is open. Nihil already knows you're coming.
+4117	Nihil
+4118	Face Nihil, the Dark Entity, at the heart of the Crown of the Sky. Bring friends if you can.
+4119	Nihil believes sharing the Canvas puts it at the mercy of others. Show it that your thread can hold the world together. Nihil is part of the Canvas: we can calm it and send it back to sleep.
+4120	It sleeps. For a long time, I hope. Go back to Mira: she has something to tell you.
+4121	Return to Albor, where it all began, and tell Elder Mira what you saw.
+4122	Return to Elder Mira
+4123	Your thread began in Albor. Let the story end… or begin again… there.
+4124	I know. I read it on the last page, which was blank until today. Now you are the one who writes.
+4125	Objective complete! Return to 
+4126	You have a Griffin! In the sky you fly over the clouds.
+4127	Hand over the Airship materials
+4128	I'm missing things. I need 
+4129	logs
+4130	stone
+4131	tier 8+ ores
+4132	and
+4133	Perfect! In a few minutes it'll be at the dock. Talk to me to turn in the quest.
+4134	Fly to Celestia (Airship)
+4135	Return to solid ground
+4136	Winged gear
+4137	Celestial Forge (tier 19–21)
+4138	Seraph Wings (owned)
+4139	Forge Seraph Wings
+4140	You already fly with them. Take care of them.
+4141	I need 20 Dawn Feathers, 10 Wind Cores and 100,000 gold.
+4142	Seraph Wings!
+4143	You can now fly without a Griffin (and faster)
+4144	Liftoff! Upward…
+4145	The Sky Islands · levels 200–250
+4146	Dawn Paladin
+4147	Oath of Dawn: +12% defense and you return 15% of damage taken as holy light.
+4148	Runic Archmage
+4149	Resonance: rune spells cost 30% less mana and recharge 25% faster.
+4150	Tailwind: +25% critical damage and +8% crit.
+4151	Twilight Shade
+4152	Twilight Edge: +25% damage against enemies below half health and +8% dodge.
+4153	Celestial Choir Minstrel
+4154	Choir: in combat you heal 1% of your health per second.
+4155	Legion: your summons deal 30% more damage and you gain +10% attack.
+4156	Celestial Leviathan
+4157	High Tide: +15% attack and speed while above 70% health.
+4158	Defeat 25 Winged Sentinels
+4159	Defeat your own shadow
+4160	Discover 6 runes
+4161	Defeat 20 Hollow Weavers
+4162	Shoot down 25 Storm Hawks
+4163	Eliminate 20 Woven Shadows
+4164	Fish 20 times (the rhythm of water)
+4165	Calm 25 Cherubs
+4166	Defeat 20 Loom Golems
+4167	Dissolve 25 Living Clouds
+4168	Master Ariel
+4169	Master Runan
+4170	Master Zephyra
+4171	Master Dusk
+4172	Master Coral
+4173	Master Anima
+4174	Master Tide
+4175	Master of 
+4176	Your class can go further. If you dare.
+4177	First trial: prove your mastery in Celestia.
+4178	Second trial: a guardian of the sky must fall before you.
+4179	Final trial: your own shadow. It has your same weapons.
+4180	Your thread is strong, but it hasn't awakened yet.
+4181	Good. Now something harder.
+4182	This is the trial nobody passes on the first try.
+4183	You have awakened. You are 
+4184	Lo has hecho bien.
+4185	Well done.
+4186	Your Shadow
+4187	What do you teach?
+4188	I teach those of the class 
+4189	. Their evolution: 
+4190	Face my shadow
+4191	Shadow of 
+4192	Your own shadow
+4193	Use the perfect block: it learns just like bosses
+4194	My evolution
+4195	EVOLUTION!
+4196	2 new skills and a passive
+4197	Dawn Judgment
+4198	A pillar of light falls from the sky: {m}% area damage.
+4199	Seraphic Aegis
+4200	A shield of light that absorbs {p}% of your health.
+4201	Rune Rain
+4202	Three giant runes fall in an area: {m}% each.
+4203	Arcane Vortex
+4204	A vortex that pulls and damages ({m}% per hit).
+4205	Zephyr Arrow
+4206	A wind arrow that pierces everything: {m}%.
+4207	Feather Storm
+4208	Four bursts of sharp feathers: {m}% each.
+4209	Twilight Cut
+4210	Seven lightning-fast cuts ({m}% each).
+4211	Shadow Step
+4212	You pass through the enemy like a shadow: {m}%.
+4213	Celestial Hymn
+4214	A hymn that heals {p}% of your health.
+4215	Thunder Chord
+4216	A musical wave that explodes: {m}%.
+4217	Legion of Souls
+4218	You summon guardian souls that fight with you.
+4219	You spin the scythe 5 times: {m}% per hit.
+4220	Celestial Deluge
+4221	A wave falls from the sky: {m}% area damage.
+4222	Abyssal Whirlpool
+4223	A whirlpool that drags enemies.
+4224	Requires evolving your class (level 240, Isle of the Loom)
+4225	Chests and temples of 
+4226	Celestia crystals (level 4 pickaxe)
+4227	Celestia crystals and temples
+4228	Removing rocks with the hammer / mining
+4229	Madame Confetti's contests
+4230	Rare loot from bosses and ghosts (level 120+)
+4231	A cursed blade with jaws of light: every hit gives life back to its wielder.
+4232	Eclipse Sword
+4233	Forged from the shadow of the Lord of the Eclipse. Its slash leaves a black sun.
+4234	Winged Bulwark Ring
+4235	Celestial Oath Pendant
+4236	Firmament Ring
+4237	Wandering Star Pendant
+4238	True Eye Ring
+4239	High Wind Pendant
+4240	Clouded Edge Ring
+4241	Winged Shadow Pendant
+4242	High Choir Ring
+4243	Last Note Pendant
+4244	Celestial Souls Ring
+4245	Winged Pact Pendant
+4246	Cloud Foam Ring
+4247	High Tide Pendant
+4248	Sky Isles bosses
+4249	Night Herald Warpaint
+4250	Living Loom (Sky Isles)
+4251	Night Herald Greaves
+4252	Typhoon (Sky Isles)
+4253	Night Herald Boots
+4254	Aurion (Sky Isles)
+4255	Night Herald Cloak
+4256	Seraviel (Sky Isles)
+4257	Airship (to the sky)
+4258	Guild
+4259	Hair Salon
+4260	Houses & land for sale
+4261	Veil Altar (Spirit World)
+4262	Portal
+4263	Gate of Nerea
+4264	Exit to the seabed
+4265	Veil Altar
+4266	Airship port
+4267	Galleon port
+4268	Lands of the Bound
+4269	Seabed
+4270	Dive from a diving spot (Isla Brasa) with the instructor.
+4271	On the seabed, enter through the Gate of Nerea.
+4272	Galleon from Puerto Coral (Captain Marina), level 160.
+4273	Sky Isles · Celestia
+4274	Airship: talk to the engineer in Puerto Coral (level 200).
+4275	The Veil (Spirit World)
+4276	Veil Altar west of Albor, or when you fall in battle.
+4277	secondary maps
+4278	main maps
+4279	Main maps
+4280	Secondary maps
+4281	Tap a map icon to see what it is. Tap a category to show only that one.
+4282	Players
+4283	How to get there: 
+4284	Nothing to mark here.
+4285	Emerald Lady Gown
+4286	Tailor (Sahrim and Puerto Coral)
+4287	Emerald Lady Copper Boots
+4288	Dusk Dancer Scales
+4289	Dusk Dancer Greaves
+4290	White Sky King Marks
+4291	White Sky King Greaves
+4292	White Sky King Boots
+4293	Dusk Dancer Boots
+4294	White Sky King Cloak
+4295	HD graphics: fine detail on clothes and armor (turn off if slow)
+4296	Your partner serves you even with an unpaid fine. ♥
+4297	The downloaded version {0} failed to start: using the installed version.
+4298	Automatic updates work in the Android app.
+4299	Version info not found on GitHub.
+4300	The download arrived damaged. Try again.
+4301	Could not connect. Check your internet.
+4302	Available
+4303	installed
+4304	What's New
+4305	Update to
+4306	New version
+4307	This version needs the new APK (the Android part changed). Download it in your browser and install it over the old one: your save is kept because it uses the same signature.
+4308	Copy link
+4309	Link copied.
+4310	Long-press the link to copy it.
+4311	You have
+4312	Download
+4313	Your game is saved before restarting.
+4314	Update now
+4315	Later
+4316	Downloading…
+4317	Done! Restarting with the new version…
+4318	Retry
+4319	Checking…
+4320	New version {0} available! Tap to update.
+4321	New version {0} available: Settings › Updates
+4322	You have the latest version
+4323	Check for updates
+4324	Updates
+4325	Version
+4326	downloaded
+4327	Back to the APK version
+4328	Tap again to confirm
+4329	Athletic
+4330	Your debt with {0} is settled. Behave.

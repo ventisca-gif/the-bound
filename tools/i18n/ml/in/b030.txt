@@ -1,206 +1,190 @@
-5424	Place {0}
-5425	Lap
-5426	Daily aim and reflex events at the Aurelia stadium. Gold, silver and bronze medals.
-5427	Talk to Referee Olympia in Aurelia. "Celestial Shot": break the targets that appear (30 s). "Feather Rain": stand under falling feathers (gold ones are worth 3).
-5428	Attack, crit, HP and extra experience; medals.
-5429	Referee Olympia · Aurelia
-5430	+4% HP and defence
-5431	Talk to Referee Olympia in Aurelia: "Celestial Shot" and "Feather Rain".
-5432	Celestial target
-5433	You already did that event today. Come back tomorrow!
-5434	Celestial Shot
-5435	Feather Rain
-5436	Get ready!
-5437	Gold medal!
-5438	Silver medal
-5439	Bronze medal
-5440	No medal
-5441	Points
-5442	Olympics: Feather Rain
-5443	Olympics: Celestial Shot
-5444	Your Angelic Olympics medals.
-5445	Memory trial
-5446	A town on the Sky Isles. Take the airship (engineer in Puerto Coral, level 200) and fly there.
-5447	Red Bikini
-5448	Blue Bikini
-5449	Flower Bikini
-5450	Black Bikini
-5451	White Bikini
-5452	Ailani · Emerald Port
-5453	The surfer
-5454	The sea here does not forgive, but it does not hold grudges either. If it throws you, tomorrow it welcomes you back.
-5455	Kai says I surf better than him. Kai is a terrible liar.
-5456	Port painter
-5457	I paint what I see and what I am told. What I am told sells better.
-5458	Galleon tourists buy paintings of almost anything. Once I sold a painting of a rock for a thousand coins.
-5459	Beachwear
-5460	You will boil in that armour. Try something with more… breeze.
-5461	Necklace weaver
-5462	The best pearls are not in shore oysters: they are down on the Seabed, inside the giant clams.
-5463	One golden pearl brings luck. Three make a necklace. A thousand bring trouble.
-5464	Surf master
-5465	You do not tame a wave. You convince it. You show it you will go wherever it goes, and it lets you ride.
-5466	Storyteller
-5467	Before the five islands there was only one: Ixtal, the Kingdom of the Sun. Its king wanted night never to fall… and the sea swallowed it to give it shade.
-5468	South of the port the tip of the temple peeks out. They say four stone guardians are looking where they should not.
-5469	Grandpa Mano
-5470	Oldest in the port
-5471	My grandfather went down to Ixtal once. He came back with gold in his pockets and no wish to talk. He only repeated: "the sun rises, the sea sleeps, the day dies, the star does not move".
-5472	Emerald Port was a fishing village. Now heroes, tourists and odd sky folk come. I like it.
-5473	If you are drowning, whistle. If you cannot whistle, drown louder, I will hear you.
-5474	fresh fish, home cooking and cakes
-5475	colours: gems, flowers and fabrics
-5476	Emerald Port (Archipelago)
-5477	Emerald Port
-5478	The heart of the Archipelago
-5479	Saved to your cosmetics wardrobe.
-5480	Surfing
-5481	Ride the Archipelago waves on your board: tricks, combos and great waves.
-5482	Talk to Kai in Emerald Port and choose "Surf". Press "Trick!" when the marker is in the green zone. Three wipeouts and it ends.
-5483	Talk to Kai in Emerald Port and choose "Surf".
-5484	Sea speed, HP, dodge, gold and a wider green zone.
-5485	Kai · Emerald Port
-5486	Sail and swim 5% faster
-5487	+4% gold from enemies
-5488	Sail and swim 8% faster
-5489	Trick!
-5490	Into the water!
-5491	Press "Trick!" in the green zone
-5492	Wipeout!
-5493	Surf session
-5494	Best
-5495	Art
-5496	Paint pixel art and sell it in your gallery. Tourists buy while you play.
-5497	At the Emerald Port gallery (or talking to Noa) choose "Paint a picture". Draw anything on the grid, name it and save it. Then put it on sale in "My gallery": it sells over time.
-5498	At the Emerald Port gallery choose "Paint a picture", then sell it in "My gallery".
-5499	Passive gold, pricier paintings, faster sales, experience and crit.
-5500	Gallery · Emerald Port
-5501	10 more paintings on sale
-5502	Your gallery is full (40). Sell or discard one.
-5503	Paint a picture
-5504	Pen
-5505	Fill
-5506	Erase
-5507	Clear
-5508	Painting name
-5509	Sunset at the port
-5510	Save to my gallery
-5511	Paint a bit more (at least 20 cells).
-5512	Untitled
-5513	"{0}" saved to your gallery · value {1} gold
-5514	My gallery
-5515	Paintings on sale sell by themselves over time (even when you are away). On sale
-5516	Sold
-5517	Withdraw
-5518	You have not painted anything yet.
-5519	No more room on sale
-5520	A tourist bought "{0}" for {1} gold 🖼
-5521	Enter the gallery
-5522	Surf
-5523	Turn the statue
-5524	The statues already face the right way
-5525	The temple opens!
-5526	Ixtal, the Lost City
-5527	Read the tablet
-5528	Tablet of Ixtal
-5529	"Four guardians watch over the Sun King's sleep. The first looks where the sun rises. The second, where the sea sleeps. The third, where the day dies. The fourth, at the star that does not move."
-5530	Statues are counted left to right. Touch them to turn them.
-5531	Enter Ixtal
-5532	Sealed temple
-5533	A huge stone blocks the entrance. Perhaps the statues have something to do with it…
-5534	Terrible heat comes from inside. Come back at level 290 or higher.
-5535	South of Emerald Port a temple peeks out of an islet. Read the tablet.
-5536	Turn the four statues to face where the tablet says.
-5537	Inside there are two level 300 dungeons: the Sunken Temple and the Crypt of the Sun.
-5538	The sun rises in the east and dies in the west.
-5539	The star that does not move is the north star.
-5540	Order: east, south, west, north.
-5541	Temple of Ixtal
-5542	Ixtal Jade
-5543	Solar Gold
-5544	Living Obsidian
-5545	Ixtal · Sunken Temple
-5546	Obsidian Jaguar
-5547	Jade Warrior
-5548	Feathered Serpent
-5549	Solar Beetle
-5550	Sacrificial Soul
-5551	Ixtal · Crypt of the Sun
-5552	Mummified Priest
-5553	Obsidian Spider
-5554	Black Sun Spirit
-5555	Golden Toad
-5556	Coatl Guardian
-5557	Obsidian Quetzal
-5558	Tonatiuh, Sun King of Ixtal
-5559	Back to the Archipelago
-5560	Go down to the Crypt of the Sun
-5561	A barrier of sunlight blocks the way. Defeat the Obsidian Quetzal.
-5562	Go up to the Sunken Temple
-5563	The light barrier fades: you can now go down to the Crypt of the Sun
-5564	Ixtal rests
-5565	The Sun King finally sleeps in the shade
-5566	Pink Pearl
-5567	Golden Pearl
-5568	Moon Pearl
-5569	Golden Pearl Necklace
-5570	Moon Tear
-5571	The pearl mermaid
-5572	Giant clams open when they breathe. Open them at the wrong time and they bite. I speak from experience: I am missing two scales.
-5573	There are thirty lost pearls across the seabed. They shine a little. A queen of Nerea who cried pearls instead of tears lost them.
-5574	The abyss whale passes through the dark zone. It does not bite, it only sings. If you hear it, you are on the right path.
-5575	Take the lost pearl
-5576	Lost pearl {0}/{1}
-5577	Perlina has a reward: 10 lost pearls!
-5578	All the lost pearls!
-5579	You receive the Moon Tear
-5580	Giant clam (tomorrow)
-5581	Open giant clam
-5582	This clam is shut until tomorrow
-5583	Giant clam
-5584	It opens and closes as it breathes. Press "Open" when the marker is in the green zone.
-5585	Open
-5586	The clam opens! {0}× {1} and 2 pearls
-5587	Ouch! The clam bites and shuts until tomorrow.
-5588	Perlina's pearls
-5589	Lost pearls found
-5590	Sell one for
-5591	Not enough pearls
-5592	Perlina strings you a Golden Pearl Necklace ♥
-5593	Pearls (sell and necklaces)
-5594	Coming, {p}! Nobody touches our town!
-5595	I saw the red moon from home! I'm here!
-5596	{p}, I've got your back!
-5597	Take this!
-5598	Just like you taught me, {p}!
-5599	Stay away from my family!
-5600	This one's mine!
-5601	{p}, they're hitting me hard!
-5602	I need a breather…
-5603	We did it, {p}!
-5604	Did you see me fight? Say it!
-5605	Where to now, {p}?
-5606	When I grow up I want to be like you.
-5607	Will you buy me something at the next shop?
-5608	I love adventuring with you.
-5609	Everything is a bit scary at night… but not with you.
-5610	mom
-5611	dad
-5612	Your kid comes to help you!
-5613	Your kids come to help you!
-5614	Your kids head home
-5615	Your kids
-5616	on an expedition
-5617	with you
-5618	Time played
-5619	Top players
-5620	you
-5621	Nobody in the top yet. Play for a while!
-5622	Syncing with online players…
-5623	Offline: showing the list saved on this phone.
-5624	Hours played
-5625	Highest level
-5626	You appear with your account
-5627	Log in to appear in the top with your account name.
-5628	The top is shared between players when they go online.
-5629	World top
+6001	Family story: 
+6002	Family story complete
+6003	Nochebruma
+6004	Family
+6005	at home
+6006	at your home
+6007	adult
+6008	Call
+6009	Your family
+6010	Call any of your kids or grandkids: they will come to you and you can talk to them to have them follow you, send them on an expedition, equip them and everything else, even if they already have their own home.
+6011	You have no kids yet.
+6012	Here I am!
+6013	Did you call me?
+6014	Let's go on an adventure!
+6015	Weapon at your level: +10% attack
+6016	Upgrading weapons
+6017	A weapon at your level (up to 10 levels below) gives +10% attack.
+6018	A weapon more than 12 levels below loses 2.5% per level (up to −55%). Change weapons often: smithing, bosses, shops and the artisan forge.
+6019	The copper look is just the art for tiers 1-6: damage comes from the weapon tier.
+6020	Each weapon type has its own experience up to 50. It rises by defeating enemies and hitting the dummies and targets at the Training Grounds.
+6021	It goes with the type, not the specific weapon: switching to a better sword keeps your sword mastery.
+6022	Level 5, 15 and 30: stances. 10: master counter. 20: special technique (✦ button). 40: technique +50%. 50: +5% damage. Hold ◇ to see your mastery.
+6023	Training Grounds
+6024	Stances
+6025	Tap ◇ to switch: offensive (+10% attack, −10% defence), defensive (+15% defence, −8% attack) and swift (+10% attack speed, −5% attack). Your character changes pose when standing still.
+6026	Elemental reactions
+6027	Enemies get wet in the rain, in water or from the fish's hits (💧 above).
+6028	Lightning + wet = chain Discharge. Ice + wet = Frozen. Fire + ice = Steam. Fire + lightning = Overload. Water + fire = Doused.
+6029	Fire burns the thorny roots blocking chests and ice freezes water so you can cross it (ice bridge).
+6030	Thorny roots
+6031	Boss weak points
+6032	Frost Golem: break its crystal (fire does double) or it regenerates.
+6033	King Vael: his shield blocks a lot; a perfect counter breaks it.
+6034	Gruk: break the drum or orcs keep coming. Ent: only fire burns its heart root. Slime King: knock off his crown and he slows down.
+6035	The small bar under the coloured diamond is the part's HP.
+6036	Teamwork enemies
+6037	🛡 Guardian: enemies next to it take half damage. Defeat it first or pull them away.
+6038	✚ Healer: heals its allies every 4 seconds and runs from you.
+6039	Combined techniques
+6040	Online or on local WiFi: if you and a nearby player use a skill almost at the same time (1.5 s), a technique triggers based on your classes. At most every 12 seconds.
+6041	Living towns and mayor
+6042	Every town has a board in the plaza: news, rumours, market, town hall and bazaar.
+6043	Prosperity: rises with jobs, defence, donations and selling what it needs; drops if you ignore attacks. Below 25: abandoned houses. 75+: bazaar.
+6044	Mayor: you need 600 standing (Hero). Collect taxes at the board; on Tribute Day (every 7 days) they pay extra.
+6045	Talk to a blacksmith › Artisan forge. Choose the core (5 ores) and temper it: three hits in the red zone = 3 stars. Then engrave a rune (only works against monsters).
+6046	It stays on that weapon: if you switch weapons, forge the new one.
+6047	At an alchemist › Experimental alchemy. Mix 2 or 3 different ingredients. The same mix always gives the same potion; discoveries stay in your grimoire.
+6048	Sleep in your home bed between 22:00 and 4:00. Sometimes you dream; with Dream herb, always (once per game day).
+6049	You have 8 minutes: Mirror, Echo and Shadow trials. Trade dream dust with Oniria. The dream bed wakes you up.
+6050	Climbing and Depths
+6051	Ropes on cliffs take you up or down (not while mounted).
+6052	Every cave has a rope pit next to the boss that goes down 5 harder depths, each with a daily chest.
+6053	Climbing spot
+6054	Family and legacy
+6055	Your two partners can always come with you (ask each one) and at most 2 of your kids, grandkids or great-grandkids at once.
+6056	At 20 days kids are adults: job (gifts in the mailbox), wedding, their own home marked on the map and grandkids with every system.
+6057	❤ button at the top: call anyone; if there is room they join your team and other players see them. From there you throw the family party.
+6058	Your house grows up to 4 floors with the stairs in the corner.
+6059	Play time and top
+6060	The main menu counts your play time (menu included). The world top stores hours and highest level; hours can't go up faster than real time.
+6061	Everything new explained step by step. Pick a system: how it works and, if there is a place, the golden arrow to go there.
+6062	Systems
+6063	Can't find them right now.
+6064	 comes with you too ♥
+6065	 heads home
+6066	Go home
+6067	Come with me too ♥
+6068	Here I am! Let's go!
+6069	You called? I'm coming with you!
+6070	 joins your team
+6071	2 family members already follow you: they visit, but can't join.
+6072	Family party
+6073	Family bedrooms
+6074	Party hall
+6075	Lookout terrace
+6076	Go up to floor 
+6077	Build floor 
+6078	You need 
+6079	Floor 
+6080	 built!
+6081	You need a house for the party.
+6082	The party costs 3,000 gold.
+6083	There was a party today already. Another one tomorrow!
+6084	Family party!
+6085	 at the party
+6086	What a party! Family joy: +10% experience and +5% attack for 30 minutes.
+6087	Cheers to the family!
+6088	This ceviche is delicious!
+6089	Let's dance!
+6090	Love you lots!
+6091	Another song!
+6092	Party
+6093	Already 2 with you: 
+6094	 returns from the expedition and waits at home.
+6095	Soul captured!
+6096	Captured the soul of 
+6097	Forged 
+6098	Pick up to 4. They use them in combat by themselves based on level; new ones are added automatically while there is room.
+6099	None yet
+6100	Captures souls when defeating enemies. Summons the ★ ones (or the strongest). Up to 3 at once from level 150.
+6101	Delete
+6102	Already 4: remove one first.
+6103	Rock
+6104	Air
+6105	Water
+6106	Mind
+6107	I'll close three portals before dinner. Bet anything.
+6108	The ranking doesn't lie: whoever trains, climbs.
+6109	I don't like going in alone… but monsters don't wait.
+6110	If you see a red crack, stay away. Not just anyone closes those.
+6111	My power awoke at fifteen. I almost burned the school down.
+6112	Astral rankers don't even eat here. They live inside the portals.
+6113	Team up? You pull, I finish.
+6114	A good healer is worth more than ten swords.
+6115	Receptionist Selene knows everyone's rank… even yours.
+6116	I've seen things in the Veil portals I wouldn't tell you even drunk.
+6117	Rank 
+6118	Red Golem
+6119	Rock Elemental
+6120	Portal Spider
+6121	Night Wolf
+6122	Corrupted Hunter
+6123	Igneous Lizard
+6124	Fire Elemental
+6125	Ice Elemental
+6126	Steel Beetle
+6127	Abyssal Toad
+6128	Portal Wraith
+6129	Void Golem
+6130	Crimson Titan
+6131	Night Alpha
+6132	Portal Spider Queen
+6133	Abyssal Toad King
+6134	Lord of Storms
+6135	Elemental Lord
+6136	The Fallen Hunter
+6137	Void Monarch
+6138	Portal essence
+6139	Red Golem Crypt
+6140	Night Wolf Forest
+6141	Spider Queen's Nest
+6142	Elemental Sanctuary
+6143	Monarch's Abyss
+6144	Abyssal Toad Grotto
+6145	Storm Tower
+6146	Fallen Hunter Cathedral
+6147	Team
+6148	A dungeon inside a portal. Defeat the boss to close it.
+6149	You need level 
+6150	Team of 4
+6151	Solo
+6152	Portal closed!
+6153	 closed 
+6154	 with their team
+6155	 solo
+6156	 closed the portal: 
+6157	Open the portal chest
+6158	Leave by the south exit to go back.
+6159	Back up!
+6160	Down!
+6161	Selene
+6162	Tower Receptionist
+6163	Welcome to the Portal Tower. Have you measured your power yet?
+6164	Portals change every day. Choose one at your level.
+6165	Bram
+6166	Portal Shop
+6167	Portal essences in exchange for good things. That's how it works.
+6168	Talk to Selene
+6169	Measure your power
+6170	Hunter ranking
+6171	Watch broadcasts
+6172	Reception
+6173	Invite to your portal team
+6174	Portal Tower
+6175	Hunters' hub
+6176	Tower Reception
+6177	Your current rank is 
+6178	power
+6179	You can go in alone or with a team of 4: three hunters will go with you.
+6180	Main world
+6181	Archipelago
+6182	cleared
+6183	Your team: 
+6184	Talk to a hunter to invite them.
+6185	Enemies: 
+6186	Enter solo
+6187	Enter as a team of 4
+6188	) joins your portal team.
+6189	Power meter
+6190	Put your hand on the crystal…

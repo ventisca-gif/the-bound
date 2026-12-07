@@ -1,216 +1,183 @@
-8768	Duel won!
-8769	Game Hall Host
-8770	Welcome to the Game hall! Cards, cooking, races and team fishing.
-8771	You don’t gain strength here: you gain fun… and some gold.
-8772	Cooking contest
-8773	Mount race
-8774	Team fishing (3 min)
-8775	Strawberries
-8776	Honey
-8777	Chili
-8778	Crab
-8779	Mushrooms
-8780	Chestnuts
-8781	Cheese
-8782	Potatoes
-8783	sweet
-8784	spicy
-8785	seafood
-8786	forest
-8787	homestyle
-8788	Today the judges want a
-8789	 dish.
-8790	Pick 3 ingredients
-8791	Start cooking!
-8792	Leave
-8793	Cooking point
-8794	Press «Serve!» when the needle is in the green zone. You get 3 stirs (the best counts).
-8795	Point: 
-8796	The judges taste your dish
-8797	Theme
-8798	Judges
-8799	Player votes
-8800	Best rival
-8801	Nearby players see your dish and can vote for it. Result in
-8802	You won the contest!
-8803	Another cook wins this time.
-8804	See result now
-8805	Chef Bertrand
-8806	Grandma Rosa
-8807	Critic Lucien
-8808	A masterpiece!
-8809	Really tasty.
-8810	It is edible…
-8811	Is this food?
-8812	You win the cooking contest!
-8813	The judges pick another cook.
-8814	Get on your mount to race (mount button).
-8815	No room for the race here.
-8816	Mount race!
-8817	Go through the 8 rings and back to the first. Dodge the barrels. Time to beat: 
-8818	Barrel! +2 s
-8819	You win the race!
-8820	Finish!
-8821	the record was 
-8822	Race abandoned.
-8823	3 minutes. Everyone fishing at the same time nearby adds up. Goal: 8 fish per player.
-8824	Storm Fish!
-8825	It only bites in storms. Worth a lot of gold.
-8826	Team goal reached!
-8827	Time is up. So close!
-8828	 voted for your dish.
-8829	❤ Vote dish
-8830	Build snowman
-8831	You voted for the dish of 
-8832	The Old Fish order (1/3)
-8833	A rich customer wants a fish dinner. First we need to fish.
-8834	A gentleman from Arxar ordered a fish dinner… and I can’t do it alone!
-8835	Catch 8 fish and we continue.
-8836	Got the fish yet?
-8837	Great! Now they need cooking: talk to Nora.
-8838	The Old Fish order (2/3)
-8839	Nora needs sardines and firewood for the oven.
-8840	Tomás sent you? Bring me 4 sardines and 5 oak logs for the oven.
-8841	No sardines, no dinner.
-8842	Smells wonderful! Take it to Tomás.
-8843	The Old Fish order (3/3)
-8844	Take the dinner to Tomás so he can deliver it.
-8845	Take the dinner to Tomás
-8846	Hurry, it’s getting cold.
-8847	The customer paid triple! Here, your share and a flower vase.
-8848	Furniture for the wedding (1/3)
-8849	Greta is making a bookshelf as a wedding gift.
-8850	My niece is getting married and I want to give her a bookshelf. I need 10 oak logs.
-8851	Logs are missing.
-8852	Good wood! Now we need nails: Bruno, the smith.
-8853	Furniture for the wedding (2/3)
-8854	Bruno will make the nails if you bring him copper.
-8855	Nails for Greta? Bring me 6 copper and I’ll forge them.
-8856	No copper, no nails.
-8857	Here you go. May it be a lovely wedding!
-8858	Furniture for the wedding (3/3)
-8859	Help Greta cut the boards.
-8860	Chop trees for the boards
-8861	With the nails we only need boards. Let’s chop!
-8862	More boards!
-8863	It turned out beautiful! I made you one too for your house.
-8864	The farm stew (1/3)
-8865	Hugo wants to cook the harvest stew.
-8866	Every year we make the harvest stew. Help me pick vegetables!
-8867	Vegetables don’t pick themselves.
-8868	What a harvest! Nora knows which herbs go with it.
-8869	The farm stew (2/3)
-8870	Nora asks for green herb for the stew.
-8871	The secret is in the herbs. Bring me 6 green herbs.
-8872	Without herbs it tastes like water.
-8873	Perfect! Only fresh fish for the broth left.
-8874	The farm stew (3/3)
-8875	Fish for the broth and bring the stew to Hugo.
-8876	Fish for the broth
-8877	Catch 4 fish and bring the stew to Hugo. Don’t let it get cold!
-8878	The broth is waiting.
-8879	Best stew in years! Here, for your house.
-8880	Hana, the hide-and-seek girl
-8881	The neighbours are hiding on the terraces! Can you find them?
-8882	Play hide-and-seek (2 min)
-8883	No room to hide today… Come back later!
-8884	Go find them!
-8885	Hidden: 
-8886	 neighbours on the terraces. 2 minutes.
-8887	You found me!
-8888	Hot!
-8889	Warm
-8890	You found them all!
-8891	Time’s up! You found 
-8892	Cheap
-8893	Pricey
-8894	What a bargain! I’ll take one.
-8895	At this price I’d buy two… well, one.
-8896	So expensive! Well… fine.
-8897	I’ll buy it if you give me a discount.
-8898	Hmm… it’s cheaper in Arxar.
-8899	Just what I was looking for.
-8900	I’ll come back tomorrow!
-8901	🏷 Change the price: cheap sells sooner, pricey gives more gold but some customers leave or haggle.
-8902	What customers say
-8903	The Game Hall Host is in all 6 towns (pink star on the map). No strength: fun, gold and achievements.
-8904	🃏 Card duel: 5 rounds with 5 cards from your collection. Fire > Plant > Water > Fire (+3). Prize up to 10 times a day and sometimes a rival’s card.
-8905	🍳 Cooking contest: pick 3 ingredients for the day’s theme and hit the cooking point. Nearby players see your dish and can vote with the action button (+3 per vote).
-8906	🏇 Mount race: 8 rings around and barrels (+2 s). Beat the record. Other racers show on your scoreboard.
-8907	🎣 Team fishing: 3 minutes; everyone playing at the same time nearby adds up. Goal: 8 fish per player.
-8908	Hide-and-seek, chained commissions and special weather
-8909	🙈 Hide-and-seek: Hana, in Higashiyama (Japan, by the pagoda), hides 5 neighbours on the terraces. You have 2 minutes; the scoreboard says hot or cold.
-8910	🔗 Chained commissions: «The Old Fish order» (Tomás and Nora), «Furniture for the wedding» (Greta and Bruno) and «The farm stew» (Hugo and Nora). They show in Quests › Work and give furniture.
-8911	⚡ In storms the Storm Fish may bite (very valuable). ⛄ When it snows, snow piles appear: tap them to build snowmen (others see them). 🌠 At night in Altavela shooting stars fall: walk to the sparkles.
-8912	🛒 Your home shop: you can now set each product cheap, normal or pricey, and read what customers say.
-8913	Shinkansen Bay
-8914	Bay
-8915	Shinkansen South Coast
-8916	South Coast
-8917	Bay Central
-8918	Down to the platform · 
-8919	Bullet train platform · ticket 
-8920	Station master
-8921	Bullet train
-8922	The bullet train leaves perfectly on time. Not a second late!
-8923	The ticket costs 5,000 and takes you to any station in Japan.
-8924	Ekiben seller
-8925	Food for the trip
-8926	Fresh ekiben! Food tastes better looking out the window.
-8927	Bullet train attendant
-8928	Anything from the trolley? We have green tea and very hard ice cream.
-8929	Conductor
-8930	This train goes 320 km/h. Hold on through the tunnels.
-8931	Bay guide
-8932	Tourism
-8933	Underground, the bullet train reaches every area; above the city, the elevated metro. And around the island the bullet train never stops!
-8934	Train fan
-8935	Train photographer
-8936	Here comes the white and blue one! Then the green and pink. I know them by heart.
-8937	Flight attendant
-8938	Albor-Tokyo Airline
-8939	Please fasten your seatbelt when the sign is on.
-8940	Today we fly over a sea of clouds. Beautiful!
-8941	Purser
-8942	Welcome aboard. The flight takes a few minutes, enjoy the view!
-8943	Traveller
-8944	I am going to see Fuji. They say it is clear today!
-8945	I always fall asleep on the train and miss my stop.
-8946	The Osaka ekiben is the best.
-8947	Coming back from work in Shinjuku.
-8948	Buy food (
-8949	Here you go! Have a nice trip.
-8950	When is the next bullet train?
-8951	It is at the platform now! It leaves in 
-8952	The next one arrives in 
-8953	 seconds. Destinations: every station in Japan.
-8954	At platform - leaves in 
-8955	Next in 
-8956	Board the bullet train (
-8957	The ticket costs 
-8958	At every station we will ask if you want to get off.
-8959	getting off at 
-8960	Get off here
-8961	Get off at 
-8962	Pick destination
-8963	Which station?
-8964	Elevated metro
-8965	Take the stairs at the bottom to go up to the street
-8966	Get off here? Tap «Get off here» or leave by a carriage door
-8967	The doors open at the next station.
-8968	North Shinjuku
-8969	South Shinjuku
-8970	Tower Park
-8971	Ueno-Asakusa
-8972	Board the elevated metro (
-8973	next in 
-8974	The elevated metro arrives in 
-8975	 seconds. Wait by the stairs.
-8976	Up you go! See the city from the elevated metro.
-8977	 · Get off here?
-8978	Find your seat or walk the aisle. Landing in 1 minute.
-8979	Fasten your seatbelt · taking off
-8980	Landing in 
-8981	Landing…
-8982	Arrive now
-8983	Japan trains and plane
+9320	Take the pages. You get the cake: Lía’s shop has some.
+9321	And the cake?
+9322	My recipe book, complete! And a cake… From today, there’s always a hot plate for you at my inn.
+9323	Guard Ramiro
+9324	I did my full round that night. Nobody came through the door, I swear. I only heard a «crack, crack» on the roof.
+9325	Baker Elsa
+9326	Breadcrumbs go missing every morning. And look: the chapel window was open.
+9327	Pipo, the boy
+9328	I feed crumbs to my friend on the tower! She loves everything shiny. Don’t tell my mum.
+9329	Black and white feather
+9330	A black feather with a white tip, caught on the chapel window.
+9331	Trail of crumbs
+9332	A trail of breadcrumbs going from the square towards the tower.
+9333	Nest on the tower
+9334	A big nest at the top of the tower. Something silver shines among the twigs…
+9335	The magpie on the tower
+9336	Witness · Arxar
+9337	Examine: 
+9338	The mystery of the Arxar Chalice
+9339	The silver chalice of the guard chapel vanished last night. Question the witnesses, examine the clues and find the culprit.
+9340	Question Guard Ramiro
+9341	Question Baker Elsa
+9342	Question Pipo
+9343	Examine the chapel window
+9344	Examine the trail in the square
+9345	Examine the tower
+9346	Accuse the culprit before Darius
+9347	The silver chalice is gone from the chapel. In the middle of the Citadel! Nobody saw a thing.
+9348	Question the witnesses and examine everything. When you know who did it, come back and tell me.
+9349	Do you know who did it yet?
+9350	A magpie! And the chalice was in its nest… Pipo will have to feed her far from the chapel. Good work, detective.
+9351	Ask about the chalice
+9352	Accuse the culprit
+9353	You already gave me the wrong name today. Think it over and come back tomorrow.
+9354	Who took the chalice?
+9355	Think more
+9356	Case solved!
+9357	Talk to Darius to close it
+9358	Darius: «It doesn’t add up… The clues don’t say that. Come back tomorrow with another idea».
+9359	Arxar Detective
+9360	Solve the mystery of the Arxar Chalice.
+9361	Good valley neighbour
+9362	Finish the 3 neighbour stories.
+9363	Detective
+9364	Neighbour stories and the Arxar mystery
+9365	Three 3-chapter stories: «Tomás’s brother» (Tomás, Albor), «Nora’s dream» (Nora, Albor) and «The innkeeper’s pages» (Tobías, the inn). Each chapter opens the day after the previous one.
+9366	🔎 The mystery of the Arxar Chalice (level 10): talk to Captain Darius, question 3 witnesses, examine 3 clues and accuse the culprit. If you fail, come back the next day.
+9367	Cliffside shopping centre
+9368	Beaches below the cliffs
+9369	Miraflores Boardwalk
+9370	Parks on the cliff top
+9371	Jorge Chávez Airport
+9372	Rímac River
+9373	San Cristóbal Hill
+9374	Lima Main Square
+9375	Plaza Mayor · founded in 1535
+9376	Jirón de la Unión
+9377	Pedestrian shopping street
+9378	San Martín Square
+9379	Downtown Lima
+9380	Kennedy Park
+9381	The park of the cats
+9382	El Olivar Grove
+9383	Adobe pyramid · year 500
+9384	Historic Centre of Lima
+9385	City of the Kings
+9386	Towers by the sea
+9387	Offices and parks
+9388	First port
+9389	EMOLIENTE
+9390	ICE CREAM
+9391	Hot herbal drink from the Lima street carts. Restores HP and mana.
+9392	Lúcuma ice cream
+9393	Lima's favourite ice cream flavour. Heals 3,000 HP.
+9394	Chicharrón sandwich
+9395	Lima breakfast with fried sweet potato and salsa criolla. Heals 5,000 HP.
+9396	Two cookies with dulce de leche and powdered sugar. Heals 1,500 HP.
+9397	Drip coffee
+9398	Peruvian jungle coffee, dripped slowly. Restores mana.
+9399	Hey, buddy! First time in Lima?
+9400	The Main Square was founded in 1535. The City of the Kings was born here.
+9401	Have you tried ceviche yet? With its tiger's milk it is finger-licking good.
+9402	Man, what traffic! I'd better walk.
+9403	In Miraflores there is a park full of cats: Kennedy Park.
+9404	Lima drizzle does not soak you, but it leaves your hair like a sponge.
+9405	At noon they change the guard at Government Palace. With a band and everything!
+9406	From the boardwalk you can see the sea and the paragliders. Awesome!
+9407	A nice hot emoliente in the morning and you are good as new.
+9408	Larcomar? Go to the Miraflores boardwalk: it is built into the cliff.
+9409	Picarones with chancaca syrup are the best.
+9410	Go Peru! That goal on Sunday was out of this world.
+9411	Cool outfit. Where are you from? Albor? Never heard of it.
+9412	The waves on the Costa Verde are great for surfing.
+9413	The Cathedral is almost five hundred years old. Earthquakes knocked it down and it was rebuilt.
+9414	The wooden balconies downtown date from the viceroyalty.
+9415	A nice cold chicha morada, please.
+9416	They say the Ventisca painted Lima from memory, because it is home. That is why it smells of sea and anticuchos.
+9417	Okay, see you! Take care, alright?
+9418	Huaca Pucllana is older than the Incas. All made of adobe!
+9419	In the Park of Love there is a statue of a couple kissing.
+9420	There is room at the back! Arequipa, Larco, Miraflores! Hop on!
+9421	Villena Bridge spans the ravine. Below, cars drive down to the beach.
+9422	Allillanchu! (hello, in Quechua). I came from Cusco to sell my weavings.
+9423	I knitted this chullo myself with alpaca wool. It is really warm.
+9424	Sulpayki (thank you, in Quechua).
+9425	Limeño
+9426	Limeña
+9427	Andean woman
+9428	Andean man
+9429	Schoolkid
+9430	Office worker
+9431	Football fan
+9432	Lima local
+9433	Welcome to Jorge Chávez. You can buy a ticket to the Peruvian Amazon or ask for a return ticket to Albor.
+9434	Airport barista
+9435	A drip coffee before your flight? It comes from the central jungle.
+9436	Square guide
+9437	Welcome to the Main Square! Ask me anything about Lima.
+9438	Palace guard
+9439	No entry. The changing of the guard is at twelve sharp.
+9440	Standing to attention. I cannot chat while on guard.
+9441	Emoliente seller
+9442	Nice hot emoliente! With flaxseed, barley and cat's claw.
+9443	Anticucho seller
+9444	Grilled heart skewers, with potato and chili.
+9445	Picarones seller
+9446	Squash and sweet potato picarones, freshly fried. With lots of syrup?
+9447	Ceviche seller
+9448	Cart ceviche, catch of the day. Nice and spicy!
+9449	Ice-cream seller
+9450	Ice cream! Lúcuma, custard apple and strawberry. Try it!
+9451	Chicha seller
+9452	Purple-corn chicha with pineapple and cinnamon.
+9453	Shoe shiner
+9454	A shoe shine? I will leave your shoes like a mirror.
+9455	Park painter
+9456	I paint Kennedy Park every day. The cats never stay still.
+9457	Cat keeper
+9458	All the neighbours look after these kitties. Pet them gently.
+9459	Paragliding pilot
+9460	Fly with me over the Costa Verde? We land on the beach.
+9461	Surf instructor
+9462	The Costa Verde waves break left. Watch the surfers!
+9463	Huaca archaeologist
+9464	The Lima people built this pyramid with millions of adobes, like books on a shelf.
+9465	Food court cook
+9466	Peruvian food, the best in the world. What can I get you?
+9467	Larcomar barista
+9468	Coffee with a sea view. It is the best of Lima at sunset.
+9469	Larcomar ice-cream seller
+9470	Lúcuma is the flavour of Lima. If you do not try it, you have not been here.
+9471	Rosa Náutica waiter
+9472	Welcome to the restaurant over the sea. Table by the window?
+9473	Lima
+9474	Hop on! Larco!
+9475	Changing of the guard
+9476	Government Palace
+9477	Pet the cat
+9478	Meow! It purrs happily.
+9479	You petted every cat in Kennedy Park! +2,000 gold
+9480	Paraglide (
+9481	Not enough gold for the flight.
+9482	Take off!
+9483	Costa Verde
+9484	Perfect landing!
+9485	Welcome to Lima!
+9486	Jorge Chávez International Airport
+9487	Flights to Albor and the Peruvian Amazon
+9488	Ticket to Peru (Lima) · 
+9489	You already have your ticket to Lima. Wait in the lounge and board at Gate 1 when the plane arrives.
+9490	You don't have enough gold. The ticket to Lima costs 
+9491	Here is your ticket to Lima, Peru! 
+9492	Have a good trip! 
+9493	Boarding open at Gate 1.
+9494	Boarding in about 
+9495	Not enough gold, friend.
+9496	Thanks, come back soon!
+9497	Shine your shoes (50 gold)
+9498	Some other day.
+9499	Done! They shine like a mirror. Take care!
+9500	Tell me about Lima
+9501	Lima, City of the Kings
+9502	North of the square is Government Palace. Every day at noon the guard changes with a marching band.

@@ -1,103 +1,93 @@
-18483	Snow and Candy
-18484	HD Sleigh
-18485	yellow flowers, crystals, and cakes
-18486	Akihabara, near STELLA☆LINK
-18487	The Missing Song
-18488	The Akihabara Rooftop
-18489	Can you hear the trains from here? I recorded one pulling out of the station. I want to try it at the start of the song.
-18490	Take one earphone. If the melody sticks, hum it back to me. That way I’ll know which part works.
-18491	You just changed the last note. I like it better that way. Next time I sing it, I’ll remember this rooftop.
-18492	Before we head down… may I kiss you?
-18493	This part I’m keeping just for us.
-18494	The Last Baguette
-18495	Akihabara Bakery
-18496	I got the last baguette! I promise I thought about sharing it from the start. Almost from the start.
-18497	You can pick which end you want. I never do that, for the record.
-18498	I came for the bread and I’m staying because you make me laugh. I can’t even think of what to say to hide it.
-18499	I have something else to share with you. Can I kiss you?
-18500	Well… let’s split the next baguette too.
-18501	A Rose Backstage
-18502	STELLA☆LINK Hall
-18503	Give me a minute before I switch off the light. It always takes a little while for the quiet to come back after a show.
-18504	I kept this blue rose. I saw it from the stage, right where you were standing. I want you to take it.
-18505	Some things come easily when I sing. I’d rather say this one softly, now that we’re alone.
-18506	If you want to as well… may I kiss you?
-18507	Thank you for staying after the last song.
-18508	No Notifications
-18509	Akihabara Footbridge
-18510	One second. I’m turning my phone to silent. I’ve been staring at the screen all day and I’m over it.
-18511	I folded this star while I waited. One point came out crooked, but you can keep it.
-18512	You know what? I haven’t checked the time since you got here. I like that this happens with you.
-18513	I… can I come a little closer and kiss you?
-18514	I think I’ll keep my phone away a little longer.
-18515	The Way Back
-18516	Come up on deck. I found a current that cuts half a day off the trip. Look here, where I folded the chart.
-18517	I marked the cove where we stopped, too. Next time we’ll bring tangerines and let the wind decide when we head back.
-18518	I always work out when we’ll arrive. Today I don’t mind if the tide makes us a little late.
-18519	Can I kiss you before I put the chart away?
-18520	All right. Hold that corner before the wind takes it.
-18521	Share a kiss
-18522	Trust 5 and affection 6
-18523	Level 160. Take the galleon from Coral Port with Marina or from Isla Brasa with the captain.
-18524	Level 140 and an oxygen tank. Talk to Mahina on Isla Brasa and choose to dive to the seabed.
-18525	Enter through the Gate of Nerea on the seabed. The city has pockets of air.
-18526	Level 200. Complete The Broken Stairway and The Airship with Mira and Celestina. The airship leaves Puerto Coral. Later, you can rebuild the Cloud Stairway from Albor.
-18527	Level 255. Complete Fenrik and Malvia’s quests and deliver 3 Nihil Essences from the Crown of the Sky. Enter through the portal west of Arxar.
-18528	Complete The Moon that Smiles in the Broken Veil. Then cross the bridge east of Albor, where Mael waits.
-18529	Albor stands over the ancient Weavers’ observatory. The story of the Canvas and the Bond begins here.
-18530	The Weavers lived on these islands. The Great Loom is in the Crown of the Sky.
-18531	After the Thread War, the Winged who left for the east tied their houses to a cloud.
-18532	An ancient kingdom beneath the waves, tied to Vael and the Kraken’s curse.
-18533	The Veil gathers broken threads and keeps memories the world forgets.
-18534	Nihil’s silence seeped through a crack in the Veil and a continent took shape there.
-18535	At the edge of the Canvas, Mael follows Ventisca’s strokes as the white threatens to erase the colour.
-18536	Bridge to the border
-18537	Find a place
-18538	Countries
-18539	Zoom in
-18540	Zoom out
-18541	Fit whole atlas
-18542	Guide to 
-18543	View areas and points
-18544	Atlas
-18545	From Dawn cross Reverse Mountain to Twin Cape. After Laboon’s promise, take the southern exit. Bellhaven requires level 620, Drum 650 and Alabasta 670.
-18546	Enter through the Gate of Nerea in the Kelp Forest.
-18547	Level 140 and an oxygen tank. Dive with Mahina on Ember Island and enter through the Gate of Nerea in the Kelp Forest.
-18548	Level 160. Take the galleon with Marina in Coral Port or Iolani on Ember Island.
-18549	Talk to Celestina in Coral Port and choose to fly to Celestia.
-18550	To enter, reach level 200 and complete The Broken Stairway and The Airship with Mira and Celestina.
-18551	Talk to Marina in Coral Port and choose to sail to Nhar. Complete Course to Nhar first.
-18552	Level 140 and 300 gold. Take Marina’s yacht from Coral Port to Ember Island.
-18553	Take Marina’s ship from Coral Port to Sahrim from level 95.
-18554	First return to Coral Port with 
-18555	Leave Nerea and use the buoy rope to return to Ember Island.
-18556	Use the buoy rope to return to Ember Island.
-18557	Talk to Blackbeard at the harbor to return to the mainland.
-18558	Talk to the pilot at Celestia’s dock to return to solid ground.
-18559	Albor Smithy
-18560	Arxar Castle
-18561	Arxar’s Mage Tower
-18562	Archipelago Harbor
-18563	You completed the main campaign. Revisit it and discover its epilogues in the Book of the Bond.
-18564	Required level: 
-18565	 (current: 
-18566	First complete 
-18567	Next story quest
-18568	Activate golden arrow
-18569	Go back to your map’s exit to pick up the route.
-18570	The queen is in the palace of Nerea.
-18571	Leave Nerea through the southern gate and defeat creatures on the seabed.
-18572	The Kraken is in the Blue Abyss. A professional tank reduces the effect of the pressure.
-18573	Enter the Forgotten Tomb on the Island of the Ruins in the Archipelago.
-18574	Take four map pieces to Doctor Selma in Arxar and solve the runes. Find the pieces by digging or on the Island of the Ruins.
-18575	Lys waits on the Isle of the Loom. Nihil is in the Crown of the Sky, after you open its temple in the previous quest.
-18576	The Canvas and the Bond
-18577	The Weavers painted the Canvas square by square and tied each life to the world with a thread of light: the Bond. Eight thousand years ago they used that power to forge the Seal that imprisons the Unbound. Seven guardians came to hold its seven shards. Today, Mira finds someone by the river in Albor with the mark of the Bond on their hand.
-18578	Albor, Arxar and the Unbound
-18579	Mira prepares you, and King Aldric asks you to recover the shards. The Seal’s power has twisted the Slime King, the Elder Ent, Gruk, Morgana, the King of Vael, the Frost Golem and Ignaroth. With all seven shards, you close the prison at Nhar again and become a guardian of the Bond.
-18580	Sahrim and the Eclipse
-18581	A shadow escaped from the Unbound before his prison closed. It called itself the Eclipse Lord. With Omar and Oruk you follow the corruption through the desert, Yarakai and the Crystal Valley. Your victory returns sunlight to Sahrim, but the mark on your hand still burns.
-18582	Ember Island, Nerea and the Forgotten Tomb
-18583	Volcanus awakens, and a pearl from his crater leads you to Nerea. The Kraken was the sunken city’s king. His map points to islands where the shards left a trace. In the Forgotten Tomb, you learn that the Pharaoh wanted to steal the power to rise again. The runes in his tomb give Mira the key to the sealed pages of her book.
-18584	Celestia and the War of the Thread
-18585	Celestina’s airship takes you to the Weavers’ five islands, where you meet Serafina and Lys. Aurel, one of the ancient Weavers, came to believe that whoever watched him from beyond the glass could choose for him. Nihil fed that doubt. Aurel cut his thread and became the Unbound. You carry the empty thread the last Weaver left for someone from beyond the glass.
+r153	Colosseum prizes
+r154	{4} tokens
+r155	Decipher the old tongue ({0}/3)
+r156	The archaeologist taught you: {1}
+r157	Online over the internet
+r158	Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.
+r159	Your room code
+r160	{1}/{2} players · {3}
+r161	Leave the room
+r162	Your friends go to
+r163	Party → Online over the internet → Join with code
+r164	and type the code. They have to choose the same region.
+r165	Leave the world
+r166	Server region (everyone has to use the same one)
+r167	Private room
+r168	Create private room
+r169	Join with code
+r170	E.g.: K7P2QX
+r171	Public worlds
+r172	World {0}
+r173	See worlds
+r174	Other players see your emotes and dances.
+r175	is marrying
+r176	in {2}. Do you want to go to the wedding?
+r177	Go to the wedding
+r178	No, thanks
+r179	Find a party
+r180	Join a party of players (max. {0}). In a party you see the same monsters in the same place, share experience and quests, and boss damage adds up.
+r181	{0}'s party
+r182	{1}/{2} players · {3} Lv.{4}
+r183	There are no open parties yet.
+r184	Create a party
+r185	Change your hairstyle, colors, body and base clothes. Your class, level and gear don't change. Price:
+r186	{0} gold
+r187	(you have {1}).
+r188	Save changes
+r189	Ascension!
+r190	You awakened as
+r191	Also: +{3}% attack, +{4}% health and +{5}% defense. Your look changes forever and other players see it.
+r192	Glory!
+r193	Attack animation
+r194	Kiss ♥
+r195	Health:
+r196	Resting ({0} min)
+r197	It stayed home with your family. What do you want to do?
+r198	Take it on an adventure
+r199	Nothing
+r200	Leave {0} at home
+r201	At home it plays with your kids and you can play with it.
+r202	{0} is at your house. Go see it to play or take it with you.
+r203	{0} Workbench
+r204	Craft blocks and furniture. Then tap the
+r205	hammer
+r206	near a town or in your house and drag them with your finger to place them. You have {1} logs · {2} stone · {3} gold.
+r207	{2} · {3} {4}+ to remove it · you have {5}
+r208	Move
+r209	Craft blocks at a workbench
+r210	{0} {1} Mastery
+r211	Current rank:
+r212	· {3} level {4}/{5}
+r213	Right now: {0}
+r214	Next rank: {0}
+r215	Requirements: {2} level {3} · {4} gold{5}
+r216	Train
+r217	You're already a Grandmaster. There's nothing left to teach you.
+r218	{0} {1}'s wardrobe
+r219	Choose what {2} wears. It changes right away, also while you walk together.
+r220	{0} Chronicles of the Bond
+r221	{1}/{2} chapters. Villagers tell a different piece each day ("What's the news today?") and Elder Mira narrates one per day.
+r222	You leave a lit candle. You feel the hand of those who came before:
+r223	+8% attack and speed for 10 minutes
+r224	Lv. {1}
+r225	"Founder of the Dawn Watchers. Found the first empty thread."
+r226	Velmira kneels beside you and looks at you.
+r227	Your body will turn to
+r228	rubber
+r229	. You gain five new techniques, and melee hits stretch your arm.
+r230	You can turn
+r231	invisible
+r232	for six seconds.
+r233	Your body can split when struck. Each incoming hit has a
+r234	chance to be dodged automatically.
+r235	Tools are
+r236	equipped in the Inventory
+r237	and used with their slot on the bottom bar: 🪓 chop, ⛏ mine and 🎣 fish. Elder Mira gives you an axe, a rod and a pickaxe.
+r238	Water: tap the 🎣 slot to cast. When it bites, tap again and
+r239	to keep the fish in the green zone.
+r240	Plant: walk up and tap
+r241	to pick it. It is used for potions and food.
+r242	{2} · Level {3}{4}
+r243	Talk to
+r244	(they have a
+r245	above their head) to begin.

@@ -1,214 +1,224 @@
-9554	There are about 120 Lima locals in everyday clothes, Andean women and men with bowler hats and chullos, schoolkids, surfers, guards and sellers of emoliente, anticuchos, picarones, ceviche, ice cream and chicha. Also cars, taxis and honking minibuses. Your friends see the same map online.
-9555	Main Square
-9556	Vía Expresa · Metropolitano
-9557	The «trench»
-9558	Higuereta Roundabout
-9559	Gamarra · La Victoria
-9560	Textile emporium
-9561	Parks and avenues
-9562	Market and neighbourhood
-9563	Surco
-9564	MARKET
-9565	CHICKEN
-9566	Central Station
-9567	Electric Train · Line 1
-9568	Bayóvar (San Juan de Lurigancho)
-9569	Board!
-9570	arrives in 
-9571	Metropolitano card
-9572	Train card
-9573	You need the card to board (it works on the Metropolitano and the Electric Train). It costs 100 gold and comes with 100 credit. Each trip costs 
-9574	Buy card (100)
-9575	Card bought · credit 100
-9576	Not enough credit: 
-9577	. Top up at the machine.
-9578	Top up 100 (100 gold)
-9579	Top up 500 (500 gold)
-9580	 seconds. Credit: 
-9581	Top up 100
-9582	Electric Train
-9583	Credit: 
-9584	STATION 
-9585	NEXT: 
-9586	towards
-9587	doors open
-9588	Next stop
-9589	Peruvian roast chicken
-9590	A quarter chicken with fries, salad and sauces. Heals 6,000 HP.
-9591	Chaufa fried rice
-9592	Chifa fried rice with egg, spring onion and soy sauce. Heals 4,500 HP.
-9593	Wonton soup
-9594	Hot chifa broth. Restores HP and mana.
-9595	Yellow soda
-9596	Ice cold, lemon verbena flavour. Heals a little.
-9597	French bread roll
-9598	Fresh bread roll from the corner shop. Heals 500 HP.
-9599	Local man
-9600	Local woman
-9601	Have you been to Gamarra? T-shirts for five soles, well, five gold.
-9602	The Metropolitano runs along the trench. At rush hour you are packed like a sardine.
-9603	Avenues leave the Higuereta Roundabout in every direction. Careful crossing!
-9604	In Comas the hills are full of little houses. At night they look like stars.
-9605	My house is still bare brick, but next year we will paint it.
-9606	The Surquillo market sells the best fruit. Ask for custard apple.
-9607	Roast chicken on Sunday with the family, that is happiness.
-9608	The chifa on the corner makes a great chaufa.
-9609	Get off at Naranjal and take a mototaxi up the hill.
-9610	Quick, quick! I am going to miss the Metropolitano.
-9611	The minibus drops me at my front door. Well, almost.
-9612	North Lima
-9613	Chicken cook
-9614	Roast chicken with fries and sauces! A quarter or a half?
-9615	Chifa cook
-9616	The wok is red hot: chaufa rice in a minute.
-9617	What will it be, neighbour? There is warm bread.
-9618	Market seller
-9619	Come and buy! Yellow potatoes, chilli and northern lime, all fresh.
-9620	Minibus owner
-9621	I need a driver. Fancy driving the minibus? You shout, you collect and you give me my cut.
-9622	Supermarket supervisor
-9623	We are short of cashiers today. If you can add up, put on the vest.
-9624	Mototaxi driver
-9625	Want to borrow my mototaxi? In Comas everyone uses one to go up the hill.
-9626	Gamarra seller
-9627	T-shirts, jeans, jackets! Wholesale and retail.
-9628	Chicken shop
-9629	Corner shop
-9630	Metropolitano · Túpac Amaru Av.
-9631	Northern branch
-9632	The hills of North Lima
-9633	Little houses all the way up
-9634	Comas square
-9635	Where the Metropolitano ends
-9636	The largest district in Peru
-9637	Naranjal and the Mega Centro
-9638	Avenues and malls
-9639	Brick, hills and mototaxis
-9640	Minibus driver
-9641	Drive the minibus around Lima: shout «hop on!» at every stop and collect the fares.
-9642	Talk to the minibus owner (stop in central Lima or in Comas) and tap the minibus. Reach every stop, press «Hop on!» so people get on and «Fare!» to collect. Some pretend to sleep: ask them again.
-9643	Gold and job experience. No power.
-9644	Comas stop
-9645	Minibus stop
-9646	The owner gives you a bigger cut
-9647	Carry locals by mototaxi around North Lima: up and down the hills.
-9648	In North Lima, next to Naranjal station, tap the mototaxi. A local tells you where to go and an arrow guides you. Arrive fast for a tip.
-9649	Locals who pay double
-9650	Supermarket cashier
-9651	Work the till at MERCAPLAZA or VERDEMÁS: add up the shopping and give change.
-9652	Go into a supermarket and tap a till. 5 customers come: pick the right total and then the right change.
-9653	Gold for every customer served right. No power.
-9654	🚐 Drive the minibus (job)
-9655	🛺 Drive the mototaxi (job)
-9656	Drive the minibus!
-9657	Drive the mototaxi!
-9658	Follow the arrow to every stop
-9659	follow the arrow
-9660	You left the job unfinished.
-9661	End of the route
-9662	You collected 
-9663	 gold. The owner keeps 30%: you take 
-9664	Thanks, buddy! 
-9665	Stop
-9666	unpaid: 
-9667	Hop on!
-9668	Fare!
-9669	Finish route
-9670	We are here
-9671	Hop on! There is room at the back!
-9672	Fare, please! Don't pretend to sleep!
-9673	Thank you, passengers!
-9674	Getting off!
-9675	Shelf stacker
-9676	Everything you need for Peruvian cooking.
-9677	Enter 
-9678	Supermarket
-9679	Rice 1 kg
-9680	Yellow potatoes
-9681	Milk
-9682	Bread
-9683	Chicken
-9684	Eggs
-9685	Soda
-9686	Oil
-9687	Sugar
-9688	Pasta
-9689	Limes
-9690	Yellow chilli
-9691	Fresh cheese
-9692	Cookies
-9693	💳 Work the till (job)
-9694	End of shift
-9695	You served 
-9696	 of 5 customers right. Pay: 
-9697	Customer 
-9698	What is the total?
-9699	«Hey, that is not right!»
-9700	Pays with S/ 
-9701	How much change do you give?
-9702	«Thanks!»
-9703	«You gave me the wrong change!»
-9704	Metropolitano and Electric Train
-9705	Shops and markets
-9706	Jobs (minibus, mototaxi, till)
-9707	Electric Train · 
-9708	Gamarra (textile emporium)
-9709	North Lima (Comas)
-9710	Metropolitano to Naranjal or Chimpu Ocllo, or Electric Train to Bayóvar.
-9711	HIGUERETA
-9712	VÍA EXPRESA
-9713	AVIACIÓN AV.
-9714	NARANJAL
-9715	BAYÓVAR
-9716	Open North Lima (Comas)
-9717	Lima: Metropolitano, Electric Train and North Lima
-9718	Lima grew east: Gamarra (textile emporium), San Borja, Surquillo with its market and Surco with the Higuereta Roundabout. There are MERCAPLAZA and VERDEMÁS supermarkets, chicken shops, chifas and corner shops.
-9719	Metropolitano: articulated buses along the Vía Expresa (the «trench»). At each station buy the card (100 gold, 100 credit; a trip costs 25), wait for the bus and board. Inside you walk around, see the next station and get off wherever you like. It goes to Naranjal and Chimpu Ocllo in North Lima.
-9720	Electric Train (Line 1): elevated above Aviación Avenue, from Cabitos to Grau and on to Bayóvar (San Juan de Lurigancho). Same card (20 per trip).
-9721	North Lima: Comas, Independencia, Los Olivos, Carabayllo and San Juan de Lurigancho, with bare-brick houses, hills full of little houses, mototaxis, the square with the COMAS letters, the Mega Centro and a market.
-9722	Jobs: minibus driver (shout «hop on!» and collect fares), mototaxi driver in North Lima and supermarket cashier. And you can now ride your mounts in Lima, North Lima and Japan.
-9723	Peru shirt (white)
-9724	Peru shirt (black)
-9725	«PERÚ» T-shirt with crest
-9726	Gamarra (Lima)
-9727	Peruvian clothes from Gamarra. Appearance only.
-9728	«Peruvian Clothes» shop
-9729	National team shirts, Peru T-shirts! For the match, for the trip, for a gift.
-9730	Street clothes seller
-9731	Ten each, ten each! Take three and I will give you a price!
-9732	Street food seller
-9733	Stuffed potato, causa, corn with cheese! Nice and hot!
-9734	Peruvian Clothes
-9735	Street seller
-9736	Peruvian Clothes · national team shirts and T-shirts
-9737	Desert and the gate of the Souls
-9738	Nuevo León · Monterrey
-9739	Saddle Hill
-9740	Yucatán · Quintana Roo
-9741	Chichén Itzá and Cancún
-9742	Jalisco · Guadalajara
-9743	Tequila and mariachi
-9744	Mexico City
-9745	The capital
-9746	Talavera and mole
-9747	Gulf port
-9748	Guerrero · Taxco and Acapulco
-9749	Silver, hills and beach
-9750	Morelos · Cuernavaca
-9751	The city of eternal spring
-9752	Colours and mezcal
-9753	Zócalo · Constitution Square
-9754	Paseo de la Reforma
-9755	The Angel of Independence
-9756	Mexico City Airport
-9757	Cobbled streets and silver
-9758	La Quebrada and the bay
-9759	Cancún · Quintana Roo
-9760	Caribbean Sea
-9761	Chichén Itzá
-9762	Yucatán · Maya city
-9763	PHARMACY
-9764	From the spit, with pineapple, onion and coriander. Heals 5,000 HP.
-9765	Chilli and cheese, wrapped in a corn husk. Heals 3,000 HP.
-9766	Elote (corn on the cob)
-9767	With mayo, cheese and chilli powder. Heals 2,000 HP.
+10092	Madrid: Cibeles with the Palace of Communications and the Bank of Spain, Gran Vía with the Metrópolis building and its winged statue, and the Great Stadium with its car park. Barcelona: Plaza de España, Venetian towers, fountains and the National Palace. Seville: Plaza de España with the canal, tiled bridges and towers; the Giralda. Also the Alhambra, Santiago, Bilbao, the Segovia aqueduct, the Pilar, Valencia, Mérida, Toledo and the La Mancha windmills.
+10093	Job: footballer (penalty shoot-out at the stadium). The stadium shop sells Spain and Mexico shirts. Food: paella, tortilla, churros with chocolate, ham, gazpacho, calamari sandwich, horchata and Galician octopus.
+10094	Shortcuts
+10095	Transformations
+10096	Wait a moment
+10097	Your usual form
+10098	Four-legged wolf
+10099	You can only have one subrace. Drink the Clean Blood Potion (Corvel) to change.
+10100	Blood ritual with Corvel in the Broken Veil. Offering: 
+10101	Choose your form. Locked ones come from the blood ritual.
+10102	Adelita · white blouse with red sash
+10103	Adelita · black ribbon skirt
+10104	Adelita · red rose in the hair
+10105	Jalisco · ribbon blouse
+10106	Jalisco · colourful full skirt
+10107	Jalisco · ribbon bow
+10108	Chiapaneca · embroidered blouse
+10109	Chiapaneca · embroidered flower skirt
+10110	Chiapaneca · flower crown
+10111	Red charro sombrero
+10112	Colourful sarape
+10113	Brown cotton trousers
+10114	Black dance shoes
+10115	Mexico shirt (calendar)
+10116	Flamenca · polka-dot bodice
+10117	Flamenca · ruffled skirt
+10118	Flamenca · red flower
+10119	Seville tablao (Spain)
+10120	Guadalajara Folk Costumes (Mexico)
+10121	Traditional clothing. Appearance only. You dance better in its country's dance with it on.
+10122	Beetle taxi
+10123	Folk Ballet
+10124	Mexican lotería
+10125	Piñata
+10126	Mototaxi
+10127	Cashier
+10128	Street vendor
+10129	Marinera
+10130	Flamenco tablao
+10131	La Tomatina
+10132	Cultural seal
+10133	+0.5% damage forever · total +
+10134	Jarabe Tapatío
+10135	Flamenco
+10136	New dance: 
+10137	streak 
+10138	The crowd is on its feet!
+10139	More practice needed…
+10140	Teacher Lupita (Folk Ballet)
+10141	Up with that footwork! In Jalisco the Jarabe Tapatío is danced with the soul. Will you get on stage?
+10142	Doña Chayo (Folk Costumes)
+10143	Adelita, Jalisco, Chiapas or charro with a sarape. You dance better in costume, dear!
+10144	Folk dancer
+10145	Ajúa! Long live Jalisco!
+10146	Don Chencho, the lotería caller
+10147	Here we go! Want to play a board?
+10148	Doña Mary (piñata party)
+10149	Hit it, hit it, hit it, don't lose your aim! Will you hit the piñata?
+10150	Doña Rosa (Gamarra wholesaler)
+10151	Want to work as a street vendor? I rent you the cart and the goods. What you sell is yours.
+10152	Teacher Milagros (marinera)
+10153	Plaza de Armas
+10154	The marinera is danced with a handkerchief, flirting and elegance. There is a contest in the square today!
+10155	Marinera dancer
+10156	Ha! Let the jarana play!
+10157	Rocío, tablao dancer
+10158	Clapping, footwork and lots of art. Dare to dance on the tablao?
+10159	Olé!
+10160	Pepe, Tomatina organiser
+10161	Tomatoes galore! Half an hour of tomato fight and then everyone to the showers. Are you in?
+10162	Folk Ballet (job: dance the Jarabe Tapatío)
+10163	Doña Chayo's Folk Costumes
+10164	Mexican lotería (event)
+10165	Piñata in Cuernavaca (event)
+10166	Marinera contest (event)
+10167	Street vendor in Gamarra (job)
+10168	Flamenco tablao (event)
+10169	La Tomatina (event)
+10170	Dance the Jarabe Tapatío on the Guadalajara stage with the Folk Ballet.
+10171	Talk to Teacher Lupita in the Guadalajara cathedral square and choose «Dance on stage». Tap the arrows when they reach the golden line. In traditional Mexican clothing you earn 50% more.
+10172	Gold and applause. Cultural seal: +0.5% damage the first time.
+10173	Guadalajara stage
+10174	Principal dancer of the ballet
+10175	Folk Ballet · Jarabe Tapatío
+10176	You are in costume: +50%! 
+10177	Traditional clothing earns 50% more. 
+10178	Stamp when the arrow reaches the golden line.
+10179	The Rooster
+10180	The Little Devil
+10181	The Lady
+10182	The Dandy
+10183	The Umbrella
+10184	The Mermaid
+10185	The Ladder
+10186	The Bottle
+10187	The Barrel
+10188	The Tree
+10189	The Melon
+10190	The Little Cap
+10191	The Pear
+10192	The Flag
+10193	The Mandolin
+10194	The Cello
+10195	The Bird
+10196	The Hand
+10197	The Boot
+10198	The Moon
+10199	The Parrot
+10200	The Heart
+10201	The Watermelon
+10202	The Drum
+10203	The Shrimp
+10204	The Arrows
+10205	The Musician
+10206	The Spider
+10207	The Star
+10208	The World
+10209	The Cactus
+10210	The Scorpion
+10211	The Rose
+10212	The Bell
+10213	The Little Jug
+10214	The Deer
+10215	The Sun
+10216	The Crown
+10217	The Canoe
+10218	The Pine
+10219	The Fish
+10220	The Palm
+10221	The Flowerpot
+10222	The Harp
+10223	The Frog
+10224	Doña Cuca
+10225	Güero
+10226	Aunt Lencha
+10227	Here we go!
+10228	Put your bean 🫘 on the card Don Chencho calls. The first to fill a row, column or diagonal wins.
+10229	That one has not been called!
+10230	Lotería
+10231	You won the board: +
+10232	Lotería!
+10233	 filled their board first. Next time!
+10234	Hit it, hit it!
+10235	Hit the piñata when it passes the centre (golden zone). Three good hits break it. You have 7 tries.
+10236	Hit!
+10237	tries 
+10238	You broke the piñata!
+10239	Candy for everyone · +
+10240	The piñata held up
+10241	Try again! Keep your aim.
+10242	Set up your cart on the Gamarra sidewalks and sell to passers-by: clothes or food, with haggling and watch out for the inspectors.
+10243	Talk to Doña Rosa in Gamarra and rent a clothes or food cart. People come to your stall: give them what they ask for and pick the price. If someone shouts «inspectors!», pack up fast. Do not leave your cart.
+10244	Gold from sales. Cultural seal: +0.5% damage the first time.
+10245	Doña Rosa, Gamarra
+10246	T-shirt
+10247	Jeans
+10248	Jacket
+10249	Cap
+10250	Socks (3 pairs)
+10251	Emoliente
+10252	Anticucho
+10253	Picarones
+10254	Stuffed potato
+10255	Corn with cheese
+10256	Hurried customer
+10257	Haggling man
+10258	Mum with her kid
+10259	Market regular
+10260	The stall goes on the Gamarra sidewalks.
+10261	Renting the cart costs 50 gold.
+10262	T-shirts, jeans, jackets!
+10263	Hot emoliente!
+10264	Serve 8 customers. Do not leave your cart.
+10265	Stall 
+10266	Pack up!
+10267	You left the stall alone. Doña Rosa took the cart back!
+10268	End of the day in Gamarra
+10269	You sold to 
+10270	 of 8 customers. You earned 
+10271	Great!
+10272	You packed up in time! The inspectors walked past.
+10273	Do you have 
+10274	 How much will you let it go for?
+10275	 Quick, my bus is leaving!
+10276	«That is not what I asked for…» and they left.
+10277	Fair price · 
+10278	Discount · 
+10279	Tourist price · 
+10280	How much?
+10281	Price in soles (each stall sol is worth real gold).
+10282	«Way too expensive!» and they left.
+10283	«Cheaper at the next stall…»
+10284	«Thanks!» 
+10285	The inspectors caught you! You lose 
+10286	Inspectors!
+10287	Tap «Pack up» fast!
+10288	Marinera contest
+10289	Wave the handkerchief with elegance: tap the arrows when they reach the golden line.
+10290	You won the marinera contest! +
+10291	You need 60% to win the contest. +
+10292	In flamenca dress: +50%! 
+10293	Clapping and footwork to the beat: tap when they reach the golden line.
+10294	Olé! You won the tablao's applause. +
+10295	You need 60% for the tablao seal. +
+10296	La Tomatina!
+10297	Tap people when they pop up to throw a tomato. 30 seconds.
+10298	End of La Tomatina
+10299	 tomato hits · +
+10300	(15 for the seal)
+10301	Dance on stage (job)
+10302	Play a lotería board
+10303	Hit the piñata
+10304	End the day
+10305	Rent a food cart (50 gold)
+10306	Rent a clothes stall (50 gold)
+10307	Enter the marinera contest
+10308	Get on the tablao
+10309	To La Tomatina!
+10310	Festivals and jobs (Mexico, Peru, Spain)
+10311	Cultural seals: the first time you work a job in Mexico, Peru or Spain, or win one of their events, you get +0.5% damage forever (not in duels). You have 
+10312	Mexico: Folk Ballet in the Guadalajara cathedral square (job, Jarabe Tapatío dance; in traditional clothing you earn 50% more). Doña Chayo's Folk Costumes: Adelita, Jalisco, Chiapaneca, charro with sarape and the calendar shirt. Lotería with Don Chencho in the Zócalo. Piñata with Doña Mary in Cuernavaca.
+10313	Peru: street vendor in Gamarra (job): rent a clothes stall or food cart from Doña Rosa, serve 8 customers, haggle and pack up when the inspectors come. Marinera contest in the Plaza de Armas (Marinera dance).
+10314	Spain: flamenco tablao in Seville's Plaza de España (Flamenco dance, flamenca dress for sale) and La Tomatina in Valencia.
+10315	Seville tablao

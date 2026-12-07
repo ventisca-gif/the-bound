@@ -1,177 +1,205 @@
-4899	Cauldron Hag
-4900	Mist Wraith
-4901	Spectral Warg
-4902	Knight of the Blue Roses
-4903	Drowned Librarian
-4904	Giant Skull Moth
-4905	Ossaryn, King of the Blue Roses
-4906	The King points at you…
-4907	"You." Get out of the circle
-4908	Blue roses bloom around you
-4909	The crown shines
-4910	His knights rise
-4911	Hollow Tower Woods
-4912	fades…
-4913	AWOOO!
-4914	ROSE SHIELD!
-4915	PASSES THROUGH
-4916	thorns
-4917	Half-Wolf
-4918	Wolf Form
-4919	Wolf ears and tail with the fur color you choose. +6% speed and +4% crit. Transformed: four-legged wolf, +22% attack and +18% speed, −10% defense.
-4920	Half-Ghost
-4921	Spectral Form
-4922	Pale skin and ice eyes. +6% dodge. Transformed: white and see-through with your outfit and class, you float without legs, +20% dodge and +12% attack.
-4923	Half-Vampire
-4924	Vampire Form
-4925	Fangs, red eyes and a cape. 3% life steal. Transformed: bat wings, 8% life steal, +15% attack (25% at night) and +10% speed.
-4926	Claw Rake
-4927	Three claws ahead: {m}% damage and bleeding.
-4928	Howl
-4929	You howl at the moon: {m}% damage around you, stun 1 s and your party gets +20% attack for 10 s.
-4930	Feral Pounce
-4931	You pounce on the enemy: {m}% area damage.
-4932	Lunar Frenzy
-4933	10 s: +30% attack, +30% attack speed and 6% life steal.
-4934	Chilling Touch
-4935	Three icy souls that pierce: {m}% each and slow.
-4936	Phase Through
-4937	You pass through enemies untouched: {m}% damage and 1.2 s untouchable.
-4938	Possess
-4939	You slip into an enemy (not a boss): it fights for you for 12 s and when you leave you tear out 30% of its life.
-4940	Wail
-4941	A cry from beyond: {m}% damage around you and enemies flee in terror for 2 s.
-4942	Blood Grip
-4943	You grab an enemy (or a player with PvP on) and drink their blood for 2.5 s: {m}% every half second and you heal half of it. Enemies cannot move while you hold them.
-4944	Bat Swarm
-4945	You burst into bats: 6 hits of {m}% that steal life.
-4946	Night Flight
-4947	You fly for 6 s: +45% speed and +40% dodge.
-4948	Bloodthirst
-4949	For 3 s you drink from everything around you: {m}% every half second and heal half of it.
-4950	Hybrid Form
-4951	Tap 
-4952	 again: four-legged wolf
-4953	 again to change back
-4954	Change back
-4955	: skills at rank 
-4956	No one to possess nearby
-4957	POSSESSED!
-4958	No prey nearby
-4959	Soul torn out!
-4960	Clean Blood Potion
-4961	Removes your subrace (wolf, ghost or vampire) and you are just yourself again.
-4962	Cauldron Brew
-4963	10 min: +10% experience and +5% attack.
-4964	You have no subrace
-4965	Clean blood
-4966	Ya no eres 
-4967	You are no longer 
-4968	Corvel wants 6 Withered Blue Roses from the Knights of the Blue Roses to prepare the blood ritual.
-4969	Bring 6 Withered Blue Roses
-4970	Do you want to be more than human? Wolf, shade or night: the Veil lets you choose once.
-4971	Bring me 6 roses from the king's garden. His knights wear them on their chests.
-4972	Knights of the Blue Roses: Hollow Tower Woods.
-4973	Good. Now choose your blood (talk to me again).
-4974	The King Beneath the Roses
-4975	Defeat Ossaryn, King of the Blue Roses, in his garden south of the tower.
-4976	The bone king points his finger and stars fall. When he points at you, step aside.
-4977	Blue rose garden, south of the tower.
-4978	The roses close. At last I can read in peace.
-4979	Wet Pages
-4980	Ilvaine needs 8 Abyssal Inks to rewrite her grimoire. Drowned Librarians and Mist Wraiths carry them.
-4981	Bring 8 Abyssal Inks
-4982	Your eyes are wide open for being here. I like it.
-4983	Bring me ink and I will teach you to write on the world with it.
-4984	Drowned Librarians (Cathedral) and Mist Wraiths.
-4985	Now I can teach you spells. The first one is a gift.
-4986	For the Cauldron
-4987	Grizzla wants 5 Witch-Toad Slimes and 3 Lunar Bloods for her brew.
-4988	5 Witch-Toad Slimes
-4989	3 Lunar Bloods
-4990	Ingredients, ingredients! Toad slime and moon blood. Will you bring them, dearie?
-4991	Toad Warlocks (Swamp) and Skull Moths (Swamp).
-4992	It boils green! Here, your first brews. Come back for more.
-4993	You learn the Eye of the Abyss spell (🔮 button)
-4994	Crown of Blue Roses
-4995	Third Eye Mark and black lips
-4996	Ilvaine (3 trust hearts)
-4997	crystals, rare potions and old books
-4998	Flooded Library (Broken Veil)
-4999	Blood ritual (choose subrace)
-5000	Change fur color
-5001	Spectral pets
-5002	La sangre limpia no sale barata.
-5003	Clean blood does not come cheap.
-5004	Grizzla boiled it for three nights. Drink it if you regret it: you will be just yourself again.
-5005	Buy Cauldron Brew
-5006	No gold, no bubbles!
-5007	Spells
-5008	Reading of the Eye
-5009	Will you teach me your mark?
-5010	Close your eyes. Like that… Now you see a little like me. And the lips, black: so nothing slips out.
-5011	Blood ritual
-5012	You can only have one. The Clean Blood Potion removes it.
-5013	Skills: 
-5014	Offering: 
-5015	Choose
-5016	You are missing the offering
-5017	 at the top to transform
-5018	Fur color
-5019	Swamp souls that stayed behind. Each costs 
-5020	gold and 
-5021	Already yours
-5022	Adopt
-5023	Not enough gold or essence
-5024	The Eye sees gold on your path: +15% gold for 30 min.
-5025	The Eye sees others' blood: +8% attack for 30 min.
-5026	The Eye sees you will learn something today: +12% experience for 30 min.
-5027	The Eye already looked at you today. If it looks twice, it falls in love. Come back tomorrow.
-5028	Eye of the Abyss
-5029	A huge eye opens over the enemy and stares: 500% damage and stun 1.5 s.
-5030	Floating Candles
-5031	Three candles orbit you for 10 s and shoot flames (60% each).
-5032	Ink Tide
-5033	A wave of black ink rolls forward: 280% damage, pushes and slows.
-5034	Cutting Pages
-5035	Ten pages spin out of the grimoire: 120% each and pierce.
-5036	Ilvaine's spells
-5037	Cast them with the 🔮 button (top). One equipped at a time.
-5038	Not enough gold or materials
-5039	Learn spells from Ilvaine (Flooded Library, Broken Veil)
-5040	Spells do not work in duels
-5041	Ilvaine's spell
-5042	Open the Broken Veil portal
-5043	Level 250 or higher.
-5044	Talk to Fenrik, the Old Wolf (southwest of the world).
-5045	Talk to the witch Malvia (near the Gray Swamp, to the west).
-5046	Bring 3 Nihil Essences to Malvia (dropped in the Crown of the Sky, in Celestia).
-5047	The portal is west of the Arxar Citadel. Enter at level 255.
-5048	The Swamp islet
-5049	In the Swamp of Lost Souls there is an islet with chests in the water, to the west.
-5050	La luz no deja ver algunas cosas.
-5051	The light hides some things.
-5052	Tap the lantern button to turn it off and look at the water.
-5053	With the lantern off, spectral bridges appear to the islet. The chests only open in the dark.
-5054	The illusions of the Forest of Whispers
-5055	A circle of illusions protects Varkhul. There are 3 steles and 4 pedestals.
-5056	The steles say which step comes first.
-5057	Read the three steles and touch the pedestals in the order they say. If you fail, a Mimic with your face appears.
-5058	Order: 
-5059	The Cathedral gate
-5060	The King of Bells is behind a gate.
-5061	Three green fires open the way.
-5062	Light the 3 altars of the Cathedral of the Eclipse (deacons appear each time).
-5063	The last bell
-5064	After defeating the Hollow Bishop, talk to Oren by the portal.
-5065	You can ring it or break it. The villagers will remember and it changes the ending.
-5066	Veil Corruption
-5067	It rises by itself while you are in the Veil (faster with the lantern off). Check the counter at the top.
-5068	30%: the world changes and corrupted enemies appear (they drop Corrupted Essence).
-5069	60%: purple walls open in the Forest (secret grove to the northeast), you learn the Veil Scream by tapping the counter and some characters tell you secrets.
-5070	Oren purifies it for free if you go too far.
-5071	Bosses with memory
-5072	If you beat a Veil boss almost only with skills (or almost only with basic attacks), next time it resists that damage by 30%.
-5073	Mix it up: combine skills and basic hits and it remembers nothing. Each strategy gives a different reward.
-5074	Blood moon
-5075	During the blood moon event, at night, Veil bosses come out Bloody: stronger and with more loot.
+5329	An answer is a door. A riddle is a door that asks who you are before it opens.
+5330	There are riddle stones on every island. Every day they change their question. Stones get bored too.
+5331	Sage Thales
+5332	Librarian
+5333	Lumen's library has a book for every question someone did not dare to ask.
+5334	Oracle apprentice
+5335	I am half harpy, half sage. The sage half says not to touch anything. The other half already has.
+5336	rings, gems and hearty food
+5337	flowers, herbs and potions
+5338	crystals, relics and clear nights
+5339	everything shiny and cakes
+5340	Aurelia (Sky Isles)
+5341	Cefira (Sky Isles)
+5342	Sky Isles
+5343	It’s lovely being with you ♥
+5344	I care about you so much ♥
+5345	You made me smile ♥
+5346	Affectionate kiss ♥
+5347	Affectionate kiss
+5348	Love 8 and Trust 6
+5349	Not yet…
+5350	The more you take, the bigger I get. What am I?
+5351	I have wings but am no bird; feathers but I do not fly. What am I?
+5352	A pillow
+5353	A windmill
+5354	A sleeping angel
+5355	It flies without wings, cries without eyes. What is it?
+5356	The wind
+5357	A sad harpy
+5358	Everyone treads on me, I tread on no one. Everyone asks for me, I ask for no one.
+5359	The floor
+5360	The road
+5361	The rug
+5362	Say my name and I disappear. What am I?
+5363	It has teeth but does not eat, a head but is no man.
+5364	Garlic
+5365	A key
+5366	The drier it is, the wetter it gets. What is it?
+5367	Sand
+5368	A sponge
+5369	It shines by day and hides at night; look for it in the sky, it never answers.
+5370	The moon
+5371	A star
+5372	You break me without touching or seeing me. What am I?
+5373	A promise
+5374	A mirror
+5375	I go up and down without moving.
+5376	The stairs
+5377	The tide
+5378	A balloon
+5379	It has eyes but cannot see, water but does not drink.
+5380	A potato
+5381	A well
+5382	A fish
+5383	A hundred sisters in one house, all with the same face, none speaks.
+5384	A book's pages
+5385	Pomegranate seeds
+5386	Teeth
+5387	Born in the sky, lives on land, dies in the sea.
+5388	A river
+5389	A feather
+5390	What is it that the bigger it gets, the less you see?
+5391	Darkness
+5392	A wall
+5393	Riddle solved today
+5394	Riddle stone
+5395	Come back tomorrow: the stone changes its question every day
+5396	If you fail, the stone goes quiet until tomorrow.
+5397	Correct! The stone glows. +gold, +3 Celestite, +experience
+5398	The stone dims. Tomorrow it will ask something else.
+5399	You already passed the trial today
+5400	Memorize
+5401	Round
+5402	Touch the crystals in the same order
+5403	Touch the crystal
+5404	Memory crystal
+5405	Talk to Oracle Vespera to start the trial
+5406	Not that one. The Oracle sighs: "Another time."
+5407	Trial passed!
+5408	The Oracle smiles at you
+5409	Angel Race
+5410	Race through the rings of Aurelia against the fastest angels in the sky.
+5411	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps. The better you place, the more experience.
+5412	More speed, dodge and gold; racing wings and titles.
+5413	Master Zephyr · Aurelia
+5414	Move 4% faster in the sky
+5415	+5% gold from enemies
+5416	Move 6% faster in the sky
+5417	+8% race speed and double prize
+5418	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps.
+5419	More speed, dodge and gold.
+5420	Angel Race!
+5421	Fly through the golden rings · 2 laps
+5422	Race abandoned
+5423	First place!
+5424	Place {0}
+5425	Lap
+5426	Daily aim and reflex events at the Aurelia stadium. Gold, silver and bronze medals.
+5427	Talk to Referee Olympia in Aurelia. "Celestial Shot": break the targets that appear (30 s). "Feather Rain": stand under falling feathers (gold ones are worth 3).
+5428	Attack, crit, HP and extra experience; medals.
+5429	Referee Olympia · Aurelia
+5430	+4% HP and defence
+5431	Talk to Referee Olympia in Aurelia: "Celestial Shot" and "Feather Rain".
+5432	Celestial target
+5433	You already did that event today. Come back tomorrow!
+5434	Celestial Shot
+5435	Feather Rain
+5436	Get ready!
+5437	Gold medal!
+5438	Silver medal
+5439	Bronze medal
+5440	No medal
+5441	Points
+5442	Olympics: Feather Rain
+5443	Olympics: Celestial Shot
+5444	Your Angelic Olympics medals.
+5445	Memory trial
+5446	A town on the Sky Isles. Take the airship (engineer in Puerto Coral, level 200) and fly there.
+5447	Red Bikini
+5448	Blue Bikini
+5449	Flower Bikini
+5450	Black Bikini
+5451	White Bikini
+5452	Ailani · Emerald Port
+5453	The surfer
+5454	The sea here does not forgive, but it does not hold grudges either. If it throws you, tomorrow it welcomes you back.
+5455	Kai says I surf better than him. Kai is a terrible liar.
+5456	Port painter
+5457	I paint what I see and what I am told. What I am told sells better.
+5458	Galleon tourists buy paintings of almost anything. Once I sold a painting of a rock for a thousand coins.
+5459	Beachwear
+5460	You will boil in that armour. Try something with more… breeze.
+5461	Necklace weaver
+5462	The best pearls are not in shore oysters: they are down on the Seabed, inside the giant clams.
+5463	One golden pearl brings luck. Three make a necklace. A thousand bring trouble.
+5464	Surf master
+5465	You do not tame a wave. You convince it. You show it you will go wherever it goes, and it lets you ride.
+5466	Storyteller
+5467	Before the five islands there was only one: Ixtal, the Kingdom of the Sun. Its king wanted night never to fall… and the sea swallowed it to give it shade.
+5468	South of the port the tip of the temple peeks out. They say four stone guardians are looking where they should not.
+5469	Grandpa Mano
+5470	Oldest in the port
+5471	My grandfather went down to Ixtal once. He came back with gold in his pockets and no wish to talk. He only repeated: "the sun rises, the sea sleeps, the day dies, the star does not move".
+5472	Emerald Port was a fishing village. Now heroes, tourists and odd sky folk come. I like it.
+5473	If you are drowning, whistle. If you cannot whistle, drown louder, I will hear you.
+5474	fresh fish, home cooking and cakes
+5475	colours: gems, flowers and fabrics
+5476	Emerald Port (Archipelago)
+5477	Emerald Port
+5478	The heart of the Archipelago
+5479	Saved to your cosmetics wardrobe.
+5480	Surfing
+5481	Ride the Archipelago waves on your board: tricks, combos and great waves.
+5482	Talk to Kai in Emerald Port and choose "Surf". Press "Trick!" when the marker is in the green zone. Three wipeouts and it ends.
+5483	Talk to Kai in Emerald Port and choose "Surf".
+5484	Sea speed, HP, dodge, gold and a wider green zone.
+5485	Kai · Emerald Port
+5486	Sail and swim 5% faster
+5487	+4% gold from enemies
+5488	Sail and swim 8% faster
+5489	Trick!
+5490	Into the water!
+5491	Press "Trick!" in the green zone
+5492	Wipeout!
+5493	Surf session
+5494	Best
+5495	Art
+5496	Paint pixel art and sell it in your gallery. Tourists buy while you play.
+5497	At the Emerald Port gallery (or talking to Noa) choose "Paint a picture". Draw anything on the grid, name it and save it. Then put it on sale in "My gallery": it sells over time.
+5498	At the Emerald Port gallery choose "Paint a picture", then sell it in "My gallery".
+5499	Passive gold, pricier paintings, faster sales, experience and crit.
+5500	Gallery · Emerald Port
+5501	10 more paintings on sale
+5502	Your gallery is full (40). Sell or discard one.
+5503	Paint a picture
+5504	Pen
+5505	Fill
+5506	Erase
+5507	Clear
+5508	Painting name
+5509	Sunset at the port
+5510	Save to my gallery
+5511	Paint a bit more (at least 20 cells).
+5512	Untitled
+5513	"{0}" saved to your gallery · value {1} gold
+5514	My gallery
+5515	Paintings on sale sell by themselves over time (even when you are away). On sale
+5516	Sold
+5517	Withdraw
+5518	You have not painted anything yet.
+5519	No more room on sale
+5520	A tourist bought "{0}" for {1} gold 🖼
+5521	Enter the gallery
+5522	Surf
+5523	Turn the statue
+5524	The statues already face the right way
+5525	The temple opens!
+5526	Ixtal, the Lost City
+5527	Read the tablet
+5528	Tablet of Ixtal
+5529	"Four guardians watch over the Sun King's sleep. The first looks where the sun rises. The second, where the sea sleeps. The third, where the day dies. The fourth, at the star that does not move."
+5530	Statues are counted left to right. Touch them to turn them.
+5531	Enter Ixtal
+5532	Sealed temple
+5533	A huge stone blocks the entrance. Perhaps the statues have something to do with it…

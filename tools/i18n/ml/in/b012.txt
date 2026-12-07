@@ -1,235 +1,260 @@
-2196	The island's Fishing Tournament is legendary. Do you dare?
-2197	The best fish swim in the lava… if you have the right rod.
-2198	Diver
-2199	Look for the bubbles in the water: there are pearls and treasures there.
-2200	Under the sea there are sunken ships full of gold.
-2201	Dr. Igneo
-2202	Volcanologist
-2203	The volcano wakes up every few minutes. Watch out for the lava rocks!
-2204	They say a fire titan sleeps by the crater.
-2205	Hot Springs
-2206	A bath in the hot springs heals any wound.
-2207	Tourist
-2208	Yacht passenger
-2209	What a wonderful cruise!
-2210	From the deck you can see the volcano smoking.
-2211	Look, dolphins!
-2212	Crew
-2213	All good on deck!
-2214	Surfer
-2215	The island's waves are the best in the world!
-2216	There's a dance by the fire tonight.
-2217	The sailfish is as fast as lightning.
-2218	Coconut seller
-2219	A fresh coconut?
-2220	I saw a dolphin jump!
-2221	Someday I'll go down into the crater!
-2222	Grandpa Akamu
-2223	Elder
-2224	When I was young, the volcano was asleep.
-2225	Fire Festival
-2226	Ember Port dances around the bonfires in honor of the volcano.
-2227	Take the yacht to Ember Island (300 gold)
-2228	Ember Island is too dangerous. Come back when you're level 140.
-2229	The fare costs 300 gold.
-2230	Return to Coral Port on the yacht
-2231	Fishing Tournament
-2232	Bathe in the hot springs
-2233	Buy Fireproof Rod (lava fishing)
-2234	You already have one. Fish carefully in the lava!
-2235	It costs 45,000 gold. Fireproof material is very expensive.
-2236	With this rod you can fish in the lava lakes. Don't touch the fire!
-2237	You already took part today. Come back tomorrow!
-2238	Bring me 4 different fish from the island (from the sea or the lava). You have 
-2239	Amazing catch! You win the tournament: 20,000 gold and a Black Pearl.
-2240	Relaxed! +10% defense and +5% attack for 10 min
-2241	Health and mana restored
-2242	You've arrived at Ember Island on the yacht «Southern Star»
-2243	The volcano is erupting!
-2244	Dodge the lava rocks
-2245	Dive
-2246	Hot springs
-2247	Train Card
-2248	Rechargeable card to travel by train. Each trip costs 100 credit.
-2249	North Station
-2250	Crystal Station
-2251	West Station
-2252	Jungle Station
-2253	Ember Station
-2254	Forest Station
-2255	Albor Station
-2256	Coast Station
-2257	Sahrim Station
-2258	Yarakai Station
-2259	You got hit by the train! Don't stand on the tracks.
-2260	Traveler
-2261	Once I fell asleep and went around the whole world three times on this train.
-2262	Trader
-2263	I carry spices from Sahrim to Arxar. The train is faster than any caravan.
-2264	Grandma
-2265	When I was a girl, the steam train was the big novelty. It still excites me!
-2266	Student
-2267	I'm going to the Mages' Tower. I read on the train, it's very quiet.
-2268	Adventurer
-2269	From the window I saw the Frost Golem. Huge!
-2270	Crossing the sea by train over the bridge is beautiful at sunset.
-2271	Did you know the train crosses all of Ember Island? You can see the volcano.
-2272	Retired conductor
-2273	Never stand on the tracks. The train doesn't stop for anyone.
-2274	Passenger
-2275	I'm waiting for the next train.
-2276	Ticket clerk
-2277	Kingdom Railway
-2278	Welcome to the railway! The card costs 500 gold and each trip 100 credit.
-2279	For your safety, don't walk on the tracks.
-2280	Buy Train Card (500 gold)
-2281	Here's your card! I'm giving you 100 credit for your first trip.
-2282	Top up {0} (credit: {1})
-2283	Topped up. Credit: 
-2284	. Each trip costs 100.
-2285	The train has arrived at 
-2286	. Press Action to board.
-2287	Board the train
-2288	You need a Train Card. Buy it at the ticket office (500 gold).
-2289	Not enough credit. Top up your card at the ticket office.
-2290	<h2>{0} {1}</h2><p class="hint">Train {2} · Credit: {3} · Trip: 100</p><div class="slist">{4}</div><div class="row"><button class="btn" id="mclose">Cancel</button></div>
-2291	steam
-2292	diesel
-2293	The train has already left…
-2294	You boarded the train to 
-2295	<b>On the train</b><span>Destination: {0}</span><div class="row"><button class="btn sm" id="rideNext">Get off at the next stop</button><button class="btn sm gold" id="rideSkip">Arrive now</button></div>
-2296	You'll get off at 
-2297	Driver Ramón
-2298	Train driver
-2299	Welcome to the cab! From here you can see the whole kingdom.
-2300	Thirty years driving this train and I never get tired of the scenery.
-2301	Steward
-2302	On-board service
-2303	Would you like something to eat? We have the best menu on rails!
-2304	Next stop in a few minutes, sir.
-2305	Stewardess
-2306	Today's cake is delicious!
-2307	If you sit by the window you'll see the whole kingdom go by.
-2308	Receptionist
-2309	Yacht «Southern Star»
-2310	Welcome aboard. The cabins are on this deck.
-2311	The restaurant is upstairs, and on the third deck we have a pool.
-2312	Chef Marcel
-2313	Yacht restaurant
-2314	High-seas cuisine! Try the catch of the day.
-2315	Lifeguard
-2316	Pool deck
-2317	No running by the pool!
-2318	First Officer Tomé
-2319	Bridge
-2320	Steady course, calm sea. The captain would be proud.
-2321	Through the telescope you can see the Ember volcano.
-2322	Order food
-2323	<h2>{0} On-board menu</h2><div class="slist">{1}</div><div class="row"><button class="btn" id="mclose">Thank you</button></div>
-2324	<div class="srow">{0}<div class="sn"><b>{1}</b><small>+{2}% attack 3 min · heals {3}</small></div><button class="btn sm gold" data-food="{4}" data-pr="{5}">{6} {7}</button></div>
-2325	Stopped at 
-2326	What's the next stop?
-2327	We're at 
-2328	. We leave in 
-2329	 seconds.
-2330	Next stop: 
-2331	. We arrive in about 
-2332	Blow the whistle
-2333	Choo choo! Hehe, everyone loves it.
-2334	When do we arrive?
-2335	We're docked at 
-2336	. We set sail in 
-2337	We're sailing to 
-2338	. We'll arrive in 
-2339	We'll let you know when we reach 
-2340	Enjoy the trip
-2341	We've arrived at 
-2342	Get off through any door of the carriage
-2343	Stop: 
-2344	The doors are closed: the train is moving
-2345	<h2>{0} {1}</h2><p class="hint">Train {2} · Credit: {3} · Trip: 100. Inside you can walk through the carriages, sit down, order food and talk to the driver. We'll let you know when we arrive.</p><div class="slist">{4}</div><div class="row"><button class="btn" id="mclose">Cancel</button></div>
-2346	Steam train
-2347	Diesel train
-2348	 · doors open
-2349	<small>Your destination: {0}</small>
-2350	<b>Yacht «Southern Star»</b><span>{0}</span>
-2351	Docked at 
-2352	 · get off by the gangway (deck 1)
-2353	Sailing to 
-2354	Deck 1 · Reception and cabins
-2355	Deck 2 · Restaurant and bar
-2356	Deck 3 · Pool
-2357	Deck 4 · Bridge
-2358	Welcome aboard the «Southern Star». Explore the 4 decks.
-2359	Get off by the gangway on deck 1
-2360	We set sail for 
-2361	We're on the high seas: the gangway is closed
-2362	Taken
-2363	Go up
-2364	Go down
-2365	Look
-2366	That seat is taken
-2367	You see 
-2368	 from the port
-2369	In the distance you can see 
-2370	The volcano smokes on the horizon
-2371	The sails of Coral Port shine in the sun
-2372	Board the yacht (300 gold)
-2373	Yacht «Southern Star»: 
-2374	docked at 
-2375	 · arrives in 
-2376	The yacht hasn't arrived yet. Wait at the dock, you'll see it coming from far away.
-2377	Ember Island is dangerous: come back when you're level 140.
-2378	Basic tank
-2379	60 s of oxygen
-2380	Reinforced tank
-2381	150 s of oxygen
-2382	Professional tank
-2383	300 s · withstands the abyss pressure
-2384	Abyssal rebreather
-2385	720 s · withstands the abyss pressure
-2386	Rubber fins
-2387	You swim 25% faster
-2388	Carbon fins
-2389	You swim 50% faster
-2390	Underwater lantern
-2391	Lights up the deep areas
-2392	Abyssal spotlight
-2393	A big light for the abyss
-2394	Wooden harpoon
-2395	Shoots harpoons (60% attack)
-2396	Steel harpoon
-2397	Shoots harpoons (100% attack)
-2398	Harpoon gun
-2399	160% attack · pierces enemies
-2400	Coral Trident
-2401	3 harpoons of 240% · pierce
-2402	Oxygen
-2403	Fins
-2404	Light
-2405	Harpoon
-2406	Seahorse
-2407	Bluefin Tuna
-2408	Abyssal Anglerfish
-2409	Shark Tooth
-2410	Octopus Ink
-2411	Kraken Eye
-2412	Pink Jellyfish
-2413	Lionfish
-2414	Reef Shark
-2415	Giant Octopus
-2416	Green Moray
-2417	Giant Grouper
-2418	Giant Crab
-2419	Abyssal Jellyfish
-2420	Hammerhead Shark
-2421	Abyssal Manta Ray
-2422	Kraken, Lord of the Abyss
-2423	Coral Reef
-2424	Kelp Forest
-2425	Blue Abyss
-2426	 · pressure!
-2427	The abyss pressure empties your tank 3 times faster. You need a professional tank.
-2428	You ran out of oxygen…
-2429	Low oxygen! Find a bubble vent or swim up to the surface.
-2430	You need an oxygen tank. Buy it at Nalu's diving shop.
+2511	Captain Marina has found her port!
+2512	Wedding of 
+2513	Square of 
+2514	Today we gather to unite 
+2515	I promise to take care of you on every adventure.
+2516	I promise to love you even if you come back late from the dungeons.
+2517	With you, any road is my home.
+2518	I promise to always protect you.
+2519	I promise to come home after every battle.
+2520	You're my greatest treasure.
+2521	The rings!
+2522	You may now kiss!
+2523	You're married now! 
+2524	 will live with you. New wedding gifts in Decorate house.
+2525	I'll wait for you at home, my love! ♥
+2526	 is marrying 
+2527	! Go to the square.
+2528	You attended the wedding of 
+2529	. They give you cake and a bouquet!
+2530	Wedding flower arch
+2531	Vase of roses
+2532	Table with wedding cake
+2533	Wedding portrait
+2534	Flower planter
+2535	Magic picture box
+2536	Bridal marble
+2537	Pink parquet
+2538	Garden lawn
+2539	Royal tiles
+2540	Stone
+2541	Pink wallpaper
+2542	Cream wallpaper
+2543	Fine wood
+2544	Royal blue
+2545	Garden green
+2546	Floor
+2548	Thief
+2549	Stolen sack
+2550	Thieves in 
+2551	Some thieves are looting the shops and houses. Catch them before they flee: if they escape, the shops stay empty for a few days and they can empty your house chest.
+2552	The thieves looted 
+2553	! It will have no stock for 2 days.
+2554	the shop
+2555	the smithy
+2556	the alchemist
+2557	the inn
+2558	a business
+2559	You won't catch me!
+2560	Run, run!
+2561	This is mine now!
+2562	Ha, ha!
+2563	You got back what they stole from you! (
+2564	 items)
+2565	You caught all the thieves of 
+2566	! The merchants thank you.
+2567	The thieves fled from 
+2568	 with everything: its shops are empty until they restock.
+2569	They broke into your house in 
+2570	 and took 
+2571	 items from the chest! Catch a thief with a sack to get them back.
+2573	Another round for everyone!
+2574	Did you hear about the dragon in the north?
+2575	I'm getting up early tomorrow… well, one more.
+2576	They say there's a kraken in the abyss.
+2577	This cider is the best in the kingdom.
+2578	To the heroes!
+2579	My wife is waiting for me… let her wait!
+2580	The smithy prices are sky-high.
+2581	A game of dice?
+2582	The Blood Moon gives me the chills.
+2583	Regular
+2584	Drinker
+2585	Minstrel
+2586	At the tavern
+2587	Dark ale
+2588	Strength +6%
+2589	Apple cider
+2590	Speed +6%
+2591	Red wine
+2592	Crit and attack
+2593	Heroes' mead
+2594	A bit of everything
+2595	Hot milk with honey
+2596	Defense +6% (non-alcoholic)
+2597	Closed: 
+2598	 went to the tavern. Opens at 6:00.
+2599	Buy a round (40 gold)
+2600	No money, no round, friend.
+2601	Cheers! I'm off work now, I open tomorrow at six!
+2602	Thanks! You're my best customer.
+2603	I'll remember this when you come shopping… maybe I'll give you a discount!
+2604	What happened here?
+2605	Some thieves took everything… It'll take me a couple of days to restock.
+2606	They left my shelves empty. If you see them, catch them!
+2607	Order a drink
+2609	Cheers! 
+2610	Ugh… everything's spinning
+2611	Crown of Arxar
+2612	the Crown
+2613	Recruit
+2614	Soldier
+2615	Sergeant
+2616	Lieutenant
+2617	Captain
+2618	Knight of the Realm
+2619	Sultanate of the Sun
+2620	the Sultanate
+2621	Apprentice
+2622	Rider
+2623	Falcon
+2624	Vizier
+2625	Sword of the Sun
+2626	Enemy
+2627	Friend
+2628	In 
+2629	 you're now considered: 
+2630	New rank: 
+2631	Rank reward: 
+2632	 gold · discount at the shops of 
+2633	The shop was wrecked by the invasion. Come back when it's repaired.
+2634	«We don't sell to criminals! Pay your fine to the guards.»
+2635	Royal Herald
+2636	For the Crown! The king seeks brave souls.
+2637	The Sultanate of the Sun covets our lands.
+2638	Herald of the Sun
+2639	The sun shines for those who serve it.
+2640	The Crown of Arxar thinks it owns the world.
+2641	Town guard
+2642	All quiet around here.
+2643	Clear the roads
+2644	 enemies of your level anywhere.
+2645	Justice of the realm
+2646	Catch 
+2647	 bandits or thieves.
+2648	Supplies for the barracks
+2649	Deliver 
+2650	 logs of any kind.
+2651	A message for the rival herald
+2652	Take a message to the herald of the rival kingdom… and decide what to do with it.
+2653	Join 
+2654	Come back when you're level 20. We don't recruit rookies.
+2655	! From today you serve 
+2656	. In the lands of 
+2657	 they won't look at you the same way.
+2658	My rank: 
+2659	Keep completing jobs and you'll rise to 
+2660	You're a legend of the realm.
+2661	Ask for a job
+2662	 logs (
+2663	You still need more logs.
+2664	Report: 
+2665	Abandon the job
+2666	Someone else will do it.
+2667	Abandon 
+2668	Traitor… Don't ever ask us for anything again.
+2669	Deliver the message with honor
+2670	A message of peace… Maybe not everyone in your kingdom is so bad.
+2671	Sabotage: burn their war plans
+2672	What have you done?! Guards! Let all of 
+2673	 know your name!
+2674	You sabotaged 
+2675	. They're hunting you there as a criminal.
+2676	(You serve 
+2677	I don't talk to servants of 
+2678	Pay fine (
+2679	 gold)
+2680	You don't have enough. Come back with the money.
+2681	Debt paid. Behave yourself.
+2682	Steal something from the counter…
+2683	You stole: 
+2684	… nobody saw you.
+2685	THIEF! GUARDS!
+2686	You got caught! Fine of 
+2687	 gold. The guards will be looking for you.
+2688	Job done: +
+2689	 merits and 
+2690	Job ready: return to the herald
+2691	Law Guard
+2692	 consider you: 
+2693	The guards of 
+2694	 are chasing you! Pay your fine to a guard or run.
+2695	Invasion of 
+2696	A monster army attacks the town in 3 waves. Defend the neighbors, repair the barricades with logs and defeat the Warlord. If the town falls, its houses will be wrecked for a few days.
+2697	Warlord
+2698	Wave 
+2699	 of 3
+2700	Wave cleared! The next one arrives in a few seconds… repair the barricades.
+2701	You defended 
+2702	 from the invasion! The town grows and raises a statue in your honor.
+2703	The invasion has wrecked 
+2704	. Its houses and shops will take 3 days to repair… you can help with logs and gold.
+2705	Repair (
+2706	You need logs to repair the barricade
+2707	Are you all right after the invasion?
+2708	They wrecked our roof… we're sleeping at the neighbors'.
+2709	We lost almost everything, but we're alive. Thanks for asking.
+2710	The monsters burned everything. If you have logs, any help counts.
+2711	Help rebuild (10 logs + 2000 gold)
+2712	We need 10 logs and 2000 gold to finish the work.
+2713	Thanks to you 
+2714	 is rebuilt!
+2715	Amazing! With this we'll finish the work today.
+2716	Mysterious Passenger
+2717	Who could it be?
+2718	Trains keep secrets…
+2719	The more you take away, the bigger it gets. What is it?
+2720	A hole
+2721	A mountain
+2722	A shadow
+2723	It has teeth but doesn't bite.
+2724	A comb
+2725	A wolf
+2726	A sword
+2727	It flies without wings and cries without eyes.
+2728	A cloud
+2729	A ghost
+2730	A dragon
+2731	The more it dries, the wetter it gets.
+2732	A towel
+2733	The sand
+2734	The sun
+2735	If you name me, I disappear.
+2736	Si me nombras, desaparezco.
+2737	Silence
+2738	A secret
+2739	The night
+2740	You already answered me.
+2741	Ya me respondiste.
+2742	Correct… Take this. And don't tell anyone you saw me.
+2743	No… How disappointing. Maybe on another trip.
+2744	Hear the riddle
+2745	Escort a shipment (quest)
+2746	It's dangerous: come back at level 25.
+2747	The next train carries the kingdom's gold. Ride for free and protect it from raiders until the next stop.
+2748	A traveling merchant rides in carriage 3
+2749	Someone hooded is watching you from the last carriage…
+2750	The raiders flee with part of the gold… quest failed.
+2751	Shipment delivered! +
+2752	Raider
+2753	More raiders!
+2754	Train robbery!
+2755	Protect the shipment
+2756	Bandits jumped aboard the moving train
+2758	Your kingdom · rank 
+2759	 merits
+2760	Talk to its herald in 
+2764	Wooden cabin
+2765	One floor, cozy. Garden with flowers.
+2766	Two-story house
+2767	Ground floor and bedrooms upstairs for the whole family. Garden with a vegetable patch.
+2768	Mansion
+2769	Two huge floors, a big garden, a fountain and statues.
+2770	 · upper floor
+2771	Land for sale
+2774	You're missing logs for the work (
+2775	House built!
+2776	What a nice day for a walk!
+2777	Hi, darling!
+2778	I'll be home by nightfall.
+2779	Look, the market!

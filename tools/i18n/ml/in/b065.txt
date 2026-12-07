@@ -1,173 +1,135 @@
-11536	☾ Sleep in your bed from 22:00 to 4:00 with it and you always dream (Dream World). Uses one.
-11537	☾ Oniria's currency in the Dream World: elixirs, potions and dream herb.
-11538	🗺 Gather 4 and decipher them with the archaeologist: opens the ancient tomb.
-11539	🗺 Join 4 Map Fragments to make a Sky Map.
-11540	🗺 Take it to a marked sky isle: chest with cores, a scale and 25,000 gold.
-11541	💍 Give it to someone with many hearts to ask them to be your partner.
-11542	💒 You need it for the wedding with your partner.
-11543	🪁 Use it in an open place: fly the kite with ⬆/⬇. You earn gold by height (used up).
-11544	🪽 Seraph Wings: 10 wind cores + 20 Dawn Feathers.
-11545	🪽 Seraph Wings: 20 feathers + 10 wind cores.
-11546	☁ The Cloud Stairway: 5 feathers + gold per section.
-11547	🐺 Half-Wolf subrace: an offering of 8 fangs (and 200,000 gold).
-11548	Material to craft
-11549	Ingredient to cook at the campfire
-11550	To build (build mode)
-11551	Artisan forge: weapon core (5)
-11552	Artisan forge: engrave rune (3)
-11553	Job mastery
-11554	Subrace offering
-11555	Learn spell (Ilvaine)
-11556	Hatch it at the stable: the mount is born
-11557	Oniria's shop
-11558	Tower shop
-11559	Needed by the quest
-11560	Museum: donate it to the collection
-11561	Florist (nursery): 3 flowers = a bouquet
-11562	Your home aquarium (up to 8 fish)
-11563	Crafted with the job
-11564	en
-11565	weapon
-11566	ring
-11567	amulet
-11568	Equip it (Equip button) in the slot: 
-11569	only 
-11570	Upgrade it at the blacksmith from +1 to +10 with Upgrade stones and gold.
-11571	Artisan forge (blacksmith): give it an ore core and engrave a rune.
-11572	Ancestral weapon: it awakens by restoring its stele, talking to someone who knew its bearer and defeating its maker.
-11573	You can also give it to your kids or partner if they have the level.
-11574	Tool for 
-11575	power 
-11576	more power = higher-level resources, faster. Equip it in the bag and use it with its slot on the bottom bar (🪓 axe, ⛏ pick, 🎣 rod).
-11577	Use it to store it in your wardrobe and wear it any time (visible online).
-11578	Use it to heal 
-11579	 HP
-11580	 (you can set it as your quick potion).
-11581	Restores 
-11582	 mana.
-11583	Food: +
-11584	% attack for 3 min.
-11585	% experience · 
-11586	Festival food: 
-11587	Cures poison and illnesses.
-11588	Takes you back to the last town instantly.
-11589	Dish: heals and gives a food boost. Perfect ★ dishes give more. They also sell in your shop or caravan, and fill orders.
-11590	Legendary fish: eat it for a 20-min boost, or keep it in your fish collection.
-11591	Experimental alchemy potion: use it for its effect.
-11592	Magic book: use it and it flies by your side for 1 minute attacking.
-11593	Use it to read it (not used up).
-11594	Consumable: press Use.
-11595	Quest item: keep it until you hand it in.
-11596	Bouquet: the gift almost everyone likes (romance and friendship).
-11597	Plant it in a field (farming). It takes 
-11598	 min to grow.
-11599	Building piece: place it with build mode (house, town, farm).
-11600	Display it in your home museum (Showcase or Pedestal).
-11601	Fish: cook it, put it in your home aquarium, enter it in the fishing tournament or use it in alchemy.
-11602	Logs: houses, barricades, kingdom supplies and the airship.
-11603	Job product: guild orders, your shop, the caravan or decoration.
-11604	You can send it with the trade caravan.
-11605	Experimental alchemy: mix it with 1 or 2 more ingredients.
-11606	Food to tame wild animals.
-11607	 more
-11608	Treasure or loot: not used in recipes. It is for selling (good price), gifting or your shop.
-11609	You can gift it to someone you like or your partner (rare ones count more).
-11610	Put it on sale in your home shop: neighbours buy it on their own.
-11611	Magnifier
-11612	Sell it at any shop for 
-11613	Shops, chests, events or rewards (see the Magnifier).
-11614	Open in the Magnifier (with arrow)
-11615	What it's for
-11616	Potions
-11617	Runes and gems
-11618	Building
-11619	Everything you can keep in your bag: materials, food, potions, picks, runes, gems, building pieces and quest items. Pick one to see what it is for and where to get it. ✓ = you have it.
-11620	Shops, chests, events or quest rewards.
-11621	Search item…
-11622	Nothing with that name.
-11623	Items
-11624	What each item is for
-11625	Tap any item in your bag: next to it, «What it's for» lists all its uses (crafting, cooking, building, forge, quests, museum, gifts, your shop and how much it is worth).
-11626	Magnifier › 🎒 Items: search anything you can keep (materials, food, potions, picks, runes, gems, building pieces, quest items) and see what it is for and where to get it, with the golden arrow.
-11627	Items with ✓ are the ones you already have. Before dropping something, check whether it is useful.
-11628	the sea
-11629	the desert oasis
-11630	the jungle
-11631	crystal caves
-11632	the seabed (diving)
-11633	the ice (Frozen Peaks)
-11634	the abyss
-11635	the sky
-11636	the swamp
-11637	in storms
-11638	in fog
-11639	in rain
-11640	in snow
-11641	in clear weather
-11642	at night
-11643	At night thieves steal from house storage: catch them to get the sack back.
-11644	Win fights at the Colosseum (3 tokens, 5 in duo).
-11645	Play at the town festival stalls.
-11646	Eclipse enemies (when the sun darkens): 6% when defeated.
-11647	Cursed Fog enemies: 35% when defeated.
-11648	Aurora phenomenon: pick the Aurora Flowers that sprout those nights.
-11649	Rain Flowers sprout when it rains: pick them.
-11650	Blood Moon: pick Blood Mushrooms and get 3 for saving a town from the siege.
-11651	Meteor shower: mine the craters that fall. Also in deep mines and from the Ancient Rock Worm.
-11652	Digging mounds (8%) and defeating enemies on the Isle of Ruins (6%).
-11653	Mining: any rock with the pickaxe. Also from breaking rocks and chests.
-11654	Giant clams on the seabed (diving from Ember Isle).
-11655	Giant clams on the seabed and Nerea's lost pearls.
-11656	Giant clams on the seabed at night (very rare).
-11657	Clear the Dream World trials (Mirrors, Echoes and Shadow): 3-5 per trial.
-11658	Arcane Academy (Broken Veil): teachers' lessons, classes at the desks and new library books.
-11659	Win the guild tournament by beating all 3 rivals.
-11660	At night shooting stars fall: run to pick up the dust where they land.
-11661	Night market food stall (150 gold) and shooting gallery prize.
-11662	Goldfish stall at the night market.
-11663	Fish during a storm (12% per catch).
-11664	Fish in swollen rivers after rain.
-11665	Celestia: orichalcum veins on the sky isles (high-level pickaxe).
-11666	1% from bosses and elite camp chiefs. Also at the Colosseum shop (120 tokens).
-11667	Very rare from bosses and elite camp chiefs.
-11668	Cursed Fog enemies, ghosts and bosses (2%, 8% bosses).
-11669	Clear the three Dream World trials: Oniria gives it to you.
-11670	Quest «Royal Audience»: King Aldric gives it to you in Albor castle.
-11671	Train station ticket office.
-11672	Legendary fish: fish in 
-11673	 or 
-11674	 (high fishing level).
-11675	Fish in 
-11676	 · fishing level 
-11677	 and rod power 
-11678	Dropped by the boss 
-11679	Main story: defeat 
-11680	 (Seal guardian).
-11681	Celestia armour shop (only your class's).
-11682	Portal Tower: hunter ring shop (essences) or clearing dungeons (15%, 30% in a team).
-11683	Cursed weapon: from level 120, defeating bosses (5%) or ghosts (0.4%). You get your class's.
-11684	The Blank Canvas (Unpainted Lands): 6% when defeated. You get your class's.
-11685	Cook it at a campfire (cooking): 
-11686	. ★ = serve it in the golden zone.
-11687	Buy it at a campfire (Ingredients tab, 5 at a time).
-11688	Your home farm: 
-11689	 (produces it daily).
-11690	Grow it: plant 
-11691	 in a field.
-11692	Flor's Nursery: buy the seed (60 gold).
-11693	Flor's Nursery: cross two flowers (this rare colour may grow).
-11694	Flor's Nursery: gather 3 
-11695	 and make the bouquet.
-11696	Digging: dig the dirt mounds with the shovel.
-11697	Build mode (⌂ › Craft): 
-11698	free
-11699	How to get it: 
-11700	Experimental alchemy (alchemist): mix 2-3 ingredients and discover this potion.
-11701	Festival «
-11702	»: handed out in the plazas on those calendar days.
-11703	Colosseum shop: 
-11704	 tokens.
-11705	Portal Tower shop: 
-11706	 essences.
-11707	Oniria's shop: 
-11708	 dream dust.
+11908	Unlocks with Half-Dragon at rank 5 (it rises by defeating enemies while transformed; see the rank in 🌀 Transformations).
+11909	Scales on the whole face (blended with your skin), body and torso, glowing eyes, fangs, a spiked crest and long horns, all in your hair colour. Keeps the hybrid's big wings.
+11910	+26% attack (20% more than Half-Dragon), +10% HP and +8% defense, on top of your stats: better gear gives more.
+11911	Sakura
+11912	Great Wave
+11913	Tokyo Neon
+11914	Red lantern
+11915	Hanabi
+11916	Golden koi
+11917	Golden dragon
+11918	Shiba inu
+11919	Japanese pet (bike courier, level 30).
+11920	White kitsune
+11921	Sacred shrine fox (temple gardener, level 30).
+11922	Tanuki
+11923	Mischievous Japanese raccoon dog (takoyaki cook, level 30).
+11924	Maneki-neko
+11925	Lucky cat (fireworks master, level 30).
+11926	Japanese crane
+11927	Red-crowned crane (boat fisher, level 30).
+11928	Nara deer fawn
+11929	Take it to the stable to raise it: it will be your mount.
+11930	Kirin talisman
+11931	Take it to the stable: it awakens the golden kirin, your mount.
+11932	Nara deer
+11933	Golden kirin
+11934	Gold, job experience, +0.1% defense and +0.1% crit, and Japanese rewards: portrait frames, pets and mounts.
+11935	 (Logbook › Frames)
+11936	 (Pets tab)
+11937	 (take it to the stable)
+11938	You stand behind the 9-hole griddle and move over it. ⚔ on an empty hole: pour the batter. When it glows yellow, ⚔ to flip it. When it glows golden, ⚔ to put it on the plate. Too slow and it burns (⚔ to clean it). Each customer orders 6 or 8 balls: serve them before they get tired.
+11939	Stand on a hole
+11940	Not yet
+11941	Griddle time!
+11942	⚔: batter → flip (yellow) → plate (golden).
+11943	Oishii! +
+11944	I'm leaving…
+11945	 happy customers
+11946	A well-launched hanabi is remembered all summer. The right colour, in the right tube.
+11947	By the river there are 5 tubes and 3 shell crates (red, green and blue). The glowing tube asks for a colour (shown above it). Take a shell of that colour from its crate with ⚔, run to the tube and ⚔ to load and light it before it fades. The right colour is worth double. It looks best at night.
+11948	Ese tubo no brilla
+11949	That tube is not glowing
+11950	Grab a shell
+11951	Hanabi!
+11952	Shell of the asked colour (crates) → glowing tube (⚔).
+11953	Beautiful!
+11954	Wrong colour
+11955	 perfect · 
+11956	 wrong colour
+11957	It fizzled
+11958	no shell
+11959	Prune the bonsai
+11960	You already pruned it today. Come back tomorrow.
+11961	Bonsai level 
+11962	Your bonsai grows
+11963	Boat fishing tournament (vs 3 fishers)
+11964	There was already a tournament today. Come back tomorrow.
+11965	Kenji
+11966	Aiko
+11967	Daichi
+11968	Tournament!
+11969	Whoever catches most wins (big ones are worth 3). Sell at the pier at the end.
+11970	Tournament: place 
+11971	Your points: 
+11972	 · best rival: 
+11973	Birthday cake
+11974	From a birthday party. Can be gifted.
+11975	It's a birthday today!
+11976	: congratulate them (talk to them) and bring a gift.
+11977	You already congratulated them today.
+11978	They share their cake with you (+1 Birthday cake).
+11979	Happy birthday!
+11980	Your family climbs onto your back!
+11981	New in 5.43 (Japan, bonsai, tournament, birthdays, dragon riding)
+11982	🐙 Takoyaki cook (Dōtonbori, Osaka): 9-hole griddle; batter → flip (yellow) → plate (golden). Serve 6 or 8-ball orders before the customer tires.
+11983	🎆 River fireworks master (Asakusa): take the shell of the colour the glowing tube asks for and light it with ⚔.
+11984	🎁 The 5 Japan jobs give +0.1% defense (level 20), +0.1% crit (40) and rewards: frames (Sakura, Great Wave, Tokyo Neon, Red lantern, Hanabi, Golden koi, Golden dragon) at level 15/50, pets (white kitsune, crane, shiba, tanuki, maneki-neko) at 30 and mounts (Nara deer, Golden kirin: take them to the stable) at 50.
+11985	🌳 Bonsai: place a zen Bonsai in your home and prune it once a day. It grows (faster with gardener 30+) and at levels 3, 6, 10 and 15 gives a lantern, sand, a pond and a torii.
+11986	🏆 Boat fishing tournament: talk to the Asakusa boat fisher (once a day). You compete against Kenji, Aiko and Daichi; big ones are worth 3. Prizes for the top 3.
+11987	🎂 Birthdays: your kids have a birthday every calendar year since they were born, and your partners have their day. That day you get a notice: talk to them to congratulate them (cake and gold) and they love your gifts.
+11988	🐉 Dragon riding: in the four-legged dragon form, your partner and kids who are with you (up to 2) ride on your back.
+11989	Winged Form
+11990	Broken halo, eyes of light and little wings. +5% attack and +3% speed. Form: feathered wings (one grey, fallen), +24% attack. Full form: big wings and falling feathers, +30% attack, +14% defense and HP, +14% speed and +5 dodge. Level 230.
+11991	Full form
+11992	Brisa's quests (Magnifier › Subraces) and the feather ritual: 
+11993	Unpainted Echo
+11994	Sketch Form
+11995	Ink drops and sketch marks on the cheeks. +5% attack and +3% crit. Form: sketch-paper skin and canvas eyes, +25% attack. Full form: all black and white like a drawing, ink outline and brush strokes, +31% attack, +14% defense and HP, +10% speed and +5 dodge. Level 360.
+11996	Mael's quests (Magnifier › Subraces) and the brush ritual: 
+11997	Five feathers of light ahead: {m}% each.
+11998	Dawn Flash
+11999	A burst of light: {m}% damage around you and you heal 8% HP.
+12000	You dive through enemies: {m}% damage.
+12001	Sky Flight
+12002	Ink Wave
+12003	A cone of ink: {m}% damage and slows.
+12004	Smudge
+12005	You erase yourself and reappear further on: {m}% damage to whoever you cross.
+12006	Sharp Pages
+12007	You throw 4 pages in a fan: {m}% each.
+12008	Final Sketch
+12009	You draw a circle and erase it: {m}% damage around you and enemies are stunned 1 s.
+12010	 again: full form
+12011	A fallen feather
+12012	Nilo found in the Book a feather of light that falls without touching the ground. Go and talk to Brisa, the winged architect, north of Albor.
+12013	Talk to Brisa (north of Albor)
+12014	Look! In the Book a feather of light is falling… and it never reaches the bottom.
+12015	That is Winged business. Brisa will know what it means.
+12016	Brisa is by the marble steps north of Albor.
+12017	A feather from a fallen Winged One. It has chosen you.
+12018	Feathers for a thread
+12019	In the Thread War half the Winged fell. Their feathers are still in the sky. Bring 12 Dawn Feathers and 8 Broken Halos (not used: they are the offering).
+12020	Bring 12 Dawn Feathers
+12021	Gather 8 Broken Halos
+12022	When a Winged One falls, their halo breaks and their song is lost. But the feathers remember.
+12023	Bring me feathers and broken halos from the sky isles.
+12024	Sky isles (Celestia): Celestial Garden and temples.
+12025	Good. Now we must free the one who will not fall all the way.
+12026	The corrupted archangel
+12027	Seraviel, the Corrupted Archangel of the Celestial Garden, holds the song of the fallen. Defeat Seraviel.
+12028	Seraviel did not fall: he clung to the light until he broke inside. Free him and his song will be yours.
+12029	Celestial Garden, on the sky isles.
+12030	Listen… can you hear it? Whenever you like we will do the feather ritual (talk to me again).
+12031	A colourless stroke
+12032	On your page of the Book there is a pencil stroke the Ventisca has not painted. Go see Mael, the Painter of the Border (Unpainted Lands).
+12033	Talk to Mael (Unpainted Lands)
+12034	Your drawing in the Book has a grey line that was not there before… like a sketch.
+12035	Mael paints the edge of the world. She will know.
+12036	Mael is in the Unpainted Lands, past the bridge east of Albor.
+12037	The Ventisca sketches before painting. She left you a sketch.
+12038	Ink for the sketch
+12039	Mael needs Living Ink to trace your sketch so the Blank Canvas does not erase it: bring 12 (not used: they are the offering) and 4 Pure Pigments.
+12040	Gather 12 Living Inks
+12041	Bring 4 Pure Pigments
+12042	A sketch is what exists before colour. If I trace it with living ink, you will be able to become a drawing whenever you like… and come back.

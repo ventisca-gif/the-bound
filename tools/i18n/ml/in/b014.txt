@@ -1,225 +1,130 @@
-2606	They left my shelves empty. If you see them, catch them!
-2607	Order a drink
-2608	<h2>{0} Tavern bar</h2><p class="hint">Each drink gives an effect for 5 minutes. More than three in a row… makes you dizzy.</p><div class="slist">{1}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
-2609	Cheers! 
-2610	Ugh… everything's spinning
-2611	Crown of Arxar
-2612	the Crown
-2613	Recruit
-2614	Soldier
-2615	Sergeant
-2616	Lieutenant
-2617	Captain
-2618	Knight of the Realm
-2619	Sultanate of the Sun
-2620	the Sultanate
-2621	Apprentice
-2622	Rider
-2623	Falcon
-2624	Vizier
-2625	Sword of the Sun
-2626	Enemy
-2627	Friend
-2628	In 
-2629	 you're now considered: 
-2630	New rank: 
-2631	Rank reward: 
-2632	 gold · discount at the shops of 
-2633	The shop was wrecked by the invasion. Come back when it's repaired.
-2634	«We don't sell to criminals! Pay your fine to the guards.»
-2635	Royal Herald
-2636	For the Crown! The king seeks brave souls.
-2637	The Sultanate of the Sun covets our lands.
-2638	Herald of the Sun
-2639	The sun shines for those who serve it.
-2640	The Crown of Arxar thinks it owns the world.
-2641	Town guard
-2642	All quiet around here.
-2643	Clear the roads
-2644	 enemies of your level anywhere.
-2645	Justice of the realm
-2646	Catch 
-2647	 bandits or thieves.
-2648	Supplies for the barracks
-2649	Deliver 
-2650	 logs of any kind.
-2651	A message for the rival herald
-2652	Take a message to the herald of the rival kingdom… and decide what to do with it.
-2653	Join 
-2654	Come back when you're level 20. We don't recruit rookies.
-2655	! From today you serve 
-2656	. In the lands of 
-2657	 they won't look at you the same way.
-2658	My rank: 
-2659	Keep completing jobs and you'll rise to 
-2660	You're a legend of the realm.
-2661	Ask for a job
-2662	 logs (
-2663	You still need more logs.
-2664	Report: 
-2665	Abandon the job
-2666	Someone else will do it.
-2667	Abandon 
-2668	Traitor… Don't ever ask us for anything again.
-2669	Deliver the message with honor
-2670	A message of peace… Maybe not everyone in your kingdom is so bad.
-2671	Sabotage: burn their war plans
-2672	What have you done?! Guards! Let all of 
-2673	 know your name!
-2674	You sabotaged 
-2675	. They're hunting you there as a criminal.
-2676	(You serve 
-2677	I don't talk to servants of 
-2678	Pay fine (
-2679	 gold)
-2680	You don't have enough. Come back with the money.
-2681	Debt paid. Behave yourself.
-2682	Steal something from the counter…
-2683	You stole: 
-2684	… nobody saw you.
-2685	THIEF! GUARDS!
-2686	You got caught! Fine of 
-2687	 gold. The guards will be looking for you.
-2688	Job done: +
-2689	 merits and 
-2690	Job ready: return to the herald
-2691	Law Guard
-2692	 consider you: 
-2693	The guards of 
-2694	 are chasing you! Pay your fine to a guard or run.
-2695	Invasion of 
-2696	A monster army attacks the town in 3 waves. Defend the neighbors, repair the barricades with logs and defeat the Warlord. If the town falls, its houses will be wrecked for a few days.
-2697	Warlord
-2698	Wave 
-2699	 of 3
-2700	Wave cleared! The next one arrives in a few seconds… repair the barricades.
-2701	You defended 
-2702	 from the invasion! The town grows and raises a statue in your honor.
-2703	The invasion has wrecked 
-2704	. Its houses and shops will take 3 days to repair… you can help with logs and gold.
-2705	Repair (
-2706	You need logs to repair the barricade
-2707	Are you all right after the invasion?
-2708	They wrecked our roof… we're sleeping at the neighbors'.
-2709	We lost almost everything, but we're alive. Thanks for asking.
-2710	The monsters burned everything. If you have logs, any help counts.
-2711	Help rebuild (10 logs + 2000 gold)
-2712	We need 10 logs and 2000 gold to finish the work.
-2713	Thanks to you 
-2714	 is rebuilt!
-2715	Amazing! With this we'll finish the work today.
-2716	Mysterious Passenger
-2717	Who could it be?
-2718	Trains keep secrets…
-2719	The more you take away, the bigger it gets. What is it?
-2720	A hole
-2721	A mountain
-2722	A shadow
-2723	It has teeth but doesn't bite.
-2724	A comb
-2725	A wolf
-2726	A sword
-2727	It flies without wings and cries without eyes.
-2728	A cloud
-2729	A ghost
-2730	A dragon
-2731	The more it dries, the wetter it gets.
-2732	A towel
-2733	The sand
-2734	The sun
-2735	If you name me, I disappear.
-2736	Si me nombras, desaparezco.
-2737	Silence
-2738	A secret
-2739	The night
-2740	You already answered me.
-2741	Ya me respondiste.
-2742	Correct… Take this. And don't tell anyone you saw me.
-2743	No… How disappointing. Maybe on another trip.
-2744	Hear the riddle
-2745	Escort a shipment (quest)
-2746	It's dangerous: come back at level 25.
-2747	The next train carries the kingdom's gold. Ride for free and protect it from raiders until the next stop.
-2748	A traveling merchant rides in carriage 3
-2749	Someone hooded is watching you from the last carriage…
-2750	The raiders flee with part of the gold… quest failed.
-2751	Shipment delivered! +
-2752	Raider
-2753	More raiders!
-2754	Train robbery!
-2755	Protect the shipment
-2756	Bandits jumped aboard the moving train
-2757	<h3>Kingdoms</h3>{0}<h3>Reputation</h3>{1}
-2758	Your kingdom · rank 
-2759	 merits
-2760	Talk to its herald in 
-2761	 · <span class="bad">fine 
-2762	 gold</span>
-2763	 · <span class="bad">wrecked</span>
-2764	Wooden cabin
-2765	One floor, cozy. Garden with flowers.
-2766	Two-story house
-2767	Ground floor and bedrooms upstairs for the whole family. Garden with a vegetable patch.
-2768	Mansion
-2769	Two huge floors, a big garden, a fountain and statues.
-2770	 · upper floor
-2771	Land for sale
-2772	<h2>{0} Land in {1}</h2><p class="hint">Buy the land and choose which house to build. You need gold and logs for the work. Your partner, your kids and your pet will live there, and during the day they'll go for walks around town.</p><div class="slist">{2}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
-2773	<div class="srow">{0}<div class="sn"><b>{1}</b><small>{2} · {3} floor{4} · {5} logs</small></div><button class="btn sm gold" data-hm="{6}">{7} {8}</button></div>
-2774	You're missing logs for the work (
-2775	House built!
-2776	What a nice day for a walk!
-2777	Hi, darling!
-2778	I'll be home by nightfall.
-2779	Look, the market!
-2780	Shall we eat together later?
-2781	Let's go home together
-2782	Okay! I'll wait for you there ♥
-2783	Royal Trident of Nerea
-2784	3 harpoons of 320% · pierce · a gift from the queen
-2785	Nacre Helm
-2786	Mermaid Scale Cuirass
-2787	Coral Greaves
-2788	Triton Fins
-2789	Queen Nerea
-2790	Sovereign of the Depths
-2791	A thousand years ago, our city shone under the sun. The Kraken sank it.
-2792	Welcome to Nerea, surface walker.
-2793	Mermaid guardian
-2794	The eastern currents lead to the abyss. Be careful.
-2795	Had you ever seen a mermaid before? It shows on your face!
-2796	Mermaid jeweler
-2797	My scale armors will protect you even from the Kraken.
-2798	Triton Marus
-2799	Captain of the guard
-2800	My trident has protected Nerea for a hundred tides.
-2801	Hammerhead sharks patrol the abyss.
-2802	Jellyfish mermaid
-2803	The abyssal jellyfish sing at night… if you listen, you can hear them.
-2804	Elder Bahr
-2805	Triton historian
-2806	Our people were human. The Kraken cursed us and the sea took us in.
-2807	There are still inscriptions in the old tongue in the ruins.
-2808	Enter Nerea
-2809	Leave Nerea
-2810	Nerea, the Sunken City
-2811	Home of the sea folk
-2812	A sea current drags you away!
-2813	Echoes of the abyss
-2814	Defeat 12 underwater creatures to prove your courage.
-2815	The pearls of memory
-2816	Bring 6 pearls: with them the elders will read the old tongue.
-2817	The Kraken's curse
-2818	Defeat the Kraken in the depths of the Blue Abyss and free Nerea.
-2819	The queen gives you the Royal Trident of Nerea
-2820	The story of Nerea
-2821	Thanks to you, for the first time in a thousand years, sunlight reaches our streets. You'll always be a child of the sea.
-2822	Completed! 
-2823	You're braver than many tritons. I'll tell you our story: we were the kingdom of Nerea, on an island in the sun…
-2824	The pearls speak: the Kraken was a human king, consumed by greed. He sank us.
-2825	You did it! Nerea is free. Take my ancestors' trident.
-2826	Ask about the story of the merfolk
-2827	We used to have legs, like you. When the island sank, the sea gave us tails to survive.
-2828	Our tridents are forged with abyss coral and black pearls.
-2829	Someday we'll see the sun again… maybe thanks to you.
-2830	Scale armors
+3050	The Forgotten Tomb
+3051	It's in the heart of the Island of the Ruins, in the Archipelago. Go with friends: it's dangerous.
+3052	Forgotten Pharaoh
+3053	Forgotten Tomb
+3054	Open sarcophagus
+3055	A door sealed with ancient runes. You need to decipher the tomb map.
+3056	Level 190 - 200 · bring friends
+3057	Foreman Gorm
+3058	Deep Mine
+3059	Down there you dig the tunnels yourself. And watch out for the tremors.
+3060	Ancient Rock Worm
+3061	Bedrock: can't be dug
+3062	You woke something up!
+3063	The Ancient Rock Worm emerges from the earth
+3064	Earthquake! Rocks are falling…
+3065	Go down to the Deep Mine
+3066	They'll eat you alive down there. Come back at level 60.
+3067	No pickaxe, no digging. Buy one.
+3068	Dig tunnels: the deeper, the more valuable
+3069	Wandering Soul
+3070	Spirit World
+3071	Don't be afraid. Here nobody loses anything… except fear.
+3072	Light the three flames and the portal will bring you back to life.
+3073	Where am I?
+3074	I remember the sun…
+3075	The Spirit World
+3076	Your soul wanders… light the three flames to return
+3077	Return to life
+3078	Flame lit (
+3079	The three flames are burning! Go back to the center: the portal is open.
+3080	You return to life with the Spirit Blessing (+10% to everything, 10 min)
+3081	Caravan leader
+3082	Merchants' Guild
+3083	The trade routes keep the kingdom alive.
+3084	Prices today in 
+3085	Goods are scarce: the shops raise their prices. A caravan would fix that.
+3086	The warehouses are full! A good day to buy.
+3087	All quiet at the market.
+3088	Route to 
+3089	 closed
+3090	That route is closed: 
+3091	 is in ruins or in bandit hands.
+3092	Escort a caravan to 
+3093	I need escorts of level 20 or higher.
+3094	Caravan to 
+3095	Stay close and protect it from raiders
+3096	Caravan delivered!
+3097	 gold · 
+3098	 supplied: prices -15% for two days
+3099	The caravan is waiting for you…
+3100	Ambush!
+3101	Protect the caravan
+3102	The raiders looted the caravan… quest failed.
+3103	Newly arrived merchant
+3104	New shop
+3105	I opened my stall because the town is prospering again!
+3106	Newly arrived artisan
+3107	Handmade jewelry. I love this town.
+3108	Joyas hechas a mano. Este pueblo me encanta.
+3109	Introduce yourself
+3110	My name is 
+3111	. I came when I heard this town had won. There's a future here!
+3112	A Volcano Awakens
+3113	After the fall of the Eclipse, the Bond vibrates toward the south. Go to Ember Island and talk to Captain Iolani.
+3114	Talk to Captain Iolani on Ember Island (yacht from Coral Port).
+3115	The Eclipse has fallen, but the mark still burns. The Seal at Nhar held the Unbound. This call comes from somewhere else.
+3116	I feel its call in the south, beyond the sea. On Ember Island there's a volcano that woke up the same night you did.
+3117	Take the yacht «Southern Star» from Coral Port and find Captain Iolani.
+3118	The yacht sails from Coral Port to Ember Island.
+3119	You're the bearer of the mark? The volcano has been roaring since you arrived…
+3120	The Lord of the Volcano
+3121	Volcanus woke up when he felt the Bond. Defeat him in the crater of Ember Island.
+3122	Volcanus, the lord of fire, feeds on your mark. As long as he lives, the island will burn.
+3123	Climb to the crater and finish him. Bring potions: the heat doesn't forgive.
+3124	Volcanus awaits in the crater, in the center of the island.
+3125	The volcano calms down… and out of the magma came this: a pearl that shines like your mark. It comes from the sea.
+3126	Beneath the Waves
+3127	The pearl points to the bottom of the sea. Gear up with Nalu or Mahina, go down to the underwater world and find the city of Nerea.
+3128	Find Queen Nerea (door in the Kelp Forest).
+3129	That pearl isn't from this world… it's from Nerea, the sunken city of legend.
+3130	Buy an oxygen tank from Nalu and go down with Mahina, on the beach. In the Kelp Forest there's an ancient door.
+3131	Look for the door of Nerea in the Kelp Forest, beneath Ember Island.
+3132	A human with the mark of the Bond… The prophecies were true.
+3133	The Echoes of Nerea
+3134	Prove your courage to the sea folk by defeating creatures of the abyss.
+3135	Long after the Weavers imprisoned the Unbound, a bearer of the mark came to Nerea. She learned to use the Bond to contain the Kraken.
+3136	The Kraken’s binding is weakening. Prove your strength by defeating 15 sea creatures.
+3137	Sea creatures roam the reef, the kelp forest and the abyss.
+3138	You're worthy. Now hear the truth about the Kraken.
+3139	The Curse of the Kraken
+3140	The Kraken, an ancient cursed human king, awakens in the Blue Abyss. Defeat it.
+3141	The Kraken was the king of Nerea when it was an island in the sun. His greed for the Bond sank us all.
+3142	He sleeps in the deepest part of the Blue Abyss. You'll need a professional tank to withstand the pressure.
+3143	The Kraken sleeps in the deepest part of the Blue Abyss.
+3144	The Kraken has fallen. His eye held a map of five islands. The old shards left a trace there.
+3145	Beyond the Horizon
+3146	Travel to the Archipelago on Captain Blackbeard's galleon (from Ember Island or Coral Port).
+3147	Talk to Captain Blackbeard at the Archipelago port.
+3148	Our chronicles say the five kingdoms that betrayed the bearer who helped us survived on those islands.
+3149	Ask Captain Iolani or Marina for the galleon to the Archipelago.
+3150	Talk to the yacht captain or to Marina and ask for the galleon.
+3151	Ha! Another madman who wants to see the islands. Welcome aboard… and welcome to the end of the world.
+3152	The Mutant Islands
+3153	Energy left behind by the shards has changed the creatures. Defeat the Crab King and the Ancestral Axolotl.
+3154	Something on these islands turns beasts into monsters. Crabs the size of a ship, axolotls that talk…
+3155	Sail your boat to Crab Island and Axolotl Island and finish off their kings.
+3156	Crab Island is northwest of the harbor. Axolotl Island is to the north.
+3157	You came back in one piece. Impressive. But the worst is on the islands of fire and shipwreck.
+3158	Fire and Shipwreck
+3159	Defeat the Mother Salamander and the Shipwreck Leviathan.
+3160	The Mother Salamander guards the fire left behind by the shards. The Leviathan sank my first ship.
+3161	With lava crystals and cursed anchors the blacksmith can forge you Primordial gear. You're going to need it.
+3162	Salamander Island is to the northeast. Shipwreck Island is to the southwest.
+3163	My sailors can finally rest. Only the island nobody dares to name remains: the Ruins.
+3164	The Colossus Awakens
+3165	The Colossus of the Ruins protects the Forgotten Tomb. Defeat it.
+3166	On the Island of the Ruins to the southeast, a colossus guards a tomb our legends link to the bearer who came to Nerea.
+3167	Defeat it. Then the archaeologist in Arxar will be able to read what's written on the door.
+3168	The Colossus awaits in the center of the Island of the Ruins.
+3169	The ground shakes… the tomb door has cracked. Take map fragments to Doctor Selma in Arxar.
+3170	Decipher the map (4 fragments), enter the Forgotten Tomb and defeat the Forgotten Pharaoh.
+3171	The runes are from Nerea. They speak of a traitor who tried to tear away the heroes’ thread. The name buried here belongs to the Forgotten Pharaoh.
+3172	Bring me four pieces of the map. They will let you open the tomb and learn what the Pharaoh tried to steal.
+3173	Decipher the map with me and go in through the door on the Island of the Ruins.
+3174	Now I see what the Pharaoh wanted. He wanted to rise again like you, but a living thread needs someone to hold its other end. That cannot be stolen.
+3175	The Eternal Bond
+3176	The tomb runes speak of a stairway in the clouds. Return to Albor and tell Mira.
+3177	Talk to Elder Mira in Albor.
+3178	I copied these runes from the tomb. Mira keeps the Weavers’ book. She may know why they speak of the sky.
+3179	Take the clue from the runes to Mira in Albor.

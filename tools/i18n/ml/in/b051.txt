@@ -1,165 +1,182 @@
-9204	You have no cards to give back.
-9205	Which card do you give back?
-9206	Nobody is online.
-9207	Invitation sent to 
-9208	 players! Go to your house.
-9209	 invites you to a party at their house (Logbook › Mailbox).
-9210	Party table
-9211	You tried everything already! Dance a bit.
-9212	Captain Brisa
-9213	Treasure hunter
-9214	The best clues are read in groups: everyone sees a piece.
-9215	north
-9216	north-east
-9217	east
-9218	south-east
-9219	south
-9220	south-west
-9221	west
-9222	north-west
-9223	Map clue: the treasure is in 
-9224	Compass clue: to the 
-9225	 of the waystone of 
-9226	Footsteps clue: about 
-9227	 steps from that stone.
-9228	Parrot clue: «Water nearby, water nearby!».
-9229	Parrot clue: «Dry land, not a drop!».
-9230	 started a treasure hunt. You have a different clue!
-9231	Treasure hunt
-9232	Each group member has a different clue: share them in chat!
-9233	Playing solo, one more clue is revealed every 2 minutes.
-9234	When you are at the spot, press Action to dig. Time left: 
-9235	See my clues
-9236	Start a treasure hunt
-9237	Dig the treasure
-9238	The treasure hunt ended without finding it.
-9239	Treasure found!
-9240	Treasure hunt under way
-9241	See clues
-9242	Parcels to deliver: 
-9243	Night market in the town squares!
-9244	Mount relay (2 vs 2)
-9245	Relay 2 vs 2
-9246	You run the first leg (5 rings) and your partner the second. Your combined time vs the Hall’s rival team.
-9247	Invite as partner
-9248	Hall runner
-9249	Play solo, with a Hall partner
-9250	First leg!
-9251	Partner: 
-9252	Baton passed to 
-9253	Your team wins the relay!
-9254	The rival team wins
-9255	 picked you for the relay: wait for the baton near the Hall.
-9256	Your leg! Run!
-9257	Social duellist
-9258	Win 5 card duels against players.
-9259	Life of the party
-9260	Host 3 house parties.
-9261	Find 5 of Captain Brisa’s treasures.
-9262	Unstoppable team
-9263	Win 5 mount relays.
-9264	Player cards, parties, treasures and relays
-9265	🃏 Logbook › Cards › Play with friends: challenge another online player to a 5-round duel or offer them a card in exchange for another.
-9266	🎉 Logbook › Mailbox › «Invite everyone to a party»: everyone online receives your house. There are party lights and a food table. Host and visitors see each other.
-9267	🗺 Captain Brisa (Coral Port): treasure hunt with 4 clues. In a group, each sees a different one; solo, they unlock over time. Dig at the spot.
-9268	🏃 Game hall › Relay: 2 legs of 5 rings; your partner can be another player or a Hall runner.
-9269	Leo, Tomás’s brother
-9270	The sea catches you… and then you forget to write home.
-9271	Tomás’s brother (1/3)
-9272	Leo, Tomás’s little brother, went to work on the Coral Port boats and hasn’t written in weeks. Ask Captain Marina.
-9273	Ask Captain Marina
-9274	My brother Leo went to the port with a smile and a rod. Since then, not one letter.
-9275	Will you ask Captain Marina? She knows every sailor.
-9276	Any news of Leo?
-9277	Leo? A very hard-working lad. Come back tomorrow and I’ll tell you which boat he’s on.
-9278	Tomás’s brother (2/3)
-9279	Leo’s crew is short-handed. Help them fish and then talk to him.
-9280	Help with fishing
-9281	Talk to Leo
-9282	Leo is at the Coral Port dock. His boat is short-handed: if you lend a hand, he’ll listen.
-9283	The dock is south of the port.
-9284	My brother is looking for me? Oh… time flew. I’ll write to him tomorrow, I promise.
-9285	Tomás’s brother (3/3)
-9286	Leo wrote a letter. Take it to Tomás.
-9287	Take the letter to Tomás
-9288	Here, my letter. Tell him I’ll come home for the festivals and bring him the biggest fish in the port.
-9289	A letter from Leo! And he says he’ll come for the festivals… Thank you, friend. Here, a warm dinner for your trip.
-9290	Nora’s dream (1/3)
-9291	Nora wants to open a little restaurant. To test the menu she needs ingredients.
-9292	I’ve cooked for the neighbours for years… what if I open my own restaurant?
-9293	First, the menu. Can you bring me green herbs and a couple of rations to test recipes?
-9294	No ingredients, no menu.
-9295	Delicious! Tomorrow I need a sign. Bruno knows about that.
-9296	Nora’s dream (2/3)
-9297	Bruno will forge the restaurant sign if you bring wood for the frame.
-9298	Wood for the sign
-9299	A sign for Nora? Of course! Bring me 6 oak logs for the frame.
-9300	«Nora’s Kitchen». It looks lovely. Tomorrow is the opening.
-9301	Nora’s dream (3/3)
-9302	Opening day! Nora wants advice from innkeeper Tobías before opening.
-9303	Ask innkeeper Tobías for advice
-9304	I’m so nervous. Will you ask Tobías the secret of a good inn?
-9305	«Nobody leaves hungry». That’s what I’ll do! Here, a table like mine, so you can open your own dining room at home.
-9306	The innkeeper’s pages (1/3)
-9307	The wind blew innkeeper Tobías’s old recipe book out of the window. He says Elder Mira knows it well.
-9308	Ask Elder Mira
-9309	My recipe book! A hundred years of inn stews, flying over the valley… Mira has read it more than I have.
-9310	Mira will be in the square.
-9311	The inn’s recipe book… The pages usually land among the valley herbs. Tomorrow I’ll help you look.
-9312	The innkeeper’s pages (2/3)
-9313	Gather herbs in the valley: the lost pages turn up among them.
-9314	Look for the pages among the herbs
-9315	Gather herbs around the valley. The pages get caught in them, you’ll see.
-9316	Keep looking among the herbs.
-9317	All of them! Tomorrow take them to Tobías… with a cake, he loves them.
-9318	The innkeeper’s pages (3/3)
-9319	Bring the pages and a cake to innkeeper Tobías.
-9320	Take the pages. You get the cake: Lía’s shop has some.
-9321	And the cake?
-9322	My recipe book, complete! And a cake… From today, there’s always a hot plate for you at my inn.
-9323	Guard Ramiro
-9324	I did my full round that night. Nobody came through the door, I swear. I only heard a «crack, crack» on the roof.
-9325	Baker Elsa
-9326	Breadcrumbs go missing every morning. And look: the chapel window was open.
-9327	Pipo, the boy
-9328	I feed crumbs to my friend on the tower! She loves everything shiny. Don’t tell my mum.
-9329	Black and white feather
-9330	A black feather with a white tip, caught on the chapel window.
-9331	Trail of crumbs
-9332	A trail of breadcrumbs going from the square towards the tower.
-9333	Nest on the tower
-9334	A big nest at the top of the tower. Something silver shines among the twigs…
-9335	The magpie on the tower
-9336	Witness · Arxar
-9337	Examine: 
-9338	The mystery of the Arxar Chalice
-9339	The silver chalice of the guard chapel vanished last night. Question the witnesses, examine the clues and find the culprit.
-9340	Question Guard Ramiro
-9341	Question Baker Elsa
-9342	Question Pipo
-9343	Examine the chapel window
-9344	Examine the trail in the square
-9345	Examine the tower
-9346	Accuse the culprit before Darius
-9347	The silver chalice is gone from the chapel. In the middle of the Citadel! Nobody saw a thing.
-9348	Question the witnesses and examine everything. When you know who did it, come back and tell me.
-9349	Do you know who did it yet?
-9350	A magpie! And the chalice was in its nest… Pipo will have to feed her far from the chapel. Good work, detective.
-9351	Ask about the chalice
-9352	Accuse the culprit
-9353	You already gave me the wrong name today. Think it over and come back tomorrow.
-9354	Who took the chalice?
-9355	Think more
-9356	Case solved!
-9357	Talk to Darius to close it
-9358	Darius: «It doesn’t add up… The clues don’t say that. Come back tomorrow with another idea».
-9359	Arxar Detective
-9360	Solve the mystery of the Arxar Chalice.
-9361	Good valley neighbour
-9362	Finish the 3 neighbour stories.
-9363	Detective
-9364	Neighbour stories and the Arxar mystery
-9365	Three 3-chapter stories: «Tomás’s brother» (Tomás, Albor), «Nora’s dream» (Nora, Albor) and «The innkeeper’s pages» (Tobías, the inn). Each chapter opens the day after the previous one.
-9366	🔎 The mystery of the Arxar Chalice (level 10): talk to Captain Darius, question 3 witnesses, examine 3 clues and accuse the culprit. If you fail, come back the next day.
-9367	Cliffside shopping centre
-9368	Beaches below the cliffs
+9713	AVIACIÓN AV.
+9714	NARANJAL
+9715	BAYÓVAR
+9716	Open North Lima (Comas)
+9717	Lima: Metropolitano, Electric Train and North Lima
+9718	Lima grew east: Gamarra (textile emporium), San Borja, Surquillo with its market and Surco with the Higuereta Roundabout. There are MERCAPLAZA and VERDEMÁS supermarkets, chicken shops, chifas and corner shops.
+9719	Metropolitano: articulated buses along the Vía Expresa (the «trench»). At each station buy the card (100 gold, 100 credit; a trip costs 25), wait for the bus and board. Inside you walk around, see the next station and get off wherever you like. It goes to Naranjal and Chimpu Ocllo in North Lima.
+9720	Electric Train (Line 1): elevated above Aviación Avenue, from Cabitos to Grau and on to Bayóvar (San Juan de Lurigancho). Same card (20 per trip).
+9721	North Lima: Comas, Independencia, Los Olivos, Carabayllo and San Juan de Lurigancho, with bare-brick houses, hills full of little houses, mototaxis, the square with the COMAS letters, the Mega Centro and a market.
+9722	Jobs: minibus driver (shout «hop on!» and collect fares), mototaxi driver in North Lima and supermarket cashier. And you can now ride your mounts in Lima, North Lima and Japan.
+9723	Peru shirt (white)
+9724	Peru shirt (black)
+9725	«PERÚ» T-shirt with crest
+9726	Gamarra (Lima)
+9727	Peruvian clothes from Gamarra. Appearance only.
+9728	«Peruvian Clothes» shop
+9729	National team shirts, Peru T-shirts! For the match, for the trip, for a gift.
+9730	Street clothes seller
+9731	Ten each, ten each! Take three and I will give you a price!
+9732	Street food seller
+9733	Stuffed potato, causa, corn with cheese! Nice and hot!
+9734	Peruvian Clothes
+9735	Street seller
+9736	Peruvian Clothes · national team shirts and T-shirts
+9737	Desert and the gate of the Souls
+9738	Nuevo León · Monterrey
+9739	Saddle Hill
+9740	Yucatán · Quintana Roo
+9741	Chichén Itzá and Cancún
+9742	Jalisco · Guadalajara
+9743	Tequila and mariachi
+9744	Mexico City
+9745	The capital
+9746	Talavera and mole
+9747	Gulf port
+9748	Guerrero · Taxco and Acapulco
+9749	Silver, hills and beach
+9750	Morelos · Cuernavaca
+9751	The city of eternal spring
+9752	Colours and mezcal
+9753	Zócalo · Constitution Square
+9754	Paseo de la Reforma
+9755	The Angel of Independence
+9756	Mexico City Airport
+9757	Cobbled streets and silver
+9758	La Quebrada and the bay
+9759	Cancún · Quintana Roo
+9760	Caribbean Sea
+9761	Chichén Itzá
+9762	Yucatán · Maya city
+9763	PHARMACY
+9764	From the spit, with pineapple, onion and coriander. Heals 5,000 HP.
+9765	Chilli and cheese, wrapped in a corn husk. Heals 3,000 HP.
+9766	Elote (corn on the cob)
+9767	With mayo, cheese and chilli powder. Heals 2,000 HP.
+9768	With sugar and cinnamon. Heals 1,500 HP.
+9769	Rice, cinnamon and ice. Restores HP and mana.
+9770	Hominy broth with radish and oregano. Heals 6,000 HP.
+9771	Chilli and chocolate sauce from Puebla. Heals 6,500 HP.
+9772	Green, white and red, like the flag. Heals 7,000 HP.
+9773	Hey! Is this your first time in Mexico?
+9774	In Taxco the streets go up and down. Grab a Beetle taxi!
+9775	The mariachis play in Garibaldi and in Guadalajara.
+9776	Wow! Nice clothes.
+9777	At La Quebrada in Acapulco the divers jump from the cliff.
+9778	They say the Ventisca painted Mexico after Peru, with lots of colour.
+9779	Going to the bus station? From there you reach every state.
+9780	My grandma makes a mole that could raise the dead.
+9781	Careful: they say restless souls roam the Chihuahua desert.
+9782	Alright then! See you.
+9783	Mexican man
+9784	Mexican woman
+9785	Mexico
+9786	Welcome to the airport. Flights to Albor (free) and to Lima.
+9787	Barista
+9788	A pot coffee before flying?
+9789	Taco cook
+9790	Come in, come in! How many? With everything?
+9791	Doctor Bonachón (mascot)
+9792	The same but cheaper! Come into the pharmacy, I dance for you.
+9793	Pharmacist
+9794	Medicine, vitamins and the doctor costume, if you want to dance like him.
+9795	Bus ticket agent
+9796	Departures to every state. Where to?
+9797	Beetle taxi driver
+9798	The Beetle climbs any street in Taxco. Will you give me a hand with a passenger?
+9799	Mariachi
+9800	Ay, ay, ay, ay! Shall we play you one?
+9801	La Quebrada cliff diver
+9802	We jump 35 metres when the wave comes in. You have to wait for the right moment.
+9803	Zócalo guide
+9804	Tenochtitlan, the great Mexica city, stood here. Ask me anything.
+9805	Street snack stall
+9806	Market eatery
+9807	What can we get you? Everything is freshly made.
+9808	Doctor Bonachón coat (makes you chubby)
+9809	Doctor Bonachón pharmacies (Mexico)
+9810	Doctor Bonachón glasses and head mirror
+9811	The pharmacy mascot costume. Appearance only.
+9812	Welcome to Mexico!
+9813	Flights to Albor and Lima
+9814	You already have that ticket. Board at Gate 1.
+9815	Ticket to Mexico (Mexico City) · 
+9816	Here is your ticket to Mexico!
+9817	Ticket to Lima · 
+9818	Have a good trip to Lima!
+9819	Have a good trip home!
+9820	Work as a taco cook
+9821	🚌 Bus station
+9822	Bus station
+9823	Departures to every state. Ticket: 200 gold.
+9824	Make tacos at Mexico's taco shops: the order exactly as the customer asks.
+9825	Go to a taco shop, talk to the cook and choose «Work as a taco cook». Each customer orders a taco: pick the filling and then whether they want it «with everything» or plain.
+9826	Mexican taco shops
+9827	Carry passengers by Beetle taxi around Taxco and all of Mexico.
+9828	In the Taxco square tap the white Beetle. The passenger tells you where to go: follow the arrow and arrive fast for a tip.
+9829	Taxco Beetle
+9830	Passengers who pay double
+9831	al pastor
+9832	suadero
+9833	steak
+9834	carnitas
+9835	cactus
+9836	 of 5 customers right. You earned 
+9837	Give me 
+9838	 tacos 
+9839	, with everything!
+9840	, plain, no onion or coriander!
+9841	«That is not what I ordered!»
+9842	How do you serve them?
+9843	Onion, coriander, salsa and lime…
+9844	With everything
+9845	«So good!»
+9846	«I said no onion!»
+9847	Plain
+9848	«Just how I like them!»
+9849	«Where is the salsa?»
+9850	🚕 Drive the Beetle (job)
+9851	Drive the Beetle!
+9852	You left the trip unfinished.
+9853	Thanks! 
+9854	The same, but cheaper!
+9855	State (tap to see the map)
+9856	Airport (flights to Albor and Lima)
+9857	Zócalo, Cathedral and National Palace
+9858	Angel of Independence
+9859	Guadalajara Cathedral
+9860	Taxco and Santa Prisca
+9861	La Quebrada (cliff divers)
+9862	Gate to the Desert of Souls (level 470-500)
+9863	Bus station · 
+9864	Plane from Albor or Lima (1,500 gold). Tap a state to see the map.
+9865	Mexico · 10 states
+9866	Plane from Albor or Lima. Between states: bus station.
+9867	Open the map of Mexico
+9868	Ticket to Mexico (1,500 gold) at Albor Aerodrome or Lima airport. From Mexico you fly back to Albor for free or pay for the flight to Lima.
+9869	Map › Mexico: tap a state to see the big map. There are 10 states: Chihuahua, Nuevo León, Yucatán and Quintana Roo, Jalisco, Mexico City, Puebla, Veracruz, Guerrero, Morelos and Oaxaca. Travel between states at the bus station (200 gold).
+9870	Mexico City: Zócalo with the Cathedral, the National Palace and the giant flag, Bellas Artes, the Latin American Tower, mariachis and Paseo de la Reforma with the Angel. Guadalajara: cathedral, fountain, bandstand and agave fields. Taxco: cobbled streets, Santa Prisca and Beetle taxis. Acapulco: La Quebrada. Chichén Itzá and Cancún.
+9871	Jobs: taco cook (the right order) and Beetle taxi driver. The Doctor Bonachón pharmacies sell his costume: a coat with a belly and glasses with a head mirror. Food: tacos, tamales, elote, churros, horchata, pozole, mole and chiles en nogada.
+9872	Zócalo
+9873	Taxco silversmith
+9874	Taxco silver is famous worldwide. We work every piece by hand.
+9875	Desert of the Lomas
+9876	Mount Osore
+9877	Desert of the Souls
+9878	Dropped by level 410-500 creatures. Sells very well.
+9879	Living Dune
+9880	Lomas Scorpion
+9881	Chancay Mummy
+9882	Sandfield Wraith
+9883	Lomas Lizard
+9884	Ash Kitsune
+9885	Stone Oni
+9886	Mountain Tengu
+9887	Desert Calaca
+9888	Fire Scorpion
+9889	The Lord of the Dunes
+9890	The Oni King of Osore
+9891	The Obsidian Coatl
+9892	Only heroes of level 
+9893	Go back
+9894	⚔ Desert of the Souls (level 470-500)

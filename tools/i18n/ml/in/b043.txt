@@ -1,168 +1,174 @@
-7745	🔭 Look at the harbour
-7746	Nagasaki viewpoint
-7747	From the top of the slope you see the stacked little houses, the wires crossing the sky and the harbour with its boats. At night the hillside lights look like fallen stars.
-7748	Great blessing
-7749	Middle blessing
-7750	Small blessing
-7751	Blessing
-7752	Future blessing
-7753	Bad luck
-7754	🎋 Draw an omikuji (500 gold)
-7755	You already drew your omikuji today. Come back tomorrow.
-7756	Inari's foxes smile at you. Bonus for 20 minutes: 
-7757	Tie the paper to the shrine tree to leave the bad luck behind. Tomorrow is another day.
-7758	Stamp: 
-7759	Stamp collected! 
-7760	You already have this stamp. 
-7761	Rally complete! +50,000 gold, 5 bentos and the title «Japan Traveller».
-7762	Japan stamp rally
-7763	STELLA☆LINK concert hall
-7764	Churaumi Aquarium
-7765	Producer Akane
-7766	STELLA agency
-7767	I'm looking for the next star. Do you have what it takes?
-7768	Merch stand
-7769	Welcome! Photo cards, penlights and idol outfits.
-7770	Aquarium guide
-7771	Churaumi
-7772	The whale shark is the biggest fish in the world. It eats plankton, it doesn't bite!
-7773	Trainee
-7774	Debut
-7775	Rising idol
-7776	Popular idol
-7777	Top idol
-7778	Hoshizora legend
-7779	💡 Cheer with penlights (wotagei)
-7780	💡 Wait for the concert
-7781	The next concert starts in 
-7782	. Meanwhile, visit the merch stand.
-7783	You already cheered at this concert. The idols saw you!
-7784	Great concert!
-7785	penlight +10%
-7786	+5% attack and speed for 10 minutes
-7787	Audition to become an idol
-7788	You passed the audition!
-7789	Akane: «Welcome to the STELLA agency! From today you are a trainee idol. Give concerts on this stage to win fans and rank up.» She gives you idol platform boots.
-7790	Audition
-7791	Akane: «You need at least 70%. Practise and come back any time!»
-7792	My idol career
-7793	Idol career
-7794	Rank
-7795	Fans
-7796	Next rank: 
-7797	Concerts given
-7798	Give a concert on stage
-7799	Akane: «Rest your voice. You can perform again in 
-7800	 seconds.»
-7801	fans
-7802	 gold from the agency
-7803	Concert
-7804	Idol outfit 
-7805	Dress and skirt of 
-7806	! They are already in your wardrobe.
-7807	Idol platform boots · 6,000 gold
-7808	Idol boots!
-7809	Penlight · 3,000 gold
-7810	Cheer better with this! +10% wotagei score.
-7811	Photo card pack · 2,000 gold
-7812	Photo card of 
-7813	 Collection complete: title «Number one fan»!
-7814	Whale shark plushie · 4,000 gold
-7815	A lovely souvenir from the aquarium!
-7816	Debut Idol
-7817	Pass the audition at the STELLA☆LINK hall (Akihabara) and reach 500 fans.
-7818	Top Idol
-7819	Reach 20,000 fans as an idol.
-7820	Hoshizora Legend
-7821	Reach 50,000 fans as an idol.
-7822	Number One Fan
-7823	Collect all 5 STELLA☆LINK photo cards.
-7824	Japan Traveller
-7825	Complete the 10 Japan stamps rally.
-7826	🐋 Gaze at the great tank
-7827	Kuroshio Sea
-7828	The tank is so big it looks like the whole ocean. The whale shark glides slowly over your head, its white spots like stars, and the mantas soar beside it. You feel calm: +6% attack and speed for 15 minutes.
-7829	Idols & concerts
-7830	Japan stamps
-7831	STELLA☆LINK hall (Ado, Miku, Teto, idols, audition)
-7832	Osaka food
-7833	Canal boat ride
-7834	Omikuji (daily fortune)
-7835	Japan: STELLA☆LINK idols and your idol career
-7836	The STELLA☆LINK idols (Hikari, Sora, Mei, Rin and Yuzu) have their concert hall in Akihabara (pink star icon on the map). There is a concert every two and a half minutes, 80 seconds long: stage, lights, LED screen and fans with penlights.
-7837	Wotagei: during the concert, tap in front of the stage and cheer to the beat (minigame). It gives gold and +5% attack and speed for 10 minutes. Once per concert.
-7838	Become an idol: talk to producer Akane and pass the audition (70% or more). Then give concerts on her stage (one every 90 seconds) to win fans and gold.
-7839	Ranks: Trainee, Debut (500 fans), Rising idol (2,500), Popular idol (8,000), Top idol (20,000) and Hoshizora legend (50,000). Each rank gives agency gold and from Popular idol, an outfit. Titles: Debut Idol, Top Idol and Hoshizora Legend.
-7840	Merch stand: photo card packs of the 5 idols (all 5 = title «Number one fan»), penlight (+10% cheering score), each idol's outfit and platform boots.
-7841	STELLA☆LINK hall
-7842	Japan: Osaka, Okinawa, Nagasaki and Fushimi Inari
-7843	Japan's map grew south. Open it from the map panel with the ▶ arrows until «Japan».
-7844	Osaka · Dotonbori (south centre): canal with boats, bridge, giant octopus, crab and dragon signs and screens; at night the neon reflects on the water. Boat ride at the pier (2,000 gold, +8% speed and +4% attack). Takoyaki, okonomiyaki and kushikatsu stalls (they heal).
-7845	Okinawa (southeast): beach with palm trees, umbrellas, hibiscus and shisa. Churaumi Aquarium: a giant tank with a whale shark, mantas and fish; gazing at it gives +6% attack and speed for 15 minutes. The guide sells the whale shark plushie.
-7846	Nagasaki Slopes (southwest): terraces of little houses with stone walls, stairs, poles with wires, signs and mirrors, hydrangeas, a viewpoint at the top and the harbour with boats below.
-7847	Fushimi Inari (Kyoto): a tunnel of torii one after another among the bamboo, stone foxes, ema boards and omikuji: one fortune a day for 500 gold (Great blessing = +10% attack and speed for 20 minutes).
-7848	28 new locals speak their dialect: «Mōkarimakka?» in Osaka, «Haisai!» in Okinawa.
-7849	Japan: stamp rally
-7850	There are 10 red boxes with the 印 stamp across Japan (shown on the map): Mount Fuji, Kinkaku-ji, Fushimi Inari, Asakusa, Tokyo Tower, Shibuya Crossing, STELLA☆LINK hall, Dotonbori, Churaumi Aquarium and Nagasaki.
-7851	Touch them to stamp your booklet. With all 10: 50,000 gold, 5 bentos and the title «Japan Traveller».
-7852	Shibuya stamp
-7853	Tokyo
-7854	Airport
-7855	Idol School Uniform
-7856	White Stage Dress
-7857	Fluffy Pop Jacket
-7858	Virtual Diva Outfit
-7859	Silver Star Top
-7860	Pink Fluffy Set
-7861	Robot Idol Armour
-7862	Starry Maid Dress
-7863	Stylist Mio, STELLA☆LINK hall (Akihabara, Japan)
-7864	top
-7865	skirt
-7866	boots
-7867	hair clips
-7868	Stylist Mio
-7869	Idol fashion
-7870	I have super cute idol outfits! They fit any figure.
-7871	Here is the 
-7872	! It is already in your wardrobe.
-7873	Japan: idol clothes
-7874	Stylist Mio, in the STELLA☆LINK concert hall in Akihabara (by the exit), sells 8 idol outfits. Each one includes the top, the skirt and the boots (and the star one, hair clips). They go straight to your wardrobe.
-7875	Outfits: Idol School Uniform (shirt, vest, tie and plaid skirt, gloves), White Stage Dress (frills and blue bows), Fluffy Pop Jacket, Virtual Diva Outfit (violet, detached sleeves), Silver Star Top, Pink Fluffy Set (leg warmers), Robot Idol Armour (checkered skirt) and Starry Maid Dress.
-7876	They fit every body structure, female and male. Price: 24,000 to 34,000 gold.
-7877	Japan: ideas for upcoming versions
-7878	Ideas proposed to keep expanding Japan (ask for them whenever you like):
-7879	· More places to enter: an onsen (hot springs), a cat café and a kimono shop.
-7880	· A story of their own for the STELLA☆LINK idols (quests with each one).
-7881	· Romance with the idols (woo them like other partners in the game).
-7882	Layered wolf cut
-7883	bottom
-7884	shoes
-7885	hair ornament
-7886	Virtual Diva Outfit (turquoise)
-7887	Denim Stage Corset
-7888	Starfish Tee
-7889	Boho Chain Dress
-7890	Tank Top and Ripped Shorts
-7891	Beige Trench and Crop Top
-7892	Varsity Jacket and Pleated Skirt
-7893	Denim Overalls
-7894	Y2K Tee and Sky Mini Skirt
-7895	Sakura Yukata
-7896	Indigo Yukata
-7897	Crimson Kimono
-7898	Snow Kimono
-7899	Wisteria Kimono
-7900	Bamboo Yukata
-7901	Asakusa kimono shop (Japan)
-7902	The stage is where I feel free.
-7903	jewels and rings
-7904	Did you know starfish have no brain? They still shine!
-7905	the sea, fish and cakes
-7906	I like dancing barefoot.
-7907	flowers, herbs and crystals
-7908	No fear. That's how you sing.
-7909	hearty food and hunting trophies
-7910	I talk little. I dance a lot.
-7911	relics and fine fabrics
-7912	Go go! Team PRISM, all the way!
+8171	Trips: 
+8172	🍶 Work at the sakagura
+8173	Stir!
+8174	Miss
+8175	Sakagura
+8176	 sake bottles · +
+8177	🍵 Tea ceremony
+8178	Tea ceremony
+8179	The guest bows: a perfect tea.
+8180	Good tea, with fine foam.
+8181	A bit lumpy… but the guest smiles.
+8182	🏺 Shape on the wheel
+8183	Centre!
+8184	Centred: 
+8185	You made: 
+8186	🍎 Morning market
+8187	Hida products:
+8188	Jobs (rickshaw, sake, tea, pottery)
+8189	Rickshaw (job)
+8190	Sakagura (sake job)
+8191	Teahouse (tea ceremony)
+8192	Higashiyama pagoda
+8193	Takayama red bridge
+8194	Japan: Takayama, Higashiyama and jobs
+8195	Japan grew east, across the river (bridges from Shinjuku and Tokyo). Japan's map can now be zoomed with + and − and moved with your finger.
+8196	Takayama · Edo town (north): streets of wooden lattice houses, gutters, lanterns and hydrangeas, the morning market (apples, miso and sarubobo dolls) and the red bridge.
+8197	Higashiyama · Old Kyoto (south): a slope with terraces, stone walls and stairs climbing to the pagoda, with weeping cherries, red parasols, teahouses and lots of people in kimono.
+8198	New jobs (gold and items, no power): Rickshaw puller (carry tourists following the arrow; tip if you arrive within a minute), Sake brewer (stir the rice in the cedar-ball sakagura), Tea master (whisk matcha to the beat) and Potter (keep the clay centred on the wheel: bowls to sell or decorate).
+8199	Hairstyle dye
+8200	Original dye
+8201	Custom
+8202	Original dye restores the design colors. Colors and highlights above enable custom dye; accessories keep their color.
+8203	 · detailed
+8204	Orange gi · jacket
+8205	Akihabara comic shop
+8206	Orange gi · trousers
+8207	Orange gi · bare feet
+8208	Comic shopkeeper, western Akihabara (Japan)
+8209	Complete orange gi
+8210	Already owned
+8211	You already own the complete gi in your wardrobe.
+8212	Orange gi added to your wardrobe! Includes jacket, trousers and bare feet. Equip it in Wardrobe.
+8213	Akihabara orange gi
+8214	The comic shopkeeper in western Akihabara (Japan) sells the complete orange gi for 24,000 gold.
+8215	Three Wardrobe pieces: sleeveless jacket with blue sash, trousers and bare feet. Fits all five female and five male structures; appearance only.
+8216	Comic shop · Orange gi
+8217	Ado · detailed
+8218	Guest singer · Blue rose
+8219	On stage I can say what gets stuck in my throat elsewhere.
+8220	The blue rose does not need to look like the other flowers. I like that thought.
+8221	I am warming up my voice. Will you stay for rehearsal?
+8222	Miku taught me to enjoy the lights. Teto says the important thing is not to forget snacks.
+8223	Sometimes a song ends and I still need a few seconds of silence.
+8224	I like walking around Akihabara when the shops are about to close.
+8225	That blue brooch comes with me to every rehearsal. It is not armor, but it gives me courage.
+8226	You do not need to sing perfectly to sing with someone.
+8227	We share the hall today. Every artist needs space and every audience its moment.
+8228	Do you also hear the rain as if it had a rhythm?
+8229	If you see me in the little outfit, do not laugh: it is comfortable for walks.
+8230	Thank you for listening to the very last note.
+8231	blue flowers and crystals
+8232	STELLA☆LINK hall, Akihabara (Japan), blue rose corner
+8233	Ado · game style
+8234	Today I do not want to sing for a full hall. I want to sing softly for you. ♥
+8235	Your hand makes no sound, but when you give it to me everything becomes quiet.
+8236	I rehearsed how to say I missed you. When I saw you I forgot the words.
+8237	When the concert ends, shall we go home together?
+8238	If our family were a song, I would want to hear it every morning.
+8239	I do not need spotlights when you smile like that. ♥
+8240	End the current performance or say goodbye to Ado before the concert.
+8241	Ado is performing. End her show with Akane.
+8242	End Ado concert
+8243	Watch Ado · Blue rose
+8244	Talk about the next concert
+8245	Akane reserves this same stage for me. The others perform first; when my turn comes, there will be space to hear my voice.
+8246	Ado waits on the right side of STELLA☆LINK in Akihabara, Japan. Talk to Akane for her 90-second show on the existing stage.
+8247	Her detailed design is the default. As your partner her Wardrobe also includes the small style. She shares trust, love, gifts, walks, hugs, kisses, carrying, marriage and family.
+8248	The Ado hairstyle is appended to both catalogs and fits all five bodies. Original or custom dye. Children mix both parents hair, eyes and skin.
+8249	That was not in rehearsal… You made me blush.
+8250	If you say it while looking at me like that, I will forget the chorus.
+8251	Stay a little longer. I do not want this conversation to end yet.
+8252	Give me a little time. I would rather get to know you slowly.
+8253	The blue rose
+8254	It reminds me that being different can also be beautiful.
+8255	You do not need to bring me an impossible rose. Coming back to say hello is enough.
+8256	After the stage
+8257	I take off my shoes, make something warm and stop counting beats.
+8258	I find it hard to sleep right after singing. Will you walk with me?
+8259	Her dream family
+8260	A house where nobody is afraid of singing off key. That is how I imagine it.
+8261	If we have children someday, I want to hear their own songs. They do not have to sing like me.
+8262	Equipped appearance
+8263	Front, left, right and back
+8264	GOLD
+8265	Fine timber: your Woodcutting goods are worth 20% more
+8266	Streak: 15% double goods in the workshop
+8267	Nuggets: 6% chance to find gold when mining
+8268	Pure metal: Mining goods worth 20% more
+8269	Giant fish on the wall
+8270	Fish market: Fishing goods worth 20% more
+8271	Coins in the net: 6% chance of gold
+8272	Masterpiece: garden in a bottle
+8273	Apothecary: Herbalism goods worth 20% more
+8274	Box of nails
+8275	Guild seal: Smithing goods worth 20% more
+8276	Secret formula: Alchemy goods worth 20% more
+8277	Box of biscuits
+8278	Regulars: Cooking goods worth 20% more
+8279	Tips: 6% chance of gold when cooking
+8280	Collectors: Digging goods worth 20% more
+8281	Buried treasure: 6% chance of gold
+8282	Farmers market: Farming goods worth 20% more
+8283	Maker's mark: Jewelcrafting goods worth 20% more
+8284	Haute couture: Tailoring goods worth 20% more
+8285	Ship in a bottle
+8286	Reef treasure: 6% chance of gold
+8287	Sea collector: Diving goods worth 20% more
+8288	Portrait of the queen
+8289	Keepsake: 
+8290	Cap: 
+8291	Uniform: 
+8292	Shoes: 
+8293	+10% XP in this job
+8294	Pricier keepsakes: goods worth 20% more
+8295	Tips: 6% chance of gold while working
+8296	Requires Cooking 
+8297	Crafted good: sell it, gift it, use it for orders or put it in your shop.
+8298	Double!
+8299	+0.1% attack (max +1% with 10 jobs)
+8300	…and 
+8301	 more unlocks (see Jobs).
+8302	Good
+8303	Clothing
+8304	Perk
+8305	Dish
+8306	guild unlocks
+8307	Guild Clerk
+8308	Crafters Guild
+8309	Every job has its reward. Even the humblest one.
+8310	Looking for work? I have fresh orders every day.
+8311	Guild orders
+8312	Crafts workshop
+8313	Job masteries
+8314	Worth
+8315	Goods from every job. They sell well and are used for orders and your shop. Furniture and clothes: Workbench and Wardrobe.
+8316	Each rank raises the job cap by 10 levels (up to 105) and gives +15% XP for that job. Woodcutting, Mining, Fishing and Farming have their own masters.
+8317	View
+8318	Three new orders every day. They pay more than the shop and give job XP.
+8319	job XP
+8320	Deliver
+8321	Wool
+8322	Honey jar
+8323	Black truffle
+8324	Guild medal
+8325	Already collected today. Come back tomorrow.
+8326	Collect: 
+8327	Your shop counter
+8328	Your shop
+8329	Put goods on sale: neighbours come by and buy on their own, even while you are away. Crafted goods and dishes sell at nearly full value (the rest at 60%). Trading sells faster.
+8330	You sold
+8331	items since your last visit.
+8332	In the till
+8333	On sale
+8334	each
+8335	Nothing on sale.
+8336	Your inventory
+8337	Stock
+8338	Artisan
+8339	Raise a job to level 50.
+8340	Grand Master Artisan
+8341	Raise a job to level 75.
+8342	Pride of the Guild
+8343	Have 10 jobs at level 50.
+8344	Neighbourhood Grocer

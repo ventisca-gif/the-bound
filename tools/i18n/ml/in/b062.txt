@@ -1,136 +1,145 @@
-11228	The city they never found
-11229	Machu Picchu was abandoned in the 16th century and the Spanish never found it. Local farmers did know it: in 1902 Agustín Lizárraga wrote his name on a wall, and in 1911 Melchor Arteaga guided the explorer Hiram Bingham there, who found families farming the terraces. Bingham's photos made it known to the world.
-11230	A wonder of the world
-11231	In 1983 UNESCO declared Machu Picchu a World Heritage Site, and in 2007 it was chosen as one of the new seven wonders of the world. Today people arrive by train at Aguas Calientes and climb the path or take the bus. Tickets are limited to protect the stones… and the llamas, who still stroll across the terraces as if they owned the place.
-11232	Peru extra story: new chapter in the Book
-11233	Extra stories
-11234	Stories apart from The Bound's lore: the real history of the places the Ventisca painted. Unlock them by visiting, with the Cusco Main Square guide and by guiding groups at Machu Picchu.
-11235	Peru: Cusco and Machu Picchu
-11236	Tell me the story
-11237	Open the Book
-11238	☀ Look at the Intihuatana
-11239	«Where the Sun is tied»: with its shadow the Incas followed the solstices.
-11240	🏔 Photo at the Huayna Picchu summit
-11241	Huayna Picchu summit!
-11242	Below, Machu Picchu among the clouds. +1,000 gold (once a day).
-11243	The groups wait here. Lead them without losing anyone and tell them the story at each place.
-11244	A group of 6 tourists follows you. Go to the 5 places (the golden arrow shows the next one). When everyone is close, press ⚔ to tell the story of the place. Some stop to take photos: if they fall behind (📷), go back for them. More attentive tourists = bigger tips. Rewards: Andean chullo, poncho and vest.
-11245	From here you see the whole city, like in postcards: terraces, houses and Huayna Picchu behind.
-11246	The Temple of the Sun is a curved tower: at the solstice, light comes right through its window.
-11247	The plaza separates the upper sector, of nobles and priests, from the lower one, where working people lived.
-11248	The Intihuatana, «where the Sun is tied»: its shadow marked the seasons.
-11249	Three trapezoidal windows face the sunrise. Pachacútec had this city built around 1450.
-11250	Take them to: 
-11251	Wait for the group to gather (
-11252	 attentive tourists in total
-11253	Group on the move!
-11254	First stop: 
-11255	Coming!
-11256	Visiting time is over
-11257	Llamas carry loads, but at their own pace. Tire them out and they sit down and no one can move them.
-11258	Four loaded llamas follow you tied with a rope (those are yours). Walk to the 3 red flags 📍 on the path (the golden arrow guides you): Pisac exit, Mountain pass and Ollantaytambo square. They get tired while you walk (🦙 bar): if it goes over 70%, stand still a moment. If it reaches 100%, a llama sits down (💢): go next to it and press ⚔ three times. Rewards: alpaca chullo, red poncho and montera.
-11259	Pisac exit
-11260	Mountain pass
-11261	Ollantaytambo square
-11262	It got up!
-11263	Caravan on the move!
-11264	Take your 4 llamas (the ones on the rope) to the 3 flags 📍 following the arrow. If the 🦙 bar fills up, stand still for a moment.
-11265	It sat down!
-11266	A llama sat down! Go next to it (💢) and press ⚔ 3 times
-11267	tired
-11268	stand still a moment!
-11269	/3 points · sat down 
-11270	Cochineal for red, q'olle for yellow, indigo for blue. If it boils too much, the colour fades.
-11271	Three pots dye the wool. Each pot must be in the green temperature band for its dye to progress. The fire dies down little by little: take firewood from the pile (⚔) and put it in a pot (⚔) to heat it up. If it goes past the band, the wool burns and loses progress. Finish all three. Rewards: lliclla and pollera skirts.
-11272	Cochineal
-11273	Indigo
-11274	You are already carrying wood
-11275	Bring wood from the pile
-11276	Let's dye!
-11277	Keep all three pots in the green band with firewood (⚔).
-11278	Burning!
-11279	no wood
-11280	/3 skeins dyed
-11281	Cusco, Sacred Valley and Machu Picchu (5.29)
-11282	How to get there: Lima → bus to Trujillo (5,000) → Andean Train to Cusco from the Trujillo Terminal (8,000). The train to Machu Picchu (Aguas Calientes, 3,000) leaves from Cusco station. On the train you sit looking out of the window (or «Arrive now»).
-11283	Cusco: Main Square with the Cathedral, the Church of the Society of Jesus, the Inca fountain, flags and arcades; San Blas (white houses with blue doors and the Andean clothes shop); the twelve-angled stone on Hatun Rumiyoc; Qorikancha; San Pedro Market; Sacsayhuamán with its zigzag walls, the White Christ and the llama stable.
-11284	Sacred Valley: Pisac (terraces and textile market), Moray (circular terraces) and Ollantaytambo (terraced fortress). Vinicunca, the Rainbow Mountain, with a summit photo (+800 a day). Machu Picchu: terraces, stone houses, plaza, Temple of the Sun, Three Windows, Intihuatana, and the climb up Huayna Picchu (+1,000 a day at the summit).
-11285	Altitude sickness: climbing Vinicunca, Huayna Picchu or around Sacsayhuamán fills the altitude bar. It recovers while you stand still; if it fills you get dizzy and slower. Coca tea (Main Square seller, 40) removes it and protects you for 5 minutes.
-11286	Jobs (no strength): Machu Picchu guide, llama muleteer and Pisac dyer. They give gold, ×3 job experience, crit, dodge, HP and speed perks, and new Andean clothes (chullo, poncho, vest, montera, lliclla and pollera skirts). All clothes are also sold in San Blas and fit every body and hairstyle.
-11287	Mount: Cusco llama (150,000, 2.0×) at the Sacsayhuamán stable. In Madrid, the «Toro Bravo» supercar (2,500,000, 2.4×, the fastest). Peru, Mexico and Spain pets now give a small bonus.
-11288	Peru extra story (apart from the main lore): Book › Extra stories. It unlocks by visiting places, with the Main Square guide and by guiding groups at Machu Picchu.
-11289	Trujillo Terminal
-11290	How much to Javier Prado?
-11291	Do you go by Plaza San Martín?
-11292	Student fare, OK?
-11293	There you go, take it.
-11294	Hold on, I am looking for change…
-11295	Will you tell me at my stop?
-11296	Oops, I dropped the coin… OK, OK.
-11297	What traffic, mate!
-11298	Here you go.
-11299	Thanks, conductor.
-11300	Here is one-fifty.
-11301	I get off at the corner, OK?
-11302	DOOR
-11303	Collect the fares!
-11304	Outside: ⚔ at a stop = «Get on, get on!». Away from stops, ⚔ = go inside to charge.
-11305	Get on! Room at the back!
-11306	Fares, please!
-11307	I already paid you.
-11308	One-fifty, please.
-11309	They stayed behind!
-11310	Got off without paying!
-11311	to charge
-11312	stop in 
-11313	⚔ at the door = go out
-11314	 fares collected · 
-11315	 unpaid
-11316	Get on!
-11317	go in to charge
-11318	Hey, boss! Which way are we going?
-11319	Through the shortcut, relax
-11320	Whichever way
-11321	Are you from around here?
-11322	All my life, my friend
-11323	I don't know
-11324	Whoa, watch out for that pothole!
-11325	I saw it! Hold on
-11326	What pothole?
-11327	Have you had lunch? There's a great set menu on the corner.
-11328	I'll go after this ride!
-11329	I'm working
-11330	Put on some cumbia!
-11331	Here it goes! 🎶
-11332	The radio is broken
-11333	Can you give me a discount?
-11334	For you, OK
-11335	Fixed price
-11336	Can you take me down Reforma?
-11337	Sure thing!
-11338	There is a lot of traffic
-11339	What a nice Beetle! Is it yours?
-11340	My pride, from 1990
-11341	It's rented
-11342	Do you know where they sell good tacos al pastor?
-11343	On the Zócalo corner!
-11344	No idea
-11345	Whoa, that speed bump!
-11346	Slowly and carefully
-11347	What bump?
-11348	Can you put on some mariachi?
-11349	Ay, ay, ay! 🎺
-11350	Silence is better
-11351	Are we almost there?
-11352	Almost, five minutes
-11353	Who knows
-11354	Tip for the nice chat: +
-11355	Velmira's half mask
-11356	Story «The borrowed faces»
-11357	Diadem of the Song
-11358	Story «The Cloud Stairway»
-11359	Aurel's Thread Cape
-11360	Story «The echo of Aurel»
-11361	Velmira
-11362	A thread of light
-11363	I did not fully fade. This remained: a thread of light in my shape, sitting next to Edrin.
+11512	When finished, the stairway (or Brisa) takes you up to the Isle of Dawn whenever you like. Reward: Diadem of the Song.
+11513	level 247, after defeating Nihil and telling Mira («After Nihil»). Lys asks you on the Isle of the Loom. The echo is by the Loom. Touch 3 knots of golden thread: Celestial Garden, Isle of Dawn and Crown of the Sky. Take his words to Lys. Reward: Aurel's Thread Cape.
+11514	How they start: when you reach the level, Nilo (young Watchers apprentice, in Albor next to Elder Mira's house) alerts you with a banner and sends you to the place with the golden arrow.
+11515	Each story opens a new chapter in the Book of the Bond (era «Today») with its cutscene 🎬, a clue and a character. The active quest has a golden arrow in the world; on the sky isles use this guide.
+11516	Velmira (Dawn Graveyard)
+11517	Cloud Stairway (north of Albor)
+11518	⚒ Gear upgrade at the blacksmith: from +1 to +4.
+11519	⚒ Gear upgrade at the blacksmith: from +5 to +7.
+11520	⚒ Gear upgrade at the blacksmith: from +8 to +10.
+11521	🏘 Donate it at a town board to repair houses and raise prosperity.
+11522	✨ Ancestral weapons: 20 stone + 5 Arcane Dust to restore their stele.
+11523	🛩 Airship: 50 stone (sky quest).
+11524	🏟 Colosseum currency: trade it at the Colosseum for prizes.
+11525	🎪 Festival currency: trade it at the festival stall and play the bets (2 tokens).
+11526	🐚 Nerea quests (seabed) ask for pearls.
+11527	📿 Perlina strings a Golden Pearl Necklace with 6 pearls, 5 pink and 3 golden.
+11528	📿 Perlina: Golden Pearl Necklace (5 pink + 6 pearls + 3 golden).
+11529	📿 Perlina: Golden Pearl Necklace (3 golden + 6 pearls + 5 pink).
+11530	🌙 Currency of the Impossible Shopkeeper (Broken Veil): items that exist nowhere else.
+11531	👻 Veil pets: 5 essences + gold.
+11532	⛩ Portal Tower currency: elixirs, potions, diamonds and hunter clothes (12 per piece).
+11533	📚 Arcane Academy: buy magic books, brooms and lessons.
+11534	✨ Ancestral weapons: 5 dust + 20 stone to restore their stele.
+11535	🎨 Give 10 drops to Mael, the Painter of the Edge: your thread gains colour (Unpainted Lands progress).
+11536	☾ Sleep in your bed from 22:00 to 4:00 with it and you always dream (Dream World). Uses one.
+11537	☾ Oniria's currency in the Dream World: elixirs, potions and dream herb.
+11538	🗺 Gather 4 and decipher them with the archaeologist: opens the ancient tomb.
+11539	🗺 Join 4 Map Fragments to make a Sky Map.
+11540	🗺 Take it to a marked sky isle: chest with cores, a scale and 25,000 gold.
+11541	💍 Give it to someone with many hearts to ask them to be your partner.
+11542	💒 You need it for the wedding with your partner.
+11543	🪁 Use it in an open place: fly the kite with ⬆/⬇. You earn gold by height (used up).
+11544	🪽 Seraph Wings: 10 wind cores + 20 Dawn Feathers.
+11545	🪽 Seraph Wings: 20 feathers + 10 wind cores.
+11546	☁ The Cloud Stairway: 5 feathers + gold per section.
+11547	🐺 Half-Wolf subrace: an offering of 8 fangs (and 200,000 gold).
+11548	Material to craft
+11549	Ingredient to cook at the campfire
+11550	To build (build mode)
+11551	Artisan forge: weapon core (5)
+11552	Artisan forge: engrave rune (3)
+11553	Job mastery
+11554	Subrace offering
+11555	Learn spell (Ilvaine)
+11556	Hatch it at the stable: the mount is born
+11557	Oniria's shop
+11558	Tower shop
+11559	Needed by the quest
+11560	Museum: donate it to the collection
+11561	Florist (nursery): 3 flowers = a bouquet
+11562	Your home aquarium (up to 8 fish)
+11563	Crafted with the job
+11564	en
+11565	weapon
+11566	ring
+11567	amulet
+11568	Equip it (Equip button) in the slot: 
+11569	only 
+11570	Upgrade it at the blacksmith from +1 to +10 with Upgrade stones and gold.
+11571	Artisan forge (blacksmith): give it an ore core and engrave a rune.
+11572	Ancestral weapon: it awakens by restoring its stele, talking to someone who knew its bearer and defeating its maker.
+11573	You can also give it to your kids or partner if they have the level.
+11574	Tool for 
+11575	power 
+11576	more power = higher-level resources, faster. Equip it in the bag and use it with its slot on the bottom bar (🪓 axe, ⛏ pick, 🎣 rod).
+11577	Use it to store it in your wardrobe and wear it any time (visible online).
+11578	Use it to heal 
+11579	 HP
+11580	 (you can set it as your quick potion).
+11581	Restores 
+11582	 mana.
+11583	Food: +
+11584	% attack for 3 min.
+11585	% experience · 
+11586	Festival food: 
+11587	Cures poison and illnesses.
+11588	Takes you back to the last town instantly.
+11589	Dish: heals and gives a food boost. Perfect ★ dishes give more. They also sell in your shop or caravan, and fill orders.
+11590	Legendary fish: eat it for a 20-min boost, or keep it in your fish collection.
+11591	Experimental alchemy potion: use it for its effect.
+11592	Magic book: use it and it flies by your side for 1 minute attacking.
+11593	Use it to read it (not used up).
+11594	Consumable: press Use.
+11595	Quest item: keep it until you hand it in.
+11596	Bouquet: the gift almost everyone likes (romance and friendship).
+11597	Plant it in a field (farming). It takes 
+11598	 min to grow.
+11599	Building piece: place it with build mode (house, town, farm).
+11600	Display it in your home museum (Showcase or Pedestal).
+11601	Fish: cook it, put it in your home aquarium, enter it in the fishing tournament or use it in alchemy.
+11602	Logs: houses, barricades, kingdom supplies and the airship.
+11603	Job product: guild orders, your shop, the caravan or decoration.
+11604	You can send it with the trade caravan.
+11605	Experimental alchemy: mix it with 1 or 2 more ingredients.
+11606	Food to tame wild animals.
+11607	 more
+11608	Treasure or loot: not used in recipes. It is for selling (good price), gifting or your shop.
+11609	You can gift it to someone you like or your partner (rare ones count more).
+11610	Put it on sale in your home shop: neighbours buy it on their own.
+11611	Magnifier
+11612	Sell it at any shop for 
+11613	Shops, chests, events or rewards (see the Magnifier).
+11614	Open in the Magnifier (with arrow)
+11615	What it's for
+11616	Potions
+11617	Runes and gems
+11618	Building
+11619	Everything you can keep in your bag: materials, food, potions, picks, runes, gems, building pieces and quest items. Pick one to see what it is for and where to get it. ✓ = you have it.
+11620	Shops, chests, events or quest rewards.
+11621	Search item…
+11622	Nothing with that name.
+11623	Items
+11624	What each item is for
+11625	Tap any item in your bag: next to it, «What it's for» lists all its uses (crafting, cooking, building, forge, quests, museum, gifts, your shop and how much it is worth).
+11626	Magnifier › 🎒 Items: search anything you can keep (materials, food, potions, picks, runes, gems, building pieces, quest items) and see what it is for and where to get it, with the golden arrow.
+11627	Items with ✓ are the ones you already have. Before dropping something, check whether it is useful.
+11628	the sea
+11629	the desert oasis
+11630	the jungle
+11631	crystal caves
+11632	the seabed (diving)
+11633	the ice (Frozen Peaks)
+11634	the abyss
+11635	the sky
+11636	the swamp
+11637	in storms
+11638	in fog
+11639	in rain
+11640	in snow
+11641	in clear weather
+11642	at night
+11643	At night thieves steal from house storage: catch them to get the sack back.
+11644	Win fights at the Colosseum (3 tokens, 5 in duo).
+11645	Play at the town festival stalls.
+11646	Eclipse enemies (when the sun darkens): 6% when defeated.
+11647	Cursed Fog enemies: 35% when defeated.
+11648	Aurora phenomenon: pick the Aurora Flowers that sprout those nights.
+11649	Rain Flowers sprout when it rains: pick them.
+11650	Blood Moon: pick Blood Mushrooms and get 3 for saving a town from the siege.
+11651	Meteor shower: mine the craters that fall. Also in deep mines and from the Ancient Rock Worm.
+11652	Digging mounds (8%) and defeating enemies on the Isle of Ruins (6%).
+11653	Mining: any rock with the pickaxe. Also from breaking rocks and chests.
+11654	Giant clams on the seabed (diving from Ember Isle).
+11655	Giant clams on the seabed and Nerea's lost pearls.
+11656	Giant clams on the seabed at night (very rare).

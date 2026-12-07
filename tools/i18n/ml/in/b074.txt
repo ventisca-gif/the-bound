@@ -1,204 +1,112 @@
-12850	Could not send (Firebase rules not pasted?).
-12851	The Sky Courier brings you 
-12852	 letter(s) · from 
-12853	 (🌐 Online modes › Mail)
-12854	Your fighter fell…
-12855	 tokens lost
-12856	You won the bet!
-12857	 downed 
-12858	 tokens
-12859	«Bettor's eye» frame
-12860	Coliseum bets
-12861	In the Coliseum online players fight in PvP. Sit and watch and bet Coliseum tokens on a fighter: if they down another before falling, you win double; if they fall, you lose them. While betting you are a spectator: nobody can attack you. Each day you get 3 free tokens to bet. Tokens are exchanged at the Lanista's shop.
-12862	Your tokens: 
-12863	bets won: 
-12864	Bet: 
-12865	Go to the Coliseum (Arxar Citadel) to bet.
-12866	lv. 
-12867	No online fighters in the arena now.
-12868	3 daily tokens
-12869	Withdraw the bet (you lose half)
-12870	 tokens on 
-12871	You left the Coliseum: you get half of your bet back.
-12872	Bet on player duels
-12873	Spectator
-12874	 is the Loom Beast: hunt it with ⚔ together!
-12875	You hunted the Beast!
-12876	 gold · hunts: 
-12877	 escaped: the Beast won this time.
-12878	Choose an outdoor place.
-12879	You need at least one other online player on your map.
-12880	You are the Loom Beast!
-12881	Survive 150 s. ⚔ = area swipe.
-12882	Beast
-12883	hunters 
-12884	You survived!
-12885	You were hunted
-12886	The hunters take the prize.
-12887	Hunt the prey
-12888	Up to 8 players on the same map. One becomes the Loom Beast (faster, with an area swipe ⚔) and must survive 150 s; the others hunt it by hitting it with ⚔. Each hit takes a chunk of its life, whatever your level. Prizes: gold for the Beast if it escapes or for all hunters if it falls; «Beast hunter» frame.
-12889	Players on your map: 
-12890	hunts: 
-12891	escapes: 
-12892	is the Beast now
-12893	Be the Beast
-12894	Road bandit
-12895	Matsuri
-12896	Festival star
-12897	Bettor's eye
-12898	Beast hunter
-12899	Mackerel
-12900	Horse mackerel
-12901	Mahi-mahi
-12902	Bonito
-12903	Giant tuna
-12904	Colossal grouper
-12905	Giant squid
-12906	Giant deep-sea fish. Sells for a lot.
-12907	Deep-sea fish, caught with a net.
-12908	Captain Orza
-12909	Deep-sea fishing
-12910	Beyond the harbour the sea is deep and the fish are huge. Will you get on the boat?
-12911	Deep-sea fisher
-12912	Sail out on Captain Orza's boat (Puerto Coral): nets and giant fish.
-12913	Talk to Captain Orza on the Puerto Coral pier. You steer the boat with the joystick. ⚔ throws the net in front of the boat: it catches the fish in the dark patches. Sometimes a huge shadow appears: throw the net on it and the tug-of-war starts: push the joystick to the OPPOSITE side of the arrow and press ⚔ to reel in when the tension is green. If the tension hits the top, it snaps.
-12914	Deep-sea fish to sell (giants are worth a lot), gold, job experience and small perks.
-12915	Puerto Coral pier
-12916	No open sea nearby.
-12917	To the high seas!
-12918	Joystick: helm · ⚔: throw the net. Look for the dark patches.
-12919	A giant fish on board
-12920	A huge shadow under the water!
-12921	A giant took the bait!
-12922	Joystick opposite to the arrow · ⚔ on green
-12923	Empty net
-12924	The line snapped!
-12925	The giant got away
-12926	tug 
-12927	Back in port
-12928	 fish · +
-12929	Go deep-sea fishing
-12930	Moche portrait vessel
-12931	Golden tumi
-12932	Black Chimú vessel
-12933	Sipán ear ornament
-12934	Jade mask
-12935	Painted Maya vessel
-12936	Sun stone
-12937	Olmec head
-12938	Under the sand of Chan Chan there are thousand-year-old pieces. Shovel for the earth and brush for the piece: gently.
-12939	Chichén Itzá dig
-12940	Work: Archaeologist
-12941	Let's dig!
-12942	⚔ digs · if a piece appears, push the joystick toward the dust.
-12943	Stand on a square
-12944	Already dug
-12945	Nothing…
-12946	A piece!
-12947	Careful!
-12948	Too slow!
-12949	It broke…
-12950	brush 
-12951	shovel
-12952	 fragments of ancient pieces
-12953	Restoration table
-12954	Still missing fragments: 
-12955	Dig first: you need 3 fragments of the same piece.
-12956	It does not fit
-12957	Press ⚔ when the fragment is upright (mark on top).
-12958	Restored! It is now in your museum (
-12959	«Complete museum» frame
-12960	Museum of 
-12961	 pieces
-12962	Go to my museum
-12963	Museums
-12964	The pieces you restore as an Archaeologist (Chan Chan and Chichén Itzá) are shown in your museum. Online players can visit it and you theirs.
-12965	Your museum: 
-12966	fragments: 
-12967	Online players' museums
-12968	Mrs Mori's golden fan has been stolen.
-12969	the fan
-12970	A businessman's briefcase has disappeared.
-12971	the briefcase
-12972	Someone has eaten the conductor's birthday cake.
-12973	the cake
-12974	A tourist's camera is missing.
-12975	the camera
-12976	trainers
-12977	wooden sandals (geta)
-12978	high heels
-12979	green tea
-12980	jasmine perfume
-12981	ink
-12982	curry
-12983	Night train passenger
-12984	What is going on? I was just travelling…
-12985	There was already a case tonight. Come back another night.
-12986	Footprints of 
-12987	 next to the empty seat.
-12988	A forgotten handkerchief that smells of 
-12989	A piece of ticket bound for 
-12990	Mystery on the night train
-12991	Find 3 clues in the carriages and talk to the 4 passengers.
-12992	 gold · cases: 
-12993	Case failed
-12994	You got off the train: the conductor closes the case without you.
-12995	Clues 
-12996	passengers 
-12997	Examine
-12998	Clue
-12999	What happened tonight?
-13000	Anything happen at night?
-13001	By day everything is calm. At night… something strange always happens on this train. Come back when it gets dark.
-13002	It was you!
-13003	 confesses: they had 
-13004	 was innocent. The culprit was 
-13005	Look at their shoes and smell
-13006	 wears 
-13007	 and smells of 
-13008	Where are you travelling to?
-13009	I am going to 
-13010	. Any problem?
-13011	Winter cod
-13012	Cherry salmon
-13013	Summer ayu
-13014	Autumn saury
-13015	Seasonal fish: it only bites in its season.
-13016	Winter nabe
-13017	Hanami bento
-13018	Kakigōri
-13019	Roasted sweet potato
-13020	Seasonal dish: heals all HP and is loved as a gift. Only sold in its season.
-13021	Wool earmuffs (winter)
-13022	Wagasa paper parasol (spring)
-13023	Festival fox mask (summer)
-13024	Tanuki ears with leaf (autumn)
-13025	Seasonal stall (Albor Village and Asakusa)
-13026	Seasonal accessory. Appearance only. Sold in its season.
-13027	Tsubaki
-13028	Seasonal stall
-13029	Each season brings its dish, its fish and its accessory. Today's things won't be here tomorrow!
-13030	Stall of 
-13031	Seasons change with the game calendar (a month is 7 game days). Each brings its dish, its accessory and a seasonal fish that only bites then (
-13032	See this season's goods
-13033	Everything played with other players. They need internet. Players on your map: 
-13034	Compete
-13035	Together
-13036	Caravans and bandits
-13037	Visit and write
-13038	territory assaults today!
-13039	High seas
-13040	Archaeologist
-13041	Complete museum
-13042	Train detective
-13043	Each town has a banner (it shows on the map with its owner). Saturdays and Sundays (UTC), with a guild: ⚔ at the banner, hold out 60 s next to it and defeat the 4 waves of defenders. Each assault adds points for your guild in that town.
-13044	The guild with the most points of the week owns it all next week: its flag and tag show on the banner and its members collect the market tax every day (gold).
-13045	Albor Village banner
-13046	Online caravans and bandits
-13047	The caravan you escort with the Caravan masters shows online. In 🌐 Online modes › Caravans you can become a bandit 🏴: ⚔ next to another player's caravan takes cargo; if you empty it, you take its loot.
-13048	Escorts can hit bandits prowling around a caravan. 5 successful raids: «Road bandit» frame.
-13049	Every Saturday at 20:00 Lima time (Sunday 01:00 UTC), for an hour, in the festival square of Asakusa (Japan). From 🌐 Online modes › Festival you go straight there.
-13050	Yagura tower with lanterns, people dancing in a ring and fireworks. ⚔ at the tower: Bon Odori (follow the lantern and press ⚔ with the taiko). Costume contest: vote for another player; the most voted wins the «Festival star» frame and 1,000,000 gold. Attending a festival: «Matsuri» frame.
-13051	Festival square
-13052	In Albor Village. Open it (300,000) and invite up to 2 online partners. In each shift (⚔ at the counter): customers order; ⚔ at that dish's stove and wait, then ⚔ at their table.
-13053	If a partner works at the same time: you cook faster and +50% tips. The place goes up to level 5 with what you all serve: more tables, plants, lanterns, aquarium and fountain.
+13359	Your thieving shadow
+13360	From level 20, sometimes a bit of the silence sticks to your shadow: it comes loose, takes 10% of your gold and runs away (purple arrow). Catch it within 40 s and it returns it with a 25% tip; if not, it returns half. 5 shadows: «Shadow catcher» frame.
+13361	Lost colours
+13362	Every day the Blank Canvas erases the colour of 3 zones of the world (they look grey). Go in and walk all over the zone to repaint it: gold and 2 Canvas pigments. Tinta, Mael's apprentice (Albor Village), tells you where they are and trades pigments for gold. 10 zones: «Restored canvas» frame.
+13363	Today: 
+13364	Veil memory: Albor 5,000 years ago
+13365	Horas, keeper of the Veil Clock (Albor Village), opens a memory of the Veil: Albor newly founded over the observatory. Help Miren (Mira's ancestor) plant the first tree: find 3 seeds of light and plant them in the square. When you return, the Founders' Tree appears in Albor. «Founders» frame.
+13366	By the sea, 🌐 Online modes › Messages in a bottle: throw a bottle with a message. It washes up for another player, who can reply by mail. They arrive for you too: look for bottles in the sand when you are by the sea.
+13367	Town of the day
+13368	Each real day a town has a challenge that is the same for everyone: coin rain (collect them), dance day (dance 10 s in the town) or verse day (neighbours speak in verse). You will see it when you enter that town.
+13369	Pet with a job
+13370	If your pet comes along while you work a job, it learns it. Once learned (its icon shows above it), in that job you get +15% experience and +10% pay when it works with you. Each pet learns one job.
+13371	Once a week, at the altar in Albor Village, release a lantern with a wish: gold rain, golden hands (job experience), lucky week (loot) or snow all over the world. The most requested wish comes true for everyone the following week.
+13372	This week: 
+13373	This week: none
+13374	Lantern altar
+13375	All players build the Nhar Bridge (Puerto Coral → Isle of Nhar) and the Brasa Bridge (south coast → Isla Brasa) together. Each contribution: 50,000 gold (up to 5 a day) at the sign by the water. When the goal is reached, the bridge appears for everyone.
+13376	Petra, the relay master (Albor Village): 1 to 4 player relays from Albor to Puerto Coral in 3 legs. Each carries the parcel one leg; on reaching the post the next sets off. Weekly ranking of the best time.
+13377	Albor Village stage: 1 to 3 players perform a play (The lost thread, The dragon's soup, The lighthouse cat). ⚔ when your line appears; free roles are played by an NPC. Those watching vote 1 to 5 stars. 3 plays: «Theatre star» frame.
+13378	Stage
+13379	Puerto Coral beach (bucket and spade): 90 s to sculpt on the grid (⚔ adds sand). It enters the weekly contest; vote for your favourite in 🌐 Online modes. The most voted: «Sand sculptor» frame and 800,000 gold.
+13380	Ignis's Dragon Race (Altavela) has a weekly online ranking: race with your dragon form, the Fire Sketch or the Ember Drake. Others see which ring you are on. Top 3: «Sky champion» frame and 1,500,000 gold. (No dragon breeding yet.)
+13381	Chef Bruno (Albor Village) opens his kitchen. Challenge another player or the chef: secret dish of 4 ingredients in order, stove and a jury of 3 NPCs. Whoever has more points wins. 3 wins: «Duel chef» frame.
+13382	▦ Shortcuts › 🌐: all modes with other players, in three groups. Compete: factions, territories, forms tournament, Colossus, bets, dragon tournament, cooking duel and sand sculptures. Together: guilds, festival, prey, caravans, restaurant, relays, theatre, wish lanterns and bridges. Visit and write: mail, island, museums, messages in a bottle and tapestries. And the blood brotherhood.
+13383	Awakening gold
+13384	Golden Awakening
+13385	Phase 1 · Awakening
+13386	COMING SOON · cannot be obtained yet. Phase 1: golden spiky hair. Phase 2: golden aura with threads of light and electric sparks. Phase 3: the hair grows to the waist and the electricity is unleashed. Powers and strength: ???
+13387	Phase 2 · Spark of the Thread
+13388	Phase 3 · Crown of Light
+13389	Coming soon
+13390	powers and strength: ???
+13391	Golden Awakening: coming soon.
+13392	Golden Awakening (coming soon)
+13393	It shows in 🌀 Transformations but cannot be obtained yet. Phase 1 · Awakening (golden spiky hair), Phase 2 · Spark of the Thread (golden aura with threads of light and sparks) and Phase 3 · Crown of Light (waist-long hair and lots of electricity).
+13394	How to get it, its powers and its strength: ???
+13395	Coming soon: cannot be obtained yet.
+13396	Sky Islands (airship)
+13397	Broken Veil Continent
+13398	The edge of the painted (Lomas Desert, Mount Osore, Ánimas Desert)
+13399	The Lands of the Ventisca (Japan, Peru, Mexico, Spain)
+13400	Your quest
+13401	You are not tracking any: open Menu › Quests or talk to someone with «!».
+13402	To level up
+13403	Loom Eclipse: ×2.5 rewards now
+13404	Live festival in Asakusa now
+13405	Territory assaults today
+13406	Colourless zones: 
+13407	Wish of the week: 
+13408	Now in the world
+13409	All quiet.
+13410	What do I do now?
+13411	Everything in the game, explained: 🔍 Magnifier › Systems.
+13412	Welcome back!
+13413	Daily gift
+13414	3 elixirs
+13415	Weekly gift
+13416	5 dream dust
+13417	Log in every day to raise the streak (up to 7). Miss a day and it starts again.
+13418	Gifts collected!
+13419	Online & social
+13420	Help & menus
+13421	First time: 
+13422	Quality of life
+13423	▦ Shortcuts › 🧭 What do I do now?: your quest, where to level up and what is happening in the world now (eclipse, festival, town of the day, colourless zones…).
+13424	Shortcuts have tabs: ▦ All, ⚔ Combat, 🌐 Online & social, 🔍 Help & menus. A red dot marks what has something new (mail, island chest, tax, invitations, weekly lantern, threads to weave, tree points).
+13425	The first time you open each system a short explanation appears. And every day there is a gift (7-day streak) and every week a bigger one.
+13426	New page in your diary
+13427	 bosses defeated and 
+13428	I started a life with 
+13429	 was born.
+13430	I fused my forms: Ice Dragon.
+13431	I fused my forms: 
+13432	I earned the «
+13433	Hero's diary
+13434	Diary of 
+13435	It writes itself with what happens to you: bosses defeated, levels, partner, children, forms, fusions and frames. The Loom remembers every deed of the empty thread.
+13436	Day 
+13437	No pages yet.
+13438	Online players' diaries
+13439	My diary
+13440	▦ Shortcuts › 📔: a book that writes itself with your real deeds (first defeat of each boss, every 50 levels, partner, children, new forms, fusions and frames), with the game day and your level. Your online friends can read your latest pages.
+13441	The Loom remembers every deed of the empty thread
+13442	This diary belongs to
+13443	My deeds write themselves here: every boss I defeated for the first time, every 50 levels, my partner, my children, my forms, my fusions and my frames.
+13444	pages written
+13445	The story continues.
+13446	The blank pages await your next deed.
+13447	Violet energy
+13448	Energy flames, pulses and sparks.
+13449	Azure storm
+13450	Living lightning around your body.
+13451	Solar crown
+13452	Golden fire and a crown of light.
+13453	Astral orbits
+13454	Crossed rings, satellites and constellations.
+13455	Fractured eclipse
+13456	Crescent moon and dimensional fragments.
+13457	Spectral garden
+13458	Light petals and floating butterflies.
+13459	Aura unlocked: 
+13460	Auras
+13461	Preview auras, buy them with your gold and equip them any time. They are cosmetic only and visible online.
+13462	Remove aura
+13463	Preview lets you try an aura without spending gold. Each purchase is permanent for this character.
+13464	In your collection
+13465	Preview
+13466	Equipped ✓
+13467	Locked
+13468	Buy and equip
+13469	Preview: 
+13470	No aura equipped.

@@ -1,139 +1,181 @@
-13377	Albor Village stage: 1 to 3 players perform a play (The lost thread, The dragon's soup, The lighthouse cat). ⚔ when your line appears; free roles are played by an NPC. Those watching vote 1 to 5 stars. 3 plays: «Theatre star» frame.
-13378	Stage
-13379	Puerto Coral beach (bucket and spade): 90 s to sculpt on the grid (⚔ adds sand). It enters the weekly contest; vote for your favourite in 🌐 Online modes. The most voted: «Sand sculptor» frame and 800,000 gold.
-13380	Ignis's Dragon Race (Altavela) has a weekly online ranking: race with your dragon form, the Fire Sketch or the Ember Drake. Others see which ring you are on. Top 3: «Sky champion» frame and 1,500,000 gold. (No dragon breeding yet.)
-13381	Chef Bruno (Albor Village) opens his kitchen. Challenge another player or the chef: secret dish of 4 ingredients in order, stove and a jury of 3 NPCs. Whoever has more points wins. 3 wins: «Duel chef» frame.
-13382	▦ Shortcuts › 🌐: all modes with other players, in three groups. Compete: factions, territories, forms tournament, Colossus, bets, dragon tournament, cooking duel and sand sculptures. Together: guilds, festival, prey, caravans, restaurant, relays, theatre, wish lanterns and bridges. Visit and write: mail, island, museums, messages in a bottle and tapestries. And the blood brotherhood.
-13383	Awakening gold
-13384	Golden Awakening
-13385	Phase 1 · Awakening
-13386	COMING SOON · cannot be obtained yet. Phase 1: golden spiky hair. Phase 2: golden aura with threads of light and electric sparks. Phase 3: the hair grows to the waist and the electricity is unleashed. Powers and strength: ???
-13387	Phase 2 · Spark of the Thread
-13388	Phase 3 · Crown of Light
-13389	Coming soon
-13390	powers and strength: ???
-13391	Golden Awakening: coming soon.
-13392	Golden Awakening (coming soon)
-13393	It shows in 🌀 Transformations but cannot be obtained yet. Phase 1 · Awakening (golden spiky hair), Phase 2 · Spark of the Thread (golden aura with threads of light and sparks) and Phase 3 · Crown of Light (waist-long hair and lots of electricity).
-13394	How to get it, its powers and its strength: ???
-13395	Coming soon: cannot be obtained yet.
-13396	Sky Islands (airship)
-13397	Broken Veil Continent
-13398	The edge of the painted (Lomas Desert, Mount Osore, Ánimas Desert)
-13399	The Lands of the Ventisca (Japan, Peru, Mexico, Spain)
-13400	Your quest
-13401	You are not tracking any: open Menu › Quests or talk to someone with «!».
-13402	To level up
-13403	Loom Eclipse: ×2.5 rewards now
-13404	Live festival in Asakusa now
-13405	Territory assaults today
-13406	Colourless zones: 
-13407	Wish of the week: 
-13408	Now in the world
-13409	All quiet.
-13410	What do I do now?
-13411	Everything in the game, explained: 🔍 Magnifier › Systems.
-13412	Welcome back!
-13413	Daily gift
-13414	3 elixirs
-13415	Weekly gift
-13416	5 dream dust
-13417	Log in every day to raise the streak (up to 7). Miss a day and it starts again.
-13418	Gifts collected!
-13419	Online & social
-13420	Help & menus
-13421	First time: 
-13422	Quality of life
-13423	▦ Shortcuts › 🧭 What do I do now?: your quest, where to level up and what is happening in the world now (eclipse, festival, town of the day, colourless zones…).
-13424	Shortcuts have tabs: ▦ All, ⚔ Combat, 🌐 Online & social, 🔍 Help & menus. A red dot marks what has something new (mail, island chest, tax, invitations, weekly lantern, threads to weave, tree points).
-13425	The first time you open each system a short explanation appears. And every day there is a gift (7-day streak) and every week a bigger one.
-13426	New page in your diary
-13427	 bosses defeated and 
-13428	I started a life with 
-13429	 was born.
-13430	I fused my forms: Ice Dragon.
-13431	I fused my forms: 
-13432	I earned the «
-13433	Hero's diary
-13434	Diary of 
-13435	It writes itself with what happens to you: bosses defeated, levels, partner, children, forms, fusions and frames. The Loom remembers every deed of the empty thread.
-13436	Day 
-13437	No pages yet.
-13438	Online players' diaries
-13439	My diary
-13440	▦ Shortcuts › 📔: a book that writes itself with your real deeds (first defeat of each boss, every 50 levels, partner, children, new forms, fusions and frames), with the game day and your level. Your online friends can read your latest pages.
-13441	The Loom remembers every deed of the empty thread
-13442	This diary belongs to
-13443	My deeds write themselves here: every boss I defeated for the first time, every 50 levels, my partner, my children, my forms, my fusions and my frames.
-13444	pages written
-13445	The story continues.
-13446	The blank pages await your next deed.
-13447	Violet energy
-13448	Energy flames, pulses and sparks.
-13449	Azure storm
-13450	Living lightning around your body.
-13451	Solar crown
-13452	Golden fire and a crown of light.
-13453	Astral orbits
-13454	Crossed rings, satellites and constellations.
-13455	Fractured eclipse
-13456	Crescent moon and dimensional fragments.
-13457	Spectral garden
-13458	Light petals and floating butterflies.
-13459	Aura unlocked: 
-13460	Auras
-13461	Preview auras, buy them with your gold and equip them any time. They are cosmetic only and visible online.
-13462	Remove aura
-13463	Preview lets you try an aura without spending gold. Each purchase is permanent for this character.
-13464	In your collection
-13465	Preview
-13466	Equipped ✓
-13467	Locked
-13468	Buy and equip
-13469	Preview: 
-13470	No aura equipped.
-13471	Cosmetic auras
-13472	Wardrobe › Auras: cosmetic effects, bought with gold and permanently collected per character. Use Preview to try without paying.
-13473	They adapt to all female and male bodies and the final hair and clothing frame. Equip one or remove it. No stat changes; visible in multiplayer.
-13474	Red Hair sailor
-13475	Red Hair lookout
-13476	Brawling pirate
-13477	Dawn · Foosha Village
-13478	In Foosha the windmills never stop facing the sea.
-13479	A good captain looks after his crew. The sea can wait for a toast.
-13480	Luffy wants to sail with us. He still has plenty to learn on land.
-13481	Keep trouble away from the village. These are families, not rivals.
-13482	Food first! We can talk about adventure afterwards.
-13483	From these docks you can see where a good story begins.
-13484	Welcome to Partys Bar. Shanks and his crew are resting by the harbour.
-13485	One day I will have my own ship and crew!
-13486	Devil Fruit · Dawn
-13487	Future requirement for landing at Foosha, Little Garden and Shells Town. It cannot be obtained or handed in yet.
-13488	A Devil Fruit is required to land at Foosha, Little Garden or Shells Town. It cannot be obtained or handed in yet.
-13489	You can sail the Dawn Sea at level 500.
-13490	Dawn islands · Devil Fruit
-13491	Romance Dawn · the beginning
-13492	This is the first stop in our story: Foosha, Makino, the windmills and Luffy’s dream. When the voyage opens, you will find us here.
-13493	Dawn · Foosha Village (closed)
-13494	Talk to Captain Marina in Puerto Coral. Devil Fruit: future requirement; voyage still closed.
-13495	Pirates · level 500
-13496	720 × 360 tiles, the same size as Lima. Soft grass, windmills, Partys Bar, harbour, coastal palms and paths toward Colubo and Goa.
-13497	Shanks and his crew are friendly. Level-500 brawling pirates are outside the village; they use the current Obsidian Golem balance. The level cap remains 500.
-13498	First setting prepared for Romance Dawn. The route remains closed and the full chapter is not yet playable.
-13499	Thriller · zombie
-13500	Claws, side steps and shoulders.
-13501	Hand by the face and hip steps.
-13502	Arm swings and crossing steps.
-13503	Alternating knees and sliding feet.
-13504	T-step and shifting weight.
-13505	Toes, heels and alternating kicks.
-13506	Rasputin · Cossack
-13507	Squat and side kicks.
-13508	Four arm shapes.
-13509	Disco · 70s
-13510	Point up and down while stepping.
-13511	Stiff hands and short steps.
-13512	Dance unlocked: 
-13513	Dances
-13514	Preview for free and buy with gold. Then choose your dance in the existing gestures and dances button.
-13515	Open my dances
+13788	Crazy of the block
+13789	Hey, you! Get over here!
+13790	What are you staring at?!
+13791	This block is mine, pal!
+13792	You are gonna see!
+13793	Night loony
+13794	Hey, you! Come here, kid!
+13795	What are you looking at?!
+13796	This street is mine!
+13797	You are in for it!
+13798	A late-night nutter is picking a fight with you. Careful!
+13799	Nutters calmed: 
+13800	that you defeated 
+13801	that you have already beaten 
+13802	 different bosses
+13803	that you live with 
+13804	 and you look very happy
+13805	that your children (
+13806	) look just like you
+13807	that you are already level 
+13808	that you calmed 
+13809	 late-night nutter
+13810	 all by yourself
+13811	that you have done 
+13812	 favour
+13813	 for the neighbours
+13814	that you are one of the best at 
+13815	that you have more gold than the bank
+13816	that at night you turn into a 
+13817	that every stray cat and dog knows you
+13818	Hey, did you know? They say 
+13819	At the market they say 
+13820	My neighbour told me 
+13821	Hey, did you hear? They say 
+13822	In the square they say 
+13823	Mi comadre me dijo 
+13824	My friend told me 
+13825	Have you heard? They say 
+13826	At the bar they say 
+13827	My neighbour upstairs says 
+13828	Around the village they say 
+13829	At the tavern they say 
+13830	I have heard 
+13831	What is the word around here?
+13832	Look! It is 
+13833	Psst… 
+13834	they say 
+13835	Hey! Could you help me with something?
+13836	A neighbour asks you a favour (
+13837	Could you bring me 
+13838	? I will pay you 
+13839	 and teach you a 
+13840	 trick
+13841	(You have 
+13842	Where do I get it? (arrow)
+13843	OK
+13844	Thank you so much! Here are 
+13845	 gold. You are the best!
+13846	 favours! The neighbours speak very well of you.
+13847	Favour: 
+13848	Neighbour Marta
+13849	I was passing by and wanted to say hi!
+13850	Your house is so pretty.
+13851	Neighbour Tomás
+13852	Hi! I brought you something from my garden.
+13853	Your children are lovely.
+13854	Hello, neighbour!
+13855	Accept the gift
+13856	I already gave you my gift today.
+13857	For you! Enjoy it with your family.
+13858	Pet the dog
+13859	You gave it 
+13860	: the cat follows you for a while.
+13861	You have made 
+13862	 furry friends on the street!
+13863	Seasonal crop. Sells well and makes a nice gift.
+13864	Seasonal: in 
+13865	 it grows twice as fast and yields one more; out of season it grows at half speed.
+13866	You do not have enough gold.
+13867	Seasonal seeds! Plant them now while it is their season.
+13868	Harvested all: 
+13869	 · replanted 
+13870	Bag full: kept in the Rescue bag (▦ Shortcuts › 🧺)
+13871	Picked up 
+13872	 items
+13873	 (bag still full)
+13874	The bag is still full.
+13875	I am back!
+13876	Today I learned to count to a hundred
+13877	I drew my family in class
+13878	I got a gold star
+13879	I learned the story of the Weavers
+13880	I played football at break
+13881	I read a story all by myself
+13882	I made a new friend at school
+13883	Your children are at school. They come back at 14:00.
+13884	Zzz… (you are home!)…
+13885	You are home! We waited for you for dinner.
+13886	It is late at night: few people around and some nutters are looking for trouble.
+13887	Family dinner
+13888	This is delicious!
+13889	We all had dinner together at home.
+13890	More mash!
+13891	Love you!
+13892	Family dinner: full health and mana and +15% job experience for 30 min.
+13893	New family photo on your house wall
+13894	See family photos
+13895	Family photos
+13896	They are taken by themselves at the wedding, when a child is born, when they grow up and at family dinners. The last 3 hang in the living room.
+13897	day 
+13898	Family photo now
+13899	Family photo
+13900	Our wedding
+13901	I was born! My family welcomed me with lots of hugs.
+13902	 has grown up
+13903	I am grown up! Now I can fight beside my family.
+13904	I am not a baby any more: I walk and play in the garden!
+13905	Written by themselves: school, dinners, growing up and their expeditions.
+13906	Expeditions
+13907	Nothing written yet.
+13908	Their diary
+13909	You do not have a house in the world yet. Buy one by reading a «For sale» sign.
+13910	You are already home.
+13911	You cannot leave in the middle of a fight.
+13912	You cannot go home from here.
+13913	You can go home again in 
+13914	Not now: get off the vehicle first.
+13915	On the list
+13916	Add to list
+13917	The list holds 20 things at most.
+13918	Added to the list: 
+13919	You now have 
+13920	 from your list!
+13921	Crop ready
+13922	Children's expedition finds
+13923	Family dinner time
+13924	Neighbour favours
+13925	Late-night nutters
+13926	 crop
+13927	 ready to harvest
+13928	It is seven o'clock: your family is waiting for dinner at home (▦ Shortcuts › 🏠).
+13929	You need a partner or children for a family photo.
+13930	List
+13931	Favour
+13932	Alerts
+13933	Note what you are looking for. «Take me» lights the golden arrow to where you get it and tells you when you have it.
+13934	Add: type an item…
+13935	you have 
+13936	No known sources
+13937	The list is empty. You can also add from the bag (📝 Add to list).
+13938	When your bag is full, what you get is kept here (up to 80) instead of being lost.
+13939	Pick up all
+13940	Sell all
+13941	Every day a neighbour in Lima, North Lima, Trujillo, Cusco, Mexico or Spain asks you a favour (❗ above them). Bring what they ask: gold and job experience.
+13942	(you have 
+13943	Nobody has asked you anything today yet: take a walk around a city.
+13944	Favours done: 
+13945	nutters calmed: 
+13946	furry friends: 
+13947	Choose which alerts you want to see.
+13948	Daily life
+13949	Cities with a schedule (day and night)
+13950	In Lima, North Lima, Trujillo, Cusco, Machu Picchu, Mexico and Spain people follow the game clock: mornings and afternoons are busy, at dusk they go home and late at night hardly anyone is left. On Sundays everybody is out. Spain has a siesta and late dinners; in Mexico the night goes on with tacos.
+13951	Night vendors (19:00-4:00): Doña Carmen (anticuchos, Lima), Don Wilmer (North Lima), Señora Rosa (picarones, Trujillo), Mama Justina (emoliente, Cusco), Don Chuy (tacos, Mexico) and Manoli (churros, Spain). They have a lit lantern.
+13952	From 22:00 to 5:00 in those cities, sometimes a nutter comes out of an alley and picks a fight. Their strength adapts to yours (about 6-10 hits to calm them). They give experience and some gold. If you walk away or day breaks, they leave.
+13953	Rumours about you
+13954	Talk to people in cities or villages: «What is the word around here?». They comment on what you have really done (bosses beaten, your partner, your children, your level, your best job, the nutters you calmed…). When you walk by, sometimes they whisper.
+13955	Favour of the day and visits
+13956	Every day a neighbour in the cities asks for something (❗ above them): wood, ore, fish, crops or street food. Bring it: gold and job experience. If you do not know where to find it, they set the arrow. ▦ Shortcuts › 🧺 › Favour.
+13957	By day, sometimes a neighbour visits your house with a gift.
+13958	Street animals
+13959	Cats, dogs and pigeons in the cities. Pigeons fly off if you get close; cats run if you rush; dogs follow you a while. ⚔ close by to pet them. If you carry fish, the cat follows you. At night pigeons sleep and dogs lie down.
+13960	Seasonal garden
+13961	8 seasonal crops (winter cabbage, snow orange, strawberry, garden pea, watermelon, purple corn, chestnut and apple). The farmer sells the current season's. In season they grow twice as fast and yield one more; out of season, half. Harvesting one harvests every ripe plot and replants with your seeds.
+13962	Family routine
+13963	Young children go to school Monday to Friday from 8:00 to 14:00, play in the garden in the afternoon, sit at the table at 19:00 and go to bed at 22:00. If you come home at night, they welcome you.
+13964	Family dinner (living room table, 19:00-23:00, with partner or children): full health and mana and +15% job experience for 30 minutes, once a day.
+13965	Each child has a diary (📖 when you talk to them) and the last 3 family photos hang in the living room (wedding, births, growing up and dinners). Face the wall and press ⚔ to see them all.
+13966	Go home, search, alerts and list
+13967	▦ Shortcuts › 🏠 takes you home instantly (every 15 min; not mid-fight or in the Dawn Sea).
+13968	Bag: 🔎 search and ⚒ Jobs filter (tools, wood, ore, fish, seeds and crops).

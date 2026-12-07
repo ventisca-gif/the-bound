@@ -1,140 +1,123 @@
-6742	Books that fly
-6743	"A magic book holds one spell per minute of life. Then it falls asleep."
-6744	Ondine's diary
-6745	"The stars spin above the castle because the castle calls them."
-6746	Minor runes
-6747	"Touch the rune, don't stare at it. Staring puts it out."
-6748	Read a book
-6749	Castle gate
-6750	The gate is sealed by the stars. Ondine says it only opens for graduates… someday.
-6751	Not enough Arcane Dust (lessons and library)
-6752	Today's lesson
-6753	Folia's bookshop
-6754	Flying brooms
-6755	Flying mount (×2 speed). Open maps only.
-6756	Leaves star trails (×2.4 speed).
-6757	Master Twig's workshop
-6758	Arcane Academy (Broken Veil)
-6759	Entrance: the blue rune next to the Broken Veil arrival point. A castle under a spiralling starry sky, with professors and students.
-6760	Daily lessons: Ondine, Ignar, Nevia and Orvel give one lesson each per day (touch 10 runes in 35 s): +5 Arcane Dust, experience and gold. The library gives Arcane Dust for each new book.
-6761	Magic books (Librarian Folia, packs of 3): use them from your bag; they fly by your side for 1 minute and their power comes from your attack. Fire, Ice (freezes), Thunder (jumps to 3), Arcane (area), Healing (4% every 2 s) and Shield (−30% damage). Online players see your book.
-6762	Brooms (Master Twig): Flying broom 120,000 gold (×2 speed) and Astral broom 200 Arcane Dust (×2.4, star trails). Ride them with the horse button on open maps; visible online.
-6763	Clothes: Academy Robe and Academy Hat (Folia).
-6764	Fire I
-6765	Fire needs three things: air, will… and not touching it with your hand.
-6766	Today we practise the fireball. Aim at the target, not your classmates!
-6767	A blue flame burns hotter than a red one. Write that down.
-6768	Ice and calm
-6769	Breathe. Ice is born from a still mind.
-6770	A well-made icicle pierces armour.
-6771	If your fingers freeze, stop. Yes, you too, Pip.
-6772	Ancient runes
-6773	Esta runa significa «puerta». Esta otra, «no abras esa puerta».
-6774	This rune means "door". This other one, "don't open that door".
-6775	Runes remember. Write carefully or they'll remember your mistakes.
-6776	Pop quiz: draw the Veil rune from memory.
-6777	Did you do the rune homework?
-6778	They say the headmistress is three hundred years old.
-6779	At break I'm trying the astral broom.
-6780	I'm late for Ignar's class!
-6781	I left my ice book in the dining hall…
-6782	Did you see the wolf girl in the forest? Scary… and gorgeous.
-6783	The library upstairs has a book that bites.
-6784	If I pass, my parents will buy me a broom.
-6785	Pip
-6786	Mara
-6787	Tobi
-6788	Lune
-6789	Dax
-6790	Iria
-6791	Sol
-6792	Noa
-6793	Kit
-6794	Academy student
-6795	Classes are starting!
-6796	Break time!
-6797	Class 
-6798	Break 
-6799	Attend class: 
-6800	Desk (wait for class)
-6801	It's break now. Come back when the bell rings.
-6802	You sit down and listen…
-6803	You learned a lot today. Come back tomorrow.
-6804	Class over: 
-6805	Academy Castle
-6806	Great hall
-6807	Enter the castle
-6808	Tattered Dress
-6809	Kaela (Broken Veil)
-6810	Fur Stockings
-6811	Red Beret
-6812	Kaela
-6813	The Veil She-Wolf
-6814	Grrr… relax. You’re safe here.
-6815	It smells like rain. Shall we go for a walk?
-6816	In the Veil, wolves and humans don't mix. I never listen.
-6817	You're bleeding. Stay behind me.
-6818	The moon is beautiful tonight… almost as much as you.
-6819	The Blood Moon! I feel the strength in my bones. Tonight we hunt together.
-6820	You hurt your leg… climb on my back, I'll carry you.
-6821	My pack is you. And the pups.
-6822	. I get stronger every day. Jealous?
-6823	fangs, pelts and meat
-6824	Broken Veil (by the arrival point)
-6825	Kaela, the Veil she-wolf, is getting married! The whole pack howled that night.
-6826	Claw!
-6827	I need to rest!
-6828	AWOOO! Hold on!
-6829	That prey is big. I'll take the left.
-6830	Smells like fear… theirs, not ours.
-6831	Kaela turns into a wolf
-6832	Kaela changes back
-6833	+30% damage and faster attacks
-6834	She can't carry you here
-6835	You ride Kaela
-6836	Tap the mount button to get off
-6837	Turn into a wolf
-6838	Climb on her back
-6839	Ask for clothes like hers
-6840	Here, it'll suit you. If you tear it fighting, even better.
-6841	I already gave you my clothes. Want my fangs too?
-6842	Kaela's status
-6843	Attack 
-6844	HP 
-6845	Hybrid form
-6846	Kaela, the Veil She-Wolf
-6847	She lives in the Broken Veil, near the arrival point. She can be romanced like the others (she loves fangs, pelts and meat).
-6848	She is the strongest partner: when she comes with you she fights by your side without armour, with her own level (starts above yours and rises by fighting up to 350). She has HP: if she falls she rests 40 s. If you're badly hurt she howls and heals you 15%.
-6849	With 6 love hearts (or married): she turns into a wolf (+30% damage), you can ride on her back and she gives you her clothes (Tattered Dress, Fur Stockings and Red Beret).
-6850	Your children are born hybrids: ears, tail and fangs in their hair colour. As young adults they can switch to hybrid form (fur and snout) from their sheet and hit harder.
-6851	The castle: walk up to the gate at the end to enter. Three classrooms (Fire, Ice and Runes) with 18 students who go to class and out to break. Sit at a desk during class and when it ends you earn Arcane Dust and experience (6 classes a day).
-6852	Fashion
-6853	Nobody has clothes yet. Get cosmetics and armour.
-6854	Counts the different clothes you own: wardrobe cosmetics and armour you got ({0} in total).
-6855	Player and fashion top
-6856	On the main menu, "Top players" shows the world top with three tabs: hours played, highest level and 👗 Fashion.
-6857	Each row shows your hero dressed as the last time you played: clothes, armour, weapon, cosmetics, body type and subrace. If you change, the top changes too.
-6858	Fashion counts the different clothes you own: wardrobe cosmetics and every armour piece you have got (helmets, chests, greaves and boots). There are {0} in total.
-6859	Before everything, there was only a black Canvas, endless and silent.
-6860	The Book of the Bond
-6861	Nihil was the mind of the Canvas. When the Weavers painted over it, Nihil saw that someone else could change its world.
-6862	The Weavers came and painted the world square by square. That is why everything is made of little squares.
-6863	They tied every life with a thread of light: the Bond. The heroes' thread reaches the other side of the glass… to you.
-6864	They lived in Celestia, five islands above the clouds, where the Great Loom spun every new life.
-6865	From the spare thread the Winged were born, guardians of the sky.
-6866	Eight thousand years ago, Nihil made Aurel doubt whether his choices were his own: “They are watching you.” Aurel cut his thread and became the Unbound.
-6867	The Weavers spent their light locking him away with a Seal of seven shards. Seven guardians kept them… and were twisted.
-6868	The last Weaver kept his light in an empty thread, in Albor: "For whoever comes from the other side." Someone touched it. That thread is you.
-6869	In the Crown of the Sky, Nihil wants to use the Great Loom to unravel every thread someone else could hold. A thread reaching beyond the glass can stop it.
-6870	As long as someone keeps playing, the Canvas will never go black again.
-6871	Skip
-6872	Finish
-6873	🎬 See the past (prologue)
-6874	Watch the prologue
-6875	Watch cutscene
-6876	SUPER BOSS
-6877	Super boss
-6878	Cutscenes and super bosses
-6879	The world's past is told with pixel art cutscenes. The prologue with the whole story is in the Book of the Bond ("🎬 Watch the prologue") and Elder Mira shows it to you ("See the past").
-6880	When a villager tells you a new chapter ("What's the news today?"), you then see its cutscene. You can watch them again in the Book with each chapter's 🎬 button. Tap the screen to advance or press "Skip".
-6881	Super bosses: the Unbound, the Lord of the Eclipse, Nihil, the Smiling Moon and the Nameless One are the story bosses. They have a golden bar, a warning when they appear and, when defeated, a cutscene with what happens next.
+7130	How to get there (golden story quests): 1) The Broken Stairway: Elder Mira sends you to the engineer Celestina in Coral Port. 2) The Airship: bring her 80 logs, 50 stone, 10 tier 10 ores and 300,000 gold. 3) Above the Clouds: fly to Celestia and reach the Isle of Dawn.
+7131	4) Cross the islands: the Griffin King (Isle of Dawn), Typhoon (Isle of Winds), Seraviel (Celestial Garden) and the Living Loom (Isle of the Loom, where Lys, the Last Weaver, is). 5) Awakening of the Bond: your class master's trial. 6) The Crown of the Sky (level 243): gather its 3 halos to open Nihil's temple. 7) Nihil (level 246): only then does it appear; before that it won't show up even if you go.
+7132	How to beat it: all its attacks are warned on the ground with a purple circle that fills up; when full, it hits. Umbral Orb (orbs that chase you: keep moving), Void Claw (leave the circle), Dark Pillar (find the gap between pillars), Crystal Rain, Nihil Nova (get away or roll right at the end) and Shadow Prison (roll before it closes or it traps you).
+7133	At 60% HP it gets faster and calls shadows; at 25% it enters "The Silence" and combines two attacks. Bring potions (8 s cooldown), elixirs and, if you can, friends.
+7134	Once defeated, it returns 10 minutes later: it drops Nihil Essence, its museum trophy and sometimes legendary weapons. The first time you beat it you see the "After Nihil" cutscene.
+7135	Nihil · Crown of the Sky (Celestia)
+7136	Academy arcane technique
+7137	Who whispered to Aurel "They are watching you"?
+7138	Morgana
+7139	The Kraken
+7140	How many islands make up Celestia?
+7141	Where do broken threads fall?
+7142	Into the sea
+7143	Into the Abyss
+7144	Into the Veil
+7145	How many shards does the Seal have?
+7146	Who keeps the Weavers' book in Albor?
+7147	Brienne
+7148	Edrin Valcorde
+7149	What did the king of Nerea become?
+7150	One of the Winged
+7151	The Winter King
+7152	Academy exam
+7153	lessons
+7154	Attend three lessons first. Then we'll talk about exams.
+7155	You already took the exam today. Review the Book of the Bond and come back tomorrow.
+7156	Exam
+7157	Correct: 
+7158	come back tomorrow
+7159	Attend 3 lessons at the Arcane Academy and talk to a teacher: "Academy exam". It is 4 questions about the world's history (everything is in the Book of the Bond).
+7160	With 3 correct answers you learn the Arcane technique (+4% attack and +4% HP), only taught there. If you fail, come back the next day.
+7161	You removed the essence from your weapon
+7162	Imbued weapon aura (fire, ice, lightning and water)
+7163	Remove the rune
+7164	Rune removed
+7165	Sketch Shore
+7166	Plain of Strokes
+7167	Swamp of Smudges
+7168	The Broken Frame
+7169	The Blank Canvas
+7170	Living Ink
+7171	Drips from unpainted creatures. Mael trades it for Strokes.
+7172	Pure Pigment
+7173	Newborn colour. Dropped by the bosses of the border.
+7174	Half-Painted Slime
+7175	Sketch Golem
+7176	Sketched Skeleton
+7177	Charcoal Wolf
+7178	Ink Smudge
+7179	Ghost Stroke
+7180	Uncoloured Knight
+7181	The Unfinished Golem
+7182	The Draft King
+7183	The Great Smudge
+7184	The Frame Warden
+7185	Zone fully painted!
+7186	painted 
+7187	ERASED!
+7188	The Unfinished Golem redraws itself!
+7189	The Draft King crosses out the ground! Roll with the wave
+7190	The Great Smudge splashes ink! Watch your step…
+7191	The Warden frames you! Roll before it closes
+7192	The Canvas spreads
+7193	It erases faster and draws sketches
+7194	Everything turns white
+7195	It combines its attacks. Paint your way!
+7196	Erase! Leave the white circles
+7197	Brushstroke! The hand sweeps a strip
+7198	Sketch! It draws creatures
+7199	Blank canvas! Roll with each wave
+7200	The Painter of the Border
+7201	I follow the Ventisca's strokes. Where she hasn't reached yet, everything is blank… and something doesn't want it painted.
+7202	Every creature you defeat gives a little colour back to the border.
+7203	The Unpainted Lands
+7204	Where the Ventisca has not reached yet
+7205	The light of the Canvas
+7206	Back to the painted world
+7207	The bridge to the border
+7208	A door of white light. On the other side nothing is painted yet. Someday the Ventisca will reach this far.
+7209	A bridge that fades into white. Beyond it, the world has no colour. Mael says only someone who defeated the Smiling Moon could endure what lies beyond.
+7210	The Unfinished
+7211	The first sketch rose by itself: a half-drawn golem. If it falls, the shore gets its colour back.
+7212	A King in Draft
+7213	Someone drew Varkhul from memory, unfinished. It's an echo: what is defeated never returns the same.
+7214	The Spreading Stain
+7215	In the swamp, ink spilled and came alive. It blinds whoever steps in it.
+7216	There is a golden frame split in two. Its warden traps anyone who comes near inside an unpainted picture.
+7217	There it is. Nihil's silence, but white: what remains where no one has painted. It wants the border to stay empty forever.
+7218	Win and the Ventisca will be able to keep painting.
+7219	The Bridge to the Border
+7220	Mael, the Painter of the Border, waits by the bridge east of Albor. Cross it and see the unpainted world.
+7221	Be level 300 or higher
+7222	See where the colour ends? That's where the world ends… for now. The Ventisca paints a little more each season.
+7223	But something erases what she paints. Cross the bridge and help me.
+7224	The bridge is east of Albor.
+7225	Welcome to the border. Every creature you defeat will give it back its colour.
+7226	 (Unpainted Lands).
+7227	The colour returns. Look how the brush in the sky trembles: you have cleared the way for it.
+7228	The border breathes
+7229	The Ventisca can keep painting
+7230	Paint your thread (10 Living Ink → Stroke experience)
+7231	I need 10 drops of Living Ink. Unpainted creatures drop it.
+7232	There. Your thread has a little more colour.
+7233	Stroke 
+7234	+0.4% attack, defence and HP
+7235	The world doesn't end at the sea: it ends where colour runs out. Beyond the last village, the Ventisca has not painted yet, and the ground is a white sketch over the void. There Nihil's silence is not black: it is white, an empty canvas that wants nothing ever painted. They call it the Blank Canvas. It draws unfinished echoes of what you already defeated from memory and erases what the Ventisca paints. Mael, a painter who follows her strokes, says every creature that falls gives a little colour back to the border. And in the sky, an enormous hand keeps painting.
+7236	The edge of the world
+7237	There is a strip where the world has no colour, as if no one had finished it.
+7238	Continent at the edge of the world (level 300-350), after the Broken Veil. You enter through the white bridge east of Albor once you have defeated the Smiling Moon (quest "The Moon that Smiles"). Talk to Mael, the Painter of the Border.
+7239	Everything is colourless. Every creature you defeat gives colour back to its zone and every boss much more: at 100% the zone is painted. Zones: Sketch Shore, Plain of Strokes, Swamp of Smudges, The Broken Frame and The Blank Canvas.
+7240	Bosses: The Unfinished Golem (redraws itself and calls golems), The Draft King (waves: roll), The Great Smudge (sticky puddles and blinds you with ink), The Frame Warden (frames you: roll) and the super boss The Blank Canvas: white circles that erase (−15% attack for a few seconds), strip brushstrokes, creature sketches and waves. At 60% and 25% it gets faster and combines attacks.
+7241	Strokes: at max level, experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
+7242	Bridge to the border (east of Albor)
+7243	Erased Slug
+7244	Lime Golem
+7245	Chalk Spider
+7246	Inkless Skeleton
+7247	Unfinished Wolf
+7248	Little Nihil
+7249	Pale Fish
+7250	Canvas Specter
+7251	Hollow Knight
+7252	Mime of Silence

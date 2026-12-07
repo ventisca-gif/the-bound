@@ -1,99 +1,175 @@
-7299	Lunar Shuriken of the Sketch Eclipse
-7300	Blade Fan of the Blank Wind
-7301	Inkless Kusarigama of the Circular Line
-7302	Pale Katana of the Silent Stroke
-7303	Crystal Talisman of the Colourless Bond
-7304	Ritual Bell of the Unfinished Call
-7305	Censer of the Draft Spirits
-7306	Summoning Book of the Forms to Paint
-7307	Seal Staff of the Nameless Creatures
-7308	Chalk Bow
-7309	Stroke Bow
-7310	Pale Mist Bow
-7311	Sketch Bow
-7312	Bow of the Eternal Canvas
-7313	Canvas weapon
-7314	Canvas weapons and gear (tiers 27-31)
-7315	Five weapons per class with Sergio's drawing: tiers 27 (level 360), 28 (372), 29 (384) and 30 (396) and the Eternal Canvas weapon (31, level 400). The archer carries chalk bows.
-7316	How to get them: at the blacksmith with Living Ink (dropped by Unpainted Lands creatures) and Pure Pigment (the border bosses). Border bosses also sometimes drop a weapon of your class. The Eternal Canvas weapon is only dropped by The Blank Canvas (6%).
-7317	Chalk, stroke, lime and canvas armour (27-30) at the blacksmith with the same materials. Each class wears the outfit from Sergio's concepts: the bard's coat and scarf, the mage's gold-trimmed robe, the warrior's lime plates and purple cape, the fish's scale mantle, the ninja's straps and scarf, the summoner's purple circle and the archer's cream tunic. They are worn bareheaded.
-7318	Best Canvas gear + Eternal Canvas weapon
-7319	+ everything at +10 and weapon awakened to 10
-7320	+ mastery 50
-7321	+ awakened class
-7322	+ transformed subrace (wolf)
-7323	+ 50 Strokes (max)
-7324	+ every technique
-7325	Your power now
-7326	Max power table (level 400)
-7327	What Power is and the classes
-7328	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu, in the top and the Tower crystal measures it.
-7329	It rewards defence and HP, which is why the assassin and archer show less power even though they hit very hard. It doesn't say who wins a duel.
-7330	Classes still rival each other: PvP has its own balance (measured: all between 0.95 and 1.09, even) and Strokes don't count in duels, so whoever plays more hours doesn't automatically win.
-7331	Gear (weapons and armour)
-7332	It is the base of everything. Always look for your level's tier: a weapon more than 20 levels behind loses at most 10% damage.
-7333	Tiers 22-26 in the Broken Veil (levels 262-344) and 27-30 in the Unpainted Lands (360-396), at the blacksmith with each continent's materials.
-7334	The best weapons: the Veiled Weapon (level 350, the Nameless One) and the Eternal Canvas weapon (tier 31, level 400, only dropped by The Blank Canvas, 6%).
-7335	Ancestral weapons: they awaken through their story (shrine, bearer and creator) and give +12% attack per step, up to +36%.
-7336	Upgrade weapon and armour up to +10 at the blacksmith. It is one of the biggest boosts: with everything at +10 and the awakened weapon you gain 45% more power.
-7337	Artisan forge: core (more attack, HP or mana), tempering and runes (fire, ice, lightning, life, wind or earth). One rune per weapon; it can be removed.
-7338	Your weapon gains experience with every win (more against enemies of your level) and awakens up to level 10: it glows, talks, has a name and deals more damage.
-7339	Each weapon awakens separately: if you switch, the new one starts from zero.
-7340	Weapon mastery (50)
-7341	Each weapon type has its own mastery up to 50: +0.1% attack per level and +5% at 50, plus stances, counter and a special technique.
-7342	It rises by defeating enemies (much more with high-level enemies), in duels and with one book a day from your house library.
-7343	Your class master's three trials on the Isle of the Loom (Celestia, level 240). It gives +10% attack and +8% HP and defence, plus your class's own bonus and 2 new skills.
-7344	Wolf, vampire or ghost (Broken Veil). They only add power while transformed: the wolf adds the most (about +15%), then vampire and ghost.
-7345	Their skills don't work in duels.
-7346	Veil Power (levels 251-350)
-7347	Every level above 250 gives +0.5% attack and HP, up to +50% at level 350. It is the same for every class and comes by itself as you level up.
-7348	Strokes (after level 400)
-7349	What they are: once you reach max level (400), experience no longer levels you up; it goes into Strokes, as if you kept painting your thread.
-7350	Limit: 50 Strokes. Each gives +0.4% attack, defence and HP (+20% in total). They stop at 50.
-7351	How: experience from enemies and quests at level 400 (wisdom scrolls also help), and Mael, the Painter of the Border, trades 10 Living Ink for a good chunk of Stroke.
-7352	They don't count in duels.
-7353	Techniques: rivals, mentors and academy
-7354	Friendship: talk to any character and press "Friendship" (one chat a day, +8). At 20 propose a rivalry: every 3 rival duel wins you learn Rival's strike (+4% attack), Rival's guard (+5% defence) and Rival's stamina (+5% HP).
-7355	Mentors at 60 friendship: Brienne (+6% attack), Elder Mira (+6% HP), Lys (+3% of everything), Doctor Selma (+6% defence) and Ysolde (+4% defence, +2% attack).
-7356	Arcane Academy: after 3 lessons, pass the lore exam and learn the Arcane technique (+4% attack and HP). All together add 19% more power.
-7357	Accessories, pets, food and family
-7358	Rings and amulets: bosses drop them (each boss its own accessory) and they give attack, defence or HP. Wear the ones of your level.
-7359	Pets: they accompany you and fight; the best ones (Veil spectral pets, Corvel) give more.
-7360	Food, tonics and elixirs: feasts (+attack), strength and iron tonics, and alchemy elixirs (up to +25% attack and defence for 15 min). Healing potions have an 8 s cooldown.
-7361	Family: your partner, your adult children, Kaela and companions fight with you (they don't raise the power number, but they help a lot in combat).
-7362	Stances and imbued weapons: the offensive stance gives +10% attack and Imbue essences add elemental reactions.
-7363	Enter a game to see your power.
-7364	Your power: 
-7365	level 
-7366	Weapon: 
-7367	Average blacksmith upgrade: +
-7368	Awakened weapon: 
-7369	Subrace: 
-7370	 (transformed)
-7371	 (sin transformar: no suma)
-7372	 (untransformed: adds nothing)
-7373	Strokes: 
-7374	 (they start at level 400)
-7375	Techniques: 
-7376	Measured in the engine at level 400 (70% of attributes to the main one). Each row adds to the previous one. With everything: 83,000-119,000 depending on the class; not counting pets, rings, food or family. At level 350 with the same: 53,000-75,000.
-7377	Everything about power now has its own magnifier tab: 💪 Power (your progress, the level 400 table and every way to gain power).
-7378	Lienya, the Unpainted Goddess
-7379	TRAPPED! Roll
-7380	Void Burst: get out of the line
-7381	Circle of Oblivion: get away from the circle
-7382	Colourless Tentacles: roll if they grab you!
-7383	Colourless Rain
-7384	Vanish! She hides and bursts: get away or roll at the end
-7385	The silence breaks
-7386	Lienya vanishes and attacks faster
-7387	Colourless
-7388	She combines her attacks. Hold on, she's almost free!
-7389	The Unpainted Goddess
-7390	You carry colour. It's been so long since anyone brought colour this far.
-7391	The Ventisca drew me to watch over the border… and left without finishing me. You've finished me a little.
-7392	Paint with me. Every stroke is a piece of the world coming back.
-7393	Do you know how strange it is to see colours after so much silence? Thank you.
-7394	I used to watch you from afar. Now I can't take my eyes off you… for other reasons.
-7395	colours: gems, crystals and flowers
-7396	The Unpainted Lands (next to Mael, after defeating her)
-7397	Lienya, the Unpainted Goddess, is getting married! That night the whole border filled with colour.
+7672	Cars drive on the left, stop at red lights and in front of you. If you save in Japan, you come back at the Albor Aerodrome.
+7673	Takoyaki
+7674	Fresh octopus balls from an Akihabara alley. Heals 7,000 HP.
+7675	Yakitori
+7676	Grilled skewers from a Shinjuku stall. Heals 9,000 HP.
+7677	It costs 
+7678	🐙 Takoyaki (1,200 gold)
+7679	🍢 Stall yakitori (1,500 gold)
+7680	Shibuya Crossing
+7681	Food (ramen, takoyaki, konbini)
+7682	Karaoke & arcade
+7683	Landmarks
+7684	Airport (flight to Albor)
+7685	Kabukichō karaoke
+7686	Akihabara arcade
+7687	Kabukichō ramen
+7688	tea and bento
+7689	Takoyaki stall (alley)
+7690	Yakitori stall (alley)
+7691	Tokyo Airport: free flight to Albor
+7692	Chureito Pagoda
+7693	Kinkaku-ji, the Golden Pavilion
+7694	Path of a thousand torii
+7695	Kaminarimon, the Thunder Gate
+7696	Sensō-ji Temple
+7697	Kabukichō gate
+7698	Tokyo Tower
+7699	Plane from the Aerodrome south of Albor (ticket at the counter, level 400).
+7700	Japan: streets, alleys and the great crossing
+7701	Akihabara, Shinjuku and Tokyo have streets like the real ones: narrow, tall buildings packed together, vertical signs that glow at night, shops on the ground floor, power lines between the poles and people walking on the pavements.
+7702	Alleys (yokocho): narrow passages between the buildings with red lanterns, vending machines, bikes and bins. Akihabara ones have takoyaki stalls (1,200 gold, heal 7,000) and Shinjuku ones yakitori (1,500 gold, heal 9,000).
+7703	Shibuya Crossing (in Shinjuku, by the Kabukichō gate): three giant screens with changing adverts. When every car light turns red, people cross at once from all four corners, diagonally too.
+7704	Yellow and green taxis with their roof light. Japan's map is under ▶ in the map panel, with the districts, food, fun and landmarks.
+7705	Nagasaki Slopes
+7706	Okinawa · Churaumi Aquarium
+7707	Let's shine together!
+7708	The sky is our stage.
+7709	Energy at a hundred percent!
+7710	I sing for whoever truly listens.
+7711	Thank you for coming today!
+7712	Idol dress 
+7713	STELLA☆LINK merch stand (Akihabara)
+7714	Frilly skirt 
+7715	Photo card: 
+7716	Signed photo card of 
+7717	Idol platform boots
+7718	Penlight
+7719	Light stick for cheering at concerts: adds 10% to your wotagei score.
+7720	Whale shark plushie
+7721	Souvenir from the Churaumi Aquarium in Okinawa.
+7722	Osaka griddle pancake. Heals 12,000 HP.
+7723	Breaded skewers from Shinsekai: +10% attack for 3 minutes.
+7724	Making money? (that's how Osaka says hello)
+7725	Getting by, bit by bit.
+7726	Welcome to the city of eating till you drop!
+7727	Takoyaki are hot, careful!
+7728	Hello! (in Okinawan)
+7729	Welcome to Okinawa!
+7730	Relax, everything will be fine.
+7731	The whale shark is huge!
+7732	Welcome to the city of slopes.
+7733	The night view is beautiful.
+7734	Osaka local
+7735	Okinawa local
+7736	Nagasaki local
+7737	🥞 Okonomiyaki (2,000 gold)
+7738	🍢 Kushikatsu (1,800 gold)
+7739	No double-dipping in the sauce!
+7740	⛴ Canal boat ride (2,000 gold)
+7741	It costs 2,000 gold.
+7742	Get off
+7743	Boat ride
+7744	You sailed Dōtonbori canal among neon and giant signs. +8% speed and +4% attack for 10 minutes.
+7745	🔭 Look at the harbour
+7746	Nagasaki viewpoint
+7747	From the top of the slope you see the stacked little houses, the wires crossing the sky and the harbour with its boats. At night the hillside lights look like fallen stars.
+7748	Great blessing
+7749	Middle blessing
+7750	Small blessing
+7751	Blessing
+7752	Future blessing
+7753	Bad luck
+7754	🎋 Draw an omikuji (500 gold)
+7755	You already drew your omikuji today. Come back tomorrow.
+7756	Inari's foxes smile at you. Bonus for 20 minutes: 
+7757	Tie the paper to the shrine tree to leave the bad luck behind. Tomorrow is another day.
+7758	Stamp: 
+7759	Stamp collected! 
+7760	You already have this stamp. 
+7761	Rally complete! +50,000 gold, 5 bentos and the title «Japan Traveller».
+7762	Japan stamp rally
+7763	STELLA☆LINK concert hall
+7764	Churaumi Aquarium
+7765	Producer Akane
+7766	STELLA agency
+7767	I'm looking for the next star. Do you have what it takes?
+7768	Merch stand
+7769	Welcome! Photo cards, penlights and idol outfits.
+7770	Aquarium guide
+7771	Churaumi
+7772	The whale shark is the biggest fish in the world. It eats plankton, it doesn't bite!
+7773	Trainee
+7774	Debut
+7775	Rising idol
+7776	Popular idol
+7777	Top idol
+7778	Hoshizora legend
+7779	💡 Cheer with penlights (wotagei)
+7780	💡 Wait for the concert
+7781	The next concert starts in 
+7782	. Meanwhile, visit the merch stand.
+7783	You already cheered at this concert. The idols saw you!
+7784	Great concert!
+7785	penlight +10%
+7786	+5% attack and speed for 10 minutes
+7787	Audition to become an idol
+7788	You passed the audition!
+7789	Akane: «Welcome to the STELLA agency! From today you are a trainee idol. Give concerts on this stage to win fans and rank up.» She gives you idol platform boots.
+7790	Audition
+7791	Akane: «You need at least 70%. Practise and come back any time!»
+7792	My idol career
+7793	Idol career
+7794	Rank
+7795	Fans
+7796	Next rank: 
+7797	Concerts given
+7798	Give a concert on stage
+7799	Akane: «Rest your voice. You can perform again in 
+7800	 seconds.»
+7801	fans
+7802	 gold from the agency
+7803	Concert
+7804	Idol outfit 
+7805	Dress and skirt of 
+7806	! They are already in your wardrobe.
+7807	Idol platform boots · 6,000 gold
+7808	Idol boots!
+7809	Penlight · 3,000 gold
+7810	Cheer better with this! +10% wotagei score.
+7811	Photo card pack · 2,000 gold
+7812	Photo card of 
+7813	 Collection complete: title «Number one fan»!
+7814	Whale shark plushie · 4,000 gold
+7815	A lovely souvenir from the aquarium!
+7816	Debut Idol
+7817	Pass the audition at the STELLA☆LINK hall (Akihabara) and reach 500 fans.
+7818	Top Idol
+7819	Reach 20,000 fans as an idol.
+7820	Hoshizora Legend
+7821	Reach 50,000 fans as an idol.
+7822	Number One Fan
+7823	Collect all 5 STELLA☆LINK photo cards.
+7824	Japan Traveller
+7825	Complete the 10 Japan stamps rally.
+7826	🐋 Gaze at the great tank
+7827	Kuroshio Sea
+7828	The tank is so big it looks like the whole ocean. The whale shark glides slowly over your head, its white spots like stars, and the mantas soar beside it. You feel calm: +6% attack and speed for 15 minutes.
+7829	Idols & concerts
+7830	Japan stamps
+7831	STELLA☆LINK hall (Ado, Miku, Teto, idols, audition)
+7832	Osaka food
+7833	Canal boat ride
+7834	Omikuji (daily fortune)
+7835	Japan: STELLA☆LINK idols and your idol career
+7836	The STELLA☆LINK idols (Hikari, Sora, Mei, Rin and Yuzu) have their concert hall in Akihabara (pink star icon on the map). There is a concert every two and a half minutes, 80 seconds long: stage, lights, LED screen and fans with penlights.
+7837	Wotagei: during the concert, tap in front of the stage and cheer to the beat (minigame). It gives gold and +5% attack and speed for 10 minutes. Once per concert.
+7838	Become an idol: talk to producer Akane and pass the audition (70% or more). Then give concerts on her stage (one every 90 seconds) to win fans and gold.
+7839	Ranks: Trainee, Debut (500 fans), Rising idol (2,500), Popular idol (8,000), Top idol (20,000) and Hoshizora legend (50,000). Each rank gives agency gold and from Popular idol, an outfit. Titles: Debut Idol, Top Idol and Hoshizora Legend.
+7840	Merch stand: photo card packs of the 5 idols (all 5 = title «Number one fan»), penlight (+10% cheering score), each idol's outfit and platform boots.
+7841	STELLA☆LINK hall
+7842	Japan: Osaka, Okinawa, Nagasaki and Fushimi Inari
+7843	Japan's map grew south. Open it from the map panel with the ▶ arrows until «Japan».
+7844	Osaka · Dotonbori (south centre): canal with boats, bridge, giant octopus, crab and dragon signs and screens; at night the neon reflects on the water. Boat ride at the pier (2,000 gold, +8% speed and +4% attack). Takoyaki, okonomiyaki and kushikatsu stalls (they heal).
+7845	Okinawa (southeast): beach with palm trees, umbrellas, hibiscus and shisa. Churaumi Aquarium: a giant tank with a whale shark, mantas and fish; gazing at it gives +6% attack and speed for 15 minutes. The guide sells the whale shark plushie.
+7846	Nagasaki Slopes (southwest): terraces of little houses with stone walls, stairs, poles with wires, signs and mirrors, hydrangeas, a viewpoint at the top and the harbour with boats below.

@@ -1,189 +1,177 @@
-9768	With sugar and cinnamon. Heals 1,500 HP.
-9769	Rice, cinnamon and ice. Restores HP and mana.
-9770	Hominy broth with radish and oregano. Heals 6,000 HP.
-9771	Chilli and chocolate sauce from Puebla. Heals 6,500 HP.
-9772	Green, white and red, like the flag. Heals 7,000 HP.
-9773	Hey! Is this your first time in Mexico?
-9774	In Taxco the streets go up and down. Grab a Beetle taxi!
-9775	The mariachis play in Garibaldi and in Guadalajara.
-9776	Wow! Nice clothes.
-9777	At La Quebrada in Acapulco the divers jump from the cliff.
-9778	They say the Ventisca painted Mexico after Peru, with lots of colour.
-9779	Going to the bus station? From there you reach every state.
-9780	My grandma makes a mole that could raise the dead.
-9781	Careful: they say restless souls roam the Chihuahua desert.
-9782	Alright then! See you.
-9783	Mexican man
-9784	Mexican woman
-9785	Mexico
-9786	Welcome to the airport. Flights to Albor (free) and to Lima.
-9787	Barista
-9788	A pot coffee before flying?
-9789	Taco cook
-9790	Come in, come in! How many? With everything?
-9791	Doctor Bonachón (mascot)
-9792	The same but cheaper! Come into the pharmacy, I dance for you.
-9793	Pharmacist
-9794	Medicine, vitamins and the doctor costume, if you want to dance like him.
-9795	Bus ticket agent
-9796	Departures to every state. Where to?
-9797	Beetle taxi driver
-9798	The Beetle climbs any street in Taxco. Will you give me a hand with a passenger?
-9799	Mariachi
-9800	Ay, ay, ay, ay! Shall we play you one?
-9801	La Quebrada cliff diver
-9802	We jump 35 metres when the wave comes in. You have to wait for the right moment.
-9803	Zócalo guide
-9804	Tenochtitlan, the great Mexica city, stood here. Ask me anything.
-9805	Street snack stall
-9806	Market eatery
-9807	What can we get you? Everything is freshly made.
-9808	Doctor Bonachón coat (makes you chubby)
-9809	Doctor Bonachón pharmacies (Mexico)
-9810	Doctor Bonachón glasses and head mirror
-9811	The pharmacy mascot costume. Appearance only.
-9812	Welcome to Mexico!
-9813	Flights to Albor and Lima
-9814	You already have that ticket. Board at Gate 1.
-9815	Ticket to Mexico (Mexico City) · 
-9816	Here is your ticket to Mexico!
-9817	Ticket to Lima · 
-9818	Have a good trip to Lima!
-9819	Have a good trip home!
-9820	Work as a taco cook
-9821	🚌 Bus station
-9822	Bus station
-9823	Departures to every state. Ticket: 200 gold.
-9824	Make tacos at Mexico's taco shops: the order exactly as the customer asks.
-9825	Go to a taco shop, talk to the cook and choose «Work as a taco cook». Each customer orders a taco: pick the filling and then whether they want it «with everything» or plain.
-9826	Mexican taco shops
-9827	Carry passengers by Beetle taxi around Taxco and all of Mexico.
-9828	In the Taxco square tap the white Beetle. The passenger tells you where to go: follow the arrow and arrive fast for a tip.
-9829	Taxco Beetle
-9830	Passengers who pay double
-9831	al pastor
-9832	suadero
-9833	steak
-9834	carnitas
-9835	cactus
-9836	 of 5 customers right. You earned 
-9837	Give me 
-9838	 tacos 
-9839	, with everything!
-9840	, plain, no onion or coriander!
-9841	«That is not what I ordered!»
-9842	How do you serve them?
-9843	Onion, coriander, salsa and lime…
-9844	With everything
-9845	«So good!»
-9846	«I said no onion!»
-9847	Plain
-9848	«Just how I like them!»
-9849	«Where is the salsa?»
-9850	🚕 Drive the Beetle (job)
-9851	Drive the Beetle!
-9852	You left the trip unfinished.
-9853	Thanks! 
-9854	The same, but cheaper!
-9855	State (tap to see the map)
-9856	Airport (flights to Albor and Lima)
-9857	Zócalo, Cathedral and National Palace
-9858	Angel of Independence
-9859	Guadalajara Cathedral
-9860	Taxco and Santa Prisca
-9861	La Quebrada (cliff divers)
-9862	Gate to the Desert of Souls (level 470-500)
-9863	Bus station · 
-9864	Plane from Albor or Lima (1,500 gold). Tap a state to see the map.
-9865	Mexico · 10 states
-9866	Plane from Albor or Lima. Between states: bus station.
-9867	Open the map of Mexico
-9868	Ticket to Mexico (1,500 gold) at Albor Aerodrome or Lima airport. From Mexico you fly back to Albor for free or pay for the flight to Lima.
-9869	Map › Mexico: tap a state to see the big map. There are 10 states: Chihuahua, Nuevo León, Yucatán and Quintana Roo, Jalisco, Mexico City, Puebla, Veracruz, Guerrero, Morelos and Oaxaca. Travel between states at the bus station (200 gold).
-9870	Mexico City: Zócalo with the Cathedral, the National Palace and the giant flag, Bellas Artes, the Latin American Tower, mariachis and Paseo de la Reforma with the Angel. Guadalajara: cathedral, fountain, bandstand and agave fields. Taxco: cobbled streets, Santa Prisca and Beetle taxis. Acapulco: La Quebrada. Chichén Itzá and Cancún.
-9871	Jobs: taco cook (the right order) and Beetle taxi driver. The Doctor Bonachón pharmacies sell his costume: a coat with a belly and glasses with a head mirror. Food: tacos, tamales, elote, churros, horchata, pozole, mole and chiles en nogada.
-9872	Zócalo
-9873	Taxco silversmith
-9874	Taxco silver is famous worldwide. We work every piece by hand.
-9875	Desert of the Lomas
-9876	Mount Osore
-9877	Desert of the Souls
-9878	Dropped by level 410-500 creatures. Sells very well.
-9879	Living Dune
-9880	Lomas Scorpion
-9881	Chancay Mummy
-9882	Sandfield Wraith
-9883	Lomas Lizard
-9884	Ash Kitsune
-9885	Stone Oni
-9886	Mountain Tengu
-9887	Desert Calaca
-9888	Fire Scorpion
-9889	The Lord of the Dunes
-9890	The Oni King of Osore
-9891	The Obsidian Coatl
-9892	Only heroes of level 
-9893	Go back
-9894	⚔ Desert of the Souls (level 470-500)
-9895	Mount Osore (level 420-468)
-9896	Desert of the Lomas (level 410-448)
-9897	Gate from 
-9898	North Lima (Carabayllo)
-9899	Japan (by the airport)
-9900	Chihuahua (Mexico)
-9901	Level 500: sands, yokai and souls
-9902	The level cap rises to 500. From level 400 you can enter three new combat zones:
-9903	Desert of the Lomas (gate in Carabayllo, North Lima): Living Dune, Lomas Scorpion, Chancay Mummy, Sandfield Wraith, Lomas Lizard and the boss Lord of the Dunes (level 410-448).
-9904	Mount Osore (gate by the Japan airport): Hitodama, Ash Kitsune, Stone Oni, Kasa-obake, Mountain Tengu and the Oni King (level 420-468).
-9905	Desert of the Souls (gate in Chihuahua, Mexico): Calaca, Fire Scorpion, Obsidian Jaguar, Wandering Soul, Obsidian Golem and the Obsidian Coatl (level 470-500).
-9906	Coconut water
-9907	Cold coconut opened with a machete on Acapulco beach. Heals HP and mana.
-9908	Shrimp cocktail
-9909	Shrimp with sauce, lime and avocado, in a glass. Heals 5,500 HP.
-9910	Beach seller
-9911	Cold coconuts, shrimp cocktails! Come on over!
-9912	Boatman
-9913	Trip to La Roqueta
-9914	Glass-bottom boat to La Roqueta! You can see the fish and the underwater Virgin.
-9915	Swimmer
-9916	The water is lovely! Warm all year round.
-9917	At sunset the divers jump at La Quebrada. Do not miss it!
-9918	The Costera runs from end to end of the bay. All hotels and palm trees.
-9919	Take the boat to La Roqueta, a little island with a lighthouse.
-9920	I came from Mexico City by bus, five hours.
-9921	⛵ Back to the beach (free)
-9922	⛵ Boat to La Roqueta (150 gold)
-9923	Back on the beach.
-9924	You reached La Roqueta.
-9925	The bay, the Costera and the hills
-9926	La Roqueta Island
-9927	Acapulco · cliff divers
-9928	Acapulco · palm huts and sunsets
-9929	Puerto Marqués
-9930	Acapulco Costera
-9931	Hotels, palm trees and beach
-9932	Acapulco Bay
-9933	Acapulco Bay · colourful letters
-9934	La Roqueta Island (boat, 150 gold)
-9935	Chapel of Peace (hill cross)
-9936	Spain shirt (red)
-9937	Stadium shop (Spain)
-9938	Spain shirt (away)
-9939	Mexico shirt (green)
-9940	Acapulco market and Zócalo (Mexico)
-9941	Mexico shirt (white)
-9942	Football shirt. Appearance only.
-9943	Doctor Bonachón mascot head (big head and moustache)
-9944	The giant head of the mascot that dances at pharmacy doors. Wear it with the coat for the full costume. Appearance only.
-9945	Santiago de Compostela
-9946	Basque Country · Bilbao
-9947	The titanium museum and the estuary
-9948	Castile and León · Segovia
-9949	The Roman aqueduct and the castle
-9950	Catalonia · Barcelona
-9951	Plaza de España and Montjuïc
-9952	Aragon · Zaragoza
-9953	The Pilar and the Ebro
-9954	Cibeles, Gran Vía and the great stadium
-9955	Valencia
-9956	City of Arts, orange trees and paella
+10316	of the Herald of Castile
+10317	of the Lord of Sipán
+10318	of the Inca Warrior
+10319	of the Sun Warrior
+10320	of the Jaguar Warrior
+10321	of the Toledo Tercio
+10322	Kettle Hat
+10323	Brigandine
+10324	Hose and Surcoat
+10325	Headdress
+10326	Plated Pectoral
+10327	Belled Kilt
+10328	Gold Sandals
+10329	Feathered Helmet
+10330	War Uncu
+10331	Kilt and Fringes
+10332	Usutas
+10333	Sun Headdress
+10334	Turquoise Pectoral
+10335	Fret Kilt
+10336	Jaguar Helm
+10337	War Pelt
+10338	Kilt and Legs
+10339	Claws
+10340	Burgonet
+10341	Cuirass
+10342	Tassets and Greaves
+10343	Sabatons
+10344	Andean gold that shines like the sun. Veins in the Desert of the Lomas (Peru) and its creatures.
+10345	Turquoise and gold of the Fifth Sun. Veins in the Desert of the Souls (Mexico) and its creatures.
+10346	Iron from the Toledo forges. Veins in Castile-La Mancha (Spain).
+10347	Leather tanned the Córdoba way. Sold by the Andalusian tanner.
+10348	Depleted vein
+10349	Mine 
+10350	The vein shines again in 
+10351	Only a level 400+ hero can mine this ore.
+10352	Rafael, Córdoba tanner
+10353	Andalusia
+10354	Cordovan is tanned with patience and sumac. Toledo smiths use it for their armour straps.
+10355	Master Gonzalo, Toledo swordsmith
+10356	The ore from these veins made Toledo blades famous. With cordovan and patience you get the finest armour in the realm.
+10357	No gold, no leather, friend.
+10358	Open the forge
+10359	Toledo veins and the swordsmith (Toledo Ore)
+10360	Córdoba tanner (Cordovan)
+10361	gate in 
+10362	Carabayllo, North Lima
+10363	Japan, by the airport
+10364	Chihuahua, Mexico
+10365	Blue marinera · embroidered bodice
+10366	Blue marinera · ruffled skirt
+10367	Red marinera · embroidered white blouse
+10368	Red marinera · pleated skirt
+10369	Sky-blue marinera · lace blouse
+10370	Sky-blue marinera · lace skirt
+10371	Marinera · flowers in the bun
+10372	Marinera suit (pinstripe jacket)
+10373	Suit trousers
+10374	Marinera straw hat
+10375	Teacher Milagros, Plaza de Armas (Lima)
+10376	Marinera clothing. Appearance only. With it you earn 50% more in the marinera contest.
+10377	Marinera clothing bonus: +
+10378	Peru, Mexico and Spain armour (level 400-490)
+10379	Six new armour sets, the same for every class, at the blacksmith (no Smithing level needed):
+10380	Herald of Castile (level 400): kettle hat, brigandine and red-and-blue surcoat. Toledo Ore + Cordovan.
+10381	Lord of Sipán (430): gold crescent headdress, plated pectoral and belled kilt. Inca Warrior (440): silver feathered helmet, red uncu with gold plates and cape. Inti Ore (veins in the Desert of the Lomas, Peru) + Nihil Sand.
+10382	Sun Warrior (460): rayed turquoise sun headdress, blue-painted chest with the sun and feather cape. Jaguar Warrior (470): jaguar helm, war pelt and fret kilt. Tonatiuh Ore (veins in the Desert of the Souls, Mexico) + Soul Obsidian.
+10383	Toledo Tercio (490): burgonet, etched cuirass with rondels and tassets. Toledo Ore (veins in Castile-La Mancha, by the swordsmith Master Gonzalo) + Cordovan (Rafael, the Córdoba tanner, in Andalusia).
+10384	Veins can be mined from level 400 and shine again after 90 seconds. Creatures in those areas also drop the ore. Magnifier › Enemies: level 410-500 creatures now have an arrow to their area.
+10385	Every weapon and armour at the blacksmith can now be made without a Smithing level: they only need your level, gold and materials.
+10386	Desert of the Lomas (Inti Ore)
+10387	Marinera in the Plaza de Armas (Lima)
+10388	Teacher Milagros runs the marinera contest on the stage in Lima's Plaza de Armas: a rhythm game with a handkerchief and you learn the Marinera dance.
+10389	She sells the clothes: embroidered blue dress, pleated red skirt with white blouse, sky-blue lace dress and bun flowers; for men, a pinstripe suit with trousers and a straw hat. In marinera clothing you earn 50% more in the contest.
+10390	Shortcuts, transformations and maps
+10391	▦ Shortcuts button at the top right: Dungeons, Family, Mount, Players, Magnifier, Book, Map, Menu and each area's buttons are inside. It glows if something inside needs attention.
+10392	🌀 Transformations (inside Shortcuts): Normal, Hybrid Form, four-legged Wolf or your subrace form. The ones you lack are locked and say how to get them.
+10393	Map: the arrows cycle the 7 main maps (Lands of the Bound, Japan, Peru, Mexico, Spain, Broken Veil and Archipelago); the «Secondary maps» button shows the rest.
+10394	Trujillo Main Square
+10395	The City of Eternal Spring
+10396	Jirón Pizarro
+10397	Pedestrian street of mansions
+10398	Reed boats and waves
+10399	The largest mud city in the Americas
+10400	El Golf (Víctor Larco)
+10401	Houses with gardens and a golf course
+10402	Port, gazebo and dunes
+10403	Cerro Carretas
+10404	Sandboarding dunes
+10405	Bus Terminal
+10406	Buses to Lima
+10407	La Libertad, Peru
+10408	Welcome to Trujillo, the city of eternal spring!
+10409	Trujillo is the capital of the marinera. There is a national contest in January.
+10410	Have you been to Huanchaco? Fishermen still go out on reed boats.
+10411	In Salaverry we climb Cerro Carretas to sandboard at sunset.
+10412	A German sculptor made the Liberty Monument. Look how it raises the torch.
+10413	In El Golf the houses have gardens and there is a real golf course.
+10414	A grouper ceviche in Huanchaco? Or a shambar on Monday!
+10415	The bus to Lima leaves from the Bus Terminal. A few hours along the Panamericana.
+10416	The downtown mansions have wrought-iron window grilles. They are colonial.
+10417	Cool clothes, mate!
+10418	They say the Ventisca painted the north with sun and sand.
+10419	Trujillano
+10420	Trujillana
+10421	Ticket seller
+10422	Bus to Lima and North Lima: 5,000 gold. Sleeper seats with a sea view!
+10423	Trujillo guide
+10424	The Main Square, the cathedral and the mansions date from the 16th century. What do you want to see?
+10425	Sandboard instructor
+10426	Climb the dune, strap on the board and let yourself go. Pass between the flags and dodge the rocks.
+10427	Golf pro
+10428	Three holes, par 3. Aim, judge the power and let it roll.
+10429	Huanchaco fisherman
+10430	We make the reed boat just like the ancient Mochica. You paddle on your knees.
+10431	Chan Chan guardian
+10432	Look at the fish and birds on the walls: the Chimú worshipped the sea and the moon.
+10433	Marinera champion
+10434	Trujillo is the capital of the marinera! Ask Teacher Milagros in Lima for the clothes.
+10435	🏂 Sandboard down the dune
+10436	🚌 Bus to Lima (5,000)
+10437	Lima (La Victoria)
+10438	North Lima (Plaza Norte)
+10439	Trujillo (La Libertad)
+10440	Intercity bus
+10441	Ticket: 
+10442	 gold. Window seat: you will see the desert and the sea along the Panamericana.
+10443	Not enough gold for the ticket.
+10444	Look out of the window: the sea on one side and the desert on the other.
+10445	Leaving on the North Panamericana
+10446	Arriving in 
+10447	Arriving at the terminal…
+10448	Welcome to Trujillo!
+10449	La Libertad · Bus Terminal
+10450	North Lima · Plaza Norte
+10451	Lima · La Victoria
+10452	Bus terminal
+10453	🚌 Bus to Trujillo (5,000)
+10454	Sandboarding
+10455	Ride down the Cerro Carretas dunes in Salaverry: pass between the flags and dodge the rocks.
+10456	Climb to the top of the dune (Cerro Carretas, east of Salaverry) and tap «Sandboard down». Hold ◀ or ▶ to steer and pass between the flags.
+10457	Gold. Cultural seal: +0.5% damage the first time.
+10458	Top of Cerro Carretas
+10459	Sandboarding on Cerro Carretas
+10460	Hold ◀ ▶ to steer. Pass between the flags and dodge the rocks. 35 seconds.
+10461	 flags · 
+10462	 bumps · +
+10463	Golf · 3 holes
+10464	Tap once to set the direction and again for the power. Par 3 each hole.
+10465	Aim
+10466	Hole 
+10467	strokes 
+10468	Hole in one!
+10469	Par or better!
+10470	In
+10471	Round over
+10472	 strokes · +
+10473	(12 or fewer for the seal)
+10474	Too many strokes: 7
+10475	 strokes
+10476	Golf in Trujillo
+10477	Buy a ticket to Lima
+10478	Play 3 holes
+10479	Where is the top?
+10480	Follow the golden arrow to the top.
+10481	Dance the marinera with her
+10482	House in Japan
+10483	Flat in Miraflores
+10484	House in Mexico City
+10485	Flat in Madrid
+10486	House in El Golf
+10487	a house to move into
+10488	Enter your house
+10489	Your house in 
+10490	House to move into
+10491	Trujillo, La Libertad
+10492	Intercity bus from Lima (La Victoria) or North Lima (Plaza Norte): 5,000 gold.

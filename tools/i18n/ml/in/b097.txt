@@ -1,135 +1,154 @@
-16352	I want to be free. The sea is the only place where nobody decides for you.
-16353	Vice Admiral
-16354	Bluejam pirate
-16355	Dadan’s house · closed
-16356	The Dadan bandits’ door is barred: you can’t go in.
-16357	Hey! You can’t go in there!
-16358	Vice Admiral · memory
-16359	Giant Colubo Boar
-16360	You need level 560 for the memory.
-16361	Memory of the brothers
-16362	Mount Colubo, many years ago
-16363	Another brat?! Garp, this wasn’t part of the deal!
-16364	Hi! I’m Luffy. I’m going to be King of the Pirates!
-16365	That’s Ace. He doesn’t talk to anyone. There he goes… running off again!
-16366	Wait for me, Ace! Come on, let’s follow him!
-16367	Follow Ace · Gray Terminal
-16368	The memory fades… Talk to Dadan to try again.
-16369	You left Mount Colubo: the memory fades.
-16370	Stop following me!
-16371	Ace! Who’s that? Did you bring him?
-16372	No. He followed me the whole way. He’s Garp’s grandson.
-16373	I’m Luffy! What is this place? It smells like garbage and adventure!
-16374	The Gray Terminal. We keep the treasure for our ship here… Look out! It’s Bluejam’s pirates!
-16375	So you’re the ones who stole the captain’s money! You’ll pay it back with interest!
-16376	…You didn’t cry. Not even when they hit you.
-16377	Of course not! I want to be your friend!
-16378	Hahaha. Fine. But tonight we eat whatever we hunt. There’s a huge boar in the Colubo forest.
-16379	Whoever brings it down is the oldest. Let’s go.
-16380	Hunt in the Colubo forest
-16381	There it is! It’s huge!
-16382	Colubo wolf
-16383	I brought it down! Well… a little bit!
-16384	What’s that smoke? …The Gray Terminal is burning!
-16385	Bluejam. He wants to burn it all with people still inside. Let’s go!
-16386	Gray Terminal on fire
-16387	Look who’s back. The brats who don’t know when to give up.
-16388	People live here. Put out the fire!
-16389	Luffy, stay behind me! I’m not running!
-16390	Me neither! There are three of us!
-16391	From today we are brothers
-16392	Dadan: …Those three brats will be the death of me. But they’re my brats.
-16393	The memory ends at Dadan’s house, as it began: with three cups of sake and a promise.
-16394	You can replay the memory by talking to Dadan: each time another piece of the three brothers’ clothes can drop (with pity).
-16395	story
-16396	New story: Memory of the brothers
-16397	Talk to Dadan at her house on Mount Colubo
-16398	Dadan’s house
-16399	Mount Colubo · many years ago
-16400	Garp, the Navy’s hero, climbed the mountain with his grandson and left him with the bandit Dadan. "Raise him strong," he said.
-16401	Another boy already lived in that house, Ace, who spoke to no one… and who always ran off to the Gray Terminal.
-16402	The Gray Terminal
-16403	That night the fire died out at dawn. The three boys came out of the smoke with blackened clothes and joined hands.
-16404	The sake cups
-16405	Sabo stole a bottle from Dadan. At the top of the cliff they filled three cups.
-16406	"When you share a cup of sake you become brothers. From today we are brothers!" Some day all three would set out to sea.
-16407	3. Foosha Village · Memory of the brothers (first story, before Shanks): talk to Dadan at her house on Mount Colubo. With young Luffy, Ace and Sabo: 
-16408	Dadan’s house · Memory of the brothers
-16409	Dadan’s house (Mount Colubo, Foosha Village): you can’t go in, but Dadan and the three kids are outside.
-16410	Talk to Dadan (or Luffy, Ace or Sabo) to play the memory. Level 560. It plays with a memory filter and can be replayed whenever you like.
-16411	1) Follow Ace to the Gray Terminal. 2) Sabo and the fight with Porchemy and Bluejam’s pirates. 3) Hunt the Giant Boar in the Colubo forest. 4) The Gray Terminal burns: Bluejam. 5) Sake cups cutscene.
-16412	Young Luffy, Ace and Sabo fight alongside you with their techniques. If you fall, the memory fades and you start again.
-16413	Reward: 200,000 gold the first time (50,000 on replays) and the three brothers’ clothes (see "Brothers’ clothes").
-16414	Completed 
-16415	Not completed
-16416	Memory of the brothers (Dadan’s house, Foosha Village): the first time drops the straw hat, Ace’s tank top and Sabo’s top hat; on replays, 20% per piece and guaranteed by the 8th
-16417	Straw Hat on the Back
-16418	Cosmetic from the three brothers’ clothes. 
-16419	The brothers’ clothes
-16420	Luffy: "Looks great on you! Shishishi!"
-16421	Brothers’ clothes: 20% per piece · guaranteed in 
-16422	Cosmetics (no stats), piece by piece, for every body structure. Wear them from the Wardrobe.
-16423	Shimotsuki Village
-16424	Shimotsuki · pier
-16425	Isshin Dojo gate
-16426	Isshin Dojo · master Koshiro
-16427	Rice paddies
-16428	Street of tiled houses
-16429	Shimotsuki, the village of the Isshin Dojo. From the pier, the street climbs to the dojo gate, where master Koshiro trains the children with bamboo swords. The rice paddies are to the east.
-16430	Land at Shimotsuki
-16431	The village of the Isshin Dojo
-16432	Isshin Dojo master
-16433	Welcome to the Isshin Dojo. Here the sword is learned with patience… and many bamboo strikes.
-16434	Kuina is my best student. Zoro has challenged her over two thousand times and hasn’t won once.
-16435	Isshin Dojo student
-16436	One, two! One, two! Master says a thousand cuts a day.
-16437	Zoro trains with two bamboo swords at once. He’s crazy!
-16438	Kuina never loses. Never.
-16439	Shimotsuki rice is the best in the East Blue.
-16440	Every morning you hear the shouts from the dojo. Kiai!
-16441	That green-haired boy spends all day training by the river.
-16442	Now and then boats leave the pier for Loguetown.
-16443	The stone steps climb up to the dojo gate.
-16444	Tea and rice sweets. Try them before training!
-16445	I’m going to beat Kuina. Today for sure.
-16446	Two swords aren’t enough. Some day I’ll use three.
-16447	Best student of the Isshin Dojo
-16448	Two thousand and one bouts, Zoro. Want number two thousand and two?
-16449	They say a girl can’t be the world’s greatest swordsman. We’ll see.
-16450	Isshin Dojo
-16451	Young Zoro
-16452	Dojo training
-16453	Beat four of Koshiro’s students
-16454	Practice duel · Level 
-16455	Koshiro: "Get up. The sword begins again every day."
-16456	Training cleared · +
-16457	Again! One more! …I refuse to lose to anyone but Kuina.
-16458	You have a fine sword arm. Now go face the best in the dojo.
-16459	…You beat me. Fine. But it already happens with Zoro: boys grow up and get stronger.
-16460	That’s no excuse! Promise me, Kuina! One of us will be the world’s greatest swordsman.
-16461	And what if it’s me, crybaby? …Okay. It’s a promise.
-16462	The Wado Ichimonji will be waiting for whoever keeps that promise.
-16463	You again. I like it. Come back tomorrow.
-16464	Training: four students
-16465	Practice duel with young Zoro
-16466	Duel with Kuina
-16467	Kiai! …Well, a visitor. Welcome to the Isshin Dojo.
-16468	Kuina! Today I’ll beat you for sure!
-16469	That’s what you said yesterday. And the day before. And the other two thousand days.
-16470	If you want to train with us, talk to me.
-16471	Medium island in the southwest of the Dawn Sea, below Orange Town. Land at its pier with the Devil Fruit.
-16472	Japanese village with tiled roofs, a stone wall and master Koshiro’s Isshin Dojo. The students train in the yard with bamboo swords.
-16473	Training with four students (80,000 gold the first time, then 30,000).
-16474	Practice duel with young Zoro (584).
-16475	Duel with Kuina (592): the first time, Zoro and Kuina’s promise.
-16476	Navy Headquarters
-16477	Navy HQ · pier
-16478	Headquarters gate
-16479	West restricted zone · elite marines
-16480	East restricted zone · elite marines
-16481	Navy Headquarters watches over the East Blue. The gate leads into the hall; the side passages lead to the restricted zones, patrolled by very strong elite marines.
-16482	Land at Navy HQ
-16483	Where the East Blue’s Justice keeps watch
-16484	Notice · restricted zone
-16485	Restricted zone
-16486	"No entry. Elite marines on guard." Level 690-700 marines patrol here and come back after a while: only for the strongest. They give lots of experience, gold and bounty.
+16724	Cursed weapons of your class (level 140): from level 120, bosses 5% and ghosts 0.4%. A pact when equipped, dominated with 200 enemies or purified by the Oracle Ysolde (50,000).
+16725	All in ▦ Shortcuts › ☠, with how many you have and which you wear.
+16726	in season: grows twice as fast and gives one more
+16727	out of season: grows at half speed
+16728	What do you plant?
+16729	Farming level 
+16730	Those needing a higher level show 🔒: raise it by harvesting.
+16731	Farming 
+16732	Dawn Sea: 8 per island on Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village (respawn in 5 s)
+16733	Poor
+16734	Excellent
+16735	quality 
+16736	Normal quality
+16737	Enemy damage and armour quality
+16738	Since 6.35 enemies of your level really hurt: monsters ×1.6, bosses ×1.8 and super bosses ×2.2 (ramps up from level 15 to 60). Use your heal, shield and defence skills, potions and dodging.
+16739	Every armour you get has a quality: Poor (12%, −5%), Normal (77%), Good (10%, +8%) or Excellent (1%, +15%) to its defence and HP. It shows in the bag with a coloured dot and in its details.
+16740	Real cost with your mana: 
+16741	You recover {p}% of your max HP and gain +20% defence for 8 s.
+16742	For 25 s: +{defP}% defence.
+16743	Mana and skills (6.36)
+16744	Each class skill costs its usual amount or a % of your max mana based on its cooldown, whichever is higher: 9 s ≈ 3%, 30 s ≈ 11%, 60 s ≈ 22%. Casting them all as soon as they are ready costs a bit more than you regain in combat: choose. Out of combat mana comes back faster.
+16745	Each skill’s card shows the real cost and the bar greys it out if you can’t afford it.
+16746	Archer: Forest Spirit heals more, recharges sooner and gives +20% defence for 8 s. Mage: Arcane Shield and Frost Armour protect more.
+16747	Since 6.37 mana regenerates faster: 1.45% per second in combat and 4% out of combat. As cost and regen are a % of your max mana, you don’t need Intelligence to cast more skills.
+16748	Dawn Graveyard · your family’s graves
+16749	The golden arrow leads to the grave of 
+16750	 (Dawn Graveyard, south of Albor). It is also on the Map.
+16751	Go to the Graveyard
+16752	On the Map (Lands of the Bound) there is a «Dawn Graveyard» category with the entrance and each relative’s grave († name). When someone passes away, the golden arrow leads to their grave; the family tree has «Go to the Graveyard».
+16753	passed away today
+16754	1 day ago
+16755	 days ago
+16756	Born 
+16757	died 
+16758	We miss you every day.
+16759	Thank you for everything you gave us.
+16760	Rest, you are home now.
+16761	Your thread is still with us.
+16762	Someday we will meet again.
+16763	I’m sure they heard you.
+16764	A few words for 
+16765	Or write your own (max 60 letters):
+16766	Your words…
+16767	Say
+16768	Leave a few words
+16769	our granddaughter
+16770	our grandson
+16771	our daughter
+16772	our son
+16773	I can’t stop thinking about {0}… {1} years, and it still feels like yesterday we held them.
+16774	I don’t have much strength today. {0} was {1}… hold me for a moment.
+16775	I took flowers to {0} at the Dawn Graveyard. Will you come with me next time?
+16776	The house is so quiet without {0}. Sometimes I set an extra plate without noticing.
+16777	I found their toys from when they were little. I kept them in the chest, by the crib.
+16778	Odila takes good care of the grave. She says there are always fresh flowers for {0}.
+16779	Remember when {0} hid behind the crib to scare you? They laughed so much…
+16780	I dreamt of {0} today. They were at the Loom, at peace, waving at us.
+16781	{0} lived {1} happy years. That comforts me: we did well, didn’t we?
+16782	Every time I pass the railway I look towards the Graveyard and say hello to {0}.
+16783	Talk about 
+16784	Go to their grave together
+16785	Let’s go. We’ll bring flowers.
+16786	Family who pass away
+16787	Your children and grandchildren grow old and pass away. They rest in the Dawn Graveyard: at their grave you see them resting under the earth and can leave flowers. Your partner, their mother or father, talks about them (grief, mourning and memories) and you can «Talk about» them or go to the grave together.
+16788	Your partner waits at home while you fight.
+16789	Your children go home: the duel is one on one.
+16790	Family memorial
+16791	Older generations rest here. The 12 most recent have their own grave.
+16792	born in year 
+16793	died in year 
+16794	Family of 
+16795	Born in year 
+16796	Memorial and shared graveyard
+16797	Only your family’s 12 most recent graves have a body and details. Older generations go to the Memorial on the Graveyard monument («Pay tribute»): name, generation, year born and year died.
+16798	Online, other players see your 3 latest departed and you see theirs: they share up to 4 graves in your Graveyard, with their name and their family’s.
+16799	more ancestors in the Graveyard Memorial (the «Pay tribute» monument).
+16800	Reduced reward (
+16801	%): you already did it 
+16802	 times today. Tomorrow it pays in full again.
+16803	Minigame gold
+16804	The relay race, dragon race, Mystery Train cases, cooking duel and sand sculptures pay in full the first 3 times each day; the 4th to 6th pay 40% and after that 15%. The next day they pay in full again.
+16805	Transformation aura off
+16806	Transformation aura on
+16807	Transformation aura (only while transformed)
+16808	Aura: no
+16809	Aura: off
+16810	Aura: on
+16811	Transformation auras
+16812	Every form and fusion has its own animated aura behind the character, only while transformed, and its own flash when you transform that fades right away. Gear 2 crouches for a moment letting off steam.
+16813	If you don’t like it, 🌀 Transformations › «Aura: on / off» turns it off (other players won’t see it either).
+16814	Step Echo
+16815	Stair Sentinel
+16816	Vertigo Spider
+16817	Spiral Lizard
+16818	Summit Harpy
+16819	Clockwork Beetle
+16820	The Tower Architect
+16821	The Vertigo Queen
+16822	Fast enemies
+16823	Armored
+16824	Furious
+16825	Swarm
+16826	With an elite
+16827	They regenerate
+16828	Explode on death
+16829	Ilse, Tower Warden
+16830	Infinite Tower
+16831	The tower has no end. Nobody has seen the last floor… if there is one.
+16832	Climb alone, with your team of four or with your online group. The portal at the back is the entrance.
+16833	Each floor enemies gain five levels. Every ten, a boss.
+16834	Enter the Infinite Tower
+16835	Infinite Tower Hall
+16836	The portal at the back is the entrance
+16837	Teleporter · Infinite Tower
+16838	Infinite Tower leaderboard
+16839	Loading…
+16840	INFINITE TOWER
+16841	teleporter
+16842	FLOOR 
+16843	Climb to the next floor
+16844	Endless rooms. Each floor enemies gain 5 levels and 5 or more come in; every 10 floors, a boss. Every enemy in the world and the zone, cave and portal bosses show up (no super bosses or story bosses), mixed with mechanics. Climb as high as you can: if you fall or leave, the climb ends and your record goes on the leaderboard.
+16845	Your record
+16846	floor 
+16847	climbs
+16848	Start at floor 1
+16849	Start at floor 
+16850	You and 3 companions chosen from the portal hunters and player hunters of your level. Team record: floor 
+16851	no leaderboard
+16852	Climb as a team
+16853	Online (players only)
+16854	With your online group, up to 4 or up to 7 players. No leaderboard: just to see how long you last. The group leader starts; the others must be in the Portal Tower.
+16855	Online · max 4
+16856	Online · max 7
+16857	Offline: only your record is shown.
+16858	Infinite Tower · Floor 
+16859	BOSS!
+16860	New record: floor 
+16861	 cleared!
+16862	You fully recover. Go on through the portal.
+16863	You recover a little. Go on through the central portal.
+16864	Climb over
+16865	You left the tower.
+16866	You fell in the tower.
+16867	Floor cleared
+16868	you started at 
+16869	enemies
+16870	time
+16871	Online, with 
+16872	players. No leaderboard: just to see how long you last.
+16873	Team of 4 · team record: floor 
+16874	Record
+16875	Back to the Infinite Tower
+16876	Leave the Infinite Tower? The climb ends and your record is kept.
+16877	In the Portal Tower, the golden portal in the middle. Endless rooms: each floor enemies gain 5 levels and 5 or more come in (one more every 25 floors); every 10 floors there is a boss and every 50 one of the tower bosses (The Tower Architect, The Vertigo Queen).

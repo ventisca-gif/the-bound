@@ -1,6 +1,5 @@
 1389	male
 1390	female
-1391	<h4>Top</h4><div class="chips">{0}</div>{1}⏎    <h4>Bottom</h4><div class="chips">{2}</div>{3}⏎    <h4>Footwear</h4><div class="chips">{4}</div>{5}
 1392	Body
 1393	Hair
 1394	Clothes
@@ -14,12 +13,10 @@
 1402	By your class
 1403	No helmet
 1404	Base clothes
-1405	<div class="wdwrap"><div class="frame wdL"><canvas id="wdPrev" width="48" height="48"></canvas><div class="row"><button class="btn sm" id="wdRot">Turn</button><label class="tg"><input type="checkbox" id="wdHelm" {0}> Hide helmet</label></div><div class="chips">{1}</div><p class="hint">{2}</p></div>⏎  <div class="frame wdR">{3}</div></div>
 1406	Cosmetics
 1407	Stylist
 1408	Cosmetics change your look without touching your stats. Bosses drop them and they're sold at the cosmetics shop.
 1409	Change your hairstyle, colors and base clothes whenever you want, for free.
-1410	<div class="chips">{0}</div>⏎  <div class="wdlist">{1}{2}{3}</div>⏎  <h4>Collection {4}/{5}</h4><div class="wdcoll">{6}</div>
 1411	Show gear: 
 1412	Show my base clothes
 1413	 joined the party
@@ -27,31 +24,14 @@
 1415	The party is full (max. 
 1416	Invite sent to 
 1417	You left the party
-1418	<b>{0}</b> invites you to their party<div class="row"><button class="btn gold" id="invOk">Join</button><button class="btn" id="invNo">No</button></div>
 1419	You joined the party! You share experience and hunting quests
-1420	<div class="pm {0}"><span class="pn">{1} <small>Lv.{2}</small></span><div class="pb"><i style="width:{3}%"></i></div></div>
 1421	Wave
 1422	Sit
-1423	<div class="srow"><div class="sn"><b>{0}</b><small>{1} · Lv.{2} · {3}</small></div></div>
 1424	in another area
-1425	<div class="srow"><div class="sn"><b>{0}</b><small>{1} · Lv.{2}{3}</small></div><button class="btn sm" data-inv="{4}" {5}>Invite</button></div>
 1426	 · in a party
-1427	<h3>Play on the same WiFi</h3><p class="hint">Connect up to 4 phones without a server: one creates the room and sends the code to their friends (WhatsApp, Telegram, etc.). Each friend sends back their reply code. {0}</p>
-1428	<b class="ok">{0} connected{1}</b>
-1429	<label>1 · Send this code to your friend</label><textarea id="rtcOut" readonly rows="3">{0}</textarea><div class="row"><button class="btn sm" id="rtcCopy" {1}>Copy code</button></div><label>2 · Paste their reply code here</label><textarea id="rtcIn" rows="3" placeholder="TB…"></textarea><div class="row"><button class="btn gold sm" id="rtcGo">Connect</button><button class="btn sm" id="rtcCancel">Cancel</button></div>
 1430	Generating…
-1431	<label>2 · Send this reply code to the host</label><textarea id="rtcOut" readonly rows="3">{0}</textarea><div class="row"><button class="btn sm" id="rtcCopy">Copy code</button><button class="btn sm" id="rtcCancel">Close</button></div><p class="hint">When the host pastes it, you'll connect automatically.</p>
-1432	<label>1 · Paste the host's room code</label><textarea id="rtcIn" rows="3" placeholder="TB…"></textarea><div class="row"><button class="btn gold sm" id="rtcGo">Generate reply</button><button class="btn sm" id="rtcCancel">Cancel</button></div>
-1433	<div class="row"><button class="btn gold sm" id="rtcHost" {0}>{1}</button><button class="btn sm" id="rtcJoin" {2}>Join a room</button>{3}</div>
 1434	Add another friend
 1435	Create room
-1436	<button class="btn sm" id="rtcEnd">Disconnect</button>
-1437	<h3>Players online</h3>{0}
-1438	<p class="hint">No other players right now. Share the game link to play together.</p>
-1439	<h3>Connected players</h3>{0}
-1440	<p class="hint">Online mode turns on when you open the game from its link in Claude.</p>
-1441	<h2>Party</h2><p class="hint">In a party you share the experience of every enemy defeated nearby (50%), count hunting quests together, gain +10% experience per teammate and boss damage adds up between everyone.</p>⏎    {0}⏎    {1}{2}<h3>PvP Duels</h3><p class="hint">If you both turn on PvP you can fight each other. If someone falls, a friend can revive them by walking up and pressing action.</p><div class="row"><button class="btn sm {3}" id="pPvp">{4}</button></div><h3>Emotes</h3><div class="row wrap">{5}{6}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
-1442	<h3>Your party ({0}/{1})</h3><div class="srow"><div class="sn"><b>{2} (you)</b><small>{3} · Lv.{4}</small></div></div>{5}<div class="row"><button class="btn sm" id="pLeave">Leave party</button></div>
 1443	PvP on ✓
 1444	Turn on PvP
 1445	PvP on
@@ -163,3 +143,118 @@
 1551	Come here, you ♥
 1552	Uh... excuse me?
 1553	Better get on with your quests, adventurer
+1554	I'm busy right now
+1555	Haha, no. Try another day.
+1556	You gave me a gift not long ago! Save it for another time. (come back in 
+1559	Ugh... I don't like this at all. But thanks for trying.
+1560	Oh, thanks. That's sweet.
+1561	How pretty! I really like it, thank you.
+1562	Is that for me?! I love it! You're amazing!
+1563	What a warm hug...
+1564	Thank you! I needed that.
+1565	I feel safe with you.
+1566	What a lovely moment ♥
+1567	You've left me speechless ♥
+1568	Me has dejado sin palabras ♥
+1569	You always make me smile ♥
+1570	To ask, you need a Promise Pendant (sold at jewelers or set with Jewelcrafting).
+1571	 said yes! You're partners now ♥
+1572	 will live with you in your house
+1573	Buy a house and 
+1574	 will live with you
+1575	I love you too ♥
+1576	You're my favorite hero.
+1577	Shall we have dinner together tonight?
+1578	I made you something for the road. Come back safe and sound! ♥
+1579	I understand... Thank you for everything. We'll still be friends.
+1580	You walk hand in hand with 
+1581	% attack and defense, healing)
+1582	 is with you (+
+1583	% attack and defense)
+1584	 goes back home
+1588	talk more to find out
+1590	 gold · enter the house with the "For sale" sign
+1592	Talk to a character and choose “Relationship.” Chatting and giving gifts builds Trust. Flirting and giving romantic gifts builds Love. At 3 Trust hearts you can hug, and at 4 you can walk together. At 6 Love hearts you can kiss. At 9 Love hearts and with a Promise Pendant, you can ask them to be your partner.
+1593	At home you can sleep, store items in the chest, change outfits and decorate at the design table.
+1594	Valley House
+1595	Harbor House
+1596	Citadel House
+1597	Oasis House
+1598	Simple bed
+1599	Double bed
+1600	Wardrobe (cosmetics)
+1601	Mirror (stylist)
+1602	Fireplace
+1603	Bookshelf
+1604	Table and chairs
+1605	Sofa
+1606	Red rug
+1607	Blue rug
+1608	Flower vase
+1609	Lamp
+1610	Valley painting
+1611	Starry portrait
+1612	Bed
+1613	Mirror
+1614	Right wall
+1615	Painting
+1616	Center
+1617	Rug
+1618	Left corner
+1619	Right corner
+1620	By the bed
+1621	Wood
+1622	Planks
+1623	Royal carpet
+1624	Cobblestone
+1626	You already have a house! 
+1628	Placed
+1629	Yours · place
+1630	 · buy and place
+1634	House expanded!
+1635	Bought: 
+1638	The chest is full
+1639	You slept until morning. Health and mana at max
+1640	You slept next to 
+1641	Buy house
+1642	Decorate
+1643	Chest
+1644	Look after the baby
+1645	 smiles and grabs your finger. They'll grow up in 
+1646	 day
+1647	Steel Fury
+1648	Every {0}th basic hit releases a shockwave ({1}% attack in an area). Life steal +{2}%.
+1649	Arcane Resonance
+1650	Your orbs explode in an area. Skills deal +{0}% damage.
+1651	True Eye
+1652	{0}% chance to fire a second arrow. Critical damage +{1}%.
+1653	Phantom Strike
+1654	{0}% chance to land a second shadow strike.
+1655	Dawnblade
+1656	Eclipse Staff
+1657	Void orbs that chain lightning to 2 nearby enemies (45% damage).
+1658	Tempest Bow
+1659	Void Fangs
+1660	A shadow clone attacks with you: 18% chance of an extra 120% slash.
+1663	Baby
+1664	Kid
+1665	Young
+1666	Crib
+1667	Kid's bed
+1668	Toy chest
+1669	Kids' room 1
+1670	Kids' room 2
+1671	Play corner
+1672	Big window
+1673	Room rug
+1674	Painting 2
+1675	Girl
+1676	Our family is complete now. We're so happy! ♥
+1677	I'd love to start a family with you... but first we need a crib at home. (Decorate → Crib)
+1678	Let's talk about this at home, calmly.
+1680	: Whenever you're ready, I'll be here ♥
+1683	Welcome, 
+1684	! They'll grow up over the days (check the calendar)
+1685	 · tap to remove
+1688	 Lv. 
+1689	Will grow up in 

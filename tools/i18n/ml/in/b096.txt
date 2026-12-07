@@ -1,118 +1,136 @@
-16234	Crew quests
-16235	Each crewmate has a quest (ask them once they are in your crew). The golden arrow takes you to the island of each step.
-16236	Reward: combined attack “
-16237	Reward: the Merry sails 10 % faster and dodged storms pay double.
-16238	Combined attack: hitting enemies in the Dawn Sea fills the 🤝 button’s bar (30 hits). If a crewmate with a combo follows you ashore, press it (or the C key): a big area hit together (×7-9 your attack; bosses ×0.6).
-16239	Newspaper
-16240	A News Coo brings the newspaper once a day while you are in the Dawn Sea with your crew.
-16241	No newspaper has arrived yet.
-16242	Slip-Slip Mirror
-16243	Alvida’s hand mirror. They say whatever it reflects slips away.
-16244	Crocus’s gift at Twin Cape. In the Grand Line compasses don’t work: the Log Pose points from island to island. The Ventisca hasn’t painted the Grand Line yet.
-16245	Thousand-year dragon scale
-16246	The thousand-year dragon shed it when saying goodbye to Apis. It shines like the sea at dawn.
-16247	Alvida (Slip-Slip)
-16248	Rematch: Alvida with the Slip-Slip Fruit
-16249	You need level 610.
-16250	Who is the most beautiful in all the seas? Now even punches slide off my skin!
-16251	Alvida · Slip-Slip Fruit
-16252	When she shines, hits slide off: wait until she gets dizzy after charging.
-16253	Slips!
-16254	Dizzy!
-16255	Alvida defeated again!
-16256	Slip-Slip
-16257	Captain Nezumi
-16258	Talk about Nezumi
-16259	Since Nami hit him with her staff, Nezumi hasn’t set foot in the grove again.
-16260	Nezumi is back at the grove
-16261	Chu chu chu! Arlong’s money belongs to the Navy. Confiscated!
-16262	Nezumi returns to Cocoyasi
-16263	Defeat his marines and Nezumi.
-16264	Nezumi flees with a bump
-16265	gold · Nami’s bounty rises
-16266	Nami: “And don’t you dare touch Bell-mère’s tangerine trees again!”
-16267	Wanted pirate
-16268	You already have a job: 
-16269	Johnny: That’s it for today, boss! We’ll have more posters tomorrow.
-16270	Seen near 
-16271	Bounty hunting job
-16272	today
-16273	Bounty hunters? Ha! My head is worth more than you think.
-16274	captured
-16275	gold · Johnny and Yosaku keep their share
-16276	Reverse Mountain
-16277	The currents of the four seas run up the mountain and meet at the top. The Going Merry climbs with them, upstream, into the sky… and falls down the other side: the Grand Line.
-16278	Twin Cape
-16279	At the foot of the mountain, an enormous whale slams its head against the rock. Crocus, the lighthouse keeper, says it has been waiting fifty years for some pirates who promised to come back.
-16280	Laboon rams the Merry: fire with the sword button to calm it and move the ship away from its blows.
-16281	Luffy paints his crew’s flag on its head: “When we sail around the Grand Line, we’ll come back to fight again. So stop hitting the mountain.” Laboon cries… and waits.
-16282	Crocus gives you a Log Pose: in the Grand Line the compass is useless. You can now sail that sea and return, although its first islands are still to come.
-16283	Laboon awaits your return
-16284	gold · Log Pose
-16285	Girl from Warship Island
-16286	Thank you for helping me!
-16287	A girl on a raft is calling for help! The Navy is chasing her. Escort her by sinking their ships.
-16288	The Navy caught Apis’s raft… She’ll try again another day.
-16289	Warship Island
-16290	Apis takes you to her island. Ryuji, the thousand-year dragon, waits there, old and tired: he wants to return to the Lost Island of dragons. Apis doesn’t want the Navy to find him first.
-16291	With the Navy sunk, Ryuji takes flight one last time toward the horizon. Before leaving, he drops a shining scale at the feet of Apis… and her new friend.
-16292	Ryuji flies free
-16293	gold · Thousand-year dragon scale
-16294	More Dawn Sea arcs
-16295	Alvida rematch (lv. 618): talk to Alvida at the Loguetown pier (after beating her on her galleon). When she shines (“Slip-Slip”), 70 % of hits slip off; after charging she is dizzy for 2.5 s and takes 50 % more. First time: 150,000 gold and the Slip-Slip Mirror (accessory).
-16296	Nezumi (lv. 606): talk to Nojiko in Conomi after beating Arlong. Defeat his marines and Nezumi: 120,000 gold and Nami’s bounty rises.
-16297	Johnny and Yosaku (Baratie and Conomi): 3 jobs a day. The arrow takes you to the wanted pirate’s island; it appears when you get close. Gold by your level.
-16298	Reverse Mountain (after the Loguetown arc): sail the Merry to the far south-east of the sea. Calm Laboon with cannon fire. Reward: Log Pose and 250,000 gold. The Grand Line now has a navigable sea and a return route, with no islands yet.
-16299	Warship Island (after Arlong): while sailing, Apis’s raft sometimes appears, chased by the Navy. Sink 3 ships before they sink the raft. Reward: Thousand-year dragon scale and 180,000 gold.
-16300	Piece of Buggy’s map
-16301	A piece of the treasure map Buggy stole. Nami can read it: ask her and the arrow will take you to the ✗.
-16302	A piece of Buggy’s map! Nami can read it.
-16303	You already have an open map: 
-16304	You have no pieces of Buggy’s map.
-16305	Nami: “The treasure is on 
-16306	Follow the arrow and look for the ✗ on the ground.
-16307	Where was the treasure?
-16308	Read a piece of Buggy’s map
-16309	There’s the ✗! Get close and dig.
-16310	Dig!
-16311	Press the sword button 6 times.
-16312	Buggy’s chest!
-16313	Vice admiral’s warship
-16314	Warship sunk!
-16315	gold · your bounty soars
-16316	A Navy warship! A vice admiral is coming for your head.
-16317	The warship lost sight of you.
-16318	Buggy’s revenge
-16319	Buggy returns to Orange Town with his crew. His hands and knives fly on their own (Chop-Chop): leave the circles.
-16320	Don Krieg’s fleet
-16321	What remains of Krieg’s fleet attacks the Baratie from the sea: sink the flagship and its ships with the Merry’s cannons.
-16322	Fish-men on the loose
-16323	Hatchan, Kuroobi and Chew escaped from the Navy ship and are back in Conomi. This time, all three at once.
-16324	Not yet: finish that story arc first.
-16325	Raid of the week: 
-16326	Last week’s raid is over.
-16327	Who’s laughing at my nose?! Chop-Chop: flying knives!
-16328	Six swords again! And this time there are three of us!
-16329	Krieg’s flagship
-16330	Don Krieg’s flagship! Sink the fleet.
-16331	The raid begins!
-16332	: victory!
-16333	weekly prize: 2 map pieces and a rare material
-16334	weekly prize already claimed
-16335	Treasures, warships and raids
-16336	Buggy’s maps: pirate ships (35 %), Sea Kings (20 %), Johnny and Yosaku’s wanted pirates (40 %) and warships (50 %) drop pieces. Ask Nami to read one: the arrow takes you to the island and you’ll see a red ✗; stand on it and press the sword button 6 times. Chests: gold, Coralite, Nacrite, Seastone, King Tree, pearls, Sea King meat or a dragon scale.
-16337	chests opened: 
-16338	With a bounty of danger 3 or more, a vice admiral’s warship sometimes chases you: lots of HP and 3-shot volleys. Sinking it gives lots of gold, sends your bounty soaring and may drop a map piece.
-16339	This week’s raid: 
-16340	Ask Johnny or Yosaku. First win of the week: 400,000 gold, 2 map pieces and a rare material; after that, 50,000. It changes every week of the game calendar (Buggy → Krieg → fish-men).
-16341	Mount Colubo bandit
-16342	What are you looking at? This house belongs to the Dadan bandits. Nobody gets in without permission… and you don’t have it.
-16343	Garp left me those three brats. They eat like ten bandits and break everything they touch.
-16344	I’m not crying! I got smoke in my eyes, that’s all.
-16345	Memory · Mount Colubo
-16346	Ace! Sabo! Wait for me! I’m coming too!
-16347	One day I’ll be King of the Pirates! Shishishi!
-16348	Stop following me. Crybabies don’t last in this forest.
-16349	When I turn seventeen I’m heading out to sea. And nobody is going to tell me who I have to be.
-16350	Memory · Gray Terminal
-16351	Ace and I keep a hidden treasure in the forest. It’s for our pirate ship.
+16588	Purupuru! Call from 
+16589	Hang up
+16590	Go to 
+16591	Bring 
+16592	 Dawn fish to 
+16593	 enemies in the Dawn Sea
+16594	 marines
+16595	Task done: 
+16596	Purupuru! The Merry’s Den Den Mushi is ringing (ship menu).
+16597	Fish off the stern with Luffy
+16598	 and Usopp
+16599	Usopp’s stories
+16600	Feast in the dining room
+16601	arc cleared!
+16602	task
+16603	ringing
+16604	Visit every place on each island (on foot) and Nami draws it: 60,000 gold per island and 300,000 for completing the Dawn Sea.
+16605	Dawn Sea · every island (Foosha, Shells Town, Orange Town, Syrup, Baratie, Conomi, Loguetown, Shimotsuki, the Navy…)
+16606	Life aboard the Merry
+16607	Everything from the ship menu (Talk to the crew) or by talking to each crewmate.
+16608	Fishing off the stern with Luffy and Usopp: 6 casts, press ⚔ when a float bites (the "!"). Dawn fish, old boots and sometimes a baby Sea King (100,000 gold). Fish caught: 
+16609	Usopp’s stories: true or lie? Your first 5 right answers each day give 20,000 gold. Best streak: 
+16610	Feast: after clearing each arc for the first time (and once a day) the crew dances in the dining room. 50,000 gold (10,000 the daily one) and captain’s meat ★★★ 20 min. Pending: 
+16611	Nami’s maps (on foot, Nami doesn’t fight): 
+16612	Den Den Mushi: 3 calls a day (Garp, Makino, Zeff, Johnny, Gaimon, Kaya, Smoker). Tasks done: 
+16613	Day, afternoon and night: the Dawn Sea follows the clock at the top. Now: 
+16614	treasure, jewels and tangerines
+16615	Going Merry (Dawn Sea)
+16616	The Going Merry’s navigator is getting married! Will she charge admission?
+16617	Nami: "Not on deck, it’s moving. Let’s dance on land or at home."
+16618	Nami: "I already sail with you. Let’s walk hand in hand on dry land (at home or around the world)."
+16619	Nami: "Yes! But in a real town square: go back to the world or ask me at home."
+16620	You again? If you’re here to borrow money, the interest is 300%.
+16621	I’m drawing this island’s coastline. Don’t bump my table.
+16622	If you want to get on my good side… treasure, jewels and tangerines speak for you.
+16623	The wind’s coming from the southwest today. Want me to teach you to read the clouds?
+16624	I’ll let you look at my new map. No touching, okay?
+16625	With you aboard there’s less trouble… well, a bit less.
+16626	Bell-mère’s tangerine trees… someday I’ll take you to see them in Cocoyashi.
+16627	Don’t tell Luffy, but I’m glad you’re on the crew.
+16628	I drew your silhouette in a corner of the map. In case you get lost.
+16629	You’re the only treasure I’m not going to sell ♥
+16630	When I finish the map of the world, I want your name on it.
+16631	Promise me you’ll come back from every island. Without you the Merry is too quiet.
+16632	Haha! Is that a compliment or a debt?
+16633	You’re very direct… I like it.
+16634	Silly… don’t make me blush in front of Sanji!
+16635	Okay, that was worth at least one berry.
+16636	Come here, navigator of my heart ♥
+16637	That’ll cost you 10,000 berries.
+16638	Excuse me? Get back to your missions.
+16639	Not now, a storm is coming.
+16640	You already told me that… cash it in another day.
+16641	I love you too ♥ …and I won’t charge you for saying it.
+16642	Tangerines on the stern tonight?
+16643	Here, for the road… and 5,000 berries. Don’t get used to it ♥
+16644	Romance with Nami
+16645	Talk to Nami (aboard, in the Merry’s dining room or when she comes ashore with you) and choose "Relationship ♥".
+16646	The whole couple system: chat, flirt, gifts (she loves jewels, treasure and rings; likes tangerines, cakes and flowers), hug, kiss, hand-in-hand walk, couple with a Promise Pendant, living at your house, wedding with a Wedding Ring, dinner, dance and anniversary.
+16647	Children: at your house with a crib, with 9 hearts of love. They mix your hair, eyes and skin with Nami’s (orange hair, brown eyes).
+16648	In the Dawn Sea she already sails with you: the hand-in-hand walk and the wedding happen on dry land (the world or your house).
+16649	Love 
+16650	married
+16651	partner
+16652	Crimson Hat with Goggles
+16653	Off-Shoulder Double Top
+16654	Tattered Layered Skirt
+16655	Laced Thigh-High Boots
+16656	Tattered Crimson Cape
+16657	Morwenna, gothic seamstress (Albor) · Crimson Witch
+16658	Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village
+16659	Max level.
+16660	for level 
+16661	monsters of your level
+16662	Take me (arrow)
+16663	Look in 🔍 Magnifier › Enemies for your level; if there are none on this map, travel to the zone above.
+16664	Armour
+16665	you already have 
+16666	in your bag: equip it (Bag › Equip).
+16667	Smithing level 
+16668	def 
+16669	no materials
+16670	Missing 
+16671	see the Magnifier
+16672	You wear the best Forge armour for your level.
+16673	Forge the one for your level at the Forge (Albor Village):
+16674	Your armour
+16675	Take me to the Forge
+16676	Trees respawn in 5 s: stay in a grove of your tier and go from one to the next.
+16677	High-tier logs are used for houses, boats, furniture and the sea armours.
+16678	Veins of your tier give more experience than low ones. If the arrow sends you far, your pickaxe can’t handle the near ones yet.
+16679	Ores are used at the Forge (weapons, armour and tools) and in Jewelcrafting.
+16680	In the Dawn Sea you can fish from any shore or from the ship; half the time a Dawn fish bites if your level is enough.
+16681	Fish are sold, cooked (food buffs) and some are asked for in board orders.
+16682	Kael’s board job orders give extra experience, and each mastery rank raises the cap by 10 levels (up to +30).
+16683	Trees
+16684	Veins
+16685	caught all over the Dawn Sea
+16686	8 per island on 
+16687	job 
+16688	character 
+16689	of tier 23-25
+16690	They respawn in 5 s.
+16691	up to 
+16692	with mastery
+16693	Your level: 
+16694	next: 
+16695	Mastery
+16696	What do I do now? (6.33)
+16697	⚔ To level up: how much experience you need, how many monsters of your level that is and where they are, with ➜ Take me (golden arrow).
+16698	🛡 Your armour: the best you can forge at the Forge for your level and class in each slot, its materials (have / need) and gold, with an arrow to the Forge and to where the missing material is.
+16699	⚒ Woodcutting, Mining and Fishing: cap 130 and up to 160 with the 3 masteries; your level’s resource and the next, which tool is missing, the Dawn Sea trees, veins and fish (tier 23-25) and a tip.
+16700	Accessory
+16701	Neck
+16702	Head (armour)
+16703	worn now: the curse is active
+16704	not worn: it does not affect you
+16705	duplicates sell for 
+16706	It is in your bag: when you equip it, it will offer a pact.
+16707	You don’t have it yet.
+16708	Purified: +15% attack, no price.
+16709	Dominated: +35% attack, no price.
+16710	dominated 
+16711	Equipped with no pact.
+16712	Cursed items and weapons
+16713	How they work
+16714	They give great power for a price. The curse is NOT permanent: it only counts while you wear the item. Take it off in your Bag (or put another item in that slot) and it’s gone. You can wear all 3 at once, each in its slot, and stack the 3 curses.
+16715	How they drop
+16716	When you defeat ghosts, the Cursed Fog spectres (world phenomenon) or any boss: 2% chance (8% for bosses). One of the three at random, and it can repeat. The helmet is a tier-15 head armour: it counts as a helmet.
+16717	cursed weapon of your class
+16718	From level 120: dropped by bosses (5%) and ghosts (0.4%). When equipped it offers a pact: Flesh (+45% attack, −30% defence), Silence (+40% attack and life steal, one skill sealed) or Wrath (+50% attack, enemies spot you earlier and hit 20% harder). After 200 defeated enemies you dominate the curse (+35% with no price), or the Oracle Ysolde purifies it for 50,000 gold (+15% with no price).
+16719	Your weapon: 
+16720	Cursed items
+16721	 · See ▦ Shortcuts › ☠
+16722	Cursed Ring (accessory, +35% attack / −20% HP), Bloody Necklace (neck, +25% crit / you lose HP in combat) and Void Helm (helmet, +60% defence / −15% speed).
+16723	They drop from ghosts, Cursed Fog spectres or bosses (2%, bosses 8%). The curse only counts while worn; take them off like any gear, and you can wear all 3.
