@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.48', GAME_BUILD = 370;
+const GAME_VER = '7.49', GAME_BUILD = 371;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.49", "b": 371, "d": "2026-12-07", "es": ["Iconos nuevos para las 146 habilidades de las 7 clases y sus evoluciones: cada una tiene su propio dibujo con marco dorado, también en los botones del combate.", "Cada bolsa de oro de la tienda (anuncio o «Reclamar») da mucho más: el 60 % del regalo diario.", "Arreglado el botón de esquivar, que se quedaba sin icono al pasar de un tema de color a Ocaso de Albor."], "en": ["New icons for all 146 skills of the 7 classes and their evolutions: each one has its own art with a golden frame, also on the combat buttons.", "Each bag of gold in the shop (ad or «Claim») gives much more: 60% of the daily gift.", "Fixed the dodge button losing its icon when switching from a colour theme to Albor Dusk."]},
 {"v":"7.48","b":370,"d":"2026-12-06","es":["Temple del Vínculo ayuda a las transformaciones de menor ataque a resistir contra monstruos y jefes al 60 % de vida o menos. Consulta la reducción de tu forma en Transformaciones."],"en":["Resolve of the Bond helps lower-attack transformations withstand monsters and bosses at 60% HP or below. Check your form’s damage reduction under Transformations."]},
 {"v":"7.47","b":369,"d":"2026-12-06","es":["Ocaso de Albor es un estilo nuevo para la interfaz. Elige tu estilo en Ajustes o al crear un héroe.","Las misiones de historia muestran los retratos de sus enemigos y jefes en español e inglés."],"en":["Albor Dusk is a new interface style. Pick your style in Settings or when creating a hero.","Story quests show portraits of their enemies and bosses in Spanish and English."]},
 {"v":"7.46","b":368,"d":"2026-12-05","es":["Mira guía la primera habilidad de cada clase y el Brazalete del Transmutador. Oficios del Valle destaca las herramientas y la forja deja listo el acceso al Rey Slime.","La Enciclopedia abre en páginas y carga sus retratos por partes. Se pulieron los textos del inicio, Relaciones, Habilidades, Pases y Tienda."],"en":["Mira guides each class to its first skill and shows the Transmutador’s Core Bracelet. Valley Trades highlights the tools, and forging prepares you to face the Slime King.","The encyclopedia opens in pages and loads portraits in batches. Polished onboarding, Relationships, Skills, Passes and Shop text."]},

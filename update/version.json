@@ -1,21 +1,25 @@
 {
- "build": 370,
- "ver": "7.48",
- "date": "2026-12-06",
+ "build": 371,
+ "ver": "7.49",
+ "date": "2026-12-07",
  "file": "thebound.html",
- "size": 87886477,
- "sha256": "254ce2115a15b971dd169e8bfe056d5ca3aafe9fe90e983e825c0d83a27c3572",
+ "size": 88521572,
+ "sha256": "84d63859508d2511763c0807069ef3673446a16ff07d90905654e308c9572b20",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60564917,
- "gzSha256": "b47a087a0ef47959ce174a6b0ff1ea469cf522997177c3117f2001da0c90b981",
+ "gzSize": 61045035,
+ "gzSha256": "59042790f141d86baf04d271699be49d6db446f9c0810f79387471968817da3f",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Temple del Vínculo ayuda a las transformaciones de menor ataque a resistir contra monstruos y jefes al 60 % de vida o menos. Consulta la reducción de tu forma en Transformaciones."
+   "Iconos nuevos para las 146 habilidades de las 7 clases y sus evoluciones: cada una tiene su propio dibujo con marco dorado, también en los botones del combate.",
+   "Cada bolsa de oro de la tienda (anuncio o «Reclamar») da mucho más: el 60 % del regalo diario.",
+   "Arreglado el botón de esquivar, que se quedaba sin icono al pasar de un tema de color a Ocaso de Albor."
   ],
   "en": [
-   "Resolve of the Bond helps lower-attack transformations withstand monsters and bosses at 60% HP or below. Check your form’s damage reduction under Transformations."
+   "New icons for all 146 skills of the 7 classes and their evolutions: each one has its own art with a golden frame, also on the combat buttons.",
+   "Each bag of gold in the shop (ad or «Claim») gives much more: 60% of the daily gift.",
+   "Fixed the dodge button losing its icon when switching from a colour theme to Albor Dusk."
   ]
  }
 }

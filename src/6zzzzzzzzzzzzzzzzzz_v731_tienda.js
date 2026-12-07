@@ -96,7 +96,9 @@ const AD_PL = {
   gold: { ic: '💰', n: L2('Bolsa de oro', 'Bag of gold'), max: 3 },
 };
 // 7.35: igual que entregar una caravana (1500 + nivel × 80); antes 200 + nivel × 15 era muy poco (una victoria del Coliseo da 2000 + nivel × 60)
-function adGoldAmt() { return Math.round(1500 + ((G.P && G.P.lv) || 1) * 80); }
+// 7.49 (Sergio): seguía siendo poco frente al regalo diario (3000 + nivel × 250). Ahora cada bolsa = 60 % del regalo diario base
+// (3 bolsas ≈ 1,8 regalos diarios; siguen por debajo del regalo semanal).
+function adGoldAmt() { return Math.round((3000 + ((G.P && G.P.lv) || 1) * 250) * 0.6); }
 function adDay() { const P = G.P, d = new Date().toDateString(); if (!P.adDay || P.adDay.d !== d) P.adDay = { d, n: {} }; return P.adDay; }
 function adLeft(pl) { return AD_PL[pl].max - (adDay().n[pl] || 0); }
 function pbBoostOn() { return G.P && G.P.pbx > Date.now(); }
