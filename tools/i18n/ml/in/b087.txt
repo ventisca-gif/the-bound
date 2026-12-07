@@ -1,0 +1,137 @@
+15021	Passive · 10% chance to dodge an incoming hit by splitting apart.
+15022	Bara Bara Fruit
+15023	Buggy’s fruit. Eat it for a 10% chance to dodge each incoming hit. You can only have one fruit power.
+15024	Buggy’s Claw Gloves
+15025	Two white bladed gloves. Every class can equip them at level 570. The basic slash scales with your attributes, level and form.
+15026	Chop-Chop!
+15027	Buggy’s Shirt, Scarf and Gloves
+15028	Buggy (level 570) in Orange Town. 30% per piece, guaranteed on win 15.
+15029	Buggy in Orange Town · 
+15030	% · guaranteed by win 
+15031	Island of Rare Animals
+15032	Gaimon’s clearing
+15033	Ledge of the five chests
+15034	Footprint Lagoon
+15035	Sniper
+15036	Nami lent me a map of the Sandora. There’s a note I want to show you.
+15037	I can clear a path from here. Let me know before you run in among the guards.
+15038	In ruins it pays to look down first. The inscriptions may be under your feet.
+15039	I’ll check the medicine kit before we sail.
+15040	Be careful. I’m right behind you with the medicine kit.
+15041	Tell me if you get hit. That’s what I’m here for!
+15042	Dinner is in the galley. If Luffy asks for dessert, tell him it is still cooling.
+15043	I’ll cover you. After that, let’s find somewhere quiet to cook.
+15044	The All Blue is out there. Imagine what we could cook with fish from all four seas.
+15045	The great Captain Usopp is keeping watch! If you spot a strange sail, tell me before you get close.
+15046	I’m keeping my spare stones well away from the galley. Luffy might eat them by mistake.
+15047	I can cover you from here with my slingshot. Try to give me a clear shot.
+15048	I’m a little scared of what’s next. Curious too. I guess that’s what being a pirate feels like.
+15049	Look at those sails! On the Merry we can keep sailing until we run out of map.
+15050	Zoro says to save our supplies. But sailing makes me hungry, too!
+15051	I’ll watch the deck. Nami has the heading. That way we all get there in one piece.
+15052	When we dock, let me know if you want me ashore with you.
+15053	I’ll read the chart and the wind. You take the helm. Shall I mark the next pier?
+15054	Tell me before you change heading. I’m not drawing the same coastline twice.
+15055	All four of us are going! I bet someone in those woods needs our help.
+15056	I saw a tiger with a trunk! Zoro, did you see it too?
+15057	I’ll bring up the rear. If we get split up, the guy in the hat can ask for directions.
+15058	The tracks lead to the lagoon. Something came through here recently.
+15059	I’ll mark the route. The boat stays tied up where we can see it from the pier.
+15060	The chests are on dry ground. Let’s take the trail up to the ledge.
+15061	You need the Devil Fruit to go ashore.
+15062	Defeat Morgan in Shells Town first.
+15063	Zoro is waiting for the duel with Cabaji in Orange Town.
+15064	Defeat Buggy by the big top in Orange Town.
+15065	Talk to Nami near Orange Town’s market to gather the crew.
+15066	Follow the path to the forest clearing
+15067	At the helm
+15068	Ashore
+15069	On board
+15070	There are three shore slots. Send someone aboard first.
+15071	Dawn Sea crew
+15072	Choose who goes ashore with you. The others stay on the boat. Everyone rides aboard while sailing.
+15073	Rare Animals route closed
+15074	Land on the Island of Rare Animals
+15075	Crew aboard
+15076	Who would you like to speak with?
+15077	I’ve marked the mooring. Follow the golden arrow and approach from open water.
+15078	It’s marked on the chart now. Follow the golden arrow.
+15079	Talk to the crew
+15080	Manage crew
+15081	Talk to Gaimon in the forest clearing first.
+15082	The chest is empty.
+15083	Empty chest
+15084	You checked all five. Return to Gaimon.
+15085	Chests checked
+15086	Check the chest
+15087	Guardian of the rare animals
+15088	Hold it! If you’re here for the animals, you’ll have to get past me. Did you see a tiger with a trunk on the way?
+15089	I got stuck in this box twenty years ago. The animals have kept me company ever since.
+15090	The animal watches you curiously.
+15091	Replay Gaimon’s story
+15092	Talk about the animals
+15093	Luffy made a good offer. But someone has to stay and look after all these hungry mouths.
+15094	Tell him about the chests
+15095	Gaimon: All five empty? Twenty years staring at that ledge… Guess I was guarding the wrong treasure.
+15096	Luffy: Come with us, then! There are loads of islands to see.
+15097	Gaimon: Thanks, kid. But I’ve already found my family here. Take care out at sea.
+15098	Gaimon’s story is complete
+15099	Ask about the ledge
+15100	Look for the five chests
+15101	Follow the trail on the right to the ledge. I left five chests up there. Tell me what’s inside.
+15102	Gather the crew
+15103	Nami: There’s an island of strange animals east of here. If we go together, I’ll chart the course.
+15104	Luffy: All right! Zoro, Nami and you. Our next trip is aboard the Going Merry!
+15105	Zoro: I’ll bring the swords. You keep Luffy from eating the supplies.
+15106	Crew gathered
+15107	Going Merry · Nami joins as navigator
+15108	Mark the next destination
+15109	Talk about the next stop
+15110	Talk about the adventure
+15111	Safe travels, friends. If you come by again, you know where to find me.
+15112	Follow this route in order: Morgan in Shells Town, Cabaji and Buggy in Orange Town. Then talk to Nami near the market.
+15113	Sail east from Orange Town and land with the Devil Fruit. Bring Luffy, Zoro and Nami together, or leave crew members aboard.
+15114	When Nami joins, your boat becomes the Going Merry. Talk to the crew while sailing: Nami can mark the next mooring.
+15115	Talk to Gaimon, check all five chests on the ledge and return to tell him what you found.
+15116	Dawn Sea · Foosha, Little Garden, Shells Town, Orange Town and Rare Animals
+15117	Level 500: sail from Coral Port. Bring a Devil Fruit. For Rare Animals, defeat Buggy and gather your crew with Nami.
+15118	Syrup Village
+15119	Syrup Village Pier
+15120	Kaya’s Manor
+15121	Cat Brothers’ Slope
+15122	Pendulum Woods
+15123	Captain Kuro’s Terrace
+15124	Pasture Cottages
+15125	Hilltop Cottages
+15126	Syrup Village sharpshooter
+15127	Nobody usually listens to me. This time I saw a ship dousing its lights off the coast.
+15128	Hilltop manor
+15129	Usopp always tells me what lies beyond the hill. Today he came to warn me about something that really frightens him.
+15130	Steward and ship designer
+15131	I recognize that bow. I designed the Going Merry so any crew could sail it with confidence.
+15132	Usopp Pirates
+15133	If the captain tells us to hide, I’ll find a safe way out for Kaya.
+15134	I can get a warning to the village. Nobody will spot me through the pasture.
+15135	There’s a shortcut behind the trees. Come this way!
+15136	Meshi · village eatery
+15137	Usopp shouts about pirates every morning. Today he didn’t even stop to catch his breath.
+15138	The north slope is an easy walk, but two fellows with claws came down it this morning.
+15139	At dusk I saw a ring glint between the trees. I’ve shut my door early ever since.
+15140	Syrup Village pier
+15141	The sea goes quiet before dawn here. A ship without lanterns can get right up to the rocks.
+15142	Follow the road to the village and find Usopp.
+15143	Syrup Village landing closed
+15144	You need the Devil Fruit.
+15145	Gather your crew and finish Gaimon’s story on the Island of Rare Animals.
+15146	Land at Syrup Village
+15147	Return to the Going Merry
+15148	Zoro and the Cat Brothers
+15149	Nami and Usopp protect Kaya
+15150	Luffy and you versus Kuro
+15151	Sham is quick. Buchi isn’t, but watch where he lands.
+15152	Nami, don’t look at the ring! I’ll cut him off.
+15153	I’ll draw him out of the shadows. You hit him when he stops.
+15154	Usopp: Kaya, the steward you call Klahadore is Captain Kuro. Tonight he plans to take command of the ship again.
+15155	Kaya: I found a letter from you beside his charts, Usopp. Now I understand why he kept asking about the roads.
+15156	Merry: I’ll get Kaya to the children if the road closes. You head for the north slope.
+15157	Usopp: The man who serves Kaya met someone from the ship. I heard them talking about striking before sunrise.

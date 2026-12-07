@@ -1,0 +1,135 @@
+16352	I want to be free. The sea is the only place where nobody decides for you.
+16353	Vice Admiral
+16354	Bluejam pirate
+16355	Dadan’s house · closed
+16356	The Dadan bandits’ door is barred: you can’t go in.
+16357	Hey! You can’t go in there!
+16358	Vice Admiral · memory
+16359	Giant Colubo Boar
+16360	You need level 560 for the memory.
+16361	Memory of the brothers
+16362	Mount Colubo, many years ago
+16363	Another brat?! Garp, this wasn’t part of the deal!
+16364	Hi! I’m Luffy. I’m going to be King of the Pirates!
+16365	That’s Ace. He doesn’t talk to anyone. There he goes… running off again!
+16366	Wait for me, Ace! Come on, let’s follow him!
+16367	Follow Ace · Gray Terminal
+16368	The memory fades… Talk to Dadan to try again.
+16369	You left Mount Colubo: the memory fades.
+16370	Stop following me!
+16371	Ace! Who’s that? Did you bring him?
+16372	No. He followed me the whole way. He’s Garp’s grandson.
+16373	I’m Luffy! What is this place? It smells like garbage and adventure!
+16374	The Gray Terminal. We keep the treasure for our ship here… Look out! It’s Bluejam’s pirates!
+16375	So you’re the ones who stole the captain’s money! You’ll pay it back with interest!
+16376	…You didn’t cry. Not even when they hit you.
+16377	Of course not! I want to be your friend!
+16378	Hahaha. Fine. But tonight we eat whatever we hunt. There’s a huge boar in the Colubo forest.
+16379	Whoever brings it down is the oldest. Let’s go.
+16380	Hunt in the Colubo forest
+16381	There it is! It’s huge!
+16382	Colubo wolf
+16383	I brought it down! Well… a little bit!
+16384	What’s that smoke? …The Gray Terminal is burning!
+16385	Bluejam. He wants to burn it all with people still inside. Let’s go!
+16386	Gray Terminal on fire
+16387	Look who’s back. The brats who don’t know when to give up.
+16388	People live here. Put out the fire!
+16389	Luffy, stay behind me! I’m not running!
+16390	Me neither! There are three of us!
+16391	From today we are brothers
+16392	Dadan: …Those three brats will be the death of me. But they’re my brats.
+16393	The memory ends at Dadan’s house, as it began: with three cups of sake and a promise.
+16394	You can replay the memory by talking to Dadan: each time another piece of the three brothers’ clothes can drop (with pity).
+16395	story
+16396	New story: Memory of the brothers
+16397	Talk to Dadan at her house on Mount Colubo
+16398	Dadan’s house
+16399	Mount Colubo · many years ago
+16400	Garp, the Navy’s hero, climbed the mountain with his grandson and left him with the bandit Dadan. "Raise him strong," he said.
+16401	Another boy already lived in that house, Ace, who spoke to no one… and who always ran off to the Gray Terminal.
+16402	The Gray Terminal
+16403	That night the fire died out at dawn. The three boys came out of the smoke with blackened clothes and joined hands.
+16404	The sake cups
+16405	Sabo stole a bottle from Dadan. At the top of the cliff they filled three cups.
+16406	"When you share a cup of sake you become brothers. From today we are brothers!" Some day all three would set out to sea.
+16407	3. Foosha Village · Memory of the brothers (first story, before Shanks): talk to Dadan at her house on Mount Colubo. With young Luffy, Ace and Sabo: 
+16408	Dadan’s house · Memory of the brothers
+16409	Dadan’s house (Mount Colubo, Foosha Village): you can’t go in, but Dadan and the three kids are outside.
+16410	Talk to Dadan (or Luffy, Ace or Sabo) to play the memory. Level 560. It plays with a memory filter and can be replayed whenever you like.
+16411	1) Follow Ace to the Gray Terminal. 2) Sabo and the fight with Porchemy and Bluejam’s pirates. 3) Hunt the Giant Boar in the Colubo forest. 4) The Gray Terminal burns: Bluejam. 5) Sake cups cutscene.
+16412	Young Luffy, Ace and Sabo fight alongside you with their techniques. If you fall, the memory fades and you start again.
+16413	Reward: 200,000 gold the first time (50,000 on replays) and the three brothers’ clothes (see "Brothers’ clothes").
+16414	Completed 
+16415	Not completed
+16416	Memory of the brothers (Dadan’s house, Foosha Village): the first time drops the straw hat, Ace’s tank top and Sabo’s top hat; on replays, 20% per piece and guaranteed by the 8th
+16417	Straw Hat on the Back
+16418	Cosmetic from the three brothers’ clothes. 
+16419	The brothers’ clothes
+16420	Luffy: "Looks great on you! Shishishi!"
+16421	Brothers’ clothes: 20% per piece · guaranteed in 
+16422	Cosmetics (no stats), piece by piece, for every body structure. Wear them from the Wardrobe.
+16423	Shimotsuki Village
+16424	Shimotsuki · pier
+16425	Isshin Dojo gate
+16426	Isshin Dojo · master Koshiro
+16427	Rice paddies
+16428	Street of tiled houses
+16429	Shimotsuki, the village of the Isshin Dojo. From the pier, the street climbs to the dojo gate, where master Koshiro trains the children with bamboo swords. The rice paddies are to the east.
+16430	Land at Shimotsuki
+16431	The village of the Isshin Dojo
+16432	Isshin Dojo master
+16433	Welcome to the Isshin Dojo. Here the sword is learned with patience… and many bamboo strikes.
+16434	Kuina is my best student. Zoro has challenged her over two thousand times and hasn’t won once.
+16435	Isshin Dojo student
+16436	One, two! One, two! Master says a thousand cuts a day.
+16437	Zoro trains with two bamboo swords at once. He’s crazy!
+16438	Kuina never loses. Never.
+16439	Shimotsuki rice is the best in the East Blue.
+16440	Every morning you hear the shouts from the dojo. Kiai!
+16441	That green-haired boy spends all day training by the river.
+16442	Now and then boats leave the pier for Loguetown.
+16443	The stone steps climb up to the dojo gate.
+16444	Tea and rice sweets. Try them before training!
+16445	I’m going to beat Kuina. Today for sure.
+16446	Two swords aren’t enough. Some day I’ll use three.
+16447	Best student of the Isshin Dojo
+16448	Two thousand and one bouts, Zoro. Want number two thousand and two?
+16449	They say a girl can’t be the world’s greatest swordsman. We’ll see.
+16450	Isshin Dojo
+16451	Young Zoro
+16452	Dojo training
+16453	Beat four of Koshiro’s students
+16454	Practice duel · Level 
+16455	Koshiro: "Get up. The sword begins again every day."
+16456	Training cleared · +
+16457	Again! One more! …I refuse to lose to anyone but Kuina.
+16458	You have a fine sword arm. Now go face the best in the dojo.
+16459	…You beat me. Fine. But it already happens with Zoro: boys grow up and get stronger.
+16460	That’s no excuse! Promise me, Kuina! One of us will be the world’s greatest swordsman.
+16461	And what if it’s me, crybaby? …Okay. It’s a promise.
+16462	The Wado Ichimonji will be waiting for whoever keeps that promise.
+16463	You again. I like it. Come back tomorrow.
+16464	Training: four students
+16465	Practice duel with young Zoro
+16466	Duel with Kuina
+16467	Kiai! …Well, a visitor. Welcome to the Isshin Dojo.
+16468	Kuina! Today I’ll beat you for sure!
+16469	That’s what you said yesterday. And the day before. And the other two thousand days.
+16470	If you want to train with us, talk to me.
+16471	Medium island in the southwest of the Dawn Sea, below Orange Town. Land at its pier with the Devil Fruit.
+16472	Japanese village with tiled roofs, a stone wall and master Koshiro’s Isshin Dojo. The students train in the yard with bamboo swords.
+16473	Training with four students (80,000 gold the first time, then 30,000).
+16474	Practice duel with young Zoro (584).
+16475	Duel with Kuina (592): the first time, Zoro and Kuina’s promise.
+16476	Navy Headquarters
+16477	Navy HQ · pier
+16478	Headquarters gate
+16479	West restricted zone · elite marines
+16480	East restricted zone · elite marines
+16481	Navy Headquarters watches over the East Blue. The gate leads into the hall; the side passages lead to the restricted zones, patrolled by very strong elite marines.
+16482	Land at Navy HQ
+16483	Where the East Blue’s Justice keeps watch
+16484	Notice · restricted zone
+16485	Restricted zone
+16486	"No entry. Elite marines on guard." Level 690-700 marines patrol here and come back after a while: only for the strongest. They give lots of experience, gold and bounty.

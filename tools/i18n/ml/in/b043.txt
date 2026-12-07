@@ -1,0 +1,168 @@
+7745	🔭 Look at the harbour
+7746	Nagasaki viewpoint
+7747	From the top of the slope you see the stacked little houses, the wires crossing the sky and the harbour with its boats. At night the hillside lights look like fallen stars.
+7748	Great blessing
+7749	Middle blessing
+7750	Small blessing
+7751	Blessing
+7752	Future blessing
+7753	Bad luck
+7754	🎋 Draw an omikuji (500 gold)
+7755	You already drew your omikuji today. Come back tomorrow.
+7756	Inari's foxes smile at you. Bonus for 20 minutes: 
+7757	Tie the paper to the shrine tree to leave the bad luck behind. Tomorrow is another day.
+7758	Stamp: 
+7759	Stamp collected! 
+7760	You already have this stamp. 
+7761	Rally complete! +50,000 gold, 5 bentos and the title «Japan Traveller».
+7762	Japan stamp rally
+7763	STELLA☆LINK concert hall
+7764	Churaumi Aquarium
+7765	Producer Akane
+7766	STELLA agency
+7767	I'm looking for the next star. Do you have what it takes?
+7768	Merch stand
+7769	Welcome! Photo cards, penlights and idol outfits.
+7770	Aquarium guide
+7771	Churaumi
+7772	The whale shark is the biggest fish in the world. It eats plankton, it doesn't bite!
+7773	Trainee
+7774	Debut
+7775	Rising idol
+7776	Popular idol
+7777	Top idol
+7778	Hoshizora legend
+7779	💡 Cheer with penlights (wotagei)
+7780	💡 Wait for the concert
+7781	The next concert starts in 
+7782	. Meanwhile, visit the merch stand.
+7783	You already cheered at this concert. The idols saw you!
+7784	Great concert!
+7785	penlight +10%
+7786	+5% attack and speed for 10 minutes
+7787	Audition to become an idol
+7788	You passed the audition!
+7789	Akane: «Welcome to the STELLA agency! From today you are a trainee idol. Give concerts on this stage to win fans and rank up.» She gives you idol platform boots.
+7790	Audition
+7791	Akane: «You need at least 70%. Practise and come back any time!»
+7792	My idol career
+7793	Idol career
+7794	Rank
+7795	Fans
+7796	Next rank: 
+7797	Concerts given
+7798	Give a concert on stage
+7799	Akane: «Rest your voice. You can perform again in 
+7800	 seconds.»
+7801	fans
+7802	 gold from the agency
+7803	Concert
+7804	Idol outfit 
+7805	Dress and skirt of 
+7806	! They are already in your wardrobe.
+7807	Idol platform boots · 6,000 gold
+7808	Idol boots!
+7809	Penlight · 3,000 gold
+7810	Cheer better with this! +10% wotagei score.
+7811	Photo card pack · 2,000 gold
+7812	Photo card of 
+7813	 Collection complete: title «Number one fan»!
+7814	Whale shark plushie · 4,000 gold
+7815	A lovely souvenir from the aquarium!
+7816	Debut Idol
+7817	Pass the audition at the STELLA☆LINK hall (Akihabara) and reach 500 fans.
+7818	Top Idol
+7819	Reach 20,000 fans as an idol.
+7820	Hoshizora Legend
+7821	Reach 50,000 fans as an idol.
+7822	Number One Fan
+7823	Collect all 5 STELLA☆LINK photo cards.
+7824	Japan Traveller
+7825	Complete the 10 Japan stamps rally.
+7826	🐋 Gaze at the great tank
+7827	Kuroshio Sea
+7828	The tank is so big it looks like the whole ocean. The whale shark glides slowly over your head, its white spots like stars, and the mantas soar beside it. You feel calm: +6% attack and speed for 15 minutes.
+7829	Idols & concerts
+7830	Japan stamps
+7831	STELLA☆LINK hall (Ado, Miku, Teto, idols, audition)
+7832	Osaka food
+7833	Canal boat ride
+7834	Omikuji (daily fortune)
+7835	Japan: STELLA☆LINK idols and your idol career
+7836	The STELLA☆LINK idols (Hikari, Sora, Mei, Rin and Yuzu) have their concert hall in Akihabara (pink star icon on the map). There is a concert every two and a half minutes, 80 seconds long: stage, lights, LED screen and fans with penlights.
+7837	Wotagei: during the concert, tap in front of the stage and cheer to the beat (minigame). It gives gold and +5% attack and speed for 10 minutes. Once per concert.
+7838	Become an idol: talk to producer Akane and pass the audition (70% or more). Then give concerts on her stage (one every 90 seconds) to win fans and gold.
+7839	Ranks: Trainee, Debut (500 fans), Rising idol (2,500), Popular idol (8,000), Top idol (20,000) and Hoshizora legend (50,000). Each rank gives agency gold and from Popular idol, an outfit. Titles: Debut Idol, Top Idol and Hoshizora Legend.
+7840	Merch stand: photo card packs of the 5 idols (all 5 = title «Number one fan»), penlight (+10% cheering score), each idol's outfit and platform boots.
+7841	STELLA☆LINK hall
+7842	Japan: Osaka, Okinawa, Nagasaki and Fushimi Inari
+7843	Japan's map grew south. Open it from the map panel with the ▶ arrows until «Japan».
+7844	Osaka · Dotonbori (south centre): canal with boats, bridge, giant octopus, crab and dragon signs and screens; at night the neon reflects on the water. Boat ride at the pier (2,000 gold, +8% speed and +4% attack). Takoyaki, okonomiyaki and kushikatsu stalls (they heal).
+7845	Okinawa (southeast): beach with palm trees, umbrellas, hibiscus and shisa. Churaumi Aquarium: a giant tank with a whale shark, mantas and fish; gazing at it gives +6% attack and speed for 15 minutes. The guide sells the whale shark plushie.
+7846	Nagasaki Slopes (southwest): terraces of little houses with stone walls, stairs, poles with wires, signs and mirrors, hydrangeas, a viewpoint at the top and the harbour with boats below.
+7847	Fushimi Inari (Kyoto): a tunnel of torii one after another among the bamboo, stone foxes, ema boards and omikuji: one fortune a day for 500 gold (Great blessing = +10% attack and speed for 20 minutes).
+7848	28 new locals speak their dialect: «Mōkarimakka?» in Osaka, «Haisai!» in Okinawa.
+7849	Japan: stamp rally
+7850	There are 10 red boxes with the 印 stamp across Japan (shown on the map): Mount Fuji, Kinkaku-ji, Fushimi Inari, Asakusa, Tokyo Tower, Shibuya Crossing, STELLA☆LINK hall, Dotonbori, Churaumi Aquarium and Nagasaki.
+7851	Touch them to stamp your booklet. With all 10: 50,000 gold, 5 bentos and the title «Japan Traveller».
+7852	Shibuya stamp
+7853	Tokyo
+7854	Airport
+7855	Idol School Uniform
+7856	White Stage Dress
+7857	Fluffy Pop Jacket
+7858	Virtual Diva Outfit
+7859	Silver Star Top
+7860	Pink Fluffy Set
+7861	Robot Idol Armour
+7862	Starry Maid Dress
+7863	Stylist Mio, STELLA☆LINK hall (Akihabara, Japan)
+7864	top
+7865	skirt
+7866	boots
+7867	hair clips
+7868	Stylist Mio
+7869	Idol fashion
+7870	I have super cute idol outfits! They fit any figure.
+7871	Here is the 
+7872	! It is already in your wardrobe.
+7873	Japan: idol clothes
+7874	Stylist Mio, in the STELLA☆LINK concert hall in Akihabara (by the exit), sells 8 idol outfits. Each one includes the top, the skirt and the boots (and the star one, hair clips). They go straight to your wardrobe.
+7875	Outfits: Idol School Uniform (shirt, vest, tie and plaid skirt, gloves), White Stage Dress (frills and blue bows), Fluffy Pop Jacket, Virtual Diva Outfit (violet, detached sleeves), Silver Star Top, Pink Fluffy Set (leg warmers), Robot Idol Armour (checkered skirt) and Starry Maid Dress.
+7876	They fit every body structure, female and male. Price: 24,000 to 34,000 gold.
+7877	Japan: ideas for upcoming versions
+7878	Ideas proposed to keep expanding Japan (ask for them whenever you like):
+7879	· More places to enter: an onsen (hot springs), a cat café and a kimono shop.
+7880	· A story of their own for the STELLA☆LINK idols (quests with each one).
+7881	· Romance with the idols (woo them like other partners in the game).
+7882	Layered wolf cut
+7883	bottom
+7884	shoes
+7885	hair ornament
+7886	Virtual Diva Outfit (turquoise)
+7887	Denim Stage Corset
+7888	Starfish Tee
+7889	Boho Chain Dress
+7890	Tank Top and Ripped Shorts
+7891	Beige Trench and Crop Top
+7892	Varsity Jacket and Pleated Skirt
+7893	Denim Overalls
+7894	Y2K Tee and Sky Mini Skirt
+7895	Sakura Yukata
+7896	Indigo Yukata
+7897	Crimson Kimono
+7898	Snow Kimono
+7899	Wisteria Kimono
+7900	Bamboo Yukata
+7901	Asakusa kimono shop (Japan)
+7902	The stage is where I feel free.
+7903	jewels and rings
+7904	Did you know starfish have no brain? They still shine!
+7905	the sea, fish and cakes
+7906	I like dancing barefoot.
+7907	flowers, herbs and crystals
+7908	No fear. That's how you sing.
+7909	hearty food and hunting trophies
+7910	I talk little. I dance a lot.
+7911	relics and fine fabrics
+7912	Go go! Team PRISM, all the way!

@@ -1,0 +1,145 @@
+5076	The endings
+5077	Defeat the Smiling Moon: it asks if you put on its mask.
+5078	Complete the Faceless Man's story (7 syllables) and speak the true name.
+5079	The Dawn: break the mask and corruption under 60%.
+5080	The New Moon: put on the mask.
+5081	The Corrupted Heir: reach the end with 60% corruption or more.
+5082	The Garden of the Smile (secret world)
+5083	There is a door with a sleeping face in the Castle of the Smiling Moon, east of the castle.
+5084	The door only smiles when the moon truly smiles.
+5085	Go between 0:00 and 3:00 game time (check the clock). You can sleep in a bed to pass time.
+5086	Inside, the creatures do not attack… unless you hit them or stay too close: they hug very hard.
+5087	The Nameless One's name
+5088	The Nameless One cannot be beaten by fighting: you must say its name. Collect 4 pieces.
+5089	Pieces: 
+5090	A garden rabbit whispers if you get close without hitting it (action button next to it).
+5091	Ask the Impossible Shopkeeper "Do you know a name?" and read the garden stele.
+5092	The last piece is in a chest of the corrupted grove in the Forest (you need 60% corruption).
+5093	Solution: Velmira.
+5094	The Veiled Weapon
+5095	The Nameless One gives it to you when you say its name.
+5096	Equip it and defeat 300 Veil creatures: it asks you to choose Guardian or Devourer. At 1000 it fully awakens.
+5097	Defeat the Smiling Moon: eclipse crown and +8% damage at night everywhere.
+5098	Subraces: wolf, ghost or vampire
+5099	Go to the Hollow Tower Woods (south of the Broken Veil, between the Swamp and the Castle) and talk to Corvel, the Hooded One, at the tower door.
+5100	Bring him 6 Withered Blue Roses (Knights of the Blue Roses).
+5101	Choose your blood in the Ritual: wolf (8 Lunar Fangs), ghost (8 Spectral Essences) or vampire (8 Lunar Bloods) + 200,000 gold.
+5102	Tap the 🐺/👻/🦇 button at the top to transform and change back. Transformed, your 4 skills become your subrace's and rank up with every enemy.
+5103	Regret it? Corvel sells the Clean Blood Potion.
+5104	Corvel sells them for gold and Spectral Essences (chests on the Swamp islet with the lantern off).
+5105	Ilvaine lives in the Flooded Library, east of the tower. Bring her 8 Abyssal Inks.
+5106	She gives you the Eye of the Abyss; learn the others from her. Cast them with the 🔮 button.
+5107	Talk to her often: at 3 trust hearts she teaches you her mark (cosmetic), and love is possible.
+5108	Rose garden south of the tower. When he points at you, get out of the circle; the roses trap you (roll to break free).
+5109	Everything hidden in the Broken Veil. Tap one: you will see the steps and can ask for hints (one at a time, so nothing is spoiled beyond what you want).
+5110	Hint
+5111	Secrets
+5112	Broken Veil: Hollow Tower Woods
+5113	Grizzla, the Cauldron Witch (Hollow Tower, Broken Veil)
+5114	 (first to the entrance)
+5115	Bridge to the islet
+5116	Steles and pedestals
+5117	Altar 
+5118	Corrupted grove
+5119	Smiling Rabbits
+5120	Garden stele
+5121	 (tap the notice for the arrow)
+5122	Garden of the Smile (0:00-3:00)
+5123	Special area: 
+5124	Caves and events
+5125	Everything hidden in the Broken Veil. 📍 marks what comes next. Each one has the steps, hints one at a time and the golden arrow to the exact place of the step you are on.
+5126	Now go to: 
+5127	Drops:
+5128	Behaviour: 
+5129	attacks from range
+5130	charges in a line
+5131	peaceful until hit
+5132	chases you
+5133	 · Defeated: 
+5134	Every enemy in the game. Pick one to see where it appears, its loot and follow it with the golden arrow (to the nearest camp).
+5135	Subraces come from Corvel's ritual, at the Hollow Tower in the Broken Veil (quest "The Hooded One of the Tower"). You can only have one; the Clean Blood Potion removes it.
+5136	rank 
+5137	🐺 button: normal → hybrid form (fur on face and body, snout and fangs, with your clothes) → four-legged wolf → normal.
+5138	Subraces
+5139	GRABBED!
+5140	Partner
+5141	Put on your shoulders
+5142	 rides on your shoulders ♥
+5143	Brumilda
+5144	The Lamplighter
+5145	Here it is always the night before something lovely. Morning never comes… but neither does anything bad.
+5146	I light the lamps with moonfire. The Smiling Moon left us alone as long as we never put the light out.
+5147	Monsters do not enter Nochebruma. They say the Stone Watcher looks at them and they forget why they came.
+5148	Tobias
+5149	The Toymaker
+5150	I make toys from the singing pines. Children here never grow up… so they never stop playing.
+5151	Someone who delivered gifts to worlds that no longer exist left the sleigh in the square. No one dares move it.
+5152	The snowflake girl
+5153	Have you seen the Watcher? It is huge and has white eyes. It winks at me when no one is looking.
+5154	Every snowflake is a letter someone never sent. I collect them.
+5155	Carousel owner
+5156	The carousel turns by itself whenever someone in the world remembers their childhood. Today it went round three times.
+5157	Before the Veil this was an ordinary town. The tear swallowed it mid-festival and we stayed like this: always celebrating.
+5158	Brother Taper
+5159	Keeper of candles
+5160	Every candle in Nochebruma is a neighbour's name. While it burns, the Veil cannot erase it.
+5161	Outside lies the Corruption. If it weighs on you, come back: the blue snow cleans the soul a little.
+5162	The weaver
+5163	I weave red-flower quilts for the attics. They are so warm you dream in colours.
+5164	Up on the roofs the sky has painted blue stars. I painted them, so no one feels lonely at night.
+5165	The town of blue snow · no one attacks here
+5166	Look at the Watcher
+5167	A stone giant with veins of blue light peers from behind the tower. It looks at you without blinking. For a moment you forget why you came… and you feel safe.
+5168	The Watcher takes away a little corruption
+5169	Nochebruma, the town of blue snow
+5170	A snowy town north of the Broken Veil entrance. No one attacks you there and its people tell you about their world.
+5171	Look at the Stone Watcher (behind the tower): it takes away a little corruption.
+5172	 gives you a Promise Pendant. Now you can ask them to be your partner.
+5173	I like going anywhere with you.
+5174	Have I told you today that you are amazing?
+5175	Look at that beautiful sky…
+5176	When we get home, I pick dinner.
+5177	What if we get lost for a while?
+5178	Don't let go of my hand, okay?
+5179	With you even slimes are less scary.
+5180	Someday they will write songs about us.
+5181	Are you hungry? I am a little.
+5182	I love how you smile when you win.
+5183	Thank you for taking me with you.
+5184	Let's go slowly, I want to enjoy the walk.
+5185	The stars come out just for us.
+5186	At night you keep me warmer than a campfire.
+5187	I'm a little cold… hug me?
+5188	Careful! On your left!
+5189	Come on, you can do it!
+5190	No one hurts my partner!
+5191	What a hit! ♥
+5192	You're hurt! Drink a potion, please.
+5193	Don't scare me like that…
+5194	Step back a bit, I'll cover you.
+5195	Faster! Ha ha ha!
+5196	Me agarro fuerte, no me sueltes.
+5197	I'm holding on tight, don't drop me.
+5198	Everything looks so nice from up here.
+5199	This ride is the best part of the day.
+5200	I'm light, right? Say yes.
+5201	I could get used to this…
+5202	My hero ♥
+5203	Your hand is warm.
+5204	I like everyone seeing we're together.
+5205	This place gives me goosebumps… stay close.
+5206	The moon is watching us. Don't smile back.
+5207	Everything whispers here. But yours is the only voice I want to hear.
+5208	Blue snow! It's like a dream.
+5209	Shall we ride the carousel? Come on, please.
+5210	Shall we stop at a shop? Just to look…
+5211	The whole town is looking at us. Of course, we make a good couple.
+5212	{0} reaches level {1}
+5213	Reached level {0}
+5214	Our family is complete. We are so happy! ♥
+5215	Some time alone
+5216	"Our family is complete… but we can still spend some time together."
+5217	Go to bed ♥
+5218	: I love you ♥
+5219	On an expedition
+5220	Only {0} kids can follow you at once

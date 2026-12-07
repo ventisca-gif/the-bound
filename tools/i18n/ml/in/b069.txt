@@ -1,0 +1,121 @@
+12064	Fallen Winged and Unpainted Echo transformations
+12065	Strength (1-2% from the dragon): Winged form +24%, full +30% attack and more speed; Echo form +25%, full +31% attack and dodge. They are saved with your other forms in 🌀 Transformations.
+12066	Sky Mail
+12067	Paso foal
+12068	A Peruvian foal that follows you everywhere (horse tamer, level 30).
+12069	Messenger cloud
+12070	A little winged cloud that carries your letters (sky courier, level 30).
+12071	Golden Tamer
+12072	Raise the Paso horse tamer job to level 50.
+12073	Messenger of the Clouds
+12074	Raise the Sky courier job to level 50.
+12075	A Paso horse is not tamed by force: you win it with rhythm and patience.
+12076	You enter the corral and a wild colt runs back and forth. Get close: when you are near, an arrow ◀ or ▶ appears over the colt. Push the joystick that way in time and its trust rises. Miss or hesitate and it rears and runs off. Fill its trust to tame it. Three colts.
+12077	Into the corral!
+12078	Get close to the colt and follow its ◀ ▶ arrows with the joystick.
+12079	It rears!
+12080	Tamed!
+12081	 colts tamed
+12082	Letters between isles travel on the wind. Choose the right current.
+12083	You get 3 letters, each with its isle's colour. Next to the stall there are coloured wind currents: step into the one matching the letter you want to deliver and you fly to that isle (move the joystick to catch the golden feathers on the way: tip). There, deliver at the mailbox with ⚔ and come back through the white return current.
+12084	Isle of Dawn post (Celestia)
+12085	Delivered!
+12086	Sky mail!
+12087	Step into the current of the letter's colour. Deliver with ⚔ and return via the white one.
+12088	3 letters delivered
+12089	/3 letters delivered
+12090	Jobs: Tamer and Sky courier
+12091	🐎 Paso horse tamer (Trujillo, by Huanchaco): in the corral, get close to the colt and push the joystick ◀ ▶ when it asks. Miss and it rears. Tame 3 colts.
+12092	✉ Sky courier (Isle of Dawn, Celestia): step into the wind current of the letter's colour and fly to its isle (catch golden feathers with the joystick). Deliver at the mailbox with ⚔ and return via the white current.
+12093	New rewards: Marinera / Sky Mail frame (level 15), Paso foal / Messenger cloud pet (30) and Golden Tamer / Messenger of the Clouds title (50). Plus +0.1% defense (20) and crit (40).
+12094	Frost Core
+12095	The Frost Golem's cold, which never melts. Offering for the Ice Guardian transformation (level 450).
+12096	Ice Guardian
+12097	Ice Form
+12098	Crystal cheeks, ice eyes and crystals on the shoulders. +6% attack, +6% HP and +4% defence. Ice Form: ice plates on skin and clothes and an ice crown, +16% attack. Crystal Form 2.0 (rank 5): more plates and shards on the back, +26% attack. Full form: shard wings and falling frost, +32% attack, +15% defence, +15% HP and +12% speed. As strong as the dragon. Level 450.
+12099	Crystal 2.0
+12100	Hilde's quests (Magnifier › Subraces) and the frost ritual: 
+12101	Ice Lances
+12102	Five ice lances ahead: {m}% each and they slow.
+12103	A blizzard around you: {m}% damage and enemies are slowed for 3 s.
+12104	Ice Slide
+12105	You slide on the ice through enemies: {m}% damage.
+12106	Frost Prison
+12107	You freeze the ground: {m}% damage around you and enemies are frozen 1.5 s.
+12108	Crystal Form 2.0 unlocks with the Ice Guardian at rank 
+12109	Crystal Form 2.0
+12110	Full Ice Form
+12111	+32% attack
+12112	 for Crystal Form 2.0
+12113	Glacier Watcher
+12114	The Dawn Watchers do not only watch the sea. I watch the ice: under these peaks the Golem's cold still beats.
+12115	Cold is not evil. It is only alone. If someone keeps it, it protects instead of freezing.
+12116	Frost in the Book
+12117	Frost that does not melt has appeared on your page of the Book. Go and see Hilde, Glacier Watcher, by the Frozen Grotto (Frozen Peaks).
+12118	Talk to Hilde (Frozen Grotto, Frozen Peaks)
+12119	Touch your page! It is cold… and has frost that does not melt even by the fire.
+12120	Grandma Mira says it is from the Frost Golem, the guardian you defeated. Hilde, the Glacier Watcher, will know what to do.
+12121	Hilde watches the entrance of the Frozen Grotto, in the Frozen Peaks (north).
+12122	I can feel it from here: the Golem's cold has chosen you. It does not bite… if you look after it.
+12123	A cold with no owner
+12124	When the Seal fragment twisted the Frost Golem, its cold was left without an owner. Defeat its echo and gather 8 Frost Cores (not used yet: they are the ritual offering).
+12125	Gather 8 Frost Cores
+12126	The Golem rises again on the peaks every so often: it is an echo, not him. Each time it falls it drops a core of its cold.
+12127	Bring me 8. It is the cold that will protect you.
+12128	The Frost Golem drops 1 or 2 Frost Cores each time you defeat it.
+12129	Cold and whole. Good.
+12130	The winter crown
+12131	Part of the Golem's cold became the Eternal Winter King. Defeat the King in the Frozen Grotto and bring 20 Eternal Ice and 5 Rune Crystals to tie the cold to your thread.
+12132	Bring 20 Eternal Ice
+12133	The Winter King is the cold nobody kept: it became a crown and snowmen. If you defeat him, that cold belongs to someone again.
+12134	The Eternal Winter King is at the bottom of the Frozen Grotto. He and the snowmen drop Eternal Ice.
+12135	It is tied. Whenever you like we will do the frost ritual (talk to me again).
+12136	Nilo is looking for you in Albor: there is frost that will not melt on your page of the Book.
+12137	Frost ritual (Ice Guardian)
+12138	Hilde's quest
+12139	1. Level 450: Nilo (Albor) tells you. Quest «Frost in the Book»: talk to Hilde by the Frozen Grotto (Frozen Peaks).
+12140	2. «A cold with no owner»: 8 Frost Cores from the Frost Golem (1-2 per victory).
+12141	3. «The winter crown»: defeat the Eternal Winter King (Frozen Grotto) and bring 20 Eternal Ice and 5 Rune Crystals.
+12142	4. Frost ritual with Hilde: 8 Frost Cores + 200,000 gold.
+12143	5. Tap ❄: Half → Ice Form (+16%) → Crystal Form 2.0 (+26%, rank 5) → Full form (+32%). As strong as the dragon.
+12144	The Frost Golem was one of the seven guardians: the Seal fragment twisted it. When you defeated it, its cold was left without an owner under the Frozen Peaks; part of it became the Winter King and his snowmen, and part fell asleep in your thread. Hilde, of the Dawn Watchers, ties that cold to you with ice that never melts: you are not a golem, you are the one who keeps the cold so it protects instead of freezing.
+12145	Ice Guardian transformation
+12146	Forms with fur, scales or crystals (wolf, dragon and ice) show over your clothes, armour or cosmetic.
+12147	Could not reach the guild server. Check your wifi or data.
+12148	Your guild no longer exists.
+12149	You are no longer in that guild.
+12150	The tag is 2-4 letters or numbers.
+12151	Creating a guild costs 
+12152	You founded your guild!
+12153	Guild founded!
+12154	That guild is full.
+12155	You joined the guild!
+12156	joined the guild.
+12157	You left the guild.
+12158	You do not have that much gold.
+12159	 guild experience
+12160	donated 
+12161	The guild reaches level 
+12162	% experience and +
+12163	% gold from monsters
+12164	Guilds work online: connect to the internet (wifi or data) to create, search or join one.
+12165	Search guild…
+12166	members
+12167	No guilds yet. Found the first one!
+12168	Found a guild
+12169	Tag
+12170	Found guild
+12171	Members
+12172	Nobody has written yet.
+12173	Write to the guild…
+12174	Donate gold to level up the guild (10 gold = 1 experience). Each level gives every member +1% experience and gold (up to 10%). Your tag shows next to your name online.
+12175	Donate 
+12176	You donated: 
+12177	Leave the guild
+12178	Guilds
+12179	Refresh
+12180	Leave the guild?
+12181	Online guilds
+12182	▦ Shortcuts › 🛡 Guilds. They work with internet (wifi or data): offline it tells you.
+12183	Found a guild (
+12184	 gold: name, tag and emblem) or search for one and join (up to 

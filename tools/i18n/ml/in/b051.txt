@@ -1,0 +1,165 @@
+9204	You have no cards to give back.
+9205	Which card do you give back?
+9206	Nobody is online.
+9207	Invitation sent to 
+9208	 players! Go to your house.
+9209	 invites you to a party at their house (Logbook › Mailbox).
+9210	Party table
+9211	You tried everything already! Dance a bit.
+9212	Captain Brisa
+9213	Treasure hunter
+9214	The best clues are read in groups: everyone sees a piece.
+9215	north
+9216	north-east
+9217	east
+9218	south-east
+9219	south
+9220	south-west
+9221	west
+9222	north-west
+9223	Map clue: the treasure is in 
+9224	Compass clue: to the 
+9225	 of the waystone of 
+9226	Footsteps clue: about 
+9227	 steps from that stone.
+9228	Parrot clue: «Water nearby, water nearby!».
+9229	Parrot clue: «Dry land, not a drop!».
+9230	 started a treasure hunt. You have a different clue!
+9231	Treasure hunt
+9232	Each group member has a different clue: share them in chat!
+9233	Playing solo, one more clue is revealed every 2 minutes.
+9234	When you are at the spot, press Action to dig. Time left: 
+9235	See my clues
+9236	Start a treasure hunt
+9237	Dig the treasure
+9238	The treasure hunt ended without finding it.
+9239	Treasure found!
+9240	Treasure hunt under way
+9241	See clues
+9242	Parcels to deliver: 
+9243	Night market in the town squares!
+9244	Mount relay (2 vs 2)
+9245	Relay 2 vs 2
+9246	You run the first leg (5 rings) and your partner the second. Your combined time vs the Hall’s rival team.
+9247	Invite as partner
+9248	Hall runner
+9249	Play solo, with a Hall partner
+9250	First leg!
+9251	Partner: 
+9252	Baton passed to 
+9253	Your team wins the relay!
+9254	The rival team wins
+9255	 picked you for the relay: wait for the baton near the Hall.
+9256	Your leg! Run!
+9257	Social duellist
+9258	Win 5 card duels against players.
+9259	Life of the party
+9260	Host 3 house parties.
+9261	Find 5 of Captain Brisa’s treasures.
+9262	Unstoppable team
+9263	Win 5 mount relays.
+9264	Player cards, parties, treasures and relays
+9265	🃏 Logbook › Cards › Play with friends: challenge another online player to a 5-round duel or offer them a card in exchange for another.
+9266	🎉 Logbook › Mailbox › «Invite everyone to a party»: everyone online receives your house. There are party lights and a food table. Host and visitors see each other.
+9267	🗺 Captain Brisa (Coral Port): treasure hunt with 4 clues. In a group, each sees a different one; solo, they unlock over time. Dig at the spot.
+9268	🏃 Game hall › Relay: 2 legs of 5 rings; your partner can be another player or a Hall runner.
+9269	Leo, Tomás’s brother
+9270	The sea catches you… and then you forget to write home.
+9271	Tomás’s brother (1/3)
+9272	Leo, Tomás’s little brother, went to work on the Coral Port boats and hasn’t written in weeks. Ask Captain Marina.
+9273	Ask Captain Marina
+9274	My brother Leo went to the port with a smile and a rod. Since then, not one letter.
+9275	Will you ask Captain Marina? She knows every sailor.
+9276	Any news of Leo?
+9277	Leo? A very hard-working lad. Come back tomorrow and I’ll tell you which boat he’s on.
+9278	Tomás’s brother (2/3)
+9279	Leo’s crew is short-handed. Help them fish and then talk to him.
+9280	Help with fishing
+9281	Talk to Leo
+9282	Leo is at the Coral Port dock. His boat is short-handed: if you lend a hand, he’ll listen.
+9283	The dock is south of the port.
+9284	My brother is looking for me? Oh… time flew. I’ll write to him tomorrow, I promise.
+9285	Tomás’s brother (3/3)
+9286	Leo wrote a letter. Take it to Tomás.
+9287	Take the letter to Tomás
+9288	Here, my letter. Tell him I’ll come home for the festivals and bring him the biggest fish in the port.
+9289	A letter from Leo! And he says he’ll come for the festivals… Thank you, friend. Here, a warm dinner for your trip.
+9290	Nora’s dream (1/3)
+9291	Nora wants to open a little restaurant. To test the menu she needs ingredients.
+9292	I’ve cooked for the neighbours for years… what if I open my own restaurant?
+9293	First, the menu. Can you bring me green herbs and a couple of rations to test recipes?
+9294	No ingredients, no menu.
+9295	Delicious! Tomorrow I need a sign. Bruno knows about that.
+9296	Nora’s dream (2/3)
+9297	Bruno will forge the restaurant sign if you bring wood for the frame.
+9298	Wood for the sign
+9299	A sign for Nora? Of course! Bring me 6 oak logs for the frame.
+9300	«Nora’s Kitchen». It looks lovely. Tomorrow is the opening.
+9301	Nora’s dream (3/3)
+9302	Opening day! Nora wants advice from innkeeper Tobías before opening.
+9303	Ask innkeeper Tobías for advice
+9304	I’m so nervous. Will you ask Tobías the secret of a good inn?
+9305	«Nobody leaves hungry». That’s what I’ll do! Here, a table like mine, so you can open your own dining room at home.
+9306	The innkeeper’s pages (1/3)
+9307	The wind blew innkeeper Tobías’s old recipe book out of the window. He says Elder Mira knows it well.
+9308	Ask Elder Mira
+9309	My recipe book! A hundred years of inn stews, flying over the valley… Mira has read it more than I have.
+9310	Mira will be in the square.
+9311	The inn’s recipe book… The pages usually land among the valley herbs. Tomorrow I’ll help you look.
+9312	The innkeeper’s pages (2/3)
+9313	Gather herbs in the valley: the lost pages turn up among them.
+9314	Look for the pages among the herbs
+9315	Gather herbs around the valley. The pages get caught in them, you’ll see.
+9316	Keep looking among the herbs.
+9317	All of them! Tomorrow take them to Tobías… with a cake, he loves them.
+9318	The innkeeper’s pages (3/3)
+9319	Bring the pages and a cake to innkeeper Tobías.
+9320	Take the pages. You get the cake: Lía’s shop has some.
+9321	And the cake?
+9322	My recipe book, complete! And a cake… From today, there’s always a hot plate for you at my inn.
+9323	Guard Ramiro
+9324	I did my full round that night. Nobody came through the door, I swear. I only heard a «crack, crack» on the roof.
+9325	Baker Elsa
+9326	Breadcrumbs go missing every morning. And look: the chapel window was open.
+9327	Pipo, the boy
+9328	I feed crumbs to my friend on the tower! She loves everything shiny. Don’t tell my mum.
+9329	Black and white feather
+9330	A black feather with a white tip, caught on the chapel window.
+9331	Trail of crumbs
+9332	A trail of breadcrumbs going from the square towards the tower.
+9333	Nest on the tower
+9334	A big nest at the top of the tower. Something silver shines among the twigs…
+9335	The magpie on the tower
+9336	Witness · Arxar
+9337	Examine: 
+9338	The mystery of the Arxar Chalice
+9339	The silver chalice of the guard chapel vanished last night. Question the witnesses, examine the clues and find the culprit.
+9340	Question Guard Ramiro
+9341	Question Baker Elsa
+9342	Question Pipo
+9343	Examine the chapel window
+9344	Examine the trail in the square
+9345	Examine the tower
+9346	Accuse the culprit before Darius
+9347	The silver chalice is gone from the chapel. In the middle of the Citadel! Nobody saw a thing.
+9348	Question the witnesses and examine everything. When you know who did it, come back and tell me.
+9349	Do you know who did it yet?
+9350	A magpie! And the chalice was in its nest… Pipo will have to feed her far from the chapel. Good work, detective.
+9351	Ask about the chalice
+9352	Accuse the culprit
+9353	You already gave me the wrong name today. Think it over and come back tomorrow.
+9354	Who took the chalice?
+9355	Think more
+9356	Case solved!
+9357	Talk to Darius to close it
+9358	Darius: «It doesn’t add up… The clues don’t say that. Come back tomorrow with another idea».
+9359	Arxar Detective
+9360	Solve the mystery of the Arxar Chalice.
+9361	Good valley neighbour
+9362	Finish the 3 neighbour stories.
+9363	Detective
+9364	Neighbour stories and the Arxar mystery
+9365	Three 3-chapter stories: «Tomás’s brother» (Tomás, Albor), «Nora’s dream» (Nora, Albor) and «The innkeeper’s pages» (Tobías, the inn). Each chapter opens the day after the previous one.
+9366	🔎 The mystery of the Arxar Chalice (level 10): talk to Captain Darius, question 3 witnesses, examine 3 clues and accuse the culprit. If you fail, come back the next day.
+9367	Cliffside shopping centre
+9368	Beaches below the cliffs

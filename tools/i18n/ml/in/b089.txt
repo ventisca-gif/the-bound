@@ -1,0 +1,129 @@
+15264	You need the landing permit. The notice names the island and the map marks it. Rare Animals and Syrup Village count once the story lets you reach them with the crew. Shanks removes it at Will rank 
+15265	Rubber body: your melee hits stretch your arm with the weapon.
+15266	Invisibility: enemies lose sight of you and your first hit deals more damage.
+15267	No techniques.
+15268	Devil Fruits
+15269	Every fruit in the game, the power it gives and how to get it. You can only hold one power at a time; Shanks (Foosha) removes it. With an eaten fruit you lose HP underwater.
+15270	 · rank 
+15271	You have not eaten any fruit yet.
+15272	Eaten
+15273	In your bag
+15274	Not found
+15275	at most 
+15276	 wins left
+15277	One is out right now on 
+15278	a nearby island
+15279	Mark on the map
+15280	Destination marked: 
+15281	Back up in 15 s
+15282	I’m not done yet!
+15283	New wanted poster for 
+15284	Crew of 
+15285	New poster for 
+15286	Poster of 
+15287	Your crew’s bounty rises when you beat the Dawn Sea story bosses together (more for whoever leads the fight) and, if they sail with you, with every Dawn enemy.
+15288	Whole crew
+15289	No crew yet: follow the Dawn Sea story (Shells Town).
+15290	Poster
+15291	Crew bounties
+15292	You: 
+15293	Story route
+15294	1. Level 500: boat from Captain Marina and Alvida’s galleon.
+15295	2. Devil Fruit (landing key): Mute Spinner, Woven Lands.
+15296	3. Shells Town: rescue Zoro and beat Morgan (550) with Luffy and Zoro.
+15297	4. Orange Town: Cabaji (567) and Buggy (570); Nami joins and the boat becomes the Going Merry.
+15298	5. Island of Rare Animals: help Gaimon with the five chests.
+15299	6. Syrup Village: Sham and Buchi (with Zoro), Jango (with Nami and Usopp) and Kuro (580, with Luffy); Usopp joins.
+15300	7. Level 600: duel with Shanks in Foosha (Gear 2, Straw Pirate set and his clothes).
+15301	Crew and bounties
+15302	In story fights you are joined by: Luffy and Zoro (Morgan, Cabaji, Buggy), Zoro (Sham and Buchi), Nami and Usopp (Jango) and Luffy (Kuro). If a crewmate falls, they get back up after 15 s with a third of their HP.
+15303	Each one has a bounty and a poster: it rises when you beat the story bosses together (more for whoever leads the fight) and with every Dawn enemy while they sail with you. See them in Skills › Will or in your poster › 🏴‍☠️ Crew.
+15304	Dawn Sea bosses hit hard even with awakenings and transformations: dodge their marked attacks.
+15305	Every fruit, its power and its chance are in the menu › 🍇 Fruits.
+15306	Crossovers
+15307	Rubber + Gear 2
+15308	+12% crit and +30% crit damage
+15309	Chop-Chop: Cannon
+15310	You detach your fist and fire it in a straight line (170 px): it pierces every enemy, {m}% damage.
+15311	Chop-Chop: Festival
+15312	You split apart for 3 s: your pieces spin around you and hit everything nearby 10 times ({m}% each). While split you take 40% less damage.
+15313	Chop-Chop: Hopping Feet
+15314	Your legs detach and stomp the target 4 times ({m}% each); the last stomp stuns ordinary enemies.
+15315	Chop-Chop: Flying Blades
+15316	Your body comes apart and each piece flies with a knife at a different enemy (up to 5): {m}% damage each.
+15317	You vanish, appear behind the nearest enemy and strike: {m}% damage and 0.6 s stun on ordinary foes. You stay invisible for 1.5 s.
+15318	Mirror Veil
+15319	A transparent wave: {m}% damage around you, ordinary enemies lose your trail and for 4 s you take 35% less damage.
+15320	Passive · 10% dodge by splitting. Techniques in Skills › Fruit.
+15321	No enemy nearby.
+15322	Simple life
+15323	Will never reach level 500: has a personal cap. Retires at 65 and lives to 82-98.
+15324	Accepts their fate
+15325	Can reach 500 but does not seek a longer life: retires at 65 and dies of old age (82-98).
+15326	Cure for old age
+15327	At 60 they find the cure for old age: retires at 200 and lives to 260-300.
+15328	Follows you to 500
+15329	Will not retire until reaching level 500 with you (or turning 120) and lives to 122-138.
+15330	 reached their limit: level 
+15331	 found the cure for old age
+15332	Will live until 
+15333	 years old.
+15334	You cannot call your family in the Dawn Sea: they wait at home.
+15335	cap level 
+15336	retires at 
+15337	on reaching 500
+15338	lives to 
+15339	From level 
+15340	 they only level up fighting with you. No descendant goes past level 
+15341	Each descendant has a fate: 🌾 simple life (never reaches 500), 🕯 accepts their fate (65 / 82-98), ⚗ cure for old age (200 / 260-300) or ⭐ follows you to 500. Nobody goes past 500 and from 300 they only level up with you. Those who pass rest in the Dawn Graveyard, south of Albor.
+15342	Your family’s fate
+15343	No descendant goes past level 500. From 300 they only level up fighting with you; before that also with their job and expeditions.
+15344	In the Dawn Sea (islands, ships and the turtle) you cannot call your family: they wait at home and rejoin you when you leave.
+15345	Merry · Kaya’s manor (Syrup Village, Dawn Sea)
+15346	Kuro (level 580) in Syrup Village: 30% per piece, guaranteed by win 12. Afterwards Merry sells it too.
+15347	Clawed Butler
+15348	Lady of the Manor
+15349	Yellow cardigan and white dress
+15350	White skirt with pale blue stripes
+15351	Pendulum Hypnotist
+15352	Navy greatcoat with gold trim
+15353	Ram Steward
+15354	Tailcoat with grey waistcoat
+15355	Nimble Cat
+15356	Heavy Cat
+15357	Open vest and yellow sash
+15358	Little Pirates
+15359	Tee with suspenders
+15360	See the Syrup Village clothes
+15361	Cat Claws
+15362	Gloves with ten long blades. Every class at level 580. Each attack is two quick swipes; every fourth attack, “Silent Step”: you dash through enemies in a line (×1.8) untouchable.
+15363	Silent Step
+15364	Butler’s round glasses
+15365	Kuro’s face accessory (Wardrobe › 👓 Face).
+15366	Butler’s round glasses (Wardrobe › 👓 Face)
+15367	Kuro is back on the terrace (rematch)
+15368	Pirates are coming! …This time it’s no joke, I swear on my eight thousand followers.
+15369	Kaya’s butler talked to a man in a hat on the beach. They’re planning something for her inheritance.
+15370	Nobody believes me because I lie every morning. I know. That’s why I have to stop them myself.
+15371	My legs are shaking, but from excitement! I’ll cover the slope with my slingshot.
+15372	If Kaya wakes up tomorrow knowing nothing about this, we’ll have won.
+15373	Nobody in the village will know what happened. I’ll keep shouting lies in the morning… and that’s fine.
+15374	I want to be a brave warrior of the sea. Got room on the ship for someone like that?
+15375	Klahadore has cared for me for three years. Usopp says terrible things about him… I don’t want to believe them.
+15376	Usopp’s stories are the only thing that gets me out of this room.
+15377	Merry is hurt. He told me the butler… that Klahadore… It can’t be.
+15378	If it’s true, I’ll ask him to leave this house myself.
+15379	I’m going to study medicine. When Usopp comes back, I want to be able to heal his whole crew.
+15380	Merry’s ship is my gift. Please take care of it.
+15381	Mr Klahadore pushes his glasses up with his palm. I never saw him truly smile.
+15382	Miss Kaya feels better whenever that long-nosed boy comes to tell her stories.
+15383	He attacked me with claws… It was him. Protect the young lady, I beg you.
+15384	I designed the Going Merry, a caravel with a ram’s head. May it carry you far.
+15385	I keep the clothes of everyone who passed through this island. If you want a keepsake, just ask.
+15386	Usopp Pirates, fall in! …Well, there are three of us.
+15387	Today the captain didn’t laugh at his own lie. That scares me.
+15388	We went to find the captain in the woods and there was a man with a pendulum. Don’t look at it!
+15389	The captain is going to sea. Now the Usopp Pirates will protect the village.
+15390	I saw huge cat prints on the north slope. Fat cat, skinny cat!
+15391	One, two… Jango! If he counts to three, cover your eyes.
+15392	Kaya can go out to the garden now. That was us! …and a bit you.

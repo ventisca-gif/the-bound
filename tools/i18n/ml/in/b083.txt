@@ -1,0 +1,125 @@
+14412	Concerts, moves and strikes
+14413	Concerts some nights (20:00-23:00) on a stage by the square: get close and tap ⚔ to dance (+1 reputation once per concert).
+14414	Once a week a new neighbour moves in (moving truck, 10:00-17:00). Welcome them with food (+2 reputation). Then they live with their own routine (up to 3 per city).
+14415	Combi strike some days (6:00-20:00): no combis and people walk.
+14416	With 25 reputation in a city talk to its mayor (9:00-17:00, in the square): «Distinguished Neighbour» title and a bronze statue of you in the square.
+14417	City mysteries
+14418	Each city has a theft to solve (the Cathedral bell in Lima, the mariachi's sombrero in Mexico, the town hall key in Spain…). Talk to whoever asks for help in the square (8:00-20:00), follow the arrow to the 2 clues and the witness, look closely at the 3 suspects and accuse the culprit. Reward: gold, +5 reputation and the «Detective» frame (half if you miss).
+14419	investigating 
+14420	not started
+14421	Use the Logbook photo mode with an animal nearby: 11 species (cats, dogs, pigeons, llamas, fireflies and butterflies). See it in ▦ Shortcuts › 🧺 › 📷 Wildlife. Complete: «Wildlife photographer» frame and 20,000 gold.
+14422	Your eatery
+14423	From 12:00 to 15:00, by each city's square there is a «For rent!» spot (500 gold a day). Open it with ⚔: neighbours arrive and order a dish you have in your bag. Walk up and serve with ⚔: they pay double and, if you take less than 15 s, they tip. Cook with your crops beforehand.
+14424	Urban legends
+14425	Some nights (1:00-4:00) a legend appears: La Llorona (Mexico), the lady of the bridge (Lima), the Tunche's whistle (North Lima), the goblin of Chan Chan (Trujillo), the damned one of the Andes (Cusco) and the Holy Company (Spain). Help it find what it lost before dawn: gold and a page in your diary.
+14426	Your adopted pet's tricks
+14427	Kitty or Firulais learn while they are with you: 30 min → sits and greets; 90 min → fetches things (fish or food, every 8 min); 180 min → digs for treasure (gold and sometimes an ancient coin, every 15 min).
+14428	Taxi, concerts, mysteries and legends (5.77)
+14429	Everything is explained in the Magnifier › 🏙 Cities & life.
+14430	Woven Lands
+14431	Cotton Meadow
+14432	Yarnball Wood
+14433	Dye Marsh
+14434	Broken Spinning Mill
+14435	Thread Camp
+14436	Cotton Tree Log
+14437	Spinner Willow Log
+14438	Spindle Silver
+14439	Yarnball Oak Log
+14440	Silk Ceiba Log
+14441	Ore from the Woven Lands. Used to forge level 505-600 gear with Master Hilario.
+14442	Wood from the Woven Lands.
+14443	of 
+14444	Axe 
+14445	Pickaxe 
+14446	Rod 
+14447	A thread that came loose from the Great Loom. Dropped by Woven Lands creatures. Cora trades 20 for one Threadite.
+14448	Silk dust that never fades. Dropped by the Moth Queen.
+14449	A knot so tight no one knows how to undo it. Dropped by The Blind Knot.
+14450	It keeps spinning in your hand. Dropped by the Runaway Spinning Wheel.
+14451	Thread of Silence
+14452	A black thread that makes no sound when it falls. Dropped by the Mute Spinner.
+14453	When it falls it unravels into two small yarnballs.
+14454	Drops silk dust that slows you.
+14455	Charges and leaves you bleeding.
+14456	Sews itself back together once when defeated.
+14457	Shoots webs that bind your feet.
+14458	Rolls and leaves a thread trail that slows.
+14459	Its wool stops the first three hits.
+14460	Hides in the tapestry: its first swipe deals double.
+14461	Leaves dye puddles that poison.
+14462	Bursts into dye when it falls: get away!
+14463	Strikes twice in a row.
+14464	Snips: sometimes hits very hard and makes you bleed.
+14465	Appears behind you.
+14466	Sews up the wounds of nearby creatures.
+14467	Pulls a thread and drags you towards it.
+14468	The Moth Queen
+14469	The Blind Knot
+14470	The Runaway Spinning Wheel
+14471	The Mute Spinner
+14472	Ring of silk dust (slows you), rain, field, moths and blink.
+14473	The Binding: drags you to it and binds your feet before crushing you.
+14474	The Spin: two crowns of thread spinning out in every direction.
+14475	Unravel (four threads closing in on you) and Silence (drains mana and slows you).
+14476	Ovidia
+14477	Thread Watcher
+14478	Welcome to the Thread Camp. The Dawn Watchers sent me to watch over this land the day it rose from the sea.
+14479	When the Great Loom came loose, its loose threads fell everywhere. Some raise storms. These fell into the southern sea and wove themselves, until they became land.
+14480	The Ventisca painted it cotton and pink. But what is woven without a Weaver sometimes goes wrong: Nihil's dreams seep into the blind knots.
+14481	To the west, the Cotton Meadow. To the south, the Yarnball Wood. To the east, the Dye Marsh and the Broken Spinning Mill. The further east, the stronger (level 500 to 600).
+14482	Master Hilario
+14483	Thread smith
+14484	A hero's thread learns the pattern of whatever it touches. I do the same with metal: I weave it with threads that remember.
+14485	Bring me Threadite, Dyestone, Spindle Silver or Silkstone and the remains of the bosses, and I'll forge you level 505 to 600 armour and weapons. Each class with its own design.
+14486	Cora
+14487	Dyer
+14488	My dyes come from the marsh. Careful with the frogs: they burst into dye!
+14489	Got Loose Threads? I'll trade twenty for one Threadite. That way you don't have to mine as much.
+14490	Brother Lino
+14491	Scholar of the Loom
+14492	I have counted four knots that will not come undone. Something lives in each: the Moth Queen, the Blind Knot, the Runaway Spinning Wheel and, in the mill, the Mute Spinner.
+14493	The Spinner is no god and no Weaver: she is a dream of Nihil that got tangled in a spindle. She wants to unravel this land and return it to the Canvas.
+14494	As long as someone is watching, Nihil's dreams are only dreams. That is why we need you here.
+14495	Apprentice winder
+14496	I wind up the threads that come loose! If you see a yarnball jumping, it's not a toy.
+14497	The Moth Queen lives to the south, in the Yarnball Wood. At night her wings glow!
+14498	Brígida
+14499	Thread miner
+14500	Here the rocks have threads inside. Threadite in the meadow, Dyestone in the wood, Spindle Silver in the marsh and Silkstone in the mill.
+14501	Each needs a better pickaxe: the Threadite, Dyestone, Spindle Silver and Silkstone ones are forged from the previous ore and wood.
+14502	Woven Lands forge
+14503	Trade 20 Loose Threads for 1 Threadite
+14504	You need more threads. The creatures here drop them when they fall.
+14505	Deal! Threadite fresh out of the dye.
+14506	Thread!
+14507	Snip!
+14508	wool
+14509	It sews itself up!
+14510	Small Yarnball
+14511	Bound!
+14512	The knot comes undone
+14513	Woven Lands and level 600 (5.78)
+14514	The level cap rises to 600. South of Sahrim and Yarakai (and east of Nhar) there is a new region: the Woven Lands (level 500 to 600). Reach it from the Sahrim and Yarakai station platforms, which lead down to the sea.
+14515	Zones: Cotton Meadow (500-528), Yarnball Wood (520-552), Dye Marsh (545-578) and Broken Spinning Mill (572-600). At the Thread Camp you will find Ovidia, Master Hilario (forge), Cora, Brother Lino, Pip and Brígida.
+14516	New ores: Threadite (meadow), Dyestone (wood), Spindle Silver (marsh) and Silkstone (mill), each with its own pickaxe (14 to 17). Woods: Cotton Tree, Spinner Willow, Yarnball Oak and Silk Ceiba.
+14517	New level 505 to 600 gear (7 tiers): armour with a different design for each class and 49 new weapons. Forged with Master Hilario using the ores and what the four bosses drop.
+14518	Obsidian Colossus
+14519	Frost Bastion
+14520	Root Guardian
+14521	Gear Colossus
+14522	Prismatic Aegis
+14523	Phoenix Paladin
+14524	Aurora Champion
+14525	Winter Sage
+14526	Root Druid
+14527	Ash Pyromancer
+14528	Aurora Archmage
+14529	Storm Falcon
+14530	Glacier Hunter
+14531	Old Forest Ranger
+14532	Clockwork Marksman
+14533	Rainbow Archer
+14534	Ember Wing
+14535	Dawn Arrow
+14536	Ice Edge

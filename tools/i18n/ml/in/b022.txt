@@ -1,0 +1,177 @@
+3973	Zephyr Bow
+3974	Twilight Daggers
+3975	Lute of the Celestial Choir
+3976	Scythe of Judgment
+3977	Cloud Fins
+3978	Isle of Dawn
+3979	Dawn Harpy
+3980	Sylph
+3981	Young Griffin
+3982	Cloud Golem
+3983	Thunder Hummingbird
+3984	Isle of Winds
+3985	Wind Elemental
+3986	Storm Hawk
+3987	Lightning Golem
+3988	Living Cloud
+3989	Sky Beetle
+3990	Celestial Garden
+3991	Wandering Cherub
+3992	Fallen Archangel
+3993	Jade Mantis
+3994	Devouring Flower
+3995	Winged Drake
+3996	Isle of the Loom
+3997	Hollow Weaver
+3998	Loom Golem
+3999	Gold-Thread Spider
+4000	Light Moth
+4001	Winged Sentinel
+4002	Crown of the Sky
+4003	Umbral Seraph
+4004	Woven Shadow
+4005	Nihil Harpy
+4006	Umbral Colossus
+4007	Aurion, King of Griffins
+4008	Typhoon, Lord of Winds
+4009	Seraviel, Corrupted Archangel
+4010	The Living Loom
+4011	Celestina Gearwright
+4012	Airship engineer
+4013	Ships can fly too! You just have to convince them.
+4014	My grandma swore there was a port among the clouds.
+4015	Seraphina
+4016	Elder of the Winged
+4017	Eight thousand years waiting for someone from below… and you arrive by ship.
+4018	Halcyon
+4019	Winged Smith
+4020	I forge with wind and light. Iron bores me.
+4021	Nimbus
+4022	Celestial Merchant
+4023	Up here gold weighs less.
+4024	Captain Cirrus
+4025	Airship pilot
+4026	Whenever you want, we go down. The drop is the fun part.
+4027	Lys, the Last Weaver
+4028	Remnant of the Loom
+4029	I am what remains of the light that wasn't spent.
+4030	Flying on your wings
+4031	Flying on your Griffin
+4032	The Isle of Dawn
+4033	The village of the Winged is still here. Seraphina says they have spent eight thousand years looking down, waiting.
+4034	The Isle of Winds
+4035	The winds of this island used to drive the Loom. Since Nihil came up, they blow in furious circles.
+4036	The Celestial Garden
+4037	The flowers sing. The archangels tended this garden; now some trample it with empty eyes.
+4038	The Isle of the Loom
+4039	The Great Loom keeps running on its own, weaving ownerless lives. Something has woken it wrongly.
+4040	Here color falls away in pieces. Beneath it you can see the black of the Canvas… and something breathing.
+4041	Nihil, face to face
+4042	"Why do you keep watching? If you stopped playing, everything would rest." You defeated it. This time.
+4043	Hidden temple: 
+4044	"Here the first Winged slept. Its halo is still warm."
+4045	"The winds swore never to spin in circles again. They broke the promise."
+4046	"The garden remembers every name. Even Aurel's."
+4047	"An empty thread was woven here. The last Weaver wept as he carried it down to Albor."
+4048	"Beneath the Crown there is no ground: there is silence."
+4049	Mine celestite
+4050	Take the halo
+4051	Temple seal
+4052	You need a level 4 (Runic) pickaxe for celestite
+4053	The crystal is still regrowing
+4054	You already have this halo
+4055	Halo 
+4056	 · The hidden temple seal opens!
+4057	The seal is open
+4058	The seal needs 3 halos from this island: 
+4059	You already opened this temple
+4060	Cosmetic: Golden Halo (5 temples)
+4061	Hidden temple
+4062	Open the 5 hidden temples of Celestia
+4063	Seraph Wings
+4064	Winged Smith (Celestia)
+4065	Umbral Wings
+4066	The Broken Stairway
+4067	Mira finally opens the sealed pages: above the clouds, Celestia existed. To get up there you need a ship that flies. Find the engineer Celestina in Puerto Coral.
+4068	Talk to Celestina in Puerto Coral
+4069	The runes gave us the key. The book speaks of five islands above the clouds and of something stirring on the highest one.
+4070	A ship that flies? I've waited my whole life for someone to ask me that!
+4071	The Airship
+4072	Celestina needs materials for the Airship: 80 logs, 50 stone, 10 tier-8 or higher ores and 300,000 gold. Hand them to her in Puerto Coral.
+4073	Deliver the Airship materials
+4074	An oak hull, silk sails, a wind engine… and lots of gold. Bring me what I ask for and I'll take you to the sky.
+4075	Ready! And I got you something better than a seat: a Griffin to fly between the islands.
+4076	Above the Clouds
+4077	Fly to Celestia in the Airship and talk to whoever greets you on the Isle of Dawn.
+4078	Find the Winged on the Isle of Dawn
+4079	Hold on tight. The climb is the worst part… or the best.
+4080	A thread from below… at last. We were waiting for you, though we didn't know it would be you.
+4081	The King of Griffins
+4082	Aurion, King of Griffins, protected the Isle of Dawn. Nihil has whispered to him and now he attacks his own. Free him.
+4083	Aurion was our guardian. He no longer recognizes anyone.
+4084	As he fell, his eyes turned golden again. Thank you.
+4085	The Lost Halos
+4086	Each island hides a sealed temple. Gather the 3 halos of the Isle of Dawn and open its hidden temple.
+4087	Open the hidden temple of Dawn
+4088	The halos keep the names of the first Winged. Together they open what we hid.
+4089	That temple kept our memory. Now it's yours too.
+4090	The Eye of the Storm
+4091	Typhoon, Lord of Winds, has closed the way to the Loom. Defeat him on the Isle of Winds.
+4092	Without calm winds, nobody reaches the Loom.
+4093	The wind blows north again. Toward the Loom.
+4094	Wings for a Hero
+4095	Halcyon can forge you Seraph Wings to fly without a Griffin: 20 Dawn Feathers, 10 Wind Cores and 100,000 gold.
+4096	Forge the Seraph Wings
+4097	Nobody from below has worn wings in eight thousand years. Let's change that.
+4098	They suit you. Better than me, and I was born with them.
+4099	The Singing Garden
+4100	Seraviel, the archangel who tended the Celestial Garden, has fallen to Nihil. Stop him before the garden stops singing.
+4101	Seraviel was the best of us. That's why Nihil wanted him.
+4102	His last words were your name. I don't know how he knew it.
+4103	The Sleeping Loom
+4104	Someone remains on the Isle of the Loom: Lys, the Last Weaver. Talk to her and destroy the Living Loom Nihil has awakened.
+4105	Talk to Lys on the Isle of the Loom
+4106	The Loom weaves lives. If Nihil controls it, it will weave silence.
+4107	The Loom rests. Now I can teach you to awaken your own thread.
+4108	Awakening of the Bond
+4109	To face Nihil your thread must evolve. Complete your class master's trial on the Isle of the Loom.
+4110	Evolve your class (level 240)
+4111	Each class has a master who has waited here since the War of the Thread.
+4112	Now your thread shines like a Weaver's.
+4113	Nihil's throne is sealed by its own temple. Gather the 3 halos of the Crown of the Sky and open it.
+4114	Open the hidden temple of the Crown
+4115	Nihil hides behind what it hates most: a temple full of light.
+4116	The way is open. Nihil already knows you're coming.
+4117	Nihil
+4118	Face Nihil, the Dark Entity, at the heart of the Crown of the Sky. Bring friends if you can.
+4119	Nihil believes sharing the Canvas puts it at the mercy of others. Show it that your thread can hold the world together. Nihil is part of the Canvas: we can calm it and send it back to sleep.
+4120	It sleeps. For a long time, I hope. Go back to Mira: she has something to tell you.
+4121	Return to Albor, where it all began, and tell Elder Mira what you saw.
+4122	Return to Elder Mira
+4123	Your thread began in Albor. Let the story end… or begin again… there.
+4124	I know. I read it on the last page, which was blank until today. Now you are the one who writes.
+4125	Objective complete! Return to 
+4126	You have a Griffin! In the sky you fly over the clouds.
+4127	Hand over the Airship materials
+4128	I'm missing things. I need 
+4129	logs
+4130	stone
+4131	tier 8+ ores
+4132	and
+4133	Perfect! In a few minutes it'll be at the dock. Talk to me to turn in the quest.
+4134	Fly to Celestia (Airship)
+4135	Return to solid ground
+4136	Winged gear
+4137	Celestial Forge (tier 19–21)
+4138	Seraph Wings (owned)
+4139	Forge Seraph Wings
+4140	You already fly with them. Take care of them.
+4141	I need 20 Dawn Feathers, 10 Wind Cores and 100,000 gold.
+4142	Seraph Wings!
+4143	You can now fly without a Griffin (and faster)
+4144	Liftoff! Upward…
+4145	The Sky Islands · levels 200–250
+4146	Dawn Paladin
+4147	Oath of Dawn: +12% defense and you return 15% of damage taken as holy light.
+4148	Runic Archmage
+4149	Resonance: rune spells cost 30% less mana and recharge 25% faster.

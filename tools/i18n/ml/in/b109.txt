@@ -1,0 +1,165 @@
+18318	Go into your house to move the furniture
+18319	🪑 Drag any furniture with your finger to move it. Walls and doors stay.
+18320	The house furniture goes back to its place
+18321	Move furniture
+18322	New: tap 🪑 (top) to move any furniture in your house
+18323	House furniture back in place
+18324	Carrying 
+18325	 in your hand · ⚔ to eat (or give it to whoever is next to you)
+18326	You gave 
+18327	 to 
+18328	 (to your fridge)
+18329	 gave you 
+18330	Nobody is online right now
+18331	Give
+18332	It arrives right away, wherever they are. You have 
+18333	near you
+18334	Put away
+18335	Carry in hand
+18336	Give to a friend
+18337	 Dishes can be carried in your hand (Inventory › 🍽 Carry): ⚔ to eat or give it to whoever is next to you.
+18338	Move furniture and dishes in hand (7.27)
+18339	🪑 In your house tap 🪑 (top, next to the hammer) or the desk › Decorate › "Move furniture". Drag any furniture with your finger: counter, pot, cupboard, chest, desk, table, chairs, barrels, fridge, oven and the Decorate ones. The yellow outline shows what can be moved. Walls, doors and stairs stay.
+18340	↺ Desk › Decorate › "House furniture back in place" puts the house furniture back where it was.
+18341	🍽 Dishes in hand: in the Inventory tap a dish › "Carry in hand". You see it in your hands (and so do other players). ⚔ eats it; if another player is right next to you, you give it to them.
+18342	🎁 Online: "Give to a friend" in the Inventory sends the dish to any online player, wherever they are. If their bag is full, it goes to their fridge. Only dishes can be given.
+18343	🍳 When someone cooks full screen, the others see a frying pan over their head.
+18344	⭐ The home kitchen gives more XP: each dish gives a share of what the next level needs (about 4 to 7 dishes per level). The Cooking bar shows after each dish.
+18345	Gear: 
+18346	My base clothes
+18347	No pieces match that filter.
+18348	Your gear
+18349	Your base clothes
+18350	You are wearing it
+18351	You own it · tap "Wear"
+18352	How to get: 
+18353	bosses and events
+18354	Tap a piece to see it on you. Even the ones you don't have yet.
+18355	Trying on: 
+18356	you don't have it yet
+18357	Your look
+18358	Worn
+18359	Wear
+18360	Stop trying
+18361	Outfits
+18362	Hide helmet
+18363	Back to the pieces
+18364	Save what you are wearing on a hanger and put it all on with one tap. You can also dye this tab's piece here.
+18365	Owned 
+18366	New wardrobe (7.28)
+18367	👕 Menu › Wardrobe. At the top pick the tab: Head, Torso, Legs, Feet, Back, Auras, Face, Titles, Dances or Stylist.
+18368	👁 Tap any piece to see it on you in big, even the ones you don't have yet (grey with 🔒). "How to get it" tells you where it comes from.
+18369	✓ If you own it, tap "Wear" (or tap it again). ⭐ marks what you are wearing. ⟲ ⟳ turn your character.
+18370	🔎 Filter with All / Owned / Missing or search by name. "💾 Outfits" saves what you wear on a hanger and has the dye.
+18371	🗡 The 21 assassin skills have new icons, a different one for each.
+18372	Icons and clothes without repeats (7.29)
+18373	🎨 Warrior, mage, archer, bard, summoner and fish have 85 new skill icons: no two are the same within a class (the assassin was fixed in 7.28).
+18374	👢 43 pieces that looked like another now have their own colours and detail: boots with fur cuff, star, laces or platform sole; trousers with stripe, knee pads or belt; Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb, wings in different colours...
+18375	Season over · rewards locked
+18376	{0} days {1} h left
+18377	{0} h left
+18378	Battle Pass 2 · Winter
+18379	Reindeer Hop
+18380	Snowball
+18381	Crimson Crescents
+18382	Frost Edge
+18383	Candy Cane
+18384	Christmas Lights
+18385	Star Trail
+18386	Northern Lights
+18387	Shadow Cut
+18388	Weapon effect: 
+18389	Little Lantern Reindeer
+18390	Rodolfo the Reindeer
+18391	Flying Sleigh
+18392	Battle Pass 2
+18393	Throw gifts
+18394	Magic snowfall
+18395	Tree of lights
+18396	Mistletoe
+18397	Party lights
+18398	Christmas gestures
+18399	Get them in Battle Pass 2.
+18400	Mount: 
+18401	Gesture: 
+18402	Pass 2 · level 
+18403	Pass 1 · Volcano
+18404	Pass 2 · Winter
+18405	Earned
+18406	Season over
+18407	Level up the pass to get it
+18408	Try in wardrobe
+18409	Winter Season
+18410	You can no longer earn BP
+18411	The BP you earn count for both passes at once. Each pass lasts 55 days; when it ends, missing rewards are locked and the ones you have stay forever.
+18412	Pass missions
+18413	The Volcano season is over: the pass no longer levels up or gives rewards. What you earned stays.
+18414	Your weapon
+18415	Tap a look or an effect to preview it. Effects work with any weapon and your friends see them online.
+18416	You are using it
+18417	You own it
+18418	Portal Shop (Portal Tower): {0} essences · also in portal chests
+18419	Active on your weapon
+18420	Weapon looks · Portal Tower
+18421	Weapon effects · for any weapon
+18422	Battle Pass 2 and weapon effects (7.30)
+18423	❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.
+18424	🛷 Final rewards of pass 2: 
+18425	 and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.
+18426	⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.
+18427	⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.
+18428	💃 All dances move the arms with elbows; with arms up the hands show beside the head.
+18429	Defeat {n} elite enemies
+18430	Chop {n} trees
+18431	Complete {n} quest
+18432	Talk to {n} people
+18433	Defeat {n} enemies in a cave
+18434	Ride the train {n} time
+18435	Dig {n} mounds
+18436	This pack is only in the Google Play version.
+18437	Golden Pass · Winter
+18438	Founder Pack
+18439	Golden Crescents
+18440	Royal Slash
+18441	Royal Golden Sleigh
+18442	Founder
+18443	Founder Pack from the shop.
+18444	Title: 
+18445	Golden Pass · level 
+18446	You get 
+18447	 golden rewards already earned.
+18448	Level up Pass 2 to earn the golden rewards.
+18449	Thanks for supporting The Bound!
+18450	PB ×2 for 30 min
+18451	Bag of gold
+18452	PB ×2 active for 30 minutes
+18453	Payment pending: you will get it once it is confirmed.
+18454	Could not open the purchase. Check your connection and try again.
+18455	Watch the ad to the end to get the reward.
+18456	No ads available right now. Try again later.
+18457	Support the game
+18458	Active: 
+18459	 min left
+18460	Tomorrow
+18461	Watch ad
+18462	Purchased
+18463	Google Play only
+18464	Everything you play stays free. Purchases are cosmetic only: no advantage in combat or PvP.
+18465	Friends version: the packs can only be bought in the Google Play version (price below). Tap a reward to preview it in the wardrobe. Daily rewards are free here.
+18466	Purchases and ads work in the Google Play app.
+18467	Test mode: ads are Google test ads.
+18468	Daily rewards
+18469	Ad rewards
+18470	On Google Play you get these by watching a short ad; here, no ads.
+18471	Optional: you choose when to watch a short ad.
+18472	Golden, Crimson and Christmas collections every 5 levels of Pass 2. Get the Royal Golden Sleigh and HD Sleigh at level 60. You get the ones for levels you already have right away.
+18473	Your Pass 2: level 
+18474	For those who want to support the game from the start.
+18475	Restore purchases
+18476	Ad privacy
+18477	Looking for your purchases…
+18478	Shop and ads
+18479	🛒 In Pass › Shop: optional ads (PB ×2 for 30 minutes and a bag of gold, with a daily limit), the Winter Golden Pass (a golden row on top of Pass 2) and the Founder Pack.
+18480	✨ Everything is cosmetic: no advantage in combat or PvP. What was free stays free.
+18481	🔒 In this version the packs can only be previewed (they are bought on Google Play); daily rewards are free with no ads.
+18482	⟳ Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".

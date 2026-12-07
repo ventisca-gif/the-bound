@@ -1,0 +1,159 @@
+12540	Choose a side. Every monster you defeat adds 1 point (bosses 25) to your faction and to the region where you defeat it. Each week the faction with the most points wins: a frame, gold and +5% experience all next week. The map regions are painted the colour of whoever dominates.
+12541	Those who watch the dawn and protect the world's colours.
+12542	Those who believe the world deserves to start again, clean as a canvas (rivals, not enemies).
+12543	You joined!
+12544	 won the week
+12545	«Faction» frame, 400,000 gold and +5% experience this week.
+12546	your points: 
+12547	You can switch sides once a week.
+12548	Switch sides
+12549	Only once a week.
+12550	Could not connect.
+12551	Faction
+12552	Sky rider
+12553	 proposes a blood brotherhood (🌐 Online modes)
+12554	Blood brotherhood
+12555	: together, double attack.
+12556	Double attack!
+12557	Cloud cabin
+12558	Celestial garden
+12559	Fountain of light
+12560	Wind tower
+12561	Crystal portal
+12562	Your island
+12563	Island of 
+12564	Daily island chest
+12565	Cabin
+12566	It is another player's island.
+12567	You already opened the chest today.
+12568	Island chest
+12569	 gold and materials
+12570	Your floating island unlocks at level 200.
+12571	Floating island
+12572	Your own island in the sky. Upgrade it to make it grow; its chest gives gold and materials every day. Your online friends can visit it.
+12573	Upgrade to level 
+12574	Upgrade
+12575	Island maxed out!
+12576	Go to my island
+12577	Online players' islands
+12578	Visit
+12579	Missing materials or gold.
+12580	Your island has grown
+12581	Paladin
+12582	+12% defence and +8% HP
+12583	Berserker
+12584	+15% attack and +3 crit
+12585	+15% skill damage
+12586	Warlock
+12587	+10% attack and steal 3% of damage
+12588	Marksman
+12589	+8 crit and +8% attack
+12590	Ranger
+12591	+15% speed and +8 dodge
+12592	Shade
+12593	+10 dodge and +6 crit
+12594	Executioner
+12595	+12% attack and +5 crit
+12596	Troubadour
+12597	+10% defence and 1% HP every 3 s
+12598	Necromancer
+12599	+12% attack and steal 2% of damage
+12600	Soul Lord
+12601	+12% HP and +10% defence
+12602	+12% HP and +10% attack
+12603	Current
+12604	+15% speed and +6 dodge
+12605	Treatise of the Claw
+12606	Codex of the Scale
+12607	Chronicle of Breath
+12608	Book of the Fang
+12609	Mist Diary
+12610	dodge
+12611	Wind Notebook
+12612	New book in the Loom Library (▦ Shortcuts › 📚)
+12613	Passives
+12614	Advanced class
+12615	At level 500 your class chooses one of two branches.
+12616	Switch (1,000,000)
+12617	Loom Library
+12618	Books dropped by monsters (more by bosses). Each gives a small passive to all your forms while transformed.
+12619	Switching branch costs 1,000,000 gold.
+12620	 fused their form with yours: 
+12621	Dragon Race judge
+12622	Ten rings, the whole sky. Only for dragons… or for whoever rides one.
+12623	Turn into a dragon (hybrid or full) or ride the Ember Drake.
+12624	Dragon race!
+12625	Fly through the rings in order. Follow the arrow.
+12626	Race cancelled
+12627	Sky rider!
+12628	«Sky rider» frame for finishing under 60 s.
+12629	record!
+12630	best 
+12631	Start the race
+12632	Online modes
+12633	Everything played with other players. They need internet.
+12634	Next Loom Eclipse: 
+12635	all monsters in Fury, ×2.5 rewards
+12636	Your blood sibling: 
+12637	Near them: +15% damage and a double attack every 8 s.
+12638	Bond your blood with another online player: when you are close, +15% damage and a double attack every 8 s.
+12639	proposes brotherhood
+12640	Waiting…
+12641	Propose brotherhood
+12642	No players on this map right now.
+12643	Break the brotherhood
+12644	Proposal sent.
+12645	New in 5.53
+12646	🌐 Online modes (▦ Shortcuts › 🌐): guilds, faction war, forms tournament, Colossus, floating island and blood brotherhood in one place.
+12647	⚔ Faction war: Dawn Watchers vs Children of the Blank Canvas. Your monsters add to your side and their region; the map is painted the colour of whoever dominates. Weekly winner: frame, 400,000 gold and +5% experience.
+12648	🩸 Blood brotherhood: bond with another player; together, +15% damage and a double attack every 8 s.
+12649	🏝 Floating island (level 200): your island in the sky, 5 levels, daily chest; your online friends can visit it.
+12650	🌑 Loom Eclipse: some days for an hour all monsters enter Fury and give ×2.5 experience, gold and loot.
+12651	⭐ Advanced classes (level 500, ▦ Shortcuts › 📚): each class picks one of two branches (Paladin or Berserker, Archmage or Warlock…).
+12652	📚 Loom Library: 24 books dropped by monsters; each gives a small passive to all forms.
+12653	👪 Form inheritance: your children inherit your form and, as they grow, fuse it with theirs if they make a fusion (Ice Dragon, Fire Sketch or Mist Angel).
+12654	🐉 Dragon race (Altavela, judge Ignis): 10 rings in the sky, as a dragon or on the Ember Drake. Under 60 s gives the «Sky rider» frame.
+12655	Loom Guardian
+12656	Unbound Champion
+12657	Rune Weaver
+12658	Void Sorcerer
+12659	Eternal Hawk Eye
+12660	Wandering Wind
+12661	Invisible Edge
+12662	Dusk Reaper
+12663	Voice of the Loom
+12664	Echo Master
+12665	Soul Shepherd
+12666	Herald of the Veil
+12667	Living Tide
+12668	Deep Abyss
+12669	Your class awakenings
+12670	1. Ascension (level 190)
+12671	With the Oracle Ysolde: a long quest and a second hit on every attack.
+12672	2. Class evolution (level 240)
+12673	Quest «Awakening of the Bond» with your class master on the Isle of the Loom (Altavela).
+12674	3. Third awakening (level 500)
+12675	Choose one of your class's two branches.
+12676	First the Class evolution.
+12677	Reach level 500.
+12678	▦ Shortcuts › 🌐: guilds, faction war, forms tournament, Colossus ranking, floating island and blood brotherhood in one place. They need internet. It also shows the next Loom Eclipse.
+12679	Dawn Watchers vs Children of the Blank Canvas (rivals, not enemies). Choose a side in 🌐 Online modes.
+12680	Every monster adds 1 point to your side and to the region where you defeat it (bosses 25). The world map is painted the colour of whoever dominates each region.
+12681	The week's winning side: «Faction» frame, 400,000 gold and +5% experience all next week. Switching sides: once a week.
+12682	In 🌐 Online modes propose brotherhood to a player on your map; when they accept, you are bonded.
+12683	Close to each other: +15% damage and a double attack every 8 s.
+12684	From level 200, in 🌐 Online modes › Floating island. 5 levels (cabin, garden, fountain, tower and portal) with gold and Dawn Feathers, Wind Cores and Nihil Essences.
+12685	The cabin chest gives gold and materials every day. Your online friends can visit your island (and you theirs).
+12686	One in 4 days, for an hour (the same for everyone), all monsters enter Fury and give ×2.5 experience, gold and loot.
+12687	Class awakenings
+12688	1) Ascension (level 190, Oracle Ysolde). 2) Class evolution (level 240, quest «Awakening of the Bond» on the Isle of the Loom). 3) Third awakening (level 500): choose one of two branches of your class in ▦ Shortcuts › 📚 Passives.
+12689	24 books dropped by monsters (more often by bosses). Each gives a small passive (attack, defence, HP, crit, dodge or speed) to all your forms while transformed. See them in ▦ Shortcuts › 📚.
+12690	Dragon race
+12691	Talk to Ignis in Altavela (Isle of Dawn). Fly through the 10 rings transformed into a dragon or riding the Ember Drake. Under 60 s: «Sky rider» frame.
+12692	Children's forms and inheritance
+12693	Each child (and grandchild, great-grandchild…) chooses their own form when they grow up and inherits yours. As they grow, if both make a fusion (dragon + ice, echo + dragon, winged + ghost), they fuse. They transform when fighting beside you (+25% damage).
+12694	🌀 Transformations › Fusions. They need both forms at mastery 12 and level 500. Each fusion has its own mastery (1-12) and tree.
+12695	🐉❄ Ice Dragon (dragon + ice): +10 / +24 / +34 / +42%. 🖌🐉 Fire Sketch (echo + dragon): +11 / +25 / +35 / +43%, 5 powers. 🪽👻 Mist Angel (winged + ghost): +10 / +30 / +42%. Fixed hair colour.
+12696	Power tree and mastery
+12697	Each form's mastery up to 12: 2 points per monster, 4 per elite and 15 per boss (150 per rank), defeating while transformed.
+12698	▦ Shortcuts › 🌳: each rank from 3 gives a point. Raise each form's powers (×1.5 and ×2) and learn its drawn attack power, which triggers on hit.

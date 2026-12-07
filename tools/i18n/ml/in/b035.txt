@@ -1,0 +1,190 @@
+6552	Top of the World
+6553	Reach max level.
+6554	The Awakened
+6555	Awaken your class (level 240 quests in Celestia).
+6556	Veil Bearer
+6557	Get the Veiled Weapon.
+6558	Will of the Veil
+6559	Fully awaken the Veiled Weapon (1,000 Veil creatures).
+6560	Forged in Steel
+6561	Upgrade a piece to +10 at the blacksmith.
+6562	Weapon Soul
+6563	Awaken your weapon to level 10.
+6564	Weapon Master
+6565	Reach mastery 50 with a weapon.
+6566	Gold Hunter
+6567	Gold rank at the Portal Tower.
+6568	Astral Hunter
+6569	Astral rank at the Portal Tower.
+6570	Child of the Moon
+6571	Be of the Wolf subrace.
+6572	Be of the Ghost subrace.
+6573	Lord of the Night
+6574	Be of the Vampire subrace.
+6575	United Heart
+6576	Get married.
+6577	Coliseum Champion
+6578	Win an online fight at the Coliseum.
+6579	System Discipline
+6580	Complete 7 System daily quests.
+6581	Gothic Soul
+6582	Own 5 items from Morwenna's Workshop.
+6583	Tycoon
+6584	Have 10 million gold.
+6585	Title Collector
+6586	Collect 15 titles.
+6587	New title: 
+6588	Equip it in Wardrobe › Titles
+6589	Titles
+6590	Titles show above your character and other online players see them.
+6591	Your titles
+6592	No title
+6593	To unlock
+6594	Road to max power
+6595	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu and the Tower crystal measures it.
+6596	Level 350 with the best gear for your level: about 20,500–22,000.
+6597	+ everything at +10 at the blacksmith, weapon awakened to 10 and mastery 50: about 37,700–41,000.
+6598	+ awakened class: about 41,300–45,700.
+6599	+ transformed subrace: Wolf 47,500–52,900, Vampire 46,000–51,000, Ghost 45,000–50,000 (untransformed, the subrace adds no power).
+6600	Pets, rings, food and family add a bit more.
+6601	The best weapon of every class (level 350, +8% attack over the normal weapon of that level).
+6602	How to get it: in the Broken Veil, enter the Garden and gather the fragments of the Nameless One's name (the smiling rabbits and the garden hide the syllables). Go near him and say his name: he becomes vulnerable and beating him gives you the Veiled Weapon of your class.
+6603	It grows with every Veil creature you defeat: at 300 you choose a path (Guardian: shields for you and your group; Devourer: more damage to cursed creatures and life steal) and at 1,000 it fully awakens.
+6604	Blacksmith: upgrade to +10
+6605	Talk to a blacksmith › Upgrade gear. Each level gives +8% to the piece's stats (at +10: +80%).
+6606	From +0 to +4 it uses Upgrade Stone I, +4 to +7 Stone II and +7 to +10 Stone III, plus gold (higher for higher-level pieces).
+6607	Upgrade everything: weapon, helmet, chest, legs, boots, ring and necklace.
+6608	Awakened weapon
+6609	Your equipped weapon gains experience with every enemy (elite ×6, boss ×30). At level 1 it awakens, gets a name and talks to you.
+6610	Each level gives +3% attack; the max is 10 (+30%, about 4,000 points: 4,000 enemies or 133 bosses). It glows more the more awake it is.
+6611	The experience stays in that weapon: if you swap it, the new one starts from zero.
+6612	Mastery 50
+6613	Each weapon type raises its mastery by defeating enemies (boss +25, elite +4) and at the Arxar Training Grounds.
+6614	+0.1% attack per level and +5% extra at 50 (+10% in total). Along the way you unlock stances (5), the special technique and the master counter.
+6615	Spectator mode gives no mastery.
+6616	Awakened class
+6617	From level 240, after Celestia's main quest (Sky Isles), your class master there gives you three trials: hunt creatures, defeat a boss and beat your own shadow.
+6618	When done you awaken: Dawn Paladin, Runic Archmage, Celestial Marksman, Twilight Shade, Celestial Choir Minstrel, Lord of Souls or Celestial Leviathan.
+6619	All gain +10% attack, +8% HP and +8% defence, plus their own passive and a new look.
+6620	Equip them in Wardrobe › Titles; they show above your character (online too). How to earn them:
+6621	Belongs to 
+6622	 · you need level 
+6623	You can't take it: it belongs to 
+6624	. You need level 
+6625	 or to have got it yourself before.
+6626	it's theirs
+6627	The gear of 
+6628	 is theirs: you can't take it. You can give them something better.
+6629	Brrr! Find a torch
+6630	Cold 
+6631	Cold
+6632	Achoo!
+6633	Getting cold in the Frozen Peaks or in snow without warming up at a torch, campfire or indoors.
+6634	−8% speed, −5% attack and sneezing.
+6635	Flu
+6636	*cough, cough*
+6637	Walking in rain or storms while very cold, or a cold that gets worse.
+6638	−10% speed and attack, −8% max HP and coughing.
+6639	Swamp fever
+6640	Everything is spinning…
+6641	Spending time in the Grey Swamp (mosquitoes).
+6642	−8% attack, −15% mana and dizziness.
+6643	Poisoning
+6644	Ugh… my stomach hurts
+6645	Bites from spiders, snakes, scorpions and poisonous plants.
+6646	−20% mana and −5% speed.
+6647	Infection
+6648	The wound burns…
+6649	Keep fighting with torn clothes and wounds (below a quarter of HP) or Blood Moon bites.
+6650	−10% max HP and −5% defence.
+6651	Doctor Iris in Albor can cure you.
+6652	Te has curado: 
+6653	You recovered: 
+6654	Bruise
+6655	−10% defence. Heals by itself in 1 day.
+6656	Sprain (limping)
+6657	−30% speed: you limp. Heals in 2 days.
+6658	Fracture
+6659	One leg: −30% speed. Both: −60% and you drag yourself. One arm: −10% attack; both: −25%. Lasts 4 days per limb or get treatment from Iris.
+6660	Nurse Uniform
+6661	Doctor Iris (Albor)
+6662	Nurse Cap
+6663	Iris
+6664	Albor's doctor
+6665	Does something hurt? Tell me and we'll fix it.
+6666	In the Frozen Peaks, stay near the torches or you'll catch a cold.
+6667	A broken leg is no joke: come see me before you keep fighting.
+6668	medicinal herbs, potions and flowers
+6669	Albor clinic
+6670	Doctor Iris is getting married! Now we really are in good hands.
+6671	Doctor Iris’s clinic
+6672	You are healthy. Take care!
+6673	Treat all injuries and illnesses
+6674	Uniform and cap
+6675	Treatment changed; review the price.
+6676	Cured!
+6677	Iris: “Good as new.”
+6678	Nurse uniform
+6679	Medical checkup
+6680	Illness, injuries and cold
+6681	Doctor Iris (Albor, by the square) cures any illness or injury for gold. She also sells the Nurse Uniform and Cap, and can be romanced.
+6682	Cold: in the Frozen Peaks or when it snows your ❄ meter rises. The Peaks' torches, campfires and being indoors warm you up. At 100% you catch a cold.
+6683	Lasts 
+6684	 days, or cure it for 
+6685	 gold.
+6686	Injuries: hits from enemies 15+ levels above you (or hits that take a quarter of your HP) can injure you:
+6687	Cure with Iris: 
+6688	Arcane Dust
+6689	Book of Fire
+6690	Casts fireballs.
+6691	Book of Ice
+6692	Casts freezing icicles.
+6693	Book of Thunder
+6694	Lightning that jumps to 3 enemies.
+6695	Arcane Book
+6696	Arcane blasts in an area.
+6697	Book of Healing
+6698	Heals you 4% HP every 2 s.
+6699	Shield Book
+6700	You take 30% less damage.
+6701	It flies by your side for 1 minute. Its power adapts to yours.
+6702	Flies by your side for 1 minute
+6703	The book closes and vanishes.
+6704	Flying broom
+6705	Astral broom
+6706	Arcane Academy Robe
+6707	Librarian Folia (Arcane Academy)
+6708	Academy Hat
+6709	Archmage Ondine
+6710	Headmistress
+6711	Welcome to the Arcane Academy. The Veil cannot enter here.
+6712	Each professor gives one lesson a day. Don't miss it.
+6713	Professor Ignar
+6714	Fire magic
+6715	Fire isn't mastered: it's persuaded.
+6716	Professor Nevia
+6717	Ice magic
+6718	Calm is the first spell.
+6719	Professor Orvel
+6720	Arcane magic
+6721	Runes remember everything written with them.
+6722	Librarian Folia
+6723	Magic books and robes
+6724	These books fly by themselves. Treat them kindly.
+6725	Master Twig
+6726	Broom maker
+6727	A good broom flies itself; you just tell it where.
+6728	Arcane Academy
+6729	Have you seen the astral broom? I want one!
+6730	Rune exam tomorrow…
+6731	They say a book in the library talks.
+6732	Professor Ignar burned my robe again.
+6733	Enter the Arcane Academy
+6734	You already took this lesson today. Come back tomorrow.
+6735	Lesson
+6736	Touch the 10 glowing runes in 35 seconds
+6737	Lesson passed!
+6738	Chronicle of the Veil
+6739	"Before the Veil, the academy stood in the world of the living. It was brought here to save its books."
+6740	Treatise on brooms
+6741	"A broom learns the temper of its rider."

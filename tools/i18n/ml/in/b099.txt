@@ -1,0 +1,132 @@
+16636	Come here, navigator of my heart ♥
+16637	That’ll cost you 10,000 berries.
+16638	Excuse me? Get back to your missions.
+16639	Not now, a storm is coming.
+16640	You already told me that… cash it in another day.
+16641	I love you too ♥ …and I won’t charge you for saying it.
+16642	Tangerines on the stern tonight?
+16643	Here, for the road… and 5,000 berries. Don’t get used to it ♥
+16644	Romance with Nami
+16645	Talk to Nami (aboard, in the Merry’s dining room or when she comes ashore with you) and choose "Relationship ♥".
+16646	The whole couple system: chat, flirt, gifts (she loves jewels, treasure and rings; likes tangerines, cakes and flowers), hug, kiss, hand-in-hand walk, couple with a Promise Pendant, living at your house, wedding with a Wedding Ring, dinner, dance and anniversary.
+16647	Children: at your house with a crib, with 9 hearts of love. They mix your hair, eyes and skin with Nami’s (orange hair, brown eyes).
+16648	In the Dawn Sea she already sails with you: the hand-in-hand walk and the wedding happen on dry land (the world or your house).
+16649	Love 
+16650	married
+16651	partner
+16652	Crimson Hat with Goggles
+16653	Off-Shoulder Double Top
+16654	Tattered Layered Skirt
+16655	Laced Thigh-High Boots
+16656	Tattered Crimson Cape
+16657	Morwenna, gothic seamstress (Albor) · Crimson Witch
+16658	Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village
+16659	Max level.
+16660	for level 
+16661	monsters of your level
+16662	Take me (arrow)
+16663	Look in 🔍 Magnifier › Enemies for your level; if there are none on this map, travel to the zone above.
+16664	Armour
+16665	you already have 
+16666	in your bag: equip it (Bag › Equip).
+16667	Smithing level 
+16668	def 
+16669	no materials
+16670	Missing 
+16671	see the Magnifier
+16672	You wear the best Forge armour for your level.
+16673	Forge the one for your level at the Forge (Albor Village):
+16674	Your armour
+16675	Take me to the Forge
+16676	Trees respawn in 5 s: stay in a grove of your tier and go from one to the next.
+16677	High-tier logs are used for houses, boats, furniture and the sea armours.
+16678	Veins of your tier give more experience than low ones. If the arrow sends you far, your pickaxe can’t handle the near ones yet.
+16679	Ores are used at the Forge (weapons, armour and tools) and in Jewelcrafting.
+16680	In the Dawn Sea you can fish from any shore or from the ship; half the time a Dawn fish bites if your level is enough.
+16681	Fish are sold, cooked (food buffs) and some are asked for in board orders.
+16682	Kael’s board job orders give extra experience, and each mastery rank raises the cap by 10 levels (up to +30).
+16683	Trees
+16684	Veins
+16685	caught all over the Dawn Sea
+16686	8 per island on 
+16687	job 
+16688	character 
+16689	of tier 23-25
+16690	They respawn in 5 s.
+16691	up to 
+16692	with mastery
+16693	Your level: 
+16694	next: 
+16695	Mastery
+16696	What do I do now? (6.33)
+16697	⚔ To level up: how much experience you need, how many monsters of your level that is and where they are, with ➜ Take me (golden arrow).
+16698	🛡 Your armour: the best you can forge at the Forge for your level and class in each slot, its materials (have / need) and gold, with an arrow to the Forge and to where the missing material is.
+16699	⚒ Woodcutting, Mining and Fishing: cap 130 and up to 160 with the 3 masteries; your level’s resource and the next, which tool is missing, the Dawn Sea trees, veins and fish (tier 23-25) and a tip.
+16700	Accessory
+16701	Neck
+16702	Head (armour)
+16703	worn now: the curse is active
+16704	not worn: it does not affect you
+16705	duplicates sell for 
+16706	It is in your bag: when you equip it, it will offer a pact.
+16707	You don’t have it yet.
+16708	Purified: +15% attack, no price.
+16709	Dominated: +35% attack, no price.
+16710	dominated 
+16711	Equipped with no pact.
+16712	Cursed items and weapons
+16713	How they work
+16714	They give great power for a price. The curse is NOT permanent: it only counts while you wear the item. Take it off in your Bag (or put another item in that slot) and it’s gone. You can wear all 3 at once, each in its slot, and stack the 3 curses.
+16715	How they drop
+16716	When you defeat ghosts, the Cursed Fog spectres (world phenomenon) or any boss: 2% chance (8% for bosses). One of the three at random, and it can repeat. The helmet is a tier-15 head armour: it counts as a helmet.
+16717	cursed weapon of your class
+16718	From level 120: dropped by bosses (5%) and ghosts (0.4%). When equipped it offers a pact: Flesh (+45% attack, −30% defence), Silence (+40% attack and life steal, one skill sealed) or Wrath (+50% attack, enemies spot you earlier and hit 20% harder). After 200 defeated enemies you dominate the curse (+35% with no price), or the Oracle Ysolde purifies it for 50,000 gold (+15% with no price).
+16719	Your weapon: 
+16720	Cursed items
+16721	 · See ▦ Shortcuts › ☠
+16722	Cursed Ring (accessory, +35% attack / −20% HP), Bloody Necklace (neck, +25% crit / you lose HP in combat) and Void Helm (helmet, +60% defence / −15% speed).
+16723	They drop from ghosts, Cursed Fog spectres or bosses (2%, bosses 8%). The curse only counts while worn; take them off like any gear, and you can wear all 3.
+16724	Cursed weapons of your class (level 140): from level 120, bosses 5% and ghosts 0.4%. A pact when equipped, dominated with 200 enemies or purified by the Oracle Ysolde (50,000).
+16725	All in ▦ Shortcuts › ☠, with how many you have and which you wear.
+16726	in season: grows twice as fast and gives one more
+16727	out of season: grows at half speed
+16728	What do you plant?
+16729	Farming level 
+16730	Those needing a higher level show 🔒: raise it by harvesting.
+16731	Farming 
+16732	Dawn Sea: 8 per island on Foosha, Shells Town, Orange Town, Rare Animals Island and Syrup Village (respawn in 5 s)
+16733	Poor
+16734	Excellent
+16735	quality 
+16736	Normal quality
+16737	Enemy damage and armour quality
+16738	Since 6.35 enemies of your level really hurt: monsters ×1.6, bosses ×1.8 and super bosses ×2.2 (ramps up from level 15 to 60). Use your heal, shield and defence skills, potions and dodging.
+16739	Every armour you get has a quality: Poor (12%, −5%), Normal (77%), Good (10%, +8%) or Excellent (1%, +15%) to its defence and HP. It shows in the bag with a coloured dot and in its details.
+16740	Real cost with your mana: 
+16741	You recover {p}% of your max HP and gain +20% defence for 8 s.
+16742	For 25 s: +{defP}% defence.
+16743	Mana and skills (6.36)
+16744	Each class skill costs its usual amount or a % of your max mana based on its cooldown, whichever is higher: 9 s ≈ 3%, 30 s ≈ 11%, 60 s ≈ 22%. Casting them all as soon as they are ready costs a bit more than you regain in combat: choose. Out of combat mana comes back faster.
+16745	Each skill’s card shows the real cost and the bar greys it out if you can’t afford it.
+16746	Archer: Forest Spirit heals more, recharges sooner and gives +20% defence for 8 s. Mage: Arcane Shield and Frost Armour protect more.
+16747	Since 6.37 mana regenerates faster: 1.45% per second in combat and 4% out of combat. As cost and regen are a % of your max mana, you don’t need Intelligence to cast more skills.
+16748	Dawn Graveyard · your family’s graves
+16749	The golden arrow leads to the grave of 
+16750	 (Dawn Graveyard, south of Albor). It is also on the Map.
+16751	Go to the Graveyard
+16752	On the Map (Lands of the Bound) there is a «Dawn Graveyard» category with the entrance and each relative’s grave († name). When someone passes away, the golden arrow leads to their grave; the family tree has «Go to the Graveyard».
+16753	passed away today
+16754	1 day ago
+16755	 days ago
+16756	Born 
+16757	died 
+16758	We miss you every day.
+16759	Thank you for everything you gave us.
+16760	Rest, you are home now.
+16761	Your thread is still with us.
+16762	Someday we will meet again.
+16763	I’m sure they heard you.
+16764	A few words for 
+16765	Or write your own (max 60 letters):
+16766	Your words…
+16767	Say

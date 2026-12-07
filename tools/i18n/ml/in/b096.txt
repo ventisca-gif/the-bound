@@ -1,0 +1,118 @@
+16234	Crew quests
+16235	Each crewmate has a quest (ask them once they are in your crew). The golden arrow takes you to the island of each step.
+16236	Reward: combined attack “
+16237	Reward: the Merry sails 10 % faster and dodged storms pay double.
+16238	Combined attack: hitting enemies in the Dawn Sea fills the 🤝 button’s bar (30 hits). If a crewmate with a combo follows you ashore, press it (or the C key): a big area hit together (×7-9 your attack; bosses ×0.6).
+16239	Newspaper
+16240	A News Coo brings the newspaper once a day while you are in the Dawn Sea with your crew.
+16241	No newspaper has arrived yet.
+16242	Slip-Slip Mirror
+16243	Alvida’s hand mirror. They say whatever it reflects slips away.
+16244	Crocus’s gift at Twin Cape. In the Grand Line compasses don’t work: the Log Pose points from island to island. The Ventisca hasn’t painted the Grand Line yet.
+16245	Thousand-year dragon scale
+16246	The thousand-year dragon shed it when saying goodbye to Apis. It shines like the sea at dawn.
+16247	Alvida (Slip-Slip)
+16248	Rematch: Alvida with the Slip-Slip Fruit
+16249	You need level 610.
+16250	Who is the most beautiful in all the seas? Now even punches slide off my skin!
+16251	Alvida · Slip-Slip Fruit
+16252	When she shines, hits slide off: wait until she gets dizzy after charging.
+16253	Slips!
+16254	Dizzy!
+16255	Alvida defeated again!
+16256	Slip-Slip
+16257	Captain Nezumi
+16258	Talk about Nezumi
+16259	Since Nami hit him with her staff, Nezumi hasn’t set foot in the grove again.
+16260	Nezumi is back at the grove
+16261	Chu chu chu! Arlong’s money belongs to the Navy. Confiscated!
+16262	Nezumi returns to Cocoyasi
+16263	Defeat his marines and Nezumi.
+16264	Nezumi flees with a bump
+16265	gold · Nami’s bounty rises
+16266	Nami: “And don’t you dare touch Bell-mère’s tangerine trees again!”
+16267	Wanted pirate
+16268	You already have a job: 
+16269	Johnny: That’s it for today, boss! We’ll have more posters tomorrow.
+16270	Seen near 
+16271	Bounty hunting job
+16272	today
+16273	Bounty hunters? Ha! My head is worth more than you think.
+16274	captured
+16275	gold · Johnny and Yosaku keep their share
+16276	Reverse Mountain
+16277	The currents of the four seas run up the mountain and meet at the top. The Going Merry climbs with them, upstream, into the sky… and falls down the other side: the Grand Line.
+16278	Twin Cape
+16279	At the foot of the mountain, an enormous whale slams its head against the rock. Crocus, the lighthouse keeper, says it has been waiting fifty years for some pirates who promised to come back.
+16280	Laboon rams the Merry: fire with the sword button to calm it and move the ship away from its blows.
+16281	Luffy paints his crew’s flag on its head: “When we sail around the Grand Line, we’ll come back to fight again. So stop hitting the mountain.” Laboon cries… and waits.
+16282	Crocus gives you a Log Pose: in the Grand Line the compass is useless. You can now sail that sea and return, although its first islands are still to come.
+16283	Laboon awaits your return
+16284	gold · Log Pose
+16285	Girl from Warship Island
+16286	Thank you for helping me!
+16287	A girl on a raft is calling for help! The Navy is chasing her. Escort her by sinking their ships.
+16288	The Navy caught Apis’s raft… She’ll try again another day.
+16289	Warship Island
+16290	Apis takes you to her island. Ryuji, the thousand-year dragon, waits there, old and tired: he wants to return to the Lost Island of dragons. Apis doesn’t want the Navy to find him first.
+16291	With the Navy sunk, Ryuji takes flight one last time toward the horizon. Before leaving, he drops a shining scale at the feet of Apis… and her new friend.
+16292	Ryuji flies free
+16293	gold · Thousand-year dragon scale
+16294	More Dawn Sea arcs
+16295	Alvida rematch (lv. 618): talk to Alvida at the Loguetown pier (after beating her on her galleon). When she shines (“Slip-Slip”), 70 % of hits slip off; after charging she is dizzy for 2.5 s and takes 50 % more. First time: 150,000 gold and the Slip-Slip Mirror (accessory).
+16296	Nezumi (lv. 606): talk to Nojiko in Conomi after beating Arlong. Defeat his marines and Nezumi: 120,000 gold and Nami’s bounty rises.
+16297	Johnny and Yosaku (Baratie and Conomi): 3 jobs a day. The arrow takes you to the wanted pirate’s island; it appears when you get close. Gold by your level.
+16298	Reverse Mountain (after the Loguetown arc): sail the Merry to the far south-east of the sea. Calm Laboon with cannon fire. Reward: Log Pose and 250,000 gold. The Grand Line now has a navigable sea and a return route, with no islands yet.
+16299	Warship Island (after Arlong): while sailing, Apis’s raft sometimes appears, chased by the Navy. Sink 3 ships before they sink the raft. Reward: Thousand-year dragon scale and 180,000 gold.
+16300	Piece of Buggy’s map
+16301	A piece of the treasure map Buggy stole. Nami can read it: ask her and the arrow will take you to the ✗.
+16302	A piece of Buggy’s map! Nami can read it.
+16303	You already have an open map: 
+16304	You have no pieces of Buggy’s map.
+16305	Nami: “The treasure is on 
+16306	Follow the arrow and look for the ✗ on the ground.
+16307	Where was the treasure?
+16308	Read a piece of Buggy’s map
+16309	There’s the ✗! Get close and dig.
+16310	Dig!
+16311	Press the sword button 6 times.
+16312	Buggy’s chest!
+16313	Vice admiral’s warship
+16314	Warship sunk!
+16315	gold · your bounty soars
+16316	A Navy warship! A vice admiral is coming for your head.
+16317	The warship lost sight of you.
+16318	Buggy’s revenge
+16319	Buggy returns to Orange Town with his crew. His hands and knives fly on their own (Chop-Chop): leave the circles.
+16320	Don Krieg’s fleet
+16321	What remains of Krieg’s fleet attacks the Baratie from the sea: sink the flagship and its ships with the Merry’s cannons.
+16322	Fish-men on the loose
+16323	Hatchan, Kuroobi and Chew escaped from the Navy ship and are back in Conomi. This time, all three at once.
+16324	Not yet: finish that story arc first.
+16325	Raid of the week: 
+16326	Last week’s raid is over.
+16327	Who’s laughing at my nose?! Chop-Chop: flying knives!
+16328	Six swords again! And this time there are three of us!
+16329	Krieg’s flagship
+16330	Don Krieg’s flagship! Sink the fleet.
+16331	The raid begins!
+16332	: victory!
+16333	weekly prize: 2 map pieces and a rare material
+16334	weekly prize already claimed
+16335	Treasures, warships and raids
+16336	Buggy’s maps: pirate ships (35 %), Sea Kings (20 %), Johnny and Yosaku’s wanted pirates (40 %) and warships (50 %) drop pieces. Ask Nami to read one: the arrow takes you to the island and you’ll see a red ✗; stand on it and press the sword button 6 times. Chests: gold, Coralite, Nacrite, Seastone, King Tree, pearls, Sea King meat or a dragon scale.
+16337	chests opened: 
+16338	With a bounty of danger 3 or more, a vice admiral’s warship sometimes chases you: lots of HP and 3-shot volleys. Sinking it gives lots of gold, sends your bounty soaring and may drop a map piece.
+16339	This week’s raid: 
+16340	Ask Johnny or Yosaku. First win of the week: 400,000 gold, 2 map pieces and a rare material; after that, 50,000. It changes every week of the game calendar (Buggy → Krieg → fish-men).
+16341	Mount Colubo bandit
+16342	What are you looking at? This house belongs to the Dadan bandits. Nobody gets in without permission… and you don’t have it.
+16343	Garp left me those three brats. They eat like ten bandits and break everything they touch.
+16344	I’m not crying! I got smoke in my eyes, that’s all.
+16345	Memory · Mount Colubo
+16346	Ace! Sabo! Wait for me! I’m coming too!
+16347	One day I’ll be King of the Pirates! Shishishi!
+16348	Stop following me. Crybabies don’t last in this forest.
+16349	When I turn seventeen I’m heading out to sea. And nobody is going to tell me who I have to be.
+16350	Memory · Gray Terminal
+16351	Ace and I keep a hidden treasure in the forest. It’s for our pirate ship.

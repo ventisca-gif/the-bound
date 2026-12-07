@@ -1,0 +1,162 @@
+10769	Souvenirs: each country has a souvenir shop with typical furniture for your house (maneki-neko, daruma, sombrero, piñata, talavera, retablo, Pucará bull, alpaca, reed boat, huaco, fan, guitar, paella pan). Complete a country in the album and win 20,000 gold.
+10770	Finish what you are doing first.
+10771	Board on!
+10772	You slide down by yourself: steer with the joystick and pass between the flags.
+10773	Missed!
+10774	Rock!
+10775	Football
+10776	Go for the ball!
+10777	Match!
+10778	Attack to the right. Get to the ball and press ⚔ to shoot. 2 minutes.
+10779	Rival goal
+10780	Draw
+10781	Play a 3-a-side match (job)
+10782	On the court!
+10783	Run to the ball's shadow to return it. First to 7 wins.
+10784	Teammate got it!
+10785	Rival point
+10786	Point!
+10787	Your team
+10788	You won the match!
+10789	You lost this time
+10790	Tap the arrow when it reaches the line above your head
+10791	points
+10792	In-map games
+10793	Sandboarding (Trujillo): at the top of Cerro Carretas you strap on the board and ride down the real dune; steer with the joystick between the flags and dodge the rocks.
+10794	Football (Madrid): the Coach at the Great Stadium puts you in a 2-minute 3-a-side match. Dribble by walking into the ball and shoot with ⚔. You attack to the right.
+10795	Volleyball (Comas): 3-a-side on the square court. Run to the ball's shadow before it lands to return it. First to 7 wins.
+10796	Dances (Folk Ballet, marinera, flamenco and the National Contest): you dance on the stage and the arrows fall above your head; tap the arrow buttons below.
+10797	Mexico, Peru and Spain jobs give triple experience.
+10798	Pastor
+10799	Suadero
+10800	Steak
+10801	Carnitas
+10802	Cactus
+10803	On the grill!
+10804	Grab the filling with ⚔, go by «with everything» if asked and hand it to the customer with ⚔.
+10805	Filling first
+10806	With everything!
+10807	You are not carrying a taco
+10808	I am leaving!
+10809	Carrying: 
+10810	everything
+10811	Empty hands
+10812	 tacos right · +
+10813	EVERYTHING
+10814	all
+10815	Till open!
+10816	Press ⚔ when the item passes the scanner. Then walk to the tray with the right change and press ⚔.
+10817	Nothing on the scanner
+10818	Stand on a tray
+10819	Thanks!
+10820	Wrong change!
+10821	You rang it up wrong!
+10822	 customers right · +
+10823	Missed it!
+10824	Customer
+10825	Scan: 
+10826	total S/ 
+10827	pick the change
+10828	La Tomatina begins!
+10829	Throw tomatoes with ⚔ (at whoever is in front) and dodge the ones thrown at you. 45 seconds.
+10830	Hit you
+10831	 hits · 
+10832	 tomatoes taken · +
+10833	Golf in El Golf
+10834	Walk up to the ball and press ⚔: aim, judge the power and hit. Par 3.
+10835	Get close to the ball
+10836	Out of bounds: +1 stroke
+10837	Too many strokes: 8
+10838	Hole
+10839	strokes
+10840	go to the ball and press ⚔
+10841	⚔ to set direction
+10842	⚔ to hit
+10843	Taco cook (Mexico): behind the grill grab the filling with ⚔ at its station, go by «with everything» if the customer asks (their bubble says so) and hand it over with ⚔ before they get tired.
+10844	Cashier (Lima): items move along the belt; press ⚔ when they are on the scanner (green light). Then the customer pays: stand on the tray with the right change and press ⚔.
+10845	La Tomatina (Valencia): people run around the street; throw tomatoes with ⚔ at whoever is in front and dodge the ones thrown at you. Golf (Trujillo): the ball rolls on the real course; bunkers slow it down and going out of bounds is +1 stroke. Lotería and piñata stay in their window.
+10846	Gold and job experience (×3, country job). Small stacking perks: damage, defense, HP…
+10847	Work: 
+10848	Shine, young one! Brush off the dust and polish until it gleams.
+10849	Smudged!
+10850	Shine!
+10851	Rub with the joystick ◀▶ and polish with ⚔ on the golden circle.
+10852	 shiny shoes
+10853	So slow!
+10854	Rub ◀▶ · dust 
+10855	Polish with ⚔ · 
+10856	This wall is asking for colours. Follow the sketch: each bucket, one colour.
+10857	Grab a colour from the buckets with ⚔ and paint the wall cell in front of you with ⚔. Right next to the wall you paint the bottom row, one step back the middle one and two steps back the top one (long roller). Copy the sketch before time runs out.
+10858	Grab a colour from the buckets
+10859	Get closer to the wall
+10860	Let's paint!
+10861	Colour from the buckets (⚔) and paint the wall (⚔). Close = bottom, far = top.
+10862	no colour
+10863	 cells like the sketch
+10864	Bridge of Sighs
+10865	🌉 Cross holding your breath
+10866	You already made your wish today. Come back tomorrow.
+10867	Hold your breath…
+10868	Cross the bridge without stopping within 6 seconds and your wish comes true.
+10869	Wish granted!
+10870	They say whoever crosses holding their breath always returns to Barranco.
+10871	The sea wind carries your wish to the Canvas.
+10872	A couple applauds you from the bath slope.
+10873	You breathed!
+10874	You stopped or took too long. Try again.
+10875	Fresh fish, lime squeezed on the spot and off to the counter. Quick before it overcooks!
+10876	Ceviche
+10877	Tiradito
+10878	Leche de tigre
+10879	Crooked cut!
+10880	The bowl is empty
+10881	Plate it at the bowl first
+10882	Not what I ordered!
+10883	Cevichería open!
+10884	Cut on the green band, squeeze limes (fast ⚔), plate and serve the counter.
+10885	I'm leaving!
+10886	 dishes served right
+10887	BOARD
+10888	LIMES
+10889	BOWL
+10890	Get on, get on, there's room! Room at the back, mate.
+10891	You ride the combi door through 12 stops. Outside: when you pass a stop with people, press ⚔ to shout «Get on, get on!» and they board. Away from stops, ⚔ takes you inside the combi. Inside: go up to each seated passenger and press ⚔ to charge them (they talk to you); at the door, ⚔ takes you back out. If someone reaches their stop without paying, they get off without paying you. Pays about 5,000.
+10892	The catch is in! Carry the crates up to the market and let the auction begin.
+10893	Carry the 4 fish crates from the boat to the market table (⚔ to pick up and drop; you are slower with a crate). Then auction each crate: buyers keep raising their bids; press ⚔ «Sold!» when they stop raising, before they get bored and leave.
+10894	Get close to a crate
+10895	Take it to the market table
+10896	Sold! +
+10897	4 crates auctioned
+10898	The boat is in!
+10899	Carry the 4 crates to the market table (⚔).
+10900	Auction!
+10901	Press ⚔ «Sold!» when they stop bidding.
+10902	I'm bored…
+10903	Everyone left!
+10904	auction finished
+10905	Crates on the table 
+10906	Lot 
+10907	⚔ SOLD!
+10908	Under the sand is the mountain god painted 1,500 years ago. Slowly, the adobe is fragile.
+10909	Stand in front of a frieze panel and keep still: the brush removes the sand. If the panel creaks (turns red), step away with the joystick at once or it cracks; two cracks and it breaks. Uncover as many panels as you can.
+10910	Carefully…
+10911	Stand still in front of a panel to clean it. If it creaks (red), step away!
+10912	It broke!
+10913	Crack!
+10914	broken
+10915	 panels restored
+10916	The Paso horse doesn't trot: it moves smoothly, as if carrying a glass of water without spilling it.
+10917	I lend you a Paso horse. Ride through the cones in order (the number glows) without stopping or sharp turns: that keeps the «smooth gait». At the end the judges score cones × smooth gait.
+10918	To the track!
+10919	Cones in order, without stopping or turning sharply.
+10920	Jerky!
+10921	smooth
+10922	Judges: 
+10923	Climb onto the parade float! People raise their hands for you to throw them flowers.
+10924	You ride the parade float down the avenue. When someone raises a hand (🙋), throw them a flower with ⚔: joystick ▲ or ▼ picks the upper or lower sidewalk; without it you aim at the nearest one. A flower to someone who didn't ask = wasted.
+10925	The parade begins!
+10926	Flowers with ⚔ to whoever raises a hand (▲▼ picks the sidewalk).
+10927	wasted
+10928	 flowers well thrown
+10929	Like thousands of years ago: reed boat, net and lots of patience.
+10930	You get on the reed boat and paddle with the joystick. When you see a fish shadow, press ⚔ to cast the net ahead. The net sinks and, when it glows, press ⚔ again to haul it: any fish inside are yours. Haul too early or too late and it comes up empty.

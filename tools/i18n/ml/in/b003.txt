@@ -1,0 +1,134 @@
+520	Herbs, potions and jungle amulets.
+521	Yarakai Innkeeper
+522	Sleep in a hammock, it's the best for your back.
+523	Awakening
+524	Elder Mira asked you to prove you can defend yourself. Defeat slimes south of the village.
+525	You're finally awake. We found you by the river, unconscious... with that mark glowing on your hand.
+526	It is the mark of the Bond, the thread that ties us to the world. The ancient Weavers used that power to seal away the Unbound. Now the mark shines on your hand.
+527	First, show me you can defend yourself. Defeat 3 Green Slimes south of the village.
+528	And take these tools: an axe, a fishing rod and a pickaxe. You'll need them for the trades.
+529	The slimes roam the meadow to the south. Use the sword button to attack.
+530	Well done! You're hero material. Take these potions.
+531	Valley Trades
+532	Learn the basic trades: chop trees, fish and mine ore.
+533	Chop trees
+534	Catch fish
+535	Mine ore
+536	An adventurer who can't fend for themselves won't get far.
+537	You already have your tools: the axe, the rod and the pickaxe.
+538	Chop 3 trees, catch 2 fish and mine 2 copper veins. Greta and Tomás can give you advice.
+539	Use the bottom bar: the axe near a tree, the rod by water, and the pickaxe near a copper vein. When a fish bites, tap the rod again and hold it to reel in.
+540	Well done. Take a piece of copper ore to finish gathering the materials for your weapon. Bruno is waiting at the Albor smithy.
+541	Forge Your Destiny
+542	Forge a copper weapon for your class at Bruno's Smithy.
+543	Forge a Copper weapon
+544	Mira sent you? I see... that mark is no joke.
+545	With 3 Copper Ore I'll teach you to forge a real weapon. Use my anvil.
+546	Talk to me and choose "Forge". You need the level and the materials.
+547	Well forged! Equip your copper weapon and this helmet. Return to Mira: she found a shard of the Seal in the southern meadow.
+548	The Jelly King
+549	A shard of the Seal has twisted the Slime King. Recover it in the southern meadow.
+550	I can sense a shard of the Seal inside the Slime King in the southern meadow.
+551	Equip the copper weapon and helmet. Bring potions and dodge when the king marks the ground red. Follow the golden arrow to the meadow.
+552	The Slime King is southwest of the village, following the southern road.
+553	A shard of the Seal! Your mark reacts to its power.
+554	The Castle Road
+555	Go to Arxar Castle and talk to Captain Darius.
+556	Go to Arxar Castle.
+557	The fragments must be taken to the King of Arxar. Only he knows the sealing ritual.
+558	Follow the northern road, cross the Golden Plains and climb up to the Citadel.
+559	Look for Captain Darius by the castle gates.
+560	The Citadel is to the north. Use the map to guide you.
+561	The mark of the Bond? By the gods... The King must see you at once.
+562	Royal Audience
+563	Enter the castle and talk to King Aldric in the throne room.
+564	Talk to King Aldric.
+565	Enter the castle. King Aldric will receive you in the throne room.
+566	The King is inside the castle, north of the square.
+567	The Weavers forged the Seal. After the war, its seven shards ended up with different guardians. That power slowly changed them.
+568	Recover the fragments they keep and we can seal it again. Take this insignia: it will open doors for you.
+569	Corrupted Roots
+570	The Elder Ent of the Whispering Forest has been corrupted. Defeat it and recover its fragment.
+571	The forest guardian, the Elder Ent, no longer knows friend from foe.
+572	You'll find it in the deepest clearing of the Whispering Forest, west of Albor.
+573	The Ent's clearing is southwest of the Whispering Forest.
+574	Two fragments... hope returns to Arxar.
+575	War Drums
+576	Gruk, the orc lord, gathers an army in his fortress in the Orc Hills.
+577	The orc drums keep everyone awake. Gruk wears a fragment around his neck.
+578	His fortress is in the Orc Hills, east of the Plains.
+579	Gruk's fortress is surrounded by a palisade in the Orc Hills.
+580	Gruk has fallen! The soldiers will sing your name tonight.
+581	The Witch of the Mist
+582	Morgana, the witch of the Gray Swamp, uses a fragment to feed her dark magic.
+583	I sense the Bond's magic twisted in the Gray Swamp. Morgana is using it.
+584	Her hut is in the heart of the swamp, to the west. Bring antidotes.
+585	Morgana's hut is to the west, in the Gray Swamp.
+586	The mist fades... You've done great work.
+587	Echoes of Vael
+588	In the Ruins of Vael, a dead king has risen with a fragment of the seal.
+589	Vael was one of the seven guardians. Now his corpse walks among the ruins.
+590	Set him free. The Ruins of Vael are northwest of the Citadel.
+591	The ruins are to the northwest. Look for the great arch.
+592	Rest in peace, King Vael. Five fragments...
+593	The Frost Golem guards a fragment high in the Frozen Peaks.
+594	The sixth fragment is frozen inside a golem's heart, in the Frozen Peaks.
+595	Climb the road east of the Citadel. Dress warmly.
+596	The Golem waits on the northeast summit of the Frozen Peaks.
+597	Six fragments. Only one left... on the cursed island.
+598	Course to Nhar
+599	Talk to Captain Marina in Coral Port to sail to the Isle of Nhar.
+600	The last guardian, Ignaroth, lives on the Isle of Nhar. Only Captain Marina dares to sail there.
+601	Go to Coral Port.
+602	Coral Port is east of Albor.
+603	To Nhar? You're crazy... I love it. We set sail whenever you want.
+604	Wings of Ash
+605	Defeat Ignaroth, the Crimson Dragon, in the crater of the Isle of Nhar.
+606	Ignaroth sleeps in the island's crater. Talk to me at the dock to set sail.
+607	Ignaroth's crater is in the northeast of the island.
+608	You did it! The last fragment... I feel something waking up beneath the island.
+609	With the seven fragments, enter the Abyss and face the Unbound.
+610	The portal in the south of the island has opened. The Unbound awaits you there.
+611	With the seven shards you can close his prison. May the Bond guide you.
+612	The Abyss is in the south of the island.
+613	You did it. The Unbound is sealed away, and you guard the Bond. You are The Bound.
+614	Slime Plague
+615	Reduce the slime population around the village.
+616	The slimes are multiplying out of control. Could you take out 8?
+617	There are still a lot of slimes.
+618	Thank you! The guard is grateful.
+619	Wolves on the Road
+620	Take out the wolves attacking travelers.
+621	Wolves attack travelers on the northern road. Take out 6.
+622	Wolves are usually north of the village.
+623	The road is safer thanks to you.
+624	Firewood for Winter
+625	Bring oak logs to Greta.
+626	Winter will be hard. Will you bring me 8 Oak Logs?
+627	If you don't have an axe, Elder Mira gives you one for free, or buy one at the shop.
+628	I need 8 Oak Logs.
+629	Perfect! This firewood will last us weeks.
+630	Catch of the Day
+631	Catch 5 fish of any kind.
+632	My old hands can't hold on like they used to. Catch 5 fish for me.
+633	Face the water and press the fishing button. When it bites, hold on!
+634	Nice catch! You've got a good hand.
+635	Herbs for the Stew
+636	Bring Green Herb to Nora.
+637	Will you bring me 6 Green Herbs? You'll find them in the valley meadows.
+638	I need 6 Green Herbs.
+639	The stew will be delicious! Here, for the road.
+640	Fresh Jelly
+641	Get slime gel for the shop.
+642	Slime gel is ideal for potions. Will you bring me 6?
+643	Slimes drop gel when defeated.
+644	Thank you! I saved some mana potions for you.
+645	Copper Ore
+646	Bring copper ore to Bruno.
+647	I'm short on copper for orders. Bring me 8 Copper Ore.
+648	Look for rocks with orange veins in the valley.
+649	Excellent ore! Learn from this.
+650	Hopping Mushrooms
+651	Chase away the mushrooms raiding the farm.
+652	Those mushrooms are eating my cabbages! Defeat 6, please.
+653	Hopping mushrooms live in the valley woods.

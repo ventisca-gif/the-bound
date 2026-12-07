@@ -1,0 +1,134 @@
+15696	You can replay each arc by talking to its character once it is done (for example, Nojiko in Cocoyashi).
+15697	Luffy · Loguetown square
+15698	Divine Aurora (600): 
+15699	 (Woven Lands).
+15700	Straw Pirate (600, any class, 5% stronger than the Aurora): reward from the Shanks duel. Not forged.
+15701	Desert Dancer (620): Coralite ×12 + Coral Palm ×10.
+15702	Desert Pirate (630, combination).
+15703	Serpent Empress (640): Coralite ×8 + Nacrite ×8 + Rare Fruit Tree ×8.
+15704	Kimono Empress (645, combination).
+15705	Black-Coat Captain (660): Nacrite ×12 + Rare Fruit Tree ×10.
+15706	Future Captain (660, combination).
+15707	Sea King’s Dancer (675, combination).
+15708	Sea King’s Kimono (680): Seastone ×8 + Rare Fruit Tree ×6 + King Tree ×8.
+15709	Future Serpent (690, combination).
+15710	Future Suit (700): Seastone ×14 + King Tree ×12.
+15711	Sea Class armour (700, the strongest; each class with its own design): Seastone ×18 + King Tree ×16 + Nacrite ×10.
+15712	Armours (600-700)
+15713	All are for any class and are forged at the Forge (except Straw Pirate). Each piece: head, body, legs and feet. Combinations use half the materials of the two sets they mix. ✅ = you have a piece.
+15714	Tools for the materials: Coralite (620), Nacrite (650) and Seastone (680) pickaxe/axe/rod, at the Forge with job level 75.
+15715	Ores, woods and where to chop
+15716	Where (veins and trees that respawn after 5 seconds; none at Baratie or Conomi):
+15717	Coralite and Coral Palm: Foosha Village, Shells Town and Orange Town.
+15718	Nacrite and Rare Fruit Tree: Shells Town, Orange Town, Island of Rare Animals and Syrup Village.
+15719	Seastone and King Tree: Island of Rare Animals and Syrup Village.
+15720	What you need (Mining for veins, Woodcutting for trees):
+15721	Coralite / Coral Palm: job {0} and Coralite pickaxe/axe.
+15722	Nacrite / Rare Fruit Tree: job {0} and Nacrite pickaxe/axe.
+15723	Seastone / King Tree: job {0} and Seastone pickaxe/axe.
+15724	Woodcutting, Mining and Fishing reach 130; mastery (Apprentice → Grand Master) adds 10 per rank, up to 160. The masters are in the towns (Sauce la Leñadora, Brok Picahondo, Nerina Anzuelo).
+15725	The first Coralite tool is made with Silkite and Silk Ceiba from the Woven Lands; each next tool, with the previous material.
+15726	Crossovers · Dawn Sea
+15727	The whole Dawn Sea crossover. Also in 🔎 › 🏴‍☠️ Crossovers, with one page per arc.
+15728	Swims among the reefs of Foosha and Shells Town.
+15729	Hunts in the calm waters of Dawn’s eastern sea.
+15730	Leaps beside ships bound for Baratie.
+15731	Lives under Seastone rocks; they say it weakens whoever touches it.
+15732	A hatchling of the giant sea beasts. Very rare.
+15733	 Caught in the Dawn Sea.
+15734	Fishing in Dawn (from any shore of the map): the usual sea fish and six of its own.
+15735	Coral Fish and East Barracuda: Fishing {0} and Coralite Rod.
+15736	Nacre Fish and Striped Swordfish: Fishing {0} and Nacrite Rod.
+15737	Seastone Eel and Sea King Hatchling: Fishing {0} and Seastone Rod.
+15738	Train mastery with {0} in {1}: next rank at {2} {3}, {4} gold
+15739	 (+10 to the cap, up to {0}).
+15740	trees
+15741	veins
+15742	fish
+15743	Level {0} of {1} (current cap). Your level reaches tier {2} {3}.
+15744	You have no tool: ask Old Mira for one, buy it at the shop or craft it at the Forge.
+15745	For that tier you need {0} (power {1}). 
+15746	It needs character level {0} (you have {1}).
+15747	You have the level: craft it at the Forge.
+15748	Your tool is good for your level.
+15749	The next tier ({0}) needs level {1}, above your cap.
+15750	Next tier ({0}) at level {1}.
+15751	You reached the cap. 
+15752	your cap is {0}: 
+15753	a better tool
+15754	 (power {0})
+15755	: needs character level {0}
+15756	: craft it at the Forge
+15757	: cap {0}. 
+15758	Next step
+15759	A wide slash that hits every enemy in front for {m}% attack.
+15760	You spin with your sword, striking 4 times around you ({m}% per hit).
+15761	Increases attack by {atkP}%.
+15762	A devastating ground strike: {m}% area damage and stuns for 1.5 s.
+15763	Increases defense by {defP}%.
+15764	For 12 s: +{atkP}% attack and +{defP}% defense.
+15765	Increases max HP by {hpP}%.
+15766	A shield that absorbs damage equal to {p}% of your max HP (8 s).
+15767	You charge forward for {m}% damage and stun for 0.6 s.
+15768	You recover {life}% of the damage you deal as HP (at most 5% of your HP per hit and 12% per second).
+15769	You split the ground in front: {m}% damage and stun for 1 s.
+15770	For 15 s: +{atkP}% attack and +20% attack speed.
+15771	Throws an exploding fireball: {m}% area damage and burns.
+15772	Your fire spells deal +{fireP}% damage.
+15773	6 meteors fall on the target area: {m}% damage each.
+15774	A fire blast around you: {m}% damage and burns.
+15775	A spear that pierces enemies: {m}% damage and slows.
+15776	Freezes nearby enemies for 1.5 s with {m}% damage.
+15777	An 8-hit blizzard over the area: {m}% per hit and slows.
+15778	Increases your magic power (attack) by {atkP}%.
+15779	A shield that absorbs {p}% of your max HP (10 s).
+15780	You recover {mpReg} mana per second.
+15781	A powerful piercing arrow: {m}% damage.
+15782	Increases critical chance by {crit}%.
+15783	A lethal shot with {m}% damage and +50% crit chance.
+15784	14 arrows rain from the sky: {m}% damage each.
+15785	{m}% damage and poisons for 4 s.
+15786	Roots trap nearby enemies for 2.5 s with {m}% damage.
+15787	You recover {p}% of your max HP.
+15788	9 arrows fall on the area: {m}% damage each.
+15789	You fire 5 arrows in a fan: {m}% damage each.
+15790	+{spdP}% movement speed and +{aspdP}% attack speed.
+15791	For 12 s: +{aspdP}% attack speed and +20% crit chance.
+15792	You appear behind the nearest enemy and strike it for {m}%.
+15793	+{critD}% critical damage and +{crit}% crit chance.
+15794	You turn invisible for 5 s. Your next attack deals +{ambush}%.
+15795	You mark an enemy: it takes +{p}% damage for 10 s and a {m}% hit.
+15796	A toxic cloud around you: 8 hits of {m}% and poison.
+15797	+{vsPoison}% damage against poisoned enemies.
+15798	You throw 4 daggers in a fan: {m}% damage each.
+15799	You spin, slashing 6 times around you ({m}% per hit).
+15800	{dodge}% chance to dodge attacks.
+15801	You unleash 10 swift cuts on the enemy: {m}% each.
+15802	A whirlwind of steel that hits 8 times around you ({m}% per hit).
+15803	A cut that splits the air: {m}% damage in a huge frontal arc.
+15804	For 15 s: +{defP}% defense and +{atkP}% attack.
+15805	A divine shield that absorbs {p}% of your max HP (10 s).
+15806	You leap onto the enemy and smash the ground: {m}% area damage and stun for 1.5 s.
+15807	You unleash the earth itself: {m}% damage to everything around you and stun for 2 s.
+15808	You summon a giant meteor: {m}% area damage and burn.
+15809	A rain of 18 meteors ravages the area ({m}% each).
+15810	A huge ice storm: {m}% damage per pulse and slows.
+15811	You freeze everything around you: {m}% damage and freeze for 3 s.
+15812	An arcane vortex pulls enemies in and damages them ({m}% per pulse).
+15813	Nine piercing arcane orbs ({m}% each).
+15814	An arrow that pierces everything in its path: {m}% damage.
+15815	You mark your prey: {m}% damage and it takes +{p}% damage for 10 s.
+15816	22 arrows rain from the sky ({m}% each).
+15817	Giant roots burst out: {m}% damage and root for 3 s.
+15818	You fire 11 arrows in a fan ({m}% each).
+15819	For 15 s: +30% crit, +{atkP}% attack and +25% speed.
+15820	You appear behind your target and execute it: {m}% damage.
+15821	18 lightning-fast cuts from the shadows ({m}% each).
+15822	A toxic explosion: {m}% damage and strong poison.
+15823	A huge poison mist around you ({m}% per pulse).
+15824	You dash through enemies, invulnerable: {m}% damage along your path.
+15825	For 15 s: +{atkP}% attack, +25% crit and +20% dodge.
+15826	A sharp note that wounds at range: {m}% damage.
+15827	Five notes in a fan ({m}% each).
+15828	Increases musical power (attack) by {atkP}%.
+15829	A sound wave around you: {m}% damage and stuns for 1 s.

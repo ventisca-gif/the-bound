@@ -1,0 +1,175 @@
+14537	Moss Shadow
+14538	Dawn Eclipse
+14539	Golden Symphony
+14540	Winter Ballad
+14541	Oak Troubadour
+14542	Music Box Maestro
+14543	Crystal Song
+14544	Phoenix Hymn
+14545	Aurora Choir
+14546	Lord of Pacts
+14547	Frost Pactbinder
+14548	Root Hierophant
+14549	Soul Clockmaker
+14550	Prism Seer
+14551	Ash Priest
+14552	Aurora Oracle
+14553	Abyssal Leviathan
+14554	Mangrove Turtle
+14555	Brass Nautilus
+14556	Prismatic Pearl
+14557	Volcano Fish
+14558	Aurora Whale
+14559	of the Legacy
+14560	of Eternal Frost
+14561	of the Ancestral Root
+14562	of the Gear of Time
+14563	of the Veiled Prism
+14564	of the Ash Phoenix
+14565	of the Divine Aurora
+14566	Obsidian Greatsword
+14567	Glacier Greatsword
+14568	Living Root Blade
+14569	Geared Sword
+14570	Prismatic Blade
+14571	Phoenix Sword
+14572	Sword of the Divine Dawn
+14573	Staff of Constellations
+14574	Frost Sceptre
+14575	Ancestral Root Staff
+14576	Hourglass Staff
+14577	Burning Ash Staff
+14578	Aurora Staff
+14579	Storm Bow
+14580	Icicle Bow
+14581	Living Branch Bow
+14582	Clockwork Bow
+14583	Rainbow Bow
+14584	Ember Bow
+14585	Dawn Bow
+14586	Crimson Daggers
+14587	Ice Fangs
+14588	Moss Thorns
+14589	Spring Blades
+14590	Mirror Shards
+14591	Ash Claws
+14592	Dawn Eclipse Daggers
+14593	Ice Harp
+14594	Oak Lute
+14595	Clockspring Lute
+14596	Crystal Lute
+14597	Phoenix Lute
+14598	Aurora Harp
+14599	Scythe of Pacts
+14600	Frost Scythe
+14601	Root Scythe
+14602	Pendulum Scythe
+14603	Prismatic Scythe
+14604	Ash Scythe
+14605	Oracle's Scythe
+14606	Narwhal Fins
+14607	Mangrove Fins
+14608	Brass Fins
+14609	Prism Nacre Fins
+14610	Magma Fins
+14611	Aurora Whale Fins
+14612	Armour of the Woven Lands. Each class wears it with its own design. 
+14613	Weapon of the Woven Lands (
+14614	Bites in the dye ponds of the Woven Lands.
+14615	Next: forge 
+14616	 with Master Hilario
+14617	Next: raise 
+14618	 to level 
+14619	Reach the Thread Camp
+14620	Take the train to Sahrim or Yarakai Station and walk south down the platform. Touch the camp waystone.
+14621	You can already get 
+14622	You can't handle the new resources yet. 
+14623	You have the best!
+14624	Next boss: 
+14625	Gear 
+14626	 to forge it.
+14627	Forge it with Master Hilario: 
+14628	level 500-600
+14629	Master Hilario (forge)
+14630	Woven Lands: level 505-600 forge
+14631	Master Hilario (Thread Camp) forges 7 tiers of armour and weapons. Each tier needs new ores and a boss's remains:
+14632	The armour is the same piece for every class, but each class wears it with its own design. Weapons are different for each class.
+14633	Woven Lands: ores, woods, fish and tools
+14634	Job level 
+14635	pickaxe 
+14636	axe 
+14637	rod 
+14638	Zones: Threadite and Cotton Tree in the Cotton Meadow, Dyestone and Yarnball Oak in the Yarnball Wood, Spindle Silver and Spinner Willow in the Dye Marsh, Silkstone and Silk Ceiba in the Broken Spinning Mill. Fish bite in the dye ponds.
+14639	Each new pickaxe, axe and rod is forged with Master Hilario using the previous level's ore and wood (the first one, with Weaverite and Loom Tree). Equip it in the bag and use its slot on the bar.
+14640	▦ Shortcuts › What do I do now? › Woven Lands tells you which tool is next and takes you to the vein, tree or pond you can already use.
+14641	Brígida, miner
+14642	Woven Lands: the four bosses
+14643	Defeat them in order; each drops what the next tier's forge needs. The arrow leads to the next one you haven't defeated.
+14644	Gear 2
+14645	Flushed cheeks and a wisp of steam. +6% attack, +6% speed and +4% HP. Gear 2: pale red skin, steam rising from the whole body and an afterimage when running, +45% attack (the strongest, just above the fusions), +25% speed, +6% HP and +4% defence. With melee weapons, your arm stretches with the weapon and hits at range. Level 600.
+14646	Defeat the Runaway Spinning Wheel (Woven Lands) and Shanks in Foosha Village (still closed: the Devil Fruit is needed). Then Shanks performs the ritual: 
+14647	Boiling Fist
+14648	Five lightning-fast punches ahead: {m}% each.
+14649	Steam Step
+14650	You vanish into steam and pass through enemies: {m}% damage.
+14651	Rain of Fists
+14652	Ten hits around you in one second: {m}% each.
+14653	Boiling Burst
+14654	The steam bursts: {m}% damage around you and enemies are stunned for 1 s.
+14655	Racing blood
+14656	Off-beat strike
+14657	Against the strongest
+14658	+45% attack and +25% speed
+14659	Defeat Shanks (level 600)
+14660	Shanks
+14661	Foosha Village (Dawn), by talking to him at level 600
+14662	Pressure!
+14663	Show him you control your blood.
+14664	Shanks: "Not yet. Come back when you are ready."
+14665	You are ready!
+14666	Talk to Shanks for the Gear 2 ritual.
+14667	Gear 2 · am I ready?
+14668	You already control it. Don't let the steam cloud your sight.
+14669	Your blood can't take that pace yet. Come back at level 
+14670	Your thread hasn't spun that fast yet. They say there is a spinning wheel in the Woven Lands that never stops: defeat the Runaway Spinning Wheel and come back.
+14671	I can feel it: your blood is already boiling. But boiling is not enough, you have to control it. Show me.
+14672	Duel with Shanks (level 600)
+14673	Gear 2 (transformation, level 600)
+14674	Half: flushed cheeks and a wisp of steam. Gear 2: pale red skin, steam rising from the whole body and an afterimage when running. The strongest form for now, just above the fusions: +45% attack and +25% speed. With a sword, daggers or scythe your arm stretches with the weapon and hits at range.
+14675	How to get it: level 600, defeat the Runaway Spinning Wheel (Woven Lands) and defeat Shanks in Foosha Village: he tells you if you are ready and then performs the ritual (3 Spinning Wheel Gears and 200,000 gold).
+14676	🔒 It can't be obtained yet: Foosha Village stays closed until the Devil Fruit exists.
+14677	Skills: Boiling Fist, Steam Step, Rain of Fists and Boiling Burst.
+14678	A purple fruit with swirls. Dropped by the Mute Spinner (level 600, Woven Lands): 5%, guaranteed by the 20th try. It opens the Foosha, Shells Town and Little Garden landings for good. If you eat it, your body turns to rubber (Magnifier › Crossover progression).
+14679	You can now land at Foosha and Shells Town!
+14680	You carry the Devil Fruit: bring your boat to the Foosha or Shells Town pier to land.
+14681	A Devil Fruit is required to land at Foosha, Shells Town or Little Garden. The Mute Spinner (level 600, Woven Lands) drops it: 5%, guaranteed by the 20th try.
+14682	Windmills, the Partys Bar and Shanks's crew
+14683	Land at Foosha
+14684	Return to your boat
+14685	Defeat the Runaway Spinning Wheel (Woven Lands), get the Devil Fruit (Mute Spinner, 5% with pity), land at Foosha and defeat Shanks. Then Shanks performs the ritual: 
+14686	🍇 To reach Foosha you need the Devil Fruit: the Mute Spinner (level 600, Woven Lands) drops it, 5% and guaranteed by the 20th try. Then sail with Marina (Coral Port) and approach the Foosha pier.
+14687	Devil Fruit
+14688	With the fruit: sail from Coral Port (Captain Marina, level 500) and bring the boat to the Foosha, Shells Town or Little Garden landing.
+14689	Dropped by the Mute Spinner (5%, guaranteed at 20) · Woven Lands
+14690	Rubber
+14691	Rubber Devil Fruit
+14692	Clear Fruit
+14693	An aqua-green pear you can barely see. It sometimes appears near you on any Dawn island, with a warning. If you eat it: invisibility for a few seconds (enemies cannot see you). You cannot have two fruits.
+14694	Rubber: Pistol
+14695	You stretch your arm and hit far away (up to 10 tiles): {m}% damage.
+14696	Rubber: Gatling
+14697	A storm of fourteen stretched punches ahead: {m}% each.
+14698	Rubber: Axe
+14699	You raise your leg up to the sky and drop it: {m}% area damage and 1 s stun.
+14700	Rubber: Bazooka
+14701	You push with both palms stretched: {m}% damage and knock enemies far back.
+14702	Rubber: Balloon
+14703	You inflate like a balloon for 4 s: you take 65% less damage and push nearby enemies away ({m}%).
+14704	Transparency
+14705	You turn invisible for 6 s: enemies cannot see you and your first hit deals {m}% more.
+14706	Fruit: 
+14707	Your fruit's techniques. Their rank rises with your level. Put them in a slot.
+14708	Passive: your melee attacks stretch your arm with the weapon and hit at range. You cannot swim.
+14709	You cannot swim.
+14710	Enemies cannot see you for 6 s
+14711	You already have a fruit

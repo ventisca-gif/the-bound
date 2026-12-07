@@ -1,0 +1,136 @@
+17629	Titan hammer
+17630	Titan barrage
+17631	Titan charge
+17632	Titanic Awakening · mastery 
+17633	You won the clash
+17634	You lost the clash
+17635	Clash canceled: missing opponent result.
+17636	Push!
+17637	Conqueror Clash
+17638	Cast Conqueror’s Aura near Shanks as he prepares his, or near another player with PvP enabled on both sides. The overlap window is 1.4 seconds.
+17639	Tap Push for three seconds. Whoever lands more taps wins. Ties deal no damage. Works in online rooms and over local WiFi.
+17640	Adrenaline
+17641	Adrenaline!
+17642	+20% speed and +15% attack · 5 s · 30 s cooldown
+17643	Clean scratches, bruises and lip (cosmetic)
+17644	Battle marks and adrenaline
+17645	Hits leaving you below 75% HP have a 60% chance to leave marks if none are present. Existing torn garments are preserved. Below 75% HP scratches appear; below 50%, purple bruises; below 25%, a small blood mark on the lip; below 10%, stronger marks. They stay even if you heal, drink potions or die; only Iris in Albor removes them. These marks are cosmetic only.
+17646	Iris in Albor cleans even light marks for 100 gold, alongside her usual injury and illness treatment. Marks stay clear until damage is taken again. Torn clothes still recover with HP, as before.
+17647	Adrenaline: survive a hit at 15% HP or less for a 30% chance of +20% speed and +15% attack for 5 seconds. A 30-second cooldown starts on activation. It does not resurrect or trigger on dodged or fully absorbed hits.
+17648	Quick, to the infirmary. The fever has lasted too long.
+17649	A dream can survive the winter.
+17650	The castle is north. I’ll keep the route open.
+17651	I’m a doctor. Let me examine Nami.
+17652	Drum Castle
+17653	Land on Drum Island
+17654	Find Dalton. Nami needs a doctor.
+17655	Drum · level 650
+17656	You need level 650.
+17657	Nami has a burning fever. Dalton points to the castle: Dr. Kureha lives at the summit. Luffy carries Nami while Sanji breaks a trail through the snow.
+17658	Kureha: Rest will bring Nami’s fever down. Hiriluk taught Chopper that medicine can also restore hope. King Wapol is coming to reclaim the castle.
+17659	Hiriluk’s pink snow
+17660	Nami can return to the Merry. Kureha lights the snow with Hiriluk’s dream and Luffy asks Chopper to be the crew’s doctor. Talk to Chopper at the castle to bring him along.
+17661	Follow the trail to 
+17662	Come to Drum with your crew at level 650.
+17663	Drum armor
+17664	Leave expedition
+17665	Replay the Drum arc
+17666	Begin the Drum arc
+17667	Recruit Chopper
+17668	Doctor aboard. Pick him in Crew to bring him ashore.
+17669	Luffy’s wardrobe · usual clothes
+17670	Luffy’s wardrobe · Drum coat
+17671	Doctor
+17672	Gomu Gomu no Stamp
+17673	Gomu Gomu no Rocket
+17674	Dalton’s Guard
+17675	Drum Bastion
+17676	Collected
+17677	Guaranteed in 
+17678	17% per piece. Find the pieces under Inventory → Gear.
+17679	Hood
+17680	Trousers
+17681	Winter armour for every class. Dropped by 
+17682	Lapahn Hood
+17683	Chess Hood
+17684	Kuromarimo Coat
+17685	Dalton Uniform
+17686	Wapol Mantle
+17687	Grand Line · Land at level 650 and talk to Dalton. Talk to him again to replay. Crew power only grows on the first clear.
+17688	Dalton’s Guard (650): Chessmarimo. Drum Bastion (700): Wapol. Check Inventory → Gear after looting pieces or ask Dalton about your collection.
+17689	After Nami recovers, talk to Chopper in the castle to recruit him. Select him in Crew to go ashore.
+17690	After defeating Wapol, talk to Luffy aboard the Going Merry and ask him for Luffy’s Drum Coat. It goes straight to Wardrobe → Torso.
+17691	When the volcano wakes, our duel will sound again. Look for Brogy in the jungle.
+17692	Talk to Dorry near the landing.
+17693	Land at Little Garden
+17694	Landing locked
+17695	Landing · Little Garden
+17696	Elbaf’s Duel
+17697	Dorry: The volcano gives the signal. We have fought for a hundred years. Luffy, watch how an Elbaf warrior fights.
+17698	Brogy: Gabababa! If you want to understand our duel, cross the valley and prove your strength. It will be a friendly bout.
+17699	The sabotaged barrel
+17700	Mr. 5 planted a bomb in Dorry’s drink. While Luffy tries to stop the duel, Mr. 3 and Miss Goldenweek prepare a wax trap.
+17701	Usopp: Nami, Zoro and Vivi are trapped! Karoo, bring the rope. If the wax hardens, we’ll melt it with fire.
+17702	Leaving Little Garden
+17703	Sanji returns with an Eternal Pose after fooling Mr. 0 over the snail. Dorry and Brogy clear the way with a combined strike, and Usopp promises to see them again.
+17704	Your crew grows stronger.
+17705	Rematch completed.
+17706	Follow the arrow to 
+17707	Return with your crew at level 
+17708	Replay Little Garden
+17709	Begin Little Garden
+17710	Requires completing Little Garden. Any class can equip it.
+17711	Complete Little Garden first.
+17712	In the Dawn Sea, land with a Devil Fruit and talk to Dorry. The expedition opens at level 
+17713	Replay the arc for weapons, outfits and the Wax-Wax Fruit. Crew power increases on the first completion only.
+17714	Keeper of the Threshold
+17715	Light the three flames to return. If you want to explore, I can take you to the Beyond.
+17716	Keeper of the Vigil
+17717	Your halo reflects the thread linking you to the Bond. When you wish to return, I will guide you.
+17718	The Beyond
+17719	Dawn Causeway
+17720	Travel to the Beyond
+17721	Return to the Spirit World
+17722	In the Spirit World, the Veil, a yellow arrow points to the nearest unlit flame. It disappears after lighting all three. Use the plaza portal to return to life.
+17723	Speak to Lumina in the plaza to travel to the Beyond. Follow the Dawn Causeway above the clouds to Narel at the Vigil Sanctuary. He returns you to the plaza without resetting the flames.
+17724	Luffy’s Drum Coat
+17725	Gift from Luffy on the Going Merry after defeating Wapol
+17726	Back from the castle
+17727	On the way down I thought I’d miss the snow. Now I miss the soup.
+17728	Thanks for carrying me up there, Luffy. Next time, let Sanji carry the supplies.
+17729	The route through the snow
+17730	I drew Dalton’s trail here. See the mark that says “pier”?
+17731	I see it. In my defense, the other mark looked like a pier too.
+17732	Deck watch
+17733	I’ll watch the bow. That wind is bringing snow again.
+17734	Take this cup before you go. It’s broth. Call it tea and you give it back.
+17735	The Merry’s soup
+17736	The pot is in the galley. Can you take Nami a bowl?
+17737	A high-risk mission! The captain is already on his third attempt to intercept it.
+17738	The ship’s medicine kit
+17739	I made a clasp for your medicine kit. The bandages won’t fly out if the Merry tilts.
+17740	Thanks! I saved you extra bandages. I saw where you left the slingshot stones.
+17741	The new doctor
+17742	Can I keep my medicine kit near the dining room? I’ll be able to look after everyone there.
+17743	Yes! And when you’re done, come have dinner with us. We saved you a seat.
+17744	Listen to 
+17745	Ask for the Drum coat
+17746	Here you go. You’ll find it under Wardrobe, in Torso. You’ll need it the next time it snows!
+17747	First desert duel
+17748	Explosive baseballs
+17749	Underground strikes
+17750	Ballet kick
+17751	Crown of spikes
+17752	Crossed steel blades
+17753	Water rematch
+17754	Hook, sand and poison
+17755	The war began with a lie. If we reach Alubarna in time, I can still stop it.
+17756	The kingdom is its people. If the palace must fall to save them, let it fall.
+17757	The Sandora crossing is still open. The guards are watching the north road.
+17758	I’ll watch the tower from above. If you see a signal in the sky, leave the square.
+17759	Someone is posing as royal soldiers. My men are watching the gate, not looking for a fight.
+17760	Vivi, listen. Many of us crossed the desert because we thought nobody would help us.
+17761	Crocodile is wrong about what’s in that tomb. I’m looking for something else.
+17762	If you see my brother, tell him to save some water for the road.
+17763	Yuba’s water is still here. Sometimes you just need to dig a little deeper.
+17764	Alabasta · Nanohana

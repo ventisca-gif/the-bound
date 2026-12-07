@@ -1,0 +1,155 @@
+10931	Too early!
+10932	Too late!
+10933	To the sea!
+10934	⚔ casts the net; when it glows, ⚔ to haul.
+10935	The net sank
+10936	 fish
+10937	The ship rocks and the wind swings the hook. Judge it well before dropping.
+10938	You run the crane: the joystick moves the hook (you stay in the cab). Press ⚔ over a container on the dock to hook it and ⚔ over a free slot on the ship to drop it. The hook swings in the wind and the ship rocks: drop outside the slot and the container falls into the water.
+10939	Put the hook over a container
+10940	Splash!
+10941	Load the ship!
+10942	Joystick = hook. ⚔ hooks and drops. Mind the wind.
+10943	lost
+10944	 containers loaded
+10945	Thirty-five metres of rock and below, the sea coming and going. You jump when the wave comes in.
+10946	Climb the cliff: press ⚔ when the ring closes on the next hold (miss and you slip). At the top watch the water: jump with ⚔ when the wave is high. In the air each ⚔ is a spin, but stop spinning before you hit the water or it's a belly flop. 3 dives.
+10947	You slip!
+10948	Climb!
+10949	⚔ when the ring closes on the hold.
+10950	hold
+10951	Jump with ⚔ when the wave is high
+10952	Shallow! 
+10953	Belly flop! 
+10954	 judges' points
+10955	WAVE
+10956	No hands, no feet: the rubber ball is struck with the hip. And if it goes through the stone ring, the game is over.
+10957	Ballcourt: you defend the bottom half. The ball bounces; when it is low (it and its shadow almost together) and near you, press ⚔ to hit it with your hip. Hit it right at the centre of the court and it flies to the stone ring: 2 points! You lose the point if it stops on your side or goes out the back. First to 5 wins.
+10958	Ballgame!
+10959	⚔ with the hip when the ball is low. Centre = ring.
+10960	Through the ring! +2
+10961	Rivals
+10962	You won the ballgame!
+10963	Four flyers, thirteen turns each: fifty-two, like the years of the cycle. Spin with the rope, not against it.
+10964	You climb the pole and drop head first tied to the rope. While you spin down, draw circles with the joystick at the same pace as the golden dot circling you. The better you follow the spin, the more harmony and pay.
+10965	Fly!
+10966	Draw circles with the joystick following the golden dot.
+10967	Climbing…
+10968	turn
+10969	Average harmony 
+10970	A timely serenade fixes any quarrel. Just make sure it's the right balcony, compadre.
+10971	You are told which balcony the serenade is for (by the colour of its flowerpots). Stand below it and press ⚔ to start. While you play, press ⚔ each time «AJÚA!» appears (pressing without it is off-key). When you finish they lean out and throw coins: walk over them before they are lost. Wrong balcony and they throw water at you.
+10972	blue
+10973	red
+10974	yellow
+10975	green
+10976	Stand below a balcony
+10977	Not here!
+10978	Off-key!
+10979	Serenade
+10980	To the balcony with 
+10981	 flowerpots
+10982	Bravo!
+10983	Another serenade
+10984	pots
+10985	 serenades
+10986	Silver is worked hot. If it cools, back to the forge; hammer too much and there's no going back.
+10987	The silver bar has 7 columns. Stand in front of a column on the anvil and press ⚔ to hammer it (one level down) until it matches the jewel's outline. You can only hammer it hot: when it turns grey, go to the forge and stand next to it to reheat. Hammer too much and the piece has a flaw. 3 jewels.
+10988	Stand in front of the anvil
+10989	It's cold! To the forge
+10990	Too much!
+10991	Flawed jewel
+10992	Perfect jewel!
+10993	 perfect jewels out of 
+10994	To the anvil!
+10995	⚔ hammers the column in front of you; reheat at the forge.
+10996	Jewel
+10997	 jewels finished
+10998	FORGE
+10999	Strength, balance, courage and good sense. Climb, raise your hand at the very top and come down without the tower shaking.
+11000	You are the one who climbs to the very top of the human tower. The tower leans by itself: tilt the joystick ◀▶ the other way to balance it. Press ⚔ to climb a level, but only when the tower is almost straight (otherwise it shakes more). At the top raise your hand with ⚔ and you climb down by yourself. Lean too far and the tower collapses. 2 castells.
+11001	Shaking!
+11002	Aleta!
+11003	Base, trunk and up!
+11004	Balance with ◀▶; ⚔ climbs when it is straight.
+11005	The tower collapses!
+11006	Castell
+11007	lean
+11008	Castell completed!
+11009	Paella is made in order and over a lively fire. And you don't stir it like a risotto: only what sticks.
+11010	First the ingredients in order (shown at the top): grab them from their table with ⚔ and pour them into the pan with ⚔ from its edge. Then comes cooking: dark spots appear on the edge where the rice sticks; run to them and press ⚔ to loosen them before they burn.
+11011	Chicken and rabbit
+11012	Green beans
+11013	Saffron
+11014	Grab an ingredient
+11015	Not that one yet!
+11016	Lively fire!
+11017	Loosen the dark spots on the edge with ⚔.
+11018	Paella for the whole neighbourhood!
+11019	Ingredients in order: grab (⚔) and pour (⚔).
+11020	carrying 
+11021	Burnt!
+11022	burnt
+11023	Paella at 
+11024	 · perfect socarrat!
+11025	Pole to the olive tree, nets below and off to the mill before it gets late.
+11026	Press ⚔ next to an olive tree to beat it: olives fall around it. Those on the net you collect by standing on the net and pressing ⚔; those on the ground, by walking over them. A full basket slows you: take it to the mill (⚔) and come back. Each tree takes 3 beatings.
+11027	The basket is empty
+11028	This tree is already harvested
+11029	Beat the trees!
+11030	⚔ the tree, collect nets and ground, then to the mill.
+11031	mill
+11032	 kilos to the mill
+11033	MILL
+11034	A thousand lanterns on the fair street and some always go out. Watch out for the horse carriages!
+11035	The lanterns on the Fair street keep going out. Stand under one that's out and press ⚔ with the pole to light it. Horse carriages go along the street: if one hits you, you fall and lose time. The more lanterns you keep lit, the better the pay.
+11036	Keep the Fair lit!
+11037	⚔ under an unlit lantern. Dodge the horse carriages.
+11038	Ouch!
+11039	Fair lit at 
+11040	The sheep run from you and the dog. Use it: circle around them and push them to the pen.
+11041	The sheep move away when you or your dog get close. Circle behind them and push them into the stone pen (the rectangle with the open gate). Those that get in stay inside. Pen as many as you can in 90 seconds.
+11042	Hey, hey!
+11043	To the pen!
+11044	Push the sheep with your dog into the pen. ⚔ shouts and startles them a bit.
+11045	 sheep in the pen
+11046	Spain jobs (5.28)
+11047	Mexico jobs (5.28)
+11048	Trujillo jobs (5.28)
+11049	Lima jobs (5.28)
+11050	Everything is played on the map with the joystick and ⚔, no windows. Talk to the person in charge or tap the stall sign. Each job shows on the map (Jobs) and gives gold, job experience (×3) and small perks: +0.1% damage, +0.2% defense, HP, crit, dodge or speed depending on level.
+11051	🌉 Bridge of Sighs (next to the Barranco murals): cross it without stopping within 6 seconds and make a wish (once a day).
+11052	+6% defense. House guardian since Aztec times.
+11053	+6% movement speed.
+11054	Heals you 1% HP every 5 seconds (it regenerates, like itself).
+11055	+6% max HP. Its wool keeps you warm in the puna.
+11056	+4% crit chance.
+11057	+10% job experience.
+11058	+8% gold from enemies.
+11059	+3% crit and +3% speed.
+11060	+4% defense and +3% HP.
+11061	+6% experience.
+11062	Cusco llama
+11063	«Toro Bravo» supercar
+11064	«Toro Bravo» dealership
+11065	The fastest and most expensive car in Spain. Our own design, a bull's engine. Want it?
+11066	«Toro Bravo» dealership (supercar)
+11067	Buy the supercar
+11068	Cusco chullo
+11069	Alpaca chullo (earth tones)
+11070	Cusco montera
+11071	Maroon Andean poncho
+11072	Red Chinchero poncho
+11073	Woven lliclla
+11074	Colourful pollera skirt
+11075	Turquoise pollera skirt
+11076	Embroidered vest
+11077	Cusco
+11078	Andean clothes from Cusco. Appearance only.
+11079	Cusco Main Square
+11080	Huacaypata, the heart of the Tawantinsuyu
+11081	Hatun Rumiyoc Street
+11082	The twelve-angled stone
+11083	San Blas quarter
+11084	Steep streets and artisans
+11085	The Temple of the Sun under the Santo Domingo convent

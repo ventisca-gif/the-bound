@@ -1,0 +1,176 @@
+3343	Return to Oracle Ysolde in the Arxar Citadel.
+3344	The last step: an offering of 5 diamonds and 4 ancient relics.
+3345	When you're ready, come back and we'll perform the ritual.
+3346	5 diamonds and 4 ancient relics.
+3347	Let your true form awaken!
+3348	<div class="ending"><h1>Ascension!</h1><p>You awakened as <b style="color:{0}">{1}</b>.</p><p>{2}</p><p class="hint">Also: +{3}% attack, +{4}% health and +{5}% defense. Your look changes forever and other players see it.</p><div class="row"><button class="btn gold" id="mclose">Glory!</button></div></div>
+3349	You can only carry {0} board jobs at a time
+3350	You already have a job like that in progress
+3351	"></canvas><small>Attack animation</small></div>
+3352	You're carrying 
+3353	 in your arms ♥
+3354	<button class="btn sm gold" id="cbKiss">Kiss ♥</button><button class="btn sm" id="cbDown">Go down</button>
+3355	Put them down
+3356	Carry in your arms
+3357	Your hands are full ♥
+3358	{0} is down. Tap them to help them up or they'll go home to rest
+3359	{0} went home to rest (5 min)
+3360	You helped {0} get up!
+3361	(levels up with you and can't fall in combat)
+3362	Health: <b>{0} / {1}</b>{2}
+3363	 · <span class="warnt">Resting ({0} min)</span>
+3364	Resting
+3365	 stays home waiting for you
+3366	 comes with you
+3367	Play with 
+3368	<h2>{0}</h2><p class="hint">It stayed home with your family. What do you want to do?</p><div class="row wrap"><button class="btn gold" id="hpPlay">Play</button><button class="btn" id="hpTake">Take it on an adventure</button><button class="btn" id="hpNo">Nothing</button></div>
+3369	 is happy!
+3370	<button class="btn sm" id="petHomeB">Leave {0} at home</button><small class="hint">At home it plays with your kids and you can play with it.</small>
+3371	<small class="hint">{0} is at your house. Go see it to play or take it with you.</small>
+3372	CHAPTER 1
+3373	Created by Ventisca
+3374	Wooden floor
+3375	Dark floorboards
+3376	Stone floor
+3377	Tiles
+3378	Red carpet
+3379	Blue carpet
+3380	Gravel path
+3381	Wooden wall
+3382	Wooden window
+3383	Stone wall
+3384	Brick wall
+3385	Ebony wall
+3386	Glass wall
+3387	Wooden door
+3388	Stone door
+3389	Wooden fence
+3390	Low stone wall
+3391	Table
+3392	Chair
+3393	Toy box
+3394	Desk (decorate)
+3395	Workbench
+3396	Torch
+3397	Farmland
+3398	Stairs
+3399	Hedge
+3400	Floors
+3401	Walls & doors
+3402	Furniture
+3403	Decoration
+3404	You need a pickaxe of level 
+3405	You need an axe of level 
+3406	 or better
+3407	You have none left: 
+3408	. Craft them at a workbench.
+3409	You have reached the limit of 1500 blocks in the world
+3410	Another player built this: you can't break it
+3411	This can't be removed
+3412	Removed. If you do not build on it, it will grow back in time.
+3413	Removed for good
+3414	You're missing materials
+3415	<h2>{0} Workbench</h2><p class="hint">Craft blocks and furniture. Then tap the <b>hammer</b> near a town or in your house and drag them with your finger to place them. You have {1} logs · {2} stone · {3} gold.</p>⏎    <div class="chips">{4}</div>⏎    <div class="slist">{5}</div>⏎    <div class="row"><button class="btn" id="mclose">Close</button></div>
+3416	<div class="srow"><span class="ic">{0}</span><div class="sn"><b>{1}</b><small>{2} · {3} {4}+ to remove it · you have {5}</small></div><button class="btn sm" data-wb="{6}" data-n="1" {7}>×1</button><button class="btn sm" data-wb="{8}" data-n="10" {9}>×10</button></div>
+3417	Build
+3418	Get closer to build there
+3419	This belongs to another player
+3420	Build mode: drag with your finger to place or move
+3421	<button class="bbm {0}" data-bm="move">{1}<span>Move</span></button><button class="bbm {2}" data-bm="remove">{3}<span>Remove</span></button><div class="bbits">{4}</div><button class="bbm" data-bm="close">✕</button>
+3422	<small>Craft blocks at a workbench</small>
+3423	Wall
+3424	Window
+3425	Door
+3426	Fence
+3427	Counter
+3428	Pot
+3429	Cupboard
+3430	Desk
+3431	Barrels
+3432	The decorating desk is on the ground floor
+3433	Eternal Ice
+3434	Moon Snow
+3435	Lunar Spore
+3436	Glowing Mycelium
+3437	Ancient Amber
+3438	Eternal Bandage
+3439	Crown of Winter
+3440	Mycelium Heart
+3441	Amber Beetle
+3442	Cursed Snowman
+3443	Black Frost Snowman
+3444	Glacial Wolf
+3445	Frost Spirit
+3446	Ice Bat
+3447	Spore Slime
+3448	Spore Bat
+3449	Wandering Fungoid
+3450	Amber Mummy
+3451	Sand Wraith
+3452	King of Eternal Winter
+3453	Primordial Mycelium
+3454	Amber Guardian
+3455	Frozen Grotto
+3456	Beneath the Peaks, winter never ended. The snowmen move on their own…
+3457	Fungal Cavern
+3458	Mushrooms that glow like moons. They say the whole forest thinks with a single mind.
+3459	Amber Crypt
+3460	A crypt sealed in amber. Whatever was trapped inside is still awake.
+3461	snowmen
+3462	Eternal Ice wall
+3463	Amber wall
+3464	Ice floor
+3465	Amber floor
+3466	Spore lamp
+3467	Snowman (decoration)
+3468	Journeyman
+3469	Master
+3470	Grandmaster
+3471	Willow the Woodcutter
+3472	Woodcutting Master
+3473	You don't cut a tree: you convince it.
+3474	I've felled trees in all five realms. If you're patient, I'll teach you to listen to the wood.
+3475	Brok Deeppick
+3476	Mining Master
+3477	Rock speaks, but very slowly.
+3478	Under Arxar there are veins nobody has touched. It takes muscle… and technique.
+3479	Nerina Hook
+3480	Fishing Master
+3481	The sea gives nothing away. But it lends a lot.
+3482	El mar no regala nada. Pero presta mucho.
+3483	Once I caught a boot with a foot still in it. Don't ask.
+3484	Theodore Seed
+3485	Farming Master
+3486	The earth gives back what you give it. With interest.
+3487	Plant even if you won't see the harvest. Someone will.
+3488	+{0} job levels (max {1}) · +{2}% job experience · {3}% chance of a double harvest
+3489	<h2>{0} {1} Mastery</h2>⏎    <p class="hint">Current rank: <b>{2}</b> · {3} level {4}/{5}</p>⏎    {6}⏎    {7}⏎    <div class="row"><button class="btn" id="mclose">Close</button></div>
+3490	<p class="hint">Right now: {0}</p>
+3491	<div class="srow"><div class="sn"><b>Next rank: {0}</b><small>{1}</small><small>Requirements: {2} level {3} · {4} gold{5}</small></div><button class="btn gold sm" id="mUp" {6}>Train</button></div>
+3492	<p class="hint">You're already a Grandmaster. There's nothing left to teach you.</p>
+3493	New rank in 
+3494	Mastery training
+3495	Mastery! +1
+3496	Their usual clothes
+3497	Elegant in black
+3498	Wedding outfit
+3499	Royal gala
+3500	Beach day
+3501	Winter coat
+3502	Adventure gear
+3503	Pajamas
+3504	Witch costume
+3505	First you need a partner
+3506	<h2>{0} {1}'s wardrobe</h2><p class="hint">Choose what {2} wears. It changes right away, also while you walk together.</p>⏎    <div class="ptw">{3}</div>⏎    <div class="row"><button class="btn" id="mclose">Close</button></div>
+3507	 changed into: 
+3508	Change clothes (wardrobe)
+3509	Your partner's wardrobe
+3510	The Canvas
+3511	Before the first dawn there was nothing: only a black Canvas, endless and silent. The Ancient Weavers came from nowhere and began to color it square by square, sixteen by sixteen. That's why, if you look at the world very closely, you'll see it's all made of little squares. It isn't a flaw: it's their signature.
+3512	The Bond
+3513	The Weavers strung a thread of light between every life and the world. They called it the Bond. Broken threads reach the Veil, where they can be tied again. A hero’s thread has another end beyond the glass. Someone holds it there, and that is why a hero can return after falling.
+3514	Nihil convinced Aurel that being seen meant being in someone else’s hands. Aurel cut his thread to reclaim what he thought he had lost. He became the Unbound, a wound in the Canvas that erases what it touches. The Weavers imprisoned him in the Abyss with a Seal of seven shards.
+3515	The seven guardians
+3516	The fragments of the Seal scattered across the world and each one found a guardian: the Slime King, the Elder Ent, Gruk, Morgana, the dead king of Vael, the Frost Golem and Ignaroth. None of them asked for it. The Seal's power twisted them little by little, and that's why you had to face them.
+3517	Vael and Nerea
+3518	The king of Vael tried to make himself immortal with his shard of the Seal. He stays awake even in death. His brother, the king of Nerea, hid another shard in the sea. Its power turned him into the Kraken and sank his kingdom. The shard passed on, but the curse stayed with the king.

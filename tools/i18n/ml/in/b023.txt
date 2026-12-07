@@ -1,0 +1,239 @@
+4150	Tailwind: +25% critical damage and +8% crit.
+4151	Twilight Shade
+4152	Twilight Edge: +25% damage against enemies below half health and +8% dodge.
+4153	Celestial Choir Minstrel
+4154	Choir: in combat you heal 1% of your health per second.
+4155	Legion: your summons deal 30% more damage and you gain +10% attack.
+4156	Celestial Leviathan
+4157	High Tide: +15% attack and speed while above 70% health.
+4158	Defeat 25 Winged Sentinels
+4159	Defeat your own shadow
+4160	Discover 6 runes
+4161	Defeat 20 Hollow Weavers
+4162	Shoot down 25 Storm Hawks
+4163	Eliminate 20 Woven Shadows
+4164	Fish 20 times (the rhythm of water)
+4165	Calm 25 Cherubs
+4166	Defeat 20 Loom Golems
+4167	Dissolve 25 Living Clouds
+4168	Master Ariel
+4169	Master Runan
+4170	Master Zephyra
+4171	Master Dusk
+4172	Master Coral
+4173	Master Anima
+4174	Master Tide
+4175	Master of 
+4176	Your class can go further. If you dare.
+4177	First trial: prove your mastery in Celestia.
+4178	Second trial: a guardian of the sky must fall before you.
+4179	Final trial: your own shadow. It has your same weapons.
+4180	Your thread is strong, but it hasn't awakened yet.
+4181	Good. Now something harder.
+4182	This is the trial nobody passes on the first try.
+4183	You have awakened. You are 
+4184	Lo has hecho bien.
+4185	Well done.
+4186	Your Shadow
+4187	What do you teach?
+4188	I teach those of the class 
+4189	. Their evolution: 
+4190	Face my shadow
+4191	Shadow of 
+4192	Your own shadow
+4193	Use the perfect block: it learns just like bosses
+4194	My evolution
+4195	EVOLUTION!
+4196	2 new skills and a passive
+4197	Dawn Judgment
+4198	A pillar of light falls from the sky: {m}% area damage.
+4199	Seraphic Aegis
+4200	A shield of light that absorbs {p}% of your health.
+4201	Rune Rain
+4202	Three giant runes fall in an area: {m}% each.
+4203	Arcane Vortex
+4204	A vortex that pulls and damages ({m}% per hit).
+4205	Zephyr Arrow
+4206	A wind arrow that pierces everything: {m}%.
+4207	Feather Storm
+4208	Four bursts of sharp feathers: {m}% each.
+4209	Twilight Cut
+4210	Seven lightning-fast cuts ({m}% each).
+4211	Shadow Step
+4212	You pass through the enemy like a shadow: {m}%.
+4213	Celestial Hymn
+4214	A hymn that heals {p}% of your health.
+4215	Thunder Chord
+4216	A musical wave that explodes: {m}%.
+4217	Legion of Souls
+4218	You summon guardian souls that fight with you.
+4219	You spin the scythe 5 times: {m}% per hit.
+4220	Celestial Deluge
+4221	A wave falls from the sky: {m}% area damage.
+4222	Abyssal Whirlpool
+4223	A whirlpool that drags enemies.
+4224	Requires evolving your class (level 240, Isle of the Loom)
+4225	Chests and temples of 
+4226	Celestia crystals (level 4 pickaxe)
+4227	Celestia crystals and temples
+4228	Removing rocks with the hammer / mining
+4229	Madame Confetti's contests
+4230	Rare loot from bosses and ghosts (level 120+)
+4231	A cursed blade with jaws of light: every hit gives life back to its wielder.
+4232	Eclipse Sword
+4233	Forged from the shadow of the Lord of the Eclipse. Its slash leaves a black sun.
+4234	Winged Bulwark Ring
+4235	Celestial Oath Pendant
+4236	Firmament Ring
+4237	Wandering Star Pendant
+4238	True Eye Ring
+4239	High Wind Pendant
+4240	Clouded Edge Ring
+4241	Winged Shadow Pendant
+4242	High Choir Ring
+4243	Last Note Pendant
+4244	Celestial Souls Ring
+4245	Winged Pact Pendant
+4246	Cloud Foam Ring
+4247	High Tide Pendant
+4248	Sky Isles bosses
+4249	Night Herald Warpaint
+4250	Living Loom (Sky Isles)
+4251	Night Herald Greaves
+4252	Typhoon (Sky Isles)
+4253	Night Herald Boots
+4254	Aurion (Sky Isles)
+4255	Night Herald Cloak
+4256	Seraviel (Sky Isles)
+4257	Airship (to the sky)
+4258	Guild
+4259	Hair Salon
+4260	Houses & land for sale
+4261	Veil Altar (Spirit World)
+4262	Portal
+4263	Gate of Nerea
+4264	Exit to the seabed
+4265	Veil Altar
+4266	Airship port
+4267	Galleon port
+4268	Lands of the Bound
+4269	Seabed
+4270	Dive from a diving spot (Isla Brasa) with the instructor.
+4271	On the seabed, enter through the Gate of Nerea.
+4272	Galleon from Puerto Coral (Captain Marina), level 160.
+4273	Sky Isles · Celestia
+4274	Airship: talk to the engineer in Puerto Coral (level 200).
+4275	The Veil (Spirit World)
+4276	Veil Altar west of Albor, or when you fall in battle.
+4277	secondary maps
+4278	main maps
+4279	Main maps
+4280	Secondary maps
+4281	Tap a map icon to see what it is. Tap a category to show only that one.
+4282	Players
+4283	How to get there: 
+4284	Nothing to mark here.
+4285	Emerald Lady Gown
+4286	Tailor (Sahrim and Puerto Coral)
+4287	Emerald Lady Copper Boots
+4288	Dusk Dancer Scales
+4289	Dusk Dancer Greaves
+4290	White Sky King Marks
+4291	White Sky King Greaves
+4292	White Sky King Boots
+4293	Dusk Dancer Boots
+4294	White Sky King Cloak
+4295	HD graphics: fine detail on clothes and armor (turn off if slow)
+4296	Your partner serves you even with an unpaid fine. ♥
+4297	The downloaded version {0} failed to start: using the installed version.
+4298	Automatic updates work in the Android app.
+4299	Version info not found on GitHub.
+4300	The download arrived damaged. Try again.
+4301	Could not connect. Check your internet.
+4302	Available
+4303	installed
+4304	What's New
+4305	Update to
+4306	New version
+4307	This version needs the new APK (the Android part changed). Download it in your browser and install it over the old one: your save is kept because it uses the same signature.
+4308	Copy link
+4309	Link copied.
+4310	Long-press the link to copy it.
+4311	You have
+4312	Download
+4313	Your game is saved before restarting.
+4314	Update now
+4315	Later
+4316	Downloading…
+4317	Done! Restarting with the new version…
+4318	Retry
+4319	Checking…
+4320	New version {0} available! Tap to update.
+4321	New version {0} available: Settings › Updates
+4322	You have the latest version
+4323	Check for updates
+4324	Updates
+4325	Version
+4326	downloaded
+4327	Back to the APK version
+4328	Tap again to confirm
+4329	Athletic
+4330	Your debt with {0} is settled. Behave.
+4331	You don't have enough gold. Come back with the money.
+4332	You owe nothing there.
+4333	theft fine
+4334	clear your name
+4335	Pay
+4336	No fines
+4337	Fines and record
+4338	Any guard collects fines from any town. Once paid, the guards there stop chasing you.
+4339	Your gold
+4340	Pay all
+4341	All your fines are paid.
+4342	Ask about fines
+4343	You're clean: no fines in any town.
+4344	Pay {0} fine ({1} gold)
+4345	Any guard collects your fines: Rolf in Albor, Darius or the guards in Arxar, and those in Puerto Coral and Sahrim (red icons on the map).
+4346	Valentina's Boutique (every town)
+4347	Midnight Knit Sweater
+4348	Baggy Brown Trousers
+4349	Crimson Sneakers
+4350	Cheek Bandage
+4351	Crimson Evening Dress
+4352	Leather Jacket
+4353	Silver and Blue Outfit
+4354	Crimson and Gold Outfit
+4355	Red Markings and Gold Outfit
+4356	Boutique Designer
+4357	Welcome, darling. Fashion is armor too.
+4358	I have new pieces… they would look wonderful on you.
+4359	A good sweater keeps you warmer than a thousand fire spells.
+4360	Browse the collection
+4361	Scarfy, the Wandering Cat
+4362	+6% speed and +4% crit. Its scarf flutters as it runs.
+4363	Dawn Wardens (when you join their camp)
+4364	Dawn Warden Coat
+4365	Dawn Warden Trousers
+4366	Dawn Warden Boots
+4367	Commander of the Dawn Wardens
+4368	This camp never fully sleeps. Someone always watches the road.
+4369	My family has waited a thousand years for a mark like yours.
+4370	We were the ones who pulled you out of the river. Mira only gave you the first coat.
+4371	From the ridge I see the whole coast. If someone shouts, I get there before the echo.
+4372	The coast crabs go wild at high tide.
+4373	Bandages, herbs and patience. That saves almost everyone.
+4374	If you get hurt, don't play the hero: come see me.
+4375	I'm the fastest in the camp! I carry messages to Albor in a heartbeat.
+4376	One day I'll have real shoulder plates, not cardboard ones.
+4377	A warden doesn't fight to win. He fights so the others get home.
+4378	I count every arrow and every loaf. Nobody goes hungry here.
+4379	A new uniform? First the oath, then the size.
+4380	Tracks don't lie. The wolves have come down from the forest.
+4381	If you get lost, follow the smoke of our campfire.
+4382	Veteran and Chronicler
+4383	I've served three Valcorde commanders. She is the first to see the mark with her own eyes.
+4384	Ask me about Edrin whenever you like. It's the story I love telling most.
+4385	Lost Girl
+4386	I followed a blue butterfly… and now I can't find my way back.
+4387	The Dawn Wardens
+4388	A thousand years ago, on a stormy night, a Coral Coast fisherman named Edrin Valcorde found a boy on the beach with a mark of light on his hand. He was the first to move the last Weaver's empty thread, but the thread was not ready yet and kept slipping through his fingers. Edrin cared for him, stood with him against the first servants of the Unbound, and watched him dissolve into light at dawn. Before he left, the boy told him: "It will move again. Let someone be awake when it does." Edrin gathered those who believed him and founded the Dawn Wardens: a camp that never fully sleeps, that helps whoever gets lost on the roads and waits for the mark. A thousand years later, his descendants pulled you out of the river and carried you to Mira.

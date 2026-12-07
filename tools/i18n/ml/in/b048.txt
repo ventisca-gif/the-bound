@@ -1,0 +1,220 @@
+8548	Storm fish
+8549	Catch 5 Storm Fish (only during storms).
+8550	Warm heart
+8551	Give 10 hugs.
+8552	Romantic
+8553	Give 25 kisses.
+8554	Dancefloor king
+8555	Dance 50 times.
+8556	Hard to kill
+8557	Fall 25 times… and always get up.
+8558	Tireless hunter
+8559	Defeat 5,000 enemies.
+8560	Bossbane
+8561	Defeat 50 bosses.
+8562	Realm helper
+8563	Complete 50 quests.
+8564	Written legend
+8565	Complete 15 story quests.
+8566	Golden hands
+8567	Complete 30 work quests.
+8568	A thousand trades
+8569	Do 2,000 job actions (chop, mine, fish, harvest…).
+8570	Chained commissions
+8571	Complete all 3 job commission chains.
+8572	Card collector
+8573	Collect 40 different cards.
+8574	Card shark
+8575	Win 25 card duels.
+8576	Hawk eye
+8577	Win 10 hide-and-seek games in Higashiyama.
+8578	Photographer
+8579	Take 20 photos for the album.
+8580	Snow artist
+8581	Build 10 snowmen while it snows.
+8582	Star catcher
+8583	Catch 50 shooting stars at night in Altavela.
+8584	Best friend
+8585	Your pet comes back from exploring 20 times.
+8586	Good neighbour
+8587	Send 15 notes or gifts to other players.
+8588	Open house
+8589	Host or make 5 house visits.
+8590	Star chef
+8591	Win 5 cooking contests.
+8592	Swift rider
+8593	Win 5 mount races.
+8594	Team fishing
+8595	Win 3 team fishing contests.
+8596	Tidy bag
+8597	Sell 100 items with «Sell junk».
+8598	Realm chronicler
+8599	Earn 20 Logbook achievements.
+8600	Logbook achievement: 
+8601	Frame 
+8602	Logbook
+8603	Last window
+8604	Achievements
+8605	Cards
+8606	Album
+8607	Pet
+8608	Mailbox
+8609	Frames
+8610	Adventurer’s logbook
+8611	Next in the story
+8612	Go
+8613	Unlocks at level 
+8614	done
+8615	ready to claim!
+8616	pending
+8617	to claim
+8618	See achievements
+8619	is exploring
+8620	is back with goodies!
+8621	See
+8622	gold in the till
+8623	on sale
+8624	Collect it at your home counter.
+8625	new messages in the mailbox
+8626	to level
+8627	For fun
+8628	Game hall in every town (cards, cooking, mount race and team fishing), hide-and-seek in Higashiyama (Japan), chained commissions from Tomás, Greta and Nora, group photos and your exploring pet.
+8629	Go to the nearest hall
+8630	Game hall
+8631	Tracking: 
+8632	Night in Altavela: shooting stars are falling. Walk to the sparkles to catch them.
+8633	Storm: the rare Storm Fish may bite while fishing.
+8634	Snowing: look for sparkling snow piles and build snowmen.
+8635	Raining: fish caught now count for «Fishing in the rain».
+8636	Fun achievements: they give titles (Wardrobe › Titles, visible online), portrait frames and furniture for your house (place it with the Workbench).
+8637	Your portrait frame (top left). Earned with achievements.
+8638	Short walk
+8639	Outing
+8640	Big adventure
+8641	{p} came back muddy up to the ears and very proud of itself.
+8642	{p} chased a butterfly for an hour. The butterfly won.
+8643	{p} befriended a goat in the hills. Says it is very wise.
+8644	{p} found a huge puddle and decided it was the sea.
+8645	{p} stole a sausage from the inn. Don’t ask.
+8646	{p} napped under a tree and dreamt of you.
+8647	{p} saw a slime and ran away… then came back for it.
+8648	{p} brings a flower in its mouth. It is for you.
+8649	{p} got lost, but an Arxar guard brought it back.
+8650	{p} dug up something shiny near a river.
+8651	You have no pets. Pet shops in towns sell them (and Corvel in the Broken Veil).
+8652	It keeps counting even if you close the game.
+8653	is back!
+8654	It brings something in its little bag…
+8655	Receive
+8656	Send one of your pets exploring. It comes back with materials, gold, sometimes a card or furniture… and a note about what it did. If you send the one with you, it leaves until it comes back.
+8657	With you
+8658	 goes exploring.
+8659	It brought
+8660	Good pet!
+8661	No room for more photos: delete some.
+8662	Hearts
+8663	Night
+8664	Take photos with your friends: pick a pose and a frame, and players in the shot get a notice. They are stored on this phone (max 
+8665	Take a photo
+8666	No photos yet.
+8667	Pose
+8668	Frame
+8669	Snap!
+8670	Could not take the photo.
+8671	With 
+8672	 took a photo of you.
+8673	Photo saved to the Logbook album!
+8674	 wants to visit your house (see the Logbook mailbox).
+8675	Ahora no puede recibir visitas.
+8676	Can’t host visits right now.
+8677	 opens their house to you. Enter from the Logbook mailbox.
+8678	The gift did not arrive and is back in your bag.
+8679	Gave you 
+8680	Wants to visit your house.
+8681	Opened their house to you.
+8682	Enter now
+8683	To
+8684	Write a note…
+8685	Send note
+8686	Ask to visit their house
+8687	Gift (sent with the note)
+8688	Players online
+8689	<div class="brow"><span>{0} <small>Lv. {1}</small></span><button class="btn sm" data-mto="{2}">✉ {3}</button></div>
+8690	Write
+8691	Go online (Menu › Online) to send notes, gifts and visit other players’ houses.
+8692	Received
+8693	The mailbox is empty.
+8694	Write something first.
+8695	Note sent to 
+8696	Visit request sent. If they accept, it arrives in your mailbox.
+8697	They are no longer online.
+8698	You don’t have a house yet.
+8699	Your house has too many things to send.
+8700	 can come into your house.
+8701	Go outside first.
+8702	That house does not exist in your game version.
+8703	House of 
+8704	Could not open the house.
+8705	You are visiting: look, but don’t touch.
+8706	Sell junk
+8707	Gear you no longer need: other class, lower tier than what you wear, or far below your level. Never includes upgraded (+1…), hand-forged, epic items or anything a quest needs. Untick whatever you want to keep.
+8708	Nothing looks like junk. Tidy bag!
+8709	Total
+8710	Sold: 
+8711	The 📖 Logbook button is on the left, under the quest you follow. The red dot tells you about achievements to claim, mail or your pet coming back.
+8712	Today: the most important things (story, quests to turn in with a «Go» button, daily quest, nearly-done achievements, pet, shop, mailbox and special weather).
+8713	Achievements: 
+8714	 fun achievements with titles, portrait frames and furniture. Frames: change your portrait border.
+8715	Album: group photos with pose and frame. Pet: send it exploring for 10, 30 or 60 minutes. Mailbox: notes, gifts and visits to the houses of other online players.
+8716	Next to the Logbook, the ↩ button opens the last window you used. In the inventory, «🧹 Sell junk» sells all gear you no longer need at once.
+8717	Visiting other players’ houses
+8718	Logbook › Mailbox › Write to an online player › «Ask to visit their house». If they accept, their house arrives in your mailbox: «Enter now» (from outdoors).
+8719	You see their house as they have it (furniture, floor and walls). You are visiting: you can’t move or use their things. Leave through the door to go back.
+8720	Bonds
+8721	Exit outside
+8722	Return to the meet-and-greet area after the concert.
+8723	Look for the character in Shibuya.
+8724	The flight to Tokyo requires level 
+8725	Complete The Airship to reach the Sky Isles.
+8726	Look for the character on their island.
+8727	Open the Broken Veil portal through its quests.
+8728	Broken Veil portal
+8729	Follow Mael’s story and defeat the Blank Canvas.
+8730	Bridge to the Unpainted Lands
+8731	The galleon to the Archipelago requires level 160.
+8732	Look for the character in Emerald Port.
+8733	Galleon to the Archipelago
+8734	Coral Port galleon
+8735	Talk to Nami in the Going Merry dining room.
+8736	Follow the Dawn Sea story to Orange Town.
+8737	The voyage to the Dawn Sea requires level 500.
+8738	Marina · Dawn Sea
+8739	Acquainted
+8740	Yet to meet
+8741	The arrow becomes available in an area with a route.
+8742	Trust
+8743	Affection
+8744	Find
+8745	Characters with bonds
+8746	Meet them, chat and give gifts. The golden arrow shows the way when a route is available.
+8747	Storm Fish
+8748	Shooting star dust
+8749	New card! 
+8750	Card: 
+8751	Every enemy and boss is a card: they drop when defeated (bosses more often), your pet brings them and you win them in duels. Play at any town’s Game hall. Fire beats Plant, Plant beats Water and Water beats Fire (+3).
+8752	cards
+8753	Duels won
+8754	Element
+8755	Name
+8756	You need at least 5 cards. Defeat enemies or send your pet exploring.
+8757	Card duel
+8758	You won the duel!
+8759	Draw.
+8760	You lost. Next time!
+8761	Your hand: pick a card
+8762	The rival shows their card at the same time. Fire > Plant > Water > Fire gives +3.
+8763	Give up
+8764	You win the round
+8765	You lose the round
+8766	Tie
+8767	No more duel prizes today (10 per day). It still counts for the achievement!

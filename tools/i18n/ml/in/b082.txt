@@ -1,0 +1,185 @@
+14227	«What is the word around here?»: rumours about what you have really done. Favour of the day (❗): bring what they ask.
+14228	Weddings and christenings at 11:00 in the square: throw rice or be godparent. Reputation: 5 = they greet you by name, 10 = -10% at stalls.
+14229	Festivals and matches
+14230	Some days the national team plays at 20:00: everyone shouts the goals and, if they win, a honking caravan at 22:00.
+14231	Neighbourhoods with character
+14232	Lima: dawn joggers on the Malecón; painters and criollo musicians at night in Parque Kennedy; sweet sellers downtown. North Lima: vendors in Gamarra and Comas. Cusco: craftsmen in San Blas and Andean music at night in the square. Mexico: mariachis at night in the Zócalo and Jalisco, organ grinder on Reforma. Spain: musicians in Madrid, flamenco guitar in Andalusia and morning joggers.
+14233	At lunch (12:00-14:30) food stalls have queues and steam: smells great!
+14234	Newspaper boy (6:00-10:00): buy the day's paper with world news, your deeds, festivals, birthdays, matches and power cuts.
+14235	Combis and pickpockets
+14236	Walk up to a combi on the street and tap ⚔: ride for 5 gold, the conductor shouts the stops and you get off with ⚔ wherever you like.
+14237	By day (10:00-19:00) a pickpocket may steal a little gold: catch them within 40 s and get it back with a tip.
+14238	Beach, dawn and market
+14239	5:00-8:00: surfers on the Costa Verde and fishermen with fresh fish in Lima and Huanchaco.
+14240	Summer 10:00-17:30: beachgoers with towels and parasols in Lima and Trujillo. Some days there is a shower at 15:00 and everyone runs for their towels.
+14241	Saturdays 7:00-14:00: market with 4 stalls and one «For rent!»: open it with ⚔ and sell your crops, fish, wood and ore to the neighbours (better than the shop).
+14242	Animals and nature
+14243	Cats, dogs and pigeons: pet them with ⚔. After 3 different days you can adopt them (Kitty: +5% job exp.; Firulais: +10% gold from favours and rewards).
+14244	Roosters at dawn, crickets and fireflies at night and butterflies by day in spring and summer.
+14245	Family and home
+14246	Young children: school Mon-Fri 8:00-14:00 (break at 10:00 and 12:00 in the Albor yard, you can visit), garden in the afternoon, dinner at 19:00 and bed at 22:00. Each child has a diary.
+14247	Grown-up children: pick their job and they bring gold and materials. Family dinner: full health and mana and +15% job exp. Family photos on the wall. Neighbour visits with gifts.
+14248	Convenience
+14249	▦ Shortcuts › 🏠 Go home (every 15 min) and 🧺 Daily life: shopping list with arrow, Rescue bag, favour of the day, alerts and 🏙 reputation per city. Bag search and ⚒ Jobs filter. Seasonal garden and harvest all. Photo mode timer.
+14250	Cities & life
+14251	Neighbourhoods, nights and beaches (5.76)
+14252	Everything about the cities is explained in the new 🏙 Cities & life tab of this magnifier, with what is happening today.
+14253	The taxi app only works inside a city (Lima, North Lima, Trujillo, Cusco, Mexico or Spain).
+14254	Your taxi is already on its way.
+14255	Pick where you are going. The taxi picks you up right here and drops you in that area.
+14256	No areas.
+14257	You cannot afford the taxi.
+14258	Taxi booked to 
+14259	 gold). On its way!
+14260	Here we are: 
+14261	! Thanks for riding with us.
+14262	Taxi
+14263	The Rhythm Mates
+14264	The Northern Pals
+14265	Neighbourhood Movida
+14266	Singer
+14267	Guitarist
+14268	Drummer
+14269	Thank you, neighbourhood! This one is for you!
+14270	 concert in the square until 23:00!
+14271	Dance at the concert
+14272	The crowd cheers for you! +1 reputation in 
+14273	New neighbour
+14274	Hi! I just moved into the neighbourhood.
+14275	MOVERS
+14276	Welcome them to the neighbourhood
+14277	How kind! I already feel at home. See you around the neighbourhood.
+14278	Combi strike! No combis until 20:00 today: time to walk (or call a 🚕).
+14279	Strike! On foot today.
+14280	I am late for work!
+14281	How do I get there now?
+14282	Municipal president
+14283	The city belongs to those who care for it.
+14284	Distinguished Neighbour
+14285	Reach 25 reputation in a city and talk to its mayor.
+14286	See my statue
+14287	Your statue
+14288	Receive the Distinguished Neighbour title
+14289	Distinguished Neighbour: reputation 
+14290	Help the neighbours more: favours, festivals, birthdays, nutters… With 25 reputation you will get a statue.
+14291	I was named Distinguished Neighbour of 
+14292	. I have a statue in the square.
+14293	On behalf of 
+14294	, I name you Distinguished Neighbour! Your statue is already in the square.
+14295	the Cathedral bell
+14296	the Gamarra sewing machine
+14297	the marinera queen's handkerchief
+14298	the temple's silver chakana
+14299	the head mariachi's sombrero
+14300	the town hall key
+14301	muddy boots
+14302	muddy footprints
+14303	blue paint stains
+14304	a drop of blue paint
+14305	lemon sweets
+14306	a lemon sweet wrapper
+14307	a very sharp whistle
+14308	that a sharp whistle was heard
+14309	rose perfume
+14310	a smell of rose perfume
+14311	a red cap
+14312	a red thread from a cap
+14313	Suspect
+14314	Me? I know nothing…
+14315	Sexton Anselmo
+14316	Don Refugio
+14317	Caretaker Paco
+14318	Help, we were robbed!
+14319	What a disaster! Will you help me?
+14320	Witness
+14321	Saw something odd
+14322	Last night I saw something very odd…
+14323	The suspects
+14324	Clue 
+14325	The witness says: «I saw someone with 
+14326	 near the square that night».
+14327	You found 
+14328	Examine the clue
+14329	What happened?
+14330	Someone stole 
+14331	! There are 3 clues around the city and a witness. The suspects are in the square. Will you help me find out who did it?
+14332	My clues
+14333	No clues yet. Follow the arrow.
+14334	What did you see?
+14335	Look closely
+14336	You notice 
+14337	I solved the mystery of 
+14338	…Fine, it was me. I will give it back! (+
+14339	 gold, +5 reputation and the «Detective» frame)
+14340	Me?! It was not me! Check the clues again… (the reward is halved)
+14341	Wildlife photographer
+14342	Orange cat
+14343	Black cat
+14344	White cat
+14345	Tan dog
+14346	Black and tan dog
+14347	White dog
+14348	Grey pigeon
+14349	Dark pigeon
+14350	Firefly
+14351	Butterfly
+14352	New species in your wildlife album: 
+14353	Album complete! «Wildlife photographer» frame and 20,000 gold.
+14354	Wildlife
+14355	Take a picture with the Logbook photo mode (📷) with the animal nearby. Cats, dogs and pigeons in the cities; llamas in Cusco; fireflies at night and butterflies by day in spring and summer. Complete: «Wildlife photographer» frame and 20,000 gold.
+14356	Eatery
+14357	Fonda
+14358	Tavern
+14359	Serve 
+14360	Open my 
+14361	 (rent 500 gold)
+14362	You need dishes or food in your bag (cook with your crops).
+14363	The rent is 500 gold.
+14364	Your eatery is open! Neighbours order a dish: walk up and serve with ⚔. Fast = tip.
+14365	 dishes: 
+14366	You do not have that dish. Cook more or wait for another customer.
+14367	So fast! Delicious!
+14368	Finally! It is tasty.
+14369	Lunch time is over.
+14370	You left your eatery.
+14371	I am leaving, you are too slow!
+14372	La Llorona
+14373	Oh, my children! Have you seen my shawl?
+14374	her shawl
+14375	The lady of the bridge
+14376	I lost my fan on the bridge… without it I cannot rest.
+14377	her fan
+14378	The Tunche's whistle
+14379	Fwee, fweee… Will you give back my whistle?
+14380	its whistle
+14381	The goblin of Chan Chan
+14382	Heh heh… I dropped my clay whistle. Find it!
+14383	its clay whistle
+14384	The damned one of the Andes
+14385	I have dragged chains for centuries… Find my silver chakana and I shall rest.
+14386	its silver chakana
+14387	The Holy Company
+14388	We walk with candles… One went out. Bring us the lost candle?
+14389	the lost candle
+14390	Urban legend
+14391	A chill… 
+14392	 appears near you.
+14393	. Return it before dawn.
+14394	I will help you look
+14395	Thank you… I lost it over there. Hurry, at dawn I shall go.
+14396	Give back 
+14397	 rest in peace.
+14398	 finally rests. +
+14399	Sit and greet
+14400	Fetch things
+14401	Dig for treasure
+14402	 learned a trick: 
+14403	 brings you 
+14404	 dug up a treasure: +
+14405	Concert in the square 20:00-23:00.
+14406	Combi strike 6:00-20:00.
+14407	A new neighbour moves in today (10:00-17:00).
+14408	Tonight (1:00-4:00) they say 
+14409	 appears…
+14410	Taxi app
+14411	▦ Shortcuts › 🚕 (only shows inside a city: Lima, North Lima, Trujillo, Cusco, Mexico or Spain). Pick an area of that city; the taxi picks you up and drops you there. Price by distance. Handy during combi strikes.

@@ -1,0 +1,108 @@
+11841	Ignaroth's embers
+11842	Ignaroth was a Winged One before the Seal twisted him. His fire left embers in his lair. Defeat Ignaroth and gather 8 Ignaroth's Embers (not used yet: they are the ritual offering).
+11843	Gather 8 Ignaroth's Embers
+11844	When you defeated him, his ember did not go out: it stayed in your thread, asleep.
+11845	To wake it I need more of his fire. Ignaroth rises again in his volcano every so often: it is an echo, not him. Bring me 8 embers.
+11846	Ignaroth, the Crimson Dragon, drops 1 or 2 embers each time you defeat him.
+11847	Still warm. Good.
+11848	Scales for the thread
+11849	So the ember does not burn you from the inside, Corvel will weave the thread with dragon scales: bring 20 Scales and 5 Rune Crystals.
+11850	Bring 20 Dragon Scales
+11851	Bring 5 Rune Crystals
+11852	A Winged One's fire does not fit in a human thread just like that. It has to be lined.
+11853	Scales from the dragon itself and rune crystal to tie the knots.
+11854	Ignaroth drops the Scales (6 per victory); Rune Crystal comes from level 7 mining veins.
+11855	Ready. Whenever you like, we will do the ember ritual (talk to me again).
+11856	Nilo is looking for you in Albor: an ember glows on your page of the Book.
+11857	Ember ritual (Half-Dragon)
+11858	First finish Corvel's quest «Scales for the thread».
+11859	1. Level 300 and the Broken Veil story up to Oren (quest «vr2»).
+11860	2. Corvel (Hollow Tower, Broken Veil): quest «The Hooded One of the Tower», 6 Withered Blue Roses from the Knights of the Roses.
+11861	3. Blood ritual: 8 Lunar Fangs + 200,000 gold.
+11862	Fenrik, the Old Wolf, has guarded the Veil's crack for centuries. The Broken Veil's wolves carry in their fangs a wild thread that follows the moon; Corvel ties it to yours and lets you run with them.
+11863	1 and 2. Same as the wolf: level 300 and the Blue Roses quest with Corvel.
+11864	3. Blood ritual: 8 Spectral Essences + 200,000 gold.
+11865	The Veil gathers the broken threads of those who fall. Spectral Essences are bits of those threads; with them your thread learns to let go a little, like souls, and you can pass through what touches you.
+11866	3. Blood ritual: 8 Lunar Bloods + 200,000 gold.
+11867	Under the Broken Veil's Smiling Moon the night never ends. Lunar Blood keeps that night; Corvel ties it to your thread with a strong knot so the silence does not swallow you, and lets you drink from it.
+11868	1. Reach level 450: Nilo (Albor) tells you. Quest «An ember that will not go out»: talk to Corvel.
+11869	2. Quest «Ignaroth's embers»: defeat Ignaroth and gather 8 Ignaroth's Embers.
+11870	3. Quest «Scales for the thread»: 20 Dragon Scales and 5 Rune Crystals.
+11871	4. Ember ritual with Corvel: the 8 Embers + 200,000 gold. You can only have one transformation (the Clean Blood Potion removes the one you have).
+11872	Ignaroth was a Winged One and forged the Ember Blade before a Seal fragment twisted him into the Crimson Dragon. When you defeated him, his ember did not go out: it fell asleep in your thread, the empty thread the last Weaver kept. Corvel wakes it and lines it with scales so it does not burn you. That is why the dragon takes your hair colour: the fire is his, but the thread is yours.
+11873	How it adds up: each form's percentage is fixed and does not grow (for example, the dragon always gives +32% attack). But it applies on top of your stats: if you get better armour, a better sword, accessories or level up, your strength rises and that +32% is calculated on the new value. It does not count in PvP duels.
+11874	New: Half-Dragon (level 450). Pick it in the list to see the steps.
+11875	How to get it
+11876	Offering
+11877	Why (story)
+11878	How it adds up
+11879	 to transform
+11880	You have it
+11881	Corvel's quest
+11882	Form saved: you can switch any time in 🌀 Transformations.
+11883	Every form you get is kept. Choose which to use in 🌀 Transformations.
+11884	Ritual: get another form
+11885	Four-legged dragon
+11886	Tap 🐉 again: four-legged dragon
+11887	Tap 🐉 again to change back
+11888	+16% attack
+11889	Nilo and Corvel quests (Magnifier › Subraces) and the ember ritual: 
+11890	Blood ritual with Corvel in the Broken Veil (after the Blue Roses quest). Offering: 
+11891	saved
+11892	Use this form
+11893	in use
+11894	Take it off
+11895	Every form you get stays saved: choose which to use. Each keeps its rank. Locked ones come from Corvel (Magnifier › Subraces).
+11896	Your saved forms
+11897	Every transformation you get (wolf, ghost, vampire and dragon) stays saved forever. In 🌀 Transformations you choose which to use; each keeps its own skill rank.
+11898	To get the ones you are missing, talk to Corvel: «Ritual: get another form». The Clean Blood Potion only takes off the form you are wearing.
+11899	Dragon: normal → Hybrid Form (scales on the skin and big wings, +16% attack) → four-legged dragon (+32%). The wolf also has its four-legged form.
+11900	Hybrid 2.0 unlocks with the dragon form at rank 
+11901	Dragon Hybrid 2.0
+11902	+26% attack · tap 🐉 again: four-legged dragon
+11903	Tap 🐉 again
+11904	+26% attack
+11905	Hybrid 2.0
+11906	Horns, scales, golden eyes, small wings and a tail, in your hair colour. +6% attack, +6% HP and +3% crit. Hybrid: scales on the skin and big wings, +16% attack. Hybrid 2.0 (rank 5): scales on the whole face, body and torso, fangs and crest, +26% attack. Dragon: four-legged winged dragon that breathes fire, +32% attack, +15% defense, +15% HP and +12% speed. Level 450.
+11907	5. Dragon Hybrid 2.0: use the dragon form and defeat enemies while transformed until its skills reach rank 5. Then tap 🐉: normal → hybrid → hybrid 2.0 → dragon.
+11908	Unlocks with Half-Dragon at rank 5 (it rises by defeating enemies while transformed; see the rank in 🌀 Transformations).
+11909	Scales on the whole face (blended with your skin), body and torso, glowing eyes, fangs, a spiked crest and long horns, all in your hair colour. Keeps the hybrid's big wings.
+11910	+26% attack (20% more than Half-Dragon), +10% HP and +8% defense, on top of your stats: better gear gives more.
+11911	Sakura
+11912	Great Wave
+11913	Tokyo Neon
+11914	Red lantern
+11915	Hanabi
+11916	Golden koi
+11917	Golden dragon
+11918	Shiba inu
+11919	Japanese pet (bike courier, level 30).
+11920	White kitsune
+11921	Sacred shrine fox (temple gardener, level 30).
+11922	Tanuki
+11923	Mischievous Japanese raccoon dog (takoyaki cook, level 30).
+11924	Maneki-neko
+11925	Lucky cat (fireworks master, level 30).
+11926	Japanese crane
+11927	Red-crowned crane (boat fisher, level 30).
+11928	Nara deer fawn
+11929	Take it to the stable to raise it: it will be your mount.
+11930	Kirin talisman
+11931	Take it to the stable: it awakens the golden kirin, your mount.
+11932	Nara deer
+11933	Golden kirin
+11934	Gold, job experience, +0.1% defense and +0.1% crit, and Japanese rewards: portrait frames, pets and mounts.
+11935	 (Logbook › Frames)
+11936	 (Pets tab)
+11937	 (take it to the stable)
+11938	You stand behind the 9-hole griddle and move over it. ⚔ on an empty hole: pour the batter. When it glows yellow, ⚔ to flip it. When it glows golden, ⚔ to put it on the plate. Too slow and it burns (⚔ to clean it). Each customer orders 6 or 8 balls: serve them before they get tired.
+11939	Stand on a hole
+11940	Not yet
+11941	Griddle time!
+11942	⚔: batter → flip (yellow) → plate (golden).
+11943	Oishii! +
+11944	I'm leaving…
+11945	 happy customers
+11946	A well-launched hanabi is remembered all summer. The right colour, in the right tube.
+11947	By the river there are 5 tubes and 3 shell crates (red, green and blue). The glowing tube asks for a colour (shown above it). Take a shell of that colour from its crate with ⚔, run to the tube and ⚔ to load and light it before it fades. The right colour is worth double. It looks best at night.
+11948	Ese tubo no brilla

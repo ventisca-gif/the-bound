@@ -1,0 +1,203 @@
+5842	Offensive stance
+5843	+10% attack, −10% defence
+5844	Defensive stance
+5845	+15% defence, −8% attack
+5846	Swift stance
+5847	+10% attack speed, −5% attack
+5848	Cross Slash
+5849	Long Thrust
+5850	Whirling Chop
+5851	Hammer Blow
+5852	Arcane Orb
+5853	Seismic Chord
+5854	Sea Wave
+5855	Mastery: 
+5856	+0.1% attack with this weapon
+5857	Offensive stance unlocked
+5858	Master counter: a second strike after a counter
+5859	Defensive stance unlocked
+5860	Special technique unlocked
+5861	Swift stance unlocked
+5862	Improved special technique (+50%)
+5863	Grand Master! +5% damage with this weapon
+5864	Raise your weapon mastery to 5 to unlock stances (Arxar Training Grounds).
+5865	No stance
+5866	The special technique unlocks at mastery 20.
+5867	Master counter!
+5868	Stance (hold: mastery)
+5869	mastery
+5870	Weapon mastery
+5871	Each weapon type has its own experience: earn it defeating enemies and hitting the dummies at the Arxar Training Grounds. Unlock stances, the master counter and a special technique without levelling up.
+5872	Master Brienne
+5873	Weapons Master
+5874	A weapon is not mastered with strength, but with thousands of well-placed strikes.
+5875	Hit the dummies and targets: your mastery will grow even if your level does not.
+5876	Apprentice Tomás
+5877	Training
+5878	One, two, spin! One, two, spin!
+5879	Apprentice Lía
+5880	My defensive stance can take anything.
+5881	Hit the dummy
+5882	Practice aim
+5883	Discharge!
+5884	Frozen!
+5885	Steam!
+5886	Overload!
+5887	Doused!
+5888	Thorny roots: burn them with fire
+5889	You need fire: a fire skill, a weapon with a fire rune or an explosive potion.
+5890	Open the chest
+5891	You already opened it today. The roots grow back every day.
+5892	The roots burn!
+5893	Frost crystal
+5894	While it glows, the golem regenerates.
+5895	Crystal destroyed! The golem no longer regenerates and takes more damage.
+5896	Royal shield
+5897	Blocks much of the damage. A perfect counter breaks it.
+5898	Shield broken! Vael is enraged: faster and stronger.
+5899	War drum
+5900	While it sounds, orc reinforcements arrive.
+5901	Drum broken! No more reinforcements and Gruk is stunned.
+5902	Heart root
+5903	Protects it from non-fire damage.
+5904	Heart root burnt! The Ent is stuck for a few seconds.
+5905	Sticky crown
+5906	While he wears it, his jumps stun longer.
+5907	Crown knocked off! The Slime King slows down.
+5908	BOOM, BOOM!
+5909	Healer
+5910	Electrified Blade
+5911	Symphony of Souls
+5912	Fire Rain
+5913	War Hymn
+5914	Cross Ambush
+5915	Sea Storm
+5916	Legion
+5917	Burning Shadows
+5918	Siren Song
+5919	Battle Bond
+5920	Combined technique with 
+5921	Dream herb
+5922	Dream dust
+5923	Dreamer's Amulet
+5924	Oniria
+5925	Dream Weaver
+5926	Welcome to the dream. Here Albor is backwards… and so are you.
+5927	Pass the crystal trials before you wake.
+5928	Dream shop
+5929	Dream World
+5930	Albor, but not as you remember it
+5931	You are dreaming. Pass the 3 crystal trials and wake in the bed within 8 minutes.
+5932	You wake up rested. HP and mana full.
+5933	The dream fades… You wake up in your bed.
+5934	Wake up
+5935	Dim crystal
+5936	Mirror Trial
+5937	Echo Trial
+5938	Shadow Trial
+5939	dream dust
+5940	You passed all three trials! Oniria gives you the Dreamer's Amulet.
+5941	The true one does not look at you
+5942	The true one trembles as you approach
+5943	The true one is cold
+5944	Four mirrors, a single way out. Oniria's hint
+5945	The mirror shatters into a thousand pieces. The trial goes dark.
+5946	Collect the 6 echo shards within 45 seconds!
+5947	Dream herb guarantees a dream if you sleep late at night (22:00-4:00).
+5948	The echoes fade. Trial failed.
+5949	The dream begins to fade… (1 minute)
+5950	They say whoever sleeps late at night dreams of a backwards Albor.
+5951	Climb
+5952	Rope down
+5953	Dismount to climb
+5954	You climbed! There are climbing spots on cliffs all over the world: they open shortcuts and new routes.
+5955	Ice bridge!
+5956	The ice melts: you go back to shore.
+5957	Depth 
+5958	Each level of the Depths is darker and more dangerous… and richer.
+5959	Go down to depth 
+5960	Too dangerous. You need level 
+5961	Chest of the depths
+5962	Already opened today.
+5963	Fisher
+5964	Herbalist
+5965	Will be an adult in
+5966	days: they can learn a job, marry and have their own home.
+5967	Adult life
+5968	Job
+5969	Every day they leave something from their job in your home mailbox.
+5970	Married to 
+5971	Single
+5972	Lives in 
+5973	marked on the map
+5974	You can introduce them to someone and arrange the wedding.
+5975	Grandchildren
+5976	Find a partner
+5977	Job for 
+5978	Brings: 
+5979	Brings gold
+5980	 learns the job. So proud!
+5981	A partner for 
+5982	Three villagers want to meet your child. Choose who to arrange the wedding with (costs 5,000 gold).
+5983	Wedding
+5984	They got married! They will live in 
+5985	Wedding: 
+5986	child of 
+5987	and 
+5988	You are a grandparent!
+5989	 had 
+5990	Your kids left gifts in the mailbox: 
+5991	Home of 
+5992	So happy to see you!
+5993	Stay for dinner, I made ceviche.
+5994	Will you tell me an adventure?
+5995	Grandpa/Grandma!
+5996	Your kids' home
+5997	{n} wants to learn to fish: take them to the water and catch 3 fish together
+5998	{n} got lost near {w}. Go find them!
+5999	It's {n}'s birthday! Give them a dish you cooked
+6000	{n} says there is a monster under their bed… defeat 10 enemies so they feel safe
+6001	Family story: 
+6002	Family story complete
+6003	Nochebruma
+6004	Family
+6005	at home
+6006	at your home
+6007	adult
+6008	Call
+6009	Your family
+6010	Call any of your kids or grandkids: they will come to you and you can talk to them to have them follow you, send them on an expedition, equip them and everything else, even if they already have their own home.
+6011	You have no kids yet.
+6012	Here I am!
+6013	Did you call me?
+6014	Let's go on an adventure!
+6015	Weapon at your level: +10% attack
+6016	Upgrading weapons
+6017	A weapon at your level (up to 10 levels below) gives +10% attack.
+6018	A weapon more than 12 levels below loses 2.5% per level (up to −55%). Change weapons often: smithing, bosses, shops and the artisan forge.
+6019	The copper look is just the art for tiers 1-6: damage comes from the weapon tier.
+6020	Each weapon type has its own experience up to 50. It rises by defeating enemies and hitting the dummies and targets at the Training Grounds.
+6021	It goes with the type, not the specific weapon: switching to a better sword keeps your sword mastery.
+6022	Level 5, 15 and 30: stances. 10: master counter. 20: special technique (✦ button). 40: technique +50%. 50: +5% damage. Hold ◇ to see your mastery.
+6023	Training Grounds
+6024	Stances
+6025	Tap ◇ to switch: offensive (+10% attack, −10% defence), defensive (+15% defence, −8% attack) and swift (+10% attack speed, −5% attack). Your character changes pose when standing still.
+6026	Elemental reactions
+6027	Enemies get wet in the rain, in water or from the fish's hits (💧 above).
+6028	Lightning + wet = chain Discharge. Ice + wet = Frozen. Fire + ice = Steam. Fire + lightning = Overload. Water + fire = Doused.
+6029	Fire burns the thorny roots blocking chests and ice freezes water so you can cross it (ice bridge).
+6030	Thorny roots
+6031	Boss weak points
+6032	Frost Golem: break its crystal (fire does double) or it regenerates.
+6033	King Vael: his shield blocks a lot; a perfect counter breaks it.
+6034	Gruk: break the drum or orcs keep coming. Ent: only fire burns its heart root. Slime King: knock off his crown and he slows down.
+6035	The small bar under the coloured diamond is the part's HP.
+6036	Teamwork enemies
+6037	🛡 Guardian: enemies next to it take half damage. Defeat it first or pull them away.
+6038	✚ Healer: heals its allies every 4 seconds and runs from you.
+6039	Combined techniques
+6040	Online or on local WiFi: if you and a nearby player use a skill almost at the same time (1.5 s), a technique triggers based on your classes. At most every 12 seconds.
+6041	Living towns and mayor
+6042	Every town has a board in the plaza: news, rumours, market, town hall and bazaar.
+6043	Prosperity: rises with jobs, defence, donations and selling what it needs; drops if you ignore attacks. Below 25: abandoned houses. 75+: bazaar.
+6044	Mayor: you need 600 standing (Hero). Collect taxes at the board; on Tribute Day (every 7 days) they pay extra.

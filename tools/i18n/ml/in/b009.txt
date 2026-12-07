@@ -1,0 +1,137 @@
+1554	I'm busy right now
+1555	Haha, no. Try another day.
+1556	You gave me a gift not long ago! Save it for another time. (come back in 
+1557	<h2>{0} Gift for {1}</h2><p class="hint">Le encantan {2}. Las flores y los pasteles gustan a casi todo el mundo; los regalos raros valen más.</p><div class="slist">{3}</div><div class="row"><button class="btn" id="mclose">Cancel</button></div>
+1558	<p class="hint">You have nothing to give. Buy a Bouquet of flowers at the shops or bake a Cake.</p>
+1559	Ugh... I don't like this at all. But thanks for trying.
+1560	Oh, thanks. That's sweet.
+1561	How pretty! I really like it, thank you.
+1562	Is that for me?! I love it! You're amazing!
+1563	What a warm hug...
+1564	Thank you! I needed that.
+1565	I feel safe with you.
+1566	What a lovely moment ♥
+1567	You've left me speechless ♥
+1568	Me has dejado sin palabras ♥
+1569	You always make me smile ♥
+1570	To ask, you need a Promise Pendant (sold at jewelers or set with Jewelcrafting).
+1571	 said yes! You're partners now ♥
+1572	 will live with you in your house
+1573	Buy a house and 
+1574	 will live with you
+1575	I love you too ♥
+1576	You're my favorite hero.
+1577	Shall we have dinner together tonight?
+1578	I made you something for the road. Come back safe and sound! ♥
+1579	I understand... Thank you for everything. We'll still be friends.
+1580	You walk hand in hand with 
+1581	% attack and defense, healing)
+1582	 is with you (+
+1583	% attack and defense)
+1584	 goes back home
+1585	<div class="srow relrow"><div class="sn"><b>{0} {1}{2}</b><small>{3} · {4}</small>⏎      <div class="hrow"><span class="lb">Trust</span><span class="hs tr">{5}</span></div><div class="hrow"><span class="lb">Love</span><span class="hs">{6}</span></div>⏎      <small>Likes: {7}</small></div></div>
+1586	<span class="pt">♥ Partner</span>
+1587	 <span class="cp">is with you</span>
+1588	talk more to find out
+1589	<span class="ok2">It's yours</span>
+1590	 gold · enter the house with the "For sale" sign
+1591	<div class="relwrap"><div class="frame"><h3>Relationships</h3><p class="hint">{0}</p>{1}</div><div class="frame"><h3>Houses</h3>{2}<p class="hint">{3}</p></div></div>
+1592	Talk to a character and choose “Relationship.” Chatting and giving gifts builds Trust. Flirting and giving romantic gifts builds Love. At 3 Trust hearts you can hug, and at 4 you can walk together. At 6 Love hearts you can kiss. At 9 Love hearts and with a Promise Pendant, you can ask them to be your partner.
+1593	At home you can sleep, store items in the chest, change outfits and decorate at the design table.
+1594	Valley House
+1595	Harbor House
+1596	Citadel House
+1597	Oasis House
+1598	Simple bed
+1599	Double bed
+1600	Wardrobe (cosmetics)
+1601	Mirror (stylist)
+1602	Fireplace
+1603	Bookshelf
+1604	Table and chairs
+1605	Sofa
+1606	Red rug
+1607	Blue rug
+1608	Flower vase
+1609	Lamp
+1610	Valley painting
+1611	Starry portrait
+1612	Bed
+1613	Mirror
+1614	Right wall
+1615	Painting
+1616	Center
+1617	Rug
+1618	Left corner
+1619	Right corner
+1620	By the bed
+1621	Wood
+1622	Planks
+1623	Royal carpet
+1624	Cobblestone
+1625	<h2>{0} {1}</h2><p>{2}. A house for you: sleep and recover, store items in the chest, change clothes and style with the wardrobe and mirror, decorate it your way and, if you have a partner, they'll live with you.</p><div class="goldline">{3} {4} gold · Price: <b>{5}</b></div><div class="row"><button class="btn gold" id="hbuy" {6}>Buy house</button><button class="btn" id="mclose">Not now</button></div>
+1626	You already have a house! 
+1627	<button class="srow {0}" data-df=""><div class="sn"><b>Empty</b><small>Remove furniture</small></div></button>
+1628	Placed
+1629	Yours · place
+1630	 · buy and place
+1631	<h2>Decorate house</h2><div class="goldline">{0} {1} gold</div>{2}<h3>Floor</h3><div class="chips">{3}</div><h3>Furniture</h3><div class="chips">{4}</div><div class="slist">{5}</div><p class="hint">Furniture you buy is yours forever and you can use it in all your houses. The wardrobe opens your cosmetics and the mirror, the stylist (hair, eyes and clothes).</p><div class="row"><button class="btn" id="mclose">Close</button></div>
+1632	<p class="hint">Expanded house: it has a room for the kids.</p>
+1633	<div class="row"><button class="btn gold sm" id="hUp" {0}>Expand house · {1} gold</button></div><p class="hint">The expansion adds a kids' room with more space for furniture.</p>
+1634	House expanded!
+1635	Bought: 
+1636	<h2>House chest</h2><p class="hint">Tap an item to move it. The chest is the same in all your houses (max. 80).</p><div class="upwrap"><div><h3>Backpack {0}/{1}</h3><div class="slist">{2}</div></div><div><h3>Chest {3}/80</h3><div class="slist">{4}</div></div></div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1637	<p class="hint">Empty</p>
+1638	The chest is full
+1639	You slept until morning. Health and mana at max
+1640	You slept next to 
+1641	Buy house
+1642	Decorate
+1643	Chest
+1644	Look after the baby
+1645	 smiles and grabs your finger. They'll grow up in 
+1646	 day
+1647	Steel Fury
+1648	Every {0}th basic hit releases a shockwave ({1}% attack in an area). Life steal +{2}%.
+1649	Arcane Resonance
+1650	Your orbs explode in an area. Skills deal +{0}% damage.
+1651	True Eye
+1652	{0}% chance to fire a second arrow. Critical damage +{1}%.
+1653	Phantom Strike
+1654	{0}% chance to land a second shadow strike.
+1655	Dawnblade
+1656	Eclipse Staff
+1657	Void orbs that chain lightning to 2 nearby enemies (45% damage).
+1658	Tempest Bow
+1659	Void Fangs
+1660	A shadow clone attacks with you: 18% chance of an extra 120% slash.
+1661	<p class="wpas"><b>Passive · {0}:</b> {1}{2}</p>
+1662	<br><b class="lgd">Legendary:</b> {0}
+1663	Baby
+1664	Kid
+1665	Young
+1666	Crib
+1667	Kid's bed
+1668	Toy chest
+1669	Kids' room 1
+1670	Kids' room 2
+1671	Play corner
+1672	Big window
+1673	Room rug
+1674	Painting 2
+1675	Girl
+1676	Our family is complete now. We're so happy! ♥
+1677	I'd love to start a family with you... but first we need a crib at home. (Decorate → Crib)
+1678	Let's talk about this at home, calmly.
+1679	<div class="ending"><h2>Shall we start a family?</h2><p>{0} looks at you with a smile: «I've thought about it a lot... what if we raise a little one together?»</p><div class="row"><button class="btn gold" id="famYes">Yes, let's start a family</button><button class="btn" id="famNo">Not yet</button></div></div>
+1680	: Whenever you're ready, I'll be here ♥
+1681	<div class="ending"><h1>A few days later...</h1><p>The house fills with laughter. A new member has joined the family!</p><div class="row"><button class="btn gold" id="famNext">Meet the baby</button></div></div>
+1682	<h2>Your baby</h2><p class="hint">This is how they could look when they grow up: each option mixes your hair, eyes and skin with {0}'s. You can change their hairstyle later at the mirror.</p>⏎      <div class="chips">{1}<button class="chip" id="kReroll">Other combinations</button></div>⏎      <div class="kidopts">{2}</div>⏎      <label>Name</label><input id="kName" maxlength="14" placeholder="Baby's name" autocomplete="off"><div class="row"><button class="btn gold" id="kOk">Welcome home!</button></div><p class="hint" id="kMsg"></p>
+1683	Welcome, 
+1684	! They'll grow up over the days (check the calendar)
+1685	 · tap to remove
+1686	<button class="srow" data-keq="{0}">{1}<div class="sn"><b style="color:{2}">{3}</b><small>Equip</small></div></button>
+1687	<h2>{0} <small>· {1}{2}</small></h2>⏎    <p class="hint">{3}Child of {4} and {5}.</p>⏎    <div class="row wrap"><button class="btn sm" id="kHug">Hug</button>{6}<button class="btn sm" id="kStyle">Change hairstyle and clothes</button></div>⏎    {7}⏎    {8}⏎    <div class="row"><button class="btn" id="mclose">Close</button></div>
+1688	 Lv. 
+1689	Will grow up in 
+1690	All grown up! They can come with you and fight at your side (they level up with you and can't fall in combat). 

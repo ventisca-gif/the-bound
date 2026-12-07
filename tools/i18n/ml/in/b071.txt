@@ -1,0 +1,172 @@
+12368	3. Level 500. In 🌀 Transformations › Fusions: «Use the fusion».
+12369	Fusion, mastery 12 and powers
+12370	🐉❄ Ice Dragon fusion (🌀 Transformations › Fusions): dragon and Ice Guardian at mastery 12 and level 500. Half +10%, Hybrid +24%, 2.0 +34%, Full +42% attack: the strongest form. Always sky-blue hair.
+12371	📈 Mastery: forms now go up to rank 12 and twice as fast (2 points per monster, 4 per elite, 15 per boss; 150 points per rank).
+12372	⚡ Powers (while transformed): 
+12373	★ Bounty hunters also in Lima, Trujillo, Mexico, Spain and Japan (each country's posters; marks add up).
+12374	🌐 Online: other players now see your transformation (it did not show before).
+12375	Ice Dragon · Hybrid
+12376	Ice Dragon · Full
+12377	Ice Dragon · 2.0
+12378	 attack
+12379	Moon Claws
+12380	Three moonlight slashes on the enemy.
+12381	Veil Chains
+12382	Soul chains rise from the ground and bind (1 s stun).
+12383	Six bats bite and give you back HP.
+12384	A cone of fire in front of you.
+12385	Dawn Spear
+12386	A spear of light falls from the sky onto the enemy.
+12387	Final Stroke
+12388	A giant ink brushstroke that cuts through everything.
+12389	Ice Stakes
+12390	Ice stakes erupt in a line to the enemy and slow.
+12391	Glacial Breath
+12392	An icy dragon breath with shards: cone damage and slows.
+12393	Get a transformation first.
+12394	Power tree
+12395	Free points: 
+12396	Each mastery rank from 3 gives a point. Works only while transformed.
+12397	now ×
+12398	Triggers on hit: 
+12399	damage 
+12400	Learn (2 ★)
+12401	Reset points
+12402	Arctic cod
+12403	Char
+12404	Crystal fish
+12405	Aurora fish
+12406	Frozen Lake King
+12407	Golden Frost Fish
+12408	Caught in a hole in the frozen lake of the Frozen Peaks. Sells well.
+12409	Ice fishing
+12410	When the float sinks, tap ⚔. Then tap ⚔ with the marker in the green zone (3 times). Move the joystick to leave.
+12411	Hoy no picaron…
+12412	Nothing bit today…
+12413	You stop fishing
+12414	No catch
+12415	BITE! ⚔
+12416	Gone…
+12417	waiting…
+12418	Diary
+12419	One postcard for each country and world you visit. Complete the diary for a prize: «Globetrotter» title, «Postcard» frame and 1,000,000 gold. 
+12420	Postcard
+12421	Complete the Travel diary.
+12422	Travel diary complete!
+12423	«Globetrotter» title, «Postcard» frame and 1,000,000 gold.
+12424	Power tree and 5.50 news
+12425	🌳 Power tree (▦ Shortcuts › 🌳): each mastery rank from 3 gives a point. Raise each form's 3 powers (×1.5 and ×2) and learn its attack power, which triggers on hit and has its own drawing: 
+12426	🎣 Ice fishing: holes in the frozen lake of the Frozen Peaks. Float sinks → ⚔, then ⚔ with the marker on green 3 times. 6 fish; the Golden Frost Fish is very rare.
+12427	🗺 Travel diary (Logbook › Diary): one postcard per country and world. Complete it: «Globetrotter» title, «Postcard» frame and 1,000,000 gold.
+12428	✨ Pets: new Mythic evolution (bond 600) after Baby, Adult and Legendary: bigger, golden aura, crown and +9% attack and HP in total. Bond grows by fighting and gathering together.
+12429	Loom Colossus
+12430	Golden Plains (weekends)
+12431	Colossus Fragment
+12432	A piece of the Loom Colossus, made of loose threads. Sells very well.
+12433	Herald of the Colossus
+12434	On weekends, the Loom's loose threads gather here and form a colossus. Every hero in the world strikes it at once.
+12435	World boss! Every hero against it: your damage counts for the ranking.
+12436	Colossus defeated!
+12437	 gold · 3 Colossus Fragments
+12438	The ranking needs internet.
+12439	Top 10 against the Colossus
+12440	«Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
+12441	It is here today! Go north of here, to the Golden Plains.
+12442	It appears on Saturdays and Sundays in the Golden Plains.
+12443	You can defeat it once a day. All your damage adds to the weekly ranking; the week's top 10 win the «Colossus» frame, a title and 1,000,000 gold.
+12444	Your damage this week: 
+12445	This week
+12446	Nobody yet.
+12447	Last week
+12448	Could not reach the ranking.
+12449	Colossus ranking
+12450	Colossus
+12451	Forms champion
+12452	Threadbreaker
+12453	Finish in the weekly top 10 against the Loom Colossus.
+12454	Forms Champion
+12455	Finish in the top 3 of a Transformation Tournament season.
+12456	Forms tournament: 
+12457	victory against 
+12458	defeat against 
+12459	The tournament needs internet.
+12460	Forms Tournament top 3!
+12461	«Forms champion» frame, title and 2,000,000 gold.
+12462	Transformation tournament
+12463	Turn on duel mode (PvP) online and fight another player: it only counts if you are both transformed (any form). Whoever downs the other wins. A season lasts a month; the top 3 win the «Forms champion» frame, a title and 2,000,000 gold.
+12464	Your season: 
+12465	This season
+12466	Last season
+12467	Could not reach the tournament.
+12468	Forms tournament
+12469	Go down to the basement
+12470	Basement
+12471	Workshop and trophy room of your bosses
+12472	Go up to the house
+12473	defeated 
+12474	 times
+12475	World boss, tournament and basement
+12476	🌐 Loom Colossus: Saturdays and Sundays in the Golden Plains. Once a day; your damage adds to the online weekly ranking (Ulrich, the herald). The top 10 win the «Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
+12477	🏆 Transformation tournament (🌀 Transformations › Forms tournament): online PvP duels where both of you are transformed. Monthly season; the top 3 win a frame, title and 2,000,000 gold.
+12478	🏚 Basement: in your house, the ▼ stairs lead to the basement with a workbench, smithing and a trophy room with every boss you have defeated.
+12479	Fire Sketch
+12480	The dragon drawn in ink on paper, with the flames in orange. Half +11%, Hybrid +25%, 2.0 +35%, Full +43% attack: 1% more than the Ice Dragon. Fixed fire hair. 5 powers.
+12481	Mist Angel
+12482	Pale feathered wings, a broken halo and a mist body with no legs. Half +10%, Form +30%, Full +42% attack (like the Ice Dragon). Fixed mist hair.
+12483	First raise 
+12484	 to mastery 12 (level 500).
+12485	Fusion: 
+12486	 to transform.
+12487	Form
+12488	% attack
+12489	Burning stroke
+12490	+6 crit
+12491	Burning ink
+12492	Paper fury
+12493	Treasure sketch
+12494	Winged mist body
+12495	Song of the Veil
+12496	recover 1.5% HP every 3 s
+12497	Mist step
+12498	+10 dodge
+12499	Fire Stroke
+12500	A burning ink brushstroke: line damage and flames.
+12501	Feather Deluge
+12502	Light feathers and mist souls fall around the enemy and slow it.
+12503	Enters Fury!
+12504	Unleashed Fury
+12505	Glacial Form
+12506	Rock Form
+12507	Cyclone Form
+12508	Tide Form
+12509	Mage Form
+12510	Shadow Form
+12511	Storm Form
+12512	The hunter transforms!
+12513	Your child
+12514	 chose their form: 
+12515	New fusions, fury and hunter forms
+12516	🖌🐉 Fire Sketch (echo + dragon): +11 / +25 / +35 / +43% attack, 5 powers, «Fire Stroke» attack. 🪽👻 Mist Angel (winged + ghost): +10 / +30 / +42%, «Feather Deluge» attack. Both need the forms at mastery 12 and level 500; each fusion has its own mastery and tree (▦ Shortcuts › 🌳).
+12517	🔥 Fury: level 400+ enemies transform when below half HP (bosses at 60%): red aura, +35-40% attack and +25-30% defence.
+12518	⚔ Portal hunters: in duels they transform at 60% HP (Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm depending on their power).
+12519	👪 Each child (and grandchild, great-grandchild…) chooses a form when they grow up and transforms when fighting beside you (+25% damage).
+12520	Primordial Weaver
+12521	First Thread Form
+12522	LEVEL 1000 · cannot be obtained yet. The body turns black like the Canvas before the first colour, the hair is white thread floating like a cloud, a huge white grin and a sash in the wind. Full: the Weavers' spinning wheel turns in front as a shield. It is what the empty thread learns when it understands the Weavers themselves.
+12523	Level 1000
+12524	cannot be obtained yet.
+12525	Level 1000: cannot be obtained yet.
+12526	Living canvas
+12527	−15% damage taken
+12528	Renewing thread
+12529	recover 2% HP every 3 s
+12530	Free step
+12531	+15% speed
+12532	NOW! Ends in 
+12533	soon
+12534	Loom Eclipse
+12535	All monsters enter Fury · ×2.5 experience, gold and loot for an hour
+12536	Dawn Watchers
+12537	Children of the Blank Canvas
+12538	The faction war needs internet.
+12539	Faction war

@@ -12,7 +12,7 @@ if PLAY:
     i0 = next(i for i, f in enumerate(src) if os.path.basename(f) > '00h_hooks.js'); src[i0:i0] = pre_
     iz = next(i for i, f in enumerate(src) if os.path.basename(f) == 'zz_hooks_fin.js'); src[iz:iz] = post_
     print('edición Play Store:', len(quit_), 'archivos fuera')
-js = '\n'.join(open(f, encoding='utf-8').read() for f in src)
+js = '\n'.join('/*@F ' + os.path.basename(f) + '*/\n' + open(f, encoding='utf-8').read() for f in src)  # 7.52: marcas de archivo para tools/i18n/ml.js
 # 7.51: sin idioma elegido, el de primera vez sale del teléfono (español si empieza por «es»; si no, inglés).
 # Las partidas que ya existían (claves thebound*/tb* en localStorage) se quedan en español. Playwright (navigator.webdriver) sigue en español.
 # ---- idioma inglés (v3.6): cada texto traducible se convierte en (LANG_EN ? "inglés" : "español") con tools/i18n/tr.js ----
@@ -24,10 +24,38 @@ if os.path.exists(EN) and shutil.which('node'):
         r = subprocess.run(['node', 'tools/i18n/tr.js', 'apply', a, EN, b], capture_output=True, text=True)
         if r.returncode: print(r.stderr); raise SystemExit('fallo al traducir')
         js = open(b, encoding='utf-8').read(); print(r.stdout.strip())
+        # 7.52: idiomas extra (tools/i18n/ml.js numera el inglés; tools/i18n/<idioma>.json = {inglés: traducción})
+        c, kf = os.path.join(td, 'ml.js'), os.path.join(td, 'keys.json')
+        r = subprocess.run(['node', 'tools/i18n/ml.js', 'apply', b, c, kf], capture_output=True, text=True)
+        if r.returncode: print(r.stderr); raise SystemExit('fallo en los idiomas extra')
+        js = open(c, encoding='utf-8').read(); print(r.stdout.strip()); ML_KEYS = json.load(open(kf, encoding='utf-8'))
         tpl_en = subprocess.run(['node', 'tools/i18n/tr.js', 'html', EN, 'template.html'], capture_output=True, text=True).stdout or '{}'
 else:
     print('AVISO: sin tools/i18n/en.json o sin node -> el juego se compila solo en español'); tpl_en = '{}'
-pre = ("const LANG_EN = (() => { try { if (/[?&]lang=en\\b/.test(location.search)) return true; if (/[?&]lang=es\\b/.test(location.search)) return false; const v = localStorage.getItem('thebound.lang'); if (v === 'en' || v === 'es') return v === 'en'; if (navigator.webdriver) return false; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i) || ''; if (/^(thebound|tb)/i.test(k)) { localStorage.setItem('thebound.lang', 'es'); return false; } } const nl = ((navigator.languages && navigator.languages[0]) || navigator.language || 'es').toLowerCase(), en = !/^es\\b|^es-/.test(nl) && nl !== 'es'; localStorage.setItem('thebound.lang', en ? 'en' : 'es'); return en; } catch (e) { return false; } })();\n"
+# 7.52: reemplazos de la edición Play (tools/play/reemplazos.txt), también para los diccionarios de idiomas
+REPL = []
+if PLAY and os.path.exists('tools/play/reemplazos.txt'):
+    for l in open('tools/play/reemplazos.txt', encoding='utf-8'):
+        l = l.rstrip('\n')
+        if l.strip() and not l.startswith('#') and ' => ' in l: REPL.append(tuple(l.split(' => ', 1)))
+def _repl(t):
+    for a, b in REPL: t = t.replace(a, b)
+    return t
+# 7.52: diccionarios de los idiomas extra, comprimidos (deflate + base64) y alineados con los ids de ml.js
+import zlib, base64
+def _pk(o):
+    c = zlib.compressobj(9, zlib.DEFLATED, -15); d = c.compress(json.dumps(o, ensure_ascii=False, separators=(',', ':')).encode('utf-8')) + c.flush(); return base64.b64encode(d).decode('ascii')
+ML_LANGS = ['pt', 'ja', 'tr', 'fr', 'de']
+try: ML_KEYS
+except NameError: ML_KEYS = []
+for _v in json.loads(tpl_en).values():   # textos de la página HTML (I18N_TPL): se traducen con i18nRun
+    if _v not in ML_KEYS: ML_KEYS.append(_v)
+pk, ntr = {'keys': _pk([_repl(k) for k in ML_KEYS])}, {}
+for lg in ML_LANGS:
+    f = 'tools/i18n/' + lg + '.json'; Dl = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    arr = [(_repl(Dl[k]) if k in Dl else None) for k in ML_KEYS]; ntr[lg] = sum(1 for x in arr if x is not None); pk[lg] = _pk(arr)
+print('idiomas extra:', ', '.join('%s %d/%d' % (lg, ntr[lg], len(ML_KEYS)) for lg in ML_LANGS), '· datos', sum(len(v) for v in pk.values()) // 1024, 'KB')
+pre = ("const I18N_PK = " + json.dumps(pk) + ";\n" + open('tools/i18n/lang_pre.js', encoding='utf-8').read() + "\n"
        "const I18N_TPL = " + tpl_en + ";\n")
 bufandin = ''.join(open('assets/bufandin.b64', encoding='ascii').read().split()) if os.path.exists('assets/bufandin.b64') else ''
 if not bufandin: print('AVISO: falta assets/bufandin.b64 (está en el repositorio de GitHub)')

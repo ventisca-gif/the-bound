@@ -1,0 +1,139 @@
+7913	sweets and energy drinks
+7914	Simple is beautiful too.
+7915	simple things: crops, flowers and cakes
+7916	Kawaii is a way of life!
+7917	sweets, shiny gems and flowers
+7918	Thanks for coming to see us. I saw you in the front row!
+7919	flowers, cakes and gems
+7920	crystals, flowers and rings
+7921	sweets and tasty food
+7922	mysterious relics and crystals
+7923	fruit, cakes and flowers
+7924	STELLA☆LINK hall, Akihabara (Japan)
+7925	PRISM9 performs at the Akihabara hall, every other concert.
+7926	Shibuya Crossing (Japan)
+7927	Fuji Onsen
+7928	Cat café
+7929	Kimono shop
+7930	Coffee milk
+7931	The bottle of coffee milk you drink after the onsen. Restores HP and mana.
+7932	Onsen egg
+7933	Egg cooked in the hot spring: +12% attack for 3 minutes.
+7934	Ryokan okami
+7935	Take your time. The water comes from the depths of Mount Fuji.
+7936	Cat café waitress
+7937	Be gentle with the kitties, okay?
+7938	Kimono tailor
+7939	Asakusa
+7940	Kimono wa Nihon no kokoro desu.
+7941	The kimono is the heart of Japan.
+7942	♨ Bathe in the onsen (1,000 gold)
+7943	Onsen
+7944	The hot water of Mount Fuji melts away your tiredness. Full HP and mana and +8% attack and speed for 20 minutes. Afterwards, nothing beats a coffee milk.
+7945	Neko latte
+7946	Latte with a cat drawn in the foam. Restores HP and mana.
+7947	🐱 Pet the cats
+7948	Cat therapy
+7949	The cats purr and climb onto you. You feel at peace: +5% attack and speed for 15 minutes.
+7950	Pets: 
+7951	It looks lovely on you! The 
+7952	 is in your wardrobe now, with its sandals and kanzashi.
+7953	Fuji Onsen (ryokan)
+7954	Japan: romance with the idols
+7955	You can now win the hearts of all 13 idols in Japan, like any other partner in the game («Relationship ♥» when you talk to them: gifts, dates, partner, wedding and children).
+7956	STELLA☆LINK (Hikari, Sora, Mei, Rin and Yuzu): they wait for you in the Akihabara hall, in front of the stage, when they are not performing.
+7957	PRISM9, the new group (Kira, Umi, Sena, Hana, Ryo, Mika, Jun and Nene): they hang around Shibuya Crossing and perform at the Akihabara hall every other concert. Kira debuts the «Layered wolf cut» hairstyle (also in the editor and the barber).
+7958	Each one has her own gift tastes (you'll see them on her relationship sheet).
+7959	Japan: onsen, cat café and kimonos
+7960	Fuji Onsen: a ryokan southwest of Fuji's lake. Bathing costs 1,000 gold: full HP and mana and +8% attack and speed for 20 minutes. The okami sells coffee milk and onsen eggs.
+7961	Cat café (Akihabara): go in and pet the 9 cats (+5% attack and speed for 15 minutes). The waitress sells neko lattes.
+7962	Kimono shop (Asakusa, east of Nakamise street): 6 kimonos and yukatas (sakura, indigo, crimson, snow, wisteria and bamboo) with sandals and a kanzashi hairpin, 22,000 gold each.
+7963	Stylist Mio also sells PRISM9's looks and the Virtual Diva Outfit in turquoise.
+7964	Guest virtual singer
+7965	Hi! I’m Miku. I came to Akihabara to hear the STELLA☆LINK idols.
+7966	Before I sing, I tap out the beat with my feet. Getting my twin tails to stay in time is the hard part.
+7967	I love watching the penlights come on. From the stage, the crowd looks like a sky full of stars.
+7968	If you see a turquoise light in the crowd, it might be me cheering from the floor.
+7969	Bright turquoise
+7970	Ruri's mane
+7971	My hair is the colour of the night over Tokyo. That's why I sing when the lights go out.
+7972	I'm the ninth star of PRISM9. The last to join… and the one who rehearses the most.
+7973	silver chains, crystals and blue gems
+7974	Ruri's Blue Corset
+7975	Comic shop
+7976	Comic shopkeeper
+7977	Akihabara otaku
+7978	New issues just came in! Ask me anything, I know it all.
+7979	STELLA☆LINK #1: The first concert
+7980	Akihabara, five minutes before the first concert.
+7981	What if I forget the lyrics? What if I trip? What if…?
+7982	Look at the crowd. See the penlights? Each one is someone who came for us.
+7983	And I brought candy in case someone faints!
+7984	Breathe. A song is a thread: you just have to hold on.
+7985	Three, two, one…!
+7986	Thank you, Akihabara! Let's shine together!
+7987	The cat who wanted to be an idol
+7988	Meow. (Translation: I'm tired of only being petted. I want applause.)
+7989	That night, the café's orange cat sneaked into the concert hall.
+7990	A cat on the stage?!
+7991	Meow. (Translation: the spotlight is mine.)
+7992	The crowd cheered louder than ever.
+7993	Fine, new honorary member. But rehearsals are at nine.
+7994	Meow. (Translation: I quit.)
+7995	PRISM9: Kira's zipper
+7996	We have a problem. The corset zipper won't go up.
+7997	Two minutes left!
+7998	Pull hard. No fear.
+7999	If I pull any harder I'll go on stage holding half a zipper.
+8000	Hold still. We'll tie it with a silver chain and it'll look intentional.
+8001	That night, half of Tokyo copied «the chain look».
+8002	…You're welcome, fashion.
+8003	The Ventisca draws Japan
+8004	Beyond the Canvas, the Ventisca writes new lands every season.
+8005	Today I won't paint a forest or a desert. I'll paint a memory.
+8006	A snowy mountain. Streets full of lights. Cherry trees falling like pink snow.
+8007	Each tile sixteen by sixteen, as the Weavers did. That way the world will know it belongs.
+8008	…Is that why there's an aerodrome in Albor?
+8009	A memory is no use if nobody can go and see it.
+8010	Diary of a slime in Tokyo
+8011	Day 1. Arrived by plane. Nobody looked at me funny. Everyone here is funny.
+8012	Day 2. I tried to buy tea from a vending machine. The machine bought me.
+8013	What are you doing in there?
+8014	Being product of the month.
+8015	Day 3. Crossed Shibuya with everyone at once. Got stepped on 41 times. It was beautiful.
+8016	Day 4. Going back to Albor. At least there only heroes attack me.
+8017	The hero and the traffic light
+8018	I've beaten guardians, an Unbound and an Eclipse. Nothing scares me.
+8019	Red light.
+8020	…I'll wait.
+8021	Good. In Japan even heroes wait for green.
+8022	And why do cars brake when I stand in front of them?
+8023	Because you're the only one who brings a sword to the supermarket.
+8024	Ruri, the ninth star
+8025	PRISM has eight. I'm not looking for anyone else.
+8026	Then don't look for me. Just listen to one song.
+8027	Ruri sang with the lights off. Her voice sounded like the night over Tokyo.
+8028	…Okay. I don't cry. It's the stage smoke.
+8029	PRISM9. I like how that sounds.
+8030	Rehearsal at six. In the morning.
+8031	IN THE MORNING?!
+8032	Onsen and coffee milk
+8033	Day off. The idols go to the Fuji onsen.
+8034	Aaah… Fuji's water washes away even bad rehearsals.
+8035	The best part comes after: coffee milk.
+8036	Fruit milk. Always fruit milk.
+8037	The Great Milk War began, and lasted twenty minutes.
+8038	What if… we mix both?
+8039	Nobody ever spoke of it again.
+8040	Manga from the Akihabara comic shop. Use it to read it (it isn't used up).
+8041	Cat
+8042	The Ventisca
+8043	Did you know the world is painted in 16 by 16 tiles? The Weavers signed it that way. Look closely at the ground.
+8044	They say this Fuji is shorter than the real one so it fits whole on your… in your view. Yes, your view.
+8045	Old Mira lives in Albor. She tells one chapter of the Chronicles a day. I know them all, but no spoilers.
+8046	The king of Vael is still on his throne, dead and awake. Better than any manga villain.
+8047	Heroes get up when they fall because their thread reaches «the other side of the glass». I fall and stay down. Unfair.
+8048	Lienya, the Unpainted Goddess, was the Ventisca's first work. If you ever see her, ask for an autograph. If you survive.
+8049	The orange cat at the cat café thinks it's an idol. Don't tell it otherwise.
+8050	Tip: at the great Shibuya crossing, wait for every light to turn red. Then everyone crosses at once, even diagonally.
+8051	If you draw a «Great blessing» at Fushimi Inari's omikuji, you come out stronger. If you get «Bad luck», tie it to the tree and done.

@@ -1,0 +1,212 @@
+5630	Loading the world top…
+5631	No connection to the server: showing the last saved list.
+5632	Several families leave 
+5633	: there are empty houses.
+5634	Families return to 
+5635	A new bazaar opens in 
+5636	! Find it on the plaza board.
+5637	prosperity
+5638	Your cargo is full
+5639	Town board
+5640	News
+5641	Market
+5642	Town hall
+5643	Bazaar
+5644	THE HERALD OF
+5645	pays well
+5646	made here
+5647	carrying
+5648	Cargo
+5649	Buy cheap where it is made and sell high where it is scarce. Prices change every day, with the season and with events.
+5650	Paying well today in
+5651	You are the mayor of
+5652	since day
+5653	Taxes
+5654	citizens pay about
+5655	gold a day
+5656	Low taxes raise opinion; high taxes lower it. If your opinion drops below Neutral you lose the post.
+5657	Town coffers
+5658	They fill every day (up to 7 days). On Tribute Day (every 7 days) they pay half a day extra.
+5659	Collect
+5660	Invest in the town
+5661	Improve streets and market: +6 prosperity
+5662	Works and donations
+5663	Resign
+5664	Your standing in this town
+5665	To become mayor you must be a Hero of the town (600) and prosperity must be at least 40. You can govern 2 towns.
+5666	Run for mayor
+5667	Prosperity rises if you complete jobs here, defend the town, donate or sell the goods it needs. It drops if you ignore raids and hordes. Below 25 houses are abandoned; from 75 a bazaar opens.
+5668	Open thanks to the town's prosperity. 10% cheaper.
+5669	Prosperity
+5670	mayor: you
+5671	The mayor invests in the streets and market of 
+5672	 steps down as mayor of 
+5673	Mayor of 
+5674	The citizens have elected you
+5675	 is the new mayor of 
+5676	They say big fish bite closer to shore at night.
+5677	A traveler swore he saw blue lights in the ruins.
+5678	The tavern fills up when it rains: nobody wants to work wet.
+5679	The guards complain the bandits come back every full moon.
+5680	The blacksmith is looking for rare ore and pays without haggling.
+5681	An old woman insists the Veil is closer than ever.
+5682	Bread prices went up: the harvest was short.
+5683	The children play at being heroes with wooden swords.
+5684	Traders: in 
+5685	 they pay very well for 
+5686	Hard times: several houses are empty and people are leaving.
+5687	The town is living its best days: there is work and celebration.
+5688	Life goes on quietly in town.
+5689	Rumor: 
+5690	adventurer
+5691	 named 
+5692	 has defeated 
+5693	a boss
+5694	The Blood Moon siege was repelled in 
+5695	 fell to the Blood Moon siege.
+5696	The citizens of 
+5697	 have removed you as mayor: your standing is too low.
+5698	Tribute Day: the citizens of 
+5699	 have paid their taxes. Collect them at the board.
+5700	Tribute Day: you pay 
+5701	 gold in taxes for your house.
+5702	Tribute Day in every town.
+5703	The house is abandoned. If the town prospers, its people will come back.
+5704	 helped 
+5705	 get back up.
+5706	"You saved me once! Now it's my turn." Throws you a potion.
+5707	you are the mayor
+5708	paying well
+5709	Trade
+5710	Buy goods where they are plentiful and sell them where they are scarce. Prices change with the days, seasons and events.
+5711	Open the plaza board of any town, "Market" tab. Buy what is made there and sell it in another town that pays well (▲).
+5712	Open the plaza board of any town, "Market" tab.
+5713	More cargo, better sell prices, gold and experience.
+5714	Board of 
+5715	+2% gold from enemies
+5716	Arxar
+5717	Ember Lands
+5718	Tacacho with cecina
+5719	Seco with beans
+5720	attack
+5721	defence
+5722	speed
+5723	attack speed
+5724	crit
+5725	max HP
+5726	HP per second (% HP)
+5727	experience
+5728	gold from enemies
+5729	job experience
+5730	Cook at the campfire
+5731	roadside campfire
+5732	new
+5733	Other region
+5734	Fresh ingredients for your recipes. You catch the fish and gather the herbs yourself.
+5735	you have
+5736	Campfire
+5737	Cooking level
+5738	Each kingdom has its own recipes: they can only be cooked at campfires in their region. A perfect dish (★) gives 50% more and lasts longer.
+5739	Recipes
+5740	Pantry
+5741	Press "Serve!" when the marker is in the golden zone for a perfect dish.
+5742	Serve!
+5743	New recipe: 
+5744	 cooked 
+5745	 for the first time.
+5746	Perfect!
+5747	Tasty!
+5748	A bit burnt
+5749	Lady of the Mist
+5750	storm
+5751	fog
+5752	sunny
+5753	cloudy
+5754	snow
+5755	heat
+5756	rain
+5757	wind
+5758	sea
+5759	lake
+5760	river
+5761	swamp
+5762	jungle
+5763	oasis
+5764	Nhar Isle
+5765	LEGENDARY FISH!
+5766	 caught 
+5767	New in your collection: 
+5768	Blesses you for 20 minutes
+5769	BOOM! Hits 
+5770	BOOM! You singe your eyebrows.
+5771	Experimental alchemy
+5772	Mix 2 or 3 ingredients (herbs, monster loot, fish or cooking ingredients). Each mix always gives the same potion: find out what each one does. Some have unexpected effects.
+5773	Cauldron
+5774	empty
+5775	You have no ingredients.
+5776	Mix
+5777	Grimoire
+5778	Nothing discovered yet.
+5779	Discovered: 
+5780	 (unexpected effect!)
+5781	Vael was a queen who united the northern towns with a silver thread. Her crown broke the day the Veil first opened.
+5782	Thousands of years ago a giant serpent swam beneath the desert. Sahrim's nomads still leave water on its bones for a safe journey.
+5783	Axe of the First Orc Chief
+5784	The first orc chief did not fight to conquer: he guarded the hills from dragons. His axe was buried with him, facing the sky.
+5785	A whole village sank into the swamp. The tablet holds its people's last song: "May the water remember our names".
+5786	Frost mammoths came down from the peaks every winter. The last one fell asleep in the ice and still seems to dream.
+5787	The idol smiles because the first Yarakai believed the jungle was alive and had to be made to laugh to give fruit.
+5788	Anchor of the First Ship
+5789	Before there was sea near the Golden Plains, there was a ship. No one knows how it got inland… or who brought it.
+5790	Shard of the First Bond
+5791	The first thread of the Bond did not tie people together: it tied a girl to the moon. Since then the moon smiles at those who keep their promises.
+5792	Dig site: 
+5793	Brush the soil to find the pieces. You have few strokes: the numbers tell you how many pieces are around.
+5794	Pieces
+5795	The site is settling. Come back in
+5796	Excavate
+5797	History of the world
+5798	Brush strokes
+5799	Keep findings
+5800	History rebuilt!
+5801	 has rebuilt the history of: 
+5802	Archaeology
+5803	Unearth fossils and relics at 8 dig sites and rebuild the history of the world.
+5804	Find the dig sites (red ropes and a pit) next to the waystones of Vael Ruins, Desert, Hills, Swamp, Peaks, Jungle, Plains and Crystal Valley. Brush where the numbers point to pieces.
+5805	Find the dig sites next to the waystones.
+5806	Gold, experience, world stories and more brush strokes.
+5807	Dig site
+5808	+3% gold from enemies
+5809	10% of hits burn (+30% damage)
+5810	Slows enemies
+5811	12% of hits jump to another enemy
+5812	Recover 3% of damage dealt to monsters
+5813	+5% attack speed
+5814	+5% defence
+5815	Equip a weapon first
+5816	Artisan forge
+5817	Core
+5818	none
+5819	Rune
+5820	Choose the core and temper
+5821	5 ores + gold. Then temper the metal: three hits in the red zone give 3 stars.
+5822	Engrave a rune
+5823	Runes only work against monsters. They cost 3 materials and gold.
+5824	Tempering
+5825	Strike when the marker crosses the red zone (3 strikes).
+5826	Strike!
+5827	Core tempered: 
+5828	chip on
+5829	legendary
+5830	Caught
+5831	record
+5832	Not caught yet
+5833	Fish collection
+5834	Legendary fish only bite in certain weather, season and hour. You can cook them or release them so their spirit blesses you.
+5835	Cook at the campfires outside each town and next to some waystones (also at inns). The campfire pantry sells ingredients. Each kingdom has its own recipes.
+5836	Cook at campfires outside towns.
+5837	50 dishes with different effects (attack, defence, speed, crit, HP, regeneration, experience, gold or jobs). A perfect dish gives more.
+5838	Fish for Cooking and orders; 12 legendary fish that only bite in certain weather, season and hour. See them in Bestiary › Fish.
+5839	Fish and 12 legendary fish.
+5840	Use the alchemist's cauldron with herbs, or choose "Experimental alchemy" to mix ingredients and discover new potions.
+5841	Bring ore to the blacksmith to forge weapons, armour and tools. In "Artisan forge" you choose the weapon core, temper it and engrave runes.

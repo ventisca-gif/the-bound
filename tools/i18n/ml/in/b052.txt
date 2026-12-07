@@ -1,0 +1,185 @@
+9369	Miraflores Boardwalk
+9370	Parks on the cliff top
+9371	Jorge Chávez Airport
+9372	Rímac River
+9373	San Cristóbal Hill
+9374	Lima Main Square
+9375	Plaza Mayor · founded in 1535
+9376	Jirón de la Unión
+9377	Pedestrian shopping street
+9378	San Martín Square
+9379	Downtown Lima
+9380	Kennedy Park
+9381	The park of the cats
+9382	El Olivar Grove
+9383	Adobe pyramid · year 500
+9384	Historic Centre of Lima
+9385	City of the Kings
+9386	Towers by the sea
+9387	Offices and parks
+9388	First port
+9389	EMOLIENTE
+9390	ICE CREAM
+9391	Hot herbal drink from the Lima street carts. Restores HP and mana.
+9392	Lúcuma ice cream
+9393	Lima's favourite ice cream flavour. Heals 3,000 HP.
+9394	Chicharrón sandwich
+9395	Lima breakfast with fried sweet potato and salsa criolla. Heals 5,000 HP.
+9396	Two cookies with dulce de leche and powdered sugar. Heals 1,500 HP.
+9397	Drip coffee
+9398	Peruvian jungle coffee, dripped slowly. Restores mana.
+9399	Hey, buddy! First time in Lima?
+9400	The Main Square was founded in 1535. The City of the Kings was born here.
+9401	Have you tried ceviche yet? With its tiger's milk it is finger-licking good.
+9402	Man, what traffic! I'd better walk.
+9403	In Miraflores there is a park full of cats: Kennedy Park.
+9404	Lima drizzle does not soak you, but it leaves your hair like a sponge.
+9405	At noon they change the guard at Government Palace. With a band and everything!
+9406	From the boardwalk you can see the sea and the paragliders. Awesome!
+9407	A nice hot emoliente in the morning and you are good as new.
+9408	Larcomar? Go to the Miraflores boardwalk: it is built into the cliff.
+9409	Picarones with chancaca syrup are the best.
+9410	Go Peru! That goal on Sunday was out of this world.
+9411	Cool outfit. Where are you from? Albor? Never heard of it.
+9412	The waves on the Costa Verde are great for surfing.
+9413	The Cathedral is almost five hundred years old. Earthquakes knocked it down and it was rebuilt.
+9414	The wooden balconies downtown date from the viceroyalty.
+9415	A nice cold chicha morada, please.
+9416	They say the Ventisca painted Lima from memory, because it is home. That is why it smells of sea and anticuchos.
+9417	Okay, see you! Take care, alright?
+9418	Huaca Pucllana is older than the Incas. All made of adobe!
+9419	In the Park of Love there is a statue of a couple kissing.
+9420	There is room at the back! Arequipa, Larco, Miraflores! Hop on!
+9421	Villena Bridge spans the ravine. Below, cars drive down to the beach.
+9422	Allillanchu! (hello, in Quechua). I came from Cusco to sell my weavings.
+9423	I knitted this chullo myself with alpaca wool. It is really warm.
+9424	Sulpayki (thank you, in Quechua).
+9425	Limeño
+9426	Limeña
+9427	Andean woman
+9428	Andean man
+9429	Schoolkid
+9430	Office worker
+9431	Football fan
+9432	Lima local
+9433	Welcome to Jorge Chávez. You can buy a ticket to the Peruvian Amazon or ask for a return ticket to Albor.
+9434	Airport barista
+9435	A drip coffee before your flight? It comes from the central jungle.
+9436	Square guide
+9437	Welcome to the Main Square! Ask me anything about Lima.
+9438	Palace guard
+9439	No entry. The changing of the guard is at twelve sharp.
+9440	Standing to attention. I cannot chat while on guard.
+9441	Emoliente seller
+9442	Nice hot emoliente! With flaxseed, barley and cat's claw.
+9443	Anticucho seller
+9444	Grilled heart skewers, with potato and chili.
+9445	Picarones seller
+9446	Squash and sweet potato picarones, freshly fried. With lots of syrup?
+9447	Ceviche seller
+9448	Cart ceviche, catch of the day. Nice and spicy!
+9449	Ice-cream seller
+9450	Ice cream! Lúcuma, custard apple and strawberry. Try it!
+9451	Chicha seller
+9452	Purple-corn chicha with pineapple and cinnamon.
+9453	Shoe shiner
+9454	A shoe shine? I will leave your shoes like a mirror.
+9455	Park painter
+9456	I paint Kennedy Park every day. The cats never stay still.
+9457	Cat keeper
+9458	All the neighbours look after these kitties. Pet them gently.
+9459	Paragliding pilot
+9460	Fly with me over the Costa Verde? We land on the beach.
+9461	Surf instructor
+9462	The Costa Verde waves break left. Watch the surfers!
+9463	Huaca archaeologist
+9464	The Lima people built this pyramid with millions of adobes, like books on a shelf.
+9465	Food court cook
+9466	Peruvian food, the best in the world. What can I get you?
+9467	Larcomar barista
+9468	Coffee with a sea view. It is the best of Lima at sunset.
+9469	Larcomar ice-cream seller
+9470	Lúcuma is the flavour of Lima. If you do not try it, you have not been here.
+9471	Rosa Náutica waiter
+9472	Welcome to the restaurant over the sea. Table by the window?
+9473	Lima
+9474	Hop on! Larco!
+9475	Changing of the guard
+9476	Government Palace
+9477	Pet the cat
+9478	Meow! It purrs happily.
+9479	You petted every cat in Kennedy Park! +2,000 gold
+9480	Paraglide (
+9481	Not enough gold for the flight.
+9482	Take off!
+9483	Costa Verde
+9484	Perfect landing!
+9485	Welcome to Lima!
+9486	Jorge Chávez International Airport
+9487	Flights to Albor and the Peruvian Amazon
+9488	Ticket to Peru (Lima) · 
+9489	You already have your ticket to Lima. Wait in the lounge and board at Gate 1 when the plane arrives.
+9490	You don't have enough gold. The ticket to Lima costs 
+9491	Here is your ticket to Lima, Peru! 
+9492	Have a good trip! 
+9493	Boarding open at Gate 1.
+9494	Boarding in about 
+9495	Not enough gold, friend.
+9496	Thanks, come back soon!
+9497	Shine your shoes (50 gold)
+9498	Some other day.
+9499	Done! They shine like a mirror. Take care!
+9500	Tell me about Lima
+9501	Lima, City of the Kings
+9502	North of the square is Government Palace. Every day at noon the guard changes with a marching band.
+9503	The Cathedral and its two towers were rebuilt several times after earthquakes. Next to it is the Archbishop's Palace, with the city's finest wooden balconies.
+9504	The bronze fountain in the middle dates from 1651. It is the oldest thing in the square.
+9505	They say the Ventisca painted this Lima from memory: it is her own city, on the other side of the glass. That is why there are no monsters here, only people, food and sea.
+9506	You need a ticket. Ask for a free one at the counter on the left.
+9507	Boarding! Gate 1
+9508	Boarding in 
+9509	PERUVIAN FOOD
+9510	CAFÉ
+9511	Enter Larcomar
+9512	Shops, food and a sea view
+9513	Peruvian food
+9514	Activities (paragliding, cats, beach)
+9515	City (tap to see its map)
+9516	Jorge Chávez Airport · flights
+9517	Main Square and 1651 fountain
+9518	Government Palace (changing of the guard at 12)
+9519	Lima Cathedral
+9520	Archbishop's Palace
+9521	Lima City Hall
+9522	San Francisco Church
+9523	Kennedy Park (pet the cats)
+9524	Virgen Milagrosa Church
+9525	Park of Love
+9526	Marina Lighthouse
+9527	Paragliding (300 gold)
+9528	Villena Bridge
+9529	Larcomar (shopping centre)
+9530	Rosa Náutica (restaurant over the sea)
+9531	Stairs down to the beach
+9532	Beach and surfers
+9533	Lima · tap to see its map
+9534	Peru
+9535	Plane from Albor Aerodrome (1,000 gold). Tap Lima to see its map.
+9536	Lima, Peru
+9537	Plane from Albor Aerodrome: ticket to Lima for 1,000 gold.
+9538	MAIN SQUARE
+9539	HISTORIC CENTRE
+9540	RÍMAC RIVER
+9541	AIRPORT
+9542	PACIFIC OCEAN
+9543	KENNEDY PARK
+9544	PERU
+9545	Pacific Ocean
+9546	Open the map of Lima
+9547	Paragliding on the Costa Verde
+9548	Peru: Lima
+9549	At Albor Aerodrome (south of Albor) the ticket agent sells the ticket to Lima for 
+9550	 gold, with no minimum level. Wait in the lounge and board at Gate 1. The flight back from Lima is free.
+9551	Map › arrows › Peru: tap Lima to open the city map with all its places marked.
+9552	Lima is the largest map in the game (bigger than Japan). Historic Centre: Main Square with the bronze fountain, palms and lamps; Government Palace with the changing of the guard at noon (11:45-12:45); Cathedral; Archbishop's Palace; City Hall; arcades; pigeons that scatter; Jirón de la Unión; San Martín Square; San Francisco; San Cristóbal Hill and the Rímac River.
+9553	Miraflores: Kennedy Park with 16 cats (pet them all: +2,000 gold), boardwalk with palms, Park of Love, lighthouse, paragliding (300 gold) and Villena Bridge. Stairs go down to the Costa Verde: beach road, pebble beach, surfers and the Rosa Náutica. Larcomar is in the cliff and you can go inside: Peruvian food, coffee and ice cream.

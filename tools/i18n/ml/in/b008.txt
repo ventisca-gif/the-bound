@@ -1,0 +1,165 @@
+1389	male
+1390	female
+1391	<h4>Top</h4><div class="chips">{0}</div>{1}⏎    <h4>Bottom</h4><div class="chips">{2}</div>{3}⏎    <h4>Footwear</h4><div class="chips">{4}</div>{5}
+1392	Body
+1393	Hair
+1394	Clothes
+1395	Walk
+1396	Spell
+1397	Cheer
+1398	Idle
+1399	Type a name with at least 2 letters.
+1400	This will replace {0}'s save (level {1}). Tap again to confirm.
+1401	New cosmetic: 
+1402	By your class
+1403	No helmet
+1404	Base clothes
+1405	<div class="wdwrap"><div class="frame wdL"><canvas id="wdPrev" width="48" height="48"></canvas><div class="row"><button class="btn sm" id="wdRot">Turn</button><label class="tg"><input type="checkbox" id="wdHelm" {0}> Hide helmet</label></div><div class="chips">{1}</div><p class="hint">{2}</p></div>⏎  <div class="frame wdR">{3}</div></div>
+1406	Cosmetics
+1407	Stylist
+1408	Cosmetics change your look without touching your stats. Bosses drop them and they're sold at the cosmetics shop.
+1409	Change your hairstyle, colors and base clothes whenever you want, for free.
+1410	<div class="chips">{0}</div>⏎  <div class="wdlist">{1}{2}{3}</div>⏎  <h4>Collection {4}/{5}</h4><div class="wdcoll">{6}</div>
+1411	Show gear: 
+1412	Show my base clothes
+1413	 joined the party
+1414	 party XP
+1415	The party is full (max. 
+1416	Invite sent to 
+1417	You left the party
+1418	<b>{0}</b> invites you to their party<div class="row"><button class="btn gold" id="invOk">Join</button><button class="btn" id="invNo">No</button></div>
+1419	You joined the party! You share experience and hunting quests
+1420	<div class="pm {0}"><span class="pn">{1} <small>Lv.{2}</small></span><div class="pb"><i style="width:{3}%"></i></div></div>
+1421	Wave
+1422	Sit
+1423	<div class="srow"><div class="sn"><b>{0}</b><small>{1} · Lv.{2} · {3}</small></div></div>
+1424	in another area
+1425	<div class="srow"><div class="sn"><b>{0}</b><small>{1} · Lv.{2}{3}</small></div><button class="btn sm" data-inv="{4}" {5}>Invite</button></div>
+1426	 · in a party
+1427	<h3>Play on the same WiFi</h3><p class="hint">Connect up to 4 phones without a server: one creates the room and sends the code to their friends (WhatsApp, Telegram, etc.). Each friend sends back their reply code. {0}</p>
+1428	<b class="ok">{0} connected{1}</b>
+1429	<label>1 · Send this code to your friend</label><textarea id="rtcOut" readonly rows="3">{0}</textarea><div class="row"><button class="btn sm" id="rtcCopy" {1}>Copy code</button></div><label>2 · Paste their reply code here</label><textarea id="rtcIn" rows="3" placeholder="TB…"></textarea><div class="row"><button class="btn gold sm" id="rtcGo">Connect</button><button class="btn sm" id="rtcCancel">Cancel</button></div>
+1430	Generating…
+1431	<label>2 · Send this reply code to the host</label><textarea id="rtcOut" readonly rows="3">{0}</textarea><div class="row"><button class="btn sm" id="rtcCopy">Copy code</button><button class="btn sm" id="rtcCancel">Close</button></div><p class="hint">When the host pastes it, you'll connect automatically.</p>
+1432	<label>1 · Paste the host's room code</label><textarea id="rtcIn" rows="3" placeholder="TB…"></textarea><div class="row"><button class="btn gold sm" id="rtcGo">Generate reply</button><button class="btn sm" id="rtcCancel">Cancel</button></div>
+1433	<div class="row"><button class="btn gold sm" id="rtcHost" {0}>{1}</button><button class="btn sm" id="rtcJoin" {2}>Join a room</button>{3}</div>
+1434	Add another friend
+1435	Create room
+1436	<button class="btn sm" id="rtcEnd">Disconnect</button>
+1437	<h3>Players online</h3>{0}
+1438	<p class="hint">No other players right now. Share the game link to play together.</p>
+1439	<h3>Connected players</h3>{0}
+1440	<p class="hint">Online mode turns on when you open the game from its link in Claude.</p>
+1441	<h2>Party</h2><p class="hint">In a party you share the experience of every enemy defeated nearby (50%), count hunting quests together, gain +10% experience per teammate and boss damage adds up between everyone.</p>⏎    {0}⏎    {1}{2}<h3>PvP Duels</h3><p class="hint">If you both turn on PvP you can fight each other. If someone falls, a friend can revive them by walking up and pressing action.</p><div class="row"><button class="btn sm {3}" id="pPvp">{4}</button></div><h3>Emotes</h3><div class="row wrap">{5}{6}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1442	<h3>Your party ({0}/{1})</h3><div class="srow"><div class="sn"><b>{2} (you)</b><small>{3} · Lv.{4}</small></div></div>{5}<div class="row"><button class="btn sm" id="pLeave">Leave party</button></div>
+1443	PvP on ✓
+1444	Turn on PvP
+1445	PvP on
+1446	Disconnected
+1447	Code copied
+1448	Press and hold the code to copy it
+1449	Connected! You're playing together now
+1450	A player disconnected
+1451	Couldn't create the room on this device.
+1452	Connecting…
+1453	Couldn't connect. Check that you're on the same WiFi and try again.
+1454	Invalid code. Paste the full reply code (it starts with TB).
+1455	Invalid room code. Paste the full code (it starts with TB).
+1456	Bouquet of flowers
+1457	Strawberry cake
+1458	Promise Pendant
+1459	flowers and sweets
+1460	good cooking and cakes
+1461	fine wood and hearty food
+1462	rare herbs and potions
+1463	rare fish and ancient treasures
+1464	pelts and fangs
+1465	fine fabrics and jewels
+1466	hunting trophies
+1467	fish and home cooking
+1468	crystals and magic essences
+1469	good metals
+1470	orichalcum and relics
+1471	Albor Shop
+1472	Albor Inn
+1473	Albor Forest
+1474	Coral Port Alchemy
+1475	Coral Port Dock
+1476	Arxar Guild
+1477	Arxar Alchemy
+1478	Coral Port Smithy
+1479	Sahrim Smithy
+1480	Trust +
+1481	Trust 
+1482	: Trust 
+1483	: Love ♥ 
+1484	Not yet. You need 
+1485	 with 
+1486	Chat warmly
+1487	Flirt
+1488	Trust 1
+1489	Give a gift
+1490	Hug
+1491	Trust 3
+1492	Let go of their hand and say goodbye
+1493	Say goodbye for today
+1494	That was a lovely walk!
+1495	Anytime you want, let's do it again.
+1496	I'm heading home. Take care!
+1497	Walk hand in hand
+1498	Ask them to come with you
+1499	Walk together
+1500	Trust 4
+1501	Kiss
+1502	Love 6 and Trust 5
+1503	Talk about starting a family
+1504	I love you
+1505	End the relationship
+1506	Ask them to be your partner
+1507	Ask to be partners
+1508	Love 9, Trust 8 and a Promise Pendant
+1509	{0}Trust {1}⏎Love      {2}
+1510	Your partner ♥⏎
+1511	Is with you⏎
+1512	Hi... do we know each other? Well, nice to meet you
+1513	I'm always around here, in 
+1514	If you want me to like you... I love 
+1515	Si quieres caerme bien... me encantan 
+1516	Hi again! I'm glad to see you.
+1517	How are your adventures going? Tell me something.
+1518	You know I love 
+1519	, right?
+1520	With you the day flies by.
+1521	You're finally here! I was waiting for you.
+1522	You're one of the people I trust the most.
+1523	Sometimes I think of you when you're traveling...
+1524	Will you stay a while? I like your company.
+1525	My favorite person in the world ♥
+1526	Every time you come back, I can't help smiling.
+1527	With you I feel at home.
+1528	Promise me you'll be careful out there.
+1529	Glad to see you, love. How was your day?
+1530	Every time you look at me like that, I blush.
+1531	I love you. Stay with me a little longer.
+1532	Take care out there, darling. I’ll be waiting at home.
+1533	Do you always shine like this or only when I show up?
+1534	If you were a potion, you'd be a love potion.
+1535	I've crossed half the world and nothing compares to you.
+1536	Got a map? I keep getting lost in your eyes.
+1537	The day is beautiful today... but you more.
+1538	After all those adventures, seeing you is what makes me happiest.
+1539	Hehe... you've told me that before.
+1540	Stop it, you're making me blush
+1541	 (come back in 
+1542	Haha! The things you say...
+1543	You're very direct
+1544	, huh? I like it.
+1545	Do you say that to everyone?
+1546	You make me blush...
+1547	What a sweet thing to say. You made my day.
+1548	I've been waiting all day for you to come.
+1549	You always know what to say ♥
+1550	And you're the best thing that ever happened to me.
+1551	Come here, you ♥
+1552	Uh... excuse me?
+1553	Better get on with your quests, adventurer

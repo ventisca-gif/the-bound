@@ -1,0 +1,147 @@
+15549	If Zoro goes into the water, I’m jumping after him. Keep a rope ready.
+15550	That plate still weighs more than my weapons. I haven’t forgotten who served it.
+15551	These shields have stopped heavier things than you.
+15552	That hull would survive a long voyage. From today it sails under my flag.
+15553	I can wait for you to draw. The sea is in no hurry today.
+15554	Zoro versus Mihawk
+15555	Duel on the deck
+15556	I came for the title you hold.
+15557	Three swords. Let’s see how much each one weighs.
+15558	You haven’t even moved from that spot!
+15559	Steel arrives sooner if your shoulder stops announcing it.
+15560	I’m going in again. Nobody come any closer.
+15561	You came this far wounded. Now you deserve to see my sword.
+15562	On my feet. I want to see it coming.
+15563	The sea is wide, Roronoa. I’ll wait for you.
+15564	Mihawk wins the duel
+15565	Johnny and Yosaku take care of Zoro. Sanji is waiting on the other deck.
+15566	I can still defend the kitchen.
+15567	I’m still on my feet!
+15568	Everyone off my deck!
+15569	Gin breaks the shield
+15570	Pearl raises his shield one last time. Gin shatters it with a tonfa and stands in front of Sanji.
+15571	Gin lowers his weapons
+15572	Gin: I was ordered to finish you. But I still remember that first spoonful. Today you can pass.
+15573	Victory
+15574	Head back to the galley and talk to Sanji.
+15575	Talk to the next rival on deck.
+15576	End the replay
+15577	Replay Baratie’s story
+15578	Bring Gin a meal
+15579	The Baratie galley
+15580	Sanji sets a hot plate in front of Gin. The pirate eats down to the last crumb.
+15581	Gin: You fed me without asking which ship I came from. I wish I could return the favor.
+15582	Zeff: A huge ship is pulling alongside. Clear the galley.
+15583	A meal for Gin
+15584	Krieg demands the restaurant. A black sail approaches the other rail.
+15585	Watch Zoro’s duel
+15586	Defend the Baratie
+15587	Invite Sanji aboard the Going Merry
+15588	Sanji joins the crew
+15589	Zeff: I kept a sharp knife and an empty place in the galley for you. Use the first. The second can wait.
+15590	Sanji: Thanks for every meal, old man. The first one I make on the Merry is for you.
+15591	Luffy: We have a cook! Does that mean we get dinner twice today?
+15592	North of Syrup Village. Defeat Kuro and recruit Usopp before boarding.
+15593	Feed Gin, witness the duel, and defend the deck from Pearl (590), Gin (592), and Don Krieg (595).
+15594	Recruit Sanji as cook after the fight. You can bring three crewmates ashore.
+15595	7. Baratie: Zoro’s duel, defense of the restaurant and Sanji joins.
+15596	Mother-of-Pearl Shield
+15597	Baratie weapon for any class. Retains your class skills.
+15598	Wardrobe cosmetic. 
+15599	Rematch · 
+15600	guaranteed after 
+15601	 wins
+15602	Guard and Cut
+15603	Automatic
+15604	Choose a preferred technique. I’ll use a different one if it’s recharging or the enemy is out of range.
+15605	Combat techniques
+15606	I’m doing the shopping next time. Luffy would bring back an empty barrel.
+15607	Defending the dining room
+15608	On deck I can stretch my legs. In the dining room even a kick has to dodge the dishes.
+15609	Dreaming of the All Blue
+15610	If four seas really meet, I want to learn what the fishermen in that port cook.
+15611	When Kuro vanishes, I wait for his next footstep. Then I throw my fist where he’s going to stop.
+15612	When to cross swords
+15613	Give me room on the way in. If they step aside I follow with a short cut to stay covered.
+15614	I can shoot from behind while you advance. Let me know if you’re changing sides.
+15615	You take the helm again.
+15616	Nami holds the course. Use the joystick to walk around the deck.
+15617	Walk the deck · Nami at the helm
+15618	Take the helm again
+15619	Ask Nami to stop
+15620	Who do you want to talk to?
+15621	Nami stopped near the shore.
+15622	Walk wherever you like. If I spot shallows ahead, I’ll stop the Merry and tell you.
+15623	Take the helm or walk the deck
+15624	Give Nami a heading
+15625	Where should I point the bow?
+15626	Conomi Islands
+15627	Bell-mère’s orchard
+15628	Land on Conomi
+15629	Find Nojiko in Cocoyashi.
+15630	Conomi · complete Baratie
+15631	Recruit Sanji and obtain a Devil Fruit to land.
+15632	Six swords! Can you keep track of six arms?
+15633	Let’s see if you can withstand the force of the water.
+15634	Run if you like. My shot will catch you.
+15635	This room is worth more than that whole village.
+15636	Bell-mère’s trees are still in the orchard. Nami has carried that promise alone for years.
+15637	The village knows about her bargain with Arlong. We kept quiet so she could still walk away.
+15638	If you go to the park, remember that his men are faster in the water.
+15639	I have orders to seize that money. How convenient that someone told us exactly where to look.
+15640	Bell-mère’s tangerines grow here. Nojiko still tends them.
+15641	When we returned, Gosa was silent. Tell Cocoyashi that people are still here.
+15642	I thought I could buy the village’s freedom. Now I know Arlong never planned to keep his word.
+15643	We’ll wait here with the villagers. Watch the pools once you pass the gate.
+15644	If someone falls in the water, we have the rope ready.
+15645	Your journey ends here.
+15646	Whenever you’re ready, we can sail. This time I chart the course.
+15647	I’ll turn the pinwheel toward the harbor. Let Nami see it from the boat.
+15648	The crew gains ground.
+15649	I tried to do it alone. Can you still help me?
+15650	Hold on to my hat. We’re going to free your village.
+15651	Those charts belong to me!
+15652	The Going Merry’s navigator
+15653	Nami: Let me choose the heading. This time I’m going to sea because I want to.
+15654	Usopp: I’ll bring a blank chart to the Merry. You draw our first course.
+15655	Luffy: Then let’s go. We saved you the helm.
+15656	Enter the map room
+15657	Return to the courtyard
+15658	Cocoyashi’s promise
+15659	Nojiko: Bell-mère taught us to get by with the orchard. Arlong took her life and took Nami to make sea charts.
+15660	Genzo: Nami saved a hundred million to buy the village. Arlong sent Nezumi for the money. She’s on the path near home.
+15661	After recruiting Sanji at Baratie, sail to Conomi and find Nojiko.
+15662	Zoro versus Hatchan, Sanji versus Kuroobi and Usopp versus Chew. You and Luffy face Arlong (605) in the map room.
+15663	Talk to Nojiko after freeing the village to replay the story.
+15664	Replay Alvida’s boarding
+15665	Arlong Park collapses
+15666	Cocoyashi is free
+15667	Arlong defeated · Ground floor
+15668	She can draw every corner of the sea if she wants. Now every chart she draws will be hers.
+15669	After the park
+15670	Six swords and I’m still standing. I’ll sit down once we’re out of the harbor.
+15671	Supper in Cocoyashi
+15672	Nojiko brought tangerines. I’ll save the best ones for when Nami takes the helm.
+15673	This time I can tell how I beat Chew without embellishing. Well, I might make his water shot a little taller.
+15674	First I’ll mark the orchard, so I’ll always know how to come back. Then tell me what part of the sea you want to see.
+15675	Story arcs in order
+15676	Play the arcs in this order. ✅ = done, ⚔ = boss to beat. "Follow" puts the arrow on the next step.
+15677	1. Level 500 · Alvida’s galleon: boat from Captain Marina. 
+15678	2. Devil Fruit (landing key): dropped by the Mute Spinner (600, Woven Lands).
+15679	3. Shells Town: rescue Zoro and, with Luffy and Zoro, beat 
+15680	4. Orange Town: 
+15681	. Nami joins and the boat becomes the Going Merry.
+15682	6. Syrup Village: 
+15683	 (with Zoro) → 
+15684	 (with Nami and Usopp) → 
+15685	 (with Luffy). Usopp joins.
+15686	7. Baratie: Zoro’s duel with Mihawk and defence of the restaurant: 
+15687	. Sanji joins.
+15688	8. Level 600 · Foosha Village: duel with 
+15689	 (Gear 2, Straw Pirate set and his clothes).
+15690	9. Conomi Islands · Arlong Park: 
+15691	 (Zoro) → 
+15692	 (Sanji) → 
+15693	 (Usopp) → 
+15694	 (you and Luffy). The strongest boss of the Dawn Sea.
+15695	10. Loguetown (612, repeatable): talk to Luffy in the square (or Smoker). You and Luffy versus Smoker → Smoker takes Luffy up the scaffold with Buggy → hold off the Navy for 2 minutes with the crew → the lightning. Zoro, Ipponmatsu and Tashigi are in the arms shop; Smoker also gives 3 harbor challenges. Smoker’s loot: his clothes (25%), the Seastone Jitte (12%) and the Smoke-Smoke Fruit (1%), all with pity.

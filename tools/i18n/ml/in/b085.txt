@@ -1,0 +1,155 @@
+14712	You can only eat one Devil Fruit at a time. To switch powers, visit Shanks in Foosha. This fruit stays in your inventory.
+14713	Your body will turn to <b>rubber</b>. You gain five new techniques, and melee hits stretch your arm.
+14714	You can turn <b>invisible</b> for six seconds.
+14715	With a fruit power, you lose HP underwater. Shanks can remove it. You keep your landing permit.
+14716	Eat it
+14717	See your techniques in Skills › Fruit
+14718	Your fruit will not let you swim! You lose HP underwater.
+14719	Shanks: Raise your Will to rank 
+14720	 or win my duel. Then I can remove this power.
+14721	Remove the fruit
+14722	Shanks: You’ll lose the fruit techniques. You can eat another fruit and swim again.
+14723	Yes, remove it
+14724	You no longer have fruit powers.
+14725	Remove my fruit
+14726	A strange fruit!
+14727	It appeared nearby. Find it before it vanishes (4 min).
+14728	Pick up the fruit
+14729	Eat it from the inventory.
+14730	sure in 
+14731	Crossover progression (Dawn, fruits and Gear 2)
+14732	1. Level 500: Captain Marina (Coral Port) gives you a boat for the Dawn Sea and you can board Alvida's galleon.
+14733	2. Devil Fruit: the Mute Spinner (level 600, Woven Lands) drops it at 5% and it is guaranteed by the 20th try (the boss bar shows how many are left). It opens the Foosha and Shells Town landings for good.
+14734	3. If you eat it: rubber body. Techniques in Skills › Fruit: Pistol, Gatling, Axe, Bazooka and Balloon; and your melee hits stretch your arm with the weapon.
+14735	4. Clear Fruit: it sometimes appears on the Dawn islands (with a warning and an arrow, 4 minutes). Eaten: 6 s invisibility.
+14736	⚠ With a fruit you cannot swim (you lose HP on the Seabed and in Nerea). The bag blocks eating another until Shanks (Foosha) removes your power.
+14737	5. Gear 2 (level 600): defeat the Runaway Spinning Wheel, land at Foosha and win the duel against Shanks; then he performs the ritual.
+14738	🎁 Every boss shows above its health bar what it drops and how likely it is.
+14739	of the Straw Pirate
+14740	Straw Pirate set: reward for the duel with Shanks in Foosha (10% per victory, guaranteed by the 15th). 5% stronger than the Divine Aurora armour. Any class.
+14741	Straw Hat
+14742	Red Pirate Vest
+14743	Pirate Shorts
+14744	Pirate Sandals
+14745	Straw Pirate set
+14746	Shanks gives it to you: "Take good care of it."
+14747	Shanks: "Challenge me again whenever you like." (set: 
+14748	guaranteed in 
+14749	full set · guaranteed in 
+14750	Rematch with Shanks
+14751	Straw Pirate set: 10%
+14752	Reward for the duel with Shanks (Foosha): 10%, guaranteed by the 15th win
+14753	Captain Marina (boat to Dawn)
+14754	6. Straw Pirate set (tier 44, level 600, any class, 5% stronger than the Divine Aurora): reward for the duel with Shanks, 10% per win and guaranteed by the 15th. After the first duel you can ask him for a rematch.
+14755	Duel with Shanks (Foosha): 30% per win, guaranteed by the 15th
+14756	Red Hair's Open Shirt
+14757	Red Hair's Knee Shorts
+14758	Red Hair's Black Cloak
+14759	Cosmetic from Shanks's clothes. 
+14760	Red Hair's clothes
+14761	Shanks: "It suits you. Look after it."
+14762	Red Hair's clothes: 30% per piece · guaranteed in 
+14763	clothes 30%
+14764	7. Red Hair's clothes (cosmetics, no stats): Open Shirt, Knee Shorts and Black Cloak. Each win against Shanks gives a 30% chance for every piece you are missing, and each one is guaranteed by the 15th win without it. Wear them from the Wardrobe.
+14765	The Gluttonous Turtle
+14766	Chef Brígida "Ladle"
+14767	Madame Perla
+14768	Tomás, waiter
+14769	Lía, waitress
+14770	Nico, waiter
+14771	Kitchen hand Ramiro
+14772	Kitchen hand Olga
+14773	Gus the rum man
+14774	Little Redbeard pirate
+14775	Breadhook pirate
+14776	Sardine-eye pirate
+14777	Storm Rose pirate
+14778	Gold-tooth pirate
+14779	Mad Anchor pirate
+14780	Foosha diner
+14781	Hungry fisherman
+14782	Dawn Sea traveller
+14783	Sailor on leave
+14784	Greedy kid
+14785	Food-critic granny
+14786	Nobody leaves my kitchen hungry, not even the pirates who don't pay!
+14787	The turtle is called Bigmouth. She carries us across the Dawn Sea while we cook.
+14788	Welcome to the Gluttonous Turtle. Table for one? If you have time, I'm one waiter short.
+14789	Coconut rum, pineapple rum or rum rum. Here pirates sign peace treaties one spoonful at a time.
+14790	Hot plate, coming through!
+14791	The back table ordered three desserts... each.
+14792	From the terrace you can see Foosha at sunset.
+14793	Seaweed soup, Bigmouth's favourite.
+14794	Seen the showcase? The meat leg is real... almost.
+14795	Yummy!
+14796	Another serving!
+14797	A toast to the sea!
+14798	That meat is huge
+14799	Waiter!
+14800	No fighting here, just eating
+14801	Ha ha ha!
+14802	I'll pay with treasure
+14803	THE GLUTTONOUS TURTLE
+14804	Floating restaurant · Pirate Bar, Garden, Terrace, Dining Room and Kitchen
+14805	Board the Gluttonous Turtle
+14806	Back to swimming
+14807	Back to your boat
+14808	Take a plate
+14809	Waiter shift!
+14810	Take plates at the pass (next to the kitchen) with ⚔ and bring them to the tables asking (🍽).
+14811	Nobody has ordered yet.
+14812	Table 
+14813	Go to the pass
+14814	Get close to a table that is ordering
+14815	Shift over
+14816	Plates served: 
+14817	Restaurant job
+14818	They got tired of waiting!
+14819	Served
+14820	carrying a plate
+14821	Work as a waiter (90 s shift)
+14822	Eat the dish of the day (500 gold)
+14823	Delicious!
+14824	Health and mana fully restored.
+14825	The Devil Fruit drags you down! You lose health in the water: get back to the boat or the shore fast.
+14826	Swimming. Get back to the boat, climb the Gluttonous Turtle's ladder or come ashore on Foosha's coast.
+14827	The shore is too steep to climb out here. Try Foosha's coast.
+14828	You climb out soaking wet
+14829	Jump into the water
+14830	Swim
+14831	Climb into the boat
+14832	Climb out of the water
+14833	You were sinking... a waiter from the Gluttonous Turtle throws you a lifebuoy.
+14834	Showcase and reception · waiter shift
+14835	Kitchen · dish of the day
+14836	Way out to sea
+14837	Floating restaurant on a giant turtle near Foosha in the Dawn Sea (level 500, sail from Coral Port with Captain Marina). No Devil Fruit needed.
+14838	Bring your boat (or swim) to the stern dock and press "Board". Inside: Pirate Bar, Shell Garden with a fountain, Terrace with parasols, Great Dining Room, Reception with the giant food showcase and Kitchen.
+14839	🍽 Waiter shift (talk to Madame Perla): 90 s; take plates at the pass with ⚔ and bring them to the tables showing 🍽. Gives gold, tips and Restaurant job experience.
+14840	🍲 Chef Brígida serves the dish of the day: 500 gold, full health and mana.
+14841	🏊 Swimming: in the boat press ⚔ (or "Jump into the water") and from the shore "Swim". You are slower than the boat; get back to your boat, climb onto the turtle or come ashore on Foosha's coast (needs the Devil Fruit, like landing). If you ate a fruit the sea drags you down: you lose health and get rescued with a lifebuoy.
+14842	Marea the dressmaker · The Gluttonous Turtle (Dawn Sea)
+14843	Swordsman
+14844	Swordsman's black headscarf
+14845	Button tee and green belly band
+14846	Swordsman's black trousers
+14847	Swordsman's black boots
+14848	Three katanas at the hip
+14849	Sharpshooter
+14850	Sharpshooter's headscarf and goggles
+14851	Brown overall bib with white sash
+14852	Brown overall trousers
+14853	Sharpshooter's canvas bag
+14854	Navigator
+14855	White tee with blue stripes
+14856	Navigator's orange miniskirt
+14857	Navigator's sandals
+14858	Black double-breasted jacket and tie
+14859	Black suit trousers
+14860	Black dress shoes
+14861	cosmetic, wear it from the Wardrobe. 
+14862	Marea the dressmaker
+14863	Sea clothes, piece by piece: the swordsman, the sharpshooter, the navigator and the cook. Try them on!
+14864	See the sea clothes
+14865	Marea the dressmaker · sea clothes
+14866	👕 Marea the dressmaker (reception, by the door) sells the sea clothes piece by piece as cosmetics: Swordsman (headscarf, tee with green band, trousers, boots and three katanas), Sharpshooter (headscarf with goggles, bib, trousers and bag), Navigator (striped tee, miniskirt and sandals) and Cook (double-breasted jacket, trousers and shoes).

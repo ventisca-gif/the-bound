@@ -1,0 +1,175 @@
+2431	Welcome to the underwater world. Bubble vents refill your oxygen. Climb the buoy rope to get out.
+2432	You're back on the surface
+2433	A diver rescued you and brought you up to the surface
+2434	Open clam
+2435	Open chest
+2436	You need a harpoon to fish underwater
+2437	The school of fish got away
+2438	This chest is already empty. Come back tomorrow.
+2439	Diving instructor
+2440	Under this island there's a whole world: reefs, kelp forests and a blue abyss.
+2441	Never go down without oxygen. The bubble vents will save your life.
+2442	They say the Kraken sleeps in the deepest part of the abyss.
+2443	<span class="hint">You have</span>
+2444	<h2>{0} Diving gear</h2><p class="hint">Upgrade your gear in order. Without a harpoon your underwater damage is halved, and without a tank you can't go down.</p><div class="slist">{1}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+2445	You bought: 
+2446	Diving gear (oxygen, fins, light, harpoons)
+2447	Go down to the underwater world
+2448	There are level 145+ creatures down there. Come back when you're stronger.
+2449	I won't let you go down without an oxygen tank. I'll sell you one right here.
+2450	<div class="accForm"><b>{0}</b><input id="accN" maxlength="20" placeholder="Account name" autocomplete="username" value="{1}"><input id="accP" type="password" maxlength="40" placeholder="Password" autocomplete="{2}">{3}<div class="row"><button class="btn gold sm" id="accGo">{4}</button><button class="btn sm" id="accX">Cancel</button></div><small id="accMsg" class="hint">{5}</small></div>
+2451	Create account
+2452	Log in
+2453	Create
+2454	Your current saves will be stored inside the new account.
+2455	<div class="accForm"><b>Import account</b><textarea id="accC" rows="3" placeholder="Paste the account code here"></textarea><input id="accP" type="password" maxlength="40" placeholder="That account's password"><div class="row"><button class="btn gold sm" id="accGo">Import</button><button class="btn sm" id="accX">Cancel</button></div><small id="accMsg" class="hint">The code carries every hero in the account. Use it to move your progress to another phone or another version.</small></div>
+2456	<div class="accForm"><b>Account code {0}</b><textarea id="accC" rows="3" readonly>Generating…</textarea><div class="row"><button class="btn gold sm" id="accCopy">Copy</button><button class="btn sm" id="accX">Close</button></div><small id="accMsg" class="hint">Keep it safe (notes, WhatsApp…). On another phone: "Import account", paste the code and enter your password.</small></div>
+2457	<div class="accBar"><span>Account: <b>{0}</b></span><button class="btn sm" id="accExp">Account code</button><button class="btn sm" id="accOut">Log out</button></div>
+2458	<div class="accBar"><span>{0}</span><button class="btn gold sm" id="accIn">Log in</button><button class="btn sm" id="accNew">Create account</button><button class="btn sm" id="accImp">Import account</button></div>
+2459	Playing as a guest
+2460	Save your progress with an account
+2461	Code copied!
+2462	Press and hold the text to copy it.
+2463	No free slots. Delete a hero first.
+2464	Hero imported: 
+2465	Wrong password for that account.
+2466	Account 
+2467	 imported
+2468	The code isn't valid. Check that it's complete.
+2469	The name needs at least 3 letters.
+2470	The password needs at least 4 characters.
+2471	That account name already exists on this phone.
+2472	The passwords don't match.
+2473	Account created. Welcome, 
+2474	That account doesn't exist on this phone. Create it or import it with its code.
+2475	Wrong password.
+2476	Logged in: 
+2477	Wedding Ring
+2478	Sister Celestina
+2479	Wedding officiant
+2480	Love is the strongest bond of all.
+2481	Will you marry me? (Wedding Ring)
+2482	I'd love to... but what about the ring? Jewelers and shops sell them.
+2483	I love you, but I'm not ready to get married yet. Let's spend more time together (7 hearts of love).
+2484	Let's do it in a town square, outdoors.
+2485	Yes, yes and a thousand times yes! Let's celebrate in the square of 
+2486	 right now. I'll tell the whole town!
+2487	Have dinner together
+2488	We just had dinner! Later, darling.
+2489	Romantic dinner with 
+2490	: health and mana at max, +15% attack 5 min ♥
+2491	Dance together
+2492	Anniversary gift
+2493	Tomorrow I'll have another surprise for you ♥
+2494	Happy day, my love. I saved this for you ♥
+2495	: You dance terribly, but I love you! ♥
+2496	What a lovely couple!
+2497	Oh, I'm going to cry…
+2498	That dress is beautiful!
+2499	Finally! It was about time.
+2500	It reminds me of my own wedding.
+2501	Kiss! Kiss!
+2502	Will there be cake for everyone?
+2503	I've never seen 
+2504	 this happy.
+2505	Long live love!
+2506	No work today: today we celebrate!
+2507	Lía from the shop is getting married! I'll give her flowers for life.
+2508	Nora is getting married… who'll cook at the inn now?
+2509	Greta the woodcutter traded her axe for a bouquet!
+2510	Sela the alchemist finally found her love potion.
+2511	Captain Marina has found her port!
+2512	Wedding of 
+2513	Square of 
+2514	Today we gather to unite 
+2515	I promise to take care of you on every adventure.
+2516	I promise to love you even if you come back late from the dungeons.
+2517	With you, any road is my home.
+2518	I promise to always protect you.
+2519	I promise to come home after every battle.
+2520	You're my greatest treasure.
+2521	The rings!
+2522	You may now kiss!
+2523	You're married now! 
+2524	 will live with you. New wedding gifts in Decorate house.
+2525	I'll wait for you at home, my love! ♥
+2526	 is marrying 
+2527	! Go to the square.
+2528	You attended the wedding of 
+2529	. They give you cake and a bouquet!
+2530	Wedding flower arch
+2531	Vase of roses
+2532	Table with wedding cake
+2533	Wedding portrait
+2534	Flower planter
+2535	Magic picture box
+2536	Bridal marble
+2537	Pink parquet
+2538	Garden lawn
+2539	Royal tiles
+2540	Stone
+2541	Pink wallpaper
+2542	Cream wallpaper
+2543	Fine wood
+2544	Royal blue
+2545	Garden green
+2546	Floor
+2547	<h3>Walls</h3><div class="chips">{0}</div>
+2548	Thief
+2549	Stolen sack
+2550	Thieves in 
+2551	Some thieves are looting the shops and houses. Catch them before they flee: if they escape, the shops stay empty for a few days and they can empty your house chest.
+2552	The thieves looted 
+2553	! It will have no stock for 2 days.
+2554	the shop
+2555	the smithy
+2556	the alchemist
+2557	the inn
+2558	a business
+2559	You won't catch me!
+2560	Run, run!
+2561	This is mine now!
+2562	Ha, ha!
+2563	You got back what they stole from you! (
+2564	 items)
+2565	You caught all the thieves of 
+2566	! The merchants thank you.
+2567	The thieves fled from 
+2568	 with everything: its shops are empty until they restock.
+2569	They broke into your house in 
+2570	 and took 
+2571	 items from the chest! Catch a thief with a sack to get them back.
+2572	<h2>Shop looted</h2><p class="hint">The thieves took everything. It will have stock again in {0} day{1}. Meanwhile you can sell things to it.</p><div class="row"><button class="btn" id="lsell">Sell</button><button class="btn" id="mclose">Close</button></div>
+2573	Another round for everyone!
+2574	Did you hear about the dragon in the north?
+2575	I'm getting up early tomorrow… well, one more.
+2576	They say there's a kraken in the abyss.
+2577	This cider is the best in the kingdom.
+2578	To the heroes!
+2579	My wife is waiting for me… let her wait!
+2580	The smithy prices are sky-high.
+2581	A game of dice?
+2582	The Blood Moon gives me the chills.
+2583	Regular
+2584	Drinker
+2585	Minstrel
+2586	At the tavern
+2587	Dark ale
+2588	Strength +6%
+2589	Apple cider
+2590	Speed +6%
+2591	Red wine
+2592	Crit and attack
+2593	Heroes' mead
+2594	A bit of everything
+2595	Hot milk with honey
+2596	Defense +6% (non-alcoholic)
+2597	Closed: 
+2598	 went to the tavern. Opens at 6:00.
+2599	Buy a round (40 gold)
+2600	No money, no round, friend.
+2601	Cheers! I'm off work now, I open tomorrow at six!
+2602	Thanks! You're my best customer.
+2603	I'll remember this when you come shopping… maybe I'll give you a discount!
+2604	What happened here?
+2605	Some thieves took everything… It'll take me a couple of days to restock.

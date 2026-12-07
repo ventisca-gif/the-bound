@@ -1,0 +1,204 @@
+12850	Could not send (Firebase rules not pasted?).
+12851	The Sky Courier brings you 
+12852	 letter(s) · from 
+12853	 (🌐 Online modes › Mail)
+12854	Your fighter fell…
+12855	 tokens lost
+12856	You won the bet!
+12857	 downed 
+12858	 tokens
+12859	«Bettor's eye» frame
+12860	Coliseum bets
+12861	In the Coliseum online players fight in PvP. Sit and watch and bet Coliseum tokens on a fighter: if they down another before falling, you win double; if they fall, you lose them. While betting you are a spectator: nobody can attack you. Each day you get 3 free tokens to bet. Tokens are exchanged at the Lanista's shop.
+12862	Your tokens: 
+12863	bets won: 
+12864	Bet: 
+12865	Go to the Coliseum (Arxar Citadel) to bet.
+12866	lv. 
+12867	No online fighters in the arena now.
+12868	3 daily tokens
+12869	Withdraw the bet (you lose half)
+12870	 tokens on 
+12871	You left the Coliseum: you get half of your bet back.
+12872	Bet on player duels
+12873	Spectator
+12874	 is the Loom Beast: hunt it with ⚔ together!
+12875	You hunted the Beast!
+12876	 gold · hunts: 
+12877	 escaped: the Beast won this time.
+12878	Choose an outdoor place.
+12879	You need at least one other online player on your map.
+12880	You are the Loom Beast!
+12881	Survive 150 s. ⚔ = area swipe.
+12882	Beast
+12883	hunters 
+12884	You survived!
+12885	You were hunted
+12886	The hunters take the prize.
+12887	Hunt the prey
+12888	Up to 8 players on the same map. One becomes the Loom Beast (faster, with an area swipe ⚔) and must survive 150 s; the others hunt it by hitting it with ⚔. Each hit takes a chunk of its life, whatever your level. Prizes: gold for the Beast if it escapes or for all hunters if it falls; «Beast hunter» frame.
+12889	Players on your map: 
+12890	hunts: 
+12891	escapes: 
+12892	is the Beast now
+12893	Be the Beast
+12894	Road bandit
+12895	Matsuri
+12896	Festival star
+12897	Bettor's eye
+12898	Beast hunter
+12899	Mackerel
+12900	Horse mackerel
+12901	Mahi-mahi
+12902	Bonito
+12903	Giant tuna
+12904	Colossal grouper
+12905	Giant squid
+12906	Giant deep-sea fish. Sells for a lot.
+12907	Deep-sea fish, caught with a net.
+12908	Captain Orza
+12909	Deep-sea fishing
+12910	Beyond the harbour the sea is deep and the fish are huge. Will you get on the boat?
+12911	Deep-sea fisher
+12912	Sail out on Captain Orza's boat (Puerto Coral): nets and giant fish.
+12913	Talk to Captain Orza on the Puerto Coral pier. You steer the boat with the joystick. ⚔ throws the net in front of the boat: it catches the fish in the dark patches. Sometimes a huge shadow appears: throw the net on it and the tug-of-war starts: push the joystick to the OPPOSITE side of the arrow and press ⚔ to reel in when the tension is green. If the tension hits the top, it snaps.
+12914	Deep-sea fish to sell (giants are worth a lot), gold, job experience and small perks.
+12915	Puerto Coral pier
+12916	No open sea nearby.
+12917	To the high seas!
+12918	Joystick: helm · ⚔: throw the net. Look for the dark patches.
+12919	A giant fish on board
+12920	A huge shadow under the water!
+12921	A giant took the bait!
+12922	Joystick opposite to the arrow · ⚔ on green
+12923	Empty net
+12924	The line snapped!
+12925	The giant got away
+12926	tug 
+12927	Back in port
+12928	 fish · +
+12929	Go deep-sea fishing
+12930	Moche portrait vessel
+12931	Golden tumi
+12932	Black Chimú vessel
+12933	Sipán ear ornament
+12934	Jade mask
+12935	Painted Maya vessel
+12936	Sun stone
+12937	Olmec head
+12938	Under the sand of Chan Chan there are thousand-year-old pieces. Shovel for the earth and brush for the piece: gently.
+12939	Chichén Itzá dig
+12940	Work: Archaeologist
+12941	Let's dig!
+12942	⚔ digs · if a piece appears, push the joystick toward the dust.
+12943	Stand on a square
+12944	Already dug
+12945	Nothing…
+12946	A piece!
+12947	Careful!
+12948	Too slow!
+12949	It broke…
+12950	brush 
+12951	shovel
+12952	 fragments of ancient pieces
+12953	Restoration table
+12954	Still missing fragments: 
+12955	Dig first: you need 3 fragments of the same piece.
+12956	It does not fit
+12957	Press ⚔ when the fragment is upright (mark on top).
+12958	Restored! It is now in your museum (
+12959	«Complete museum» frame
+12960	Museum of 
+12961	 pieces
+12962	Go to my museum
+12963	Museums
+12964	The pieces you restore as an Archaeologist (Chan Chan and Chichén Itzá) are shown in your museum. Online players can visit it and you theirs.
+12965	Your museum: 
+12966	fragments: 
+12967	Online players' museums
+12968	Mrs Mori's golden fan has been stolen.
+12969	the fan
+12970	A businessman's briefcase has disappeared.
+12971	the briefcase
+12972	Someone has eaten the conductor's birthday cake.
+12973	the cake
+12974	A tourist's camera is missing.
+12975	the camera
+12976	trainers
+12977	wooden sandals (geta)
+12978	high heels
+12979	green tea
+12980	jasmine perfume
+12981	ink
+12982	curry
+12983	Night train passenger
+12984	What is going on? I was just travelling…
+12985	There was already a case tonight. Come back another night.
+12986	Footprints of 
+12987	 next to the empty seat.
+12988	A forgotten handkerchief that smells of 
+12989	A piece of ticket bound for 
+12990	Mystery on the night train
+12991	Find 3 clues in the carriages and talk to the 4 passengers.
+12992	 gold · cases: 
+12993	Case failed
+12994	You got off the train: the conductor closes the case without you.
+12995	Clues 
+12996	passengers 
+12997	Examine
+12998	Clue
+12999	What happened tonight?
+13000	Anything happen at night?
+13001	By day everything is calm. At night… something strange always happens on this train. Come back when it gets dark.
+13002	It was you!
+13003	 confesses: they had 
+13004	 was innocent. The culprit was 
+13005	Look at their shoes and smell
+13006	 wears 
+13007	 and smells of 
+13008	Where are you travelling to?
+13009	I am going to 
+13010	. Any problem?
+13011	Winter cod
+13012	Cherry salmon
+13013	Summer ayu
+13014	Autumn saury
+13015	Seasonal fish: it only bites in its season.
+13016	Winter nabe
+13017	Hanami bento
+13018	Kakigōri
+13019	Roasted sweet potato
+13020	Seasonal dish: heals all HP and is loved as a gift. Only sold in its season.
+13021	Wool earmuffs (winter)
+13022	Wagasa paper parasol (spring)
+13023	Festival fox mask (summer)
+13024	Tanuki ears with leaf (autumn)
+13025	Seasonal stall (Albor Village and Asakusa)
+13026	Seasonal accessory. Appearance only. Sold in its season.
+13027	Tsubaki
+13028	Seasonal stall
+13029	Each season brings its dish, its fish and its accessory. Today's things won't be here tomorrow!
+13030	Stall of 
+13031	Seasons change with the game calendar (a month is 7 game days). Each brings its dish, its accessory and a seasonal fish that only bites then (
+13032	See this season's goods
+13033	Everything played with other players. They need internet. Players on your map: 
+13034	Compete
+13035	Together
+13036	Caravans and bandits
+13037	Visit and write
+13038	territory assaults today!
+13039	High seas
+13040	Archaeologist
+13041	Complete museum
+13042	Train detective
+13043	Each town has a banner (it shows on the map with its owner). Saturdays and Sundays (UTC), with a guild: ⚔ at the banner, hold out 60 s next to it and defeat the 4 waves of defenders. Each assault adds points for your guild in that town.
+13044	The guild with the most points of the week owns it all next week: its flag and tag show on the banner and its members collect the market tax every day (gold).
+13045	Albor Village banner
+13046	Online caravans and bandits
+13047	The caravan you escort with the Caravan masters shows online. In 🌐 Online modes › Caravans you can become a bandit 🏴: ⚔ next to another player's caravan takes cargo; if you empty it, you take its loot.
+13048	Escorts can hit bandits prowling around a caravan. 5 successful raids: «Road bandit» frame.
+13049	Every Saturday at 20:00 Lima time (Sunday 01:00 UTC), for an hour, in the festival square of Asakusa (Japan). From 🌐 Online modes › Festival you go straight there.
+13050	Yagura tower with lanterns, people dancing in a ring and fireworks. ⚔ at the tower: Bon Odori (follow the lantern and press ⚔ with the taiko). Costume contest: vote for another player; the most voted wins the «Festival star» frame and 1,000,000 gold. Attending a festival: «Matsuri» frame.
+13051	Festival square
+13052	In Albor Village. Open it (300,000) and invite up to 2 online partners. In each shift (⚔ at the counter): customers order; ⚔ at that dish's stove and wait, then ⚔ at their table.
+13053	If a partner works at the same time: you cook faster and +50% tips. The place goes up to level 5 with what you all serve: more tables, plants, lanterns, aquarium and fountain.

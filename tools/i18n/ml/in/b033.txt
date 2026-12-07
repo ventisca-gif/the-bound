@@ -1,0 +1,247 @@
+6045	Talk to a blacksmith › Artisan forge. Choose the core (5 ores) and temper it: three hits in the red zone = 3 stars. Then engrave a rune (only works against monsters).
+6046	It stays on that weapon: if you switch weapons, forge the new one.
+6047	At an alchemist › Experimental alchemy. Mix 2 or 3 different ingredients. The same mix always gives the same potion; discoveries stay in your grimoire.
+6048	Sleep in your home bed between 22:00 and 4:00. Sometimes you dream; with Dream herb, always (once per game day).
+6049	You have 8 minutes: Mirror, Echo and Shadow trials. Trade dream dust with Oniria. The dream bed wakes you up.
+6050	Climbing and Depths
+6051	Ropes on cliffs take you up or down (not while mounted).
+6052	Every cave has a rope pit next to the boss that goes down 5 harder depths, each with a daily chest.
+6053	Climbing spot
+6054	Family and legacy
+6055	Your two partners can always come with you (ask each one) and at most 2 of your kids, grandkids or great-grandkids at once.
+6056	At 20 days kids are adults: job (gifts in the mailbox), wedding, their own home marked on the map and grandkids with every system.
+6057	❤ button at the top: call anyone; if there is room they join your team and other players see them. From there you throw the family party.
+6058	Your house grows up to 4 floors with the stairs in the corner.
+6059	Play time and top
+6060	The main menu counts your play time (menu included). The world top stores hours and highest level; hours can't go up faster than real time.
+6061	Everything new explained step by step. Pick a system: how it works and, if there is a place, the golden arrow to go there.
+6062	Systems
+6063	Can't find them right now.
+6064	 comes with you too ♥
+6065	 heads home
+6066	Go home
+6067	Come with me too ♥
+6068	Here I am! Let's go!
+6069	You called? I'm coming with you!
+6070	 joins your team
+6071	2 family members already follow you: they visit, but can't join.
+6072	Family party
+6073	Family bedrooms
+6074	Party hall
+6075	Lookout terrace
+6076	Go up to floor 
+6077	Build floor 
+6078	You need 
+6079	Floor 
+6080	 built!
+6081	You need a house for the party.
+6082	The party costs 3,000 gold.
+6083	There was a party today already. Another one tomorrow!
+6084	Family party!
+6085	 at the party
+6086	What a party! Family joy: +10% experience and +5% attack for 30 minutes.
+6087	Cheers to the family!
+6088	This ceviche is delicious!
+6089	Let's dance!
+6090	Love you lots!
+6091	Another song!
+6092	Party
+6093	Already 2 with you: 
+6094	 returns from the expedition and waits at home.
+6095	Soul captured!
+6096	Captured the soul of 
+6097	Forged 
+6098	Pick up to 4. They use them in combat by themselves based on level; new ones are added automatically while there is room.
+6099	None yet
+6100	Captures souls when defeating enemies. Summons the ★ ones (or the strongest). Up to 3 at once from level 150.
+6101	Delete
+6102	Already 4: remove one first.
+6103	Rock
+6104	Air
+6105	Water
+6106	Mind
+6107	I'll close three portals before dinner. Bet anything.
+6108	The ranking doesn't lie: whoever trains, climbs.
+6109	I don't like going in alone… but monsters don't wait.
+6110	If you see a red crack, stay away. Not just anyone closes those.
+6111	My power awoke at fifteen. I almost burned the school down.
+6112	Astral rankers don't even eat here. They live inside the portals.
+6113	Team up? You pull, I finish.
+6114	A good healer is worth more than ten swords.
+6115	Receptionist Selene knows everyone's rank… even yours.
+6116	I've seen things in the Veil portals I wouldn't tell you even drunk.
+6117	Rank 
+6118	Red Golem
+6119	Rock Elemental
+6120	Portal Spider
+6121	Night Wolf
+6122	Corrupted Hunter
+6123	Igneous Lizard
+6124	Fire Elemental
+6125	Ice Elemental
+6126	Steel Beetle
+6127	Abyssal Toad
+6128	Portal Wraith
+6129	Void Golem
+6130	Crimson Titan
+6131	Night Alpha
+6132	Portal Spider Queen
+6133	Abyssal Toad King
+6134	Lord of Storms
+6135	Elemental Lord
+6136	The Fallen Hunter
+6137	Void Monarch
+6138	Portal essence
+6139	Red Golem Crypt
+6140	Night Wolf Forest
+6141	Spider Queen's Nest
+6142	Elemental Sanctuary
+6143	Monarch's Abyss
+6144	Abyssal Toad Grotto
+6145	Storm Tower
+6146	Fallen Hunter Cathedral
+6147	Team
+6148	A dungeon inside a portal. Defeat the boss to close it.
+6149	You need level 
+6150	Team of 4
+6151	Solo
+6152	Portal closed!
+6153	 closed 
+6154	 with their team
+6155	 solo
+6156	 closed the portal: 
+6157	Open the portal chest
+6158	Leave by the south exit to go back.
+6159	Back up!
+6160	Down!
+6161	Selene
+6162	Tower Receptionist
+6163	Welcome to the Portal Tower. Have you measured your power yet?
+6164	Portals change every day. Choose one at your level.
+6165	Bram
+6166	Portal Shop
+6167	Portal essences in exchange for good things. That's how it works.
+6168	Talk to Selene
+6169	Measure your power
+6170	Hunter ranking
+6171	Watch broadcasts
+6172	Reception
+6173	Invite to your portal team
+6174	Portal Tower
+6175	Hunters' hub
+6176	Tower Reception
+6177	Your current rank is 
+6178	power
+6179	You can go in alone or with a team of 4: three hunters will go with you.
+6180	Main world
+6181	Archipelago
+6182	cleared
+6183	Your team: 
+6184	Talk to a hunter to invite them.
+6185	Enemies: 
+6186	Enter solo
+6187	Enter as a team of 4
+6188	) joins your portal team.
+6189	Power meter
+6190	Put your hand on the crystal…
+6191	New rank!
+6192	 reached rank 
+6193	Portal essences
+6194	Enters 
+6195	dodges a hit by a hair
+6196	uses their power: enemies go flying!
+6197	finds a hidden chest
+6198	heals and keeps going
+6199	reaches the boss room
+6200	defeats a group of enemies
+6201	 rises to rank 
+6202	 had to flee from 
+6203	Live broadcasts
+6204	Nobody is inside a portal right now. Come back in a bit.
+6205	Latest news
+6206	Dungeons
+6207	Portals of this world. They unlock 10 levels before their level. The Portal Tower has all of them, the hunters and your rank.
+6208	Leave the dungeon
+6209	Go to the Portal Tower
+6210	Portal Tower and dungeons
+6211	From level 50 the ⛩ button appears at the top: dungeons of the world you are in (level 50, 100, 150, 250 and 340 in the main world; also in the sky, archipelago and Broken Veil) and the Portal Tower.
+6212	In the Tower: Selene (reception), the crystal that measures your power and gives you a rank (Copper, Iron, Silver, Gold, Platinum, Astral), the ranking, the screens to watch hunters live and the essence shop.
+6213	Team dungeon: you go with 3 hunters (invite them by talking to them). They fight with their powers and enemies go for everyone; their HP is shown at the top left.
+6214	Hunter Jacket
+6215	Black Leather Jacket
+6216	Night Trench Coat
+6217	Astral Jacket
+6218	Black Clothes
+6219	Dark Hoodie
+6220	Black Hood
+6221	Hoodie Hood
+6222	Astral Hood
+6223	Black Trousers
+6224	Black Cargo Pants
+6225	Black Skirt
+6226	Black Boots
+6227	Black Sneakers
+6228	Hunter Cape
+6229	Astral Cape
+6230	Portals (Portal Tower)
+6231	Iron Hunter Ring
+6232	Silver Hunter Ring
+6233	Gold Hunter Ring
+6234	Platinum Hunter Ring
+6235	Astral Hunter Ring
+6236	Emo long fringe
+6237	Emo short
+6238	Emo pigtails
+6239	Emo
+6240	Emo spiky
+6241	Emo straight
+6242	No makeup
+6243	Black eyeliner
+6244	Purple shadow
+6245	Red shadow
+6246	Blue shadow
+6247	Long lashes
+6248	Smoky eyes
+6249	Eye makeup
+6250	Polished Steel
+6251	Lunar Silver
+6252	Royal Gold
+6253	Azure Mithril
+6254	Obsidian
+6255	Celestial Crystal
+6256	Eclipsed Shadow
+6257	Smiling Moon
+6258	owned
+6259	Weapon look (art only)
+6260	Use
+6261	Hunter clothes
+6262	Rings
+6263	Weapon looks
+6264	Weapon look: 
+6265	Hunter clothes, makeup and looks
+6266	Portal chests and the Portal Shop (essences) give jackets, black clothes, hoods, capes, rings and weapon looks (they only change your weapon art; others see it).
+6267	At the hairdresser (Hair tab) there are 6 new emo hairstyles and eye makeup: eyeliner, purple, red and blue shadow, long lashes and smoky eyes.
+6268	You? Come back when you're stronger.
+6269	I don't babysit. Rank up first.
+6270	Mi equipo no espera a nadie.
+6271	My team doesn't wait for anyone.
+6272	Shadow Monarch
+6273	You don't fight me. You fight everything I've defeated.
+6274	The Golden Beast
+6275	HA! Little one. Come back in a hundred years.
+6276	The Crimson Hound
+6277	I smell fear. You smell like low level.
+6278	The Gas Mask
+6279	…… (stares at you through the mask)
+6280	The Mind Doctor
+6281	Your mind is an open book. A rather short one.
+6282	The Wall
+6283	No one has ever gotten through me.
+6284	Challenge to a duel (impossible)
+6285	Challenge to a training duel
+6286	Duel against 
+6287	Huge power gap!
+6288	Stronger than you
+6289	Your level
+6290	Victory!
+6291	 beat in a duel 

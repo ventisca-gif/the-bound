@@ -1,0 +1,195 @@
+654	My cabbages are safe!
+655	Crabs on the Beach
+656	Clear the crabs off the beach.
+657	The coral crabs bite my sailors. Defeat 8.
+658	The crabs are on the nearby beaches.
+659	Ha! That's how I like it.
+660	The Big Fish
+661	Show your skill by catching quality fish.
+662	Want to really learn? Catch 3 fish of level 2 or higher (salmon, sea bass or perch).
+663	Raise your fishing level to catch better fish.
+664	You've got what it takes to be a master! Take my old iron rod.
+665	Sela's Ingredients
+666	Bring ingredients to the alchemist.
+667	I need 5 Blue Flowers and 3 Magic Spores for an experiment.
+668	Blue Flowers grow in the Whispering Forest.
+669	Wonderful! The experiment will be a success.
+670	Pelts for the Guard
+671	The guard needs pelts for winter.
+672	My soldiers are freezing on the walls. Bring me 8 Wolf Pelts.
+673	Wolves are plentiful in the valley, the forest and the plains.
+674	My men will thank you.
+675	Road Bandits
+676	Guild job: take out bandits.
+677	Bandits raid the caravans on the Plains. Take out 10.
+678	Bandits prowl the Golden Plains.
+679	Good work. The Guild pays well.
+680	Orc Threat
+681	Guild job: thin out the orc forces.
+682	The orcs are preparing for war. Take out 15.
+683	Orcs live in the Orc Hills.
+684	The orcs will think twice.
+685	Restless Bones
+686	Guild job: take out skeletons in the ruins.
+687	The dead walk in the Ruins of Vael. Take out 20 skeletons.
+688	The ruins are to the northwest.
+689	May they rest in peace.
+690	Living Frost
+691	Guild job: hunt frost wolves.
+692	Frost wolves come down from the Peaks. Hunt 15.
+693	The Frozen Peaks are to the northeast.
+694	Impressive.
+695	Metal of the Summits
+696	Bring mithril to the Grand Blacksmith.
+697	I need 10 Mithril Ore. It's only found in the ruins and the Peaks.
+698	Mithril shines with a turquoise hue.
+699	With this I'll forge wonders!
+700	Spectral Essence
+701	Bring ectoplasm to the Archmage.
+702	My studies need 10 Ectoplasm from the wraiths.
+703	Wraiths roam the swamp and the ruins.
+704	Fascinating... Take these elixirs.
+705	Mountain Veins
+706	Help the miner by extracting ore.
+707	Will you lend me a hand? Mine 10 ore veins, of any kind.
+708	Look for rocks with colored veins.
+709	You're a born miner! Take my iron pickaxe.
+710	Forest Whispers
+711	Chase the goblins out of the forest.
+712	The goblins cut down the forest without respect. Chase off 10 of them.
+713	Goblins camp in the forest and the plains.
+714	The forest thanks you. Take this iron axe.
+715	Beyond the Sea
+716	A ship can take you to the continent of Sahrim. Talk to Omar the Wise at the Oasis.
+717	Talk to Omar the Wise in Sahrim.
+718	Since you closed the seal, sailors see an eclipse that never ends, east across the sea.
+719	My ship can take you to the Sahrim Oasis. Omar lives there, a sage who studies the stars.
+720	Whenever you want to set sail, talk to me and choose "Sail to Sahrim".
+721	Talk to me and choose "Sail to Sahrim".
+722	So you're the bearer of the Bond... I was expecting you.
+723	When the Unbound fell, its shadow fled north and became the Eclipse Lord.
+724	The King of the Sands
+725	The shadow corrupted Sahrak, the Scorpion King of the southern dunes.
+726	Sahrak was the guardian of the dunes. Now he attacks the caravans.
+727	His lair is south of the oasis. Forge Orichalcum gear with Zahir before you go.
+728	Sahrak is to the south, among bones and sand.
+729	The caravans cross the desert again. Thank you, guardian.
+730	Heart of the Jungle
+731	Travel to Yarakai Village and talk to Shaman Oruk.
+732	Talk to Shaman Oruk in Yarakai.
+733	To the east, the Yarakai jungle is withering. Shaman Oruk will know why.
+734	Follow the eastern road from the oasis.
+735	Yarakai Village is east of the oasis.
+736	You're just in time. Yarak, the Great Ape, went mad under the shadow.
+737	Yarak's Fury
+738	Calm Yarak, the Great Ape, deep in the jungle.
+739	His jaguars guard the path. Clear the way and face Yarak.
+740	His nest is northeast of the village, by the ancient totems.
+741	Yarak waits to the northeast, among totems.
+742	The jungle breathes again... But the shadow keeps growing in the north.
+743	The Prismatic Valley
+744	The Crystal Colossus blocks the way to the Eclipse in the Crystal Valley.
+745	North of the desert there's a crystal valley that sings with the wind.
+746	Its guardian, the Colossus, no longer tells friend from foe.
+747	The Colossus is northwest of the Crystal Valley.
+748	The way to the Eclipse is open. May the Bond guide you.
+749	The Shadow of the Eclipse
+750	Weaken the Eclipse army before the final battle.
+751	The Eclipse Knights guard their lord. Defeat twelve of them.
+752	And grow stronger: the Eclipse Lord is the shadow of everything the Unbound was.
+753	The knights patrol the Eclipse Lands, to the northeast.
+754	You're ready. It's time.
+755	The Last Bond
+756	Face the Eclipse Lord at the northern portal.
+757	The Eclipse portal is at the far northeast. Go, guardian. Finish what you started.
+758	The Eclipse Lord awaits by the northeast portal.
+759	The eclipse fades and sunlight returns to Sahrim. Look at your hand: the mark is still burning.
+760	Terror of the Beach
+761	A giant crab, Kragg, scares the fishermen on the beach south of the port.
+762	A huge crab with a crown! It's on the beach south of the port.
+763	Nobody dares to fish there.
+764	Kragg is on the southern beach.
+765	At last we can fish in peace!
+766	Irontusk
+767	A giant boar wrecks the fields of the Golden Plains.
+768	A boar the size of a cart is ravaging the crops east of the plains.
+769	They call it Irontusk. Will you help me?
+770	Irontusk prowls east of the Golden Plains.
+771	My crops are safe! Take these seeds.
+772	The Renegade Knight
+773	Sir Aldric, a former knight of Arxar, leads the bandits of the west.
+774	Sir Aldric was the best of my knights. Now he leads the bandits southwest of the Citadel.
+775	Stop him. For the honor of Arxar.
+776	His camp is southwest of the Citadel.
+777	May he rest in peace. Arxar thanks you.
+778	Big Game
+779	Itzel needs jaguar pelts for the village.
+780	Jungle nights are cold. Bring me 10 Jaguar Pelts.
+781	Jaguars hunt near the jungle rivers.
+782	Perfect. Take this cape, we wove it for you.
+783	Treasures of the Sand
+784	Hassan buys ancient relics. Dig mounds in the desert.
+785	Dig mounds
+786	Whole cities lie buried under the sand. Here, dig six mounds and tell me what you find.
+787	If you don't have a shovel, I'll give you one.
+788	Mounds of loose earth are all over the desert.
+789	Excellent! Keep this celestial shovel.
+790	First Harvest
+791	Hugo teaches you to farm in the farm plots.
+792	Harvest in the garden
+793	Do you know how to farm? Take these wheat seeds.
+794	Plant them in my farm plots with the action button and come back when they're ripe.
+795	Plant in the plots and harvest when the plant bears fruit.
+796	You've got a green thumb! Take more seeds.
+797	Hunt: 
+798	Board job.
+799	Job: 
+800	Delivery: 
+801	The Weavers bound every life to the world with a thread of light: the Bond. Eight thousand years ago, they used a Seal to imprison the Unbound beneath the Isle of Nhar.
+802	The Seal broke into seven shards. Its guardians changed under its power, and the prison began to weaken.
+803	You wake beside the river in Albor with a glowing mark on your hand. Elder Mira recognizes the Bond.
+804	Desert Flower
+805	Jade Orchid
+806	Crystal Lotus
+807	Shadebloom
+808	Mahogany
+809	Crystal
+810	Shadow
+811	Astralite
+812	Abyssalite
+813	Eclipsite
+814	Oasis Fish
+815	Golden Piranha
+816	Prism Fish
+817	Starfish
+818	Abyssal Fish
+819	Leviathan Spawn
+820	Scorpion Stinger
+821	Ancient Bandage
+822	Sand Scale
+823	Jaguar Pelt
+824	Carnivorous Sap
+825	Tropical Feather
+826	Spider Silk
+827	Prismatic Shard
+828	Stardust
+829	Astral Horn
+830	Eclipse Essence
+831	Shadow Plate
+832	Void Eye
+833	Demon Horn
+834	Ruby
+835	Sapphire
+836	Emerald
+837	Amethyst
+838	Diamond
+839	Eclipse Opal
+840	Upgrade Stone
+841	Superior Upgrade Stone
+842	Divine Upgrade Stone
+843	Fine Cloth
+844	Magic Dye
+845	Ancient Coin
+846	Broken Amphora
+847	Golden Idol
+848	Rune Tablet

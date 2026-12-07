@@ -1,0 +1,260 @@
+1691	Go back home
+1692	Come with me
+1693	<h3>What do they want to be when they grow up?</h3><div class="row wrap">{0}</div>
+1694	<h3>Gear</h3><div class="upwrap"><div class="slist">{0}</div><div class="slist">{1}</div></div>
+1695	<p class="hint">You have no gear for 
+1696	 in your backpack.</p>
+1697	: I love you so much! ♥
+1698	 is with you
+1699	 will be 
+1700	<h2>{0}'s style</h2>{1}<div class="row"><button class="btn gold" id="ksOk">Done</button></div>
+1701	Monday
+1702	Tuesday
+1703	Wednesday
+1704	Thursday
+1705	Friday
+1706	Saturday
+1707	Sunday
+1708	January
+1709	February
+1710	March
+1711	April
+1712	May
+1713	June
+1714	July
+1715	August
+1716	September
+1717	October
+1718	November
+1719	December
+1720	Winter
+1721	Spring
+1722	Summer
+1723	Autumn
+1724	Sunny
+1725	Cloudy
+1726	Rain
+1727	Storm
+1728	Snow
+1729	Hot
+1730	Fog
+1731	Autumn wind
+1732	{0}, {1} {2}, year {3} · {4}
+1733	Begins 
+1734	 · Here comes 
+1735	 has grown: now they're 
+1736	young and can fight with you
+1737	Weather: 
+1738	Bandits raid 
+1739	Some bandits are robbing the shop. If you don't stop them before tomorrow, they'll take the town.
+1740	Monster horde near 
+1741	Monsters surround the town. Defeat them so trade doesn't suffer.
+1742	Festival in 
+1743	The town shops give a 25% discount for two days.
+1744	Traveling merchant in 
+1745	A merchant from faraway lands sells rare items today.
+1746	Meteor shower
+1747	Tonight enemies drop rare loot more often.
+1748	Blessing of the Bond
+1749	+50% experience all day long.
+1750	Bountiful harvest
+1751	Crops grow twice as fast today.
+1752	Blood Moon
+1753	Tonight every enemy is twice as strong... but gives twice the experience and loot.
+1754	Event! 
+1755	You saved 
+1756	 from the bandits! The town is grateful.
+1757	 has fallen to the bandits. New regime: higher prices and bandits in the streets. Defeat their boss to free it.
+1758	You repelled the horde of 
+1759	The horde damaged the trade of 
+1760	: prices +20% for two days.
+1761	Bandit Boss
+1762	Remaining 
+1763	You freed 
+1764	! The neighbors are holding a festival.
+1765	The Blood Moon rises... enemies are twice as strong!
+1766	Zoltan the Wanderer
+1767	Traveling merchant
+1768	I bring wonders from beyond the sea...
+1769	I'm just passing through. Buy while you can!
+1770	<div class="srow"><div class="sn"><b class="{0}">{1}</b><small>{2}{3} · ends on {4} {5}</small></div></div>
+1771	 · Remaining 
+1772	<p class="hint">Everything is quiet right now.</p>
+1773	<span class="bad">Ruled by bandits · prices +50% · defeat the Bandit Boss</span>
+1774	<span class="ok2">Grateful · prices -15%</span>
+1775	<span class="bad">Trade damaged · prices +20%</span>
+1776	<span class="ok2">Festival time! prices -25%</span>
+1777	At peace
+1778	<p class="hint">No news yet.</p>
+1779	<div class="relwrap"><div class="frame"><h3>Calendar</h3><p class="cal">{0}</p><p>Weather: <b>{1}</b>{2}</p>⏎    <p class="hint">A game day lasts 5 minutes and each month has 7 days. Seasons change with the month: winter (Dec-Feb) with snow, spring with rain, hot summer with storms and autumn with wind and leaves. Children grow with the days.</p>{3}⏎    <h3>Active events</h3>{4}</div><div class="frame"><h3>Towns</h3>{5}<h3>News</h3>{6}</div></div>
+1780	 (weather off)
+1781	<h3>Today in the towns</h3>
+1782	Inn
+1783	Farm
+1784	 lv. 
+1785	 of 
+1786	Loot: 
+1787	Boss: 
+1788	Quest: 
+1789	the city
+1790	Travels the world
+1791	Enemies
+1792	Weapons
+1793	Characters
+1794	 quest
+1795	Can have a relationship
+1796	Neighbor
+1797	<button class="srow {0}" data-eit="{1}">{2}<div class="sn"><b style="color:{3}">{4}{5}</b><small>{6} · Lv. {7}</small></div></button>
+1798	<div class="frame encdet"><div class="ehead">{0}<div><b style="color:{1}">{2}</b><small>{3} · Level {4}{5}</small></div></div><div class="stats">{6}</div><h4>How to get it</h4>{7}</div>
+1799	 · Rank 
+1800	Unknown
+1801	Sharp Note
+1802	Dissonant Chord
+1803	Virtuoso
+1804	Crescendo
+1805	Healing Song
+1806	Protective Ballad
+1807	Vital Melody
+1808	Hymn of Rebirth
+1809	Dance Step
+1810	Tempo
+1811	War March
+1812	Frantic Rhythm
+1813	Destructive Symphony
+1814	Requiem
+1815	Celestial Choir
+1816	Eternal Aria
+1817	Resonant Echo
+1818	Grand Finale
+1819	Legendary Concert
+1820	Summon Souls
+1821	Soul Harvest
+1822	Spectral Bond
+1823	Spectral Fury
+1824	Reap
+1825	Spinning Scythe
+1826	Deadly Touch
+1827	Drain Life
+1828	Death Aura
+1829	Army of Shadows
+1830	King of the Dead
+1831	Danse Macabre
+1832	Final Harvest
+1833	Flames of the Underworld
+1834	Gate to the Beyond
+1835	Resonant Harmony
+1836	Your notes have a {0}% chance to heal {1}% health to you and your party.
+1837	Soul Reaping
+1838	+{0}% chance to capture souls. Each defeated enemy heals you {1}% health.
+1839	Soul captured: 
+1840	 (boss!)
+1841	 (elite)
+1842	Spirit of 
+1843	 spirit
+1844	 summoned
+1845	King: 
+1846	 gives you 
+1847	<div class="frame souls"><h3>{0} Captured souls {1}/{2} <small>· pick up to 3 to summon</small></h3><div class="soulgrid">{3}</div></div>
+1848	<button class="soul {0} {1}" data-soul="{2}"><b>{3}</b><small>Lv.{4}{5} · strength {6}%</small></button>
+1849	 · boss
+1850	 · elite
+1851	<p class="hint">Defeat enemies to capture their souls. Elite and boss souls are stronger.</p>
+1852	Crimson Blade
+1853	Your hits make the enemy bleed.
+1854	Solar Sword
+1855	A flash of light comes with every hit.
+1856	Lava Sword
+1857	Burns enemies.
+1858	Night Wing
+1859	Hits as fast as the night wind.
+1860	Frost Blade
+1861	Slows enemies with ice.
+1862	Dragon Claw
+1863	Tears and bleeds.
+1864	Jade Runic Sword
+1865	The jade runes heal you when you hit.
+1866	Executioner's Cleaver
+1867	Heavy hits that stun.
+1868	Fire Edge
+1869	A flame that never goes out.
+1870	Bloody Stinger
+1871	Steals life with every hit.
+1872	Serrated Greatsword
+1873	Its steel teeth tear through armor.
+1874	Phantom Flame
+1875	A katana wrapped in pink spectral fire.
+1876	Cosmic Blade
+1877	Abyss Fang
+1878	Abyssal double edge: shadow trails and a 15% chance of a void explosion (160%).
+1879	Crystal Rose
+1880	Crystal and petals: every hit scatters petals that heal 2% and has a 20% chance of a crystal rain (120% in an area).
+1881	Runic Oath
+1882	The runes glow: a rune circle protects you (+10% defense) and a 20% chance of an arcane bolt (180%).
+1883	Celestial Judgment
+1884	Prismatic Storm
+1885	Phoenix Rain
+1886	Thousand Shadow Cuts
+1887	Cave Bat
+1888	Gem Slime
+1889	Grotto Spider
+1890	Ghost Miner
+1891	Goblin Miner
+1892	Iron Golem
+1893	Magma Golem
+1894	Fire Salamander
+1895	Abyssal Spider
+1896	Abyssal Scorpion
+1897	Echo of the Abyss
+1898	Echo Gem
+1899	Foreman's Lamp
+1900	Magma Heart
+1901	Abyss Eye
+1902	Gem Colossus
+1903	Spectral Foreman
+1904	Ancient Lava Golem
+1905	Abyssal Emperor
+1906	Echo Cave
+1907	A damp grotto where every sound bounces a thousand times.
+1908	Abandoned Mine
+1909	Arxar's old mine. They say the miners never left.
+1910	Magma Rift
+1911	Under Nhar, rivers of molten rock light up the tunnels.
+1912	Crystal Abyss
+1913	An abyss of crystals that sing in the dark.
+1914	This year's pumpkins are huge.
+1915	Have you seen my hen? She always gets out.
+1916	Grandpa Tobías
+1917	Albor Elder
+1918	When I was young I fought a slime the size of a cart.
+1919	Sit down a while, youngster, the sun is nice and warm.
+1920	Let's play adventurers!
+1921	Pip says you're really strong!
+1922	Baker
+1923	Albor bread is the best in the valley.
+1924	I get up before the rooster.
+1925	Shepherdess
+1926	My sheep are scared of the wolves.
+1927	It smells like rain today.
+1928	The sea is generous today.
+1929	If you hear the gulls sing, a storm is coming.
+1930	Cabin boy
+1931	Someday I'll have my own ship!
+1932	Seashell seller
+1933	A lucky seashell? This one's free… to look at.
+1934	The port never sleeps.
+1935	Captain Brás
+1936	Retired captain
+1937	I sailed to Nhar when there was no volcano yet.
+1938	You don't conquer the sea, you respect it.
+1939	Dock kid
+1940	I caught a crab with my bare hand!
+1941	Lady Leonor
+1942	Noble of Arxar
+1943	In the Citadel, manners are everything.
+1944	The King is preparing the great Crown celebration.
+1945	Scribe
+1946	I write down every adventurer's feat. Yours too.
+1947	Soldier on leave
+1948	A day off at last. No patrols.
+1949	Florist
+1950	The Citadel roses grow by the walls.

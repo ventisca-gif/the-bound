@@ -1,0 +1,211 @@
+13674	Riverboat pilot
+13675	Look at the marks on the pier. Yesterday the water reached one board higher. The river decides where we tie up.
+13676	Port resident
+13677	We have family here and in Lima. My cousin speaks Shipibo-Konibo in the city too, near the Rímac.
+13678	Port cook
+13679	Today I’m making patarashca. I wrap the fish and cook it over embers so it stays juicy.
+13680	Canoe repairer
+13681	Before setting out, I check the hull and the spare paddle. If you’re sightseeing, take the boardwalk. You can get there on foot.
+13682	Port courier
+13683	To find the Tambo, follow the trail northeast and cross the bridge. The forest opens out just before the market.
+13684	Ashaninka teacher
+13685	I teach here in the Tambo. At school we draw the river and community and write their names in Ashaninka. Want to try?
+13686	Tambo farmer
+13687	My family grows cassava and bananas. Cassava from our plot is coming into the community kitchen today.
+13688	Trail steward
+13689	For the waterfall, head west and take the forest turnoff. In the rain, go slowly near the rocks.
+13690	Tambo mapmaker
+13691	Our school maps use our own names for the paths. That way we remember where we used to walk with our grandparents.
+13692	Tambo cook
+13693	At midday we serve fish and cassava. If you still have a long walk ahead, the market is just east of the community hall.
+13694	Tambo resident
+13695	My grandfather lived by the Ene. On the way back we cross several river basins where Ashaninka is spoken.
+13696	Tambo builder
+13697	We leave space under the eaves for air to circulate. When rain starts, those same eaves shelter the neighbors.
+13698	Aguajal guide
+13699	The aguaje palm swamp lies to the east. Its fruit attracts all sorts of animals, from macaws to tapirs.
+13700	Tambo vendor
+13701	For Mirror Lake, head down the southeast trail. The bridge takes you to the north shore.
+13702	My aunt uses slightly different words from mine. Ashaninka varies from region to region.
+13703	Aguaje Airstrip pilot
+13704	Welcome to the Peruvian Amazon. Follow the trail southeast to Aguaje Port. Let me know when you’re heading back to Lima.
+13705	Learn Shipibo-Konibo
+13706	In Shipibo-Konibo, “jene” means river water and “mai” means earth or soil. This Panoan language is spoken in communities along the Ucayali and elsewhere, including Lima.
+13707	Practice: What does “jene” mean?
+13708	River water
+13709	Earth
+13710	Learn Ashaninka
+13711	In Ashaninka, “nija” can refer to the river and “nampi” to the community. Ashaninka is an Arawakan language spoken in several river basins, including the Ene, Tambo and Perené.
+13712	Practice: What does “nampi” mean?
+13713	Community
+13714	River
+13715	Try again with the teacher.
+13716	Correct! 
+13717	You already have your ticket. Go to Gate 2.
+13718	You need 10,000 gold for the ticket.
+13719	Ticket purchased. You can board at Gate 2 now.
+13720	Ticket purchased. Gate 2 opens in 
+13721	✈ Peruvian Amazon ticket · 10,000 gold
+13722	✈ Fly back to Lima (free)
+13723	Arrival from the Peruvian Amazon
+13724	✈ Gate 2 · Board for the Amazon
+13725	✈ Gate 2 · Boarding in 
+13726	Gate 2
+13727	Buy your Amazon ticket at the counter.
+13728	Boarding begins in 
+13729	Aguaje Airstrip
+13730	Talk to the ground agent at Jorge Chávez Airport in Lima. The ticket costs 10,000 gold and you board at Gate 2. The return with Daniela is free.
+13731	Luz teaches Shipibo-Konibo in Aguaje Port and Elena teaches Ashaninka in the Forest Tambo. Both offer a short exercise.
+13732	Little Garden
+13733	Dawn Sea · Foosha and Little Garden
+13734	Alvida’s galleon
+13735	Alvida’s galleon route requires level 500.
+13736	Use the stick or arrow keys to sail.
+13737	Sail the Dawn Sea · level 500
+13738	Deck cleared
+13739	Defeat the crew first.
+13740	Defeat Alvida before taking the helm.
+13741	Return to the boat
+13742	Take the galleon’s helm
+13743	Claim Alvida’s mace
+13744	Board the galleon
+13745	Go down to the deck
+13746	Return buoy to Coral Port
+13747	Talk to Marina at Coral Port to sail at level 500. The island landings remain closed.
+13748	Alvida’s galleon deck, in the Dawn Sea
+13749	Iron Mace Alvida
+13750	Alvida’s Iron Mace
+13751	One-time reward for defeating Alvida. Claim it on the galleon deck.
+13752	Dodge the mace as she raises her arm.
+13753	Make room in your inventory. The mace will stay on the deck.
+13754	The mace is in the chest by the helm.
+13755	Dawn sprites
+13756	New
+13757	Original
+13758	Dawn Sea · Foosha, Little Garden and Shells Town
+13759	At level 500, talk to Marina in Coral Port to sail. Landing at Foosha, Little Garden and Shells Town requires a Devil Fruit.
+13760	Marine Harbour
+13761	Landing closed · Devil Fruit
+13762	Land at Shells Town
+13763	Return to your ship
+13764	Doña Carmen
+13765	Night anticuchos
+13766	Hot anticuchos, friend! They taste better at night.
+13767	Don Wilmer
+13768	Night cart
+13769	Fries, chicken and a soda. Open until dawn!
+13770	Señora Rosa
+13771	Square picarones
+13772	Picarones with cane syrup. The best late-night treat in Trujillo!
+13773	Mama Justina
+13774	Night emoliente
+13775	It is cold up in the Andes. Have a hot emoliente.
+13776	Don Chuy
+13777	Midnight tacos
+13778	Come on in! Tacos al pastor until sunrise.
+13779	Manoli
+13780	Dawn churro stand
+13781	Churros and chocolate on the way home, love!
+13782	You will not find me by day: I open when the city goes dark.
+13783	Neighbourhood nutter
+13784	Oi, you! Come here, mate!
+13785	What are you looking at?! This corner is mine!
+13786	Ha ha! I am gonna catch you!
+13787	Well, well, who are you?!
+13788	Crazy of the block
+13789	Hey, you! Get over here!
+13790	What are you staring at?!
+13791	This block is mine, pal!
+13792	You are gonna see!
+13793	Night loony
+13794	Hey, you! Come here, kid!
+13795	What are you looking at?!
+13796	This street is mine!
+13797	You are in for it!
+13798	A late-night nutter is picking a fight with you. Careful!
+13799	Nutters calmed: 
+13800	that you defeated 
+13801	that you have already beaten 
+13802	 different bosses
+13803	that you live with 
+13804	 and you look very happy
+13805	that your children (
+13806	) look just like you
+13807	that you are already level 
+13808	that you calmed 
+13809	 late-night nutter
+13810	 all by yourself
+13811	that you have done 
+13812	 favour
+13813	 for the neighbours
+13814	that you are one of the best at 
+13815	that you have more gold than the bank
+13816	that at night you turn into a 
+13817	that every stray cat and dog knows you
+13818	Hey, did you know? They say 
+13819	At the market they say 
+13820	My neighbour told me 
+13821	Hey, did you hear? They say 
+13822	In the square they say 
+13823	Mi comadre me dijo 
+13824	My friend told me 
+13825	Have you heard? They say 
+13826	At the bar they say 
+13827	My neighbour upstairs says 
+13828	Around the village they say 
+13829	At the tavern they say 
+13830	I have heard 
+13831	What is the word around here?
+13832	Look! It is 
+13833	Psst… 
+13834	they say 
+13835	Hey! Could you help me with something?
+13836	A neighbour asks you a favour (
+13837	Could you bring me 
+13838	? I will pay you 
+13839	 and teach you a 
+13840	 trick
+13841	(You have 
+13842	Where do I get it? (arrow)
+13843	OK
+13844	Thank you so much! Here are 
+13845	 gold. You are the best!
+13846	 favours! The neighbours speak very well of you.
+13847	Favour: 
+13848	Neighbour Marta
+13849	I was passing by and wanted to say hi!
+13850	Your house is so pretty.
+13851	Neighbour Tomás
+13852	Hi! I brought you something from my garden.
+13853	Your children are lovely.
+13854	Hello, neighbour!
+13855	Accept the gift
+13856	I already gave you my gift today.
+13857	For you! Enjoy it with your family.
+13858	Pet the dog
+13859	You gave it 
+13860	: the cat follows you for a while.
+13861	You have made 
+13862	 furry friends on the street!
+13863	Seasonal crop. Sells well and makes a nice gift.
+13864	Seasonal: in 
+13865	 it grows twice as fast and yields one more; out of season it grows at half speed.
+13866	You do not have enough gold.
+13867	Seasonal seeds! Plant them now while it is their season.
+13868	Harvested all: 
+13869	 · replanted 
+13870	Bag full: kept in the Rescue bag (▦ Shortcuts › 🧺)
+13871	Picked up 
+13872	 items
+13873	 (bag still full)
+13874	The bag is still full.
+13875	I am back!
+13876	Today I learned to count to a hundred
+13877	I drew my family in class
+13878	I got a gold star
+13879	I learned the story of the Weavers
+13880	I played football at break
+13881	I read a story all by myself
+13882	I made a new friend at school
+13883	Your children are at school. They come back at 14:00.
+13884	Zzz… (you are home!)…

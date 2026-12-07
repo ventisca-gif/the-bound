@@ -1,0 +1,131 @@
+8417	I sing for whoever really listens… but my throat hurts today. A herbal tea, please.
+8418	Hikari wants to change my part of the chorus. Talk to her before I say something mean.
+8419	On stage I smell the spotlights and fear. A moonflower perfume would help me forget them.
+8420	Now I know someone really listens to me.
+8421	I want to give something to the fans in the front row. I am making little wooden boxes: will you bring me planed boards?
+8422	Rin is sad today. Please go and talk to her.
+8423	I make dolls of every fan who comes to every concert. I’m missing one… yours.
+8424	Thanks for coming today! And yesterday. And tomorrow, right?
+8425	The stage is where I feel free. I want a mic with a silver stand, will you bring me an ingot?
+8426	Hana says I am too serious. Ask her what she means.
+8427	In the final number I draw an ornamental sword. Make it truly beautiful.
+8428	Free. That is how I feel when you sing with me.
+8429	Did you know shells keep the sound of the sea? I want a shell necklace!
+8430	Sena dances barefoot and cut herself on a shell. Go and see if she is all right!
+8431	A ship in a bottle is like a tiny sea. Will you make me one?
+8432	Starfish have no brain… but I have a friend like you.
+8433	I dance barefoot and my feet always get dirty. Some embroidered handkerchiefs, please.
+8434	Umi gave me a shell… so I cut myself again, I think. Talk to her.
+8435	I want a silk fan for the moon dance. It should float like a feather.
+8436	When I dance barefoot I feel the whole world. Today I feel it more.
+8437	No fear, that’s how you sing. But a ruby brooch gives a little more courage.
+8438	Kira apologised and I don’t know what to do. Will you tell her it’s fine?
+8439	My mother sang wearing a pearl necklace. I want to wear one in her honour.
+8440	No fear. It’s easier with you.
+8441	I talk little. Matcha tea. Please.
+8442	Jun. Rehearsal. Call her.
+8443	Wagashi sweets. For the group. Thank you.
+8444	…Thank you. Really.
+8445	Team PRISM, go for it! The stage broke and we need nails. Lots!
+8446	Nene is hiding to skip rehearsal! Find her.
+8447	For the group award I want something huge. A mounted swordfish? Yes!
+8448	Go! You are part of team PRISM too!
+8449	Simple things are beautiful too. A clay cup for my tea.
+8450	Ryo wrote me a three-word note. Can you ask her what it means?
+8451	A blue vase for the dressing room. With a single flower.
+8452	Simple. Like a good friend.
+8453	Kawaii is a way of life! I need coloured yarn to knit little ears.
+8454	Mika found me… Tell her I was rehearsing in secret!
+8455	I want a rag doll to sleep with on tour. The cutest one!
+8456	You are officially kawaii!
+8457	Signed photo of 
+8458	A keepsake of your friendship with her.
+8459	A favour for 
+8460	Made at the Guild crafts workshop.
+8461	Thank you! You are a ray of sunshine.
+8462	Rehearsal with 
+8463	We're all here. Let's rehearse!
+8464	The gift for 
+8465	Friend of the Idols
+8466	Complete the story of all 13 idols.
+8467	Idol keepsakes
+8468	Bucket hat with lures
+8469	Velvet jacket with brooch
+8470	Mask and snorkel
+8471	Runner shirt with bib
+8472	Visor with flower
+8473	Painter beret with brush
+8474	Merchant coat with sash
+8475	Boots with gaiters
+8476	Zori with tabi socks
+8477	The Guild Clerk is in Albor, Coral Port, Arxar, Sahrim, Yarakai and Ember (orange anvil icon on the map).
+8478	Guild orders: 3 new orders every day. Deliver crafted goods for lots of gold, job experience and sometimes a gift piece of furniture.
+8479	Crafts workshop: goods from every job are made here (including jobs without their own table).
+8480	Job masteries: each rank raises the job cap by 10 levels (up to 105) and gives +15% XP. Woodcutting, Mining, Fishing and Farming have their own masters.
+8481	It also opens the Player market, the Crafts tournament and the Trade caravan.
+8482	Jobs: unlocks every 5 levels
+8483	Every job unlocks something every 5 levels: goods to sell or gift, furniture (Workbench), the job’s own clothing (straight to the Wardrobe), campfire dishes (Cooking 55-85) and gold and XP perks. The next one shows in the Jobs panel.
+8484	From level 20 you need less experience (from 50 to 75, half) and the first 30 actions of each job per day give +50%.
+8485	Each job at level 50 gives +0.1% attack, at most +1%: you do not need to level them all.
+8486	Home farm
+8487	At the Workbench › Farm: Henhouse (Farming 10), Cow stable (20), Sheep pen (30), Beehive (40), Truffle dog kennel (50), Fish pond (55) and Greenhouse (65).
+8488	Place them in your house and tap them once per game day: eggs, milk and cheese, wool, honey, truffles, fish and vegetables. Higher Farming gives more.
+8489	Your home shop
+8490	Make Your shop counter at the Workbench › Furniture and place it in your house. Tap it to put things on sale (up to 8 kinds).
+8491	Neighbours buy on their own over time, even while you are away. Crafted goods and dishes sell at nearly their value; the rest at 60%. Trading sells faster. Collect what is in the till.
+8492	Curator Elvira, in Albor square, takes donations for 6 collections: fish, finds and relics, gems, craft masterpieces, farm pantry and idol keepsakes.
+8493	Each piece is donated once. Completing a collection gives gold, a statue for your house and the title «Museum Patron».
+8494	Trade caravans
+8495	Talk to the Caravaneer or the Guild Clerk. Choose crafted goods, dishes or farm goods and a route: short (10 min), desert (30 min) or five realms (90 min).
+8496	The caravan sells far away and returns with more gold (×1.35 to ×2) and sometimes something rare. Time counts even while you are away.
+8497	Caravaneer
+8498	From the Guild Clerk you post offers (up to 8) and players connected with you over WiFi or online can buy them. You also see and buy what they offer.
+8499	Gold only changes hands when the seller delivers. If the offer is gone or the seller does not answer, your gold is refunded.
+8500	Each day there is a tournament job (Woodcutting, Mining, Fishing or Herbalism). Press Start and you have 2 minutes to work as much as you can.
+8501	Beat the three guild rivals to win the Guild medal; your connected friends also appear on the board. With 5 wins: title «Crafts Champion».
+8502	The idols’ story
+8503	Each idol of STELLA☆LINK (Akihabara) and PRISM9 (Shibuya) asks you for 3 things: a favour with a crafted good, to call a bandmate to rehearsal and a handmade gift.
+8504	Each one gives you her signed photo (it goes to the Albor Museum). With all 13 stories done: title «Friend of the Idols».
+8505	Job clothing
+8506	Every job has a 3-piece outfit with its own shape (trapper hat, lamp hard hat, chef toque, pith helmet, diving mask, conical hat, haori…). You earn them at job levels 30, 50 and 70 and they go to the Wardrobe.
+8507	Fans who follow you
+8508	If you are an idol (Akane’s agency in Akihabara), fans come up to you in towns and Japanese cities. The higher your rank, the more fans and the more often (from 1 to 10 at a time).
+8509	They ask for an autograph: stay close for a few seconds and you sign it (+fans). Some follow you for a while and then leave. Other players see your fans too.
+8510	Forest
+8511	Sea
+8512	Rose
+8513	Blood
+8514	Sky
+8515	Thunder
+8516	Star
+8517	Rainbow
+8518	Bossbane trophy
+8519	Card showcase
+8520	Memory frame
+8521	Everlasting snowman
+8522	Star lamp
+8523	Pet house
+8524	Artisan sign
+8525	Welcome mat
+8526	Achievement crown
+8527	Globetrotter
+8528	Rain Angler
+8529	Warm Heart
+8530	Dancefloor King
+8531	Hard to Kill
+8532	Golden Hands
+8533	Card Shark
+8534	Best Friend
+8535	Star Chef
+8536	Swift Rider
+8537	Realm Chronicler
+8538	Good Neighbour
+8539	Storm Tamer
+8540	Wanderer
+8541	Walk 10,000 steps.
+8542	The six towns
+8543	Visit Albor, Coral Port, Arxar, Sahrim, Yarakai and Ember.
+8544	Fishing in the rain
+8545	Catch 100 fish in rain or storm.
+8546	A thousand fish
+8547	Catch 1,000 fish.

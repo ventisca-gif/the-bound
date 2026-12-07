@@ -1,0 +1,177 @@
+10383	Toledo Tercio (490): burgonet, etched cuirass with rondels and tassets. Toledo Ore (veins in Castile-La Mancha, by the swordsmith Master Gonzalo) + Cordovan (Rafael, the Córdoba tanner, in Andalusia).
+10384	Veins can be mined from level 400 and shine again after 90 seconds. Creatures in those areas also drop the ore. Magnifier › Enemies: level 410-500 creatures now have an arrow to their area.
+10385	Every weapon and armour at the blacksmith can now be made without a Smithing level: they only need your level, gold and materials.
+10386	Desert of the Lomas (Inti Ore)
+10387	Marinera in the Plaza de Armas (Lima)
+10388	Teacher Milagros runs the marinera contest on the stage in Lima's Plaza de Armas: a rhythm game with a handkerchief and you learn the Marinera dance.
+10389	She sells the clothes: embroidered blue dress, pleated red skirt with white blouse, sky-blue lace dress and bun flowers; for men, a pinstripe suit with trousers and a straw hat. In marinera clothing you earn 50% more in the contest.
+10390	Shortcuts, transformations and maps
+10391	▦ Shortcuts button at the top right: Dungeons, Family, Mount, Players, Magnifier, Book, Map, Menu and each area's buttons are inside. It glows if something inside needs attention.
+10392	🌀 Transformations (inside Shortcuts): Normal, Hybrid Form, four-legged Wolf or your subrace form. The ones you lack are locked and say how to get them.
+10393	Map: the arrows cycle the 7 main maps (Lands of the Bound, Japan, Peru, Mexico, Spain, Broken Veil and Archipelago); the «Secondary maps» button shows the rest.
+10394	Trujillo Main Square
+10395	The City of Eternal Spring
+10396	Jirón Pizarro
+10397	Pedestrian street of mansions
+10398	Reed boats and waves
+10399	The largest mud city in the Americas
+10400	El Golf (Víctor Larco)
+10401	Houses with gardens and a golf course
+10402	Port, gazebo and dunes
+10403	Cerro Carretas
+10404	Sandboarding dunes
+10405	Bus Terminal
+10406	Buses to Lima
+10407	La Libertad, Peru
+10408	Welcome to Trujillo, the city of eternal spring!
+10409	Trujillo is the capital of the marinera. There is a national contest in January.
+10410	Have you been to Huanchaco? Fishermen still go out on reed boats.
+10411	In Salaverry we climb Cerro Carretas to sandboard at sunset.
+10412	A German sculptor made the Liberty Monument. Look how it raises the torch.
+10413	In El Golf the houses have gardens and there is a real golf course.
+10414	A grouper ceviche in Huanchaco? Or a shambar on Monday!
+10415	The bus to Lima leaves from the Bus Terminal. A few hours along the Panamericana.
+10416	The downtown mansions have wrought-iron window grilles. They are colonial.
+10417	Cool clothes, mate!
+10418	They say the Ventisca painted the north with sun and sand.
+10419	Trujillano
+10420	Trujillana
+10421	Ticket seller
+10422	Bus to Lima and North Lima: 5,000 gold. Sleeper seats with a sea view!
+10423	Trujillo guide
+10424	The Main Square, the cathedral and the mansions date from the 16th century. What do you want to see?
+10425	Sandboard instructor
+10426	Climb the dune, strap on the board and let yourself go. Pass between the flags and dodge the rocks.
+10427	Golf pro
+10428	Three holes, par 3. Aim, judge the power and let it roll.
+10429	Huanchaco fisherman
+10430	We make the reed boat just like the ancient Mochica. You paddle on your knees.
+10431	Chan Chan guardian
+10432	Look at the fish and birds on the walls: the Chimú worshipped the sea and the moon.
+10433	Marinera champion
+10434	Trujillo is the capital of the marinera! Ask Teacher Milagros in Lima for the clothes.
+10435	🏂 Sandboard down the dune
+10436	🚌 Bus to Lima (5,000)
+10437	Lima (La Victoria)
+10438	North Lima (Plaza Norte)
+10439	Trujillo (La Libertad)
+10440	Intercity bus
+10441	Ticket: 
+10442	 gold. Window seat: you will see the desert and the sea along the Panamericana.
+10443	Not enough gold for the ticket.
+10444	Look out of the window: the sea on one side and the desert on the other.
+10445	Leaving on the North Panamericana
+10446	Arriving in 
+10447	Arriving at the terminal…
+10448	Welcome to Trujillo!
+10449	La Libertad · Bus Terminal
+10450	North Lima · Plaza Norte
+10451	Lima · La Victoria
+10452	Bus terminal
+10453	🚌 Bus to Trujillo (5,000)
+10454	Sandboarding
+10455	Ride down the Cerro Carretas dunes in Salaverry: pass between the flags and dodge the rocks.
+10456	Climb to the top of the dune (Cerro Carretas, east of Salaverry) and tap «Sandboard down». Hold ◀ or ▶ to steer and pass between the flags.
+10457	Gold. Cultural seal: +0.5% damage the first time.
+10458	Top of Cerro Carretas
+10459	Sandboarding on Cerro Carretas
+10460	Hold ◀ ▶ to steer. Pass between the flags and dodge the rocks. 35 seconds.
+10461	 flags · 
+10462	 bumps · +
+10463	Golf · 3 holes
+10464	Tap once to set the direction and again for the power. Par 3 each hole.
+10465	Aim
+10466	Hole 
+10467	strokes 
+10468	Hole in one!
+10469	Par or better!
+10470	In
+10471	Round over
+10472	 strokes · +
+10473	(12 or fewer for the seal)
+10474	Too many strokes: 7
+10475	 strokes
+10476	Golf in Trujillo
+10477	Buy a ticket to Lima
+10478	Play 3 holes
+10479	Where is the top?
+10480	Follow the golden arrow to the top.
+10481	Dance the marinera with her
+10482	House in Japan
+10483	Flat in Miraflores
+10484	House in Mexico City
+10485	Flat in Madrid
+10486	House in El Golf
+10487	a house to move into
+10488	Enter your house
+10489	Your house in 
+10490	House to move into
+10491	Trujillo, La Libertad
+10492	Intercity bus from Lima (La Victoria) or North Lima (Plaza Norte): 5,000 gold.
+10493	Trujillo (La Libertad) · tap to see its map
+10494	Main Square and Liberty Monument
+10495	Trujillo Cathedral
+10496	Huanchaco Pier
+10497	Reed boats
+10498	Golf (3 holes)
+10499	Salaverry square and gazebo
+10500	Sandboarding on Cerro Carretas (job)
+10501	Bus Terminal (bus to Lima)
+10502	Intercity bus to Trujillo (5,000)
+10503	Open the map of Trujillo
+10504	TERMINAL
+10505	Trujillo (La Libertad, Peru)
+10506	Intercity bus from Lima (La Victoria, by Gamarra) or North Lima (Plaza Norte): 5,000 gold. You sit on the bus and see the sea and the desert through the window (or «Arrive now»).
+10507	Historic Centre: Main Square with the yellow cathedral, the Liberty Monument, palms and colourful mansions with grilles; pedestrian Jirón Pizarro. Huanchaco: beach, pier and reed boats. Chan Chan: adobe walls with reliefs. El Golf: houses with gardens and a golf course (3 holes). Salaverry: square with a gazebo, blue pergola, church and port.
+10508	Sandboarding job: climb to the top of Cerro Carretas (dunes east of Salaverry) and ride down between the flags. Golf and sandboarding give a cultural seal (+0.5% damage).
+10509	Houses to move into: Japan (250,000), Miraflores flat, Lima (180,000), Mexico City (200,000), Madrid flat (260,000) and El Golf house, Trujillo (150,000). They work like your usual house: sleep, chest, wardrobe and decorating.
+10510	Bus to Trujillo
+10511	Intercity bus (to Trujillo / to Lima)
+10512	BUS TO
+10513	Bus to Trujillo (Plaza Norte)
+10514	Bus to Trujillo (La Victoria)
+10515	Tap to follow it with the arrow
+10516	Tap a place to go there with the golden arrow.
+10517	You are at your house in 
+10518	Charro horse
+10519	Peruvian Paso horse
+10520	Andalusian horse
+10521	Your own Beetle
+10522	Madrid Vespa
+10523	Ride with the «Mount» button. It also works in the countries.
+10524	New mount!
+10525	Xoloitzcuintle
+10526	Chihuahua with a tiny sombrero
+10527	Axolotl
+10528	Alpaca
+10529	Peruvian hairless dog
+10530	Guinea pig in a chullo
+10531	Huanchaco pelican
+10532	Iberian lynx
+10533	Plush little bull
+10534	Madrid cat
+10535	Travel companion. Follows you everywhere.
+10536	Local pets
+10537	Maneki-neko (lucky cat)
+10538	Red daruma
+10539	Wall charro sombrero
+10540	Star piñata
+10541	Talavera vase
+10542	Ayacucho retablo
+10543	Pucará bull
+10544	Plush alpaca
+10545	Miniature reed boat
+10546	Mochica portrait vessel
+10547	Sevillian fan
+10548	Spanish guitar
+10549	Souvenir paella pan
+10550	Travel souvenir. Place it in your house with build mode.
+10551	Souvenir album
+10552	Every souvenir you buy goes into the album. Complete a country and you get 20,000 gold.
+10553	Album complete!
+10554	Catrina make-up (with flowers)
+10555	Day of the Dead make-up artist (Zócalo)
+10556	Catrín make-up
+10557	Silver Saint mask
+10558	Blue Lightning mask
+10559	Red Devil mask

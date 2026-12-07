@@ -1,0 +1,209 @@
+10560	Golden Jaguar mask
+10561	Lucha libre at the Arena (Mexico City)
+10562	Catrina make-up artist
+10563	Day of the Dead
+10564	Sugar skulls sweeten the memory. Shall I paint you as a catrina?
+10565	Arena promoter
+10566	Lucha libre
+10567	Rudos against técnicos! Win the bout and you keep your rival's mask.
+10568	Xochimilco boatman
+10569	Hop on the trajinera! There is a mariachi aboard and corn on the canal.
+10570	Charro stable keeper
+10571	A fine charro horse and, if you prefer an engine, your own Beetle.
+10572	Pet shop
+10573	Xolos, chihuahuas and axolotls. All very loving!
+10574	Souvenir shop
+10575	Sombreros, piñatas and talavera so you can take Mexico home.
+10576	Day of the Dead altar
+10577	Lucha libre arena
+10578	Xochimilco trajineras
+10579	Mexican pets and souvenirs
+10580	🕯 Make the offering
+10581	Marigolds
+10582	Candles
+10583	Pan de muerto
+10584	Papel picado
+10585	Photo of a loved one
+10586	Offering complete
+10587	You already made your offering today. The candles light the way home.
+10588	Day of the Dead offering
+10589	Each thing costs 300 gold. Complete the offering (5 things) and receive a blessing.
+10590	The souls smile at you · +
+10591	The Silver Saint
+10592	Blue Lightning
+10593	Red Devil
+10594	Golden Jaguar
+10595	🤼 Wrestle at the Arena
+10596	Flying splash
+10597	You beat 
+10598	You keep their mask · +2,500 gold
+10599	 won
+10600	The rematch awaits!
+10601	crouches to grab you
+10602	stands still waiting
+10603	looks at the ropes
+10604	stares at you without blinking
+10605	Your hit!
+10606	Down you go!
+10607	Round tied
+10608	🛶 Trajinera ride (500)
+10609	Canals, chinampas and mariachi. Back in 40 seconds.
+10610	Charro stable
+10611	See pets
+10612	Wrestle (rival 
+10613	Board the trajinera (500)
+10614	See my souvenir album
+10615	Doña Pepa nougat
+10616	The October sweet with coloured sprinkles. Heals 900 HP.
+10617	Pollada plate
+10618	Fried chicken with potatoes from the neighbourhood pollada. Heals 1,200 HP.
+10619	October devotee
+10620	Every October Lima dresses in purple. Join us!
+10621	Nougat seller
+10622	Doña Pepa nougat! The good one, with fruit syrup.
+10623	Magic Water Circuit guide
+10624	Parque de la Reserva
+10625	At night the fountains dance with lights and music. Will you stay for the show?
+10626	Chalán (horse rider)
+10627	Paso horse
+10628	The Paso horse does not trot: it walks so smoothly it seems to float. It is Peru's heritage.
+10629	Alpacas, hairless dogs and guinea pigs in chullos.
+10630	Ayacucho retablos, Pucará bulls and plush alpacas.
+10631	Volleyball captain
+10632	In Comas volleyball is sacred! Can you keep the rally going?
+10633	Pollada host
+10634	Dance pollada! Buy your ticket and help the neighbourhood. Cumbia till late.
+10635	October procession (around the square)
+10636	Magic Water Circuit (at night)
+10637	Paso horse, pets and souvenirs
+10638	⛲ Watch the fountain show
+10639	Magic Water Circuit
+10640	Lights and music for 25 seconds
+10641	Volleyball and dance pollada in Comas
+10642	Volleyball in Comas
+10643	Tap «Bump!» when the ball reaches the golden zone. 3 misses and it is over.
+10644	Bump!
+10645	Rally: 
+10646	Rally 
+10647	Buy a Paso horse
+10648	Watch the show
+10649	Play volleyball
+10650	Dance cumbia at the pollada
+10651	Dance the cumbia!
+10652	Trujillo chalán
+10653	Trujillo is the land of Paso horses and marinera on horseback.
+10654	Pelican rescuer
+10655	This pelican lost its flock. Will you give it a home?
+10656	Miniature reed boats and Mochica vessels.
+10657	Huanchaco surfer
+10658	Huanchaco waves are long and good. Fancy it?
+10659	National Contest judge
+10660	Gran Chimú Coliseum
+10661	Only the best couples reach the final of the National Marinera Contest.
+10662	Paddle a reed boat
+10663	Surf in Huanchaco
+10664	National Marinera Contest (Coliseum)
+10665	Chan Chan at night: the mystery of Takaynamo
+10666	🛶 Paddle a reed boat (200)
+10667	Reed boat
+10668	Paddle out to sea. Tap «Back to shore» to get off.
+10669	Paddling
+10670	Back to shore
+10671	Back on the beach
+10672	🏆 National Marinera Contest
+10673	National Marinera Contest · Final
+10674	The hardest final: more and faster steps. Marinera clothing scores better with the judges.
+10675	National marinera champion!
+10676	Trophy for your house · +
+10677	Good contest
+10678	You need 75% to win the final. +500 gold
+10679	National Marinera Contest trophy
+10680	A relief of waves and a raft: «From the sea came Takaynamo with his court».
+10681	Fish and birds in a row: «He founded the mud city by the Moche river and called it Chan Chan».
+10682	A moon over the walls: «The Chimú worshipped the moon, which shines at night and does not burn».
+10683	A pelican with a gold collar: «Their treasure is what the sea gives every day».
+10684	Look at the relief
+10685	A relief (best read at night)
+10686	You cannot make it out in the sun. Come back at night.
+10687	The mystery of Takaynamo
+10688	Chimú headdress and +8,000 gold
+10689	Relief 
+10690	Golden Chimú headdress
+10691	Chan Chan mystery (Trujillo)
+10692	Adopt the pelican
+10693	Dance the final
+10694	Valencia fallero
+10695	We build the falla all year and burn it in one night. That is Las Fallas!
+10696	San Fermín lad
+10697	Watch out for the big-heads, they hit with bladders! Dodge them if you can.
+10698	Summer cinema usher
+10699	Tonight, open-air film and then a verbena with chotis.
+10700	Verbena chulapa
+10701	A chotis, danced on a single brick! I will teach you.
+10702	Pilgrim Office
+10703	Take your credential and stamp it in all 10 regions. When you return I will give you the Compostela.
+10704	Jerez stud farm
+10705	The Andalusian horse is noble and elegant. And if you prefer the city, a Vespa.
+10706	Lynxes, Madrid cats and plush little bulls that follow you everywhere.
+10707	Fans, guitars and paella pans for your home.
+10708	Giant King
+10709	Giant Queen
+10710	World Giant
+10711	Long live San Fermín!
+10712	Las Fallas: build and burn your falla
+10713	San Fermín (Pamplona): giants and big-heads
+10714	Summer cinema and verbena
+10715	Pilgrim Office (Camino de Santiago)
+10716	Spanish pets, Vespas and souvenirs
+10717	Stud farm: Andalusian horse and Vespa
+10718	Cardboard castle
+10719	Giant wave
+10720	Fire tree
+10721	Joker lion
+10722	Absent-minded king
+10723	Paper dragon
+10724	Rockets
+10725	Balloons
+10726	La cremà: burn your falla
+10727	Build your falla
+10728	The cremà is at night. Come back after dark.
+10729	The cremà!
+10730	Your falla burns among rockets · +6,000 gold
+10731	Your falla
+10732	Choose the piece: 
+10733	base
+10734	figure
+10735	Falla set up!
+10736	Come back at night for the cremà
+10737	Here come the big-heads!
+10738	Dodge them for 30 seconds. You have 3 lives. Use the arrows.
+10739	You escaped the big-heads!
+10740	They got you!
+10741	🎬 Watch the film
+10742	Summer cinema: «The Knight and the Dragon»
+10743	…and they became friends
+10744	The End
+10745	Applause at the summer cinema!
+10746	Camino stamp: 
+10747	The Compostela
+10748	Camino de Santiago certificate with all 10 regions stamped.
+10749	Build or burn my falla
+10750	Run from the big-heads
+10751	Watch the film
+10752	Learn the chotis
+10753	Stud farm and Vespas
+10754	Get the pilgrim credential
+10755	Credential in hand: visit all 10 regions
+10756	Receive the Compostela
+10757	See my credential (
+10758	Buen Camino!
+10759	The Compostela, its frame for your house and +25,000 gold
+10760	You already have your Compostela
+10761	Credential
+10762	Framed Compostela
+10763	Irasshaimase! Maneki-neko and darumas for luck.
+10764	Country mounts, pets and festivals
+10765	Mexico: charro horse and your own Beetle (stable by the Guadalajara stage); xoloitzcuintle, chihuahua with a tiny sombrero and axolotl (Zócalo); Day of the Dead altar in the Zócalo (full of candles at night) with catrina and catrín make-up; lucha libre at the Arena (win all 4 masks); trajinera ride through Xochimilco with mariachi.
+10766	Peru: Paso horse (Lima and El Golf in Trujillo); alpaca, hairless dog and guinea pig in a chullo; October procession around the Plaza de Armas with Doña Pepa nougat; Magic Water Circuit (colourful fountains at night). North Lima: volleyball and dance pollada in Comas (learn cumbia).
+10767	Trujillo: paddle a reed boat on the Huanchaco sea; surf in Huanchaco; pelican; National Marinera Contest at the Gran Chimú Coliseum (trophy for your house); Chan Chan at night: read the 4 reliefs and discover the legend of Takaynamo (Chimú headdress).
+10768	Spain: Andalusian horse and Vespa (stud farm by Seville's Plaza de España); lynx, plush little bull and Madrid cat (Madrid); Las Fallas in Valencia (build your falla and burn it at night); San Fermín in Pamplona with giants and big-heads; summer cinema and verbena in Madrid (chotis); Camino de Santiago: get the credential in Santiago, stamp all 10 regions and receive the Compostela.

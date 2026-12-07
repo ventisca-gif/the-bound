@@ -1,0 +1,183 @@
+12185	 members).
+12186	Donate gold to raise its level: each level gives everyone +1% monster experience and gold (up to 10%). Guild chat and member list. Your tag shows next to your name online.
+12187	Snow strengthens your ice: +10% damage
+12188	The sun strengthens your fire: +10% damage
+12189	The storm strengthens your lightning: +10% damage
+12190	Rain strengthens your water: +10% damage
+12191	Ember Drake
+12192	Your form reached rank 10: new mount (Mount button).
+12193	Bounty Hunter
+12194	Every day I hang three posters. Beasts that have grown too strong: someone has to stop them.
+12195	Hunter marks are worth more than gold. Ask me what I give for them.
+12196	Wanted: 
+12197	You found your target: 
+12198	Bounty claimed!
+12199	 gold · +1 hunter mark
+12200	«Wanted» frame
+12201	Pet: Hunting falcon
+12202	Hunter hat
+12203	Mount: Hunter's steed
+12204	Wanted
+12205	Champion guild
+12206	Hunting falcon
+12207	Vera's falcon keeps you company (12 hunter marks).
+12208	Vera the hunter (25 marks)
+12209	Hunter's steed
+12210	Earn 15 hunter marks with Vera.
+12211	Guild Champion
+12212	Win a weekly guild war.
+12213	«Wanted» posters
+12214	Three targets a day, stronger than normal. Accept the poster and follow the red arrow; defeat it to claim gold, experience and a hunter mark.
+12215	Reward: 
+12216	Accepted
+12217	Hunter marks: 
+12218	Redeem
+12219	Poster accepted: follow the red arrow.
+12220	Andean condor
+12221	Vicuña
+12222	Hummingbird
+12223	Spectacled bear
+12224	Andean cock-of-the-rock
+12225	Viscacha
+12226	Andean fox
+12227	Baby llama
+12228	White puma (rare)
+12229	Golden condor (rare)
+12230	A hummingbird fluttering beside you (photographer, level 30).
+12231	Golden Condor Feather
+12232	Prize for completing the wildlife album. Take it to the stable: the golden condor will be your flying mount.
+12233	Golden condor
+12234	The mountain is full of life… if you know how to get close without scaring it.
+12235	You enter the wildlife zone. Animals move in the grass (you will see «?» when close). Approach slowly (soft joystick): if you run, they flee. When the animal is in the viewfinder, press ⚔ for the photo: closer and centred = better photo. 4 photos per outing. Each new species goes to your album (10 species, 2 rare). Rewards: frame, hummingbird, title, and when the album is complete, the golden condor.
+12236	Machu Picchu wildlife zone (between the ruins and Aguas Calientes)
+12237	Photo safari!
+12238	Approach the animals slowly and press ⚔ with the viewfinder on them.
+12239	Blurry photo…
+12240	New!
+12241	 photos
+12242	new: 
+12243	Golden Condor Feather: take it to the stable.
+12244	Condor Eye
+12245	Raise the Wildlife photographer job to level 50.
+12246	Wildlife album
+12247	No photo
+12248	Complete the album for the Golden Condor Feather (flying mount).
+12249	See my wildlife album
+12250	Family stew
+12251	Kids' cake
+12252	Grandma's soup
+12253	Family feast
+12254	Cooked at home with your family. 
+12255	 for 30 min (stronger than normal food).
+12256	Cook with your family
+12257	You need your partner or your kids at home to cook as a family.
+12258	Stir
+12259	Oven
+12260	Serve
+12261	Family cooking!
+12262	Go to the glowing station and press ⚔ in time. Your family helps you.
+12263	Delicious! 
+12264	 · in your bag
+12265	It burnt…
+12266	Next time. 
+12267	Defeat 300 monsters together
+12268	Defeat 1,500 monsters together
+12269	Defeat 10 bosses together
+12270	Defeat 40 bosses together
+12271	Your guild won the weekly war!
+12272	«Champion guild» frame, Guild banner and 500,000 gold.
+12273	Champion guild banner
+12274	Weekly guild war (winners)
+12275	The hall needs internet.
+12276	Hall of 
+12277	Tap the ＋ spots to decorate and the board for missions.
+12278	Could not reach the guild.
+12279	Guild board
+12280	Decorate the hall
+12281	What you place is seen by every member. Paid with your gold.
+12282	Place
+12283	Offline
+12284	decorated the hall: 
+12285	This week's missions: the monsters and bosses every member defeats count. When one is done, each member claims their reward.
+12286	Guild war (this week)
+12287	Points: 1 per monster and 25 per boss. On Monday the first wins: «Champion guild» frame, Banner and 500,000 gold for every member.
+12288	No points yet this week.
+12289	Last week's winner: 
+12290	Go to the hall
+12291	Missions and war
+12292	New in 5.48
+12293	🛡 Guild hall: Shortcuts › Guilds › «Go to the hall». Decorate the ＋ spots together and check the board: shared weekly missions (monsters and bosses) and the guild war. The week's winner gets a frame, banner and 500,000 gold.
+12294	❄🐉 Mounts: Frost Wolf (Ice Guardian at rank 10) and Ember Drake (dragon at rank 10).
+12295	📷 Wildlife photographer job in Machu Picchu: approach animals slowly and take the photo with ⚔. Album of 10 species (2 rare); complete it for the golden condor.
+12296	🌦 Weather changes combat: snow → ice, sun → fire, storm → lightning, rain → water (+10% damage with your element: imbued weapon, rune or transformation).
+12297	★ Bounty hunter: Vera, in Albor Village, hangs 3 posters a day. Accept, follow the red arrow and defeat the target. Hunter marks: frame, falcon, hat and steed.
+12298	🍲 Family cooking: at home, with your partner or kids, use the stove. Go to the glowing station and press ⚔ in time. Dishes stronger than normal food (30 min).
+12299	Ice Dragon
+12300	: mastery 
+12301	First raise the dragon and the Ice Guardian to mastery 12 (level 500).
+12302	Fusion: Ice Dragon
+12303	Tap 🐉 to transform: the strongest form.
+12304	Fusion split
+12305	You need: 
+12306	both forms · 
+12307	mastery 
+12308	Use the fusion
+12309	Hybrid
+12310	Split
+12311	Fusions
+12312	Ice scales, wings, horns and tail, sky-blue hair (does not change with your hairstyle), ice eyes and icy breath. Half +10%, Hybrid +24%, 2.0 +34%, Full (four-legged ice dragon) +42% attack. The strongest form. Uses the dragon skills and counts as fire and ice for the weather.
+12313	Prey scent
+12314	+15% monster gold
+12315	Pack fury
+12316	+12% damage below half HP
+12317	Lunar regeneration
+12318	recover 1% HP every 3 s
+12319	Mist body
+12320	−10% damage taken
+12321	Veil touch
+12322	your hits slow
+12323	Ethereal step
+12324	+8 dodge
+12325	steal 3% of damage as HP
+12326	Child of the night
+12327	+12% damage at night
+12328	Bat wings
+12329	+8% speed
+12330	Scale skin
+12331	−8% damage taken
+12332	Ember heart
+12333	+5 crit
+12334	Dragon hoard
+12335	Song of light
+12336	Light feathers
+12337	Dawn judgement
+12338	+10% damage to bosses
+12339	Prior sketch
+12340	+6 dodge
+12341	Erasing ink
+12342	Copy of the vanquished
+12343	+10% monster experience
+12344	Glacial armour
+12345	Slowing cold
+12346	Cold blood
+12347	Frost scales
+12348	−12% damage taken
+12349	Icy breath
+12350	Two-element hoard
+12351	+20% monster gold
+12352	 ⚡ Powers (transformed): 
+12353	Lima hunter
+12354	Trujillo hunter
+12355	Mexico hunter
+12356	Spain hunter
+12357	Japan hunter
+12358	There are beasts here too that have grown too strong. Check the posters.
+12359	Marks are worth the same as with Vera, in Albor.
+12360	Three targets a day nearby. Accept and follow the red arrow. Marks add up with Vera's (Albor).
+12361	Redeem with any hunter
+12362	Redeem marks
+12363	The thread that learns
+12364	The last Weaver did not leave a finished thread in Albor: they left an empty thread, with no shape of its own, to be finished by whoever touched it. That is why your thread does not just carry what it receives: it learns it. When something from another living being brushes it —Ignaroth's ember, the wolf's blood, a Winged One's feather, the Golem's cold, a sketch's ink—, your thread copies its pattern the way a weaver learns a stitch just by watching. And since it has no shape of its own, it does not merely imitate it: it weaves it better, because it does not have to fight what it already was. That is how you gain forms and powers their owners never had, and why two learned patterns can be knotted into one (fusion). The Weavers feared something like this: a learning thread could end up like Aurel and want to cut itself. But your thread has two ends, and the other is held by someone on the other side of the glass. As long as someone holds it, everything you learn will be yours and will not unravel you.
+12365	New chapter in the Chronicles of the Bond (talk to Elder Mira).
+12366	1. Get the dragon and the Ice Guardian.
+12367	2. Raise both to mastery 12 by defeating enemies while transformed (2 points per monster, 15 per boss; 150 per rank).

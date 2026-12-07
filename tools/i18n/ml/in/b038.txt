@@ -1,0 +1,113 @@
+7077	Scythe of the King of Vael
+7078	The king of Vael used it to reap the days he didn't want to live. It still rests beside him on the throne.
+7079	When the Fish folk were a single clan, the Leviathan gifted them these fins. Then the sea changed it.
+7080	Shrine restored
+7081	Bearer remembered
+7082	Creator defeated: awakened
+7083	Ancestral weapon
+7084	Restore the shrine (20 stone, 5 arcane dust)
+7085	Ask about the ancestral weapon
+7086	I know that weapon… its last bearer told me about it. They said it would only awaken before whoever made it. Go and face its creator.
+7087	Restore its shrine: ancient stele 
+7088	Defeat its creator: 
+7089	Awakened
+7090	Nothing yet
+7091	level
+7092	Book chapters
+7093	Finds in the museum
+7094	Veiled Weapon: path 
+7095	Chosen subrace: 
+7096	Broken Veil ending: 
+7097	Everything you have done in the world, written down by Elder Mira.
+7098	Bosses defeated
+7099	Towns you have helped
+7100	Friends, rivals and mentors
+7101	Discoveries
+7102	Decisions and techniques
+7103	Ancestral weapons
+7104	Unsolved secrets
+7105	Useful house: furniture with functions
+7106	At the Workbench (Furniture, Decoration and Farm) there is new furniture for your house. Place it inside and tap it:
+7107	Trophy case and Pedestal: open the Adventure museum. Artisan workshop: makes Imbue essences, lanterns and statues. Library: World chronicles and one book a day with experience.
+7108	Cellar trapdoor: a secret cellar with 40 more slots. Guest bed: invite a friend to sleep over (+friendship and a gift). Magic planter: one magic seed a day. Alchemy table: elixirs from magic plants.
+7109	Adventure museum and trophies
+7110	Every boss drops its trophy the first time you defeat it (then, 10%). There is one per boss: 
+7111	At the Display case or Pedestal in your house press "Display what I carry": you see trophies with the boss drawing, archaeological finds (from digging), festival medals and your first weapon of each class.
+7112	Every day villagers visit your collection and comment on it. With 8 trophies displayed, the museum gives you your class's ancestral weapon.
+7113	They don't level with experience: they awaken by completing their story, with the weapon equipped. 1) Restore its shrine at an ancient stele. 2) Talk to whoever knew its former bearer. 3) Defeat its creator. Each step gives +12% attack.
+7114	You see them in the Book of the Bond › World, with the next step. They were forged by the seven guardians before the Seal twisted them, and by kings of the Age of Kings.
+7115	Friendships, rivals and mentors
+7116	Talk to any character and press "Friendship": one chat a day gives +8. At 20 you can propose a friendly rivalry: rival duels, and every 3 wins you learn a technique (+attack, +defence or +HP).
+7117	At 40 you are friends and can invite them to your guest bed. Mentors: Brienne, Elder Mira, Lys, Doctor Selma and Ysolde teach you their own technique at 60.
+7118	Festivals
+7119	Every 3 days there is a festival in the towns: talk to any villager. Music contest, cooking tournament, dance and race (once per festival; with 70 points you win its medal) and snail race betting.
+7120	Festival tokens are used at the Artisan workshop and for betting. Medals go to the museum.
+7121	Magic gardening
+7122	Magic seeds: from the Magic planter in your house (one a day or by buying them). Plant them in farm soil.
+7123	They react to the weather: Moonflower (night, glows in the dark), Storm Root (rain), Frost Rose (snow or cold), Solar Sunflower (clear day), Veil Mushroom (caves and the Veil) and Star Lily (clear night, rare). In their weather they grow three times faster.
+7124	At the Alchemy table they become elixirs (attack, defence, experience, healing).
+7125	Imbued weapons and reactions
+7126	Your weapon looks imbued (fire, ice, lightning or water) when you use a skill of that element, with a blacksmith rune or with an Imbue essence (5 min, made at the Workshop). Every hit carries the element and triggers reactions: water + lightning = discharge, water + ice = frozen, water + fire = extinguished.
+7127	Healing potions now have an 8 second cooldown (the button shows the countdown). Mastery and the awakened weapon level up much faster.
+7128	Nihil, the Dark Entity: where it is and how to beat it
+7129	Where it is: in Celestia, the world above the clouds, on the highest island, the Crown of the Sky (level 240-250 area, ash ground and dusk sky), a little north of the island's centre. It never appears in towns.
+7130	How to get there (golden story quests): 1) The Broken Stairway: Elder Mira sends you to the engineer Celestina in Coral Port. 2) The Airship: bring her 80 logs, 50 stone, 10 tier 10 ores and 300,000 gold. 3) Above the Clouds: fly to Celestia and reach the Isle of Dawn.
+7131	4) Cross the islands: the Griffin King (Isle of Dawn), Typhoon (Isle of Winds), Seraviel (Celestial Garden) and the Living Loom (Isle of the Loom, where Lys, the Last Weaver, is). 5) Awakening of the Bond: your class master's trial. 6) The Crown of the Sky (level 243): gather its 3 halos to open Nihil's temple. 7) Nihil (level 246): only then does it appear; before that it won't show up even if you go.
+7132	How to beat it: all its attacks are warned on the ground with a purple circle that fills up; when full, it hits. Umbral Orb (orbs that chase you: keep moving), Void Claw (leave the circle), Dark Pillar (find the gap between pillars), Crystal Rain, Nihil Nova (get away or roll right at the end) and Shadow Prison (roll before it closes or it traps you).
+7133	At 60% HP it gets faster and calls shadows; at 25% it enters "The Silence" and combines two attacks. Bring potions (8 s cooldown), elixirs and, if you can, friends.
+7134	Once defeated, it returns 10 minutes later: it drops Nihil Essence, its museum trophy and sometimes legendary weapons. The first time you beat it you see the "After Nihil" cutscene.
+7135	Nihil · Crown of the Sky (Celestia)
+7136	Academy arcane technique
+7137	Who whispered to Aurel "They are watching you"?
+7138	Morgana
+7139	The Kraken
+7140	How many islands make up Celestia?
+7141	Where do broken threads fall?
+7142	Into the sea
+7143	Into the Abyss
+7144	Into the Veil
+7145	How many shards does the Seal have?
+7146	Who keeps the Weavers' book in Albor?
+7147	Brienne
+7148	Edrin Valcorde
+7149	What did the king of Nerea become?
+7150	One of the Winged
+7151	The Winter King
+7152	Academy exam
+7153	lessons
+7154	Attend three lessons first. Then we'll talk about exams.
+7155	You already took the exam today. Review the Book of the Bond and come back tomorrow.
+7156	Exam
+7157	Correct: 
+7158	come back tomorrow
+7159	Attend 3 lessons at the Arcane Academy and talk to a teacher: "Academy exam". It is 4 questions about the world's history (everything is in the Book of the Bond).
+7160	With 3 correct answers you learn the Arcane technique (+4% attack and +4% HP), only taught there. If you fail, come back the next day.
+7161	You removed the essence from your weapon
+7162	Imbued weapon aura (fire, ice, lightning and water)
+7163	Remove the rune
+7164	Rune removed
+7165	Sketch Shore
+7166	Plain of Strokes
+7167	Swamp of Smudges
+7168	The Broken Frame
+7169	The Blank Canvas
+7170	Living Ink
+7171	Drips from unpainted creatures. Mael trades it for Strokes.
+7172	Pure Pigment
+7173	Newborn colour. Dropped by the bosses of the border.
+7174	Half-Painted Slime
+7175	Sketch Golem
+7176	Sketched Skeleton
+7177	Charcoal Wolf
+7178	Ink Smudge
+7179	Ghost Stroke
+7180	Uncoloured Knight
+7181	The Unfinished Golem
+7182	The Draft King
+7183	The Great Smudge
+7184	The Frame Warden
+7185	Zone fully painted!
+7186	painted 
+7187	ERASED!
+7188	The Unfinished Golem redraws itself!
+7189	The Draft King crosses out the ground! Roll with the wave

@@ -1,0 +1,260 @@
+0	Albor Valley
+1	Coral Coast
+2	Whispering Forest
+3	Golden Plains
+4	Orc Hills
+5	Gray Swamp
+6	Arxar Lands
+7	Ruins of Vael
+8	Frozen Peaks
+9	Isle of Nhar
+10	Coral Sea
+11	Sahrim Desert
+12	Yarakai Jungle
+13	Crystal Valley
+14	Eclipse Lands
+15	Ember Island
+16	Albor Village
+17	Coral Port
+18	Arxar Citadel
+19	Sahrim Oasis
+20	Yarakai Village
+21	Ember Port
+22	Green Herb
+23	Blue Flower
+24	Red Root
+25	Gray Lotus
+26	Moonflower
+27	Snowflower
+28	Fire Herb
+29	Black
+30	Chestnut
+31	Copper
+32	Red
+33	Orange
+34	Blonde
+35	Platinum
+36	White
+37	Gray
+38	Pink
+39	Purple
+40	Blue
+41	Turquoise
+42	Green
+43	Golden
+44	Violet
+45	Brown
+46	Amber
+47	Sky Blue
+48	Maroon
+49	Yellow
+50	Olive
+51	Navy
+52	Beige
+53	Tunic
+54	Shirt
+55	Vest
+56	Dress
+57	Coat
+58	Pants
+59	Shorts
+60	Skirt
+61	Baggy Pants
+62	Boots
+63	Shoes
+64	Sandals
+65	High Ponytail
+66	Straight Hair
+67	Pigtails
+68	High Bun
+69	Braid
+70	Long Waves
+71	Princess
+72	Space Buns
+73	Side Ponytail
+74	Shoulder Length
+75	Curls
+76	Low Ponytail
+77	Wild
+78	Short Curls
+79	Curly Shag
+80	Short Waves
+81	Butterfly Cut
+82	Curly Mane
+83	Classic
+84	Spiky
+85	Messy
+86	Slicked Back
+87	Side Part
+88	Buzz Cut
+89	Mohawk
+90	Mane
+91	Samurai
+92	Long Bangs
+93	Long Ponytail
+94	Bald
+95	Curtains
+96	Surfer Waves
+97	Slime Hat
+98	Slime King
+99	Royal Crown
+100	Cosmetics Shop
+101	Flower Crown
+102	Ancestral Ent
+103	Cat Ears
+104	Witch Hat
+105	Halo
+106	Crystal Colossus
+107	Demon Horns
+108	The Unbound
+109	Pirate Bandana
+110	Crab King
+111	Dragon Helm
+112	Celestial Tiara
+113	Noble Suit
+114	Sakura Kimono
+115	Ice Dress
+116	Ice Golem
+117	Draconic Armor
+118	Druid Robe
+119	Barbarian Furs
+120	Spectral Armor
+121	King Vael
+122	Eclipse Mantle
+123	Eclipse Lord
+124	Desert Garb
+125	Scorpion King
+126	Jungle Outfit
+127	Great Ape Yarak
+128	Noble Hose
+129	Pleated Skirt
+130	Desert Pants
+131	Tall Boots
+132	Golden Sandals
+133	Royal Cape
+134	Starry Cape
+135	Angel Wings
+136	Demon Wings
+137	Dragon Wings
+138	Eclipse Cape
+139	Leaf Cape
+140	Woodcutting
+141	Chop trees to get logs. Better trees need a higher level and a better axe.
+142	Mining
+143	Mine ore veins. Rare metals need a higher level and a better pickaxe.
+144	Fishing
+145	Fish in rivers, lakes and the sea. Every water has its own fish.
+146	Herbalism
+147	Gather herbs and flowers for alchemy and cooking.
+148	Smithing
+149	Forge weapons, armor and tools at the smithies.
+150	Alchemy
+151	Brew potions in the alchemists' cauldron.
+152	Cooking
+153	Cook fish and herbs at the inns to get buffs.
+154	Warrior
+155	Master of the sword. Takes hits and crushes enemies up close.
+156	Mage
+157	Fire, ice and arcane magic. Fragile, but deadly from afar.
+158	Archer
+159	Precision and mobility. Punishes from afar with critical hits.
+160	Assassin
+161	Fast and deadly. Crits, poisons and shadow moves.
+162	Bard
+163	Magic music: notes that hurt, songs that heal and empower the party.
+164	Summoner
+165	Scythe of death. Captures enemy souls and summons up to 3 spirits.
+166	Sword
+167	Bulwark
+168	Fury
+169	Fire
+170	Ice
+171	Arcane
+172	Precision
+173	Nature
+174	Agility
+175	Shadows
+176	Poison
+177	Dance
+178	Melody
+179	Harmony
+180	Rhythm
+181	Souls
+182	Death
+183	Curse
+184	Power Slash
+185	Whirlwind
+186	Sword Mastery
+187	Final Judgment
+188	Iron Skin
+189	War Cry
+190	Vitality
+191	Bastion
+192	Charge
+193	Bloodlust
+194	Seismic Strike
+195	War Avatar
+196	Fireball
+197	Ignition
+198	Meteor Shower
+199	Inferno
+200	Ice Lance
+201	Frost Nova
+202	Frost Armor
+203	Blizzard
+204	Teleport
+205	You teleport forward.
+206	Arcane Mastery
+207	Arcane Shield
+208	Mana Recharge
+209	Charged Shot
+210	Eagle Eye
+211	Deadly Shot
+212	Arrow Storm
+213	Poison Arrow
+214	Root Trap
+215	Forest Spirit
+216	Rain of Arrows
+217	Roll
+218	You roll forward dodging all damage.
+219	Multishot
+220	Light Feet
+221	Hunter's Fury
+222	Shadow Strike
+223	Critical Strike
+224	Invisibility
+225	Death Mark
+226	Poisoned Blade
+227	For 12 s your hits poison.
+228	Toxic Cloud
+229	Toxins
+230	Throw Daggers
+231	Blade Dance
+232	Evasion
+233	Swift Step
+234	Thousand Cuts
+235	Wooden
+236	Iron
+237	Steel
+238	Silver
+239	Mithril
+240	Adamantite
+241	Runic
+242	Draconic
+243	Bond
+244	Orichalcum
+245	Celestial
+246	Abyssal
+247	Eclipse
+248	Staff
+249	Bow
+250	Daggers
+251	Lute
+252	Scythe
+253	{0} Helmet
+254	{0} Armor
+255	{0} Greaves
+256	{0} Boots
+257	{0} Axe
+258	{0} Pickaxe
+259	{0} Fishing Rod

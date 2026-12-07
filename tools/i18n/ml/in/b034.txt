@@ -1,0 +1,260 @@
+6292	Defeat
+6293	It was impossible… for now
+6294	Train more and come back
+6295	Spectator mode
+6296	You are watching 
+6297	. Open ⛩ to leave.
+6298	 cleared the portal.
+6299	Stop watching
+6300	Watch live
+6301	Teaming up with 
+6302	 and 
+6303	Dark circles
+6304	Dark circles + eyeliner
+6305	No lipstick
+6306	Black lipstick
+6307	Red lipstick
+6308	Burgundy lipstick
+6309	Purple lipstick
+6310	Pink lipstick
+6311	Blue lipstick
+6312	Lipstick
+6313	Morwenna
+6314	Gothic seamstress
+6315	Black isn't a colour: it's a way of seeing the world.
+6316	I sew dresses for moonless nights.
+6317	Lilith
+6318	Graveyard poet
+6319	"Under the moon, even shadows feel cold."
+6320	I write verses to those who left for the Veil.
+6321	Nyx
+6322	Night violinist
+6323	I only play when the city sleeps.
+6324	Arxar's bells are out of tune… but I like them.
+6325	Raven
+6326	Collector of oddities
+6327	A raven skull? I'll trade it for a moon pearl.
+6328	Dorian
+6329	Melancholic goth
+6330	The jungle at night is the best poem there is.
+6331	Gothic Dress
+6332	Black Lace Dress
+6333	Gothic Frock Coat
+6334	Gothic Skirt
+6335	Platform Boots
+6336	Gothic Cape
+6337	Gothic Headpiece
+6338	Morwenna, gothic seamstress (Albor)
+6339	Gothic clothes
+6340	Morwenna's Workshop
+6341	Holy Week
+6342	Silent processions, palms and flower carpets in the plazas.
+6343	Sun Festival
+6344	The sun is celebrated with dances, golden banners and offerings.
+6345	Purple Month: Procession of Miracles
+6346	Faithful in purple accompany the litter through the streets with candles and incense.
+6347	Day of Souls
+6348	Candles, flowers and bread to remember those who left for the Veil.
+6349	Christmas
+6350	Tree with lights, nativity scene in the plaza and a gift every day under the tree.
+6351	New Year
+6352	Fireworks in every plaza at midnight.
+6353	Easter Bread
+6354	Sun Chicha
+6355	Purple Month Nougat
+6356	Souls' Bread
+6357	Panettone
+6358	you feel festive! (15 min)
+6359	Faithful
+6360	Procession
+6361	We walk together to pray for everyone.
+6362	May the light be with your family.
+6363	Gift under the tree
+6364	Leave a candle
+6365	Already done today.
+6366	You light a candle for those who left. You feel their company (+10% experience).
+6367	Calendar festivals
+6368	Morwenna, Albor's gothic seamstress, sells gothic clothes. Every town has a goth to talk to.
+6369	❄ Christmas snow: the whole world turns white
+6370	black fabrics, jewels and rings
+6371	roses, relics and crystals
+6372	crystals, gems and sweets
+6373	oddities: relics, bones and fangs
+6374	crystals, relics and rings
+6375	Albor (gothic shop)
+6376	Morwenna is getting married… in black, of course!
+6377	Lilith wrote a poem for her wedding.
+6378	Nyx will play violin at her own wedding.
+6379	Raven is getting married. They say the ring is raven bone.
+6380	Dorian finally smiles: he's getting married.
+6381	Mastery 
+6382	heal
+6383	Potion!
+6384	You are watching: you can't attack.
+6385	Remaining: 
+6386	 enemies in the portal
+6387	Portal cleared! No enemies left.
+6388	Hunter 
+6389	Portal Antechamber
+6390	Hunters' Coliseum
+6391	Trial Hall
+6392	Guard Haru
+6393	Association Guard
+6394	Beyond are the gates. Don't enter one above your level.
+6395	Last week a Copper rank entered a red gate… he never came back.
+6396	Guard Mina
+6397	Check your gear and potions before crossing.
+6398	If the portal glows red, run.
+6399	Bookie Gin
+6400	Coliseum Bets
+6401	Betting on the favourite or the underdog?
+6402	Herald Ryo
+6403	Tournament host
+6404	Ladies and gentlemen, hunters of every rank…!
+6405	Instructor Kaede
+6406	Hunter trials
+6407	The System rewards those who train every day.
+6408	Strength, endurance, speed… and the nerve for the exam.
+6409	Enter: 
+6410	Gate board
+6411	Gates open today
+6412	Open for you
+6413	Danger: level too low
+6414	cleared 
+6415	Duel tournament
+6416	Pairs tournament
+6417	Battle royale
+6418	Starting at the Coliseum!
+6419	Starting: 
+6420	Grand final!
+6421	Battle royale: 
+6422	Out!
+6423	Winner: 
+6424	Champion: 
+6425	Champion of the 
+6426	You won the bet! +
+6427	You lost the bet.
+6428	Go!
+6429	Incredible!
+6430	What a hit!
+6431	Now: 
+6432	Your bet: 
+6433	Bet on the champion
+6434	 Lv.
+6435	Bet 
+6436	Choose a tournament. Hunters fight in the arena: watch from the stands or up close.
+6437	Last champion: 
+6438	Watch up close
+6439	Challenge the champion
+6440	Go to the Coliseum
+6441	Tournaments
+6442	Tournaments and bets
+6443	Watching the fight up close.
+6444	between fights
+6445	Watch at the Coliseum
+6446	Coliseum
+6447	Training dummy
+6448	Strength trial
+6449	Hit the dummy for 10 seconds!
+6450	Endurance trial
+6451	Survive 45 seconds
+6452	Speed trial
+6453	Collect the 10 lights in 30 seconds
+6454	 damage per second
+6455	You endured!
+6456	Waves: 
+6457	Trial failed
+6458	Done in 
+6459	wave 
+6460	Strength trial (10 s)
+6461	Endurance trial (45 s)
+6462	Speed trial (30 s)
+6463	Rank-up exam
+6464	You already hold the Tower's top rank.
+6465	Beat an examiner of level 
+6466	to rise to 
+6467	Si pierde, no pasa nada: puede volver a intentarlo.
+6468	If you lose, nothing happens: you can try again.
+6469	Start
+6470	Examiner 
+6471	Promoted to rank 
+6472	Exam passed
+6473	 passed the rank exam: 
+6474	Defeat enemies
+6475	Travel metres
+6476	Use skills
+6477	Close a portal
+6478	System daily quest
+6479	[ Daily quest ]
+6480	Training to become strong. Renews every day.
+6481	Reward: 1 level up, essences and gold (once a day).
+6482	Done today
+6483	Claim reward
+6484	[ Daily quest complete ]
+6485	Max level: extra essences and gold
+6486	You gain 1 level!
+6487	Daily quest
+6488	Records
+6489	Strength: 
+6490	 dps · Endurance: 
+6491	 · Speed: 
+6492	Tower: new rooms
+6493	From the Portal Tower lobby there are three doors: the Antechamber (great gates, guards and gate board), the Coliseum (duel, pairs and battle royale tournaments; watch from the stands or up close, bet on the champion and challenge them) and the Trial Hall (strength, endurance, speed, rank-up exam and the System daily quest: 1 level a day).
+6494	Skin
+6495	Normal
+6496	White gothic makeup
+6497	Bell-Sleeve Corset Dress
+6498	Romantic Lace Dress
+6499	Mesh Top and Choker
+6500	Studded Vest and Lace
+6501	Off-Shoulder Top and Rosary
+6502	Strappy Mesh Top
+6503	Wine Bell-Sleeve Dress
+6504	Chained Leather Skirt
+6505	Tutu Skirt and Ripped Tights
+6506	Lace-Up Leather Pants
+6507	Bob Wig with Bangs
+6508	Teased Wig
+6509	Long Wavy Purple Wig
+6510	Wavy Shoulder Hair
+6511	Round Glasses
+6512	Dodge!
+6513	No online players to invite.
+6514	Coliseum fight
+6515	Invite an online player. If they accept, you both appear in the arena and fight (nobody loses anything).
+6516	Invite
+6517	Invite sent. Waiting for an answer…
+6518	 accepted. To the Coliseum!
+6519	Coliseum challenge
+6520	challenges you to a fight in the Hunters' Coliseum arena.
+6521	Decline
+6522	Get ready…!
+6523	FIGHT!
+6524	Coliseum victory!
+6525	 beat 
+6526	 at the Coliseum.
+6527	Coliseum defeat
+6528	Next time!
+6529	Online fight
+6530	Gothic and hunter clothes
+6531	Morwenna's Workshop (Albor, gothic seamstress): talk to her and choose "Gothic clothes". She sells:
+6532	body
+6533	legs
+6534	feet
+6535	head
+6536	White gothic makeup: free, in the character editor (Hair tab › Skin). Black lipstick, dark circles and eyeliner are in the same tab.
+6537	Hunter clothes (jackets, hoodie, tactical vest, hoods, trousers, skirt, boots and capes): drop from chests when you close a Portal Tower portal and can be bought at the Portal Shop (Tower lobby).
+6538	Everything is worn from the Wardrobe (menu › hanger) and fits your body automatically.
+6539	You have it from the start.
+6540	Apprentice Hunter
+6541	Reach 3,000 power.
+6542	Veteran Warrior
+6543	Reach 10,000 power.
+6544	Elite
+6545	Reach 20,000 power.
+6546	Hero of the Realm
+6547	Reach 30,000 power.
+6548	Living Legend
+6549	Reach 40,000 power.
+6550	Immortal Myth
+6551	Reach 50,000 power (everything maxed and transformed).

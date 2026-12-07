@@ -1,0 +1,99 @@
+7299	Lunar Shuriken of the Sketch Eclipse
+7300	Blade Fan of the Blank Wind
+7301	Inkless Kusarigama of the Circular Line
+7302	Pale Katana of the Silent Stroke
+7303	Crystal Talisman of the Colourless Bond
+7304	Ritual Bell of the Unfinished Call
+7305	Censer of the Draft Spirits
+7306	Summoning Book of the Forms to Paint
+7307	Seal Staff of the Nameless Creatures
+7308	Chalk Bow
+7309	Stroke Bow
+7310	Pale Mist Bow
+7311	Sketch Bow
+7312	Bow of the Eternal Canvas
+7313	Canvas weapon
+7314	Canvas weapons and gear (tiers 27-31)
+7315	Five weapons per class with Sergio's drawing: tiers 27 (level 360), 28 (372), 29 (384) and 30 (396) and the Eternal Canvas weapon (31, level 400). The archer carries chalk bows.
+7316	How to get them: at the blacksmith with Living Ink (dropped by Unpainted Lands creatures) and Pure Pigment (the border bosses). Border bosses also sometimes drop a weapon of your class. The Eternal Canvas weapon is only dropped by The Blank Canvas (6%).
+7317	Chalk, stroke, lime and canvas armour (27-30) at the blacksmith with the same materials. Each class wears the outfit from Sergio's concepts: the bard's coat and scarf, the mage's gold-trimmed robe, the warrior's lime plates and purple cape, the fish's scale mantle, the ninja's straps and scarf, the summoner's purple circle and the archer's cream tunic. They are worn bareheaded.
+7318	Best Canvas gear + Eternal Canvas weapon
+7319	+ everything at +10 and weapon awakened to 10
+7320	+ mastery 50
+7321	+ awakened class
+7322	+ transformed subrace (wolf)
+7323	+ 50 Strokes (max)
+7324	+ every technique
+7325	Your power now
+7326	Max power table (level 400)
+7327	What Power is and the classes
+7328	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu, in the top and the Tower crystal measures it.
+7329	It rewards defence and HP, which is why the assassin and archer show less power even though they hit very hard. It doesn't say who wins a duel.
+7330	Classes still rival each other: PvP has its own balance (measured: all between 0.95 and 1.09, even) and Strokes don't count in duels, so whoever plays more hours doesn't automatically win.
+7331	Gear (weapons and armour)
+7332	It is the base of everything. Always look for your level's tier: a weapon more than 20 levels behind loses at most 10% damage.
+7333	Tiers 22-26 in the Broken Veil (levels 262-344) and 27-30 in the Unpainted Lands (360-396), at the blacksmith with each continent's materials.
+7334	The best weapons: the Veiled Weapon (level 350, the Nameless One) and the Eternal Canvas weapon (tier 31, level 400, only dropped by The Blank Canvas, 6%).
+7335	Ancestral weapons: they awaken through their story (shrine, bearer and creator) and give +12% attack per step, up to +36%.
+7336	Upgrade weapon and armour up to +10 at the blacksmith. It is one of the biggest boosts: with everything at +10 and the awakened weapon you gain 45% more power.
+7337	Artisan forge: core (more attack, HP or mana), tempering and runes (fire, ice, lightning, life, wind or earth). One rune per weapon; it can be removed.
+7338	Your weapon gains experience with every win (more against enemies of your level) and awakens up to level 10: it glows, talks, has a name and deals more damage.
+7339	Each weapon awakens separately: if you switch, the new one starts from zero.
+7340	Weapon mastery (50)
+7341	Each weapon type has its own mastery up to 50: +0.1% attack per level and +5% at 50, plus stances, counter and a special technique.
+7342	It rises by defeating enemies (much more with high-level enemies), in duels and with one book a day from your house library.
+7343	Your class master's three trials on the Isle of the Loom (Celestia, level 240). It gives +10% attack and +8% HP and defence, plus your class's own bonus and 2 new skills.
+7344	Wolf, vampire or ghost (Broken Veil). They only add power while transformed: the wolf adds the most (about +15%), then vampire and ghost.
+7345	Their skills don't work in duels.
+7346	Veil Power (levels 251-350)
+7347	Every level above 250 gives +0.5% attack and HP, up to +50% at level 350. It is the same for every class and comes by itself as you level up.
+7348	Strokes (after level 400)
+7349	What they are: once you reach max level (400), experience no longer levels you up; it goes into Strokes, as if you kept painting your thread.
+7350	Limit: 50 Strokes. Each gives +0.4% attack, defence and HP (+20% in total). They stop at 50.
+7351	How: experience from enemies and quests at level 400 (wisdom scrolls also help), and Mael, the Painter of the Border, trades 10 Living Ink for a good chunk of Stroke.
+7352	They don't count in duels.
+7353	Techniques: rivals, mentors and academy
+7354	Friendship: talk to any character and press "Friendship" (one chat a day, +8). At 20 propose a rivalry: every 3 rival duel wins you learn Rival's strike (+4% attack), Rival's guard (+5% defence) and Rival's stamina (+5% HP).
+7355	Mentors at 60 friendship: Brienne (+6% attack), Elder Mira (+6% HP), Lys (+3% of everything), Doctor Selma (+6% defence) and Ysolde (+4% defence, +2% attack).
+7356	Arcane Academy: after 3 lessons, pass the lore exam and learn the Arcane technique (+4% attack and HP). All together add 19% more power.
+7357	Accessories, pets, food and family
+7358	Rings and amulets: bosses drop them (each boss its own accessory) and they give attack, defence or HP. Wear the ones of your level.
+7359	Pets: they accompany you and fight; the best ones (Veil spectral pets, Corvel) give more.
+7360	Food, tonics and elixirs: feasts (+attack), strength and iron tonics, and alchemy elixirs (up to +25% attack and defence for 15 min). Healing potions have an 8 s cooldown.
+7361	Family: your partner, your adult children, Kaela and companions fight with you (they don't raise the power number, but they help a lot in combat).
+7362	Stances and imbued weapons: the offensive stance gives +10% attack and Imbue essences add elemental reactions.
+7363	Enter a game to see your power.
+7364	Your power: 
+7365	level 
+7366	Weapon: 
+7367	Average blacksmith upgrade: +
+7368	Awakened weapon: 
+7369	Subrace: 
+7370	 (transformed)
+7371	 (sin transformar: no suma)
+7372	 (untransformed: adds nothing)
+7373	Strokes: 
+7374	 (they start at level 400)
+7375	Techniques: 
+7376	Measured in the engine at level 400 (70% of attributes to the main one). Each row adds to the previous one. With everything: 83,000-119,000 depending on the class; not counting pets, rings, food or family. At level 350 with the same: 53,000-75,000.
+7377	Everything about power now has its own magnifier tab: 💪 Power (your progress, the level 400 table and every way to gain power).
+7378	Lienya, the Unpainted Goddess
+7379	TRAPPED! Roll
+7380	Void Burst: get out of the line
+7381	Circle of Oblivion: get away from the circle
+7382	Colourless Tentacles: roll if they grab you!
+7383	Colourless Rain
+7384	Vanish! She hides and bursts: get away or roll at the end
+7385	The silence breaks
+7386	Lienya vanishes and attacks faster
+7387	Colourless
+7388	She combines her attacks. Hold on, she's almost free!
+7389	The Unpainted Goddess
+7390	You carry colour. It's been so long since anyone brought colour this far.
+7391	The Ventisca drew me to watch over the border… and left without finishing me. You've finished me a little.
+7392	Paint with me. Every stroke is a piece of the world coming back.
+7393	Do you know how strange it is to see colours after so much silence? Thank you.
+7394	I used to watch you from afar. Now I can't take my eyes off you… for other reasons.
+7395	colours: gems, crystals and flowers
+7396	The Unpainted Lands (next to Mael, after defeating her)
+7397	Lienya, the Unpainted Goddess, is getting married! That night the whole border filled with colour.

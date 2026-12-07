@@ -1,0 +1,158 @@
+7398	She vanishes as soon as you get close…
+7399	Someone is watching you from afar…
+7400	She is watching you again…
+7401	I have watched you since you crossed the bridge. You bring colour… and colour hurts here. If you truly want to paint the border, show me. Fight me.
+7402	Lienya reveals her true form
+7403	Super boss · level 410
+7404	The silence lets her go
+7405	Lienya teaches you to paint: Artist job
+7406	Artist
+7407	Paint the colourless world at the easels of the Unpainted Lands. Lienya teaches it after you defeat her.
+7408	Defeat Lienya, the Unpainted Goddess. Then tap the easels of the Unpainted Lands: each painting gives the zone colour back (2%) and Artist experience. Each easel rests 2 minutes.
+7409	Attack, defence, HP and experience; finished paintings to sell or decorate, and sometimes Pure Pigment.
+7410	Lienya · The Unpainted Lands
+7411	Border painting
+7412	A freshly painted landscape of the border. It sells well.
+7413	Paint
+7414	An easel with a half-finished canvas. Someone started painting here… but you don't know how to continue yet.
+7415	This painting is still drying
+7416	Nobody expected it: a goddess lived at the border. The Ventisca drew her at the very beginning to watch over the edge of the world, gave her the canvas-white hair and left her unfinished. Into what remained unpainted —her skin— Nihil's silence crept in, and for centuries Lienya watched every traveller without knowing whether she wanted to be painted or for everything to be erased. She watched you from afar ever since you crossed the bridge. When you defeated her, the silence let her go: only she remained, the Ventisca's first work. Now she paints the border with you, stroke by stroke, and they say she smiles whenever she sees a new colour.
+7417	The one who watches
+7418	At the border someone watches you from afar and vanishes when you get close. White hair, night-dark skin, glowing eyes.
+7419	A discovery in the Unpainted Lands. As you roam the border, a white-haired, dark-skinned woman watches you from afar and vanishes if you get close.
+7420	Once you defeat The Blank Canvas (Mael's quest "The Blank Canvas"), she waits by the door of light in The Blank Canvas zone. Ask her who she is and she will reveal her true form.
+7421	Level 410 super boss (above the max level: very hard, bring everything and friends if you can). Attacks: Void Burst (leave the line), Circle of Oblivion (get away), Colourless Tentacles (they grab you: roll), Colourless Rain and Vanish (she hides, is immune for a moment and bursts: get away or roll at the end). At 50% she attacks faster and at 20% she combines attacks.
+7422	Once defeated, the silence lets her go: she stays next to Mael, teaches you the Artist job (paint the easels to bring colour back to the border) and you can win her heart and marry her.
+7423	Door of light · The Blank Canvas
+7424	Goddess curls
+7425	Anime silk
+7426	Drill twintails
+7427	Curly cloud
+7428	Curly ponytail
+7429	Hero spikes
+7430	Tousled curls
+7431	Wild mane
+7432	Prince fringe
+7433	Rebel wolf
+7434	Straight side part
+7435	Anime ponytail
+7436	Straight over one eye
+7437	Curls with bangs
+7438	Side waves
+7439	Two braids
+7440	Low pigtails
+7441	Messy bun
+7442	Half-up
+7443	Layered bob
+7444	Blunt bob
+7445	Short curly
+7446	Short straight
+7447	Angled bob
+7448	Long straight with bangs
+7449	Space buns
+7450	Wavy bob
+7451	Long twintails
+7452	Long anime waves
+7453	Messy anime
+7454	Odila
+7455	Graveyard keeper
+7456	Here rest the Dawn Watchers who fell defending the valley, and the neighbours whose thread was fully woven.
+7457	Heroes rise when they fall: their thread reaches the other side of the glass. Everyone else, when the Loom finishes their thread, stays here, with us.
+7458	If one day your children or grandchildren pass away, I will keep them a place by the monument. No one is forgotten in the Dawn Graveyard.
+7459	Founder of the Dawn Watchers. Found the first empty thread.
+7460	Watcher. Held back the forest wolves for a whole night.
+7461	Forged the first spears of Albor.
+7462	Watcher siblings. Fell together at the port.
+7463	Midwife of half the valley. Her thread ended at 103.
+7464	Fisher. Saved six children from the flood.
+7465	Chief watcher. Closed the South Gate with his shield.
+7466	Sang at the Albor inn.
+7467	Planted the valley's cherry trees.
+7468	Pay tribute to the fallen
+7469	To the fallen
+7470	"To those who fell so the valley would keep its colour. Their thread remains in the Loom."
+7471	You leave a lit candle. You feel the hand of those who came before: <b>+8% attack and speed for 10 minutes</b>.
+7472	You already lit a candle today. Come back tomorrow.
+7473	 years
+7474	Read the headstone
+7475	Grave of 
+7476	Born on day 
+7477	passed away on day 
+7478	years
+7479	 children
+7480	"Their thread remains in the Loom."
+7481	You left flowers today
+7482	Leave flowers
+7483	You leave flowers on the grave of 
+7484	Children
+7485	Great-grandchildren
+7486	Great-great-grandchildren
+7487	Generation 
+7488	 retires
+7489	 years old. They will no longer fight or work: now they enjoy life at home.
+7490	 has passed away
+7491	 years old. They rest in the Dawn Graveyard, south of Albor.
+7492	 is very old. Go see them.
+7493	 is retired: they prefer to stay home.
+7494	died at 
+7495	retired
+7496	You have no children yet.
+7497	Family tree
+7498	Your children grow older (1 year every little more than a calendar day), retire at 65 and die of old age between 82 and 98. Those who pass away rest in the Dawn Graveyard, south of Albor.
+7499	Retires at 65 and will live until 82-98.
+7500	Retire
+7501	Traveller from Brazil
+7502	Hi! First time in Albor? The inn's pastries are delicious!
+7503	Traveller from Mexico
+7504	He came to see the volcanoes of Ember Isle.
+7505	Traveller from the USA
+7506	Hey there! I heard Japan's got the best ramen in the world. Can't wait!
+7507	He can't wait to try ramen in Japan.
+7508	Traveller from France
+7509	Good morning! I'm going to Tokyo to see the cherry blossoms.
+7510	Traveller from Italy
+7511	Hi! This airport's coffee… good grief, that's no espresso.
+7512	Traveller from Germany
+7513	Good day! The flight to Japan is on time. Very good.
+7514	Traveller from Korea
+7515	Hello! When I get to Japan I'm going to karaoke!
+7516	Traveller from Argentina
+7517	They say you need level 400 to endure the trip.
+7518	Traveller from India
+7519	Namaste! Her grandma will ask for photos of the cherry trees.
+7520	Traveller from Egypt
+7521	Ahlan! In the Sahrim desert I feel at home. Though nobody there sells ice cream.
+7522	Hello! He feels at home in Sahrim.
+7523	Traveller from Peru
+7524	She is hiding ceviche for the flight.
+7525	Traveller from Canada
+7526	Sorry! Is this the line for Tokyo? Oh, sorry, sorry, you were first.
+7527	Sorry! Is this the line for Tokyo? Oh, sorry, you were first.
+7528	Ticket agent
+7529	Albor Aerodrome
+7530	Welcome to Albor Aerodrome. The flight to Japan leaves from here.
+7531	Not long ago the Ventisca began painting lands from her own world, the one on the other side of the glass. The first was Japan. Since then travellers come from many countries.
+7532	Café waiter
+7533	Aerodrome café
+7534	A coffee for the flight?
+7535	Enter the aerodrome
+7536	Flights to Japan · level 400
+7537	Ticket to Japan (Tokyo) · 
+7538	 gold · level 
+7539	Return ticket to Albor (free)
+7540	You already have your ticket. Wait in the lounge: when the plane reaches the gate, board through Gate 1.
+7541	Sorry: the flight to Japan crosses the Coral Sea and far beyond. We only let level 400 heroes board.
+7542	You don't have enough gold. The ticket costs 
+7543	Here is your ticket! 
+7544	Boarding right now: go to Gate 1.
+7545	Next boarding starts in about 
+7546	 seconds. Wait in the lounge.
+7547	Coffee (500 gold · +6% speed, 5 min)
+7548	Freshly made. Have a good trip!
+7549	Gate 1 · boarding in 
+7550	Gate 1
+7551	You need a ticket. Buy it at the counter on the left.
+7552	The plane has not reached the gate yet. Boarding in 
+7553	TOKYO · ALBOR
+7554	ALBOR · TOKYO
+7555	Boarding! Go to Gate 1

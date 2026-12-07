@@ -1,0 +1,123 @@
+4389	Edrin's oath
+4390	"It will move again. Let someone be awake when it does." The Dawn Wardens have stayed awake for you for a thousand years.
+4391	Edrin was no soldier: he was a fisherman. One night he found a boy on the beach with the same mark as yours. He cared for him, fought beside him against the servants of the Unbound and watched him dissolve into light at dawn. "It will move again," the boy told him. "Let someone be awake when it does." Ever since, there has always been a Valcorde on watch. And the night you arrived, Selene was awake.
+4392	The Dawn Oath
+4393	Selene wants you to meet the Wardens before you join. Hear Torvald's story and talk to Maren.
+4394	Listen to Torvald
+4395	Talk to Maren
+4396	So you are the one with the mark. We pulled you out of the river that night… and you didn't wake for two days.
+4397	We Dawn Wardens help whoever gets lost on the roads. If you want to be one of us, first hear why we exist.
+4398	Talk to Torvald and Maren. Then come back to me.
+4399	Torvald is by the campfire and Maren next to the left tent.
+4400	Then you swear it: help without asking anything and leave no one behind.
+4401	Welcome to the Dawn Wardens. Take your uniform. If one day you don't want to wear it, put it away; you'll still be one of us.
+4402	Trapped Fishermen
+4403	The high tide has driven the crabs wild and they have some fishermen surrounded on the Coral Coast.
+4404	Recruit! From the ridge I saw three fishermen up on a rock and crabs everywhere.
+4405	Clear 6 crabs and I'll get them out of there.
+4406	The crabs are on the shore, northeast of the camp.
+4407	They're safe and dry. One of them wants to give you his best rod… I told him to keep it for his daughter.
+4408	Wolves on the Trail
+4409	A wolf pack is stalking the road between Albor and the camp. Protect the travelers.
+4410	Fresh tracks: six wolves, maybe more. They came down from the forest and wait for travelers on the Albor trail.
+4411	Drive them off before the afternoon caravan passes.
+4412	The trail runs west, toward Albor.
+4413	The caravan passed without a scratch. They never knew how close it was.
+4414	The Lost Girl
+4415	Lía, a girl from Albor, followed a butterfly and hasn't come back. Find her east of the camp.
+4416	Find Lía
+4417	Clear the slimes around her
+4418	Her mother came here crying. Lía is six and went after a blue butterfly to the east.
+4419	Find her, clear whatever scares her and tell her that her mother is waiting. I'll get blankets ready.
+4420	Lía is east of the camp, near the coast.
+4421	Lía is with her mother now, wrapped in two blankets and eating bread with honey. She says you're her hero… and that the butterfly was prettier than you.
+4422	Awake When It Happens
+4423	Selene wants to talk to you about Edrin and the thread. First, clear the area around the camp.
+4424	Tell Torvald
+4425	You've saved fishermen, travelers and a little girl in one week. Edrin would be proud.
+4426	Tonight we keep watch with you. Clear the surroundings and tell Torvald: he'll light the big fire.
+4427	Blue slimes around the camp; then talk to Torvald.
+4428	A thousand years on watch… and at last we don't wait alone. As long as there is a Warden, you will never be lost.
+4429	You joined the Dawn Wardens. Their uniform is in your wardrobe.
+4430	The story of Edrin
+4431	Ask for another uniform
+4432	Here, warden. And don't lose it this time.
+4433	Can you get back?
+4434	Yes! I follow the smoke of the Wardens' campfire. Doran taught me.
+4435	Optimized mode turned on because the game was lagging. You can turn it off in Settings.
+4436	Optimized mode: for low-end phones or lag (no weather or rain, simple effects, no HD, 30 frames per second)
+4437	You already had a Train Card: +
+4438	 credit
+4439	An active quest needs it
+4440	Cancel
+4441	All visible
+4442	Sure? Drop 
+4443	Drop 
+4444	Select
+4445	Dropped: 
+4446	Your weapon has fallen behind: −{0}% damage. Find one for your level.
+4447	Outgrown at your level: −{0}% damage
+4448	Malign Feather
+4449	Storm Gel
+4450	Aeris Core
+4451	Wyrm Scale
+4452	Broken Map Fragment
+4453	Four fragments make a map. The Altavela Archivist knows how to join them.
+4454	Map of the Tombs
+4455	Leads to a tomb of the Sky Kings. Used up when you open one.
+4456	Malign Harpy
+4457	Cloud Jellyfish
+4458	Wind Manta
+4459	Aeris Sentinel
+4460	Wandering Spark
+4461	Kaelyra, Harpy Queen
+4462	The Colossus of Aeris
+4463	Vendaval, the Storm Wyrm
+4464	City of Altavela
+4465	Nimbus Plains
+4466	Temple of Aeris
+4467	Storm Fields
+4468	Queen's Nests
+4469	Queen of Altavela
+4470	We are what remained of the Winged. We have sailed the clouds since the Loom fell.
+4471	The storms grow stronger every year. Something is pulling at the threads of the sky.
+4472	Our tongue is the one we taught the world below. No one remembers all of it.
+4473	Archivist of Altavela
+4474	Broken maps, stelae in the Wind tongue, tombs of kings… Together they tell one story.
+4475	Researching alone is slow. With friends, everyone brings a piece.
+4476	Wind Merchant
+4477	Feathers, gels and cores. Here everything is paid with what the sky gives.
+4478	Gate Watcher
+4479	The gate leads back to Celestia, to the Isle of Winds.
+4480	If you see the sky turn purple, take cover: the lightning warns before it strikes.
+4481	Altavela
+4482	The Celestial Continent
+4483	Capital of the Winged
+4484	Here we tied our houses to the great cloud and let the wind decide
+4485	The Loom fell and the threads kept searching for hands to weave them
+4486	We taught our words to those below so no one would be alone again
+4487	The temple of Aeris keeps the stone heart that orders the clouds
+4488	When the sky turns purple the threads pull and the storm is born
+4489	The wyrm eats lightning and grows with every thread that breaks
+4490	The harpy queen was one of us before she hated the wind
+4491	Only a thread that comes from outside can calm the ones within
+4492	Tomb of Aldor, first Sky King: "I led my people here without knowing how to read the stars. A cloud guided me."
+4493	Tomb of Seren, the cartographer queen: "I tore my map to pieces so only together could they find the kings."
+4494	Tomb of Ilwen, the last king who flew: "My wings went out in the storm. May the next thread not be afraid."
+4495	The Kingdom of Altavela
+4496	When the War of the Thread split Celestia, not all of the Winged fell. A handful tied their houses to an enormous cloud and let it carry them east. They called their new home Altavela. From there they taught their tongue, the Wind tongue, to the peoples below: that is why Nerea, the Ruins and the desert spoke alike. Over the centuries they forgot even their own words. Today their kings sleep in tombs on the islets and their stelae wait for someone who can read them.
+4497	What pulls the threads
+4498	The stelae, the tombs and the maps tell the same thing: the Great Loom did not fully break. Its loose threads still search for someone to weave and, as they pull at the sky, they raise storms. Vendaval, the Storm Wyrm, was born from those threads. The Sky Kings knew it and wrote it down: "Only a thread that comes from outside can calm the ones within." That thread is you, and this time you were not alone.
+4499	There is a whole kingdom above the clouds. Its houses hang from a cloud like lanterns.
+4500	The Sky Kings
+4501	Three kings, three tombs and a map torn on purpose so that only a group could find them.
+4502	Back to Celestia
+4503	Gate of Altavela
+4504	Tomb of a Sky King
+4505	The gate won't open. Come back at level 220.
+4506	Inscription in the Wind tongue (
+4507	⏎⏎You learn 2 new glyphs. Your glyphs: 
+4508	 · Your group knows 
+4509	The stone door has no lock: you must know where to push. You need a Map of the Tombs (4 Map Fragments; the Altavela Archivist joins them).
+4510	Broken Cartography
+4511	Join maps with your group

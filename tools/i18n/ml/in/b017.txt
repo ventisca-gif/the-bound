@@ -1,0 +1,145 @@
+3198	Couldn't connect to the server.
+3199	Creating room…
+3200	Couldn't create the room.
+3201	The room code has 6 letters or numbers.
+3202	Entering the room 
+3203	Couldn't enter the room.
+3204	Entering the World 
+3205	Couldn't enter the world.
+3206	Returning to the room…
+3207	Room {0} ready. Give the code to your friends
+3208	You entered {0}
+3209	{0} connected
+3210	<h3>Online over the internet</h3><p class="hint">Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.</p>
+3211	<div class="phnBox"><small>Your room code</small><b class="phnCode">{0}</b><small>{1}/{2} players · {3}</small></div><textarea id="phnOut" readonly rows="1" class="phnHid">{4}</textarea><div class="row"><button class="btn gold sm" id="phnCopy">Copy code</button><button class="btn sm" id="phnLeave">Leave the room</button></div><p class="hint">Your friends go to <b>Party → Online over the internet → Join with code</b> and type the code. They have to choose the same region.</p>
+3212	<div class="phnBox"><b>{0}</b><small>{1}/{2} players · {3}</small></div><div class="row"><button class="btn sm" id="phnLeave">Leave the world</button></div>
+3213	<label>Server region (everyone has to use the same one)</label><select id="phnReg" {0}>{1}</select>
+3214	<h4>Private room</h4><div class="row"><button class="btn gold sm" id="phnCreate" {0}>Create private room</button><button class="btn sm" id="phnJoinB" {1}>Join with code</button></div>
+3215	<div class="row"><input id="phnIn" maxlength="8" placeholder="E.g.: K7P2QX" autocomplete="off" autocapitalize="characters" class="phnInput"><button class="btn gold sm" id="phnGo">Enter</button></div>
+3216	<h4>Public worlds</h4>
+3217	<div class="srow"><div class="sn"><b>World {0}</b><small>{1}</small></div><button class="btn sm" data-phnw="{2}" {3}>{4}</button></div>
+3218	{0}/{1} players
+3219	Connect to see how many people there are
+3220	Full
+3221	<button class="btn sm" id="phnOff">Disconnect</button>
+3222	<button class="btn sm" id="phnLook">See worlds</button>
+3223	Write down the code: 
+3224	Blow a kiss
+3225	<b>Emotes</b><div class="emorow">{0}</div><b>Dances</b><div class="emorow">{1}</div><small>Other players see your emotes and dances.</small>
+3226	Emotes and dances
+3227	💍 <b>{0}</b> is marrying <b>{1}</b> in {2}. Do you want to go to the wedding?<div class="row"><button class="btn gold" id="wiGo">Go to the wedding</button><button class="btn" id="wiNo">No, thanks</button></div>
+3228	You've arrived at the wedding. Congratulate the newlyweds!
+3229	<h3>Find a party</h3><p class="hint">Join a party of players (max. {0}). In a party you see the same monsters in the same place, share experience and quests, and boss damage adds up.</p>
+3230	<div class="srow"><div class="sn"><b>{0}'s party</b><small>{1}/{2} players · {3} Lv.{4}</small></div><button class="btn sm" data-gjoin="{5}" {6}>{7}</button></div>
+3231	Join
+3232	<p class="hint">There are no open parties yet.</p>
+3233	<div class="row"><button class="btn gold sm" id="gNew">Create a party</button></div>
+3234	That party is full
+3235	You joined the party of 
+3236	Party created. Other players can join from «Find a party»
+3237	 joined your party
+3238	Merfolk
+3239	Sea folk. Fights without weapons: bites, claws and grabs. Evolves at level 70 and at level 100 becomes a mermaid or a triton.
+3240	Jaws
+3241	Tide
+3242	Abyss
+3243	Sea wave
+3244	Seaweed
+3245	Coral crown
+3246	Pearls
+3247	Fin
+3248	Coral
+3249	Seaweed locks
+3250	Scale top
+3251	Shell vest
+3252	Scale skirt
+3253	You became a triton!
+3254	You became a mermaid!
+3255	You evolved!
+3256	Now you have a fish tail
+3257	Stronger fins and scales · +power
+3258	{0} Combat Fins
+3259	Bite
+3260	Tooth Frenzy
+3261	Sharp Fangs
+3262	Shark Jaw
+3263	Hard Scales
+3264	Protective Bubble
+3265	Cold Blood
+3266	Healing Tide
+3267	Grab
+3268	Predator Instinct
+3269	Whirlpool
+3270	Fury of the Abyss
+3271	Megalodon Jaws
+3272	Devourer
+3273	Tsunami
+3274	Abyssal Carapace
+3275	Shark Rush
+3276	Inner Kraken
+3277	Inner Leviathan
+3278	Daughter of the Renegade Knight
+3279	My name is Aldara. Yes… Sir Aldric's daughter. I carry his name, not his betrayal.
+3280	I train every morning in the square. A sword doesn't rust if you use it.
+3281	Someday I'll clear my family's name.
+3282	good weapons, battle trophies and camp food
+3283	Arxar Citadel (square)
+3284	The Renegade's daughter is getting married! You'd never guess it seeing her so happy.
+3285	The Honor of the Aldrics
+3286	Aldara wants her father, Sir Aldric, to stop hurting people. Defeat him at his camp southwest of the Citadel.
+3287	My father was the best knight in Arxar. Now he leads bandits.
+3288	I'm not asking you to hate him. I'm asking you to stop him… please.
+3289	Thank you. At last I can carry my family name with my head held high.
+3290	If you ever want to train with me… I'll be here.
+3291	Aldara trusts you much more (+2 ♥ trust)
+3292	Talk about your father
+3293	Sir Aldric, the Renegade. His camp is southwest of the Citadel. Every day he stays there is a stain on our name.
+3294	Coral the Stylist
+3295	Coral Port Hair Salon
+3296	Come in, come in! A new haircut and you'll be a different person… but at the same level, don't worry.
+3297	Hairstyles, dyes, highlights, eyes, clothes… whatever you want!
+3298	Change my look ({0} gold)
+3299	<h2>Hair Salon</h2><p class="hint">Change your hairstyle, colors, body and base clothes. Your class, level and gear don't change. Price: <b>{0} gold</b> (you have {1}).</p>⏎      <div class="barb"><canvas id="barbPrev" width="96" height="96"></canvas><div class="barbEd">{2}</div></div>⏎      <div class="row"><button class="btn gold" id="barbOk">Save changes</button><button class="btn" id="barbNo">Cancel</button></div>
+3300	You look great!
+3301	Twin Blademaster
+3302	You wield two swords: every basic attack fires a second slash (60%).
+3303	Archmage
+3304	Every basic attack fires a second arcane orb (60%).
+3305	Celestial Marksman
+3306	Every shot fires a second arrow of light (60%).
+3307	Eternal Shadow
+3308	A shadow clone repeats every hit (60%).
+3309	Legendary Virtuoso
+3310	Every note resonates twice (60%).
+3311	Lord of Souls
+3312	A second spectral slash comes with every hit (60%).
+3313	Leviathan
+3314	A second water bite comes with every hit (60%).
+3315	Oracle Ysolde
+3316	Master of Ascension
+3317	Only those who've reached the top can see what lies beyond.
+3318	Ascension isn't given. It's earned.
+3319	Ascension I: The Call
+3320	Prove your strength on the Island of the Ruins: defeat 20 Runic Golems and 20 Jade Guardians.
+3321	You've reached level 190. Few make it.
+3322	Beyond the limit lies Ascension: your class will awaken its true form. But the road is long.
+3323	First, prove your strength on the Island of the Ruins in the Archipelago.
+3324	Runic Golems and Jade Guardians, on the Island of the Ruins.
+3325	Good. Your body is ready. Now your spirit.
+3326	Ascension II: Ancient Echoes
+3327	Purify 25 Ancient Souls and 25 Golden Harpies.
+3328	The souls of ancient heroes wander the ruins. Set them free.
+3329	Ancient Souls and Golden Harpies, on the Island of the Ruins.
+3330	You feel them watching you… and accepting you.
+3331	Ascension III: The Shipwreck Guardian
+3332	Defeat the Shipwreck Leviathan to obtain the water of origin.
+3333	The Leviathan guards the water of origin. You'll need it for the ritual.
+3334	The Shipwreck Leviathan, in the Archipelago.
+3335	The water of origin shines in your hands.
+3336	Ascension IV: The Forgotten Titans
+3337	Defeat the Colossus of the Ruins and the Forgotten Pharaoh.
+3338	Two titans guard the fire and the stone of origin. Defeat them both.
+3339	The Colossus of the Ruins and the Forgotten Pharaoh (Forgotten Tomb).
+3340	Fire, stone and water. Only your offering is missing.
+3341	Ascension V: The Ritual
+3342	Give 5 diamonds and 4 ancient relics to the Oracle to complete the ritual.

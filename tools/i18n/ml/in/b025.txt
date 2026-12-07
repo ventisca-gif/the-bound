@@ -1,0 +1,201 @@
+4512	The Wind Tongue
+4513	Glyphs your group knows
+4514	Tombs of the Sky Kings
+4515	Tombs opened by your group
+4516	The Origin of the Storms
+4517	All 16 glyphs in the group and the 3 bosses defeated by you
+4518	Celestial Cartographer Cape
+4519	"The Origin of the Storms" research (Altavela)
+4520	Claimed
+4521	Claim
+4522	Altavela Research
+4523	Your group: 
+4524	 researchers. What each one finds adds up.
+4525	You research alone. In a group, what each one finds adds up.
+4526	Glyphs
+4527	Tombs
+4528	Maps joined
+4529	Fragments
+4530	Research completed: 
+4531	Research
+4532	Join 4 Map Fragments
+4533	Look: the edges fit. This map leads to a tomb of the Sky Kings. Open it and come back to tell me.
+4534	Feathers in the Storm
+4535	Kaelyra, the Harpy Queen, attacks the cloud fishers from her nests in the southwest.
+4536	Kaelyra was one of us. When she lost her wings in a storm she blamed the wind… and everyone who could still fly.
+4537	Her nests are on the southwest islet. You will need wings or a griffin.
+4538	The Queen's Nests, on the southwest islet.
+4539	May she rest. She too was a victim of the threads.
+4540	The Stone Heart
+4541	The Colossus of Aeris woke up and no longer orders the clouds: it breaks them. Stop it at the northern temple.
+4542	The temple of Aeris keeps the heart that holds our continent together. Its guardian has gone mad.
+4543	Go up the avenue to the Temple of Aeris.
+4544	The heart beats calmly again. Thank you, thread from outside.
+4545	Vendaval, the Storm Wyrm, grows with every lightning bolt. Defeat the wyrm in the Storm Fields.
+4546	The stelae say it: the wyrm is born from the broken threads of the Loom. If you defeat it, the storms will calm for a while.
+4547	And talk to Orelio, the Archivist. What you discover with your friends will help him understand everything.
+4548	The Storm Fields are to the east.
+4549	The sky is blue again. Altavela won't forget your name… even if we forget so many words.
+4550	Altavela (Celestial Continent)
+4551	Gate of Altavela on Celestia's Isle of Winds (level 220).
+4552	world
+4553	Celestia: 
+4554	Altavela: 
+4555	a special area
+4556	Craft
+4557	Smithy
+4558	Sold in 
+4559	Dropped by 
+4560	Mining: veins of 
+4561	Woodcutting: trees of 
+4562	Gather herbs of level 
+4563	Fish in rivers, lakes and the sea
+4564	Following
+4565	Follow
+4566	Pick something to see where to get it. "Follow" turns on the golden arrow to the place.
+4567	Drops: 
+4568	Unknown yet.
+4569	Where to get it
+4570	Turn arrow off
+4571	Search…
+4572	The golden arrow leads to: 
+4573	You arrived: 
+4574	It spits sticky slime!
+4575	Roots burst from the ground!
+4576	War drum! Roll when the wave arrives
+4577	Hex! Your steps are reversed
+4578	The ground freezes!
+4579	Eruption!
+4580	The dead king calls his soldiers!
+4581	The Dead King shields himself
+4582	Activate the 3 golden seals
+4583	IMMUNE
+4584	STUCK!
+4585	FROZEN!
+4586	Seals activated!
+4587	The Dead King is exposed
+4588	Broke free!
+4589	of the Night Wolf
+4590	Sepulchral
+4591	of the Broken Veil
+4592	Eclipsed
+4593	of the Smiling Moon
+4594	Lunar Fang
+4595	Witch-Toad Slime
+4596	Cursed Lace
+4597	Crowned Bone
+4598	Bell Wax
+4599	Moon Dust
+4600	Greatsword
+4601	Lady's Sword
+4602	Violin
+4603	Lunar Scythe
+4604	Fins 
+4605	Night Wolf Hood
+4606	Fenrik, the Old Wolf
+4607	Night Wolf Mantle
+4608	Toad Warlock
+4609	Veiled Elk
+4610	Violet Sorceress
+4611	Horned Fiend
+4612	Crimson Sorceress
+4613	Hollow Soldier
+4614	Eclipse Deacon
+4615	Lunar Herald
+4616	The Hollow Bishop
+4617	Varkhul, the Skeleton King
+4618	The King of Bells
+4619	The Smiling Moon
+4620	The Bishop prays to his dead!
+4621	His soldiers shield him! Bring them down first
+4622	A bell tolls…
+4623	One toll: waves
+4624	Two tolls: bronze roots
+4625	Three tolls: green fire
+4626	The Silence: the cathedral goes dark and doubles appear
+4627	The Last Toll
+4628	The Moon is watching you…
+4629	The Moon opens its eyes
+4630	Enemies are enraged
+4631	The Moon hides
+4632	SHIELDED!
+4633	Swamp of Lost Souls
+4634	Village of the Dead Bells
+4635	Forest of Whispers
+4636	Cathedral of the Eclipse
+4637	Castle of the Smiling Moon
+4638	The Old Wolf
+4639	I howl at a moon that is not this one. The other one… smiles.
+4640	My pack crossed the tear in the Veil long ago. I stayed to watch it.
+4641	Witch of the Roads
+4642	The ancient portal only wakes with Nihil essence. What seeps through the tear… smells the same.
+4643	There the bells ring by themselves. Don't answer when they say your name.
+4644	The last bell-ringer
+4645	I rang the village's last bell and everyone fell asleep forever. Help me silence them.
+4646	The Broken Veil
+4647	For the first time you see the sky
+4648	Go back through the portal
+4649	Ancient portal
+4650	A stone arch covered in glowing moss. It is asleep. They say an old wolf in the Whispering Forest knows how to wake it.
+4651	The portal rejects you. Come back at level 255.
+4652	The Howl of the Veil
+4653	Fenrik, the Old Wolf, says only the witch Malvia knows how to wake the ancient portal. Find her near the Gray Swamp.
+4654	Talk to Malvia
+4655	You smell of the Bond. I have waited a thousand moons for someone like you.
+4656	Behind the stone portal there is a continent born when you defeated Nihil: its silence seeped through a tear in the Veil.
+4657	Go see Malvia. Take my hood: it is cold there.
+4658	Malvia lives near the Gray Swamp, to the west.
+4659	So Fenrik sends you. Good.
+4660	Keys of Silence
+4661	Malvia needs 3 Nihil Essences to wake the ancient portal, west of the Arxar Citadel.
+4662	Bring 3 Nihil Essences
+4663	The ancient portal sleeps because no one speaks to it in its language: Nihil's silence.
+4664	Bring me 3 Nihil Essences and I will wake it. The creatures of the Crown of the Sky drop them.
+4665	Nihil Essences: Crown of the Sky, in Celestia.
+4666	It's done. The portal waits for you west of the Arxar Citadel. There you will see the sky… and the sky will see you.
+4667	Hollow Prayers
+4668	A Crown of Bones
+4669	The Moon that Smiles
+4670	The Hollow Bishop still holds mass for the dead of my village. Every prayer raises them again.
+4671	Varkhul was king of this forest. His soldiers cover him with their bodies: bring them down first.
+4672	The King of Bells announces every blow with tolls. Listen and learn. At the end he locks himself behind three seals.
+4673	The Smiling Moon is the face the silence put on so it would be looked at. When it opens its eyes, everything rages.
+4674	The village bells fall silent. Thank you.
+4675	The forest stops whispering your name.
+4676	Silence… finally a good silence.
+4677	The moon no longer smiles. Look: for the first time in a thousand years, dawn breaks.
+4678	The ancient portal awakens
+4679	West of the Arxar Citadel
+4680	When you defeated Nihil, its silence did not vanish: it seeped through a tear in the Veil and painted, on the other side, an inverted continent where it is always night and the bells ring by themselves. The Smiling Moon is the face the silence put on so that, at last, someone would look at it. Fenrik, the Old Wolf, and his pack have watched the tear ever since; the witch Malvia learned to speak to the portal in its own language. There the dead pray, the kings never lie down and the sky, for the first time, lets itself be seen.
+4681	Beyond the portal the sky can be seen, and the moon smiles at you.
+4682	The Broken Veil Continent
+4683	Ancient portal west of the Arxar Citadel (level 255, quests from Fenrik and Malvia).
+4684	Veil Power: +
+4685	% attack and health
+4686	Sepulchral Lancer
+4687	Veil Acolyte
+4688	Mimic
+4689	Dark alchemy. It only floats over the Swamp bridges when you turn your lantern off.
+4690	Eclipse Elixir
+4691	+25% attack for 3 minutes.
+4692	Silent Bell
+4693	Smiling Moon Mask
+4694	Ending "The mask" (Castle of the Smiling Moon)
+4695	First Dawn Cape
+4696	Ending "The dawn" (Castle of the Smiling Moon)
+4697	Lantern
+4698	Lantern off: look at the water…
+4699	Lantern on
+4700	Read the symbol
+4701	Touch the pedestal 
+4702	Light the altar
+4703	Open spectral chest
+4704	Carved in the stone: "The 
+4705	 step is 
+4706	". The whispers fall silent for a moment.
+4707	The whispers laugh. Something takes your shape…
+4708	The illusions fade
+4709	The path to Varkhul is open
+4710	The cathedral gate opens
+4711	The King of Bells awaits
+4712	Altars lit: 

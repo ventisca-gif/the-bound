@@ -1,0 +1,194 @@
+9957	Dehesa and the Roman theatre of Mérida
+9958	Castile-La Mancha
+9959	Windmills and Toledo
+9960	Andalusia · Seville and Granada
+9961	Plaza de España, Giralda, Alhambra and beach
+9962	Cibeles Square
+9963	Palace of Communications and Bank of Spain
+9964	Gran Vía
+9965	Madrid · Metrópolis building
+9966	Great Stadium of Madrid
+9967	Football · footballer job
+9968	Madrid Airport
+9969	Plaza de España (Barcelona)
+9970	Venetian towers and Montjuïc
+9971	Plaza de España (Seville)
+9972	Canal, tiled bridges and towers
+9973	Málaga beach
+9974	Costa del Sol
+9975	La Mancha windmills
+9976	«They are not giants, they are windmills»
+9977	AVE · TRAIN
+9978	GREAT STADIUM OF MADRID
+9979	Hi! How are you? First time in Spain?
+9980	Cibeles is the goddess on the chariot with the lions. When the team wins, people celebrate there.
+9981	In Barcelona the Montjuïc fountains dance to music at night.
+9982	Some patatas bravas and a small beer? Any bar will give you a tapa.
+9983	Real paella is from Valencia, cooked over wood!
+9984	In La Mancha there are windmills that look like giants, like in the book.
+9985	The AVE train takes you across the country in no time.
+9986	They say the Ventisca crossed the sea and painted Spain with old stone and tiles.
+9987	Going to the stadium? If you shoot well, the coach signs you.
+9988	Okay, okay! Come on, see you.
+9989	We have dinner at ten at night here, you know?
+9990	It rains in Galicia, but the octopus is delicious.
+9991	Spaniard
+9992	Spain
+9993	Welcome to Barajas. Flights to Albor (free), Lima and Mexico City.
+9994	Waitress
+9995	A latte and a croissant before flying?
+9996	Madrid guide
+9997	Cibeles, the Palace of Communications, the Bank of Spain and Gran Vía. All this in one walk!
+9998	Coach
+9999	Can you shoot? I will test you with five penalties. Score goals and you get paid like a pro.
+10000	Goalkeeper
+10001	You will not sneak one into the top corner… or so I think.
+10002	Footballer
+10003	Pass it, pass it! Full training today.
+10004	Waiter
+10005	What can I get you? Today we have tortilla, ham and sandwiches.
+10006	Churro maker
+10007	Churros with chocolate, freshly made. For dipping!
+10008	Paella cook
+10009	Rice, lima beans, green beans, chicken and rabbit. The classic one!
+10010	Octopus cook
+10011	Fair-style octopus with paprika and olive oil, on a wooden plate.
+10012	Stadium shop
+10013	National team shirts, red and blue. To cheer in the stadium!
+10014	Flamenco dancer
+10015	Olé! Flamenco was born in Andalusia: singing, guitar and dance.
+10016	Parking attendant
+10017	The stadium car park fills up on match day. Park straight!
+10018	AVE ticket clerk
+10019	High-speed trains to every region. Where to?
+10020	Miller
+10021	Wheat was once ground with the wind. Now people come to take photos.
+10022	Saffron rice with chicken and vegetables, cooked over wood. Heals 7,000 HP.
+10023	With onion, as it should be. Heals 4,500 HP.
+10024	Churros with chocolate
+10025	For dipping in thick chocolate. Heals HP and mana.
+10026	Plate of cured ham
+10027	Cured ham sliced by hand. Heals 5,000 HP.
+10028	Cold Andalusian tomato soup. Heals HP and mana.
+10029	Nice and cold, from Valencia. Restores mana.
+10030	With paprika and olive oil. Heals 6,000 HP.
+10031	Churro shop
+10032	Tapas bar
+10033	Paella house
+10034	Octopus house
+10035	Welcome to Spain!
+10036	Madrid-Barajas Airport
+10037	Flights to Albor, Lima and Mexico City
+10038	Ticket to Spain (Madrid) · 
+10039	Here is your ticket to Spain!
+10040	Ticket to Mexico City · 
+10041	Have a good trip to Mexico!
+10042	Penalty shoot-out (footballer job)
+10043	🚄 AVE station
+10044	AVE station
+10045	High-speed trains to every region. Ticket: 250 gold.
+10046	Top left
+10047	Top centre
+10048	Top right
+10049	Bottom left
+10050	Bottom centre
+10051	Bottom right
+10052	End of the shoot-out
+10053	You scored 
+10054	 of 5 penalties
+10055	 (perfect! 500 bonus)
+10056	. You earn 
+10057	Penalty 
+10058	goals: 
+10059	Where do you shoot? Then stop the power bar in the green zone.
+10060	Shoot!
+10061	GOAL!
+10062	The keeper saves it!
+10063	Over the bar!
+10064	Too weak, the keeper catches it.
+10065	Train at the Great Stadium of Madrid: penalty shoot-outs for the coach.
+10066	Go to the Great Stadium of Madrid (north of Cibeles), talk to the coach and choose «Penalty shoot-out». Pick the corner and stop the power bar in the green zone. If the keeper does not guess it, it is a goal.
+10067	Gold for each goal and a bonus for a perfect round. No power.
+10068	Signed: you earn double
+10069	Region (tap to see the map)
+10070	Madrid-Barajas Airport (flights to Albor, Lima and Mexico)
+10071	Cibeles, Palace of Communications and Bank of Spain
+10072	Gran Vía · Metrópolis building
+10073	Great Stadium of Madrid · footballer · car park
+10074	Stadium shop · Spain and Mexico shirts
+10075	Barcelona · National Palace, fountains and Venetian towers
+10076	Seville · Plaza de España
+10077	La Giralda
+10078	The Alhambra (Granada)
+10079	Santiago Cathedral
+10080	Bilbao · titanium museum
+10081	Segovia Aqueduct
+10082	Pilar Basilica (Zaragoza)
+10083	Valencia · City of Arts
+10084	Roman theatre of Mérida
+10085	AVE station · 
+10086	Plane from Albor, Lima or Mexico (2,000 gold). Tap a region to see the map.
+10087	Spain · 10 regions
+10088	Plane from Albor, Lima or Mexico. Between regions: AVE train.
+10089	Open the map of Spain
+10090	Ticket to Spain (2,000 gold) at Albor Aerodrome and at the Lima and Mexico airports. From Madrid you fly back to Albor for free or pay for the flight to Lima or Mexico.
+10091	Map › Spain: tap a region to see the big map (bigger than Peru and Mexico). 10 regions: Galicia, Basque Country, Castile and León, Catalonia, Aragon, Madrid, Valencia, Extremadura, Castile-La Mancha and Andalusia. Travel between regions on the AVE train (250 gold).
+10092	Madrid: Cibeles with the Palace of Communications and the Bank of Spain, Gran Vía with the Metrópolis building and its winged statue, and the Great Stadium with its car park. Barcelona: Plaza de España, Venetian towers, fountains and the National Palace. Seville: Plaza de España with the canal, tiled bridges and towers; the Giralda. Also the Alhambra, Santiago, Bilbao, the Segovia aqueduct, the Pilar, Valencia, Mérida, Toledo and the La Mancha windmills.
+10093	Job: footballer (penalty shoot-out at the stadium). The stadium shop sells Spain and Mexico shirts. Food: paella, tortilla, churros with chocolate, ham, gazpacho, calamari sandwich, horchata and Galician octopus.
+10094	Shortcuts
+10095	Transformations
+10096	Wait a moment
+10097	Your usual form
+10098	Four-legged wolf
+10099	You can only have one subrace. Drink the Clean Blood Potion (Corvel) to change.
+10100	Blood ritual with Corvel in the Broken Veil. Offering: 
+10101	Choose your form. Locked ones come from the blood ritual.
+10102	Adelita · white blouse with red sash
+10103	Adelita · black ribbon skirt
+10104	Adelita · red rose in the hair
+10105	Jalisco · ribbon blouse
+10106	Jalisco · colourful full skirt
+10107	Jalisco · ribbon bow
+10108	Chiapaneca · embroidered blouse
+10109	Chiapaneca · embroidered flower skirt
+10110	Chiapaneca · flower crown
+10111	Red charro sombrero
+10112	Colourful sarape
+10113	Brown cotton trousers
+10114	Black dance shoes
+10115	Mexico shirt (calendar)
+10116	Flamenca · polka-dot bodice
+10117	Flamenca · ruffled skirt
+10118	Flamenca · red flower
+10119	Seville tablao (Spain)
+10120	Guadalajara Folk Costumes (Mexico)
+10121	Traditional clothing. Appearance only. You dance better in its country's dance with it on.
+10122	Beetle taxi
+10123	Folk Ballet
+10124	Mexican lotería
+10125	Piñata
+10126	Mototaxi
+10127	Cashier
+10128	Street vendor
+10129	Marinera
+10130	Flamenco tablao
+10131	La Tomatina
+10132	Cultural seal
+10133	+0.5% damage forever · total +
+10134	Jarabe Tapatío
+10135	Flamenco
+10136	New dance: 
+10137	streak 
+10138	The crowd is on its feet!
+10139	More practice needed…
+10140	Teacher Lupita (Folk Ballet)
+10141	Up with that footwork! In Jalisco the Jarabe Tapatío is danced with the soul. Will you get on stage?
+10142	Doña Chayo (Folk Costumes)
+10143	Adelita, Jalisco, Chiapas or charro with a sarape. You dance better in costume, dear!
+10144	Folk dancer
+10145	Ajúa! Long live Jalisco!
+10146	Don Chencho, the lotería caller
+10147	Here we go! Want to play a board?
+10148	Doña Mary (piñata party)
+10149	Hit it, hit it, hit it, don't lose your aim! Will you hit the piñata?
+10150	Doña Rosa (Gamarra wholesaler)

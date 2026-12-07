@@ -1,0 +1,245 @@
+1951	Flowers for someone special?
+1952	Hugo the Page
+1953	Page
+1954	I'm carrying a very important message! … I think.
+1955	Carpet merchant
+1956	My carpets have seen more of the world than you.
+1957	A good deal is like water: scarce and precious.
+1958	Dancer
+1959	I dance under the oasis stars every festival night.
+1960	Water carrier
+1961	The oasis water is a gift from the ancients.
+1962	Elder Yusuf
+1963	Desert sage
+1964	The sand keeps secrets the wind uncovers.
+1965	I saw a huge scorpion! … Well, medium-sized.
+1966	Hunter
+1967	The jaguar is the guardian spirit of Yarakai.
+1968	Weaver
+1969	I weave the colors of the jungle into every blanket.
+1970	See this pattern? It tells my grandma's story.
+1971	The monkeys stole my fruit again!
+1972	Elder Amaru
+1973	Totem keeper
+1974	The totems listen. Speak to them with respect.
+1975	River fisherwoman
+1976	The river brings fish and news.
+1977	Good morning!
+1978	How's it going?
+1979	Nice day.
+1980	Ha, ha, ha.
+1981	Did you hear?
+1982	No way!
+1983	Hmm…
+1984	The bread smells so good!
+1985	Hello!
+1986	Hi there, adventurer!
+1987	Hi, 
+1988	Harvest Festival
+1989	Albor celebrates the harvest with dances and fresh bread.
+1990	Sea Day
+1991	The sailors honor the sea with lanterns.
+1992	Crown Day
+1993	The Citadel celebrates its King with banners.
+1994	Night of Lanterns
+1995	The oasis lights up with a thousand lanterns.
+1996	Jaguar Ritual
+1997	Yarakai dances around the sacred fire.
+1998	Wedding in 
+1999	Getting married today: 
+2000	Grand wedding: 
+2001	Birthday of 
+2002	Today 
+2003	 has a birthday! There's cake for everyone.
+2004	Flower Day
+2005	The streets fill with flowers for spring.
+2006	Bride
+2007	Newlywed
+2008	It's the happiest day of my life!
+2009	Thanks for coming to our wedding!
+2010	Groom
+2011	I married the best person in the world!
+2012	Have a slice of cake, it's on the house.
+2013	 gives you a slice of birthday cake!
+2014	The newlyweds give you a bouquet of flowers!
+2015	Festive spirit! +8% attack and speed for 10 min
+2016	They give you flowers for Flower Day!
+2017	Thanks for coming to my party!
+2018	Happy birthday, 
+2019	Long live the newlyweds!
+2020	Happy 
+2021	The flowers are so pretty!
+2022	Light axe: you chop 15% faster
+2023	Expert woodcutter: +10% chance of a double log
+2024	Forest treasure: 5% chance to find gold among the roots
+2025	Sure strike: you mine 15% faster
+2026	Jeweler's eye: 4% chance to get a gem
+2027	Rich vein: +10% chance of double ore
+2028	Green hands: +10% chance of a double herb
+2029	Herbalist: 6% chance of a superior herb
+2030	Patience: fish bite sooner
+2031	Sunken chest: 6% chance to fish up a chest with gold
+2032	Efficient forge: −15% gold when forging
+2033	Perfect temper: 10% chance to get a material back
+2034	Double distillation: 15% chance of an extra potion
+2035	Alchemical savings: −15% gold
+2036	Extra portion: 15% chance of an extra dish
+2037	Thrifty chef: −15% gold
+2038	Fine polish: −15% gold
+2039	Spare gem: 10% chance to get a material back
+2040	Fine thread: −15% gold
+2041	Scraps: 10% chance to get a material back
+2042	Quick shovel: you dig 15% faster
+2043	Archaeologist: +10% chance of a double find
+2044	Fertilizer: sometimes +1 extra harvest
+2045	Seedbed: +15% chance to get seeds back
+2046	Lv.
+2047	You found a gem!
+2048	You got an extra one!
+2049	You get back 1 
+2050	A sunken chest! +
+2051	Help me!
+2052	You're down! Someone can revive you…
+2053	 revived you!
+2054	You got back up!
+2055	I can't get you up!
+2056	<b>Down</b><span></span><button class="btn sm">Give up</button>
+2057	 s · your partner, your kids, your pet or a friend can revive you
+2058	Revive
+2059	Reviving 
+2060	You revived 
+2061	Battle pass
+2062	Sunglasses
+2063	Beach Hat
+2064	Swimsuit
+2065	Hawaiian Shirt
+2066	Red Hawaiian Shirt
+2067	Red Swim Trunks
+2068	Tropical Sarong
+2069	Beach Shorts
+2070	Flip-flops
+2071	Gala Armor
+2072	Astral Robe
+2073	Ranger Leather
+2074	Crimson Shadow
+2075	Star Jacket
+2076	Mantle of Souls
+2077	Summer Dress
+2078	Gala Dress
+2079	Gala Suit
+2080	Obsidian Armor
+2081	Aurora Robe
+2082	Butterfly Wings
+2083	Phoenix Wings
+2084	Sky Wings
+2085	Rainbow Cape
+2086	Galaxy Cape
+2087	Fox Ears
+2088	Volcanic Crown
+2089	Sun Tiara
+2090	Tropical Bandana
+2091	Golden Halo
+2092	Horse Dance
+2093	Hip-Hop Step
+2094	Black Cat
+2095	+5% critical chance.
+2096	Loyal Dog
+2097	Bites your enemies (25% of your attack).
+2098	Clever Fox
+2099	+12% gold from enemies.
+2100	Wise Owl
+2101	+8% experience.
+2102	Hopping Bunny
+2103	+8% movement speed.
+2104	Little Slime
+2105	Heals you 1.5% health every 5 seconds.
+2106	Shield Turtle
+2107	+8% defense.
+2108	Fishing Penguin
+2109	Fish bite sooner and sometimes it catches an extra one for you.
+2110	Thieving Raccoon
+2111	15% chance of extra material when chopping, mining or gathering.
+2112	Baby Dragon
+2113	Spits fireballs at your enemies (40% of your attack).
+2114	Glowing Fairy
+2115	Lights up the night and the caves, and regenerates mana.
+2116	Baby Phoenix
+2117	If you fall, it revives you instantly (once every 10 minutes). +5% attack.
+2118	New pet: 
+2119	! Equip it in the Pets tab
+2120	+1 Raccoon
+2121	Dance: 
+2122	Pet: 
+2123	Defeat a boss
+2124	Dance once
+2125	Battle pass: level 
+2126	Pass quest complete: 
+2127	 BP)
+2128	+1 Penguin
+2129	 BP
+2130	<div class="pr {0} {1} {2}"><small>Lv.{3}</small>{4}<span>{5}</span>{6}</div>
+2131	<div class="frame passw"><div class="phead"><h3>Battle Pass · Volcano Season</h3><div class="pl"><b>Level {0}/{1}</b><div class="bar xp big"><i style="width:{2}%"></i></div><small>{3}</small></div></div>⏎    <p class="hint">You earn pass points (BP) by playing: defeating enemies, story quests, trades and fishing, and above all completing the pass quests. Rewards are given automatically when you level up.</p>⏎    <h3>Pass quests</h3><div class="slist">{4}</div><h3>Rewards</h3><div class="ptrack">{5}</div><h3>Your dances</h3><div class="row wrap">{6}</div></div>
+2132	Pass complete!
+2133	<b class="ok2">With you</b>
+2134	Yours
+2135	Battle Pass reward
+2136	Albor pet shop · 
+2137	Store
+2138	Take
+2139	<div class="frame"><h3>Pets {0}/{1}</h3><p class="hint">Your pet follows you everywhere, and your friends see it in multiplayer too. Each one helps in a different way.</p><div class="petgrid">{2}</div></div>
+2140	<small>Empty</small>
+2141	<div class="frame grim"><h3>{0} Grimoire of Souls · {1}/{2}</h3><p class="hint">Every enemy you defeat may leave its soul (elites 60%, bosses 100%). Pick up to 3 souls: they'll be your blue spirits when you use Summon Souls. Their strength depends on the enemy's level and rank.</p>⏎    <div class="sslots3">{3}{4}{5}</div><div class="soulgrid big">{6}</div></div>
+2142	<div class="soul {0} {1}"><canvas width="40" height="40" data-sc="{2}"></canvas><b>{3}</b><small>Lv.{4}{5} · strength {6}%</small><div class="row"><button class="btn sm {7}" data-seq="{8}">{9}</button><button class="btn sm" data-srel="{10}">Release</button></div></div>
+2143	Remove
+2144	<p class="hint">You don't have any souls yet.</p>
+2145	Are you sure?
+2146	Pet keeper
+2147	Every pet has its talent! Choose with your heart.
+2148	Baby dragons and phoenixes are only for the most dedicated adventurers.
+2149	Adopt a pet
+2150	<small>It's already yours</small>
+2151	<h2>{0} Adopt a pet</h2><div class="slist">{1}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+2152	Volcanic Salamander
+2153	Ash Bat
+2154	Ember Slime
+2155	Ember Spirit
+2156	Obsidian Golem
+2157	Ember Scorpion
+2158	Volcano Pirate
+2159	Volcano Heart
+2160	Volcanus, Fire Titan
+2161	Pearl
+2162	Black Pearl
+2163	Red Coral
+2164	Iridescent Shell
+2165	Fireproof Rod
+2166	Sea Pearl Necklace
+2167	Clownfish
+2168	Betta Fish
+2169	Sturgeon
+2170	Parrotfish
+2171	Barracuda
+2172	Stingray
+2173	Sailfish
+2174	Giant Squid
+2175	Ember Fish
+2176	Magma Eel
+2177	Obsidian Fish
+2178	Lava Dragon
+2179	Diving
+2180	Dive at the bubble spots in the sea: pearls, corals and sunken treasures. Ember Island has the best ones.
+2181	Strong lungs: you dive 20% faster
+2182	Pearl eye: +5% chance of a Black Pearl
+2183	Ember Port Shopkeeper
+2184	Aloha! Everything you need to survive the volcano.
+2185	Volcanic Blacksmith
+2186	Here the volcano's fire tempers the best steel in the world.
+2187	The best views of the volcano… from a hammock.
+2188	Fire Alchemist
+2189	Volcanic ash works miracles in potions.
+2190	Diving Shop
+2191	Have you dived among the island's corals? It's another world!
+2192	Captain Iolani
+2193	Yacht Captain
+2194	My yacht, the «Southern Star», is the biggest ship on the sea.
+2195	Every day I carry passengers between Coral Port and the island.

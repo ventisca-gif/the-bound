@@ -1,0 +1,174 @@
+16768	Leave a few words
+16769	our granddaughter
+16770	our grandson
+16771	our daughter
+16772	our son
+16773	I can’t stop thinking about {0}… {1} years, and it still feels like yesterday we held them.
+16774	I don’t have much strength today. {0} was {1}… hold me for a moment.
+16775	I took flowers to {0} at the Dawn Graveyard. Will you come with me next time?
+16776	The house is so quiet without {0}. Sometimes I set an extra plate without noticing.
+16777	I found their toys from when they were little. I kept them in the chest, by the crib.
+16778	Odila takes good care of the grave. She says there are always fresh flowers for {0}.
+16779	Remember when {0} hid behind the crib to scare you? They laughed so much…
+16780	I dreamt of {0} today. They were at the Loom, at peace, waving at us.
+16781	{0} lived {1} happy years. That comforts me: we did well, didn’t we?
+16782	Every time I pass the railway I look towards the Graveyard and say hello to {0}.
+16783	Talk about 
+16784	Go to their grave together
+16785	Let’s go. We’ll bring flowers.
+16786	Family who pass away
+16787	Your children and grandchildren grow old and pass away. They rest in the Dawn Graveyard: at their grave you see them resting under the earth and can leave flowers. Your partner, their mother or father, talks about them (grief, mourning and memories) and you can «Talk about» them or go to the grave together.
+16788	Your partner waits at home while you fight.
+16789	Your children go home: the duel is one on one.
+16790	Family memorial
+16791	Older generations rest here. The 12 most recent have their own grave.
+16792	born in year 
+16793	died in year 
+16794	Family of 
+16795	Born in year 
+16796	Memorial and shared graveyard
+16797	Only your family’s 12 most recent graves have a body and details. Older generations go to the Memorial on the Graveyard monument («Pay tribute»): name, generation, year born and year died.
+16798	Online, other players see your 3 latest departed and you see theirs: they share up to 4 graves in your Graveyard, with their name and their family’s.
+16799	more ancestors in the Graveyard Memorial (the «Pay tribute» monument).
+16800	Reduced reward (
+16801	%): you already did it 
+16802	 times today. Tomorrow it pays in full again.
+16803	Minigame gold
+16804	The relay race, dragon race, Mystery Train cases, cooking duel and sand sculptures pay in full the first 3 times each day; the 4th to 6th pay 40% and after that 15%. The next day they pay in full again.
+16805	Transformation aura off
+16806	Transformation aura on
+16807	Transformation aura (only while transformed)
+16808	Aura: no
+16809	Aura: off
+16810	Aura: on
+16811	Transformation auras
+16812	Every form and fusion has its own animated aura behind the character, only while transformed, and its own flash when you transform that fades right away. Gear 2 crouches for a moment letting off steam.
+16813	If you don’t like it, 🌀 Transformations › «Aura: on / off» turns it off (other players won’t see it either).
+16814	Step Echo
+16815	Stair Sentinel
+16816	Vertigo Spider
+16817	Spiral Lizard
+16818	Summit Harpy
+16819	Clockwork Beetle
+16820	The Tower Architect
+16821	The Vertigo Queen
+16822	Fast enemies
+16823	Armored
+16824	Furious
+16825	Swarm
+16826	With an elite
+16827	They regenerate
+16828	Explode on death
+16829	Ilse, Tower Warden
+16830	Infinite Tower
+16831	The tower has no end. Nobody has seen the last floor… if there is one.
+16832	Climb alone, with your team of four or with your online group. The portal at the back is the entrance.
+16833	Each floor enemies gain five levels. Every ten, a boss.
+16834	Enter the Infinite Tower
+16835	Infinite Tower Hall
+16836	The portal at the back is the entrance
+16837	Teleporter · Infinite Tower
+16838	Infinite Tower leaderboard
+16839	Loading…
+16840	INFINITE TOWER
+16841	teleporter
+16842	FLOOR 
+16843	Climb to the next floor
+16844	Endless rooms. Each floor enemies gain 5 levels and 5 or more come in; every 10 floors, a boss. Every enemy in the world and the zone, cave and portal bosses show up (no super bosses or story bosses), mixed with mechanics. Climb as high as you can: if you fall or leave, the climb ends and your record goes on the leaderboard.
+16845	Your record
+16846	floor 
+16847	climbs
+16848	Start at floor 1
+16849	Start at floor 
+16850	You and 3 companions chosen from the portal hunters and player hunters of your level. Team record: floor 
+16851	no leaderboard
+16852	Climb as a team
+16853	Online (players only)
+16854	With your online group, up to 4 or up to 7 players. No leaderboard: just to see how long you last. The group leader starts; the others must be in the Portal Tower.
+16855	Online · max 4
+16856	Online · max 7
+16857	Offline: only your record is shown.
+16858	Infinite Tower · Floor 
+16859	BOSS!
+16860	New record: floor 
+16861	 cleared!
+16862	You fully recover. Go on through the portal.
+16863	You recover a little. Go on through the central portal.
+16864	Climb over
+16865	You left the tower.
+16866	You fell in the tower.
+16867	Floor cleared
+16868	you started at 
+16869	enemies
+16870	time
+16871	Online, with 
+16872	players. No leaderboard: just to see how long you last.
+16873	Team of 4 · team record: floor 
+16874	Record
+16875	Back to the Infinite Tower
+16876	Leave the Infinite Tower? The climb ends and your record is kept.
+16877	In the Portal Tower, the golden portal in the middle. Endless rooms: each floor enemies gain 5 levels and 5 or more come in (one more every 25 floors); every 10 floors there is a boss and every 50 one of the tower bosses (The Tower Architect, The Vertigo Queen).
+16878	Every enemy in the game, the zone, continent, cave and portal bosses (no super bosses or story bosses) plus 6 tower-only enemies show up, with mechanics per floor: fast, armored, furious, swarm, elite, darkness, regenerating or exploding on death. They can go past level 700: it is an endurance test.
+16879	It gives no XP, gold or items: only Upgrade Stones and, from floor 30, Superior Upgrade Stones (bosses give several). Clearing a floor heals you a little (fully after a boss). If you fall or leave, the climb ends without a normal death and your best floor goes to the leaderboard. In a team of 4 or online with your group, when you fall you are Downed for 18 s: a teammate (or your friend with the action button) can revive you, and you can also get a fallen teammate back up. You can restart at the last multiple of 10 you cleared.
+16880	You need an online group (invite someone from 🌐).
+16881	Only the group leader can start.
+16882	Online tower: your group gets the invite (max 
+16883	Your group's online tower is full.
+16884	Online Infinite Tower
+16885	started the Infinite Tower with the group (max 
+16886	On floor 
+16887	a teammate is coming to revive you
+16888	your friends can revive you (action button next to you)
+16889	Hang on, I'll get you up!
+16890	Anyone for the Veil boss? Looking for a group.
+16891	Leveling up here, good luck!
+16892	This zone gives good XP.
+16893	Almost leveling up.
+16894	Selling portal essences, ask me.
+16895	Have you tried the Infinite Tower? I'm on floor 
+16896	Relax, I won't steal your monsters.
+16897	Been here all afternoon, haha.
+16898	What weapon do you use?
+16899	That armor looks good on you.
+16900	Some woodcutting today.
+16901	Moving to the next zone when I level.
+16902	Hey!
+16903	Hi, farming too?
+16904	Heading to another zone.
+16905	Nothing left here, moving on.
+16906	Going to try further north.
+16907	Did you see this zone's boss?
+16908	Haha, yeah.
+16909	I have the forge bow.
+16910	Climbing the tower tomorrow.
+16911	Can you spare a potion?
+16912	Here.
+16913	That zone gives more gold.
+16914	Duel later?
+16915	Ok, see you.
+16916	the Lands of the Bound
+16917	Travelled to 
+16918	Reached level 
+16919	Upgraded their gear to +
+16920	Obtained the form 
+16921	Defeated 
+16922	Reached floor 
+16923	 of the Infinite Tower
+16924	Beat you in a fight
+16925	Lost a fight against you
+16926	Began their adventure in 
+16927	Player hunter
+16928	All yours!
+16929	Oh, that was yours, sorry.
+16930	It's yours.
+16931	LEVEL UP!
+16932	Finally!
+16933	Uf… me levanto solo.
+16934	Phew… getting up on my own.
+16935	Emergency potion, let's go!
+16936	Up you go!
+16937	Got you.
+16938	I owe you one.
+16939	ore
+16940	wood
+16941	This boss is for someone else, I'm out.
