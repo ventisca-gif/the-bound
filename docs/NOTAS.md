@@ -1,10 +1,35 @@
 # The Bound: notas para continuar en otro chat
 
-## ⭐ ESTADO ACTUAL (3 dic 2026) — leer primero
+## ⭐ ESTADO ACTUAL (7 dic 2026) — leer primero
+
+**Últimas versiones (comprobar siempre antes de trabajar):**
+- **APK original: 7.48** (build 370, 6 dic 2026) · Temple del Vínculo (`src/6zzzzzzzzzzzzzzzzzzzz_v748_temple.js`). Antes: 7.47 interfaz de Albor Dusk y retratos de enemigos de la historia · 7.46 inicio de las 8 clases · 7.45 historia más clara y guía a la siguiente misión · 7.44 mar y vacío en el atlas · 7.43 Atlas del Vínculo · 7.42 citas en primera persona · 7.41 citas ilustradas.
+- **Play Store: 1.0.19, PUBLICADA por Sergio** (dic 2026) con todo hasta la **7.47**, salvo las citas ilustradas (7.41/7.42: llevan bikini y subirían la edad; ya están en `tools/play/excluir.txt`: `v742_guest_dates.js`, `v743_atlas_mares.js`). Ojo: la 1.0.19 **no está en el repositorio** (`tools/play/src/pre_02_version.js` sigue en 1.0.18 / vc 25 y no hay AAB 1.0.19 en `play/`); se armó fuera. Su versionCode no está anotado: pídeselo a Sergio o míralo en Play Console antes de la siguiente.
+- **Falta en Play: solo la 7.48** → la próxima es **Play 1.0.20** (versionCode mayor que el de la 1.0.19).
+
+**Las dos ediciones son distintas (recordarlo SIEMPRE):**
+
+| | APK original («de amigos») | Edición Play Store |
+|---|---|---|
+| Paquete | `com.thebound.game` | `com.thebound.play` |
+| Versión | `GAME_VER` en `src/6zv_update.js` (7.xx) | `PLAY_VER`/`PLAY_BUILD` en `tools/play/src/pre_02_version.js` (1.0.xx) |
+| Cómo llega | actualizador de GitHub (`update/`, `tools/dev/release.py`) | AAB firmado subido a Play Console |
+| Clave | `thebound.jks` (alias `thebound`) | `thebound-play-upload.keystore` (alias `upload`) |
+| Franquicias (One Piece, Nami, idols, Japón, Neru…) | Sí | No (`excluir.txt`, `reemplazos.txt`, `post_30_sin_franquicias.js`, `franquicias.py` = 0 avisos) |
+| Contenido que sube la edad (citas ilustradas con bikini, 7.41/7.42) | Sí | No |
+| Apuestas (lotería, Coliseo, duelos, caracoles) | Sí | No (PEGI 7 / E10+) |
+| Tienda (`v731_tienda.js`) | gratis («Gratis» + precio de Play); paquetes de la 7.35 bloqueados | compras reales (Pase Dorado Invierno PEN 12.99, Pack Fundador PEN 7.99) |
+| Anuncios con recompensa (AdMob) | No | Sí |
+| NPCs con otro estilo dibujados con el motor (`post_20_npc_motor.js`) | No (Sergio no lo quiere) | Sí |
+| Reno del Pase 2 | «Rodolfo» | «Reno Farolito» |
+| Servidores en línea | compartidos | compartidos |
+
+Regla: todo lo nuevo se hace en el APK original; al armar Play entra solo lo legal y apto para su edad. Lo nuevo con franquicias, bikini/contenido sugerente o apuestas va a `tools/play/excluir.txt` (o se renombra). Nunca se toca el APK original ni su actualizador por culpa de Play.
+
 
 **Tres versiones (no confundir):** APK original o «de amigos» (`com.thebound.game`, actualizador de GitHub, con franquicias) · Port de Roblox (aparte) · Edición Play Store (`com.thebound.play`, 100 % legal). Lo original (sin franquicias) que se añade al APK original entra solo en Play Store al armarla; lo que tenga franquicias va a `tools/play/excluir.txt` o `reemplazos.txt`. Sergio es hombre; trato en español.
 
-**APK original:** última versión **7.30 · Pase de Batalla 2** (build 352), publicada por el actualizador. Novedades recientes: 7.30 Pase de Batalla 2 (Invierno, 60 niveles) + límite de 55 días en los dos pases + ropa navideña y Carmesí + efectos de arma + Armario › Armas + brazos de los bailes; 7.29 85 iconos nuevos (6 clases) + 43 prendas repetidas con diseño propio; 7.28 armario nuevo (rejilla con miniaturas, probarse lo que no tienes, conjuntos) + 21 iconos nuevos del asesino; 7.27 mover cualquier mueble de la casa + plato en la mano/regalar platos online + cocina sube más rápido; 7.26 cocina de casa a pantalla entera + nevera + libro + caja del súper; 7.25 páginas de habilidades + bloqueo con brazos + efectos del mago + armas legendarias, 7.24 animación (paso 2), 7.23 pasto B, 7.22 menos lag (ventanas y familias grandes), 7.17 vida en el mundo, 7.18 el mundo responde, 7.19 nube segura (2 dispositivos por código), 7.20 guía de la nube + arreglos (Copiar en Android, top repetido), 7.21 temas (Clásica por defecto + Dofus, Reino Celestial, Fuego Dracónico, Arcano Neón; con Dofus el inventario es la ficha Características + Inventario). La interfaz **Clásica** debe seguir existiendo y es la predeterminada (Sergio).
+**APK original** (historial anterior a la 7.31): 7.30 Pase de Batalla 2 (Invierno, 60 niveles) + límite de 55 días en los dos pases + ropa navideña y Carmesí + efectos de arma + Armario › Armas + brazos de los bailes; 7.29 85 iconos nuevos (6 clases) + 43 prendas repetidas con diseño propio; 7.28 armario nuevo (rejilla con miniaturas, probarse lo que no tienes, conjuntos) + 21 iconos nuevos del asesino; 7.27 mover cualquier mueble de la casa + plato en la mano/regalar platos online + cocina sube más rápido; 7.26 cocina de casa a pantalla entera + nevera + libro + caja del súper; 7.25 páginas de habilidades + bloqueo con brazos + efectos del mago + armas legendarias, 7.24 animación (paso 2), 7.23 pasto B, 7.22 menos lag (ventanas y familias grandes), 7.17 vida en el mundo, 7.18 el mundo responde, 7.19 nube segura (2 dispositivos por código), 7.20 guía de la nube + arreglos (Copiar en Android, top repetido), 7.21 temas (Clásica por defecto + Dofus, Reino Celestial, Fuego Dracónico, Arcano Neón; con Dofus el inventario es la ficha Características + Inventario). La interfaz **Clásica** debe seguir existiendo y es la predeterminada (Sergio).
 - **Clave del APK original: nueva** (la de la 4.3 se perdió). Alias `thebound`. Está en el Drive de Sergio (carpeta «The Bound – claves», ver abajo); bájala para armar un APK (`THEBOUND_KEYSTORE`, `THEBOUND_SIGNING_PASSWORD`, `python3 tools/apk/build_apk.py`). Nunca en el repo. El APK 7.18 ya se armó con ella; para instalarla encima de un APK viejo hay que desinstalar antes (guardar en la nube). Las Releases de GitHub están vacías (el botón «Descargar APK» del juego no tiene archivo): se puede subir uno ahí.
 - **Nube (Supabase, proyecto `pwlifmvuvisvdtukrdot`):** Sergio ya ejecutó `tools/nube/supabase.sql` (límite de 2 dispositivos activo). El script se puede repetir sin borrar partidas. Para pegarlo desde el móvil hay que activar «Sitio de escritorio» (si no, el editor añade paréntesis).
 
