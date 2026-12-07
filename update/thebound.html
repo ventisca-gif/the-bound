@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.50 · Torre de los Portales</div>
+  <div class="tfoot">v7.51 · Fama y granja</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -578,7 +578,7 @@ FrontEndError:1001,FrontEndConnectFailed:1002,FrontEndConnectClosed:1003,FrontEn
 (function(g){g.IsEmscriptenBuild=g.IsEmscriptenBuildInternal;g.Version="4.3.2.0"})(Photon||(Photon={}));
 </script>
 <script>
-const LANG_EN = (() => { try { if (/[?&]lang=en\b/.test(location.search)) return true; if (/[?&]lang=es\b/.test(location.search)) return false; return localStorage.getItem('thebound.lang') === 'en'; } catch (e) { return false; } })();
+const LANG_EN = (() => { try { if (/[?&]lang=en\b/.test(location.search)) return true; if (/[?&]lang=es\b/.test(location.search)) return false; const v = localStorage.getItem('thebound.lang'); if (v === 'en' || v === 'es') return v === 'en'; if (navigator.webdriver) return false; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i) || ''; if (/^(thebound|tb)/i.test(k)) { localStorage.setItem('thebound.lang', 'es'); return false; } } const nl = ((navigator.languages && navigator.languages[0]) || navigator.language || 'es').toLowerCase(), en = !/^es\b|^es-/.test(nl) && nl !== 'es'; localStorage.setItem('thebound.lang', en ? 'en' : 'es'); return en; } catch (e) { return false; } })();
 const I18N_TPL = {"Cargando...":"Loading...","oro":"gold","Jugadores en línea":"Players online","Mapa":"Map","Menú":"Menu","Personaje":"Character","Poción rápida":"Quick potion","Inventario":"Inventory","Misiones":"Quests","Atacar":"Attack","Esquivar":"Dodge","Mantén el botón":"Hold the button","Escribe un mensaje":"Type a message","Enviar":"Send","Cerrar":"Close","EL VÍNCULO":"THE BOND","Nueva partida":"New game","Crea tu héroe":"Create your hero","Girar a la izquierda":"Turn left","Caminar":"Walk","Girar a la derecha":"Turn right","Nombre":"Name","Comenzar aventura":"Start adventure","Volver":"Back"};
 'use strict';
 // ================= CORE =================
@@ -12651,7 +12651,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.50', GAME_BUILD = 372;
+const GAME_VER = '7.51', GAME_BUILD = 373;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12659,6 +12659,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.51", "b": 373, "d": "2026-12-07", "es": ["Torre de los Portales: el vestíbulo vuelve a ser blanco con sus cuadros y los 13 portales vuelven a estar en él. Las mazmorras tienen 3 caminos + la sala del jefe, son más largas y cada camino esconde un cofre.", "La torre ya no sube de nivel tan rápido: los monstruos de las mazmorras dan un 45 % menos de experiencia y el cofre final, un 65 % menos.", "Más oro en los encargos: tablón del gremio (Kael), encargos de facción y misiones semanales del gremio (×3).", "Bodas: la ceremonia se monta en un sitio despejado del pueblo, aparta a los vecinos y adornos que estaban en medio y no deja pasar a los monstruos.", "Los rankings, gremios y jugadores online ocultan nombres groseros (español e inglés) o polémicos, y no se pueden usar al crear personaje.", "Mundo espiritual: al encender las tres llamas, la flecha amarilla te lleva al portal de salida.", "\ud83e\ude79 Si tienes heridas, contusiones o enfermedades sale un botón junto a la Bitácora con dónde curarte y la flecha hasta Iris.", "Casa: cartel en el jardín para ampliar el terreno (huerto trasero, corral con animales y granja completa). Quien te visita lo ve.", "Escaleras de la casa arregladas: ya no salen dos juntas; los pisos extra se suben desde la planta alta.", "Pantalla de muerte nueva: «Despierta, héroe\u2026» en blanco. Fama: los vecinos recuerdan tus hazañas y te lo dicen al pasar.", "Idioma: la primera vez el juego sale en el idioma del teléfono (español o inglés).", "Aura del Conquistador con su icono pintado."], "en": ["Portal Tower: the lobby is white with its tiles again and all 13 portals are back in it. Dungeons now have 3 paths + the boss room, are longer and every path hides a chest.", "The tower no longer levels you up so fast: dungeon monsters give 45% less experience and the final chest 65% less.", "More gold from orders: guild board (Kael), faction orders and weekly guild missions (×3).", "Weddings: the ceremony is set up in a clear spot of the town, moves aside villagers and decorations in the way and keeps monsters out.", "Rankings, guilds and online players hide rude (Spanish and English) or controversial names, and they can't be used when creating a character.", "Spirit world: after lighting the three flames, the yellow arrow leads you to the exit portal.", "\ud83e\ude79 If you have injuries, bruises or illnesses a button next to the Logbook shows where to heal and points the arrow to Iris.", "House: a sign in the garden expands your land (back garden, animal pen and full farm). Visitors see it too.", "House stairs fixed: no more two staircases together; extra floors are reached from the upper floor.", "New death screen: «Wake up, hero\u2026» in white. Fame: villagers remember your deeds and mention them as you pass.", "Language: the first time, the game uses the phone's language (Spanish or English).", "Conqueror's Aura with its painted icon."]},
 {"v": "7.50", "b": 372, "d": "2026-12-07", "es": ["Torre de los Portales renovada: suelo de piedra con alfombra y runas, tablón con el mapa de la torre y un botón \ud83c\udfdb en \u25a6 Atajos para ir a cualquier nivel.", "Mazmorras de 3 tramos: cada portal empieza con dos caminos cortos de escenarios distintos (cristal, magma, cripta, hongos, hielo, ruinas o raíces) antes de la sala del jefe. El portal del fondo de cada camino se abre al derrotar a sus enemigos.", "Tres salas nuevas en la torre con todos los modos online y un NPC para cada uno: Torneos y Guerra, Gremios y Encuentros, Oficios y Festejos.", "Iconos pintados redondos para los botones de técnica del arma (uno por tipo de arma: Tajo Cruzado, Estocada Larga, Siega\u2026), posturas y parry.", "Arreglado: el tajo de las armas salía encima del personaje con una segunda arma dibujada; ahora sale delante, en la dirección del golpe.", "Arreglado: la guía «¿Cómo funciona la nube?» del título tenía las líneas montadas unas sobre otras."], "en": ["Portal Tower revamped: stone floor with carpet and runes, a board with the tower map and a \ud83c\udfdb button in \u25a6 Shortcuts to go there at any level.", "3-stretch dungeons: every portal starts with two short paths of different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) before the boss room. The portal at the end of each path opens when you defeat its enemies.", "Three new tower halls with every online mode and an NPC for each one: Tournaments and War, Guilds and Gatherings, Trades and Feasts.", "Round painted icons for the weapon technique buttons (one per weapon type: Cross Slash, Long Thrust, Reap\u2026), stances and parry.", "Fixed: the weapon slash appeared on top of the character with a second weapon drawn; now it appears in front, in the direction of the hit.", "Fixed: the \u201cHow does the cloud work?\u201d guide on the title screen had its lines overlapping."]},
 {"v": "7.49", "b": 371, "d": "2026-12-07", "es": ["Iconos nuevos para las 146 habilidades de las 7 clases y sus evoluciones: cada una tiene su propio dibujo con marco dorado, también en los botones del combate.", "Cada bolsa de oro de la tienda (anuncio o «Reclamar») da mucho más: el 60 % del regalo diario.", "Arreglado el botón de esquivar, que se quedaba sin icono al pasar de un tema de color a Ocaso de Albor."], "en": ["New icons for all 146 skills of the 7 classes and their evolutions: each one has its own art with a golden frame, also on the combat buttons.", "Each bag of gold in the shop (ad or «Claim») gives much more: 60% of the daily gift.", "Fixed the dodge button losing its icon when switching from a colour theme to Albor Dusk."]},
 {"v":"7.48","b":370,"d":"2026-12-06","es":["Temple del Vínculo ayuda a las transformaciones de menor ataque a resistir contra monstruos y jefes al 60 % de vida o menos. Consulta la reducción de tu forma en Transformaciones."],"en":["Resolve of the Bond helps lower-attack transformations withstand monsters and bosses at 60% HP or below. Check your form\u2019s damage reduction under Transformations."]},
@@ -76861,8 +76862,8 @@ hookAround('drawFx', (next, f, cx, cy) => {
 //     raíces, elegidos por portal para que no se repitan). Al final de cada camino hay un portal de paso que se abre al
 //     derrotar a sus enemigos (los grupos de los caminos no reaparecen). El tercer tramo es la sala del jefe de siempre
 //     (sus planos de la 5.99). Salir por el sur en cualquier tramo te devuelve fuera, como antes. El botín no cambia.
-//  2) Vestíbulo de la Torre: suelo de piedra con alfombra y runas (antes cuadros blancos); se quitan los portalitos que no
-//     cabían (13 portales en 48 casillas: los de la derecha quedaban fuera del mapa). Los 13 siguen en la Antesala.
+//  2) Vestíbulo de la Torre: en la 7.50 se quitaron los portalitos y se puso suelo de piedra; en la 7.51 Sergio pidió
+//     volver al suelo blanco con cuadros y a los portales en la sala: van en dos filas (TW6_SPOTS) para que quepan los 13.
 //  3) Tres salas nuevas con puerta en el vestíbulo y un NPC por cada modo de \ud83c\udf10 Modos online. Hablar con él abre su modo
 //     (el mismo botón del menú \ud83c\udf10, así cualquier cambio del modo vale aquí también).
 //  4) Botón \ud83c\udfdb Torre de los Portales en \u25a6 Atajos (Combate y Online). La torre se visita a cualquier nivel; cada portal sigue
@@ -76879,23 +76880,25 @@ const DG5_SCN = {
   hielo: [L2('Paso Helado', 'Frozen Pass'), 'SNOW', 'picos', 'crystal', null, 0.42],
   ruinas: [L2('Ruinas de Arena', 'Sand Ruins'), 'SAND', 'desierto', 'mine', null, 0.4],
   raices: [L2('Raíces Antiguas', 'Ancient Roots'), 'DIRT', 'bosque', 'mush', 'WATER', 0.58] };
-const DG5_K = Object.keys(DG5_SCN), DG5_N = 2;   // caminos antes de la sala del jefe
+const DG5_K = Object.keys(DG5_SCN), DG5_N = 3;   // 7.51: un tramo más   // caminos antes de la sala del jefe
 // escenarios de un portal: dos distintos entre sí y del suelo del jefe, fijos para cada portal
 function dg5Scn(D) { const R = new RNG(SEED * 3 + DG.indexOf(D) * 977 + 41), bossF = D[6], ks = DG5_K.filter(k => DG5_SCN[k][1] !== bossF), out = [];
   while (out.length < DG5_N && ks.length) out.push(ks.splice(R.int(0, ks.length - 1), 1)[0]); return out; }
 function dg5Def(D, team, i) { const id = 'mz_' + D[0] + (team ? '_eq' : '') + '_t' + (i + 1); if (!CAVES[id]) { const S = DG5_SCN[dg5Scn(D)[i]], L = typeof DG_LAYOUT !== 'undefined' && DG_LAYOUT[D[0]];
     CAVES[id] = { n: D[3] + ' · ' + S[0], reg: S[2], lv: [Math.max(1, D[2] - 4), D[2] + 4], floor: T[S[1]] || T.DIRT, dark: S[5], mobs: D[4], boss: D[5], ores: [], deco: S[3], pool: S[4] ? T[S[4]] : undefined,
       seed: 7100 + D[2] * 7 + i * 131 + (team ? 3 : 0), d: L2('Un camino dentro del portal. Derrota a sus enemigos y cruza el portal del fondo.', 'A path inside the portal. Defeat its enemies and cross the portal at the end.'),
-      dg: D[0], team: !!team, layout: 'camino', w: 34, h: 58, stage: i + 1, more: L ? L[3] : 0 };
+      dg: D[0], team: !!team, layout: 'camino', w: 40, h: 70, stage: i + 1, more: L ? L[3] : 0 };
     if (typeof SYNC_MAPS !== 'undefined') SYNC_MAPS.add(id); } return id; }
 // plano 'camino': un sendero que serpentea hacia el norte con tres ensanches (el último, con el portal de paso)
 hookAround('caveLayout', (next, M, D, R, carve, start) => {
   if (!D || D.layout !== 'camino') return next(M, D, R, carve, start);
   const w = M.w, h = M.h, ex = start[0], path = (a, b, r) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(L * 2); for (let k = 0; k <= n; k++) { const t = k / n; carve(a[0] + (b[0] - a[0]) * t + Math.sin(t * 6.3 + R.f()) * 0.6, a[1] + (b[1] - a[1]) * t, r); } };
-  const side = R.f() < 0.5 ? -1 : 1, c1 = [ex + side * R.int(6, 9), h - 20], c2 = [ex - side * R.int(6, 9), h - 36], c3 = [ex + R.int(-3, 3), 9];
-  const k1 = [ex + side * 3, h - 13], k2 = [Math.round((c1[0] + c2[0]) / 2), h - 28], k3 = [Math.round((c2[0] + c3[0]) / 2), h - 46];
+  const side = R.f() < 0.5 ? -1 : 1, c1 = [ex + side * R.int(6, 10), h - 20], c2 = [ex - side * R.int(6, 10), h - 40], c3 = [ex + R.int(-3, 3), 9];
+  const k1 = [ex + side * 3, h - 13], k2 = [Math.round((c1[0] + c2[0]) / 2), h - 30], k3 = [Math.round((c2[0] + c3[0]) / 2 + side * 4), Math.round((h - 40 + 9) / 2)];
   path(start, k1, 1.7); path(k1, c1, 1.7); path(c1, k2, 1.6); path(k2, c2, 1.6); path(c2, k3, 1.6); path(k3, c3, 1.7);
   carve(c1[0], c1[1], 5); carve(c2[0], c2[1], 5.5); carve(c3[0], c3[1], 5.5); carve(start[0], start[1], 3.5);
+  // 7.51: recoveco con un cofre escondido al lado del segundo ensanche
+  const alc = [clamp(c2[0] + (c2[0] < ex ? -10 : 10), 5, w - 6), c2[1] - 3]; path(c2, alc, 1.3); carve(alc[0], alc[1], 2.6); M._alc = alc;
   return [start, c1, c2, c3]; });
 // en un camino no hay jefe: el último ensanche tiene su grupo y el portal de paso; los grupos no reaparecen
 hookAfter('makeCave', (M, id) => { const D = CAVES[id]; if (!M || !D || !D.stage || M._dg5) return; M._dg5 = 1;
@@ -76930,15 +76933,19 @@ WORLD_DRAW.push((cx, cy) => { const M = G.map, C = M && CAVES[M.id]; if (!C || !
 // =====================================================================================
 // 2) VESTÍBULO Y SUELOS
 // =====================================================================================
-hookAfter('makeTower', M => { if (!M || M._v750) return; M._v750 = 1;
-  for (const o of M.objs) if (o.xact === 'tp_portal') { o.hidden = true; for (const [dx, dy] of o.fp || [[0, 0]]) { const x = o.tx + dx, y = o.ty + dy; if (x >= 0 && y >= 0 && x < M.w && y < M.h) M.solidO[M.I(x, y)] = 0; } }
+// 7.51 (Sergio): «que sigan apareciendo los portales en la primera sala y siga siendo blanca con esos cuadros en el suelo».
+// Los 13 portales vuelven al vestíbulo: 10 arriba (dejando libres las puertas de las salas) y el resto abajo.
+const TW6_SPOTS = [[3, 4], [7, 4], [13, 4], [17, 4], [21, 4], [27, 4], [31, 4], [35, 4], [41, 4], [45, 4], [8, 28], [15, 28], [33, 28], [16, 22], [32, 22]];
+hookAfter('makeTower', M => { if (!M || M._v750) return; M._v750 = 1; const old = M.objs.filter(o => o.xact === 'tp_portal');
+  for (const o of old) { o.hidden = true; for (const [dx, dy] of o.fp || [[0, 0]]) { const x = o.tx + dx, y = o.ty + dy; if (x >= 0 && y >= 0 && x < M.w && y < M.h) { M.solidO[M.I(x, y)] = 0; if (M.objAt[M.I(x, y)] === o.id) M.objAt[M.I(x, y)] = -1; } } }
   const F = (f, x, y, fp, o) => putNear(M, f, x, y, fp || [[0, 0]], o || {});
   for (const x of [4, 20, 28, 44]) F('tp_estandarte', x, 2); for (const [x, y] of [[8, 8], [40, 8], [8, 26], [40, 22]]) F('tp_brasero', x, y);
-  F('board', 27, 27, null, { xact: 'tw_mapa' }); });
+  F('board', 27, 27, null, { xact: 'tw_mapa' });
+  old.forEach((o, i) => { const s = TW6_SPOTS[i]; if (s) putNear(M, 'tp_portal', s[0], s[1], [[0, 0], [-1, 0], [1, 0]], { xact: 'tp_portal', dgi: o.dgi }); }); });
 // [colores de baldosa, junta, alfombra, ribete]
 const TW5_FLOOR = { torre_portales: [['#34304a', '#2e2a42'], '#1e1a2c', '#7a1a2e', '#e0b040'], tp_onl_a: [['#3e2428', '#372024'], '#1e1012', '#8a2020', '#ffb040'],
   tp_onl_b: [['#20404a', '#1c3842'], '#0e2026', '#1a4a8a', '#ffe08a'], tp_onl_c: [['#6e4c30', '#66462c'], '#3a2414', '#2a6a3a', '#ffd070'] };
-hookAfter('bldDrawFloors', (_r, M, cx, cy) => { const S = M && TW5_FLOOR[M.id]; if (!S) return; const ex = M.w >> 1, wood = M.id === 'tp_onl_c';
+hookAfter('bldDrawFloors', (_r, M, cx, cy) => { const S = M && M.id !== 'torre_portales' && TW5_FLOOR[M.id]; if (!S) return; const ex = M.w >> 1, wood = M.id === 'tp_onl_c';
   const x0 = Math.max(1, Math.floor(cx / 16)), y0 = Math.max(1, Math.floor(cy / 16)), x1 = Math.min(M.w - 2, Math.ceil((cx + VW) / 16)), y1 = Math.min(M.h - 1, Math.ceil((cy + VH) / 16));
   for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const i = M.I(x, y); if (SOLID_T[M.ter[i]]) continue; const sx = x * 16 - cx, sy = y * 16 - cy, v = (x * 7 + y * 13) % 5;
     ctx.fillStyle = S[0][(x + y) & 1]; ctx.fillRect(sx, sy, 16, 16); ctx.fillStyle = S[1];
@@ -77025,6 +77032,243 @@ if (typeof GSIS !== 'undefined') GSIS.unshift(['v750torre', '\ud83c\udfdb ' + L2
   L2('\u25a6 Atajos \u203a \ud83c\udfdb te lleva a la Torre de los Portales a cualquier nivel (cada portal sigue pidiendo su nivel).', '\u25a6 Shortcuts \u203a \ud83c\udfdb takes you to the Portal Tower at any level (each portal still needs its level).'),
   L2('Mazmorras de 3 tramos: dos caminos con escenarios distintos (cristal, magma, cripta, hongos, hielo, ruinas o raíces) y la sala del jefe. El portal del fondo de cada camino se abre al derrotar a sus enemigos.', '3-stretch dungeons: two paths with different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) and the boss room. The portal at the end of each path opens when you defeat its enemies.'),
   L2('Tres salas nuevas con los modos online, un NPC por modo: Torneos y Guerra, Gremios y Encuentros, Oficios y Festejos. El tablón del vestíbulo tiene el mapa de la torre.', 'Three new halls with the online modes, one NPC per mode: Tournaments and War, Guilds and Gatherings, Trades and Feasts. The lobby board has the tower map.')], () => null]);
+
+// 7.51 · Icono pintado del Aura del Conquistador (solo APK original: la Voluntad no va en Play, ver tools/play/excluir.txt).
+// Mismo estilo que los iconos de habilidad de la 7.49 (docs/muestras/iconos/aura.py). SK.cqa.icon pasa a ['skq','cqa'].
+const SKQ_SRC = { cqa: 'data:image/webp;base64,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' };
+for (const k in SKQ_SRC) { const s = typeof SK !== 'undefined' && SK[k]; if (!s || (s.icon && s.icon[0] === 'skq')) continue; s.icon0 = s.icon; s.icon = ['skq', k]; }
+hookAround('genIcon', (next, spec) => spec && spec[0] === 'skq' && SK[spec[1]] && SK[spec[1]].icon0 ? next(SK[spec[1]].icon0) : next(spec));
+hookAround('iconHTML', (next, spec, size = 32, extra = '') => {
+  if (!spec || spec[0] !== 'skq' || !SKQ_SRC[spec[1]]) return next(spec, size, extra);
+  return `<i class="ico skp ${extra}" style="width:${size}px;height:${size}px;background-image:url(${SKQ_SRC[spec[1]]})!important;background-size:100% 100%;background-position:0 0"></i>`;
+});
+
+// ================= 7.51: PEDIDOS DE SERGIO TRAS LA 7.50 (las dos ediciones) =================
+// 1) Torre de los Portales: el vestíbulo vuelve a ser blanco con sus cuadros y los 13 portales vuelven a estar en él
+//    (en dos filas que caben en la sala; ver 6zzzz\u2026_v750_torre.js). Las mazmorras tienen un tramo más (3 caminos + jefe),
+//    son más largas y cada camino tiene un recoveco con un cofre.
+// 2) Experiencia de la torre: los monstruos de las mazmorras dan menos (van en grupos muy juntos) y el cofre final da
+//    menos nivel. Medido: una mazmorra completa daba ~1,1 niveles a su nivel; ahora ~0,45.
+// 3) Oro de los encargos: el tablón del gremio (Kael), los encargos de las facciones y las misiones semanales del gremio
+//    pagaban menos que matar esos monstruos por tu cuenta (13 monstruos = 884 de oro y el encargo daba 618 a nivel 60).
+// 4) Bodas: la ceremonia busca un sitio despejado junto a la plaza (sin casas, puestos ni árboles encima) y aparta a
+//    los vecinos que estaban en medio.
+// 5) Nombres: los rankings, gremios y jugadores online ocultan nombres groseros (español e inglés) o polémicos, y al
+//    crear un personaje no se permiten.
+// 6) Mundo espiritual: tras encender las tres llamas, la flecha amarilla te lleva al portal del centro para salir.
+// 7) Guía de curación: si tienes heridas, contusiones o enfermedades sale el botón \ud83e\ude79 con dónde curarte y la flecha.
+// 8) Casa: terreno ampliable con oro (huerto trasero, corral y granja), que también ven los que te visitan.
+// 9) Pantalla de muerte nueva (blanca, «Despierta, héroe\u2026») y fama: los vecinos recuerdan tus hazañas.
+
+// =====================================================================================
+// 2) EXPERIENCIA DE LAS MAZMORRAS DE LA TORRE
+// =====================================================================================
+const DG6_XPM = 0.55, DG6_BOSSXP = 0.8, DG6_CHESTXP = 0.35;
+hookBefore('killMob', m => { if (!m || m._dg6 || !m.map) return; const C = CAVES[m.map]; if (!C || !C.dg) return; m._dg6 = 1; m.xp = Math.max(1, Math.round((m.xp || 0) * (m.boss ? DG6_BOSSXP : DG6_XPM))); });
+let DG6_CHEST = 0;
+{ const f = XACT.dg_reward && XACT.dg_reward[2]; if (f) XACT.dg_reward[2] = o => { DG6_CHEST = 1; try { return f(o); } finally { DG6_CHEST = 0; } }; }
+hookAround('gainXp', (next, n, ...a) => next(DG6_CHEST ? Math.round(n * DG6_CHESTXP) : n, ...a));
+
+// cofre del recoveco de cada camino (uno por recorrido)
+XACT.dg5_cofre = [L2('Cofre escondido', 'Hidden chest'), 'bag', o => { if (o.opened) return; o.opened = 1; o.hidden = true; const P = G.P, C = CAVES[G.map.id] || {}, lv = (C.lv && C.lv[1]) || P.lv;
+  const g = Math.round(900 * (1 + lv / 20)); P.gold += g; giveItem('esencia_portal', 1 + Math.floor(lv / 120)); if (ITEMS.pocion1) giveItem(lv > 80 && ITEMS.pocion3 ? 'pocion3' : 'pocion1', 2);
+  floatText(o.px, o.py - 30, '+' + fmt(g) + L2(' oro', ' gold'), '#ffd040', true); sfx('coin'); markDirty(); }];
+hookAfter('makeCave', (M, id) => { const D = CAVES[id]; if (!M || !D || !D.stage || !M._alc || M._alcDone) return; M._alcDone = 1; putNear(M, 'tr_cofre', M._alc[0], M._alc[1], [[0, 0]], { xact: 'dg5_cofre' }); });
+
+// =====================================================================================
+// 3) ORO DE LOS ENCARGOS
+// =====================================================================================
+hookAfter('boardQuests', (out, lv) => { if (!Array.isArray(out)) return; for (const q of out) { const o = q.obj && q.obj[0], n = (o && o.n) || 8; if (!q.rew) continue;
+  const g = o && o.t === 'kill' ? (400 + lv * 95) * n / 10 : o && o.t === 'job' ? (350 + lv * 80) * n / 8 : (500 + lv * 110) * n / 6;
+  q.rew.gold = Math.max(q.rew.gold || 0, Math.round(g)); } });
+hookAfter('facDone', () => { const P = G.P; if (!P) return; const extra = 1100 + P.lv * 220; P.gold += extra; floatText(P.x, P.y - 54, '+' + fmt(extra) + L2(' oro (gremio)', ' gold (guild)'), '#ffd040', true); });
+if (typeof CG_MISS !== 'undefined') for (const m of CG_MISS) m[3] *= 3;
+
+// =====================================================================================
+// 4) BODAS EN UN SITIO DESPEJADO
+// =====================================================================================
+const WED6_SPOT = {}, WED6_R = [-8, -5, 8, 7];
+// coste de un sitio: casas, muros y agua lo descartan; objetos sólidos pesan mucho y los pequeños poco. Se elige el más barato cerca.
+function wed6Cost(W, x, y) { let c = 0; for (let dy = WED6_R[1]; dy <= WED6_R[3]; dy++) for (let dx = WED6_R[0]; dx <= WED6_R[2]; dx++) { const xx = x + dx, yy = y + dy; if (xx < 1 || yy < 1 || xx >= W.w - 1 || yy >= W.h - 1) return 1e9;
+  const i = yy * W.w + xx, t = W.ter[i]; if (SOLID_T[t] || t === T.WATER || t === T.DEEP) { c += 40; continue; } if (W.solidO && W.solidO[i]) c += Math.abs(dx) <= 2 ? 60 : 25; else if (W.objAt && W.objAt[i] >= 0) c += Math.abs(dx) <= 2 ? 6 : 2; if (W.flags && !(W.flags[i] & 2)) c += 3; } return c; }
+function wed6Spot(tk, px, py) { if (WED6_SPOT[tk]) return WED6_SPOT[tk]; const W = G.world; let best = [px, py], bc = W && W.ter ? wed6Cost(W, px, py) : 0;
+  if (W && W.ter) for (let dy = -22; dy <= 22; dy++) for (let dx = -22; dx <= 22; dx++) { const c = wed6Cost(W, px + dx, py + dy) + Math.hypot(dx, dy) * 1.5; if (c < bc) { bc = c; best = [px + dx, py + dy]; } }
+  return (WED6_SPOT[tk] = best); }
+let WED6_ON = 0;
+// durante la boda los monstruos no entran en la ceremonia
+hookAfter('wedTick', () => { const W = typeof WED !== 'undefined' && WED; if (!W || !W.D) return; const cx = W.D.px * 16 + 8, cy = W.D.py * 16 + 8, R = 15 * 16;
+  for (const m of G.ents) { if (m.type !== 'mob' || m.map !== 'world' || m.dead) continue; const dx = m.x - cx, dy = m.y - cy, d = Math.hypot(dx, dy); if (d >= R) continue; const k = R / Math.max(1, d); m.x = cx + dx * k; m.y = cy + dy * k; m.target = null; } });
+hookAround('townPlaza', (next, tk) => { const r = next(tk); return WED6_ON && r ? wed6Spot(tk, r[0], r[1]) : r; });
+hookAround('wedDecor', (next, tk, list) => { WED6_ON = 1; let D; try { D = next(tk, list); } finally { WED6_ON = 0; }
+  try { if (D && G.world) { const x0 = (D.px + WED6_R[0] - 1) * 16, x1 = (D.px + WED6_R[2] + 1) * 16, y0 = (D.py + WED6_R[1] - 1) * 16, y1 = (D.py + WED6_R[3] + 1) * 16;
+    for (const e of G.ents) { if (e.type !== 'npc' || e.map !== 'world' || e.wedTmp || e.wedDeco || e.scene || e.hidden) continue; if (e.x < x0 || e.x > x1 || e.y < y0 || e.y > y1) continue;
+      e.x = e.x < (x0 + x1) / 2 ? x0 - 24 : x1 + 24; if (e.home) e.home = { x: e.x, y: e.y }; }
+    // adornos pequeños del suelo (flores, hierba, carteles bajos) se apartan mientras dura la boda
+    const W = G.world, hid = []; for (const o of W.objs || []) { if (o.hidden || o.solid !== false && W.solidO[o.ty * W.w + o.tx]) continue; if (o.tx < D.px + WED6_R[0] || o.tx > D.px + WED6_R[2] || o.ty < D.py + WED6_R[1] || o.ty > D.py + WED6_R[3]) continue; o.hidden = true; hid.push(o); }
+    if (hid.length) setTimeout(() => { for (const o of hid) o.hidden = false; }, 120000); } } catch (e) { }
+  return D; });
+
+// =====================================================================================
+// 5) NOMBRES GROSEROS O POLÉMICOS
+// =====================================================================================
+// Se compara el nombre sin tildes, en minúsculas, cambiando 0\u2192o, 1\u2192i, 3\u2192e, 4\u2192a, 5\u2192s, 7\u2192t, @\u2192a, $\u2192s y sin letras repetidas.
+// BAD_SUB: si aparece dentro del nombre. BAD_WORD: solo si es una palabra entera (para no tapar «Casandra» por «ass»).
+function nameNorm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[0@4]/g, c => c === '0' ? 'o' : 'a').replace(/1|!|\|/g, 'i').replace(/3/g, 'e').replace(/[5$]/g, 's').replace(/7/g, 't').replace(/(.)\1+/g, '$1'); }
+const BAD_SUB = ['puta', 'puto', 'putit', 'mierda', 'pendej', 'cabron', 'cojon', 'verga', 'polla', 'chinga', 'mamaguev', 'malparid', 'gonorrea', 'hijueput', 'hdp', 'culiao', 'culero',
+  'maricon', 'marica', 'zorra', 'perra', 'follar', 'folla', 'pajer', 'mamada', 'mamon', 'huevon', 'weon', 'conchetu', 'ctm', 'csm', 'ptm', 'violad', 'pedofil', 'nazi', 'hitler',
+  'fuck', 'fck', 'shit', 'bitch', 'cunt', 'dick', 'pussy', 'whore', 'slut', 'nigga', 'faggot', 'retard', 'rapist', 'porn', 'penis', 'vagin', 'boob', 'jerkoff', 'motherf', 'bastard', 'asshole',
+  'diddy', 'puffdaddy', 'epstein', 'binladen', 'osama', 'alqaeda', 'stalin', 'mussolini', 'pinochet', 'kimjong', 'jongun', 'putin', 'pabloescobar', 'chapoguzman', 'elchapo', 'holocaust',
+  'blackpink', 'jungkook', 'taehyung', 'jhope', 'straykids', 'squidgame', 'samsung', 'hybe',
+  'trump', 'biden', 'obama', 'bukele', 'milei', 'xijinping', 'netanyahu', 'hamas', 'jesucristo', 'allah', 'mahoma'];
+const BAD_WORD = ['asshole', 'culo', 'pito', 'teta', 'tetas', 'sexo', 'sex', 'cono', 'joto', 'trolo', 'idiota', 'imbecil', 'estupido', 'kys', 'cum', 'fag', 'hoe', 'wtf', 'stfu', 'hdp', 'ctm', 'csm', 'ptm', 'rape', 'cock', 'tits', 'nig', 'isis', 'kkk', 'bts', 'jimin', 'maduro', 'kim jong un'].map(w => nameNorm(w).replace(/[^a-zñ ]/g, ''));
+const BAD_SUBN = BAD_SUB.map(b => nameNorm(b).replace(/[^a-zñ]/g, ''));
+function nameBad(s) { if (!s) return false; const n = nameNorm(s), flat = n.replace(/[^a-zñ]/g, ''), words = n.split(/[^a-zñ]+/).filter(Boolean);
+  if (BAD_SUBN.some(bb => bb.length >= 4 ? flat.includes(bb) : words.includes(bb) || flat === bb)) return true;
+  return words.some(w => BAD_WORD.includes(w)) || BAD_WORD.includes(flat) || BAD_WORD.some(w => w.includes(' ') && n.includes(w)); }
+function nameSafe(s) { if (!nameBad(s)) return s; let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return L2('Cazador ', 'Hunter ') + (h % 9000 + 1000); }
+// todo lo que llega del servidor de rankings/gremios pasa por aquí: los campos de nombre se cambian si son groseros
+function nameScrub(v, d) { if (d > 6 || !v || typeof v !== 'object') return v; for (const k in v) { const x = v[k]; if (typeof x === 'string' && (k === 'n' || k === 'name' || k === 'nm' || k === 'pn' || k === 'f' || k === 'from' || k === 'by')) v[k] = nameSafe(x); else if (x && typeof x === 'object') nameScrub(x, d + 1); } return v; }
+if (typeof fetch === 'function' && !window._v751fetch) { window._v751fetch = 1; const _f = window.fetch.bind(window);
+  window.fetch = function (url, opt) { const p = _f(url, opt); const u = typeof url === 'string' ? url : (url && url.url) || ''; if (!/firebaseio\.com/.test(u) || (opt && opt.method && opt.method !== 'GET')) return p;
+    return p.then(r => { if (!r || !r.ok) return r; return r.clone().text().then(t => { try { const j = JSON.parse(t); nameScrub(j, 0); return new Response(JSON.stringify(j), { status: r.status, statusText: r.statusText, headers: r.headers }); } catch (e) { return r; } }, () => r); }); }; }
+hookAfter('socialRecv', (_r, r) => { if (r && typeof r.name === 'string') { const s = nameSafe(r.name); if (s !== r.name) r.name = s; } });
+// al crear el personaje
+document.addEventListener('click', ev => { const b = ev.target && ev.target.closest && ev.target.closest('#ccGo'); if (!b) return; const inp = document.querySelector('#ccName'), nm = (inp && inp.value) || (typeof CC !== 'undefined' && CC.name) || '';
+  if (nameBad(nm)) { ev.stopImmediatePropagation(); ev.preventDefault(); if (inp) { inp.classList.add('bad'); inp.focus(); } const m = document.querySelector('#ccMsg'); const t = L2('Ese nombre no está permitido. Elige otro.', 'That name is not allowed. Choose another one.'); if (m) m.textContent = t; else toast(t, 'warn'); } }, true);
+// el nombre propio que ya existe: se muestra a los demás cambiado (lo hacen sus juegos); a ti te avisa una vez
+V33_TICKS.push(() => { const P = G.P; if (!P || P._nbadW || !P.name) return; P._nbadW = 1; if (nameBad(P.name)) toast(L2('Tu nombre sale como «', 'Your name shows as "') + nameSafe(P.name) + L2('» para los demás jugadores: no está permitido en los rankings.', '" to other players: it is not allowed in the rankings.'), 'warn', 8); });
+
+// =====================================================================================
+// 6) MUNDO ESPIRITUAL: FLECHA HACIA LA SALIDA
+// =====================================================================================
+hookBefore('drawGuide', () => { const M = G.map; if (M && M.spirit && M.braz && M.braz.length && M.braz.every(b => b.lit)) return HOOK_SKIP; });
+WORLD_DRAW.push((cx, cy) => { const P = G.P, M = G.map; if (!P || !M || !M.spirit || !M.braz || !M.braz.length || P.dead || !M.braz.every(b => b.lit)) return;
+  const ox = 23 * 16, oy = 17 * 16, t = G.t; ctx.save();
+  for (let k = 0; k < 14; k++) { const a = t * 2.2 + k * 0.45, r = 6 + (k % 7) * 2; ctx.fillStyle = ['#fff4c0', '#ffe060', '#ffffff', '#c8e0ff'][k % 4]; ctx.fillRect(Math.round(ox - cx + Math.cos(a) * r), Math.round(oy - cy - 14 + Math.sin(a) * r * 1.5), 2, 2); }
+  ctx.globalAlpha = 0.25 + Math.sin(t * 3) * 0.1; ctx.fillStyle = '#fff8d0'; ctx.fillRect(Math.round(ox - cx - 5), Math.round(oy - cy - 60), 10, 56); ctx.restore();
+  if (dist2(ox, oy, P.x, P.y) > 44 * 44) drawWpArrow(cx, cy, [(ox - 8) / 16, (oy - 8) / 16]);
+  else { const s = textSprite(L2('Volver a la vida', 'Return to life'), '#fff4c0'); ctx.drawImage(s, Math.round(ox - cx - s.width / 2), Math.round(oy - cy - 72)); } });
+
+// =====================================================================================
+// 7) GUÍA DE CURACIÓN (heridas, contusiones, enfermedades)
+// =====================================================================================
+function heal6List() { const P = G.P; if (!P) return []; const out = []; try { if (typeof injRecords === 'function') for (const a of injRecords(P)) out.push(a.n); } catch (e) { }
+  try { for (const k in P.ills || {}) if (typeof ILL !== 'undefined' && ILL[k]) out.push(ILL[k].n || k); } catch (e) { } return out; }
+function heal6Iris() { const e = G.ents.find(e => e.id === 'medica_iris' && e.map === 'world'); return e ? [Math.round((e.x - 8) / 16), Math.round((e.y - 8) / 16)] : null; }
+function heal6Open() { const P = G.P, L_ = heal6List(), at = heal6Iris();
+  openModal(`<div class="frame"><h3>\ud83e\ude79 ${L2('Dónde curarte', 'Where to heal')}</h3>
+    ${L_.length ? `<p>${L2('Tienes: ', 'You have: ')}<b>${L_.map(esc).join(', ')}</b></p>` : `<p>${L2('Ahora mismo estás sano.', 'You are healthy right now.')}</p>`}
+    <div class="gsrc"><span><b>\ud83d\udc69\u200d\u2695\ufe0f ${L2('Iris, la médica de Albor', 'Iris, Albor\u2019s doctor')}</b><br><small>${L2('Junto a la plaza de Aldea Albor. Cura todo de una vez (fracturas 3.000, esguinces 1.200, contusiones 600, y las enfermedades).', 'By the Albor Village square. Heals everything at once (fractures 3,000, sprains 1,200, bruises 600, plus illnesses).')}</small></span>${at ? `<button class="btn sm gold" id="h6go">\ud83d\udccd ${L2('Llévame', 'Take me')}</button>` : ''}</div>
+    <div class="gsrc"><span><b>\u23f3 ${L2('Descansar', 'Rest')}</b><br><small>${L2('Las lesiones también se curan solas: contusión 1 día de juego, esguince 2 y fractura 4. Dormir en tu casa pasa la noche.', 'Injuries also heal on their own: bruise 1 in-game day, sprain 2 and fracture 4. Sleeping at home skips the night.')}</small></span></div>
+    <div class="row"><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div></div>`, 'party');
+  $('#mclose').onclick = closeModal; const g = $('#h6go'); if (g) g.onclick = () => { closeModal(); setWp({ loc: at, t: L2('Iris (médica)', 'Iris (doctor)'), m: 'world' }); toast(L2('Sigue la flecha amarilla hasta Iris.', 'Follow the yellow arrow to Iris.'), 'info', 4); }; }
+let heal6T = 0;
+V33_TICKS.push(dt => { heal6T -= dt || 0; if (heal6T > 0) return; heal6T = 1; const P = G.P, H = $('#bBit'); if (!P || !H || !H.parentElement) return; let b = $('#bHeal');
+  if (!b) { b = document.createElement('button'); b.id = 'bHeal'; b.className = 'bitbtn sm'; b.title = L2('Dónde curarte', 'Where to heal'); b.innerHTML = '\ud83e\ude79'; b.onclick = () => heal6Open(); H.parentElement.appendChild(b); }
+  const n = heal6List().length; b.hidden = !n; if (n && !P._heal6Tip) { P._heal6Tip = 1; toast('\ud83e\ude79 ' + L2('Estás herido: toca \ud83e\ude79 (junto a la Bitácora) para ver dónde curarte.', 'You are hurt: tap \ud83e\ude79 (next to the Logbook) to see where to heal.'), 'info', 6); } if (!n) P._heal6Tip = 0; });
+GSIS.unshift(['cura751', '\ud83e\ude79 ' + L2('Dónde curarte', 'Where to heal'), () => [L2('Con heridas, contusiones o enfermedades sale el botón \ud83e\ude79 junto a la Bitácora: dice qué tienes, cuánto cuesta curarlo con Iris (Aldea Albor) y te pone la flecha hasta ella. También se curan solas con los días.', 'With injuries, bruises or illnesses the \ud83e\ude79 button appears next to the Logbook: it shows what you have, what Iris (Albor Village) charges and points the arrow to her. They also heal on their own over the days.')]]);
+
+// =====================================================================================
+// 8) CASA: TERRENO AMPLIABLE (huerto trasero, corral y granja)
+// =====================================================================================
+// cfg.land (0-3) se guarda con la casa (P.homes[id]) y viaja con las visitas (la Bitácora manda cfg), así quien te visita lo ve.
+const LAND6 = [null, [30000, 12, L2('Huerto trasero', 'Back garden')], [120000, 11, L2('Corral', 'Animal pen')], [350000, 11, L2('Granja completa', 'Full farm')]];
+function land6W(L) { let w = 0; for (let k = 1; k <= L; k++) w += LAND6[k][1]; return w; }
+hookAfter('newHomeMap', (M, id, upper) => { if (!M || upper || !M.bnew) return; const cfg = homeCfg(homeBaseOf(id)), L = clamp((cfg && cfg.land) | 0, 0, 3);
+  const w0 = M.w, h = M.h, w = w0 + land6W(L), N = w * h, I = (x, y) => y * w + x;
+  const M2 = Object.assign({}, M, { w, ter: new Uint8Array(N).fill(T.GRASS), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), inMask: new Uint8Array(N), I, chunks: new Map() });
+  for (let y = 0; y < h; y++) for (let x = 0; x < w0; x++) { M2.ter[I(x, y)] = M.ter[y * w0 + x]; M2.inMask[I(x, y)] = M.inMask[y * w0 + x]; }
+  const fixed = new Map(), add = (k, x, y) => { if (BK[k]) fixed.set(bkey(id, x, y, 1), { m: id, x, y, L: 1, k, sys: 1 }); };
+  for (const [key, r] of M.fixed) { if (L && r.x === w0 - 1 && r.y > 0 && r.y < h - 1) continue; fixed.set(key, r); }
+  if (L) { for (let x = w0 - 1; x < w; x++) { add('bhedge', x, 0); add('hfence', x, h - 1); } for (let y = 1; y < h - 1; y++) add('bhedge', w - 1, y);
+    for (let x = w0 - 1; x < w - 1; x++) M2.ter[I(x, 10)] = T.DIRT; // camino que cruza el terreno
+    let x0 = w0;
+    // 1) huerto trasero: bancales de cultivo, flores y una valla baja
+    { for (const y of [4, 5, 15, 16]) for (let x = x0 + 1; x < x0 + 10; x++) if (x !== x0 + 5) add('soil', x, y); for (let x = x0 + 1; x < x0 + 10; x++) { add('hfence', x, 3); add('hfence', x, 17); } add('flowers', x0 + 5, 7); add('flowers', x0 + 5, 13); x0 += LAND6[1][1]; }
+    // 2) corral con animales (dan huevos, leche y lana una vez al día)
+    if (L >= 2) { for (let x = x0; x < x0 + 10; x++) { add('hfence', x, 3); add('hfence', x, 9); } for (let y = 4; y < 9; y++) { add('hfence', x0, y); if (y !== 6) add('hfence', x0 + 9, y); }
+      add('of_gallinero', x0 + 2, 5); add('of_establo', x0 + 5, 7); add('of_corral', x0 + 2, 13); add('flowers', x0 + 7, 14); x0 += LAND6[2][1]; }
+    // 3) granja completa: colmena, estanque, invernadero y más bancales
+    if (L >= 3) { add('of_colmena', x0 + 2, 5); add('of_estanque', x0 + 6, 5); add('of_invernadero', x0 + 3, 14); for (const y of [17, 18]) for (let x = x0 + 1; x < x0 + 9; x++) add('soil', x, y); add('flowers', x0 + 8, 13); } }
+  M2.fixed = fixed; M2.objs = []; initMapObjs(M2);
+  // cartel para comprar la siguiente ampliación (junto al seto de la derecha)
+  if (L < 3 && homeBaseOf(id) !== 'visita') putNear(M2, 'board', w - 3, h - 4, [[0, 0]], { xact: 'land6' });
+  return M2; });
+XACT.land6 = [() => { const cfg = homeCfg(homeBaseOf(G.map && G.map.id)), L = (cfg && cfg.land) | 0, n = LAND6[L + 1]; return n ? L2('Ampliar terreno: ', 'Expand land: ') + n[2] : ''; }, 'build', () => land6Open()];
+function land6Open() { const P = G.P, base = homeBaseOf(G.map && G.map.id), cfg = homeCfg(base); if (!cfg) return; const L = (cfg.land | 0), n = LAND6[L + 1];
+  const rows = [1, 2, 3].map(k => { const d = LAND6[k], have = L >= k; return `<div class="gsrc"><span><b>${have ? '\u2713 ' : ''}${esc(d[2])}</b><br><small>${[null, L2('Más terreno a la derecha de la casa con 32 bancales de cultivo y flores.', 'More land to the right of the house with 32 crop plots and flowers.'), L2('Corral vallado con gallinero, establo con vaca y ovejas (huevos, leche, queso y lana cada día).', 'Fenced pen with henhouse, cow stable and sheep (eggs, milk, cheese and wool every day).'), L2('Colmena, estanque de peces, invernadero y 16 bancales más.', 'Beehive, fish pond, greenhouse and 16 more plots.')][k]} · ${fmt(d[0])} ${L2('oro', 'gold')}</small></span>${!have && k === L + 1 ? `<button class="btn sm gold" id="l6buy" ${P.gold < d[0] ? 'disabled' : ''}>${L2('Comprar', 'Buy')}</button>` : ''}</div>`; }).join('');
+  openModal(`<div class="frame"><h3>\ud83c\udf3e ${L2('Ampliar el terreno', 'Expand the land')}</h3><p class="hint">${L2('El terreno nuevo se abre a la derecha del jardín. Quien visite tu casa lo verá igual. Puedes seguir construyendo encima (cultivos, animales y muebles).', 'The new land opens to the right of the garden. Anyone visiting your house sees it too. You can keep building on it (crops, animals and furniture).')}</p>${rows}<div class="row"><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div></div>`, 'party');
+  $('#mclose').onclick = closeModal; const b = $('#l6buy'); if (b && n) b.onclick = () => { if (P.gold < n[0]) return; P.gold -= n[0]; cfg.land = L + 1; closeModal(); sfx('level'); banner('\ud83c\udf3e ' + n[2], L2('Tu terreno ha crecido', 'Your land has grown')); markDirty(true);
+    const x = P.x, y = P.y; transition(() => { delete G.maps[base]; const M = makeHome(base); setMap(M, x, y, 'down'); }); }; }
+GSIS.unshift(['casa751', '\ud83c\udf3e ' + L2('Terreno de la casa', 'House land'), () => [L2('En el jardín de tu casa, junto al seto de la derecha, hay un cartel para ampliar el terreno con oro: Huerto trasero (30.000), Corral (120.000) y Granja completa (350.000). Cada ampliación trae bancales, animales o granja ya puestos y espacio para construir. Quien te visita ve tu terreno igual.', 'In your house garden, by the right hedge, a sign lets you expand the land with gold: Back garden (30,000), Animal pen (120,000) and Full farm (350,000). Each one brings plots, animals or farm buildings and room to build. Visitors see your land too.')]]);
+
+// =====================================================================================
+// 9) FAMA: LOS VECINOS RECUERDAN TUS HAZAÑAS
+// =====================================================================================
+SAVEKEYS.push('fama', 'famaLog');
+const FAMA_RK = [[0, L2('Desconocido', 'Unknown')], [20, L2('Conocido en la aldea', 'Known in the village')], [80, L2('Héroe de la región', 'Hero of the region')], [250, L2('Leyenda del reino', 'Legend of the kingdom')], [700, L2('Mito vivo', 'Living myth')]];
+function famaRank(P) { const f = (P && P.fama) || 0; let r = 0; FAMA_RK.forEach((x, i) => { if (f >= x[0]) r = i; }); return r; }
+function famaAdd(n, deed) { const P = G.P; if (!P) return; const r0 = famaRank(P); P.fama = (P.fama || 0) + n; if (deed) { P.famaLog = (P.famaLog || []).filter(d => d.n !== deed.n || d.t !== deed.t); P.famaLog.push(deed); if (P.famaLog.length > 12) P.famaLog.shift(); }
+  const r1 = famaRank(P); if (r1 > r0) banner('\u2b50 ' + FAMA_RK[r1][1], L2('Cada vez más gente conoce tu historia', 'More and more people know your story')); }
+hookAfter('bossKilled', (_r, m) => { const B = m && BOSSES[m.mid]; if (B) famaAdd(4, { t: 'boss', n: String(B.n || m.mid) }); });
+hookAfter('completeQuest', (_r, id) => { const Q = typeof QD === 'function' ? QD(id) : null; if (!Q) return; if (Q.main) famaAdd(6, { t: 'quest', n: String(Q.n || '') }); else if (!Q.board) famaAdd(1); });
+hookAfter('endWedding', () => { const P = G.P; if (P && P.spouse) famaAdd(5, { t: 'wed', n: typeof nick === 'function' ? nick(P.spouse) : P.spouse }); });
+function famaLine(P) { const L_ = (P.famaLog || []).slice(-6), d = L_.length ? L_[Math.floor(Math.random() * L_.length)] : null, n = P.name;
+  if (d && d.t === 'boss') return pick([L2('¿Tú eres ' + n + '? ¡Dicen que venciste a ' + d.n + '!', 'Are you ' + n + '? They say you defeated ' + d.n + '!'), L2('Mi abuelo no se cree que alguien tumbara a ' + d.n + '.', 'My grandpa can\'t believe someone took down ' + d.n + '.'), L2('¡Mira, ' + n + ', quien acabó con ' + d.n + '!', 'Look, it\'s ' + n + ', who finished off ' + d.n + '!')]);
+  if (d && d.t === 'quest') return pick([L2('Aún se cuenta lo de «' + d.n + '». ¡Gracias, ' + n + '!', 'People still tell the tale of "' + d.n + '". Thanks, ' + n + '!'), L2('En la taberna hablan de ti y de «' + d.n + '».', 'At the tavern they talk about you and "' + d.n + '".')]);
+  if (d && d.t === 'wed') return L2('¡Qué bonita fue tu boda con ' + d.n + '!', 'Your wedding with ' + d.n + ' was so lovely!');
+  if (d && d.t === 'death') return L2('Dicen que volviste del otro lado. Tu hilo no se rompe, ' + n + '.', 'They say you came back from the other side. Your thread doesn\'t break, ' + n + '.');
+  return pick([L2('¡Buenas, ' + n + '! Por aquí ya te conocemos.', 'Hello, ' + n + '! Everyone knows you around here.'), L2('Los niños juegan a ser ' + n + '.', 'Kids play at being ' + n + '.')]); }
+let fama6T = 0;
+V33_TICKS.push(dt => { fama6T -= dt || 0; if (fama6T > 0) return; fama6T = 5; const P = G.P; if (!P || P.dead || !G.map || famaRank(P) < 1 || (typeof WED !== 'undefined' && WED)) return;
+  if (Math.random() > 0.18 + famaRank(P) * 0.08) return; let best = null, bd = 70 * 70;
+  for (const e of G.ents) { if (e.type !== 'npc' || e.map !== P.map || e.hidden || e.scene || e.ghostly || (e.chat && G.t - (e.chatT || 0) < 6)) continue; const d = dist2(e.x, e.y, P.x, P.y); if (d < bd) { bd = d; best = e; } }
+  if (!best) return; P.famaSaid = P.famaSaid || {}; const day = calDay(); if (P.famaSaid[best.id] === day) return; P.famaSaid[best.id] = day; best.chat = famaLine(P); best.chatT = G.t; });
+
+// =====================================================================================
+// 9b) PANTALLA DE MUERTE NUEVA (blanca, «Despierta, héroe\u2026»)
+// =====================================================================================
+const DEATH6_LINES = [[L2('Despierta, héroe.', 'Wake up, hero.'), L2('Tu hilo tiene mucho por recorrer y muchas aventuras por contar.', 'Your thread has a long way to go and many adventures left to tell.')],
+  [L2('Aún no es tu final.', 'This is not your end yet.'), L2('El Vínculo tira de ti. Hay gente que espera tus historias.', 'The Bond pulls you back. People are waiting for your stories.')],
+  [L2('Levántate, héroe.', 'Rise, hero.'), L2('Las leyendas también caen\u2026 y por eso se levantan.', 'Legends fall too\u2026 that is why they rise.')],
+  [L2('La luz te llama.', 'The light is calling.'), L2('Tu historia no termina aquí: solo cambia de página.', 'Your story does not end here: it just turns the page.')]];
+hookAround('showDeath', next => { const P = G.P; if (!P) return next(); const town = TOWNS.find(t => t.k === (P.lastTown || 'albor')), L_ = DEATH6_LINES[(P.stats && P.stats.deaths || 0) % DEATH6_LINES.length], rk = famaRank(P);
+  const told = (P.famaLog || []).slice(-3).reverse().map(d => d.n).filter(Boolean);
+  openModal(`<div class="death d6"><div class="d6glow"></div><h1>${esc(L_[0])}</h1><p class="d6sub">${esc(L_[1])}</p>
+    ${rk ? `<p class="d6fame">\u2b50 ${esc(FAMA_RK[rk][1])}${told.length ? ' · ' + L2('En los pueblos aún cuentan: ', 'Towns still talk about: ') + told.map(esc).join(', ') : ''}</p>` : ''}
+    <p class="d6loss">${L2('La marca del Vínculo te devuelve a la vida\u2026 pero algo de tu experiencia se pierde en el camino.', 'The mark of the Bond brings you back\u2026 but some of your experience is lost on the way.')}</p>
+    <button class="btn gold big" id="rev">${L2('Revivir en ', 'Revive in ')}${esc(town ? town.n : (LANG_EN ? "Albor Village" : 'Aldea Albor'))}</button></div>`, 'deathm d6m');
+  $('#rev').onclick = () => { closeModal(); revive(); famaAdd(1, { t: 'death', n: 'death' }); const f = document.createElement('div'); f.className = 'd6flash'; document.body.appendChild(f); setTimeout(() => f.remove(), 1600); }; });
+{ const st = document.createElement('style'); st.id = 'd6css';
+  st.textContent = `.modal.d6m{background:radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.97),rgba(236,240,255,.94) 55%,rgba(200,210,240,.92))!important;animation:d6in 1.6s ease-out both}
+.modal.d6m #mbody{background:none!important;border:none!important;box-shadow:none!important}
+.death.d6{color:#2a2440;text-align:center;position:relative;padding:18px 10px;max-width:560px;margin:auto}
+.death.d6 h1{color:#3a2a10;font-size:30px;letter-spacing:1px;text-shadow:0 0 18px #fff8c0,0 0 4px #ffffff;animation:d6t 2.4s ease-out both}
+.death.d6 .d6sub{font-size:16px;color:#3a3458;margin:10px 0 14px;animation:d6t 3.2s ease-out both}
+.death.d6 .d6fame{color:#8a5a00;font-size:13px}.death.d6 .d6loss{color:#6a6480;font-size:12px}
+.death.d6 .d6glow{position:absolute;left:50%;top:-30px;width:180px;height:180px;margin-left:-90px;border-radius:50%;background:radial-gradient(circle,rgba(255,240,170,.75),rgba(255,255,255,0) 70%);animation:d6p 3s ease-in-out infinite;pointer-events:none}
+.d6flash{position:fixed;inset:0;background:#fff;z-index:99999;pointer-events:none;animation:d6out 1.5s ease-out forwards}
+@keyframes d6in{from{opacity:0}to{opacity:1}}@keyframes d6t{0%,30%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:none}}@keyframes d6p{50%{transform:scale(1.15);opacity:.7}}@keyframes d6out{from{opacity:1}to{opacity:0}}`;
+  document.head.appendChild(st); }
+GSIS.unshift(['fama751', '\u2b50 ' + L2('Fama', 'Fame'), () => [L2('Vencer jefes, terminar la historia, casarte y volver de la muerte te da fama. Con fama, los vecinos te reconocen y comentan tus hazañas al pasar. Rangos: Conocido en la aldea, Héroe de la región, Leyenda del reino y Mito vivo.', 'Defeating bosses, finishing story quests, getting married and coming back from death earn fame. With fame, villagers recognise you and talk about your deeds as you pass. Ranks: Known in the village, Hero of the region, Legend of the kingdom and Living myth.')]]);
+
+// =====================================================================================
+// 10) ESCALERAS DE LA CASA (Sergio: «se crean dos escaleras juntas y no se puede subir o bajar»)
+// =====================================================================================
+// La casa nueva (6zl_house) ya tiene su escalera a la planta alta y el sistema de pisos (v438) ponía otra fuera, junto al
+// seto; además, al subir aparecías encima de la escalera siguiente. Ahora: en la planta baja solo está la escalera de la
+// casa; la escalera para construir/subir los pisos extra está en la planta alta, en el cuarto de la izquierda; al subir
+// llegas junto a la escalera de bajada y al bajar, junto a la de subida. Los pisos extra se numeran desde el 3.
+function st6Free(M, o) { o.hidden = true; for (const [dx, dy] of o.fp || [[0, 0]]) { const i = M.I(o.tx + dx, o.ty + dy); if (i >= 0 && i < M.w * M.h) { M.solidO[i] = 0; if (M.objAt[i] === o.id) M.objAt[i] = -1; } } }
+hookAfter('makeHome', (M, id) => { if (!M || !M.bnew || M._st6) return; M._st6 = 1;
+  for (const o of M.objs) if (o.xact === 'hs_up' && !o.hidden) st6Free(M, o);
+  if (M.upperOf && homeBaseOf(id) !== 'visita') putNear(M, 'hs_up', 7, 6, [[0, 0]], { xact: 'hs_up', base: M.upperOf, fl: 1, st6: 1 }); });
+XACT.hs_up = [o => { const n = o.fl + 1, show = n + 1; return hFloors(o.base) >= n ? L2('Subir al piso ', 'Go up to floor ') + show : L2('Construir el piso ', 'Build floor ') + show + ' (' + fmt(FLOOR_COST[n]) + ')'; }, 'run', o => { const P = G.P, n = o.fl + 1, c = homeCfg(o.base); if (!c) return;
+  if ((c.floors || 1) < n) { if (P.gold < FLOOR_COST[n]) { toast(L2('Necesitas ', 'You need ') + fmt(FLOOR_COST[n]) + L2(' de oro', ' gold'), 'warn'); return; } P.gold -= FLOOR_COST[n]; c.floors = n; banner(L2('¡Piso ', 'Floor ') + (n + 1) + L2(' construido!', ' built!'), FLOOR_N[n]); sfx('level'); markDirty(true); }
+  const M = makeFloor(o.base, n); transition(() => { P.inside = o.base; setMap(M, 3 * 16 + 8, 3 * 16 + 14, 'down'); }); }];
+XACT.hs_down = [L2('Bajar', 'Go down'), 'run', o => { const P = G.P, n = o.fl - 1;
+  if (n <= 1) { const up = homeUpId(o.base), M = makeHome(up), s = M.objs.find(q => q.xact === 'hs_up' && !q.hidden); transition(() => { P.inside = up; setMap(M, s ? s.px : 8 * 16, s ? s.py + 18 : 7 * 16, 'down'); }); return; }
+  const M = makeFloor(o.base, n), s = M.objs.find(q => q.xact === 'hs_up'); transition(() => { P.inside = o.base; setMap(M, s ? s.px : (M.w - 3) * 16 + 8, s ? s.py + 18 : 4 * 16, 'down'); }); }];
 
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
 let lastT = 0, titleMode = true, titleT = 0;

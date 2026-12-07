@@ -13,6 +13,8 @@ if PLAY:
     iz = next(i for i, f in enumerate(src) if os.path.basename(f) == 'zz_hooks_fin.js'); src[iz:iz] = post_
     print('edición Play Store:', len(quit_), 'archivos fuera')
 js = '\n'.join(open(f, encoding='utf-8').read() for f in src)
+# 7.51: sin idioma elegido, el de primera vez sale del teléfono (español si empieza por «es»; si no, inglés).
+# Las partidas que ya existían (claves thebound*/tb* en localStorage) se quedan en español. Playwright (navigator.webdriver) sigue en español.
 # ---- idioma inglés (v3.6): cada texto traducible se convierte en (LANG_EN ? "inglés" : "español") con tools/i18n/tr.js ----
 import json, shutil, subprocess, tempfile
 EN = 'tools/i18n/en.json'
@@ -25,7 +27,7 @@ if os.path.exists(EN) and shutil.which('node'):
         tpl_en = subprocess.run(['node', 'tools/i18n/tr.js', 'html', EN, 'template.html'], capture_output=True, text=True).stdout or '{}'
 else:
     print('AVISO: sin tools/i18n/en.json o sin node -> el juego se compila solo en español'); tpl_en = '{}'
-pre = ("const LANG_EN = (() => { try { if (/[?&]lang=en\\b/.test(location.search)) return true; if (/[?&]lang=es\\b/.test(location.search)) return false; return localStorage.getItem('thebound.lang') === 'en'; } catch (e) { return false; } })();\n"
+pre = ("const LANG_EN = (() => { try { if (/[?&]lang=en\\b/.test(location.search)) return true; if (/[?&]lang=es\\b/.test(location.search)) return false; const v = localStorage.getItem('thebound.lang'); if (v === 'en' || v === 'es') return v === 'en'; if (navigator.webdriver) return false; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i) || ''; if (/^(thebound|tb)/i.test(k)) { localStorage.setItem('thebound.lang', 'es'); return false; } } const nl = ((navigator.languages && navigator.languages[0]) || navigator.language || 'es').toLowerCase(), en = !/^es\\b|^es-/.test(nl) && nl !== 'es'; localStorage.setItem('thebound.lang', en ? 'en' : 'es'); return en; } catch (e) { return false; } })();\n"
        "const I18N_TPL = " + tpl_en + ";\n")
 bufandin = ''.join(open('assets/bufandin.b64', encoding='ascii').read().split()) if os.path.exists('assets/bufandin.b64') else ''
 if not bufandin: print('AVISO: falta assets/bufandin.b64 (está en el repositorio de GitHub)')
