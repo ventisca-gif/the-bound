@@ -16,6 +16,7 @@ function terrain() { }   // 6zzzzzzz_v663_reference.js
 function tmActive() { return false; }   // 6zzzzzzzz_transmutador_play.js
 function tmFormId() { return null; }   // 6zzzzzzzz_transmutador_play.js
 function tmFormName() { return ""; }   // 6zzzzzzzz_transmutador_play.js
+function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 // variables de archivos quitados: quedan sin valor (undefined)
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
