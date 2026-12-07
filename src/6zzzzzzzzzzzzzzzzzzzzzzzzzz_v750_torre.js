@@ -9,8 +9,8 @@
 //     raíces, elegidos por portal para que no se repitan). Al final de cada camino hay un portal de paso que se abre al
 //     derrotar a sus enemigos (los grupos de los caminos no reaparecen). El tercer tramo es la sala del jefe de siempre
 //     (sus planos de la 5.99). Salir por el sur en cualquier tramo te devuelve fuera, como antes. El botín no cambia.
-//  2) Vestíbulo de la Torre: suelo de piedra con alfombra y runas (antes cuadros blancos); se quitan los portalitos que no
-//     cabían (13 portales en 48 casillas: los de la derecha quedaban fuera del mapa). Los 13 siguen en la Antesala.
+//  2) Vestíbulo de la Torre: en la 7.50 se quitaron los portalitos y se puso suelo de piedra; en la 7.51 Sergio pidió
+//     volver al suelo blanco con cuadros y a los portales en la sala: van en dos filas (TW6_SPOTS) para que quepan los 13.
 //  3) Tres salas nuevas con puerta en el vestíbulo y un NPC por cada modo de 🌐 Modos online. Hablar con él abre su modo
 //     (el mismo botón del menú 🌐, así cualquier cambio del modo vale aquí también).
 //  4) Botón 🏛 Torre de los Portales en ▦ Atajos (Combate y Online). La torre se visita a cualquier nivel; cada portal sigue
@@ -27,23 +27,25 @@ const DG5_SCN = {
   hielo: [L2('Paso Helado', 'Frozen Pass'), 'SNOW', 'picos', 'crystal', null, 0.42],
   ruinas: [L2('Ruinas de Arena', 'Sand Ruins'), 'SAND', 'desierto', 'mine', null, 0.4],
   raices: [L2('Raíces Antiguas', 'Ancient Roots'), 'DIRT', 'bosque', 'mush', 'WATER', 0.58] };
-const DG5_K = Object.keys(DG5_SCN), DG5_N = 2;   // caminos antes de la sala del jefe
+const DG5_K = Object.keys(DG5_SCN), DG5_N = 3;   // 7.51: un tramo más   // caminos antes de la sala del jefe
 // escenarios de un portal: dos distintos entre sí y del suelo del jefe, fijos para cada portal
 function dg5Scn(D) { const R = new RNG(SEED * 3 + DG.indexOf(D) * 977 + 41), bossF = D[6], ks = DG5_K.filter(k => DG5_SCN[k][1] !== bossF), out = [];
   while (out.length < DG5_N && ks.length) out.push(ks.splice(R.int(0, ks.length - 1), 1)[0]); return out; }
 function dg5Def(D, team, i) { const id = 'mz_' + D[0] + (team ? '_eq' : '') + '_t' + (i + 1); if (!CAVES[id]) { const S = DG5_SCN[dg5Scn(D)[i]], L = typeof DG_LAYOUT !== 'undefined' && DG_LAYOUT[D[0]];
     CAVES[id] = { n: D[3] + ' · ' + S[0], reg: S[2], lv: [Math.max(1, D[2] - 4), D[2] + 4], floor: T[S[1]] || T.DIRT, dark: S[5], mobs: D[4], boss: D[5], ores: [], deco: S[3], pool: S[4] ? T[S[4]] : undefined,
       seed: 7100 + D[2] * 7 + i * 131 + (team ? 3 : 0), d: L2('Un camino dentro del portal. Derrota a sus enemigos y cruza el portal del fondo.', 'A path inside the portal. Defeat its enemies and cross the portal at the end.'),
-      dg: D[0], team: !!team, layout: 'camino', w: 34, h: 58, stage: i + 1, more: L ? L[3] : 0 };
+      dg: D[0], team: !!team, layout: 'camino', w: 40, h: 70, stage: i + 1, more: L ? L[3] : 0 };
     if (typeof SYNC_MAPS !== 'undefined') SYNC_MAPS.add(id); } return id; }
 // plano 'camino': un sendero que serpentea hacia el norte con tres ensanches (el último, con el portal de paso)
 hookAround('caveLayout', (next, M, D, R, carve, start) => {
   if (!D || D.layout !== 'camino') return next(M, D, R, carve, start);
   const w = M.w, h = M.h, ex = start[0], path = (a, b, r) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(L * 2); for (let k = 0; k <= n; k++) { const t = k / n; carve(a[0] + (b[0] - a[0]) * t + Math.sin(t * 6.3 + R.f()) * 0.6, a[1] + (b[1] - a[1]) * t, r); } };
-  const side = R.f() < 0.5 ? -1 : 1, c1 = [ex + side * R.int(6, 9), h - 20], c2 = [ex - side * R.int(6, 9), h - 36], c3 = [ex + R.int(-3, 3), 9];
-  const k1 = [ex + side * 3, h - 13], k2 = [Math.round((c1[0] + c2[0]) / 2), h - 28], k3 = [Math.round((c2[0] + c3[0]) / 2), h - 46];
+  const side = R.f() < 0.5 ? -1 : 1, c1 = [ex + side * R.int(6, 10), h - 20], c2 = [ex - side * R.int(6, 10), h - 40], c3 = [ex + R.int(-3, 3), 9];
+  const k1 = [ex + side * 3, h - 13], k2 = [Math.round((c1[0] + c2[0]) / 2), h - 30], k3 = [Math.round((c2[0] + c3[0]) / 2 + side * 4), Math.round((h - 40 + 9) / 2)];
   path(start, k1, 1.7); path(k1, c1, 1.7); path(c1, k2, 1.6); path(k2, c2, 1.6); path(c2, k3, 1.6); path(k3, c3, 1.7);
   carve(c1[0], c1[1], 5); carve(c2[0], c2[1], 5.5); carve(c3[0], c3[1], 5.5); carve(start[0], start[1], 3.5);
+  // 7.51: recoveco con un cofre escondido al lado del segundo ensanche
+  const alc = [clamp(c2[0] + (c2[0] < ex ? -10 : 10), 5, w - 6), c2[1] - 3]; path(c2, alc, 1.3); carve(alc[0], alc[1], 2.6); M._alc = alc;
   return [start, c1, c2, c3]; });
 // en un camino no hay jefe: el último ensanche tiene su grupo y el portal de paso; los grupos no reaparecen
 hookAfter('makeCave', (M, id) => { const D = CAVES[id]; if (!M || !D || !D.stage || M._dg5) return; M._dg5 = 1;
@@ -78,15 +80,19 @@ WORLD_DRAW.push((cx, cy) => { const M = G.map, C = M && CAVES[M.id]; if (!C || !
 // =====================================================================================
 // 2) VESTÍBULO Y SUELOS
 // =====================================================================================
-hookAfter('makeTower', M => { if (!M || M._v750) return; M._v750 = 1;
-  for (const o of M.objs) if (o.xact === 'tp_portal') { o.hidden = true; for (const [dx, dy] of o.fp || [[0, 0]]) { const x = o.tx + dx, y = o.ty + dy; if (x >= 0 && y >= 0 && x < M.w && y < M.h) M.solidO[M.I(x, y)] = 0; } }
+// 7.51 (Sergio): «que sigan apareciendo los portales en la primera sala y siga siendo blanca con esos cuadros en el suelo».
+// Los 13 portales vuelven al vestíbulo: 10 arriba (dejando libres las puertas de las salas) y el resto abajo.
+const TW6_SPOTS = [[3, 4], [7, 4], [13, 4], [17, 4], [21, 4], [27, 4], [31, 4], [35, 4], [41, 4], [45, 4], [8, 28], [15, 28], [33, 28], [16, 22], [32, 22]];
+hookAfter('makeTower', M => { if (!M || M._v750) return; M._v750 = 1; const old = M.objs.filter(o => o.xact === 'tp_portal');
+  for (const o of old) { o.hidden = true; for (const [dx, dy] of o.fp || [[0, 0]]) { const x = o.tx + dx, y = o.ty + dy; if (x >= 0 && y >= 0 && x < M.w && y < M.h) { M.solidO[M.I(x, y)] = 0; if (M.objAt[M.I(x, y)] === o.id) M.objAt[M.I(x, y)] = -1; } } }
   const F = (f, x, y, fp, o) => putNear(M, f, x, y, fp || [[0, 0]], o || {});
   for (const x of [4, 20, 28, 44]) F('tp_estandarte', x, 2); for (const [x, y] of [[8, 8], [40, 8], [8, 26], [40, 22]]) F('tp_brasero', x, y);
-  F('board', 27, 27, null, { xact: 'tw_mapa' }); });
+  F('board', 27, 27, null, { xact: 'tw_mapa' });
+  old.forEach((o, i) => { const s = TW6_SPOTS[i]; if (s) putNear(M, 'tp_portal', s[0], s[1], [[0, 0], [-1, 0], [1, 0]], { xact: 'tp_portal', dgi: o.dgi }); }); });
 // [colores de baldosa, junta, alfombra, ribete]
 const TW5_FLOOR = { torre_portales: [['#34304a', '#2e2a42'], '#1e1a2c', '#7a1a2e', '#e0b040'], tp_onl_a: [['#3e2428', '#372024'], '#1e1012', '#8a2020', '#ffb040'],
   tp_onl_b: [['#20404a', '#1c3842'], '#0e2026', '#1a4a8a', '#ffe08a'], tp_onl_c: [['#6e4c30', '#66462c'], '#3a2414', '#2a6a3a', '#ffd070'] };
-hookAfter('bldDrawFloors', (_r, M, cx, cy) => { const S = M && TW5_FLOOR[M.id]; if (!S) return; const ex = M.w >> 1, wood = M.id === 'tp_onl_c';
+hookAfter('bldDrawFloors', (_r, M, cx, cy) => { const S = M && M.id !== 'torre_portales' && TW5_FLOOR[M.id]; if (!S) return; const ex = M.w >> 1, wood = M.id === 'tp_onl_c';
   const x0 = Math.max(1, Math.floor(cx / 16)), y0 = Math.max(1, Math.floor(cy / 16)), x1 = Math.min(M.w - 2, Math.ceil((cx + VW) / 16)), y1 = Math.min(M.h - 1, Math.ceil((cy + VH) / 16));
   for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const i = M.I(x, y); if (SOLID_T[M.ter[i]]) continue; const sx = x * 16 - cx, sy = y * 16 - cy, v = (x * 7 + y * 13) % 5;
     ctx.fillStyle = S[0][(x + y) & 1]; ctx.fillRect(sx, sy, 16, 16); ctx.fillStyle = S[1];

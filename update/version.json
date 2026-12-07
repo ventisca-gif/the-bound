@@ -1,31 +1,43 @@
 {
- "build": 372,
- "ver": "7.50",
+ "build": 373,
+ "ver": "7.51",
  "date": "2026-12-07",
  "file": "thebound.html",
- "size": 88801319,
- "sha256": "c9ec26cd13e63cbb57c63c7e8d4553e7ed48c9cff046383942780dcc29583538",
+ "size": 88845540,
+ "sha256": "a10c29bf77297a9783eeddbbf837e3eb723221e4a65665af35e7aab17b792070",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61246611,
- "gzSha256": "1d6608b753dc0e94aa6292258e12d80f2dc9b2eaaefcb37d10766bdd763f38b6",
+ "gzSize": 61266812,
+ "gzSha256": "22a61e32d377239b9113b2c349c529c0e469b29a24527e2e9a85a1afcea14f77",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Torre de los Portales renovada: suelo de piedra con alfombra y runas, tablón con el mapa de la torre y un botón 🏛 en ▦ Atajos para ir a cualquier nivel.",
-   "Mazmorras de 3 tramos: cada portal empieza con dos caminos cortos de escenarios distintos (cristal, magma, cripta, hongos, hielo, ruinas o raíces) antes de la sala del jefe. El portal del fondo de cada camino se abre al derrotar a sus enemigos.",
-   "Tres salas nuevas en la torre con todos los modos online y un NPC para cada uno: Torneos y Guerra, Gremios y Encuentros, Oficios y Festejos.",
-   "Iconos pintados redondos para los botones de técnica del arma (uno por tipo de arma: Tajo Cruzado, Estocada Larga, Siega…), posturas y parry.",
-   "Arreglado: el tajo de las armas salía encima del personaje con una segunda arma dibujada; ahora sale delante, en la dirección del golpe.",
-   "Arreglado: la guía «¿Cómo funciona la nube?» del título tenía las líneas montadas unas sobre otras."
+   "Torre de los Portales: el vestíbulo vuelve a ser blanco con sus cuadros y los 13 portales vuelven a estar en él. Las mazmorras tienen 3 caminos + la sala del jefe, son más largas y cada camino esconde un cofre.",
+   "La torre ya no sube de nivel tan rápido: los monstruos de las mazmorras dan un 45 % menos de experiencia y el cofre final, un 65 % menos.",
+   "Más oro en los encargos: tablón del gremio (Kael), encargos de facción y misiones semanales del gremio (×3).",
+   "Bodas: la ceremonia se monta en un sitio despejado del pueblo, aparta a los vecinos y adornos que estaban en medio y no deja pasar a los monstruos.",
+   "Los rankings, gremios y jugadores online ocultan nombres groseros (español e inglés) o polémicos, y no se pueden usar al crear personaje.",
+   "Mundo espiritual: al encender las tres llamas, la flecha amarilla te lleva al portal de salida.",
+   "🩹 Si tienes heridas, contusiones o enfermedades sale un botón junto a la Bitácora con dónde curarte y la flecha hasta Iris.",
+   "Casa: cartel en el jardín para ampliar el terreno (huerto trasero, corral con animales y granja completa). Quien te visita lo ve.",
+   "Escaleras de la casa arregladas: ya no salen dos juntas; los pisos extra se suben desde la planta alta.",
+   "Pantalla de muerte nueva: «Despierta, héroe…» en blanco. Fama: los vecinos recuerdan tus hazañas y te lo dicen al pasar.",
+   "Idioma: la primera vez el juego sale en el idioma del teléfono (español o inglés).",
+   "Aura del Conquistador con su icono pintado."
   ],
   "en": [
-   "Portal Tower revamped: stone floor with carpet and runes, a board with the tower map and a 🏛 button in ▦ Shortcuts to go there at any level.",
-   "3-stretch dungeons: every portal starts with two short paths of different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) before the boss room. The portal at the end of each path opens when you defeat its enemies.",
-   "Three new tower halls with every online mode and an NPC for each one: Tournaments and War, Guilds and Gatherings, Trades and Feasts.",
-   "Round painted icons for the weapon technique buttons (one per weapon type: Cross Slash, Long Thrust, Reap…), stances and parry.",
-   "Fixed: the weapon slash appeared on top of the character with a second weapon drawn; now it appears in front, in the direction of the hit.",
-   "Fixed: the “How does the cloud work?” guide on the title screen had its lines overlapping."
+   "Portal Tower: the lobby is white with its tiles again and all 13 portals are back in it. Dungeons now have 3 paths + the boss room, are longer and every path hides a chest.",
+   "The tower no longer levels you up so fast: dungeon monsters give 45% less experience and the final chest 65% less.",
+   "More gold from orders: guild board (Kael), faction orders and weekly guild missions (×3).",
+   "Weddings: the ceremony is set up in a clear spot of the town, moves aside villagers and decorations in the way and keeps monsters out.",
+   "Rankings, guilds and online players hide rude (Spanish and English) or controversial names, and they can't be used when creating a character.",
+   "Spirit world: after lighting the three flames, the yellow arrow leads you to the exit portal.",
+   "🩹 If you have injuries, bruises or illnesses a button next to the Logbook shows where to heal and points the arrow to Iris.",
+   "House: a sign in the garden expands your land (back garden, animal pen and full farm). Visitors see it too.",
+   "House stairs fixed: no more two staircases together; extra floors are reached from the upper floor.",
+   "New death screen: «Wake up, hero…» in white. Fame: villagers remember your deeds and mention them as you pass.",
+   "Language: the first time, the game uses the phone's language (Spanish or English).",
+   "Conqueror's Aura with its painted icon."
   ]
  }
 }

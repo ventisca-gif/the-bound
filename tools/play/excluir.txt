@@ -131,3 +131,4 @@
 
 # Rutas marítimas del atlas del APK original
 6zzzzzzzzzzzzzzzzzzzz_v743_atlas_mares.js
+6zzzzzzzzzzzzzzzzzzzzzzzzzzz_v751_aura.js
