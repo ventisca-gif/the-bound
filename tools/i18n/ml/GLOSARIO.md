@@ -46,3 +46,6 @@ Salida: `out/bNNN.tsv`, una línea por id: `id<TAB>pt<TAB>ja<TAB>tr<TAB>fr<TAB>d
 | Sky Isles | Ilhas do Céu | 空の島 | Gökyüzü Adaları | Îles du Ciel | Himmelsinseln |
 | spirit world | mundo espiritual | 霊界 | ruhlar dünyası | monde des esprits | Geisterwelt |
 | fame | fama | 名声 | ün | renommée | Ruhm |
+- Ember Island / Ember Port: Ilha das Brasas / Porto das Brasas · 燃えさし島 / 燃えさし港 · Kor Adası / Kor Limanı · Île des Braises / Port des Braises · Gluteninsel / Gluthafen
+- Battle Pass (BP): Passe de batalha (PB) · バトルパス (BP) · Savaş bileti (BP) · Passe de combat (PC) · Battle Pass (BP)
+- pet: mascote · ペット · evcil hayvan · familier · Haustier
