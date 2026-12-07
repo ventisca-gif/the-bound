@@ -1,0 +1,190 @@
+6001¦História de família: ¦家族の物語：¦Aile hikâyesi: ¦Histoire de famille : ¦Familiengeschichte:
+6002¦História de família concluída¦家族の物語を完了¦Aile hikâyesi tamamlandı¦Histoire de famille terminée¦Familiengeschichte abgeschlossen
+6003¦Nochebruma¦Nochebruma¦Nochebruma¦Nochebruma¦Nochebruma
+6004¦Família¦家族¦Aile¦Famille¦Familie
+6005¦em casa¦家にいる¦evde¦à la maison¦zu Hause
+6006¦na sua casa¦あなたの家にいる¦senin evinde¦chez toi¦bei dir zu Hause
+6007¦adulto¦大人¦yetişkin¦adulte¦erwachsen
+6008¦Chamar¦呼ぶ¦Çağır¦Appeler¦Rufen
+6009¦Sua família¦あなたの家族¦Ailen¦Ta famille¦Deine Familie
+6010¦Chame qualquer um dos seus filhos ou netos: eles virão até você e você poderá falar com eles para que te sigam, mandá-los em expedição, equipá-los e todo o resto, mesmo que já tenham sua própria casa.¦子どもや孫を誰でも呼べる。あなたのもとへ来るので、話しかけて同行させたり、遠征に送ったり、装備させたりできる。自分の家を持っていても大丈夫。¦Çocuklarından ya da torunlarından herhangi birini çağır: yanına gelirler ve seni takip etmeleri, keşfe gönderilmeleri, donatılmaları ve diğer her şey için onlarla konuşabilirsin, kendi evleri olsa bile.¦Appelle n'importe lequel de tes enfants ou petits-enfants : ils viendront à toi et tu pourras leur parler pour qu'ils te suivent, les envoyer en expédition, les équiper et tout le reste, même s'ils ont déjà leur propre maison.¦Rufe eines deiner Kinder oder Enkel: Sie kommen zu dir, und du kannst mit ihnen sprechen, damit sie dir folgen, sie auf Expedition schicken, sie ausrüsten und alles andere, auch wenn sie schon ein eigenes Zuhause haben.
+6011¦Você ainda não tem filhos.¦まだ子どもがいない。¦Henüz çocuğun yok.¦Tu n'as pas encore d'enfants.¦Du hast noch keine Kinder.
+6012¦Aqui estou!¦ここだよ！¦Buradayım!¦Me voilà !¦Hier bin ich!
+6013¦Você me chamou?¦呼んだ？¦Beni mi çağırdın?¦Tu m'as appelé ?¦Hast du mich gerufen?
+6014¦Vamos à aventura!¦冒険に行こう！¦Hadi maceraya!¦Partons à l'aventure !¦Auf ins Abenteuer!
+6015¦Arma no seu nível: +10% de ataque¦レベルに合った武器：攻撃+10%¦Seviyene uygun silah: +%10 saldırı¦Arme à ton niveau : +10 % d'attaque¦Waffe auf deiner Stufe: +10 % Angriff
+6016¦Melhorar armas¦武器の更新¦Silahları yükseltme¦Améliorer ses armes¦Waffen verbessern
+6017¦Uma arma no seu nível (até 10 níveis abaixo) dá +10% de ataque.¦レベルに合った武器（10レベル下まで）は攻撃+10%。¦Seviyene uygun bir silah (10 seviye aşağısına kadar) +%10 saldırı verir.¦Une arme à ton niveau (jusqu'à 10 niveaux en dessous) donne +10 % d'attaque.¦Eine Waffe auf deiner Stufe (bis zu 10 Stufen darunter) gibt +10 % Angriff.
+6018¦Uma arma mais de 12 níveis abaixo perde 2,5% por nível (até −55%). Troque de arma com frequência: ferraria, chefes, lojas e a forja artesanal.¦12レベル以上低い武器は1レベルごとに2.5%減（最大−55%）。鍛冶、ボス、店、職人の鍛冶場でこまめに武器を替えよう。¦12 seviyeden fazla aşağıdaki bir silah seviye başına %2,5 kaybeder (−%55'e kadar). Silahını sık değiştir: demircilik, patronlar, dükkânlar ve zanaatkâr demirhanesi.¦Une arme de plus de 12 niveaux en dessous perd 2,5 % par niveau (jusqu'à −55 %). Change souvent d'arme : forge, boss, boutiques et forge artisanale.¦Eine Waffe mehr als 12 Stufen darunter verliert 2,5 % pro Stufe (bis −55 %). Wechsle oft die Waffe: Schmiedekunst, Bosse, Läden und die Handwerksschmiede.
+6019¦O visual de cobre é só a arte das categorias 1-6: o dano vem da categoria da arma.¦銅の見た目はランク1〜6の絵柄にすぎない。ダメージは武器のランクで決まる。¦Bakır görünüm yalnızca 1-6. kademelerin çizimi: hasar silahın kademesinden gelir.¦L'aspect cuivre n'est que le dessin des rangs 1 à 6 : les dégâts viennent du rang de l'arme.¦Der Kupferlook ist nur die Optik der Stufen 1–6: Der Schaden kommt von der Waffenstufe.
+6020¦Cada tipo de arma tem sua própria experiência até 50. Sobe derrotando inimigos e acertando os bonecos e alvos do Campo de Treinamento.¦武器の種類ごとに最大50までの経験値がある。敵を倒したり、訓練場のかかしや的を叩いたりすると上がる。¦Her silah türünün 50'ye kadar kendi deneyimi var. Düşman yenerek ve Eğitim Alanı'ndaki mankenlere ve hedeflere vurarak artar.¦Chaque type d'arme a sa propre expérience jusqu'à 50. Elle monte en battant des ennemis et en frappant les mannequins et cibles du Terrain d'Entraînement.¦Jeder Waffentyp hat eigene Erfahrung bis 50. Sie steigt durch Besiegen von Gegnern und Schlagen der Puppen und Ziele auf dem Übungsplatz.
+6021¦Vale para o tipo, não para a arma específica: trocar por uma espada melhor mantém sua maestria com espada.¦熟練度は種類に紐づき、個々の武器ではない。より良い剣に替えても剣の熟練度は残る。¦Türe bağlıdır, belirli silaha değil: daha iyi bir kılıca geçmek kılıç ustalığını korur.¦Elle va avec le type, pas avec l'arme précise : passer à une meilleure épée conserve ta maîtrise de l'épée.¦Sie gilt für den Typ, nicht für die einzelne Waffe: Wechselst du zu einem besseren Schwert, bleibt deine Schwertmeisterschaft.
+6022¦Nível 5, 15 e 30: posturas. 10: contra-ataque mestre. 20: técnica especial (botão ✦). 40: técnica +50%. 50: +5% de dano. Segure ◇ para ver sua maestria.¦Lv5・15・30：構え。10：達人の反撃。20：奥義（✦ボタン）。40：奥義+50%。50：ダメージ+5%。◇を長押しで熟練度を確認。¦Seviye 5, 15 ve 30: duruşlar. 10: usta karşı saldırı. 20: özel teknik (✦ düğmesi). 40: teknik +%50. 50: +%5 hasar. Ustalığını görmek için ◇'yi basılı tut.¦Niveaux 5, 15 et 30 : postures. 10 : contre de maître. 20 : technique spéciale (bouton ✦). 40 : technique +50 %. 50 : +5 % de dégâts. Maintiens ◇ pour voir ta maîtrise.¦Stufe 5, 15 und 30: Haltungen. 10: Meisterkonter. 20: Spezialtechnik (✦-Taste). 40: Technik +50 %. 50: +5 % Schaden. Halte ◇, um deine Meisterschaft zu sehen.
+6023¦Campo de Treinamento¦訓練場¦Eğitim Alanı¦Terrain d'Entraînement¦Übungsplatz
+6024¦Posturas¦構え¦Duruşlar¦Postures¦Haltungen
+6025¦Toque ◇ para trocar: ofensiva (+10% de ataque, −10% de defesa), defensiva (+15% de defesa, −8% de ataque) e ágil (+10% de velocidade de ataque, −5% de ataque). Seu personagem muda de pose quando está parado.¦◇をタップで切り替え：攻め（攻撃+10%、防御−10%）、守り（防御+15%、攻撃−8%）、速さ（攻撃速度+10%、攻撃−5%）。止まっているとキャラの姿勢が変わる。¦Değiştirmek için ◇'ye dokun: saldırı (+%10 saldırı, −%10 savunma), savunma (+%15 savunma, −%8 saldırı) ve çevik (+%10 saldırı hızı, −%5 saldırı). Karakterin dururken poz değiştirir.¦Touche ◇ pour changer : offensive (+10 % d'attaque, −10 % de défense), défensive (+15 % de défense, −8 % d'attaque) et agile (+10 % de vitesse d'attaque, −5 % d'attaque). Ton personnage change de pose à l'arrêt.¦Tippe auf ◇ zum Wechseln: offensiv (+10 % Angriff, −10 % Verteidigung), defensiv (+15 % Verteidigung, −8 % Angriff) und flink (+10 % Angriffstempo, −5 % Angriff). Deine Figur ändert im Stand ihre Pose.
+6026¦Reações elementais¦属性反応¦Element tepkimeleri¦Réactions élémentaires¦Elementarreaktionen
+6027¦Os inimigos se molham na chuva, na água ou com os golpes do peixe (💧 em cima).¦敵は雨や水、魚の攻撃で濡れる（頭上に💧）。¦Düşmanlar yağmurda, suda ya da balığın vuruşlarıyla ıslanır (üstte 💧).¦Les ennemis se mouillent sous la pluie, dans l'eau ou avec les coups du poisson (💧 au-dessus).¦Gegner werden im Regen, im Wasser oder durch die Treffer des Fisches nass (💧 darüber).
+6028¦Raio + molhado = Descarga em cadeia. Gelo + molhado = Congelado. Fogo + gelo = Vapor. Fogo + raio = Sobrecarga. Água + fogo = Encharcado.¦雷＋濡れ＝連鎖放電。氷＋濡れ＝凍結。炎＋氷＝蒸気。炎＋雷＝過負荷。水＋炎＝消火。¦Şimşek + ıslak = zincirleme Deşarj. Buz + ıslak = Donmuş. Ateş + buz = Buhar. Ateş + şimşek = Aşırı yük. Su + ateş = Sırılsıklam.¦Foudre + mouillé = Décharge en chaîne. Glace + mouillé = Gelé. Feu + glace = Vapeur. Feu + foudre = Surcharge. Eau + feu = Trempé.¦Blitz + nass = Kettenentladung. Eis + nass = Eingefroren. Feuer + Eis = Dampf. Feuer + Blitz = Überladung. Wasser + Feuer = Durchnässt.
+6029¦O fogo queima as raízes espinhosas que bloqueiam baús e o gelo congela a água para você atravessar (ponte de gelo).¦炎は宝箱をふさぐトゲの根を焼き、氷は水を凍らせて渡れるようにする（氷の橋）。¦Ateş sandıkları kapatan dikenli kökleri yakar, buz ise suyu dondurur, böylece geçebilirsin (buz köprüsü).¦Le feu brûle les racines épineuses qui bloquent les coffres et la glace gèle l'eau pour que tu puisses traverser (pont de glace).¦Feuer verbrennt dornige Wurzeln, die Truhen blockieren, und Eis friert Wasser ein, damit du es überqueren kannst (Eisbrücke).
+6030¦Raízes espinhosas¦トゲの根¦Dikenli kökler¦Racines épineuses¦Dornige Wurzeln
+6031¦Pontos fracos dos chefes¦ボスの弱点¦Patronların zayıf noktaları¦Points faibles des boss¦Schwachstellen der Bosse
+6032¦Golem de Gelo: quebre o cristal dele (fogo causa o dobro) ou ele se regenera.¦氷のゴーレム：結晶を壊そう（炎は2倍）。壊さないと回復する。¦Buz Golemi: kristalini kır (ateş iki katı verir) yoksa yenilenir.¦Golem de Givre : brise son cristal (le feu fait double) sinon il se régénère.¦Frostgolem: Zerbrich seinen Kristall (Feuer macht doppelt), sonst regeneriert er sich.
+6033¦Rei Vael: seu escudo bloqueia muito; um contra-ataque perfeito o quebra.¦Vael王：盾が多くを防ぐ。完璧な反撃で壊れる。¦Kral Vael: kalkanı çok şeyi engeller; mükemmel bir karşı saldırı onu kırar.¦Roi Vael : son bouclier bloque beaucoup ; un contre parfait le brise.¦König Vael: Sein Schild blockt viel; ein perfekter Konter zerbricht ihn.
+6034¦Gruk: quebre o tambor ou os orcs continuam vindo. Ent: só o fogo queima sua raiz do coração. Rei Slime: derrube a coroa e ele fica mais lento.¦Gruk：太鼓を壊さないとオークが来続ける。エント：心の根は炎でしか燃えない。スライムキング：冠を落とすと遅くなる。¦Gruk: davulu kır yoksa orklar gelmeye devam eder. Ent: kalp kökünü yalnızca ateş yakar. Balçık Kral: tacını düşür, yavaşlar.¦Gruk : brise le tambour sinon les orcs continuent d'arriver. Ent : seul le feu brûle sa racine-cœur. Roi Slime : fais tomber sa couronne et il ralentit.¦Gruk: Zerbrich die Trommel, sonst kommen immer mehr Orks. Ent: Nur Feuer verbrennt seine Herzwurzel. Schleimkönig: Schlag ihm die Krone herunter, dann wird er langsamer.
+6035¦A barrinha embaixo do losango colorido é a vida da parte.¦色付きのひし形の下の小さなバーは部位のHP。¦Renkli elmasın altındaki küçük çubuk parçanın canıdır.¦La petite barre sous le losange coloré, c'est la vie de la partie.¦Der kleine Balken unter der farbigen Raute ist die LP des Teils.
+6036¦Inimigos que trabalham em equipe¦連携する敵¦Takım halinde çalışan düşmanlar¦Ennemis qui coopèrent¦Gegner im Teamwork
+6037¦🛡 Guardião: os inimigos ao lado dele recebem metade do dano. Derrote-o primeiro ou afaste-os.¦🛡 守護兵：隣の敵の被ダメージが半分になる。先に倒すか引き離そう。¦🛡 Muhafız: yanındaki düşmanlar yarı hasar alır. Önce onu yen ya da onları uzaklaştır.¦🛡 Gardien : les ennemis à côté de lui subissent moitié moins de dégâts. Vaincs-le d'abord ou éloigne-les.¦🛡 Wächter: Gegner neben ihm nehmen halben Schaden. Besiege ihn zuerst oder zieh sie weg.
+6038¦✚ Curandeiro: cura seus aliados a cada 4 segundos e foge de você.¦✚ 回復役：4秒ごとに仲間を回復し、あなたから逃げる。¦✚ Şifacı: her 4 saniyede müttefiklerini iyileştirir ve senden kaçar.¦✚ Soigneur : soigne ses alliés toutes les 4 secondes et te fuit.¦✚ Heiler: Heilt alle 4 Sekunden seine Verbündeten und flieht vor dir.
+6039¦Técnicas combinadas¦合体技¦Birleşik teknikler¦Techniques combinées¦Kombinierte Techniken
+6040¦Online ou em WiFi local: se você e um jogador próximo usarem uma habilidade quase ao mesmo tempo (1,5 s), dispara uma técnica conforme suas classes. No máximo a cada 12 segundos.¦オンラインまたはローカルWiFiで、近くのプレイヤーとほぼ同時（1.5秒以内）にスキルを使うと、クラスに応じた技が発動する。最短12秒ごと。¦Çevrimiçi ya da yerel WiFi'de: sen ve yakındaki bir oyuncu neredeyse aynı anda (1,5 sn) bir yetenek kullanırsanız sınıflarınıza göre bir teknik tetiklenir. En fazla 12 saniyede bir.¦En ligne ou en WiFi local : si toi et un joueur proche utilisez une compétence presque en même temps (1,5 s), une technique se déclenche selon vos classes. Au plus toutes les 12 secondes.¦Online oder im lokalen WLAN: Wenn du und ein Spieler in der Nähe fast gleichzeitig (1,5 s) eine Fähigkeit einsetzt, wird je nach euren Klassen eine Technik ausgelöst. Höchstens alle 12 Sekunden.
+6041¦Cidades vivas e prefeito¦生きている町と町長¦Canlı kasabalar ve belediye başkanı¦Villes vivantes et maire¦Lebendige Städte und Bürgermeister
+6042¦Toda cidade tem um quadro na praça: notícias, boatos, mercado, prefeitura e bazar.¦どの町にも広場に掲示板がある：ニュース、うわさ、市場、役場、バザール。¦Her kasabanın meydanında bir pano var: haberler, söylentiler, pazar, belediye ve çarşı.¦Chaque ville a un tableau sur la place : nouvelles, rumeurs, marché, mairie et bazar.¦Jede Stadt hat ein Brett auf dem Platz: Neuigkeiten, Gerüchte, Markt, Rathaus und Basar.
+6043¦Prosperidade: sobe com trabalhos, defesa, doações e vendendo o que falta; cai se você ignora ataques. Abaixo de 25: casas abandonadas. 75+: bazar.¦繁栄度：仕事、防衛、寄付、必要な品の販売で上がり、襲撃を放置すると下がる。25未満：空き家。75以上：バザール。¦Refah: işler, savunma, bağışlar ve ihtiyacı olanı satmakla artar; saldırıları görmezden gelirsen düşer. 25'in altı: terk edilmiş evler. 75+: çarşı.¦Prospérité : monte avec les travaux, la défense, les dons et la vente de ce qui manque ; baisse si tu ignores les attaques. Sous 25 : maisons abandonnées. 75+ : bazar.¦Wohlstand: Steigt durch Aufträge, Verteidigung, Spenden und Verkauf benötigter Waren; sinkt, wenn du Angriffe ignorierst. Unter 25: verlassene Häuser. Ab 75: Basar.
+6044¦Prefeito: você precisa de 600 de reputação (Herói). Recolha os impostos no quadro; no Dia do Tributo (a cada 7 dias) pagam extra.¦町長：評判600（英雄）が必要。掲示板で税を受け取る。貢納日（7日ごと）は追加で納められる。¦Belediye başkanı: 600 itibar (Kahraman) gerekir. Vergileri panodan topla; Haraç Günü'nde (7 günde bir) fazladan öderler.¦Maire : il te faut 600 de réputation (Héros). Récupère les impôts au tableau ; le Jour du Tribut (tous les 7 jours), ils paient un supplément.¦Bürgermeister: Du brauchst 600 Ansehen (Held). Hol die Steuern am Brett ab; am Tributtag (alle 7 Tage) zahlen sie extra.
+6045¦Fale com um ferreiro › Forja artesanal. Escolha o núcleo (5 minérios) e tempere: três golpes na zona vermelha = 3 estrelas. Depois grave uma runa (só funciona contra monstros).¦鍛冶屋に話しかける › 職人の鍛冶場。芯材（鉱石5個）を選んで焼き入れ：赤ゾーンで3回＝星3つ。その後ルーンを刻む（モンスターにのみ有効）。¦Bir demirciyle konuş › Zanaatkâr demirhanesi. Çekirdeği seç (5 maden) ve su ver: kırmızı bölgede üç vuruş = 3 yıldız. Sonra bir rün kazı (yalnızca canavarlara karşı çalışır).¦Parle à un forgeron › Forge artisanale. Choisis le noyau (5 minerais) et trempe-le : trois coups dans la zone rouge = 3 étoiles. Puis grave une rune (ne fonctionne que contre les monstres).¦Sprich mit einem Schmied › Handwerksschmiede. Wähle den Kern (5 Erze) und härte ihn: drei Schläge im roten Bereich = 3 Sterne. Dann graviere eine Rune (wirkt nur gegen Monster).
+6046¦Fica nessa arma: se você trocar de arma, forje a nova.¦その武器に残る。武器を替えたら新しい武器を鍛えよう。¦O silahta kalır: silah değiştirirsen yenisini döv.¦Ça reste sur cette arme : si tu changes d'arme, forge la nouvelle.¦Es bleibt an dieser Waffe: Wenn du die Waffe wechselst, schmiede die neue.
+6047¦Num alquimista › Alquimia experimental. Misture 2 ou 3 ingredientes diferentes. A mesma mistura sempre dá a mesma poção; as descobertas ficam no seu grimório.¦錬金術師 › 実験錬金術。異なる材料を2〜3個混ぜる。同じ組み合わせは必ず同じ薬になり、発見は魔導書に残る。¦Bir simyacıda › Deneysel simya. 2 ya da 3 farklı malzeme karıştır. Aynı karışım hep aynı iksiri verir; keşifler büyü kitabında kalır.¦Chez un alchimiste › Alchimie expérimentale. Mélange 2 ou 3 ingrédients différents. Le même mélange donne toujours la même potion ; les découvertes restent dans ton grimoire.¦Bei einem Alchemisten › Experimentelle Alchemie. Mische 2 oder 3 verschiedene Zutaten. Dieselbe Mischung ergibt immer denselben Trank; Entdeckungen bleiben in deinem Grimoire.
+6048¦Durma na cama da sua casa entre 22:00 e 4:00. Às vezes você sonha; com Erva dos sonhos, sempre (uma vez por dia de jogo).¦22:00〜4:00に家のベッドで眠ろう。時々夢を見る。夢の草があれば必ず見る（ゲーム内1日1回）。¦Evindeki yatakta 22:00 ile 4:00 arasında uyu. Bazen rüya görürsün; Rüya otu ile her zaman (oyun günü başına bir kez).¦Dors dans le lit de ta maison entre 22 h et 4 h. Parfois tu rêves ; avec l'Herbe des rêves, toujours (une fois par jour de jeu).¦Schlaf zwischen 22:00 und 4:00 Uhr in deinem Bett zu Hause. Manchmal träumst du; mit Traumkraut immer (einmal pro Spieltag).
+6049¦Você tem 8 minutos: provas do Espelho, do Eco e da Sombra. Troque pó dos sonhos com Oniria. A cama do sonho te acorda.¦制限時間は8分：鏡、こだま、影の試練。夢の粉はOniriaと交換できる。夢の中のベッドで目覚める。¦8 dakikan var: Ayna, Yankı ve Gölge sınavları. Rüya tozunu Oniria ile takas et. Rüyadaki yatak seni uyandırır.¦Tu as 8 minutes : épreuves du Miroir, de l'Écho et de l'Ombre. Échange la poussière de rêve avec Oniria. Le lit du rêve te réveille.¦Du hast 8 Minuten: Spiegel-, Echo- und Schattenprüfung. Tausche Traumstaub bei Oniria. Das Traumbett weckt dich auf.
+6050¦Escalada e Profundezas¦登攀と深淵¦Tırmanış ve Derinlikler¦Escalade et Profondeurs¦Klettern und Tiefen
+6051¦As cordas nos penhascos te levam para cima ou para baixo (não montado).¦崖のロープで上り下りできる（騎乗中は不可）。¦Uçurumlardaki ipler seni yukarı ya da aşağı götürür (binekteyken değil).¦Les cordes sur les falaises te font monter ou descendre (pas sur une monture).¦Seile an Klippen bringen dich hinauf oder hinunter (nicht beritten).
+6052¦Toda caverna tem um poço com corda ao lado do chefe que desce 5 profundidades mais difíceis, cada uma com um baú diário.¦どの洞窟にもボスの隣にロープ付きの縦穴があり、より難しい5つの深度へ降りられる。各深度に毎日の宝箱がある。¦Her mağarada patronun yanında 5 daha zor derinliğe inen ipli bir çukur var, her birinde günlük bir sandık.¦Chaque grotte a un puits à corde à côté du boss qui descend sur 5 profondeurs plus dures, chacune avec un coffre quotidien.¦Jede Höhle hat neben dem Boss einen Seilschacht, der 5 schwerere Tiefen hinabführt, jede mit einer täglichen Truhe.
+6053¦Ponto de escalada¦登攀ポイント¦Tırmanma noktası¦Point d'escalade¦Kletterstelle
+6054¦Família e legado¦家族と継承¦Aile ve miras¦Famille et héritage¦Familie und Vermächtnis
+6055¦Seus dois pares sempre podem ir com você (peça a cada um) e no máximo 2 dos seus filhos, netos ou bisnetos ao mesmo tempo.¦二人のパートナーはいつでも同行できる（それぞれに頼もう）。子・孫・ひ孫は同時に2人まで。¦İki partnerin her zaman seninle gelebilir (her birinden iste) ve aynı anda en fazla 2 çocuğun, torunun ya da torununun çocuğu.¦Tes deux partenaires peuvent toujours venir avec toi (demande à chacun) et au plus 2 de tes enfants, petits-enfants ou arrière-petits-enfants à la fois.¦Deine beiden Partner können dich immer begleiten (frag jeden einzeln) und höchstens 2 deiner Kinder, Enkel oder Urenkel gleichzeitig.
+6056¦Aos 20 dias os filhos são adultos: ofício (presentes na caixa de correio), casamento, casa própria marcada no mapa e netos com todos os sistemas.¦20日で子どもは大人になる：仕事（郵便受けに贈り物）、結婚、地図に表示される自分の家、そしてすべての機能を持つ孫。¦20 günde çocuklar yetişkin olur: meslek (posta kutusunda hediyeler), düğün, haritada işaretli kendi evleri ve tüm sistemlerle torunlar.¦À 20 jours, les enfants sont adultes : métier (cadeaux dans la boîte aux lettres), mariage, leur propre maison indiquée sur la carte et petits-enfants avec tous les systèmes.¦Mit 20 Tagen sind Kinder erwachsen: Beruf (Geschenke im Briefkasten), Hochzeit, ein eigenes Zuhause auf der Karte markiert und Enkel mit allen Systemen.
+6057¦Botão ❤ no topo: chame qualquer um; se houver espaço, entra na sua equipe e os outros jogadores o veem. Dali você dá a festa da família.¦上部の❤ボタン：誰でも呼べる。空きがあればチームに加わり、他のプレイヤーにも見える。そこから家族パーティーを開ける。¦Üstteki ❤ düğmesi: herkesi çağır; yer varsa takımına katılır ve diğer oyuncular onu görür. Aile partisini oradan verirsin.¦Bouton ❤ en haut : appelle qui tu veux ; s'il y a de la place, il rejoint ton équipe et les autres joueurs le voient. C'est de là que tu organises la fête de famille.¦❤-Taste oben: Ruf jeden; wenn Platz ist, tritt er deinem Team bei und andere Spieler sehen ihn. Von dort aus schmeißt du das Familienfest.
+6058¦Sua casa cresce até 4 andares com a escada no canto.¦家は隅の階段で最大4階まで増やせる。¦Evin köşedeki merdivenle 4 kata kadar büyür.¦Ta maison grandit jusqu'à 4 étages avec l'escalier dans le coin.¦Dein Haus wächst mit der Treppe in der Ecke auf bis zu 4 Stockwerke.
+6059¦Tempo de jogo e top¦プレイ時間とランキング¦Oynama süresi ve zirve¦Temps de jeu et top¦Spielzeit und Rangliste
+6060¦O menu principal conta seu tempo de jogo (menu incluído). O top mundial guarda horas e maior nível; as horas não sobem mais rápido que o tempo real.¦メインメニューでプレイ時間（メニュー込み）を数える。世界ランキングには時間と最高レベルが記録される。時間が実時間より速く増えることはない。¦Ana menü oynama süreni sayar (menü dahil). Dünya sıralaması saatleri ve en yüksek seviyeyi saklar; saatler gerçek zamandan hızlı artamaz.¦Le menu principal compte ton temps de jeu (menu compris). Le top mondial enregistre les heures et le niveau le plus haut ; les heures ne peuvent pas monter plus vite que le temps réel.¦Das Hauptmenü zählt deine Spielzeit (Menü inklusive). Die Weltrangliste speichert Stunden und höchste Stufe; Stunden können nicht schneller steigen als die echte Zeit.
+6061¦Tudo o que é novo explicado passo a passo. Escolha um sistema: como funciona e, se houver um lugar, a seta dourada para ir até lá.¦新しいことをすべて一歩ずつ説明。機能を選ぶと、仕組みと、場所があればそこへの金の矢印が出る。¦Tüm yenilikler adım adım açıklandı. Bir sistem seç: nasıl çalıştığı ve bir yer varsa oraya gitmek için altın ok.¦Toutes les nouveautés expliquées pas à pas. Choisis un système : comment il fonctionne et, s'il y a un lieu, la flèche dorée pour y aller.¦Alles Neue Schritt für Schritt erklärt. Wähle ein System: wie es funktioniert und, falls es einen Ort gibt, den goldenen Pfeil dorthin.
+6062¦Sistemas¦システム¦Sistemler¦Systèmes¦Systeme
+6063¦Não dá para encontrá-los agora.¦今は見つからない。¦Şu anda bulunamıyorlar.¦Impossible de les trouver pour l'instant.¦Gerade nicht auffindbar.
+6064¦ também vem com você ♥¦ も一緒に来る ♥¦ de seninle geliyor ♥¦ vient aussi avec toi ♥¦ kommt auch mit dir ♥
+6065¦ volta para casa¦ が家に帰る¦ eve dönüyor¦ rentre à la maison¦ geht nach Hause
+6066¦Ir para casa¦家に帰る¦Eve git¦Rentrer à la maison¦Nach Hause gehen
+6067¦Venha comigo também ♥¦あなたも一緒に来て ♥¦Sen de benimle gel ♥¦Viens avec moi aussi ♥¦Komm du auch mit ♥
+6068¦Aqui estou! Vamos!¦来たよ！ 行こう！¦Buradayım! Hadi!¦Me voilà ! On y va !¦Hier bin ich! Los geht's!
+6069¦Você me chamou? Vou com você!¦呼んだ？ 一緒に行くよ！¦Beni mi çağırdın? Seninle geliyorum!¦Tu m'as appelé ? Je viens avec toi !¦Hast du gerufen? Ich komme mit!
+6070¦ entra para a sua equipe¦ がチームに加わった¦ takımına katılıyor¦ rejoint ton équipe¦ tritt deinem Team bei
+6071¦Já há 2 familiares te seguindo: eles visitam, mas não podem entrar.¦すでに家族2人が同行中：会いには来るが、加われない。¦Zaten 2 aile üyesi seni takip ediyor: ziyaret ederler ama katılamazlar.¦2 membres de ta famille te suivent déjà : ils viennent te voir, mais ne peuvent pas rejoindre l'équipe.¦Dir folgen schon 2 Familienmitglieder: Sie besuchen dich, können aber nicht beitreten.
+6072¦Festa da família¦家族パーティー¦Aile partisi¦Fête de famille¦Familienfest
+6073¦Quartos da família¦家族の寝室¦Aile yatak odaları¦Chambres de la famille¦Familienschlafzimmer
+6074¦Salão de festas¦パーティーホール¦Parti salonu¦Salle des fêtes¦Festsaal
+6075¦Terraço mirante¦展望テラス¦Seyir terası¦Terrasse panoramique¦Aussichtsterrasse
+6076¦Subir ao andar ¦階へ上がる：¦Şu kata çık: ¦Monter à l'étage ¦Hoch in Stock
+6077¦Construir o andar ¦階を建てる：¦Şu katı inşa et: ¦Construire l'étage ¦Stockwerk bauen:
+6078¦Você precisa de ¦必要：¦Gereken: ¦Il te faut ¦Du brauchst
+6079¦Andar ¦階 ¦Kat ¦Étage ¦Stockwerk
+6080¦ construído!¦ 完成！¦ inşa edildi!¦ construit !¦ gebaut!
+6081¦Você precisa de uma casa para a festa.¦パーティーには家が必要。¦Parti için bir eve ihtiyacın var.¦Il te faut une maison pour la fête.¦Für das Fest brauchst du ein Haus.
+6082¦A festa custa 3.000 de ouro.¦パーティーは3,000ゴールド。¦Parti 3.000 altın tutar.¦La fête coûte 3 000 or.¦Das Fest kostet 3.000 Gold.
+6083¦Já houve festa hoje. Outra amanhã!¦今日はもうパーティーをした。また明日！¦Bugün zaten parti oldu. Yarın bir tane daha!¦Il y a déjà eu une fête aujourd'hui. Une autre demain !¦Heute gab es schon ein Fest. Morgen wieder!
+6084¦Festa da família!¦家族パーティー！¦Aile partisi!¦Fête de famille !¦Familienfest!
+6085¦ na festa¦ がパーティーに参加¦ partide¦ à la fête¦ auf dem Fest
+6086¦Que festa! Alegria familiar: +10% de experiência e +5% de ataque por 30 minutos.¦最高のパーティー！ 家族の喜び：30分間経験値+10%、攻撃+5%。¦Ne parti ama! Aile neşesi: 30 dakika boyunca +%10 deneyim ve +%5 saldırı.¦Quelle fête ! Joie familiale : +10 % d'expérience et +5 % d'attaque pendant 30 minutes.¦Was für ein Fest! Familienfreude: +10 % Erfahrung und +5 % Angriff für 30 Minuten.
+6087¦Um brinde à família!¦家族に乾杯！¦Aileye şerefe!¦À la famille !¦Auf die Familie!
+6088¦Este ceviche está uma delícia!¦このセビーチェ、おいしい！¦Bu ceviche çok lezzetli!¦Ce ceviche est délicieux !¦Dieses Ceviche ist köstlich!
+6089¦Vamos dançar!¦踊ろう！¦Hadi dans edelim!¦On danse !¦Lasst uns tanzen!
+6090¦Te amo muito!¦大好き！¦Seni çok seviyorum!¦Je t'aime fort !¦Hab dich ganz doll lieb!
+6091¦Outra música!¦もう一曲！¦Bir şarkı daha!¦Encore une chanson !¦Noch ein Lied!
+6092¦Festa¦パーティー¦Parti¦Fête¦Fest
+6093¦Já são 2 com você: ¦すでに2人が同行中：¦Zaten 2 kişi seninle: ¦Déjà 2 avec toi : ¦Schon 2 bei dir:
+6094¦ volta da expedição e espera em casa.¦ が遠征から戻り、家で待っている。¦ keşiften dönüyor ve evde bekliyor.¦ revient d'expédition et t'attend à la maison.¦ kehrt von der Expedition zurück und wartet zu Hause.
+6095¦Alma capturada!¦魂を捕獲！¦Ruh yakalandı!¦Âme capturée !¦Seele eingefangen!
+6096¦Capturou a alma de ¦魂を捕獲した：¦Şunun ruhunu yakaladı: ¦A capturé l'âme de ¦Hat die Seele eingefangen von
+6097¦Forjou ¦鍛えた：¦Dövdü: ¦A forgé ¦Hat geschmiedet:
+6098¦Escolha até 4. Eles as usam sozinhos em combate conforme o nível; as novas são adicionadas automaticamente enquanto houver espaço.¦最大4つまで選べる。戦闘ではレベルに応じて自動で使う。空きがあれば新しいものは自動で追加される。¦En fazla 4 tane seç. Savaşta seviyelerine göre kendileri kullanırlar; yer oldukça yenileri otomatik eklenir.¦Choisis-en jusqu'à 4. Ils les utilisent seuls au combat selon leur niveau ; les nouvelles s'ajoutent automatiquement tant qu'il y a de la place.¦Wähle bis zu 4. Sie setzen sie im Kampf je nach Stufe selbst ein; neue werden automatisch hinzugefügt, solange Platz ist.
+6099¦Nenhuma ainda¦まだない¦Henüz yok¦Aucune pour l'instant¦Noch keine
+6100¦Captura almas ao derrotar inimigos. Invoca as ★ (ou as mais fortes). Até 3 ao mesmo tempo a partir do nível 150.¦敵を倒すと魂を捕獲する。★の魂（または最強の魂）を召喚。Lv150からは同時に3体まで。¦Düşman yenince ruh yakalar. ★ olanları (ya da en güçlüleri) çağırır. 150. seviyeden itibaren aynı anda 3'e kadar.¦Capture des âmes en battant des ennemis. Invoque celles marquées ★ (ou les plus fortes). Jusqu'à 3 à la fois à partir du niveau 150.¦Fängt beim Besiegen von Gegnern Seelen ein. Beschwört die ★-Seelen (oder die stärksten). Ab Stufe 150 bis zu 3 gleichzeitig.
+6101¦Excluir¦削除¦Sil¦Supprimer¦Löschen
+6102¦Já são 4: remova uma primeiro.¦すでに4つ：先に1つ外そう。¦Zaten 4 tane: önce birini kaldır.¦Déjà 4 : retires-en une d'abord.¦Schon 4: Entferne zuerst eine.
+6103¦Rocha¦岩¦Kaya¦Roche¦Fels
+6104¦Ar¦風¦Hava¦Air¦Luft
+6105¦Água¦水¦Su¦Eau¦Wasser
+6106¦Mente¦精神¦Zihin¦Esprit¦Geist
+6107¦Vou fechar três portais antes do jantar. Aposto o que quiser.¦夕食までに門を三つ閉じてやる。何でも賭けるぜ。¦Akşam yemeğinden önce üç geçit kapatacağım. Neyine istersen bahse girerim.¦Je ferme trois portails avant le dîner. Je parie ce que tu veux.¦Ich schließe drei Portale vor dem Abendessen. Wetten?
+6108¦O ranking não mente: quem treina, sobe.¦ランキングは嘘をつかない。鍛えた者が上がる。¦Sıralama yalan söylemez: antrenman yapan yükselir.¦Le classement ne ment pas : qui s'entraîne grimpe.¦Die Rangliste lügt nicht: Wer trainiert, steigt auf.
+6109¦Não gosto de entrar sozinha… mas os monstros não esperam.¦一人で入るのは好きじゃない……でも怪物は待ってくれない。¦Yalnız girmeyi sevmiyorum… ama canavarlar beklemiyor.¦Je n'aime pas y aller seule… mais les monstres n'attendent pas.¦Ich gehe nicht gern allein rein … aber Monster warten nicht.
+6110¦Se vir uma fenda vermelha, afaste-se. Não é qualquer um que fecha essas.¦赤い亀裂を見たら離れろ。あれは誰にでも閉じられるもんじゃない。¦Kırmızı bir çatlak görürsen uzak dur. Onları herkes kapatamaz.¦Si tu vois une fissure rouge, éloigne-toi. Ce n'est pas n'importe qui qui ferme celles-là.¦Wenn du einen roten Riss siehst, halt dich fern. Die schließt nicht jeder.
+6111¦Meu poder despertou aos quinze anos. Quase pus fogo na escola.¦私の力は十五歳で目覚めた。学校を燃やしかけたよ。¦Gücüm on beş yaşında uyandı. Okulu neredeyse yakıyordum.¦Mon pouvoir s'est éveillé à quinze ans. J'ai failli brûler l'école.¦Meine Kraft erwachte mit fünfzehn. Ich hätte fast die Schule abgefackelt.
+6112¦Os rankeados Astrais nem comem aqui. Vivem dentro dos portais.¦アストラル級の連中はここで食事もしない。門の中で暮らしてるんだ。¦Astral rütbeliler burada yemek bile yemez. Geçitlerin içinde yaşarlar.¦Les classés Astral ne mangent même pas ici. Ils vivent dans les portails.¦Die Astral-Ränge essen nicht mal hier. Sie leben in den Portalen.
+6113¦Formamos equipe? Você atrai, eu finalizo.¦組まない？ あんたが引きつけて、私がとどめを刺す。¦Takım olalım mı? Sen çek, ben bitireyim.¦On fait équipe ? Tu attires, je finis.¦Team? Du lockst, ich erledige.
+6114¦Um bom curandeiro vale mais que dez espadas.¦良いヒーラーは十本の剣より価値がある。¦İyi bir şifacı on kılıçtan daha değerlidir.¦Un bon soigneur vaut plus que dix épées.¦Ein guter Heiler ist mehr wert als zehn Schwerter.
+6115¦A recepcionista Selene sabe o rank de todo mundo… até o seu.¦受付のSeleneは皆のランクを知ってる……あんたのもね。¦Resepsiyonist Selene herkesin rütbesini bilir… seninkini bile.¦La réceptionniste Selene connaît le rang de tout le monde… même le tien.¦Die Empfangsdame Selene kennt jeden Rang … sogar deinen.
+6116¦Vi coisas nos portais do Véu que eu não te contaria nem bêbado.¦ヴェールの門で見たものは、酔っても話さないね。¦Peçe geçitlerinde sarhoşken bile anlatmayacağım şeyler gördüm.¦J'ai vu des choses dans les portails du Voile que je ne te raconterais même pas ivre.¦Ich habe in den Schleierportalen Dinge gesehen, die ich dir nicht mal betrunken erzählen würde.
+6117¦Rank ¦ランク ¦Rütbe ¦Rang ¦Rang
+6118¦Golem Vermelho¦赤いゴーレム¦Kızıl Golem¦Golem Rouge¦Roter Golem
+6119¦Elemental de Rocha¦岩の精霊¦Kaya Elementali¦Élémentaire de Roche¦Felselementar
+6120¦Aranha do Portal¦門のクモ¦Geçit Örümceği¦Araignée de Portail¦Portalspinne
+6121¦Lobo da Noite¦夜の狼¦Gece Kurdu¦Loup de la Nuit¦Nachtwolf
+6122¦Caçador Corrompido¦堕落した狩人¦Yozlaşmış Avcı¦Chasseur Corrompu¦Verderbter Jäger
+6123¦Lagarto Ígneo¦火成のトカゲ¦Volkanik Kertenkele¦Lézard Igné¦Feuerechse
+6124¦Elemental de Fogo¦炎の精霊¦Ateş Elementali¦Élémentaire de Feu¦Feuerelementar
+6125¦Elemental de Gelo¦氷の精霊¦Buz Elementali¦Élémentaire de Glace¦Eiselementar
+6126¦Besouro de Aço¦鋼の甲虫¦Çelik Böcek¦Scarabée d'Acier¦Stahlkäfer
+6127¦Sapo Abissal¦深淵のカエル¦Uçurum Kurbağası¦Crapaud Abyssal¦Abgrundkröte
+6128¦Espectro do Portal¦門の亡霊¦Geçit Hortlağı¦Spectre de Portail¦Portalgespenst
+6129¦Golem do Vazio¦虚無のゴーレム¦Boşluk Golemi¦Golem du Néant¦Leerengolem
+6130¦Titã Carmesim¦深紅の巨人¦Kızıl Titan¦Titan Écarlate¦Karmesintitan
+6131¦Alfa da Noite¦夜のアルファ¦Gece Alfası¦Alpha de la Nuit¦Nachtalpha
+6132¦Rainha das Aranhas do Portal¦門のクモの女王¦Geçit Örümcek Kraliçesi¦Reine des Araignées de Portail¦Portalspinnenkönigin
+6133¦Rei Sapo Abissal¦深淵のカエル王¦Uçurum Kurbağası Kralı¦Roi Crapaud Abyssal¦Abgrundkrötenkönig
+6134¦Senhor das Tempestades¦嵐の王¦Fırtınaların Efendisi¦Seigneur des Tempêtes¦Herr der Stürme
+6135¦Senhor Elemental¦精霊王¦Element Efendisi¦Seigneur Élémentaire¦Elementarfürst
+6136¦O Caçador Caído¦堕ちた狩人¦Düşmüş Avcı¦Le Chasseur Déchu¦Der Gefallene Jäger
+6137¦Monarca do Vazio¦虚無の君主¦Boşluk Hükümdarı¦Monarque du Néant¦Monarch der Leere
+6138¦Essência de portal¦門のエッセンス¦Geçit özü¦Essence de portail¦Portalessenz
+6139¦Cripta do Golem Vermelho¦赤いゴーレムの地下墓所¦Kızıl Golem Mahzeni¦Crypte du Golem Rouge¦Krypta des Roten Golems
+6140¦Floresta do Lobo da Noite¦夜の狼の森¦Gece Kurdu Ormanı¦Forêt du Loup de la Nuit¦Wald des Nachtwolfs
+6141¦Ninho da Rainha Aranha¦クモの女王の巣¦Örümcek Kraliçe'nin Yuvası¦Nid de la Reine Araignée¦Nest der Spinnenkönigin
+6142¦Santuário Elemental¦精霊の聖域¦Element Tapınağı¦Sanctuaire Élémentaire¦Elementarheiligtum
+6143¦Abismo do Monarca¦君主の深淵¦Hükümdarın Uçurumu¦Abîme du Monarque¦Abgrund des Monarchen
+6144¦Gruta do Sapo Abissal¦深淵のカエルの洞窟¦Uçurum Kurbağası Mağarası¦Grotte du Crapaud Abyssal¦Grotte der Abgrundkröte
+6145¦Torre das Tempestades¦嵐の塔¦Fırtına Kulesi¦Tour des Tempêtes¦Sturmturm
+6146¦Catedral do Caçador Caído¦堕ちた狩人の大聖堂¦Düşmüş Avcı Katedrali¦Cathédrale du Chasseur Déchu¦Kathedrale des Gefallenen Jägers
+6147¦Equipe¦チーム¦Takım¦Équipe¦Team
+6148¦Uma masmorra dentro de um portal. Derrote o chefe para fechá-lo.¦門の中のダンジョン。ボスを倒して門を閉じよう。¦Bir geçidin içindeki zindan. Kapatmak için patronu yen.¦Un donjon à l'intérieur d'un portail. Vaincs le boss pour le fermer.¦Ein Dungeon in einem Portal. Besiege den Boss, um es zu schließen.
+6149¦Você precisa do nível ¦必要レベル：¦Gereken seviye: ¦Il te faut le niveau ¦Du brauchst Stufe
+6150¦Equipe de 4¦4人チーム¦4 kişilik takım¦Équipe de 4¦Team aus 4
+6151¦Sozinho¦ソロ¦Tek başına¦Seul¦Solo
+6152¦Portal fechado!¦門を閉じた！¦Geçit kapandı!¦Portail fermé !¦Portal geschlossen!
+6153¦ fechou ¦ が閉じた：¦ kapattı: ¦ a fermé ¦ hat geschlossen:
+6154¦ com sua equipe¦ （チームで）¦ takımıyla¦ avec son équipe¦ mit seinem Team
+6155¦ sozinho¦ （ソロで）¦ tek başına¦ en solo¦ solo
+6156¦ fechou o portal: ¦ が門を閉じた：¦ geçidi kapattı: ¦ a fermé le portail : ¦ hat das Portal geschlossen:
+6157¦Abrir o baú do portal¦門の宝箱を開ける¦Geçit sandığını aç¦Ouvrir le coffre du portail¦Die Portaltruhe öffnen
+6158¦Saia pela saída sul para voltar.¦南の出口から戻ろう。¦Geri dönmek için güney çıkışından çık.¦Sors par la sortie sud pour revenir.¦Verlass den Ort über den Südausgang, um zurückzukehren.
+6159¦Subir!¦上へ！¦Yukarı!¦Monter !¦Hoch!
+6160¦Descer!¦下へ！¦Aşağı!¦Descendre !¦Runter!
+6161¦Selene¦Selene¦Selene¦Selene¦Selene
+6162¦Recepcionista da Torre¦塔の受付¦Kule Resepsiyonisti¦Réceptionniste de la Tour¦Empfangsdame des Turms
+6163¦Bem-vindo à Torre dos Portais. Já mediu seu poder?¦門の塔へようこそ。もう力を測った？¦Geçit Kulesi'ne hoş geldin. Gücünü ölçtün mü?¦Bienvenue à la Tour des Portails. Tu as déjà mesuré ton pouvoir ?¦Willkommen im Portalturm. Hast du deine Kraft schon gemessen?
+6164¦Os portais mudam todo dia. Escolha um do seu nível.¦門は毎日変わる。レベルに合ったものを選んで。¦Geçitler her gün değişir. Seviyene uygun birini seç.¦Les portails changent chaque jour. Choisis-en un à ton niveau.¦Die Portale wechseln jeden Tag. Wähle eines auf deiner Stufe.
+6165¦Bram¦Bram¦Bram¦Bram¦Bram
+6166¦Loja dos Portais¦門のショップ¦Geçit Dükkânı¦Boutique des Portails¦Portalladen
+6167¦Essências de portal em troca de coisas boas. É assim que funciona.¦門のエッセンスと引き換えにいい物を。そういう仕組みさ。¦Güzel şeyler karşılığında geçit özleri. İşler böyle yürür.¦Des essences de portail contre de bonnes choses. C'est comme ça que ça marche.¦Portalessenzen gegen gute Sachen. So läuft das.
+6168¦Falar com Selene¦Seleneと話す¦Selene ile konuş¦Parler à Selene¦Mit Selene sprechen
+6169¦Medir seu poder¦力を測る¦Gücünü ölç¦Mesurer ton pouvoir¦Deine Kraft messen
+6170¦Ranking de caçadores¦ハンターランキング¦Avcı sıralaması¦Classement des chasseurs¦Jägerrangliste
+6171¦Ver transmissões¦中継を見る¦Yayınları izle¦Regarder les diffusions¦Übertragungen ansehen
+6172¦Recepção¦受付¦Resepsiyon¦Réception¦Empfang
+6173¦Convidar para sua equipe de portal¦門のチームに誘う¦Geçit takımına davet et¦Inviter dans ton équipe de portail¦In dein Portalteam einladen
+6174¦Torre dos Portais¦門の塔¦Geçit Kulesi¦Tour des Portails¦Portalturm
+6175¦Centro dos caçadores¦ハンターの拠点¦Avcıların merkezi¦Centre des chasseurs¦Jägerzentrum
+6176¦Recepção da Torre¦塔の受付¦Kule Resepsiyonu¦Réception de la Tour¦Turmempfang
+6177¦Seu rank atual é ¦現在のランク：¦Mevcut rütben: ¦Ton rang actuel est ¦Dein aktueller Rang ist
+6178¦poder¦力¦güç¦pouvoir¦Kraft
+6179¦Você pode entrar sozinho ou com uma equipe de 4: três caçadores irão com você.¦一人でも4人チームでも入れる。チームなら3人のハンターが同行する。¦Tek başına ya da 4 kişilik bir takımla girebilirsin: üç avcı seninle gelir.¦Tu peux entrer seul ou en équipe de 4 : trois chasseurs t'accompagneront.¦Du kannst allein oder mit einem Team aus 4 hinein: Drei Jäger begleiten dich.
+6180¦Mundo principal¦メインワールド¦Ana dünya¦Monde principal¦Hauptwelt
+6181¦Arquipélago¦群島¦Takımadalar¦Archipel¦Archipel
+6182¦concluído¦クリア¦temizlendi¦terminé¦geschafft
+6183¦Sua equipe: ¦チーム：¦Takımın: ¦Ton équipe : ¦Dein Team:
+6184¦Fale com um caçador para convidá-lo.¦ハンターに話しかけて誘おう。¦Davet etmek için bir avcıyla konuş.¦Parle à un chasseur pour l'inviter.¦Sprich mit einem Jäger, um ihn einzuladen.
+6185¦Inimigos: ¦敵：¦Düşmanlar: ¦Ennemis : ¦Gegner:
+6186¦Entrar sozinho¦ソロで入る¦Tek başına gir¦Entrer seul¦Solo betreten
+6187¦Entrar em equipe de 4¦4人チームで入る¦4 kişilik takımla gir¦Entrer en équipe de 4¦Als Team aus 4 betreten
+6188¦) entra para a sua equipe de portal.¦）が門のチームに加わった。¦) geçit takımına katılıyor.¦) rejoint ton équipe de portail.¦) tritt deinem Portalteam bei.
+6189¦Medidor de poder¦力の測定器¦Güç ölçer¦Mesureur de pouvoir¦Kraftmesser
+6190¦Coloque a mão no cristal…¦水晶に手を置いて……¦Elini kristale koy…¦Pose ta main sur le cristal…¦Leg deine Hand auf den Kristall …
