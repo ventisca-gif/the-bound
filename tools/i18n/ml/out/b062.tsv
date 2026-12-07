@@ -8,7 +8,7 @@
 11519¦⚒ Melhoria de equipamento no ferreiro: de +5 a +7.¦⚒ 鍛冶屋で装備強化：+5〜+7。¦⚒ Demircide ekipman yükseltme: +5'ten +7'ye.¦⚒ Amélioration d'équipement chez le forgeron : de +5 à +7.¦⚒ Ausrüstung beim Schmied verbessern: von +5 bis +7.
 11520¦⚒ Melhoria de equipamento no ferreiro: de +8 a +10.¦⚒ 鍛冶屋で装備強化：+8〜+10。¦⚒ Demircide ekipman yükseltme: +8'den +10'a.¦⚒ Amélioration d'équipement chez le forgeron : de +8 à +10.¦⚒ Ausrüstung beim Schmied verbessern: von +8 bis +10.
 11521¦🏘 Doe-a num quadro da vila para consertar casas e aumentar a prosperidade.¦🏘 町の掲示板に寄付すると、家を直して繁栄度が上がる。¦🏘 Evleri onarmak ve refahı artırmak için bir kasaba panosuna bağışla.¦🏘 Donne-la à un tableau de village pour réparer les maisons et augmenter la prospérité.¦🏘 Spende es an einer Dorftafel, um Häuser zu reparieren und den Wohlstand zu steigern.
-11522¦✨ Armas ancestrais: 20 pedras + 5 Pó Arcano para restaurar sua estela.¦✨ 古代の武器：石20個＋秘術の粉5個で石碑を修復。¦✨ Kadim silahlar: dikilitaşlarını onarmak için 20 taş + 5 Gizemli Toz.¦✨ Armes ancestrales : 20 pierres + 5 Poussières Arcaniques pour restaurer leur stèle.¦✨ Ahnenwaffen: 20 Steine + 5 Arkanem Staub, um ihre Stele wiederherzustellen.
+11522¦✨ Armas ancestrais: 20 pedras + 5 Pó Arcano para restaurar sua estela.¦✨ 古代の武器：石20個＋秘術の粉5個で石碑を修復。¦✨ Kadim silahlar: dikilitaşlarını onarmak için 20 taş + 5 Gizemli Toz.¦✨ Armes ancestrales : 20 pierres + 5 Poussières Arcaniques pour restaurer leur stèle.¦✨ Ahnenwaffen: 20 Steine + 5 Arkaner Staub, um ihre Stele wiederherzustellen.
 11523¦🛩 Aeronave: 50 pedras (missão do céu).¦🛩 飛行船：石50個（空のクエスト）。¦🛩 Hava gemisi: 50 taş (gök görevi).¦🛩 Dirigeable : 50 pierres (quête du ciel).¦🛩 Luftschiff: 50 Steine (Himmelsquest).
 11524¦🏟 Moeda do Coliseu: troque no Coliseu por prêmios.¦🏟 コロシアム通貨：コロシアムで景品と交換。¦🏟 Kolezyum parası: Kolezyum'da ödüllerle takas et.¦🏟 Monnaie du Colisée : échange-la au Colisée contre des prix.¦🏟 Kolosseumswährung: Tausche sie im Kolosseum gegen Preise.
 11525¦🎪 Moeda do festival: troque na barraca do festival e jogue nas apostas (2 fichas).¦🎪 祭り通貨：祭りの屋台で交換したり、賭けで遊べる（2枚）。¦🎪 Şenlik parası: şenlik tezgâhında takas et ve bahis oyna (2 jeton).¦🎪 Monnaie du festival : échange-la au stand du festival et joue aux paris (2 jetons).¦🎪 Festwährung: Tausche sie am Feststand und spiel bei den Wetten (2 Marken).
@@ -54,7 +54,7 @@
 11565¦arma¦武器¦silah¦arme¦Waffe
 11566¦anel¦指輪¦yüzük¦anneau¦Ring
 11567¦amuleto¦お守り¦muska¦amulette¦Amulett
-11568¦Equipe (botão Equipar) no espaço: ¦装備する（装備ボタン）枠：¦Donat (Donat düğmesi), yuva: ¦Équipe-le (bouton Équiper) dans l'emplacement : ¦Rüste es aus (Knopf Ausrüsten), Platz: 
+11568¦Equipe (botão Equipar) no espaço: ¦装備する（装備ボタン）枠：¦Kuşan (Kuşan düğmesi), yuva: ¦Équipe-le (bouton Équiper) dans l'emplacement : ¦Rüste es aus (Knopf Ausrüsten), Platz: 
 11569¦só ¦専用：¦yalnızca ¦seulement ¦nur 
 11570¦Melhore no ferreiro de +1 a +10 com pedras de Melhoria e ouro.¦鍛冶屋で強化石とゴールドを使い+1〜+10まで強化できる。¦Demircide Yükseltme taşları ve altınla +1'den +10'a yükselt.¦Améliore-le chez le forgeron de +1 à +10 avec des pierres d'Amélioration et de l'or.¦Verbessere es beim Schmied von +1 bis +10 mit Verbesserungssteinen und Gold.
 11571¦Forja artesanal (ferreiro): coloque um núcleo de minério e grave uma runa.¦職人の鍛冶（鍛冶屋）：鉱石のコアを付けてルーンを刻む。¦Zanaat demirhanesi (demirci): bir maden çekirdeği tak ve bir rün kazı.¦Forge artisanale (forgeron) : ajoute un noyau de minerai et grave une rune.¦Kunstschmiede (Schmied): Gib ihm einen Erzkern und graviere eine Rune.
