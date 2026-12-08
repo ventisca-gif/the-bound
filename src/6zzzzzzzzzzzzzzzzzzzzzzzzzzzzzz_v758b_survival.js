@@ -228,7 +228,7 @@ function svHide(o) { const M = G.map; o.hidden = true; for (const [dx, dy] of o.
 XACT.svchest = [() => '🎁 ' + L2('Cofre', 'Chest'), 'gather', o => { const P = G.P; P.sv.ch = P.sv.ch || {}; if (P.sv.ch[o.svk]) { svHide(o); return; } const lv = Math.min(svLv(o.svd || 0), (P.lv | 0) + 5), got = [];
   const give = (id, n) => { if (ITEMS[id]) { giveItem(id, n); got.push(n + '× ' + ITEMS[id].n); } };
   const ft = clamp(1 + Math.floor(lv / 60), 1, 11); give(ft <= 1 ? 'food1' : 'food' + ft, 2 + Math.floor(Math.random() * 3)); give('pocion1', 2);
-  const eq = Object.keys(ITEMS).filter(k => { const it = ITEMS[k]; return it.slot && it.slot !== 'cos' && !it.cos && (it.lv || 1) <= lv + 3 && (it.lv || 1) >= lv - 25 && (!it.cls || it.cls === P.cls) && it.price && !/^(ev_|pass|tb_|vip)/.test(k); });
+  const eq = Object.keys(ITEMS).filter(k => { const it = ITEMS[k]; return it.slot && it.slot !== 'cos' && !it.cos && (it.lv || 1) <= lv + 3 && (it.lv || 1) >= lv - 25 && it.price && !/^(ev_|pass|tb_|vip)/.test(k); });
   if (eq.length && Math.random() < 0.6) { const id = eq[Math.floor(Math.random() * eq.length)]; giveItem(id, 1); got.push(ITEMS[id].n); }
   P.sv.ch[o.svk] = 1; svHide(o); sfx('chest'); toast('🎁 ' + got.join(', '), 'loot', 5); uiDirty.inv = true; markDirty(true); }];
 // ---------- hambre ----------
