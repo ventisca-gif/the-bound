@@ -1,0 +1,98 @@
+x2450	en	Survival mode unlocked for your new characters!
+x2451	en	Easy
+x2452	en	Hard
+x2453	en	Impossible
+x2454	en	Choose the game mode
+x2455	en	The game you know: story, cities, jobs, guilds and all its mechanics.
+x2456	en	Survival
+x2457	en	An endless world made from a seed. Chop, mine, craft and build. No story; your strength comes from gear, not points. Up to 4 friends in your world (online or local).
+x2458	en	Reach level 300 with a character
+x2459	en	Permadeath
+x2460	en	The normal world, but if you die (from anything, online too) you lose the character forever and stay as a ghost.
+x2461	en	Difficulty
+x2462	en	(only changes the monsters of your Survival world)
+x2463	en	World seed
+x2464	en	(the same seed makes the same world; share it with your friends)
+x2465	en	There is no going back: when you die you cannot revive or recover anything.
+x2466	en	Unlocks when any of your characters reaches level 300.
+x2467	en	Permadeath: be careful, you only have one life.
+x2468	en	You died forever
+x2469	en	monsters defeated
+x2470	en	In Permadeath you cannot revive. You can stay as a ghost to watch the world (no fighting, talking or picking anything up) or delete the save.
+x2471	en	Stay as a ghost
+x2472	en	Delete this save forever?
+x2473	en	Ghost
+x2474	en	You can only watch. You can delete the save in Settings.
+x2475	en	You are a ghost: you can only watch.
+x2476	en	Off
+x2477	en	Protanopia (red)
+x2478	en	Deuteranopia (green)
+x2479	en	Tritanopia (blue)
+x2480	en	Accessibility
+x2481	en	Colour-blind mode
+x2482	en	Adjusts colours so red, green or blue are easier to tell apart. On slow phones it may lower smoothness a little.
+x2483	en	This character died. Delete the save to create another in this slot.
+x2484	en	Meadow
+x2485	en	Plains
+x2486	en	Jungle
+x2487	en	Desert
+x2488	en	Snowy mountains
+x2489	en	Swamp
+x2490	en	Hills
+x2491	en	Volcanic lands
+x2492	en	Crystal forest
+x2493	en	Eclipse lands
+x2494	en	Coast
+x2495	en	In Survival you cannot go to the normal world.
+x2496	en	There are no waystones in Survival.
+x2497	en	Seed 
+x2498	en	Your world has no end. The farther you go from the start, the stronger the monsters and the better the ores.
+x2499	en	Chop, mine and fish with your tools. With 4 logs craft a Workbench (⛏ button › Craft) and place it with build mode: near it you can forge, sew, cook and brew potions.
+x2500	en	Watch your hunger: eat food so you do not lose health. More monsters come out at night.
+x2501	en	There are no attribute points here: your strength comes from the gear you craft or find in chests.
+x2502	en	Let's survive!
+x2503	en	You fell
+x2504	en	Your things stay in a grave where you fell. Go back for them.
+x2505	en	You keep your things.
+x2506	en	Respawn
+x2507	en	Your grave
+x2508	en	You recover 
+x2509	en	inventory full
+x2510	en	You are starving! Eat something.
+x2511	en	Story locked
+x2512	en	There is no story mode in Survival. Explore, craft, build and survive. The story is in Normal mode.
+x2513	en	Smithing (weapons and armour)
+x2514	en	Jewellery
+x2515	en	Alchemy (potions)
+x2516	en	Cooking (food)
+x2517	en	You are next to your workbench.
+x2518	en	Away from a workbench you can only craft blocks and furniture (the bench costs 4 logs). Place it with build mode and come back.
+x2519	en	Blocks and furniture
+x2520	en	Workbench, walls, floors, torches, beds, chests…
+x2521	en	Respawn point
+x2522	en	You will respawn here when you fall.
+x2523	en	Set here
+x2524	en	Respawn point saved
+x2525	en	Seed
+x2526	en	from the start
+x2527	en	monsters level
+x2528	en	Back to my point
+x2529	en	Eat
+x2530	en	raw
+x2531	en	You have no food. Fish, gather crops or cook next to your workbench.
+x2532	en	Up to 4 friends in your world. Join the same online room (or local) with Survival characters and tap «Join». They can also create their character with your seed.
+x2533	en	your world
+x2534	en	Go there
+x2535	en	No Survival friends online right now.
+x2536	en	Invite via chat
+x2537	en	Wait a bit before going back again.
+x2538	en	Not in the middle of a fight.
+x2539	en	Join my Survival world! Seed: 
+x2540	en	Invite sent to the chat.
+x2541	en	That world already has 5 players.
+x2542	en	World of 
+x2543	en	Switch your world to 
+x2544	en	Your builds in the current world stay there.
+x2545	en	Your world
+x2546	en	Position
+x2547	en	The start is at X 0 · Y 0. The minimap shows what is near you.

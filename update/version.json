@@ -1,27 +1,33 @@
 {
- "build": 379,
- "ver": "7.57",
+ "build": 380,
+ "ver": "7.58",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92030325,
- "sha256": "fbc2f940823e6670600c5fa59710807ef1304b136d3c15456837f2bad4f75cc4",
+ "size": 92108392,
+ "sha256": "f0c943aa632ae96bcdf2ace1a94a602db7f6453e920e3e6dc1a7bc2d46bc7f21",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63484604,
- "gzSha256": "50fa4925fa23853ed59bb9732dec02e4ebf090c452e7b1a8a58e48cb45ce6712",
+ "gzSize": 63516346,
+ "gzSha256": "a7d4c66c82a1a41e1a448099d3b910caac8254526579d724f665a6438295bc4a",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏆 Belleza de la casa: cada mueble, suelo y mejora suma puntos (más si son piezas distintas). Toca la copa de tu casa: premios por nivel (Acogedora, Bonita, Preciosa, Palacio, Leyenda) y oro cada día al entrar.",
-   "🏅 Concurso de casas de la semana: cada semana un tema (muebles, decoración, variedad, granja, suelos o belleza total). Queda entre los tres primeros del barrio y cobra el premio.",
-   "🍷 Los productos de las máquinas (vino, zumo, néctar, hidromiel, conservas, salsa, crema, masa madre) se venden en tu tienda de casa y en la caravana, y el gremio de oficios pide uno cada día si tienes máquinas.",
-   "🌐 Traducidos los textos de los oficios de Lima, Trujillo y México que salían en inglés, y los saludos de los vecinos."
+   "🎮 Al crear un personaje eliges el modo de juego: Normal (el de siempre), Supervivencia o Muerte permanente.",
+   "⛏ Supervivencia (se abre cuando un personaje tuyo llega a nivel 300): un mundo sin fin creado con una semilla. Tala, pica, pesca, fabrica y construye; cuanto más lejos del inicio, más fuertes los monstruos y mejores las menas. Sin historia ni puntos de atributo: tu fuerza sale del equipo. Hambre, día y noche, cofres, mesa de trabajo y punto de reaparición.",
+   "⚔ Dificultad de Supervivencia: Fácil, Normal, Difícil o Imposible. Solo cambia los monstruos de ese mundo (el mundo normal no se toca). En Difícil e Imposible tus cosas se quedan en una tumba al caer.",
+   "👥 Hasta 4 amigos en tu mundo de Supervivencia (online o local): misma semilla, ven lo que construyes y pueden levantarte si caes.",
+   "💀 Muerte permanente: el mundo normal, pero si mueres pierdes el personaje para siempre. Te quedas como fantasma que solo mira o borras la partida. Los duelos, el coliseo y las pruebas siguen sin matar.",
+   "🎨 Ajustes › Accesibilidad: modo daltónico (protanopía, deuteranopía y tritanopía).",
+   "🌐 Todo traducido a los 7 idiomas, también unos textos del gremio que faltaban."
   ],
   "en": [
-   "🏆 House beauty: every piece of furniture, floor and upgrade adds points (more for different pieces). Tap the cup in your house: level rewards (Cosy, Pretty, Lovely, Palace, Legend) and gold every day when you come in.",
-   "🏅 House contest of the week: a new theme every week (furniture, decoration, variety, farm, floors or total beauty). Finish in the neighbourhood's top three and claim the prize.",
-   "🍷 Machine products (wine, juice, nectar, mead, preserves, sauce, soup, sourdough) sell in your home shop and the caravan, and the crafters guild asks for one every day if you have machines.",
-   "🌐 Translated the Lima, Trujillo and Mexico job texts that showed in English, and the neighbours' greetings."
+   "🎮 When you create a character you choose the game mode: Normal (the usual one), Survival or Permadeath.",
+   "⛏ Survival (opens when one of your characters reaches level 300): an endless world made from a seed. Chop, mine, fish, craft and build; the farther from the start, the stronger the monsters and the better the ores. No story and no attribute points: your strength comes from your gear. Hunger, day and night, chests, workbench and respawn point.",
+   "⚔ Survival difficulty: Easy, Normal, Hard or Impossible. It only changes the monsters of that world (the normal world is untouched). On Hard and Impossible your things stay in a grave when you fall.",
+   "👥 Up to 4 friends in your Survival world (online or local): same seed, they see what you build and can pick you up if you fall.",
+   "💀 Permadeath: the normal world, but if you die you lose the character forever. You stay as a ghost who can only watch, or delete the save. Duels, the colosseum and trials still do not kill.",
+   "🎨 Settings › Accessibility: colour-blind mode (protanopia, deuteranopia and tritanopia).",
+   "🌐 Everything translated into the 7 languages, plus some missing guild texts."
   ]
  }
 }
