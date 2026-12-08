@@ -1,29 +1,25 @@
 {
- "build": 375,
- "ver": "7.53",
+ "build": 376,
+ "ver": "7.54",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 91873139,
- "sha256": "224118b352cbb96e84f12ffd8eb3e6495352b97377f37cfdd591c7387ea17047",
+ "size": 91878314,
+ "sha256": "91455f8f5a835b2313357ad1f39c50b31d47bf3f9b175d45754557dc44ef8ea9",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63418236,
- "gzSha256": "6b18a190224beb9938c0f335c6f72cb1e69d0a22efc510cabc0bef08fc2aa75e",
+ "gzSize": 63421943,
+ "gzSha256": "826b6c55ea87e8adcaebd3d4c8e9fc99a09e491162b041b8f41c51da7967827e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🌐 Idiomas: traducidos cerca de 2.000 textos más que aún salían en inglés (nombres de equipo, herramientas, comidas, trofeos, oficios, accesorios, descripciones de habilidades con números y diálogos).",
-   "🏆 Animación de victoria: al subir de nivel y al derrotar a un jefe tu héroe gira y salta con anillos dorados y chispas.",
-   "🌀 Portales: al entrar en un portal de la Torre o pasar al siguiente tramo, tu héroe gira dentro de un remolino morado antes de cruzar.",
-   "🧭 Primer minuto más limpio: hasta terminar «Despertar» los avisos de eventos (pueblo del día, festivales, clima…) esperan y salen después, y los nombres de los NPC solo se ven de cerca (los que tienen misión, siempre). Se puede cambiar en Opciones › Interfaz.",
-   "Creación de personaje: los nombres de clase largos ya no se cortan en pantallas pequeñas."
+   "🌐 Idiomas: revisadas todas las pantallas en portugués, japonés, turco, francés y alemán; traducidos los últimos textos sueltos (frases en japonés con su explicación, peinados y descripciones).",
+   "Jaya y Skypiea: el pirata de Mock Town, la Boina Blanca y la vecina de Angel Island ya tienen qué decir (antes su diálogo fallaba).",
+   "Crónicas: los capítulos a partir del XII ya muestran su número (antes salía «undefined»)."
   ],
   "en": [
-   "🌐 Languages: about 2,000 more texts that still showed in English are now translated (gear names, tools, food, trophies, jobs, accessories, skill descriptions with numbers and dialogue).",
-   "🏆 Victory animation: when you level up or defeat a boss, your hero spins and jumps with golden rings and sparks.",
-   "🌀 Portals: when you enter a Tower portal or move on to the next stretch, your hero spins inside a purple vortex before crossing.",
-   "🧭 Cleaner first minute: until you finish «Awakening», event notices (town of the day, festivals, weather…) wait and show up later, and NPC names only show up close (quest givers always). You can change it in Options › Interface.",
-   "Character creation: long class names no longer get cut off on small screens."
+   "🌐 Languages: every screen checked in Portuguese, Japanese, Turkish, French and German; the last loose texts are translated (Japanese phrases with their explanation, hairstyles and descriptions).",
+   "Jaya and Skypiea: the Mock Town pirate, the White Beret and the Angel Island resident now have something to say (their dialogue used to fail).",
+   "Chronicles: chapters from XII onwards now show their number (it used to say «undefined»)."
   ]
  }
 }

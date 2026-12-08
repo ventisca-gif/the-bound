@@ -140,7 +140,7 @@ DLG_HOOKS.push((npc, opts) => {
   });
 });
 
-const RUKIA_STYLE = { n: 'Flequillo Rukia', cap: 'rukia', bang: 'none', side: 0, back: 0 };
+const RUKIA_STYLE = { n: L2('Flequillo Rukia', 'Rukia bangs'), cap: 'rukia', bang: 'none', side: 0, back: 0 };
 HS_F.push(RUKIA_STYLE);
 HS_M.push(RUKIA_STYLE);
 

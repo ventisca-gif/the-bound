@@ -1,6 +1,6 @@
 // v5.08 Ado: approved art, shared romance/family/online systems, one existing concert hall.
 const ADO_HAIR_PAL=['#111323','#252a46','#434d78','#7086ad'];
-HAIRS.ado=pal(ADO_HAIR_PAL);HAIR_N.ado='Azul Ado';if(!HAIR_ORDER.includes('ado'))HAIR_ORDER.push('ado');
+HAIRS.ado=pal(ADO_HAIR_PAL);HAIR_N.ado=L2('Azul Ado','Ado blue');if(!HAIR_ORDER.includes('ado'))HAIR_ORDER.push('ado');
 R8_PALETTES.ado=ADO_HAIR_PAL;
 const ADO_HS={};for(const [g,T] of [['f',HS_F],['m',HS_M]]){ADO_HS[g]=T.length;T.push({n:L2('Ado · detallado','Ado · detailed'),cap:'round',bang:'full',side:4,back:12,r8HD:'ado',r8Base:'ado'});}
 const ADO_APP={g:'f',bt:1,skin:0,hair:'ado',eyes:'celeste',hs:ADO_HS.f,top:[1,'blanco'],bot:[2,'negro'],shoe:[0,'negro']};

@@ -200,7 +200,10 @@ const SKYJ_LINES={
  noland:L2('La campana que busca Cricket sigue aquí. Shandora nunca se hundió.','The bell Cricket seeks is still here. Shandora never sank.'),
  pagaya:L2('El canal entre la puerta y el muelle es seguro. Al dejar el barco, sigan el camino de piedra.','The channel from the gate to the pier is safe. On foot, follow the stone road.'),
  masira:L2('Reforzamos el Merry para que aguante la subida.','We reinforced the Merry for the climb.'),
- shoujou:L2('Busca la corriente al este de Jaya cuando Cricket termine.','Look for the stream east of Jaya once Cricket is ready.')
+ shoujou:L2('Busca la corriente al este de Jaya cuando Cricket termine.','Look for the stream east of Jaya once Cricket is ready.'),
+ pirate:L2('En Mock Town nadie cree en islas en el cielo. Bellamy se ríe de cualquiera que lo diga.','In Mock Town nobody believes in sky islands. Bellamy laughs at anyone who says so.'),
+ beret:L2('Los Boinas Blancas vigilamos el Mar Blanco. Paga el peaje en la Puerta del Cielo y no tendrás problemas.','We White Berets patrol the White Sea. Pay the toll at Heaven’s Gate and you will have no trouble.'),
+ angel:L2('Bienvenido a Angel Island. Aquí las casas descansan sobre nubes: pisa con calma.','Welcome to Angel Island. The houses here rest on clouds, so step lightly.')
 };
 for(const [key,line] of Object.entries(SKYJ_LINES))NPCS['skyj_'+key].lines=[line];
 

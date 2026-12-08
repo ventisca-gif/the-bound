@@ -1,0 +1,3 @@
+x2213	en	「がんばって！」 Ganbatte! — Good luck!
+x2214	en	「さるぼぼ、かわいいでしょ？」 Sarubobo, kawaii desho? — Sarubobo dolls bring luck. Cute, right?
+x2215	en	「階段が多いね。」 Kaidan ga ōi ne. — So many stairs, huh?
