@@ -1,25 +1,29 @@
 {
- "build": 384,
- "ver": "7.62",
+ "build": 385,
+ "ver": "7.63",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92312022,
- "sha256": "886adac873e2a9ac7afa8839de7206e945900f3d72035a1e383347dc8a8ffe79",
+ "size": 92377950,
+ "sha256": "4ff948ad27114bb8a48d626888d01b6f4610ba9fe08eff13b8579877b7fc34db",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63598101,
- "gzSha256": "8793162d5e8bff9e5dddaae3c90e0cd94c06b6ecb40e015ca6162a4826eb6ca5",
+ "gzSize": 63625894,
+ "gzSha256": "2f344f8ec73dc0ef6d99965874aa845d4052580ddd734a366e1a2a7fed7480a0",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛏 Supervivencia: ya no se puede dormir con cualquier monstruo cerca (antes solo contaban los de la noche o los que te perseguían).",
-   "⌨ Los comandos salen con su nombre en inglés en los idiomas que no son español (/help, /home…; el nombre en español sigue sirviendo).",
-   "✅ Revisión completa antes de publicar: todas las pruebas, los 7 idiomas, partidas antiguas y fluidez (60 fps con 320 bloques, 120 árboles plantados y la noche)."
+   "⛏ Supervivencia bajo tierra: palas (madera, piedra, hierro, oro, diamante e ignita) en la casilla 🧱 para cavar hoyos y bajar al Subsuelo, las Cavernas, el Abismo y el Inframundo, todos infinitos.",
+   "🕳 Cava donde quieras: según el sitio caes en una cueva hecha al azar o en roca maciza, donde abres túneles con la pala o el pico. Sube por la escalera.",
+   "💎 Minerales nuevos (cuarzo, ignita y diamantes), herramientas, armas y armadura de ignita, poción de brasa y lámparas de ignita.",
+   "👾 Monstruos nuevos: murciélagos, babosas, arañas de cueva, el hongo bomba que explota, esqueletos negros, almas ígneas que lanzan fuego y trasgos que cambian cosas por oro.",
+   "🧭 Nilo te explica cada capa y te dice dónde está cada monstruo, con su nivel y coordenadas (en los 7 idiomas)."
   ],
   "en": [
-   "🛏 Survival: you can no longer sleep with any monster nearby (before, only night monsters or chasing ones counted).",
-   "⌨ Commands show their English name in every language other than Spanish (/help, /home…; the Spanish name still works).",
-   "✅ Full check before release: all tests, the 7 languages, old saves and smoothness (60 fps with 320 blocks, 120 planted trees and night)."
+   "⛏ Survival underground: shovels (wood, stone, iron, gold, diamond and ignite) in the 🧱 slot to dig holes and go down to the Subsoil, the Caverns, the Abyss and the Underworld, all endless.",
+   "🕳 Dig anywhere: depending on the spot you fall into a random cave or solid rock, where you open tunnels with the shovel or pickaxe. Climb back up the ladder.",
+   "💎 New ores (quartz, ignite and diamonds), ignite tools, weapons and armor, ember potion and ignite lamps.",
+   "👾 New monsters: bats, cave slimes and spiders, the exploding bomb fungus, black skeletons, fire wisps that throw fire and goblins that trade things for gold.",
+   "🧭 Nilo explains each layer and tells you where every monster is, with its level and coordinates (in the 7 languages)."
   ]
  }
 }
