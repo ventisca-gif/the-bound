@@ -246,9 +246,13 @@ hookAround('floorSpr', (next, k, v) => { if (!FL5[k]) return next(k, v); const k
 // suelos de Decorar casa: se dibujan con la textura del suelo de construcción
 const FL5_HOME = ['fl5_espiga', 'fl5_cerezo', 'fl5_marmol', 'fl5_ajedrez', 'fl5_terracota', 'fl5_mosaico', 'fl5_tatami', 'fl5_estrellas'];
 for (const k of FL5_HOME) FLOORS.push([FL5[k][0], 'FLOOR', 'bf:' + k]);
+// se dibuja una vez en un lienzo del tamaño del mapa (se rehace al cambiar el suelo o las construcciones)
 hookAfter('homeFloorFx', (r, M, cx, cy) => { const cfg = homeCfg(M.homeBase), fl = cfg && FLOORS[cfg.floor || 0]; if (!fl || typeof fl[2] !== 'string' || fl[2].slice(0, 3) !== 'bf:') return; const k = fl[2].slice(3);
-  const x0 = Math.max(0, Math.floor(cx / 16)), y0 = Math.max(0, Math.floor(cy / 16)), x1 = Math.min(M.w - 1, Math.ceil((cx + VW) / 16)), y1 = Math.min(M.h - 1, Math.ceil((cy + VH) / 16)), bf = M.bfl && M.bfl.length ? new Set(M.bfl.map(q => q.x + ',' + q.y)) : null;
-  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const i = M.I(x, y); if (!M.inMask[i] || M.ter[i] === T.IWALL || (bf && bf.has(x + ',' + y))) continue; ctx.drawImage(floorSpr(k, (x * 7 + y * 3) % 2), x * 16 - cx, y * 16 - cy); } });
+  const key = k + '|' + BLD.ver + '|' + (M.bfl ? M.bfl.length : 0) + '|' + M.w + 'x' + M.h; let C5 = M._fl5;
+  if (!C5 || C5.key !== key) { const [cv, g] = XC(M.w * 16, M.h * 16), bf = M.bfl && M.bfl.length ? new Set(M.bfl.map(q => q.x + ',' + q.y)) : null;
+    for (let y = 0; y < M.h; y++) for (let x = 0; x < M.w; x++) { const i = M.I(x, y); if (!M.inMask[i] || M.ter[i] === T.IWALL || (bf && bf.has(x + ',' + y))) continue; g.drawImage(floorSpr(k, (x * 7 + y * 3) % 2), x * 16, y * 16); }
+    C5 = M._fl5 = { key, cv }; }
+  ctx.drawImage(C5.cv, -cx, -cy); });
 
 if (typeof GSIS !== 'undefined') GSIS.unshift(['m5muebles', '🛋 ' + L2('Muebles y suelos nuevos', 'New furniture and floors'), () => [
   L2('En la Mesa de trabajo hay 61 muebles y decoraciones nuevos: sofás, sillón, mecedora, litera, piano de cola, arpa, gramófono, reloj de pie, telescopio, cocina, nevera, fregadero, bañera, tocador, vitrina de vajilla, acuario, plantas, lámparas con luz, alfombras, cuadros, tapiz y más.', 'The Workbench has 61 new furniture and decorations: sofas, armchair, rocking chair, bunk bed, grand piano, harp, gramophone, grandfather clock, telescope, stove, fridge, sink, bathtub, vanity, china cabinet, aquarium, plants, lamps that glow, rugs, paintings, tapestry and more.'),

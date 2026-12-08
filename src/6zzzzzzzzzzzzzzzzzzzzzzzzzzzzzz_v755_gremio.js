@@ -66,12 +66,10 @@ function g5SetRole(k, r) { const c = G.P.clan, m = CLAN.mem && CLAN.mem[k]; if (
   clanReq('cm/' + c.id + '/' + k + '/r', { m: 'PUT', b: r }).then(() => { clanSay(r === 'oficial' ? L2('nombró oficial a ', 'made an officer: ') + m.n : L2('quitó el rango de oficial a ', 'removed the officer rank from ') + m.n, true); g5Ok(); }).catch(clanFail); }
 function g5Kick(k) { const c = G.P.clan, m = CLAN.mem && CLAN.mem[k], me = g5MyRole(), his = g5Role(k, m); if (!c || !m || k === clanMe()) return;
   if (!(me === 'jefe' || (me === 'oficial' && his === 'miembro'))) return;
-  if (!confirm(L2('¿Expulsar a ' + m.n + ' del gremio?', 'Kick ' + m.n + ' from the guild?'))) return;
-  clanReq('cm/' + c.id + '/' + k, { m: 'DELETE' }).then(() => g5Count(c.id)).then(() => { clanSay(L2('expulsó a ', 'kicked ') + m.n + '.', true); g5Ok(L2(m.n + ' ya no está en el gremio.', m.n + ' is no longer in the guild.')); }).catch(clanFail); }
+  askYes(L2('¿Expulsar a ' + m.n + ' del gremio?', 'Kick ' + m.n + ' from the guild?'), () => clanReq('cm/' + c.id + '/' + k, { m: 'DELETE' }).then(() => g5Count(c.id)).then(() => { clanSay(L2('expulsó a ', 'kicked ') + m.n + '.', true); g5Ok(L2(m.n + ' ya no está en el gremio.', m.n + ' is no longer in the guild.')); }).catch(clanFail), g5Open); }
 function g5Give(k) { const c = G.P.clan, m = CLAN.mem && CLAN.mem[k]; if (!c || !m || g5MyRole() !== 'jefe') return;
-  if (!confirm(L2('¿Ceder el puesto de jefe a ' + m.n + '? Tú pasarás a ser oficial.', 'Hand leadership to ' + m.n + '? You will become an officer.'))) return;
-  clanReq('cl/' + c.id + '/o', { m: 'PUT', b: k }).then(() => Promise.all([clanReq('cm/' + c.id + '/' + k + '/r', { m: 'PUT', b: 'jefe' }), clanReq('cm/' + c.id + '/' + clanMe() + '/r', { m: 'PUT', b: 'oficial' })]))
-    .then(() => { c.own = 0; markDirty(true); clanSay(L2('cedió el puesto de jefe a ', 'handed leadership to ') + m.n + '.', true); g5Ok(); }).catch(clanFail); }
+  askYes(L2('¿Ceder el puesto de jefe a ' + m.n + '? Tú pasarás a ser oficial.', 'Hand leadership to ' + m.n + '? You will become an officer.'), () => clanReq('cl/' + c.id + '/o', { m: 'PUT', b: k }).then(() => Promise.all([clanReq('cm/' + c.id + '/' + k + '/r', { m: 'PUT', b: 'jefe' }), clanReq('cm/' + c.id + '/' + clanMe() + '/r', { m: 'PUT', b: 'oficial' })]))
+    .then(() => { c.own = 0; markDirty(true); clanSay(L2('cedió el puesto de jefe a ', 'handed leadership to ') + m.n + '.', true); g5Ok(); }).catch(clanFail), g5Open); }
 function g5Accept(k, yes) { const c = G.P.clan, q = CLAN.reqs && CLAN.reqs[k]; if (!c || !q) return; const lv = clanLv(CLAN.info && CLAN.info.xp);
   if (yes && Object.keys(CLAN.mem || {}).length >= g5Cap(lv)) return toast(L2('El gremio está lleno.', 'The guild is full.'), 'warn');
   const job = yes ? clanReq('cm/' + c.id + '/' + k, { m: 'PUT', b: { n: cleanStr(q.n, 20) || '?', lv: clamp(+q.lv || 1, 1, 700), c: String(q.c || '').slice(0, 12), r: 'miembro', t: clanTs } }).then(() => g5Count(c.id)) : Promise.resolve();
@@ -141,13 +139,13 @@ function g5Open() { const P = G.P; if (!P) return; const c = P.clan, off = !clan
   openModal(`<div class="frame clan g5"><h3>🛡 ${title}</h3>${body}<div class="row">${!off && !CLAN.busy ? `<button class="btn sm" id="clR2">⟳ ${L2('Actualizar', 'Refresh')}</button>` : ''}<button class="btn" id="clX">${L2('Cerrar', 'Close')}</button></div></div>`);
   const on = (s, f) => { const e = $(s); if (e) e.onclick = f; }, keep = () => { const F = CLAN.f5; if (!F) return; for (const [id, k] of [['#g5N', 'n'], ['#g5T', 'tg'], ['#g5D', 'ds']]) { const e = $(id); if (e) F[k] = e.value; } const o = $('#g5O'); if (o) F.op = o.checked ? 1 : 0; };
   on('#clX', () => { CLAN.view = 'list'; closeModal(); }); on('#clR', clanLoad); on('#clR2', () => { CLAN.at = 0; clanLoad(); }); on('#g5C', () => { keep(); g5Create(); }); on('#g5Back', () => { CLAN.view = 'list'; CLAN.insp = null; g5Open(); });
-  on('#clL', () => { if (confirm(L2('¿Dejar el gremio?', 'Leave the guild?'))) clanLeave(); }); on('#clSede', () => { closeModal(); sedeGo(); }); on('#clWar', () => { closeModal(); cgBoard(); });
+  on('#clL', () => askYes(L2('¿Dejar el gremio?', 'Leave the guild?'), clanLeave, g5Open)); on('#clSede', () => { closeModal(); sedeGo(); }); on('#clWar', () => { closeModal(); cgBoard(); });
   on('#g5Sb', g5Search); on('#g5RqX', () => { const q = P.clanReq5; if (q && clanNet()) clanReq('cr/' + q.id + '/' + clanMe(), { m: 'DELETE' }).catch(() => { }); P.clanReq5 = null; markDirty(true); g5Open(); });
   on('#clMs', () => { const i = $('#clM'); clanSay(i.value); i.value = ''; }); on('#g5Pn', g5PollNew);
-  on('#g5Sv', () => { const S = CLAN.s5; S.ds = $('#g5Ds').value; S.op = $('#g5Op').checked ? 1 : 0; g5Save({ bc: S.bc, ec: S.ec, ds: cleanStr(S.ds, 60), op: S.op }); CLAN.s5 = null; });
+  on('#g5Sv', () => { const I0 = CLAN.info || {}, S = CLAN.s5 || { bc: I0.bc | 0, ec: I0.ec === undefined ? 8 : I0.ec | 0 }; S.ds = $('#g5Ds').value; S.op = $('#g5Op').checked ? 1 : 0; g5Save({ bc: S.bc, ec: S.ec, ds: cleanStr(S.ds, 60), op: S.op }); CLAN.s5 = null; });
   { const i = $('#clM'); if (i) { i.onkeydown = e => { if (e.key === 'Enter') { clanSay(i.value); i.value = ''; } }; const ch = document.querySelector('#modal .clchat'); if (ch) ch.scrollTop = ch.scrollHeight; } }
   { const s = $('#g5S'); if (s) s.onkeydown = e => { if (e.key === 'Enter') g5Search(); }; }
-  $$('#modal [data-g5c]').forEach(b => b.onclick = () => { keep(); const [k, i] = b.dataset.g5c.split(':'); if (k === 'bc' || k === 'ec') CLAN.f5[k] = +i; else { CLAN.s5.ds = $('#g5Ds').value; CLAN.s5.op = $('#g5Op').checked ? 1 : 0; CLAN.s5[k.slice(1)] = +i; } g5Open(); });
+  $$('#modal [data-g5c]').forEach(b => b.onclick = () => { keep(); const [k, i] = b.dataset.g5c.split(':'); if (k === 'bc' || k === 'ec') CLAN.f5[k] = +i; else if (CLAN.s5) { CLAN.s5.ds = $('#g5Ds').value; CLAN.s5.op = $('#g5Op').checked ? 1 : 0; CLAN.s5[k.slice(1)] = +i; } g5Open(); });
   $$('#modal [data-g5e]').forEach(b => b.onclick = () => { keep(); CLAN.f5.ic = b.dataset.g5e; g5Open(); });
   $$('#modal [data-g5i]').forEach(b => b.onclick = () => g5Inspect(b.dataset.g5i)); $$('#modal [data-g5j]').forEach(b => b.onclick = () => g5Join(b.dataset.g5j));
   $$('#modal [data-g5r]').forEach(b => b.onclick = () => { const [k, r] = b.dataset.g5r.split(':'); g5SetRole(k, r); }); $$('#modal [data-g5k]').forEach(b => b.onclick = () => g5Kick(b.dataset.g5k)); $$('#modal [data-g5g]').forEach(b => b.onclick = () => g5Give(b.dataset.g5g));
