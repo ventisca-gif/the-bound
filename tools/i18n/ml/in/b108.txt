@@ -1,0 +1,129 @@
+18575	Lys waits on the Isle of the Loom. Nihil is in the Crown of the Sky, after you open its temple in the previous quest.
+18576	The Canvas and the Bond
+18577	The Weavers painted the Canvas square by square and tied each life to the world with a thread of light: the Bond. Eight thousand years ago they used that power to forge the Seal that imprisons the Unbound. Seven guardians came to hold its seven shards. Today, Mira finds someone by the river in Albor with the mark of the Bond on their hand.
+18578	Albor, Arxar and the Unbound
+18579	Mira prepares you, and King Aldric asks you to recover the shards. The Seal’s power has twisted the Slime King, the Elder Ent, Gruk, Morgana, the King of Vael, the Frost Golem and Ignaroth. With all seven shards, you close the prison at Nhar again and become a guardian of the Bond.
+18580	Sahrim and the Eclipse
+18581	A shadow escaped from the Unbound before his prison closed. It called itself the Eclipse Lord. With Omar and Oruk you follow the corruption through the desert, Yarakai and the Crystal Valley. Your victory returns sunlight to Sahrim, but the mark on your hand still burns.
+18582	Ember Island, Nerea and the Forgotten Tomb
+18583	Volcanus awakens, and a pearl from his crater leads you to Nerea. The Kraken was the sunken city’s king. His map points to islands where the shards left a trace. In the Forgotten Tomb, you learn that the Pharaoh wanted to steal the power to rise again. The runes in his tomb give Mira the key to the sealed pages of her book.
+18584	Celestia and the War of the Thread
+18585	Celestina’s airship takes you to the Weavers’ five islands, where you meet Serafina and Lys. Aurel, one of the ancient Weavers, came to believe that whoever watched him from beyond the glass could choose for him. Nihil fed that doubt. Aurel cut his thread and became the Unbound. You carry the empty thread the last Weaver left for someone from beyond the glass.
+18586	Nihil and the Return to Albor
+18587	Nihil remembers the Canvas before color, when nothing could change it. Ever since the Weavers painted the world, Nihil has feared being at the mercy of those who can still change it. To Nihil, someone watching from beyond the glass means someone holds a thread it cannot control. It climbs to the Great Loom to unravel the world. The player holds your thread. Through that bond, you return Nihil to sleep, and Mira entrusts you with the next page of the story.
+18588	Aurel’s Echo and Nihil’s Dreams
+18589	The Loom remembers Aurel as he was before the war. His echo realizes that sharing his thread also kept him alive. Nihil is still asleep, and its dreams slip through the cracks. Brisa also remembers how to weave the old Cloud Stairway with the song of the Winged.
+18590	The Broken Veil and Velmira
+18591	Fenrik and Malvia guide you to the crack that opens into the Broken Veil. There, the Faceless Man is revealed as Velmira, the boy Edrin found a thousand years ago who moved the empty thread before you. He spent centuries wearing borrowed faces to remember himself. You can give him back his name and later accompany his light to Edrin’s grave.
+18592	Mael and the Unpainted Lands
+18593	East of Albor, Mael follows Ventisca’s strokes. Nihil’s dreams take shape there in the Blank Canvas, which erases color. Defeating its echoes of creatures and bosses brings color back to the edge. You can also discover Lienya, Ventisca’s first creation, and help her paint her world.
+18594	The campaign and its epilogues, in order. Chronicles contains the details and clues you discovered while playing.
+18595	Hide spoilers
+18596	Show future chapters (spoilers)
+18597	Chapter yet to discover
+18598	Activate a supported transformation to see its reduction.
+18599	Your current form reduces damage taken by {0}%.
+18600	Your current form does not gain this reduction.
+18601	Resolve of the Bond
+18602	Works against enemies and bosses at 60% HP or below. Forms with less attack gain more protection (up to 10%).
+18603	Art: Illustrated
+18604	Art: Engine
+18605	Crystal Gallery
+18606	Magma Tunnel
+18607	Forgotten Crypt
+18608	Mushroom Grotto
+18609	Frozen Pass
+18610	Sand Ruins
+18611	Ancient Roots
+18612	A path inside the portal. Defeat its enemies and cross the portal at the end.
+18613	Cross to the next stretch
+18614	Sealed portal · left: 
+18615	The portal is sealed: defeat the enemies on the path (left: 
+18616	Stretch 
+18617	Boss room
+18618	Path cleared!
+18619	The portal at the end is open
+18620	Next stretch
+18621	Sealed
+18622	Tower map
+18623	the 13 portals (3-stretch dungeons)
+18624	hunter tournaments
+18625	trials, rank exam and daily quest
+18626	the teleport crystal, to the south
+18627	Hall of Tournaments and War
+18628	Hall of Guilds and Gatherings
+18629	Hall of Trades and Feasts
+18630	Commander Arel
+18631	Territories
+18632	Cartographer Vela
+18633	Judge Orfeo
+18634	Lookout Brom
+18635	Tracker Nya
+18636	Tamer Ignia
+18637	Bookie Gael
+18638	Postman Pim
+18639	Aeronaut Cielo
+18640	Curator Elba
+18641	Letters in a bottle
+18642	Sailor Ola
+18643	Tapestries
+18644	Weaver Hila
+18645	Lamplighter Lumi
+18646	Director Telón
+18647	Reveller Pepa
+18648	Chef Romero
+18649	Sculptor Duna
+18650	Waitress Lía
+18651	Caravaneer Said
+18652	Mail riders
+18653	Rider Brisa
+18654	Builder Tablón
+18655	Here you play 
+18656	 with players from all over the world. Join in?
+18657	This mode is not available right now.
+18658	You are already in the Portal Tower.
+18659	Leave this room or dungeon first.
+18660	Portal Tower (7.50)
+18661	▦ Shortcuts › 🏛 takes you to the Portal Tower at any level (each portal still needs its level).
+18662	3-stretch dungeons: two paths with different scenery (crystal, magma, crypt, mushrooms, ice, ruins or roots) and the boss room. The portal at the end of each path opens when you defeat its enemies.
+18663	Three new halls with the online modes, one NPC per mode: Tournaments and War, Guilds and Gatherings, Trades and Feasts. The lobby board has the tower map.
+18664	Hidden chest
+18665	 gold (guild)
+18666	That name is not allowed. Choose another one.
+18667	Your name shows as "
+18668	" to other players: it is not allowed in the rankings.
+18669	Where to heal
+18670	You have: 
+18671	You are healthy right now.
+18672	Iris, Albor’s doctor
+18673	By the Albor Village square. Heals everything at once (fractures 3,000, sprains 1,200, bruises 600, plus illnesses).
+18674	Injuries also heal on their own: bruise 1 in-game day, sprain 2 and fracture 4. Sleeping at home skips the night.
+18675	Iris (doctor)
+18676	Follow the yellow arrow to Iris.
+18677	You are hurt: tap 🩹 (next to the Logbook) to see where to heal.
+18678	With injuries, bruises or illnesses the 🩹 button appears next to the Logbook: it shows what you have, what Iris (Albor Village) charges and points the arrow to her. They also heal on their own over the days.
+18679	Back garden
+18680	Animal pen
+18681	Full farm
+18682	Expand land: 
+18683	More land to the right of the house with 32 crop plots and flowers.
+18684	Fenced pen with henhouse, cow stable and sheep (eggs, milk, cheese and wool every day).
+18685	Beehive, fish pond, greenhouse and 16 more plots.
+18686	Expand the land
+18687	The new land opens to the right of the garden. Anyone visiting your house sees it too. You can keep building on it (crops, animals and furniture).
+18688	Your land has grown
+18689	House land
+18690	In your house garden, by the right hedge, a sign lets you expand the land with gold: Back garden (30,000), Animal pen (120,000) and Full farm (350,000). Each one brings plots, animals or farm buildings and room to build. Visitors see your land too.
+18691	Known in the village
+18692	Hero of the region
+18693	Legend of the kingdom
+18694	Living myth
+18695	More and more people know your story
+18696	Are you 
+18697	? They say you defeated 
+18698	My grandpa can't believe someone took down 
+18699	Look, it's 
+18700	, who finished off 
+18701	People still tell the tale of "
+18702	". Thanks, 
+18703	At the tavern they talk about you and "

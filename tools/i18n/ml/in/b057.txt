@@ -1,0 +1,138 @@
+10889	BOWL
+10890	Get on, get on, there's room! Room at the back, mate.
+10891	You ride the combi door through 12 stops. Outside: when you pass a stop with people, press ⚔ to shout «Get on, get on!» and they board. Away from stops, ⚔ takes you inside the combi. Inside: go up to each seated passenger and press ⚔ to charge them (they talk to you); at the door, ⚔ takes you back out. If someone reaches their stop without paying, they get off without paying you. Pays about 5,000.
+10892	The catch is in! Carry the crates up to the market and let the auction begin.
+10893	Carry the 4 fish crates from the boat to the market table (⚔ to pick up and drop; you are slower with a crate). Then auction each crate: buyers keep raising their bids; press ⚔ «Sold!» when they stop raising, before they get bored and leave.
+10894	Get close to a crate
+10895	Take it to the market table
+10896	Sold! +
+10897	4 crates auctioned
+10898	The boat is in!
+10899	Carry the 4 crates to the market table (⚔).
+10900	Auction!
+10901	Press ⚔ «Sold!» when they stop bidding.
+10902	I'm bored…
+10903	Everyone left!
+10904	auction finished
+10905	Crates on the table 
+10906	Lot 
+10907	⚔ SOLD!
+10908	Under the sand is the mountain god painted 1,500 years ago. Slowly, the adobe is fragile.
+10909	Stand in front of a frieze panel and keep still: the brush removes the sand. If the panel creaks (turns red), step away with the joystick at once or it cracks; two cracks and it breaks. Uncover as many panels as you can.
+10910	Carefully…
+10911	Stand still in front of a panel to clean it. If it creaks (red), step away!
+10912	It broke!
+10913	Crack!
+10914	broken
+10915	 panels restored
+10916	The Paso horse doesn't trot: it moves smoothly, as if carrying a glass of water without spilling it.
+10917	I lend you a Paso horse. Ride through the cones in order (the number glows) without stopping or sharp turns: that keeps the «smooth gait». At the end the judges score cones × smooth gait.
+10918	To the track!
+10919	Cones in order, without stopping or turning sharply.
+10920	Jerky!
+10921	smooth
+10922	Judges: 
+10923	Climb onto the parade float! People raise their hands for you to throw them flowers.
+10924	You ride the parade float down the avenue. When someone raises a hand (🙋), throw them a flower with ⚔: joystick ▲ or ▼ picks the upper or lower sidewalk; without it you aim at the nearest one. A flower to someone who didn't ask = wasted.
+10925	The parade begins!
+10926	Flowers with ⚔ to whoever raises a hand (▲▼ picks the sidewalk).
+10927	wasted
+10928	 flowers well thrown
+10929	Like thousands of years ago: reed boat, net and lots of patience.
+10930	You get on the reed boat and paddle with the joystick. When you see a fish shadow, press ⚔ to cast the net ahead. The net sinks and, when it glows, press ⚔ again to haul it: any fish inside are yours. Haul too early or too late and it comes up empty.
+10931	Too early!
+10932	Too late!
+10933	To the sea!
+10934	⚔ casts the net; when it glows, ⚔ to haul.
+10935	The net sank
+10936	 fish
+10937	The ship rocks and the wind swings the hook. Judge it well before dropping.
+10938	You run the crane: the joystick moves the hook (you stay in the cab). Press ⚔ over a container on the dock to hook it and ⚔ over a free slot on the ship to drop it. The hook swings in the wind and the ship rocks: drop outside the slot and the container falls into the water.
+10939	Put the hook over a container
+10940	Splash!
+10941	Load the ship!
+10942	Joystick = hook. ⚔ hooks and drops. Mind the wind.
+10943	lost
+10944	 containers loaded
+10945	Thirty-five metres of rock and below, the sea coming and going. You jump when the wave comes in.
+10946	Climb the cliff: press ⚔ when the ring closes on the next hold (miss and you slip). At the top watch the water: jump with ⚔ when the wave is high. In the air each ⚔ is a spin, but stop spinning before you hit the water or it's a belly flop. 3 dives.
+10947	You slip!
+10948	Climb!
+10949	⚔ when the ring closes on the hold.
+10950	hold
+10951	Jump with ⚔ when the wave is high
+10952	Shallow! 
+10953	Belly flop! 
+10954	 judges' points
+10955	WAVE
+10956	No hands, no feet: the rubber ball is struck with the hip. And if it goes through the stone ring, the game is over.
+10957	Ballcourt: you defend the bottom half. The ball bounces; when it is low (it and its shadow almost together) and near you, press ⚔ to hit it with your hip. Hit it right at the centre of the court and it flies to the stone ring: 2 points! You lose the point if it stops on your side or goes out the back. First to 5 wins.
+10958	Ballgame!
+10959	⚔ with the hip when the ball is low. Centre = ring.
+10960	Through the ring! +2
+10961	Rivals
+10962	You won the ballgame!
+10963	Four flyers, thirteen turns each: fifty-two, like the years of the cycle. Spin with the rope, not against it.
+10964	You climb the pole and drop head first tied to the rope. While you spin down, draw circles with the joystick at the same pace as the golden dot circling you. The better you follow the spin, the more harmony and pay.
+10965	Fly!
+10966	Draw circles with the joystick following the golden dot.
+10967	Climbing…
+10968	turn
+10969	Average harmony 
+10970	A timely serenade fixes any quarrel. Just make sure it's the right balcony, compadre.
+10971	You are told which balcony the serenade is for (by the colour of its flowerpots). Stand below it and press ⚔ to start. While you play, press ⚔ each time «AJÚA!» appears (pressing without it is off-key). When you finish they lean out and throw coins: walk over them before they are lost. Wrong balcony and they throw water at you.
+10972	blue
+10973	red
+10974	yellow
+10975	green
+10976	Stand below a balcony
+10977	Not here!
+10978	Off-key!
+10979	Serenade
+10980	To the balcony with 
+10981	 flowerpots
+10982	Bravo!
+10983	Another serenade
+10984	pots
+10985	 serenades
+10986	Silver is worked hot. If it cools, back to the forge; hammer too much and there's no going back.
+10987	The silver bar has 7 columns. Stand in front of a column on the anvil and press ⚔ to hammer it (one level down) until it matches the jewel's outline. You can only hammer it hot: when it turns grey, go to the forge and stand next to it to reheat. Hammer too much and the piece has a flaw. 3 jewels.
+10988	Stand in front of the anvil
+10989	It's cold! To the forge
+10990	Too much!
+10991	Flawed jewel
+10992	Perfect jewel!
+10993	 perfect jewels out of 
+10994	To the anvil!
+10995	⚔ hammers the column in front of you; reheat at the forge.
+10996	Jewel
+10997	 jewels finished
+10998	FORGE
+10999	Strength, balance, courage and good sense. Climb, raise your hand at the very top and come down without the tower shaking.
+11000	You are the one who climbs to the very top of the human tower. The tower leans by itself: tilt the joystick ◀▶ the other way to balance it. Press ⚔ to climb a level, but only when the tower is almost straight (otherwise it shakes more). At the top raise your hand with ⚔ and you climb down by yourself. Lean too far and the tower collapses. 2 castells.
+11001	Shaking!
+11002	Aleta!
+11003	Base, trunk and up!
+11004	Balance with ◀▶; ⚔ climbs when it is straight.
+11005	The tower collapses!
+11006	Castell
+11007	lean
+11008	Castell completed!
+11009	Paella is made in order and over a lively fire. And you don't stir it like a risotto: only what sticks.
+11010	First the ingredients in order (shown at the top): grab them from their table with ⚔ and pour them into the pan with ⚔ from its edge. Then comes cooking: dark spots appear on the edge where the rice sticks; run to them and press ⚔ to loosen them before they burn.
+11011	Chicken and rabbit
+11012	Green beans
+11013	Saffron
+11014	Grab an ingredient
+11015	Not that one yet!
+11016	Lively fire!
+11017	Loosen the dark spots on the edge with ⚔.
+11018	Paella for the whole neighbourhood!
+11019	Ingredients in order: grab (⚔) and pour (⚔).
+11020	carrying 
+11021	Burnt!
+11022	burnt
+11023	Paella at 
+11024	 · perfect socarrat!
+11025	Pole to the olive tree, nets below and off to the mill before it gets late.
+11026	Press ⚔ next to an olive tree to beat it: olives fall around it. Those on the net you collect by standing on the net and pressing ⚔; those on the ground, by walking over them. A full basket slows you: take it to the mill (⚔) and come back. Each tree takes 3 beatings.

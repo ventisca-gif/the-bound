@@ -1,0 +1,219 @@
+16878	Every enemy in the game, the zone, continent, cave and portal bosses (no super bosses or story bosses) plus 6 tower-only enemies show up, with mechanics per floor: fast, armored, furious, swarm, elite, darkness, regenerating or exploding on death. They can go past level 700: it is an endurance test.
+16879	It gives no XP, gold or items: only Upgrade Stones and, from floor 30, Superior Upgrade Stones (bosses give several). Clearing a floor heals you a little (fully after a boss). If you fall or leave, the climb ends without a normal death and your best floor goes to the leaderboard. In a team of 4 or online with your group, when you fall you are Downed for 18 s: a teammate (or your friend with the action button) can revive you, and you can also get a fallen teammate back up. You can restart at the last multiple of 10 you cleared.
+16880	You need an online group (invite someone from 🌐).
+16881	Only the group leader can start.
+16882	Online tower: your group gets the invite (max 
+16883	Your group's online tower is full.
+16884	Online Infinite Tower
+16885	started the Infinite Tower with the group (max 
+16886	On floor 
+16887	a teammate is coming to revive you
+16888	your friends can revive you (action button next to you)
+16889	Hang on, I'll get you up!
+16890	Anyone for the Veil boss? Looking for a group.
+16891	Leveling up here, good luck!
+16892	This zone gives good XP.
+16893	Almost leveling up.
+16894	Selling portal essences, ask me.
+16895	Have you tried the Infinite Tower? I'm on floor 
+16896	Relax, I won't steal your monsters.
+16897	Been here all afternoon, haha.
+16898	What weapon do you use?
+16899	That armor looks good on you.
+16900	Some woodcutting today.
+16901	Moving to the next zone when I level.
+16902	Hey!
+16903	Hi, farming too?
+16904	Heading to another zone.
+16905	Nothing left here, moving on.
+16906	Going to try further north.
+16907	Did you see this zone's boss?
+16908	Haha, yeah.
+16909	I have the forge bow.
+16910	Climbing the tower tomorrow.
+16911	Can you spare a potion?
+16912	Here.
+16913	That zone gives more gold.
+16914	Duel later?
+16915	Ok, see you.
+16916	the Lands of the Bound
+16917	Travelled to 
+16918	Reached level 
+16919	Upgraded their gear to +
+16920	Obtained the form 
+16921	Defeated 
+16922	Reached floor 
+16923	 of the Infinite Tower
+16924	Beat you in a fight
+16925	Lost a fight against you
+16926	Began their adventure in 
+16927	Player hunter
+16928	All yours!
+16929	Oh, that was yours, sorry.
+16930	It's yours.
+16931	LEVEL UP!
+16932	Finally!
+16933	Uf… me levanto solo.
+16934	Phew… getting up on my own.
+16935	Emergency potion, let's go!
+16936	Up you go!
+16937	Got you.
+16938	I owe you one.
+16939	ore
+16940	wood
+16941	This boss is for someone else, I'm out.
+16942	Leaving it for whoever comes.
+16943	Go for the boss!
+16944	potion
+16945	Falling back!
+16946	Out of potions, run!
+16947	This is getting ugly…
+16948	Help!
+16949	I'm down…
+16950	I fell!
+16951	Challenge to a duel
+16952	Their profile and story
+16953	Helm
+16954	Now in
+16955	From
+16956	Forms
+16957	against you
+16958	Crit damage
+16959	Atk speed
+16960	Lifesteal
+16961	Attributes
+16962	Their story
+16963	enemies defeated today
+16964	Doesn't share XP, doesn't steal your monsters and can't revive you.
+16965	Guess what? 
+16966	I'm from 
+16967	, but now I'm around 
+16968	I have 
+16969	 forms and switch depending on the enemy.
+16970	My gear is at +
+16971	. Cost me a fortune.
+16972	I beat you last time, rematch?
+16973	Don't get cocky, I'll win next time.
+16974	When you reach my level I'll show you a good zone.
+16975	What a level! How do you farm so fast?
+16976	Farming till late today.
+16977	Going travelling soon, I want to see other countries.
+16978	Gathering materials to upgrade my weapon.
+16979	My favourite job is fishing, it's relaxing.
+16980	Player hunters
+16981	In every open map and city there are player hunters with their own names who come and go: they farm their level, use skills, travel between zones, chop, mine, fish, wave, chat with each other, rest and level up on their own (a little even while you are away). Their name and level show in blue.
+16982	They don't help you and you don't share XP, and they don't steal: they never attack your target, whatever is chasing you or that you hit recently, or anything in the zone you are farming. If you hit one they were fighting, they leave it to you.
+16983	They live their own adventure (they don't have your thread): they upgrade gear, raise jobs, get forms, travel across every country and map and defeat bosses; see it in their profile (📖). They transform in combat and switch forms when they want. They can't revive you. Talk to them to see their story or challenge them, or just attack them: they fight back.
+16984	Oh yeah? Let's go!
+16985	Hey! What are you doing?
+16986	Bad idea…
+16987	I won!
+16988	Meh, they left.
+16989	Recovered!
+16990	The boss is immune: stand on the 3 golden seals for a moment.
+16991	The shield breaks!
+16992	The boss takes damage again
+16993	IMMUNE · stand on the seals 
+16994	SEAL
+16995	Ruffle night
+16996	Herringbone gentleman
+16997	Strong character
+16998	Sharp character
+16999	Ruffled gothic
+17000	Herringbone blazer and scarf
+17001	Short sage dress with pendant
+17002	Black cropped jacket with chain
+17003	Black tiered skirt with chain
+17004	Ruffled gothic dress with gloves
+17005	White ruffle blouse with pearls
+17006	Black pants with chain
+17007	Infinite Tower: one piece every 5 floors cleared (any mode) and, from tower bosses, a missing piece (15%, guaranteed by the 6th boss)
+17008	Tower wardrobe · set 
+17009	Tower wardrobe: 
+17010	Tower wardrobe
+17011	 reward
+17012	The boss dropped a piece!
+17013	Wardrobe complete!
+17014	Next reward: floor 
+17015	bosses: sure in 
+17016	Cosmetic clothes (no stats) from the Infinite Tower, for every body structure, male and female. Wear it from the Wardrobe and mix as you like.
+17017	Notices
+17018	The latest notices of this session (newest first).
+17019	No notices yet.
+17020	Interface
+17021	Compact HUD (smaller buttons)
+17022	NPC names only when near (quest NPCs always shown)
+17023	Tap the map…
+17024	Mark
+17025	Max 12 markers: remove one.
+17026	Following: 
+17027	Marker added: 
+17028	Phoenix Feather
+17029	Infinite Tower: if you fall and nobody can revive you, it gets you up with half HP (one per climb). Drops from tower bosses from floor 20 and every 25 floors.
+17030	Over here!
+17031	Quick call
+17032	On my way!
+17033	Got it!
+17034	Count on me!
+17035	You rise from your ashes! (one per climb)
+17036	Weekly record: floor 
+17037	Tower Hopeful
+17038	Tower Veteran
+17039	Tower Legend
+17040	Infinite Summit
+17041	Tower
+17042	Infinite Tower: floor 
+17043	Clear floor 
+17044	 of the Infinite Tower (any mode).
+17045	Phoenix Feather for floor 
+17046	Group record: floor 
+17047	Weekly challenge
+17048	Solo climb with that mechanic on EVERY floor. Changes every week. This week's record: floor 
+17049	does not count for the leaderboard
+17050	Start the challenge
+17051	Phoenix Feathers
+17052	best floor (any mode)
+17053	group record: floor 
+17054	Weekly top: offline.
+17055	Weekly top: loading…
+17056	Weekly top: nobody yet. Be the first!
+17057	Weekly top
+17058	Cup of hot chocolate
+17059	From the Christmas hot chocolate party. Warms body and soul.
+17060	Sweet bread with candied fruit, a Peruvian Christmas classic.
+17061	Lucky grapes
+17062	One for each New Year chime: may the year bring luck!
+17063	Doña Rosa
+17064	Hot chocolate
+17065	Hot chocolate for everyone! Merry Christmas!
+17066	Panettone with hot chocolate is the real Christmas.
+17067	Grandma Carmen
+17068	Twelve grapes, twelve chimes, twelve wishes.
+17069	Happy New Year, dear!
+17070	Cooking judge
+17071	Sunday contest
+17072	On Sundays we cook for real.
+17073	Bring me your best dish and we'll see.
+17074	Hot chocolate and panettone
+17075	Drink it while it's hot! And take a panettone home. Merry Christmas!
+17076	The twelve grapes
+17077	One per chime! Happy New Year!
+17078	Present my best dish
+17079	You need a cooked dish in your bag (cook at an inn with your harvest or fish).
+17080	I tasted your 
+17081	 points. Rivals: 
+17082	First place! 
+17083	Place 
+17084	 gold. Come back next Sunday!
+17085	Sea Encyclopedia
+17086	Flowers
+17087	Flower Palette
+17088	Dishes
+17089	Complete Cookbook
+17090	Codex: 
+17091	 complete
+17092	Complete the collections Codex
+17093	Codex
+17094	Everything you have ever obtained (since version 6.53). Complete a page: 20,000 gold and a title.
+17095	Hot chocolate, grapes and cooking contest
+17096	☕ Hot chocolate party: on the calendar's Christmas days (from the 3rd to the end of the last month), 9:00-20:00, Doña Rosa hands out hot chocolate and panettone by the square of Lima, North Lima, Trujillo and Cusco (once a day per city, +1 reputation).

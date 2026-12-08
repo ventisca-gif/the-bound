@@ -1,0 +1,159 @@
+11657	Clear the Dream World trials (Mirrors, Echoes and Shadow): 3-5 per trial.
+11658	Arcane Academy (Broken Veil): teachers' lessons, classes at the desks and new library books.
+11659	Win the guild tournament by beating all 3 rivals.
+11660	At night shooting stars fall: run to pick up the dust where they land.
+11661	Night market food stall (150 gold) and shooting gallery prize.
+11662	Goldfish stall at the night market.
+11663	Fish during a storm (12% per catch).
+11664	Fish in swollen rivers after rain.
+11665	Celestia: orichalcum veins on the sky isles (high-level pickaxe).
+11666	1% from bosses and elite camp chiefs. Also at the Colosseum shop (120 tokens).
+11667	Very rare from bosses and elite camp chiefs.
+11668	Cursed Fog enemies, ghosts and bosses (2%, 8% bosses).
+11669	Clear the three Dream World trials: Oniria gives it to you.
+11670	Quest «Royal Audience»: King Aldric gives it to you in Albor castle.
+11671	Train station ticket office.
+11672	Legendary fish: fish in 
+11673	 or 
+11674	 (high fishing level).
+11675	Fish in 
+11676	 · fishing level 
+11677	 and rod power 
+11678	Dropped by the boss 
+11679	Main story: defeat 
+11680	 (Seal guardian).
+11681	Celestia armour shop (only your class's).
+11682	Portal Tower: hunter ring shop (essences) or clearing dungeons (15%, 30% in a team).
+11683	Cursed weapon: from level 120, defeating bosses (5%) or ghosts (0.4%). You get your class's.
+11684	The Blank Canvas (Unpainted Lands): 6% when defeated. You get your class's.
+11685	Cook it at a campfire (cooking): 
+11686	. ★ = serve it in the golden zone.
+11687	Buy it at a campfire (Ingredients tab, 5 at a time).
+11688	Your home farm: 
+11689	 (produces it daily).
+11690	Grow it: plant 
+11691	 in a field.
+11692	Flor's Nursery: buy the seed (60 gold).
+11693	Flor's Nursery: cross two flowers (this rare colour may grow).
+11694	Flor's Nursery: gather 3 
+11695	 and make the bouquet.
+11696	Digging: dig the dirt mounds with the shovel.
+11697	Build mode (⌂ › Craft): 
+11698	free
+11699	How to get it: 
+11700	Experimental alchemy (alchemist): mix 2-3 ingredients and discover this potion.
+11701	Festival «
+11702	»: handed out in the plazas on those calendar days.
+11703	Colosseum shop: 
+11704	 tokens.
+11705	Portal Tower shop: 
+11706	 essences.
+11707	Oniria's shop: 
+11708	 dream dust.
+11709	Impossible Shopkeeper (Broken Veil): 
+11710	 gold + 
+11711	Alchemy table: 
+11712	Artisan workshop: 
+11713	Quest reward «
+11714	Also dropped by: 
+11715	type
+11716	value
+11717	Sort
+11718	Favourite
+11719	★ Favourite: not sold with «Sell junk» and can't be dropped.
+11720	No longer a favourite.
+11721	★ Remove the star to drop it.
+11722	★ It is a favourite: remove the star to drop it.
+11723	Build mode
+11724	You have everything to craft 
+11725	Ready! 
+11726	Shopping list
+11727	In your list (remove)
+11728	Add to my list: I'll tell you when you have everything
+11729	My list
+11730	Your list is empty. Pick something craftable and press «📝 Add to my list».
+11731	Shared chest
+11732	Shared by all your heroes on this account on this phone. Tap an item to move it (max. 
+11733	). Quest items and ★ favourites can't go in. It saves instantly.
+11734	House chest
+11735	Quest items can't go in.
+11736	Remove the ★ star first.
+11737	The shared chest is full
+11738	Bag full
+11739	Shared chest (all your heroes)
+11740	Sand is raked like water: in calm lines and in circles around the stones.
+11741	First rake the sand garden: walk across each cell in the direction of the pattern (sideways = horizontal lines, up and down = vertical lines). Next to the stones press ⚔ to make the circles. Then prune the 3 bonsais: when a branch sprouts, walk up and press ⚔ (cutting with no branch damages it).
+11742	Circles go next to the stones
+11743	Pruned!
+11744	Cut too much!
+11745	Walk in the pattern's direction; ⚔ next to the stones for circles.
+11746	Now the bonsais!
+11747	When a branch sprouts, walk up and press ⚔.
+11748	too much
+11749	 sand · 
+11750	 branches
+11751	Row slowly, watch the ripples and be patient. The big ones pull hard.
+11752	Get in the boat and row with the joystick (it keeps gliding a bit when you let go). Look for ripples and stay still on top: the float drops by itself. When it sinks (!), press ⚔. A big fish pulls the boat: push the joystick against the arrow until the bar fills. Row back to the pier and press ⚔ to sell at the fish market before it closes.
+11753	I can't find the pond water.
+11754	A big one!
+11755	Push the joystick against the arrow.
+11756	Fish! +1
+11757	Row!
+11758	Stay still on the ripples; ⚔ when the float sinks. Sell at the pier.
+11759	The market closed
+11760	Nothing bit today.
+11761	You haven't caught anything yet.
+11762	 small · 
+11763	 big
+11764	 (market closed: half)
+11765	Big fish!
+11766	It got away…
+11767	It took the bait
+11768	sell
+11769	Pull back!
+11770	Three parcels, three doors and a clock. And watch out for taxis: they won't brake for you.
+11771	You get a bike and 3 parcels. The arrows at the screen edge and the glowing boxes mark the doors: reach each one to deliver (in any order). If a car hits you, you fall, lose time and the parcel gets dented (smaller tip). The more time left, the bigger the tip.
+11772	No parcels today.
+11773	Deliver!
+11774	Follow the arrows to the doors. Watch the cars!
+11775	Bam! −6 s
+11776	Delivered! +
+11777	/3 parcels delivered
+11778	Bag: sort, favourites, list and shared chest
+11779	⇅ Sort (top of the bag): the first tap sorts; the next ones switch between type, value and level. Favourites always go first.
+11780	☆ Favourite (when you tap an item): gives it a ★ star. Favourites are not sold with «Sell junk», are not selected in multi-select and can't be dropped.
+11781	📝 Shopping list: in Magnifier › 🎒 Items (or the bag), pick something craftable and press «Add to my list». You see how much of each material you still need and a bubble tells you when you have it all. Filter «📝 My list».
+11782	🏦 Shared chest: open your house chest and press «Shared chest». All your heroes on this account share it on this phone (60 slots). Quest items and favourites can't go in.
+11783	New jobs in Japan
+11784	🪷 Temple gardener (Kinkaku-ji garden, Kyoto): rake the sand by walking in the pattern's direction, make circles next to the stones with ⚔ and prune the bonsais when a branch sprouts. Sometimes you get sand, a bonsai or a lantern for your home.
+11785	🛶 Boat fisher (Asakusa pond, Tokyo): row with the joystick, stay still on the ripples, ⚔ when the float sinks and pull against the arrow with the big ones. Sell at the pier with ⚔ before the market closes.
+11786	🚲 Bike courier (Tokyo): 3 parcels, follow the edge arrows to the doors and dodge the cars. On the bike you go 70% faster.
+11787	They are country jobs: they level fast and give gold, job experience and small perks. They are on the Japan map (Jobs category) and in Magnifier › Jobs with the arrow.
+11788	Kinkaku-ji garden
+11789	Gold and job experience (country job). Perks: +0.1% defense and +0.1% crit.
+11790	Monocle with chain
+11791	Nose-and-moustache glasses
+11792	Lollipop in mouth
+11793	Kitty nose and whiskers
+11794	Bandage on the nose
+11795	Hearts under the eyes
+11796	Bandage on the cheek
+11797	Eyes and glasses
+11798	Nose
+11799	Mouth, moustaches and beards
+11800	Ears
+11801	Cheeks
+11802	Face
+11803	Wear one of each type at once (eyes, nose, mouth, ears and cheeks), with any hat, helmet or hairstyle. With face accessories: +0.1% crit and +0.1% defense. Other players see it.
+11804	Wearing now: 
+11805	nothing
+11806	Remove this type
+11807	worn
+11808	Tap one you don't own to buy it and put it on. Putting one on only replaces the one of the same type.
+11809	Face accessories (glasses, moustaches…)
+11810	Face accessories
+11811	Wardrobe › 👓 Face (or talk to a tailor): 
+11812	 accessories. You can wear one of each type at once (eyes, nose, mouth, ears and cheeks), with any hat, helmet or hairstyle.
+11813	Bought with gold (600 to 6,000) and kept forever. Wearing face accessories gives +0.1% crit and +0.1% defense (it does not stack). Other players see them on WiFi and online.
+11814	Ignaroth's Ember
+11815	The fire Ignaroth kept while still a Winged One. Offering for the Half-Dragon transformation (level 450).

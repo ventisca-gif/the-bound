@@ -1,0 +1,175 @@
+5154	Every snowflake is a letter someone never sent. I collect them.
+5155	Carousel owner
+5156	The carousel turns by itself whenever someone in the world remembers their childhood. Today it went round three times.
+5157	Before the Veil this was an ordinary town. The tear swallowed it mid-festival and we stayed like this: always celebrating.
+5158	Brother Taper
+5159	Keeper of candles
+5160	Every candle in Nochebruma is a neighbour's name. While it burns, the Veil cannot erase it.
+5161	Outside lies the Corruption. If it weighs on you, come back: the blue snow cleans the soul a little.
+5162	The weaver
+5163	I weave red-flower quilts for the attics. They are so warm you dream in colours.
+5164	Up on the roofs the sky has painted blue stars. I painted them, so no one feels lonely at night.
+5165	The town of blue snow · no one attacks here
+5166	Look at the Watcher
+5167	A stone giant with veins of blue light peers from behind the tower. It looks at you without blinking. For a moment you forget why you came… and you feel safe.
+5168	The Watcher takes away a little corruption
+5169	Nochebruma, the town of blue snow
+5170	A snowy town north of the Broken Veil entrance. No one attacks you there and its people tell you about their world.
+5171	Look at the Stone Watcher (behind the tower): it takes away a little corruption.
+5172	 gives you a Promise Pendant. Now you can ask them to be your partner.
+5173	I like going anywhere with you.
+5174	Have I told you today that you are amazing?
+5175	Look at that beautiful sky…
+5176	When we get home, I pick dinner.
+5177	What if we get lost for a while?
+5178	Don't let go of my hand, okay?
+5179	With you even slimes are less scary.
+5180	Someday they will write songs about us.
+5181	Are you hungry? I am a little.
+5182	I love how you smile when you win.
+5183	Thank you for taking me with you.
+5184	Let's go slowly, I want to enjoy the walk.
+5185	The stars come out just for us.
+5186	At night you keep me warmer than a campfire.
+5187	I'm a little cold… hug me?
+5188	Careful! On your left!
+5189	Come on, you can do it!
+5190	No one hurts my partner!
+5191	What a hit! ♥
+5192	You're hurt! Drink a potion, please.
+5193	Don't scare me like that…
+5194	Step back a bit, I'll cover you.
+5195	Faster! Ha ha ha!
+5196	Me agarro fuerte, no me sueltes.
+5197	I'm holding on tight, don't drop me.
+5198	Everything looks so nice from up here.
+5199	This ride is the best part of the day.
+5200	I'm light, right? Say yes.
+5201	I could get used to this…
+5202	My hero ♥
+5203	Your hand is warm.
+5204	I like everyone seeing we're together.
+5205	This place gives me goosebumps… stay close.
+5206	The moon is watching us. Don't smile back.
+5207	Everything whispers here. But yours is the only voice I want to hear.
+5208	Blue snow! It's like a dream.
+5209	Shall we ride the carousel? Come on, please.
+5210	Shall we stop at a shop? Just to look…
+5211	The whole town is looking at us. Of course, we make a good couple.
+5212	{0} reaches level {1}
+5213	Reached level {0}
+5214	Our family is complete. We are so happy! ♥
+5215	Some time alone
+5216	"Our family is complete… but we can still spend some time together."
+5217	Go to bed ♥
+5218	: I love you ♥
+5219	On an expedition
+5220	Only {0} kids can follow you at once
+5221	of yours
+5222	HP
+5223	Expedition
+5224	They can explore the world alone: travel by train, ship or airship, fight, level up, keep loot in their own bag and gear up. Pass nearby to see them fighting.
+5225	Team up (joins you)
+5226	Come home
+5227	Go to them
+5228	Send exploring
+5229	Journal
+5230	Their bag
+5231	view only
+5232	Empty
+5233	Follow the golden arrow
+5234	Far away: 
+5235	Took the train
+5236	Boarded the galleon
+5237	Took the yacht
+5238	Flew on the airship
+5239	Crossed the portal
+5240	Getting ready
+5241	Main world, level {0} camp ({1}, {2})
+5242	{0} leaves on an expedition: {1}
+5243	Back from the expedition
+5244	{0} joins your team
+5245	{0} heads home
+5246	Equipped 
+5247	Fell in battle and is resting
+5248	Found 
+5249	Mount
+5250	Equip an axe (free from Elder Mira) and press "Chop" next to a tree. Oak and palm from level 1; pine, birch, ebony, willow… need more level and a better axe.
+5251	Logs for your house, furniture, boats and board orders.
+5252	Tree for your level
+5253	Equip a pickaxe and press "Mine" next to a vein. Higher level, better metals (copper → iron → silver → orichalcum…).
+5254	Ore for Smithing and Jewelcrafting.
+5255	Vein for your level
+5256	Walk up to a herb or flower and press "Gather".
+5257	Herbs for Alchemy and Cooking.
+5258	Herbs
+5259	Equip a rod, stand on the shore facing water and press "Fish". Tap when it bites.
+5260	Fish for Cooking and orders; rare ones are worth a lot of gold.
+5261	Fishing shore
+5262	Find dirt mounds and press "Dig".
+5263	Relics, gems and treasure to sell or for Jewelcrafting.
+5264	Mound
+5265	Talk to the diving instructor (Ember Isle) and enter the bubble spots at sea.
+5266	Pearls, coral and sunken treasure; entrance to the Seabed.
+5267	Diving spot
+5268	Buy seeds at the farm, plant them in a plot, water and harvest.
+5269	Vegetables for Cooking and steady gold.
+5270	Plot
+5271	Bring ore to the blacksmith and forge weapons, armour and tools.
+5272	Your best gear comes from here (and your kids').
+5273	Use the alchemist's cauldron with herbs.
+5274	Health, mana and buff potions.
+5275	Cook at inns with fish, vegetables and herbs.
+5276	Meals that boost attack and defence for a while.
+5277	With the jeweller, set gems into rings and amulets.
+5278	Accessories with crit, HP and mana.
+5279	Jeweller
+5280	With the tailor, sew clothes and cosmetics.
+5281	Clothes and cosmetics for you, your partner and kids.
+5282	Tailor
+5283	Jobs
+5284	Every job: your level, how it works, what it is for and the golden arrow to the nearest place to practise it at your level.
+5285	Your best job: 
+5286	How
+5287	What for
+5288	Level perks
+5289	Nearest: 
+5290	No place in the main world for your level.
+5291	Cefira, city of the Harpies
+5292	Aurelia, city of the Angels
+5293	Lumen, city of Riddles
+5294	Queen Aello
+5295	Harpy Matriarch
+5296	Harpies do not steal: we gather what the sky lets fall. If it sometimes falls from your pockets, that is your bad luck.
+5297	The angels of Aurelia call us wild. We call them boring. We are both right.
+5298	The singing harpy
+5299	I sing so the wind does not get bored. If it gets bored it leaves… and then the islands fall a little.
+5300	Will you bring me shiny crystals? I keep them in my nest. Well, my mother's.
+5301	Cloud lookout
+5302	From here I see the airship long before you do. You made a horrible landing.
+5303	Something moves at night on the Crown of the Sky. The clouds there have no shadow.
+5304	Granny Feather
+5305	Nest weaver
+5306	A well-woven nest withstands a storm. A badly woven one too, but it will not let you sleep.
+5307	When the Loom worked it gave us threads of light for nests. Now we weave with old feathers and memories.
+5308	Feather trader
+5309	Griffin, harpy, angel feathers… Angel ones cost the most because they complain when you pull them.
+5310	Warrior angel
+5311	I train at dawn. The sun up here hits differently: it looks you in the eye.
+5312	I won the Angel Race three times. A hawk took the fourth from me. Don't ask.
+5313	Healer angel
+5314	I heal wounds, colds and broken hearts. The last is hardest: they heal on their own, but late.
+5315	If you come tired, sit by the fountain. Its water came down from the first cloud.
+5316	Star reader
+5317	Stars predict nothing. They only remember. I ask them what happened and sometimes they tell me.
+5318	I have dark wings because I was born at night. Others say it is bad luck. The stars say it is not.
+5319	Master Zephyr
+5320	Angel Race judge
+5321	Can you fly? Everyone here can. The hard part is flying faster than the rest without hitting a ring.
+5322	Referee Olympia
+5323	Angelic Olympics
+5324	The Olympics have been held every day for eight thousand years. No one has ever missed one. Well, the dead.
+5325	Gate guardian
+5326	Aurelia is the last city of the angels. Once there were twelve. The Canvas swallowed the other eleven.
+5327	Oracle Vespera
+5328	Keeper of riddles

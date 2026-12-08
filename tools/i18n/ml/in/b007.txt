@@ -1,0 +1,117 @@
+1272	Follow the golden arrow.
+1273	dropped by 
+1274	is fished (Fishing level 
+1275	is chopped (Woodcutting level 
+1276	is mined (Mining level 
+1277	is gathered (Herbalism)
+1278	is crafted with 
+1279	<div class="mreg {0} {1}"><b>{2}</b><small>Lv. {3}–{4}</small>{5}</div>
+1280	<div class="frame mapwrap"><div class="mapmain"><canvas id="wm"></canvas><div class="maplegend"><span><i style="background:#ffe040"></i>Quest</span><span><i style="background:#4ad8f0"></i>Waystone (tap to travel)</span><span><i style="background:#ffffff"></i>You</span>{0}</div></div><div class="mapregs"><h3>Regions</h3>{1}</div></div>
+1281	<span><i style="background:#5ae0ff"></i>Players</span>
+1282	You haven't activated that waystone yet
+1283	Connected · {0} in the world
+1284	Online · {0} · {1} players
+1285	No multiplayer connection (single-player)
+1286	<div class="frame opts"><h3>Sound</h3><label>Music <input type="range" id="oMus" min="0" max="1" step="0.05" value="{0}"></label><label>Effects <input type="range" id="oSfx" min="0" max="1" step="0.05" value="{1}"></label>⏎  <h3>Game</h3><label class="tg"><input type="checkbox" id="oQ" {2}> Full visual effects (turn off if it's slow)</label><label class="tg"><input type="checkbox" id="oV" {3}> Vibration</label><label class="tg"><input type="checkbox" id="oG" {4}> Guide arrow to the quest</label><label class="tg"><input type="checkbox" id="oT" {5}> Beginner tips</label><label class="tg"><input type="checkbox" id="oEv" {6}> World events (raids, festivals, merchants...)</label><label class="tg"><input type="checkbox" id="oPvp" {7}> PvP with friends in local multiplayer (both must turn it on)</label><label class="tg"><input type="checkbox" id="oWx" {8}> Weather and seasons (rain, snow, storms)</label>⏎  <h3>Save</h3><div class="row"><button class="btn gold" id="oSave">Save now</button><button class="btn" id="oExp">Copy save code</button><button class="btn" id="oImp">Load code</button></div><textarea id="oCode" placeholder="Paste a save code here" hidden></textarea><p class="hint" id="oMsg">It saves automatically every 20 seconds{9}.</p>⏎  <h3>Online</h3><p class="hint">{10}</p>⏎  <h3>Controls</h3><p class="hint">Mobile: joystick to move, sword to attack (hold to keep attacking), runner to dodge, round buttons for skills and the action button to talk, chop, mine, fish or gather.<br>Keyboard: WASD/arrows, Space/J attack, E action, Shift dodge, 1-4 skills, H potion, I inventory, K skills, Q quests, M map.</p>⏎  <div class="row"><button class="btn" id="oTitle">Back to title</button><button class="btn" id="oSlots">Switch character</button><button class="btn danger" id="oWipe">{11}</button></div></div>
+1287	 and to your account
+1288	Tap again to DELETE the save
+1289	Delete save
+1290	Game saved.
+1291	Code copied. Keep it to recover your save.
+1292	Select and copy the code above.
+1293	Paste your code and tap "Load code" again.
+1294	That's an ACCOUNT code: import it on the title screen with "Import account".
+1295	Save loaded: 
+1296	). Restarting…
+1297	The code isn't valid. Check that it's complete (not cut off).
+1298	PvP on: you can fight friends who also have it on
+1299	PvP off
+1300	Continue ›
+1301	<b class="q">?</b> Complete: 
+1302	Well done!
+1303	 <i>(story)</i>
+1304	Try the Core Bracelet
+1305	Choose a form, tap Transform, then try its first technique.
+1306	Your first skill
+1307	Choose a slot to equip your skill.
+1308	Buy
+1309	Sell
+1310	Forge weapons and armor
+1311	Upgrade gear (+1 to +10)
+1312	Sew (Tailoring)
+1313	Buy cosmetics
+1314	Set jewels (Jewelcrafting)
+1315	Buy gems
+1316	Buy seeds
+1317	How does the garden work?
+1318	Buy seeds and plant them in the farm plots with the action button. They grow even when you're away: come back when they're ripe and harvest. The harvest makes very good dishes.
+1319	Brew potions
+1320	Rest ({0} gold)
+1321	You don't have enough gold.
+1322	You rested. Health and mana restored. Game saved.
+1323	Cook
+1324	Buy food
+1325	Job board
+1326	Ask for trade tools
+1327	Here, take good care of them. With the axe you chop trees, with the rod you fish and with the pickaxe you mine ore.
+1328	Your backpack is full. Make some room and come back.
+1329	Sail to the Isle of Nhar
+1330	Return to Coral Port
+1331	Sail to Sahrim
+1332	Relationship ♥
+1333	Chat
+1334	Goodbye
+1335	Anything else?
+1336	<span class="rew give"><i>You get now:</i> {0}</span>
+1337	Accept quest
+1338	I'm counting on you!
+1339	Not now
+1340	Ahora no
+1341	<div class="srow">{0}<div class="sn"><b style="color:{1}">{2}</b><small>{3}{4} gold each</small></div><button class="btn sm" data-sell="{5}" data-n="1">Sell 1</button>{6}</div>
+1342	<button class="btn sm" data-sell="{0}" data-n="{1}">All</button>
+1343	<p class="hint">You have nothing to sell.</p>
+1344	Confirm
+1345	<h2>{0}</h2><div class="goldline">{1} {2} gold</div><div class="slist">{3}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1346	Shop
+1347	You don't have enough gold
+1348	Not enough gold
+1349	Missing materials
+1350	My class
+1351	Tools
+1352	Accessories
+1353	Other weapons
+1354	<div class="crow {0}">{1}<div class="sn"><b style="color:{2}">{3}{4}</b><small>{5}</small><div class="mats"><span class="{6}">Lv. {7}</span>{8}<span class="{9}">{10} {11}</span>{12}</div></div><button class="btn sm gold" data-craft="{13}" {14}>{15}</button></div>
+1355	Forge
+1356	Set
+1357	Sew
+1358	Brew
+1359	<p class="hint">Nothing available here.</p>
+1360	<h2>{0} <span class="pill">{1} Lv. {2}</span></h2>{3}<div class="chips">{4}</div><div class="goldline">{5} {6} gold</div><div class="slist">{7}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1361	<p class="hint">This smithy forges up to material level {0}. {1}</p>
+1362	Bigger cities forge better gear.
+1363	Activated
+1364	Undiscovered
+1365	<h2>Waystones</h2><p class="hint">Travel instantly to any stone you've activated.</p><div class="slist">{0}</div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1366	<div class="crow">{0}<div class="sn"><b>{1}</b><small>{2}</small><div class="rew">{3}</div></div><button class="btn sm gold" data-acc="{4}">Accept</button></div>
+1367	<p class="hint">No jobs right now. Come back later.</p>
+1368	<h2>Guild Board</h2><p class="hint">Repeatable jobs adapted to your level. You have {0} in progress. Turn them in by talking to Kael.</p><div class="slist">{1}</div><div class="row"><button class="btn" id="bnew">New jobs</button><button class="btn" id="mclose">Close</button></div>
+1369	It got away!
+1370	<div class="death"><h1>You fell</h1><p>The mark of the Bond brings you back to life... but some of your experience is lost on the way.</p><button class="btn gold big" id="rev">Revive in {0}</button></div>
+1371	The Eclipse Lord falls and the sun returns to Sahrim. The Unbound’s shadow fades.
+1372	Both continents celebrate your victory. The mark on your hand still burns.
+1373	End of Chapter II. At level 142, speak to Omar at the Sahrim Oasis.
+1374	The seven shards shine. Chains of light close the Unbound’s prison again.
+1375	The mark on your hand is a promise. You are now a guardian of the Bond.
+1376	End of Chapter I. An eclipse covers Sahrim. Speak to Captain Marina at level 95.
+1377	Level
+1378	Enemies defeated
+1379	Deaths
+1380	Keep playing
+1381	Chat needs a multiplayer connection
+1382	Hero
+1383	<h4>Body</h4><div class="chips">{0}</div>⏎    <h4>Skin</h4>{1}⏎    <h4>Eyes <small>{2}</small></h4>{3}⏎    <h4>Heterochromia · right eye <small>{4}</small></h4><div class="swrow2"><button class="sw none {5}" data-ek="eyes2" data-ev="" title="Same" aria-label="Same">✕</button>{6}</div>
+1384	Female
+1385	Male
+1386	Tone 
+1387	same as the left one
+1388	<h4>Hairstyle <small>{0}/{1} · {2}</small></h4><div class="chips hs">{3}</div>⏎    <h4>Hair color <small>{4}</small></h4>{5}⏎    <h4>Highlights · second color <small>{6}</small></h4><div class="swrow2"><button class="sw none {7}" data-ek="hair2" data-ev="" title="No highlights" aria-label="No highlights">✕</button>{8}</div>

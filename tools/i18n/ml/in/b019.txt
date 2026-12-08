@@ -1,0 +1,207 @@
+3894	Guardian of Memory
+3895	"Everything the world forgets falls here, into the lake. You have remembered it again."
+3896	Guardian of the Thread
+3897	"We tie broken threads. Yours never breaks: it just stretches to the other side."
+3898	Guardian of Silence
+3899	"Nihil is awake in the Crown of the Sky. What you defeated here was only its echo. The real one awaits you up there."
+3900	Guardian spirit
+3901	The lake keeps what the world forgets.
+3902	Every loose thread is a life waiting.
+3903	Don't say its name out loud.
+3904	Soul
+3905	I was knocked down in the village… will I go back?
+3906	You crossed the Veil
+3907	From now on you can come back any time from the Veil Altar in Albor
+3908	The flames already burn: the central portal takes you back
+3909	Light the three flames to return
+3910	Cross the Veil
+3911	Pick up loose thread
+3912	The altar is cold. They say it only answers to those who have died at least once…
+3913	Loose threads: 
+3914	Go back to the Guardian of the Thread!
+3915	What was there before the colors?
+3916	A black Canvas
+3917	An ocean
+3918	What was the name of the Weaver who cut his thread?
+3919	Ignaroth
+3920	Aurel
+3921	Vael
+3922	Where is the Great Loom?
+3923	Under the sea
+3924	In the desert
+3925	On the sky islands
+3926	The trial of Memory
+3927	The answers are in the Book of the Bond.
+3928	Listen to their memory
+3929	Comfort
+3930	"Thank you… I can feel them tying me already. I'll be back in the village soon."
+3931	Talk about the past
+3932	Trial of Memory
+3933	Your memory is still weak. Read the Book of the Bond and come back.
+3934	Trial of Memory passed
+3935	Find the Guardian of the Thread in the Loom Archive (east)
+3936	Trial of the Thread
+3937	First pass the Guardian of Memory's trial, by the lake.
+3938	There are 7 loose threads around the Archive. Bring them to me and I'll tie them.
+3939	There are still threads missing. They glow golden among the shelves.
+3940	Trial of the Thread passed
+3941	The Guardian of Silence awaits in the Rift (southeast)
+3942	Trial of Silence
+3943	Not yet. The other two guardians must trust you first.
+3944	The Echo of Nihil
+3945	A nameless shadow rises from the rift
+3946	Trial of Silence passed
+3947	You have seen the truth: Nihil awaits in the Crown of the Sky
+3948	Spirit Veil
+3949	Trial of Silence (the Veil)
+3950	Winged
+3951	Seraphic
+3952	of the Eternal Dawn
+3953	Helmet 
+3954	Armor 
+3955	Greaves 
+3956	Boots 
+3957	Dawn Feather
+3958	Wind Core
+3959	Broken Halo
+3960	Star Thread
+3961	Nihil Essence
+3962	Celestite
+3963	Celestial Orichalcum
+3964	Sacred Dawn
+3965	A blade of light with a winged guard.
+3966	Crimson Judgment
+3967	Engraved with red runes that judge whoever it wounds.
+3968	Lake Penumbra
+3969	Forged in the lake of the Veil. Its edge chills the blood.
+3970	Greater Sun
+3971	Wide as a door, bright as noon.
+3972	Staff of Dawn
+3973	Zephyr Bow
+3974	Twilight Daggers
+3975	Lute of the Celestial Choir
+3976	Scythe of Judgment
+3977	Cloud Fins
+3978	Isle of Dawn
+3979	Dawn Harpy
+3980	Sylph
+3981	Young Griffin
+3982	Cloud Golem
+3983	Thunder Hummingbird
+3984	Isle of Winds
+3985	Wind Elemental
+3986	Storm Hawk
+3987	Lightning Golem
+3988	Living Cloud
+3989	Sky Beetle
+3990	Celestial Garden
+3991	Wandering Cherub
+3992	Fallen Archangel
+3993	Jade Mantis
+3994	Devouring Flower
+3995	Winged Drake
+3996	Isle of the Loom
+3997	Hollow Weaver
+3998	Loom Golem
+3999	Gold-Thread Spider
+4000	Light Moth
+4001	Winged Sentinel
+4002	Crown of the Sky
+4003	Umbral Seraph
+4004	Woven Shadow
+4005	Nihil Harpy
+4006	Umbral Colossus
+4007	Aurion, King of Griffins
+4008	Typhoon, Lord of Winds
+4009	Seraviel, Corrupted Archangel
+4010	The Living Loom
+4011	Celestina Gearwright
+4012	Airship engineer
+4013	Ships can fly too! You just have to convince them.
+4014	My grandma swore there was a port among the clouds.
+4015	Seraphina
+4016	Elder of the Winged
+4017	Eight thousand years waiting for someone from below… and you arrive by ship.
+4018	Halcyon
+4019	Winged Smith
+4020	I forge with wind and light. Iron bores me.
+4021	Nimbus
+4022	Celestial Merchant
+4023	Up here gold weighs less.
+4024	Captain Cirrus
+4025	Airship pilot
+4026	Whenever you want, we go down. The drop is the fun part.
+4027	Lys, the Last Weaver
+4028	Remnant of the Loom
+4029	I am what remains of the light that wasn't spent.
+4030	Flying on your wings
+4031	Flying on your Griffin
+4032	The Isle of Dawn
+4033	The village of the Winged is still here. Seraphina says they have spent eight thousand years looking down, waiting.
+4034	The Isle of Winds
+4035	The winds of this island used to drive the Loom. Since Nihil came up, they blow in furious circles.
+4036	The Celestial Garden
+4037	The flowers sing. The archangels tended this garden; now some trample it with empty eyes.
+4038	The Isle of the Loom
+4039	The Great Loom keeps running on its own, weaving ownerless lives. Something has woken it wrongly.
+4040	Here color falls away in pieces. Beneath it you can see the black of the Canvas… and something breathing.
+4041	Nihil, face to face
+4042	"Why do you keep watching? If you stopped playing, everything would rest." You defeated it. This time.
+4043	Hidden temple: 
+4044	"Here the first Winged slept. Its halo is still warm."
+4045	"The winds swore never to spin in circles again. They broke the promise."
+4046	"The garden remembers every name. Even Aurel's."
+4047	"An empty thread was woven here. The last Weaver wept as he carried it down to Albor."
+4048	"Beneath the Crown there is no ground: there is silence."
+4049	Mine celestite
+4050	Take the halo
+4051	Temple seal
+4052	You need a level 4 (Runic) pickaxe for celestite
+4053	The crystal is still regrowing
+4054	You already have this halo
+4055	Halo 
+4056	 · The hidden temple seal opens!
+4057	The seal is open
+4058	The seal needs 3 halos from this island: 
+4059	You already opened this temple
+4060	Cosmetic: Golden Halo (5 temples)
+4061	Hidden temple
+4062	Open the 5 hidden temples of Celestia
+4063	Seraph Wings
+4064	Winged Smith (Celestia)
+4065	Umbral Wings
+4066	The Broken Stairway
+4067	Mira finally opens the sealed pages: above the clouds, Celestia existed. To get up there you need a ship that flies. Find the engineer Celestina in Puerto Coral.
+4068	Talk to Celestina in Puerto Coral
+4069	The runes gave us the key. The book speaks of five islands above the clouds and of something stirring on the highest one.
+4070	A ship that flies? I've waited my whole life for someone to ask me that!
+4071	The Airship
+4072	Celestina needs materials for the Airship: 80 logs, 50 stone, 10 tier-8 or higher ores and 300,000 gold. Hand them to her in Puerto Coral.
+4073	Deliver the Airship materials
+4074	An oak hull, silk sails, a wind engine… and lots of gold. Bring me what I ask for and I'll take you to the sky.
+4075	Ready! And I got you something better than a seat: a Griffin to fly between the islands.
+4076	Above the Clouds
+4077	Fly to Celestia in the Airship and talk to whoever greets you on the Isle of Dawn.
+4078	Find the Winged on the Isle of Dawn
+4079	Hold on tight. The climb is the worst part… or the best.
+4080	A thread from below… at last. We were waiting for you, though we didn't know it would be you.
+4081	The King of Griffins
+4082	Aurion, King of Griffins, protected the Isle of Dawn. Nihil has whispered to him and now he attacks his own. Free him.
+4083	Aurion was our guardian. He no longer recognizes anyone.
+4084	As he fell, his eyes turned golden again. Thank you.
+4085	The Lost Halos
+4086	Each island hides a sealed temple. Gather the 3 halos of the Isle of Dawn and open its hidden temple.
+4087	Open the hidden temple of Dawn
+4088	The halos keep the names of the first Winged. Together they open what we hid.
+4089	That temple kept our memory. Now it's yours too.
+4090	The Eye of the Storm
+4091	Typhoon, Lord of Winds, has closed the way to the Loom. Defeat him on the Isle of Winds.
+4092	Without calm winds, nobody reaches the Loom.
+4093	The wind blows north again. Toward the Loom.
+4094	Wings for a Hero
+4095	Halcyon can forge you Seraph Wings to fly without a Griffin: 20 Dawn Feathers, 10 Wind Cores and 100,000 gold.
+4096	Forge the Seraph Wings
+4097	Nobody from below has worn wings in eight thousand years. Let's change that.
+4098	They suit you. Better than me, and I was born with them.
+4099	The Singing Garden
+4100	Seraviel, the archangel who tended the Celestial Garden, has fallen to Nihil. Stop him before the garden stops singing.

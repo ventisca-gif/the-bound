@@ -1,0 +1,137 @@
+5017	 at the top to transform
+5018	Fur color
+5019	Swamp souls that stayed behind. Each costs 
+5020	gold and 
+5021	Already yours
+5022	Adopt
+5023	Not enough gold or essence
+5024	The Eye sees gold on your path: +15% gold for 30 min.
+5025	The Eye sees others' blood: +8% attack for 30 min.
+5026	The Eye sees you will learn something today: +12% experience for 30 min.
+5027	The Eye already looked at you today. If it looks twice, it falls in love. Come back tomorrow.
+5028	Eye of the Abyss
+5029	A huge eye opens over the enemy and stares: 500% damage and stun 1.5 s.
+5030	Floating Candles
+5031	Three candles orbit you for 10 s and shoot flames (60% each).
+5032	Ink Tide
+5033	A wave of black ink rolls forward: 280% damage, pushes and slows.
+5034	Cutting Pages
+5035	Ten pages spin out of the grimoire: 120% each and pierce.
+5036	Ilvaine's spells
+5037	Cast them with the 🔮 button (top). One equipped at a time.
+5038	Not enough gold or materials
+5039	Learn spells from Ilvaine (Flooded Library, Broken Veil)
+5040	Spells do not work in duels
+5041	Ilvaine's spell
+5042	Open the Broken Veil portal
+5043	Level 250 or higher.
+5044	Talk to Fenrik, the Old Wolf (southwest of the world).
+5045	Talk to the witch Malvia (near the Gray Swamp, to the west).
+5046	Bring 3 Nihil Essences to Malvia (dropped in the Crown of the Sky, in Celestia).
+5047	The portal is west of the Arxar Citadel. Enter at level 255.
+5048	The Swamp islet
+5049	In the Swamp of Lost Souls there is an islet with chests in the water, to the west.
+5050	La luz no deja ver algunas cosas.
+5051	The light hides some things.
+5052	Tap the lantern button to turn it off and look at the water.
+5053	With the lantern off, spectral bridges appear to the islet. The chests only open in the dark.
+5054	The illusions of the Forest of Whispers
+5055	A circle of illusions protects Varkhul. There are 3 steles and 4 pedestals.
+5056	The steles say which step comes first.
+5057	Read the three steles and touch the pedestals in the order they say. If you fail, a Mimic with your face appears.
+5058	Order: 
+5059	The Cathedral gate
+5060	The King of Bells is behind a gate.
+5061	Three green fires open the way.
+5062	Light the 3 altars of the Cathedral of the Eclipse (deacons appear each time).
+5063	The last bell
+5064	After defeating the Hollow Bishop, talk to Oren by the portal.
+5065	You can ring it or break it. The villagers will remember and it changes the ending.
+5066	Veil Corruption
+5067	It rises by itself while you are in the Veil (faster with the lantern off). Check the counter at the top.
+5068	30%: the world changes and corrupted enemies appear (they drop Corrupted Essence).
+5069	60%: purple walls open in the Forest (secret grove to the northeast), you learn the Veil Scream by tapping the counter and some characters tell you secrets.
+5070	Oren purifies it for free if you go too far.
+5071	Bosses with memory
+5072	If you beat a Veil boss almost only with skills (or almost only with basic attacks), next time it resists that damage by 30%.
+5073	Mix it up: combine skills and basic hits and it remembers nothing. Each strategy gives a different reward.
+5074	Blood moon
+5075	During the blood moon event, at night, Veil bosses come out Bloody: stronger and with more loot.
+5076	The endings
+5077	Defeat the Smiling Moon: it asks if you put on its mask.
+5078	Complete the Faceless Man's story (7 syllables) and speak the true name.
+5079	The Dawn: break the mask and corruption under 60%.
+5080	The New Moon: put on the mask.
+5081	The Corrupted Heir: reach the end with 60% corruption or more.
+5082	The Garden of the Smile (secret world)
+5083	There is a door with a sleeping face in the Castle of the Smiling Moon, east of the castle.
+5084	The door only smiles when the moon truly smiles.
+5085	Go between 0:00 and 3:00 game time (check the clock). You can sleep in a bed to pass time.
+5086	Inside, the creatures do not attack… unless you hit them or stay too close: they hug very hard.
+5087	The Nameless One's name
+5088	The Nameless One cannot be beaten by fighting: you must say its name. Collect 4 pieces.
+5089	Pieces: 
+5090	A garden rabbit whispers if you get close without hitting it (action button next to it).
+5091	Ask the Impossible Shopkeeper "Do you know a name?" and read the garden stele.
+5092	The last piece is in a chest of the corrupted grove in the Forest (you need 60% corruption).
+5093	Solution: Velmira.
+5094	The Veiled Weapon
+5095	The Nameless One gives it to you when you say its name.
+5096	Equip it and defeat 300 Veil creatures: it asks you to choose Guardian or Devourer. At 1000 it fully awakens.
+5097	Defeat the Smiling Moon: eclipse crown and +8% damage at night everywhere.
+5098	Subraces: wolf, ghost or vampire
+5099	Go to the Hollow Tower Woods (south of the Broken Veil, between the Swamp and the Castle) and talk to Corvel, the Hooded One, at the tower door.
+5100	Bring him 6 Withered Blue Roses (Knights of the Blue Roses).
+5101	Choose your blood in the Ritual: wolf (8 Lunar Fangs), ghost (8 Spectral Essences) or vampire (8 Lunar Bloods) + 200,000 gold.
+5102	Tap the 🐺/👻/🦇 button at the top to transform and change back. Transformed, your 4 skills become your subrace's and rank up with every enemy.
+5103	Regret it? Corvel sells the Clean Blood Potion.
+5104	Corvel sells them for gold and Spectral Essences (chests on the Swamp islet with the lantern off).
+5105	Ilvaine lives in the Flooded Library, east of the tower. Bring her 8 Abyssal Inks.
+5106	She gives you the Eye of the Abyss; learn the others from her. Cast them with the 🔮 button.
+5107	Talk to her often: at 3 trust hearts she teaches you her mark (cosmetic), and love is possible.
+5108	Rose garden south of the tower. When he points at you, get out of the circle; the roses trap you (roll to break free).
+5109	Everything hidden in the Broken Veil. Tap one: you will see the steps and can ask for hints (one at a time, so nothing is spoiled beyond what you want).
+5110	Hint
+5111	Secrets
+5112	Broken Veil: Hollow Tower Woods
+5113	Grizzla, the Cauldron Witch (Hollow Tower, Broken Veil)
+5114	 (first to the entrance)
+5115	Bridge to the islet
+5116	Steles and pedestals
+5117	Altar 
+5118	Corrupted grove
+5119	Smiling Rabbits
+5120	Garden stele
+5121	 (tap the notice for the arrow)
+5122	Garden of the Smile (0:00-3:00)
+5123	Special area: 
+5124	Caves and events
+5125	Everything hidden in the Broken Veil. 📍 marks what comes next. Each one has the steps, hints one at a time and the golden arrow to the exact place of the step you are on.
+5126	Now go to: 
+5127	Drops:
+5128	Behaviour: 
+5129	attacks from range
+5130	charges in a line
+5131	peaceful until hit
+5132	chases you
+5133	 · Defeated: 
+5134	Every enemy in the game. Pick one to see where it appears, its loot and follow it with the golden arrow (to the nearest camp).
+5135	Subraces come from Corvel's ritual, at the Hollow Tower in the Broken Veil (quest "The Hooded One of the Tower"). You can only have one; the Clean Blood Potion removes it.
+5136	rank 
+5137	🐺 button: normal → hybrid form (fur on face and body, snout and fangs, with your clothes) → four-legged wolf → normal.
+5138	Subraces
+5139	GRABBED!
+5140	Partner
+5141	Put on your shoulders
+5142	 rides on your shoulders ♥
+5143	Brumilda
+5144	The Lamplighter
+5145	Here it is always the night before something lovely. Morning never comes… but neither does anything bad.
+5146	I light the lamps with moonfire. The Smiling Moon left us alone as long as we never put the light out.
+5147	Monsters do not enter Nochebruma. They say the Stone Watcher looks at them and they forget why they came.
+5148	Tobias
+5149	The Toymaker
+5150	I make toys from the singing pines. Children here never grow up… so they never stop playing.
+5151	Someone who delivered gifts to worlds that no longer exist left the sleigh in the square. No one dares move it.
+5152	The snowflake girl
+5153	Have you seen the Watcher? It is huge and has white eyes. It winks at me when no one is looking.

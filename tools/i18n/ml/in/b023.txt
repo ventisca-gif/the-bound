@@ -1,0 +1,168 @@
+4654	Talk to Malvia
+4655	You smell of the Bond. I have waited a thousand moons for someone like you.
+4656	Behind the stone portal there is a continent born when you defeated Nihil: its silence seeped through a tear in the Veil.
+4657	Go see Malvia. Take my hood: it is cold there.
+4658	Malvia lives near the Gray Swamp, to the west.
+4659	So Fenrik sends you. Good.
+4660	Keys of Silence
+4661	Malvia needs 3 Nihil Essences to wake the ancient portal, west of the Arxar Citadel.
+4662	Bring 3 Nihil Essences
+4663	The ancient portal sleeps because no one speaks to it in its language: Nihil's silence.
+4664	Bring me 3 Nihil Essences and I will wake it. The creatures of the Crown of the Sky drop them.
+4665	Nihil Essences: Crown of the Sky, in Celestia.
+4666	It's done. The portal waits for you west of the Arxar Citadel. There you will see the sky… and the sky will see you.
+4667	Hollow Prayers
+4668	A Crown of Bones
+4669	The Moon that Smiles
+4670	The Hollow Bishop still holds mass for the dead of my village. Every prayer raises them again.
+4671	Varkhul was king of this forest. His soldiers cover him with their bodies: bring them down first.
+4672	The King of Bells announces every blow with tolls. Listen and learn. At the end he locks himself behind three seals.
+4673	The Smiling Moon is the face the silence put on so it would be looked at. When it opens its eyes, everything rages.
+4674	The village bells fall silent. Thank you.
+4675	The forest stops whispering your name.
+4676	Silence… finally a good silence.
+4677	The moon no longer smiles. Look: for the first time in a thousand years, dawn breaks.
+4678	The ancient portal awakens
+4679	West of the Arxar Citadel
+4680	When you defeated Nihil, its silence did not vanish: it seeped through a tear in the Veil and painted, on the other side, an inverted continent where it is always night and the bells ring by themselves. The Smiling Moon is the face the silence put on so that, at last, someone would look at it. Fenrik, the Old Wolf, and his pack have watched the tear ever since; the witch Malvia learned to speak to the portal in its own language. There the dead pray, the kings never lie down and the sky, for the first time, lets itself be seen.
+4681	Beyond the portal the sky can be seen, and the moon smiles at you.
+4682	The Broken Veil Continent
+4683	Ancient portal west of the Arxar Citadel (level 255, quests from Fenrik and Malvia).
+4684	Veil Power: +
+4685	% attack and health
+4686	Sepulchral Lancer
+4687	Veil Acolyte
+4688	Mimic
+4689	Dark alchemy. It only floats over the Swamp bridges when you turn your lantern off.
+4690	Eclipse Elixir
+4691	+25% attack for 3 minutes.
+4692	Silent Bell
+4693	Smiling Moon Mask
+4694	Ending "The mask" (Castle of the Smiling Moon)
+4695	First Dawn Cape
+4696	Ending "The dawn" (Castle of the Smiling Moon)
+4697	Lantern
+4698	Lantern off: look at the water…
+4699	Lantern on
+4700	Read the symbol
+4701	Touch the pedestal 
+4702	Light the altar
+4703	Open spectral chest
+4704	Carved in the stone: "The 
+4705	 step is 
+4706	". The whispers fall silent for a moment.
+4707	The whispers laugh. Something takes your shape…
+4708	The illusions fade
+4709	The path to Varkhul is open
+4710	The cathedral gate opens
+4711	The King of Bells awaits
+4712	Altars lit: 
+4713	The chest is see-through. With the lantern on you cannot touch it.
+4714	Eclipse Merchant
+4715	I only sell when the sun is not watching.
+4716	Come back at night
+4717	The sun is still watching. Come back when night falls.
+4718	Buy 
+4719	Not enough.
+4720	Ring the last bell
+4721	The bell rings… and the sleeping villagers smile in their dreams. Oren weeps with joy.
+4722	Break the last bell
+4723	The bronze cracks. Silence. Oren nods, sad: "This way no one will fall asleep again."
+4724	Since you rang the bell, the sleepers dream of nice things.
+4725	The broken bell is still there. No one has fallen asleep again.
+4726	It saw you: enemies become faster
+4727	The Moon's mask
+4728	The Smiling Moon has fallen. Its mask lies on the ground, still warm. Something inside you wants to put it on.
+4729	Break the mask
+4730	Put on the mask
+4731	The first dawn
+4732	The Broken Veil sees the sun again
+4733	The new Moon
+4734	Now you are the one who watches
+4735	Broken Veil: 
+4736	Broken Veil
+4737	Spectral chests in the Swamp (turn the lantern off 🌑)
+4738	Nocturna, Eclipse Merchant (Village of the Dead Bells, night only)
+4739	Ghorm, the Great Toad Warlock
+4740	Cornaviva, the Ancestral Elk
+4741	Lady Morwen, the Violet Lady
+4742	Lady Sanguia, the Crimson Lady
+4743	Baalzor, the Archfiend
+4744	The Eclipsed Reflection
+4745	Risotto, Herald of the Smile
+4746	The Nameless One
+4747	Ghorm's tongue grabs you!
+4748	Cornaviva charges!
+4749	Morwen splits into reflections: the fake ones explode
+4750	Blood pact: your life heals her
+4751	Pillars of fire!
+4752	The Reflection shifts: only the opposite harms it now
+4753	Immune to skills: use basic attacks
+4754	Immune to basic attacks: use skills
+4755	Risotto leaves smiles on the ground…
+4756	It remembers!
+4757	Strategy reward: 
+4758	magic
+4759	strength
+4760	. Next time it will be ready.
+4761	Corrupted Essence
+4762	they are watching you
+4763	stay
+4764	the sun lied
+4765	put on the mask
+4766	Veil Corruption (60%: Veil Scream)
+4767	Corruption: 
+4768	%. At 60% you learn the Veil Scream.
+4769	Corrupted 
+4770	Bloody 
+4771	Blood moon loot
+4772	Open corrupted chest
+4773	Inside there is a page: "…its name begins where night ends…"
+4774	Veiled Weapon
+4775	It has a will of its own. It grows with every Veil creature you defeat.
+4776	Do you feel that? They are afraid.
+4777	More. Give me more.
+4778	Don't let them take your light.
+4779	I remember a name… almost.
+4780	The Veiled Weapon fully awakens
+4781	Guardian
+4782	The Veiled Weapon speaks
+4783	"Three hundred souls. I know who I am now. Tell me who you want me to be."
+4784	Guardian: protect my people
+4785	Devourer: feed on the cursed
+4786	"I will shield you."
+4787	"I am hungry."
+4788	Crown of the Eclipse Heir
+4789	Defeat the Smiling Moon
+4790	Eclipse Heir
+4791	+8% damage at night everywhere
+4792	The Faceless Man
+4793	No one knows who he is
+4794	I have many faces. None of them is mine.
+4795	Every boss on this continent keeps a syllable of something forgotten.
+4796	Syllable 
+4797	In the swamp croaks a king who swallowed a word. Get it out of him.
+4798	The oldest elk carries a syllable tangled in its antlers.
+4799	Morwen hides among reflections. Strike the real one.
+4800	Sanguia drinks from whoever stands still. Don't stand still.
+4801	Baalzor keeps his syllable among flames. Read the rings.
+4802	In the cathedral there is a mirror that has been waiting for you. If you always use the same thing, you will lose.
+4803	The Moon's jester is never where you see him.
+4804	One more syllable. It almost rings now.
+4805	The True Name
+4806	Enter the Garden of the Smile (only while the moon smiles, from midnight to 3) and discover the true name of the Nameless One.
+4807	Speak its true name
+4808	The seven syllables form a door, not a name. The door is in the castle and only opens when the moon truly smiles: at midnight.
+4809	Inside lives someone who cannot be beaten by fighting. Find the four pieces of their name.
+4810	Door of the Smile: Castle of the Smiling Moon, 0:00 to 3:00.
+4811	Velmira. That was my name before I was all these faces. Thank you.
+4812	Who are you?
+4813	…You already know. You carry so much Veil inside that you see my face. I was the first hero of the empty thread. Edrin cared for me. At dawn I did not dissolve: I stayed here, putting on faces.
+4814	You smell of the Veil
+4815	And so do you, dear. Careful: the Veil gives you power, but then it asks for your face.
+4816	Purify the corruption
+4817	I ring the little bell. There: the Veil leaves you.
+4818	Ending: The Dawn
+4819	You broke the mask and did not let the Veil touch you. Velmira dissolves into light as it should have a thousand years ago, and the continent sees its first dawn. 
+4820	Ending: The New Moon
+4821	You wear the Moon's mask. Velmira looks at you and smiles: "Now you are the one who watches." The nights of the Veil are yours. 

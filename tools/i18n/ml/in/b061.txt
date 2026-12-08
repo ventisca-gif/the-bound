@@ -1,0 +1,70 @@
+11442	Memory of the Dawn
+11443	Aurel teaches the first Winged to fly. One falls and he catches it in mid-air. "No one falls all the way while someone is watching them," he tells it.
+11444	Memory of the Crown
+11445	Night on the Crown of the Sky. Aurel is alone by the Loom and a voice without a mouth speaks in his ear. This time you hear the whole sentence: "They are watching you… and when they stop watching, everything will be mine again."
+11446	A thread that does not burn
+11447	Something has been shining by the Loom since Nihil fell asleep. Talk to it on the Isle of the Loom.
+11448	Since Nihil fell asleep again, the Loom has woven a figure by itself. It is not an enemy. I know him… we all did.
+11449	Go and see him. He is here, on the Isle of the Loom.
+11450	By the Loom, on the Isle of the Loom.
+11451	…Hello. Yes, it is me. Or what remains of me before I went wrong.
+11452	What Aurel saw
+11453	Touch Aurel's three memories: in the Celestial Garden, on the Isle of Dawn and on the Crown of the Sky.
+11454	The Loom kept three pieces of me, like loose threads. If you touch them, you will see what I saw. The last one is what made me fall.
+11455	Knots of golden thread in the Celestial Garden, the Isle of Dawn and the Crown of the Sky.
+11456	Now you have heard it. I only heard the first half and cut my thread so they would stop watching me.
+11457	The missing words
+11458	Take Lys the whole of Nihil's words and what Aurel has understood.
+11459	The gaze was not a chain. It was what kept me alive. Nihil wanted them to stop watching us so it could be the only one again.
+11460	And one more thing: Nihil does not sleep peacefully. It dreams. What it dreams slips through the cracks: the Broken Veil, the Blank Canvas, the echoes at the edge. Tell Lys. As long as someone watches, they will only be dreams.
+11461	Lys is on the Isle of the Loom.
+11462	So that is why echoes appear wherever Ventisca paints… Thank you, empty thread. And thank you, Aurel.
+11463	Touch 
+11464	Nilo
+11465	Dawn Watchers apprentice
+11466	I am Nilo. Elder Mira lets me read the Book of the Bond… and sometimes I see threads moving by themselves. When something happens, I will tell you.
+11467	The Watchers have waited a thousand years for someone like you. I have waited fifteen. That counts too!
+11468	The broken steps
+11469	Nilo saw a woman with wings by the marble steps north of Albor. Go and talk to her.
+11470	Hey! North of the village there are some marble steps that lead nowhere. Today someone with wings was measuring them.
+11471	You go, I am too shy.
+11472	Marble steps, north of Albor.
+11473	Did Nilo send you? Good boy. Sit down, this will take a while.
+11474	A light at the Loom
+11475	Since you defeated Nihil, Nilo sees a new glowing page in the Book. Go up to the sky (airship or Cloud Stairway) and talk to Lys on the Isle of the Loom.
+11476	A page that used to be blank has appeared in the Book: a hooded man by the Loom. Mira says only Lys knows who he is.
+11477	Lys is on the Isle of the Loom (Sky Isles).
+11478	The Watchers' boy saw it before I did… Listen.
+11479	A light in the Graveyard
+11480	Odila has seen a boy-shaped light next to Edrin's grave. Go to the Dawn Graveyard, south of Albor.
+11481	You have to go to the graveyard! Odila says there is a light sitting by Edrin's grave… the founder of the Watchers!
+11482	They say you spoke a name in the Veil. Could it be that?
+11483	Dawn Graveyard, south of Albor, by the first headstone.
+11484	A Watchers' boy brought you to me. Edrin would be proud.
+11485	Nilo is looking for you in Albor: he saw something at the broken steps.
+11486	Nilo is looking for you in Albor: a new page glows in the Book.
+11487	Nilo is looking for you in Albor: there is a light in the Graveyard.
+11488	New story
+11489	When Velmira remembered his name, not all of him left. A thread of light shaped like a boy remained, sitting by Edrin Valcorde's grave in the Dawn Graveyard. Before resting he wanted to return the four faces he had borrowed: the dead king of Vael's, a lady's who waited for ships at Coral Port, a jester's from the Albor festivals, and the moon's that watched over Edrin's beach. With his face empty at last, he heard his name spoken aloud before the grave, and a candle no one had lit lit itself. Since that day Velmira is one more Dawn Watcher: the first who waited, and the only one who no longer has to wait.
+11490	The Cloud Stairway came down from Celestia to Albor and broke in the War of the Thread. Brisa, a winged architect, kept the memory of how it was made: each step carried a note of the song of the Winged, and the stairway was held up by singing. Those who forgot it were the harpies, Winged lost in the storms. You sang to them in their nests and they remembered. Then, with your empty-thread hands and the Dawn Feathers, you wove the five sections. Eight thousand years later, earth and sky are joined again by something you can walk on.
+11491	The echo of Aurel
+11492	When Nihil fell asleep again, the Loom wove a figure by itself: Aurel before he cut his thread, the Weaver who painted flowers. He is not the Unbound, who already fell: he is what the Loom remembered of him. His memories told the whole sentence Nihil whispered to him: "They are watching you… and when they stop watching, everything will be mine again." Aurel believed the gaze was a chain and cut his thread to escape. Now he knows it was what kept him alive. And he told you a secret: Nihil does not sleep peacefully, it dreams. What it dreams slips through the cracks of the world: the Broken Veil, the Blank Canvas, the echoes at the edge of the painted lands. As long as someone keeps watching —as long as someone plays— those dreams will never be more than dreams.
+11493	Velmira's candle
+11494	"Edrin taught me to fish the night before the dawn. I never knew how to thank him."
+11495	The steps of Albor
+11496	North of Albor, three marble steps rise and stop in mid-air. A musical note is carved on the first one.
+11497	Aurel's hands
+11498	"I painted flowers in the Garden. Each petal, square by square. I was happy and did not know it."
+11499	Velmira, Dawn Watcher
+11500	The first empty thread. He remembered his name, returned his faces and now keeps watch by Edrin's grave.
+11501	Winged architect. She raised the Cloud Stairway again by singing, with you laying the steps.
+11502	What the Loom remembers of Aurel before his fall. He knows Nihil dreams.
+11503	Dawn Watcher
+11504	The Cloud Stairway climbs to the sky from north of Albor.
+11505	How are you?
+11506	For the first time in a thousand years, no one has to watch me for me to exist. But I like it when you come.
+11507	What if Nihil wakes?
+11508	It will not wake as long as the world has someone to watch it. That is why Ventisca keeps painting and you are still here. Every time you come back, Nihil's dream gets a little smaller.
+11509	Stories: Velmira, the Stairway and Aurel
+11510	level 345, after saying Velmira's name in the Garden of the Smile (quest «The True Name»). Velmira appears as light in the Dawn Graveyard (south of Albor). Return the 4 masks at the altars that appear in the Ruins of Vael, Coral Port, Albor and Edrin's beach (south of the Watchers' camp). Then use Edrin's headstone (first on the left) and say the name. Reward: Velmira's half mask.
+11511	level 230, after «The Sleeping Loom». Brisa waits by the broken steps north of Albor. 1) Talk to Serafina on the Isle of Dawn. 2) Sing at 3 harpy nests on the Isle of Dawn (action button next to the nest, no fighting). 3) Weave 5 sections at the base: each one 5 Dawn Feathers (they drop on the Isle of Dawn) and 40,000 gold. You can see the sections grow toward the sky. Sections: 

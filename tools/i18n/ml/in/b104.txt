@@ -1,0 +1,221 @@
+17870	You need 30 mana.
+17871	Enel’s golden drums
+17872	Enel’s golden anklets
+17873	Amaru anklets
+17874	Amaru drums
+17875	Ohm’s top and bracers
+17876	Drifting Maxim
+17877	Sand Siege
+17878	The Missing Dial
+17879	Mock Town Duel
+17880	Floodgate Keeper
+17881	Mock Town Rival
+17882	Party: one fights, the other disables conductors.
+17883	Dial recovered. Talk to Usopp aboard the Merry.
+17884	Floodgate broken!
+17885	Low Street flooded. Take the raised walkway.
+17886	Orb intercepted!
+17887	Raigo interrupted
+17888	Route cleared!
+17889	Guard · 2 s
+17890	Cover rush
+17891	Ask Usopp to disable a nearby conductor.
+17892	The party leader must start the rematch on the Maxim.
+17893	Offline · 9 s
+17894	Disable west conductor
+17895	Disable east conductor
+17896	Ask Usopp for help at the west conductor
+17897	Ask Usopp for help at the east conductor
+17898	Start the Maxim rematch
+17899	Start Sand Siege
+17900	Challenge the rival
+17901	Recover Satori’s dial
+17902	Fight the Keeper
+17903	Examine footprints and dial fragments
+17904	A fragment from the Ordeal of Orbs. Head into Upper Yard.
+17905	Copy Shandora’s inscription
+17906	Inscription copied. Show Robin aboard the Merry.
+17907	Replica installed below deck.
+17908	Bell restored in the square.
+17909	Bell coat
+17910	Usopp uses the dial when in your shore party.
+17911	Usopp support: remove Dial
+17912	Usopp support: equip Dial
+17913	Shandora’s inscription
+17914	Robin deciphered the inscription.
+17915	Shandora inscription
+17916	The inscription is in Robin’s notebook.
+17917	Robin support: remove
+17918	Robin support: clear passage
+17919	Restore the bell on Angel Island
+17920	Install a replica aboard the Merry
+17921	Mark the Maxim rematch
+17922	Mark Sand Siege
+17923	Angel Island resident
+17924	We can ring the bell from the square again.
+17925	Inside-Out Port
+17926	Sail to Inside-Out Port
+17927	Return to Grand Line
+17928	Land at the pier
+17929	Board for Grand Line
+17930	Take the skiff along Low Street
+17931	Board from the east side
+17932	Tie up and climb to the roofs
+17933	Tie up on the west side
+17934	Wait for the tide to change
+17935	High tide
+17936	Low tide
+17937	Level 688. Sail east of Jaya aboard the Merry.
+17938	Tide Pier
+17939	Rooftop Passage
+17940	Enter the warehouse from the roof
+17941	Return to the roof
+17942	After Skypiea, start The Missing Dial with Usopp and Shandora’s Inscription with Robin aboard the Merry. Choose which support to take ashore.
+17943	Conis marks the Maxim rematch and lets you choose where to remember the bell. Vivi marks Sand Siege after Alabasta.
+17944	In a party, the leader starts Maxim. Teammates join there and can disable either conductor for nine seconds.
+17945	The Mock Town rival observes your attacks. Inside-Out Port is east of Jaya. Wait at the pier for the tide to change.
+17946	Merry expeditions
+17947	Dawn and Grand Line progression
+17948	Dawn: Alvida 500 → Morgan 550 → Orange Town 567 → Syrup Village 572 → Baratie 590 → Arlong Park 601 → Loguetown 610.
+17949	Grand Line: Bellhaven 620 → Drum 650 → Alabasta 670 → Jaya and Skypiea 680. Replay Skypiea bosses to reach level 700.
+17950	Little Garden remains a level 700 challenge. Aim for about 12 to 17 boss victories per stretch, including story battles and rematches. Older rematches give less experience after you reach the next island’s level.
+17951	Core Bracelet
+17952	Previous form
+17953	Next form
+17954	Transform
+17955	You need more materials for the bridge.
+17956	Bridge restored
+17957	Planks now support the crossing.
+17958	Magic dye has set the outline of the bridge.
+17959	Finish more of Mael’s quests to restore colour to the mural.
+17960	Mael’s mural
+17961	The mural regains some of the border’s colour.
+17962	Repair with planks (6 logs and 3 stones)
+17963	Set the outline (2 Magic Dyes)
+17964	The planks have split. Talk to Mael to restore the crossing.
+17965	assume this form to practise
+17966	Confirm this form on the Bracelet.
+17967	Poses
+17968	Decorative core placed on the pedestal.
+17969	Family outing · follow the three markers
+17970	Paint Mael’s mural
+17971	Practise a form on the pedestal
+17972	Practise the next pose
+17973	Go on a family outing
+17974	Family outing
+17975	Outing keepsake
+17976	The picture is now hanging at home.
+17977	Look for the action a few steps from your front door. Follow the three markers with your family and see the picture when you get home.
+17978	This tree has no ripe fruit left. Come back in 
+17979	A hidden coin fell from the leaves!
+17980	Sit down
+17981	Pick up branch
+17982	Shake
+17983	You sit by the fire: you recover HP and MP faster.
+17984	A branch fell on you!
+17985	The fish school from the rumour! They bite right away.
+17986	Good spot! Fish were jumping here: they will bite sooner.
+17987	Ines the Pilgrim
+17988	Tobias the Drover
+17989	Mara the Mapmaker
+17990	Bruno the Hunter
+17991	Lia the Minstrel
+17992	Anselmo the Fisher
+17993	Nights on the road are long. Sit down, there is fire for everyone.
+17994	They say travellers who share a fire never get lost.
+17995	Tomorrow I head to the next village. And you, where to?
+17996	Listen... hear the crickets? That is how you know no monsters are near.
+17997	Traveller by the fire
+17998	A traveller
+17999	Rumoured chest
+18000	Let me tell you a secret: a traveller buried a chest by the road. I marked it on your map.
+18001	Rumoured monster
+18002	A huge 
+18003	 prowls nearby, stronger than normal. Beat it and it will carry good loot. I marked it.
+18004	Fish school
+18005	Do you fish? I know a spot where fish jump on their own. They bite right away there. I marked it.
+18006	No rumours today, but the fire is just as warm.
+18007	I told you everything I know. Go find it!
+18008	You found the rumoured chest!
+18009	There is the monster the traveller talked about!
+18010	Don Ramiro
+18011	Doña Petra
+18012	Fausto the Peddler
+18013	Celia the Trader
+18014	Little Tomas
+18015	Anita
+18016	Little Pablo
+18017	Rosita
+18018	Garrik the Sellsword
+18019	Selene the Scout
+18020	Hugo the Squire
+18021	Nadia the Archer
+18022	Merchant in trouble
+18023	Oh, the cart wheel broke! I will never reach the market like this...
+18024	Lost child
+18025	*sniff* I got separated from my mum... I do not know the way back to town.
+18026	Injured adventurer
+18027	Some monsters ambushed me... It is not serious, but I can barely stand.
+18028	 found their mum! They thank you with a hug.
+18029	Wheel fixed! 
+18030	 pays you and gives you something from the cart.
+18031	Sit by the fire
+18032	Help fix the wheel
+18033	Take you to 
+18034	 follows you. Take them to 
+18035	Give a potion (
+18036	«You saved me!» 
+18037	 rewards you.
+18038	Bandage the wounds
+18039	 gets up, grateful.
+18040	You are the one who brought 
+18041	 back! Their mum tells everyone in town.
+18042	I heard you took a lost child home. What a good soul!
+18043	A merchant
+18044	 came by saying you fixed their cart wheel.
+18045	An adventurer
+18046	 says you helped them on the road. They owe you one.
+18047	I heard you found a chest buried by the road. Lucky you!
+18048	Was it you who hunted the Alpha 
+18049	? The hunters talk of nothing else!
+18050	They say you know the stars. Is it true you saw 
+18051	Mirela from the caravan says you are her best customer.
+18052	The river ice melted: you jump to the bank.
+18053	The Stag
+18054	The Lantern
+18055	The Owl
+18056	The Flower
+18057	The Key
+18058	The Whale
+18059	The Sword
+18060	The Archer
+18061	The Sleeping Dragon
+18062	The Scales
+18063	The Ship
+18064	New constellation: 
+18065	You know all 12 constellations! «Astronomer» title unlocked.
+18066	 again. You know the other constellations of this season: come back in another.
+18067	Astronomer
+18068	Discover the 12 constellations.
+18069	Tracker
+18070	Follow the tracks and defeat 5 Alphas.
+18071	Mirela the Caravaneer
+18072	Weekly caravan
+18073	Welcome to my caravan! Each weekday I am in a different town, and every week I bring new things.
+18074	Where will you be tomorrow?
+18075	Tomorrow you will find me in 
+18076	. My route: Albor, Coral Port, Arxar, Sahrim, Yarakai, Brasa Port and on Sunday Albor again.
+18077	Alpha 
+18078	The den! The Alpha comes out to defend its territory.
+18079	Fresh tracks of 
+18080	... Follow them to its den.
+18081	You beat the Alpha! Tracker trophy.
+18082	Stargaze
+18083	At night, somewhere high and without rain, press ⚔ to stargaze. Each season has 3 constellations.
+18084	Constellations
+18085	Alphas defeated
+18086	Sometimes you find fresh monster tracks in the world: follow them to its den.
+18087	Mirela's caravan
+18088	From 7:00 to 20:00. New rare items every week.
+18089	Albor Dusk
+18090	Plum, antique gold and teal

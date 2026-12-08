@@ -1,0 +1,129 @@
+15782	Increases critical chance by {crit}%.
+15783	A lethal shot with {m}% damage and +50% crit chance.
+15784	14 arrows rain from the sky: {m}% damage each.
+15785	{m}% damage and poisons for 4 s.
+15786	Roots trap nearby enemies for 2.5 s with {m}% damage.
+15787	You recover {p}% of your max HP.
+15788	9 arrows fall on the area: {m}% damage each.
+15789	You fire 5 arrows in a fan: {m}% damage each.
+15790	+{spdP}% movement speed and +{aspdP}% attack speed.
+15791	For 12 s: +{aspdP}% attack speed and +20% crit chance.
+15792	You appear behind the nearest enemy and strike it for {m}%.
+15793	+{critD}% critical damage and +{crit}% crit chance.
+15794	You turn invisible for 5 s. Your next attack deals +{ambush}%.
+15795	You mark an enemy: it takes +{p}% damage for 10 s and a {m}% hit.
+15796	A toxic cloud around you: 8 hits of {m}% and poison.
+15797	+{vsPoison}% damage against poisoned enemies.
+15798	You throw 4 daggers in a fan: {m}% damage each.
+15799	You spin, slashing 6 times around you ({m}% per hit).
+15800	{dodge}% chance to dodge attacks.
+15801	You unleash 10 swift cuts on the enemy: {m}% each.
+15802	A whirlwind of steel that hits 8 times around you ({m}% per hit).
+15803	A cut that splits the air: {m}% damage in a huge frontal arc.
+15804	For 15 s: +{defP}% defense and +{atkP}% attack.
+15805	A divine shield that absorbs {p}% of your max HP (10 s).
+15806	You leap onto the enemy and smash the ground: {m}% area damage and stun for 1.5 s.
+15807	You unleash the earth itself: {m}% damage to everything around you and stun for 2 s.
+15808	You summon a giant meteor: {m}% area damage and burn.
+15809	A rain of 18 meteors ravages the area ({m}% each).
+15810	A huge ice storm: {m}% damage per pulse and slows.
+15811	You freeze everything around you: {m}% damage and freeze for 3 s.
+15812	An arcane vortex pulls enemies in and damages them ({m}% per pulse).
+15813	Nine piercing arcane orbs ({m}% each).
+15814	An arrow that pierces everything in its path: {m}% damage.
+15815	You mark your prey: {m}% damage and it takes +{p}% damage for 10 s.
+15816	22 arrows rain from the sky ({m}% each).
+15817	Giant roots burst out: {m}% damage and root for 3 s.
+15818	You fire 11 arrows in a fan ({m}% each).
+15819	For 15 s: +30% crit, +{atkP}% attack and +25% speed.
+15820	You appear behind your target and execute it: {m}% damage.
+15821	18 lightning-fast cuts from the shadows ({m}% each).
+15822	A toxic explosion: {m}% damage and strong poison.
+15823	A huge poison mist around you ({m}% per pulse).
+15824	You dash through enemies, invulnerable: {m}% damage along your path.
+15825	For 15 s: +{atkP}% attack, +25% crit and +20% dodge.
+15826	A sharp note that wounds at range: {m}% damage.
+15827	Five notes in a fan ({m}% each).
+15828	Increases musical power (attack) by {atkP}%.
+15829	A sound wave around you: {m}% damage and stuns for 1 s.
+15830	You heal {p}% of max HP for yourself and your nearby party.
+15831	For 15 s, you and your party: +{defP}% defense.
+15832	A great heal: {p}% of max HP for you and your party.
+15833	A swift dance step that strikes ({m}%).
+15834	Increases attack speed by {aspdP}%.
+15835	For 15 s, you and your party: +{atkP}% attack and +10% attack speed.
+15836	For 15 s, you and your party: +{atkP}% attack and +25% attack speed.
+15837	Twelve notes fall from the sky on the area ({m}% each).
+15838	A storm of music: {m}% per pulse for 6 s.
+15839	A shield that absorbs {p}% of your HP; your party receives an equal heal.
+15840	For 20 s, you and your party: +{defP}% defense and +{atkP}% attack.
+15841	The final chord: {m}% damage to everything around you and stuns for 2 s.
+15842	For 8 s you play non-stop: {m}% area damage per pulse and heal the party 3% HP with each pulse.
+15843	Summons your bound souls as blue spirits (1 soul; 2 at rank 4; 3 at rank 8). They hit for {m}% of your attack depending on their strength.
+15844	+{soulP}% chance to capture souls.
+15845	Your spirits deal +{sumP}% damage.
+15846	Your spirits go into a frenzy: +{p}% damage and speed for 12 s.
+15847	A wide scythe cut: {m}% damage in front.
+15848	You spin your scythe, striking 5 times ({m}% per hit).
+15849	A deadly slash: {m}% damage (double against enemies below 30% HP).
+15850	A soul beam that steals life: {m}% damage and you heal 30% of the damage.
+15851	A mist of death: {m}% per pulse and poisons.
+15852	You curse an enemy: it takes +{p}% damage for 10 s.
+15853	Three shadows rise beside your target and strike it 4 times each ({m}% per hit in an area). They do not take summon slots.
+15854	Summons your most powerful soul (best if it is a boss) at giant size for 25 s ({m}% of your attack).
+15855	An 8-hit scythe whirlwind ({m}% each).
+15856	Your scythe reaps everything around you: {m}% damage and stuns for 1.5 s.
+15857	Blue soul fire: {m}% damage around you.
+15858	You open a portal that pulls in and damages enemies ({m}% per pulse).
+15859	A giant sword of light falls from the sky: {m}% area damage and stuns.
+15860	Fourteen rays of every colour strike the area ({m}% each).
+15861	Phoenix-shaped fire arrows fall on the area ({m}% each) and burn.
+15862	You vanish and deal 22 shadow cuts around you ({m}% each).
+15863	A fierce bite that deals {m}% attack to whatever is in front of you.
+15864	A brutal chomp: {m}% area damage and stuns for 1.5 s.
+15865	Your scales increase defense by {defP}%.
+15866	A bubble that absorbs damage equal to {p}% of your max HP (8 s).
+15867	The water heals {p}% of your HP (and your party's).
+15868	You grab the nearest enemy, drag it to you ({m}%) and stun it for 1.2 s.
+15869	A whirlpool that pulls in and hits enemies 6 times ({m}% each time).
+15870	You spin, biting everything around you 8 times ({m}% per bite).
+15871	A giant water chomp: {m}% damage in a huge arc.
+15872	A giant wave: {m}% damage around you and stuns for 1 s.
+15873	You launch yourself like a shark: {m}% damage and stun for 1 s.
+15874	You summon a huge abyssal whirlpool: 10 hits of {m}%.
+15875	A water leviathan crashes onto the area: {m}% area damage and stuns.
+15876	If you fall, you respawn in the last town and lose a little gold. The game saves itself; resting at the inn also saves.
+15877	Loguetown · Harbor
+15878	Loguetown arch
+15879	Roger’s execution square
+15880	Ipponmatsu’s arms shop
+15881	Shopping district
+15882	Marine base
+15883	Clock tower
+15884	Loguetown, the town of the beginning and the end. From the harbor, the avenue passes under the arch to Roger’s square. The arms shop is west and the market is east.
+15885	Land at Loguetown
+15886	The town of the beginning and the end
+15887	Landing · Devil Fruit required
+15888	You need the Devil Fruit landing permit.
+15889	Cargo has gone missing. An empty shipment is no use to me.
+15890	I saw shadows near the market. Look for the smugglers.
+15891	The harbor needs order. If you want to help, prove your strength in the yard.
+15892	Loguetown harbor
+15893	Smuggler
+15894	Dock lookout
+15895	Smoker · Navy captain
+15896	Harbor challenges · completed
+15897	Smoker: the harbor is in order thanks to you.
+15898	Harbor challenge 
+15899	Required level 
+15900	Harbor challenge completed 
+15901	Loguetown · the town of the beginning and the end
+15902	More than twenty years ago, this square filled with people to see the end of the most wanted man at sea.
+15903	Gol D. Roger, the Pirate King, turned himself in. He climbed this scaffold smiling, as if he were the one who had won.
+15904	Before the end, they asked him about his treasure. Roger answered the whole square: go and look for it, he had left everything in one place at sea.
+15905	The Great Pirate Era
+15906	Those words did not end a story: they started one. Since that day, thousands of pirates set sail for the Grand Line, and the scaffold still stands.
+15907	Gol D. Roger, the Pirate King, was executed here. His last words started the Great Pirate Era.
+15908	🎬 Watch the cutscene
+15909	So this is where the Pirate King died! I want to see the town from up there.
+15910	New clothes, new charts… and someone is paying for all this, right?

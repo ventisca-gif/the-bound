@@ -1,0 +1,257 @@
+2240	Relaxed! +10% defense and +5% attack for 10 min
+2241	Health and mana restored
+2242	You've arrived at Ember Island on the yacht «Southern Star»
+2243	The volcano is erupting!
+2244	Dodge the lava rocks
+2245	Dive
+2246	Hot springs
+2247	Train Card
+2248	Rechargeable card to travel by train. Each trip costs 100 credit.
+2249	North Station
+2250	Crystal Station
+2251	West Station
+2252	Jungle Station
+2253	Ember Station
+2254	Forest Station
+2255	Albor Station
+2256	Coast Station
+2257	Sahrim Station
+2258	Yarakai Station
+2259	You got hit by the train! Don't stand on the tracks.
+2260	Traveler
+2261	Once I fell asleep and went around the whole world three times on this train.
+2262	Trader
+2263	I carry spices from Sahrim to Arxar. The train is faster than any caravan.
+2264	Grandma
+2265	When I was a girl, the steam train was the big novelty. It still excites me!
+2266	Student
+2267	I'm going to the Mages' Tower. I read on the train, it's very quiet.
+2268	Adventurer
+2269	From the window I saw the Frost Golem. Huge!
+2270	Crossing the sea by train over the bridge is beautiful at sunset.
+2271	Did you know the train crosses all of Ember Island? You can see the volcano.
+2272	Retired conductor
+2273	Never stand on the tracks. The train doesn't stop for anyone.
+2274	Passenger
+2275	I'm waiting for the next train.
+2276	Ticket clerk
+2277	Kingdom Railway
+2278	Welcome to the railway! The card costs 500 gold and each trip 100 credit.
+2279	For your safety, don't walk on the tracks.
+2280	Buy Train Card (500 gold)
+2281	Here's your card! I'm giving you 100 credit for your first trip.
+2282	Top up {0} (credit: {1})
+2283	Topped up. Credit: 
+2284	. Each trip costs 100.
+2285	The train has arrived at 
+2286	. Press Action to board.
+2287	Board the train
+2288	You need a Train Card. Buy it at the ticket office (500 gold).
+2289	Not enough credit. Top up your card at the ticket office.
+2291	steam
+2292	diesel
+2293	The train has already left…
+2294	You boarded the train to 
+2296	You'll get off at 
+2297	Driver Ramón
+2298	Train driver
+2299	Welcome to the cab! From here you can see the whole kingdom.
+2300	Thirty years driving this train and I never get tired of the scenery.
+2301	Steward
+2302	On-board service
+2303	Would you like something to eat? We have the best menu on rails!
+2304	Next stop in a few minutes, sir.
+2305	Stewardess
+2306	Today's cake is delicious!
+2307	If you sit by the window you'll see the whole kingdom go by.
+2308	Receptionist
+2309	Yacht «Southern Star»
+2310	Welcome aboard. The cabins are on this deck.
+2311	The restaurant is upstairs, and on the third deck we have a pool.
+2312	Chef Marcel
+2313	Yacht restaurant
+2314	High-seas cuisine! Try the catch of the day.
+2315	Lifeguard
+2316	Pool deck
+2317	No running by the pool!
+2318	First Officer Tomé
+2319	Bridge
+2320	Steady course, calm sea. The captain would be proud.
+2321	Through the telescope you can see the Ember volcano.
+2322	Order food
+2325	Stopped at 
+2326	What's the next stop?
+2327	We're at 
+2328	. We leave in 
+2329	 seconds.
+2330	Next stop: 
+2331	. We arrive in about 
+2332	Blow the whistle
+2333	Choo choo! Hehe, everyone loves it.
+2334	When do we arrive?
+2335	We're docked at 
+2336	. We set sail in 
+2337	We're sailing to 
+2338	. We'll arrive in 
+2339	We'll let you know when we reach 
+2340	Enjoy the trip
+2341	We've arrived at 
+2342	Get off through any door of the carriage
+2343	Stop: 
+2344	The doors are closed: the train is moving
+2346	Steam train
+2347	Diesel train
+2348	 · doors open
+2351	Docked at 
+2352	 · get off by the gangway (deck 1)
+2353	Sailing to 
+2354	Deck 1 · Reception and cabins
+2355	Deck 2 · Restaurant and bar
+2356	Deck 3 · Pool
+2357	Deck 4 · Bridge
+2358	Welcome aboard the «Southern Star». Explore the 4 decks.
+2359	Get off by the gangway on deck 1
+2360	We set sail for 
+2361	We're on the high seas: the gangway is closed
+2362	Taken
+2363	Go up
+2364	Go down
+2365	Look
+2366	That seat is taken
+2367	You see 
+2368	 from the port
+2369	In the distance you can see 
+2370	The volcano smokes on the horizon
+2371	The sails of Coral Port shine in the sun
+2372	Board the yacht (300 gold)
+2373	Yacht «Southern Star»: 
+2374	docked at 
+2375	 · arrives in 
+2376	The yacht hasn't arrived yet. Wait at the dock, you'll see it coming from far away.
+2377	Ember Island is dangerous: come back when you're level 140.
+2378	Basic tank
+2379	60 s of oxygen
+2380	Reinforced tank
+2381	150 s of oxygen
+2382	Professional tank
+2383	300 s · withstands the abyss pressure
+2384	Abyssal rebreather
+2385	720 s · withstands the abyss pressure
+2386	Rubber fins
+2387	You swim 25% faster
+2388	Carbon fins
+2389	You swim 50% faster
+2390	Underwater lantern
+2391	Lights up the deep areas
+2392	Abyssal spotlight
+2393	A big light for the abyss
+2394	Wooden harpoon
+2395	Shoots harpoons (60% attack)
+2396	Steel harpoon
+2397	Shoots harpoons (100% attack)
+2398	Harpoon gun
+2399	160% attack · pierces enemies
+2400	Coral Trident
+2401	3 harpoons of 240% · pierce
+2402	Oxygen
+2403	Fins
+2404	Light
+2405	Harpoon
+2406	Seahorse
+2407	Bluefin Tuna
+2408	Abyssal Anglerfish
+2409	Shark Tooth
+2410	Octopus Ink
+2411	Kraken Eye
+2412	Pink Jellyfish
+2413	Lionfish
+2414	Reef Shark
+2415	Giant Octopus
+2416	Green Moray
+2417	Giant Grouper
+2418	Giant Crab
+2419	Abyssal Jellyfish
+2420	Hammerhead Shark
+2421	Abyssal Manta Ray
+2422	Kraken, Lord of the Abyss
+2423	Coral Reef
+2424	Kelp Forest
+2425	Blue Abyss
+2426	 · pressure!
+2427	The abyss pressure empties your tank 3 times faster. You need a professional tank.
+2428	You ran out of oxygen…
+2429	Low oxygen! Find a bubble vent or swim up to the surface.
+2430	You need an oxygen tank. Buy it at Nalu's diving shop.
+2431	Welcome to the underwater world. Bubble vents refill your oxygen. Climb the buoy rope to get out.
+2432	You're back on the surface
+2433	A diver rescued you and brought you up to the surface
+2434	Open clam
+2435	Open chest
+2436	You need a harpoon to fish underwater
+2437	The school of fish got away
+2438	This chest is already empty. Come back tomorrow.
+2439	Diving instructor
+2440	Under this island there's a whole world: reefs, kelp forests and a blue abyss.
+2441	Never go down without oxygen. The bubble vents will save your life.
+2442	They say the Kraken sleeps in the deepest part of the abyss.
+2445	You bought: 
+2446	Diving gear (oxygen, fins, light, harpoons)
+2447	Go down to the underwater world
+2448	There are level 145+ creatures down there. Come back when you're stronger.
+2449	I won't let you go down without an oxygen tank. I'll sell you one right here.
+2451	Create account
+2452	Log in
+2453	Create
+2454	Your current saves will be stored inside the new account.
+2459	Playing as a guest
+2460	Save your progress with an account
+2461	Code copied!
+2462	Press and hold the text to copy it.
+2463	No free slots. Delete a hero first.
+2464	Hero imported: 
+2465	Wrong password for that account.
+2466	Account 
+2467	 imported
+2468	The code isn't valid. Check that it's complete.
+2469	The name needs at least 3 letters.
+2470	The password needs at least 4 characters.
+2471	That account name already exists on this phone.
+2472	The passwords don't match.
+2473	Account created. Welcome, 
+2474	That account doesn't exist on this phone. Create it or import it with its code.
+2475	Wrong password.
+2476	Logged in: 
+2477	Wedding Ring
+2478	Sister Celestina
+2479	Wedding officiant
+2480	Love is the strongest bond of all.
+2481	Will you marry me? (Wedding Ring)
+2482	I'd love to... but what about the ring? Jewelers and shops sell them.
+2483	I love you, but I'm not ready to get married yet. Let's spend more time together (7 hearts of love).
+2484	Let's do it in a town square, outdoors.
+2485	Yes, yes and a thousand times yes! Let's celebrate in the square of 
+2486	 right now. I'll tell the whole town!
+2487	Have dinner together
+2488	We just had dinner! Later, darling.
+2489	Romantic dinner with 
+2490	: health and mana at max, +15% attack 5 min ♥
+2491	Dance together
+2492	Anniversary gift
+2493	Tomorrow I'll have another surprise for you ♥
+2494	Happy day, my love. I saved this for you ♥
+2495	: You dance terribly, but I love you! ♥
+2496	What a lovely couple!
+2497	Oh, I'm going to cry…
+2498	That dress is beautiful!
+2499	Finally! It was about time.
+2500	It reminds me of my own wedding.
+2501	Kiss! Kiss!
+2502	Will there be cake for everyone?
+2503	I've never seen 
+2504	 this happy.
+2505	Long live love!
+2506	No work today: today we celebrate!
+2507	Lía from the shop is getting married! I'll give her flowers for life.
+2508	Nora is getting married… who'll cook at the inn now?
+2509	Greta the woodcutter traded her axe for a bouquet!
+2510	Sela the alchemist finally found her love potion.

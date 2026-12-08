@@ -1,0 +1,164 @@
+8007	Each tile sixteen by sixteen, as the Weavers did. That way the world will know it belongs.
+8008	…Is that why there's an aerodrome in Albor?
+8009	A memory is no use if nobody can go and see it.
+8010	Diary of a slime in Tokyo
+8011	Day 1. Arrived by plane. Nobody looked at me funny. Everyone here is funny.
+8012	Day 2. I tried to buy tea from a vending machine. The machine bought me.
+8013	What are you doing in there?
+8014	Being product of the month.
+8015	Day 3. Crossed Shibuya with everyone at once. Got stepped on 41 times. It was beautiful.
+8016	Day 4. Going back to Albor. At least there only heroes attack me.
+8017	The hero and the traffic light
+8018	I've beaten guardians, an Unbound and an Eclipse. Nothing scares me.
+8019	Red light.
+8020	…I'll wait.
+8021	Good. In Japan even heroes wait for green.
+8022	And why do cars brake when I stand in front of them?
+8023	Because you're the only one who brings a sword to the supermarket.
+8024	Ruri, the ninth star
+8025	PRISM has eight. I'm not looking for anyone else.
+8026	Then don't look for me. Just listen to one song.
+8027	Ruri sang with the lights off. Her voice sounded like the night over Tokyo.
+8028	…Okay. I don't cry. It's the stage smoke.
+8029	PRISM9. I like how that sounds.
+8030	Rehearsal at six. In the morning.
+8031	IN THE MORNING?!
+8032	Onsen and coffee milk
+8033	Day off. The idols go to the Fuji onsen.
+8034	Aaah… Fuji's water washes away even bad rehearsals.
+8035	The best part comes after: coffee milk.
+8036	Fruit milk. Always fruit milk.
+8037	The Great Milk War began, and lasted twenty minutes.
+8038	What if… we mix both?
+8039	Nobody ever spoke of it again.
+8040	Manga from the Akihabara comic shop. Use it to read it (it isn't used up).
+8041	Cat
+8042	The Ventisca
+8043	Did you know the world is painted in 16 by 16 tiles? The Weavers signed it that way. Look closely at the ground.
+8044	They say this Fuji is shorter than the real one so it fits whole on your… in your view. Yes, your view.
+8045	Old Mira lives in Albor. She tells one chapter of the Chronicles a day. I know them all, but no spoilers.
+8046	The king of Vael is still on his throne, dead and awake. Better than any manga villain.
+8047	Heroes get up when they fall because their thread reaches «the other side of the glass». I fall and stay down. Unfair.
+8048	Lienya, the Unpainted Goddess, was the Ventisca's first work. If you ever see her, ask for an autograph. If you survive.
+8049	The orange cat at the cat café thinks it's an idol. Don't tell it otherwise.
+8050	Tip: at the great Shibuya crossing, wait for every light to turn red. Then everyone crosses at once, even diagonally.
+8051	If you draw a «Great blessing» at Fushimi Inari's omikuji, you come out stronger. If you get «Bad luck», tie it to the tree and done.
+8052	PRISM9 has rehearsed at six in the morning since Ruri joined. Mika still hasn't forgiven her.
+8053	There's a moon that smiles on the other side of a broken veil. It's not a manga. I wish it were.
+8054	The Okinawa aquarium has a huge whale shark. It eats plankton. I eat instant noodles. We're alike.
+8055	Tell me something
+8056	Comic shop (manga to read)
+8057	The Unpainted Lands (White Canvas)
+8058	Bridge east of Albor, after the Broken Veil (Mael's quests).
+8059	Japan: comic shop, Ruri and new hair
+8060	Comic shop (Akihabara, west side): 8 manga you read from your bag without using them up, with panels of the idols, the hero, the cats and the Ventisca (2,500 gold each). The shopkeeper tells stories and trivia about the world with «Tell me something».
+8061	Ruri, ninth member of PRISM9: she hangs around Shibuya Crossing, can be romanced (kiss and hug with her own sprite) and dances with the group at the Akihabara hall. Stylist Mio sells her Blue Corset.
+8062	New hair: «Ruri's mane» (girls) and the «Bright turquoise» colour (girls and boys), in the editor and the barber.
+8063	The Unpainted Lands map now shows in the map panel (▶ arrows).
+8064	Spiky long mane
+8065	Te-to, ra-ri-ru! [Hi! Got your penlight yet?]
+8066	Pi-po, ta-ta-tan! [When the first beat drops, look at the stage.]
+8067	La-la, te-to-mi-ku! [See you at the duet!]
+8068	Audio could not start. You can try again with Akane.
+8069	End performance
+8070	Watch Miku and Teto
+8071	Teto’s vest
+8072	Teto’s skirt
+8073	Teto’s boots
+8074	Kasane Teto · STELLA☆LINK, Akihabara
+8075	Buy my outfit · 
+8076	Where is my outfit?
+8077	You already have my outfit! Equip it from the Wardrobe.
+8078	You need more gold for the full outfit.
+8079	It looks great on you! The vest, skirt and boots are in your Wardrobe.
+8080	Virtual singer
+8081	Have Miku and Teto started? Tell me when they get to the duet.
+8082	One second, I’m replying to a message.
+8083	Neru’s vest
+8084	Neru’s bottoms
+8085	Neru’s boots
+8086	Gift from Akita Neru, Akihabara
+8087	Accept Neru’s outfit
+8088	It’s in your Wardrobe now. Take care of it!
+8089	Neon Miku
+8090	Maid Miku
+8091	Goth Teto
+8092	crystals and flowers
+8093	cakes and flowers
+8094	I saved the last beat for when you came back. ♥
+8095	Want to walk? I want my next song to start with you.
+8096	Even the city sounds different when I’m with you.
+8097	Teto, ra-ri-ru! That means I missed you. ♥
+8098	I saved you a cake. I already ate the second one.
+8099	Come on, I want to walk with you before rehearsal.
+8100	I packed something for the road. ♥
+8101	For a moment I forgot every song… except ours. ♥
+8102	Now you’ve made me lose the beat… ♥
+8103	Me, blushing? It’s the stage lights! ♥
+8104	Ringlets with bangs
+8105	Takayama · Edo town
+8106	Higashiyama · Old Kyoto
+8107	Welcome to the morning market!
+8108	Kono machi wa Edo jidai no mama.
+8109	This town is still as it was in the Edo era.
+8110	Sakagura no sugidama ga chairo ni nattara, shinshu no kisetsu desu.
+8111	When the brewery's cedar ball turns brown, the new sake is ready.
+8112	Welcome (that's how Kyoto says it).
+8113	Careful on the slope, it's slippery.
+8114	Gojūnotō made, mō sukoshi!
+8115	The pagoda is almost there!
+8116	Would you like some tea?
+8117	Kimono stroller
+8118	Local
+8119	Takayama
+8120	Higashiyama
+8121	Market vendor
+8122	Morning market
+8123	Takayama sake bottle
+8124	Sake you brewed at the sakagura. It sells well.
+8125	Whisked matcha
+8126	Green tea whisked at the teahouse. Heals a little HP.
+8127	Pottery you made in Higashiyama. To sell or decorate.
+8128	Faceless red doll from Takayama. They say it brings good encounters.
+8129	Hida apple
+8130	Apple from the morning market. Heals a little HP.
+8131	Takayama miso
+8132	Homemade miso, good for soup. Heals a little HP.
+8133	Rickshaw puller
+8134	Carry tourists by rickshaw around Takayama and Higashiyama.
+8135	Tap the rickshaw at the Takayama entrance (by the river). A tourist gets in and tells you where to go: an arrow guides you. Arrive quickly for a tip.
+8136	Gold and tips. No power.
+8137	Takayama rickshaw
+8138	Tourists who pay double
+8139	Sake brewer
+8140	Stir the rice in Takayama's sake breweries (sakagura).
+8141	Tap the door of a sakagura (houses with a green cedar ball). Stir at the right moment: more hits, better sake.
+8142	Sake bottles to sell and gold. No power.
+8143	Tea master
+8144	Prepare matcha in the Higashiyama tea ceremony.
+8145	Tap the teahouse (sign 茶) on the Higashiyama slope and whisk the tea to the beat.
+8146	Gold and matcha. No power.
+8147	Teahouse
+8148	Potter
+8149	Shape bowls on the wheel at the Higashiyama workshop.
+8150	Tap the workshop (sign 陶) on the slope and keep the clay centred on the wheel.
+8151	Bowls to sell or decorate. No power.
+8152	Pottery workshop
+8153	Master bowls more often
+8154	the Higashiyama pagoda
+8155	the morning market
+8156	the red bridge
+8157	the teahouse
+8158	the brewery on street 3
+8159	the foot of the slope
+8160	the weeping cherries
+8161	the riverside
+8162	🛺 Leave the rickshaw
+8163	🛺 Take a tourist by rickshaw
+8164	You leave the rickshaw in its place.
+8165	A tourist gets in!
+8166	«Take me to 
+8167	, please.» Follow the arrow. Arrive within a minute for a tip.
+8168	We're here!
+8169	«Arigatō!» The tourist gets off at 
+8170	 (with tip)

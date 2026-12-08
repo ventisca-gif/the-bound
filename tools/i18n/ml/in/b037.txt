@@ -1,0 +1,99 @@
+7253	Repeated Shadow
+7254	Echo of the Vanquished
+7255	The Colourless Fragment
+7256	The Storm Serpent
+7257	Repeated shadow! The Echo multiplies
+7258	Crystals of the limit! Find the gap
+7259	Lightning of the Great Loom!
+7260	The Shadow that Repeats
+7261	On the shore walks a knight made of everyone you already defeated. The Canvas drew it with your memories.
+7262	The Guardian of the Limit
+7263	A colourless stone fragment floats over the plain. It marks where the painted world ends.
+7264	The Loose Threads
+7265	The Great Loom's loose threads reached this far and the Canvas drew them as a storm serpent. It is an echo of Vendaval.
+7266	Another piece of the border gets its colour back.
+7267	How to get there: finish the Broken Veil (defeat the Smiling Moon, quest "The Moon that Smiles"). Then go to the white bridge east of Albor ("Follow" button below) and talk to Mael, the Painter of the Border. Her first quest needs level 300. Tap the bridge to cross.
+7268	Max level 400. Zones: Sketch Shore (300-320), Plain of Strokes (320-345), Swamp of Smudges (330-360), The Broken Frame (360-385) and The Blank Canvas (385-400). Every creature you defeat gives its zone its colour back.
+7269	Creatures: Erased Slug, Lime Golem and Chalk Spider (Shore); Inkless Skeleton and Unfinished Wolf (Plain); Little Nihil, Pale Fish and Canvas Specter (Swamp); Hollow Knight and Mime of Silence (Frame and Canvas). They drop Living Ink.
+7270	Bosses: Echo of the Vanquished (310, Shore: splits into shadows and throws a line slash), The Unfinished Golem (318), The Colourless Fragment (320, Plain: ring of crystals, find the gap), The Draft King (340), The Storm Serpent (330, Swamp: lightning and waves, roll), The Great Smudge (355), The Frame Warden (380) and the super boss The Blank Canvas (400): white circles that erase (−15% attack), strip brushstrokes, creature sketches and waves; at 60% and 25% it combines attacks.
+7271	Mael's quests: the main chain (Golem → King → Smudge → Frame → Canvas) and three more for the bosses of her drawing (Echo, Fragment and Serpent).
+7272	Strokes: at level 400 experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
+7273	of Chalk
+7274	of the Stroke
+7275	of Lime
+7276	of the Canvas
+7277	of the Eternal Canvas
+7278	Flute-Dagger of the Empty Breath
+7279	Enchanted Bell of the Blank Hall
+7280	War Drum of the Mute Canvas
+7281	Mystic Violin of the Eternal Stroke
+7282	Lute-Sword of the Unfinished Page
+7283	Broken Wand of the Unfinished Spell
+7284	Orb of the Formless Canvas
+7285	Grimoire of the Forbidden Sketches
+7286	Runic Staff of the Primordial Line
+7287	Brush-Sceptre of the Unborn Paint
+7288	Marble Spear of the Incomplete Statue
+7289	Plaster Axe of the Broken Forms
+7290	Lime Hammer of the Lost Mould
+7291	Cracked Sword and Shield of the Unpainted Pact
+7292	Greatsword of the White Void
+7293	Ethereal Harpoon of the Paper Wreck
+7294	Shell Chakram of the Endless Spin
+7295	Tide Blade of the Sunken Drawing
+7296	Coral Sceptre of the Colourless Reefs
+7297	Pearl Trident of the Colourless Tide
+7298	Kunai of the Fleeting Sketch
+7299	Lunar Shuriken of the Sketch Eclipse
+7300	Blade Fan of the Blank Wind
+7301	Inkless Kusarigama of the Circular Line
+7302	Pale Katana of the Silent Stroke
+7303	Crystal Talisman of the Colourless Bond
+7304	Ritual Bell of the Unfinished Call
+7305	Censer of the Draft Spirits
+7306	Summoning Book of the Forms to Paint
+7307	Seal Staff of the Nameless Creatures
+7308	Chalk Bow
+7309	Stroke Bow
+7310	Pale Mist Bow
+7311	Sketch Bow
+7312	Bow of the Eternal Canvas
+7313	Canvas weapon
+7314	Canvas weapons and gear (tiers 27-31)
+7315	Five weapons per class with Sergio's drawing: tiers 27 (level 360), 28 (372), 29 (384) and 30 (396) and the Eternal Canvas weapon (31, level 400). The archer carries chalk bows.
+7316	How to get them: at the blacksmith with Living Ink (dropped by Unpainted Lands creatures) and Pure Pigment (the border bosses). Border bosses also sometimes drop a weapon of your class. The Eternal Canvas weapon is only dropped by The Blank Canvas (6%).
+7317	Chalk, stroke, lime and canvas armour (27-30) at the blacksmith with the same materials. Each class wears the outfit from Sergio's concepts: the bard's coat and scarf, the mage's gold-trimmed robe, the warrior's lime plates and purple cape, the fish's scale mantle, the ninja's straps and scarf, the summoner's purple circle and the archer's cream tunic. They are worn bareheaded.
+7318	Best Canvas gear + Eternal Canvas weapon
+7319	+ everything at +10 and weapon awakened to 10
+7320	+ mastery 50
+7321	+ awakened class
+7322	+ transformed subrace (wolf)
+7323	+ 50 Strokes (max)
+7324	+ every technique
+7325	Your power now
+7326	Max power table (level 400)
+7327	What Power is and the classes
+7328	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu, in the top and the Tower crystal measures it.
+7329	It rewards defence and HP, which is why the assassin and archer show less power even though they hit very hard. It doesn't say who wins a duel.
+7330	Classes still rival each other: PvP has its own balance (measured: all between 0.95 and 1.09, even) and Strokes don't count in duels, so whoever plays more hours doesn't automatically win.
+7331	Gear (weapons and armour)
+7332	It is the base of everything. Always look for your level's tier: a weapon more than 20 levels behind loses at most 10% damage.
+7333	Tiers 22-26 in the Broken Veil (levels 262-344) and 27-30 in the Unpainted Lands (360-396), at the blacksmith with each continent's materials.
+7334	The best weapons: the Veiled Weapon (level 350, the Nameless One) and the Eternal Canvas weapon (tier 31, level 400, only dropped by The Blank Canvas, 6%).
+7335	Ancestral weapons: they awaken through their story (shrine, bearer and creator) and give +12% attack per step, up to +36%.
+7336	Upgrade weapon and armour up to +10 at the blacksmith. It is one of the biggest boosts: with everything at +10 and the awakened weapon you gain 45% more power.
+7337	Artisan forge: core (more attack, HP or mana), tempering and runes (fire, ice, lightning, life, wind or earth). One rune per weapon; it can be removed.
+7338	Your weapon gains experience with every win (more against enemies of your level) and awakens up to level 10: it glows, talks, has a name and deals more damage.
+7339	Each weapon awakens separately: if you switch, the new one starts from zero.
+7340	Weapon mastery (50)
+7341	Each weapon type has its own mastery up to 50: +0.1% attack per level and +5% at 50, plus stances, counter and a special technique.
+7342	It rises by defeating enemies (much more with high-level enemies), in duels and with one book a day from your house library.
+7343	Your class master's three trials on the Isle of the Loom (Celestia, level 240). It gives +10% attack and +8% HP and defence, plus your class's own bonus and 2 new skills.
+7344	Wolf, vampire or ghost (Broken Veil). They only add power while transformed: the wolf adds the most (about +15%), then vampire and ghost.
+7345	Their skills don't work in duels.
+7346	Veil Power (levels 251-350)
+7347	Every level above 250 gives +0.5% attack and HP, up to +50% at level 350. It is the same for every class and comes by itself as you level up.
+7348	Strokes (after level 400)
+7349	What they are: once you reach max level (400), experience no longer levels you up; it goes into Strokes, as if you kept painting your thread.
+7350	Limit: 50 Strokes. Each gives +0.4% attack, defence and HP (+20% in total). They stop at 50.
+7351	How: experience from enemies and quests at level 400 (wisdom scrolls also help), and Mael, the Painter of the Border, trades 10 Living Ink for a good chunk of Stroke.

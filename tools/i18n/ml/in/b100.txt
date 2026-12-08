@@ -1,0 +1,167 @@
+17271	Ilda of Vael
+17272	Master builder
+17273	My grandparents fled Vael when the king stopped dying. Now that he rests, we can return.
+17274	Echo of the King of Vael
+17275	What the Veil remembers
+17276	I am not the king you defeated. I am what was left of him before the fragment.
+17277	Mason
+17278	Vael smith
+17279	Vael girl
+17280	Vael guard
+17281	Gardener
+17282	Vael grandfather
+17283	Vael neighbour
+17284	Stone by stone, the way my grandparents did.
+17285	Vael bread, a five-thousand-year-old recipe!
+17286	These weapons serve no dead king anymore.
+17287	Is it true you defeated the king? So brave!
+17288	Purple cloth, the colour of Vael.
+17289	I make sure nobody touches the empty throne.
+17290	Flowers grow again where there were bones.
+17291	My grandfather told me bells rang here.
+17292	Clear rubble and raise columns
+17293	Gate towers
+17294	Garden and fountain
+17295	Market and neighbours (nearby monsters leave)
+17296	Throne hall
+17297	Rematch with King Vael (a memory of the Veil)
+17298	The Veil remembers the king
+17299	Go to the centre of the square.
+17300	How is Vael doing?
+17301	Vael has bread, a market and bells again. All thanks to you.
+17302	I still need materials for this work: logs (Woodcutting), stone or ore (Mining) and gold. No rush!
+17303	Vael 
+17304	Work finished! Look how it turned out. Next: 
+17305	Vael rings again
+17306	When the dead king of Vael fell, his fragment stopped twisting the kingdom. The descendants of those who fled came back with the hero and raised columns, towers, a garden and a market. When the throne hall was finished, the Veil returned an echo: not the defeated king, but the man he was before touching the fragment. He does not reign: he tells the story so that nobody wants to stop dying again.
+17307	The king's echo
+17308	"I wanted not to die so as not to leave my people alone. And my people left so as not to see me. The fragment always gives the opposite of what you ask."
+17309	Vael is restored! Go to the throne hall: they say the Veil has returned someone. Here, 300,000 gold from the whole village.
+17310	I am what the Veil remembers of the King of Vael before the fragment. I wanted not to die so as not to leave my people alone, and my people left so as not to see me. Thank you for bringing them back. I only tell the story.
+17311	Boatwoman Nim
+17312	Veiled Isle
+17313	Only the fog knows when the island comes down.
+17314	Alado feather
+17315	Falls from the nests of the Veiled Isle, an Altavela islet that comes down with the fog.
+17316	Read the mural
+17317	"Wake the stones in the order of the wind"
+17318	Touch rune 
+17319	The shrine of the Winds awakens
+17320	 gold · Alado feathers
+17321	The runes sing again
+17322	You already received the gift of the Winds today. Come back another foggy day.
+17323	The wind falls silent…
+17324	The island that comes down with the fog
+17325	Winged columns, runes in the language of the Winds and nests of white feathers: it is an Altavela house that came loose from its cloud.
+17326	Sail to the Veiled Isle (foggy today)
+17327	Veiled Isle: no fog today
+17328	The island only comes down on foggy days (3 out of 7). Check Magnifier › Systems for when it returns.
+17329	Back to Puerto Coral
+17330	An Altavela islet that comes down with the fog. Read the mural in the square.
+17331	Restorer of Vael
+17332	Restore the castle of Vael
+17333	Fog explorer
+17334	Awaken the shrine of the Veiled Isle
+17335	Rebuilding Vael 
+17336	 (defeat King Vael first)
+17337	Veiled Isle: boat from the harbour captain
+17338	 · foggy today
+17339	Vael restored & Veiled Isle
+17340	🏰 After defeating King Vael, Ilda of Vael waits south of the Ruins. Five works with logs (Woodcutting), stone or ore (Mining) and gold: columns and banners, gate towers, garden and fountain, a market with neighbours and the throne hall. Each work changes the ruins on the map. Once rebuilding starts, the king no longer appears in the square by himself: ask Ilda for a rematch (a memory of the Veil).
+17341	Progress 
+17342	👑 When finished, the Veil returns the king's echo: not the one you defeated, but the man he was before the fragment. New chapter in the Book, 300,000 gold and the title "Restorer of Vael".
+17343	🌫 Veiled Isle: on foggy days (3 out of 7) the Puerto Coral harbour captain takes you there. Read the mural in the square and touch the 4 runes in the order of the wind. Once per foggy day: gold and Alado feathers; the first time, 100,000 and the title "Fog explorer".
+17344	It is foggy today.
+17345	Next fog in 
+17346	 days.
+17347	Galeão Airport
+17348	Sugarloaf Mountain
+17349	Corcovado · Christ the Redeemer
+17350	Morro (favela)
+17351	Selarón Steps · Lapa
+17352	Lagoa and racecourse
+17353	Iguazu Falls
+17354	Carioca
+17355	Walker
+17356	Capoeira player
+17357	Beach footballer
+17358	Morro neighbour
+17359	Rio guide
+17360	Rio de Janeiro
+17361	Oi! Welcome to Rio!
+17362	Have you been up the Corcovado yet?
+17363	Sunset at Arpoador is the best in the world.
+17364	At the falls you get wet no matter what.
+17365	Feijoada
+17366	Black beans with meat, rice, farofa and orange. Brazil's Saturday dish.
+17367	Cheese bread
+17368	Pão de queijo: warm cheese balls from Minas Gerais.
+17369	Açaí bowl
+17370	Frozen açaí with banana and granola, the beach classic.
+17371	Cold green coconut, served with a straw on the calçadão.
+17372	Brigadeiro
+17373	Chocolate ball with sprinkles: the sweet of every Brazilian birthday.
+17374	Coxinha
+17375	Teardrop-shaped croquette filled with chicken.
+17376	Açaí seller
+17377	Beach kiosk
+17378	Feijoada bar
+17379	Viewpoint café
+17380	Brazilian food
+17381	Try it, it's delicious!
+17382	Galeão desk
+17383	Flights
+17384	Boa viagem!
+17385	Cable car (Praia Vermelha)
+17386	Sugarloaf
+17387	The view from the top is unforgettable.
+17388	Cable car (summit)
+17389	Falls boatman
+17390	Boat under the Throat
+17391	Hold on tight: the current pushes you back.
+17392	Lapa ceramist
+17393	Stairway mosaic
+17394	Every tile was brought by someone from a different country.
+17395	Bem-vindo ao Brasil!
+17396	Rio de Janeiro · Galeão Airport
+17397	Ticket to Rio de Janeiro · 
+17398	Here is your ticket to Rio! Board at Gate 1.
+17399	Fly to Spain
+17400	Fly to Mexico
+17401	Fly to Lima
+17402	Fly to Albor
+17403	Ride up the Sugarloaf
+17404	Ride down to the beach
+17405	Cable car
+17406	Going up the Sugarloaf…
+17407	Going down to Praia Vermelha…
+17408	Top of the Sugarloaf!
+17409	First time: +5,000 gold
+17410	Boat under the Devil's Throat
+17411	Joystick to steer. The current pushes you back. Reach the mist under the falls, hold for 3 s and return to the dock. ⚔ = boost.
+17412	Soaked! Back to the dock
+17413	back to the dock!
+17414	mist 
+17415	You made it!
+17416	Put the fallen tiles back on the stairs
+17417	Selarón mosaic
+17418	Pick up a fallen tile (by touching it) and carry it to a step glowing with the same colour. You can only carry one. 2 minutes.
+17419	It doesn't fit
+17420	carrying: 
+17421	find a tile
+17422	Cable car to the Sugarloaf
+17423	Boat under the falls
+17424	Brazil · Rio and Iguazu
+17425	Plane from Albor, Lima, Mexico or Spain (2,500 gold).
+17426	Brazil: Rio de Janeiro and Iguazu
+17427	✈ Ticket to Rio (2,500 gold) at the airport desks of Albor, Lima, Mexico and Spain; board at Gate 1. At Galeão, the desk flies you back.
+17428	🏖 Copacabana: seafront buildings, Avenida Atlântica, the black-and-white wave calçadão, umbrellas, kiosks (açaí, coconut, coxinha, cheese bread) and lots of people. 🚡 The Praia Vermelha cable car goes up the Sugarloaf.
+17429	⛰ Corcovado: the path climbs through the jungle to the Christ the Redeemer square (granite pedestal, escalators, green viewpoint awnings). 🏘 The morro: brick houses with blue tanks and alleys. 🧩 Lapa: the Selarón Steps and the arches; help the ceramist put the tiles back.
+17430	🌈 Iguazu Falls: walkways over the river to the Throat, mist and rainbow. 🚤 The boatman lets you pilot the boat: the current pushes back; hold 3 s in the mist and come back. 🐎 The Lagoa with the racecourse. Food: feijoada, brigadeiro, açaí, coconut water.
+17431	Reverse Mountain · East Blue
+17432	Summit of the currents
+17433	Descent to Twin Cape
+17434	Twin Cape · west pier
+17435	East lighthouse · pier
+17436	Grand Line entrance
+17437	Twin Cape lighthouse keeper

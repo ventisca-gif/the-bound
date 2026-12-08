@@ -1,0 +1,93 @@
+r153	Colosseum prizes
+r154	{4} tokens
+r155	Decipher the old tongue ({0}/3)
+r156	The archaeologist taught you: {1}
+r157	Online over the internet
+r158	Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.
+r159	Your room code
+r160	{1}/{2} players · {3}
+r161	Leave the room
+r162	Your friends go to
+r163	Party → Online over the internet → Join with code
+r164	and type the code. They have to choose the same region.
+r165	Leave the world
+r166	Server region (everyone has to use the same one)
+r167	Private room
+r168	Create private room
+r169	Join with code
+r170	E.g.: K7P2QX
+r171	Public worlds
+r172	World {0}
+r173	See worlds
+r174	Other players see your emotes and dances.
+r175	is marrying
+r176	in {2}. Do you want to go to the wedding?
+r177	Go to the wedding
+r178	No, thanks
+r179	Find a party
+r180	Join a party of players (max. {0}). In a party you see the same monsters in the same place, share experience and quests, and boss damage adds up.
+r181	{0}'s party
+r182	{1}/{2} players · {3} Lv.{4}
+r183	There are no open parties yet.
+r184	Create a party
+r185	Change your hairstyle, colors, body and base clothes. Your class, level and gear don't change. Price:
+r186	{0} gold
+r187	(you have {1}).
+r188	Save changes
+r189	Ascension!
+r190	You awakened as
+r191	Also: +{3}% attack, +{4}% health and +{5}% defense. Your look changes forever and other players see it.
+r192	Glory!
+r193	Attack animation
+r194	Kiss ♥
+r195	Health:
+r196	Resting ({0} min)
+r197	It stayed home with your family. What do you want to do?
+r198	Take it on an adventure
+r199	Nothing
+r200	Leave {0} at home
+r201	At home it plays with your kids and you can play with it.
+r202	{0} is at your house. Go see it to play or take it with you.
+r203	{0} Workbench
+r204	Craft blocks and furniture. Then tap the
+r205	hammer
+r206	near a town or in your house and drag them with your finger to place them. You have {1} logs · {2} stone · {3} gold.
+r207	{2} · {3} {4}+ to remove it · you have {5}
+r208	Move
+r209	Craft blocks at a workbench
+r210	{0} {1} Mastery
+r211	Current rank:
+r212	· {3} level {4}/{5}
+r213	Right now: {0}
+r214	Next rank: {0}
+r215	Requirements: {2} level {3} · {4} gold{5}
+r216	Train
+r217	You're already a Grandmaster. There's nothing left to teach you.
+r218	{0} {1}'s wardrobe
+r219	Choose what {2} wears. It changes right away, also while you walk together.
+r220	{0} Chronicles of the Bond
+r221	{1}/{2} chapters. Villagers tell a different piece each day ("What's the news today?") and Elder Mira narrates one per day.
+r222	You leave a lit candle. You feel the hand of those who came before:
+r223	+8% attack and speed for 10 minutes
+r224	Lv. {1}
+r225	"Founder of the Dawn Watchers. Found the first empty thread."
+r226	Velmira kneels beside you and looks at you.
+r227	Your body will turn to
+r228	rubber
+r229	. You gain five new techniques, and melee hits stretch your arm.
+r230	You can turn
+r231	invisible
+r232	for six seconds.
+r233	Your body can split when struck. Each incoming hit has a
+r234	chance to be dodged automatically.
+r235	Tools are
+r236	equipped in the Inventory
+r237	and used with their slot on the bottom bar: 🪓 chop, ⛏ mine and 🎣 fish. Elder Mira gives you an axe, a rod and a pickaxe.
+r238	Water: tap the 🎣 slot to cast. When it bites, tap again and
+r239	to keep the fish in the green zone.
+r240	Plant: walk up and tap
+r241	to pick it. It is used for potions and food.
+r242	{2} · Level {3}{4}
+r243	Talk to
+r244	(they have a
+r245	above their head) to begin.

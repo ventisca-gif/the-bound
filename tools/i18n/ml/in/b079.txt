@@ -1,0 +1,152 @@
+14175	». You are family now!
+14176	Pickpocket
+14177	You caught the pickpocket! You get back 
+14178	 gold (with a tip).
+14179	Ha! Thanks for the wallet!
+14180	A pickpocket stole 
+14181	 gold! Catch them within 40 s.
+14182	The pickpocket escaped into the crowd…
+14183	You will not catch me!
+14184	Excuse me, excuse me!
+14185	Open my market stall
+14186	FOR RENT!
+14187	Bring crops, seeds, fish, wood or ore to sell.
+14188	Your stall is open! Neighbours come to buy. Tap ⚔ to close.
+14189	You sold 
+14190	 thing
+14191	 things
+14192	The market closed.
+14193	You left the stall.
+14194	You sold everything!
+14195	I will take the 
+14196	So fresh!
+14197	A discount? Oh, fine!
+14198	Classmate
+14199	Albor School
+14200	Break time! Want to play ball?
+14201	Teacher Clara
+14202	Your children behave very well. And they learn so fast!
+14203	Hi! It is break time!
+14204	Break time! Your children play in the Albor school yard.
+14205	Cock-a-doodle-doo!
+14206	chirp, chirp…
+14207	Today in the cities
+14208	🌙 Late night: few people, nutters, night watch and closed stalls.
+14209	🌅 Morning: joggers, newspaper boys, fishermen and people going to work.
+14210	☀ Daytime: busy streets, Saturday market and pickpockets about.
+14211	🌆 Evening: night vendors, musicians and the match if the team plays.
+14212	It is Saturday: market 7:00-14:00 in every square.
+14213	's birthday at 18:00.
+14214	Match at 20:00.
+14215	Power cut tonight (20:00-1:00).
+14216	Wedding or christening in the square at 11:00.
+14217	Enter a city to see today's birthdays, matches, power cuts and weddings.
+14218	People's schedules
+14219	Lima, North Lima, Trujillo, Cusco, Machu Picchu, Mexico and Spain follow the clock: busy by day, empty late at night, everyone out on Sundays. Spain: siesta 14:30-17 and late dinner. When it rains half take shelter; more people in summer; many more during festivals.
+14220	Traffic: rush hour 7:00-9:30 and 17:00-20:30; hardly any cars late at night.
+14221	Night: nutters, watchmen and power cuts
+14222	22:00-5:00: nutters looking for a fight (their strength adapts to yours). 21:00-5:30: watchmen or police with torches who run to help; talk to them to collect the reward for calmed nutters.
+14223	Some nights there is a power cut (20:00-1:00): everything dark, candles in the windows and more nutters (⚡).
+14224	Night vendors (19:00-4:00) with a lantern: anticuchos, picarones, emoliente, tacos, churros. Regular stalls close 22:00-7:00 (some open 24 hours).
+14225	Neighbours, rumours and favours
+14226	3 named neighbours per city go from home to work, lunch in the square at 1 and go home. Ask them «What are you doing now?». Birthdays: party 18:00-21:30, give them food.
+14227	«What is the word around here?»: rumours about what you have really done. Favour of the day (❗): bring what they ask.
+14228	Weddings and christenings at 11:00 in the square: throw rice or be godparent. Reputation: 5 = they greet you by name, 10 = -10% at stalls.
+14229	Festivals and matches
+14230	Some days the national team plays at 20:00: everyone shouts the goals and, if they win, a honking caravan at 22:00.
+14231	Neighbourhoods with character
+14232	Lima: dawn joggers on the Malecón; painters and criollo musicians at night in Parque Kennedy; sweet sellers downtown. North Lima: vendors in Gamarra and Comas. Cusco: craftsmen in San Blas and Andean music at night in the square. Mexico: mariachis at night in the Zócalo and Jalisco, organ grinder on Reforma. Spain: musicians in Madrid, flamenco guitar in Andalusia and morning joggers.
+14233	At lunch (12:00-14:30) food stalls have queues and steam: smells great!
+14234	Newspaper boy (6:00-10:00): buy the day's paper with world news, your deeds, festivals, birthdays, matches and power cuts.
+14235	Combis and pickpockets
+14236	Walk up to a combi on the street and tap ⚔: ride for 5 gold, the conductor shouts the stops and you get off with ⚔ wherever you like.
+14237	By day (10:00-19:00) a pickpocket may steal a little gold: catch them within 40 s and get it back with a tip.
+14238	Beach, dawn and market
+14239	5:00-8:00: surfers on the Costa Verde and fishermen with fresh fish in Lima and Huanchaco.
+14240	Summer 10:00-17:30: beachgoers with towels and parasols in Lima and Trujillo. Some days there is a shower at 15:00 and everyone runs for their towels.
+14241	Saturdays 7:00-14:00: market with 4 stalls and one «For rent!»: open it with ⚔ and sell your crops, fish, wood and ore to the neighbours (better than the shop).
+14242	Animals and nature
+14243	Cats, dogs and pigeons: pet them with ⚔. After 3 different days you can adopt them (Kitty: +5% job exp.; Firulais: +10% gold from favours and rewards).
+14244	Roosters at dawn, crickets and fireflies at night and butterflies by day in spring and summer.
+14245	Family and home
+14246	Young children: school Mon-Fri 8:00-14:00 (break at 10:00 and 12:00 in the Albor yard, you can visit), garden in the afternoon, dinner at 19:00 and bed at 22:00. Each child has a diary.
+14247	Grown-up children: pick their job and they bring gold and materials. Family dinner: full health and mana and +15% job exp. Family photos on the wall. Neighbour visits with gifts.
+14248	Convenience
+14249	▦ Shortcuts › 🏠 Go home (every 15 min) and 🧺 Daily life: shopping list with arrow, Rescue bag, favour of the day, alerts and 🏙 reputation per city. Bag search and ⚒ Jobs filter. Seasonal garden and harvest all. Photo mode timer.
+14250	Cities & life
+14251	Neighbourhoods, nights and beaches (5.76)
+14252	Everything about the cities is explained in the new 🏙 Cities & life tab of this magnifier, with what is happening today.
+14253	The taxi app only works inside a city (Lima, North Lima, Trujillo, Cusco, Mexico or Spain).
+14254	Your taxi is already on its way.
+14255	Pick where you are going. The taxi picks you up right here and drops you in that area.
+14256	No areas.
+14257	You cannot afford the taxi.
+14258	Taxi booked to 
+14259	 gold). On its way!
+14260	Here we are: 
+14261	! Thanks for riding with us.
+14262	Taxi
+14263	The Rhythm Mates
+14264	The Northern Pals
+14265	Neighbourhood Movida
+14266	Singer
+14267	Guitarist
+14268	Drummer
+14269	Thank you, neighbourhood! This one is for you!
+14270	 concert in the square until 23:00!
+14271	Dance at the concert
+14272	The crowd cheers for you! +1 reputation in 
+14273	New neighbour
+14274	Hi! I just moved into the neighbourhood.
+14275	MOVERS
+14276	Welcome them to the neighbourhood
+14277	How kind! I already feel at home. See you around the neighbourhood.
+14278	Combi strike! No combis until 20:00 today: time to walk (or call a 🚕).
+14279	Strike! On foot today.
+14280	I am late for work!
+14281	How do I get there now?
+14282	Municipal president
+14283	The city belongs to those who care for it.
+14284	Distinguished Neighbour
+14285	Reach 25 reputation in a city and talk to its mayor.
+14286	See my statue
+14287	Your statue
+14288	Receive the Distinguished Neighbour title
+14289	Distinguished Neighbour: reputation 
+14290	Help the neighbours more: favours, festivals, birthdays, nutters… With 25 reputation you will get a statue.
+14291	I was named Distinguished Neighbour of 
+14292	. I have a statue in the square.
+14293	On behalf of 
+14294	, I name you Distinguished Neighbour! Your statue is already in the square.
+14295	the Cathedral bell
+14296	the Gamarra sewing machine
+14297	the marinera queen's handkerchief
+14298	the temple's silver chakana
+14299	the head mariachi's sombrero
+14300	the town hall key
+14301	muddy boots
+14302	muddy footprints
+14303	blue paint stains
+14304	a drop of blue paint
+14305	lemon sweets
+14306	a lemon sweet wrapper
+14307	a very sharp whistle
+14308	that a sharp whistle was heard
+14309	rose perfume
+14310	a smell of rose perfume
+14311	a red cap
+14312	a red thread from a cap
+14313	Suspect
+14314	Me? I know nothing…
+14315	Sexton Anselmo
+14316	Don Refugio
+14317	Caretaker Paco
+14318	Help, we were robbed!
+14319	What a disaster! Will you help me?
+14320	Witness
+14321	Saw something odd
+14322	Last night I saw something very odd…
+14323	The suspects
+14324	Clue 
+14325	The witness says: «I saw someone with 
+14326	 near the square that night».

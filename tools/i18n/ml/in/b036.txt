@@ -1,0 +1,123 @@
+7130	How to get there (golden story quests): 1) The Broken Stairway: Elder Mira sends you to the engineer Celestina in Coral Port. 2) The Airship: bring her 80 logs, 50 stone, 10 tier 10 ores and 300,000 gold. 3) Above the Clouds: fly to Celestia and reach the Isle of Dawn.
+7131	4) Cross the islands: the Griffin King (Isle of Dawn), Typhoon (Isle of Winds), Seraviel (Celestial Garden) and the Living Loom (Isle of the Loom, where Lys, the Last Weaver, is). 5) Awakening of the Bond: your class master's trial. 6) The Crown of the Sky (level 243): gather its 3 halos to open Nihil's temple. 7) Nihil (level 246): only then does it appear; before that it won't show up even if you go.
+7132	How to beat it: all its attacks are warned on the ground with a purple circle that fills up; when full, it hits. Umbral Orb (orbs that chase you: keep moving), Void Claw (leave the circle), Dark Pillar (find the gap between pillars), Crystal Rain, Nihil Nova (get away or roll right at the end) and Shadow Prison (roll before it closes or it traps you).
+7133	At 60% HP it gets faster and calls shadows; at 25% it enters "The Silence" and combines two attacks. Bring potions (8 s cooldown), elixirs and, if you can, friends.
+7134	Once defeated, it returns 10 minutes later: it drops Nihil Essence, its museum trophy and sometimes legendary weapons. The first time you beat it you see the "After Nihil" cutscene.
+7135	Nihil · Crown of the Sky (Celestia)
+7136	Academy arcane technique
+7137	Who whispered to Aurel "They are watching you"?
+7138	Morgana
+7139	The Kraken
+7140	How many islands make up Celestia?
+7141	Where do broken threads fall?
+7142	Into the sea
+7143	Into the Abyss
+7144	Into the Veil
+7145	How many shards does the Seal have?
+7146	Who keeps the Weavers' book in Albor?
+7147	Brienne
+7148	Edrin Valcorde
+7149	What did the king of Nerea become?
+7150	One of the Winged
+7151	The Winter King
+7152	Academy exam
+7153	lessons
+7154	Attend three lessons first. Then we'll talk about exams.
+7155	You already took the exam today. Review the Book of the Bond and come back tomorrow.
+7156	Exam
+7157	Correct: 
+7158	come back tomorrow
+7159	Attend 3 lessons at the Arcane Academy and talk to a teacher: "Academy exam". It is 4 questions about the world's history (everything is in the Book of the Bond).
+7160	With 3 correct answers you learn the Arcane technique (+4% attack and +4% HP), only taught there. If you fail, come back the next day.
+7161	You removed the essence from your weapon
+7162	Imbued weapon aura (fire, ice, lightning and water)
+7163	Remove the rune
+7164	Rune removed
+7165	Sketch Shore
+7166	Plain of Strokes
+7167	Swamp of Smudges
+7168	The Broken Frame
+7169	The Blank Canvas
+7170	Living Ink
+7171	Drips from unpainted creatures. Mael trades it for Strokes.
+7172	Pure Pigment
+7173	Newborn colour. Dropped by the bosses of the border.
+7174	Half-Painted Slime
+7175	Sketch Golem
+7176	Sketched Skeleton
+7177	Charcoal Wolf
+7178	Ink Smudge
+7179	Ghost Stroke
+7180	Uncoloured Knight
+7181	The Unfinished Golem
+7182	The Draft King
+7183	The Great Smudge
+7184	The Frame Warden
+7185	Zone fully painted!
+7186	painted 
+7187	ERASED!
+7188	The Unfinished Golem redraws itself!
+7189	The Draft King crosses out the ground! Roll with the wave
+7190	The Great Smudge splashes ink! Watch your step…
+7191	The Warden frames you! Roll before it closes
+7192	The Canvas spreads
+7193	It erases faster and draws sketches
+7194	Everything turns white
+7195	It combines its attacks. Paint your way!
+7196	Erase! Leave the white circles
+7197	Brushstroke! The hand sweeps a strip
+7198	Sketch! It draws creatures
+7199	Blank canvas! Roll with each wave
+7200	The Painter of the Border
+7201	I follow the Ventisca's strokes. Where she hasn't reached yet, everything is blank… and something doesn't want it painted.
+7202	Every creature you defeat gives a little colour back to the border.
+7203	The Unpainted Lands
+7204	Where the Ventisca has not reached yet
+7205	The light of the Canvas
+7206	Back to the painted world
+7207	The bridge to the border
+7208	A door of white light. On the other side nothing is painted yet. Someday the Ventisca will reach this far.
+7209	A bridge that fades into white. Beyond it, the world has no colour. Mael says only someone who defeated the Smiling Moon could endure what lies beyond.
+7210	The Unfinished
+7211	The first sketch rose by itself: a half-drawn golem. If it falls, the shore gets its colour back.
+7212	A King in Draft
+7213	Someone drew Varkhul from memory, unfinished. It's an echo: what is defeated never returns the same.
+7214	The Spreading Stain
+7215	In the swamp, ink spilled and came alive. It blinds whoever steps in it.
+7216	There is a golden frame split in two. Its warden traps anyone who comes near inside an unpainted picture.
+7217	There it is. Nihil's silence, but white: what remains where no one has painted. It wants the border to stay empty forever.
+7218	Win and the Ventisca will be able to keep painting.
+7219	The Bridge to the Border
+7220	Mael, the Painter of the Border, waits by the bridge east of Albor. Cross it and see the unpainted world.
+7221	Be level 300 or higher
+7222	See where the colour ends? That's where the world ends… for now. The Ventisca paints a little more each season.
+7223	But something erases what she paints. Cross the bridge and help me.
+7224	The bridge is east of Albor.
+7225	Welcome to the border. Every creature you defeat will give it back its colour.
+7226	 (Unpainted Lands).
+7227	The colour returns. Look how the brush in the sky trembles: you have cleared the way for it.
+7228	The border breathes
+7229	The Ventisca can keep painting
+7230	Paint your thread (10 Living Ink → Stroke experience)
+7231	I need 10 drops of Living Ink. Unpainted creatures drop it.
+7232	There. Your thread has a little more colour.
+7233	Stroke 
+7234	+0.4% attack, defence and HP
+7235	The world doesn't end at the sea: it ends where colour runs out. Beyond the last village, the Ventisca has not painted yet, and the ground is a white sketch over the void. There Nihil's silence is not black: it is white, an empty canvas that wants nothing ever painted. They call it the Blank Canvas. It draws unfinished echoes of what you already defeated from memory and erases what the Ventisca paints. Mael, a painter who follows her strokes, says every creature that falls gives a little colour back to the border. And in the sky, an enormous hand keeps painting.
+7236	The edge of the world
+7237	There is a strip where the world has no colour, as if no one had finished it.
+7238	Continent at the edge of the world (level 300-350), after the Broken Veil. You enter through the white bridge east of Albor once you have defeated the Smiling Moon (quest "The Moon that Smiles"). Talk to Mael, the Painter of the Border.
+7239	Everything is colourless. Every creature you defeat gives colour back to its zone and every boss much more: at 100% the zone is painted. Zones: Sketch Shore, Plain of Strokes, Swamp of Smudges, The Broken Frame and The Blank Canvas.
+7240	Bosses: The Unfinished Golem (redraws itself and calls golems), The Draft King (waves: roll), The Great Smudge (sticky puddles and blinds you with ink), The Frame Warden (frames you: roll) and the super boss The Blank Canvas: white circles that erase (−15% attack for a few seconds), strip brushstrokes, creature sketches and waves. At 60% and 25% it gets faster and combines attacks.
+7241	Strokes: at max level, experience adds Strokes (up to 50; each +0.4% attack, defence and HP, not in duels). Mael trades 10 Living Ink for a good chunk of Stroke.
+7242	Bridge to the border (east of Albor)
+7243	Erased Slug
+7244	Lime Golem
+7245	Chalk Spider
+7246	Inkless Skeleton
+7247	Unfinished Wolf
+7248	Little Nihil
+7249	Pale Fish
+7250	Canvas Specter
+7251	Hollow Knight
+7252	Mime of Silence

@@ -1,0 +1,210 @@
+9503	The Cathedral and its two towers were rebuilt several times after earthquakes. Next to it is the Archbishop's Palace, with the city's finest wooden balconies.
+9504	The bronze fountain in the middle dates from 1651. It is the oldest thing in the square.
+9505	They say the Ventisca painted this Lima from memory: it is her own city, on the other side of the glass. That is why there are no monsters here, only people, food and sea.
+9506	You need a ticket. Ask for a free one at the counter on the left.
+9507	Boarding! Gate 1
+9508	Boarding in 
+9509	PERUVIAN FOOD
+9510	CAFÉ
+9511	Enter Larcomar
+9512	Shops, food and a sea view
+9513	Peruvian food
+9514	Activities (paragliding, cats, beach)
+9515	City (tap to see its map)
+9516	Jorge Chávez Airport · flights
+9517	Main Square and 1651 fountain
+9518	Government Palace (changing of the guard at 12)
+9519	Lima Cathedral
+9520	Archbishop's Palace
+9521	Lima City Hall
+9522	San Francisco Church
+9523	Kennedy Park (pet the cats)
+9524	Virgen Milagrosa Church
+9525	Park of Love
+9526	Marina Lighthouse
+9527	Paragliding (300 gold)
+9528	Villena Bridge
+9529	Larcomar (shopping centre)
+9530	Rosa Náutica (restaurant over the sea)
+9531	Stairs down to the beach
+9532	Beach and surfers
+9533	Lima · tap to see its map
+9534	Peru
+9535	Plane from Albor Aerodrome (1,000 gold). Tap Lima to see its map.
+9536	Lima, Peru
+9537	Plane from Albor Aerodrome: ticket to Lima for 1,000 gold.
+9538	MAIN SQUARE
+9539	HISTORIC CENTRE
+9540	RÍMAC RIVER
+9541	AIRPORT
+9542	PACIFIC OCEAN
+9543	KENNEDY PARK
+9544	PERU
+9545	Pacific Ocean
+9546	Open the map of Lima
+9547	Paragliding on the Costa Verde
+9548	Peru: Lima
+9549	At Albor Aerodrome (south of Albor) the ticket agent sells the ticket to Lima for 
+9550	 gold, with no minimum level. Wait in the lounge and board at Gate 1. The flight back from Lima is free.
+9551	Map › arrows › Peru: tap Lima to open the city map with all its places marked.
+9552	Lima is the largest map in the game (bigger than Japan). Historic Centre: Main Square with the bronze fountain, palms and lamps; Government Palace with the changing of the guard at noon (11:45-12:45); Cathedral; Archbishop's Palace; City Hall; arcades; pigeons that scatter; Jirón de la Unión; San Martín Square; San Francisco; San Cristóbal Hill and the Rímac River.
+9553	Miraflores: Kennedy Park with 16 cats (pet them all: +2,000 gold), boardwalk with palms, Park of Love, lighthouse, paragliding (300 gold) and Villena Bridge. Stairs go down to the Costa Verde: beach road, pebble beach, surfers and the Rosa Náutica. Larcomar is in the cliff and you can go inside: Peruvian food, coffee and ice cream.
+9554	There are about 120 Lima locals in everyday clothes, Andean women and men with bowler hats and chullos, schoolkids, surfers, guards and sellers of emoliente, anticuchos, picarones, ceviche, ice cream and chicha. Also cars, taxis and honking minibuses. Your friends see the same map online.
+9555	Main Square
+9556	Vía Expresa · Metropolitano
+9557	The «trench»
+9558	Higuereta Roundabout
+9559	Gamarra · La Victoria
+9560	Textile emporium
+9561	Parks and avenues
+9562	Market and neighbourhood
+9563	Surco
+9564	MARKET
+9565	CHICKEN
+9566	Central Station
+9567	Electric Train · Line 1
+9568	Bayóvar (San Juan de Lurigancho)
+9569	Board!
+9570	arrives in 
+9571	Metropolitano card
+9572	Train card
+9573	You need the card to board (it works on the Metropolitano and the Electric Train). It costs 100 gold and comes with 100 credit. Each trip costs 
+9574	Buy card (100)
+9575	Card bought · credit 100
+9576	Not enough credit: 
+9577	. Top up at the machine.
+9578	Top up 100 (100 gold)
+9579	Top up 500 (500 gold)
+9580	 seconds. Credit: 
+9581	Top up 100
+9582	Electric Train
+9583	Credit: 
+9584	STATION 
+9585	NEXT: 
+9586	towards
+9587	doors open
+9588	Next stop
+9589	Peruvian roast chicken
+9590	A quarter chicken with fries, salad and sauces. Heals 6,000 HP.
+9591	Chaufa fried rice
+9592	Chifa fried rice with egg, spring onion and soy sauce. Heals 4,500 HP.
+9593	Wonton soup
+9594	Hot chifa broth. Restores HP and mana.
+9595	Yellow soda
+9596	Ice cold, lemon verbena flavour. Heals a little.
+9597	French bread roll
+9598	Fresh bread roll from the corner shop. Heals 500 HP.
+9599	Local man
+9600	Local woman
+9601	Have you been to Gamarra? T-shirts for five soles, well, five gold.
+9602	The Metropolitano runs along the trench. At rush hour you are packed like a sardine.
+9603	Avenues leave the Higuereta Roundabout in every direction. Careful crossing!
+9604	In Comas the hills are full of little houses. At night they look like stars.
+9605	My house is still bare brick, but next year we will paint it.
+9606	The Surquillo market sells the best fruit. Ask for custard apple.
+9607	Roast chicken on Sunday with the family, that is happiness.
+9608	The chifa on the corner makes a great chaufa.
+9609	Get off at Naranjal and take a mototaxi up the hill.
+9610	Quick, quick! I am going to miss the Metropolitano.
+9611	The minibus drops me at my front door. Well, almost.
+9612	North Lima
+9613	Chicken cook
+9614	Roast chicken with fries and sauces! A quarter or a half?
+9615	Chifa cook
+9616	The wok is red hot: chaufa rice in a minute.
+9617	What will it be, neighbour? There is warm bread.
+9618	Market seller
+9619	Come and buy! Yellow potatoes, chilli and northern lime, all fresh.
+9620	Minibus owner
+9621	I need a driver. Fancy driving the minibus? You shout, you collect and you give me my cut.
+9622	Supermarket supervisor
+9623	We are short of cashiers today. If you can add up, put on the vest.
+9624	Mototaxi driver
+9625	Want to borrow my mototaxi? In Comas everyone uses one to go up the hill.
+9626	Gamarra seller
+9627	T-shirts, jeans, jackets! Wholesale and retail.
+9628	Chicken shop
+9629	Corner shop
+9630	Metropolitano · Túpac Amaru Av.
+9631	Northern branch
+9632	The hills of North Lima
+9633	Little houses all the way up
+9634	Comas square
+9635	Where the Metropolitano ends
+9636	The largest district in Peru
+9637	Naranjal and the Mega Centro
+9638	Avenues and malls
+9639	Brick, hills and mototaxis
+9640	Minibus driver
+9641	Drive the minibus around Lima: shout «hop on!» at every stop and collect the fares.
+9642	Talk to the minibus owner (stop in central Lima or in Comas) and tap the minibus. Reach every stop, press «Hop on!» so people get on and «Fare!» to collect. Some pretend to sleep: ask them again.
+9643	Gold and job experience. No power.
+9644	Comas stop
+9645	Minibus stop
+9646	The owner gives you a bigger cut
+9647	Carry locals by mototaxi around North Lima: up and down the hills.
+9648	In North Lima, next to Naranjal station, tap the mototaxi. A local tells you where to go and an arrow guides you. Arrive fast for a tip.
+9649	Locals who pay double
+9650	Supermarket cashier
+9651	Work the till at MERCAPLAZA or VERDEMÁS: add up the shopping and give change.
+9652	Go into a supermarket and tap a till. 5 customers come: pick the right total and then the right change.
+9653	Gold for every customer served right. No power.
+9654	🚐 Drive the minibus (job)
+9655	🛺 Drive the mototaxi (job)
+9656	Drive the minibus!
+9657	Drive the mototaxi!
+9658	Follow the arrow to every stop
+9659	follow the arrow
+9660	You left the job unfinished.
+9661	End of the route
+9662	You collected 
+9663	 gold. The owner keeps 30%: you take 
+9664	Thanks, buddy! 
+9665	Stop
+9666	unpaid: 
+9667	Hop on!
+9668	Fare!
+9669	Finish route
+9670	We are here
+9671	Hop on! There is room at the back!
+9672	Fare, please! Don't pretend to sleep!
+9673	Thank you, passengers!
+9674	Getting off!
+9675	Shelf stacker
+9676	Everything you need for Peruvian cooking.
+9677	Enter 
+9678	Supermarket
+9679	Rice 1 kg
+9680	Yellow potatoes
+9681	Milk
+9682	Bread
+9683	Chicken
+9684	Eggs
+9685	Soda
+9686	Oil
+9687	Sugar
+9688	Pasta
+9689	Limes
+9690	Yellow chilli
+9691	Fresh cheese
+9692	Cookies
+9693	💳 Work the till (job)
+9694	End of shift
+9695	You served 
+9696	 of 5 customers right. Pay: 
+9697	Customer 
+9698	What is the total?
+9699	«Hey, that is not right!»
+9700	Pays with S/ 
+9701	How much change do you give?
+9702	«Thanks!»
+9703	«You gave me the wrong change!»
+9704	Metropolitano and Electric Train
+9705	Shops and markets
+9706	Jobs (minibus, mototaxi, till)
+9707	Electric Train · 
+9708	Gamarra (textile emporium)
+9709	North Lima (Comas)
+9710	Metropolitano to Naranjal or Chimpu Ocllo, or Electric Train to Bayóvar.
+9711	HIGUERETA
+9712	VÍA EXPRESA

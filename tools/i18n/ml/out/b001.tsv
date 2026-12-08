@@ -1,0 +1,260 @@
+0¦Vale de Albor¦Albor谷¦Albor Vadisi¦Vallée d'Albor¦Albor-Tal
+1¦Costa de Coral¦珊瑚海岸¦Mercan Kıyısı¦Côte de Corail¦Korallenküste
+2¦Floresta Sussurrante¦ささやきの森¦Fısıldayan Orman¦Forêt Murmurante¦Flüsterwald
+3¦Planícies Douradas¦黄金の平原¦Altın Ovalar¦Plaines Dorées¦Goldene Ebenen
+4¦Colinas dos Orcs¦オークの丘¦Ork Tepeleri¦Collines des Orcs¦Orkhügel
+5¦Pântano Cinzento¦灰色の沼地¦Gri Bataklık¦Marais Gris¦Grauer Sumpf
+6¦Terras de Arxar¦Arxarの地¦Arxar Toprakları¦Terres d'Arxar¦Länder von Arxar
+7¦Ruínas de Vael¦Vaelの遺跡¦Vael Harabeleri¦Ruines de Vael¦Ruinen von Vael
+8¦Picos Gelados¦凍てつく峰¦Donmuş Zirveler¦Pics Gelés¦Eisgipfel
+9¦Ilha de Nhar¦Nhar島¦Nhar Adası¦Île de Nhar¦Insel Nhar
+10¦Mar de Coral¦珊瑚の海¦Mercan Denizi¦Mer de Corail¦Korallenmeer
+11¦Deserto de Sahrim¦Sahrim砂漠¦Sahrim Çölü¦Désert de Sahrim¦Wüste Sahrim
+12¦Selva de Yarakai¦Yarakaiジャングル¦Yarakai Ormanı¦Jungle de Yarakai¦Yarakai-Dschungel
+13¦Vale de Cristal¦水晶の谷¦Kristal Vadisi¦Vallée de Cristal¦Kristalltal
+14¦Terras do Eclipse¦日食の地¦Tutulma Toprakları¦Terres de l'Éclipse¦Finsterlande
+15¦Ilha das Brasas¦残り火の島¦Kor Adası¦Île des Braises¦Gluteninsel
+16¦Vila de Albor¦Albor村¦Albor Köyü¦Village d'Albor¦Dorf Albor
+17¦Porto de Coral¦珊瑚の港¦Mercan Limanı¦Port de Corail¦Korallenhafen
+18¦Cidadela de Arxar¦Arxar城塞¦Arxar Kalesi¦Citadelle d'Arxar¦Zitadelle von Arxar
+19¦Oásis de Sahrim¦Sahrimのオアシス¦Sahrim Vahası¦Oasis de Sahrim¦Oase von Sahrim
+20¦Aldeia de Yarakai¦Yarakai村¦Yarakai Köyü¦Village de Yarakai¦Dorf Yarakai
+21¦Porto das Brasas¦残り火の港¦Kor Limanı¦Port des Braises¦Glutenhafen
+22¦Erva Verde¦緑の薬草¦Yeşil Ot¦Herbe Verte¦Grünes Kraut
+23¦Flor Azul¦青い花¦Mavi Çiçek¦Fleur Bleue¦Blaue Blume
+24¦Raiz Vermelha¦赤い根¦Kırmızı Kök¦Racine Rouge¦Rote Wurzel
+25¦Lótus Cinzento¦灰色の蓮¦Gri Lotus¦Lotus Gris¦Grauer Lotus
+26¦Flor-da-lua¦月光花¦Ay Çiçeği¦Fleur de lune¦Mondblume
+27¦Flor-da-neve¦雪花¦Kar Çiçeği¦Fleur de neige¦Schneeblume
+28¦Erva de Fogo¦炎の薬草¦Ateş Otu¦Herbe de Feu¦Feuerkraut
+29¦Preto¦黒¦Siyah¦Noir¦Schwarz
+30¦Castanho¦栗色¦Kestane¦Châtain¦Kastanienbraun
+31¦Cobre¦銅¦Bakır¦Cuivre¦Kupfer
+32¦Vermelho¦赤¦Kırmızı¦Rouge¦Rot
+33¦Laranja¦オレンジ¦Turuncu¦Orange¦Orange
+34¦Loiro¦金髪¦Sarı¦Blond¦Blond
+35¦Platinado¦プラチナ¦Platin¦Platine¦Platin
+36¦Branco¦白¦Beyaz¦Blanc¦Weiß
+37¦Cinza¦灰色¦Gri¦Gris¦Grau
+38¦Rosa¦ピンク¦Pembe¦Rose¦Rosa
+39¦Roxo¦紫¦Mor¦Violet¦Lila
+40¦Azul¦青¦Mavi¦Bleu¦Blau
+41¦Turquesa¦ターコイズ¦Turkuaz¦Turquoise¦Türkis
+42¦Verde¦緑¦Yeşil¦Vert¦Grün
+43¦Dourado¦金色¦Altın¦Doré¦Golden
+44¦Violeta¦すみれ色¦Menekşe¦Violine¦Violett
+45¦Marrom¦茶色¦Kahverengi¦Brun¦Braun
+46¦Âmbar¦琥珀色¦Kehribar¦Ambre¦Bernstein
+47¦Azul-celeste¦空色¦Gök Mavisi¦Bleu ciel¦Himmelblau
+48¦Bordô¦えんじ色¦Bordo¦Bordeaux¦Weinrot
+49¦Amarelo¦黄色¦Sarı¦Jaune¦Gelb
+50¦Oliva¦オリーブ¦Zeytin Yeşili¦Olive¦Oliv
+51¦Azul-marinho¦紺色¦Lacivert¦Bleu marine¦Marineblau
+52¦Bege¦ベージュ¦Bej¦Beige¦Beige
+53¦Túnica¦チュニック¦Tunik¦Tunique¦Tunika
+54¦Camisa¦シャツ¦Gömlek¦Chemise¦Hemd
+55¦Colete¦ベスト¦Yelek¦Gilet¦Weste
+56¦Vestido¦ドレス¦Elbise¦Robe¦Kleid
+57¦Casaco¦コート¦Palto¦Manteau¦Mantel
+58¦Calça¦ズボン¦Pantolon¦Pantalon¦Hose
+59¦Shorts¦ショートパンツ¦Şort¦Short¦Shorts
+60¦Saia¦スカート¦Etek¦Jupe¦Rock
+61¦Calça Larga¦バギーパンツ¦Bol Pantolon¦Pantalon Large¦Weite Hose
+62¦Botas¦ブーツ¦Çizme¦Bottes¦Stiefel
+63¦Sapatos¦靴¦Ayakkabı¦Chaussures¦Schuhe
+64¦Sandálias¦サンダル¦Sandalet¦Sandales¦Sandalen
+65¦Rabo de Cavalo Alto¦ハイポニーテール¦Yüksek At Kuyruğu¦Queue de Cheval Haute¦Hoher Pferdeschwanz
+66¦Cabelo Liso¦ストレート¦Düz Saç¦Cheveux Lisses¦Glattes Haar
+67¦Maria-chiquinha¦ツインテール¦İkiz Kuyruk¦Couettes¦Zöpfchen
+68¦Coque Alto¦ハイお団子¦Yüksek Topuz¦Chignon Haut¦Hoher Dutt
+69¦Trança¦三つ編み¦Örgü¦Tresse¦Zopf
+70¦Ondas Longas¦ロングウェーブ¦Uzun Dalgalar¦Longues Vagues¦Lange Wellen
+71¦Princesa¦プリンセス¦Prenses¦Princesse¦Prinzessin
+72¦Coques Duplos¦お団子ツイン¦Çift Topuz¦Macarons¦Doppeldutt
+73¦Rabo de Cavalo Lateral¦サイドポニー¦Yan At Kuyruğu¦Queue de Cheval sur le Côté¦Seitlicher Pferdeschwanz
+74¦Na Altura dos Ombros¦セミロング¦Omuz Boyu¦Mi-long¦Schulterlang
+75¦Cachos¦カール¦Bukleler¦Boucles¦Locken
+76¦Rabo de Cavalo Baixo¦ローポニー¦Alçak At Kuyruğu¦Queue de Cheval Basse¦Tiefer Pferdeschwanz
+77¦Selvagem¦ワイルド¦Vahşi¦Sauvage¦Wild
+78¦Cachos Curtos¦ショートカール¦Kısa Bukleler¦Boucles Courtes¦Kurze Locken
+79¦Repicado Cacheado¦カーリーシャグ¦Kıvırcık Katlı¦Dégradé Bouclé¦Lockiger Stufenschnitt
+80¦Ondas Curtas¦ショートウェーブ¦Kısa Dalgalar¦Vagues Courtes¦Kurze Wellen
+81¦Corte Borboleta¦バタフライカット¦Kelebek Kesim¦Coupe Papillon¦Butterfly-Schnitt
+82¦Juba Cacheada¦カーリーマネ¦Kıvırcık Yele¦Crinière Bouclée¦Lockige Mähne
+83¦Clássico¦クラシック¦Klasik¦Classique¦Klassisch
+84¦Espetado¦ツンツン¦Diken Diken¦En Pics¦Stachelig
+85¦Bagunçado¦ボサボサ¦Dağınık¦Décoiffé¦Zerzaust
+86¦Penteado para Trás¦オールバック¦Geriye Taranmış¦Plaqué en Arrière¦Zurückgegelt
+87¦Risca de Lado¦サイドパート¦Yandan Ayrık¦Raie sur le Côté¦Seitenscheitel
+88¦Raspado¦坊主¦Kazıtılmış¦Rasé¦Buzz Cut
+89¦Moicano¦モヒカン¦Mohikan¦Iroquoise¦Irokese
+90¦Juba¦たてがみ¦Yele¦Crinière¦Mähne
+91¦Samurai¦侍¦Samuray¦Samouraï¦Samurai
+92¦Franja Longa¦ロング前髪¦Uzun Perçem¦Longue Frange¦Langer Pony
+93¦Rabo de Cavalo Longo¦ロングポニー¦Uzun At Kuyruğu¦Longue Queue de Cheval¦Langer Pferdeschwanz
+94¦Careca¦スキンヘッド¦Kel¦Chauve¦Glatze
+95¦Cortinas¦センターパート¦Perde Saç¦Rideau¦Mittelscheitel
+96¦Ondas de Surfista¦サーファーウェーブ¦Sörfçü Dalgaları¦Vagues de Surfeur¦Surfer-Wellen
+97¦Chapéu de Slime¦スライム帽子¦Balçık Şapka¦Chapeau Slime¦Schleimhut
+98¦Rei Slime¦キングスライム¦Balçık Kral¦Roi Slime¦Schleimkönig
+99¦Coroa Real¦王冠¦Kraliyet Tacı¦Couronne Royale¦Königskrone
+100¦Loja de Cosméticos¦コスメショップ¦Kozmetik Dükkânı¦Boutique de Cosmétiques¦Kosmetikladen
+101¦Coroa de Flores¦花冠¦Çiçek Tacı¦Couronne de Fleurs¦Blumenkranz
+102¦Ent Ancestral¦古代のエント¦Kadim Ent¦Ent Ancestral¦Uralter Ent
+103¦Orelhas de Gato¦ネコ耳¦Kedi Kulakları¦Oreilles de Chat¦Katzenohren
+104¦Chapéu de Bruxa¦魔女の帽子¦Cadı Şapkası¦Chapeau de Sorcière¦Hexenhut
+105¦Auréola¦天使の輪¦Hale¦Auréole¦Heiligenschein
+106¦Colosso de Cristal¦水晶の巨像¦Kristal Dev¦Colosse de Cristal¦Kristallkoloss
+107¦Chifres de Demônio¦悪魔の角¦Şeytan Boynuzları¦Cornes de Démon¦Dämonenhörner
+108¦O Sem Vínculo¦絆なき者¦Bağsız¦Le Sans-Lien¦Der Ungebundene
+109¦Bandana Pirata¦海賊のバンダナ¦Korsan Bandanası¦Bandana de Pirate¦Piratenkopftuch
+110¦Rei Caranguejo¦カニの王¦Yengeç Kral¦Roi Crabe¦Krabbenkönig
+111¦Elmo de Dragão¦竜の兜¦Ejderha Miğferi¦Heaume de Dragon¦Drachenhelm
+112¦Tiara Celestial¦天空のティアラ¦Göksel Taç¦Diadème Céleste¦Himmlisches Diadem
+113¦Traje Nobre¦貴族の服¦Asil Takım¦Tenue Noble¦Edler Anzug
+114¦Quimono Sakura¦桜の着物¦Sakura Kimonosu¦Kimono Sakura¦Sakura-Kimono
+115¦Vestido de Gelo¦氷のドレス¦Buz Elbisesi¦Robe de Glace¦Eiskleid
+116¦Golem de Gelo¦アイスゴーレム¦Buz Golemi¦Golem de Glace¦Eisgolem
+117¦Armadura Dracônica¦竜の鎧¦Ejderha Zırhı¦Armure Draconique¦Drachenrüstung
+118¦Manto de Druida¦ドルイドのローブ¦Druid Cübbesi¦Robe de Druide¦Druidenrobe
+119¦Peles de Bárbaro¦蛮族の毛皮¦Barbar Kürkleri¦Fourrures de Barbare¦Barbarenpelze
+120¦Armadura Espectral¦幽霊の鎧¦Hayalet Zırh¦Armure Spectrale¦Spektralrüstung
+121¦Rei Vael¦Vael王¦Kral Vael¦Roi Vael¦König Vael
+122¦Manto do Eclipse¦日食のマント¦Tutulma Pelerini¦Manteau de l'Éclipse¦Finsternismantel
+123¦Senhor do Eclipse¦日食の王¦Tutulma Lordu¦Seigneur de l'Éclipse¦Herr der Finsternis
+124¦Traje do Deserto¦砂漠の装束¦Çöl Kıyafeti¦Tenue du Désert¦Wüstengewand
+125¦Rei Escorpião¦サソリの王¦Akrep Kral¦Roi Scorpion¦Skorpionkönig
+126¦Roupa da Selva¦ジャングルの服¦Orman Kıyafeti¦Tenue de Jungle¦Dschungel-Outfit
+127¦Grande Macaco Yarak¦大猿Yarak¦Dev Maymun Yarak¦Grand Singe Yarak¦Großer Affe Yarak
+128¦Meias Nobres¦貴族のタイツ¦Asil Çorap¦Bas Nobles¦Edle Strumpfhose
+129¦Saia Plissada¦プリーツスカート¦Pileli Etek¦Jupe Plissée¦Faltenrock
+130¦Calça do Deserto¦砂漠のズボン¦Çöl Pantolonu¦Pantalon du Désert¦Wüstenhose
+131¦Botas Altas¦ロングブーツ¦Uzun Çizme¦Bottes Hautes¦Hohe Stiefel
+132¦Sandálias Douradas¦金のサンダル¦Altın Sandalet¦Sandales Dorées¦Goldene Sandalen
+133¦Capa Real¦王のマント¦Kraliyet Pelerini¦Cape Royale¦Königsumhang
+134¦Capa Estrelada¦星のマント¦Yıldızlı Pelerin¦Cape Étoilée¦Sternenumhang
+135¦Asas de Anjo¦天使の翼¦Melek Kanatları¦Ailes d'Ange¦Engelsflügel
+136¦Asas de Demônio¦悪魔の翼¦Şeytan Kanatları¦Ailes de Démon¦Dämonenflügel
+137¦Asas de Dragão¦竜の翼¦Ejderha Kanatları¦Ailes de Dragon¦Drachenflügel
+138¦Capa do Eclipse¦日食のケープ¦Tutulma Pelerini¦Cape de l'Éclipse¦Finsternisumhang
+139¦Capa de Folhas¦木の葉のマント¦Yaprak Pelerin¦Cape de Feuilles¦Blätterumhang
+140¦Lenhador¦伐採¦Odunculuk¦Bûcheronnage¦Holzfällen
+141¦Corte árvores para obter toras. Árvores melhores pedem nível mais alto e um machado melhor.¦木を切って丸太を手に入れよう。良い木ほど高いレベルと良い斧が必要です。¦Kütük almak için ağaç kes. Daha iyi ağaçlar daha yüksek seviye ve daha iyi bir balta ister.¦Coupe des arbres pour obtenir des bûches. Les meilleurs arbres demandent un niveau plus élevé et une meilleure hache.¦Fälle Bäume, um Stämme zu bekommen. Bessere Bäume brauchen eine höhere Stufe und eine bessere Axt.
+142¦Mineração¦採掘¦Madencilik¦Minage¦Bergbau
+143¦Minere veios de minério. Metais raros pedem nível mais alto e uma picareta melhor.¦鉱脈を掘ろう。珍しい金属ほど高いレベルと良いツルハシが必要です。¦Maden damarlarını kaz. Nadir metaller daha yüksek seviye ve daha iyi bir kazma ister.¦Extrais les filons de minerai. Les métaux rares demandent un niveau plus élevé et une meilleure pioche.¦Baue Erzadern ab. Seltene Metalle brauchen eine höhere Stufe und eine bessere Spitzhacke.
+144¦Pesca¦釣り¦Balıkçılık¦Pêche¦Angeln
+145¦Pesque em rios, lagos e no mar. Cada água tem seus próprios peixes.¦川や湖や海で釣りをしよう。水辺ごとに違う魚がいます。¦Nehirlerde, göllerde ve denizde balık tut. Her suyun kendi balıkları vardır.¦Pêche dans les rivières, les lacs et la mer. Chaque eau a ses propres poissons.¦Angle in Flüssen, Seen und im Meer. Jedes Gewässer hat seine eigenen Fische.
+146¦Herbalismo¦採集¦Bitkicilik¦Herboristerie¦Kräuterkunde
+147¦Colete ervas e flores para alquimia e culinária.¦錬金術と料理のために薬草や花を集めよう。¦Simya ve yemek için ot ve çiçek topla.¦Récolte des herbes et des fleurs pour l'alchimie et la cuisine.¦Sammle Kräuter und Blumen für Alchemie und Kochen.
+148¦Ferraria¦鍛冶¦Demircilik¦Forge¦Schmieden
+149¦Forje armas, armaduras e ferramentas nas ferrarias.¦鍛冶屋で武器、防具、道具を作ろう。¦Demirhanelerde silah, zırh ve alet döv.¦Forge des armes, des armures et des outils dans les forges.¦Schmiede Waffen, Rüstungen und Werkzeuge in den Schmieden.
+150¦Alquimia¦錬金術¦Simya¦Alchimie¦Alchemie
+151¦Prepare poções no caldeirão dos alquimistas.¦錬金術師の大釜でポーションを作ろう。¦Simyacıların kazanında iksir hazırla.¦Prépare des potions dans le chaudron des alchimistes.¦Braue Tränke im Kessel der Alchemisten.
+152¦Culinária¦料理¦Aşçılık¦Cuisine¦Kochen
+153¦Cozinhe peixes e ervas nas pousadas para ganhar bônus.¦宿屋で魚や薬草を料理して強化効果を得よう。¦Güçlendirme almak için hanlarda balık ve ot pişir.¦Cuisine du poisson et des herbes dans les auberges pour obtenir des bonus.¦Koche Fisch und Kräuter in den Gasthäusern, um Boni zu erhalten.
+154¦Guerreiro¦戦士¦Savaşçı¦Guerrier¦Krieger
+155¦Mestre da espada. Aguenta golpes e esmaga inimigos de perto.¦剣の達人。攻撃に耐え、近くの敵を打ち砕く。¦Kılıç ustası. Darbelere dayanır ve düşmanları yakından ezer.¦Maître de l'épée. Encaisse les coups et écrase les ennemis au corps à corps.¦Meister des Schwerts. Steckt Treffer ein und zermalmt Feinde aus nächster Nähe.
+156¦Mago¦魔法使い¦Büyücü¦Mage¦Magier
+157¦Magia de fogo, gelo e arcana. Frágil, mas mortal à distância.¦炎、氷、秘術の魔法。打たれ弱いが、遠くからは致命的。¦Ateş, buz ve gizem büyüsü. Kırılgan ama uzaktan ölümcül.¦Magie de feu, de glace et arcanique. Fragile, mais mortel à distance.¦Feuer-, Eis- und Arkanmagie. Zerbrechlich, aber aus der Ferne tödlich.
+158¦Arqueiro¦弓使い¦Okçu¦Archer¦Bogenschütze
+159¦Precisão e mobilidade. Castiga de longe com acertos críticos.¦精密さと機動力。遠くから会心の一撃で仕留める。¦Hassasiyet ve hareketlilik. Uzaktan kritik vuruşlarla cezalandırır.¦Précision et mobilité. Punit à distance avec des coups critiques.¦Präzision und Beweglichkeit. Straft aus der Ferne mit kritischen Treffern.
+160¦Assassino¦アサシン¦Suikastçı¦Assassin¦Assassine
+161¦Rápido e mortal. Críticos, venenos e movimentos das sombras.¦素早く致命的。会心、毒、影の動き。¦Hızlı ve ölümcül. Kritikler, zehirler ve gölge hareketleri.¦Rapide et mortel. Critiques, poisons et mouvements d'ombre.¦Schnell und tödlich. Kritische Treffer, Gifte und Schattenbewegungen.
+162¦Bardo¦吟遊詩人¦Ozan¦Barde¦Barde
+163¦Música mágica: notas que ferem, canções que curam e fortalecem o grupo.¦魔法の音楽：傷つける音符、パーティーを癒やし強化する歌。¦Büyülü müzik: yaralayan notalar, grubu iyileştiren ve güçlendiren şarkılar.¦Musique magique : des notes qui blessent, des chants qui soignent et renforcent le groupe.¦Magische Musik: Noten, die verletzen, Lieder, die die Gruppe heilen und stärken.
+164¦Invocador¦召喚士¦Çağırıcı¦Invocateur¦Beschwörer
+165¦Foice da morte. Captura almas inimigas e invoca até 3 espíritos.¦死の大鎌。敵の魂を捕らえ、最大3体の霊を召喚する。¦Ölüm tırpanı. Düşman ruhlarını yakalar ve en fazla 3 ruh çağırır.¦Faux de la mort. Capture les âmes ennemies et invoque jusqu'à 3 esprits.¦Sense des Todes. Fängt feindliche Seelen und beschwört bis zu 3 Geister.
+166¦Espada¦剣¦Kılıç¦Épée¦Schwert
+167¦Baluarte¦守護¦Siper¦Rempart¦Bollwerk
+168¦Fúria¦憤怒¦Öfke¦Fureur¦Wut
+169¦Fogo¦炎¦Ateş¦Feu¦Feuer
+170¦Gelo¦氷¦Buz¦Glace¦Eis
+171¦Arcano¦秘術¦Gizem¦Arcane¦Arkan
+172¦Precisão¦精密¦Hassasiyet¦Précision¦Präzision
+173¦Natureza¦自然¦Doğa¦Nature¦Natur
+174¦Agilidade¦敏捷¦Çeviklik¦Agilité¦Beweglichkeit
+175¦Sombras¦影¦Gölgeler¦Ombres¦Schatten
+176¦Veneno¦毒¦Zehir¦Poison¦Gift
+177¦Dança¦舞踊¦Dans¦Danse¦Tanz
+178¦Melodia¦旋律¦Melodi¦Mélodie¦Melodie
+179¦Harmonia¦調和¦Ahenk¦Harmonie¦Harmonie
+180¦Ritmo¦リズム¦Ritim¦Rythme¦Rhythmus
+181¦Almas¦魂¦Ruhlar¦Âmes¦Seelen
+182¦Morte¦死¦Ölüm¦Mort¦Tod
+183¦Maldição¦呪い¦Lanet¦Malédiction¦Fluch
+184¦Golpe Poderoso¦パワースラッシュ¦Güçlü Kesik¦Taille Puissante¦Kraftschlag
+185¦Redemoinho¦旋風斬り¦Kasırga¦Tourbillon¦Wirbelwind
+186¦Maestria com Espada¦剣の極意¦Kılıç Ustalığı¦Maîtrise de l'Épée¦Schwertmeisterschaft
+187¦Julgamento Final¦最後の審判¦Son Yargı¦Jugement Dernier¦Jüngstes Gericht
+188¦Pele de Ferro¦鉄の肌¦Demir Deri¦Peau de Fer¦Eisenhaut
+189¦Grito de Guerra¦雄叫び¦Savaş Çığlığı¦Cri de Guerre¦Kriegsschrei
+190¦Vitalidade¦活力¦Dirilik¦Vitalité¦Vitalität
+191¦Bastião¦砦¦Burç¦Bastion¦Bastion
+192¦Investida¦突撃¦Hücum¦Charge¦Ansturm
+193¦Sede de Sangue¦血の渇き¦Kan Hırsı¦Soif de Sang¦Blutdurst
+194¦Golpe Sísmico¦地震撃¦Sismik Darbe¦Frappe Sismique¦Bebenschlag
+195¦Avatar da Guerra¦戦神の化身¦Savaş Avatarı¦Avatar de Guerre¦Kriegsavatar
+196¦Bola de Fogo¦ファイアボール¦Ateş Topu¦Boule de Feu¦Feuerball
+197¦Ignição¦発火¦Tutuşma¦Embrasement¦Entzündung
+198¦Chuva de Meteoros¦流星群¦Meteor Yağmuru¦Pluie de Météores¦Meteorschauer
+199¦Inferno¦インフェルノ¦Cehennem¦Inferno¦Inferno
+200¦Lança de Gelo¦アイスランス¦Buz Mızrağı¦Lance de Glace¦Eislanze
+201¦Nova Glacial¦フロストノヴァ¦Don Patlaması¦Nova de Givre¦Frostnova
+202¦Armadura de Gelo¦氷の鎧¦Buz Zırhı¦Armure de Givre¦Frostrüstung
+203¦Nevasca¦ブリザード¦Tipi¦Blizzard¦Schneesturm
+204¦Teleporte¦テレポート¦Işınlanma¦Téléportation¦Teleport
+205¦Você se teleporta para a frente.¦前方にテレポートする。¦İleriye ışınlanırsın.¦Tu te téléportes vers l'avant.¦Du teleportierst dich nach vorn.
+206¦Maestria Arcana¦秘術の極意¦Gizem Ustalığı¦Maîtrise Arcanique¦Arkane Meisterschaft
+207¦Escudo Arcano¦アーケインシールド¦Gizemli Kalkan¦Bouclier Arcanique¦Arkaner Schild
+208¦Recarga de Mana¦マナ回復¦Mana Yenileme¦Recharge de Mana¦Manaaufladung
+209¦Tiro Carregado¦チャージショット¦Yüklü Atış¦Tir Chargé¦Aufgeladener Schuss
+210¦Olho de Águia¦鷹の目¦Kartal Gözü¦Œil d'Aigle¦Adlerauge
+211¦Tiro Mortal¦必殺の一射¦Ölümcül Atış¦Tir Mortel¦Tödlicher Schuss
+212¦Tempestade de Flechas¦アローストーム¦Ok Fırtınası¦Tempête de Flèches¦Pfeilsturm
+213¦Flecha Venenosa¦毒矢¦Zehirli Ok¦Flèche Empoisonnée¦Giftpfeil
+214¦Armadilha de Raízes¦根の罠¦Kök Tuzağı¦Piège de Racines¦Wurzelfalle
+215¦Espírito da Floresta¦森の精霊¦Orman Ruhu¦Esprit de la Forêt¦Waldgeist
+216¦Chuva de Flechas¦矢の雨¦Ok Yağmuru¦Pluie de Flèches¦Pfeilregen
+217¦Rolamento¦回避ロール¦Yuvarlanma¦Roulade¦Rolle
+218¦Você rola para a frente esquivando de todo o dano.¦前方に転がり、すべてのダメージを回避する。¦İleriye yuvarlanıp tüm hasardan kaçarsın.¦Tu roules vers l'avant en esquivant tous les dégâts.¦Du rollst nach vorn und weichst allem Schaden aus.
+219¦Tiro Múltiplo¦マルチショット¦Çoklu Atış¦Tir Multiple¦Mehrfachschuss
+220¦Pés Leves¦軽やかな足¦Hafif Adımlar¦Pieds Légers¦Leichtfüßig
+221¦Fúria do Caçador¦狩人の怒り¦Avcının Öfkesi¦Fureur du Chasseur¦Jägerzorn
+222¦Golpe Sombrio¦シャドウストライク¦Gölge Darbesi¦Frappe de l'Ombre¦Schattenschlag
+223¦Golpe Crítico¦クリティカルストライク¦Kritik Darbe¦Coup Critique¦Kritischer Schlag
+224¦Invisibilidade¦透明化¦Görünmezlik¦Invisibilité¦Unsichtbarkeit
+225¦Marca da Morte¦死の刻印¦Ölüm İşareti¦Marque de Mort¦Todesmal
+226¦Lâmina Envenenada¦毒の刃¦Zehirli Bıçak¦Lame Empoisonnée¦Vergiftete Klinge
+227¦Por 12 s seus golpes envenenam.¦12秒間、攻撃が毒を与える。¦12 sn boyunca vuruşların zehirler.¦Pendant 12 s, tes coups empoisonnent.¦12 s lang vergiften deine Treffer.
+228¦Nuvem Tóxica¦毒の雲¦Zehirli Bulut¦Nuage Toxique¦Giftwolke
+229¦Toxinas¦毒素¦Toksinler¦Toxines¦Toxine
+230¦Arremessar Adagas¦ダガー投げ¦Hançer Fırlat¦Lancer de Dagues¦Dolchwurf
+231¦Dança das Lâminas¦刃の舞¦Bıçak Dansı¦Danse des Lames¦Klingentanz
+232¦Evasão¦回避¦Kaçınma¦Évasion¦Ausweichen
+233¦Passo Veloz¦俊足¦Çevik Adım¦Pas Rapide¦Flinker Schritt
+234¦Mil Cortes¦千斬り¦Bin Kesik¦Mille Entailles¦Tausend Schnitte
+235¦Madeira¦木¦Ahşap¦Bois¦Holz
+236¦Ferro¦鉄¦Demir¦Fer¦Eisen
+237¦Aço¦鋼¦Çelik¦Acier¦Stahl
+238¦Prata¦銀¦Gümüş¦Argent¦Silber
+239¦Mithril¦ミスリル¦Mithril¦Mithril¦Mithril
+240¦Adamantita¦アダマンタイト¦Adamantit¦Adamantite¦Adamantit
+241¦Rúnico¦ルーン¦Runik¦Runique¦Runen
+242¦Dracônico¦竜¦Ejderha¦Draconique¦Drachen
+243¦Vínculo¦絆¦Bağ¦Lien¦Band
+244¦Oricalco¦オリハルコン¦Orikalkum¦Orichalque¦Orichalcum
+245¦Celestial¦天空¦Göksel¦Céleste¦Himmels
+246¦Abissal¦深淵¦Uçurum¦Abyssal¦Abgrund
+247¦Eclipse¦日食¦Tutulma¦Éclipse¦Finsternis
+248¦Cajado¦杖¦Asa¦Bâton¦Stab
+249¦Arco¦弓¦Yay¦Arc¦Bogen
+250¦Adagas¦ダガー¦Hançerler¦Dagues¦Dolche
+251¦Alaúde¦リュート¦Ut¦Luth¦Laute
+252¦Foice¦大鎌¦Tırpan¦Faux¦Sense
+253¦Capacete de {0}¦{0}の兜¦{0} Miğfer¦Casque en {0}¦{0}helm
+254¦Armadura de {0}¦{0}の鎧¦{0} Zırh¦Armure en {0}¦{0}rüstung
+255¦Grevas de {0}¦{0}のすね当て¦{0} Dizlik¦Jambières en {0}¦{0}beinschienen
+256¦Botas de {0}¦{0}のブーツ¦{0} Çizme¦Bottes en {0}¦{0}stiefel
+257¦Machado de {0}¦{0}の斧¦{0} Balta¦Hache en {0}¦{0}axt
+258¦Picareta de {0}¦{0}のツルハシ¦{0} Kazma¦Pioche en {0}¦{0}spitzhacke
+259¦Vara de Pesca de {0}¦{0}の釣り竿¦{0} Olta¦Canne à Pêche en {0}¦{0}angelrute

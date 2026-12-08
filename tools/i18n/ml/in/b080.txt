@@ -1,0 +1,159 @@
+14327	You found 
+14328	Examine the clue
+14329	What happened?
+14330	Someone stole 
+14331	! There are 3 clues around the city and a witness. The suspects are in the square. Will you help me find out who did it?
+14332	My clues
+14333	No clues yet. Follow the arrow.
+14334	What did you see?
+14335	Look closely
+14336	You notice 
+14337	I solved the mystery of 
+14338	…Fine, it was me. I will give it back! (+
+14339	 gold, +5 reputation and the «Detective» frame)
+14340	Me?! It was not me! Check the clues again… (the reward is halved)
+14341	Wildlife photographer
+14342	Orange cat
+14343	Black cat
+14344	White cat
+14345	Tan dog
+14346	Black and tan dog
+14347	White dog
+14348	Grey pigeon
+14349	Dark pigeon
+14350	Firefly
+14351	Butterfly
+14352	New species in your wildlife album: 
+14353	Album complete! «Wildlife photographer» frame and 20,000 gold.
+14354	Wildlife
+14355	Take a picture with the Logbook photo mode (📷) with the animal nearby. Cats, dogs and pigeons in the cities; llamas in Cusco; fireflies at night and butterflies by day in spring and summer. Complete: «Wildlife photographer» frame and 20,000 gold.
+14356	Eatery
+14357	Fonda
+14358	Tavern
+14359	Serve 
+14360	Open my 
+14361	 (rent 500 gold)
+14362	You need dishes or food in your bag (cook with your crops).
+14363	The rent is 500 gold.
+14364	Your eatery is open! Neighbours order a dish: walk up and serve with ⚔. Fast = tip.
+14365	 dishes: 
+14366	You do not have that dish. Cook more or wait for another customer.
+14367	So fast! Delicious!
+14368	Finally! It is tasty.
+14369	Lunch time is over.
+14370	You left your eatery.
+14371	I am leaving, you are too slow!
+14372	La Llorona
+14373	Oh, my children! Have you seen my shawl?
+14374	her shawl
+14375	The lady of the bridge
+14376	I lost my fan on the bridge… without it I cannot rest.
+14377	her fan
+14378	The Tunche's whistle
+14379	Fwee, fweee… Will you give back my whistle?
+14380	its whistle
+14381	The goblin of Chan Chan
+14382	Heh heh… I dropped my clay whistle. Find it!
+14383	its clay whistle
+14384	The damned one of the Andes
+14385	I have dragged chains for centuries… Find my silver chakana and I shall rest.
+14386	its silver chakana
+14387	The Holy Company
+14388	We walk with candles… One went out. Bring us the lost candle?
+14389	the lost candle
+14390	Urban legend
+14391	A chill… 
+14392	 appears near you.
+14393	. Return it before dawn.
+14394	I will help you look
+14395	Thank you… I lost it over there. Hurry, at dawn I shall go.
+14396	Give back 
+14397	 rest in peace.
+14398	 finally rests. +
+14399	Sit and greet
+14400	Fetch things
+14401	Dig for treasure
+14402	 learned a trick: 
+14403	 brings you 
+14404	 dug up a treasure: +
+14405	Concert in the square 20:00-23:00.
+14406	Combi strike 6:00-20:00.
+14407	A new neighbour moves in today (10:00-17:00).
+14408	Tonight (1:00-4:00) they say 
+14409	 appears…
+14410	Taxi app
+14411	▦ Shortcuts › 🚕 (only shows inside a city: Lima, North Lima, Trujillo, Cusco, Mexico or Spain). Pick an area of that city; the taxi picks you up and drops you there. Price by distance. Handy during combi strikes.
+14412	Concerts, moves and strikes
+14413	Concerts some nights (20:00-23:00) on a stage by the square: get close and tap ⚔ to dance (+1 reputation once per concert).
+14414	Once a week a new neighbour moves in (moving truck, 10:00-17:00). Welcome them with food (+2 reputation). Then they live with their own routine (up to 3 per city).
+14415	Combi strike some days (6:00-20:00): no combis and people walk.
+14416	With 25 reputation in a city talk to its mayor (9:00-17:00, in the square): «Distinguished Neighbour» title and a bronze statue of you in the square.
+14417	City mysteries
+14418	Each city has a theft to solve (the Cathedral bell in Lima, the mariachi's sombrero in Mexico, the town hall key in Spain…). Talk to whoever asks for help in the square (8:00-20:00), follow the arrow to the 2 clues and the witness, look closely at the 3 suspects and accuse the culprit. Reward: gold, +5 reputation and the «Detective» frame (half if you miss).
+14419	investigating 
+14420	not started
+14421	Use the Logbook photo mode with an animal nearby: 11 species (cats, dogs, pigeons, llamas, fireflies and butterflies). See it in ▦ Shortcuts › 🧺 › 📷 Wildlife. Complete: «Wildlife photographer» frame and 20,000 gold.
+14422	Your eatery
+14423	From 12:00 to 15:00, by each city's square there is a «For rent!» spot (500 gold a day). Open it with ⚔: neighbours arrive and order a dish you have in your bag. Walk up and serve with ⚔: they pay double and, if you take less than 15 s, they tip. Cook with your crops beforehand.
+14424	Urban legends
+14425	Some nights (1:00-4:00) a legend appears: La Llorona (Mexico), the lady of the bridge (Lima), the Tunche's whistle (North Lima), the goblin of Chan Chan (Trujillo), the damned one of the Andes (Cusco) and the Holy Company (Spain). Help it find what it lost before dawn: gold and a page in your diary.
+14426	Your adopted pet's tricks
+14427	Kitty or Firulais learn while they are with you: 30 min → sits and greets; 90 min → fetches things (fish or food, every 8 min); 180 min → digs for treasure (gold and sometimes an ancient coin, every 15 min).
+14428	Taxi, concerts, mysteries and legends (5.77)
+14429	Everything is explained in the Magnifier › 🏙 Cities & life.
+14430	Woven Lands
+14431	Cotton Meadow
+14432	Yarnball Wood
+14433	Dye Marsh
+14434	Broken Spinning Mill
+14435	Thread Camp
+14436	Cotton Tree Log
+14437	Spinner Willow Log
+14438	Spindle Silver
+14439	Yarnball Oak Log
+14440	Silk Ceiba Log
+14441	Ore from the Woven Lands. Used to forge level 505-600 gear with Master Hilario.
+14442	Wood from the Woven Lands.
+14443	of 
+14444	Axe 
+14445	Pickaxe 
+14446	Rod 
+14447	A thread that came loose from the Great Loom. Dropped by Woven Lands creatures. Cora trades 20 for one Threadite.
+14448	Silk dust that never fades. Dropped by the Moth Queen.
+14449	A knot so tight no one knows how to undo it. Dropped by The Blind Knot.
+14450	It keeps spinning in your hand. Dropped by the Runaway Spinning Wheel.
+14451	Thread of Silence
+14452	A black thread that makes no sound when it falls. Dropped by the Mute Spinner.
+14453	When it falls it unravels into two small yarnballs.
+14454	Drops silk dust that slows you.
+14455	Charges and leaves you bleeding.
+14456	Sews itself back together once when defeated.
+14457	Shoots webs that bind your feet.
+14458	Rolls and leaves a thread trail that slows.
+14459	Its wool stops the first three hits.
+14460	Hides in the tapestry: its first swipe deals double.
+14461	Leaves dye puddles that poison.
+14462	Bursts into dye when it falls: get away!
+14463	Strikes twice in a row.
+14464	Snips: sometimes hits very hard and makes you bleed.
+14465	Appears behind you.
+14466	Sews up the wounds of nearby creatures.
+14467	Pulls a thread and drags you towards it.
+14468	The Moth Queen
+14469	The Blind Knot
+14470	The Runaway Spinning Wheel
+14471	The Mute Spinner
+14472	Ring of silk dust (slows you), rain, field, moths and blink.
+14473	The Binding: drags you to it and binds your feet before crushing you.
+14474	The Spin: two crowns of thread spinning out in every direction.
+14475	Unravel (four threads closing in on you) and Silence (drains mana and slows you).
+14476	Ovidia
+14477	Thread Watcher
+14478	Welcome to the Thread Camp. The Dawn Watchers sent me to watch over this land the day it rose from the sea.
+14479	When the Great Loom came loose, its loose threads fell everywhere. Some raise storms. These fell into the southern sea and wove themselves, until they became land.
+14480	The Ventisca painted it cotton and pink. But what is woven without a Weaver sometimes goes wrong: Nihil's dreams seep into the blind knots.
+14481	To the west, the Cotton Meadow. To the south, the Yarnball Wood. To the east, the Dye Marsh and the Broken Spinning Mill. The further east, the stronger (level 500 to 600).
+14482	Master Hilario
+14483	Thread smith
+14484	A hero's thread learns the pattern of whatever it touches. I do the same with metal: I weave it with threads that remember.
+14485	Bring me Threadite, Dyestone, Spindle Silver or Silkstone and the remains of the bosses, and I'll forge you level 505 to 600 armour and weapons. Each class with its own design.

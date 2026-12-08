@@ -1,0 +1,260 @@
+849	Lost Crown
+850	Wheat
+851	Carrot
+852	Tomato
+853	Pumpkin
+854	Grapes
+855	Golden Melon
+856	Star Fruit
+857	Seeds: 
+858	Celestial Health Potion
+859	Celestial Mana Potion
+860	Scroll of Wisdom
+861	Strength Tonic
+862	Iron Tonic
+863	Farm Bread
+864	Fresh Salad
+865	Oasis Stew
+866	Jungle Banquet
+867	Star Cake
+868	Eclipse Feast
+869	{0} Shovel
+870	Digging
+871	Dig mounds of earth with a shovel: coins, gems, relics and the odd treasure.
+872	Farming
+873	Plant seeds in Hugo the farmer's plots and harvest when they grow.
+874	Jewelcrafting
+875	Set gems into rings and amulets with the city jeweler.
+876	Tailoring
+877	Make cosmetic clothes from cloth, silk and dyes at the tailor shop.
+878	Ruby Ring
+879	Sapphire Amulet
+880	Copper Pendant
+881	Emerald Ring
+882	Hunter's Pendant
+883	Amethyst Amulet
+884	Diamond Ring
+885	Diamond Amulet
+886	Astral Ring
+887	Abyssal Amulet
+888	Eclipse Seal
+889	Crab King's Pincer
+890	Iron Tusk
+891	Renegade's Emblem
+892	Royal Stinger
+893	Colossus Core
+894	Eclipse Crown
+895	cosmetic
+896	Steel Storm
+897	Bond Slash
+898	Fortress
+899	Eternal Aegis
+900	Devastating Leap
+901	Cataclysm
+902	Meteor
+903	Fiery Apocalypse
+904	Eternal Glacier
+905	Absolute Zero
+906	Black Hole
+907	Singularity
+908	Piercing Arrow
+909	Hunter's Judgment
+910	Arrow Deluge
+911	Forest's Wrath
+912	Deadly Fan
+913	Hawk Eye
+914	Execution
+915	Shadow Dance
+916	Plague
+917	Miasma
+918	Void Step
+919	Thousand Shadows
+920	Sand Scorpion
+921	Mummy
+922	Dune Serpent
+923	Nomad Bandit
+924	Hyena
+925	Sand Slime
+926	Carnivorous Plant
+927	Lizard Warrior
+928	Jungle Spider
+929	Emerald Viper
+930	Vampire Bat
+931	Crystal Golem
+932	Astral Stag
+933	Prismatic Slime
+934	Prismatic Wraith
+935	Crystal Spider
+936	Quartz Scorpion
+937	Quartz Flower
+938	Eclipse Knight
+939	Shadow Demon
+940	Void Beast
+941	Wandering Shadow
+942	Eclipse Bat
+943	Void Slime
+944	Kragg, Crab King
+945	Sir Aldric, the Renegade
+946	Sahrak, Scorpion King
+947	Yarak, the Great Ape
+948	LV.
+949	 LV.
+950	DODGE
+951	SHIELD
+952	 GOLD
+953	Elite 
+954	FURY!
+955	DESPERATE!
+956	Level 
+957	You've reached the maximum level
+958	+3 attributes · +1 skill
+959	 reaches level 
+960	You already had 
+961	 gold
+962	Inventory full
+963	Only for 
+964	Requires level 
+965	Equipped: 
+966	New better gear: 
+967	Use it outdoors
+968	Well fed: +
+969	% attack (3 min)
+970	Wisdom: +
+971	% experience (
+972	: active 
+973	You have no potions
+974	Other class
+975	Max rank
+976	Requires 
+977	No skill points
+978	New quest: 
+979	Quest complete: 
+980	Quest complete
+981	Objective done! Return to 
+982	the guild
+983	Return to 
+984	Talk to 
+985	LEGENDARY WEAPON! 
+986	You obtained a legendary treasure
+987	Not enough mana
+988	You have no summoned spirits
+989	You have no souls. Defeat enemies to capture them.
+990	No target nearby
+991	Talk
+992	Chop
+993	Mine
+994	Gather
+995	Dig
+996	Harvest
+997	Growing
+998	Plant
+999	Travel
+1000	Read
+1001	Enter
+1002	Board
+1003	Sleep
+1004	Rest
+1005	Fish
+1006	Waystone activated: 
+1007	North: Arxar Citadel · East: Coral Port · West: Whispering Forest
+1008	Rest at the inn by talking to the innkeeper
+1009	You need an axe
+1010	You need a pickaxe
+1011	: ask Elder Mira for one for free or buy it at the shop
+1012	 level 
+1013	You need a better tool (level 
+1014	You need a shovel: buy one at the shop
+1015	Requires Digging level 
+1016	You need a better shovel (level 
+1017	Requires Herbalism level 
+1018	You need a fishing rod
+1019	The fish got away...
+1020	House for sale! Read the sign to buy it
+1021	You've arrived at the Isle of Nhar
+1022	You've arrived at the Sahrim Oasis
+1023	Back in Coral Port
+1024	Safe zone
+1025	You lost 
+1026	: ready in 
+1027	You need seeds: buy them from Hugo the farmer
+1028	Requires Farming level 
+1029	Planted: 
+1030	Equipped
+1031	Backpack
+1032	<p class="hint">You have no gear to upgrade.</p>
+1033	<p class="hint"><b>{0}</b> is already at +10, the maximum.</p>
+1034	Attack
+1035	Defense
+1036	Health
+1037	Mana
+1038	<div class="upbox"><b>+{0} → +{1}</b><div class="rew">{2}</div><div class="mats"><span class="{3}">{4} {5} {6}/{7}</span><span class="{8}">{9} {10}</span><span>Success: <b>{11}%</b></span></div><p class="hint">If it fails, you lose the stone and the gold, but the item doesn't break. Stones drop from enemies, are made with alchemy or are dug up.</p><button class="btn gold" id="doUp" {12}>Upgrade</button></div>
+1039	<h2>Upgrade gear</h2><div class="goldline">{0} {1} gold</div><div class="upwrap"><div class="slist">{2}</div><div>{3}</div></div><div class="row"><button class="btn" id="mclose">Close</button></div>
+1040	Success! 
+1041	The upgrade failed...
+1042	Lv. 
+1043	Food
+1044	Pull!
+1045	Hold
+1046	Interior
+1047	Next: 
+1048	Defeat 
+1049	Get 
+1050	 (level 
+1051	Craft 
+1052	a weapon
+1053	Reach level 
+1054	wolves
+1055	mushrooms
+1056	crabs
+1057	bandits
+1058	orcs
+1059	skeletons
+1060	wraiths
+1061	sea creatures
+1062	INSIDE
+1063	Move with the <b>joystick</b> and attack with the <b>sword button</b>. Quests appear at the top left and the <b>golden arrow</b> guides you.
+1064	Tools aren't equipped: you just need to <b>carry them in your backpack</b>. Elder Mira gives you an axe, a rod and a pickaxe.
+1065	Tree ahead: press the <b>action</b> button to chop and get logs.
+1066	Ore vein: press the <b>action</b> button to mine with your pickaxe.
+1067	Water: press <b>action</b> to cast the rod. When it bites, tap again and <b>hold</b> to keep the fish in the green zone.
+1068	Plant: press <b>action</b> to pick it. It's used for potions and food.
+1069	You have <b>skill points</b>! Open the menu › Skills, learn one and tap an empty button <b>+</b> to place it.
+1070	You have <b>attribute points</b>: assign them in the menu › Character.
+1071	Low health: tap the <b>potion</b> on the bottom bar to heal.
+1072	In the cities you can <b>buy</b>, <b>forge</b> gear at the blacksmith and <b>rest</b> at the inn (it also saves the game).
+1073	The <b>waystones</b> teleport you to any stone you've already activated.
+1074	A <b>boss</b>! Stay away from the red zones that mark its attacks.
+1075	You fell. Improve your gear at the smithy, level up and try again.
+1076	Your backpack is almost full: <b>sell</b> what you don't use at a shop.
+1077	With materials you can <b>forge</b> better weapons and armor. The blacksmith shows you what you need.
+1078	The <b>cosmetics</b> change your look without losing stats: menu › Wardrobe.
+1079	 · Lv. 
+1080	Character
+1081	Inventory
+1082	Skills
+1083	Trades
+1084	Quests
+1085	Map
+1086	Wardrobe
+1087	Encyclopedia
+1088	Relationships
+1089	Pass
+1090	Pets
+1091	World
+1092	Settings
+1093	Critical
+1094	Speed
+1095	Heal
+1096	% attack, 3 min
+1097	Power
+1098	Weapon
+1099	Helmet
+1100	Armor
+1101	Greaves
+1102	Amulet
+1103	Ring
+1104	Cosmetic · 
+1105	Head
+1106	Torso
+1107	Legs
+1108	Feet

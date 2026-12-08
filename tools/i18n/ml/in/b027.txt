@@ -1,0 +1,205 @@
+5329	An answer is a door. A riddle is a door that asks who you are before it opens.
+5330	There are riddle stones on every island. Every day they change their question. Stones get bored too.
+5331	Sage Thales
+5332	Librarian
+5333	Lumen's library has a book for every question someone did not dare to ask.
+5334	Oracle apprentice
+5335	I am half harpy, half sage. The sage half says not to touch anything. The other half already has.
+5336	rings, gems and hearty food
+5337	flowers, herbs and potions
+5338	crystals, relics and clear nights
+5339	everything shiny and cakes
+5340	Aurelia (Sky Isles)
+5341	Cefira (Sky Isles)
+5342	Sky Isles
+5343	It’s lovely being with you ♥
+5344	I care about you so much ♥
+5345	You made me smile ♥
+5346	Affectionate kiss ♥
+5347	Affectionate kiss
+5348	Love 8 and Trust 6
+5349	Not yet…
+5350	The more you take, the bigger I get. What am I?
+5351	I have wings but am no bird; feathers but I do not fly. What am I?
+5352	A pillow
+5353	A windmill
+5354	A sleeping angel
+5355	It flies without wings, cries without eyes. What is it?
+5356	The wind
+5357	A sad harpy
+5358	Everyone treads on me, I tread on no one. Everyone asks for me, I ask for no one.
+5359	The floor
+5360	The road
+5361	The rug
+5362	Say my name and I disappear. What am I?
+5363	It has teeth but does not eat, a head but is no man.
+5364	Garlic
+5365	A key
+5366	The drier it is, the wetter it gets. What is it?
+5367	Sand
+5368	A sponge
+5369	It shines by day and hides at night; look for it in the sky, it never answers.
+5370	The moon
+5371	A star
+5372	You break me without touching or seeing me. What am I?
+5373	A promise
+5374	A mirror
+5375	I go up and down without moving.
+5376	The stairs
+5377	The tide
+5378	A balloon
+5379	It has eyes but cannot see, water but does not drink.
+5380	A potato
+5381	A well
+5382	A fish
+5383	A hundred sisters in one house, all with the same face, none speaks.
+5384	A book's pages
+5385	Pomegranate seeds
+5386	Teeth
+5387	Born in the sky, lives on land, dies in the sea.
+5388	A river
+5389	A feather
+5390	What is it that the bigger it gets, the less you see?
+5391	Darkness
+5392	A wall
+5393	Riddle solved today
+5394	Riddle stone
+5395	Come back tomorrow: the stone changes its question every day
+5396	If you fail, the stone goes quiet until tomorrow.
+5397	Correct! The stone glows. +gold, +3 Celestite, +experience
+5398	The stone dims. Tomorrow it will ask something else.
+5399	You already passed the trial today
+5400	Memorize
+5401	Round
+5402	Touch the crystals in the same order
+5403	Touch the crystal
+5404	Memory crystal
+5405	Talk to Oracle Vespera to start the trial
+5406	Not that one. The Oracle sighs: "Another time."
+5407	Trial passed!
+5408	The Oracle smiles at you
+5409	Angel Race
+5410	Race through the rings of Aurelia against the fastest angels in the sky.
+5411	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps. The better you place, the more experience.
+5412	More speed, dodge and gold; racing wings and titles.
+5413	Master Zephyr · Aurelia
+5414	Move 4% faster in the sky
+5415	+5% gold from enemies
+5416	Move 6% faster in the sky
+5417	+8% race speed and double prize
+5418	Talk to Master Zephyr in Aurelia (Sky Isles) and choose "Race". Fly through the golden rings in order, two laps.
+5419	More speed, dodge and gold.
+5420	Angel Race!
+5421	Fly through the golden rings · 2 laps
+5422	Race abandoned
+5423	First place!
+5424	Place {0}
+5425	Lap
+5426	Daily aim and reflex events at the Aurelia stadium. Gold, silver and bronze medals.
+5427	Talk to Referee Olympia in Aurelia. "Celestial Shot": break the targets that appear (30 s). "Feather Rain": stand under falling feathers (gold ones are worth 3).
+5428	Attack, crit, HP and extra experience; medals.
+5429	Referee Olympia · Aurelia
+5430	+4% HP and defence
+5431	Talk to Referee Olympia in Aurelia: "Celestial Shot" and "Feather Rain".
+5432	Celestial target
+5433	You already did that event today. Come back tomorrow!
+5434	Celestial Shot
+5435	Feather Rain
+5436	Get ready!
+5437	Gold medal!
+5438	Silver medal
+5439	Bronze medal
+5440	No medal
+5441	Points
+5442	Olympics: Feather Rain
+5443	Olympics: Celestial Shot
+5444	Your Angelic Olympics medals.
+5445	Memory trial
+5446	A town on the Sky Isles. Take the airship (engineer in Puerto Coral, level 200) and fly there.
+5447	Red Bikini
+5448	Blue Bikini
+5449	Flower Bikini
+5450	Black Bikini
+5451	White Bikini
+5452	Ailani · Emerald Port
+5453	The surfer
+5454	The sea here does not forgive, but it does not hold grudges either. If it throws you, tomorrow it welcomes you back.
+5455	Kai says I surf better than him. Kai is a terrible liar.
+5456	Port painter
+5457	I paint what I see and what I am told. What I am told sells better.
+5458	Galleon tourists buy paintings of almost anything. Once I sold a painting of a rock for a thousand coins.
+5459	Beachwear
+5460	You will boil in that armour. Try something with more… breeze.
+5461	Necklace weaver
+5462	The best pearls are not in shore oysters: they are down on the Seabed, inside the giant clams.
+5463	One golden pearl brings luck. Three make a necklace. A thousand bring trouble.
+5464	Surf master
+5465	You do not tame a wave. You convince it. You show it you will go wherever it goes, and it lets you ride.
+5466	Storyteller
+5467	Before the five islands there was only one: Ixtal, the Kingdom of the Sun. Its king wanted night never to fall… and the sea swallowed it to give it shade.
+5468	South of the port the tip of the temple peeks out. They say four stone guardians are looking where they should not.
+5469	Grandpa Mano
+5470	Oldest in the port
+5471	My grandfather went down to Ixtal once. He came back with gold in his pockets and no wish to talk. He only repeated: "the sun rises, the sea sleeps, the day dies, the star does not move".
+5472	Emerald Port was a fishing village. Now heroes, tourists and odd sky folk come. I like it.
+5473	If you are drowning, whistle. If you cannot whistle, drown louder, I will hear you.
+5474	fresh fish, home cooking and cakes
+5475	colours: gems, flowers and fabrics
+5476	Emerald Port (Archipelago)
+5477	Emerald Port
+5478	The heart of the Archipelago
+5479	Saved to your cosmetics wardrobe.
+5480	Surfing
+5481	Ride the Archipelago waves on your board: tricks, combos and great waves.
+5482	Talk to Kai in Emerald Port and choose "Surf". Press "Trick!" when the marker is in the green zone. Three wipeouts and it ends.
+5483	Talk to Kai in Emerald Port and choose "Surf".
+5484	Sea speed, HP, dodge, gold and a wider green zone.
+5485	Kai · Emerald Port
+5486	Sail and swim 5% faster
+5487	+4% gold from enemies
+5488	Sail and swim 8% faster
+5489	Trick!
+5490	Into the water!
+5491	Press "Trick!" in the green zone
+5492	Wipeout!
+5493	Surf session
+5494	Best
+5495	Art
+5496	Paint pixel art and sell it in your gallery. Tourists buy while you play.
+5497	At the Emerald Port gallery (or talking to Noa) choose "Paint a picture". Draw anything on the grid, name it and save it. Then put it on sale in "My gallery": it sells over time.
+5498	At the Emerald Port gallery choose "Paint a picture", then sell it in "My gallery".
+5499	Passive gold, pricier paintings, faster sales, experience and crit.
+5500	Gallery · Emerald Port
+5501	10 more paintings on sale
+5502	Your gallery is full (40). Sell or discard one.
+5503	Paint a picture
+5504	Pen
+5505	Fill
+5506	Erase
+5507	Clear
+5508	Painting name
+5509	Sunset at the port
+5510	Save to my gallery
+5511	Paint a bit more (at least 20 cells).
+5512	Untitled
+5513	"{0}" saved to your gallery · value {1} gold
+5514	My gallery
+5515	Paintings on sale sell by themselves over time (even when you are away). On sale
+5516	Sold
+5517	Withdraw
+5518	You have not painted anything yet.
+5519	No more room on sale
+5520	A tourist bought "{0}" for {1} gold 🖼
+5521	Enter the gallery
+5522	Surf
+5523	Turn the statue
+5524	The statues already face the right way
+5525	The temple opens!
+5526	Ixtal, the Lost City
+5527	Read the tablet
+5528	Tablet of Ixtal
+5529	"Four guardians watch over the Sun King's sleep. The first looks where the sun rises. The second, where the sea sleeps. The third, where the day dies. The fourth, at the star that does not move."
+5530	Statues are counted left to right. Touch them to turn them.
+5531	Enter Ixtal
+5532	Sealed temple
+5533	A huge stone blocks the entrance. Perhaps the statues have something to do with it…

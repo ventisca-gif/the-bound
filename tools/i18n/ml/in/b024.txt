@@ -1,0 +1,195 @@
+4822	Ending: The Corrupted Heir
+4823	So much Veil inside you that Velmira hands you all of its faces. You no longer have just one: you have them all. 
+4824	In the village, the sleepers finally wake.
+4825	In the village, the broken bell stays silent forever.
+4826	Continue
+4827	Velmira, the first thread
+4828	The boy Edrin Valcorde found on the beach did not fully dissolve at dawn. Part of him slipped through the tear in the Veil and, so as not to forget himself, kept putting on the faces of everything he found: kings, ladies, jesters, moons. Over the centuries he forgot his name: Velmira. The Faceless Man and the Nameless One are the same person, waiting for another empty thread to come and remind him.
+4829	Smiling Rabbit
+4830	Giggling Lantern
+4831	Rag Doll
+4832	Door of the Smile
+4833	Back to the Broken Veil
+4834	A door with a sleeping face. It is not smiling now. Come back when the moon truly smiles (midnight to 3).
+4835	The Garden of the Smile
+4836	Everything here loves you. Too much.
+4837	The stele has four erased letters and two that glow: "…MI…". 
+4838	Furious 
+4839	HUG!
+4840	The impossible costs. Come back with more.
+4841	Do you know a name?
+4842	I sell everything but names. Well… the boss's ends in "-RA". Don't tell him.
+4843	Impossible Shopkeeper
+4844	Sells what does not exist
+4845	I have mornings, shadows and handless clocks. What are you missing?
+4846	Handless Clock
+4847	Instantly recharges all your skills.
+4848	Bottled Shadow
+4849	You turn invisible for 10 seconds.
+4850	A Morning
+4851	Sets the time to 8:00 in the morning.
+4852	Map of Nowhere
+4853	Takes you to a random region of the Broken Veil.
+4854	The rabbit whispers: "Vel… vel… vel…" and laughs very loudly.
+4855	No me conoces
+4856	You do not know me
+4857	Speak its name
+4858	begins where night ends
+4859	What is my name?
+4860	What you know: 
+4861	The Nameless One remembers who it was
+4862	You receive the Veiled Weapon
+4863	It laughs with all its faces…
+4864	The Garden of the Smile (secret)
+4865	Door of the Smile in the Castle of the Smiling Moon, 0:00 to 3:00.
+4866	Garden of the Smile (secret)
+4867	Impossible Shopkeeper (Garden of the Smile)
+4868	Corrupted enemies (Corruption 30%+) and the corrupted grove chests in the Forest (60%+)
+4869	The Nameless One, by speaking its true name ("The True Name" quest)
+4870	Spear
+4871	+30% basic attack reach.
+4872	+6% critical chance.
+4873	Mace
+4874	12% chance to stun on hit.
+4875	Withered Blue Rose
+4876	Lunar Blood
+4877	Black Bone
+4878	Abyssal Ink
+4879	Spectral Fungus Toad
+4880	Its mushrooms heal you 1.5% HP every 5 s.
+4881	Ectoplasm Slug
+4882	Leaves a trail that slows nearby enemies.
+4883	Owl of Souls
+4884	Skull Moth
+4885	Lights the night and regenerates mana.
+4886	Mist Wolf
+4887	Lantern Angler
+4888	Shoots its lantern light (40% of your attack).
+4889	 Spectral: +4% attack in the Broken Veil.
+4890	Corvel the Hooded (Hollow Tower, Broken Veil)
+4891	The Hooded One of the Tower
+4892	I read by moonlight because candles lie.
+4893	The Veil's blood can turn you into wolf, shade or night. It always takes something.
+4894	The Sorceress of the Eye
+4895	My pages got wet a century ago. Since then I read with my eyes closed.
+4896	The third eye doesn't see the future. It sees what you don't want to look at.
+4897	Cauldron Witch
+4898	Stir, stir! If it boils green, it works. If it boils red… run.
+4899	Cauldron Hag
+4900	Mist Wraith
+4901	Spectral Warg
+4902	Knight of the Blue Roses
+4903	Drowned Librarian
+4904	Giant Skull Moth
+4905	Ossaryn, King of the Blue Roses
+4906	The King points at you…
+4907	"You." Get out of the circle
+4908	Blue roses bloom around you
+4909	The crown shines
+4910	His knights rise
+4911	Hollow Tower Woods
+4912	fades…
+4913	AWOOO!
+4914	ROSE SHIELD!
+4915	PASSES THROUGH
+4916	thorns
+4917	Half-Wolf
+4918	Wolf Form
+4919	Wolf ears and tail with the fur color you choose. +6% speed and +4% crit. Transformed: four-legged wolf, +22% attack and +18% speed, −10% defense.
+4920	Half-Ghost
+4921	Spectral Form
+4922	Pale skin and ice eyes. +6% dodge. Transformed: white and see-through with your outfit and class, you float without legs, +20% dodge and +12% attack.
+4923	Half-Vampire
+4924	Vampire Form
+4925	Fangs, red eyes and a cape. 3% life steal. Transformed: bat wings, 8% life steal, +15% attack (25% at night) and +10% speed.
+4926	Claw Rake
+4927	Three claws ahead: {m}% damage and bleeding.
+4928	Howl
+4929	You howl at the moon: {m}% damage around you, stun 1 s and your party gets +20% attack for 10 s.
+4930	Feral Pounce
+4931	You pounce on the enemy: {m}% area damage.
+4932	Lunar Frenzy
+4933	10 s: +30% attack, +30% attack speed and 6% life steal.
+4934	Chilling Touch
+4935	Three icy souls that pierce: {m}% each and slow.
+4936	Phase Through
+4937	You pass through enemies untouched: {m}% damage and 1.2 s untouchable.
+4938	Possess
+4939	You slip into an enemy (not a boss): it fights for you for 12 s and when you leave you tear out 30% of its life.
+4940	Wail
+4941	A cry from beyond: {m}% damage around you and enemies flee in terror for 2 s.
+4942	Blood Grip
+4943	You grab an enemy (or a player with PvP on) and drink their blood for 2.5 s: {m}% every half second and you heal half of it. Enemies cannot move while you hold them.
+4944	Bat Swarm
+4945	You burst into bats: 6 hits of {m}% that steal life.
+4946	Night Flight
+4947	You fly for 6 s: +45% speed and +40% dodge.
+4948	Bloodthirst
+4949	For 3 s you drink from everything around you: {m}% every half second and heal half of it.
+4950	Hybrid Form
+4951	Tap 
+4952	 again: four-legged wolf
+4953	 again to change back
+4954	Change back
+4955	: skills at rank 
+4956	No one to possess nearby
+4957	POSSESSED!
+4958	No prey nearby
+4959	Soul torn out!
+4960	Clean Blood Potion
+4961	Removes your subrace (wolf, ghost or vampire) and you are just yourself again.
+4962	Cauldron Brew
+4963	10 min: +10% experience and +5% attack.
+4964	You have no subrace
+4965	Clean blood
+4966	Ya no eres 
+4967	You are no longer 
+4968	Corvel wants 6 Withered Blue Roses from the Knights of the Blue Roses to prepare the blood ritual.
+4969	Bring 6 Withered Blue Roses
+4970	Do you want to be more than human? Wolf, shade or night: the Veil lets you choose once.
+4971	Bring me 6 roses from the king's garden. His knights wear them on their chests.
+4972	Knights of the Blue Roses: Hollow Tower Woods.
+4973	Good. Now choose your blood (talk to me again).
+4974	The King Beneath the Roses
+4975	Defeat Ossaryn, King of the Blue Roses, in his garden south of the tower.
+4976	The bone king points his finger and stars fall. When he points at you, step aside.
+4977	Blue rose garden, south of the tower.
+4978	The roses close. At last I can read in peace.
+4979	Wet Pages
+4980	Ilvaine needs 8 Abyssal Inks to rewrite her grimoire. Drowned Librarians and Mist Wraiths carry them.
+4981	Bring 8 Abyssal Inks
+4982	Your eyes are wide open for being here. I like it.
+4983	Bring me ink and I will teach you to write on the world with it.
+4984	Drowned Librarians (Cathedral) and Mist Wraiths.
+4985	Now I can teach you spells. The first one is a gift.
+4986	For the Cauldron
+4987	Grizzla wants 5 Witch-Toad Slimes and 3 Lunar Bloods for her brew.
+4988	5 Witch-Toad Slimes
+4989	3 Lunar Bloods
+4990	Ingredients, ingredients! Toad slime and moon blood. Will you bring them, dearie?
+4991	Toad Warlocks (Swamp) and Skull Moths (Swamp).
+4992	It boils green! Here, your first brews. Come back for more.
+4993	You learn the Eye of the Abyss spell (🔮 button)
+4994	Crown of Blue Roses
+4995	Third Eye Mark and black lips
+4996	Ilvaine (3 trust hearts)
+4997	crystals, rare potions and old books
+4998	Flooded Library (Broken Veil)
+4999	Blood ritual (choose subrace)
+5000	Change fur color
+5001	Spectral pets
+5002	La sangre limpia no sale barata.
+5003	Clean blood does not come cheap.
+5004	Grizzla boiled it for three nights. Drink it if you regret it: you will be just yourself again.
+5005	Buy Cauldron Brew
+5006	No gold, no bubbles!
+5007	Spells
+5008	Reading of the Eye
+5009	Will you teach me your mark?
+5010	Close your eyes. Like that… Now you see a little like me. And the lips, black: so nothing slips out.
+5011	Blood ritual
+5012	You can only have one. The Clean Blood Potion removes it.
+5013	Skills: 
+5014	Offering: 
+5015	Choose
+5016	You are missing the offering

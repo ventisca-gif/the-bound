@@ -1,0 +1,260 @@
+1389¦masculino¦男性¦erkek¦masculin¦männlich
+1390¦feminino¦女性¦kadın¦féminin¦weiblich
+1392¦Corpo¦体¦Vücut¦Corps¦Körper
+1393¦Cabelo¦髪¦Saç¦Cheveux¦Haare
+1394¦Roupa¦服¦Kıyafet¦Vêtements¦Kleidung
+1395¦Andar¦歩く¦Yürü¦Marcher¦Gehen
+1396¦Feitiço¦呪文¦Büyü¦Sort¦Zauber
+1397¦Comemorar¦喜ぶ¦Sevin¦Acclamer¦Jubeln
+1398¦Parado¦待機¦Bekle¦Repos¦Stehen
+1399¦Escreva um nome com pelo menos 2 letras.¦2文字以上の名前を入力してください。¦En az 2 harfli bir isim yaz.¦Écris un nom d'au moins 2 lettres.¦Gib einen Namen mit mindestens 2 Buchstaben ein.
+1400¦Isto vai substituir o salvamento de {0} (nível {1}). Toque de novo para confirmar.¦{0} のセーブ（レベル {1}）が上書きされます。もう一度タップで確定。¦Bu, {0} kaydının (seviye {1}) yerine geçecek. Onaylamak için tekrar dokun.¦Cela remplacera la sauvegarde de {0} (niveau {1}). Touche encore pour confirmer.¦Das ersetzt den Spielstand von {0} (Stufe {1}). Tippe erneut zum Bestätigen.
+1401¦Novo cosmético: ¦新しいおしゃれ装備：¦Yeni kozmetik: ¦Nouveau cosmétique : ¦Neue Kosmetik:
+1402¦Pela sua classe¦クラス別¦Sınıfına göre¦Selon ta classe¦Nach deiner Klasse
+1403¦Sem capacete¦兜なし¦Miğfersiz¦Sans casque¦Ohne Helm
+1404¦Roupa base¦基本の服¦Temel kıyafet¦Vêtements de base¦Grundkleidung
+1406¦Cosméticos¦おしゃれ装備¦Kozmetikler¦Cosmétiques¦Kosmetik
+1407¦Estilista¦スタイリスト¦Stilist¦Styliste¦Stylist
+1408¦Os cosméticos mudam seu visual sem mexer nos atributos. Os chefes os derrubam e eles são vendidos na loja de cosméticos.¦おしゃれ装備は能力を変えずに見た目を変えます。ボスが落とすほか、コスメショップで売っています。¦Kozmetikler özelliklerine dokunmadan görünüşünü değiştirir. Bosslar düşürür ve kozmetik dükkânında satılır.¦Les cosmétiques changent ton apparence sans toucher à tes stats. Les boss en lâchent et on les vend à la boutique de cosmétiques.¦Kosmetik ändert dein Aussehen, ohne deine Werte zu berühren. Bosse lassen sie fallen, und der Kosmetikladen verkauft sie.
+1409¦Mude seu penteado, cores e roupa base quando quiser, de graça.¦髪型、色、基本の服はいつでも無料で変えられます。¦Saç modelini, renklerini ve temel kıyafetini istediğin zaman ücretsiz değiştir.¦Change ta coiffure, tes couleurs et tes vêtements de base quand tu veux, gratuitement.¦Ändere Frisur, Farben und Grundkleidung jederzeit kostenlos.
+1411¦Mostrar equipamento: ¦装備を表示：¦Teçhizatı göster: ¦Afficher l'équipement : ¦Ausrüstung zeigen:
+1412¦Mostrar minha roupa base¦基本の服を表示¦Temel kıyafetimi göster¦Afficher mes vêtements de base¦Meine Grundkleidung zeigen
+1413¦ entrou no grupo¦ がパーティーに参加した¦ gruba katıldı¦ a rejoint le groupe¦ ist der Gruppe beigetreten
+1414¦ XP do grupo¦ パーティー経験値¦ grup XP¦ XP de groupe¦ Gruppen-EP
+1415¦O grupo está cheio (máx. ¦パーティーが満員です（最大 ¦Grup dolu (en fazla ¦Le groupe est plein (max. ¦Die Gruppe ist voll (max.
+1416¦Convite enviado para ¦招待を送った相手：¦Davet gönderildi: ¦Invitation envoyée à ¦Einladung gesendet an
+1417¦Você saiu do grupo¦パーティーを抜けた¦Gruptan ayrıldın¦Tu as quitté le groupe¦Du hast die Gruppe verlassen
+1419¦Você entrou no grupo! Vocês compartilham experiência e missões de caça¦パーティーに参加した！ 経験値と討伐クエストを共有します¦Gruba katıldın! Deneyimi ve av görevlerini paylaşıyorsunuz¦Tu as rejoint le groupe ! Vous partagez l'expérience et les quêtes de chasse¦Du bist der Gruppe beigetreten! Ihr teilt Erfahrung und Jagdquests
+1421¦Acenar¦手を振る¦El salla¦Saluer¦Winken
+1422¦Sentar¦座る¦Otur¦S'asseoir¦Sitzen
+1424¦em outra área¦別のエリア¦başka bir bölgede¦dans une autre zone¦in einem anderen Gebiet
+1426¦ · num grupo¦ · パーティー中¦ · bir grupta¦ · en groupe¦ · in einer Gruppe
+1430¦Gerando…¦生成中…¦Oluşturuluyor…¦Génération…¦Wird erstellt …
+1434¦Adicionar outro amigo¦友だちを追加¦Başka arkadaş ekle¦Ajouter un autre ami¦Weiteren Freund hinzufügen
+1435¦Criar sala¦ルームを作る¦Oda oluştur¦Créer une salle¦Raum erstellen
+1443¦PvP ligado ✓¦PvPオン ✓¦PvP açık ✓¦PvP activé ✓¦PvP an ✓
+1444¦Ligar PvP¦PvPをオンにする¦PvP'yi aç¦Activer le PvP¦PvP einschalten
+1445¦PvP ligado¦PvPオン¦PvP açık¦PvP activé¦PvP an
+1446¦Desconectado¦切断されました¦Bağlantı kesildi¦Déconnecté¦Getrennt
+1447¦Código copiado¦コードをコピーしました¦Kod kopyalandı¦Code copié¦Code kopiert
+1448¦Mantenha o código pressionado para copiá-lo¦コードを長押ししてコピーしてください¦Kopyalamak için koda basılı tut¦Maintiens le code pour le copier¦Halte den Code gedrückt, um ihn zu kopieren
+1449¦Conectado! Agora vocês estão jogando juntos¦接続しました！ 一緒にプレイ中です¦Bağlandı! Artık birlikte oynuyorsunuz¦Connecté ! Vous jouez ensemble maintenant¦Verbunden! Ihr spielt jetzt zusammen
+1450¦Um jogador se desconectou¦プレイヤーが切断しました¦Bir oyuncunun bağlantısı kesildi¦Un joueur s'est déconnecté¦Ein Spieler hat die Verbindung getrennt
+1451¦Não foi possível criar a sala neste aparelho.¦この端末ではルームを作れませんでした。¦Bu cihazda oda oluşturulamadı.¦Impossible de créer la salle sur cet appareil.¦Der Raum konnte auf diesem Gerät nicht erstellt werden.
+1452¦Conectando…¦接続中…¦Bağlanıyor…¦Connexion…¦Verbinde …
+1453¦Não foi possível conectar. Verifique se estão no mesmo Wi-Fi e tente de novo.¦接続できませんでした。同じWi-Fiにいるか確認して、もう一度試してください。¦Bağlanılamadı. Aynı Wi-Fi'de olduğunuzdan emin ol ve tekrar dene.¦Connexion impossible. Vérifie que vous êtes sur le même Wi-Fi et réessaie.¦Verbindung fehlgeschlagen. Prüfe, ob ihr im selben WLAN seid, und versuch es erneut.
+1454¦Código inválido. Cole o código de resposta completo (começa com TB).¦無効なコードです。返信コードを全部貼り付けてください（TBで始まります）。¦Geçersiz kod. Yanıt kodunun tamamını yapıştır (TB ile başlar).¦Code invalide. Colle le code de réponse complet (il commence par TB).¦Ungültiger Code. Füge den vollständigen Antwortcode ein (er beginnt mit TB).
+1455¦Código de sala inválido. Cole o código completo (começa com TB).¦無効なルームコードです。コードを全部貼り付けてください（TBで始まります）。¦Geçersiz oda kodu. Kodun tamamını yapıştır (TB ile başlar).¦Code de salle invalide. Colle le code complet (il commence par TB).¦Ungültiger Raumcode. Füge den vollständigen Code ein (er beginnt mit TB).
+1456¦Buquê de flores¦花束¦Çiçek buketi¦Bouquet de fleurs¦Blumenstrauß
+1457¦Bolo de morango¦いちごのケーキ¦Çilekli pasta¦Gâteau à la fraise¦Erdbeerkuchen
+1458¦Pingente da Promessa¦約束のペンダント¦Söz Kolyesi¦Pendentif de Promesse¦Versprechensanhänger
+1459¦flores e doces¦花とお菓子¦çiçekler ve tatlılar¦les fleurs et les douceurs¦Blumen und Süßes
+1460¦boa comida e bolos¦おいしい料理とケーキ¦iyi yemek ve pastalar¦la bonne cuisine et les gâteaux¦gutes Essen und Kuchen
+1461¦madeira fina e comida farta¦上等な木材とボリュームのある料理¦kaliteli odun ve doyurucu yemek¦le beau bois et les plats copieux¦edles Holz und herzhaftes Essen
+1462¦ervas raras e poções¦珍しい薬草とポーション¦nadir otlar ve iksirler¦les herbes rares et les potions¦seltene Kräuter und Tränke
+1463¦peixes raros e tesouros antigos¦珍しい魚と古代の宝¦nadir balıklar ve antik hazineler¦les poissons rares et les trésors anciens¦seltene Fische und alte Schätze
+1464¦peles e presas¦毛皮と牙¦postlar ve dişler¦les peaux et les crocs¦Felle und Fänge
+1465¦tecidos finos e joias¦上質な布と宝石¦ince kumaşlar ve mücevherler¦les tissus fins et les bijoux¦feine Stoffe und Schmuck
+1466¦troféus de caça¦狩りの戦利品¦av ganimetleri¦les trophées de chasse¦Jagdtrophäen
+1467¦peixe e comida caseira¦魚と家庭料理¦balık ve ev yemeği¦le poisson et la cuisine maison¦Fisch und Hausmannskost
+1468¦cristais e essências mágicas¦水晶と魔法のエッセンス¦kristaller ve büyülü özler¦les cristaux et les essences magiques¦Kristalle und magische Essenzen
+1469¦bons metais¦良い金属¦iyi metaller¦les bons métaux¦gute Metalle
+1470¦oricalco e relíquias¦オリハルコンと遺物¦orikalkum ve kalıntılar¦l'orichalque et les reliques¦Orichalcum und Relikte
+1471¦Loja de Albor¦Alborの店¦Albor Dükkânı¦Boutique d'Albor¦Laden von Albor
+1472¦Pousada de Albor¦Alborの宿¦Albor Hanı¦Auberge d'Albor¦Gasthaus von Albor
+1473¦Floresta de Albor¦Alborの森¦Albor Ormanı¦Forêt d'Albor¦Wald von Albor
+1474¦Alquimia do Porto de Coral¦珊瑚の港の錬金術店¦Mercan Limanı Simyası¦Alchimie du Port de Corail¦Alchemie im Korallenhafen
+1475¦Cais do Porto de Coral¦珊瑚の港の桟橋¦Mercan Limanı İskelesi¦Quai du Port de Corail¦Steg im Korallenhafen
+1476¦Guilda de Arxar¦Arxarのギルド¦Arxar Loncası¦Guilde d'Arxar¦Gilde von Arxar
+1477¦Alquimia de Arxar¦Arxarの錬金術店¦Arxar Simyası¦Alchimie d'Arxar¦Alchemie von Arxar
+1478¦Ferraria do Porto de Coral¦珊瑚の港の鍛冶場¦Mercan Limanı Demirhanesi¦Forge du Port de Corail¦Schmiede im Korallenhafen
+1479¦Ferraria de Sahrim¦Sahrimの鍛冶場¦Sahrim Demirhanesi¦Forge de Sahrim¦Schmiede von Sahrim
+1480¦Confiança +¦信頼 +¦Güven +¦Confiance +¦Vertrauen +
+1481¦Confiança ¦信頼 ¦Güven ¦Confiance ¦Vertrauen
+1482¦: Confiança ¦：信頼 ¦: Güven ¦ : Confiance ¦: Vertrauen
+1483¦: Amor ♥ ¦：愛情 ♥ ¦: Sevgi ♥ ¦ : Amour ♥ ¦: Liebe ♥
+1484¦Ainda não. Você precisa de ¦まだです。必要なもの：¦Henüz değil. Gereken: ¦Pas encore. Il te faut ¦Noch nicht. Du brauchst
+1485¦ com ¦ ─ 相手：¦ - kiminle: ¦ avec ¦ mit
+1486¦Conversar com carinho¦優しく話す¦Sıcak sohbet et¦Discuter chaleureusement¦Herzlich plaudern
+1487¦Paquerar¦口説く¦Flört et¦Flirter¦Flirten
+1488¦Confiança 1¦信頼 1¦Güven 1¦Confiance 1¦Vertrauen 1
+1489¦Dar um presente¦プレゼントを贈る¦Hediye ver¦Offrir un cadeau¦Ein Geschenk geben
+1490¦Abraçar¦ハグする¦Sarıl¦Faire un câlin¦Umarmen
+1491¦Confiança 3¦信頼 3¦Güven 3¦Confiance 3¦Vertrauen 3
+1492¦Soltar a mão e se despedir¦手を離してお別れする¦Elini bırak ve vedalaş¦Lâcher sa main et dire au revoir¦Hand loslassen und verabschieden
+1493¦Despedir-se por hoje¦今日はお別れする¦Bugünlük vedalaş¦Se dire au revoir pour aujourd'hui¦Für heute verabschieden
+1494¦Que passeio lindo!¦素敵な散歩だった！¦Ne güzel bir yürüyüştü!¦Quelle belle promenade !¦Was für ein schöner Spaziergang!
+1495¦Quando quiser, vamos de novo.¦いつでもまた行こうね。¦Ne zaman istersen, yine yapalım.¦Quand tu veux, on recommence.¦Wann immer du willst, machen wir das wieder.
+1496¦Vou para casa. Cuide-se!¦家に帰るね。気をつけて！¦Eve gidiyorum. Kendine iyi bak!¦Je rentre à la maison. Prends soin de toi !¦Ich gehe nach Hause. Pass auf dich auf!
+1497¦Andar de mãos dadas¦手をつないで歩く¦El ele yürü¦Marcher main dans la main¦Hand in Hand gehen
+1498¦Pedir para vir com você¦一緒に来てと頼む¦Seninle gelmesini iste¦Lui demander de venir avec toi¦Bitten, mitzukommen
+1499¦Andar juntos¦一緒に歩く¦Birlikte yürü¦Marcher ensemble¦Zusammen gehen
+1500¦Confiança 4¦信頼 4¦Güven 4¦Confiance 4¦Vertrauen 4
+1501¦Beijar¦キスする¦Öp¦Embrasser¦Küssen
+1502¦Amor 6 e Confiança 5¦愛情 6・信頼 5¦Sevgi 6 ve Güven 5¦Amour 6 et Confiance 5¦Liebe 6 und Vertrauen 5
+1503¦Falar sobre formar uma família¦家族を持つことを話す¦Aile kurmaktan bahset¦Parler de fonder une famille¦Über eine Familie sprechen
+1504¦Eu te amo¦愛してる¦Seni seviyorum¦Je t'aime¦Ich liebe dich
+1505¦Terminar o relacionamento¦関係を終わらせる¦İlişkiyi bitir¦Mettre fin à la relation¦Die Beziehung beenden
+1506¦Pedir para ser seu par¦恋人になってと頼む¦Sevgilin olmasını iste¦Lui demander d'être ton partenaire¦Bitten, dein Partner zu sein
+1507¦Pedir em namoro¦付き合ってと頼む¦Birlikte olmayı teklif et¦Proposer d'être ensemble¦Fragen, ob ihr ein Paar werdet
+1508¦Amor 9, Confiança 8 e um Pingente da Promessa¦愛情 9、信頼 8、約束のペンダント¦Sevgi 9, Güven 8 ve bir Söz Kolyesi¦Amour 9, Confiance 8 et un Pendentif de Promesse¦Liebe 9, Vertrauen 8 und ein Versprechensanhänger
+1509¦{0}Confiança {1}⏎Amor      {2}¦{0}信頼 {1}⏎愛情      {2}¦{0}Güven {1}⏎Sevgi      {2}¦{0}Confiance {1}⏎Amour      {2}¦{0}Vertrauen {1}⏎Liebe      {2}
+1510¦Seu par ♥⏎¦あなたの恋人 ♥⏎¦Sevgilin ♥⏎¦Ton partenaire ♥⏎¦Dein Partner ♥⏎
+1511¦Está com você⏎¦一緒にいる⏎¦Seninle⏎¦Est avec toi⏎¦Ist bei dir⏎
+1512¦Oi... a gente se conhece? Bom, prazer em te conhecer¦こんにちは……どこかで会ったっけ？ まあ、よろしくね¦Merhaba... tanışıyor muyuz? Neyse, memnun oldum¦Salut... on se connaît ? Bon, enchanté¦Hallo ... kennen wir uns? Na ja, freut mich
+1513¦Estou sempre por aqui, em ¦いつもこの辺にいるよ。場所：¦Hep buralardayım, şurada: ¦Je suis toujours dans le coin, à ¦Ich bin immer hier in der Gegend, in
+1514¦Se quiser que eu goste de você... eu adoro ¦仲良くなりたいなら……私が好きなのは ¦Benden hoşlanmamı istersen... bayılırım: ¦Si tu veux me plaire... j'adore ¦Wenn du willst, dass ich dich mag ... ich liebe
+1515¦Se quiser que eu goste de você... eu adoro ¦仲良くなりたいなら……私が好きなのは ¦Benden hoşlanmamı istersen... bayılırım: ¦Si tu veux me plaire... j'adore ¦Wenn du willst, dass ich dich mag ... ich liebe
+1516¦Oi de novo! Que bom te ver.¦また会えたね！ うれしいよ。¦Yine merhaba! Seni gördüğüme sevindim.¦Re-bonjour ! Content de te voir.¦Hallo nochmal! Schön, dich zu sehen.
+1517¦Como vão suas aventuras? Me conta algo.¦冒険はどう？ 何か聞かせて。¦Maceraların nasıl gidiyor? Bana bir şey anlat.¦Comment vont tes aventures ? Raconte-moi quelque chose.¦Wie laufen deine Abenteuer? Erzähl mir was.
+1518¦Você sabe que eu adoro ¦知ってるでしょ、私が好きなのは ¦Bildiğin gibi bayılırım: ¦Tu sais que j'adore ¦Du weißt, dass ich liebe:
+1519¦, né?¦、だよね？¦, değil mi?¦, hein ?¦, oder?
+1520¦Com você o dia passa voando.¦あなたといると一日があっという間。¦Seninle gün uçup gidiyor.¦Avec toi, la journée passe à toute vitesse.¦Mit dir vergeht der Tag wie im Flug.
+1521¦Você chegou! Eu estava te esperando.¦やっと来た！ 待ってたよ。¦Sonunda geldin! Seni bekliyordum.¦Te voilà enfin ! Je t'attendais.¦Endlich bist du da! Ich habe auf dich gewartet.
+1522¦Você é uma das pessoas em quem mais confio.¦あなたは一番信頼している人の一人だよ。¦En çok güvendiğim insanlardan birisin.¦Tu es l'une des personnes en qui j'ai le plus confiance.¦Du bist einer der Menschen, denen ich am meisten vertraue.
+1523¦Às vezes penso em você quando está viajando...¦旅に出ているとき、ときどきあなたのことを考えるの……¦Bazen yolculuktayken seni düşünüyorum...¦Parfois je pense à toi quand tu voyages...¦Manchmal denke ich an dich, wenn du unterwegs bist ...
+1524¦Fica um pouquinho? Gosto da sua companhia.¦少しいてくれる？ あなたといると楽しいの。¦Biraz kalır mısın? Arkadaşlığını seviyorum.¦Tu restes un peu ? J'aime ta compagnie.¦Bleibst du ein bisschen? Ich mag deine Gesellschaft.
+1525¦Minha pessoa favorita no mundo ♥¦世界で一番好きな人 ♥¦Dünyadaki en sevdiğim kişi ♥¦Ma personne préférée au monde ♥¦Mein Lieblingsmensch auf der Welt ♥
+1526¦Toda vez que você volta, não consigo parar de sorrir.¦あなたが戻ってくるたびに、笑顔になっちゃう。¦Her döndüğünde gülümsemeden edemiyorum.¦Chaque fois que tu reviens, je ne peux pas m'empêcher de sourire.¦Jedes Mal, wenn du zurückkommst, muss ich lächeln.
+1527¦Com você eu me sinto em casa.¦あなたといると家にいるみたい。¦Seninle kendimi evimde hissediyorum.¦Avec toi, je me sens chez moi.¦Bei dir fühle ich mich zu Hause.
+1528¦Prometa que vai tomar cuidado lá fora.¦外では気をつけるって約束して。¦Dışarıda dikkatli olacağına söz ver.¦Promets-moi d'être prudent là-dehors.¦Versprich mir, dass du da draußen vorsichtig bist.
+1529¦Que bom te ver, amor. Como foi seu dia?¦会えてうれしい。今日はどうだった？¦Seni görmek güzel, aşkım. Günün nasıl geçti?¦Content de te voir, mon cœur. Comment s'est passée ta journée ?¦Schön, dich zu sehen, Schatz. Wie war dein Tag?
+1530¦Toda vez que você me olha assim, eu fico vermelho(a).¦そんなふうに見つめられると、赤くなっちゃう。¦Bana her öyle baktığında kızarıyorum.¦Chaque fois que tu me regardes comme ça, je rougis.¦Jedes Mal, wenn du mich so ansiehst, werde ich rot.
+1531¦Eu te amo. Fique comigo mais um pouquinho.¦愛してる。もう少しそばにいて。¦Seni seviyorum. Biraz daha benimle kal.¦Je t'aime. Reste encore un peu avec moi.¦Ich liebe dich. Bleib noch ein bisschen bei mir.
+1532¦Cuide-se lá fora, querido(a). Vou te esperar em casa.¦外では気をつけてね。家で待ってるから。¦Dışarıda kendine iyi bak, canım. Evde bekliyor olacağım.¦Prends soin de toi là-dehors, mon chéri. Je t'attendrai à la maison.¦Pass auf dich auf da draußen, Liebling. Ich warte zu Hause.
+1533¦Você sempre brilha assim ou só quando eu apareço?¦いつもそんなに輝いてるの？ それとも私が来たときだけ？¦Hep böyle mi parlıyorsun yoksa sadece ben gelince mi?¦Tu brilles toujours comme ça ou seulement quand j'arrive ?¦Strahlst du immer so oder nur, wenn ich auftauche?
+1534¦Se você fosse uma poção, seria uma poção do amor.¦あなたがポーションなら、きっと惚れ薬だね。¦Bir iksir olsaydın, aşk iksiri olurdun.¦Si tu étais une potion, tu serais un philtre d'amour.¦Wärst du ein Trank, wärst du ein Liebestrank.
+1535¦Já cruzei meio mundo e nada se compara a você.¦世界を半分渡ってきたけど、あなたにかなうものはない。¦Dünyanın yarısını dolaştım, hiçbir şey seninle kıyaslanamaz.¦J'ai traversé la moitié du monde et rien ne t'égale.¦Ich habe die halbe Welt durchquert, und nichts kommt an dich heran.
+1536¦Tem um mapa? Eu sempre me perco nos seus olhos.¦地図ある？ あなたの瞳でいつも迷子になっちゃう。¦Haritan var mı? Gözlerinde sürekli kayboluyorum.¦T'as une carte ? Je me perds sans arrêt dans tes yeux.¦Hast du eine Karte? Ich verliere mich ständig in deinen Augen.
+1537¦O dia está lindo hoje... mas você está mais.¦今日はいい天気……でもあなたの方がもっと素敵。¦Bugün hava çok güzel... ama sen daha güzelsin.¦Il fait un temps magnifique aujourd'hui... mais toi, encore plus.¦Der Tag ist heute wunderschön ... aber du noch mehr.
+1538¦Depois de tantas aventuras, te ver é o que mais me alegra.¦たくさん冒険したけど、あなたに会えるのが一番うれしい。¦Onca maceradan sonra beni en çok mutlu eden seni görmek.¦Après toutes ces aventures, te voir est ce qui me rend le plus heureux.¦Nach all den Abenteuern macht es mich am glücklichsten, dich zu sehen.
+1539¦Hehe... você já me disse isso.¦えへへ……それ、前にも聞いたよ。¦Hehe... bunu bana daha önce söylemiştin.¦Héhé... tu me l'as déjà dit.¦Hehe ... das hast du mir schon mal gesagt.
+1540¦Para, assim eu fico vermelho(a)¦やめてよ、照れちゃう¦Yapma, kızarıyorum¦Arrête, tu me fais rougir¦Hör auf, ich werde rot
+1541¦ (volte em ¦ （また来てね：あと ¦ (şu süre sonra gel: ¦ (reviens dans ¦ (komm wieder in
+1542¦Haha! As coisas que você diz...¦あはは！ 面白いこと言うね……¦Haha! Söylediğin şeyler...¦Haha ! Les trucs que tu dis...¦Haha! Was du so sagst ...
+1543¦Você é bem direto(a)¦ずいぶんストレートだね¦Çok dobrasın¦Tu es très direct¦Du bist sehr direkt
+1544¦, hein? Eu gosto.¦、ね？ 気に入ったよ。¦, ha? Hoşuma gitti.¦, hein ? J'aime bien.¦, was? Gefällt mir.
+1545¦Você diz isso para todo mundo?¦誰にでもそう言ってるの？¦Bunu herkese mi söylüyorsun?¦Tu dis ça à tout le monde ?¦Sagst du das zu jedem?
+1546¦Você me deixa vermelho(a)...¦照れちゃう……¦Beni kızartıyorsun...¦Tu me fais rougir...¦Du bringst mich zum Erröten ...
+1547¦Que coisa fofa de dizer. Você fez meu dia.¦なんて優しい言葉。今日一日がうれしくなったよ。¦Ne tatlı bir söz. Günümü güzelleştirdin.¦Que c'est gentil. Tu as illuminé ma journée.¦Wie lieb von dir. Du hast mir den Tag versüßt.
+1548¦Passei o dia todo esperando você chegar.¦一日中あなたが来るのを待ってたよ。¦Bütün gün gelmeni bekledim.¦J'ai attendu toute la journée que tu viennes.¦Ich habe den ganzen Tag gewartet, dass du kommst.
+1549¦Você sempre sabe o que dizer ♥¦あなたはいつも言葉が上手 ♥¦Her zaman ne diyeceğini biliyorsun ♥¦Tu sais toujours quoi dire ♥¦Du weißt immer, was du sagen sollst ♥
+1550¦E você é a melhor coisa que já me aconteceu.¦あなたは私に起きた一番の幸せ。¦Ve sen başıma gelen en güzel şeysin.¦Et toi, tu es ce qui m'est arrivé de mieux.¦Und du bist das Beste, was mir je passiert ist.
+1551¦Vem cá, você ♥¦こっちおいで ♥¦Gel buraya ♥¦Viens là, toi ♥¦Komm her, du ♥
+1552¦Hã... como é?¦え……何て？¦Ee... efendim?¦Euh... pardon ?¦Äh ... wie bitte?
+1553¦Melhor seguir com suas missões, aventureiro¦冒険者さん、クエストを続けたら？¦Görevlerine devam etsen iyi olur, maceracı¦Tu ferais mieux de continuer tes quêtes, aventurier¦Kümmer dich lieber um deine Quests, Abenteurer
+1554¦Estou ocupado(a) agora¦今は忙しいの¦Şu an meşgulüm¦Je suis occupé pour l'instant¦Ich bin gerade beschäftigt
+1555¦Haha, não. Tente outro dia.¦あはは、だめ。また別の日にね。¦Haha, hayır. Başka bir gün dene.¦Haha, non. Essaie un autre jour.¦Haha, nein. Versuch's an einem anderen Tag.
+1556¦Você me deu um presente há pouco! Guarde para outra vez. (volte em ¦ついこの間プレゼントをくれたでしょ！ また今度にしてね。（また来てね：あと ¦Daha yeni bana hediye verdin! Başka bir zamana sakla. (şu süre sonra gel: ¦Tu m'as offert un cadeau il n'y a pas longtemps ! Garde-le pour une autre fois. (reviens dans ¦Du hast mir erst vor Kurzem ein Geschenk gemacht! Heb es für ein andermal auf. (komm wieder in
+1559¦Argh... não gosto nada disso. Mas obrigado(a) por tentar.¦うーん……これは全然好きじゃない。でも、ありがとう。¦Öf... bunu hiç sevmedim. Ama denediğin için teşekkürler.¦Beurk... je n'aime pas du tout ça. Mais merci d'avoir essayé.¦Igitt ... das gefällt mir gar nicht. Aber danke für den Versuch.
+1560¦Ah, obrigado(a). Que gentil.¦あ、ありがとう。優しいね。¦Ah, teşekkürler. Çok tatlısın.¦Oh, merci. C'est gentil.¦Oh, danke. Das ist lieb.
+1561¦Que lindo! Gostei muito, obrigado(a).¦かわいい！ すごく気に入ったよ、ありがとう。¦Ne güzel! Çok beğendim, teşekkürler.¦Que c'est joli ! Ça me plaît beaucoup, merci.¦Wie hübsch! Das gefällt mir sehr, danke.
+1562¦É para mim?! Eu amei! Você é incrível!¦私に？！ 大好き！ あなた最高！¦Bu benim için mi?! Bayıldım! Harikasın!¦C'est pour moi ?! J'adore ! Tu es génial !¦Ist das für mich?! Ich liebe es! Du bist großartig!
+1563¦Que abraço quentinho...¦あったかいハグ……¦Ne sıcak bir sarılma...¦Quel câlin chaleureux...¦Was für eine warme Umarmung ...
+1564¦Obrigado(a)! Eu precisava disso.¦ありがとう！ それが必要だったの。¦Teşekkürler! Buna ihtiyacım vardı.¦Merci ! J'en avais besoin.¦Danke! Das habe ich gebraucht.
+1565¦Eu me sinto seguro(a) com você.¦あなたといると安心する。¦Seninle kendimi güvende hissediyorum.¦Je me sens en sécurité avec toi.¦Bei dir fühle ich mich sicher.
+1566¦Que momento lindo ♥¦素敵なひととき ♥¦Ne güzel bir an ♥¦Quel beau moment ♥¦Was für ein schöner Moment ♥
+1567¦Você me deixou sem palavras ♥¦言葉が出ないよ ♥¦Beni sözsüz bıraktın ♥¦Tu m'as laissé sans voix ♥¦Du hast mich sprachlos gemacht ♥
+1568¦Você me deixou sem palavras ♥¦言葉が出ないよ ♥¦Beni sözsüz bıraktın ♥¦Tu m'as laissé sans voix ♥¦Du hast mich sprachlos gemacht ♥
+1569¦Você sempre me faz sorrir ♥¦あなたはいつも笑顔にしてくれる ♥¦Beni hep gülümsetiyorsun ♥¦Tu me fais toujours sourire ♥¦Du bringst mich immer zum Lächeln ♥
+1570¦Para pedir, você precisa de um Pingente da Promessa (vendido nos joalheiros ou feito com Joalheria).¦告白するには約束のペンダントが必要です（宝石店で売っているか、宝飾で作れます）。¦Teklif etmek için bir Söz Kolyesi gerekir (kuyumcularda satılır ya da Kuyumculukla yapılır).¦Pour demander, il te faut un Pendentif de Promesse (vendu chez les joailliers ou serti en Joaillerie).¦Dafür brauchst du einen Versprechensanhänger (beim Juwelier erhältlich oder mit Juwelierhandwerk gefasst).
+1571¦ disse sim! Agora vocês são um casal ♥¦ がOKしてくれた！ 二人は恋人同士 ♥¦ evet dedi! Artık birliktesiniz ♥¦ a dit oui ! Vous êtes en couple maintenant ♥¦ hat Ja gesagt! Ihr seid jetzt ein Paar ♥
+1572¦ vai morar com você na sua casa¦ があなたの家で一緒に暮らします¦ seninle evinde yaşayacak¦ vivra avec toi dans ta maison¦ wird mit dir in deinem Haus wohnen
+1573¦Compre uma casa e ¦家を買えば ¦Bir ev al ve ¦Achète une maison et ¦Kauf ein Haus, und
+1574¦ vai morar com você¦ が一緒に暮らします¦ seninle yaşayacak¦ vivra avec toi¦ wird bei dir wohnen
+1575¦Eu também te amo ♥¦私も愛してる ♥¦Ben de seni seviyorum ♥¦Moi aussi je t'aime ♥¦Ich liebe dich auch ♥
+1576¦Você é meu herói favorito.¦あなたは私の一番のヒーロー。¦Sen benim en sevdiğim kahramansın.¦Tu es mon héros préféré.¦Du bist mein Lieblingsheld.
+1577¦Vamos jantar juntos hoje à noite?¦今夜は一緒に夕食にしない？¦Bu akşam birlikte yemek yiyelim mi?¦On dîne ensemble ce soir ?¦Wollen wir heute Abend zusammen essen?
+1578¦Fiz uma coisinha para a estrada. Volte são e salvo! ♥¦旅のお供に作ったよ。無事に帰ってきてね！ ♥¦Yol için sana bir şey yaptım. Sağ salim dön! ♥¦Je t'ai préparé un petit quelque chose pour la route. Reviens sain et sauf ! ♥¦Ich habe dir etwas für unterwegs gemacht. Komm heil zurück! ♥
+1579¦Entendo... Obrigado(a) por tudo. Continuaremos amigos.¦わかった……今までありがとう。これからも友だちだよ。¦Anlıyorum... Her şey için teşekkürler. Arkadaş kalacağız.¦Je comprends... Merci pour tout. On restera amis.¦Verstehe ... Danke für alles. Wir bleiben Freunde.
+1580¦Você anda de mãos dadas com ¦手をつないで歩いている相手：¦Şununla el ele yürüyorsun: ¦Tu marches main dans la main avec ¦Du gehst Hand in Hand mit
+1581¦% ataque e defesa, cura)¦% 攻撃と防御、回復）¦% saldırı ve savunma, iyileşme)¦% attaque et défense, soin)¦% Angriff und Verteidigung, Heilung)
+1582¦ está com você (+¦ が一緒にいる（+¦ seninle (+¦ est avec toi (+¦ ist bei dir (+
+1583¦% ataque e defesa)¦% 攻撃と防御）¦% saldırı ve savunma)¦% attaque et défense)¦% Angriff und Verteidigung)
+1584¦ volta para casa¦ は家に帰った¦ eve dönüyor¦ rentre chez lui¦ geht nach Hause
+1588¦converse mais para descobrir¦もっと話して聞き出そう¦öğrenmek için daha çok konuş¦parle davantage pour le découvrir¦red mehr, um es herauszufinden
+1590¦ de ouro · entre na casa com a placa "À venda"¦ ゴールド · 「売り家」の看板がある家に入ろう¦ altın · "Satılık" tabelalı eve gir¦ or · entre dans la maison avec le panneau « À vendre »¦ Gold · betritt das Haus mit dem Schild „Zu verkaufen“
+1592¦Fale com um personagem e escolha "Relação". Conversar e dar presentes aumenta a Confiança. Paquerar e dar presentes românticos aumenta o Amor. Com 3 corações de Confiança você pode abraçar e com 4 podem passear juntos. Com 6 corações de Amor você pode beijar. Com 9 corações de Amor e um Pingente da Promessa, você pode pedir em namoro.¦キャラクターに話しかけて「関係」を選ぼう。おしゃべりやプレゼントで信頼が、口説いたりロマンチックな贈り物で愛情が上がります。信頼のハートが3つでハグ、4つで一緒に歩けます。愛情のハートが6つでキス。愛情のハートが9つで約束のペンダントがあれば、恋人になってと頼めます。¦Bir karakterle konuş ve "İlişki"yi seç. Sohbet etmek ve hediye vermek Güven'i artırır. Flört etmek ve romantik hediyeler Sevgi'yi artırır. 3 Güven kalbinde sarılabilir, 4'te birlikte yürüyebilirsiniz. 6 Sevgi kalbinde öpebilirsin. 9 Sevgi kalbi ve bir Söz Kolyesi ile sevgilin olmasını isteyebilirsin.¦Parle à un personnage et choisis « Relation ». Discuter et offrir des cadeaux augmente la Confiance. Flirter et offrir des cadeaux romantiques augmente l'Amour. À 3 cœurs de Confiance, tu peux faire un câlin, et à 4, vous promener ensemble. À 6 cœurs d'Amour, tu peux embrasser. À 9 cœurs d'Amour et avec un Pendentif de Promesse, tu peux lui demander d'être ton partenaire.¦Sprich eine Figur an und wähle „Beziehung“. Plaudern und Geschenke erhöhen das Vertrauen. Flirten und romantische Geschenke erhöhen die Liebe. Ab 3 Vertrauensherzen könnt ihr euch umarmen, ab 4 zusammen spazieren. Ab 6 Liebesherzen kannst du küssen. Mit 9 Liebesherzen und einem Versprechensanhänger kannst du fragen, ob ihr ein Paar werdet.
+1593¦Em casa você pode dormir, guardar itens no baú, trocar de roupa e decorar na mesa de design.¦家では寝たり、チェストにアイテムをしまったり、着替えたり、デザイン台で飾り付けたりできます。¦Evde uyuyabilir, sandıkta eşya saklayabilir, kıyafet değiştirebilir ve tasarım masasında dekorasyon yapabilirsin.¦Chez toi, tu peux dormir, ranger des objets dans le coffre, changer de tenue et décorer à la table de design.¦Zu Hause kannst du schlafen, Gegenstände in der Truhe lagern, dich umziehen und am Designtisch dekorieren.
+1594¦Casa do Vale¦谷の家¦Vadi Evi¦Maison de la Vallée¦Haus im Tal
+1595¦Casa do Porto¦港の家¦Liman Evi¦Maison du Port¦Haus am Hafen
+1596¦Casa da Cidadela¦城塞の家¦Kale Evi¦Maison de la Citadelle¦Haus in der Zitadelle
+1597¦Casa do Oásis¦オアシスの家¦Vaha Evi¦Maison de l'Oasis¦Haus in der Oase
+1598¦Cama simples¦シンプルなベッド¦Basit yatak¦Lit simple¦Einfaches Bett
+1599¦Cama de casal¦ダブルベッド¦Çift kişilik yatak¦Lit double¦Doppelbett
+1600¦Guarda-roupa (cosméticos)¦衣装棚（おしゃれ装備）¦Gardırop (kozmetikler)¦Garde-robe (cosmétiques)¦Kleiderschrank (Kosmetik)
+1601¦Espelho (estilista)¦鏡（スタイリスト）¦Ayna (stilist)¦Miroir (styliste)¦Spiegel (Stylist)
+1602¦Lareira¦暖炉¦Şömine¦Cheminée¦Kamin
+1603¦Estante¦本棚¦Kitaplık¦Bibliothèque¦Bücherregal
+1604¦Mesa e cadeiras¦テーブルと椅子¦Masa ve sandalyeler¦Table et chaises¦Tisch und Stühle
+1605¦Sofá¦ソファ¦Kanepe¦Canapé¦Sofa
+1606¦Tapete vermelho¦赤いじゅうたん¦Kırmızı halı¦Tapis rouge¦Roter Teppich
+1607¦Tapete azul¦青いじゅうたん¦Mavi halı¦Tapis bleu¦Blauer Teppich
+1608¦Vaso de flores¦花瓶¦Çiçek vazosu¦Vase de fleurs¦Blumenvase
+1609¦Luminária¦ランプ¦Lamba¦Lampe¦Lampe
+1610¦Quadro do vale¦谷の絵¦Vadi tablosu¦Tableau de la vallée¦Talgemälde
+1611¦Retrato estrelado¦星空の肖像画¦Yıldızlı portre¦Portrait étoilé¦Sternenporträt
+1612¦Cama¦ベッド¦Yatak¦Lit¦Bett
+1613¦Espelho¦鏡¦Ayna¦Miroir¦Spiegel
+1614¦Parede direita¦右の壁¦Sağ duvar¦Mur droit¦Rechte Wand
+1615¦Quadro¦絵¦Tablo¦Tableau¦Gemälde
+1616¦Centro¦中央¦Orta¦Centre¦Mitte
+1617¦Tapete¦じゅうたん¦Halı¦Tapis¦Teppich
+1618¦Canto esquerdo¦左の角¦Sol köşe¦Coin gauche¦Linke Ecke
+1619¦Canto direito¦右の角¦Sağ köşe¦Coin droit¦Rechte Ecke
+1620¦Ao lado da cama¦ベッドのそば¦Yatağın yanı¦Près du lit¦Neben dem Bett
+1621¦Madeira¦木¦Ahşap¦Bois¦Holz
+1622¦Tábuas¦板張り¦Tahta¦Planches¦Dielen
+1623¦Tapete real¦王家のじゅうたん¦Kraliyet halısı¦Tapis royal¦Königsteppich
+1624¦Paralelepípedo¦石畳¦Arnavut kaldırımı¦Pavés¦Kopfsteinpflaster
+1626¦Você já tem uma casa! ¦もう家を持っています！ ¦Zaten bir evin var! ¦Tu as déjà une maison ! ¦Du hast schon ein Haus!
+1628¦Colocado¦配置済み¦Yerleştirildi¦Placé¦Platziert
+1629¦Seu · colocar¦所持 · 配置する¦Senin · yerleştir¦À toi · placer¦Deins · platzieren
+1630¦ · comprar e colocar¦ · 買って配置¦ · satın al ve yerleştir¦ · acheter et placer¦ · kaufen und platzieren
+1634¦Casa ampliada!¦家を増築した！¦Ev genişletildi!¦Maison agrandie !¦Haus erweitert!
+1635¦Comprado: ¦購入：¦Satın alındı: ¦Acheté : ¦Gekauft:
+1638¦O baú está cheio¦チェストがいっぱいです¦Sandık dolu¦Le coffre est plein¦Die Truhe ist voll
+1639¦Você dormiu até de manhã. Vida e mana no máximo¦朝までぐっすり。体力とマナが全回復¦Sabaha kadar uyudun. Can ve mana en üstte¦Tu as dormi jusqu'au matin. Vie et mana au maximum¦Du hast bis zum Morgen geschlafen. Leben und Mana voll
+1640¦Você dormiu ao lado de ¦一緒に寝た相手：¦Şunun yanında uyudun: ¦Tu as dormi à côté de ¦Du hast neben dir geschlafen:
+1641¦Comprar casa¦家を買う¦Ev satın al¦Acheter la maison¦Haus kaufen
+1642¦Decorar¦飾る¦Dekore et¦Décorer¦Dekorieren
+1643¦Baú¦チェスト¦Sandık¦Coffre¦Truhe
+1644¦Cuidar do bebê¦赤ちゃんのお世話¦Bebeğe bak¦S'occuper du bébé¦Um das Baby kümmern
+1645¦ sorri e segura seu dedo. Vai crescer em ¦ が笑ってあなたの指をにぎる。成長まで ¦ gülümsüyor ve parmağını tutuyor. Büyümesine kalan: ¦ sourit et attrape ton doigt. Il grandira dans ¦ lächelt und greift nach deinem Finger. Wird groß in
+1646¦ dia¦ 日¦ gün¦ jour¦ Tag
+1647¦Fúria de Aço¦鋼の憤怒¦Çelik Öfkesi¦Fureur d'Acier¦Stahlwut
+1648¦A cada {0} golpes básicos sai uma onda de choque ({1}% do ataque em área). Roubo de vida +{2}%.¦通常攻撃{0}回ごとに衝撃波が出る（範囲に攻撃力の{1}%）。生命吸収 +{2}%。¦Her {0}. temel vuruşta bir şok dalgası çıkar (alanda saldırının %{1}'i). Can çalma +%{2}.¦Tous les {0} coups de base, une onde de choc se déclenche ({1} % d'attaque en zone). Vol de vie +{2} %.¦Jeder {0}. Grundangriff löst eine Schockwelle aus ({1} % Angriff im Bereich). Lebensraub +{2} %.
+1649¦Ressonância Arcana¦秘術の共鳴¦Gizemli Rezonans¦Résonance Arcanique¦Arkane Resonanz
+1650¦Seus orbes explodem em área. Habilidades causam +{0}% de dano.¦オーブが範囲で爆発する。スキルのダメージ +{0}%。¦Kürelerin alanda patlar. Yetenekler +%{0} hasar verir.¦Tes orbes explosent en zone. Les compétences infligent +{0} % de dégâts.¦Deine Kugeln explodieren im Bereich. Fähigkeiten verursachen +{0} % Schaden.
+1651¦Olho Verdadeiro¦真実の眼¦Gerçek Göz¦Œil Véritable¦Wahres Auge
+1652¦{0}% de chance de disparar uma segunda flecha. Dano crítico +{1}%.¦{0}%の確率で2本目の矢を放つ。会心ダメージ +{1}%。¦%{0} ihtimalle ikinci bir ok atar. Kritik hasar +%{1}.¦{0} % de chances de tirer une deuxième flèche. Dégâts critiques +{1} %.¦{0} % Chance, einen zweiten Pfeil abzuschießen. Kritischer Schaden +{1} %.
+1653¦Golpe Fantasma¦幻影の一撃¦Hayalet Darbe¦Frappe Fantôme¦Phantomschlag
+1654¦{0}% de chance de acertar um segundo golpe sombrio.¦{0}%の確率で影の追撃が入る。¦%{0} ihtimalle ikinci bir gölge darbesi vurur.¦{0} % de chances de porter une deuxième frappe d'ombre.¦{0} % Chance auf einen zweiten Schattenschlag.
+1655¦Lâmina da Aurora¦暁の剣¦Şafak Kılıcı¦Lame de l'Aube¦Morgenrotklinge
+1656¦Cajado do Eclipse¦日食の杖¦Tutulma Asası¦Bâton de l'Éclipse¦Finsternisstab
+1657¦Orbes do vazio que lançam raios em cadeia em 2 inimigos próximos (45% de dano).¦近くの敵2体に連鎖する雷を放つ虚無のオーブ（45%ダメージ）。¦Yakındaki 2 düşmana zincirleme şimşek atan boşluk küreleri (%45 hasar).¦Orbes du vide qui enchaînent la foudre sur 2 ennemis proches (45 % de dégâts).¦Kugeln der Leere, die Kettenblitze auf 2 nahe Feinde schleudern (45 % Schaden).
+1658¦Arco da Tempestade¦嵐の弓¦Fırtına Yayı¦Arc de la Tempête¦Sturmbogen
+1659¦Presas do Vazio¦虚無の牙¦Boşluk Dişleri¦Crocs du Vide¦Fänge der Leere
+1660¦Um clone sombrio ataca com você: 18% de chance de um corte extra de 120%.¦影の分身が一緒に攻撃：18%の確率で120%の追加斬撃。¦Bir gölge klonu seninle saldırır: %18 ihtimalle ekstra %120 kesik.¦Un clone d'ombre attaque avec toi : 18 % de chances d'une taillade supplémentaire à 120 %.¦Ein Schattenklon greift mit dir an: 18 % Chance auf einen zusätzlichen Hieb mit 120 %.
+1663¦Bebê¦赤ちゃん¦Bebek¦Bébé¦Baby
+1664¦Criança¦子ども¦Çocuk¦Enfant¦Kind
+1665¦Jovem¦若者¦Genç¦Jeune¦Jugendlich
+1666¦Berço¦ベビーベッド¦Beşik¦Berceau¦Wiege
+1667¦Cama infantil¦子ども用ベッド¦Çocuk yatağı¦Lit d'enfant¦Kinderbett
+1668¦Baú de brinquedos¦おもちゃ箱¦Oyuncak sandığı¦Coffre à jouets¦Spielzeugkiste
+1669¦Quarto das crianças 1¦子ども部屋 1¦Çocuk odası 1¦Chambre d'enfants 1¦Kinderzimmer 1
+1670¦Quarto das crianças 2¦子ども部屋 2¦Çocuk odası 2¦Chambre d'enfants 2¦Kinderzimmer 2
+1671¦Cantinho de brincar¦遊びコーナー¦Oyun köşesi¦Coin jeux¦Spielecke
+1672¦Janela grande¦大きな窓¦Büyük pencere¦Grande fenêtre¦Großes Fenster
+1673¦Tapete do quarto¦部屋のじゅうたん¦Oda halısı¦Tapis de chambre¦Zimmerteppich
+1674¦Quadro 2¦絵 2¦Tablo 2¦Tableau 2¦Gemälde 2
+1675¦Menina¦女の子¦Kız¦Fille¦Mädchen
+1676¦Nossa família está completa agora. Estamos tão felizes! ♥¦これで家族がそろった。とっても幸せ！ ♥¦Ailemiz artık tamam. Çok mutluyuz! ♥¦Notre famille est complète maintenant. Nous sommes si heureux ! ♥¦Unsere Familie ist jetzt komplett. Wir sind so glücklich! ♥
+1677¦Eu adoraria formar uma família com você... mas antes precisamos de um berço em casa. (Decorar → Berço)¦あなたと家族を持ちたい……でもその前に家にベビーベッドが必要ね。（飾る → ベビーベッド）¦Seninle aile kurmayı çok isterim... ama önce evde bir beşiğe ihtiyacımız var. (Dekore et → Beşik)¦J'adorerais fonder une famille avec toi... mais il nous faut d'abord un berceau à la maison. (Décorer → Berceau)¦Ich würde so gern mit dir eine Familie gründen ... aber zuerst brauchen wir zu Hause eine Wiege. (Dekorieren → Wiege)
+1678¦Vamos conversar sobre isso em casa, com calma.¦そのことは家でゆっくり話そう。¦Bunu evde, sakin sakin konuşalım.¦Parlons-en à la maison, tranquillement.¦Lass uns das zu Hause in Ruhe besprechen.
+1680¦: Quando você estiver pronto(a), estarei aqui ♥¦：準備ができたら、ここで待ってるね ♥¦: Hazır olduğunda burada olacağım ♥¦ : Quand tu seras prêt, je serai là ♥¦: Wann immer du bereit bist, ich bin da ♥
+1683¦Bem-vindo(a), ¦ようこそ、¦Hoş geldin, ¦Bienvenue, ¦Willkommen,
+1684¦! Vai crescer com os dias (veja o calendário)¦！ 日を追うごとに成長します（カレンダーを見よう）¦! Günler geçtikçe büyüyecek (takvime bak)¦ ! Il grandira au fil des jours (regarde le calendrier)¦! Wird mit den Tagen größer (sieh im Kalender nach)
+1685¦ · toque para remover¦ · タップで外す¦ · kaldırmak için dokun¦ · touche pour retirer¦ · tippen zum Entfernen
+1688¦ Lv. ¦ Lv. ¦ Lv. ¦ Lv. ¦ Lv.
+1689¦Vai crescer em¦成長まで¦Büyümesine kalan¦Grandira dans¦Wird groß in

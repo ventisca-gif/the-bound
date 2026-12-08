@@ -1,0 +1,183 @@
+9320	Take the pages. You get the cake: Lía’s shop has some.
+9321	And the cake?
+9322	My recipe book, complete! And a cake… From today, there’s always a hot plate for you at my inn.
+9323	Guard Ramiro
+9324	I did my full round that night. Nobody came through the door, I swear. I only heard a «crack, crack» on the roof.
+9325	Baker Elsa
+9326	Breadcrumbs go missing every morning. And look: the chapel window was open.
+9327	Pipo, the boy
+9328	I feed crumbs to my friend on the tower! She loves everything shiny. Don’t tell my mum.
+9329	Black and white feather
+9330	A black feather with a white tip, caught on the chapel window.
+9331	Trail of crumbs
+9332	A trail of breadcrumbs going from the square towards the tower.
+9333	Nest on the tower
+9334	A big nest at the top of the tower. Something silver shines among the twigs…
+9335	The magpie on the tower
+9336	Witness · Arxar
+9337	Examine: 
+9338	The mystery of the Arxar Chalice
+9339	The silver chalice of the guard chapel vanished last night. Question the witnesses, examine the clues and find the culprit.
+9340	Question Guard Ramiro
+9341	Question Baker Elsa
+9342	Question Pipo
+9343	Examine the chapel window
+9344	Examine the trail in the square
+9345	Examine the tower
+9346	Accuse the culprit before Darius
+9347	The silver chalice is gone from the chapel. In the middle of the Citadel! Nobody saw a thing.
+9348	Question the witnesses and examine everything. When you know who did it, come back and tell me.
+9349	Do you know who did it yet?
+9350	A magpie! And the chalice was in its nest… Pipo will have to feed her far from the chapel. Good work, detective.
+9351	Ask about the chalice
+9352	Accuse the culprit
+9353	You already gave me the wrong name today. Think it over and come back tomorrow.
+9354	Who took the chalice?
+9355	Think more
+9356	Case solved!
+9357	Talk to Darius to close it
+9358	Darius: «It doesn’t add up… The clues don’t say that. Come back tomorrow with another idea».
+9359	Arxar Detective
+9360	Solve the mystery of the Arxar Chalice.
+9361	Good valley neighbour
+9362	Finish the 3 neighbour stories.
+9363	Detective
+9364	Neighbour stories and the Arxar mystery
+9365	Three 3-chapter stories: «Tomás’s brother» (Tomás, Albor), «Nora’s dream» (Nora, Albor) and «The innkeeper’s pages» (Tobías, the inn). Each chapter opens the day after the previous one.
+9366	🔎 The mystery of the Arxar Chalice (level 10): talk to Captain Darius, question 3 witnesses, examine 3 clues and accuse the culprit. If you fail, come back the next day.
+9367	Cliffside shopping centre
+9368	Beaches below the cliffs
+9369	Miraflores Boardwalk
+9370	Parks on the cliff top
+9371	Jorge Chávez Airport
+9372	Rímac River
+9373	San Cristóbal Hill
+9374	Lima Main Square
+9375	Plaza Mayor · founded in 1535
+9376	Jirón de la Unión
+9377	Pedestrian shopping street
+9378	San Martín Square
+9379	Downtown Lima
+9380	Kennedy Park
+9381	The park of the cats
+9382	El Olivar Grove
+9383	Adobe pyramid · year 500
+9384	Historic Centre of Lima
+9385	City of the Kings
+9386	Towers by the sea
+9387	Offices and parks
+9388	First port
+9389	EMOLIENTE
+9390	ICE CREAM
+9391	Hot herbal drink from the Lima street carts. Restores HP and mana.
+9392	Lúcuma ice cream
+9393	Lima's favourite ice cream flavour. Heals 3,000 HP.
+9394	Chicharrón sandwich
+9395	Lima breakfast with fried sweet potato and salsa criolla. Heals 5,000 HP.
+9396	Two cookies with dulce de leche and powdered sugar. Heals 1,500 HP.
+9397	Drip coffee
+9398	Peruvian jungle coffee, dripped slowly. Restores mana.
+9399	Hey, buddy! First time in Lima?
+9400	The Main Square was founded in 1535. The City of the Kings was born here.
+9401	Have you tried ceviche yet? With its tiger's milk it is finger-licking good.
+9402	Man, what traffic! I'd better walk.
+9403	In Miraflores there is a park full of cats: Kennedy Park.
+9404	Lima drizzle does not soak you, but it leaves your hair like a sponge.
+9405	At noon they change the guard at Government Palace. With a band and everything!
+9406	From the boardwalk you can see the sea and the paragliders. Awesome!
+9407	A nice hot emoliente in the morning and you are good as new.
+9408	Larcomar? Go to the Miraflores boardwalk: it is built into the cliff.
+9409	Picarones with chancaca syrup are the best.
+9410	Go Peru! That goal on Sunday was out of this world.
+9411	Cool outfit. Where are you from? Albor? Never heard of it.
+9412	The waves on the Costa Verde are great for surfing.
+9413	The Cathedral is almost five hundred years old. Earthquakes knocked it down and it was rebuilt.
+9414	The wooden balconies downtown date from the viceroyalty.
+9415	A nice cold chicha morada, please.
+9416	They say the Ventisca painted Lima from memory, because it is home. That is why it smells of sea and anticuchos.
+9417	Okay, see you! Take care, alright?
+9418	Huaca Pucllana is older than the Incas. All made of adobe!
+9419	In the Park of Love there is a statue of a couple kissing.
+9420	There is room at the back! Arequipa, Larco, Miraflores! Hop on!
+9421	Villena Bridge spans the ravine. Below, cars drive down to the beach.
+9422	Allillanchu! (hello, in Quechua). I came from Cusco to sell my weavings.
+9423	I knitted this chullo myself with alpaca wool. It is really warm.
+9424	Sulpayki (thank you, in Quechua).
+9425	Limeño
+9426	Limeña
+9427	Andean woman
+9428	Andean man
+9429	Schoolkid
+9430	Office worker
+9431	Football fan
+9432	Lima local
+9433	Welcome to Jorge Chávez. You can buy a ticket to the Peruvian Amazon or ask for a return ticket to Albor.
+9434	Airport barista
+9435	A drip coffee before your flight? It comes from the central jungle.
+9436	Square guide
+9437	Welcome to the Main Square! Ask me anything about Lima.
+9438	Palace guard
+9439	No entry. The changing of the guard is at twelve sharp.
+9440	Standing to attention. I cannot chat while on guard.
+9441	Emoliente seller
+9442	Nice hot emoliente! With flaxseed, barley and cat's claw.
+9443	Anticucho seller
+9444	Grilled heart skewers, with potato and chili.
+9445	Picarones seller
+9446	Squash and sweet potato picarones, freshly fried. With lots of syrup?
+9447	Ceviche seller
+9448	Cart ceviche, catch of the day. Nice and spicy!
+9449	Ice-cream seller
+9450	Ice cream! Lúcuma, custard apple and strawberry. Try it!
+9451	Chicha seller
+9452	Purple-corn chicha with pineapple and cinnamon.
+9453	Shoe shiner
+9454	A shoe shine? I will leave your shoes like a mirror.
+9455	Park painter
+9456	I paint Kennedy Park every day. The cats never stay still.
+9457	Cat keeper
+9458	All the neighbours look after these kitties. Pet them gently.
+9459	Paragliding pilot
+9460	Fly with me over the Costa Verde? We land on the beach.
+9461	Surf instructor
+9462	The Costa Verde waves break left. Watch the surfers!
+9463	Huaca archaeologist
+9464	The Lima people built this pyramid with millions of adobes, like books on a shelf.
+9465	Food court cook
+9466	Peruvian food, the best in the world. What can I get you?
+9467	Larcomar barista
+9468	Coffee with a sea view. It is the best of Lima at sunset.
+9469	Larcomar ice-cream seller
+9470	Lúcuma is the flavour of Lima. If you do not try it, you have not been here.
+9471	Rosa Náutica waiter
+9472	Welcome to the restaurant over the sea. Table by the window?
+9473	Lima
+9474	Hop on! Larco!
+9475	Changing of the guard
+9476	Government Palace
+9477	Pet the cat
+9478	Meow! It purrs happily.
+9479	You petted every cat in Kennedy Park! +2,000 gold
+9480	Paraglide (
+9481	Not enough gold for the flight.
+9482	Take off!
+9483	Costa Verde
+9484	Perfect landing!
+9485	Welcome to Lima!
+9486	Jorge Chávez International Airport
+9487	Flights to Albor and the Peruvian Amazon
+9488	Ticket to Peru (Lima) · 
+9489	You already have your ticket to Lima. Wait in the lounge and board at Gate 1 when the plane arrives.
+9490	You don't have enough gold. The ticket to Lima costs 
+9491	Here is your ticket to Lima, Peru! 
+9492	Have a good trip! 
+9493	Boarding open at Gate 1.
+9494	Boarding in about 
+9495	Not enough gold, friend.
+9496	Thanks, come back soon!
+9497	Shine your shoes (50 gold)
+9498	Some other day.
+9499	Done! They shine like a mirror. Take care!
+9500	Tell me about Lima
+9501	Lima, City of the Kings
+9502	North of the square is Government Palace. Every day at noon the guard changes with a marching band.

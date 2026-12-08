@@ -1,0 +1,176 @@
+12137	Frost ritual (Ice Guardian)
+12138	Hilde's quest
+12139	1. Level 450: Nilo (Albor) tells you. Quest «Frost in the Book»: talk to Hilde by the Frozen Grotto (Frozen Peaks).
+12140	2. «A cold with no owner»: 8 Frost Cores from the Frost Golem (1-2 per victory).
+12141	3. «The winter crown»: defeat the Eternal Winter King (Frozen Grotto) and bring 20 Eternal Ice and 5 Rune Crystals.
+12142	4. Frost ritual with Hilde: 8 Frost Cores + 200,000 gold.
+12143	5. Tap ❄: Half → Ice Form (+16%) → Crystal Form 2.0 (+26%, rank 5) → Full form (+32%). As strong as the dragon.
+12144	The Frost Golem was one of the seven guardians: the Seal fragment twisted it. When you defeated it, its cold was left without an owner under the Frozen Peaks; part of it became the Winter King and his snowmen, and part fell asleep in your thread. Hilde, of the Dawn Watchers, ties that cold to you with ice that never melts: you are not a golem, you are the one who keeps the cold so it protects instead of freezing.
+12145	Ice Guardian transformation
+12146	Forms with fur, scales or crystals (wolf, dragon and ice) show over your clothes, armour or cosmetic.
+12147	Could not reach the guild server. Check your wifi or data.
+12148	Your guild no longer exists.
+12149	You are no longer in that guild.
+12150	The tag is 2-4 letters or numbers.
+12151	Creating a guild costs 
+12152	You founded your guild!
+12153	Guild founded!
+12154	That guild is full.
+12155	You joined the guild!
+12156	joined the guild.
+12157	You left the guild.
+12158	You do not have that much gold.
+12159	 guild experience
+12160	donated 
+12161	The guild reaches level 
+12162	% experience and +
+12163	% gold from monsters
+12164	Guilds work online: connect to the internet (wifi or data) to create, search or join one.
+12165	Search guild…
+12166	members
+12167	No guilds yet. Found the first one!
+12168	Found a guild
+12169	Tag
+12170	Found guild
+12171	Members
+12172	Nobody has written yet.
+12173	Write to the guild…
+12174	Donate gold to level up the guild (10 gold = 1 experience). Each level gives every member +1% experience and gold (up to 10%). Your tag shows next to your name online.
+12175	Donate 
+12176	You donated: 
+12177	Leave the guild
+12178	Guilds
+12179	Refresh
+12180	Leave the guild?
+12181	Online guilds
+12182	▦ Shortcuts › 🛡 Guilds. They work with internet (wifi or data): offline it tells you.
+12183	Found a guild (
+12184	 gold: name, tag and emblem) or search for one and join (up to 
+12185	 members).
+12186	Donate gold to raise its level: each level gives everyone +1% monster experience and gold (up to 10%). Guild chat and member list. Your tag shows next to your name online.
+12187	Snow strengthens your ice: +10% damage
+12188	The sun strengthens your fire: +10% damage
+12189	The storm strengthens your lightning: +10% damage
+12190	Rain strengthens your water: +10% damage
+12191	Ember Drake
+12192	Your form reached rank 10: new mount (Mount button).
+12193	Bounty Hunter
+12194	Every day I hang three posters. Beasts that have grown too strong: someone has to stop them.
+12195	Hunter marks are worth more than gold. Ask me what I give for them.
+12196	Wanted: 
+12197	You found your target: 
+12198	Bounty claimed!
+12199	 gold · +1 hunter mark
+12200	«Wanted» frame
+12201	Pet: Hunting falcon
+12202	Hunter hat
+12203	Mount: Hunter's steed
+12204	Wanted
+12205	Champion guild
+12206	Hunting falcon
+12207	Vera's falcon keeps you company (12 hunter marks).
+12208	Vera the hunter (25 marks)
+12209	Hunter's steed
+12210	Earn 15 hunter marks with Vera.
+12211	Guild Champion
+12212	Win a weekly guild war.
+12213	«Wanted» posters
+12214	Three targets a day, stronger than normal. Accept the poster and follow the red arrow; defeat it to claim gold, experience and a hunter mark.
+12215	Reward: 
+12216	Accepted
+12217	Hunter marks: 
+12218	Redeem
+12219	Poster accepted: follow the red arrow.
+12220	Andean condor
+12221	Vicuña
+12222	Hummingbird
+12223	Spectacled bear
+12224	Andean cock-of-the-rock
+12225	Viscacha
+12226	Andean fox
+12227	Baby llama
+12228	White puma (rare)
+12229	Golden condor (rare)
+12230	A hummingbird fluttering beside you (photographer, level 30).
+12231	Golden Condor Feather
+12232	Prize for completing the wildlife album. Take it to the stable: the golden condor will be your flying mount.
+12233	Golden condor
+12234	The mountain is full of life… if you know how to get close without scaring it.
+12235	You enter the wildlife zone. Animals move in the grass (you will see «?» when close). Approach slowly (soft joystick): if you run, they flee. When the animal is in the viewfinder, press ⚔ for the photo: closer and centred = better photo. 4 photos per outing. Each new species goes to your album (10 species, 2 rare). Rewards: frame, hummingbird, title, and when the album is complete, the golden condor.
+12236	Machu Picchu wildlife zone (between the ruins and Aguas Calientes)
+12237	Photo safari!
+12238	Approach the animals slowly and press ⚔ with the viewfinder on them.
+12239	Blurry photo…
+12240	New!
+12241	 photos
+12242	new: 
+12243	Golden Condor Feather: take it to the stable.
+12244	Condor Eye
+12245	Raise the Wildlife photographer job to level 50.
+12246	Wildlife album
+12247	No photo
+12248	Complete the album for the Golden Condor Feather (flying mount).
+12249	See my wildlife album
+12250	Family stew
+12251	Kids' cake
+12252	Grandma's soup
+12253	Family feast
+12254	Cooked at home with your family. 
+12255	 for 30 min (stronger than normal food).
+12256	Cook with your family
+12257	You need your partner or your kids at home to cook as a family.
+12258	Stir
+12259	Oven
+12260	Serve
+12261	Family cooking!
+12262	Go to the glowing station and press ⚔ in time. Your family helps you.
+12263	Delicious! 
+12264	 · in your bag
+12265	It burnt…
+12266	Next time. 
+12267	Defeat 300 monsters together
+12268	Defeat 1,500 monsters together
+12269	Defeat 10 bosses together
+12270	Defeat 40 bosses together
+12271	Your guild won the weekly war!
+12272	«Champion guild» frame, Guild banner and 500,000 gold.
+12273	Champion guild banner
+12274	Weekly guild war (winners)
+12275	The hall needs internet.
+12276	Hall of 
+12277	Tap the ＋ spots to decorate and the board for missions.
+12278	Could not reach the guild.
+12279	Guild board
+12280	Decorate the hall
+12281	What you place is seen by every member. Paid with your gold.
+12282	Place
+12283	Offline
+12284	decorated the hall: 
+12285	This week's missions: the monsters and bosses every member defeats count. When one is done, each member claims their reward.
+12286	Guild war (this week)
+12287	Points: 1 per monster and 25 per boss. On Monday the first wins: «Champion guild» frame, Banner and 500,000 gold for every member.
+12288	No points yet this week.
+12289	Last week's winner: 
+12290	Go to the hall
+12291	Missions and war
+12292	New in 5.48
+12293	🛡 Guild hall: Shortcuts › Guilds › «Go to the hall». Decorate the ＋ spots together and check the board: shared weekly missions (monsters and bosses) and the guild war. The week's winner gets a frame, banner and 500,000 gold.
+12294	❄🐉 Mounts: Frost Wolf (Ice Guardian at rank 10) and Ember Drake (dragon at rank 10).
+12295	📷 Wildlife photographer job in Machu Picchu: approach animals slowly and take the photo with ⚔. Album of 10 species (2 rare); complete it for the golden condor.
+12296	🌦 Weather changes combat: snow → ice, sun → fire, storm → lightning, rain → water (+10% damage with your element: imbued weapon, rune or transformation).
+12297	★ Bounty hunter: Vera, in Albor Village, hangs 3 posters a day. Accept, follow the red arrow and defeat the target. Hunter marks: frame, falcon, hat and steed.
+12298	🍲 Family cooking: at home, with your partner or kids, use the stove. Go to the glowing station and press ⚔ in time. Dishes stronger than normal food (30 min).
+12299	Ice Dragon
+12300	: mastery 
+12301	First raise the dragon and the Ice Guardian to mastery 12 (level 500).
+12302	Fusion: Ice Dragon
+12303	Tap 🐉 to transform: the strongest form.
+12304	Fusion split
+12305	You need: 
+12306	both forms · 
+12307	mastery 
+12308	Use the fusion
+12309	Hybrid
+12310	Split
+12311	Fusions
+12312	Ice scales, wings, horns and tail, sky-blue hair (does not change with your hairstyle), ice eyes and icy breath. Half +10%, Hybrid +24%, 2.0 +34%, Full (four-legged ice dragon) +42% attack. The strongest form. Uses the dragon skills and counts as fire and ice for the weather.
