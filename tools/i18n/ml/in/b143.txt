@@ -1,0 +1,25 @@
+x2890	en	To get back up: stand under the light hole, put a block (wood or stone wall) in 🧱 and tap your character. Each tap stacks a block; with 3 you climb out through the hole.
+x2891	en	Nilo: «Down here it is all rock. Dig tunnels with the shovel or pickaxe and look for caves and abandoned mines. To go up, stack blocks under the light hole.»
+x2892	en	the shovel or pickaxe opens tunnels in the rock.
+x2893	en	Equip a shovel in the 🧱 slot, face free ground and tap it: you dig a hole. Use it (⬇ Go down) and you fall right below: into a cave if there is one, or into the rock. To come back, stand under the light hole, put a block (wood or stone wall; or carry stone, logs or planks) in 🧱 and tap your character (V key): each tap stacks a block and with 3 you climb out. Without a hole, the shovel or pickaxe opens the ceiling. With 🧱 › Break, or by moving, you pick the blocks up. In the Underground, the Caverns and the Abyss there are abandoned mines with rails: loaded minecarts have loot and you ride the empty ones along the rail. Down there, the shovel or the pickaxe ⛏ opens tunnels in the rock and gives stone, charcoal and ores. Each layer lies under the same coordinates, has no end and its monsters are stronger. The gold shovel digs faster.
+x2894	en	Hole above
+x2895	en	Climb up with blocks
+x2896	en	Get in the minecart
+x2897	en	Loaded minecart
+x2898	en	The rail is blocked: there is nowhere to go.
+x2899	en	Hold on! Tap ⚔ or the action button to get off.
+x2900	en	On the surface there is no ceiling: blocks are placed in front with 🧱.
+x2901	en	You need blocks to climb: a wood or stone wall in 🧱, or stone, logs or planks in your bag. Digging tunnels gives stone.
+x2902	en	Tap your character again to stack more blocks (
+x2903	en	There is rock above: you need a shovel or a pickaxe to open a hole in the ceiling.
+x2904	en	You open a hole in the ceiling…
+x2905	en	You climb down and pick up the blocks.
+x2906	en	To climb up: stand under the light hole and tap your character with a block (wood or stone wall) in 🧱: each tap stacks one. Mines have minecarts with loot and minecarts to ride.
+x2907	en	Nearest cave to the east
+x2908	en	Nearest cave to the southeast
+x2909	en	Nearest cave to the south
+x2910	en	Nearest cave to the southwest
+x2911	en	Nearest cave to the west
+x2912	en	Nearest cave to the northwest
+x2913	en	Nearest cave to the north
+x2914	en	Nearest cave to the northeast
