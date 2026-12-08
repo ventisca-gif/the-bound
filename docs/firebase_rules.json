@@ -65,7 +65,8 @@
     "cl": {
       ".read": true,
       ".indexOn": [
-        "xp"
+        "xp",
+        "n"
       ],
       "$cid": {
         ".write": "$cid.length <= 32",
@@ -86,10 +87,25 @@
           ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000000"
         },
         "m": {
-          ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 30"
+          ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 60"
         },
         "t": {
           ".validate": "newData.isNumber()"
+        },
+        "bc": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9"
+        },
+        "ec": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9"
+        },
+        "op": {
+          ".validate": "newData.isNumber() && (newData.val() == 0 || newData.val() == 1)"
+        },
+        "ds": {
+          ".validate": "newData.isString() && newData.val().length <= 60"
+        },
+        "pw": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000"
         },
         "$other": {
           ".validate": false
@@ -541,6 +557,62 @@
         },
         "$other": {
           ".validate": false
+        }
+      }
+    },
+    "cv": {
+      ".read": true,
+      "$cid": {
+        "$poll": {
+          ".write": "$poll.length <= 16",
+          ".validate": "newData.hasChildren(['q', 'o', 'e'])",
+          "q": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 80"
+          },
+          "o": {
+            ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 110"
+          },
+          "by": {
+            ".validate": "newData.isString() && newData.val().length <= 20"
+          },
+          "t": {
+            ".validate": "newData.val() == now"
+          },
+          "e": {
+            ".validate": "newData.isNumber()"
+          },
+          "v": {
+            "$pid": {
+              ".validate": "$pid.length <= 48 && newData.isNumber() && newData.val() >= 0 && newData.val() <= 3"
+            }
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "cr": {
+      ".read": true,
+      "$cid": {
+        "$pid": {
+          ".write": "$pid.length <= 48",
+          ".validate": "newData.hasChildren(['n', 'lv'])",
+          "n": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
+          },
+          "lv": {
+            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 700"
+          },
+          "c": {
+            ".validate": "newData.isString() && newData.val().length <= 12"
+          },
+          "t": {
+            ".validate": "newData.val() == now"
+          },
+          "$other": {
+            ".validate": false
+          }
         }
       }
     }
