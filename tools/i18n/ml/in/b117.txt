@@ -1,0 +1,126 @@
+x756	en	Rolling Spool
+x757	en	Black Wool Sheep
+x758	en	Tapestry Lynx
+x759	en	Dye Ghost
+x760	en	Dye Frog
+x761	en	Seamstress Mantis
+x762	en	Wandering Shears
+x763	en	Faceless Mannequin
+x764	en	Bobbin Guardian
+x765	en	Animated Loom
+x766	en	Stellar Arcanist
+x767	en	Chronomancer
+x768	en	Prism Sorcerer
+x769	en	Silent Mechanism
+x770	en	Broken Reflection
+x771	en	Wandering Ash
+x772	en	Polar Narwhal
+x773	en	Prism Sceptre
+x774	en	Golden Lyre
+x775	en	Thread Fish
+x776	en	Dye Carp
+x777	en	Spindle Eel
+x778	en	Silk Koi
+x779	en	Pirate Bar
+x780	en	Shell Garden
+x781	en	Terrace
+x782	en	Great Dining Room
+x783	en	....8ddab52.....
+x784	en	...6eb3b3ed.....
+x785	en	...bcaeebcc3....
+x786	en	...85aecc3b2....
+x787	en	...4ebab5db1....
+x788	en	...ae8835db2....
+x789	en	....85de853.....
+x790	en	....23cc531.....
+x791	en	Buggy’s Tricorne
+x792	en	Buggy’s Coat
+x793	en	Buggy’s Trousers
+x794	en	Buggy’s Boots
+x795	en	Elephant tiger
+x796	en	Striped rhinoceros
+x797	en	Zebra horse
+x798	en	Spotted giraffe
+x799	en	Shaggy hippo
+x800	en	Rooster dog
+x801	en	Maned pig
+x802	en	White-faced bat
+x803	en	Rabbit snake
+x804	en	Hooded pup
+x805	en	Pink hare
+x806	en	The hat
+x807	en	The next island
+x808	en	The supplies
+x809	en	Choosing a path
+x810	en	What Usopp did
+x811	en	The three swords
+x812	en	Training as a crew
+x813	en	Taking watch
+x814	en	Managing supplies
+x815	en	Escorting Kaya
+x816	en	The powder shot
+x817	en	A story about Yasopp
+x818	en	The Merry’s lookout
+x819	en	Finding a good angle
+x820	en	Fire Fist
+x821	en	Fire Gun
+x822	en	Flame Pillar
+x823	en	Great Flame Emperor
+x824	en	Flame Body · Logia
+x825	en	Clutch · Grab
+x826	en	Seis Fleur · Twist
+x827	en	Cien Fleur · Wall
+x828	en	...aaaaaaaga....
+x829	en	.....agaaga.....
+x830	en	.fc32677ee8cc7f.
+x831	en	..5bd523c22766..
+x832	en	..5be1166136be..
+x833	en	...eebbbddbef...
+x834	en	.....ffffff.....
+x835	en	....9ee9e9e.....
+x836	en	...c4bb2077d....
+x837	en	.....dcdc.......
+x838	en	Black butler’s tailcoat
+x839	en	Black butler’s trousers
+x840	en	Patent leather shoes
+x841	en	Brown ankle boots
+x842	en	Navy wide-brim hat
+x843	en	Olive trousers
+x844	en	Black travel boots
+x845	en	Ram horns
+x846	en	Grey striped trousers
+x847	en	Purple cat ears
+x848	en	Loose purple shirt
+x849	en	Teal knee shorts
+x850	en	Cat tail
+x851	en	Black cat hood
+x852	en	Wide red-striped trousers
+x853	en	White cape
+x854	en	Red cap
+x855	en	Green bucket hat
+x856	en	Yellow explorer helmet
+x857	en	Adventure shorts
+x858	en	Coralite
+x859	en	Nacrite Ore
+x860	en	Nacrite
+x861	en	White Hakama
+x862	en	Black Harem Pants
+x863	en	Lacquered Geta
+x864	en	Golden Headphones
+x865	en	Black Leggings
+x866	en	Pink Kasa
+x867	en	Red Hakama
+x868	en	Purple Headphones
+x869	en	Cocinero
+x870	en	Head chef
+x871	en	Marine lieutenant
+x872	en	Cazarrecompensas
+x873	en	Bounty hunter
+x874	en	Krieg’s commander
+x875	en	Fleet defense
+x876	en	Almirante pirata
+x877	en	Pirate admiral
+x878	en	Counterweight Tonfa
+x879	en	Golden Siege Spear
+x880	en	Fleet Sabre
+x881	en	Pearl Helm

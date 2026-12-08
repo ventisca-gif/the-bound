@@ -1,0 +1,116 @@
+x1260	es	¡Este juego es dificilísimo! Prueba la máquina de peluches.
+x1261	es	¡Que aproveche! Te sientes lleno de energía.
+x1262	es	¡Muchas gracias! Vuelva pronto.
+x1263	es	¡Cuidado, que queman!
+x1264	es	¡Gracias, vuelva cuando quiera!
+x1265	es	Ahí vamos, tirando.
+x1266	es	¡Bienvenido a la ciudad de comer hasta caer!
+x1267	es	¡Los takoyaki queman, cuidado!
+x1268	es	¡Bienvenido a Okinawa!
+x1269	es	Tranquilo, todo saldrá bien.
+x1270	es	¡El tiburón ballena es enorme!
+x1271	es	Bienvenido a la ciudad de las cuestas.
+x1272	es	Las vistas de noche son preciosas.
+x1273	es	Cuántas escaleras, ¿eh?
+x1274	es	¡Gracias, vuelve pronto!
+x1275	es	¡Prohibido mojar dos veces en la salsa!
+x1276	es	¡Bienvenido! Cromos, barras de luz y trajes de idol.
+x1277	es	El tiburón ballena es el pez más grande del mundo. Come plancton, ¡no muerde!
+x1278	es	¡Tengo trajes de idol monísimos! Valen para cualquier figura.
+x1279	es	Tómese su tiempo. El agua viene de las entrañas del Fuji.
+x1280	es	Sé amable con los gatitos, ¿vale?
+x1281	es	El kimono es el corazón de Japón.
+x1282	es	¡Han llegado números nuevos! Pregúntame lo que quieras, me lo sé todo.
+x1283	es	¡Bienvenido al mercado de la mañana!
+x1284	es	Los muñecos sarubobo traen suerte. ¿A que son monos?
+x1285	es	Este pueblo sigue como en la era Edo.
+x1286	es	Cuando la bola de cedro de la bodega se pone marrón, el sake nuevo está listo.
+x1287	es	Bienvenido (así se dice en Kioto).
+x1288	es	Cuidado con la cuesta, que resbala.
+x1289	es	¡Ya falta poco para la pagoda!
+x1290	es	¿Le apetece un té?
+x1291	es	Up there is San Cristóbal Hill with its cross. At night it lights up.
+x1292	es	My grandma makes an ají de gallina to die for.
+x1293	es	Walk down Jirón de la Unión and you reach San Martín Square.
+x1294	es	Francisco Pizarro founded Lima on 18 January 1535 by the Rímac River. He called it the City of the Kings.
+x1295	es	Jirón de la Unión takes you to San Martín Square. Further south is Miraflores, with the boardwalk, Kennedy Park and Larcomar, built into the cliff.
+x1296	es	Stairs go down from the boardwalk to the Costa Verde: pebble beaches, surfers and the Rosa Náutica, a restaurant over the sea.
+x1297	es	The electric train runs overhead, above Aviación Avenue.
+x1298	es	The Zócalo is one of the largest squares in the world.
+x1299	es	Have you tried al pastor tacos? With a bit of pineapple, eh?
+x1300	es	The Maya built Chichén Itzá. At the equinox a serpent of shadow comes down.
+x1301	es	The Angel of Independence is on Paseo de la Reforma.
+x1302	es	Doctor Bonachón has everything! If he is dancing, the pharmacy is open.
+x1303	es	Gran Vía never sleeps: theatres, cinemas and shops until late.
+x1304	es	Have you seen the winged statue on the black dome of the Metrópolis?
+x1305	es	The Plaza de España in Seville has a tiled bench for every province.
+x1306	es	Chan Chan was the Chimú capital, all made of mud. It is huge!
+x1307	es	On 24 June there is Inti Raymi, the Festival of the Sun, at Sacsayhuamán.
+x1308	es	¡GOOOL! ¡GOOOL!
+x1309	es	Trae las tres espadas. Yo me encargo de soltarlo.
+x1310	es	Las tres espadas son mías. Con ellas puedo pelear.
+x1311	es	Shanks me lo dejó para que se lo devolviera algún día. Por eso, si me ves salir corriendo detrás de un sombrero, no me detengas.
+x1312	es	Primero quiero ver quién vive ahí. Luego buscaré algo de comer. Si resulta que esas dos cosas están en el mismo sitio, mejor.
+x1313	es	Me gusta que cuando alguien grita «¡atrás!», tú te fijas primero en quién se quedó delante. Eso me da ganas de seguir contigo.
+x1314	es	Nami ahora cuenta las naranjas una por una. Yo le dije que las había contado antes, pero no se lo tragó.
+x1315	es	Si escucho risas detrás de una colina, quiero ir a ver. Si escucho a Zoro decir que conoce el camino, también quiero ir a ver, pero por el otro lado.
+x1316	es	Cuando llegó el momento de avisar al pueblo, se le notaba el miedo hasta en los zapatos. Y aun así no se fue. Por eso quería que subiera a bordo.
+x1317	es	La tercera cambia dónde puedo cubrirme. Lo difícil es saber cuándo dejar de atacar para que el otro se descubra solo.
+x1318	es	Entrena conmigo un rato algún día. Me interesa ver dónde te colocas cuando dos rivales se te vienen encima.
+x1319	es	Nami dejó señales junto a los cruces. No es que me pierda. Es que a veces los caminos buenos empiezan detrás de los malos.
+x1320	es	Sham quería que siguiera sus manos. Buchi quería que olvidara sus pies. La próxima vez que dos se junten así, cuidado con el que parezca más lento.
+x1321	es	Empiezo marcando dónde cambia el color del agua. Un puerto bonito sirve de poco si la quilla nunca llega a tocarlo.
+x1322	es	La mejor parte de administrar el oro es que llega para comprar repuestos. La peor es que cada reparto empieza preguntándole a Luffy qué abrió.
+x1323	es	Mira las velas, no la brújula. Si el paño de arriba se afloja antes que el de abajo, algo cambió. Entonces sí, mira la brújula.
+x1324	es	Cuando desembarquemos de nuevo, fíjate en lo que tienes a la espalda al bajar. A la vuelta, el camino nunca se ve igual.
+x1325	es	Usopp conocía un paso entre los setos que ni aparecía en mi carta. A veces el mejor mapa es la persona que ha caminado más por el lugar.
+x1326	es	Me gusta que las piedras para practicar sean todas del mismo peso. Cuando conozco el peso, ya puedo preocuparme por el viento.
+x1327	es	Lo guardo para cuando una piedra sola no basta. Si ves el destello, es que llegué a tiempo. Si lo oyes antes de verlo, dame un poco más de espacio.
+x1328	es	Algunas historias se las contaba para que se riera. Ahora quiero tener historias que pueda contarle sin inventarme las mejores partes.
+x1329	es	Mi padre salió al mar antes de que yo supiera qué había al otro lado del horizonte. Algún día quiero preguntarle qué vio primero.
+x1330	es	Desde arriba puedo distinguir hasta las gaviotas. El detalle que omití cuando me ofrecí de vigía es que bajar da más miedo que subir.
+x1331	es	Dame un claro frente a ti y un árbol a un lado. Así te puedo cubrir sin que el otro sepa de dónde salió el disparo.
+x1332	es	La próxima compra la hago yo. Si mando a Luffy, se trae el barril vacío.
+x1333	es	En cubierta puedo estirar la pierna. En el comedor, hasta una patada tiene que esquivar los platos.
+x1334	es	Si de verdad se juntan cuatro mares, quiero saber qué cocinan los pescadores de ese puerto.
+x1335	es	Si ya no veo a Kuro, espero a oír el siguiente paso. Entonces le tiro el puño donde va a parar.
+x1336	es	Déjame sitio al entrar. Si el otro se aparta, sigo con un corte corto sin quedarme vendido.
+x1337	es	Yo puedo tirar desde atrás mientras tú avanzas. Avísame si vas a cambiar de lado.
+x1338	es	Camina por donde quieras. Si veo bajos delante, detengo el Merry y te aviso.
+x1339	es	Que dibuje hasta el último rincón del mar si le da la gana. Ahora cada mapa que haga será suyo.
+x1340	es	Seis espadas y todavía sigo de pie. Ya me sentaré cuando salgamos del puerto.
+x1341	es	Nojiko trajo mandarinas. Voy a guardar las mejores para cuando Nami vuelva al timón.
+x1342	es	Esta vez puedo contar cómo vencí a Chew sin adornar nada. Bueno, quizá dé un poco más de altura al chorro.
+x1343	es	Lo primero que voy a marcar es el huerto. Así siempre sabré cómo volver. Después, dime qué parte del mar quieres ver.
+x1344	es	¡Este es el lugar donde murió Roger! ¡Y donde muere el Sombrero de Paja!
+x1345	es	¡Jajaja! ¡Nadie llega a tiempo!
+x1346	es	¡Bwahaha! ¿Sigues navegando con mi nieto? Ven al Cuartel de la Marina, que te invito a galletas.
+x1347	es	¡Hola! ¿Me traes 3 peces del Mar de Dawn a Partys Bar? Los clientes los piden mucho.
+x1348	es	Aquí el Baratie. Me faltan 4 peces de Dawn para el menú de hoy. Tráelos, mocoso.
+x1349	es	¡Aniki! Hay piratas por todo el Mar de Dawn. ¡Acaba con 12 y nos repartimos la recompensa!
+x1350	es	¡Oye! Los animales raros están nerviosos. ¿Puedes pasar por mi isla a ver qué pasa?
+x1351	es	Soy Kaya. ¿Cómo está Usopp? Pasa por Villa Syrup cuando puedas, tengo algo para la tripulación.
+x1352	es	…Te tengo localizado. Mis hombres van a por ti. A ver cuántos tumbas.
+x1353	es	Burbujas y olas de jade que suben a tu alrededor.
+x1354	es	Engranajes de cobre y manecillas de luz en movimiento.
+x1355	es	Cortinas luminosas verdes, azules y rosadas.
+x1356	es	Rocas de basalto con grietas incandescentes y brasas.
+x1357	es	Farolillos, cintas y confeti que celebran tus pasos.
+x1358	es	Un espíritu de dragón azul entre llamas de energía.
+x1359	es	Colas de fuego naranja con un resplandor de anime.
+x1360	es	Plumas blancas y doradas con un halo luminoso.
+x1361	es	Ramas de cerezo encantadas y pétalos rosados.
+x1362	es	Un arco oscuro con ojos espectrales y fragmentos violetas.
+x1363	es	A la sala, rápido. La fiebre lleva demasiado tiempo.
+x1364	es	Un sueño puede sobrevivir al invierno.
+x1365	es	El castillo está al norte. Yo mantendré abierto el paso.
+x1366	es	Yo soy médico. Déjame examinar a Nami.
+x1367	es	La guerra empezó con una mentira. Si llegamos a Alubarna a tiempo, aún puedo detenerla.
+x1368	es	El reino son sus personas. Si el palacio tiene que caer para salvarlas, que caiga.
+x1369	es	El cruce del Sandora sigue abierto. Los guardias vigilan la carretera del norte.
+x1370	es	Vigilaré la torre desde arriba. Si ves una señal en el cielo, sal de la plaza.
+x1371	es	Alguien se hace pasar por soldados del reino. Mis hombres vigilan la puerta, no buscan pelea.
+x1372	es	Vivi, escúchame. Muchos cruzamos el desierto porque creímos que nadie iba a ayudarnos.
+x1373	es	Crocodile se equivoca sobre lo que hay en esa tumba. Yo busco otra cosa.
+x1374	es	Si ves a mi hermano, dile que guarde algo de agua para el camino.
+x1375	es	El agua de Yuba no se ha ido. A veces hay que cavar un poco más.

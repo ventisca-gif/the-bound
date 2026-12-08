@@ -1,0 +1,126 @@
+x0	en	stun:stun1.l.google.com:19302
+x1	en	FLOOR
+x2	en	PLANK
+x3	en	CARPET
+x4	en	COBBLE
+x5	en	Marta
+x6	en	Elena
+x7	en	Diego
+x8	en	Mateo
+x9	en	Javier
+x10	en	GRASS
+x11	en	Mireia
+x12	en	Noelia
+x13	en	Ezequiel
+x14	en	Aitor
+x15	en	..#DDD####DDD#..
+x16	en	...####BB####...
+x17	en	III
+x18	en	IV
+x19	en	VII
+x20	en	VIII
+x21	en	IX
+x22	en	XII
+x23	en	XIII
+x24	en	XIV
+x25	en	XV
+x26	en	XVI
+x27	en	XVII
+x28	en	XVIII
+x29	en	XIX
+x30	en	XX
+x31	en	Korvan
+x32	en	Lirio
+x33	en	Tadeo
+x34	en	Mabel
+x35	en	Garm
+x36	en	Runa
+x37	en	Eco
+x38	en	Inn & tavern
+x39	en	Jeweler
+x40	en	Tailor (cosmetics)
+x41	en	Farm (seeds)
+x42	en	Mounts (stable)
+x43	en	Pay fines (guard)
+x44	en	Train station
+x45	en	Ships & galleon
+x46	en	Job masters
+x47	en	Caravans
+x48	en	Barber
+x49	en	Building & donations
+x50	en	Kingdom & nobility
+x51	en	Ascension & evolution
+x52	en	Your house
+x53	en	Caves & dungeons
+x54	en	Portals & altars
+x55	en	Lore stelae & clues
+x56	en	Sturdy
+x57	en	Slender
+x58	en	Curvy
+x59	en	Petite
+x60	en	Firm feet, loose shoulders. Again.
+x61	en	Noxalia
+x62	en	Luvenor
+x63	en	Sombrael
+x64	en	Venomous
+x65	en	Bloodsoaked
+x66	en	Thorned
+x67	en	Bone
+x68	en	Smiling Sun
+x69	en	Sky Islands
+x70	en	Walked
+x71	en	+4% race speed
+x72	en	+2% dodge
+x73	en	+3% speed everywhere
+x74	en	+6% race speed
+x75	en	+3% dodge
+x76	en	+4% speed everywhere
+x77	en	+1% crit
+x78	en	+2% attack
+x79	en	+3% experience
+x80	en	+3% HP
+x81	en	+2 s per event
+x82	en	+2% crit
+x83	en	+3% attack
+x84	en	+4% experience
+x85	en	Medals give double prize
+x86	en	Green zone 10% wider
+x87	en	Green zone 15% wider
+x88	en	+4% HP
+x89	en	One extra wipeout allowed
+x90	en	Paintings 10% pricier
+x91	en	Sales 15% faster
+x92	en	Paintings 15% pricier
+x93	en	Sales 20% faster
+x94	en	Paintings 25% pricier
+x95	en	Salt
+x96	en	Spices
+x97	en	Silk
+x98	en	Coffee
+x99	en	Cocoa
+x100	en	Wine
+x101	en	Furs
+x102	en	Crystals
+x103	en	Low
+x104	en	High
+x105	en	+5 cargo
+x106	en	Sell 3% higher
+x107	en	+10 cargo
+x108	en	+15 cargo
+x109	en	Sell 4% higher
+x110	en	+20 cargo
+x111	en	Sell 5% higher
+x112	en	+2% experience
+x113	en	Potato
+x114	en	Yellow chili
+x115	en	Lime
+x116	en	Corn
+x117	en	Sweet potato
+x118	en	Red onion
+x119	en	Plantain
+x120	en	Bijao leaf
+x121	en	Purple corn
+x122	en	Shrimp chowder
+x123	en	Seafood rice
+x124	en	Purple corn pudding
+x125	en	Stuffed rocoto

@@ -46,9 +46,36 @@ try { if (LANG_EN && LANG !== 'en' && typeof I18N_PK !== 'undefined' && I18N_PK[
 function LX(i, s) { if (LT) { const t = LT[i]; if (t != null) return t; } return s; }
 function LFMT(s, a) { return s.replace(/\{(\d+)\}/g, (m, i) => (+i < a.length ? a[+i] : m)); }
 // textos que llegan enteros a la pantalla sin pasar por LX (nombres armados en datos…): se buscan tal cual
-let LMAP = null;
+let LMAP = null; const LTPL = [];
 function i18nRun(s) {
   if (!LT || typeof s !== 'string' || s.length < 2 || s.length > 400) return s;
-  if (!LMAP) { LMAP = new Map(); try { const K = JSON.parse(i18nInflate(I18N_PK.keys)); for (let i = 0; i < K.length; i++) if (LT[i] != null && K[i].indexOf('{') < 0) LMAP.set(K[i], LT[i]); } catch (e) { } }
-  const lead = s.match(/^\s*/)[0], core = s.trim(); if (!core) return s; const t = LMAP.get(core); return t === undefined ? s : lead + t + s.slice(lead.length + core.length);
+  if (!LMAP) { LMAP = new Map(); try { const K = JSON.parse(i18nInflate(I18N_PK.keys)); for (let i = 0; i < K.length; i++) if (LT[i] != null) { if (K[i].indexOf('{') < 0) LMAP.set(K[i], LT[i]); else if (/\{\w+\}/.test(K[i]) && K[i].length < 260) LTPL.push([K[i], LT[i]]); } } catch (e) { } }
+  const lead = s.match(/^\s*/)[0], core = s.trim(); if (!core) return s; let t = LMAP.get(core);
+  if (t === undefined) { t = LSEG.get(core); if (t === undefined) { t = i18nSeg(core); if (LSEG.size > 4000) LSEG.clear(); LSEG.set(core, t); } if (t === null) return s; }
+  return lead + t + s.slice(lead.length + core.length);
+}
+// 7.53: textos armados con partes que sí están en el diccionario: «Nv.10 +10% pay», «A · B», «Harina ×3», «📍 Taburete…»
+const LSEG = new Map();
+function i18nSeg(c) {
+  if (c.length > 200) return null;
+  const g = x => { const y = LMAP.get(x); return y === undefined ? null : y; };
+  if (c.indexOf(' · ') > 0) { let ch = 0; const out = c.split(' · ').map(p => { const q = p.trim(), y = q && (g(q) || i18nSeg(q)); if (y) { ch = 1; return p.replace(q, y); } return p; }); return ch ? out.join(' · ') : null; }
+  const pre = c.match(/^((?:Nv|Lv|St|Sv|Niv)\.\s?\d+\s+|[^\sA-Za-z0-9\u00C0-\u024F]{1,3}\s+)(.+)$/);
+  if (pre) { const y = g(pre[2]) || i18nSeg(pre[2]); return y ? pre[1] + y : null; }
+  if (c.indexOf('&amp;') >= 0) { const d = c.replace(/&amp;/g, '&'), y = g(d) || i18nSeg(d); return y ? y.replace(/&/g, '&amp;') : null; }
+  const suf = c.match(/^(.+?)(\s*[×x]\s?\d+|\s*\(\d+\)|\s+[★☆✦]+|:)$/);
+  if (suf) { const y = g(suf[1]) || (suf[2] !== ':' ? i18nSeg(suf[1]) : null); return y ? y + suf[2] : null; }
+  const lab = c.match(/^([^:]{2,24}):\s(.+)$/);
+  if (lab) { const a = g(lab[1] + ':'), a2 = a ? null : g(lab[1]); if (a || a2) { const b = g(lab[2]) || i18nSeg(lab[2]) || lab[2]; return (a || a2 + ':') + ' ' + b; } const b = g(lab[2]); if (b) return lab[1] + ': ' + b; }
+  return i18nTpl(c);
+}
+// 7.53: plantillas con huecos ({m}, {p}, {n}…): «A pillar of light falls from the sky: 250% area damage.»
+function i18nTpl(c) {
+  if (!LTPL.length || c.length > 300 || !/[A-Za-z]{3}/.test(c)) return null;
+  for (const e of LTPL) {
+    if (!e[2]) { const names = []; const src = e[0].replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{(\w+)\\?\}/g, (m, n) => { names.push(n); return '(.+?)'; }); try { e[2] = new RegExp('^' + src + '$'); } catch (er) { e[2] = /$^/; } e[3] = names; }
+    const m = c.match(e[2]); if (!m) continue;
+    let out = e[1]; e[3].forEach((n, i) => { out = out.split('{' + n + '}').join(m[i + 1]); }); return out;
+  }
+  return null;
 }

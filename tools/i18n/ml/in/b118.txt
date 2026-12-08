@@ -1,0 +1,126 @@
+x882	en	Pearl Breastplate
+x883	en	Pearl’s Padded Trousers
+x884	en	Pearl’s Guard Boots
+x885	en	Gin’s Striped Bandage
+x886	en	Gin’s Jacket
+x887	en	Gin’s White Trousers
+x888	en	Gin’s Boots
+x889	en	Don Krieg’s Bandage
+x890	en	Don Krieg’s Golden Breastplate
+x891	en	Don Krieg’s Trousers
+x892	en	Don Krieg’s Armored Boots
+x893	en	Don Krieg’s Admiral Cape
+x894	en	Gum-Gum Pistol
+x895	en	Gum-Gum Gatling
+x896	en	Gum-Gum Bazooka
+x897	en	Gum-Gum Axe
+x898	en	Gum-Gum Bullet
+x899	en	Oni Giri
+x900	en	Tiger Hunt
+x901	en	Three-Sword Sweep
+x902	en	Cross Step
+x903	en	Lead Star
+x904	en	Ricochet Shot
+x905	en	Slope Caltrops
+x906	en	Cover Shot
+x907	en	Provisions
+x908	en	When Kuro disappears
+x909	en	Covering shot
+x910	en	North
+x911	en	East
+x912	en	South
+x913	en	West
+x914	en	Map room
+x915	en	Upper gallery
+x916	en	Lower gallery
+x917	en	Ground floor
+x918	en	Nami’s charts
+x919	en	The story I’ll tell
+x920	en	Our next heading
+x921	en	Coral Fish
+x922	en	East Barracuda
+x923	en	Nacre Fish
+x924	en	Its scales shine like Nacrite.
+x925	en	Striped Swordfish
+x926	en	Seastone Eel
+x927	en	Sea King Hatchling
+x928	en	Navy base. Move along.
+x929	en	White Blow
+x930	en	White Snake
+x931	en	White Jet
+x932	en	Smoke Body · Logia
+x933	en	Youthful
+x934	en	Stocky
+x935	en	Lanky
+x936	en	Tall
+x937	en	Plump
+x938	en	Waisted
+x939	en	Hourglass
+x940	en	Sharp
+x941	en	Gentle
+x942	en	Big
+x943	en	«Barba Roja» Tanta
+x944	en	«Doble Hacha» Grum
+x945	en	«Cuchilla» Benz
+x946	en	Gum-Gum Chomp
+x947	en	Headbutt
+x948	en	Pipe Strike
+x949	en	Pipe Sweep
+x950	en	Ace’s Fist
+x951	en	Sabo’s Pipe
+x952	en	Windmill
+x953	en	Young Luffy’s Straw Hat
+x954	en	Young Luffy’s "56" Tank Top
+x955	en	Young Luffy’s Shorts
+x956	en	Young Luffy’s Sandals
+x957	en	Young Ace’s Tank Top
+x958	en	Young Ace’s Shorts
+x959	en	Young Ace’s Boots
+x960	en	Ace’s Shoulder Sack
+x961	en	Young Sabo’s Goggled Top Hat
+x962	en	Young Sabo’s Blue Coat
+x963	en	Young Sabo’s Shorts
+x964	en	Young Sabo’s Black Boots
+x965	en	Sabo’s Iron Pipe
+x966	en	Sage
+x967	en	Olive utility
+x968	en	City
+x969	en	Stripes
+x970	en	Sunflower
+x971	en	Black ruched crop top
+x972	en	Black ruffle shorts
+x973	en	Sage puff-sleeve dress
+x974	en	Contrast-stitch jeans
+x975	en	Leather backpack
+x976	en	Olive utility jacket
+x977	en	Beige trench coat
+x978	en	Beige chinos
+x979	en	Grey plaid blazer
+x980	en	Scarf halter top
+x981	en	White wide-leg trousers
+x982	en	Wicker bag
+x983	en	Summer sunglasses
+x984	en	Strappy sandals
+x985	en	Oversized striped sweater
+x986	en	Black denim mini skirt
+x987	en	Black cap
+x988	en	Yellow puff blouse
+x989	en	Sunflower skirt
+x990	en	Black square-neck corset
+x991	en	Brown A-line skirt
+x992	en	Black high-waisted trousers
+x993	en	Orange off-shoulder top
+x994	en	Black ripped shorts
+x995	en	Pumpkin tee
+x996	en	Black ankle boots
+x997	en	Activities
+x998	en	Vael & Veiled Isle
+x999	en	Brazil
+x1000	en	Vivi
+x1001	en	Mr. 9
+x1002	en	Igaram
+x1003	en	Mr. 5
+x1004	en	Miss Valentine
+x1005	en	Wax Shot
+x1006	en	Send hardened wax ahead, slowing ordinary foes.
+x1007	en	Candle Service

@@ -1,0 +1,126 @@
+x252	en	Ulla
+x253	en	Baek
+x254	en	Cha
+x255	en	Woo
+x256	en	..#ffff#..
+x257	en	Fire Essence
+x258	en	Ice Essence
+x259	en	Lightning Essence
+x260	en	Water Essence
+x261	en	Nerean Urn
+x262	en	Winged Feather
+x263	en	Wind Tablet
+x264	en	Amber Drop
+x265	en	Loom Thread
+x266	en	Eclipse Mask
+x267	en	Seal Shard
+x268	en	Storm Root
+x269	en	Frost Rose
+x270	en	Solar Sunflower
+x271	en	Veil Mushroom
+x272	en	Star Lily
+x273	en	Lunar Elixir
+x274	en	Storm Elixir
+x275	en	Frost Elixir
+x276	en	Solar Elixir
+x277	en	Veil Elixir
+x278	en	Star Elixir
+x279	en	Music contest medal
+x280	en	Cooking tournament medal
+x281	en	Dance medal
+x282	en	Race medal
+x283	en	🐌 Concha
+x284	en	Ember Blade
+x285	en	Amber Fang
+x286	en	Leviathan Fins
+x287	en	Each painting paints double
+x288	en	Let's eat! (said before eating)
+x289	en	Good luck!
+x290	en	I love konbini onigiri.
+x291	en	Welcome! Open twenty-four hours.
+x292	en	Cat plushie
+x293	en	Fuji plushie
+x294	en	Sushi plushie
+x295	en	Tanuki plushie
+x296	en	Shoyu ramen
+x297	en	HANA GA SAKU
+x298	en	HARU NO KAZE
+x299	en	SAKURA SAKURA
+x300	en	YORU WA HIKARU
+x301	en	TOKYO TOKYO
+x302	en	MOTTO UTAOU
+x303	en	TSUNAGU KOKORO
+x304	en	ALBOR KARA
+x305	en	NIHON MADE
+x306	en	Careful, they're hot!
+x307	en	Thanks, come back any time!
+x308	en	So many stairs, huh?
+x309	en	MINNA NO HOSHI
+x310	en	TSUNAGU STELLA
+x311	en	LINK LINK LINK
+x312	en	TOMARANAI
+x313	en	KIMI NO TAME NI
+x314	en	UTAU YO
+x315	en	HOSHIZORA NI
+x316	en	TODOKE MY SONG
+x317	en	FOREVER LINK
+x318	en	ODOTTE
+x319	en	HIKATTE
+x320	en	STELLA
+x321	en	Two-tone spikes
+x322	en	Layered curtains
+x323	en	Long straight fringe
+x324	en	High curly ponytail
+x325	en	Shoulder waves
+x326	en	Long open waves
+x327	en	Two low braids
+x328	en	Low wavy twintails
+x329	en	Side bun
+x330	en	Swept-back long hair
+x331	en	Layered wavy bob
+x332	en	Straight side-fringe bob
+x333	en	Sarubobo dolls bring luck. Cute, right?
+x334	en	Wonky bowl
+x335	en	Kyoto bowl
+x336	en	Master's bowl
+x337	en	+10% tips
+x338	en	+15% tips
+x339	en	+1 bottle sometimes
+x340	en	Pricier sake
+x341	en	+15% gold
+x342	en	+25% gold
+x343	en	Better bowls
+x344	en	OCHA DOZO
+x345	en	ICHI GO ICHI E
+x346	en	OISHII
+x347	en	B_lienya
+x348	en	Planed boards
+x349	en	Wood carving
+x350	en	Birch chest
+x351	en	Charcoal
+x352	en	Model boat
+x353	en	Masterpiece: carved tree
+x354	en	Woodpile
+x355	en	Carved oak bench
+x356	en	Woodcutter bonsai
+x357	en	Woodcutter cap
+x358	en	Woodcutter shirt
+x359	en	Work trousers
+x360	en	Useful chips: +10% Woodcutting XP
+x361	en	Clay bricks
+x362	en	Silver ingot
+x363	en	Opened geode
+x364	en	Bronze bell
+x365	en	Mithril lantern
+x366	en	Masterpiece: crystal crown
+x367	en	Mine cart
+x368	en	Geode shelf
+x369	en	Stone fountain
+x370	en	Miner helmet
+x371	en	Miner vest
+x372	en	Rock boots
+x373	en	Steady hand: +10% Mining XP
+x374	en	Homemade bait
+x375	en	Smoked fish
+x376	en	Eel preserve
+x377	en	Fishing net

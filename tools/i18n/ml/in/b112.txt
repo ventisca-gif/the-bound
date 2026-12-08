@@ -1,0 +1,126 @@
+x126	en	Chicken rice
+x127	en	Albor stew
+x128	en	Honey bread
+x129	en	Apple pie
+x130	en	Coral soup
+x131	en	Sea skewer
+x132	en	Port paella
+x133	en	Royal roast
+x134	en	Mountain soup
+x135	en	Citadel cake
+x136	en	Oasis couscous
+x137	en	Mint tea
+x138	en	Honey dates
+x139	en	Sahrim kebab
+x140	en	Tropical fruit bowl
+x141	en	Hot cocoa
+x142	en	Leaf-baked fish
+x143	en	Lava stew
+x144	en	Ember ribs
+x145	en	Fire peppers
+x146	en	Vegetable soup
+x147	en	Potato omelette
+x148	en	Adventurer stew
+x149	en	Legendary feast
+x150	en	Imperial ceviche
+x151	en	Storm King
+x152	en	Moon Koi
+x153	en	Frost Serpent
+x154	en	Rising Sun Carp
+x155	en	Volt Eel
+x156	en	Ancestral Paiche
+x157	en	Mirage Fish
+x158	en	Eternal Prism
+x159	en	Eclipse Devourer
+x160	en	Nhar Dragon
+x161	en	Pearl Queen
+x162	en	Vital potion
+x163	en	Arcane potion
+x164	en	Fury potion
+x165	en	Rock potion
+x166	en	Wind potion
+x167	en	Gust potion
+x168	en	Sage potion
+x169	en	Fortune potion
+x170	en	Forest sap
+x171	en	Giant potion
+x172	en	Feather potion
+x173	en	Explosive potion
+x174	en	Rainbow potion
+x175	en	Artisan tonic
+x176	en	Very strange brew
+x177	en	Sand Serpent Fossil
+x178	en	Sunken Tablet
+x179	en	Frost Mammoth
+x180	en	Yarakai Idol
+x181	en	+1 brush stroke
+x182	en	+2% HP
+x183	en	+3% defence
+x184	en	+2 brush strokes
+x185	en	Fire rune
+x186	en	Ice rune
+x187	en	Lightning rune
+x188	en	Life rune
+x189	en	Wind rune
+x190	en	Earth rune
+x191	en	Nico
+x192	en	Ramiro
+x193	en	Vera
+x194	en	Killa
+x195	en	Nara
+x196	en	Doran
+x197	en	Riku
+x198	en	Bastian
+x199	en	Ozren
+x200	en	Varo
+x201	en	Lisandro
+x202	en	Ruben
+x203	en	Teo
+x204	en	Amaru
+x205	en	Yusei
+x206	en	Brann
+x207	en	Corvo
+x208	en	Sigurd
+x209	en	Ilan
+x210	en	Mauro
+x211	en	Yara
+x212	en	Mika
+x213	en	Sienna
+x214	en	Valka
+x215	en	Irene
+x216	en	Kiara
+x217	en	Ayla
+x218	en	Tamsin
+x219	en	Rhea
+x220	en	Cusi
+x221	en	Dafne
+x222	en	Selka
+x223	en	Ivet
+x224	en	Marlen
+x225	en	Ada
+x226	en	National
+x227	en	Slim
+x228	en	Orion
+x229	en	Silas
+x230	en	Taro
+x231	en	Viktor
+x232	en	Ezra
+x233	en	Ragnar
+x234	en	Jun
+x235	en	Malik
+x236	en	Corvin
+x237	en	Haku
+x238	en	Leandro
+x239	en	Ivo
+x240	en	Soren
+x241	en	Mireya
+x242	en	Yuna
+x243	en	Nadia
+x244	en	Freya
+x245	en	Kaori
+x246	en	Vesna
+x247	en	Liora
+x248	en	Rin
+x249	en	Odette
+x250	en	Ines
+x251	en	Zara
