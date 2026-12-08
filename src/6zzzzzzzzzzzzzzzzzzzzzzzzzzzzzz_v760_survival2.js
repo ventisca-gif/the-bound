@@ -37,7 +37,7 @@ function svBedNear() { const P = G.P, M = G.map; if (!M || !M.objs) return null;
 function svSleep(o) { const P = G.P, M = G.map; if (!M || !M.svr || P.dead) return;
   P.sv.home = [M.svr.X0 * 16 + o.px, M.svr.Y0 * 16 + o.py + 20]; markDirty(true);
   if (!svNight()) { toast('🛏 ' + L2('Punto de reaparición guardado en tu cama. Solo se puede dormir de noche.', 'Respawn point saved at your bed. You can only sleep at night.'), 'quest', 4); return; }
-  const near = G.ents.some(m => m.type === 'mob' && m.map === M.id && !m.remove && m.hp > 0 && (m.svNight || m.state === 'chase') && dist2(m.x, m.y, P.x, P.y) < 160 * 160);
+  const near = G.ents.some(m => m.type === 'mob' && m.map === M.id && !m.remove && !m.dying && m.hp > 0 && !m.passive && dist2(m.x, m.y, P.x, P.y) < 160 * 160);
   if (near) { sfx('hurt'); toast(L2('No puedes dormir: hay monstruos cerca.', 'You cannot sleep: there are monsters nearby.'), 'warn', 3); return; }
   transition(() => { const day = Math.floor(G.time / 1440), h = (G.time / 60) % 24; G.time = (h >= 19 ? day + 1 : day) * 1440 + 6 * 60 + 5; P.hp = P.S.maxhp; P.mp = P.S.maxmp; P.poison = P.burn = 0; P.sv.hun = Math.max(0, (P.sv.hun || 0) - 12);
     for (const m of G.ents) if (m.svNight) m.remove = true; uiDirty.hud = true; markDirty(true); setTimeout(() => banner('🛏 ' + L2('Buenos días', 'Good morning'), L2('Has dormido hasta el amanecer.', 'You slept until dawn.')), 300); }); }
