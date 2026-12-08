@@ -23,33 +23,57 @@ const svX0 = r => r * SV_RC - SV_HALF;               // primera casilla del mund
 const svRegOf = w => Math.floor((w + SV_HALF) / SV_RC);
 const svDiff = () => SV_DIFF.find(d => d[0] === ((G.P && G.P.sv && G.P.sv.diff) || 'normal')) || SV_DIFF[1];
 
-// ---------- terreno ----------
-const SVB = { // bioma: [región para colores/decoración, suelo, escalera de regiones de monstruos]
-  valle: ['valle', 'GRASS', ['valle', 'llanuras', 'arxar', 'colinas', 'eclipse']], llanuras: ['llanuras', 'GRASS', ['llanuras', 'valle', 'colinas', 'ruinas', 'eclipse']],
-  bosque: ['bosque', 'GRASS', ['bosque', 'pantano', 'ruinas', 'selva', 'eclipse']], selva: ['selva', 'GRASS', ['bosque', 'selva', 'selva', 'cristal', 'eclipse']],
-  desierto: ['desierto', 'SAND', ['costa', 'desierto', 'desierto', 'volcan', 'volcan']], picos: ['picos', 'SNOW', ['picos', 'picos', 'cristal', 'cristal', 'eclipse']],
-  pantano: ['pantano', 'MUD', ['pantano', 'pantano', 'ruinas', 'eclipse', 'eclipse']], colinas: ['colinas', 'GRASS', ['colinas', 'colinas', 'nhar', 'volcan', 'volcan']],
-  volcan: ['volcan', 'ASH', ['volcan', 'volcan', 'nhar', 'volcan', 'eclipse']], cristal: ['cristal', 'GRASS', ['cristal', 'cristal', 'cristal', 'eclipse', 'eclipse']],
-  eclipse: ['eclipse', 'DUSK', ['eclipse', 'eclipse', 'eclipse', 'eclipse', 'eclipse']], costa: ['costa', 'SAND', ['costa', 'costa', 'desierto', 'volcan', 'volcan']] };
-const SV_BN = { valle: L2('Pradera', 'Meadow'), llanuras: L2('Llanura', 'Plains'), bosque: L2('Bosque', 'Forest'), selva: L2('Selva', 'Jungle'), desierto: L2('Desierto', 'Desert'), picos: L2('Montañas nevadas', 'Snowy mountains'), pantano: L2('Pantano', 'Swamp'), colinas: L2('Colinas', 'Hills'), volcan: L2('Tierras volcánicas', 'Volcanic lands'), cristal: L2('Bosque de cristal', 'Crystal forest'), eclipse: L2('Tierras del eclipse', 'Eclipse lands'), costa: L2('Costa', 'Coast') };
-const svBName = (M, i) => WATERY[M.ter[i]] ? L2('Agua', 'Water') : SV_BN[REGIONS[M.reg[i]].k] || REGIONS[M.reg[i]].n;
+// ---------- terreno (7.59: los biomas del mundo normal, con sus suelos, lagos, acantilados y decoración, y biomas nuevos) ----------
+const SVB = { // bioma: [región del mundo normal que da los colores y la decoración, escalera de regiones de monstruos por nivel]
+  valle: ['valle', ['valle', 'llanuras', 'arxar', 'colinas', 'eclipse']], llanuras: ['llanuras', ['llanuras', 'valle', 'colinas', 'ruinas', 'eclipse']],
+  bosque: ['bosque', ['bosque', 'pantano', 'ruinas', 'selva', 'eclipse']], selva: ['selva', ['bosque', 'selva', 'selva', 'cristal', 'eclipse']],
+  desierto: ['desierto', ['costa', 'desierto', 'desierto', 'volcan', 'volcan']], picos: ['picos', ['picos', 'picos', 'cristal', 'cristal', 'eclipse']],
+  pantano: ['pantano', ['pantano', 'pantano', 'ruinas', 'eclipse', 'eclipse']], colinas: ['colinas', ['colinas', 'colinas', 'nhar', 'volcan', 'volcan']],
+  volcan: ['volcan', ['volcan', 'volcan', 'nhar', 'volcan', 'eclipse']], cristal: ['cristal', ['cristal', 'cristal', 'cristal', 'eclipse', 'eclipse']],
+  eclipse: ['eclipse', ['eclipse', 'eclipse', 'eclipse', 'eclipse', 'eclipse']], costa: ['costa', ['costa', 'costa', 'desierto', 'volcan', 'volcan']],
+  // biomas que el mundo normal no tiene como tal (o solo en una isla): se pintan con la región más parecida
+  ruinas: ['ruinas', ['ruinas', 'ruinas', 'ruinas', 'eclipse', 'eclipse']], nhar: ['nhar', ['nhar', 'nhar', 'nhar', 'volcan', 'eclipse']],
+  sabana: ['llanuras', ['llanuras', 'desierto', 'desierto', 'volcan', 'volcan']], taiga: ['picos', ['bosque', 'picos', 'picos', 'cristal', 'eclipse']],
+  cerezal: ['arxar', ['valle', 'arxar', 'arxar', 'ruinas', 'eclipse']], setas: ['pantano', ['pantano', 'bosque', 'ruinas', 'selva', 'eclipse']],
+  tejidas: ['tejidas', ['tejidas', 'tejidas', 'tejidas', 'tejidas', 'eclipse']] };
+const SV_BK = Object.keys(SVB);
+const SV_BN = { valle: L2('Pradera', 'Meadow'), llanuras: L2('Llanura', 'Plains'), bosque: L2('Bosque', 'Forest'), selva: L2('Selva', 'Jungle'), desierto: L2('Desierto', 'Desert'), picos: L2('Montañas nevadas', 'Snowy mountains'), pantano: L2('Pantano', 'Swamp'), colinas: L2('Colinas', 'Hills'), volcan: L2('Tierras volcánicas', 'Volcanic lands'), cristal: L2('Bosque de cristal', 'Crystal forest'), eclipse: L2('Tierras del eclipse', 'Eclipse lands'), costa: L2('Costa', 'Coast'),
+  ruinas: L2('Ruinas antiguas', 'Ancient ruins'), nhar: L2('Tierras de ceniza', 'Ash wastes'), sabana: L2('Sabana', 'Savanna'), taiga: L2('Taiga', 'Taiga'), cerezal: L2('Bosque de cerezos', 'Cherry grove'), setas: L2('Bosque de setas', 'Mushroom forest'), tejidas: L2('Tierras tejidas', 'Woven lands') };
+const svBName = (M, i) => WATERY[M.ter[i]] ? L2('Agua', 'Water') : M.bio && M.bio[i] < SV_BK.length ? SV_BN[SV_BK[M.bio[i]]] : REGIONS[M.reg[i]].n;
 const SV_LADDER = [0, 40, 100, 180, 300];
-const SV_TREES = { valle: [['roble', 9], ['cerezo', 1]], llanuras: [['abedul', 3], ['roble', 1]], bosque: [['pino', 5], ['roble', 5]], selva: [['caoba', 7], ['palma', 3]], desierto: [['acacia', 6], ['palma', 3]], picos: [['pinonev', 8], ['pino', 2]], pantano: [['sauce', 6], ['muerto', 4]], colinas: [['ebano', 6], ['roble', 4]], volcan: [['palma', 3], ['ceniza', 4]], cristal: [['abedul', 5], ['cerezo', 2]], eclipse: [['muerto', 5], ['ceniza', 3]], costa: [['palma', 1]] };
+// árboles de cada región como en el mundo normal (nature() en src/11_place.js)
+const SV_TREES = { valle: [['roble', 9], ['cerezo', 1]], llanuras: [['abedul', 3], ['roble', 1]], bosque: [['pino', 5], ['roble', 5]], selva: [['caoba', 7], ['palma', 2], ['sauce', 1]], desierto: [['acacia', 6], ['palma', 3]], picos: [['pinonev', 8], ['pino', 2]], pantano: [['sauce', 6], ['muerto', 4]], colinas: [['ebano', 6], ['roble', 4]], volcan: [['palma', 6], ['roble', 1]], cristal: [['arbolcristal', 7], ['abedul', 3]], eclipse: [['umbrio', 7], ['muerto', 3]], costa: [['palma', 1]],
+  ruinas: [['abedul', 5], ['cerezo', 2], ['muerto', 3]], nhar: [['ceniza', 1]], sabana: [['acacia', 8], ['palma', 1]], taiga: [['pino', 6], ['pinonev', 4]], cerezal: [['cerezo', 6], ['roble', 3], ['abedul', 1]], setas: [['sauce', 4], ['roble', 3], ['muerto', 3]], tejidas: [['arboltelar', 4], ['arbolalgodon', 3], ['saucehilo', 3]] };
 const SV_WLAD = ['roble', 'pino', 'abedul', 'ebano', 'sauce', 'pinonev', 'ceniza', 'acacia', 'caoba', 'arbolcristal', 'umbrio'];
-const SV_TDENS = { valle: 0.22, llanuras: 0.08, bosque: 0.62, selva: 0.72, desierto: 0.04, picos: 0.3, pantano: 0.35, colinas: 0.2, volcan: 0.12, cristal: 0.22, eclipse: 0.18, costa: 0.06 };
+const SV_TDENS = { valle: 0.22, llanuras: 0.08, bosque: 0.62, selva: 0.72, desierto: 0.04, picos: 0.3, pantano: 0.35, colinas: 0.2, volcan: 0.12, cristal: 0.26, eclipse: 0.18, costa: 0.06, ruinas: 0.2, nhar: 0.05, sabana: 0.07, taiga: 0.55, cerezal: 0.48, setas: 0.38, tejidas: 0.34 };
+const SV_LAKE = { volcan: 0.99, valle: 0.74, costa: 0.8, bosque: 0.7, llanuras: 0.79, colinas: 0.8, pantano: 0.6, ruinas: 0.74, picos: 0.72, nhar: 0.71, desierto: 0.84, selva: 0.69, cristal: 0.72, eclipse: 0.74, sabana: 0.82, taiga: 0.72, cerezal: 0.74, setas: 0.64, tejidas: 0.76 };
+const SV_HILL = { colinas: 0.55, picos: 0.54, taiga: 0.6, cristal: 0.62, eclipse: 0.64, ruinas: 0.64, valle: 0.67, llanuras: 0.7, bosque: 0.66, selva: 0.64, cerezal: 0.66, setas: 0.66, tejidas: 0.64, volcan: 0.66, nhar: 0.62, sabana: 0.7 };
+// suelo de cada bioma con las mismas reglas que el mundo normal (genWorld en src/10_world.js)
+function svGround(b, wx, wy) { const s = SV.seedN, f = (k, sc) => fbm(wx / sc, wy / sc, s + k, 3);
+  switch (b) {
+    case 'picos': return f(51, 10) > 0.36 ? T.SNOW : T.GRASS; case 'taiga': return f(51, 10) > 0.62 ? T.SNOW : T.GRASS;
+    case 'nhar': return T.ASH; case 'volcan': return f(72, 9) > 0.6 ? T.ASH : f(73, 8) > 0.62 ? T.SAND : T.GRASS;
+    case 'pantano': return f(52, 7) > 0.56 ? T.MUD : T.GRASS; case 'setas': return f(52, 7) > 0.6 ? T.MUD : T.GRASS;
+    case 'colinas': return f(53, 8) > 0.64 ? T.DIRT : T.GRASS; case 'ruinas': return f(54, 9) > 0.66 ? T.STONE : T.GRASS;
+    case 'desierto': return f(55, 8) > 0.68 ? T.DIRT : T.SAND; case 'sabana': return f(55, 8) > 0.6 ? T.DIRT : T.GRASS;
+    case 'selva': return f(56, 7) > 0.6 ? T.MUD : T.GRASS; case 'cristal': return f(57, 9) > 0.65 ? T.STONE : T.GRASS;
+    case 'eclipse': return f(58, 8) > 0.66 ? T.ASH : T.DUSK; case 'tejidas': { const n = f(59, 7); return n > 0.62 ? T.MUD : n < 0.3 ? T.STONE : T.GRASS; } case 'costa': return T.SAND;
+    default: return T.GRASS; } }
 function svBiome(wx, wy) { const s = SV.seedN, d = Math.hypot(wx, wy);
   let e = fbm(wx / 46, wy / 46, s + 11, 4) * 0.72 + fbm(wx / 210, wy / 210, s + 23, 3) * 0.28; e += 0.14 * Math.max(0, 1 - d / 26);
-  if (e < 0.4) return { b: 'agua', t: e < 0.36 ? T.DEEP : T.WATER, d };
-  if (e < 0.425) return { b: 'costa', t: T.SAND, d };
+  if (e < 0.4) return { b: 'agua', t: e < 0.36 ? T.DEEP : T.WATER, g: T.SAND, d };
+  if (e < 0.425) return { b: 'costa', t: T.SAND, g: T.SAND, d };
   const near = clamp(1 - (d - 30) / 80, 0, 1), t = fbm(wx / 150, wy / 150, s + 37, 3) * (1 - near) + 0.5 * near, m = fbm(wx / 120, wy / 120, s + 51, 3) * (1 - near) + 0.5 * near;   // el inicio siempre es templado
-  let b = t < 0.41 ? 'picos' : t > 0.585 && m < 0.45 ? 'desierto' : t > 0.56 && m > 0.565 ? 'selva' : m > 0.6 ? 'pantano' : e > 0.61 && d > 40 ? 'colinas' : m > 0.515 ? 'bosque' : t > 0.53 ? 'llanuras' : 'valle';
-  if (d > 600 && fbm(wx / 90, wy / 90, s + 71, 2) > 0.63) b = 'volcan'; else if (d > 900 && fbm(wx / 80, wy / 80, s + 83, 2) > 0.63) b = 'cristal'; else if (d > 1300 && fbm(wx / 85, wy / 85, s + 97, 2) > 0.62) b = 'eclipse';
-  let tt = T[SVB[b][1]]; const v = hash2(wx, wy, s + 5);
-  if (b === 'pantano' && fbm(wx / 7, wy / 7, s + 13, 2) > 0.62 && d > 8) tt = T.WATER; else if (b === 'pantano' && v < 0.5) tt = T.GRASS;
-  else if (b === 'colinas' && fbm(wx / 9, wy / 9, s + 17, 2) > 0.5) tt = T.DIRT; else if (b === 'volcan' && fbm(wx / 8, wy / 8, s + 19, 2) > 0.66 && d > 8) tt = T.LAVA;
-  else if ((b === 'valle' || b === 'llanuras') && fbm(wx / 11, wy / 11, s + 29, 2) > 0.66) tt = T.DIRT;
-  if (d < 4.5) tt = T.GRASS;
-  return { b, t: tt, d }; }
+  let b = t < 0.38 ? 'picos' : t < 0.43 ? 'taiga' : t > 0.6 && m < 0.42 ? 'desierto' : t > 0.56 && m < 0.47 ? 'sabana' : t > 0.56 && m > 0.565 ? 'selva' : m > 0.6 ? 'pantano' : e > 0.61 && d > 40 ? 'colinas' : m > 0.515 ? 'bosque' : t > 0.53 ? 'llanuras' : 'valle';
+  if (d > 50) { if ((b === 'bosque' || b === 'pantano') && fbm(wx / 70, wy / 70, s + 111, 2) > 0.64) b = 'setas'; else if ((b === 'valle' || b === 'llanuras') && fbm(wx / 60, wy / 60, s + 121, 2) > 0.63) b = 'cerezal';
+    if (d > 70 && b !== 'desierto' && b !== 'picos' && fbm(wx / 55, wy / 55, s + 131, 2) > 0.67) b = 'ruinas'; }
+  if (d > 600 && b !== 'picos' && b !== 'taiga' && fbm(wx / 90, wy / 90, s + 71, 2) > 0.63) b = fbm(wx / 40, wy / 40, s + 75, 2) > 0.66 && d > 800 ? 'nhar' : 'volcan';
+  else if (d > 900 && fbm(wx / 80, wy / 80, s + 83, 2) > 0.63) b = 'cristal'; else if (d > 1100 && b !== 'picos' && fbm(wx / 80, wy / 80, s + 151, 2) > 0.64) b = 'tejidas'; else if (d > 1300 && fbm(wx / 85, wy / 85, s + 97, 2) > 0.62) b = 'eclipse';
+  const g = d < 4.5 ? T.GRASS : svGround(b, wx, wy); let tt = g;
+  if (d > 10 && fbm(wx / 13, wy / 13, s + 31, 3) > (SV_LAKE[b] || 0.75)) tt = b === 'nhar' || b === 'volcan' ? T.LAVA : T.WATER;   // lagos (de lava en las tierras de fuego)
+  return { b, t: tt, g, d }; }
+// altura: mesetas con acantilados y escaleras, igual que el mundo normal (nunca cerca del inicio)
+function svRawLvl(wx, wy, B) { if (B.b === 'agua' || B.b === 'costa' || B.d < 26) return 0; const th = SV_HILL[B.b]; if (!th) return 0; const v = fbm(wx / 28, wy / 28, SV.seedN + 141, 3); return v > th ? (B.b === 'picos' && v > th + 0.16 ? 2 : 1) : 0; }
 const svLv = d => clamp(Math.round(2 + d / 6), 1, MAXLV);
 // celda: un candidato por celda de cs×cs casillas del mundo (las mismas para todos los mapas)
 const svCell = (wx, wy, cs, k) => { const cx = Math.floor(wx / cs), cy = Math.floor(wy / cs), s = SV.seedN + k; return wx === cx * cs + Math.floor(hash2(cx, cy, s) * cs) && wy === cy * cs + Math.floor(hash2(cy, cx, s + 1) * cs) ? hash2(cx, cy, s + 2) : -1; };
@@ -60,42 +84,76 @@ function svMakeMap(rx, ry) {
   const w = SV_MW, h = SV_MW, N = w * h, I = (x, y) => y * w + x, X0 = svX0(rx) - SV_B, Y0 = svX0(ry) - SV_B;
   const M = { id, w, h, ter: new Uint8Array(N), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), isWorld: false, chunks: new Map(), dark: 0, music: 'field', I, svr: { rx, ry, X0, Y0 }, camps: [], overviewMinimap: true, hudName: '', wdist: new Uint8Array(N).fill(9) };
   G.ents = G.ents.filter(e => e.map !== id || e.follow);
-  const bio = new Array(N); let cnt = {};
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const B = svBiome(X0 + x, Y0 + y), i = I(x, y); bio[i] = B; M.ter[i] = B.t; const rk = B.b === 'agua' ? 'valle' : SVB[B.b][0]; M.reg[i] = RI[rk] !== undefined ? RI[rk] : 0; cnt[B.b] = (cnt[B.b] || 0) + 1; }
-  const top = Object.entries(cnt).filter(([k]) => k !== 'agua').sort((a, b) => b[1] - a[1])[0]; M.music = top && (top[0] === 'bosque' || top[0] === 'selva' || top[0] === 'pantano') ? 'forest' : top && top[1] > 0 && ['volcan', 'eclipse', 'picos', 'colinas'].includes(top[0]) ? 'wild' : 'field';
+  // se calcula con 6 casillas de más alrededor: las caras de los acantilados dependen de las casillas de abajo y así coinciden con las de las regiones vecinas
+  const E = 6, WE = w + E * 2, HE = h + E * 2, IE = (x, y) => y * WE + x, NE = WE * HE, BE = new Array(NE), raw = new Uint8Array(NE), lv = new Uint8Array(NE), tE = new Uint8Array(NE);
+  for (let y = 0; y < HE; y++) for (let x = 0; x < WE; x++) { const wx = X0 - E + x, wy = Y0 - E + y, B = svBiome(wx, wy), j = IE(x, y); BE[j] = B; raw[j] = svRawLvl(wx, wy, B); }
+  for (let y = 0; y < HE; y++) for (let x = 0; x < WE; x++) { const j = IE(x, y); let L = raw[j]; if (x > 0 && y > 0 && x < WE - 1 && y < HE - 1) { const c = [0, 0, 0]; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) c[raw[IE(x + dx, y + dy)]]++; for (let k = 0; k < 3; k++) if (c[k] >= 5) L = k; } lv[j] = L; const B = BE[j]; tE[j] = L > 0 ? B.g : B.t; }
+  for (let x = 0; x < WE; x++) for (let y = 0; y < HE - 1; y++) { const L = lv[IE(x, y)], Bv = lv[IE(x, y + 1)]; if (L <= Bv) continue; const rows = 2 * (L - Bv); for (let k = 0; k < rows; k++) { const yy = y - k; if (yy < 0) break; const j = IE(x, yy); if (lv[j] !== L) break; tE[j] = T.FACE; } }
+  // escaleras: cada 13 casillas del mundo, dos columnas de escalones que bajan la cara entera
+  for (let x = 0; x < WE; x++) { const wx = X0 - E + x, mx = ((wx % 13) + 13) % 13; if (mx !== 6 && mx !== 7) continue;
+    for (let y = 1; y < HE - 1; y++) { if (tE[IE(x, y)] !== T.FACE || tE[IE(x, y - 1)] === T.FACE) continue; let y1 = y; while (y1 + 1 < HE && tE[IE(x, y1 + 1)] === T.FACE) y1++; if (y1 + 1 >= HE) break;
+      const dn = tE[IE(x, y1 + 1)], up = tE[IE(x, y - 1)]; if (!SOLID_T[dn] && dn !== T.LAVA && !SOLID_T[up] && up !== T.LAVA) for (let yy = y; yy <= y1; yy++) tE[IE(x, yy)] = T.STAIRS; y = y1; } }
+  const bio = new Array(N); let cnt = {}; M.bio = new Uint8Array(N).fill(255);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const j = IE(x + E, y + E), B = BE[j], i = I(x, y); bio[i] = B; M.ter[i] = tE[j]; M.lvl[i] = lv[j]; const rk = B.b === 'agua' ? 'costa' : SVB[B.b][0]; M.reg[i] = RI[rk] !== undefined ? RI[rk] : 0; if (B.b !== 'agua') M.bio[i] = SV_BK.indexOf(B.b); cnt[B.b] = (cnt[B.b] || 0) + 1; }
+  const top = Object.entries(cnt).filter(([k]) => k !== 'agua').sort((a, b) => b[1] - a[1])[0]; M.music = top && ['bosque', 'selva', 'pantano', 'setas', 'taiga', 'cerezal'].includes(top[0]) ? 'forest' : top && ['volcan', 'eclipse', 'picos', 'colinas', 'nhar', 'ruinas'].includes(top[0]) ? 'wild' : 'field';
   for (let i = 0; i < N; i++) if (WATERY[M.ter[i]]) { const x = i % w, y = (i / w) | 0; let dd = 9; for (let r = 1; r <= 2 && dd === 9; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < w && yy < h && !WATERY[M.ter[I(xx, yy)]]) dd = Math.min(dd, r); } M.wdist[i] = dd; }
   prepPalettes(M); initMapObjs(M); decorateWorld(M);
-  const free = i => !SOLID_T[M.ter[i]] && M.ter[i] !== T.LAVA && M.objAt[i] < 0;
+  const free = i => !SOLID_T[M.ter[i]] && M.ter[i] !== T.LAVA && M.ter[i] !== T.STAIRS && M.objAt[i] < 0;
+  const okG = t => t === T.GRASS || t === T.SNOW || t === T.SAND || t === T.MUD || t === T.ASH || t === T.DUSK || t === T.DIRT;
   const S = G.P && G.P.sv || {}, chests = S.ch || {}, s = SV.seedN;
+  const chest = (x, y, wx, wy, d) => { const key = wx + '_' + wy; if (!chests[key]) addObj(M, 'furn', x, y, { f: 'chest', fp: [[0, 0]], xact: 'svchest', svk: key, svd: d }); };
   for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
-    const i = I(x, y), B = bio[i]; if (!free(i) || B.b === 'agua' || B.d < 3.5) continue; const wx = X0 + x, wy = Y0 + y, rk = B.b;
-    let c = svCell(wx, wy, 3, 100); if (c >= 0 && c < SV_TDENS[rk] && (M.ter[i] === T.GRASS || M.ter[i] === T.SNOW || M.ter[i] === T.SAND || M.ter[i] === T.MUD || M.ter[i] === T.ASH || M.ter[i] === T.DUSK || M.ter[i] === T.DIRT) && y > 2 && free(I(x, y - 1))) {
+    const i = I(x, y), B = bio[i]; if (!free(i) || B.b === 'agua' || B.d < 3.5) continue; const wx = X0 + x, wy = Y0 + y, rk = B.b, t = M.ter[i];
+    let c = svCell(wx, wy, 3, 100);
+    if (c >= 0 && c < SV_TDENS[rk] && okG(t) && y > 3 && free(I(x, y - 1)) && ![1, 2, 3].some(k => M.ter[I(x, y - k)] === T.FACE || M.ter[I(x, y - k)] === T.STAIRS) && !(t === T.DIRT && rk !== 'colinas' && rk !== 'sabana')) {
       const L = SV_TREES[rk] || SV_TREES.valle, tot = L.reduce((a, q) => a + q[1], 0); let r = hash2(wx, wy, s + 201) * tot, sp = L[0][0]; for (const [k, wgt] of L) { r -= wgt; if (r < 0) { sp = k; break; } }
+      if (t === T.SAND && rk !== 'desierto' && rk !== 'volcan') sp = 'palma'; if ((rk === 'picos' || rk === 'taiga') && t === T.GRASS) sp = 'pino';
       const maxT = 1 + Math.floor(B.d / 70); if ((WOODT[sp] || 0) > maxT) sp = SV_WLAD[Math.min(maxT, SV_WLAD.length) - 1 - (hash2(wx, wy, s + 203) < 0.5 && maxT > 1 ? 1 : 0)];   // la madera mejora con la distancia
       addObj(M, 'tree', x, y, { sp, v: Math.floor(hash2(wx, wy, s + 202) * 4) }); continue; }
-    c = svCell(wx, wy, 5, 300); if (c >= 0 && c < (rk === 'colinas' || rk === 'picos' ? 0.42 : 0.16)) { const sz = c < 0.05 ? 'm' : 's'; addObj(M, 'rock', x, y, { size: sz, kind: rk === 'picos' ? 'snow' : rk === 'bosque' || rk === 'pantano' ? 'moss' : '', v: Math.floor(c * 100) % 6 }); continue; }
-    c = svCell(wx, wy, 5, 400); if (c >= 0 && c < 0.24) { if (rk === 'desierto') addObj(M, 'cactus', x, y, { v: Math.floor(c * 40) % 3 }); else addObj(M, 'bush', x, y, { kind: rk === 'pantano' ? 'swamp' : rk === 'picos' ? 'snow' : c < 0.08 ? 'berry' : '', v: Math.floor(c * 40) % 3 }); continue; }
+    c = svCell(wx, wy, 5, 300); if (c >= 0 && c < (rk === 'colinas' || rk === 'picos' || rk === 'nhar' ? 0.42 : 0.16)) { const kind = rk === 'picos' || rk === 'taiga' ? 'snow' : rk === 'nhar' || rk === 'eclipse' ? 'obs' : ['bosque', 'pantano', 'ruinas', 'setas'].includes(rk) ? 'moss' : '';
+      const big = c < 0.04 && free(I(x + 1, y)) && M.lvl[I(x + 1, y)] === M.lvl[i]; addObj(M, 'rock', x, y, { size: big ? 'l' : c < 0.09 ? 'm' : 's', kind, v: Math.floor(c * 100) % 6, fp: big ? [[0, 0], [1, 0]] : [[0, 0]] }); continue; }
+    // decoración propia de cada bioma (la misma que en el mundo normal)
+    c = svCell(wx, wy, 6, 350); if (c >= 0) { const v = Math.floor(c * 97) % 3;
+      if (rk === 'desierto' && c < 0.5) { if (c < 0.33) addObj(M, 'cactus', x, y, { v }); else addObj(M, 'bones', x, y, { solid: false }); continue; }
+      if (rk === 'sabana' && c < 0.3) { if (c < 0.04) addObj(M, 'totem', x, y); else addObj(M, 'bush', x, y, { kind: '', v }); continue; }
+      if (rk === 'cristal' && c < 0.5) { addObj(M, 'crystal', x, y, { v }); continue; }
+      if ((rk === 'eclipse' || rk === 'nhar') && c < 0.45) { addObj(M, 'obsidian', x, y, { v }); continue; }
+      if (rk === 'volcan' && c < 0.12) { addObj(M, 'obsidian', x, y, { v }); continue; }
+      if (rk === 'setas' && c < 0.8 && okG(t)) { addObj(M, 'mushroom', x, y, { solid: false, glow: 1 }); continue; }
+      if ((rk === 'bosque' || rk === 'pantano' || rk === 'selva') && c < 0.14 && okG(t)) { addObj(M, 'mushroom', x, y, { solid: false, glow: 1 }); continue; }
+      if (rk === 'ruinas' && c < 0.75) { const q = c / 0.75;
+        if (q < 0.42) addObj(M, 'pillar', x, y, { v: wx, broken: q > 0.18, ivy: q < 0.3 });
+        else if (q < 0.6 && free(I(x - 1, y)) && free(I(x + 1, y)) && M.lvl[I(x - 1, y)] === M.lvl[i] && M.lvl[I(x + 1, y)] === M.lvl[i]) addObj(M, 'ruinwall', x, y, { fp: [[0, 0], [1, 0], [-1, 0]] });
+        else if (q < 0.7 && free(I(x - 1, y)) && free(I(x + 1, y)) && M.lvl[I(x - 1, y)] === M.lvl[i] && M.lvl[I(x + 1, y)] === M.lvl[i]) addObj(M, 'arch', x, y, { v, fp: [[-1, 0], [1, 0]] });
+        else if (q < 0.8) addObj(M, 'obelisk', x, y); else addObj(M, 'grave', x, y);
+        continue; }
+      if (rk === 'cerezal' && c < 0.25) { addObj(M, 'bush', x, y, { kind: c < 0.1 ? 'berry' : '', v }); continue; }
+      if (c < 0.12 && okG(t) && rk !== 'nhar') { addObj(M, 'bush', x, y, { kind: rk === 'pantano' || rk === 'setas' ? 'swamp' : rk === 'picos' || rk === 'taiga' ? 'snow' : c < 0.04 ? 'berry' : '', v }); continue; } }
+    // campamento abandonado: tienda, hoguera y un cofre
+    c = svCell(wx, wy, 70, 380); if (c >= 0 && c < 0.5 && B.d > 30 && okG(t) && ['valle', 'llanuras', 'bosque', 'sabana', 'taiga', 'colinas', 'cerezal', 'desierto'].includes(rk) && free(I(x + 1, y)) && free(I(x + 2, y + 2)) && free(I(x - 1, y + 2)) && M.lvl[I(x + 1, y)] === M.lvl[i] && M.lvl[I(x + 2, y + 2)] === M.lvl[i] && M.lvl[I(x - 1, y + 2)] === M.lvl[i] && x < w - 3 && y < h - 3) {
+      addObj(M, 'tent', x, y, { col: ['#7a4a2a', '#2a7a3a', '#6a2a1a', '#a89870'][Math.floor(c * 8) % 4], fp: [[0, 0], [1, 0]] }); addObj(M, 'campfire', x + 2, y + 2); chest(x - 1, y + 2, wx - 1, wy + 2, B.d); continue; }
     c = svCell(wx, wy, 8, 500); if (c >= 0 && c < (rk === 'colinas' ? 0.75 : 0.42)) { const tier = clamp(1 + Math.floor(B.d / 85 + (c * 3 - 1)), 1, 11); addObj(M, 'ore', x, y, { tier, v: Math.floor(c * 40) % 3 }); continue; }
     c = svCell(wx, wy, 7, 600); if (c >= 0 && c < 0.4) { addObj(M, 'herb', x, y, { tier: clamp(1 + Math.floor(B.d / 95), 1, 11), solid: false }); continue; }
     c = svCell(wx, wy, 11, 700); if (c >= 0 && c < 0.35) { addObj(M, 'mound', x, y, { tier: clamp(1 + Math.floor(B.d / 95), 1, 11), solid: false }); continue; }
-    c = svCell(wx, wy, 40, 800); if (c >= 0 && c < 0.55 && B.d > 14) { const key = wx + '_' + wy; if (!chests[key]) addObj(M, 'furn', x, y, { f: 'chest', fp: [[0, 0]], xact: 'svchest', svk: key, svd: B.d }); continue; }
-    c = svCell(wx, wy, 13, 900); if (c >= 0 && c < 0.55 && B.d > 16) { const lst = SVB[rk][2], lv = svLv(B.d); let li = 0; SV_LADDER.forEach((t, k) => { if (lv >= t) li = k; }); const pool = svMobsFor(lst[Math.min(li, lst.length - 1)]); if (pool.length) { const mob = pool[Math.floor(hash2(wx, wy, s + 901) * pool.length)]; M.camps.push({ x, y, mob, lv, n: clamp((MOBS[mob].group || 2) + (c < 0.06 ? 2 : 0), 1, 5), r: 3, alive: [], dead: [], L: 0, elite: c < 0.06 }); } }
+    c = svCell(wx, wy, rk === 'ruinas' ? 18 : 40, 800); if (c >= 0 && c < 0.55 && B.d > 14) { chest(x, y, wx, wy, B.d); continue; }
+    c = svCell(wx, wy, 13, 900); if (c >= 0 && c < 0.55 && B.d > 16) { const lst = SVB[rk][1], lv = svLv(B.d); let li = 0; SV_LADDER.forEach((t, k) => { if (lv >= t) li = k; }); const pool = svMobsFor(lst[Math.min(li, lst.length - 1)]); if (pool.length) { const mob = pool[Math.floor(hash2(wx, wy, s + 901) * pool.length)]; M.camps.push({ x, y, mob, lv, n: clamp((MOBS[mob].group || 2) + (c < 0.06 ? 2 : 0), 1, 5), r: 3, alive: [], dead: [], L: M.lvl[i], elite: c < 0.06 }); } }
   }
   // tumbas que dejaste al morir (difícil e imposible)
   for (const [gi, g] of (S.graves || []).entries()) { const x = g.wx - X0, y = g.wy - Y0; if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue; const i = I(x, y); if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); }
-  svOverview(M); M.lights = []; G.maps[id] = M; FISH_MAP[id] = 'lago';   // se puede pescar (el hábitat de verdad sale de habitatAt) try { bldApply(M); bldHookMap(M); } catch (e) { errOnce('sv bld', e); }
+  svOverview(M); M.lights = []; G.maps[id] = M; FISH_MAP[id] = 'lago';   /* se puede pescar (el hábitat de verdad sale de habitatAt) */ try { bldApply(M); bldHookMap(M); } catch (e) { errOnce('sv bld', e); }
   return M; }
-const SV_OVC = { valle: '#5a9a3a', llanuras: '#8aa83a', bosque: '#3a7a32', selva: '#2a8a3a', desierto: '#d8c088', picos: '#e6eef8', pantano: '#4a6a3a', colinas: '#6a8a3a', volcan: '#4a3e3a', cristal: '#6ab8a8', eclipse: '#5a4a7a', costa: '#d8c088' };
+const SV_OVC = { valle: '#5a9a3a', llanuras: '#8aa83a', bosque: '#3a7a32', selva: '#2a8a3a', desierto: '#d8c088', picos: '#e6eef8', pantano: '#4a6a3a', colinas: '#6a8a3a', volcan: '#4a3e3a', cristal: '#6ab8a8', eclipse: '#5a4a7a', costa: '#d8c088', ruinas: '#7a8a5a', nhar: '#4a3e3a', sabana: '#a8a848', taiga: '#3a6a4a', cerezal: '#8ab05a', setas: '#5a6a3a', tejidas: '#8a7aa8' };
 function svOverview(M) { const c = mkCanvas(M.w, M.h), x = c.getContext('2d'), im = x.createImageData(M.w, M.h), d = new Uint32Array(im.data.buffer), pal = {};
   for (const k in SV_OVC) { const h = SV_OVC[k]; pal[k] = C(h); }
   for (let i = 0; i < M.w * M.h; i++) { const t = M.ter[i]; let col;
-    if (t === T.DEEP) col = C('#1e3c6e'); else if (t === T.WATER) col = C('#3a7ab8'); else if (t === T.LAVA) col = C('#e84a14'); else if (t === T.SAND) col = C('#d8c088'); else if (t === T.SNOW) col = C('#e6eef8'); else if (t === T.DIRT) col = C('#b08a58'); else if (t === T.MUD) col = C('#5a4a36'); else if (t === T.ASH) col = C('#4a3e3a'); else if (t === T.DUSK) col = C('#5a4a7a');
-    else col = pal[REGIONS[M.reg[i]].k] || pal.valle;
+    if (t === T.DEEP) col = C('#1e3c6e'); else if (t === T.WATER) col = C('#3a7ab8'); else if (t === T.LAVA) col = C('#e84a14'); else if (t === T.SAND) col = C('#d8c088'); else if (t === T.SNOW) col = C('#e6eef8'); else if (t === T.DIRT) col = C('#b08a58'); else if (t === T.MUD) col = C('#5a4a36'); else if (t === T.ASH) col = C('#4a3e3a'); else if (t === T.DUSK) col = C('#5a4a7a'); else if (t === T.FACE || t === T.FALL) col = C('#6a5a48'); else if (t === T.STAIRS) col = C('#a89878');
+    else col = (M.bio && M.bio[i] < SV_BK.length && pal[SV_BK[M.bio[i]]]) || pal[REGIONS[M.reg[i]].k] || pal.valle;
+    if (M.lvl[i] > 0 && t !== T.FACE && t !== T.STAIRS) col = uMul(col, 1 + 0.08 * M.lvl[i]);
     const o = M.objAt[i]; if (o >= 0 && M.objs[o] && M.objs[o].k === 'tree') col = uMul(col, 0.72); d[i] = col; }
   x.putImageData(im, 0, 0); MAP_OV[M.id] = MAP_OV['pretty:' + M.id] = { c, w: M.w }; }
 XSPR.sv_tumba = () => { const [c, g] = XC(14, 16); g.fillStyle = '#4a4a52'; g.fillRect(3, 3, 8, 12); g.fillRect(2, 5, 10, 10); g.fillStyle = '#7a7a86'; g.fillRect(4, 4, 6, 10); g.fillStyle = '#2a2a30'; g.fillRect(6, 6, 2, 6); g.fillRect(4, 8, 6, 2); g.fillStyle = '#5a3a1a'; g.fillRect(1, 14, 12, 2); return { c, ax: 7, ay: 15 }; };
 hookAround('darkness', next => { const M = G.map; if (M && M.svr) { const hh = (G.time / 60) % 24; let d; if (hh >= 20 || hh < 5) d = 1; else if (hh >= 18) d = (hh - 18) / 2; else if (hh < 7) d = 1 - (hh - 5) / 2; else d = 0; return d * 0.66; } return next(); });
-hookAround('habitatAt', (next, tx, ty) => { const M = G.map; if (M && M.svr) { const i = tileAt(M, tx, ty), rk = i >= 0 ? REGIONS[M.reg[i]].k : 'valle'; if (i >= 0 && M.ter[i] === T.DEEP) return 'mar'; return rk === 'desierto' ? 'oasis' : rk === 'picos' ? 'hielo' : rk === 'pantano' ? 'pantano' : ['selva', 'cristal', 'eclipse'].includes(rk) ? rk : (hash2(tx >> 3, ty >> 3, 9) < 0.5 ? 'rio' : 'lago'); } return next(tx, ty); });
+hookAround('habitatAt', (next, tx, ty) => { const M = G.map; if (M && M.svr) { const i = tileAt(M, tx, ty), rk0 = i >= 0 ? (M.bio && M.bio[i] < SV_BK.length ? SV_BK[M.bio[i]] : REGIONS[M.reg[i]].k) : 'valle', rk = rk0 === 'taiga' ? 'picos' : rk0 === 'setas' ? 'pantano' : rk0; if (i >= 0 && M.ter[i] === T.DEEP) return 'mar'; return rk === 'desierto' ? 'oasis' : rk === 'picos' ? 'hielo' : rk === 'pantano' ? 'pantano' : ['selva', 'cristal', 'eclipse'].includes(rk) ? rk : (hash2(tx >> 3, ty >> 3, 9) < 0.5 ? 'rio' : 'lago'); } return next(tx, ty); });
 
 // ---------- posición en el mundo ----------
 function svWorldPos() { const P = G.P, M = G.map; if (!M || !M.svr) return null; return [M.svr.X0 * 16 + P.x, M.svr.Y0 * 16 + P.y]; }
@@ -126,8 +184,8 @@ hookAfter('updatePlayer', () => { const P = G.P, M = G.map; if (!M || !M.svr || 
 hookBefore('updateSpawns', () => { const M = G.map, P = G.P; if (!M || !M.svr) return; if (!svOn()) return HOOK_SKIP;
   const px = P.x / 16, py = P.y / 16, D = svDiff(), night = darkness() > 0.4, extra = (night ? 1 : 0) + (D[0] === 'imposible' ? 1 : D[0] === 'facil' ? -1 : 0);
   for (const c of M.camps) { const d = Math.abs(c.x - px) + Math.abs(c.y - py); c.alive = c.alive.filter(m => !m.remove && m.hp > 0 && G.ents.includes(m)); c.dead = c.dead.filter(t => t > G.t);
-    if (d < 28 && d > 6) { const n = clamp(c.n + extra, 1, 6); while (c.alive.length + c.dead.length < n) { const a = Math.random() * 6.28, r = Math.random() * 2.5; let x = (c.x + Math.cos(a) * r) * 16 + 8, y = (c.y + Math.sin(a) * r) * 16 + 8; if (blockedFor(M, Math.floor(x / 16), Math.floor(y / 16), 0)) { x = c.x * 16 + 8; y = c.y * 16 + 8; } if (blockedFor(M, Math.floor(x / 16), Math.floor(y / 16), 0)) { c.dead.push(G.t + 60); continue; }
-      const m = spawnMob(c.mob, clamp(c.lv + (c.elite ? 8 : 0) + Math.round((Math.random() - 0.5) * 2), 1, MAXLV), x, y, 0, c); m.map = M.id; m.home = { x: c.x * 16 + 8, y: c.y * 16 + 8 }; m.svm = 1; if (c.elite) { m.maxhp = Math.round(m.maxhp * 2.5); m.hp = m.maxhp; m.elite = 1; } c.alive.push(m); } }
+    if (d < 28 && d > 6) { const n = clamp(c.n + extra, 1, 6); while (c.alive.length + c.dead.length < n) { const a = Math.random() * 6.28, r = Math.random() * 2.5; let x = (c.x + Math.cos(a) * r) * 16 + 8, y = (c.y + Math.sin(a) * r) * 16 + 8; if (blockedFor(M, Math.floor(x / 16), Math.floor(y / 16), c.L || 0)) { x = c.x * 16 + 8; y = c.y * 16 + 8; } if (blockedFor(M, Math.floor(x / 16), Math.floor(y / 16), c.L || 0)) { c.dead.push(G.t + 60); continue; }
+      const m = spawnMob(c.mob, clamp(c.lv + (c.elite ? 8 : 0) + Math.round((Math.random() - 0.5) * 2), 1, MAXLV), x, y, c.L || 0, c); m.map = M.id; m.home = { x: c.x * 16 + 8, y: c.y * 16 + 8 }; m.svm = 1; if (c.elite) { m.maxhp = Math.round(m.maxhp * 2.5); m.hp = m.maxhp; m.elite = 1; } c.alive.push(m); } }
     else if (d > 40 && c.alive.length) { for (const m of c.alive) if (m.state !== 'chase') m.remove = true; c.alive = c.alive.filter(m => !m.remove); } }
   return HOOK_SKIP; });
 hookAfter('spawnMob', m => { if (!m || !svOn() || !G.map || !G.map.svr) return; const D = svDiff(); if (D[3] !== 1) { m.maxhp = Math.max(1, Math.round(m.maxhp * D[3])); m.hp = m.maxhp; } m.map = m.map || G.map.id; });
@@ -140,7 +198,7 @@ V33_TICKS.push(dt => { const P = G.P; if (!svOn() || !P.S) return; if (P.apts) P
 // ---------- empezar / cargar ----------
 hookAround('startGame', (next, ...a) => { SV.allow++; try { return next(...a); } finally { SV.allow--; } });   // la carga de siempre pasa por el mundo normal antes de llegar aquí
 hookAfter('startGame', (r, save, isNew) => { const P = G.P; if (!svOn()) { document.body.classList.remove('gmsv'); return; } document.body.classList.add('gmsv'); svSeedSet(P.sv.seed);
-  if (isNew && !P.sv.init) { P.sv.init = 1; P.gold = 0; P.inv = [{ id: 'hacha1' }, { id: 'pico1' }, { id: 'cana1' }, { id: 'pocion1', q: 3 }, { id: 'pan', q: 5 }].filter(s => ITEMS[s.id]); P.track = null; P.sv.hun = 100; P.sv.home = [8, 10]; P.sv.ch = {}; P.sv.graves = []; P.lastTown = null;
+  if (!P.sv.init) { P.sv.init = 1; P.gold = 0; P.inv = [{ id: 'hacha1' }, { id: 'pico1' }, { id: 'cana1' }, { id: 'pocion1', q: 3 }, { id: 'pan', q: 5 }].filter(s => ITEMS[s.id]); P.track = null; P.sv.hun = 100; P.sv.home = [8, 10]; P.sv.ch = {}; P.sv.graves = []; P.lastTown = null;
     try { closeModal(); } catch (e) { } svGoWorld(8, 10, 'down'); setTimeout(svIntro, 400); markDirty(true); }
   else { const a = P.sv.at || P.sv.home || [8, 10]; svGoWorld(a[0], a[1], P.dir); banner('⛏ ' + L2('Supervivencia', 'Survival'), L2('Semilla ', 'Seed ') + P.sv.seed); }
   svHud(); });

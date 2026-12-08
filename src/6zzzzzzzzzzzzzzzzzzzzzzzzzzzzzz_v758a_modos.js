@@ -124,3 +124,63 @@ hookAfter('renderOpts', (r, B) => { try { if (!B || B.querySelector('#oCb')) ret
 // el fantasma de Muerte permanente puede borrar su partida desde Ajustes
 hookAfter('renderOpts', (r, B) => { if (!B || !pdG() || B.querySelector('#oPdDel')) return; const d = document.createElement('div'); d.innerHTML = `<h3>💀 ${L2('Muerte permanente', 'Permadeath')}</h3><p class="hint">${L2('Este personaje murió. Borra la partida para crear otro en esta ranura.', 'This character died. Delete the save to create another in this slot.')}</p><button class="btn" id="oPdDel">🗑 ${L2('Borrar partida', 'Delete save')}</button>`; B.insertBefore(d, B.firstChild); d.querySelector('#oPdDel').onclick = () => askYes(L2('¿Borrar esta partida para siempre?', 'Delete this save forever?'), pdWipe); });
 try { cbApply(); } catch (e) { }
+
+// ---------- 7.59: cambiar de modo con un personaje que ya existe (cada modo guarda su propio progreso) ----------
+// Normal y Supervivencia se pueden alternar desde Ajustes. Lo de un modo se guarda aparte (P.gmStash) mientras se juega el otro;
+// solo se comparte lo que es del jugador y no del modo: nombre, clase, aspecto, compras, cosméticos, títulos, gremio y tiempo jugado.
+// Muerte permanente solo se elige al crear el personaje: después ya no se puede activar, ni un personaje de Muerte permanente puede cambiar de modo.
+SAVEKEYS.push('gmStash');
+const GM_SHARED = ['v', 'name', 'cls', 'app', 'tbid', 'shopOwn', 'pdGot', 'pdDay', 'pbx', 'adDay', 'cos', 'wardrobe', 'hideHelm', 'cosTint', 'cosSets', 'heroLooks', 'wlook', 'wlooks', 'wfx', 'wfxOwn', 'wings', 'wskin', 'wskins', 'trAuraOff', 'titles', 'title', 'tips', 'tutSeen', 'seen', 'playT', 'clan', 'clanReq5', 'cosAuraOwn', 'cosAura'];
+const gmCur = P => P && P.gm === 'sv' ? 'sv' : 'normal';
+function gmSwitchPicker(sel) {
+  const P = G.P; if (!P || P.gm === 'pd' || P.ghost) return; const cur = gmCur(P), st = P.gmStash || {}, unl = svUnlocked();
+  const S = GM.sw = GM.sw && sel === undefined ? GM.sw : Object.assign(GM.sw || { diff: 'normal', seed: svRandSeed() }, { mode: sel || (GM.sw && GM.sw.mode) || (cur === 'sv' ? 'normal' : 'sv') });
+  let o = document.getElementById('gmPick'); if (!o) { o = document.createElement('div'); o.id = 'gmPick'; document.body.appendChild(o); }
+  const info = k => k === cur ? L2('Estás jugando este modo.', 'You are playing this mode.') : st[k] ? L2('Sigues tu progreso de este modo (nivel {n}).', 'You continue your progress in this mode (level {n}).').replace('{n}', st[k].lv | 0) : L2('Empiezas de cero en este modo; tu progreso actual queda guardado.', 'You start from scratch in this mode; your current progress stays saved.');
+  const card = (k, ic, n, lock) => `<button class="gmCard ${S.mode === k ? 'on' : ''} ${lock ? 'lock' : ''}" data-gm="${k}" ${lock ? 'aria-disabled="true"' : ''}><b>${ic} ${esc(n)}${k === cur ? ` · ${L2('Actual', 'Current')}` : ''}</b>${lock ? `<em>🔒 ${esc(lock)}</em>` : `<small>${esc(info(k))}</small>`}</button>`;
+  const fresh = S.mode === 'sv' && cur !== 'sv' && !st.sv;
+  o.innerHTML = `<div class="gmBox frame"><h2>${L2('Cambiar de modo', 'Change mode')}</h2>
+    <p class="hint">${L2('Cada modo tiene su propio progreso: nivel, objetos, oro, misiones y casa. Se comparten tu aspecto, compras, cosméticos, títulos y gremio.', 'Each mode has its own progress: level, items, gold, quests and house. Your look, purchases, cosmetics, titles and guild are shared.')}</p>
+    <div class="gmCards">
+      ${card('normal', '🗡', L2('Normal', 'Normal'))}
+      ${card('sv', '⛏', L2('Supervivencia', 'Survival'), unl || cur === 'sv' || st.sv ? '' : L2('Llega a nivel 300 con un personaje', 'Reach level 300 with a character'))}
+      ${card('pd', '💀', L2('Muerte permanente', 'Permadeath'), L2('Solo al crear un personaje nuevo', 'Only when creating a new character'))}
+    </div>
+    ${fresh ? `<div class="gmOpts"><p><b>${L2('Dificultad', 'Difficulty')}</b> <small>${L2('(solo cambia los monstruos de tu mundo de Supervivencia)', '(only changes the monsters of your Survival world)')}</small></p>
+      <div class="gmRow">${SV_DIFF.map(d => `<button class="btn sm ${S.diff === d[0] ? 'gold' : ''}" data-gmd="${d[0]}">${esc(d[1])}</button>`).join('')}</div>
+      <p><b>${L2('Semilla del mundo', 'World seed')}</b></p>
+      <div class="gmRow"><input id="gmSeed" maxlength="12" value="${esc(S.seed)}" autocomplete="off" spellcheck="false"><button class="btn sm" id="gmRnd">🎲</button></div></div>` : ''}
+    <p class="gmWarn" id="gmMsg"></p><div class="gmRow end"><button class="btn" id="gmBack">${L2('Volver', 'Back')}</button><button class="btn gold" id="gmGo" ${S.mode === cur ? 'disabled' : ''}>${L2('Cambiar', 'Change')}</button></div></div>`;
+  o.hidden = false;
+  const say = t => { const m = o.querySelector('#gmMsg'); if (m) m.textContent = '🔒 ' + t; };
+  o.querySelectorAll('[data-gm]').forEach(b => b.onclick = () => { const k = b.dataset.gm;
+    if (k === 'pd') { sfx('hurt'); say(L2('La muerte permanente solo se puede elegir al crear un personaje nuevo, antes de entrar al juego.', 'Permadeath can only be chosen when creating a new character, before entering the game.')); return; }
+    if (k === 'sv' && !unl && cur !== 'sv' && !st.sv) { sfx('hurt'); say(L2('Se desbloquea al llegar a nivel 300 con cualquier personaje.', 'Unlocks when any of your characters reaches level 300.')); return; }
+    sfx('ui'); S.mode = k; gmSwitchPicker(k); });
+  o.querySelectorAll('[data-gmd]').forEach(b => b.onclick = () => { S.diff = b.dataset.gmd; sfx('ui'); gmSwitchPicker(S.mode); });
+  const si = o.querySelector('#gmSeed'); if (si) si.oninput = () => { S.seed = svCleanSeed(si.value) || S.seed; };
+  const rd = o.querySelector('#gmRnd'); if (rd) rd.onclick = () => { S.seed = svRandSeed(); sfx('ui'); gmSwitchPicker(S.mode); };
+  o.querySelector('#gmBack').onclick = () => { o.hidden = true; GM.sw = null; };
+  o.querySelector('#gmGo').onclick = () => { if (S.mode === cur) return; if (si) S.seed = svCleanSeed(si.value) || svRandSeed(); o.hidden = true; gmSwitch(S.mode, { seed: S.seed, diff: S.diff }); };
+}
+function gmSwitch(target, opt) {
+  const P = G.P; if (!P || P.gm === 'pd' || P.ghost || P.dead || P.downed) return false; const cur = gmCur(P); if (target === cur || (target !== 'sv' && target !== 'normal')) return false;
+  if (G.duel || (P.fishing && typeof stopFishing === 'function' && (stopFishing(), false))) return false;
+  saveGame(true); const now = serializeP(P), stash = Object.assign({}, P.gmStash || {}), keep = {}, mine = {};
+  for (const k in now) { if (k === 'gmStash') continue; if (GM_SHARED.includes(k)) keep[k] = now[k]; else mine[k] = now[k]; }
+  stash[cur] = mine; const base = stash[target]; delete stash[target]; const fresh = !base;
+  const next = Object.assign({}, base || {}, keep); next.gmStash = stash;
+  if (target === 'sv') { next.gm = 'sv'; if (fresh) next.sv = { seed: svCleanSeed(opt && opt.seed) || svRandSeed(), diff: (opt && opt.diff) || 'normal', born: Date.now() }; } else delete next.gm;
+  const js = JSON.stringify(next); if (js.length > 2.4e6) { toast(L2('La partida es demasiado grande para guardar dos modos.', 'The save is too big to keep two modes.'), 'warn', 5); return false; }
+  G.noSave = true; storage.set(slotKey(SLOT), js);
+  try { sessionStorage.setItem('thebound.gmAuto', JSON.stringify({ slot: SLOT, fresh: fresh ? 1 : 0 })); } catch (e) { }
+  const go = () => location.reload(); try { const p = cloudSave(next); if (p && p.then) withTimeout(p, 4000).then(go, go); else go(); } catch (e) { go(); }
+  return true; }
+// tras recargar entra solo a la partida en el modo nuevo (si empieza de cero, como personaje nuevo: con la introducción del modo)
+hookAfter('refreshTitle', () => { let a = null; try { a = JSON.parse(sessionStorage.getItem('thebound.gmAuto') || 'null'); sessionStorage.removeItem('thebound.gmAuto'); } catch (e) { } if (!a) return;
+  setTimeout(() => { try { SLOT = a.slot | 0; const s = loadLocal(SLOT); if (!s || !titleMode) return; audioUnlock(); startGame(s, !!a.fresh); } catch (e) { errOnce('gm auto', e); } }, 60); });
+hookAfter('renderOpts', (r, B) => { try { const P = G.P; if (!B || !P || titleMode || B.querySelector('#oGm')) return; const cur = gmCur(P), d = document.createElement('div');
+  const nm = P.gm === 'pd' ? L2('Muerte permanente', 'Permadeath') : cur === 'sv' ? L2('Supervivencia', 'Survival') : L2('Normal', 'Normal');
+  d.innerHTML = `<h3>🎮 ${L2('Modo de juego', 'Game mode')}</h3><p class="hint">${L2('Modo actual:', 'Current mode:')} <b>${esc(nm)}</b>. ${P.gm === 'pd' ? L2('Un personaje de Muerte permanente no puede cambiar de modo.', 'A Permadeath character cannot change mode.') : L2('Cada modo guarda su propio progreso. La muerte permanente solo se elige al crear un personaje.', 'Each mode keeps its own progress. Permadeath can only be chosen when creating a character.')}</p>${P.gm === 'pd' ? '' : `<button class="btn" id="oGm">🔁 ${L2('Cambiar de modo', 'Change mode')}</button>`}`;
+  const h = B.querySelector('#oCb'), anchor = h && h.closest('label') && h.closest('label').parentNode; if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(d, anchor); else B.appendChild(d);
+  const b = d.querySelector('#oGm'); if (b) b.onclick = () => { sfx('ui'); try { closePanel(); } catch (e) { } gmSwitchPicker(); }; } catch (e) { errOnce('gm opts', e); } });

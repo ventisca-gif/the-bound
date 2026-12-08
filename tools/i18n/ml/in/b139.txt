@@ -1,0 +1,20 @@
+x2562	en	You are playing this mode.
+x2563	en	You continue your progress in this mode (level {n}).
+x2564	en	You start from scratch in this mode; your current progress stays saved.
+x2565	en	Change mode
+x2566	en	Each mode has its own progress: level, items, gold, quests and house. Your look, purchases, cosmetics, titles and guild are shared.
+x2567	en	Only when creating a new character
+x2568	en	Change
+x2569	en	Permadeath can only be chosen when creating a new character, before entering the game.
+x2570	en	The save is too big to keep two modes.
+x2571	en	Game mode
+x2572	en	Current mode:
+x2573	en	A Permadeath character cannot change mode.
+x2574	en	Each mode keeps its own progress. Permadeath can only be chosen when creating a character.
+x2575	en	Ancient ruins
+x2576	en	Ash wastes
+x2577	en	Savanna
+x2578	en	Taiga
+x2579	en	Cherry grove
+x2580	en	Mushroom forest
+x2581	en	Woven lands
