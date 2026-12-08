@@ -1,0 +1,70 @@
+x2347	en	Herringbone parquet
+x2348	en	Cherry floorboards
+x2349	en	White marble
+x2350	en	Checkerboard tile
+x2351	en	Terracotta
+x2352	en	Slate slab
+x2353	en	Blue mosaic
+x2354	en	Tatami
+x2355	en	Lawn
+x2356	en	Beach sand
+x2357	en	Pink carpet
+x2358	en	Starry floor
+x2359	en	New furniture and floors
+x2360	en	The Workbench has 61 new furniture and decorations: sofas, armchair, rocking chair, bunk bed, grand piano, harp, gramophone, grandfather clock, telescope, stove, fridge, sink, bathtub, vanity, china cabinet, aquarium, plants, lamps that glow, rugs, paintings, tapestry and more.
+x2361	en	12 new floors to build (herringbone parquet, cherry, marble, checkerboard, terracotta, slate, mosaic, tatami, lawn, sand, pink carpet and starry floor). 8 of them can also be picked in Decorate house › Floor.
+x2362	en	Green sofa
+x2363	en	Velvet sofa
+x2364	en	Wingback armchair
+x2365	en	Rocking chair
+x2366	en	Bunk bed
+x2367	en	Pet bed
+x2368	en	Grand piano
+x2369	en	Golden harp
+x2370	en	Gramophone
+x2371	en	Vintage radio
+x2372	en	Grandfather clock
+x2373	en	Globe
+x2374	en	Telescope
+x2375	en	Painter's easel
+x2376	en	Study desk
+x2377	en	Sewing machine
+x2378	en	Coat rack
+x2379	en	Iron stove
+x2380	en	Kitchen sink
+x2381	en	Clawfoot bathtub
+x2382	en	Vanity with mirror
+x2383	en	Chest of drawers
+x2384	en	China cabinet
+x2385	en	Round table
+x2386	en	Set dining table
+x2387	en	Stool
+x2388	en	Garden bench
+x2389	en	Monstera plant
+x2390	en	Flowering cactus
+x2391	en	Fern
+x2392	en	Vase of sunflowers
+x2393	en	Cherry bonsai
+x2394	en	Herb planter
+x2395	en	Floor lamp
+x2396	en	Candelabra
+x2397	en	Paper lantern
+x2398	en	Indoor fountain
+x2399	en	Round rug
+x2400	en	Persian rug
+x2401	en	Striped rug
+x2402	en	Floor cushions
+x2403	en	Sunset painting
+x2404	en	Moon painting
+x2405	en	Flower still life
+x2406	en	Dragon tapestry
+x2407	en	World map
+x2408	en	Shield and swords
+x2409	en	Fishbowl
+x2410	en	Cat statue
+x2411	en	Porcelain vase
+x2412	en	Stack of books
+x2413	en	Yarn basket
+x2414	en	Travel trunk
+x2415	en	Chalkboard
+x2416	en	Champion's cup

@@ -1,0 +1,122 @@
+x2225¦Leader¦Líder¦リーダー¦Lider¦Chef¦Anführer
+x2226¦Officer¦Oficial¦オフィサー¦Subay¦Officier¦Offizier
+x2227¦Member¦Membro¦メンバー¦Üye¦Membre¦Mitglied
+x2228¦Online¦Online¦オンライン¦Çevrimiçi¦En ligne¦Online
+x2229¦The guild server does not have this feature yet (its rules need updating).¦O servidor de guildas ainda não tem esta função (as regras precisam ser atualizadas).¦ギルドサーバーにはまだこの機能がありません（ルールの更新が必要です）。¦Lonca sunucusunda bu özellik henüz yok (kurallarının güncellenmesi gerekiyor).¦Le serveur de guildes n’a pas encore cette fonction (ses règles doivent être mises à jour).¦Der Gildenserver hat diese Funktion noch nicht (seine Regeln müssen aktualisiert werden).
+x2230¦You were accepted into the guild!¦Você foi aceito na guilda!¦ギルドに加入が認められた！¦Loncaya kabul edildin!¦Tu as été accepté dans la guilde !¦Du wurdest in die Gilde aufgenommen!
+x2231¦The name needs 3-20 letters (and no rude words).¦O nome precisa de 3 a 20 letras (e sem palavrões).¦名前は3〜20文字（不適切な言葉は禁止）。¦İsim 3-20 harf olmalı (kaba kelime olmadan).¦Le nom doit avoir 3 à 20 lettres (et pas de gros mots).¦Der Name braucht 3-20 Buchstaben (und keine Schimpfwörter).
+x2232¦Founding a guild costs ¦Fundar uma guilda custa ¦ギルド設立の費用は ¦Lonca kurmanın bedeli ¦Fonder une guilde coûte ¦Eine Gilde zu gründen kostet 
+x2233¦Request sent. You will be told when you are accepted.¦Pedido enviado. Você será avisado quando for aceito.¦申請を送った。承認されたら知らせが届く。¦İstek gönderildi. Kabul edilince haber verilecek.¦Demande envoyée. Tu seras prévenu quand tu seras accepté.¦Anfrage gesendet. Du wirst benachrichtigt, wenn du aufgenommen wirst.
+x2234¦made an officer: ¦nomeou oficial: ¦オフィサーに任命した：¦subay yaptı: ¦a nommé officier : ¦hat zum Offizier ernannt: 
+x2235¦removed the officer rank from ¦tirou o posto de oficial de ¦オフィサーを解任した：¦subaylık rütbesini aldı: ¦a retiré le grade d’officier à ¦hat den Offiziersrang entzogen: 
+x2236¦kicked ¦expulsou ¦追放した：¦attı: ¦a expulsé ¦hat rausgeworfen: 
+x2237¦handed leadership to ¦passou a liderança para ¦リーダーを譲った：¦liderliği devretti: ¦a cédé la direction à ¦hat die Führung übergeben an 
+x2238¦The guild is full.¦A guilda está cheia.¦ギルドは満員です。¦Lonca dolu.¦La guilde est pleine.¦Die Gilde ist voll.
+x2239¦accepted ¦aceitou ¦承認した：¦kabul etti: ¦a accepté ¦hat aufgenommen: 
+x2240¦Guild updated.¦Guilda atualizada.¦ギルドを更新した。¦Lonca güncellendi.¦Guilde mise à jour.¦Gilde aktualisiert.
+x2241¦Write the question and at least 2 options.¦Escreva a pergunta e pelo menos 2 opções.¦質問と2つ以上の選択肢を書いて。¦Soruyu ve en az 2 seçenek yaz.¦Écris la question et au moins 2 options.¦Schreib die Frage und mindestens 2 Optionen.
+x2242¦There are already 5 open votes.¦Já há 5 votações abertas.¦すでに投票が5件開いている。¦Zaten 5 açık oylama var.¦Il y a déjà 5 votes ouverts.¦Es gibt schon 5 offene Abstimmungen.
+x2243¦opened a vote: ¦abriu uma votação: ¦投票を開いた：¦bir oylama açtı: ¦a ouvert un vote : ¦hat eine Abstimmung gestartet: 
+x2244¦No guild has that exact name.¦Nenhuma guilda tem esse nome exato.¦その名前のギルドはない。¦Bu tam isimde bir lonca yok.¦Aucune guilde ne porte exactement ce nom.¦Keine Gilde hat genau diesen Namen.
+x2245¦+1% monster experience and gold per level (max 10%)¦+1% de experiência e ouro de monstros por nível (máx. 10%)¦レベルごとにモンスターの経験値とゴールド+1%（最大10%）¦Seviye başına canavar deneyimi ve altını +%1 (en fazla %10)¦+1 % d’expérience et d’or des monstres par niveau (max. 10 %)¦+1 % Monster-Erfahrung und -Gold pro Stufe (max. 10 %)
+x2246¦Members: ¦Membros: ¦メンバー：¦Üyeler: ¦Membres : ¦Mitglieder: 
+x2247¦Daily chest in the hall (more gold with level)¦Baú diário na sede (mais ouro com o nível)¦本部の日替わり宝箱（レベルでゴールド増加）¦Merkezde günlük sandık (seviyeyle daha çok altın)¦Coffre quotidien au siège (plus d’or avec le niveau)¦Tägliche Truhe im Gildensitz (mehr Gold mit der Stufe)
+x2248¦Training dummies in the hall¦Bonecos de treino na sede¦本部の訓練用人形¦Merkezde antrenman kuklaları¦Mannequins d’entraînement au siège¦Trainingspuppen im Gildensitz
+x2249¦Trophy room lit up¦Sala de troféus iluminada¦トロフィールームが点灯¦Kupa odası ışıl ışıl¦Salle des trophées illuminée¦Trophäensaal erleuchtet
+x2250¦Golden banner in the hall¦Estandarte dourado na sede¦本部の金色の旗¦Merkezde altın sancak¦Étendard doré au siège¦Goldenes Banner im Gildensitz
+x2251¦By request¦Por pedido¦申請制¦İstekle¦Sur demande¦Auf Anfrage
+x2252¦Inspect¦Inspecionar¦詳しく見る¦İncele¦Inspecter¦Ansehen
+x2253¦Sent¦Enviado¦送信済み¦Gönderildi¦Envoyée¦Gesendet
+x2254¦Request¦Pedir¦申請¦İstek gönder¦Demander¦Anfragen
+x2255¦Remove officer¦Tirar oficial¦オフィサー解任¦Subaylığı al¦Retirer officier¦Offizier entfernen
+x2256¦Make officer¦Nomear oficial¦オフィサーに任命¦Subay yap¦Nommer officier¦Zum Offizier machen
+x2257¦Hand leadership¦Passar liderança¦リーダーを譲る¦Liderliği devret¦Céder la direction¦Führung übergeben
+x2258¦Kick¦Expulsar¦追放¦At¦Expulser¦Rauswerfen
+x2259¦Lead your own team: invite players, choose who can join and name officers.¦Lidere sua própria equipe: convide jogadores, escolha quem pode entrar e nomeie oficiais.¦自分のチームを率いよう：仲間を招き、加入できる人を選び、オフィサーを任命できる。¦Kendi takımını yönet: oyuncu davet et, kimin katılacağını seç ve subay ata.¦Dirige ta propre équipe : invite des joueurs, choisis qui peut entrer et nomme des officiers.¦Führe dein eigenes Team: Lade Spieler ein, bestimme, wer beitreten darf, und ernenne Offiziere.
+x2260¦Name (3-20 letters)¦Nome (3-20 letras)¦名前（3〜20文字）¦İsim (3-20 harf)¦Nom (3 à 20 lettres)¦Name (3-20 Buchstaben)
+x2261¦Banner colour¦Cor do estandarte¦旗の色¦Sancak rengi¦Couleur de l’étendard¦Bannerfarbe
+x2262¦Emblem¦Emblema¦紋章¦Amblem¦Emblème¦Wappen
+x2263¦Emblem colour¦Cor do emblema¦紋章の色¦Amblem rengi¦Couleur de l’emblème¦Wappenfarbe
+x2264¦Description (optional)¦Descrição (opcional)¦説明（任意）¦Açıklama (isteğe bağlı)¦Description (facultative)¦Beschreibung (optional)
+x2265¦By request only¦Só por pedido¦申請制のみ¦Yalnızca istekle¦Sur demande uniquement¦Nur auf Anfrage
+x2266¦The name cannot be changed later.¦O nome não pode ser mudado depois.¦名前はあとで変更できない。¦İsim sonradan değiştirilemez.¦Le nom ne pourra pas être changé.¦Der Name kann später nicht geändert werden.
+x2267¦Join a guild¦Entre em uma guilda¦ギルドに加入¦Bir loncaya katıl¦Rejoindre une guilde¦Einer Gilde beitreten
+x2268¦Request sent to ¦Pedido enviado para ¦申請先：¦İstek gönderildi: ¦Demande envoyée à ¦Anfrage gesendet an 
+x2269¦Guild name¦Nome da guilda¦ギルド名¦Lonca adı¦Nom de la guilde¦Gildenname
+x2270¦Search¦Buscar¦検索¦Ara¦Chercher¦Suchen
+x2271¦Votes¦Votações¦投票¦Oylamalar¦Votes¦Abstimmungen
+x2272¦Requests¦Pedidos¦申請¦İstekler¦Demandes¦Anfragen
+x2273¦Ends in ¦Termina em ¦終了まで ¦Bitişe ¦Se termine dans ¦Endet in 
+x2274¦Closed¦Encerrada¦終了¦Kapandı¦Terminé¦Beendet
+x2275¦votes¦votos¦票¦oy¦votes¦Stimmen
+x2276¦No votes yet. The leader and officers can open one.¦Ainda não há votações. O líder e os oficiais podem abrir uma.¦投票はまだない。リーダーとオフィサーが開ける。¦Henüz oylama yok. Lider ve subaylar açabilir.¦Pas encore de vote. Le chef et les officiers peuvent en ouvrir un.¦Noch keine Abstimmungen. Anführer und Offiziere können eine starten.
+x2277¦Question¦Pergunta¦質問¦Soru¦Question¦Frage
+x2278¦Option ¦Opção ¦選択肢 ¦Seçenek ¦Option ¦Option 
+x2279¦Open vote¦Abrir votação¦投票を開く¦Oylama aç¦Ouvrir le vote¦Abstimmung starten
+x2280¦No pending requests.¦Não há pedidos pendentes.¦保留中の申請はない。¦Bekleyen istek yok.¦Aucune demande en attente.¦Keine offenen Anfragen.
+x2281¦This is how your emblem looks in the list and in the hall.¦Assim fica o emblema de vocês na lista e na sede.¦一覧と本部ではこの紋章が表示される。¦Amblemin listede ve merkezde böyle görünecek.¦Voici votre emblème dans la liste et au siège.¦So sieht euer Wappen in der Liste und im Gildensitz aus.
+x2282¦Description¦Descrição¦説明¦Açıklama¦Description¦Beschreibung
+x2283¦By request only (leader and officers accept)¦Só por pedido (líder e oficiais aceitam)¦申請制のみ（リーダーとオフィサーが承認）¦Yalnızca istekle (lider ve subaylar kabul eder)¦Sur demande uniquement (le chef et les officiers acceptent)¦Nur auf Anfrage (Anführer und Offiziere nehmen auf)
+x2284¦Save¦Salvar¦保存¦Kaydet¦Enregistrer¦Speichern
+x2285¦Perks by level¦Vantagens por nível¦レベル特典¦Seviye avantajları¦Avantages par niveau¦Vorteile pro Stufe
+x2286¦Donate gold to level up (10 gold = 1 experience).¦Doe ouro para subir de nível (10 de ouro = 1 de experiência).¦ゴールドを寄付してレベルアップ（10ゴールド＝経験値1）。¦Seviye atlamak için altın bağışla (10 altın = 1 deneyim).¦Donne de l’or pour monter de niveau (10 or = 1 expérience).¦Spende Gold zum Aufsteigen (10 Gold = 1 Erfahrung).
+x2287¦Leader's throne¦Trono do líder¦リーダーの玉座¦Liderin tahtı¦Trône du chef¦Thron des Anführers
+x2288¦Pillar¦Coluna¦柱¦Sütun¦Colonne¦Säule
+x2289¦Guild chest¦Baú da guilda¦ギルドの宝箱¦Lonca sandığı¦Coffre de la guilde¦Gildentruhe
+x2290¦The chest opens at guild level 3.¦O baú abre com a guilda no nível 3.¦宝箱はギルドレベル3で開く。¦Sandık lonca 3. seviyede açılır.¦Le coffre s’ouvre au niveau 3 de la guilde.¦Die Truhe öffnet sich ab Gildenstufe 3.
+x2291¦You already opened the chest today. Come back tomorrow.¦Você já abriu o baú hoje. Volte amanhã.¦今日はもう宝箱を開けた。また明日。¦Sandığı bugün zaten açtın. Yarın gel.¦Tu as déjà ouvert le coffre aujourd’hui. Reviens demain.¦Du hast die Truhe heute schon geöffnet. Komm morgen wieder.
+x2292¦ gold and guild medals¦ de ouro e medalhas da guilda¦ ゴールドとギルドメダル¦ altın ve lonca madalyası¦ or et médailles de guilde¦ Gold und Gildenmedaillen
+x2293¦The dummies unlock at guild level 5.¦Os bonecos liberam com a guilda no nível 5.¦人形はギルドレベル5で使える。¦Kuklalar lonca 5. seviyede açılır.¦Les mannequins se débloquent au niveau 5 de la guilde.¦Die Puppen werden ab Gildenstufe 5 freigeschaltet.
+x2294¦You already trained today.¦Você já treinou hoje.¦今日はもう訓練した。¦Bugün zaten antrenman yaptın.¦Tu t’es déjà entraîné aujourd’hui.¦Du hast heute schon trainiert.
+x2295¦Good training!¦Bom treino!¦いい訓練だ！¦İyi antrenman!¦Bon entraînement !¦Gutes Training!
+x2296¦Level trophy ¦Troféu de nível ¦レベルトロフィー ¦Seviye kupası ¦Trophée de niveau ¦Stufentrophäe 
+x2297¦Guilds 2.0¦Guildas 2.0¦ギルド2.0¦Loncalar 2.0¦Guildes 2.0¦Gilden 2.0
+x2298¦Found: choose banner colour, emblem, emblem colour, description and whether it is open or by request.¦Fundar: escolha a cor do estandarte, o emblema, a cor do emblema, a descrição e se é aberta ou por pedido.¦設立：旗の色、紋章、紋章の色、説明、自由加入か申請制かを選ぶ。¦Kur: sancak rengini, amblemi, amblem rengini, açıklamayı ve açık mı istekle mi olduğunu seç.¦Fonder : choisis la couleur de l’étendard, l’emblème, sa couleur, la description et si elle est ouverte ou sur demande.¦Gründen: Wähle Bannerfarbe, Wappen, Wappenfarbe, Beschreibung und ob offen oder auf Anfrage.
+x2299¦Ranks: the leader 👑 names up to 2 officers ⭐, hands over leadership and kicks; officers accept requests and kick members.¦Postos: o líder 👑 nomeia até 2 oficiais ⭐, passa a liderança e expulsa; os oficiais aceitam pedidos e expulsam membros.¦階級：リーダー👑はオフィサー⭐を2人まで任命し、リーダーを譲り、追放できる。オフィサーは申請を承認し、メンバーを追放できる。¦Rütbeler: lider 👑 en fazla 2 subay ⭐ atar, liderliği devreder ve atar; subaylar istekleri kabul eder ve üyeleri atar.¦Grades : le chef 👑 nomme jusqu’à 2 officiers ⭐, cède la direction et expulse ; les officiers acceptent les demandes et expulsent les membres.¦Ränge: Der Anführer 👑 ernennt bis zu 2 Offiziere ⭐, übergibt die Führung und wirft raus; Offiziere nehmen Anfragen an und werfen Mitglieder raus.
+x2300¦Members: each one shows their last connection. 72-hour votes opened by the leader and officers.¦Membros: cada um mostra a última conexão. Votações de 72 h abertas pelo líder e pelos oficiais.¦メンバー：それぞれ最終ログインが表示される。リーダーとオフィサーは72時間の投票を開ける。¦Üyeler: herkesin son bağlantısı görünür. Lider ve subayların açtığı 72 saatlik oylamalar.¦Membres : chacun affiche sa dernière connexion. Votes de 72 h ouverts par le chef et les officiers.¦Mitglieder: Bei jedem steht die letzte Verbindung. 72-Stunden-Abstimmungen von Anführer und Offizieren.
+x2301¦Classic house¦Casa clássica¦クラシックハウス¦Klasik ev¦Maison classique¦Klassisches Haus
+x2302¦The usual one.¦A de sempre.¦いつもの家。¦Her zamanki.¦Celle de toujours.¦Das übliche.
+x2303¦Country house¦Casa de campo¦カントリーハウス¦Kır evi¦Maison de campagne¦Landhaus
+x2304¦Light walls and a wing with a workshop and a fenced farm patio (plots, kegs and jars).¦Paredes claras e uma ala com oficina e pátio de fazenda cercado (canteiros, barris e potes).¦明るい壁と、作業場と柵付きの農場（畑、樽、瓶）のある別棟。¦Açık renk duvarlar ve atölyeli, çitli çiftlik avlulu bir kanat (tarlalar, fıçılar ve kavanozlar).¦Murs clairs et une aile avec atelier et cour de ferme clôturée (parcelles, tonneaux et bocaux).¦Helle Wände und ein Flügel mit Werkstatt und eingezäuntem Hof (Beete, Fässer und Gläser).
+x2305¦Manor¦Casarão¦屋敷¦Konak¦Manoir¦Herrenhaus
+x2306¦Bigger wing: workshop, library, guest dining room and a wider farm patio.¦Ala maior: oficina, biblioteca, sala de jantar para convidados e um pátio de fazenda mais amplo.¦より広い別棟：作業場、書斎、客用ダイニング、広い農場。¦Daha büyük kanat: atölye, kütüphane, misafir yemek odası ve daha geniş çiftlik avlusu.¦Aile plus grande : atelier, bibliothèque, salle à manger des invités et cour de ferme plus vaste.¦Größerer Flügel: Werkstatt, Bibliothek, Gästespeisesaal und ein weiterer Hof.
+x2307¦The biggest: ballroom, gallery, library, dining room, workshop and the full farm patio.¦A maior: salão de baile, galeria, biblioteca, sala de jantar, oficina e o pátio de fazenda completo.¦最大：舞踏室、ギャラリー、書斎、ダイニング、作業場、そして完全な農場。¦En büyüğü: balo salonu, galeri, kütüphane, yemek odası, atölye ve tam çiftlik avlusu.¦La plus grande : salle de bal, galerie, bibliothèque, salle à manger, atelier et cour de ferme complète.¦Das größte: Ballsaal, Galerie, Bibliothek, Speisesaal, Werkstatt und der ganze Hof.
+x2308¦House catalogue¦Catálogo de casas¦家のカタログ¦Ev kataloğu¦Catalogue de maisons¦Hauskatalog
+x2309¦Go to the new wing¦Ir para a ala nova¦新しい別棟へ¦Yeni kanada git¦Aller dans la nouvelle aile¦Zum neuen Flügel
+x2310¦Back to the house¦Voltar para a casa¦家に戻る¦Eve dön¦Retour à la maison¦Zurück ins Haus
+x2311¦Switch¦Trocar¦切り替え¦Değiştir¦Changer¦Wechseln
+x2312¦Your house has a new wing: door north of the living room¦Sua casa tem uma ala nova: porta ao norte da sala¦家に別棟ができた：居間の北側の扉から¦Evinin yeni bir kanadı var: oturma odasının kuzeyindeki kapı¦Ta maison a une nouvelle aile : porte au nord du salon¦Dein Haus hat einen neuen Flügel: Tür im Norden des Wohnzimmers
+x2313¦Back to the classic house¦De volta à casa clássica¦クラシックハウスに戻した¦Klasik eve dönüldü¦Retour à la maison classique¦Zurück zum klassischen Haus
+x2314¦Keg¦Barril de fermentar¦発酵樽¦Fermente fıçısı¦Tonneau¦Gärfass
+x2315¦Preserves jar¦Pote de conservas¦保存瓶¦Turşu kavanozu¦Bocal de conserves¦Einmachglas
+x2316¦Cheese press¦Prensa de queijo¦チーズプレス¦Peynir presi¦Presse à fromage¦Käsepresse
+x2317¦It belongs to your host.¦É do seu anfitrião.¦これはホストのものだ。¦Ev sahibine ait.¦C’est à ton hôte.¦Das gehört deinem Gastgeber.
+x2318¦Still: ¦Ainda falta: ¦あと：¦Kalan: ¦Encore : ¦Noch: 
+x2319¦Put in up to 5 at once. When it is ready, tap the machine again. The product is worth much more than the crop.¦Coloque até 5 de uma vez. Quando estiver pronto, toque na máquina de novo. O produto vale bem mais que a colheita.¦一度に5個まで入れられる。できたらもう一度機械に触れよう。作物よりずっと高く売れる。¦Bir seferde en fazla 5 koy. Hazır olunca makineye tekrar dokun. Ürün, hasattan çok daha değerlidir.¦Mets-en jusqu’à 5 à la fois. Quand c’est prêt, touche à nouveau la machine. Le produit vaut bien plus que la récolte.¦Leg bis zu 5 auf einmal hinein. Wenn es fertig ist, tipp die Maschine erneut an. Das Produkt ist viel mehr wert als die Ernte.
+x2320¦Put in ¦Colocar ¦入れる ¦Koy ¦Mettre ¦Hineinlegen 
+x2321¦House models and new wing¦Modelos de casa e ala nova¦家のモデルと別棟¦Ev modelleri ve yeni kanat¦Modèles de maison et nouvelle aile¦Hausmodelle und neuer Flügel
+x2322¦Grape wine¦Vinho de uva¦ぶどうワイン¦Üzüm şarabı¦Vin de raisin¦Traubenwein
+x2323¦Melon juice¦Suco de melão¦メロンジュース¦Kavun suyu¦Jus de melon¦Melonensaft
+x2324¦Star nectar¦Néctar estelar¦星のネクター¦Yıldız nektarı¦Nectar d’étoile¦Sternennektar
+x2325¦Mead¦Hidromel¦蜂蜜酒¦Bal şarabı¦Hydromel¦Met
+x2326¦Pickled carrots¦Cenouras em conserva¦にんじんのピクルス¦Havuç turşusu¦Carottes en conserve¦Eingelegte Karotten
+x2327¦Tomato sauce¦Molho de tomate¦トマトソース¦Domates sosu¦Sauce tomate¦Tomatensoße
+x2328¦Pumpkin soup jar¦Pote de creme de abóbora¦かぼちゃスープの瓶¦Kavanozda balkabağı çorbası¦Bocal de velouté de potiron¦Glas Kürbiscremesuppe
+x2329¦Sourdough¦Massa madre¦天然酵母¦Ekşi maya¦Levain¦Sauerteig
+x2330¦{n} min ago¦Há {n} min¦{n}分前¦{n} dk önce¦Il y a {n} min¦Vor {n} Min.
+x2331¦{n} h ago¦Há {n} h¦{n}時間前¦{n} sa önce¦Il y a {n} h¦Vor {n} Std.
+x2332¦{n} days ago¦Há {n} dias¦{n}日前¦{n} gün önce¦Il y a {n} jours¦Vor {n} Tagen
+x2333¦1 day ago¦Há 1 dia¦1日前¦1 gün önce¦Il y a 1 jour¦Vor 1 Tag
+x2334¦There can only be {n} officers.¦Só pode haver {n} oficiais.¦オフィサーは{n}人までです。¦Yalnızca {n} subay olabilir.¦Il ne peut y avoir que {n} officiers.¦Es kann nur {n} Offiziere geben.
+x2335¦Kick {n} from the guild?¦Expulsar {n} da guilda?¦{n}をギルドから追放しますか？¦{n} loncadan atılsın mı?¦Expulser {n} de la guilde ?¦{n} aus der Gilde werfen?
+x2336¦Hand leadership to {n}? You will become an officer.¦Passar a liderança para {n}? Você passará a ser oficial.¦{n}にリーダーを譲りますか？あなたはオフィサーになります。¦Liderlik {n} adlı oyuncuya devredilsin mi? Sen subay olacaksın.¦Céder la direction à {n} ? Tu deviendras officier.¦Die Führung an {n} übergeben? Du wirst Offizier.
+x2337¦{n} is no longer in the guild.¦{n} não está mais na guilda.¦{n}はギルドを去った。¦{n} artık loncada değil.¦{n} ne fait plus partie de la guilde.¦{n} ist nicht mehr in der Gilde.
+x2338¦New vote ({n} h)¦Nova votação ({n} h)¦新しい投票（{n}時間）¦Yeni oylama ({n} sa)¦Nouveau vote ({n} h)¦Neue Abstimmung ({n} Std.)
+x2339¦Your guild reached level {n}.¦Sua guilda chegou ao nível {n}.¦ギルドがレベル{n}に到達した。¦Loncan {n}. seviyeye ulaştı.¦Ta guilde a atteint le niveau {n}.¦Deine Gilde hat Stufe {n} erreicht.
+x2340¦Lights up at guild level {n}.¦Acende com a guilda no nível {n}.¦ギルドレベル{n}で点灯する。¦Lonca {n}. seviyede yanar.¦S’allume au niveau {n} de la guilde.¦Leuchtet ab Gildenstufe {n}.
+x2341¦👑 The leader names up to {n} officers ⭐. Leader and officers can kick (officers, only members).¦👑 O líder nomeia até {n} oficiais ⭐. Líder e oficiais podem expulsar (os oficiais, só membros).¦👑 リーダーはオフィサー⭐を{n}人まで任命できる。リーダーとオフィサーは追放できる（オフィサーはメンバーのみ）。¦👑 Lider en fazla {n} subay ⭐ atar. Lider ve subaylar atabilir (subaylar yalnızca üyeleri).¦👑 Le chef nomme jusqu’à {n} officiers ⭐. Le chef et les officiers peuvent expulser (les officiers, seulement les membres).¦👑 Der Anführer ernennt bis zu {n} Offiziere ⭐. Anführer und Offiziere können rauswerfen (Offiziere nur Mitglieder).
+x2342¦Level: more members (30 to 60), daily chest (level 3), training dummies (level 5), trophies and golden banner. The hall is now a manor with great hall, trophies, training, dining room, library and 24 decoration spots.¦Nível: mais membros (30 a 60), baú diário (nível 3), bonecos de treino (nível 5), troféus e estandarte dourado. A sede agora é um casarão com salão, troféus, treino, sala de jantar, biblioteca e 24 espaços para decorar.¦レベル：メンバー増加（30〜60）、日替わり宝箱（Lv3）、訓練用人形（Lv5）、トロフィーと金色の旗。本部は大広間、トロフィー室、訓練場、ダイニング、書斎、飾り付け用の場所24か所がある屋敷になった。¦Seviye: daha fazla üye (30'dan 60'a), günlük sandık (3. seviye), antrenman kuklaları (5. seviye), kupalar ve altın sancak. Merkez artık büyük salonu, kupaları, antrenmanı, yemek odası, kütüphanesi ve 24 dekorasyon yeri olan bir konak.¦Niveau : plus de membres (30 à 60), coffre quotidien (niveau 3), mannequins d’entraînement (niveau 5), trophées et étendard doré. Le siège est désormais un manoir avec grande salle, trophées, entraînement, salle à manger, bibliothèque et 24 emplacements à décorer.¦Stufe: mehr Mitglieder (30 bis 60), tägliche Truhe (Stufe 3), Trainingspuppen (Stufe 5), Trophäen und goldenes Banner. Der Gildensitz ist jetzt ein Herrenhaus mit großem Saal, Trophäen, Training, Speisesaal, Bibliothek und 24 Plätzen zum Dekorieren.
+x2343¦Each model changes walls and floor and opens a door north of the living room to a new wing. Your furniture, family and land stay where they are. Visitors see it too.¦Cada modelo muda as paredes e o piso e abre uma porta ao norte da sala para uma ala nova. Seus móveis, sua família e seu terreno ficam onde estão. Quem visita também vê.¦モデルごとに壁と床が変わり、居間の北に新しい別棟への扉ができる。家具、家族、土地はそのまま。訪問者にも同じように見える。¦Her model duvarları ve zemini değiştirir ve oturma odasının kuzeyinde yeni bir kanada açılan kapı ekler. Mobilyaların, ailen ve arazin yerinde kalır. Ziyaretçiler de görür.¦Chaque modèle change les murs et le sol et ouvre une porte au nord du salon vers une nouvelle aile. Tes meubles, ta famille et ton terrain restent en place. Les visiteurs le voient aussi.¦Jedes Modell ändert Wände und Boden und öffnet nördlich des Wohnzimmers eine Tür zu einem neuen Flügel. Deine Möbel, deine Familie und dein Land bleiben, wo sie sind. Besucher sehen es auch.
+x2344¦In your garden (left side) is the House catalogue: Country house (90,000), Manor (280,000) and Mansion (850,000). You can switch back to a model you already bought for free.¦No seu jardim (à esquerda) fica o Catálogo de casas: Casa de campo (90.000), Casarão (280.000) e Mansão (850.000). Você pode voltar de graça a um modelo que já comprou.¦庭（左側）に家のカタログがある：カントリーハウス（90,000）、屋敷（280,000）、豪邸（850,000）。一度買ったモデルには無料で戻せる。¦Bahçende (sol tarafta) Ev kataloğu var: Kır evi (90.000), Konak (280.000) ve Malikâne (850.000). Satın aldığın bir modele ücretsiz geri dönebilirsin.¦Dans ton jardin (à gauche) se trouve le Catalogue de maisons : Maison de campagne (90 000), Manoir (280 000) et Demeure (850 000). Tu peux revenir gratuitement à un modèle déjà acheté.¦In deinem Garten (links) steht der Hauskatalog: Landhaus (90.000), Herrenhaus (280.000) und Villa (850.000). Zu einem schon gekauften Modell wechselst du kostenlos zurück.
+x2345¦Each model changes walls and floor and opens a door north of the living room to the new wing: workshop with artisan machines, fenced farm patio with plots and a scarecrow and, in the Manor and Mansion, library, dining room, ballroom and gallery.¦Cada modelo muda as paredes e o piso e abre uma porta ao norte da sala para a ala nova: oficina com máquinas artesanais, pátio de fazenda cercado com canteiros e espantalho e, no Casarão e na Mansão, biblioteca, sala de jantar, salão de baile e galeria.¦モデルごとに壁と床が変わり、居間の北の扉から別棟へ行ける：職人の機械がある作業場、畑とかかしのある柵付き農場、屋敷と豪邸では書斎、ダイニング、舞踏室、ギャラリーも。¦Her model duvarları ve zemini değiştirir ve oturma odasının kuzeyinde yeni kanada açılan bir kapı ekler: zanaat makineli atölye, tarlalı ve korkuluklu çitli çiftlik avlusu ve Konak ile Malikâne'de kütüphane, yemek odası, balo salonu ve galeri.¦Chaque modèle change les murs et le sol et ouvre une porte au nord du salon vers la nouvelle aile : atelier avec machines artisanales, cour de ferme clôturée avec parcelles et épouvantail et, dans le Manoir et la Demeure, bibliothèque, salle à manger, salle de bal et galerie.¦Jedes Modell ändert Wände und Boden und öffnet nördlich des Wohnzimmers eine Tür zum neuen Flügel: Werkstatt mit Handwerksmaschinen, eingezäunter Hof mit Beeten und Vogelscheuche und im Herrenhaus und in der Villa Bibliothek, Speisesaal, Ballsaal und Galerie.
+x2346¦Machines: keg (grape, melon, star fruit, honey → wine, juice, nectar, mead), jar (carrot, tomato, pumpkin, wheat → preserves), press (milk → cheese) and loom (wool → cloth). Put in up to 5 and come back when it is ready.¦Máquinas: barril (uva, melão, fruta estelar, mel → vinho, suco, néctar, hidromel), pote (cenoura, tomate, abóbora, trigo → conservas), prensa (leite → queijo) e tear (lã → tecido). Coloque até 5 e volte quando estiver pronto.¦機械：樽（ぶどう、メロン、星の果実、蜂蜜→ワイン、ジュース、ネクター、蜂蜜酒）、瓶（にんじん、トマト、かぼちゃ、小麦→保存食）、プレス（牛乳→チーズ）、機織り機（羊毛→布）。5個まで入れて、できたら取りに来よう。¦Makineler: fıçı (üzüm, kavun, yıldız meyvesi, bal → şarap, meyve suyu, nektar, bal şarabı), kavanoz (havuç, domates, balkabağı, buğday → turşu ve konserve), pres (süt → peynir) ve dokuma tezgâhı (yün → kumaş). En fazla 5 koy ve hazır olunca gel.¦Machines : tonneau (raisin, melon, fruit étoilé, miel → vin, jus, nectar, hydromel), bocal (carotte, tomate, potiron, blé → conserves), presse (lait → fromage) et métier à tisser (laine → tissu). Mets-en jusqu’à 5 et reviens quand c’est prêt.¦Maschinen: Fass (Traube, Melone, Sternfrucht, Honig → Wein, Saft, Nektar, Met), Glas (Karotte, Tomate, Kürbis, Weizen → Eingemachtes), Presse (Milch → Käse) und Webstuhl (Wolle → Stoff). Leg bis zu 5 hinein und komm wieder, wenn es fertig ist.
