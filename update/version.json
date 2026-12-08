@@ -1,25 +1,29 @@
 {
- "build": 374,
- "ver": "7.52",
+ "build": 375,
+ "ver": "7.53",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 91723928,
- "sha256": "5fdb796dbad7ead71df5cb3c5cdcad659e8ede6958eb67d5430b052d9603e51e",
+ "size": 91873139,
+ "sha256": "224118b352cbb96e84f12ffd8eb3e6495352b97377f37cfdd591c7387ea17047",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63315959,
- "gzSha256": "56d1fc55c059f889c1a9cd035e862f30954711628e4399d73c3e774bb5f1c423",
+ "gzSize": 63418236,
+ "gzSha256": "6b18a190224beb9938c0f335c6f72cb1e69d0a22efc510cabc0bef08fc2aa75e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🌐 Cinco idiomas nuevos: portugués, japonés, turco, francés y alemán, además de español e inglés. Todo el juego está traducido: menús, misiones, diálogos, historia, tienda y guías.",
-   "Elige el idioma en Opciones (un botón por idioma) o con 🌐 en la pantalla de título. Tu partida no cambia al cambiar de idioma.",
-   "Los rótulos del mapa muestran los acentos de esos idiomas y, en japonés, los kana y kanji; los globos de diálogo se ajustan en japonés."
+   "🌐 Idiomas: traducidos cerca de 2.000 textos más que aún salían en inglés (nombres de equipo, herramientas, comidas, trofeos, oficios, accesorios, descripciones de habilidades con números y diálogos).",
+   "🏆 Animación de victoria: al subir de nivel y al derrotar a un jefe tu héroe gira y salta con anillos dorados y chispas.",
+   "🌀 Portales: al entrar en un portal de la Torre o pasar al siguiente tramo, tu héroe gira dentro de un remolino morado antes de cruzar.",
+   "🧭 Primer minuto más limpio: hasta terminar «Despertar» los avisos de eventos (pueblo del día, festivales, clima…) esperan y salen después, y los nombres de los NPC solo se ven de cerca (los que tienen misión, siempre). Se puede cambiar en Opciones › Interfaz.",
+   "Creación de personaje: los nombres de clase largos ya no se cortan en pantallas pequeñas."
   ],
   "en": [
-   "🌐 Five new languages: Portuguese, Japanese, Turkish, French and German, besides Spanish and English. The whole game is translated: menus, quests, dialogue, story, shop and guides.",
-   "Choose the language in Options (one button per language) or with 🌐 on the title screen. Your save does not change when you switch language.",
-   "Map labels show the accents of those languages and, in Japanese, kana and kanji; speech bubbles adjust in Japanese."
+   "🌐 Languages: about 2,000 more texts that still showed in English are now translated (gear names, tools, food, trophies, jobs, accessories, skill descriptions with numbers and dialogue).",
+   "🏆 Victory animation: when you level up or defeat a boss, your hero spins and jumps with golden rings and sparks.",
+   "🌀 Portals: when you enter a Tower portal or move on to the next stretch, your hero spins inside a purple vortex before crossing.",
+   "🧭 Cleaner first minute: until you finish «Awakening», event notices (town of the day, festivals, weather…) wait and show up later, and NPC names only show up close (quest givers always). You can change it in Options › Interface.",
+   "Character creation: long class names no longer get cut off on small screens."
   ]
  }
 }
