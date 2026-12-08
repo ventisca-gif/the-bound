@@ -1,31 +1,39 @@
 {
- "build": 381,
- "ver": "7.59",
+ "build": 382,
+ "ver": "7.60",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92130981,
- "sha256": "04c2c2540c726c4f9b265e1e60f38d5ace0b98c71be7246d98939322e951371e",
+ "size": 92167859,
+ "sha256": "82bc3e439542732b374edd301c8eb6813e582ec715f074b04e61b5bf94452f73",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63525675,
- "gzSha256": "811f72f5c90d61507da5fd27f33af94a3ca2cf9fe827c5daecd0a11126553a82",
+ "gzSize": 63538304,
+ "gzSha256": "5fa3e1d9236a2ea8776cdde685bcd12832feecc9240507bec8360c58114db48f",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⛏ Supervivencia con los biomas del mundo normal: sus mismos suelos, árboles, rocas, lagos (de lava en las tierras de fuego) y acantilados con escaleras para subir a las mesetas.",
-   "🌸 Biomas nuevos en Supervivencia: Ruinas antiguas (con columnas, arcos y más cofres), Tierras de ceniza, Sabana, Taiga, Bosque de cerezos, Bosque de setas y Tierras tejidas. También campamentos abandonados con tienda, hoguera y cofre.",
-   "🔁 Ajustes › Modo de juego: cambia tu personaje entre Normal y Supervivencia cuando quieras. Cada modo guarda su propio progreso (nivel, objetos, oro, misiones, casa); se comparten tu aspecto, compras, cosméticos, títulos y gremio.",
-   "💀 La Muerte permanente solo se elige al crear un personaje nuevo, antes de entrar al juego; después sale bloqueada. Un personaje de Muerte permanente no puede cambiar de modo.",
-   "🎨 El modo daltónico de Ajustes funciona en cualquier mundo y modo.",
-   "🛠 Se arregla que en Supervivencia no se cargaran tus construcciones al volver a una región."
+   "🏊 Supervivencia: ahora se puede nadar (más despacio y da hambre) y fabricar botes 🛶 (6 troncos en la mesa de trabajo) para cruzar el agua deprisa.",
+   "🛏 Cama: dormir de noche te lleva a la mañana, te cura y fija tu punto de reaparición. Si hay monstruos cerca no puedes dormir.",
+   "🧟 Monstruos de la noche que solo existen en Supervivencia: zombis, esqueletos arqueros y arañas. No aparecen sobre tus suelos ni cerca de tus antorchas, y al amanecer se deshacen.",
+   "🧭 Nilo, el guía: te acompaña a tu lado y te da consejos según lo que te pase (hambre, noche, mesa, cama, bote…). Puedes pedirle que no te siga y volver a llamarlo desde ⛏.",
+   "🏠 Construir al estilo Supervivencia: suelos nuevos para cambiar la textura del suelo (césped, arena, tierra, nieve, ladrillo, piedra con musgo, tablones), planos de casitas que se montan solas, y lo que costaba oro ahora cuesta troncos o piedra. Todo se guarda.",
+   "🍗 Barra de hambre en Supervivencia.",
+   "🔓 Supervivencia se abre ahora al llegar a nivel 200 (antes 300). Arreglado: el cambio de modo dejaba entrar a Supervivencia sin tenerla desbloqueada.",
+   "🛡 Progreso separado de verdad: en Supervivencia no se pueden pasar objetos con el modo Normal (baúl compartido, mercado, correo), el Salón de héroes guarda tu personaje Normal y se ocultan los botones del mundo normal (torre, taxi, casa, historia…). «¿Qué hago ahora?» da los consejos del guía.",
+   "🎨 El modo daltónico filtra todo el juego, también la pantalla de título y la creación de personaje, y se mantiene al volver a abrir el juego.",
+   "🛠 Con 3 personajes creados, el pie de la pantalla de título ya no tapa el botón «Nueva partida» en móviles apaisados."
   ],
   "en": [
-   "⛏ Survival with the normal world's biomes: the same ground, trees, rocks, lakes (lava ones in the fire lands) and cliffs with stairs up to the plateaus.",
-   "🌸 New Survival biomes: Ancient ruins (with pillars, arches and more chests), Ash wastes, Savanna, Taiga, Cherry grove, Mushroom forest and Woven lands. Also abandoned camps with a tent, campfire and chest.",
-   "🔁 Settings › Game mode: switch your character between Normal and Survival whenever you want. Each mode keeps its own progress (level, items, gold, quests, house); your look, purchases, cosmetics, titles and guild are shared.",
-   "💀 Permadeath can only be chosen when creating a new character, before entering the game; afterwards it is locked. A Permadeath character cannot change mode.",
-   "🎨 The colour-blind mode in Settings works in every world and mode.",
-   "🛠 Fixed Survival not loading your buildings when returning to a region."
+   "🏊 Survival: you can now swim (slower and it makes you hungry) and craft boats 🛶 (6 logs at the workbench) to cross water quickly.",
+   "🛏 Bed: sleeping at night takes you to the morning, heals you and sets your respawn point. You cannot sleep with monsters nearby.",
+   "🧟 Night monsters that only exist in Survival: zombies, skeleton archers and spiders. They do not appear on your floors or near your torches, and they crumble at dawn.",
+   "🧭 Nilo the guide: walks beside you and gives tips for what is happening to you (hunger, night, workbench, bed, boat…). You can ask him to stop following you and call him again from ⛏.",
+   "🏠 Survival-style building: new floors to change the ground texture (grass, sand, dirt, snow, brick, mossy stone, planks), hut blueprints that build themselves, and what used to cost gold now costs logs or stone. Everything is saved.",
+   "🍗 Hunger bar in Survival.",
+   "🔓 Survival now unlocks at level 200 (was 300). Fixed: changing mode let you enter Survival without having it unlocked.",
+   "🛡 Truly separate progress: in Survival items cannot be passed to or from Normal mode (shared chest, market, mail), the Hall of heroes keeps your Normal character and normal-world buttons are hidden (tower, taxi, house, story…). «What do I do now?» gives the guide's tips.",
+   "🎨 The colour-blind mode filters the whole game, including the title screen and character creation, and stays on when you reopen the game.",
+   "🛠 With 3 characters created, the title screen footer no longer covers the «New game» button on landscape phones."
   ]
  }
 }

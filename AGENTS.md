@@ -17,6 +17,23 @@ Las últimas versiones de cada edición y la tabla de diferencias están al prin
 
 Reglas: lo nuevo con franquicias va solo al APK original (y a `tools/play/excluir.txt` si cae en un archivo que Play Store usa). **Nunca** cambies el actualizador, el APK original ni su clave por culpa de la edición Play Store. Antes de tocar `build.py`, comprueba que `python3 build.py` sigue saliendo idéntico.
 
+## Los tres modos de juego (desde 7.58)
+
+Al crear un personaje se elige el modo (`P.gm`). Todo lo de los modos va con ganchos en `src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v758a_modos.js` (selector, cambio de modo, muerte permanente, daltónico), `..._v758b_survival.js` (mundo de Supervivencia) y `..._v760_survival2.js` (nadar, botes, cama, monstruos de la noche, guía, suelos y casitas). Está en las dos ediciones.
+
+1. **Normal** (`P.gm` sin definir): el juego de siempre (historia, ciudades, oficios, gremios, etc.).
+2. **Supervivencia** (`P.gm = 'sv'`, datos en `P.sv`): se abre cuando un personaje del aparato llega a **nivel 200** (`SV_UNLOCK_LV`, marca `thebound.sv300`). Mundo 2D sin fin hecho con una semilla, en regiones de 96×96 (`svMakeMap`) con los biomas, suelos, árboles, lagos, acantilados y decoración del mundo normal y biomas propios. Sin historia ni puntos de atributo; la dificultad (fácil, normal, difícil, imposible) solo cambia sus monstruos. Hambre, mesa de trabajo, construcción, nadar y botes, cama para dormir de noche, zombis, esqueletos y arañas que solo salen aquí de noche, guía Nilo que te acompaña, hasta 4 amigos en el mismo mundo (online o local). No se puede ir al mundo normal (`setMap` bloqueado).
+3. **Muerte permanente** (`P.gm = 'pd'`): el mundo normal, pero al morir (por lo que sea) el personaje queda como fantasma que solo mira (`P.pdDead`) o se borra. **Solo se elige al crear el personaje, antes de entrar al juego**: después sale bloqueada y un personaje de Muerte permanente no puede cambiar de modo.
+
+Reglas:
+- **Progreso separado:** Ajustes › 🎮 Modo de juego cambia un personaje entre Normal y Supervivencia (`gmSwitch`). Lo del modo que se deja se guarda en `P.gmStash[modo]`; solo se comparte `GM_SHARED` (nombre, clase, aspecto, compras, cosméticos, títulos, gremio, tiempo jugado). Una clave nueva de `SAVEKEYS` es progreso del modo salvo que se añada a `GM_SHARED`.
+- En Supervivencia no se pasan objetos con el modo Normal (baúl compartido, mercado y correo bloqueados) y el Salón de héroes guarda el personaje Normal.
+- Lo nuevo que dependa del mundo normal (mapas, viajes, NPCs de ciudad, botones del HUD) debe comprobar `svOn()` y no hacer nada o avisar en Supervivencia; los botones que no sirven allí se ocultan con `body.gmsv #id{display:none}`.
+- Monstruos solo de Supervivencia: `reg: ['svnoche']` y `svOnly: 1` (no salen en ninguna región normal).
+- El modo daltónico (`SETTINGS.cb`, Ajustes › Accesibilidad) filtra todo el juego (`html.cbp/cbd/cbt`) en cualquier modo; no cambies los colores del juego para él.
+- Todo texto nuevo de los modos va en los 7 idiomas (español, inglés, portugués, japonés, turco, francés y alemán).
+- Pruebas: los tests automáticos no ven el selector salvo que pongan `localStorage['thebound.gmtest']` (y `thebound.sv300` para desbloquear Supervivencia).
+
 ## Sprites, ropa y efectos de ataque
 
 - Usa el sprite original como base para conservar la cara, el pelo, las proporciones y la cuadrícula de píxeles.
