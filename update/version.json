@@ -1,33 +1,31 @@
 {
- "build": 380,
- "ver": "7.58",
+ "build": 381,
+ "ver": "7.59",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92108392,
- "sha256": "f0c943aa632ae96bcdf2ace1a94a602db7f6453e920e3e6dc1a7bc2d46bc7f21",
+ "size": 92130981,
+ "sha256": "04c2c2540c726c4f9b265e1e60f38d5ace0b98c71be7246d98939322e951371e",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63516346,
- "gzSha256": "a7d4c66c82a1a41e1a448099d3b910caac8254526579d724f665a6438295bc4a",
+ "gzSize": 63525675,
+ "gzSha256": "811f72f5c90d61507da5fd27f33af94a3ca2cf9fe827c5daecd0a11126553a82",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎮 Al crear un personaje eliges el modo de juego: Normal (el de siempre), Supervivencia o Muerte permanente.",
-   "⛏ Supervivencia (se abre cuando un personaje tuyo llega a nivel 300): un mundo sin fin creado con una semilla. Tala, pica, pesca, fabrica y construye; cuanto más lejos del inicio, más fuertes los monstruos y mejores las menas. Sin historia ni puntos de atributo: tu fuerza sale del equipo. Hambre, día y noche, cofres, mesa de trabajo y punto de reaparición.",
-   "⚔ Dificultad de Supervivencia: Fácil, Normal, Difícil o Imposible. Solo cambia los monstruos de ese mundo (el mundo normal no se toca). En Difícil e Imposible tus cosas se quedan en una tumba al caer.",
-   "👥 Hasta 4 amigos en tu mundo de Supervivencia (online o local): misma semilla, ven lo que construyes y pueden levantarte si caes.",
-   "💀 Muerte permanente: el mundo normal, pero si mueres pierdes el personaje para siempre. Te quedas como fantasma que solo mira o borras la partida. Los duelos, el coliseo y las pruebas siguen sin matar.",
-   "🎨 Ajustes › Accesibilidad: modo daltónico (protanopía, deuteranopía y tritanopía).",
-   "🌐 Todo traducido a los 7 idiomas, también unos textos del gremio que faltaban."
+   "⛏ Supervivencia con los biomas del mundo normal: sus mismos suelos, árboles, rocas, lagos (de lava en las tierras de fuego) y acantilados con escaleras para subir a las mesetas.",
+   "🌸 Biomas nuevos en Supervivencia: Ruinas antiguas (con columnas, arcos y más cofres), Tierras de ceniza, Sabana, Taiga, Bosque de cerezos, Bosque de setas y Tierras tejidas. También campamentos abandonados con tienda, hoguera y cofre.",
+   "🔁 Ajustes › Modo de juego: cambia tu personaje entre Normal y Supervivencia cuando quieras. Cada modo guarda su propio progreso (nivel, objetos, oro, misiones, casa); se comparten tu aspecto, compras, cosméticos, títulos y gremio.",
+   "💀 La Muerte permanente solo se elige al crear un personaje nuevo, antes de entrar al juego; después sale bloqueada. Un personaje de Muerte permanente no puede cambiar de modo.",
+   "🎨 El modo daltónico de Ajustes funciona en cualquier mundo y modo.",
+   "🛠 Se arregla que en Supervivencia no se cargaran tus construcciones al volver a una región."
   ],
   "en": [
-   "🎮 When you create a character you choose the game mode: Normal (the usual one), Survival or Permadeath.",
-   "⛏ Survival (opens when one of your characters reaches level 300): an endless world made from a seed. Chop, mine, fish, craft and build; the farther from the start, the stronger the monsters and the better the ores. No story and no attribute points: your strength comes from your gear. Hunger, day and night, chests, workbench and respawn point.",
-   "⚔ Survival difficulty: Easy, Normal, Hard or Impossible. It only changes the monsters of that world (the normal world is untouched). On Hard and Impossible your things stay in a grave when you fall.",
-   "👥 Up to 4 friends in your Survival world (online or local): same seed, they see what you build and can pick you up if you fall.",
-   "💀 Permadeath: the normal world, but if you die you lose the character forever. You stay as a ghost who can only watch, or delete the save. Duels, the colosseum and trials still do not kill.",
-   "🎨 Settings › Accessibility: colour-blind mode (protanopia, deuteranopia and tritanopia).",
-   "🌐 Everything translated into the 7 languages, plus some missing guild texts."
+   "⛏ Survival with the normal world's biomes: the same ground, trees, rocks, lakes (lava ones in the fire lands) and cliffs with stairs up to the plateaus.",
+   "🌸 New Survival biomes: Ancient ruins (with pillars, arches and more chests), Ash wastes, Savanna, Taiga, Cherry grove, Mushroom forest and Woven lands. Also abandoned camps with a tent, campfire and chest.",
+   "🔁 Settings › Game mode: switch your character between Normal and Survival whenever you want. Each mode keeps its own progress (level, items, gold, quests, house); your look, purchases, cosmetics, titles and guild are shared.",
+   "💀 Permadeath can only be chosen when creating a new character, before entering the game; afterwards it is locked. A Permadeath character cannot change mode.",
+   "🎨 The colour-blind mode in Settings works in every world and mode.",
+   "🛠 Fixed Survival not loading your buildings when returning to a region."
   ]
  }
 }
