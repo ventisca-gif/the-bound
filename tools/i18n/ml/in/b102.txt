@@ -1,0 +1,141 @@
+17588	Copper gears and moving hands of light.
+17589	Shimmering green, blue and pink curtains.
+17590	Basalt rocks with glowing cracks and embers.
+17591	Lanterns, ribbons and confetti celebrating your steps.
+17592	Orange flame tails with an anime glow.
+17593	White and golden feathers with a luminous halo.
+17594	Enchanted cherry branches and pink petals.
+17595	A dark arch with spectral eyes and violet fragments.
+17596	Ten new Wardrobe auras
+17597	Wardrobe › Auras: five engine-drawn effects and five animated anime/fantasy-inspired artworks. Buy with existing gold and equip one at a time.
+17598	Cosmetic only: no damage, defence, health or bonuses. Purchases are saved per character and auras appear in multiplayer. Preview costs no gold.
+17599	Compresses the arm and releases it in a punch.
+17600	Bounces into a double kick through trails of steam.
+17601	Chains alternating punches with staggered flashes.
+17602	Charges an oversized fist and releases a shockwave.
+17603	Giant Fist
+17604	Titan Impact
+17605	Pressure Fist
+17606	Steam Bounce
+17607	Crimson Flurry
+17608	You have the Rubber Fruit. The form and techniques are still locked.
+17609	Requires finding and eating the Rubber Devil Fruit. Currently locked.
+17610	Locked techniques
+17611	Gear 4 visual demonstrations
+17612	See all four techniques in pixel art
+17613	Rubber Gears
+17614	It throbs like a clenched fist. With 8, level 610 and 500,000 gold, use it for the Titanic Awakening.
+17615	Your body is already bound to the Core Bracelet.
+17616	You already have the Titanic Awakening. Tap 🥊 to use it.
+17617	 fragments
+17618	Titanic Awakening: you still need 
+17619	Titanic Awakening!
+17620	Tap 🥊 next to the map to transform.
+17621	🥊 Titan Fist
+17622	🥊🥊 Double Titan
+17623	The Titanic Awakening cannot be used in duels.
+17624	Exhausted: you can use it again in 
+17625	You are exhausted: −20% speed for 
+17626	Mastery 40! You can now use Double Titan (tap 🥊 again).
+17627	Titanic Awakening mastered! No more time limit.
+17628	Your body is already bound to the Core Bracelet: you cannot eat fruits.
+17629	Titan hammer
+17630	Titan barrage
+17631	Titan charge
+17632	Titanic Awakening · mastery 
+17633	You won the clash
+17634	You lost the clash
+17635	Clash canceled: missing opponent result.
+17636	Push!
+17637	Conqueror Clash
+17638	Cast Conqueror’s Aura near Shanks as he prepares his, or near another player with PvP enabled on both sides. The overlap window is 1.4 seconds.
+17639	Tap Push for three seconds. Whoever lands more taps wins. Ties deal no damage. Works in online rooms and over local WiFi.
+17640	Adrenaline
+17641	Adrenaline!
+17642	+20% speed and +15% attack · 5 s · 30 s cooldown
+17643	Clean scratches, bruises and lip (cosmetic)
+17644	Battle marks and adrenaline
+17645	Hits leaving you below 75% HP have a 60% chance to leave marks if none are present. Existing torn garments are preserved. Below 75% HP scratches appear; below 50%, purple bruises; below 25%, a small blood mark on the lip; below 10%, stronger marks. They stay even if you heal, drink potions or die; only Iris in Albor removes them. These marks are cosmetic only.
+17646	Iris in Albor cleans even light marks for 100 gold, alongside her usual injury and illness treatment. Marks stay clear until damage is taken again. Torn clothes still recover with HP, as before.
+17647	Adrenaline: survive a hit at 15% HP or less for a 30% chance of +20% speed and +15% attack for 5 seconds. A 30-second cooldown starts on activation. It does not resurrect or trigger on dodged or fully absorbed hits.
+17648	Quick, to the infirmary. The fever has lasted too long.
+17649	A dream can survive the winter.
+17650	The castle is north. I’ll keep the route open.
+17651	I’m a doctor. Let me examine Nami.
+17652	Drum Castle
+17653	Land on Drum Island
+17654	Find Dalton. Nami needs a doctor.
+17655	Drum · level 650
+17656	You need level 650.
+17657	Nami has a burning fever. Dalton points to the castle: Dr. Kureha lives at the summit. Luffy carries Nami while Sanji breaks a trail through the snow.
+17658	Kureha: Rest will bring Nami’s fever down. Hiriluk taught Chopper that medicine can also restore hope. King Wapol is coming to reclaim the castle.
+17659	Hiriluk’s pink snow
+17660	Nami can return to the Merry. Kureha lights the snow with Hiriluk’s dream and Luffy asks Chopper to be the crew’s doctor. Talk to Chopper at the castle to bring him along.
+17661	Follow the trail to 
+17662	Come to Drum with your crew at level 650.
+17663	Drum armor
+17664	Leave expedition
+17665	Replay the Drum arc
+17666	Begin the Drum arc
+17667	Recruit Chopper
+17668	Doctor aboard. Pick him in Crew to bring him ashore.
+17669	Luffy’s wardrobe · usual clothes
+17670	Luffy’s wardrobe · Drum coat
+17671	Doctor
+17672	Gomu Gomu no Stamp
+17673	Gomu Gomu no Rocket
+17674	Dalton’s Guard
+17675	Drum Bastion
+17676	Collected
+17677	Guaranteed in 
+17678	17% per piece. Find the pieces under Inventory → Gear.
+17679	Hood
+17680	Trousers
+17681	Winter armour for every class. Dropped by 
+17682	Lapahn Hood
+17683	Chess Hood
+17684	Kuromarimo Coat
+17685	Dalton Uniform
+17686	Wapol Mantle
+17687	Grand Line · Land at level 650 and talk to Dalton. Talk to him again to replay. Crew power only grows on the first clear.
+17688	Dalton’s Guard (650): Chessmarimo. Drum Bastion (700): Wapol. Check Inventory → Gear after looting pieces or ask Dalton about your collection.
+17689	After Nami recovers, talk to Chopper in the castle to recruit him. Select him in Crew to go ashore.
+17690	After defeating Wapol, talk to Luffy aboard the Going Merry and ask him for Luffy’s Drum Coat. It goes straight to Wardrobe → Torso.
+17691	When the volcano wakes, our duel will sound again. Look for Brogy in the jungle.
+17692	Talk to Dorry near the landing.
+17693	Land at Little Garden
+17694	Landing locked
+17695	Landing · Little Garden
+17696	Elbaf’s Duel
+17697	Dorry: The volcano gives the signal. We have fought for a hundred years. Luffy, watch how an Elbaf warrior fights.
+17698	Brogy: Gabababa! If you want to understand our duel, cross the valley and prove your strength. It will be a friendly bout.
+17699	The sabotaged barrel
+17700	Mr. 5 planted a bomb in Dorry’s drink. While Luffy tries to stop the duel, Mr. 3 and Miss Goldenweek prepare a wax trap.
+17701	Usopp: Nami, Zoro and Vivi are trapped! Karoo, bring the rope. If the wax hardens, we’ll melt it with fire.
+17702	Leaving Little Garden
+17703	Sanji returns with an Eternal Pose after fooling Mr. 0 over the snail. Dorry and Brogy clear the way with a combined strike, and Usopp promises to see them again.
+17704	Your crew grows stronger.
+17705	Rematch completed.
+17706	Follow the arrow to 
+17707	Return with your crew at level 
+17708	Replay Little Garden
+17709	Begin Little Garden
+17710	Requires completing Little Garden. Any class can equip it.
+17711	Complete Little Garden first.
+17712	In the Dawn Sea, land with a Devil Fruit and talk to Dorry. The expedition opens at level 
+17713	Replay the arc for weapons, outfits and the Wax-Wax Fruit. Crew power increases on the first completion only.
+17714	Keeper of the Threshold
+17715	Light the three flames to return. If you want to explore, I can take you to the Beyond.
+17716	Keeper of the Vigil
+17717	Your halo reflects the thread linking you to the Bond. When you wish to return, I will guide you.
+17718	The Beyond
+17719	Dawn Causeway
+17720	Travel to the Beyond
+17721	Return to the Spirit World
+17722	In the Spirit World, the Veil, a yellow arrow points to the nearest unlit flame. It disappears after lighting all three. Use the plaza portal to return to life.
+17723	Speak to Lumina in the plaza to travel to the Beyond. Follow the Dawn Causeway above the clouds to Narel at the Vigil Sanctuary. He returns you to the plaza without resetting the flames.
+17724	Luffy’s Drum Coat
+17725	Gift from Luffy on the Going Merry after defeating Wapol
+17726	Back from the castle
+17727	On the way down I thought I’d miss the snow. Now I miss the soup.
+17728	Thanks for carrying me up there, Luffy. Next time, let Sanji carry the supplies.

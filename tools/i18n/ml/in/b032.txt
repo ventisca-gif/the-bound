@@ -1,0 +1,201 @@
+6451	Survive 45 seconds
+6452	Speed trial
+6453	Collect the 10 lights in 30 seconds
+6454	 damage per second
+6455	You endured!
+6456	Waves: 
+6457	Trial failed
+6458	Done in 
+6459	wave 
+6460	Strength trial (10 s)
+6461	Endurance trial (45 s)
+6462	Speed trial (30 s)
+6463	Rank-up exam
+6464	You already hold the Tower's top rank.
+6465	Beat an examiner of level 
+6466	to rise to 
+6467	Si pierde, no pasa nada: puede volver a intentarlo.
+6468	If you lose, nothing happens: you can try again.
+6469	Start
+6470	Examiner 
+6471	Promoted to rank 
+6472	Exam passed
+6473	 passed the rank exam: 
+6474	Defeat enemies
+6475	Travel metres
+6476	Use skills
+6477	Close a portal
+6478	System daily quest
+6479	[ Daily quest ]
+6480	Training to become strong. Renews every day.
+6481	Reward: 1 level up, essences and gold (once a day).
+6482	Done today
+6483	Claim reward
+6484	[ Daily quest complete ]
+6485	Max level: extra essences and gold
+6486	You gain 1 level!
+6487	Daily quest
+6488	Records
+6489	Strength: 
+6490	 dps · Endurance: 
+6491	 · Speed: 
+6492	Tower: new rooms
+6493	From the Portal Tower lobby there are three doors: the Antechamber (great gates, guards and gate board), the Coliseum (duel, pairs and battle royale tournaments; watch from the stands or up close, bet on the champion and challenge them) and the Trial Hall (strength, endurance, speed, rank-up exam and the System daily quest: 1 level a day).
+6494	Skin
+6495	Normal
+6496	White gothic makeup
+6497	Bell-Sleeve Corset Dress
+6498	Romantic Lace Dress
+6499	Mesh Top and Choker
+6500	Studded Vest and Lace
+6501	Off-Shoulder Top and Rosary
+6502	Strappy Mesh Top
+6503	Wine Bell-Sleeve Dress
+6504	Chained Leather Skirt
+6505	Tutu Skirt and Ripped Tights
+6506	Lace-Up Leather Pants
+6507	Bob Wig with Bangs
+6508	Teased Wig
+6509	Long Wavy Purple Wig
+6510	Wavy Shoulder Hair
+6511	Round Glasses
+6512	Dodge!
+6513	No online players to invite.
+6514	Coliseum fight
+6515	Invite an online player. If they accept, you both appear in the arena and fight (nobody loses anything).
+6516	Invite
+6517	Invite sent. Waiting for an answer…
+6518	 accepted. To the Coliseum!
+6519	Coliseum challenge
+6520	challenges you to a fight in the Hunters' Coliseum arena.
+6521	Decline
+6522	Get ready…!
+6523	FIGHT!
+6524	Coliseum victory!
+6525	 beat 
+6526	 at the Coliseum.
+6527	Coliseum defeat
+6528	Next time!
+6529	Online fight
+6530	Gothic and hunter clothes
+6531	Morwenna's Workshop (Albor, gothic seamstress): talk to her and choose "Gothic clothes". She sells:
+6532	body
+6533	legs
+6534	feet
+6535	head
+6536	White gothic makeup: free, in the character editor (Hair tab › Skin). Black lipstick, dark circles and eyeliner are in the same tab.
+6537	Hunter clothes (jackets, hoodie, tactical vest, hoods, trousers, skirt, boots and capes): drop from chests when you close a Portal Tower portal and can be bought at the Portal Shop (Tower lobby).
+6538	Everything is worn from the Wardrobe (menu › hanger) and fits your body automatically.
+6539	You have it from the start.
+6540	Apprentice Hunter
+6541	Reach 3,000 power.
+6542	Veteran Warrior
+6543	Reach 10,000 power.
+6544	Elite
+6545	Reach 20,000 power.
+6546	Hero of the Realm
+6547	Reach 30,000 power.
+6548	Living Legend
+6549	Reach 40,000 power.
+6550	Immortal Myth
+6551	Reach 50,000 power (everything maxed and transformed).
+6552	Top of the World
+6553	Reach max level.
+6554	The Awakened
+6555	Awaken your class (level 240 quests in Celestia).
+6556	Veil Bearer
+6557	Get the Veiled Weapon.
+6558	Will of the Veil
+6559	Fully awaken the Veiled Weapon (1,000 Veil creatures).
+6560	Forged in Steel
+6561	Upgrade a piece to +10 at the blacksmith.
+6562	Weapon Soul
+6563	Awaken your weapon to level 10.
+6564	Weapon Master
+6565	Reach mastery 50 with a weapon.
+6566	Gold Hunter
+6567	Gold rank at the Portal Tower.
+6568	Astral Hunter
+6569	Astral rank at the Portal Tower.
+6570	Child of the Moon
+6571	Be of the Wolf subrace.
+6572	Be of the Ghost subrace.
+6573	Lord of the Night
+6574	Be of the Vampire subrace.
+6575	United Heart
+6576	Get married.
+6577	Coliseum Champion
+6578	Win an online fight at the Coliseum.
+6579	System Discipline
+6580	Complete 7 System daily quests.
+6581	Gothic Soul
+6582	Own 5 items from Morwenna's Workshop.
+6583	Tycoon
+6584	Have 10 million gold.
+6585	Title Collector
+6586	Collect 15 titles.
+6587	New title: 
+6588	Equip it in Wardrobe › Titles
+6589	Titles
+6590	Titles show above your character and other online players see them.
+6591	Your titles
+6592	No title
+6593	To unlock
+6594	Road to max power
+6595	Power = attack × 2 + defence × 1.5 + HP ÷ 10. You see it in the character menu and the Tower crystal measures it.
+6596	Level 350 with the best gear for your level: about 20,500–22,000.
+6597	+ everything at +10 at the blacksmith, weapon awakened to 10 and mastery 50: about 37,700–41,000.
+6598	+ awakened class: about 41,300–45,700.
+6599	+ transformed subrace: Wolf 47,500–52,900, Vampire 46,000–51,000, Ghost 45,000–50,000 (untransformed, the subrace adds no power).
+6600	Pets, rings, food and family add a bit more.
+6601	The best weapon of every class (level 350, +8% attack over the normal weapon of that level).
+6602	How to get it: in the Broken Veil, enter the Garden and gather the fragments of the Nameless One's name (the smiling rabbits and the garden hide the syllables). Go near him and say his name: he becomes vulnerable and beating him gives you the Veiled Weapon of your class.
+6603	It grows with every Veil creature you defeat: at 300 you choose a path (Guardian: shields for you and your group; Devourer: more damage to cursed creatures and life steal) and at 1,000 it fully awakens.
+6604	Blacksmith: upgrade to +10
+6605	Talk to a blacksmith › Upgrade gear. Each level gives +8% to the piece's stats (at +10: +80%).
+6606	From +0 to +4 it uses Upgrade Stone I, +4 to +7 Stone II and +7 to +10 Stone III, plus gold (higher for higher-level pieces).
+6607	Upgrade everything: weapon, helmet, chest, legs, boots, ring and necklace.
+6608	Awakened weapon
+6609	Your equipped weapon gains experience with every enemy (elite ×6, boss ×30). At level 1 it awakens, gets a name and talks to you.
+6610	Each level gives +3% attack; the max is 10 (+30%, about 4,000 points: 4,000 enemies or 133 bosses). It glows more the more awake it is.
+6611	The experience stays in that weapon: if you swap it, the new one starts from zero.
+6612	Mastery 50
+6613	Each weapon type raises its mastery by defeating enemies (boss +25, elite +4) and at the Arxar Training Grounds.
+6614	+0.1% attack per level and +5% extra at 50 (+10% in total). Along the way you unlock stances (5), the special technique and the master counter.
+6615	Spectator mode gives no mastery.
+6616	Awakened class
+6617	From level 240, after Celestia's main quest (Sky Isles), your class master there gives you three trials: hunt creatures, defeat a boss and beat your own shadow.
+6618	When done you awaken: Dawn Paladin, Runic Archmage, Celestial Marksman, Twilight Shade, Celestial Choir Minstrel, Lord of Souls or Celestial Leviathan.
+6619	All gain +10% attack, +8% HP and +8% defence, plus their own passive and a new look.
+6620	Equip them in Wardrobe › Titles; they show above your character (online too). How to earn them:
+6621	Belongs to 
+6622	 · you need level 
+6623	You can't take it: it belongs to 
+6624	. You need level 
+6625	 or to have got it yourself before.
+6626	it's theirs
+6627	The gear of 
+6628	 is theirs: you can't take it. You can give them something better.
+6629	Brrr! Find a torch
+6630	Cold 
+6631	Cold
+6632	Achoo!
+6633	Getting cold in the Frozen Peaks or in snow without warming up at a torch, campfire or indoors.
+6634	−8% speed, −5% attack and sneezing.
+6635	Flu
+6636	*cough, cough*
+6637	Walking in rain or storms while very cold, or a cold that gets worse.
+6638	−10% speed and attack, −8% max HP and coughing.
+6639	Swamp fever
+6640	Everything is spinning…
+6641	Spending time in the Grey Swamp (mosquitoes).
+6642	−8% attack, −15% mana and dizziness.
+6643	Poisoning
+6644	Ugh… my stomach hurts
+6645	Bites from spiders, snakes, scorpions and poisonous plants.
+6646	−20% mana and −5% speed.
+6647	Infection
+6648	The wound burns…
+6649	Keep fighting with torn clothes and wounds (below a quarter of HP) or Blood Moon bites.
+6650	−10% max HP and −5% defence.
+6651	Doctor Iris in Albor can cure you.

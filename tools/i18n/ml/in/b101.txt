@@ -1,0 +1,150 @@
+17438	Laboon is waiting for his friends. Keep your Log Pose safe: it will guide you when you sail into the Grand Line.
+17439	Land at Twin Cape
+17440	Talk to Crocus and visit the lighthouses.
+17441	Complete the Laboon encounter
+17442	First complete the promise with Laboon.
+17443	Sail to the Grand Line
+17444	Reverse Mountain and Twin Cape
+17445	South-east of Dawn: sail through the mountain currents, complete Laboon’s promise and land at the lighthouse pier.
+17446	At the southern end of the capes you can enter the Grand Line: for now it contains only sea and a return route.
+17447	First stop: Bellhaven
+17448	Back in the Dawn Sea
+17449	Return to Twin Cape · Dawn
+17450	Descend to Twin Cape
+17451	Return to Reverse Mountain
+17452	Land at the east lighthouse
+17453	East lighthouse
+17454	Return to Twin Cape
+17455	Banquet square
+17456	Tide bell
+17457	Return to Dawn
+17458	Enter from Twin Cape. Sail east to Bellhaven (level 620), Drum Island (level 650) and Alabasta (level 670).
+17459	Grand Line · open sea
+17460	From Reverse Mountain, descend to Twin Cape. After Laboon’s promise you can sail into the Grand Line from the south.
+17461	The first stop is Bellhaven (level 620). The return marker leads back to Twin Cape.
+17462	Tide cartographer
+17463	If the bell rings twice, watch the doors, not the sky.
+17464	Harbor lamplighter
+17465	The bell used to warn ships of the rising tide.
+17466	Varda the Riveter
+17467	Grey Mast
+17468	Land at Bellhaven
+17469	First island · level 620
+17470	Landing · level 620
+17471	You need level 620 to land.
+17472	Read the banquet ledger
+17473	The guest list has your ship’s name with a price beside it.
+17474	Check the tide tables
+17475	The Riveters will close the channel at the second bell. Naira marked the way out in gold.
+17476	Investigate the bell
+17477	Find the ledger in the square and the tide tables in the east quarter.
+17478	The double bell
+17479	Naira was investigating ship ransoms for the Dawn Watch.
+17480	Replay the harbor chapter
+17481	The harbor bells ring again
+17482	Return to the square and the east quarter for the two clues.
+17483	Welcome. The square is ready for the banquet.
+17484	Zoro! If you want out of the square, you’ll have to get past me.
+17485	Vivi, get behind me. Someone tipped off the agents.
+17486	The party is over. We know whom you’re hiding.
+17487	We’ll see anyone trying to leave from the channel.
+17488	They call me Miss Wednesday here. I am Vivi, from Alabasta.
+17489	Zoro, what happened to the people at the banquet?
+17490	Look at the door marks. They sealed the exits.
+17491	Enough! Read the ledger. It’s the channel they want to close.
+17492	The crew returns to the investigation.
+17493	Watch the square duel
+17494	A misunderstanding in the square
+17495	Channel freed
+17496	Naira recovered the charts · 15,000 gold · Crew power increased
+17497	Chapter completed again
+17498	The second guard waits at the bell.
+17499	Wax-Wax
+17500	Ice-Ice
+17501	Rumble-Rumble
+17502	Sand-Sand
+17503	Paw-Paw
+17504	String-String
+17505	Two pulses at the candle briefly root ordinary foes.
+17506	A wax wall absorbs up to 15% of max HP from monsters for five seconds and repels nearby foes.
+17507	The Candle Champion throws a frontal punch that knocks ordinary foes back.
+17508	A frontal ice slash that slows ordinary enemies.
+17509	An ice pheasant pierces the front line and briefly freezes ordinary enemies.
+17510	Crystals at the marked point pin ordinary foes; bosses resist control.
+17511	Four frost pulses in a wide area. They slow foes without changing terrain or making sea paths.
+17512	A branching lightning bolt crosses the front line.
+17513	Mark a point and discharge a lightning pillar, briefly stunning ordinary foes.
+17514	A lightning dragon pierces every enemy along its line.
+17515	A sand blade sweeps the front line.
+17516	A tornado hits the marked area three times and slows ordinary foes.
+17517	A compressed-air paw pierces the line and pushes ordinary foes.
+17518	Six pressure bursts in the attack direction.
+17519	Push nearby foes and guard against monsters for 5 seconds, up to 15% max HP. PvP pierces this barrier.
+17520	Compress air and release a large explosion after a warning.
+17521	Five thread cuts in the attack direction.
+17522	A compressed-thread whip pierces the front line.
+17523	Threads briefly root ordinary foes at the marked point; bosses resist.
+17524	Sixteen thread tips converge in eight area impacts. A gameplay adaptation of Doflamingo’s technique.
+17525	Four 
+17526	 techniques inspired by 
+17527	. Damage uses total attack, fruit rank and skill bonus.
+17528	Power per hit: {m}% of total attack.
+17529	Dry land on accessible Dawn Sea islands.
+17530	Every 45 seconds: if no other fruit spawned, 25% to draw one of these five that you neither carry nor ate. It lasts 4 minutes.
+17531	Landing permission required. Alert and map marker. Shanks removes it at Will rank 3 or after winning his duel.
+17532	Five new fruits and their power
+17533	Damage per hit = total attack × rank-based technique multiplier × (1 + skill bonus / 100). Rank runs from 1 at level 500 to 10 at 590. Attack already includes level, attributes, equipment, upgrades and awakenings. Armour with offensive bonuses contributes through those stats.
+17534	Transformations retain their attack bonuses; subraces use the existing two-form/two-fruit technique mix. Transmutador keeps form buttons and can use fruit techniques equipped on the normal bar.
+17535	Eat from inventory. One fruit at a time. Water retains its penalty and Shanks lets you change power. Durations, areas and damage are gameplay adaptations.
+17536	Left leg
+17537	Right leg
+17538	Left arm
+17539	Right arm
+17540	Iris in Albor can heal you.
+17541	An injury has healed.
+17542	Limb fractures
+17543	Hits from enemies or players with PvP enabled can injure you when they are 15 levels higher or remove at least 25% of your maximum HP. Dodged or fully absorbed hits do not injure you.
+17544	A fracture needs a 25-level gap or a hit removing at least 35% of HP, with a 4% chance. Each arm or leg can be affected; equal injuries do not renew their duration.
+17545	Iris is in Albor by the square. Each fractured limb costs 3,000 gold; a sprain 1,200; a bruise 600. Her clinic shows the total including illnesses. Fractures also heal in 4 game days, sprains in 2 and bruises in 1.
+17546	Injuries are saved and visible both online and over local WiFi. One injured leg limps; both fractured legs drag. Fractured arms use a sling.
+17547	Use the Core Bracelet to choose between four forms (Ember, Prism, Zephyr and Colossus) that grow stronger with your level.
+17548	Fire comet
+17549	Flame fan
+17550	Magma fist
+17551	Fire crown
+17552	Ember rain
+17553	Crystal lance
+17554	Prism wall
+17555	Crystal eruption
+17556	Prism burst
+17557	Zephyr
+17558	Storm speed
+17559	Lightning trail
+17560	Thousand-blow flurry
+17561	Four-armed strength
+17562	Rock clap
+17563	Quad strike
+17564	Titan leap
+17565	Boulder rain
+17566	Astral Titan
+17567	Cosmic giant
+17568	Star stomp
+17569	Crown beam
+17570	 form
+17571	Core Bracelet · choose a form
+17572	Change form
+17573	Back to human form
+17574	⌚ Transform
+17575	Intermediate form · flight and resin
+17576	Wing gust
+17577	Small form
+17578	Intermediate form · agility and cunning
+17579	Double punch
+17580	Electric pulse
+17581	Tactical focus
+17582	Choose between seven forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.
+17583	Transmutador: Insect and Small form
+17584	Choose these intermediate forms in ⌚ Core Bracelet. Move with the joystick and attack with ⚔: both fight unarmed. Their four techniques use the existing form bar.
+17585	Insect: poisonous spit, rooting resin, a pushing wing gust and 6 s low flight. Flight boosts speed and animates the wings; it respects walls, water and map boundaries.
+17586	Small form: double punch, stunning pulse, evasive step and tactical focus with shield, defence and critical chance. Visual size does not change collision. Both scale with level, attributes, equipment and mastery, like the existing forms.
+17587	Jade bubbles and waves rising around you.

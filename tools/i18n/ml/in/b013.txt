@@ -1,0 +1,260 @@
+2780	Shall we eat together later?
+2781	Let's go home together
+2782	Okay! I'll wait for you there ♥
+2783	Royal Trident of Nerea
+2784	3 harpoons of 320% · pierce · a gift from the queen
+2785	Nacre Helm
+2786	Mermaid Scale Cuirass
+2787	Coral Greaves
+2788	Triton Fins
+2789	Queen Nerea
+2790	Sovereign of the Depths
+2791	A thousand years ago, our city shone under the sun. The Kraken sank it.
+2792	Welcome to Nerea, surface walker.
+2793	Mermaid guardian
+2794	The eastern currents lead to the abyss. Be careful.
+2795	Had you ever seen a mermaid before? It shows on your face!
+2796	Mermaid jeweler
+2797	My scale armors will protect you even from the Kraken.
+2798	Triton Marus
+2799	Captain of the guard
+2800	My trident has protected Nerea for a hundred tides.
+2801	Hammerhead sharks patrol the abyss.
+2802	Jellyfish mermaid
+2803	The abyssal jellyfish sing at night… if you listen, you can hear them.
+2804	Elder Bahr
+2805	Triton historian
+2806	Our people were human. The Kraken cursed us and the sea took us in.
+2807	There are still inscriptions in the old tongue in the ruins.
+2808	Enter Nerea
+2809	Leave Nerea
+2810	Nerea, the Sunken City
+2811	Home of the sea folk
+2812	A sea current drags you away!
+2813	Echoes of the abyss
+2814	Defeat 12 underwater creatures to prove your courage.
+2815	The pearls of memory
+2816	Bring 6 pearls: with them the elders will read the old tongue.
+2817	The Kraken's curse
+2818	Defeat the Kraken in the depths of the Blue Abyss and free Nerea.
+2819	The queen gives you the Royal Trident of Nerea
+2820	The story of Nerea
+2821	Thanks to you, for the first time in a thousand years, sunlight reaches our streets. You'll always be a child of the sea.
+2822	Completed! 
+2823	You're braver than many tritons. I'll tell you our story: we were the kingdom of Nerea, on an island in the sun…
+2824	The pearls speak: the Kraken was a human king, consumed by greed. He sank us.
+2825	You did it! Nerea is free. Take my ancestors' trident.
+2826	Ask about the story of the merfolk
+2827	We used to have legs, like you. When the island sank, the sea gave us tails to survive.
+2828	Our tridents are forged with abyss coral and black pearls.
+2829	Someday we'll see the sun again… maybe thanks to you.
+2830	Scale armors
+2831	Nerea quest ready: return to the queen
+2832	Youngling
+2833	Adult
+2834	Legendary
+2835	 has evolved!
+2836	Now it's 
+2837	: bigger and stronger
+2838	 has learned to look for treasure while following you
+2839	Treasure!
+2841	 for 
+2842	 (max)
+2843	You petted it not long ago ♥
+2844	 is happy
+2845	Chestnut horse
+2846	White mare
+2847	Black steed
+2848	Royal griffin
+2849	Ember dragon
+2850	Griffin Egg
+2851	Dragon Egg
+2852	You don't have a mount yet. Buy one at a stable.
+2853	You can't ride here
+2854	You can't dismount here: find solid ground
+2855	You dismount
+2856	Riding: 
+2857	 · fly over water and mountains!
+2858	Dismount
+2859	Ride
+2860	Stable hand
+2861	Stable
+2862	The best horses in the kingdom!
+2863	A good horse is worth more than a sword.
+2864	Buy a mount
+2867	 · flies
+2870	New mount: 
+2871	Your 
+2872	A legendary mount
+2873	A Griffin Egg!! Take it to a stable.
+2874	A Dragon Egg!! Take it to a stable.
+2875	Gladiator
+2876	Beastmaster
+2877	Colosseum Champion
+2878	Colosseum Token
+2879	Master Cassius
+2880	Colosseum Lanista
+2881	Glory or sand! The crowd wants a show.
+2882	In my colosseum everyone fights as equals: level isn't everything.
+2883	Aurelia the Red
+2884	Selene Spear
+2885	Tito the Rookie
+2886	Legend
+2887	Bronze
+2888	The Colosseum
+2889	Everyone fights as equals here · PvP on with friends
+2890	2 vs 2 Tournament
+2891	Gladiator tournament
+2892	5 rounds · let the show begin!
+2893	Tip: bring your partner, a teenage kid, a summon or a friend for the 2 vs 2
+2894	Round 
+2895	 of 5
+2896	The Champion enters the arena!
+2897	Come on!
+2898	Blood and glory!
+2899	That's my hero!
+2900	Boooo!
+2901	Harder!
+2902	Victory in the Colosseum!
+2903	+60 points · 
+2904	Prize: 
+2905	 tokens and gold
+2906	You fell in the arena… -25 points. The crowd demands a rematch!
+2907	Enter the Colosseum
+2908	Come back at level 15, rookie.
+2909	Gladiator tournament (5 rounds)
+2910	Ranking (
+2911	 (you)
+2912	 (friend)
+2915	Token shop (
+2918	You don't have enough tokens
+2919	The sun goes dark at noon: enemies are 30% stronger, give more experience and drop Eclipse Shards.
+2920	Tonight meteors fall: extract Star Iron from the craters… but if one falls on a town, it will wreck houses.
+2921	Magic aurora
+2922	Magic lights in the night sky: your mana regenerates twice as fast and Aurora Flowers bloom.
+2923	Cursed fog
+2924	A thick fog covers the kingdom. Wraiths roam the roads and drop Cursed Essence.
+2925	Eclipse Shard
+2926	Star Iron
+2927	Aurora Flower
+2928	Cursed Essence
+2929	Rain Flower
+2930	Blood Moon Mushroom
+2931	Extract meteorite
+2932	Pick Aurora Flower
+2933	Pick Rain Flower
+2934	Pick Blood Mushroom
+2935	A meteorite fell nearby! Extract its Star Iron.
+2936	A meteorite fell on 
+2937	! Houses were wrecked.
+2938	The sun went out! My grandma said it's a bad omen.
+2939	The monsters are furious with the eclipse. Don't go out without armor.
+2940	Did you see those shooting stars? They say they bring iron from the sky.
+2941	I hope no meteorite falls on my roof…
+2942	Such pretty lights… the mages say they fill your mana.
+2943	With the aurora, flowers bloom that only exist tonight.
+2944	I can't even see my own hands. And there are wails in the fog…
+2945	Lock your door well tonight, the wraiths are on the loose.
+2946	What's happening with the sky?
+2947	Stellar
+2948	Primordial
+2949	Divine
+2950	Mutant Scale
+2951	Axolotl Gill
+2952	Lava Crystal
+2953	Cursed Anchor
+2954	Ancient Relic
+2955	Crab Island
+2956	Mutant Crab
+2957	Armored Hermit
+2958	Sand Spider
+2959	Coastal Harpy
+2960	Salt Toad
+2961	Pearl Beetle
+2962	Axolotl Island
+2963	Pink Axolotl
+2964	Shadow Axolotl
+2965	Golden Axolotl
+2966	Giant Swamp Toad
+2967	Walking Mushroom
+2968	Swamp Will-o'-wisp
+2969	Salamander Island
+2970	Blue Flame Salamander
+2971	Ember Beetle
+2972	Lava Spirit
+2973	Volcanic Toad
+2974	Shipwreck Island
+2975	Ghost Pirate
+2976	Anchor Crab
+2977	Storm Harpy
+2978	Mast Spider
+2979	Spectral Shark
+2980	Storm Jellyfish
+2981	Island of the Ancient Ruins
+2982	Runic Golem
+2983	Jade Guardian
+2984	Sacred Beetle
+2985	Ancient Soul
+2986	Scribe Lizard
+2987	Golden Harpy
+2988	Mutant Crab King
+2989	Ancestral Axolotl
+2990	Mother Salamander
+2991	Shipwreck Leviathan
+2992	Colossus of the Ruins
+2993	Sailing the Archipelago
+2994	Captain Blackbeard
+2995	Galleon «Leviathan»
+2996	The Archipelago lies beyond the horizon. Only the brave come back.
+2997	Weigh anchor!
+2998	Island Merchant
+2999	Stellar Gear
+3000	Stellar Gear for anyone who dares to face the islands.
+3001	Galleon to the Archipelago (level 160)
+3002	The Archipelago is for heroes of level 160 or higher.
+3003	The Archipelago
+3004	5 islands · levels 160 to 200 · sail with your boat
+3005	Return to the mainland
+3006	Empty. Come back tomorrow.
+3007	Dormant
+3008	Awake
+3009	Hungry
+3010	Fierce
+3011	Ancestral
+3012	Alive
+3013	Insatiable
+3014	Mythic
+3015	Eternal
+3016	Your weapon evolves!
+3017	% attack)
+3018	Your weapon whispers: «
+3019	More… give me more battles.
+3020	Together we're invincible.
+3021	I remember everyone we've defeated.
+3022	Cursed Ring
+3023	Curse: +35% attack, but -20% max health
+3024	Bloody Necklace
+3025	Curse: +25% crit, but you lose health in combat
+3026	Void Helm
+3027	Curse: +60% defense, but -15% speed · sometimes it talks to you
+3028	A cursed item! 
+3029	«More darkness… give me more…»
+3030	«No one will protect you like I do.»
+3031	«I hear your thoughts.»
+3032	«I'm your armor. Trust me.»
+3033	«That hit almost scratched me.»
+3034	«Ese golpe casi me raya.»
+3035	«Together we've seen the whole world.»
+3036	Ancient map fragment
+3037	An ancient map fragment! Collect 4 and take them to the archaeologist in Arxar.
+3038	Doctor Selma
+3039	Royal Archaeologist
+3040	Every stone tells a story.
+3041	The old tongue of Nerea and that of the Ruins… are the same.
+3042	mountain
+3044	Decipher the map (
+3045	/4 fragments)
+3046	I need 4 fragments. They're found by digging mounds and on the Island of the Ruins.
+3047	The runes don't fit… try again.
+3048	Map deciphered!
+3049	The Forgotten Tomb is on the Island of the Ruins

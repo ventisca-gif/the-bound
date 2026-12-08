@@ -1,0 +1,175 @@
+7672	Cars drive on the left, stop at red lights and in front of you. If you save in Japan, you come back at the Albor Aerodrome.
+7673	Takoyaki
+7674	Fresh octopus balls from an Akihabara alley. Heals 7,000 HP.
+7675	Yakitori
+7676	Grilled skewers from a Shinjuku stall. Heals 9,000 HP.
+7677	It costs 
+7678	🐙 Takoyaki (1,200 gold)
+7679	🍢 Stall yakitori (1,500 gold)
+7680	Shibuya Crossing
+7681	Food (ramen, takoyaki, konbini)
+7682	Karaoke & arcade
+7683	Landmarks
+7684	Airport (flight to Albor)
+7685	Kabukichō karaoke
+7686	Akihabara arcade
+7687	Kabukichō ramen
+7688	tea and bento
+7689	Takoyaki stall (alley)
+7690	Yakitori stall (alley)
+7691	Tokyo Airport: free flight to Albor
+7692	Chureito Pagoda
+7693	Kinkaku-ji, the Golden Pavilion
+7694	Path of a thousand torii
+7695	Kaminarimon, the Thunder Gate
+7696	Sensō-ji Temple
+7697	Kabukichō gate
+7698	Tokyo Tower
+7699	Plane from the Aerodrome south of Albor (ticket at the counter, level 400).
+7700	Japan: streets, alleys and the great crossing
+7701	Akihabara, Shinjuku and Tokyo have streets like the real ones: narrow, tall buildings packed together, vertical signs that glow at night, shops on the ground floor, power lines between the poles and people walking on the pavements.
+7702	Alleys (yokocho): narrow passages between the buildings with red lanterns, vending machines, bikes and bins. Akihabara ones have takoyaki stalls (1,200 gold, heal 7,000) and Shinjuku ones yakitori (1,500 gold, heal 9,000).
+7703	Shibuya Crossing (in Shinjuku, by the Kabukichō gate): three giant screens with changing adverts. When every car light turns red, people cross at once from all four corners, diagonally too.
+7704	Yellow and green taxis with their roof light. Japan's map is under ▶ in the map panel, with the districts, food, fun and landmarks.
+7705	Nagasaki Slopes
+7706	Okinawa · Churaumi Aquarium
+7707	Let's shine together!
+7708	The sky is our stage.
+7709	Energy at a hundred percent!
+7710	I sing for whoever truly listens.
+7711	Thank you for coming today!
+7712	Idol dress 
+7713	STELLA☆LINK merch stand (Akihabara)
+7714	Frilly skirt 
+7715	Photo card: 
+7716	Signed photo card of 
+7717	Idol platform boots
+7718	Penlight
+7719	Light stick for cheering at concerts: adds 10% to your wotagei score.
+7720	Whale shark plushie
+7721	Souvenir from the Churaumi Aquarium in Okinawa.
+7722	Osaka griddle pancake. Heals 12,000 HP.
+7723	Breaded skewers from Shinsekai: +10% attack for 3 minutes.
+7724	Making money? (that's how Osaka says hello)
+7725	Getting by, bit by bit.
+7726	Welcome to the city of eating till you drop!
+7727	Takoyaki are hot, careful!
+7728	Hello! (in Okinawan)
+7729	Welcome to Okinawa!
+7730	Relax, everything will be fine.
+7731	The whale shark is huge!
+7732	Welcome to the city of slopes.
+7733	The night view is beautiful.
+7734	Osaka local
+7735	Okinawa local
+7736	Nagasaki local
+7737	🥞 Okonomiyaki (2,000 gold)
+7738	🍢 Kushikatsu (1,800 gold)
+7739	No double-dipping in the sauce!
+7740	⛴ Canal boat ride (2,000 gold)
+7741	It costs 2,000 gold.
+7742	Get off
+7743	Boat ride
+7744	You sailed Dōtonbori canal among neon and giant signs. +8% speed and +4% attack for 10 minutes.
+7745	🔭 Look at the harbour
+7746	Nagasaki viewpoint
+7747	From the top of the slope you see the stacked little houses, the wires crossing the sky and the harbour with its boats. At night the hillside lights look like fallen stars.
+7748	Great blessing
+7749	Middle blessing
+7750	Small blessing
+7751	Blessing
+7752	Future blessing
+7753	Bad luck
+7754	🎋 Draw an omikuji (500 gold)
+7755	You already drew your omikuji today. Come back tomorrow.
+7756	Inari's foxes smile at you. Bonus for 20 minutes: 
+7757	Tie the paper to the shrine tree to leave the bad luck behind. Tomorrow is another day.
+7758	Stamp: 
+7759	Stamp collected! 
+7760	You already have this stamp. 
+7761	Rally complete! +50,000 gold, 5 bentos and the title «Japan Traveller».
+7762	Japan stamp rally
+7763	STELLA☆LINK concert hall
+7764	Churaumi Aquarium
+7765	Producer Akane
+7766	STELLA agency
+7767	I'm looking for the next star. Do you have what it takes?
+7768	Merch stand
+7769	Welcome! Photo cards, penlights and idol outfits.
+7770	Aquarium guide
+7771	Churaumi
+7772	The whale shark is the biggest fish in the world. It eats plankton, it doesn't bite!
+7773	Trainee
+7774	Debut
+7775	Rising idol
+7776	Popular idol
+7777	Top idol
+7778	Hoshizora legend
+7779	💡 Cheer with penlights (wotagei)
+7780	💡 Wait for the concert
+7781	The next concert starts in 
+7782	. Meanwhile, visit the merch stand.
+7783	You already cheered at this concert. The idols saw you!
+7784	Great concert!
+7785	penlight +10%
+7786	+5% attack and speed for 10 minutes
+7787	Audition to become an idol
+7788	You passed the audition!
+7789	Akane: «Welcome to the STELLA agency! From today you are a trainee idol. Give concerts on this stage to win fans and rank up.» She gives you idol platform boots.
+7790	Audition
+7791	Akane: «You need at least 70%. Practise and come back any time!»
+7792	My idol career
+7793	Idol career
+7794	Rank
+7795	Fans
+7796	Next rank: 
+7797	Concerts given
+7798	Give a concert on stage
+7799	Akane: «Rest your voice. You can perform again in 
+7800	 seconds.»
+7801	fans
+7802	 gold from the agency
+7803	Concert
+7804	Idol outfit 
+7805	Dress and skirt of 
+7806	! They are already in your wardrobe.
+7807	Idol platform boots · 6,000 gold
+7808	Idol boots!
+7809	Penlight · 3,000 gold
+7810	Cheer better with this! +10% wotagei score.
+7811	Photo card pack · 2,000 gold
+7812	Photo card of 
+7813	 Collection complete: title «Number one fan»!
+7814	Whale shark plushie · 4,000 gold
+7815	A lovely souvenir from the aquarium!
+7816	Debut Idol
+7817	Pass the audition at the STELLA☆LINK hall (Akihabara) and reach 500 fans.
+7818	Top Idol
+7819	Reach 20,000 fans as an idol.
+7820	Hoshizora Legend
+7821	Reach 50,000 fans as an idol.
+7822	Number One Fan
+7823	Collect all 5 STELLA☆LINK photo cards.
+7824	Japan Traveller
+7825	Complete the 10 Japan stamps rally.
+7826	🐋 Gaze at the great tank
+7827	Kuroshio Sea
+7828	The tank is so big it looks like the whole ocean. The whale shark glides slowly over your head, its white spots like stars, and the mantas soar beside it. You feel calm: +6% attack and speed for 15 minutes.
+7829	Idols & concerts
+7830	Japan stamps
+7831	STELLA☆LINK hall (Ado, Miku, Teto, idols, audition)
+7832	Osaka food
+7833	Canal boat ride
+7834	Omikuji (daily fortune)
+7835	Japan: STELLA☆LINK idols and your idol career
+7836	The STELLA☆LINK idols (Hikari, Sora, Mei, Rin and Yuzu) have their concert hall in Akihabara (pink star icon on the map). There is a concert every two and a half minutes, 80 seconds long: stage, lights, LED screen and fans with penlights.
+7837	Wotagei: during the concert, tap in front of the stage and cheer to the beat (minigame). It gives gold and +5% attack and speed for 10 minutes. Once per concert.
+7838	Become an idol: talk to producer Akane and pass the audition (70% or more). Then give concerts on her stage (one every 90 seconds) to win fans and gold.
+7839	Ranks: Trainee, Debut (500 fans), Rising idol (2,500), Popular idol (8,000), Top idol (20,000) and Hoshizora legend (50,000). Each rank gives agency gold and from Popular idol, an outfit. Titles: Debut Idol, Top Idol and Hoshizora Legend.
+7840	Merch stand: photo card packs of the 5 idols (all 5 = title «Number one fan»), penlight (+10% cheering score), each idol's outfit and platform boots.
+7841	STELLA☆LINK hall
+7842	Japan: Osaka, Okinawa, Nagasaki and Fushimi Inari
+7843	Japan's map grew south. Open it from the map panel with the ▶ arrows until «Japan».
+7844	Osaka · Dotonbori (south centre): canal with boats, bridge, giant octopus, crab and dragon signs and screens; at night the neon reflects on the water. Boat ride at the pier (2,000 gold, +8% speed and +4% attack). Takoyaki, okonomiyaki and kushikatsu stalls (they heal).
+7845	Okinawa (southeast): beach with palm trees, umbrellas, hibiscus and shisa. Churaumi Aquarium: a giant tank with a whale shark, mantas and fish; gazing at it gives +6% attack and speed for 15 minutes. The guide sells the whale shark plushie.
+7846	Nagasaki Slopes (southwest): terraces of little houses with stone walls, stairs, poles with wires, signs and mirrors, hydrangeas, a viewpoint at the top and the harbour with boats below.

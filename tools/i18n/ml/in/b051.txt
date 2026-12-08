@@ -1,0 +1,182 @@
+9713	AVIACIÓN AV.
+9714	NARANJAL
+9715	BAYÓVAR
+9716	Open North Lima (Comas)
+9717	Lima: Metropolitano, Electric Train and North Lima
+9718	Lima grew east: Gamarra (textile emporium), San Borja, Surquillo with its market and Surco with the Higuereta Roundabout. There are MERCAPLAZA and VERDEMÁS supermarkets, chicken shops, chifas and corner shops.
+9719	Metropolitano: articulated buses along the Vía Expresa (the «trench»). At each station buy the card (100 gold, 100 credit; a trip costs 25), wait for the bus and board. Inside you walk around, see the next station and get off wherever you like. It goes to Naranjal and Chimpu Ocllo in North Lima.
+9720	Electric Train (Line 1): elevated above Aviación Avenue, from Cabitos to Grau and on to Bayóvar (San Juan de Lurigancho). Same card (20 per trip).
+9721	North Lima: Comas, Independencia, Los Olivos, Carabayllo and San Juan de Lurigancho, with bare-brick houses, hills full of little houses, mototaxis, the square with the COMAS letters, the Mega Centro and a market.
+9722	Jobs: minibus driver (shout «hop on!» and collect fares), mototaxi driver in North Lima and supermarket cashier. And you can now ride your mounts in Lima, North Lima and Japan.
+9723	Peru shirt (white)
+9724	Peru shirt (black)
+9725	«PERÚ» T-shirt with crest
+9726	Gamarra (Lima)
+9727	Peruvian clothes from Gamarra. Appearance only.
+9728	«Peruvian Clothes» shop
+9729	National team shirts, Peru T-shirts! For the match, for the trip, for a gift.
+9730	Street clothes seller
+9731	Ten each, ten each! Take three and I will give you a price!
+9732	Street food seller
+9733	Stuffed potato, causa, corn with cheese! Nice and hot!
+9734	Peruvian Clothes
+9735	Street seller
+9736	Peruvian Clothes · national team shirts and T-shirts
+9737	Desert and the gate of the Souls
+9738	Nuevo León · Monterrey
+9739	Saddle Hill
+9740	Yucatán · Quintana Roo
+9741	Chichén Itzá and Cancún
+9742	Jalisco · Guadalajara
+9743	Tequila and mariachi
+9744	Mexico City
+9745	The capital
+9746	Talavera and mole
+9747	Gulf port
+9748	Guerrero · Taxco and Acapulco
+9749	Silver, hills and beach
+9750	Morelos · Cuernavaca
+9751	The city of eternal spring
+9752	Colours and mezcal
+9753	Zócalo · Constitution Square
+9754	Paseo de la Reforma
+9755	The Angel of Independence
+9756	Mexico City Airport
+9757	Cobbled streets and silver
+9758	La Quebrada and the bay
+9759	Cancún · Quintana Roo
+9760	Caribbean Sea
+9761	Chichén Itzá
+9762	Yucatán · Maya city
+9763	PHARMACY
+9764	From the spit, with pineapple, onion and coriander. Heals 5,000 HP.
+9765	Chilli and cheese, wrapped in a corn husk. Heals 3,000 HP.
+9766	Elote (corn on the cob)
+9767	With mayo, cheese and chilli powder. Heals 2,000 HP.
+9768	With sugar and cinnamon. Heals 1,500 HP.
+9769	Rice, cinnamon and ice. Restores HP and mana.
+9770	Hominy broth with radish and oregano. Heals 6,000 HP.
+9771	Chilli and chocolate sauce from Puebla. Heals 6,500 HP.
+9772	Green, white and red, like the flag. Heals 7,000 HP.
+9773	Hey! Is this your first time in Mexico?
+9774	In Taxco the streets go up and down. Grab a Beetle taxi!
+9775	The mariachis play in Garibaldi and in Guadalajara.
+9776	Wow! Nice clothes.
+9777	At La Quebrada in Acapulco the divers jump from the cliff.
+9778	They say the Ventisca painted Mexico after Peru, with lots of colour.
+9779	Going to the bus station? From there you reach every state.
+9780	My grandma makes a mole that could raise the dead.
+9781	Careful: they say restless souls roam the Chihuahua desert.
+9782	Alright then! See you.
+9783	Mexican man
+9784	Mexican woman
+9785	Mexico
+9786	Welcome to the airport. Flights to Albor (free) and to Lima.
+9787	Barista
+9788	A pot coffee before flying?
+9789	Taco cook
+9790	Come in, come in! How many? With everything?
+9791	Doctor Bonachón (mascot)
+9792	The same but cheaper! Come into the pharmacy, I dance for you.
+9793	Pharmacist
+9794	Medicine, vitamins and the doctor costume, if you want to dance like him.
+9795	Bus ticket agent
+9796	Departures to every state. Where to?
+9797	Beetle taxi driver
+9798	The Beetle climbs any street in Taxco. Will you give me a hand with a passenger?
+9799	Mariachi
+9800	Ay, ay, ay, ay! Shall we play you one?
+9801	La Quebrada cliff diver
+9802	We jump 35 metres when the wave comes in. You have to wait for the right moment.
+9803	Zócalo guide
+9804	Tenochtitlan, the great Mexica city, stood here. Ask me anything.
+9805	Street snack stall
+9806	Market eatery
+9807	What can we get you? Everything is freshly made.
+9808	Doctor Bonachón coat (makes you chubby)
+9809	Doctor Bonachón pharmacies (Mexico)
+9810	Doctor Bonachón glasses and head mirror
+9811	The pharmacy mascot costume. Appearance only.
+9812	Welcome to Mexico!
+9813	Flights to Albor and Lima
+9814	You already have that ticket. Board at Gate 1.
+9815	Ticket to Mexico (Mexico City) · 
+9816	Here is your ticket to Mexico!
+9817	Ticket to Lima · 
+9818	Have a good trip to Lima!
+9819	Have a good trip home!
+9820	Work as a taco cook
+9821	🚌 Bus station
+9822	Bus station
+9823	Departures to every state. Ticket: 200 gold.
+9824	Make tacos at Mexico's taco shops: the order exactly as the customer asks.
+9825	Go to a taco shop, talk to the cook and choose «Work as a taco cook». Each customer orders a taco: pick the filling and then whether they want it «with everything» or plain.
+9826	Mexican taco shops
+9827	Carry passengers by Beetle taxi around Taxco and all of Mexico.
+9828	In the Taxco square tap the white Beetle. The passenger tells you where to go: follow the arrow and arrive fast for a tip.
+9829	Taxco Beetle
+9830	Passengers who pay double
+9831	al pastor
+9832	suadero
+9833	steak
+9834	carnitas
+9835	cactus
+9836	 of 5 customers right. You earned 
+9837	Give me 
+9838	 tacos 
+9839	, with everything!
+9840	, plain, no onion or coriander!
+9841	«That is not what I ordered!»
+9842	How do you serve them?
+9843	Onion, coriander, salsa and lime…
+9844	With everything
+9845	«So good!»
+9846	«I said no onion!»
+9847	Plain
+9848	«Just how I like them!»
+9849	«Where is the salsa?»
+9850	🚕 Drive the Beetle (job)
+9851	Drive the Beetle!
+9852	You left the trip unfinished.
+9853	Thanks! 
+9854	The same, but cheaper!
+9855	State (tap to see the map)
+9856	Airport (flights to Albor and Lima)
+9857	Zócalo, Cathedral and National Palace
+9858	Angel of Independence
+9859	Guadalajara Cathedral
+9860	Taxco and Santa Prisca
+9861	La Quebrada (cliff divers)
+9862	Gate to the Desert of Souls (level 470-500)
+9863	Bus station · 
+9864	Plane from Albor or Lima (1,500 gold). Tap a state to see the map.
+9865	Mexico · 10 states
+9866	Plane from Albor or Lima. Between states: bus station.
+9867	Open the map of Mexico
+9868	Ticket to Mexico (1,500 gold) at Albor Aerodrome or Lima airport. From Mexico you fly back to Albor for free or pay for the flight to Lima.
+9869	Map › Mexico: tap a state to see the big map. There are 10 states: Chihuahua, Nuevo León, Yucatán and Quintana Roo, Jalisco, Mexico City, Puebla, Veracruz, Guerrero, Morelos and Oaxaca. Travel between states at the bus station (200 gold).
+9870	Mexico City: Zócalo with the Cathedral, the National Palace and the giant flag, Bellas Artes, the Latin American Tower, mariachis and Paseo de la Reforma with the Angel. Guadalajara: cathedral, fountain, bandstand and agave fields. Taxco: cobbled streets, Santa Prisca and Beetle taxis. Acapulco: La Quebrada. Chichén Itzá and Cancún.
+9871	Jobs: taco cook (the right order) and Beetle taxi driver. The Doctor Bonachón pharmacies sell his costume: a coat with a belly and glasses with a head mirror. Food: tacos, tamales, elote, churros, horchata, pozole, mole and chiles en nogada.
+9872	Zócalo
+9873	Taxco silversmith
+9874	Taxco silver is famous worldwide. We work every piece by hand.
+9875	Desert of the Lomas
+9876	Mount Osore
+9877	Desert of the Souls
+9878	Dropped by level 410-500 creatures. Sells very well.
+9879	Living Dune
+9880	Lomas Scorpion
+9881	Chancay Mummy
+9882	Sandfield Wraith
+9883	Lomas Lizard
+9884	Ash Kitsune
+9885	Stone Oni
+9886	Mountain Tengu
+9887	Desert Calaca
+9888	Fire Scorpion
+9889	The Lord of the Dunes
+9890	The Oni King of Osore
+9891	The Obsidian Coatl
+9892	Only heroes of level 
+9893	Go back
+9894	⚔ Desert of the Souls (level 470-500)

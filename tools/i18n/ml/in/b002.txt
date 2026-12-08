@@ -1,0 +1,260 @@
+260	Oak
+261	Pine
+262	Birch
+263	Ebony
+264	Willow
+265	Frosted Pine
+266	Ash
+267	Gold
+268	Rune Crystal
+269	{0} Log
+270	{0} Ore
+271	Sardine
+272	Trout
+273	Carp
+274	Sea Bass
+275	Salmon
+276	Perch
+277	Pufferfish
+278	Eel
+279	Pike
+280	Swordfish
+281	Golden Trout
+282	Moonfish
+283	Icefish
+284	Lanternfish
+285	Royal Tuna
+286	Celestial Koi
+287	Dragonfish
+288	Slime Gel
+289	Wolf Pelt
+290	Boar Tusk
+291	Magic Spore
+292	Shell
+293	Goblin Ear
+294	Stolen Cloth
+295	Bear Claw
+296	Orc Tusk
+297	Bat Wing
+298	Ectoplasm
+299	Ancient Bone
+300	Golem Core
+301	Ice Crystal
+302	Yeti Fur
+303	Eternal Ember
+304	Dark Essence
+305	Dragon Scale
+306	Small Health Potion
+307	Health Potion
+308	Large Health Potion
+309	Supreme Health Potion
+310	Small Mana Potion
+311	Mana Potion
+312	Large Mana Potion
+313	Supreme Mana Potion
+314	Elixir of the Bond
+315	Antidote
+316	Scroll of Return
+317	Grilled Sardines
+318	Charcoal Salmon
+319	Eel Soup
+320	Lemon Swordfish
+321	Moonfish Stew
+322	Harbor Banquet
+323	Dragon Feast
+324	Gel Amulet
+325	Forest Ring
+326	Gruk's Tusk
+327	Witch's Ring
+328	Crown of Vael
+329	Frost Heart
+330	Ignaroth's Scale
+331	Seal of the Bond
+332	Royal Insignia
+333	Copper Ring
+334	Silver Ring
+335	Mithril Ring
+336	Echo of the Seal
+337	Shard of the Seal 
+338	Green Slime
+339	Blue Slime
+340	Hopping Mushroom
+341	Wolf
+342	Coral Crab
+343	Boar
+344	Bandit
+345	Shadow Wolf
+346	Brown Bear
+347	Orc
+348	Toxic Slime
+349	Poison Mushroom
+350	Wraith
+351	Bat
+352	Skeleton
+353	Stone Golem
+354	Frost Wolf
+355	Ice Slime
+356	Magma Slime
+357	Fire Bat
+358	Fire Soul
+359	Dark Knight
+360	Elder Ent
+361	Gruk, Orc Lord
+362	Morgana the Witch
+363	Frost Golem
+364	Ignaroth, Crimson Dragon
+365	Elder Mira
+366	Sage of Albor
+367	The Bond protects us all... even if almost no one remembers it anymore.
+368	Take care of that mark on your hand. It shines brighter when danger is near.
+369	Guard Rolf
+370	Albor Guard
+371	The slimes come closer to the village every day.
+372	If you see wolves on the road, don't stray from the path.
+373	Greta the Woodcutter
+374	Woodcutter
+375	A good woodcutter listens to the trees before cutting them.
+376	The pines of the Whispering Forest give much better wood than oak.
+377	Tomás the Fisherman
+378	Fisherman
+379	Patience. The fish always bites when you least expect it.
+380	In the sea there are fish you'll never see in the river.
+381	Curious kid
+382	You really come from outside the valley? I'm so jealous!
+383	They say the Slime King wears a crown of real gold.
+384	Villager
+385	Nora's inn has the best stew in the whole region.
+386	My grandma says there used to be seven guardians...
+387	Hugo the Farmer
+388	Farmer
+389	Those hopping mushrooms eat my cabbages.
+390	Good weather brings a good harvest.
+391	Bruno the Blacksmith
+392	Blacksmith
+393	Metal doesn't lie: if it's well tempered, it holds.
+394	Bring me ore and I'll forge you something worthy.
+395	Shopkeeper
+396	Welcome! Fresh potions and quality tools.
+397	Need anything for the road?
+398	I just brewed these potions. Want to take a look?
+399	Glad to see you in the shop! How is your adventure going?
+400	Innkeeper
+401	Rest here and recover your strength.
+402	You can cook your own dishes in my kitchen.
+403	Captain Marina
+404	Harbor Captain
+405	The sea doesn't forgive the careless.
+406	My ship, the Gull, is the fastest on the coast.
+407	This island gives me the creeps. Tell me when you want to go back.
+408	Old Fish
+409	Master Fisherman
+410	Fifty years fishing and I still haven't seen the Dragonfish.
+411	Who masters the rod, masters patience.
+412	Sailor Bastian
+413	Sailor
+414	Land ho! Well, we're always on land...
+415	They say the water boils on the Isle of Nhar.
+416	Fish seller
+417	Fresh fish of the day!
+418	The beach crabs are more aggressive than ever.
+419	Harbor Guard
+420	Guard
+421	Coral Port is under the Captain's protection.
+422	Sela the Alchemist
+423	Alchemist
+424	A pinch of Blue Flower and a touch of Spore... perfect!
+425	The strongest potions need rare herbs.
+426	Harbor Shopkeeper
+427	Everything an adventurer needs, at a good price.
+428	Hugo the Forger
+429	Harbor Blacksmith
+430	Salty air rusts cheap steel. Not mine.
+431	Tavern keeper
+432	Welcome to The Anchor! Warm bed and hot food.
+433	Captain Darius
+434	Captain of the Royal Guard
+435	The Citadel will not fall while I still breathe.
+436	The King is waiting for you. Don't keep him waiting too long.
+437	King Aldric
+438	King of Arxar
+439	The fate of Arxar rests in your hands, Bound One.
+440	Archmage Ilsa
+441	Archmage of the Tower
+442	The magic of the Bond is ancient... older than Arxar itself.
+443	The fallen guardians keep fragments of the seal.
+444	Guild Master
+445	The board always has work for those who don't fear danger.
+446	Every finished job is gold and experience.
+447	Master Brann
+448	Grand Blacksmith
+449	Only the finest metals reach my anvil.
+450	Royal Shopkeeper
+451	Goods worthy of the Citadel.
+452	Royal Alchemist
+453	Alchemy is science, not magic. Well... almost.
+454	Innkeeper Tobias
+455	Royal Innkeeper
+456	The Royal Inn offers the best rest in Arxar.
+457	Royal Guard
+458	Welcome to the Citadel of Arxar.
+459	Citizen
+460	Arxar resident
+461	They say the King hasn't slept since the seal began to crack.
+462	The square market opens every day.
+463	Bard Lino
+464	♪ Seven guardians, seven chains... ♪
+465	Miner Gunnar
+466	Miner
+467	The mountain veins hide metals the valley never dreamed of.
+468	Willow the Hermit
+469	Forest Hermit
+470	The forest whispers... and lately it whispers fear.
+471	Celia the Tailor
+472	Harbor Tailor Shop
+473	Clothes don't make the hero... but they help a lot.
+474	With jungle spider silk I make wonders.
+475	Ezra the Jeweler
+476	Royal Jewelry
+477	A well-set gem is worth more than a badly forged sword.
+478	Diamonds appear in the deepest parts of the mines.
+479	Captain Rashid
+480	Sahrim Navigator
+481	The sea between Coral Port and Sahrim is treacherous, but my ship knows it well.
+482	Omar the Wise
+483	Guardian of Sahrim
+484	The sands remember everything that ever was.
+485	An eternal eclipse covers the north. Something woke up there.
+486	Layla the Weaver
+487	Sahrim Tailor Shop
+488	My silks travel all the way to the Citadel.
+489	Karim the Jeweler
+490	Oasis Jewelry
+491	Eclipse opal shines even when there is no light.
+492	Oasis Guard
+493	Welcome to the Sahrim Oasis, traveler.
+494	Merchant Hassan
+495	Merchant
+496	Dates? Spices? Rumors? Everything has its price.
+497	They say there's a scorpion the size of a house in the southern dunes.
+498	Zahir the Blacksmith
+499	Oasis Forge
+500	Orichalcum only bends to the fire of the desert.
+501	Oasis Shopkeeper
+502	Fresh water and potions, the most valuable things in the desert.
+503	Oasis Innkeeper
+504	Rest in the shade, traveler.
+505	Nadia the Alchemist
+506	Oasis Alchemist
+507	The Desert Flower heals almost any wound.
+508	Shaman Oruk
+509	Shaman of Yarakai
+510	The jungle breathes. Listen to it.
+511	Yarak was the protector of the jungle... until the shadow touched him.
+512	Itzel the Huntress
+513	Yarakai Huntress
+514	Jaguars hunt in silence. So do I.
+515	Yarakai Farmer
+516	The jungle soil is the most fertile in the world.
+517	Yarakai Blacksmith
+518	I forge with the heat of the sleeping volcano.
+519	Yarakai Shopkeeper

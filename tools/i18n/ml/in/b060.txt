@@ -1,0 +1,155 @@
+11286	Jobs (no strength): Machu Picchu guide, llama muleteer and Pisac dyer. They give gold, ×3 job experience, crit, dodge, HP and speed perks, and new Andean clothes (chullo, poncho, vest, montera, lliclla and pollera skirts). All clothes are also sold in San Blas and fit every body and hairstyle.
+11287	Mount: Cusco llama (150,000, 2.0×) at the Sacsayhuamán stable. In Madrid, the «Toro Bravo» supercar (2,500,000, 2.4×, the fastest). Peru, Mexico and Spain pets now give a small bonus.
+11288	Peru extra story (apart from the main lore): Book › Extra stories. It unlocks by visiting places, with the Main Square guide and by guiding groups at Machu Picchu.
+11289	Trujillo Terminal
+11290	How much to Javier Prado?
+11291	Do you go by Plaza San Martín?
+11292	Student fare, OK?
+11293	There you go, take it.
+11294	Hold on, I am looking for change…
+11295	Will you tell me at my stop?
+11296	Oops, I dropped the coin… OK, OK.
+11297	What traffic, mate!
+11298	Here you go.
+11299	Thanks, conductor.
+11300	Here is one-fifty.
+11301	I get off at the corner, OK?
+11302	DOOR
+11303	Collect the fares!
+11304	Outside: ⚔ at a stop = «Get on, get on!». Away from stops, ⚔ = go inside to charge.
+11305	Get on! Room at the back!
+11306	Fares, please!
+11307	I already paid you.
+11308	One-fifty, please.
+11309	They stayed behind!
+11310	Got off without paying!
+11311	to charge
+11312	stop in 
+11313	⚔ at the door = go out
+11314	 fares collected · 
+11315	 unpaid
+11316	Get on!
+11317	go in to charge
+11318	Hey, boss! Which way are we going?
+11319	Through the shortcut, relax
+11320	Whichever way
+11321	Are you from around here?
+11322	All my life, my friend
+11323	I don't know
+11324	Whoa, watch out for that pothole!
+11325	I saw it! Hold on
+11326	What pothole?
+11327	Have you had lunch? There's a great set menu on the corner.
+11328	I'll go after this ride!
+11329	I'm working
+11330	Put on some cumbia!
+11331	Here it goes! 🎶
+11332	The radio is broken
+11333	Can you give me a discount?
+11334	For you, OK
+11335	Fixed price
+11336	Can you take me down Reforma?
+11337	Sure thing!
+11338	There is a lot of traffic
+11339	What a nice Beetle! Is it yours?
+11340	My pride, from 1990
+11341	It's rented
+11342	Do you know where they sell good tacos al pastor?
+11343	On the Zócalo corner!
+11344	No idea
+11345	Whoa, that speed bump!
+11346	Slowly and carefully
+11347	What bump?
+11348	Can you put on some mariachi?
+11349	Ay, ay, ay! 🎺
+11350	Silence is better
+11351	Are we almost there?
+11352	Almost, five minutes
+11353	Who knows
+11354	Tip for the nice chat: +
+11355	Velmira's half mask
+11356	Story «The borrowed faces»
+11357	Diadem of the Song
+11358	Story «The Cloud Stairway»
+11359	Aurel's Thread Cape
+11360	Story «The echo of Aurel»
+11361	Velmira
+11362	A thread of light
+11363	I did not fully fade. This remained: a thread of light in my shape, sitting next to Edrin.
+11364	Edrin taught me to fish the night before the dawn. I never knew how to thank him.
+11365	Brisa
+11366	Winged architect
+11367	Here began the Cloud Stairway. Eight thousand years coming down from the sky, and a single war to break it.
+11368	My wings carry me up without stairs. But those below have the right to walk up too.
+11369	Echo of Aurel
+11370	What the Loom remembers
+11371	I am not the Unbound. He already fell. I am what the Loom kept of me before I cut the thread.
+11372	I painted flowers in the Garden. Each petal, square by square. I was happy and did not know it.
+11373	the King's face
+11374	You leave the crowned mask on the altar. A cold wind rises from the ruins and the crown fades slowly, like someone finally taking off something heavy.
+11375	the Lady's face
+11376	The pink-veiled mask looks out to sea. Velmira wore it because a lady waited here for ships that never returned. Today, on the horizon, a sail appears.
+11377	the Jester's face
+11378	The jester's bells ring one last time. Some Albor children laugh without knowing why. That was this face: it made people laugh so no one would ask.
+11379	the Moon's face
+11380	Edrin's beach (Coral Coast)
+11381	The crescent returns to the sky over the beach where Edrin found the boy. Tonight no one watches it from the Veil: it simply shines.
+11382	The borrowed faces
+11383	Return the four faces Velmira borrowed: leave them on their altars around the world.
+11384	Return 
+11385	My name is Velmira. Thanks to you I remember it. But I am carrying four faces that are not mine.
+11386	A king, a lady, a jester and a moon. Return them to their places: an altar is waiting for each one.
+11387	Altars: Ruins of Vael, Coral Port, Albor and Edrin's beach.
+11388	I weigh nothing now. Only one thing remains: to say my name in front of him.
+11389	The name on the grave
+11390	Go with Velmira to Edrin Valcorde's headstone and say his name out loud.
+11391	Say «Velmira» at Edrin's headstone
+11392	Edrin searched the whole beach for me that morning. I would like him to hear my name. You say it: my voice still trembles.
+11393	Edrin's headstone is the first on the left, next to the monument.
+11394	A candle lit by itself. I think he heard me. I am staying with the Watchers: the first one who waited no longer has to wait.
+11395	Altar of 
+11396	The mask rests on the altar. It belongs to no one now.
+11398	Say «Velmira» out loud
+11399	A candle lights by itself on Edrin's grave.
+11400	The harpy watches you from the nest with bristling feathers. You sing it the song Serafina taught you, the song of the Winged. On the third note it closes its eyes… and sings with you. Its grey feathers turn white.
+11401	This nest is empty, but someone is listening from above. When you finish the song, a white feather spins down into your hand.
+11402	The oldest harpy does not sing: it cries. "I have spent eight thousand years trying to remember the words." A small halo lights up above its head.
+11403	The plans of the sky
+11404	Ask Serafina, on the Isle of Dawn, for the plans of the Cloud Stairway.
+11405	I am Brisa. I built stairways before the War of the Thread knocked them all down.
+11406	The one in Albor was the most beautiful. Serafina keeps the plans on the Isle of Dawn. Bring them and we will weave it again.
+11407	Serafina is in the village of the Winged, on the Isle of Dawn.
+11408	The plans! Look: each step carries a musical note. The stairway was held up by singing.
+11409	The forgotten song
+11410	Sing the song of the Winged at three harpy nests on the Isle of Dawn. Harpies are Winged who forgot it in the storms.
+11411	Harpy nest 
+11412	Without the song, the steps cannot hold even a feather. And the ones who forgot it were the ones who flew most: the harpies.
+11413	Don't hit them. Sing to them. There are three nests on the Isle of Dawn.
+11414	Nests on the Isle of Dawn (action button next to the nest).
+11415	I heard it from down here. Now we can weave!
+11416	Weave the Stairway
+11417	Weave the 5 sections of the Cloud Stairway at its base, north of Albor. Each section: 5 Dawn Feathers and 40,000 gold.
+11418	Weave the 5 sections
+11419	You are an empty thread: you can weave what others can only look at. I sing, you lay the steps.
+11420	Dawn Feathers are dropped by the creatures of the Isle of Dawn.
+11421	Stairway base, north of Albor.
+11422	Eight thousand years later, earth and sky are joined again by something you can walk on.
+11423	Nest (sings with you)
+11424	Sing the song of the Winged
+11425	Harpy nest
+11426	Grey feathers and a half song no one finishes.
+11427	The song of the Winged
+11428	Cloud Stairway
+11429	Climb the Cloud Stairway
+11430	Weave section 
+11431	Remains of the Cloud Stairway
+11432	White marble steps that rise three paces and stop in the air. A musical note is carved on the first one. They say that before the War of the Thread it came down here from Celestia.
+11433	Come back at level 230, after meeting Lys on the Isle of the Loom.
+11434	Section 
+11435	Brisa sings and you weave. Each section needs 
+11436	You are missing materials. Dawn Feathers drop from the creatures of the Isle of Dawn.
+11437	Weave the section
+11438	The Cloud Stairway
+11439	Finished! Return to Brisa.
+11440	Memory of the Garden
+11441	You see a young Aurel, hands stained with colour, painting a flower square by square. He laughs to himself when it comes out crooked and leaves it that way: "Let it have something of mine."

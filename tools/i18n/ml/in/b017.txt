@@ -1,0 +1,104 @@
+3560	Do you see little squares too?
+3561	Chronicles of the Bond: "
+3562	What's the news today?
+3564	Chronicles of the Bond
+3565	Nihil, the Dark Entity
+3566	Before there were colors, there was Nihil, the mind of the Canvas. In the silence, nothing could change it. When the Weavers painted over it, Nihil remained beneath every square and watched others decide what would become of the place that had always been its own. Each gaze from beyond the glass holds a thread and lets the world keep changing. Nihil fears being at the mercy of another will. It wants to unravel the threads and return to a silence where nothing can change without it.
+3567	The Age of the Weavers
+3568	About twelve thousand years ago, the Weavers raised their home above the clouds: Celestia, five islands floating over the freshly painted world. On the highest they built the Great Loom, the machine they used to spin every new life. From there the Cloud Stairway came down to Albor, which back then was not a village but their observatory.
+3569	The Winged
+3570	From the first spare thread of the Loom the Winged were born: beings with wings of light and a halo that keeps their true name. They guarded the sky and carried messages between Celestia and the land. Archangels led them. Harpies were Winged who stayed too long inside the storms and forgot their song.
+3571	The War of the Thread
+3572	Eight thousand years ago, Nihil whispered to Aurel, “They are watching you.” It made the Weaver doubt whether his choices were his own. Aurel cut his thread and became the Unbound. The war shattered the Cloud Stairway and half the Winged fell. The Weavers imprisoned the Unbound beneath Nhar with the Seal of Seven Shards and hid Celestia behind a sea of clouds.
+3573	The Age of Kings
+3574	Five thousand years ago, the peoples of the land forgot the sky. Vael and Nerea were born, the desert Sultanate and the sea clans, the Fish folk. On the ruins of the observatory Albor was founded, and one family swore to guard the Weavers' last book without fully knowing how to read it. Elder Mira is the last of that family. This book in your hands is her copy.
+3575	The Veil
+3576	When a thread breaks it is not lost: it falls into the Veil, the Spirit World, where the guardians tie it again. That is why villagers who fall in an attack come back after a while, dazed, like someone waking from a dream. And that is why you sometimes wander there before coming back each time you fall. The Veil remembers everything the world forgot.
+3577	The origin of the hero
+3578	The last Weaver did not spend his light on the Seal. He kept it in an empty thread and hid it in Albor with a note: "For whoever comes from the other side." For thousands of years nobody could move it. Until someone, from behind the glass, put a finger on it. That thread is you. That is why you can build, why you get back up, and why Nihil fears you more than anything.
+3579	The Crown of the Sky
+3580	The Seal closed the Unbound’s prison again, but his shadow escaped during the fight. After the Eclipse fell, Nihil stopped relying on others. The barrier hiding Celestia begins to give way, and Nihil climbs to the Great Loom to unravel the threads that hold the world together. Only someone whose thread reaches beyond the glass can stop it.
+3581	After Nihil
+3582	Nihil cannot die: it is the black beneath the colors. But it can go back to sleep. With the Loom in your hands, the world keeps being written —sometimes by you, sometimes by Ventisca— and every house you raise, every seed you plant, is one more layer of color over the silence. As long as someone keeps playing, the Canvas will never go black again.
+3583	Before time
+3584	12,000 years ago
+3585	8,000 years ago
+3586	5,000 years ago
+3587	1,000 years ago
+3588	Always
+3589	Today
+3590	What is to come
+3591	The Slime King's crown
+3592	Inside its jelly something that wasn't its own was glowing: a black splinter shaped like an eye.
+3593	The Ent's roots
+3594	Its rings counted eight thousand years. The darkest one matched the War of the Thread.
+3595	Gruk's drum
+3596	Gruk played a drum painted with stairs rising up to the clouds.
+3597	Morgana's diary
+3598	"A voice without a mouth promised nobody would ever look at me again. It lied: now it watches me from inside."
+3599	The throne of Vael
+3600	The dead king whispered as he fell: "My brother warned us about the sky. We didn't listen."
+3601	The Golem's heart
+3602	Its ice core kept beating after it shattered. The cold had nowhere to go.
+3603	Ignaroth's scales
+3604	Under its scales there were burnt feathers. Ignaroth was one of the Winged before it became a dragon.
+3605	The Unbound's last words
+3606	"It wasn't me… it was the silence… it's up there… climb before it finishes unweaving…"
+3607	The mask of the Eclipse
+3608	Behind the mask there was no face: only a patch of black, unpainted Canvas.
+3609	The amber sarcophagus
+3610	Carved on the sarcophagus: a cut thread and a hand trying to tie it from outside the drawing.
+3611	The ice crown
+3612	The Winter King's crown was engraved with five islands over a sea of clouds.
+3613	The open amber
+3614	Inside the amber slept a white feather twelve thousand years old.
+3615	You have been to the other side. The souls are not afraid: they wait for someone to tie them again.
+3616	Sunken Nerea
+3617	Nerea's murals show ships sailing between clouds, not waves.
+3618	The walls repeat one sentence in the old tongue: "The empty thread waits in Albor."
+3619	The Ancient Ruins are made of the same white stone as Albor's winged statues.
+3620	The Frozen Grotto
+3621	There are figures trapped in the ice looking up, as if something had fallen from the sky.
+3622	Celestia
+3623	The islands exist. Everything Mira's book said was true.
+3624	What Elder Mira knows
+3625	"My family has kept this book for five thousand years. Some pages can only be read when you're ready."
+3626	Doctor Selma's theory
+3627	"The old tongue of Nerea, the Ruins and the desert are the same. Someone taught it to everyone at once… from above."
+3628	The Wandering Soul
+3629	"Down here we all know the name nobody says up there: Nihil. Say it three times and it looks at you."
+3630	Ysolde's vision
+3631	"I have seen your thread. It doesn't end in this world: it goes outward, toward a square light."
+3632	"Here those who made the stars watched the stars."
+3633	"The sea was the first mirror. The sky, the second. You are the third."
+3634	"Five islands, one Loom, a broken stairway. Let no one climb without a strong thread."
+3635	"Amber keeps what time wants to forget."
+3636	"Beneath the color there is a silence. Do not wake it."
+3637	"The Winged fell like a rain of feathers. Some have still not touched the ground."
+3638	"The last Weaver left an empty thread. Whoever moves it will move the world."
+3639	"When you fall, don't be afraid: the Veil will bring you back."
+3640	Ancient stele 
+3641	New clue in the Book of the Bond: 
+3642	Ask about the world's past
+3643	Read the stele
+3644	Ancient stele
+3645	Close
+3646	Chronicles
+3647	Clues
+3648	Rumors
+3649	Undiscovered chapter
+3650	Bosses
+3651	Places
+3652	Ancient steles
+3653	What they say
+3654	Souls of the Veil
+3655	Talk to villagers ("What's the news today?"): each day they tell something different and it gets written here.
+3656	Book of the Bond
+3657	Discovered
+3658	chapters
+3659	clues
+3660	The mind of the Canvas. It fears someone else deciding what its world will become. It wants back the silence it knew before there were colors.
+3661	Aurel, the Unbound
+3662	The brightest Weaver. He listened to Nihil and cut his thread.
+3663	The Weavers
+3664	They painted the world and tied it with the Bond. They went dark to seal the Unbound.

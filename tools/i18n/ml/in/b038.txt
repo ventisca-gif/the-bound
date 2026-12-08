@@ -1,0 +1,129 @@
+7352	They don't count in duels.
+7353	Techniques: rivals, mentors and academy
+7354	Friendship: talk to any character and press "Friendship" (one chat a day, +8). At 20 propose a rivalry: every 3 rival duel wins you learn Rival's strike (+4% attack), Rival's guard (+5% defence) and Rival's stamina (+5% HP).
+7355	Mentors at 60 friendship: Brienne (+6% attack), Elder Mira (+6% HP), Lys (+3% of everything), Doctor Selma (+6% defence) and Ysolde (+4% defence, +2% attack).
+7356	Arcane Academy: after 3 lessons, pass the lore exam and learn the Arcane technique (+4% attack and HP). All together add 19% more power.
+7357	Accessories, pets, food and family
+7358	Rings and amulets: bosses drop them (each boss its own accessory) and they give attack, defence or HP. Wear the ones of your level.
+7359	Pets: they accompany you and fight; the best ones (Veil spectral pets, Corvel) give more.
+7360	Food, tonics and elixirs: feasts (+attack), strength and iron tonics, and alchemy elixirs (up to +25% attack and defence for 15 min). Healing potions have an 8 s cooldown.
+7361	Family: your partner, your adult children, Kaela and companions fight with you (they don't raise the power number, but they help a lot in combat).
+7362	Stances and imbued weapons: the offensive stance gives +10% attack and Imbue essences add elemental reactions.
+7363	Enter a game to see your power.
+7364	Your power: 
+7365	level 
+7366	Weapon: 
+7367	Average blacksmith upgrade: +
+7368	Awakened weapon: 
+7369	Subrace: 
+7370	 (transformed)
+7371	 (sin transformar: no suma)
+7372	 (untransformed: adds nothing)
+7373	Strokes: 
+7374	 (they start at level 400)
+7375	Techniques: 
+7376	Measured in the engine at level 400 (70% of attributes to the main one). Each row adds to the previous one. With everything: 83,000-119,000 depending on the class; not counting pets, rings, food or family. At level 350 with the same: 53,000-75,000.
+7377	Everything about power now has its own magnifier tab: 💪 Power (your progress, the level 400 table and every way to gain power).
+7378	Lienya, the Unpainted Goddess
+7379	TRAPPED! Roll
+7380	Void Burst: get out of the line
+7381	Circle of Oblivion: get away from the circle
+7382	Colourless Tentacles: roll if they grab you!
+7383	Colourless Rain
+7384	Vanish! She hides and bursts: get away or roll at the end
+7385	The silence breaks
+7386	Lienya vanishes and attacks faster
+7387	Colourless
+7388	She combines her attacks. Hold on, she's almost free!
+7389	The Unpainted Goddess
+7390	You carry colour. It's been so long since anyone brought colour this far.
+7391	The Ventisca drew me to watch over the border… and left without finishing me. You've finished me a little.
+7392	Paint with me. Every stroke is a piece of the world coming back.
+7393	Do you know how strange it is to see colours after so much silence? Thank you.
+7394	I used to watch you from afar. Now I can't take my eyes off you… for other reasons.
+7395	colours: gems, crystals and flowers
+7396	The Unpainted Lands (next to Mael, after defeating her)
+7397	Lienya, the Unpainted Goddess, is getting married! That night the whole border filled with colour.
+7398	She vanishes as soon as you get close…
+7399	Someone is watching you from afar…
+7400	She is watching you again…
+7401	I have watched you since you crossed the bridge. You bring colour… and colour hurts here. If you truly want to paint the border, show me. Fight me.
+7402	Lienya reveals her true form
+7403	Super boss · level 410
+7404	The silence lets her go
+7405	Lienya teaches you to paint: Artist job
+7406	Artist
+7407	Paint the colourless world at the easels of the Unpainted Lands. Lienya teaches it after you defeat her.
+7408	Defeat Lienya, the Unpainted Goddess. Then tap the easels of the Unpainted Lands: each painting gives the zone colour back (2%) and Artist experience. Each easel rests 2 minutes.
+7409	Attack, defence, HP and experience; finished paintings to sell or decorate, and sometimes Pure Pigment.
+7410	Lienya · The Unpainted Lands
+7411	Border painting
+7412	A freshly painted landscape of the border. It sells well.
+7413	Paint
+7414	An easel with a half-finished canvas. Someone started painting here… but you don't know how to continue yet.
+7415	This painting is still drying
+7416	Nobody expected it: a goddess lived at the border. The Ventisca drew her at the very beginning to watch over the edge of the world, gave her the canvas-white hair and left her unfinished. Into what remained unpainted —her skin— Nihil's silence crept in, and for centuries Lienya watched every traveller without knowing whether she wanted to be painted or for everything to be erased. She watched you from afar ever since you crossed the bridge. When you defeated her, the silence let her go: only she remained, the Ventisca's first work. Now she paints the border with you, stroke by stroke, and they say she smiles whenever she sees a new colour.
+7417	The one who watches
+7418	At the border someone watches you from afar and vanishes when you get close. White hair, night-dark skin, glowing eyes.
+7419	A discovery in the Unpainted Lands. As you roam the border, a white-haired, dark-skinned woman watches you from afar and vanishes if you get close.
+7420	Once you defeat The Blank Canvas (Mael's quest "The Blank Canvas"), she waits by the door of light in The Blank Canvas zone. Ask her who she is and she will reveal her true form.
+7421	Level 410 super boss (above the max level: very hard, bring everything and friends if you can). Attacks: Void Burst (leave the line), Circle of Oblivion (get away), Colourless Tentacles (they grab you: roll), Colourless Rain and Vanish (she hides, is immune for a moment and bursts: get away or roll at the end). At 50% she attacks faster and at 20% she combines attacks.
+7422	Once defeated, the silence lets her go: she stays next to Mael, teaches you the Artist job (paint the easels to bring colour back to the border) and you can win her heart and marry her.
+7423	Door of light · The Blank Canvas
+7424	Goddess curls
+7425	Anime silk
+7426	Drill twintails
+7427	Curly cloud
+7428	Curly ponytail
+7429	Hero spikes
+7430	Tousled curls
+7431	Wild mane
+7432	Prince fringe
+7433	Rebel wolf
+7434	Straight side part
+7435	Anime ponytail
+7436	Straight over one eye
+7437	Curls with bangs
+7438	Side waves
+7439	Two braids
+7440	Low pigtails
+7441	Messy bun
+7442	Half-up
+7443	Layered bob
+7444	Blunt bob
+7445	Short curly
+7446	Short straight
+7447	Angled bob
+7448	Long straight with bangs
+7449	Space buns
+7450	Wavy bob
+7451	Long twintails
+7452	Long anime waves
+7453	Messy anime
+7454	Odila
+7455	Graveyard keeper
+7456	Here rest the Dawn Watchers who fell defending the valley, and the neighbours whose thread was fully woven.
+7457	Heroes rise when they fall: their thread reaches the other side of the glass. Everyone else, when the Loom finishes their thread, stays here, with us.
+7458	If one day your children or grandchildren pass away, I will keep them a place by the monument. No one is forgotten in the Dawn Graveyard.
+7459	Founder of the Dawn Watchers. Found the first empty thread.
+7460	Watcher. Held back the forest wolves for a whole night.
+7461	Forged the first spears of Albor.
+7462	Watcher siblings. Fell together at the port.
+7463	Midwife of half the valley. Her thread ended at 103.
+7464	Fisher. Saved six children from the flood.
+7465	Chief watcher. Closed the South Gate with his shield.
+7466	Sang at the Albor inn.
+7467	Planted the valley's cherry trees.
+7468	Pay tribute to the fallen
+7469	To the fallen
+7470	"To those who fell so the valley would keep its colour. Their thread remains in the Loom."
+7472	You already lit a candle today. Come back tomorrow.
+7473	 years
+7474	Read the headstone
+7475	Grave of 
+7476	Born on day 
+7477	passed away on day 
+7478	years
+7479	 children
+7480	"Their thread remains in the Loom."
+7481	You left flowers today

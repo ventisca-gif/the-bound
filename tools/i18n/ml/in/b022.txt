@@ -1,0 +1,183 @@
+4471	The storms grow stronger every year. Something is pulling at the threads of the sky.
+4472	Our tongue is the one we taught the world below. No one remembers all of it.
+4473	Archivist of Altavela
+4474	Broken maps, stelae in the Wind tongue, tombs of kings… Together they tell one story.
+4475	Researching alone is slow. With friends, everyone brings a piece.
+4476	Wind Merchant
+4477	Feathers, gels and cores. Here everything is paid with what the sky gives.
+4478	Gate Watcher
+4479	The gate leads back to Celestia, to the Isle of Winds.
+4480	If you see the sky turn purple, take cover: the lightning warns before it strikes.
+4481	Altavela
+4482	The Celestial Continent
+4483	Capital of the Winged
+4484	Here we tied our houses to the great cloud and let the wind decide
+4485	The Loom fell and the threads kept searching for hands to weave them
+4486	We taught our words to those below so no one would be alone again
+4487	The temple of Aeris keeps the stone heart that orders the clouds
+4488	When the sky turns purple the threads pull and the storm is born
+4489	The wyrm eats lightning and grows with every thread that breaks
+4490	The harpy queen was one of us before she hated the wind
+4491	Only a thread that comes from outside can calm the ones within
+4492	Tomb of Aldor, first Sky King: "I led my people here without knowing how to read the stars. A cloud guided me."
+4493	Tomb of Seren, the cartographer queen: "I tore my map to pieces so only together could they find the kings."
+4494	Tomb of Ilwen, the last king who flew: "My wings went out in the storm. May the next thread not be afraid."
+4495	The Kingdom of Altavela
+4496	When the War of the Thread split Celestia, not all of the Winged fell. A handful tied their houses to an enormous cloud and let it carry them east. They called their new home Altavela. From there they taught their tongue, the Wind tongue, to the peoples below: that is why Nerea, the Ruins and the desert spoke alike. Over the centuries they forgot even their own words. Today their kings sleep in tombs on the islets and their stelae wait for someone who can read them.
+4497	What pulls the threads
+4498	The stelae, the tombs and the maps tell the same thing: the Great Loom did not fully break. Its loose threads still search for someone to weave and, as they pull at the sky, they raise storms. Vendaval, the Storm Wyrm, was born from those threads. The Sky Kings knew it and wrote it down: "Only a thread that comes from outside can calm the ones within." That thread is you, and this time you were not alone.
+4499	There is a whole kingdom above the clouds. Its houses hang from a cloud like lanterns.
+4500	The Sky Kings
+4501	Three kings, three tombs and a map torn on purpose so that only a group could find them.
+4502	Back to Celestia
+4503	Gate of Altavela
+4504	Tomb of a Sky King
+4505	The gate won't open. Come back at level 220.
+4506	Inscription in the Wind tongue (
+4507	⏎⏎You learn 2 new glyphs. Your glyphs: 
+4508	 · Your group knows 
+4509	The stone door has no lock: you must know where to push. You need a Map of the Tombs (4 Map Fragments; the Altavela Archivist joins them).
+4510	Broken Cartography
+4511	Join maps with your group
+4512	The Wind Tongue
+4513	Glyphs your group knows
+4514	Tombs of the Sky Kings
+4515	Tombs opened by your group
+4516	The Origin of the Storms
+4517	All 16 glyphs in the group and the 3 bosses defeated by you
+4518	Celestial Cartographer Cape
+4519	"The Origin of the Storms" research (Altavela)
+4520	Claimed
+4521	Claim
+4522	Altavela Research
+4523	Your group: 
+4524	 researchers. What each one finds adds up.
+4525	You research alone. In a group, what each one finds adds up.
+4526	Glyphs
+4527	Tombs
+4528	Maps joined
+4529	Fragments
+4530	Research completed: 
+4531	Research
+4532	Join 4 Map Fragments
+4533	Look: the edges fit. This map leads to a tomb of the Sky Kings. Open it and come back to tell me.
+4534	Feathers in the Storm
+4535	Kaelyra, the Harpy Queen, attacks the cloud fishers from her nests in the southwest.
+4536	Kaelyra was one of us. When she lost her wings in a storm she blamed the wind… and everyone who could still fly.
+4537	Her nests are on the southwest islet. You will need wings or a griffin.
+4538	The Queen's Nests, on the southwest islet.
+4539	May she rest. She too was a victim of the threads.
+4540	The Stone Heart
+4541	The Colossus of Aeris woke up and no longer orders the clouds: it breaks them. Stop it at the northern temple.
+4542	The temple of Aeris keeps the heart that holds our continent together. Its guardian has gone mad.
+4543	Go up the avenue to the Temple of Aeris.
+4544	The heart beats calmly again. Thank you, thread from outside.
+4545	Vendaval, the Storm Wyrm, grows with every lightning bolt. Defeat the wyrm in the Storm Fields.
+4546	The stelae say it: the wyrm is born from the broken threads of the Loom. If you defeat it, the storms will calm for a while.
+4547	And talk to Orelio, the Archivist. What you discover with your friends will help him understand everything.
+4548	The Storm Fields are to the east.
+4549	The sky is blue again. Altavela won't forget your name… even if we forget so many words.
+4550	Altavela (Celestial Continent)
+4551	Gate of Altavela on Celestia's Isle of Winds (level 220).
+4552	world
+4553	Celestia: 
+4554	Altavela: 
+4555	a special area
+4556	Craft
+4557	Smithy
+4558	Sold in 
+4559	Dropped by 
+4560	Mining: veins of 
+4561	Woodcutting: trees of 
+4562	Gather herbs of level 
+4563	Fish in rivers, lakes and the sea
+4564	Following
+4565	Follow
+4566	Pick something to see where to get it. "Follow" turns on the golden arrow to the place.
+4567	Drops: 
+4568	Unknown yet.
+4569	Where to get it
+4570	Turn arrow off
+4571	Search…
+4572	The golden arrow leads to: 
+4573	You arrived: 
+4574	It spits sticky slime!
+4575	Roots burst from the ground!
+4576	War drum! Roll when the wave arrives
+4577	Hex! Your steps are reversed
+4578	The ground freezes!
+4579	Eruption!
+4580	The dead king calls his soldiers!
+4581	The Dead King shields himself
+4582	Activate the 3 golden seals
+4583	IMMUNE
+4584	STUCK!
+4585	FROZEN!
+4586	Seals activated!
+4587	The Dead King is exposed
+4588	Broke free!
+4589	of the Night Wolf
+4590	Sepulchral
+4591	of the Broken Veil
+4592	Eclipsed
+4593	of the Smiling Moon
+4594	Lunar Fang
+4595	Witch-Toad Slime
+4596	Cursed Lace
+4597	Crowned Bone
+4598	Bell Wax
+4599	Moon Dust
+4600	Greatsword
+4601	Lady's Sword
+4602	Violin
+4603	Lunar Scythe
+4604	Fins 
+4605	Night Wolf Hood
+4606	Fenrik, the Old Wolf
+4607	Night Wolf Mantle
+4608	Toad Warlock
+4609	Veiled Elk
+4610	Violet Sorceress
+4611	Horned Fiend
+4612	Crimson Sorceress
+4613	Hollow Soldier
+4614	Eclipse Deacon
+4615	Lunar Herald
+4616	The Hollow Bishop
+4617	Varkhul, the Skeleton King
+4618	The King of Bells
+4619	The Smiling Moon
+4620	The Bishop prays to his dead!
+4621	His soldiers shield him! Bring them down first
+4622	A bell tolls…
+4623	One toll: waves
+4624	Two tolls: bronze roots
+4625	Three tolls: green fire
+4626	The Silence: the cathedral goes dark and doubles appear
+4627	The Last Toll
+4628	The Moon is watching you…
+4629	The Moon opens its eyes
+4630	Enemies are enraged
+4631	The Moon hides
+4632	SHIELDED!
+4633	Swamp of Lost Souls
+4634	Village of the Dead Bells
+4635	Forest of Whispers
+4636	Cathedral of the Eclipse
+4637	Castle of the Smiling Moon
+4638	The Old Wolf
+4639	I howl at a moon that is not this one. The other one… smiles.
+4640	My pack crossed the tear in the Veil long ago. I stayed to watch it.
+4641	Witch of the Roads
+4642	The ancient portal only wakes with Nihil essence. What seeps through the tear… smells the same.
+4643	There the bells ring by themselves. Don't answer when they say your name.
+4644	The last bell-ringer
+4645	I rang the village's last bell and everyone fell asleep forever. Help me silence them.
+4646	The Broken Veil
+4647	For the first time you see the sky
+4648	Go back through the portal
+4649	Ancient portal
+4650	A stone arch covered in glowing moss. It is asleep. They say an old wolf in the Whispering Forest knows how to wake it.
+4651	The portal rejects you. Come back at level 255.
+4652	The Howl of the Veil
+4653	Fenrik, the Old Wolf, says only the witch Malvia knows how to wake the ancient portal. Find her near the Gray Swamp.

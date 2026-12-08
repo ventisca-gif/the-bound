@@ -1,0 +1,131 @@
+16304	You have no pieces of Buggy’s map.
+16305	Nami: “The treasure is on 
+16306	Follow the arrow and look for the ✗ on the ground.
+16307	Where was the treasure?
+16308	Read a piece of Buggy’s map
+16309	There’s the ✗! Get close and dig.
+16310	Dig!
+16311	Press the sword button 6 times.
+16312	Buggy’s chest!
+16313	Vice admiral’s warship
+16314	Warship sunk!
+16315	gold · your bounty soars
+16316	A Navy warship! A vice admiral is coming for your head.
+16317	The warship lost sight of you.
+16318	Buggy’s revenge
+16319	Buggy returns to Orange Town with his crew. His hands and knives fly on their own (Chop-Chop): leave the circles.
+16320	Don Krieg’s fleet
+16321	What remains of Krieg’s fleet attacks the Baratie from the sea: sink the flagship and its ships with the Merry’s cannons.
+16322	Fish-men on the loose
+16323	Hatchan, Kuroobi and Chew escaped from the Navy ship and are back in Conomi. This time, all three at once.
+16324	Not yet: finish that story arc first.
+16325	Raid of the week: 
+16326	Last week’s raid is over.
+16327	Who’s laughing at my nose?! Chop-Chop: flying knives!
+16328	Six swords again! And this time there are three of us!
+16329	Krieg’s flagship
+16330	Don Krieg’s flagship! Sink the fleet.
+16331	The raid begins!
+16332	: victory!
+16333	weekly prize: 2 map pieces and a rare material
+16334	weekly prize already claimed
+16335	Treasures, warships and raids
+16336	Buggy’s maps: pirate ships (35 %), Sea Kings (20 %), Johnny and Yosaku’s wanted pirates (40 %) and warships (50 %) drop pieces. Ask Nami to read one: the arrow takes you to the island and you’ll see a red ✗; stand on it and press the sword button 6 times. Chests: gold, Coralite, Nacrite, Seastone, King Tree, pearls, Sea King meat or a dragon scale.
+16337	chests opened: 
+16338	With a bounty of danger 3 or more, a vice admiral’s warship sometimes chases you: lots of HP and 3-shot volleys. Sinking it gives lots of gold, sends your bounty soaring and may drop a map piece.
+16339	This week’s raid: 
+16340	Ask Johnny or Yosaku. First win of the week: 400,000 gold, 2 map pieces and a rare material; after that, 50,000. It changes every week of the game calendar (Buggy → Krieg → fish-men).
+16341	Mount Colubo bandit
+16342	What are you looking at? This house belongs to the Dadan bandits. Nobody gets in without permission… and you don’t have it.
+16343	Garp left me those three brats. They eat like ten bandits and break everything they touch.
+16344	I’m not crying! I got smoke in my eyes, that’s all.
+16345	Memory · Mount Colubo
+16346	Ace! Sabo! Wait for me! I’m coming too!
+16347	One day I’ll be King of the Pirates! Shishishi!
+16348	Stop following me. Crybabies don’t last in this forest.
+16349	When I turn seventeen I’m heading out to sea. And nobody is going to tell me who I have to be.
+16350	Memory · Gray Terminal
+16351	Ace and I keep a hidden treasure in the forest. It’s for our pirate ship.
+16352	I want to be free. The sea is the only place where nobody decides for you.
+16353	Vice Admiral
+16354	Bluejam pirate
+16355	Dadan’s house · closed
+16356	The Dadan bandits’ door is barred: you can’t go in.
+16357	Hey! You can’t go in there!
+16358	Vice Admiral · memory
+16359	Giant Colubo Boar
+16360	You need level 560 for the memory.
+16361	Memory of the brothers
+16362	Mount Colubo, many years ago
+16363	Another brat?! Garp, this wasn’t part of the deal!
+16364	Hi! I’m Luffy. I’m going to be King of the Pirates!
+16365	That’s Ace. He doesn’t talk to anyone. There he goes… running off again!
+16366	Wait for me, Ace! Come on, let’s follow him!
+16367	Follow Ace · Gray Terminal
+16368	The memory fades… Talk to Dadan to try again.
+16369	You left Mount Colubo: the memory fades.
+16370	Stop following me!
+16371	Ace! Who’s that? Did you bring him?
+16372	No. He followed me the whole way. He’s Garp’s grandson.
+16373	I’m Luffy! What is this place? It smells like garbage and adventure!
+16374	The Gray Terminal. We keep the treasure for our ship here… Look out! It’s Bluejam’s pirates!
+16375	So you’re the ones who stole the captain’s money! You’ll pay it back with interest!
+16376	…You didn’t cry. Not even when they hit you.
+16377	Of course not! I want to be your friend!
+16378	Hahaha. Fine. But tonight we eat whatever we hunt. There’s a huge boar in the Colubo forest.
+16379	Whoever brings it down is the oldest. Let’s go.
+16380	Hunt in the Colubo forest
+16381	There it is! It’s huge!
+16382	Colubo wolf
+16383	I brought it down! Well… a little bit!
+16384	What’s that smoke? …The Gray Terminal is burning!
+16385	Bluejam. He wants to burn it all with people still inside. Let’s go!
+16386	Gray Terminal on fire
+16387	Look who’s back. The brats who don’t know when to give up.
+16388	People live here. Put out the fire!
+16389	Luffy, stay behind me! I’m not running!
+16390	Me neither! There are three of us!
+16391	From today we are brothers
+16392	Dadan: …Those three brats will be the death of me. But they’re my brats.
+16393	The memory ends at Dadan’s house, as it began: with three cups of sake and a promise.
+16394	You can replay the memory by talking to Dadan: each time another piece of the three brothers’ clothes can drop (with pity).
+16395	story
+16396	New story: Memory of the brothers
+16397	Talk to Dadan at her house on Mount Colubo
+16398	Dadan’s house
+16399	Mount Colubo · many years ago
+16400	Garp, the Navy’s hero, climbed the mountain with his grandson and left him with the bandit Dadan. "Raise him strong," he said.
+16401	Another boy already lived in that house, Ace, who spoke to no one… and who always ran off to the Gray Terminal.
+16402	The Gray Terminal
+16403	That night the fire died out at dawn. The three boys came out of the smoke with blackened clothes and joined hands.
+16404	The sake cups
+16405	Sabo stole a bottle from Dadan. At the top of the cliff they filled three cups.
+16406	"When you share a cup of sake you become brothers. From today we are brothers!" Some day all three would set out to sea.
+16407	3. Foosha Village · Memory of the brothers (first story, before Shanks): talk to Dadan at her house on Mount Colubo. With young Luffy, Ace and Sabo: 
+16408	Dadan’s house · Memory of the brothers
+16409	Dadan’s house (Mount Colubo, Foosha Village): you can’t go in, but Dadan and the three kids are outside.
+16410	Talk to Dadan (or Luffy, Ace or Sabo) to play the memory. Level 560. It plays with a memory filter and can be replayed whenever you like.
+16411	1) Follow Ace to the Gray Terminal. 2) Sabo and the fight with Porchemy and Bluejam’s pirates. 3) Hunt the Giant Boar in the Colubo forest. 4) The Gray Terminal burns: Bluejam. 5) Sake cups cutscene.
+16412	Young Luffy, Ace and Sabo fight alongside you with their techniques. If you fall, the memory fades and you start again.
+16413	Reward: 200,000 gold the first time (50,000 on replays) and the three brothers’ clothes (see "Brothers’ clothes").
+16414	Completed 
+16415	Not completed
+16416	Memory of the brothers (Dadan’s house, Foosha Village): the first time drops the straw hat, Ace’s tank top and Sabo’s top hat; on replays, 20% per piece and guaranteed by the 8th
+16417	Straw Hat on the Back
+16418	Cosmetic from the three brothers’ clothes. 
+16419	The brothers’ clothes
+16420	Luffy: "Looks great on you! Shishishi!"
+16421	Brothers’ clothes: 20% per piece · guaranteed in 
+16422	Cosmetics (no stats), piece by piece, for every body structure. Wear them from the Wardrobe.
+16423	Shimotsuki Village
+16424	Shimotsuki · pier
+16425	Isshin Dojo gate
+16426	Isshin Dojo · master Koshiro
+16427	Rice paddies
+16428	Street of tiled houses
+16429	Shimotsuki, the village of the Isshin Dojo. From the pier, the street climbs to the dojo gate, where master Koshiro trains the children with bamboo swords. The rice paddies are to the east.
+16430	Land at Shimotsuki
+16431	The village of the Isshin Dojo
+16432	Isshin Dojo master
+16433	Welcome to the Isshin Dojo. Here the sword is learned with patience… and many bamboo strikes.
+16434	Kuina is my best student. Zoro has challenged her over two thousand times and hasn’t won once.

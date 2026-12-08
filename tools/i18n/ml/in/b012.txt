@@ -1,0 +1,260 @@
+2511	Captain Marina has found her port!
+2512	Wedding of 
+2513	Square of 
+2514	Today we gather to unite 
+2515	I promise to take care of you on every adventure.
+2516	I promise to love you even if you come back late from the dungeons.
+2517	With you, any road is my home.
+2518	I promise to always protect you.
+2519	I promise to come home after every battle.
+2520	You're my greatest treasure.
+2521	The rings!
+2522	You may now kiss!
+2523	You're married now! 
+2524	 will live with you. New wedding gifts in Decorate house.
+2525	I'll wait for you at home, my love! ♥
+2526	 is marrying 
+2527	! Go to the square.
+2528	You attended the wedding of 
+2529	. They give you cake and a bouquet!
+2530	Wedding flower arch
+2531	Vase of roses
+2532	Table with wedding cake
+2533	Wedding portrait
+2534	Flower planter
+2535	Magic picture box
+2536	Bridal marble
+2537	Pink parquet
+2538	Garden lawn
+2539	Royal tiles
+2540	Stone
+2541	Pink wallpaper
+2542	Cream wallpaper
+2543	Fine wood
+2544	Royal blue
+2545	Garden green
+2546	Floor
+2548	Thief
+2549	Stolen sack
+2550	Thieves in 
+2551	Some thieves are looting the shops and houses. Catch them before they flee: if they escape, the shops stay empty for a few days and they can empty your house chest.
+2552	The thieves looted 
+2553	! It will have no stock for 2 days.
+2554	the shop
+2555	the smithy
+2556	the alchemist
+2557	the inn
+2558	a business
+2559	You won't catch me!
+2560	Run, run!
+2561	This is mine now!
+2562	Ha, ha!
+2563	You got back what they stole from you! (
+2564	 items)
+2565	You caught all the thieves of 
+2566	! The merchants thank you.
+2567	The thieves fled from 
+2568	 with everything: its shops are empty until they restock.
+2569	They broke into your house in 
+2570	 and took 
+2571	 items from the chest! Catch a thief with a sack to get them back.
+2573	Another round for everyone!
+2574	Did you hear about the dragon in the north?
+2575	I'm getting up early tomorrow… well, one more.
+2576	They say there's a kraken in the abyss.
+2577	This cider is the best in the kingdom.
+2578	To the heroes!
+2579	My wife is waiting for me… let her wait!
+2580	The smithy prices are sky-high.
+2581	A game of dice?
+2582	The Blood Moon gives me the chills.
+2583	Regular
+2584	Drinker
+2585	Minstrel
+2586	At the tavern
+2587	Dark ale
+2588	Strength +6%
+2589	Apple cider
+2590	Speed +6%
+2591	Red wine
+2592	Crit and attack
+2593	Heroes' mead
+2594	A bit of everything
+2595	Hot milk with honey
+2596	Defense +6% (non-alcoholic)
+2597	Closed: 
+2598	 went to the tavern. Opens at 6:00.
+2599	Buy a round (40 gold)
+2600	No money, no round, friend.
+2601	Cheers! I'm off work now, I open tomorrow at six!
+2602	Thanks! You're my best customer.
+2603	I'll remember this when you come shopping… maybe I'll give you a discount!
+2604	What happened here?
+2605	Some thieves took everything… It'll take me a couple of days to restock.
+2606	They left my shelves empty. If you see them, catch them!
+2607	Order a drink
+2609	Cheers! 
+2610	Ugh… everything's spinning
+2611	Crown of Arxar
+2612	the Crown
+2613	Recruit
+2614	Soldier
+2615	Sergeant
+2616	Lieutenant
+2617	Captain
+2618	Knight of the Realm
+2619	Sultanate of the Sun
+2620	the Sultanate
+2621	Apprentice
+2622	Rider
+2623	Falcon
+2624	Vizier
+2625	Sword of the Sun
+2626	Enemy
+2627	Friend
+2628	In 
+2629	 you're now considered: 
+2630	New rank: 
+2631	Rank reward: 
+2632	 gold · discount at the shops of 
+2633	The shop was wrecked by the invasion. Come back when it's repaired.
+2634	«We don't sell to criminals! Pay your fine to the guards.»
+2635	Royal Herald
+2636	For the Crown! The king seeks brave souls.
+2637	The Sultanate of the Sun covets our lands.
+2638	Herald of the Sun
+2639	The sun shines for those who serve it.
+2640	The Crown of Arxar thinks it owns the world.
+2641	Town guard
+2642	All quiet around here.
+2643	Clear the roads
+2644	 enemies of your level anywhere.
+2645	Justice of the realm
+2646	Catch 
+2647	 bandits or thieves.
+2648	Supplies for the barracks
+2649	Deliver 
+2650	 logs of any kind.
+2651	A message for the rival herald
+2652	Take a message to the herald of the rival kingdom… and decide what to do with it.
+2653	Join 
+2654	Come back when you're level 20. We don't recruit rookies.
+2655	! From today you serve 
+2656	. In the lands of 
+2657	 they won't look at you the same way.
+2658	My rank: 
+2659	Keep completing jobs and you'll rise to 
+2660	You're a legend of the realm.
+2661	Ask for a job
+2662	 logs (
+2663	You still need more logs.
+2664	Report: 
+2665	Abandon the job
+2666	Someone else will do it.
+2667	Abandon 
+2668	Traitor… Don't ever ask us for anything again.
+2669	Deliver the message with honor
+2670	A message of peace… Maybe not everyone in your kingdom is so bad.
+2671	Sabotage: burn their war plans
+2672	What have you done?! Guards! Let all of 
+2673	 know your name!
+2674	You sabotaged 
+2675	. They're hunting you there as a criminal.
+2676	(You serve 
+2677	I don't talk to servants of 
+2678	Pay fine (
+2679	 gold)
+2680	You don't have enough. Come back with the money.
+2681	Debt paid. Behave yourself.
+2682	Steal something from the counter…
+2683	You stole: 
+2684	… nobody saw you.
+2685	THIEF! GUARDS!
+2686	You got caught! Fine of 
+2687	 gold. The guards will be looking for you.
+2688	Job done: +
+2689	 merits and 
+2690	Job ready: return to the herald
+2691	Law Guard
+2692	 consider you: 
+2693	The guards of 
+2694	 are chasing you! Pay your fine to a guard or run.
+2695	Invasion of 
+2696	A monster army attacks the town in 3 waves. Defend the neighbors, repair the barricades with logs and defeat the Warlord. If the town falls, its houses will be wrecked for a few days.
+2697	Warlord
+2698	Wave 
+2699	 of 3
+2700	Wave cleared! The next one arrives in a few seconds… repair the barricades.
+2701	You defended 
+2702	 from the invasion! The town grows and raises a statue in your honor.
+2703	The invasion has wrecked 
+2704	. Its houses and shops will take 3 days to repair… you can help with logs and gold.
+2705	Repair (
+2706	You need logs to repair the barricade
+2707	Are you all right after the invasion?
+2708	They wrecked our roof… we're sleeping at the neighbors'.
+2709	We lost almost everything, but we're alive. Thanks for asking.
+2710	The monsters burned everything. If you have logs, any help counts.
+2711	Help rebuild (10 logs + 2000 gold)
+2712	We need 10 logs and 2000 gold to finish the work.
+2713	Thanks to you 
+2714	 is rebuilt!
+2715	Amazing! With this we'll finish the work today.
+2716	Mysterious Passenger
+2717	Who could it be?
+2718	Trains keep secrets…
+2719	The more you take away, the bigger it gets. What is it?
+2720	A hole
+2721	A mountain
+2722	A shadow
+2723	It has teeth but doesn't bite.
+2724	A comb
+2725	A wolf
+2726	A sword
+2727	It flies without wings and cries without eyes.
+2728	A cloud
+2729	A ghost
+2730	A dragon
+2731	The more it dries, the wetter it gets.
+2732	A towel
+2733	The sand
+2734	The sun
+2735	If you name me, I disappear.
+2736	Si me nombras, desaparezco.
+2737	Silence
+2738	A secret
+2739	The night
+2740	You already answered me.
+2741	Ya me respondiste.
+2742	Correct… Take this. And don't tell anyone you saw me.
+2743	No… How disappointing. Maybe on another trip.
+2744	Hear the riddle
+2745	Escort a shipment (quest)
+2746	It's dangerous: come back at level 25.
+2747	The next train carries the kingdom's gold. Ride for free and protect it from raiders until the next stop.
+2748	A traveling merchant rides in carriage 3
+2749	Someone hooded is watching you from the last carriage…
+2750	The raiders flee with part of the gold… quest failed.
+2751	Shipment delivered! +
+2752	Raider
+2753	More raiders!
+2754	Train robbery!
+2755	Protect the shipment
+2756	Bandits jumped aboard the moving train
+2758	Your kingdom · rank 
+2759	 merits
+2760	Talk to its herald in 
+2764	Wooden cabin
+2765	One floor, cozy. Garden with flowers.
+2766	Two-story house
+2767	Ground floor and bedrooms upstairs for the whole family. Garden with a vegetable patch.
+2768	Mansion
+2769	Two huge floors, a big garden, a fountain and statues.
+2770	 · upper floor
+2771	Land for sale
+2774	You're missing logs for the work (
+2775	House built!
+2776	What a nice day for a walk!
+2777	Hi, darling!
+2778	I'll be home by nightfall.
+2779	Look, the market!

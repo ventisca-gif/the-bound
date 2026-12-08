@@ -1,0 +1,224 @@
+10092	Madrid: Cibeles with the Palace of Communications and the Bank of Spain, Gran Vía with the Metrópolis building and its winged statue, and the Great Stadium with its car park. Barcelona: Plaza de España, Venetian towers, fountains and the National Palace. Seville: Plaza de España with the canal, tiled bridges and towers; the Giralda. Also the Alhambra, Santiago, Bilbao, the Segovia aqueduct, the Pilar, Valencia, Mérida, Toledo and the La Mancha windmills.
+10093	Job: footballer (penalty shoot-out at the stadium). The stadium shop sells Spain and Mexico shirts. Food: paella, tortilla, churros with chocolate, ham, gazpacho, calamari sandwich, horchata and Galician octopus.
+10094	Shortcuts
+10095	Transformations
+10096	Wait a moment
+10097	Your usual form
+10098	Four-legged wolf
+10099	You can only have one subrace. Drink the Clean Blood Potion (Corvel) to change.
+10100	Blood ritual with Corvel in the Broken Veil. Offering: 
+10101	Choose your form. Locked ones come from the blood ritual.
+10102	Adelita · white blouse with red sash
+10103	Adelita · black ribbon skirt
+10104	Adelita · red rose in the hair
+10105	Jalisco · ribbon blouse
+10106	Jalisco · colourful full skirt
+10107	Jalisco · ribbon bow
+10108	Chiapaneca · embroidered blouse
+10109	Chiapaneca · embroidered flower skirt
+10110	Chiapaneca · flower crown
+10111	Red charro sombrero
+10112	Colourful sarape
+10113	Brown cotton trousers
+10114	Black dance shoes
+10115	Mexico shirt (calendar)
+10116	Flamenca · polka-dot bodice
+10117	Flamenca · ruffled skirt
+10118	Flamenca · red flower
+10119	Seville tablao (Spain)
+10120	Guadalajara Folk Costumes (Mexico)
+10121	Traditional clothing. Appearance only. You dance better in its country's dance with it on.
+10122	Beetle taxi
+10123	Folk Ballet
+10124	Mexican lotería
+10125	Piñata
+10126	Mototaxi
+10127	Cashier
+10128	Street vendor
+10129	Marinera
+10130	Flamenco tablao
+10131	La Tomatina
+10132	Cultural seal
+10133	+0.5% damage forever · total +
+10134	Jarabe Tapatío
+10135	Flamenco
+10136	New dance: 
+10137	streak 
+10138	The crowd is on its feet!
+10139	More practice needed…
+10140	Teacher Lupita (Folk Ballet)
+10141	Up with that footwork! In Jalisco the Jarabe Tapatío is danced with the soul. Will you get on stage?
+10142	Doña Chayo (Folk Costumes)
+10143	Adelita, Jalisco, Chiapas or charro with a sarape. You dance better in costume, dear!
+10144	Folk dancer
+10145	Ajúa! Long live Jalisco!
+10146	Don Chencho, the lotería caller
+10147	Here we go! Want to play a board?
+10148	Doña Mary (piñata party)
+10149	Hit it, hit it, hit it, don't lose your aim! Will you hit the piñata?
+10150	Doña Rosa (Gamarra wholesaler)
+10151	Want to work as a street vendor? I rent you the cart and the goods. What you sell is yours.
+10152	Teacher Milagros (marinera)
+10153	Plaza de Armas
+10154	The marinera is danced with a handkerchief, flirting and elegance. There is a contest in the square today!
+10155	Marinera dancer
+10156	Ha! Let the jarana play!
+10157	Rocío, tablao dancer
+10158	Clapping, footwork and lots of art. Dare to dance on the tablao?
+10159	Olé!
+10160	Pepe, Tomatina organiser
+10161	Tomatoes galore! Half an hour of tomato fight and then everyone to the showers. Are you in?
+10162	Folk Ballet (job: dance the Jarabe Tapatío)
+10163	Doña Chayo's Folk Costumes
+10164	Mexican lotería (event)
+10165	Piñata in Cuernavaca (event)
+10166	Marinera contest (event)
+10167	Street vendor in Gamarra (job)
+10168	Flamenco tablao (event)
+10169	La Tomatina (event)
+10170	Dance the Jarabe Tapatío on the Guadalajara stage with the Folk Ballet.
+10171	Talk to Teacher Lupita in the Guadalajara cathedral square and choose «Dance on stage». Tap the arrows when they reach the golden line. In traditional Mexican clothing you earn 50% more.
+10172	Gold and applause. Cultural seal: +0.5% damage the first time.
+10173	Guadalajara stage
+10174	Principal dancer of the ballet
+10175	Folk Ballet · Jarabe Tapatío
+10176	You are in costume: +50%! 
+10177	Traditional clothing earns 50% more. 
+10178	Stamp when the arrow reaches the golden line.
+10179	The Rooster
+10180	The Little Devil
+10181	The Lady
+10182	The Dandy
+10183	The Umbrella
+10184	The Mermaid
+10185	The Ladder
+10186	The Bottle
+10187	The Barrel
+10188	The Tree
+10189	The Melon
+10190	The Little Cap
+10191	The Pear
+10192	The Flag
+10193	The Mandolin
+10194	The Cello
+10195	The Bird
+10196	The Hand
+10197	The Boot
+10198	The Moon
+10199	The Parrot
+10200	The Heart
+10201	The Watermelon
+10202	The Drum
+10203	The Shrimp
+10204	The Arrows
+10205	The Musician
+10206	The Spider
+10207	The Star
+10208	The World
+10209	The Cactus
+10210	The Scorpion
+10211	The Rose
+10212	The Bell
+10213	The Little Jug
+10214	The Deer
+10215	The Sun
+10216	The Crown
+10217	The Canoe
+10218	The Pine
+10219	The Fish
+10220	The Palm
+10221	The Flowerpot
+10222	The Harp
+10223	The Frog
+10224	Doña Cuca
+10225	Güero
+10226	Aunt Lencha
+10227	Here we go!
+10228	Put your bean 🫘 on the card Don Chencho calls. The first to fill a row, column or diagonal wins.
+10229	That one has not been called!
+10230	Lotería
+10231	You won the board: +
+10232	Lotería!
+10233	 filled their board first. Next time!
+10234	Hit it, hit it!
+10235	Hit the piñata when it passes the centre (golden zone). Three good hits break it. You have 7 tries.
+10236	Hit!
+10237	tries 
+10238	You broke the piñata!
+10239	Candy for everyone · +
+10240	The piñata held up
+10241	Try again! Keep your aim.
+10242	Set up your cart on the Gamarra sidewalks and sell to passers-by: clothes or food, with haggling and watch out for the inspectors.
+10243	Talk to Doña Rosa in Gamarra and rent a clothes or food cart. People come to your stall: give them what they ask for and pick the price. If someone shouts «inspectors!», pack up fast. Do not leave your cart.
+10244	Gold from sales. Cultural seal: +0.5% damage the first time.
+10245	Doña Rosa, Gamarra
+10246	T-shirt
+10247	Jeans
+10248	Jacket
+10249	Cap
+10250	Socks (3 pairs)
+10251	Emoliente
+10252	Anticucho
+10253	Picarones
+10254	Stuffed potato
+10255	Corn with cheese
+10256	Hurried customer
+10257	Haggling man
+10258	Mum with her kid
+10259	Market regular
+10260	The stall goes on the Gamarra sidewalks.
+10261	Renting the cart costs 50 gold.
+10262	T-shirts, jeans, jackets!
+10263	Hot emoliente!
+10264	Serve 8 customers. Do not leave your cart.
+10265	Stall 
+10266	Pack up!
+10267	You left the stall alone. Doña Rosa took the cart back!
+10268	End of the day in Gamarra
+10269	You sold to 
+10270	 of 8 customers. You earned 
+10271	Great!
+10272	You packed up in time! The inspectors walked past.
+10273	Do you have 
+10274	 How much will you let it go for?
+10275	 Quick, my bus is leaving!
+10276	«That is not what I asked for…» and they left.
+10277	Fair price · 
+10278	Discount · 
+10279	Tourist price · 
+10280	How much?
+10281	Price in soles (each stall sol is worth real gold).
+10282	«Way too expensive!» and they left.
+10283	«Cheaper at the next stall…»
+10284	«Thanks!» 
+10285	The inspectors caught you! You lose 
+10286	Inspectors!
+10287	Tap «Pack up» fast!
+10288	Marinera contest
+10289	Wave the handkerchief with elegance: tap the arrows when they reach the golden line.
+10290	You won the marinera contest! +
+10291	You need 60% to win the contest. +
+10292	In flamenca dress: +50%! 
+10293	Clapping and footwork to the beat: tap when they reach the golden line.
+10294	Olé! You won the tablao's applause. +
+10295	You need 60% for the tablao seal. +
+10296	La Tomatina!
+10297	Tap people when they pop up to throw a tomato. 30 seconds.
+10298	End of La Tomatina
+10299	 tomato hits · +
+10300	(15 for the seal)
+10301	Dance on stage (job)
+10302	Play a lotería board
+10303	Hit the piñata
+10304	End the day
+10305	Rent a food cart (50 gold)
+10306	Rent a clothes stall (50 gold)
+10307	Enter the marinera contest
+10308	Get on the tablao
+10309	To La Tomatina!
+10310	Festivals and jobs (Mexico, Peru, Spain)
+10311	Cultural seals: the first time you work a job in Mexico, Peru or Spain, or win one of their events, you get +0.5% damage forever (not in duels). You have 
+10312	Mexico: Folk Ballet in the Guadalajara cathedral square (job, Jarabe Tapatío dance; in traditional clothing you earn 50% more). Doña Chayo's Folk Costumes: Adelita, Jalisco, Chiapaneca, charro with sarape and the calendar shirt. Lotería with Don Chencho in the Zócalo. Piñata with Doña Mary in Cuernavaca.
+10313	Peru: street vendor in Gamarra (job): rent a clothes stall or food cart from Doña Rosa, serve 8 customers, haggle and pack up when the inspectors come. Marinera contest in the Plaza de Armas (Marinera dance).
+10314	Spain: flamenco tablao in Seville's Plaza de España (Flamenco dance, flamenca dress for sale) and La Tomatina in Valencia.
+10315	Seville tablao

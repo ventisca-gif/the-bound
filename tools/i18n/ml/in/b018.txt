@@ -1,0 +1,229 @@
+3665	Guardians of the sky born from the Loom. They live in Celestia, above the clouds.
+3666	Last keeper of the Weavers' book. She knows more than she says.
+3667	Ventisca
+3668	The voice that writes new lands from beyond the Canvas.
+3669	You
+3670	An empty thread that someone, from the other side of the glass, decided to move.
+3671	Your cursed weapon has sealed this skill
+3672	basic attack
+3673	BLOCK
+3674	COUNTER!
+3675	GUARD BROKEN!
+3676	has learned your
+3677	: switch it up!
+3678	Phase 
+3679	It breaks the ground! Watch the cracks
+3680	Final fury! It attacks faster
+3681	Lightning
+3682	Wind
+3683	Chain
+3684	Explosion
+3685	Burning Whip
+3686	A whip of fire sweeps everything in front of you and leaves it burning.
+3687	Crystal Storm
+3688	10 ice crystals rain over the area and freeze enemies.
+3689	Chain Lightning
+3690	A bolt jumps between 6 enemies and stuns them.
+3691	A meteor falls on your target with a huge explosion.
+3692	An icy whirlwind moves forward dragging and slowing enemies.
+3693	Thunder Nova
+3694	An electric wave around you that stuns everyone.
+3695	Wind Hook
+3696	Pulls nearby enemies to you.
+3697	Solar Burst
+3698	A miniature sun: damages enemies and heals you.
+3699	Void Shackles
+3700	Shadow chains pin enemies down for 3 seconds.
+3701	Fire Tornado
+3702	A fire tornado spins around you for 4 seconds.
+3703	Frozen Prison
+3704	Locks your target in ice and deals heavy damage.
+3705	Wings of Light
+3706	Wings of light sprout from you: more speed and a shield for 8 s.
+3707	Implosion
+3708	A black point sucks enemies in and then explodes.
+3709	Scalding Steam
+3710	A cloud of steam that burns and blinds enemies.
+3711	Balance
+3712	Light and shadow strike together: cross-shaped damage that ignores half the defense.
+3713	Rune discovered!
+3714	Combine it in the Rune Grimoire
+3715	Rune Grimoire
+3716	You discovered Fire and Chain. Combine them: Burning Whip!
+3717	Pick two runes to invent a spell. You discover new runes by defeating enemies (bosses especially).
+3718	mana
+3719	Use this spell
+3720	These two runes don't react with each other. Try another combination.
+3721	Current spell
+3722	Rune spell ready: 
+3723	No target
+3724	Block (right before the hit = counter)
+3725	Rune spell (hold for the grimoire)
+3726	Hungering Blade
+3727	Whispering Staff
+3728	Nameless Bow
+3729	Pact Daggers
+3730	Lute of Lament
+3731	Thirsting Scythe
+3732	Abyssal Fins
+3733	Cursed weapon: when equipped it offers you a pact. You can purify it with the Oracle or dominate its curse.
+3734	A cursed weapon whispers to you from the ground…
+3735	Pact of Flesh
+3736	+45% attack · −30% defense
+3737	Pact of Silence
+3738	+40% attack and life steal · one skill is sealed
+3739	Pact of Wrath
+3740	+50% attack · enemies spot you from farther away and hit 20% harder
+3741	speaks to you
+3742	"I can give you power you can't imagine. But everything has a price. Choose what you give me… or take me off your hands."
+3743	Accept
+3744	If you defeat 200 enemies with the pact active, you dominate the curse: you keep most of the power and the price disappears. Oracle Ysolde can also purify it.
+3745	 sealed. Feel its power.
+3746	Curse dominated: 
+3747	You dominated the curse!
+3748	 now obeys you
+3749	Purify my cursed weapon (50,000 gold)
+3750	Purifying something so dark costs 50,000 gold in offerings.
+3751	Done. The weapon is still strong, but it won't ask you for anything in return.
+3752	Did you notice? Every strike binds us a little more.
+3753	Before you I had another owner. They never talked to me.
+3754	When you sleep, I dream of the Loom.
+3755	If you ever swap me for another… I'll understand. Sort of.
+3756	Careful! You're bleeding… and I hate my owner's blood.
+3757	Drink a potion, please!
+3758	That one's big. I love it.
+3759	Block right before the hit. Trust me.
+3760	If you repeat the same attack, it will learn. Switch it up.
+3761	At night I shine a little more. See?
+3762	That's it! One more!
+3763	I can feel myself waking up…
+3764	Your weapon has awakened and has a name: 
+3765	Help…!
+3766	I… can't… get up…
+3767	I see a blue light…
+3768	My children! Someone protect them!
+3769	 has fallen. Their soul wanders the Veil… they'll get up in 5 minutes (or help them yourself).
+3770	Thank you… I thought I wouldn't make it back.
+3771	You saved me! I won't forget it.
+3772	I saw the Veil… there were so many people waiting.
+3773	A guardian tied my thread again. What a strange dream.
+3774	I was somewhere blue and cold… I'm fine now.
+3775	Help them up
+3776	gold
+3777	Crimson Devourer
+3778	BLOOD MOON SIEGE!
+3779	 · 5 rounds · in the 4th something huge arrives
+3780	The moon is red! Everyone inside!
+3781	Hero, protect us!
+3782	They say the Devourer wakes tonight…
+3783	Round 4 of 5 · THE CRIMSON DEVOURER!
+3784	It's wrecking the town: stop it!
+3785	Crimson Herald
+3786	The Blood Moon retreats
+3787	Exclusive cosmetic: Crimson Cape
+3788	 survived the Blood Moon siege thanks to you.
+3789	The Crimson Devourer razed 
+3790	. Donate materials to rebuild it.
+3791	Round cleared! Get ready for the next one…
+3792	Crimson Cape
+3793	Survive the Blood Moon siege
+3794	You have no logs (or they're not needed)
+3795	You have no stone (or it's not needed)
+3796	 is rebuilt thanks to the donations.
+3797	 grows
+3798	Town level 
+3799	The people of 
+3800	 start new works with your donations.
+3801	The villagers build a new house
+3802	A new market stall opens
+3803	The plaza streets are paved
+3804	Another house and a craft shop
+3805	A garden with a fountain and lamps
+3806	Improve 
+3807	Town level
+3808	Each level unlocks a new quest from the foreman.
+3809	The town is maxed out!
+3810	It's wrecked: donating 10 logs rebuilds it.
+3811	Logs
+3812	Works foreman
+3813	With materials, this town could become a city.
+3814	Logs, stone and gold. Nothing more… and nothing less.
+3815	Donate to improve the town
+3816	Chop wood for the works
+3817	The works need beams. Chop 25 times and I'll pay you well.
+3818	Mine stone for the market
+3819	The new stall wants a stone floor. Mine 25 times.
+3820	Fish for the opening
+3821	We're opening the streets with a feast. Bring 15 catches.
+3822	Gather herbs for the artisan
+3823	The artisan needs dyes. Gather 15 herbs.
+3824	Fine wood for the garden
+3825	The last big project: the garden. I need 40 chops.
+3826	Works in 
+3827	Thanks! The town will remember this.
+3828	Hammer and patience! It'll be ready tomorrow.
+3829	Town Merchant
+3830	New stall
+3831	Open thanks to your donations!
+3832	Builder
+3833	Works
+3834	You paid for this house. Thanks!
+3835	Festival Token
+3836	Fair Cape
+3837	Jester Outfit
+3838	Lantern Yukata
+3839	Pink Fluffy Jacket
+3840	Champion Hat
+3841	Lantern Wings
+3842	Festival Shop
+3843	Madame Confetti
+3844	Master of Ceremonies
+3845	Step right up! Contests for everyone!
+3846	During festivals tokens are worth double.
+3847	festival tokens
+3848	You're already in a contest
+3849	Fishing contest
+3850	2 minutes: catch as much as you can · Rival record: 
+3851	Race!
+3852	Go through the 6 rings in order within 70 s
+3853	Festival lanterns (co-op)
+3854	Together with nearby players: 20 lanterns in 90 s
+3855	Catches: 
+3856	Finish! 
+3857	New record!
+3858	Record: 
+3859	Race
+3860	Lanterns lit!
+3861	You did it together
+3862	Lanterns
+3863	You win the fishing contest!
+3864	Contest over
+3865	catches
+3866	rival
+3867	Time's up
+3868	Dance contest
+3869	Tap the arrow when it reaches the golden line.
+3870	Dance score: 
+3871	The crowd goes wild!
+3872	Nice rhythm!
+3873	Needs practice…
+3874	Exclusive cosmetics. You have 
+3875	tokens
+3876	Owned
+3877	Team lanterns (co-op)
+3878	Race around town
+3879	Fishing contest (2 min)
+3880	Browse the stall
+3881	Echo of Nihil
+3882	Soldier of Vael
+3883	"My king ordered me to guard a fallen piece of sky. It shone like a star and burned like ice."
+3884	Sailor of Nerea
+3885	"We sailed upward, not forward. There was a port among the clouds… they closed it the day everything broke."
+3886	Lesser Weaver
+3887	"I was an apprentice at the Loom. Aurel was the best of all… until he stopped sleeping. He said someone was watching him from beneath the colors."
+3888	Fallen Winged
+3889	"I lost my wings in the War of the Thread. I still feel them sometimes, like an itch on my back. My people are still up there. Help them."
+3890	Child of Albor
+3891	"I played hide-and-seek in the observatory. I found a thread nobody could touch. Grandma said it was waiting for someone from very, very far away."
+3892	Desert Scribe
+3893	"I wrote the pharaoh's story in amber so no one would forget it. Now I'm the one who can't forget it."

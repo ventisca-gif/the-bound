@@ -1,0 +1,260 @@
+1389	male
+1390	female
+1392	Body
+1393	Hair
+1394	Clothes
+1395	Walk
+1396	Spell
+1397	Cheer
+1398	Idle
+1399	Type a name with at least 2 letters.
+1400	This will replace {0}'s save (level {1}). Tap again to confirm.
+1401	New cosmetic: 
+1402	By your class
+1403	No helmet
+1404	Base clothes
+1406	Cosmetics
+1407	Stylist
+1408	Cosmetics change your look without touching your stats. Bosses drop them and they're sold at the cosmetics shop.
+1409	Change your hairstyle, colors and base clothes whenever you want, for free.
+1411	Show gear: 
+1412	Show my base clothes
+1413	 joined the party
+1414	 party XP
+1415	The party is full (max. 
+1416	Invite sent to 
+1417	You left the party
+1419	You joined the party! You share experience and hunting quests
+1421	Wave
+1422	Sit
+1424	in another area
+1426	 · in a party
+1430	Generating…
+1434	Add another friend
+1435	Create room
+1443	PvP on ✓
+1444	Turn on PvP
+1445	PvP on
+1446	Disconnected
+1447	Code copied
+1448	Press and hold the code to copy it
+1449	Connected! You're playing together now
+1450	A player disconnected
+1451	Couldn't create the room on this device.
+1452	Connecting…
+1453	Couldn't connect. Check that you're on the same WiFi and try again.
+1454	Invalid code. Paste the full reply code (it starts with TB).
+1455	Invalid room code. Paste the full code (it starts with TB).
+1456	Bouquet of flowers
+1457	Strawberry cake
+1458	Promise Pendant
+1459	flowers and sweets
+1460	good cooking and cakes
+1461	fine wood and hearty food
+1462	rare herbs and potions
+1463	rare fish and ancient treasures
+1464	pelts and fangs
+1465	fine fabrics and jewels
+1466	hunting trophies
+1467	fish and home cooking
+1468	crystals and magic essences
+1469	good metals
+1470	orichalcum and relics
+1471	Albor Shop
+1472	Albor Inn
+1473	Albor Forest
+1474	Coral Port Alchemy
+1475	Coral Port Dock
+1476	Arxar Guild
+1477	Arxar Alchemy
+1478	Coral Port Smithy
+1479	Sahrim Smithy
+1480	Trust +
+1481	Trust 
+1482	: Trust 
+1483	: Love ♥ 
+1484	Not yet. You need 
+1485	 with 
+1486	Chat warmly
+1487	Flirt
+1488	Trust 1
+1489	Give a gift
+1490	Hug
+1491	Trust 3
+1492	Let go of their hand and say goodbye
+1493	Say goodbye for today
+1494	That was a lovely walk!
+1495	Anytime you want, let's do it again.
+1496	I'm heading home. Take care!
+1497	Walk hand in hand
+1498	Ask them to come with you
+1499	Walk together
+1500	Trust 4
+1501	Kiss
+1502	Love 6 and Trust 5
+1503	Talk about starting a family
+1504	I love you
+1505	End the relationship
+1506	Ask them to be your partner
+1507	Ask to be partners
+1508	Love 9, Trust 8 and a Promise Pendant
+1509	{0}Trust {1}⏎Love      {2}
+1510	Your partner ♥⏎
+1511	Is with you⏎
+1512	Hi... do we know each other? Well, nice to meet you
+1513	I'm always around here, in 
+1514	If you want me to like you... I love 
+1515	Si quieres caerme bien... me encantan 
+1516	Hi again! I'm glad to see you.
+1517	How are your adventures going? Tell me something.
+1518	You know I love 
+1519	, right?
+1520	With you the day flies by.
+1521	You're finally here! I was waiting for you.
+1522	You're one of the people I trust the most.
+1523	Sometimes I think of you when you're traveling...
+1524	Will you stay a while? I like your company.
+1525	My favorite person in the world ♥
+1526	Every time you come back, I can't help smiling.
+1527	With you I feel at home.
+1528	Promise me you'll be careful out there.
+1529	Glad to see you, love. How was your day?
+1530	Every time you look at me like that, I blush.
+1531	I love you. Stay with me a little longer.
+1532	Take care out there, darling. I’ll be waiting at home.
+1533	Do you always shine like this or only when I show up?
+1534	If you were a potion, you'd be a love potion.
+1535	I've crossed half the world and nothing compares to you.
+1536	Got a map? I keep getting lost in your eyes.
+1537	The day is beautiful today... but you more.
+1538	After all those adventures, seeing you is what makes me happiest.
+1539	Hehe... you've told me that before.
+1540	Stop it, you're making me blush
+1541	 (come back in 
+1542	Haha! The things you say...
+1543	You're very direct
+1544	, huh? I like it.
+1545	Do you say that to everyone?
+1546	You make me blush...
+1547	What a sweet thing to say. You made my day.
+1548	I've been waiting all day for you to come.
+1549	You always know what to say ♥
+1550	And you're the best thing that ever happened to me.
+1551	Come here, you ♥
+1552	Uh... excuse me?
+1553	Better get on with your quests, adventurer
+1554	I'm busy right now
+1555	Haha, no. Try another day.
+1556	You gave me a gift not long ago! Save it for another time. (come back in 
+1559	Ugh... I don't like this at all. But thanks for trying.
+1560	Oh, thanks. That's sweet.
+1561	How pretty! I really like it, thank you.
+1562	Is that for me?! I love it! You're amazing!
+1563	What a warm hug...
+1564	Thank you! I needed that.
+1565	I feel safe with you.
+1566	What a lovely moment ♥
+1567	You've left me speechless ♥
+1568	Me has dejado sin palabras ♥
+1569	You always make me smile ♥
+1570	To ask, you need a Promise Pendant (sold at jewelers or set with Jewelcrafting).
+1571	 said yes! You're partners now ♥
+1572	 will live with you in your house
+1573	Buy a house and 
+1574	 will live with you
+1575	I love you too ♥
+1576	You're my favorite hero.
+1577	Shall we have dinner together tonight?
+1578	I made you something for the road. Come back safe and sound! ♥
+1579	I understand... Thank you for everything. We'll still be friends.
+1580	You walk hand in hand with 
+1581	% attack and defense, healing)
+1582	 is with you (+
+1583	% attack and defense)
+1584	 goes back home
+1588	talk more to find out
+1590	 gold · enter the house with the "For sale" sign
+1592	Talk to a character and choose “Relationship.” Chatting and giving gifts builds Trust. Flirting and giving romantic gifts builds Love. At 3 Trust hearts you can hug, and at 4 you can walk together. At 6 Love hearts you can kiss. At 9 Love hearts and with a Promise Pendant, you can ask them to be your partner.
+1593	At home you can sleep, store items in the chest, change outfits and decorate at the design table.
+1594	Valley House
+1595	Harbor House
+1596	Citadel House
+1597	Oasis House
+1598	Simple bed
+1599	Double bed
+1600	Wardrobe (cosmetics)
+1601	Mirror (stylist)
+1602	Fireplace
+1603	Bookshelf
+1604	Table and chairs
+1605	Sofa
+1606	Red rug
+1607	Blue rug
+1608	Flower vase
+1609	Lamp
+1610	Valley painting
+1611	Starry portrait
+1612	Bed
+1613	Mirror
+1614	Right wall
+1615	Painting
+1616	Center
+1617	Rug
+1618	Left corner
+1619	Right corner
+1620	By the bed
+1621	Wood
+1622	Planks
+1623	Royal carpet
+1624	Cobblestone
+1626	You already have a house! 
+1628	Placed
+1629	Yours · place
+1630	 · buy and place
+1634	House expanded!
+1635	Bought: 
+1638	The chest is full
+1639	You slept until morning. Health and mana at max
+1640	You slept next to 
+1641	Buy house
+1642	Decorate
+1643	Chest
+1644	Look after the baby
+1645	 smiles and grabs your finger. They'll grow up in 
+1646	 day
+1647	Steel Fury
+1648	Every {0}th basic hit releases a shockwave ({1}% attack in an area). Life steal +{2}%.
+1649	Arcane Resonance
+1650	Your orbs explode in an area. Skills deal +{0}% damage.
+1651	True Eye
+1652	{0}% chance to fire a second arrow. Critical damage +{1}%.
+1653	Phantom Strike
+1654	{0}% chance to land a second shadow strike.
+1655	Dawnblade
+1656	Eclipse Staff
+1657	Void orbs that chain lightning to 2 nearby enemies (45% damage).
+1658	Tempest Bow
+1659	Void Fangs
+1660	A shadow clone attacks with you: 18% chance of an extra 120% slash.
+1663	Baby
+1664	Kid
+1665	Young
+1666	Crib
+1667	Kid's bed
+1668	Toy chest
+1669	Kids' room 1
+1670	Kids' room 2
+1671	Play corner
+1672	Big window
+1673	Room rug
+1674	Painting 2
+1675	Girl
+1676	Our family is complete now. We're so happy! ♥
+1677	I'd love to start a family with you... but first we need a crib at home. (Decorate → Crib)
+1678	Let's talk about this at home, calmly.
+1680	: Whenever you're ready, I'll be here ♥
+1683	Welcome, 
+1684	! They'll grow up over the days (check the calendar)
+1685	 · tap to remove
+1688	 Lv. 
+1689	Will grow up in 

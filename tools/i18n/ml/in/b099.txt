@@ -1,0 +1,171 @@
+17097	🍇 New Year (day 1 of the first month): Grandma Carmen gives the twelve lucky grapes in the square of Spain (+2 reputation).
+17098	🍳 Cooking contest: on Sundays 10:00-18:00 the judge waits by each city's square. Present your best dish from the bag against 3 cooks: 1st, 2nd or 3rd place give gold and reputation. Once a week.
+17099	🐾 With your pet by your side, chopping, mining, fishing or gathering sometimes brings one more. 📚 Logbook › Codex: fish, flowers and dishes.
+17100	Christmas hot chocolate in Lima, North Lima, Trujillo and Cusco (9:00-20:00).
+17101	The twelve grapes in the square of Spain.
+17102	Cooking contest in the squares (10:00-18:00).
+17103	Dye
+17104	Wear a cosmetic in this slot to dye it.
+17105	Hangers
+17106	pieces
+17107	Not enough gold for the dye.
+17108	Outfit saved on hanger 
+17109	Fashion judge
+17110	Saturday runway
+17111	Fashion is saying who you are without a word.
+17112	Saturday afternoons, to the runway!
+17113	All black
+17114	White and light
+17115	Natural green
+17116	Passion red
+17117	Sky and sea blue
+17118	Warm tones (orange and yellow)
+17119	Purple and pink
+17120	Walk the runway · theme: 
+17121	Wear some cosmetics from the Wardrobe and come back: today's theme is «
+17122	Your score: 
+17123	 · models: 
+17124	You won the runway! 
+17125	 gold. Tip: wear pieces in the theme colour (dye counts too).
+17126	Fashion runway, dye and hangers
+17127	💃 Runway: on Saturdays 16:00-20:00 the fashion judge waits by each city's square (except Machu Picchu). Each week has a colour theme; the more cosmetic pieces of that colour you wear, the more points. You compete against 3 models: gold and reputation, once a week.
+17128	🎨 Dye: Wardrobe › Cosmetics, pick the slot and a colour (5,000 gold). If you change the piece, the dye goes away. Only you see it. 👔 Hangers: save up to 3 outfits and wear them with one tap.
+17129	This week's theme: 
+17130	Fashion runway in the squares (16:00-20:00) · theme: 
+17131	Treasure floor
+17132	Merchant floor
+17133	Trap floor: dodge for 15 s!
+17134	Tower Merchant
+17135	Only takes stones
+17136	Up here gold is worthless. Stones are not.
+17137	Come in! I trade stones.
+17138	You need more stones. Come back with more.
+17139	Deal!
+17140	Your Reflection
+17141	Do you recognise yourself?
+17142	Your Reflection stepped out of the mirror!
+17143	Special floors (not online): 💰 treasure (stones without fighting), 🛒 merchant (trades stones for a Phoenix Feather or a Superior Stone) and ⚠ trap (dodge for 15 s). Every 100 floors, besides the boss, 🪞 Your Reflection appears, with your own look.
+17144	Have dinner at their place
+17145	So glad you came! Sit down, the soup is hot. Take this for your family.
+17146	Return the visit
+17147	When neighbour Marta or Tomás visits you at home, for the next 3 days they wait for you 18:00-21:00 by the square of any city. Talk to them and have dinner at their place: full HP and mana, +8 friendship, +2 reputation and food to take home.
+17148	You have a pending visit: 
+17149	Ahora no tienes visitas pendientes.
+17150	No pending visits right now.
+17151	 is waiting for you for dinner (18:00-21:00, by the square of any city).
+17152	an attack
+17153	something you didn't see coming
+17154	Defeated by: 
+17155	last hit 
+17156	It's a boss: stay out of red zones and bring potions.
+17157	It was higher level than you: level up or improve your gear.
+17158	Improve your defence (armour, upgrade stones) or dodge with the runner.
+17159	Check your gear at the smithy.
+17160	Falls
+17161	You haven't fallen since version 6.55. Keep it up!
+17162	Your last 10 falls: what defeated you and a tip.
+17163	you: Lv. 
+17164	Defence
+17165	Crit
+17166	Same as what you wear
+17167	If you wear it
+17169	Tree ahead: tap the 🪓 slot on the bottom bar to chop logs.
+17170	Ore vein: tap the ⛏ slot on the bottom bar to mine with your pickaxe.
+17173	Hide legend
+17174	Arcane guard
+17175	Forest instinct
+17176	Less damage from monsters and bosses (not in PvP)
+17177	This is how you looked that day
+17178	Aunt Luma
+17179	Night market · food
+17180	Fresh skewers under the lanterns!
+17181	Merchant Ossi
+17182	Night market · materials
+17183	What costs double by day is a bargain at night.
+17184	Grandma Fen
+17185	Night market · potions
+17186	Full-moon potions, dear.
+17187	Pía
+17188	Egg hunt
+17189	The valley hens have hidden their eggs again!
+17190	Master Ilse
+17191	Archery
+17192	Breathe, read the wind and release.
+17193	Bjorn
+17194	Sled on the lake
+17195	The track is icy and fast today!
+17196	Captain Brea
+17197	Village defence
+17198	If the gate falls, Albor falls.
+17199	Gardener Tomé
+17200	Shifting maze
+17201	My maze is never the same twice.
+17202	Astronomer Celio
+17203	Shooting stars
+17204	Every falling star brings a wish.
+17205	Painted egg
+17206	From the Albor Valley egg hunt.
+17207	Golden egg
+17208	Prize for finding all 8 eggs in one day.
+17209	Star fragment
+17210	Falls with shooting stars at night. The Albor astronomer trades them for wishes (5).
+17211	Little rascal
+17212	Lantern thief
+17213	You can't catch me!
+17214	They are stealing our lanterns! Catch the rascals
+17215	 (done today: small prize)
+17216	Stop, thief!
+17217	Five rascals with lanterns. They run from you: corner them against the stalls. When they get tired they slow down.
+17218	/5 lanterns recovered
+17219	 · the stalls give you a Golden egg
+17220	Hunt for eggs
+17221	8 eggs hidden around the valley. The radar on top tells you if you are close. 3 minutes.
+17222	🔥 Hot!
+17223	♨ Warm
+17224	❄ Cold
+17225	 eggs
+17226	Shoot 10 arrows
+17227	The sight sweeps back and forth: tap ⚔ when it crosses the target. Watch the wind.
+17228	Miss!
+17229	arrows
+17230	 · new best!
+17231	 (more than 3 rounds today)
+17232	Sled on the frozen lake
+17233	Frozen lake
+17234	Joystick: lane. ⚔: run and push. At the blue line you let go. Run behind it and tap ⚔ to sweep.
+17235	Let go!
+17236	sleds
+17237	pick a lane and ⚔
+17238	⚔ to push!
+17239	⚔ sweeps the ice
+17240	Defend the gate (4 waves)
+17241	Defend Albor!
+17242	Monsters go for the gate. If they reach it, they hit it. Between hits, ⚔ next to the gate repairs it. Hold out for 4 waves.
+17243	Albor is safe!
+17244	Gate at 
+17245	The gate fell
+17246	Try again with Captain Brea.
+17247	Enter the maze
+17248	Reach the chest in the centre. The walls move every 25 seconds. 3 minutes.
+17249	The walls move!
+17250	shift in
+17251	You reached the centre!
+17252	Time is up
+17253	A shooting star fell nearby! Look for the glow.
+17254	Open a meteor shower (5 fragments)
+17255	I need 5 star fragments. They fall at night near you, anywhere in the world.
+17256	Meteor shower!
+17257	The stars bounce and roll when they land. Catch as many as you can in 40 seconds!
+17258	 · 2 fragments
+17259	The time capsule no longer exists: you get back what you buried with the +50% (
+17260	 gold).
+17261	Night market: rascals (20:00-2:00)
+17262	Astronomer: meteor shower (at night)
+17263	World activities
+17264	🏮 Night market rascals (20:00-2:00, by the Albor square): talk to a stall and five rascals run off with lanterns. They flee from you; if you chase them long they get tired and slow down. Corner them against the stalls and touch them. 75 s.
+17265	🥚 Egg hunt (Pía, Albor): 8 eggs around the valley in 3 minutes; the radar says cold/warm/hot. The first of the day gives gold per egg and, with all 8, a Golden egg.
+17266	🏹 Archery (Master Ilse, north of Albor): 10 arrows at moving targets at 3 distances. The sight sweeps: tap ⚔ as it crosses the target and mind the wind.
+17267	🛷 Sled on the frozen lake (Bjorn, Frozen Peaks waystone): joystick for the lane, ⚔ to run and each tap pushes harder; at the blue line you let go. Run behind and tap ⚔ to sweep the ice (it slows less). 3 sleds; they can knock each other. Target: 10, 6 or 3 points.
+17268	🛡 Village defence (Captain Brea, south gate of Albor): 4 waves of monsters of your level go for the gate. Between hits, ⚔ next to the gate repairs it. If it reaches 0, you lose.
+17269	🌀 Shifting maze (Gardener Tomé, Whispering Forest): reach the chest in the centre in 3 minutes; the walls move every 25 s. The faster you arrive, the more gold.
+17270	🌠 Shooting stars: at night, in the world, a star sometimes falls near you; run to the glow to take the Star fragment. With 5, Astronomer Celio (Albor, at night) opens a 40 s meteor shower: the stars bounce and roll when they land; catch as many as you can.

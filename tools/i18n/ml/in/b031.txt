@@ -1,0 +1,260 @@
+6191	New rank!
+6192	 reached rank 
+6193	Portal essences
+6194	Enters 
+6195	dodges a hit by a hair
+6196	uses their power: enemies go flying!
+6197	finds a hidden chest
+6198	heals and keeps going
+6199	reaches the boss room
+6200	defeats a group of enemies
+6201	 rises to rank 
+6202	 had to flee from 
+6203	Live broadcasts
+6204	Nobody is inside a portal right now. Come back in a bit.
+6205	Latest news
+6206	Dungeons
+6207	Portals of this world. They unlock 10 levels before their level. The Portal Tower has all of them, the hunters and your rank.
+6208	Leave the dungeon
+6209	Go to the Portal Tower
+6210	Portal Tower and dungeons
+6211	From level 50 the ⛩ button appears at the top: dungeons of the world you are in (level 50, 100, 150, 250 and 340 in the main world; also in the sky, archipelago and Broken Veil) and the Portal Tower.
+6212	In the Tower: Selene (reception), the crystal that measures your power and gives you a rank (Copper, Iron, Silver, Gold, Platinum, Astral), the ranking, the screens to watch hunters live and the essence shop.
+6213	Team dungeon: you go with 3 hunters (invite them by talking to them). They fight with their powers and enemies go for everyone; their HP is shown at the top left.
+6214	Hunter Jacket
+6215	Black Leather Jacket
+6216	Night Trench Coat
+6217	Astral Jacket
+6218	Black Clothes
+6219	Dark Hoodie
+6220	Black Hood
+6221	Hoodie Hood
+6222	Astral Hood
+6223	Black Trousers
+6224	Black Cargo Pants
+6225	Black Skirt
+6226	Black Boots
+6227	Black Sneakers
+6228	Hunter Cape
+6229	Astral Cape
+6230	Portals (Portal Tower)
+6231	Iron Hunter Ring
+6232	Silver Hunter Ring
+6233	Gold Hunter Ring
+6234	Platinum Hunter Ring
+6235	Astral Hunter Ring
+6236	Emo long fringe
+6237	Emo short
+6238	Emo pigtails
+6239	Emo
+6240	Emo spiky
+6241	Emo straight
+6242	No makeup
+6243	Black eyeliner
+6244	Purple shadow
+6245	Red shadow
+6246	Blue shadow
+6247	Long lashes
+6248	Smoky eyes
+6249	Eye makeup
+6250	Polished Steel
+6251	Lunar Silver
+6252	Royal Gold
+6253	Azure Mithril
+6254	Obsidian
+6255	Celestial Crystal
+6256	Eclipsed Shadow
+6257	Smiling Moon
+6258	owned
+6259	Weapon look (art only)
+6260	Use
+6261	Hunter clothes
+6262	Rings
+6263	Weapon looks
+6264	Weapon look: 
+6265	Hunter clothes, makeup and looks
+6266	Portal chests and the Portal Shop (essences) give jackets, black clothes, hoods, capes, rings and weapon looks (they only change your weapon art; others see it).
+6267	At the hairdresser (Hair tab) there are 6 new emo hairstyles and eye makeup: eyeliner, purple, red and blue shadow, long lashes and smoky eyes.
+6268	You? Come back when you're stronger.
+6269	I don't babysit. Rank up first.
+6270	Mi equipo no espera a nadie.
+6271	My team doesn't wait for anyone.
+6272	Shadow Monarch
+6273	You don't fight me. You fight everything I've defeated.
+6274	The Golden Beast
+6275	HA! Little one. Come back in a hundred years.
+6276	The Crimson Hound
+6277	I smell fear. You smell like low level.
+6278	The Gas Mask
+6279	…… (stares at you through the mask)
+6280	The Mind Doctor
+6281	Your mind is an open book. A rather short one.
+6282	The Wall
+6283	No one has ever gotten through me.
+6284	Challenge to a duel (impossible)
+6285	Challenge to a training duel
+6286	Duel against 
+6287	Huge power gap!
+6288	Stronger than you
+6289	Your level
+6290	Victory!
+6291	 beat in a duel 
+6292	Defeat
+6293	It was impossible… for now
+6294	Train more and come back
+6295	Spectator mode
+6296	You are watching 
+6297	. Open ⛩ to leave.
+6298	 cleared the portal.
+6299	Stop watching
+6300	Watch live
+6301	Teaming up with 
+6302	 and 
+6303	Dark circles
+6304	Dark circles + eyeliner
+6305	No lipstick
+6306	Black lipstick
+6307	Red lipstick
+6308	Burgundy lipstick
+6309	Purple lipstick
+6310	Pink lipstick
+6311	Blue lipstick
+6312	Lipstick
+6313	Morwenna
+6314	Gothic seamstress
+6315	Black isn't a colour: it's a way of seeing the world.
+6316	I sew dresses for moonless nights.
+6317	Lilith
+6318	Graveyard poet
+6319	"Under the moon, even shadows feel cold."
+6320	I write verses to those who left for the Veil.
+6321	Nyx
+6322	Night violinist
+6323	I only play when the city sleeps.
+6324	Arxar's bells are out of tune… but I like them.
+6325	Raven
+6326	Collector of oddities
+6327	A raven skull? I'll trade it for a moon pearl.
+6328	Dorian
+6329	Melancholic goth
+6330	The jungle at night is the best poem there is.
+6331	Gothic Dress
+6332	Black Lace Dress
+6333	Gothic Frock Coat
+6334	Gothic Skirt
+6335	Platform Boots
+6336	Gothic Cape
+6337	Gothic Headpiece
+6338	Morwenna, gothic seamstress (Albor)
+6339	Gothic clothes
+6340	Morwenna's Workshop
+6341	Holy Week
+6342	Silent processions, palms and flower carpets in the plazas.
+6343	Sun Festival
+6344	The sun is celebrated with dances, golden banners and offerings.
+6345	Purple Month: Procession of Miracles
+6346	Faithful in purple accompany the litter through the streets with candles and incense.
+6347	Day of Souls
+6348	Candles, flowers and bread to remember those who left for the Veil.
+6349	Christmas
+6350	Tree with lights, nativity scene in the plaza and a gift every day under the tree.
+6351	New Year
+6352	Fireworks in every plaza at midnight.
+6353	Easter Bread
+6354	Sun Chicha
+6355	Purple Month Nougat
+6356	Souls' Bread
+6357	Panettone
+6358	you feel festive! (15 min)
+6359	Faithful
+6360	Procession
+6361	We walk together to pray for everyone.
+6362	May the light be with your family.
+6363	Gift under the tree
+6364	Leave a candle
+6365	Already done today.
+6366	You light a candle for those who left. You feel their company (+10% experience).
+6367	Calendar festivals
+6368	Morwenna, Albor's gothic seamstress, sells gothic clothes. Every town has a goth to talk to.
+6369	❄ Christmas snow: the whole world turns white
+6370	black fabrics, jewels and rings
+6371	roses, relics and crystals
+6372	crystals, gems and sweets
+6373	oddities: relics, bones and fangs
+6374	crystals, relics and rings
+6375	Albor (gothic shop)
+6376	Morwenna is getting married… in black, of course!
+6377	Lilith wrote a poem for her wedding.
+6378	Nyx will play violin at her own wedding.
+6379	Raven is getting married. They say the ring is raven bone.
+6380	Dorian finally smiles: he's getting married.
+6381	Mastery 
+6382	heal
+6383	Potion!
+6384	You are watching: you can't attack.
+6385	Remaining: 
+6386	 enemies in the portal
+6387	Portal cleared! No enemies left.
+6388	Hunter 
+6389	Portal Antechamber
+6390	Hunters' Coliseum
+6391	Trial Hall
+6392	Guard Haru
+6393	Association Guard
+6394	Beyond are the gates. Don't enter one above your level.
+6395	Last week a Copper rank entered a red gate… he never came back.
+6396	Guard Mina
+6397	Check your gear and potions before crossing.
+6398	If the portal glows red, run.
+6399	Bookie Gin
+6400	Coliseum Bets
+6401	Betting on the favourite or the underdog?
+6402	Herald Ryo
+6403	Tournament host
+6404	Ladies and gentlemen, hunters of every rank…!
+6405	Instructor Kaede
+6406	Hunter trials
+6407	The System rewards those who train every day.
+6408	Strength, endurance, speed… and the nerve for the exam.
+6409	Enter: 
+6410	Gate board
+6411	Gates open today
+6412	Open for you
+6413	Danger: level too low
+6414	cleared 
+6415	Duel tournament
+6416	Pairs tournament
+6417	Battle royale
+6418	Starting at the Coliseum!
+6419	Starting: 
+6420	Grand final!
+6421	Battle royale: 
+6422	Out!
+6423	Winner: 
+6424	Champion: 
+6425	Champion of the 
+6426	You won the bet! +
+6427	You lost the bet.
+6428	Go!
+6429	Incredible!
+6430	What a hit!
+6431	Now: 
+6432	Your bet: 
+6433	Bet on the champion
+6434	 Lv.
+6435	Bet 
+6436	Choose a tournament. Hunters fight in the arena: watch from the stands or up close.
+6437	Last champion: 
+6438	Watch up close
+6439	Challenge the champion
+6440	Go to the Coliseum
+6441	Tournaments
+6442	Tournaments and bets
+6443	Watching the fight up close.
+6444	between fights
+6445	Watch at the Coliseum
+6446	Coliseum
+6447	Training dummy
+6448	Strength trial
+6449	Hit the dummy for 10 seconds!
+6450	Endurance trial

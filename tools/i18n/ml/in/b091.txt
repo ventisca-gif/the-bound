@@ -1,0 +1,127 @@
+15911	This shop has gunpowder, that one has rubber for my slingshot… I need to see them all!
+15912	Fresh fish from the harbor. Tonight the Merry eats like a restaurant.
+15913	Crew · Loguetown
+15914	I only have a hundred thousand berries left. Two swords that won’t break will do.
+15915	Navy sergeant
+15916	Sorry, did I step on you? Without my glasses I can’t tell anyone apart.
+15917	That swordsman carries a top-grade sword. I don’t want famous swords to end up in criminals’ hands.
+15918	Captain Smoker is watching the town. If there are pirates here, they won’t leave through the harbor.
+15919	Welcome! Swords, sabres and armour. The barrel ones are cheap… for a reason.
+15920	That boy threw the Kitetsu in the air and the sword refused to cut him. I’d never seen anything like it.
+15921	Pirate captain
+15922	Hahaha! Today the square is mine!
+15923	The fish flee when pirate ships arrive. There are many today.
+15924	Fisherwoman
+15925	They say Smoker closed the harbor. Not even fishermen leave without leave.
+15926	My grandfather watched Roger’s execution from that pier.
+15927	Vendor
+15928	Fruit, cloth and compasses! Everything a pirate needs before the Grand Line.
+15929	Pirates pay well… when they pay.
+15930	Townswoman
+15931	Loguetown is the town of the beginning and the end. Many start their voyage here.
+15932	Townsman
+15933	If you see white smoke in the street, run: it’s Captain Smoker.
+15934	When I grow up I’m going to be a pirate like Roger!
+15935	Old woman
+15936	I was in the square that day. Roger was smiling.
+15937	Passer-by
+15938	The clock tower marks the hour of every execution.
+15939	Pirate
+15940	Did you see Straw Hat’s poster? Thirty million!
+15941	Everyone who wants the One Piece passes through here.
+15942	The Navy is jumpy today. Something is going to happen in the square.
+15943	Navy guard
+15944	Hold off the Navy
+15945	You need level 600 for the Loguetown arc.
+15946	Loguetown arc
+15947	Smoker wants to catch Luffy
+15948	The Navy won this time. Talk to Luffy to try again.
+15949	Straw Hat. In my town no pirate sets sail again.
+15950	I only came to see the Pirate King’s scaffold!
+15951	Then you’ll see it from the top. White smoke!
+15952	You won the fight… but this town is mine.
+15953	Citizens of Loguetown! Behold the public execution of Straw Hat!
+15954	Zoro! Sanji! Usopp! Nami! Sorry… I think I die here!
+15955	Not a chance! Get our captain down from there!
+15956	Hold on, captain! The Navy is coming from everywhere!
+15957	The Navy surrounds the square!
+15958	Hold out for 2 minutes with your crew
+15959	This is where Roger died! And where Straw Hat dies!
+15960	Hahaha! Nobody makes it in time!
+15961	I’m going to be King of the Pirates!
+15962	Zoro: Did that lightning strike right there by luck?
+15963	Nami: A huge storm is coming! If we don’t sail now, the Navy will close the harbor.
+15964	Sanji: In the rain I saw someone in a green cloak… and then he was gone.
+15965	Luffy: Hahaha! Course for the Grand Line!
+15966	You can replay the arc by talking to Luffy in the square.
+15967	Only a hundred thousand berries? That won’t buy you a real sword, lad.
+15968	Two that hold up will do. What about the ones in that barrel?
+15969	Not that one! It’s the Sandai Kitetsu. Every one of its owners ended up dead.
+15970	Then let’s test my luck: I throw it up and hold my arm under it.
+15971	He’s crazy! …But that white sword of his, is it the Wado Ichimonji? It’s top grade.
+15972	The sword didn’t want to cut me. I’m taking it.
+15973	Take it for free… and this one too, the Yubashiri. I haven’t seen a swordsman like you in years.
+15974	Sorry… without my glasses I can’t tell anyone apart. You remind me of someone.
+15975	…Don’t look at me like that.
+15976	Enter the arms shop
+15977	Go out to the street
+15978	Loguetown arc: Smoker versus Luffy
+15979	Logia! While I’m smoke, you can’t touch me.
+15980	Smoker turns into smoke
+15981	10 s: attacks pass through him. Stay away from the rings!
+15982	Smoker (Loguetown arc, level 612): 25% per win, guaranteed by the 12th
+15983	White Hunter’s Jacket
+15984	White Hunter’s Jeans
+15985	White Hunter’s Laced Boots
+15986	Cosmetic from Smoker’s clothes. 
+15987	Seastone Jitte
+15988	A long blunt staff with a fork by the grip. The strongest weapon so far, for every class (level 612). Each attack is a sweep with a smoke trail; every fourth attack, “Seastone”: a line thrust (×1.9) that pins ordinary enemies.
+15989	Smoke-Smoke
+15990	Smoke Logia. A smoke fist, grabbing snakes, a dash as smoke and 10 s of a smoke body that lets hits pass through and hurts whoever touches you. Everything grows with your level and attack, transformations included.
+15991	A giant smoke fist flies in a line and pushes. With the smoke body active it deals 30% more.
+15992	Four smoke snakes grab enemies around the target (ordinary ones are pinned). With the smoke body, the hold lasts twice as long.
+15993	You turn into smoke and shoot forward in a line: you can’t be hit and you strike everything you cross.
+15994	Your legs turn into a smoke column that propels you: 4 s with 85% more speed, and anyone your smoke touches takes damage every 0.5 s. With the smoke body active it lasts twice as long.
+15995	Ten seconds. Ordinary monsters’ physical hits pass through you and bosses deal 30% less. Anyone right next to you takes smoke damage every 0.6 s. Water, elemental damage and PvP pierce the form.
+15996	Power: {m}% of attack.
+15997	White Launcher
+15998	White Jet!
+15999	Smoke body!
+16000	SMOKE
+16001	Smoker · level 612 · Loguetown arc (Dawn Sea); it also appears on a Dawn island
+16002	1% each time you defeat Smoker · guaranteed by win 
+16003	 · 3% every 45 s in Dawn after you defeat him
+16004	Logia: 4 techniques that grow with your level and attack. Shanks removes it at Will rank 3 (or if you won his duel).
+16005	Smoker’s fruit! Eat it from the inventory.
+16006	Smoker: Logia, loot and Smoke-Smoke Fruit
+16007	Smoker (Loguetown arc, level 612) is the strongest boss of his level. At 66% and 33% he turns into smoke for 10 s: your hits pass through him and he releases smoke rings. Back off and wait.
+16008	Loot: White Hunter’s Jacket, Jeans and Boots (25% each, guaranteed by 12), Seastone Jitte (12%, guaranteed by 10; the strongest weapon, every class) and the Smoke-Smoke Fruit (1%, guaranteed by 80). Shown above his health bar.
+16009	Smoke-Smoke: White Blow, White Snake, White Launcher and Smoke Body (10 s). With the smoke body, the Blow deals 30% more and the snakes hold twice as long. Everything depends on your level and attack, so it stacks with transformations and awakenings.
+16010	Swap the 2 fruit techniques
+16011	Devil Fruits and transformations
+16012	They stack: every fruit technique’s damage comes from your total attack, so transformations, awakenings and gear make it stronger.
+16013	Transformed and with a fruit, the bar holds 2 form techniques and 2 fruit techniques. The fruit button (next to the bar) changes which 2 fruit techniques you carry.
+16014	Bellhaven
+16015	Crew duel
+16016	Go ashore for the duel: there’s no room on deck.
+16017	Not now: finish the current fight or scene first.
+16018	Power 
+16019	Duel: 
+16020	Shishishi! I’m not gonna lose, okay?
+16021	Draw your weapon. I won’t hold back.
+16022	The great Captain Usopp accepts your challenge! …Sort of.
+16023	A cook’s legs are for fighting. His hands are for cooking.
+16024	 gives up. You won the duel!
+16025	You’re so strong! Again, again!
+16026	…Fine. Next time won’t go the same way.
+16027	I let you win! …Obviously.
+16028	Good fight. I’ll make you something to get your strength back.
+16029	 wins the duel. Come back when you’re stronger.
+16030	Crew power
+16031	It rises the first time you beat each story boss and the first time you complete each arc (replays don’t count): more HP, defense and technique damage. 
+16032	Battles: 
+16033	Arcs: 
+16034	Bonus: +
+16035	Tap a crew member to challenge them.
+16036	Challenge 
+16037	Crew power and duels

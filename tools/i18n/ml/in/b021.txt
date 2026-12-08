@@ -1,0 +1,140 @@
+4331	You don't have enough gold. Come back with the money.
+4332	You owe nothing there.
+4333	theft fine
+4334	clear your name
+4335	Pay
+4336	No fines
+4337	Fines and record
+4338	Any guard collects fines from any town. Once paid, the guards there stop chasing you.
+4339	Your gold
+4340	Pay all
+4341	All your fines are paid.
+4342	Ask about fines
+4343	You're clean: no fines in any town.
+4344	Pay {0} fine ({1} gold)
+4345	Any guard collects your fines: Rolf in Albor, Darius or the guards in Arxar, and those in Puerto Coral and Sahrim (red icons on the map).
+4346	Valentina's Boutique (every town)
+4347	Midnight Knit Sweater
+4348	Baggy Brown Trousers
+4349	Crimson Sneakers
+4350	Cheek Bandage
+4351	Crimson Evening Dress
+4352	Leather Jacket
+4353	Silver and Blue Outfit
+4354	Crimson and Gold Outfit
+4355	Red Markings and Gold Outfit
+4356	Boutique Designer
+4357	Welcome, darling. Fashion is armor too.
+4358	I have new pieces… they would look wonderful on you.
+4359	A good sweater keeps you warmer than a thousand fire spells.
+4360	Browse the collection
+4361	Scarfy, the Wandering Cat
+4362	+6% speed and +4% crit. Its scarf flutters as it runs.
+4363	Dawn Wardens (when you join their camp)
+4364	Dawn Warden Coat
+4365	Dawn Warden Trousers
+4366	Dawn Warden Boots
+4367	Commander of the Dawn Wardens
+4368	This camp never fully sleeps. Someone always watches the road.
+4369	My family has waited a thousand years for a mark like yours.
+4370	We were the ones who pulled you out of the river. Mira only gave you the first coat.
+4371	From the ridge I see the whole coast. If someone shouts, I get there before the echo.
+4372	The coast crabs go wild at high tide.
+4373	Bandages, herbs and patience. That saves almost everyone.
+4374	If you get hurt, don't play the hero: come see me.
+4375	I'm the fastest in the camp! I carry messages to Albor in a heartbeat.
+4376	One day I'll have real shoulder plates, not cardboard ones.
+4377	A warden doesn't fight to win. He fights so the others get home.
+4378	I count every arrow and every loaf. Nobody goes hungry here.
+4379	A new uniform? First the oath, then the size.
+4380	Tracks don't lie. The wolves have come down from the forest.
+4381	If you get lost, follow the smoke of our campfire.
+4382	Veteran and Chronicler
+4383	I've served three Valcorde commanders. She is the first to see the mark with her own eyes.
+4384	Ask me about Edrin whenever you like. It's the story I love telling most.
+4385	Lost Girl
+4386	I followed a blue butterfly… and now I can't find my way back.
+4387	The Dawn Wardens
+4388	A thousand years ago, on a stormy night, a Coral Coast fisherman named Edrin Valcorde found a boy on the beach with a mark of light on his hand. He was the first to move the last Weaver's empty thread, but the thread was not ready yet and kept slipping through his fingers. Edrin cared for him, stood with him against the first servants of the Unbound, and watched him dissolve into light at dawn. Before he left, the boy told him: "It will move again. Let someone be awake when it does." Edrin gathered those who believed him and founded the Dawn Wardens: a camp that never fully sleeps, that helps whoever gets lost on the roads and waits for the mark. A thousand years later, his descendants pulled you out of the river and carried you to Mira.
+4389	Edrin's oath
+4390	"It will move again. Let someone be awake when it does." The Dawn Wardens have stayed awake for you for a thousand years.
+4391	Edrin was no soldier: he was a fisherman. One night he found a boy on the beach with the same mark as yours. He cared for him, fought beside him against the servants of the Unbound and watched him dissolve into light at dawn. "It will move again," the boy told him. "Let someone be awake when it does." Ever since, there has always been a Valcorde on watch. And the night you arrived, Selene was awake.
+4392	The Dawn Oath
+4393	Selene wants you to meet the Wardens before you join. Hear Torvald's story and talk to Maren.
+4394	Listen to Torvald
+4395	Talk to Maren
+4396	So you are the one with the mark. We pulled you out of the river that night… and you didn't wake for two days.
+4397	We Dawn Wardens help whoever gets lost on the roads. If you want to be one of us, first hear why we exist.
+4398	Talk to Torvald and Maren. Then come back to me.
+4399	Torvald is by the campfire and Maren next to the left tent.
+4400	Then you swear it: help without asking anything and leave no one behind.
+4401	Welcome to the Dawn Wardens. Take your uniform. If one day you don't want to wear it, put it away; you'll still be one of us.
+4402	Trapped Fishermen
+4403	The high tide has driven the crabs wild and they have some fishermen surrounded on the Coral Coast.
+4404	Recruit! From the ridge I saw three fishermen up on a rock and crabs everywhere.
+4405	Clear 6 crabs and I'll get them out of there.
+4406	The crabs are on the shore, northeast of the camp.
+4407	They're safe and dry. One of them wants to give you his best rod… I told him to keep it for his daughter.
+4408	Wolves on the Trail
+4409	A wolf pack is stalking the road between Albor and the camp. Protect the travelers.
+4410	Fresh tracks: six wolves, maybe more. They came down from the forest and wait for travelers on the Albor trail.
+4411	Drive them off before the afternoon caravan passes.
+4412	The trail runs west, toward Albor.
+4413	The caravan passed without a scratch. They never knew how close it was.
+4414	The Lost Girl
+4415	Lía, a girl from Albor, followed a butterfly and hasn't come back. Find her east of the camp.
+4416	Find Lía
+4417	Clear the slimes around her
+4418	Her mother came here crying. Lía is six and went after a blue butterfly to the east.
+4419	Find her, clear whatever scares her and tell her that her mother is waiting. I'll get blankets ready.
+4420	Lía is east of the camp, near the coast.
+4421	Lía is with her mother now, wrapped in two blankets and eating bread with honey. She says you're her hero… and that the butterfly was prettier than you.
+4422	Awake When It Happens
+4423	Selene wants to talk to you about Edrin and the thread. First, clear the area around the camp.
+4424	Tell Torvald
+4425	You've saved fishermen, travelers and a little girl in one week. Edrin would be proud.
+4426	Tonight we keep watch with you. Clear the surroundings and tell Torvald: he'll light the big fire.
+4427	Blue slimes around the camp; then talk to Torvald.
+4428	A thousand years on watch… and at last we don't wait alone. As long as there is a Warden, you will never be lost.
+4429	You joined the Dawn Wardens. Their uniform is in your wardrobe.
+4430	The story of Edrin
+4431	Ask for another uniform
+4432	Here, warden. And don't lose it this time.
+4433	Can you get back?
+4434	Yes! I follow the smoke of the Wardens' campfire. Doran taught me.
+4435	Optimized mode turned on because the game was lagging. You can turn it off in Settings.
+4436	Optimized mode: for low-end phones or lag (no weather or rain, simple effects, no HD, 30 frames per second)
+4437	You already had a Train Card: +
+4438	 credit
+4439	An active quest needs it
+4440	Cancel
+4441	All visible
+4442	Sure? Drop 
+4443	Drop 
+4444	Select
+4445	Dropped: 
+4446	Your weapon has fallen behind: −{0}% damage. Find one for your level.
+4447	Outgrown at your level: −{0}% damage
+4448	Malign Feather
+4449	Storm Gel
+4450	Aeris Core
+4451	Wyrm Scale
+4452	Broken Map Fragment
+4453	Four fragments make a map. The Altavela Archivist knows how to join them.
+4454	Map of the Tombs
+4455	Leads to a tomb of the Sky Kings. Used up when you open one.
+4456	Malign Harpy
+4457	Cloud Jellyfish
+4458	Wind Manta
+4459	Aeris Sentinel
+4460	Wandering Spark
+4461	Kaelyra, Harpy Queen
+4462	The Colossus of Aeris
+4463	Vendaval, the Storm Wyrm
+4464	City of Altavela
+4465	Nimbus Plains
+4466	Temple of Aeris
+4467	Storm Fields
+4468	Queen's Nests
+4469	Queen of Altavela
+4470	We are what remained of the Winged. We have sailed the clouds since the Loom fell.

@@ -1,0 +1,204 @@
+18704	Your wedding with 
+18705	 was so lovely!
+18706	They say you came back from the other side. Your thread doesn't break, 
+18707	Hello, 
+18708	! Everyone knows you around here.
+18709	Kids play at being 
+18710	Wake up, hero.
+18711	Your thread has a long way to go and many adventures left to tell.
+18712	This is not your end yet.
+18713	The Bond pulls you back. People are waiting for your stories.
+18714	Rise, hero.
+18715	Legends fall too… that is why they rise.
+18716	The light is calling.
+18717	Your story does not end here: it just turns the page.
+18718	Towns still talk about: 
+18719	The mark of the Bond brings you back… but some of your experience is lost on the way.
+18720	Revive in 
+18721	Fame
+18722	Defeating bosses, finishing story quests, getting married and coming back from death earn fame. With fame, villagers recognise you and talk about your deeds as you pass. Ranks: Known in the village, Hero of the region, Legend of the kingdom and Living myth.
+18723	Forging the world...
+18724	Raising mountains and rivers...
+18725	Painting the towns...
+18726	Waking up the villagers...
+18728	 · last
+18729	Delete?
+18730	All slots are full
+18731	Create your hero · slot 
+18733	Welcome back
+18734	Error: 
+18735	That place is not in this version.
+18736	Bun twin tails
+18737	Mage twin tails
+18738	Adorned bob
+18739	Long horned hair
+18740	Inventor spikes
+18741	Ribbon bob
+18742	Sorceress mane
+18743	detailed
+18744	Alley singer
+18745	Gift from a singer
+18746	Loading...
+18747	Menu
+18748	Quick potion
+18749	Hold the button
+18750	Type a message
+18751	THE BOND
+18752	New game
+18753	Create your hero
+18754	Turn left
+18755	Turn right
+18756	Start adventure
+r0	Top
+r1	Bottom
+r2	Footwear
+r3	Turn
+r4	Collection {4}/{5}
+r5	invites you to their party
+r6	No
+r7	Lv.{2}
+r8	{1} · Lv.{2} · {3}
+r9	{1} · Lv.{2}{3}
+r10	Play on the same WiFi
+r11	Connect up to 4 phones without a server: one creates the room and sends the code to their friends (WhatsApp, Telegram, etc.). Each friend sends back their reply code. {0}
+r12	{0} connected{1}
+r13	1 · Send this code to your friend
+r14	2 · Paste their reply code here
+r15	Connect
+r16	TB…
+r17	2 · Send this reply code to the host
+r18	When the host pastes it, you'll connect automatically.
+r19	1 · Paste the host's room code
+r20	Generate reply
+r21	Join a room
+r22	Disconnect
+r23	No other players right now. Share the game link to play together.
+r24	Connected players
+r25	Online mode turns on when you open the game from its link in Claude.
+r26	In a party you share the experience of every enemy defeated nearby (50%), count hunting quests together, gain +10% experience per teammate and boss damage adds up between everyone.
+r27	PvP Duels
+r28	If you both turn on PvP you can fight each other. If someone falls, a friend can revive them by walking up and pressing action.
+r29	Emotes
+r30	Your party ({0}/{1})
+r31	{2} (you)
+r32	{3} · Lv.{4}
+r33	Leave party
+r34	{0} Gift for {1}
+r35	Le encantan {2}. Las flores y los pasteles gustan a casi todo el mundo; los regalos raros valen más.
+r36	You have nothing to give. Buy a Bouquet of flowers at the shops or bake a Cake.
+r37	Love
+r38	Likes: {7}
+r39	♥ Partner
+r40	is with you
+r41	It's yours
+r42	Houses
+r43	{2}. A house for you: sleep and recover, store items in the chest, change clothes and style with the wardrobe and mirror, decorate it your way and, if you have a partner, they'll live with you.
+r44	{3} {4} gold · Price:
+r45	Remove furniture
+r46	Decorate house
+r47	{0} {1} gold
+r48	Furniture you buy is yours forever and you can use it in all your houses. The wardrobe opens your cosmetics and the mirror, the stylist (hair, eyes and clothes).
+r49	Expanded house: it has a room for the kids.
+r50	Expand house · {1} gold
+r51	The expansion adds a kids' room with more space for furniture.
+r52	Tap an item to move it. The chest is the same in all your houses (max. 80).
+r53	Backpack {0}/{1}
+r54	Chest {3}/80
+r55	Passive · {0}:
+r56	Legendary:
+r57	Shall we start a family?
+r58	{0} looks at you with a smile: «I've thought about it a lot... what if we raise a little one together?»
+r59	Yes, let's start a family
+r60	A few days later...
+r61	The house fills with laughter. A new member has joined the family!
+r62	Meet the baby
+r63	Your baby
+r64	This is how they could look when they grow up: each option mixes your hair, eyes and skin with {0}'s. You can change their hairstyle later at the mirror.
+r65	Other combinations
+r66	Baby's name
+r67	{3}Child of {4} and {5}.
+r68	Change hairstyle and clothes
+r69	What do they want to be when they grow up?
+r70	You have no gear for
+r71	in your backpack.
+r72	{0}'s style
+r73	{2}{3} · ends on {4} {5}
+r74	Everything is quiet right now.
+r75	Ruled by bandits · prices +50% · defeat the Bandit Boss
+r76	Grateful · prices -15%
+r77	Trade damaged · prices +20%
+r78	Festival time! prices -25%
+r79	No news yet.
+r80	Calendar
+r81	Weather:
+r82	A game day lasts 5 minutes and each month has 7 days. Seasons change with the month: winter (Dec-Feb) with snow, spring with rain, hot summer with storms and autumn with wind and leaves. Children grow with the days.
+r83	Active events
+r84	Towns
+r85	Today in the towns
+r86	{6} · Lv. {7}
+r87	{3} · Level {4}{5}
+r88	{0} Captured souls {1}/{2}
+r89	· pick up to 3 to summon
+r90	Lv.{4}{5} · strength {6}%
+r91	Defeat enemies to capture their souls. Elite and boss souls are stronger.
+r92	Down
+r93	Lv.{3}
+r94	Battle Pass · Volcano Season
+r95	Level {0}/{1}
+r96	You earn pass points (BP) by playing: defeating enemies, story quests, trades and fishing, and above all completing the pass quests. Rewards are given automatically when you level up.
+r97	Pass quests
+r98	Your dances
+r99	Pets {0}/{1}
+r100	Your pet follows you everywhere, and your friends see it in multiplayer too. Each one helps in a different way.
+r101	{0} Grimoire of Souls · {1}/{2}
+r102	Every enemy you defeat may leave its soul (elites 60%, bosses 100%). Pick up to 3 souls: they'll be your blue spirits when you use Summon Souls. Their strength depends on the enemy's level and rank.
+r103	Release
+r104	You don't have any souls yet.
+r105	It's already yours
+r106	{0} Adopt a pet
+r107	Train {2} · Credit: {3} · Trip: 100
+r108	On the train
+r109	Destination: {0}
+r110	Get off at the next stop
+r111	{0} On-board menu
+r112	Thank you
+r113	+{2}% attack 3 min · heals {3}
+r114	Train {2} · Credit: {3} · Trip: 100. Inside you can walk through the carriages, sit down, order food and talk to the driver. We'll let you know when we arrive.
+r115	Your destination: {0}
+r116	{0} Diving gear
+r117	Upgrade your gear in order. Without a harpoon your underwater damage is halved, and without a tank you can't go down.
+r118	Account name
+r119	Password
+r120	Import account
+r121	Import
+r122	The code carries every hero in the account. Use it to move your progress to another phone or another version.
+r123	Paste the account code here
+r124	That account's password
+r125	Account code {0}
+r126	Copy
+r127	Keep it safe (notes, WhatsApp…). On another phone: "Import account", paste the code and enter your password.
+r128	Account:
+r129	Account code
+r130	Log out
+r131	Walls
+r132	Shop looted
+r133	The thieves took everything. It will have stock again in {0} day{1}. Meanwhile you can sell things to it.
+r134	{0} Tavern bar
+r135	Each drink gives an effect for 5 minutes. More than three in a row… makes you dizzy.
+r136	Kingdoms
+r137	Reputation
+r138	fine
+r139	wrecked
+r140	{0} Land in {1}
+r141	Buy the land and choose which house to build. You need gold and logs for the work. Your partner, your kids and your pet will live there, and during the day they'll go for walks around town.
+r142	{2} · {3} floor{4} · {5} logs
+r143	Bond with {0}
+r144	Stage:
+r145	· bond {2}{3}
+r146	El vínculo sube luchando y trabajando juntos y acariciándola. Con 50 aprende a buscar tesoros; con 100 y 300 evoluciona (más grande, +3% de ataque y vida por etapa).
+r147	Mount and dismount with the «Ride» button. On horseback you go much faster. Griffins and dragons only hatch from very rare eggs (1%) that bosses drop.
+r148	Speed ×{1}{2}
+r149	Hatch egg
+r150	Colosseum ranking
+r151	Wins {1} · losses {2} · best score {3}. Duels with friends: both of you enter the Colosseum (PvP turns on by itself) and fight as equals.
+r152	{2} · {3} points

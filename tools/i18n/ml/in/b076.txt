@@ -1,0 +1,161 @@
+13627	Crystal frost
+13628	Ice crystals growing from the ground and swirling snowflakes.
+13629	Crimson pact
+13630	Two red ribbons spiralling around the body and drops of light.
+13631	Shadow smoke
+13632	Black smoke rising from your feet with purple embers.
+13633	Rainbow prism
+13634	Seven-colour arcs rising like the Vinicunca mountain.
+13635	Will-o'-wisps
+13636	Ghostly flames circling you and leaving a trail.
+13637	New auras and clearer dances
+13638	✦ Wardrobe › Auras: 5 new auras bought with gold and equipped in the same place: 
+13639	💃 While dancing, arms are drawn over your clothes with an outline: the movement shows with any outfit.
+13640	▦ Bottom bar: axe · potion · pickaxe · rod · bag · your weapon. Quests are still in the top tracker and the Logbook.
+13641	Equip an axe (Bag › Equip), walk up to a tree and tap the 🪓 slot below.
+13642	Equip a pickaxe, walk up to an ore vein and tap the ⛏ slot below.
+13643	Equip a rod, walk up to water and tap 🎣; when it bites, tap again and hold to reel in.
+13644	See how in 🔍 Magnifier › Jobs.
+13645	equipped: 
+13646	no tool equipped!
+13647	Take me
+13648	See in Magnifier
+13649	Start with Woodcutting, Mining and Fishing
+13650	Next job
+13651	You finished every job!
+13652	Jobs in «What do I do now?»
+13653	▦ Shortcuts › What do I do now?: new jobs section. First Woodcutting, Mining and Fishing (with your equipped tool and the 🪓 ⛏ 🎣 slots); when they reach their cap it moves to the next job, one by one, up to all 68.
+13654	➜ Take me sets the golden arrow where to practise it; 🔍 See in Magnifier opens that job's guide.
+13655	Peruvian Amazon
+13656	Aguaje Airstrip · return to Lima
+13657	Aguaje Port · Shipibo-Konibo community
+13658	Forest Tambo · Ashaninka community
+13659	Lupuna Forest
+13660	Mist Lookout
+13661	Forest Waterfall
+13662	Communities
+13663	Amazonian landmarks
+13664	In Lima, buy your ticket to the Amazon at Jorge Chávez Airport for 10,000 gold and board at Gate 2.
+13665	Shipibo-Konibo teacher
+13666	We use our language at home and at school. I can teach you two words for the river and the land.
+13667	Port artisan
+13668	I make kené, a Shipibo-Konibo art of geometric designs used on textiles, ceramics and other surfaces. Each artist makes her own choices when drawing it.
+13669	Try the aguaje at the market. We use its pulp to make aguajina, a drink we serve well chilled.
+13670	Lake biologist
+13671	When the river drops, oxbow lakes such as Mirror Lake remain. Look for birds from the shore viewpoint and give the water some space.
+13672	Port carpenter
+13673	I tighten the boards before the high-water season. The stilts keep the floor above the mud when the water rises.
+13674	Riverboat pilot
+13675	Look at the marks on the pier. Yesterday the water reached one board higher. The river decides where we tie up.
+13676	Port resident
+13677	We have family here and in Lima. My cousin speaks Shipibo-Konibo in the city too, near the Rímac.
+13678	Port cook
+13679	Today I’m making patarashca. I wrap the fish and cook it over embers so it stays juicy.
+13680	Canoe repairer
+13681	Before setting out, I check the hull and the spare paddle. If you’re sightseeing, take the boardwalk. You can get there on foot.
+13682	Port courier
+13683	To find the Tambo, follow the trail northeast and cross the bridge. The forest opens out just before the market.
+13684	Ashaninka teacher
+13685	I teach here in the Tambo. At school we draw the river and community and write their names in Ashaninka. Want to try?
+13686	Tambo farmer
+13687	My family grows cassava and bananas. Cassava from our plot is coming into the community kitchen today.
+13688	Trail steward
+13689	For the waterfall, head west and take the forest turnoff. In the rain, go slowly near the rocks.
+13690	Tambo mapmaker
+13691	Our school maps use our own names for the paths. That way we remember where we used to walk with our grandparents.
+13692	Tambo cook
+13693	At midday we serve fish and cassava. If you still have a long walk ahead, the market is just east of the community hall.
+13694	Tambo resident
+13695	My grandfather lived by the Ene. On the way back we cross several river basins where Ashaninka is spoken.
+13696	Tambo builder
+13697	We leave space under the eaves for air to circulate. When rain starts, those same eaves shelter the neighbors.
+13698	Aguajal guide
+13699	The aguaje palm swamp lies to the east. Its fruit attracts all sorts of animals, from macaws to tapirs.
+13700	Tambo vendor
+13701	For Mirror Lake, head down the southeast trail. The bridge takes you to the north shore.
+13702	My aunt uses slightly different words from mine. Ashaninka varies from region to region.
+13703	Aguaje Airstrip pilot
+13704	Welcome to the Peruvian Amazon. Follow the trail southeast to Aguaje Port. Let me know when you’re heading back to Lima.
+13705	Learn Shipibo-Konibo
+13706	In Shipibo-Konibo, “jene” means river water and “mai” means earth or soil. This Panoan language is spoken in communities along the Ucayali and elsewhere, including Lima.
+13707	Practice: What does “jene” mean?
+13708	River water
+13709	Earth
+13710	Learn Ashaninka
+13711	In Ashaninka, “nija” can refer to the river and “nampi” to the community. Ashaninka is an Arawakan language spoken in several river basins, including the Ene, Tambo and Perené.
+13712	Practice: What does “nampi” mean?
+13713	Community
+13714	River
+13715	Try again with the teacher.
+13716	Correct! 
+13717	You already have your ticket. Go to Gate 2.
+13718	You need 10,000 gold for the ticket.
+13719	Ticket purchased. You can board at Gate 2 now.
+13720	Ticket purchased. Gate 2 opens in 
+13721	✈ Peruvian Amazon ticket · 10,000 gold
+13722	✈ Fly back to Lima (free)
+13723	Arrival from the Peruvian Amazon
+13724	✈ Gate 2 · Board for the Amazon
+13725	✈ Gate 2 · Boarding in 
+13726	Gate 2
+13727	Buy your Amazon ticket at the counter.
+13728	Boarding begins in 
+13729	Aguaje Airstrip
+13730	Talk to the ground agent at Jorge Chávez Airport in Lima. The ticket costs 10,000 gold and you board at Gate 2. The return with Daniela is free.
+13731	Luz teaches Shipibo-Konibo in Aguaje Port and Elena teaches Ashaninka in the Forest Tambo. Both offer a short exercise.
+13732	Little Garden
+13733	Dawn Sea · Foosha and Little Garden
+13734	Alvida’s galleon
+13735	Alvida’s galleon route requires level 500.
+13736	Use the stick or arrow keys to sail.
+13737	Sail the Dawn Sea · level 500
+13738	Deck cleared
+13739	Defeat the crew first.
+13740	Defeat Alvida before taking the helm.
+13741	Return to the boat
+13742	Take the galleon’s helm
+13743	Claim Alvida’s mace
+13744	Board the galleon
+13745	Go down to the deck
+13746	Return buoy to Coral Port
+13747	Talk to Marina at Coral Port to sail at level 500. The island landings remain closed.
+13748	Alvida’s galleon deck, in the Dawn Sea
+13749	Iron Mace Alvida
+13750	Alvida’s Iron Mace
+13751	One-time reward for defeating Alvida. Claim it on the galleon deck.
+13752	Dodge the mace as she raises her arm.
+13753	Make room in your inventory. The mace will stay on the deck.
+13754	The mace is in the chest by the helm.
+13755	Dawn sprites
+13756	New
+13757	Original
+13758	Dawn Sea · Foosha, Little Garden and Shells Town
+13759	At level 500, talk to Marina in Coral Port to sail. Landing at Foosha, Little Garden and Shells Town requires a Devil Fruit.
+13760	Marine Harbour
+13761	Landing closed · Devil Fruit
+13762	Land at Shells Town
+13763	Return to your ship
+13764	Doña Carmen
+13765	Night anticuchos
+13766	Hot anticuchos, friend! They taste better at night.
+13767	Don Wilmer
+13768	Night cart
+13769	Fries, chicken and a soda. Open until dawn!
+13770	Señora Rosa
+13771	Square picarones
+13772	Picarones with cane syrup. The best late-night treat in Trujillo!
+13773	Mama Justina
+13774	Night emoliente
+13775	It is cold up in the Andes. Have a hot emoliente.
+13776	Don Chuy
+13777	Midnight tacos
+13778	Come on in! Tacos al pastor until sunrise.
+13779	Manoli
+13780	Dawn churro stand
+13781	Churros and chocolate on the way home, love!
+13782	You will not find me by day: I open when the city goes dark.
+13783	Neighbourhood nutter
+13784	Oi, you! Come here, mate!
+13785	What are you looking at?! This corner is mine!
+13786	Ha ha! I am gonna catch you!
+13787	Well, well, who are you?!

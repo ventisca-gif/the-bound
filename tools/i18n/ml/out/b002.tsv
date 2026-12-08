@@ -1,0 +1,260 @@
+260¦Carvalho¦オーク¦Meşe¦Chêne¦Eiche
+261¦Pinheiro¦松¦Çam¦Pin¦Kiefer
+262¦Bétula¦白樺¦Huş¦Bouleau¦Birke
+263¦Ébano¦黒檀¦Abanoz¦Ébène¦Ebenholz
+264¦Salgueiro¦柳¦Söğüt¦Saule¦Weide
+265¦Pinheiro Gelado¦霜の松¦Buzlu Çam¦Pin Givré¦Frostkiefer
+266¦Freixo¦トネリコ¦Dişbudak¦Frêne¦Esche
+267¦Ouro¦金¦Altın¦Or¦Gold
+268¦Cristal Rúnico¦ルーン水晶¦Rün Kristali¦Cristal Runique¦Runenkristall
+269¦Tora de {0}¦{0}の丸太¦{0} Kütüğü¦Bûche de {0}¦{0}stamm
+270¦Minério de {0}¦{0}鉱石¦{0} Cevheri¦Minerai de {0}¦{0}erz
+271¦Sardinha¦イワシ¦Sardalya¦Sardine¦Sardine
+272¦Truta¦マス¦Alabalık¦Truite¦Forelle
+273¦Carpa¦コイ¦Sazan¦Carpe¦Karpfen
+274¦Robalo¦スズキ¦Levrek¦Bar¦Wolfsbarsch
+275¦Salmão¦サケ¦Somon¦Saumon¦Lachs
+276¦Perca¦パーチ¦Tatlı Su Levreği¦Perche¦Barsch
+277¦Baiacu¦フグ¦Balon Balığı¦Poisson-globe¦Kugelfisch
+278¦Enguia¦ウナギ¦Yılan Balığı¦Anguille¦Aal
+279¦Lúcio¦カワカマス¦Turna¦Brochet¦Hecht
+280¦Peixe-espada¦メカジキ¦Kılıç Balığı¦Espadon¦Schwertfisch
+281¦Truta Dourada¦黄金のマス¦Altın Alabalık¦Truite Dorée¦Goldforelle
+282¦Peixe-lua¦マンボウ¦Ay Balığı¦Poisson-lune¦Mondfisch
+283¦Peixe-de-gelo¦コオリウオ¦Buz Balığı¦Poisson des glaces¦Eisfisch
+284¦Peixe-lanterna¦ハダカイワシ¦Fener Balığı¦Poisson-lanterne¦Laternenfisch
+285¦Atum Real¦王者のマグロ¦Kraliyet Ton Balığı¦Thon Royal¦Königsthunfisch
+286¦Koi Celestial¦天空の錦鯉¦Göksel Koi¦Koï Céleste¦Himmels-Koi
+287¦Peixe-dragão¦ドラゴンフィッシュ¦Ejderha Balığı¦Poisson-dragon¦Drachenfisch
+288¦Gel de Slime¦スライムゼリー¦Balçık Jölesi¦Gel de Slime¦Schleimgel
+289¦Pele de Lobo¦狼の毛皮¦Kurt Postu¦Peau de Loup¦Wolfsfell
+290¦Presa de Javali¦イノシシの牙¦Yaban Domuzu Dişi¦Défense de Sanglier¦Keilerhauer
+291¦Esporo Mágico¦魔法の胞子¦Büyülü Spor¦Spore Magique¦Magische Spore
+292¦Concha¦貝殻¦Deniz Kabuğu¦Coquillage¦Muschel
+293¦Orelha de Goblin¦ゴブリンの耳¦Goblin Kulağı¦Oreille de Gobelin¦Goblinohr
+294¦Pano Roubado¦盗まれた布¦Çalıntı Kumaş¦Tissu Volé¦Gestohlenes Tuch
+295¦Garra de Urso¦熊の爪¦Ayı Pençesi¦Griffe d'Ours¦Bärenklaue
+296¦Presa de Orc¦オークの牙¦Ork Dişi¦Défense d'Orc¦Orkhauer
+297¦Asa de Morcego¦コウモリの翼¦Yarasa Kanadı¦Aile de Chauve-souris¦Fledermausflügel
+298¦Ectoplasma¦エクトプラズム¦Ektoplazma¦Ectoplasme¦Ektoplasma
+299¦Osso Antigo¦古代の骨¦Kadim Kemik¦Os Ancien¦Uralter Knochen
+300¦Núcleo de Golem¦ゴーレムの核¦Golem Çekirdeği¦Noyau de Golem¦Golemkern
+301¦Cristal de Gelo¦氷の結晶¦Buz Kristali¦Cristal de Glace¦Eiskristall
+302¦Pelo de Yeti¦イエティの毛皮¦Yeti Kürkü¦Fourrure de Yéti¦Yetifell
+303¦Brasa Eterna¦永遠の残り火¦Sonsuz Kor¦Braise Éternelle¦Ewige Glut
+304¦Essência Sombria¦闇のエッセンス¦Karanlık Öz¦Essence Sombre¦Dunkle Essenz
+305¦Escama de Dragão¦竜の鱗¦Ejderha Pulu¦Écaille de Dragon¦Drachenschuppe
+306¦Poção de Vida Pequena¦小さな回復薬¦Küçük Can İksiri¦Petite Potion de Soin¦Kleiner Heiltrank
+307¦Poção de Vida¦回復薬¦Can İksiri¦Potion de Soin¦Heiltrank
+308¦Poção de Vida Grande¦大きな回復薬¦Büyük Can İksiri¦Grande Potion de Soin¦Großer Heiltrank
+309¦Poção de Vida Suprema¦至高の回復薬¦Yüce Can İksiri¦Potion de Soin Suprême¦Höchster Heiltrank
+310¦Poção de Mana Pequena¦小さなマナ薬¦Küçük Mana İksiri¦Petite Potion de Mana¦Kleiner Manatrank
+311¦Poção de Mana¦マナ薬¦Mana İksiri¦Potion de Mana¦Manatrank
+312¦Poção de Mana Grande¦大きなマナ薬¦Büyük Mana İksiri¦Grande Potion de Mana¦Großer Manatrank
+313¦Poção de Mana Suprema¦至高のマナ薬¦Yüce Mana İksiri¦Potion de Mana Suprême¦Höchster Manatrank
+314¦Elixir do Vínculo¦絆のエリクサー¦Bağ İksiri¦Élixir du Lien¦Elixier des Bandes
+315¦Antídoto¦解毒剤¦Panzehir¦Antidote¦Gegengift
+316¦Pergaminho de Retorno¦帰還の巻物¦Dönüş Parşömeni¦Parchemin de Retour¦Rückkehrschriftrolle
+317¦Sardinhas Grelhadas¦イワシの塩焼き¦Izgara Sardalya¦Sardines Grillées¦Gegrillte Sardinen
+318¦Salmão na Brasa¦サケの炭火焼き¦Közde Somon¦Saumon au Charbon¦Lachs vom Holzkohlegrill
+319¦Sopa de Enguia¦ウナギのスープ¦Yılan Balığı Çorbası¦Soupe d'Anguille¦Aalsuppe
+320¦Peixe-espada ao Limão¦メカジキのレモン焼き¦Limonlu Kılıç Balığı¦Espadon au Citron¦Schwertfisch mit Zitrone
+321¦Ensopado de Peixe-lua¦マンボウの煮込み¦Ay Balığı Yahnisi¦Ragoût de Poisson-lune¦Mondfischeintopf
+322¦Banquete do Porto¦港の宴¦Liman Ziyafeti¦Banquet du Port¦Hafenbankett
+323¦Festim do Dragão¦竜の饗宴¦Ejderha Şöleni¦Festin du Dragon¦Drachenfestmahl
+324¦Amuleto de Gel¦ゼリーのお守り¦Jöle Muska¦Amulette de Gel¦Gelamulett
+325¦Anel da Floresta¦森の指輪¦Orman Yüzüğü¦Anneau de la Forêt¦Waldring
+326¦Presa de Gruk¦Grukの牙¦Gruk'un Dişi¦Défense de Gruk¦Gruks Hauer
+327¦Anel da Bruxa¦魔女の指輪¦Cadının Yüzüğü¦Anneau de la Sorcière¦Hexenring
+328¦Coroa de Vael¦Vaelの王冠¦Vael'in Tacı¦Couronne de Vael¦Krone von Vael
+329¦Coração Gélido¦霜の心臓¦Buz Kalp¦Cœur de Givre¦Frostherz
+330¦Escama de Ignaroth¦Ignarothの鱗¦Ignaroth'un Pulu¦Écaille d'Ignaroth¦Ignaroths Schuppe
+331¦Selo do Vínculo¦絆の封印¦Bağ Mührü¦Sceau du Lien¦Siegel des Bandes
+332¦Insígnia Real¦王家の紋章¦Kraliyet Nişanı¦Insigne Royal¦Königliches Abzeichen
+333¦Anel de Cobre¦銅の指輪¦Bakır Yüzük¦Anneau de Cuivre¦Kupferring
+334¦Anel de Prata¦銀の指輪¦Gümüş Yüzük¦Anneau d'Argent¦Silberring
+335¦Anel de Mithril¦ミスリルの指輪¦Mithril Yüzük¦Anneau de Mithril¦Mithrilring
+336¦Eco do Selo¦封印の残響¦Mührün Yankısı¦Écho du Sceau¦Echo des Siegels
+337¦Fragmento do Selo ¦封印の欠片 ¦Mühür Parçası ¦Éclat du Sceau ¦Siegelsplitter
+338¦Slime Verde¦グリーンスライム¦Yeşil Balçık¦Slime Vert¦Grüner Schleim
+339¦Slime Azul¦ブルースライム¦Mavi Balçık¦Slime Bleu¦Blauer Schleim
+340¦Cogumelo Saltitante¦跳ねキノコ¦Zıplayan Mantar¦Champignon Sauteur¦Hüpfpilz
+341¦Lobo¦オオカミ¦Kurt¦Loup¦Wolf
+342¦Caranguejo de Coral¦サンゴガニ¦Mercan Yengeci¦Crabe de Corail¦Korallenkrabbe
+343¦Javali¦イノシシ¦Yaban Domuzu¦Sanglier¦Wildschwein
+344¦Bandido¦盗賊¦Haydut¦Bandit¦Bandit
+345¦Lobo Sombrio¦影のオオカミ¦Gölge Kurt¦Loup des Ombres¦Schattenwolf
+346¦Urso Pardo¦ヒグマ¦Boz Ayı¦Ours Brun¦Braunbär
+347¦Orc¦オーク¦Ork¦Orc¦Ork
+348¦Slime Tóxico¦毒スライム¦Zehirli Balçık¦Slime Toxique¦Giftschleim
+349¦Cogumelo Venenoso¦毒キノコ¦Zehirli Mantar¦Champignon Vénéneux¦Giftpilz
+350¦Espectro¦レイス¦Hortlak¦Spectre¦Gespenst
+351¦Morcego¦コウモリ¦Yarasa¦Chauve-souris¦Fledermaus
+352¦Esqueleto¦スケルトン¦İskelet¦Squelette¦Skelett
+353¦Golem de Pedra¦ストーンゴーレム¦Taş Golem¦Golem de Pierre¦Steingolem
+354¦Lobo Gélido¦氷のオオカミ¦Buz Kurdu¦Loup de Givre¦Frostwolf
+355¦Slime de Gelo¦アイススライム¦Buz Balçığı¦Slime de Glace¦Eisschleim
+356¦Slime de Magma¦マグマスライム¦Magma Balçığı¦Slime de Magma¦Magmaschleim
+357¦Morcego de Fogo¦炎のコウモリ¦Ateş Yarasası¦Chauve-souris de Feu¦Feuerfledermaus
+358¦Alma de Fogo¦炎の魂¦Ateş Ruhu¦Âme de Feu¦Feuerseele
+359¦Cavaleiro Sombrio¦暗黒騎士¦Kara Şövalye¦Chevalier Noir¦Dunkler Ritter
+360¦Ent Ancião¦エントの長老¦Yaşlı Ent¦Ent Ancien¦Ältester Ent
+361¦Gruk, Senhor dos Orcs¦オークの王 Gruk¦Gruk, Ork Lordu¦Gruk, Seigneur Orc¦Gruk, Orkfürst
+362¦Morgana, a Bruxa¦魔女Morgana¦Cadı Morgana¦Morgana la Sorcière¦Morgana die Hexe
+363¦Golem Gélido¦フロストゴーレム¦Buz Golem¦Golem de Givre¦Frostgolem
+364¦Ignaroth, Dragão Carmesim¦紅蓮の竜 Ignaroth¦Ignaroth, Kızıl Ejderha¦Ignaroth, Dragon Écarlate¦Ignaroth, Karmesindrache
+365¦Anciã Mira¦長老Mira¦Yaşlı Mira¦Ancienne Mira¦Älteste Mira
+366¦Sábia de Albor¦Alborの賢者¦Albor'un Bilgesi¦Sage d'Albor¦Weise von Albor
+367¦O Vínculo protege a todos nós... mesmo que quase ninguém se lembre mais dele.¦絆は私たちみんなを守っている……もう覚えている人はほとんどいないけれど。¦Bağ hepimizi korur... artık neredeyse kimse onu hatırlamasa da.¦Le Lien nous protège tous... même si presque plus personne ne s'en souvient.¦Das Band beschützt uns alle ... auch wenn sich kaum noch jemand daran erinnert.
+368¦Cuide dessa marca na sua mão. Ela brilha mais quando o perigo está perto.¦その手の印を大切にね。危険が近づくと、もっと強く光るの。¦Elindeki o işarete iyi bak. Tehlike yaklaştığında daha parlak parlar.¦Prends soin de cette marque sur ta main. Elle brille plus fort quand le danger approche.¦Pass auf das Mal an deiner Hand auf. Es leuchtet heller, wenn Gefahr naht.
+369¦Guarda Rolf¦衛兵Rolf¦Muhafız Rolf¦Garde Rolf¦Wache Rolf
+370¦Guarda de Albor¦Albor衛兵¦Albor Muhafızı¦Garde d'Albor¦Wache von Albor
+371¦Os slimes chegam mais perto da vila a cada dia.¦スライムが日に日に村へ近づいてくる。¦Balçıklar her gün köye biraz daha yaklaşıyor.¦Les slimes s'approchent du village chaque jour.¦Die Schleime kommen dem Dorf jeden Tag näher.
+372¦Se vir lobos na estrada, não saia do caminho.¦道でオオカミを見ても、道から外れないように。¦Yolda kurt görürsen patikadan ayrılma.¦Si tu vois des loups sur la route, ne quitte pas le chemin.¦Wenn du Wölfe auf der Straße siehst, verlass den Weg nicht.
+373¦Greta, a Lenhadora¦木こりのGreta¦Oduncu Greta¦Greta la Bûcheronne¦Greta die Holzfällerin
+374¦Lenhador¦木こり¦Oduncu¦Bûcheron¦Holzfäller
+375¦Um bom lenhador escuta as árvores antes de cortá-las.¦良い木こりは、切る前に木の声を聞くものだ。¦İyi bir oduncu ağaçları kesmeden önce onları dinler.¦Un bon bûcheron écoute les arbres avant de les couper.¦Ein guter Holzfäller hört den Bäumen zu, bevor er sie fällt.
+376¦Os pinheiros da Floresta Sussurrante dão madeira muito melhor que o carvalho.¦ささやきの森の松は、オークよりずっと良い木材になる。¦Fısıldayan Orman'ın çamları meşeden çok daha iyi odun verir.¦Les pins de la Forêt Murmurante donnent un bois bien meilleur que le chêne.¦Die Kiefern des Flüsterwalds geben viel besseres Holz als Eiche.
+377¦Tomás, o Pescador¦漁師のTomás¦Balıkçı Tomás¦Tomás le Pêcheur¦Tomás der Fischer
+378¦Pescador¦漁師¦Balıkçı¦Pêcheur¦Fischer
+379¦Paciência. O peixe sempre morde quando você menos espera.¦辛抱だよ。魚は思いもよらない時に食いつくんだ。¦Sabır. Balık hep hiç beklemediğin anda vurur.¦Patience. Le poisson mord toujours quand on s'y attend le moins.¦Geduld. Der Fisch beißt immer, wenn man es am wenigsten erwartet.
+380¦No mar há peixes que você nunca verá no rio.¦海には川では見られない魚がいるんだ。¦Denizde nehirde asla göremeyeceğin balıklar var.¦Dans la mer, il y a des poissons que tu ne verras jamais dans la rivière.¦Im Meer gibt es Fische, die du im Fluss nie sehen wirst.
+381¦Criança curiosa¦好奇心旺盛な子¦Meraklı çocuk¦Enfant curieux¦Neugieriges Kind
+382¦Você veio mesmo de fora do vale? Que inveja!¦本当に谷の外から来たの？ うらやましい！¦Gerçekten vadinin dışından mı geldin? Çok kıskandım!¦Tu viens vraiment de l'extérieur de la vallée ? Trop la chance !¦Du kommst wirklich von außerhalb des Tals? Wie beneidenswert!
+383¦Dizem que o Rei Slime usa uma coroa de ouro de verdade.¦キングスライムは本物の金の冠をかぶってるんだって。¦Balçık Kral'ın gerçek altından bir taç taktığı söylenir.¦On dit que le Roi Slime porte une couronne en or véritable.¦Man sagt, der Schleimkönig trägt eine Krone aus echtem Gold.
+384¦Aldeão¦村人¦Köylü¦Villageois¦Dorfbewohner
+385¦A pousada da Nora tem o melhor ensopado de toda a região.¦Noraの宿のシチューは、この辺りで一番おいしい。¦Nora'nın hanında bütün bölgenin en iyi yahnisi var.¦L'auberge de Nora sert le meilleur ragoût de toute la région.¦Noras Gasthaus hat den besten Eintopf der ganzen Gegend.
+386¦Minha avó diz que antes havia sete guardiões...¦おばあちゃんが言うには、昔は七人の守護者がいたんだって……¦Büyükannem eskiden yedi koruyucu olduğunu söylüyor...¦Ma grand-mère dit qu'avant, il y avait sept gardiens...¦Meine Oma sagt, früher gab es sieben Wächter ...
+387¦Hugo, o Fazendeiro¦農夫のHugo¦Çiftçi Hugo¦Hugo le Fermier¦Hugo der Bauer
+388¦Fazendeiro¦農夫¦Çiftçi¦Fermier¦Bauer
+389¦Esses cogumelos saltitantes comem meus repolhos.¦あの跳ねキノコがうちのキャベツを食べるんだ。¦O zıplayan mantarlar lahanalarımı yiyor.¦Ces champignons sauteurs mangent mes choux.¦Diese Hüpfpilze fressen meinen Kohl.
+390¦Tempo bom traz boa colheita.¦いい天気はいい収穫を運ぶ。¦İyi hava iyi hasat getirir.¦Le beau temps apporte une bonne récolte.¦Gutes Wetter bringt eine gute Ernte.
+391¦Bruno, o Ferreiro¦鍛冶屋のBruno¦Demirci Bruno¦Bruno le Forgeron¦Bruno der Schmied
+392¦Ferreiro¦鍛冶屋¦Demirci¦Forgeron¦Schmied
+393¦O metal não mente: se for bem temperado, aguenta.¦金属は嘘をつかない。よく鍛えれば持ちこたえる。¦Metal yalan söylemez: iyi su verilmişse dayanır.¦Le métal ne ment pas : s'il est bien trempé, il tient.¦Metall lügt nicht: Ist es gut gehärtet, hält es.
+394¦Traga minério e eu forjo algo digno para você.¦鉱石を持ってきな。ふさわしい物を打ってやる。¦Bana cevher getir, sana layık bir şey döveyim.¦Apporte-moi du minerai et je te forgerai quelque chose de digne.¦Bring mir Erz, und ich schmiede dir etwas Würdiges.
+395¦Lojista¦店主¦Dükkâncı¦Marchand¦Händler
+396¦Bem-vindo! Poções frescas e ferramentas de qualidade.¦いらっしゃい！ 新鮮なポーションと上質な道具だよ。¦Hoş geldin! Taze iksirler ve kaliteli aletler.¦Bienvenue ! Potions fraîches et outils de qualité.¦Willkommen! Frische Tränke und hochwertiges Werkzeug.
+397¦Precisa de algo para a estrada?¦旅に何か必要かい？¦Yol için bir şeye ihtiyacın var mı?¦Besoin de quelque chose pour la route ?¦Brauchst du etwas für unterwegs?
+398¦Acabei de preparar estas poções. Quer dar uma olhada?¦このポーション、できたてなんだ。見ていく？¦Bu iksirleri yeni hazırladım. Bir göz atmak ister misin?¦Je viens de préparer ces potions. Tu veux jeter un œil ?¦Diese Tränke habe ich gerade gebraut. Willst du mal schauen?
+399¦Que bom te ver na loja! Como vai a sua aventura?¦お店に来てくれてうれしいよ！ 冒険の調子はどう？¦Seni dükkânda görmek güzel! Maceran nasıl gidiyor?¦Content de te voir à la boutique ! Comment se passe ton aventure ?¦Schön, dich im Laden zu sehen! Wie läuft dein Abenteuer?
+400¦Estalajadeiro¦宿屋の主人¦Hancı¦Aubergiste¦Wirt
+401¦Descanse aqui e recupere suas forças.¦ここで休んで、元気を取り戻しな。¦Burada dinlen ve gücünü topla.¦Repose-toi ici et reprends des forces.¦Ruh dich hier aus und sammle neue Kräfte.
+402¦Você pode cozinhar seus próprios pratos na minha cozinha.¦うちの台所で自分の料理を作っていいよ。¦Mutfağımda kendi yemeklerini pişirebilirsin.¦Tu peux cuisiner tes propres plats dans ma cuisine.¦Du kannst in meiner Küche deine eigenen Gerichte kochen.
+403¦Capitã Marina¦船長Marina¦Kaptan Marina¦Capitaine Marina¦Kapitänin Marina
+404¦Capitã do Porto¦港の船長¦Liman Kaptanı¦Capitaine du Port¦Hafenkapitänin
+405¦O mar não perdoa os descuidados.¦海は油断した者を許さない。¦Deniz dikkatsizleri affetmez.¦La mer ne pardonne pas aux imprudents.¦Das Meer verzeiht keine Unachtsamkeit.
+406¦Meu navio, o Gaivota, é o mais rápido da costa.¦私の船、カモメ号は海岸一の速さよ。¦Gemim Martı, kıyının en hızlısıdır.¦Mon navire, la Mouette, est le plus rapide de la côte.¦Mein Schiff, die Möwe, ist das schnellste an der Küste.
+407¦Esta ilha me dá arrepios. Avise quando quiser voltar.¦この島はぞっとするわ。戻りたくなったら言って。¦Bu ada tüylerimi diken diken ediyor. Dönmek istediğinde söyle.¦Cette île me donne la chair de poule. Dis-moi quand tu veux repartir.¦Diese Insel ist mir unheimlich. Sag Bescheid, wenn du zurückwillst.
+408¦Velho Peixe¦老魚¦Yaşlı Balık¦Vieux Poisson¦Alter Fisch
+409¦Mestre Pescador¦釣りの名人¦Usta Balıkçı¦Maître Pêcheur¦Fischermeister
+410¦Cinquenta anos pescando e ainda não vi o Peixe-dragão.¦五十年釣ってきたが、ドラゴンフィッシュはまだ見たことがない。¦Elli yıldır balık tutuyorum, hâlâ Ejderha Balığı'nı görmedim.¦Cinquante ans de pêche et je n'ai toujours pas vu le Poisson-dragon.¦Fünfzig Jahre angeln, und den Drachenfisch habe ich noch immer nicht gesehen.
+411¦Quem domina a vara domina a paciência.¦竿を制する者は、忍耐を制する。¦Oltaya hâkim olan sabra hâkim olur.¦Qui maîtrise la canne maîtrise la patience.¦Wer die Rute beherrscht, beherrscht die Geduld.
+412¦Marinheiro Bastian¦船乗りBastian¦Denizci Bastian¦Marin Bastian¦Matrose Bastian
+413¦Marinheiro¦船乗り¦Denizci¦Marin¦Matrose
+414¦Terra à vista! Bem, estamos sempre em terra...¦陸だぞー！ まあ、いつも陸にいるけど……¦Kara göründü! Gerçi hep karadayız...¦Terre en vue ! Enfin, on est toujours à terre...¦Land in Sicht! Na ja, wir sind ja immer an Land ...
+415¦Dizem que a água ferve na Ilha de Nhar.¦Nhar島では水が煮えたぎっているらしい。¦Nhar Adası'nda suyun kaynadığı söylenir.¦On dit que l'eau bout sur l'Île de Nhar.¦Man sagt, auf der Insel Nhar kocht das Wasser.
+416¦Vendedor de peixe¦魚売り¦Balıkçı esnafı¦Poissonnier¦Fischhändler
+417¦Peixe fresco do dia!¦今日の新鮮な魚だよ！¦Günün taze balığı!¦Poisson frais du jour !¦Frischer Fisch des Tages!
+418¦Os caranguejos da praia estão mais agressivos do que nunca.¦浜のカニがかつてないほど凶暴になってる。¦Sahil yengeçleri hiç olmadığı kadar saldırgan.¦Les crabes de la plage sont plus agressifs que jamais.¦Die Strandkrabben sind aggressiver denn je.
+419¦Guarda do Porto¦港の衛兵¦Liman Muhafızı¦Garde du Port¦Hafenwache
+420¦Guarda¦衛兵¦Muhafız¦Garde¦Wache
+421¦O Porto de Coral está sob a proteção da Capitã.¦珊瑚の港は船長の守りの下にある。¦Mercan Limanı Kaptan'ın koruması altında.¦Le Port de Corail est sous la protection de la Capitaine.¦Der Korallenhafen steht unter dem Schutz der Kapitänin.
+422¦Sela, a Alquimista¦錬金術師Sela¦Simyacı Sela¦Sela l'Alchimiste¦Sela die Alchemistin
+423¦Alquimista¦錬金術師¦Simyacı¦Alchimiste¦Alchemist
+424¦Uma pitada de Flor Azul e um toque de Esporo... perfeito!¦青い花をひとつまみ、胞子を少し……完璧！¦Bir tutam Mavi Çiçek ve biraz Spor... mükemmel!¦Une pincée de Fleur Bleue et une touche de Spore... parfait !¦Eine Prise Blaue Blume und ein Hauch Spore ... perfekt!
+425¦As poções mais fortes precisam de ervas raras.¦強力なポーションには珍しい薬草が必要よ。¦En güçlü iksirler nadir otlar ister.¦Les potions les plus fortes demandent des herbes rares.¦Die stärksten Tränke brauchen seltene Kräuter.
+426¦Lojista do Porto¦港の店主¦Liman Dükkâncısı¦Marchand du Port¦Hafenhändler
+427¦Tudo o que um aventureiro precisa, a bom preço.¦冒険者に必要なものが全部、お手頃価格で。¦Bir maceracının ihtiyacı olan her şey, uygun fiyata.¦Tout ce qu'il faut à un aventurier, à bon prix.¦Alles, was ein Abenteurer braucht, zum guten Preis.
+428¦Hugo, o Forjador¦鍛冶師Hugo¦Demirci Hugo¦Hugo le Forgeur¦Hugo der Schmied
+429¦Ferreiro do Porto¦港の鍛冶屋¦Liman Demircisi¦Forgeron du Port¦Hafenschmied
+430¦O ar salgado enferruja aço barato. O meu não.¦潮風は安物の鋼を錆びさせる。俺のは違うがな。¦Tuzlu hava ucuz çeliği paslandırır. Benimkini değil.¦L'air salé rouille l'acier bon marché. Pas le mien.¦Salzige Luft lässt billigen Stahl rosten. Meinen nicht.
+431¦Taberneiro¦酒場の主人¦Meyhaneci¦Tavernier¦Schankwirt
+432¦Bem-vindo à Âncora! Cama quente e comida quente.¦錨亭へようこそ！ 暖かいベッドと温かい料理があるよ。¦Çapa'ya hoş geldin! Sıcak yatak ve sıcak yemek.¦Bienvenue à L'Ancre ! Lit chaud et repas chaud.¦Willkommen im Anker! Warmes Bett und heißes Essen.
+433¦Capitão Darius¦隊長Darius¦Kaptan Darius¦Capitaine Darius¦Hauptmann Darius
+434¦Capitão da Guarda Real¦近衛隊長¦Kraliyet Muhafızları Kaptanı¦Capitaine de la Garde Royale¦Hauptmann der Königsgarde
+435¦A Cidadela não cairá enquanto eu respirar.¦私が息をしている限り、城塞は落ちない。¦Ben nefes aldıkça Kale düşmeyecek.¦La Citadelle ne tombera pas tant que je respirerai.¦Die Zitadelle fällt nicht, solange ich atme.
+436¦O Rei está à sua espera. Não o faça esperar muito.¦王がお待ちだ。あまり待たせるな。¦Kral seni bekliyor. Onu fazla bekletme.¦Le Roi t'attend. Ne le fais pas trop attendre.¦Der König erwartet dich. Lass ihn nicht zu lange warten.
+437¦Rei Aldric¦Aldric王¦Kral Aldric¦Roi Aldric¦König Aldric
+438¦Rei de Arxar¦Arxarの王¦Arxar Kralı¦Roi d'Arxar¦König von Arxar
+439¦O destino de Arxar está em suas mãos, Vinculado.¦Arxarの運命はそなたの手にある、絆の者よ。¦Arxar'ın kaderi senin ellerinde, Bağlı.¦Le destin d'Arxar est entre tes mains, Lié.¦Das Schicksal von Arxar liegt in deinen Händen, Gebundener.
+440¦Arquimaga Ilsa¦大魔導士Ilsa¦Başbüyücü Ilsa¦Archimage Ilsa¦Erzmagierin Ilsa
+441¦Arquimaga da Torre¦塔の大魔導士¦Kulenin Başbüyücüsü¦Archimage de la Tour¦Erzmagierin des Turms
+442¦A magia do Vínculo é antiga... mais antiga que a própria Arxar.¦絆の魔法は古い……Arxarそのものよりも。¦Bağ'ın büyüsü kadimdir... Arxar'ın kendisinden bile eski.¦La magie du Lien est ancienne... plus ancienne qu'Arxar elle-même.¦Die Magie des Bandes ist alt ... älter als Arxar selbst.
+443¦Os guardiões caídos guardam fragmentos do selo.¦倒れた守護者たちが封印の欠片を持っている。¦Düşmüş koruyucular mührün parçalarını saklıyor.¦Les gardiens déchus gardent des fragments du sceau.¦Die gefallenen Wächter hüten Splitter des Siegels.
+444¦Mestre da Guilda¦ギルドマスター¦Lonca Ustası¦Maître de Guilde¦Gildenmeister
+445¦O quadro sempre tem trabalho para quem não teme o perigo.¦掲示板には、危険を恐れない者への仕事がいつもある。¦Panoda tehlikeden korkmayanlar için hep iş vardır.¦Le tableau a toujours du travail pour ceux qui ne craignent pas le danger.¦Das Brett hat immer Arbeit für die, die keine Gefahr scheuen.
+446¦Cada trabalho concluído é ouro e experiência.¦仕事をこなせば、ゴールドと経験値になる。¦Biten her iş altın ve deneyimdir.¦Chaque travail terminé, c'est de l'or et de l'expérience.¦Jeder erledigte Auftrag bringt Gold und Erfahrung.
+447¦Mestre Brann¦親方Brann¦Usta Brann¦Maître Brann¦Meister Brann
+448¦Grande Ferreiro¦大鍛冶師¦Büyük Demirci¦Grand Forgeron¦Großschmied
+449¦Só os metais mais finos chegam à minha bigorna.¦わしの金床に来るのは最上の金属だけだ。¦Örsüme yalnızca en iyi metaller ulaşır.¦Seuls les métaux les plus fins arrivent sur mon enclume.¦Nur die edelsten Metalle kommen auf meinen Amboss.
+450¦Lojista Real¦王室の商人¦Kraliyet Dükkâncısı¦Marchand Royal¦Königlicher Händler
+451¦Mercadorias dignas da Cidadela.¦城塞にふさわしい品々だ。¦Kale'ye yakışır mallar.¦Des marchandises dignes de la Citadelle.¦Waren, der Zitadelle würdig.
+452¦Alquimista Real¦王室の錬金術師¦Kraliyet Simyacısı¦Alchimiste Royal¦Königlicher Alchemist
+453¦Alquimia é ciência, não magia. Bem... quase.¦錬金術は科学であって魔法ではない。まあ……ほぼね。¦Simya bilimdir, büyü değil. Yani... neredeyse.¦L'alchimie est une science, pas de la magie. Enfin... presque.¦Alchemie ist Wissenschaft, keine Magie. Na ja ... fast.
+454¦Estalajadeiro Tobias¦宿屋のTobias¦Hancı Tobias¦Aubergiste Tobias¦Wirt Tobias
+455¦Estalajadeiro Real¦王立宿の主人¦Kraliyet Hancısı¦Aubergiste Royal¦Königlicher Wirt
+456¦A Pousada Real oferece o melhor descanso de Arxar.¦王立宿はArxarで一番の休息を約束します。¦Kraliyet Hanı Arxar'ın en iyi dinlenmesini sunar.¦L'Auberge Royale offre le meilleur repos d'Arxar.¦Das Königliche Gasthaus bietet die beste Erholung in Arxar.
+457¦Guarda Real¦近衛兵¦Kraliyet Muhafızı¦Garde Royal¦Königswache
+458¦Bem-vindo à Cidadela de Arxar.¦Arxar城塞へようこそ。¦Arxar Kalesi'ne hoş geldin.¦Bienvenue à la Citadelle d'Arxar.¦Willkommen in der Zitadelle von Arxar.
+459¦Cidadão¦市民¦Vatandaş¦Citoyen¦Bürger
+460¦Morador de Arxar¦Arxarの住人¦Arxar sakini¦Habitant d'Arxar¦Einwohner von Arxar
+461¦Dizem que o Rei não dorme desde que o selo começou a rachar.¦封印にひびが入ってから、王は眠っていないらしい。¦Mühür çatlamaya başladığından beri Kral'ın uyumadığı söylenir.¦On dit que le Roi ne dort plus depuis que le sceau a commencé à se fissurer.¦Man sagt, der König schläft nicht mehr, seit das Siegel Risse bekommt.
+462¦O mercado da praça abre todos os dias.¦広場の市場は毎日開いている。¦Meydan pazarı her gün açık.¦Le marché de la place ouvre tous les jours.¦Der Marktplatz ist jeden Tag geöffnet.
+463¦Bardo Lino¦吟遊詩人Lino¦Ozan Lino¦Barde Lino¦Barde Lino
+464¦♪ Sete guardiões, sete correntes... ♪¦♪ 七人の守護者、七つの鎖…… ♪¦♪ Yedi koruyucu, yedi zincir... ♪¦♪ Sept gardiens, sept chaînes... ♪¦♪ Sieben Wächter, sieben Ketten ... ♪
+465¦Minerador Gunnar¦鉱夫Gunnar¦Madenci Gunnar¦Mineur Gunnar¦Bergmann Gunnar
+466¦Minerador¦鉱夫¦Madenci¦Mineur¦Bergmann
+467¦Os veios da montanha escondem metais com que o vale nunca sonhou.¦山の鉱脈には、谷では夢にも思わない金属が眠っている。¦Dağın damarları vadinin hayal bile edemediği metalleri saklar.¦Les filons de la montagne cachent des métaux dont la vallée n'a jamais rêvé.¦Die Bergadern verbergen Metalle, von denen das Tal nie geträumt hat.
+468¦Willow, a Eremita¦隠者Willow¦Münzevi Willow¦Willow l'Ermite¦Willow die Einsiedlerin
+469¦Eremita da Floresta¦森の隠者¦Orman Münzevisi¦Ermite de la Forêt¦Waldeinsiedlerin
+470¦A floresta sussurra... e ultimamente sussurra medo.¦森がささやいている……最近は恐れをささやいている。¦Orman fısıldıyor... ve son zamanlarda korku fısıldıyor.¦La forêt murmure... et ces temps-ci, elle murmure la peur.¦Der Wald flüstert ... und in letzter Zeit flüstert er Angst.
+471¦Celia, a Costureira¦仕立て屋Celia¦Terzi Celia¦Celia la Couturière¦Celia die Schneiderin
+472¦Alfaiataria do Porto¦港の仕立て屋¦Liman Terzisi¦Couture du Port¦Hafenschneiderei
+473¦A roupa não faz o herói... mas ajuda muito.¦服が英雄を作るわけじゃない……でもすごく助けになる。¦Kıyafet kahramanı yapmaz... ama çok yardımcı olur.¦L'habit ne fait pas le héros... mais ça aide beaucoup.¦Kleider machen keinen Helden ... aber sie helfen sehr.
+474¦Com seda de aranha da selva eu faço maravilhas.¦ジャングルのクモの糸で、素敵なものを作るの。¦Orman örümceği ipeğiyle harikalar yaratırım.¦Avec la soie d'araignée de la jungle, je fais des merveilles.¦Mit Dschungelspinnenseide zaubere ich Wunder.
+475¦Ezra, o Joalheiro¦宝石商Ezra¦Kuyumcu Ezra¦Ezra le Joaillier¦Ezra der Juwelier
+476¦Joalheria Real¦王室の宝石店¦Kraliyet Kuyumcusu¦Joaillerie Royale¦Königliche Juwelen
+477¦Uma gema bem engastada vale mais que uma espada mal forjada.¦よく留められた宝石は、出来の悪い剣より価値がある。¦İyi yerleştirilmiş bir mücevher, kötü dövülmüş bir kılıçtan daha değerlidir.¦Une gemme bien sertie vaut plus qu'une épée mal forgée.¦Ein gut gefasster Edelstein ist mehr wert als ein schlecht geschmiedetes Schwert.
+478¦Diamantes aparecem nas partes mais profundas das minas.¦ダイヤモンドは鉱山の一番深い所で見つかる。¦Elmaslar madenlerin en derin yerlerinde çıkar.¦Les diamants apparaissent au plus profond des mines.¦Diamanten findet man in den tiefsten Teilen der Minen.
+479¦Capitão Rashid¦船長Rashid¦Kaptan Rashid¦Capitaine Rashid¦Kapitän Rashid
+480¦Navegador de Sahrim¦Sahrimの航海士¦Sahrim Denizcisi¦Navigateur de Sahrim¦Navigator aus Sahrim
+481¦O mar entre o Porto de Coral e Sahrim é traiçoeiro, mas meu navio o conhece bem.¦珊瑚の港とSahrimの間の海は危険だが、私の船はよく知っている。¦Mercan Limanı ile Sahrim arasındaki deniz hain ama gemim onu iyi tanır.¦La mer entre le Port de Corail et Sahrim est traîtresse, mais mon navire la connaît bien.¦Das Meer zwischen Korallenhafen und Sahrim ist tückisch, aber mein Schiff kennt es gut.
+482¦Omar, o Sábio¦賢者Omar¦Bilge Omar¦Omar le Sage¦Omar der Weise
+483¦Guardião de Sahrim¦Sahrimの守護者¦Sahrim'in Koruyucusu¦Gardien de Sahrim¦Wächter von Sahrim
+484¦As areias se lembram de tudo o que já existiu.¦砂はかつてあったすべてを覚えている。¦Kumlar bir zamanlar var olan her şeyi hatırlar.¦Les sables se souviennent de tout ce qui a été.¦Der Sand erinnert sich an alles, was je war.
+485¦Um eclipse eterno cobre o norte. Algo despertou lá.¦永遠の日食が北を覆っている。何かが目覚めたのだ。¦Sonsuz bir tutulma kuzeyi kaplıyor. Orada bir şey uyandı.¦Une éclipse éternelle couvre le nord. Quelque chose s'y est réveillé.¦Eine ewige Finsternis bedeckt den Norden. Dort ist etwas erwacht.
+486¦Layla, a Tecelã¦織物師Layla¦Dokumacı Layla¦Layla la Tisserande¦Layla die Weberin
+487¦Alfaiataria de Sahrim¦Sahrimの仕立て屋¦Sahrim Terzisi¦Couture de Sahrim¦Schneiderei von Sahrim
+488¦Minhas sedas viajam até a Cidadela.¦私の絹は城塞まで届くのよ。¦İpeklerim Kale'ye kadar gider.¦Mes soies voyagent jusqu'à la Citadelle.¦Meine Seide reist bis zur Zitadelle.
+489¦Karim, o Joalheiro¦宝石商Karim¦Kuyumcu Karim¦Karim le Joaillier¦Karim der Juwelier
+490¦Joalheria do Oásis¦オアシスの宝石店¦Vaha Kuyumcusu¦Joaillerie de l'Oasis¦Oasenjuwelier
+491¦A opala do eclipse brilha mesmo quando não há luz.¦日食のオパールは光がなくても輝く。¦Tutulma opali ışık olmasa bile parlar.¦L'opale d'éclipse brille même quand il n'y a pas de lumière.¦Finsternisopal leuchtet sogar, wenn kein Licht da ist.
+492¦Guarda do Oásis¦オアシスの衛兵¦Vaha Muhafızı¦Garde de l'Oasis¦Oasenwache
+493¦Bem-vindo ao Oásis de Sahrim, viajante.¦Sahrimのオアシスへようこそ、旅の人。¦Sahrim Vahası'na hoş geldin, yolcu.¦Bienvenue à l'Oasis de Sahrim, voyageur.¦Willkommen in der Oase von Sahrim, Reisender.
+494¦Mercador Hassan¦商人Hassan¦Tüccar Hassan¦Marchand Hassan¦Händler Hassan
+495¦Mercador¦商人¦Tüccar¦Marchand¦Händler
+496¦Tâmaras? Especiarias? Boatos? Tudo tem seu preço.¦ナツメヤシ？ 香辛料？ うわさ話？ 何にでも値段がある。¦Hurma mı? Baharat mı? Dedikodu mu? Her şeyin bir bedeli var.¦Des dattes ? Des épices ? Des rumeurs ? Tout a un prix.¦Datteln? Gewürze? Gerüchte? Alles hat seinen Preis.
+497¦Dizem que há um escorpião do tamanho de uma casa nas dunas do sul.¦南の砂丘には家ほどの大きさのサソリがいるらしい。¦Güney kumullarında ev büyüklüğünde bir akrep olduğu söylenir.¦On dit qu'il y a un scorpion de la taille d'une maison dans les dunes du sud.¦Man sagt, in den südlichen Dünen gibt es einen Skorpion so groß wie ein Haus.
+498¦Zahir, o Ferreiro¦鍛冶屋Zahir¦Demirci Zahir¦Zahir le Forgeron¦Zahir der Schmied
+499¦Forja do Oásis¦オアシスの鍛冶場¦Vaha Demirhanesi¦Forge de l'Oasis¦Oasenschmiede
+500¦O oricalco só se dobra ao fogo do deserto.¦オリハルコンは砂漠の炎にしか曲がらない。¦Orikalkum yalnızca çölün ateşine boyun eğer.¦L'orichalque ne plie qu'au feu du désert.¦Orichalcum beugt sich nur dem Feuer der Wüste.
+501¦Lojista do Oásis¦オアシスの店主¦Vaha Dükkâncısı¦Marchand de l'Oasis¦Oasenhändler
+502¦Água fresca e poções, as coisas mais valiosas do deserto.¦新鮮な水とポーション、砂漠で一番価値のあるものだ。¦Taze su ve iksirler, çöldeki en değerli şeyler.¦De l'eau fraîche et des potions, les choses les plus précieuses du désert.¦Frisches Wasser und Tränke, das Wertvollste in der Wüste.
+503¦Estalajadeiro do Oásis¦オアシスの宿屋¦Vaha Hancısı¦Aubergiste de l'Oasis¦Oasenwirt
+504¦Descanse na sombra, viajante.¦日陰で休んでいきな、旅の人。¦Gölgede dinlen, yolcu.¦Repose-toi à l'ombre, voyageur.¦Ruh dich im Schatten aus, Reisender.
+505¦Nadia, a Alquimista¦錬金術師Nadia¦Simyacı Nadia¦Nadia l'Alchimiste¦Nadia die Alchemistin
+506¦Alquimista do Oásis¦オアシスの錬金術師¦Vaha Simyacısı¦Alchimiste de l'Oasis¦Oasenalchemistin
+507¦A Flor do Deserto cura quase qualquer ferida.¦砂漠の花はほとんどの傷を癒やす。¦Çöl Çiçeği neredeyse her yarayı iyileştirir.¦La Fleur du Désert soigne presque toutes les blessures.¦Die Wüstenblume heilt fast jede Wunde.
+508¦Xamã Oruk¦シャーマンOruk¦Şaman Oruk¦Chaman Oruk¦Schamane Oruk
+509¦Xamã de Yarakai¦Yarakaiのシャーマン¦Yarakai Şamanı¦Chaman de Yarakai¦Schamane von Yarakai
+510¦A selva respira. Escute-a.¦ジャングルは息をしている。耳を傾けよ。¦Orman nefes alıyor. Onu dinle.¦La jungle respire. Écoute-la.¦Der Dschungel atmet. Hör ihm zu.
+511¦Yarak era o protetor da selva... até a sombra tocá-lo.¦Yarakはジャングルの守り手だった……影に触れられるまでは。¦Yarak ormanın koruyucusuydu... gölge ona dokunana dek.¦Yarak était le protecteur de la jungle... jusqu'à ce que l'ombre le touche.¦Yarak war der Beschützer des Dschungels ... bis der Schatten ihn berührte.
+512¦Itzel, a Caçadora¦狩人Itzel¦Avcı Itzel¦Itzel la Chasseresse¦Itzel die Jägerin
+513¦Caçadora de Yarakai¦Yarakaiの狩人¦Yarakai Avcısı¦Chasseresse de Yarakai¦Jägerin von Yarakai
+514¦Onças caçam em silêncio. Eu também.¦ジャガーは静かに狩る。私もよ。¦Jaguarlar sessizce avlanır. Ben de.¦Les jaguars chassent en silence. Moi aussi.¦Jaguare jagen lautlos. Ich auch.
+515¦Fazendeiro de Yarakai¦Yarakaiの農夫¦Yarakai Çiftçisi¦Fermier de Yarakai¦Bauer von Yarakai
+516¦O solo da selva é o mais fértil do mundo.¦ジャングルの土は世界一肥えている。¦Orman toprağı dünyanın en verimli toprağıdır.¦Le sol de la jungle est le plus fertile du monde.¦Der Dschungelboden ist der fruchtbarste der Welt.
+517¦Ferreiro de Yarakai¦Yarakaiの鍛冶屋¦Yarakai Demircisi¦Forgeron de Yarakai¦Schmied von Yarakai
+518¦Forjo com o calor do vulcão adormecido.¦眠れる火山の熱で鍛えるんだ。¦Uyuyan yanardağın sıcaklığıyla döverim.¦Je forge avec la chaleur du volcan endormi.¦Ich schmiede mit der Hitze des schlafenden Vulkans.
+519¦Lojista de Yarakai¦Yarakaiの店主¦Yarakai Dükkâncısı¦Marchand de Yarakai¦Händler von Yarakai

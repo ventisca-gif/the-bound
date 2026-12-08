@@ -1,0 +1,199 @@
+6652	Te has curado: 
+6653	You recovered: 
+6654	Bruise
+6655	−10% defence. Heals by itself in 1 day.
+6656	Sprain (limping)
+6657	−30% speed: you limp. Heals in 2 days.
+6658	Fracture
+6659	One leg: −30% speed. Both: −60% and you drag yourself. One arm: −10% attack; both: −25%. Lasts 4 days per limb or get treatment from Iris.
+6660	Nurse Uniform
+6661	Doctor Iris (Albor)
+6662	Nurse Cap
+6663	Iris
+6664	Albor's doctor
+6665	Does something hurt? Tell me and we'll fix it.
+6666	In the Frozen Peaks, stay near the torches or you'll catch a cold.
+6667	A broken leg is no joke: come see me before you keep fighting.
+6668	medicinal herbs, potions and flowers
+6669	Albor clinic
+6670	Doctor Iris is getting married! Now we really are in good hands.
+6671	Doctor Iris’s clinic
+6672	You are healthy. Take care!
+6673	Treat all injuries and illnesses
+6674	Uniform and cap
+6675	Treatment changed; review the price.
+6676	Cured!
+6677	Iris: “Good as new.”
+6678	Nurse uniform
+6679	Medical checkup
+6680	Illness, injuries and cold
+6681	Doctor Iris (Albor, by the square) cures any illness or injury for gold. She also sells the Nurse Uniform and Cap, and can be romanced.
+6682	Cold: in the Frozen Peaks or when it snows your ❄ meter rises. The Peaks' torches, campfires and being indoors warm you up. At 100% you catch a cold.
+6683	Lasts 
+6684	 days, or cure it for 
+6685	 gold.
+6686	Injuries: hits from enemies 15+ levels above you (or hits that take a quarter of your HP) can injure you:
+6687	Cure with Iris: 
+6688	Arcane Dust
+6689	Book of Fire
+6690	Casts fireballs.
+6691	Book of Ice
+6692	Casts freezing icicles.
+6693	Book of Thunder
+6694	Lightning that jumps to 3 enemies.
+6695	Arcane Book
+6696	Arcane blasts in an area.
+6697	Book of Healing
+6698	Heals you 4% HP every 2 s.
+6699	Shield Book
+6700	You take 30% less damage.
+6701	It flies by your side for 1 minute. Its power adapts to yours.
+6702	Flies by your side for 1 minute
+6703	The book closes and vanishes.
+6704	Flying broom
+6705	Astral broom
+6706	Arcane Academy Robe
+6707	Librarian Folia (Arcane Academy)
+6708	Academy Hat
+6709	Archmage Ondine
+6710	Headmistress
+6711	Welcome to the Arcane Academy. The Veil cannot enter here.
+6712	Each professor gives one lesson a day. Don't miss it.
+6713	Professor Ignar
+6714	Fire magic
+6715	Fire isn't mastered: it's persuaded.
+6716	Professor Nevia
+6717	Ice magic
+6718	Calm is the first spell.
+6719	Professor Orvel
+6720	Arcane magic
+6721	Runes remember everything written with them.
+6722	Librarian Folia
+6723	Magic books and robes
+6724	These books fly by themselves. Treat them kindly.
+6725	Master Twig
+6726	Broom maker
+6727	A good broom flies itself; you just tell it where.
+6728	Arcane Academy
+6729	Have you seen the astral broom? I want one!
+6730	Rune exam tomorrow…
+6731	They say a book in the library talks.
+6732	Professor Ignar burned my robe again.
+6733	Enter the Arcane Academy
+6734	You already took this lesson today. Come back tomorrow.
+6735	Lesson
+6736	Touch the 10 glowing runes in 35 seconds
+6737	Lesson passed!
+6738	Chronicle of the Veil
+6739	"Before the Veil, the academy stood in the world of the living. It was brought here to save its books."
+6740	Treatise on brooms
+6741	"A broom learns the temper of its rider."
+6742	Books that fly
+6743	"A magic book holds one spell per minute of life. Then it falls asleep."
+6744	Ondine's diary
+6745	"The stars spin above the castle because the castle calls them."
+6746	Minor runes
+6747	"Touch the rune, don't stare at it. Staring puts it out."
+6748	Read a book
+6749	Castle gate
+6750	The gate is sealed by the stars. Ondine says it only opens for graduates… someday.
+6751	Not enough Arcane Dust (lessons and library)
+6752	Today's lesson
+6753	Folia's bookshop
+6754	Flying brooms
+6755	Flying mount (×2 speed). Open maps only.
+6756	Leaves star trails (×2.4 speed).
+6757	Master Twig's workshop
+6758	Arcane Academy (Broken Veil)
+6759	Entrance: the blue rune next to the Broken Veil arrival point. A castle under a spiralling starry sky, with professors and students.
+6760	Daily lessons: Ondine, Ignar, Nevia and Orvel give one lesson each per day (touch 10 runes in 35 s): +5 Arcane Dust, experience and gold. The library gives Arcane Dust for each new book.
+6761	Magic books (Librarian Folia, packs of 3): use them from your bag; they fly by your side for 1 minute and their power comes from your attack. Fire, Ice (freezes), Thunder (jumps to 3), Arcane (area), Healing (4% every 2 s) and Shield (−30% damage). Online players see your book.
+6762	Brooms (Master Twig): Flying broom 120,000 gold (×2 speed) and Astral broom 200 Arcane Dust (×2.4, star trails). Ride them with the horse button on open maps; visible online.
+6763	Clothes: Academy Robe and Academy Hat (Folia).
+6764	Fire I
+6765	Fire needs three things: air, will… and not touching it with your hand.
+6766	Today we practise the fireball. Aim at the target, not your classmates!
+6767	A blue flame burns hotter than a red one. Write that down.
+6768	Ice and calm
+6769	Breathe. Ice is born from a still mind.
+6770	A well-made icicle pierces armour.
+6771	If your fingers freeze, stop. Yes, you too, Pip.
+6772	Ancient runes
+6773	Esta runa significa «puerta». Esta otra, «no abras esa puerta».
+6774	This rune means "door". This other one, "don't open that door".
+6775	Runes remember. Write carefully or they'll remember your mistakes.
+6776	Pop quiz: draw the Veil rune from memory.
+6777	Did you do the rune homework?
+6778	They say the headmistress is three hundred years old.
+6779	At break I'm trying the astral broom.
+6780	I'm late for Ignar's class!
+6781	I left my ice book in the dining hall…
+6782	Did you see the wolf girl in the forest? Scary… and gorgeous.
+6783	The library upstairs has a book that bites.
+6784	If I pass, my parents will buy me a broom.
+6785	Pip
+6786	Mara
+6787	Tobi
+6788	Lune
+6789	Dax
+6790	Iria
+6791	Sol
+6792	Noa
+6793	Kit
+6794	Academy student
+6795	Classes are starting!
+6796	Break time!
+6797	Class 
+6798	Break 
+6799	Attend class: 
+6800	Desk (wait for class)
+6801	It's break now. Come back when the bell rings.
+6802	You sit down and listen…
+6803	You learned a lot today. Come back tomorrow.
+6804	Class over: 
+6805	Academy Castle
+6806	Great hall
+6807	Enter the castle
+6808	Tattered Dress
+6809	Kaela (Broken Veil)
+6810	Fur Stockings
+6811	Red Beret
+6812	Kaela
+6813	The Veil She-Wolf
+6814	Grrr… relax. You’re safe here.
+6815	It smells like rain. Shall we go for a walk?
+6816	In the Veil, wolves and humans don't mix. I never listen.
+6817	You're bleeding. Stay behind me.
+6818	The moon is beautiful tonight… almost as much as you.
+6819	The Blood Moon! I feel the strength in my bones. Tonight we hunt together.
+6820	You hurt your leg… climb on my back, I'll carry you.
+6821	My pack is you. And the pups.
+6822	. I get stronger every day. Jealous?
+6823	fangs, pelts and meat
+6824	Broken Veil (by the arrival point)
+6825	Kaela, the Veil she-wolf, is getting married! The whole pack howled that night.
+6826	Claw!
+6827	I need to rest!
+6828	AWOOO! Hold on!
+6829	That prey is big. I'll take the left.
+6830	Smells like fear… theirs, not ours.
+6831	Kaela turns into a wolf
+6832	Kaela changes back
+6833	+30% damage and faster attacks
+6834	She can't carry you here
+6835	You ride Kaela
+6836	Tap the mount button to get off
+6837	Turn into a wolf
+6838	Climb on her back
+6839	Ask for clothes like hers
+6840	Here, it'll suit you. If you tear it fighting, even better.
+6841	I already gave you my clothes. Want my fangs too?
+6842	Kaela's status
+6843	Attack 
+6844	HP 
+6845	Hybrid form
+6846	Kaela, the Veil She-Wolf
+6847	She lives in the Broken Veil, near the arrival point. She can be romanced like the others (she loves fangs, pelts and meat).
+6848	She is the strongest partner: when she comes with you she fights by your side without armour, with her own level (starts above yours and rises by fighting up to 350). She has HP: if she falls she rests 40 s. If you're badly hurt she howls and heals you 15%.
+6849	With 6 love hearts (or married): she turns into a wolf (+30% damage), you can ride on her back and she gives you her clothes (Tattered Dress, Fur Stockings and Red Beret).
+6850	Your children are born hybrids: ears, tail and fangs in their hair colour. As young adults they can switch to hybrid form (fur and snout) from their sheet and hit harder.

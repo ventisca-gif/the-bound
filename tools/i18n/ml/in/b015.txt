@@ -1,0 +1,260 @@
+3180	The same symbol appears on the sealed pages. Now I know how to open them. Stay with me. There is something about Celestia you need to see.
+3181	South America
+3182	US East
+3183	US West
+3184	Europe
+3185	Private room 
+3186	World 
+3187	This device can't use online mode.
+3188	Connecting to the server…
+3189	Connection lost. Reconnecting…
+3190	Couldn't connect to the server. Check your internet connection and try again.
+3191	Disconnected from the server.
+3192	The server is full: the free plan allows 20 players connected at the same time.
+3193	Couldn't connect to the server. Check your internet connection.
+3194	That room doesn't exist or has already closed. Check the code.
+3195	The room is full.
+3196	Couldn't enter the room (
+3197	Couldn't connect. Check your internet connection and try again.
+3198	Couldn't connect to the server.
+3199	Creating room…
+3200	Couldn't create the room.
+3201	The room code has 6 letters or numbers.
+3202	Entering the room 
+3203	Couldn't enter the room.
+3204	Entering the World 
+3205	Couldn't enter the world.
+3206	Returning to the room…
+3207	Room {0} ready. Give the code to your friends
+3208	You entered {0}
+3209	{0} connected
+3218	{0}/{1} players
+3219	Connect to see how many people there are
+3220	Full
+3223	Write down the code: 
+3224	Blow a kiss
+3226	Emotes and dances
+3228	You've arrived at the wedding. Congratulate the newlyweds!
+3231	Join
+3234	That party is full
+3235	You joined the party of 
+3236	Party created. Other players can join from «Find a party»
+3237	 joined your party
+3238	Merfolk
+3239	Sea folk. Fights without weapons: bites, claws and grabs. Evolves at level 70 and at level 100 becomes a mermaid or a triton.
+3240	Jaws
+3241	Tide
+3242	Abyss
+3243	Sea wave
+3244	Seaweed
+3245	Coral crown
+3246	Pearls
+3247	Fin
+3248	Coral
+3249	Seaweed locks
+3250	Scale top
+3251	Shell vest
+3252	Scale skirt
+3253	You became a triton!
+3254	You became a mermaid!
+3255	You evolved!
+3256	Now you have a fish tail
+3257	Stronger fins and scales · +power
+3258	{0} Combat Fins
+3259	Bite
+3260	Tooth Frenzy
+3261	Sharp Fangs
+3262	Shark Jaw
+3263	Hard Scales
+3264	Protective Bubble
+3265	Cold Blood
+3266	Healing Tide
+3267	Grab
+3268	Predator Instinct
+3269	Whirlpool
+3270	Fury of the Abyss
+3271	Megalodon Jaws
+3272	Devourer
+3273	Tsunami
+3274	Abyssal Carapace
+3275	Shark Rush
+3276	Inner Kraken
+3277	Inner Leviathan
+3278	Daughter of the Renegade Knight
+3279	My name is Aldara. Yes… Sir Aldric's daughter. I carry his name, not his betrayal.
+3280	I train every morning in the square. A sword doesn't rust if you use it.
+3281	Someday I'll clear my family's name.
+3282	good weapons, battle trophies and camp food
+3283	Arxar Citadel (square)
+3284	The Renegade's daughter is getting married! You'd never guess it seeing her so happy.
+3285	The Honor of the Aldrics
+3286	Aldara wants her father, Sir Aldric, to stop hurting people. Defeat him at his camp southwest of the Citadel.
+3287	My father was the best knight in Arxar. Now he leads bandits.
+3288	I'm not asking you to hate him. I'm asking you to stop him… please.
+3289	Thank you. At last I can carry my family name with my head held high.
+3290	If you ever want to train with me… I'll be here.
+3291	Aldara trusts you much more (+2 ♥ trust)
+3292	Talk about your father
+3293	Sir Aldric, the Renegade. His camp is southwest of the Citadel. Every day he stays there is a stain on our name.
+3294	Coral the Stylist
+3295	Coral Port Hair Salon
+3296	Come in, come in! A new haircut and you'll be a different person… but at the same level, don't worry.
+3297	Hairstyles, dyes, highlights, eyes, clothes… whatever you want!
+3298	Change my look ({0} gold)
+3300	You look great!
+3301	Twin Blademaster
+3302	You wield two swords: every basic attack fires a second slash (60%).
+3303	Archmage
+3304	Every basic attack fires a second arcane orb (60%).
+3305	Celestial Marksman
+3306	Every shot fires a second arrow of light (60%).
+3307	Eternal Shadow
+3308	A shadow clone repeats every hit (60%).
+3309	Legendary Virtuoso
+3310	Every note resonates twice (60%).
+3311	Lord of Souls
+3312	A second spectral slash comes with every hit (60%).
+3313	Leviathan
+3314	A second water bite comes with every hit (60%).
+3315	Oracle Ysolde
+3316	Master of Ascension
+3317	Only those who've reached the top can see what lies beyond.
+3318	Ascension isn't given. It's earned.
+3319	Ascension I: The Call
+3320	Prove your strength on the Island of the Ruins: defeat 20 Runic Golems and 20 Jade Guardians.
+3321	You've reached level 190. Few make it.
+3322	Beyond the limit lies Ascension: your class will awaken its true form. But the road is long.
+3323	First, prove your strength on the Island of the Ruins in the Archipelago.
+3324	Runic Golems and Jade Guardians, on the Island of the Ruins.
+3325	Good. Your body is ready. Now your spirit.
+3326	Ascension II: Ancient Echoes
+3327	Purify 25 Ancient Souls and 25 Golden Harpies.
+3328	The souls of ancient heroes wander the ruins. Set them free.
+3329	Ancient Souls and Golden Harpies, on the Island of the Ruins.
+3330	You feel them watching you… and accepting you.
+3331	Ascension III: The Shipwreck Guardian
+3332	Defeat the Shipwreck Leviathan to obtain the water of origin.
+3333	The Leviathan guards the water of origin. You'll need it for the ritual.
+3334	The Shipwreck Leviathan, in the Archipelago.
+3335	The water of origin shines in your hands.
+3336	Ascension IV: The Forgotten Titans
+3337	Defeat the Colossus of the Ruins and the Forgotten Pharaoh.
+3338	Two titans guard the fire and the stone of origin. Defeat them both.
+3339	The Colossus of the Ruins and the Forgotten Pharaoh (Forgotten Tomb).
+3340	Fire, stone and water. Only your offering is missing.
+3341	Ascension V: The Ritual
+3342	Give 5 diamonds and 4 ancient relics to the Oracle to complete the ritual.
+3343	Return to Oracle Ysolde in the Arxar Citadel.
+3344	The last step: an offering of 5 diamonds and 4 ancient relics.
+3345	When you're ready, come back and we'll perform the ritual.
+3346	5 diamonds and 4 ancient relics.
+3347	Let your true form awaken!
+3349	You can only carry {0} board jobs at a time
+3350	You already have a job like that in progress
+3352	You're carrying 
+3353	 in your arms ♥
+3355	Put them down
+3356	Carry in your arms
+3357	Your hands are full ♥
+3358	{0} is down. Tap them to help them up or they'll go home to rest
+3359	{0} went home to rest (5 min)
+3360	You helped {0} get up!
+3361	(levels up with you and can't fall in combat)
+3364	Resting
+3365	 stays home waiting for you
+3366	 comes with you
+3367	Play with 
+3369	 is happy!
+3372	CHAPTER 1
+3373	Created by Ventisca
+3374	Wooden floor
+3375	Dark floorboards
+3376	Stone floor
+3377	Tiles
+3378	Red carpet
+3379	Blue carpet
+3380	Gravel path
+3381	Wooden wall
+3382	Wooden window
+3383	Stone wall
+3384	Brick wall
+3385	Ebony wall
+3386	Glass wall
+3387	Wooden door
+3388	Stone door
+3389	Wooden fence
+3390	Low stone wall
+3391	Table
+3392	Chair
+3393	Toy box
+3394	Desk (decorate)
+3395	Workbench
+3396	Torch
+3397	Farmland
+3398	Stairs
+3399	Hedge
+3400	Floors
+3401	Walls & doors
+3402	Furniture
+3403	Decoration
+3404	You need a pickaxe of level 
+3405	You need an axe of level 
+3406	 or better
+3407	You have none left: 
+3408	. Craft them at a workbench.
+3409	You have reached the limit of 1500 blocks in the world
+3410	Another player built this: you can't break it
+3411	This can't be removed
+3412	Removed. If you do not build on it, it will grow back in time.
+3413	Removed for good
+3414	You're missing materials
+3417	Build
+3418	Get closer to build there
+3419	This belongs to another player
+3420	Build mode: drag with your finger to place or move
+3423	Wall
+3424	Window
+3425	Door
+3426	Fence
+3427	Counter
+3428	Pot
+3429	Cupboard
+3430	Desk
+3431	Barrels
+3432	The decorating desk is on the ground floor
+3433	Eternal Ice
+3434	Moon Snow
+3435	Lunar Spore
+3436	Glowing Mycelium
+3437	Ancient Amber
+3438	Eternal Bandage
+3439	Crown of Winter
+3440	Mycelium Heart
+3441	Amber Beetle
+3442	Cursed Snowman
+3443	Black Frost Snowman
+3444	Glacial Wolf
+3445	Frost Spirit
+3446	Ice Bat
+3447	Spore Slime
+3448	Spore Bat
+3449	Wandering Fungoid
+3450	Amber Mummy
+3451	Sand Wraith
+3452	King of Eternal Winter
+3453	Primordial Mycelium
+3454	Amber Guardian
+3455	Frozen Grotto
+3456	Beneath the Peaks, winter never ended. The snowmen move on their own…
+3457	Fungal Cavern
+3458	Mushrooms that glow like moons. They say the whole forest thinks with a single mind.
+3459	Amber Crypt
+3460	A crypt sealed in amber. Whatever was trapped inside is still awake.
+3461	snowmen
+3462	Eternal Ice wall
+3463	Amber wall
+3464	Ice floor
+3465	Amber floor
+3466	Spore lamp
+3467	Snowman (decoration)
+3468	Journeyman

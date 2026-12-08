@@ -1,0 +1,104 @@
+12681	The week's winning side: «Faction» frame, 400,000 gold and +5% experience all next week. Switching sides: once a week.
+12682	In 🌐 Online modes propose brotherhood to a player on your map; when they accept, you are bonded.
+12683	Close to each other: +15% damage and a double attack every 8 s.
+12684	From level 200, in 🌐 Online modes › Floating island. 5 levels (cabin, garden, fountain, tower and portal) with gold and Dawn Feathers, Wind Cores and Nihil Essences.
+12685	The cabin chest gives gold and materials every day. Your online friends can visit your island (and you theirs).
+12686	One in 4 days, for an hour (the same for everyone), all monsters enter Fury and give ×2.5 experience, gold and loot.
+12687	Class awakenings
+12688	1) Ascension (level 190, Oracle Ysolde). 2) Class evolution (level 240, quest «Awakening of the Bond» on the Isle of the Loom). 3) Third awakening (level 500): choose one of two branches of your class in ▦ Shortcuts › 📚 Passives.
+12689	24 books dropped by monsters (more often by bosses). Each gives a small passive (attack, defence, HP, crit, dodge or speed) to all your forms while transformed. See them in ▦ Shortcuts › 📚.
+12690	Dragon race
+12691	Talk to Ignis in Altavela (Isle of Dawn). Fly through the 10 rings transformed into a dragon or riding the Ember Drake. Under 60 s: «Sky rider» frame.
+12692	Children's forms and inheritance
+12693	Each child (and grandchild, great-grandchild…) chooses their own form when they grow up and inherits yours. As they grow, if both make a fusion (dragon + ice, echo + dragon, winged + ghost), they fuse. They transform when fighting beside you (+25% damage).
+12694	🌀 Transformations › Fusions. They need both forms at mastery 12 and level 500. Each fusion has its own mastery (1-12) and tree.
+12695	🐉❄ Ice Dragon (dragon + ice): +10 / +24 / +34 / +42%. 🖌🐉 Fire Sketch (echo + dragon): +11 / +25 / +35 / +43%, 5 powers. 🪽👻 Mist Angel (winged + ghost): +10 / +30 / +42%. Fixed hair colour.
+12696	Power tree and mastery
+12697	Each form's mastery up to 12: 2 points per monster, 4 per elite and 15 per boss (150 per rank), defeating while transformed.
+12698	▦ Shortcuts › 🌳: each rank from 3 gives a point. Raise each form's powers (×1.5 and ×2) and learn its drawn attack power, which triggers on hit.
+12699	Powers: 
+12700	Level 450. Nilo alerts you → Hilde, by the Frozen Grotto → 8 Frost Cores (Frost Golem) → defeat the Eternal Winter King and bring 20 Eternal Ice and 5 Rune Crystals → frost ritual.
+12701	Primordial Weaver (level 1000)
+12702	It shows in 🌀 Transformations, but cannot be obtained yet: it will come when the max level rises.
+12703	Enemy fury
+12704	Level 400+ enemies enter Fury below half HP (bosses at 60%): red aura, +35-40% attack and +25-30% defence.
+12705	Portal hunters transform in duels at 60%: Unleashed Fury, Rock Form, Mage Form, Glacial, Cyclone, Tide, Shadow or Storm.
+12706	Loom Colossus (world boss)
+12707	Saturdays and Sundays in the Golden Plains. Once a day; your damage adds to the online weekly ranking (talk to Ulrich). Top 10: «Colossus» frame, «Threadbreaker» title and 1,000,000 gold.
+12708	🌀 Transformations › Forms tournament. Online PvP duels: they only count if both of you are transformed. Monthly season; top 3: frame, title and 2,000,000 gold.
+12709	House basement
+12710	In your house, the ▼ stairs lead down to the basement: workbench, smithing and a trophy room with every boss you have defeated.
+12711	Holes in the frozen lake of the Frozen Peaks. Float sinks → ⚔; then ⚔ with the marker on green 3 times. 6 new fish; the Golden Frost Fish is very rare.
+12712	Fishing hole
+12713	Travel diary
+12714	Logbook › 🗺 Diary: one postcard per country and world (Japan, Peru, Mexico, Spain, Altavela, Broken Veil, Archipelago and Unpainted Lands). Complete: «Globetrotter» title, «Postcard» frame and 1,000,000 gold.
+12715	Pets: Mythic evolution
+12716	Baby → Adult (bond 100) → Legendary (300) → Mythic (600): bigger, golden aura and crown, +9% attack and HP in total. Bond grows by fighting and gathering together.
+12717	Bounty hunters
+12718	Vera (Albor Village) and the hunters of Lima, Trujillo, Mexico, Spain and Japan hang 3 «wanted» posters a day. Accept and follow the red arrow; marks are redeemed for a frame, falcon, hat and steed.
+12719	Weather in combat
+12720	Outdoors, with your element you deal +10% damage: snow → ice, sun or heat → fire, storm → lightning, rain → water. Your element comes from the imbued weapon, the rune or the transformation (ice, dragon and fusions).
+12721	New mounts
+12722	Frost Wolf (Ice Guardian at mastery 10), flying Ember Drake (dragon at mastery 10), Golden condor (photographer album complete) and Hunter's steed (40 hunter marks).
+12723	Family cooking
+12724	At home, with your partner or kids, use the stove: go to the glowing station and press ⚔ in time. Dishes give more than normal food (30 min).
+12725	Guild hall and war
+12726	🌐 Online modes › Guilds › «Go to the hall»: decorate together and check the board (weekly missions and guild war). The winning guild: frame, banner and 500,000 gold.
+12727	Level 1000: cannot be obtained yet. It will come when the max level rises.
+12728	What the empty thread learns when it finally understands the Weavers themselves: the black of the Canvas before the first colour, the white thread and its spinning wheel.
+12729	Territory of 
+12730	no owner
+12731	Banner of 
+12732	Each town has a banner. On Saturdays and Sundays (UTC) guilds assault it: hold out next to the banner for 60 s while its defenders arrive. Each assault adds points for your guild in this town. The guild with the most points of the week owns it all next week: its flag shows on the map and its members collect the market tax every day.
+12733	Owner: 
+12734	nobody
+12735	No guild yet.
+12736	It is the weekend: you can assault!
+12737	Assaults are on Saturdays and Sundays.
+12738	You need a guild (🌐 Online modes › Guilds).
+12739	Assault the banner
+12740	Tax collected today
+12741	Collect the tax
+12742	Tax of 
+12743	You need a guild.
+12744	Only on Saturdays and Sundays.
+12745	Banner assault!
+12746	Stay by the banner for 60 s and defeat its defenders.
+12747	Banner defender
+12748	More defenders!
+12749	back to the banner!
+12750	The assault failed.
+12751	Banner assaulted!
+12752	 points for your guild · +
+12753	assaulted the banner of 
+12754	Could not save the points (offline).
+12755	Territory conquest
+12756	The banners are in every town (they show on the map). Assault: Saturdays and Sundays. Owner: the guild with the most points last week.
+12757	You can assault today!
+12758	leading: 
+12759	You looted the caravan of 
+12760	«Road bandit» frame
+12761	 looted your caravan…
+12762	Online caravans
+12763	Caravans are escorted with the towns' Caravan masters (from level 20). Online, your caravan is visible and players in bandit mode 🏴 can raid it with ⚔: if they empty it, they take the loot. You and your friends can hit bandits that prowl around a caravan. If it arrives, you get paid as usual.
+12764	Your caravan is heading to 
+12765	You are not escorting a caravan now.
+12766	online caravans: 
+12767	Bandit mode: 
+12768	on
+12769	off
+12770	successful raids: 
+12771	escorts can hit you
+12772	Stop being a bandit
+12773	Become a bandit
+12774	You cannot be a bandit while escorting a caravan.
+12775	I do not take bandits as escorts. Take off the scarf 🏴 first (🌐 Online modes › Caravans).
+12776	Live festival · 
+12777	Dance the Bon Odori
+12778	Festival: 
+12779	The live festival is every Saturday at 20:00 Lima time (Sunday 01:00 UTC). Next: 
+12780	Live festival!
+12781	Dance the Bon Odori at the tower and vote for the best costume (🌐 Online modes › Festival)
+12782	Off-beat
+12783	Bon Odori!
+12784	Stay next to the spinning lantern and press ⚔ when the taiko sounds.

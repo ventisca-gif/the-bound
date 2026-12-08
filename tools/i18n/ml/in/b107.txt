@@ -1,0 +1,128 @@
+18447	 golden rewards already earned.
+18448	Level up Pass 2 to earn the golden rewards.
+18449	Thanks for supporting The Bound!
+18450	PB ×2 for 30 min
+18451	Bag of gold
+18452	PB ×2 active for 30 minutes
+18453	Payment pending: you will get it once it is confirmed.
+18454	Could not open the purchase. Check your connection and try again.
+18455	Watch the ad to the end to get the reward.
+18456	No ads available right now. Try again later.
+18457	Support the game
+18458	Active: 
+18459	 min left
+18460	Tomorrow
+18461	Watch ad
+18462	Purchased
+18463	Google Play only
+18464	Everything you play stays free. Purchases are cosmetic only: no advantage in combat or PvP.
+18465	Friends version: the packs can only be bought in the Google Play version (price below). Tap a reward to preview it in the wardrobe. Daily rewards are free here.
+18466	Purchases and ads work in the Google Play app.
+18467	Test mode: ads are Google test ads.
+18468	Daily rewards
+18469	Ad rewards
+18470	On Google Play you get these by watching a short ad; here, no ads.
+18471	Optional: you choose when to watch a short ad.
+18472	Golden, Crimson and Christmas collections every 5 levels of Pass 2. Get the Royal Golden Sleigh and HD Sleigh at level 60. You get the ones for levels you already have right away.
+18473	Your Pass 2: level 
+18474	For those who want to support the game from the start.
+18475	Restore purchases
+18476	Ad privacy
+18477	Looking for your purchases…
+18478	Shop and ads
+18479	🛒 In Pass › Shop: optional ads (PB ×2 for 30 minutes and a bag of gold, with a daily limit), the Winter Golden Pass (a golden row on top of Pass 2) and the Founder Pack.
+18480	✨ Everything is cosmetic: no advantage in combat or PvP. What was free stays free.
+18481	🔒 In this version the packs can only be previewed (they are bought on Google Play); daily rewards are free with no ads.
+18482	⟳ Google keeps your purchases: after reinstalling or changing phones they come back on their own or with "Restore purchases".
+18483	Snow and Candy
+18484	HD Sleigh
+18485	yellow flowers, crystals, and cakes
+18486	Akihabara, near STELLA☆LINK
+18487	The Missing Song
+18488	The Akihabara Rooftop
+18489	Can you hear the trains from here? I recorded one pulling out of the station. I want to try it at the start of the song.
+18490	Take one earphone. If the melody sticks, hum it back to me. That way I’ll know which part works.
+18491	You just changed the last note. I like it better that way. Next time I sing it, I’ll remember this rooftop.
+18492	Before we head down… may I kiss you?
+18493	This part I’m keeping just for us.
+18494	The Last Baguette
+18495	Akihabara Bakery
+18496	I got the last baguette! I promise I thought about sharing it from the start. Almost from the start.
+18497	You can pick which end you want. I never do that, for the record.
+18498	I came for the bread and I’m staying because you make me laugh. I can’t even think of what to say to hide it.
+18499	I have something else to share with you. Can I kiss you?
+18500	Well… let’s split the next baguette too.
+18501	A Rose Backstage
+18502	STELLA☆LINK Hall
+18503	Give me a minute before I switch off the light. It always takes a little while for the quiet to come back after a show.
+18504	I kept this blue rose. I saw it from the stage, right where you were standing. I want you to take it.
+18505	Some things come easily when I sing. I’d rather say this one softly, now that we’re alone.
+18506	If you want to as well… may I kiss you?
+18507	Thank you for staying after the last song.
+18508	No Notifications
+18509	Akihabara Footbridge
+18510	One second. I’m turning my phone to silent. I’ve been staring at the screen all day and I’m over it.
+18511	I folded this star while I waited. One point came out crooked, but you can keep it.
+18512	You know what? I haven’t checked the time since you got here. I like that this happens with you.
+18513	I… can I come a little closer and kiss you?
+18514	I think I’ll keep my phone away a little longer.
+18515	The Way Back
+18516	Come up on deck. I found a current that cuts half a day off the trip. Look here, where I folded the chart.
+18517	I marked the cove where we stopped, too. Next time we’ll bring tangerines and let the wind decide when we head back.
+18518	I always work out when we’ll arrive. Today I don’t mind if the tide makes us a little late.
+18519	Can I kiss you before I put the chart away?
+18520	All right. Hold that corner before the wind takes it.
+18521	Share a kiss
+18522	Trust 5 and affection 6
+18523	Level 160. Take the galleon from Coral Port with Marina or from Isla Brasa with the captain.
+18524	Level 140 and an oxygen tank. Talk to Mahina on Isla Brasa and choose to dive to the seabed.
+18525	Enter through the Gate of Nerea on the seabed. The city has pockets of air.
+18526	Level 200. Complete The Broken Stairway and The Airship with Mira and Celestina. The airship leaves Puerto Coral. Later, you can rebuild the Cloud Stairway from Albor.
+18527	Level 255. Complete Fenrik and Malvia’s quests and deliver 3 Nihil Essences from the Crown of the Sky. Enter through the portal west of Arxar.
+18528	Complete The Moon that Smiles in the Broken Veil. Then cross the bridge east of Albor, where Mael waits.
+18529	Albor stands over the ancient Weavers’ observatory. The story of the Canvas and the Bond begins here.
+18530	The Weavers lived on these islands. The Great Loom is in the Crown of the Sky.
+18531	After the Thread War, the Winged who left for the east tied their houses to a cloud.
+18532	An ancient kingdom beneath the waves, tied to Vael and the Kraken’s curse.
+18533	The Veil gathers broken threads and keeps memories the world forgets.
+18534	Nihil’s silence seeped through a crack in the Veil and a continent took shape there.
+18535	At the edge of the Canvas, Mael follows Ventisca’s strokes as the white threatens to erase the colour.
+18536	Bridge to the border
+18537	Find a place
+18538	Countries
+18539	Zoom in
+18540	Zoom out
+18541	Fit whole atlas
+18542	Guide to 
+18543	View areas and points
+18544	Atlas
+18545	From Dawn cross Reverse Mountain to Twin Cape. After Laboon’s promise, take the southern exit. Bellhaven requires level 620, Drum 650 and Alabasta 670.
+18546	Enter through the Gate of Nerea in the Kelp Forest.
+18547	Level 140 and an oxygen tank. Dive with Mahina on Ember Island and enter through the Gate of Nerea in the Kelp Forest.
+18548	Level 160. Take the galleon with Marina in Coral Port or Iolani on Ember Island.
+18549	Talk to Celestina in Coral Port and choose to fly to Celestia.
+18550	To enter, reach level 200 and complete The Broken Stairway and The Airship with Mira and Celestina.
+18551	Talk to Marina in Coral Port and choose to sail to Nhar. Complete Course to Nhar first.
+18552	Level 140 and 300 gold. Take Marina’s yacht from Coral Port to Ember Island.
+18553	Take Marina’s ship from Coral Port to Sahrim from level 95.
+18554	First return to Coral Port with 
+18555	Leave Nerea and use the buoy rope to return to Ember Island.
+18556	Use the buoy rope to return to Ember Island.
+18557	Talk to Blackbeard at the harbor to return to the mainland.
+18558	Talk to the pilot at Celestia’s dock to return to solid ground.
+18559	Albor Smithy
+18560	Arxar Castle
+18561	Arxar’s Mage Tower
+18562	Archipelago Harbor
+18563	You completed the main campaign. Revisit it and discover its epilogues in the Book of the Bond.
+18564	Required level: 
+18565	 (current: 
+18566	First complete 
+18567	Next story quest
+18568	Activate golden arrow
+18569	Go back to your map’s exit to pick up the route.
+18570	The queen is in the palace of Nerea.
+18571	Leave Nerea through the southern gate and defeat creatures on the seabed.
+18572	The Kraken is in the Blue Abyss. A professional tank reduces the effect of the pressure.
+18573	Enter the Forgotten Tomb on the Island of the Ruins in the Archipelago.
+18574	Take four map pieces to Doctor Selma in Arxar and solve the runes. Find the pieces by digging or on the Island of the Ruins.

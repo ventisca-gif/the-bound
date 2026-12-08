@@ -1,0 +1,143 @@
+6851	The castle: walk up to the gate at the end to enter. Three classrooms (Fire, Ice and Runes) with 18 students who go to class and out to break. Sit at a desk during class and when it ends you earn Arcane Dust and experience (6 classes a day).
+6852	Fashion
+6853	Nobody has clothes yet. Get cosmetics and armour.
+6854	Counts the different clothes you own: wardrobe cosmetics and armour you got ({0} in total).
+6855	Player and fashion top
+6856	On the main menu, "Top players" shows the world top with three tabs: hours played, highest level and 👗 Fashion.
+6857	Each row shows your hero dressed as the last time you played: clothes, armour, weapon, cosmetics, body type and subrace. If you change, the top changes too.
+6858	Fashion counts the different clothes you own: wardrobe cosmetics and every armour piece you have got (helmets, chests, greaves and boots). There are {0} in total.
+6859	Before everything, there was only a black Canvas, endless and silent.
+6860	The Book of the Bond
+6861	Nihil was the mind of the Canvas. When the Weavers painted over it, Nihil saw that someone else could change its world.
+6862	The Weavers came and painted the world square by square. That is why everything is made of little squares.
+6863	They tied every life with a thread of light: the Bond. The heroes' thread reaches the other side of the glass… to you.
+6864	They lived in Celestia, five islands above the clouds, where the Great Loom spun every new life.
+6865	From the spare thread the Winged were born, guardians of the sky.
+6866	Eight thousand years ago, Nihil made Aurel doubt whether his choices were his own: “They are watching you.” Aurel cut his thread and became the Unbound.
+6867	The Weavers spent their light locking him away with a Seal of seven shards. Seven guardians kept them… and were twisted.
+6868	The last Weaver kept his light in an empty thread, in Albor: "For whoever comes from the other side." Someone touched it. That thread is you.
+6869	In the Crown of the Sky, Nihil wants to use the Great Loom to unravel every thread someone else could hold. A thread reaching beyond the glass can stop it.
+6870	As long as someone keeps playing, the Canvas will never go black again.
+6871	Skip
+6872	Finish
+6873	🎬 See the past (prologue)
+6874	Watch the prologue
+6875	Watch cutscene
+6876	SUPER BOSS
+6877	Super boss
+6878	Cutscenes and super bosses
+6879	The world's past is told with pixel art cutscenes. The prologue with the whole story is in the Book of the Bond ("🎬 Watch the prologue") and Elder Mira shows it to you ("See the past").
+6880	When a villager tells you a new chapter ("What's the news today?"), you then see its cutscene. You can watch them again in the Book with each chapter's 🎬 button. Tap the screen to advance or press "Skip".
+6881	Super bosses: the Unbound, the Lord of the Eclipse, Nihil, the Smiling Moon and the Nameless One are the story bosses. They have a golden bar, a warning when they appear and, when defeated, a cutscene with what happens next.
+6882	Lía’s Bikini
+6883	Finish Lía’s date at Coral Port
+6884	Lía’s Bikini · Bottoms
+6885	Date at Coral Port
+6886	There you are! I closed the shop a little early today. Come on, I found a spot where all you can hear is the waves.
+6887	Here, take my hand. Shall we walk where the foam breaks?
+6888	Take her hand
+6889	This is nice. The next time you’re far away, remember this shore. I’ll be thinking of you.
+6890	Look how the sun slips behind the pier. Shall we stay until the last reflection fades?
+6891	I loved coming here with you. I saved you a swimsuit like mine. Try it on whenever you feel like coming back to the beach.
+6892	A Table for Two
+6893	I saved this table by the window for you. When it rains like this, I love listening to it on the inn roof.
+6894	Try the apple cake. I made two versions, and this one has the cinnamon you always ask for.
+6895	Stay even when the cake is gone. I’d like to hear about your day.
+6896	The Wave We Waited For
+6897	I brought just one board today. Sit with me a while and watch how the water moves before each wave.
+6898	See that line out there? That one had some strength. The nice thing about waiting with you is I don’t even feel like rushing after it.
+6899	Let’s save that wave for another day. If you come back tomorrow, I’ll bring two boards this time.
+6900	The Last Light of the Forge
+6901	Coral Port Forge
+6902	I’ve put out the forge. Come closer, I want to show you what I’ve been working on in my spare time.
+6903	This lantern looks crooked underneath. But when you light it, the glow comes out even. Want to light it with me?
+6904	That’s what I wanted to see. Stay with me a while. The hammer will be loud again tomorrow.
+6905	Trust 4 and affection 3
+6906	I’d like us to know each other a little better first. 
+6907	TRAPPED! Roll to break free
+6908	Umbral Orb
+6909	Umbral Orb: the orbs chase you, keep moving
+6910	Void Claw
+6911	Dark Pillar: find a gap
+6912	Crystal Rain
+6913	Nihil Nova! Get away or roll at the last moment
+6914	Shadow Prison: roll before it closes!
+6915	Nihil unravels
+6916	It attacks faster and calls its shadows
+6917	The Silence
+6918	Nihil combines its attacks. Hold on!
+6919	Your weapon awakens: level 
+6920	Healing potion cooling down: 
+6921	Imbues your weapon for 5 minutes: every hit carries the element and triggers reactions.
+6922	Weapon imbued: 
+6923	5 minutes
+6924	Trophy: 
+6925	Display it in your house museum (Display case or Pedestal).
+6926	Painted with ships sailing among clouds.
+6927	White, light and still warm.
+6928	Coin of Vael
+6929	It bears the face of a king who never ages.
+6930	Written in the tongue the Winged taught.
+6931	Something tiny moves inside.
+6932	A thread of light that never goes out.
+6933	There is nothing painted behind it.
+6934	A splinter of the seven shards, now powerless.
+6935	Archaeological find: 
+6936	Trophy case
+6937	Museum pedestal
+6938	Artisan workshop
+6939	Library
+6940	Cellar trapdoor
+6941	Guest bed
+6942	Magic planter
+6943	Alchemy table
+6944	Moonflower lantern
+6945	Hero statue
+6946	Festival bunting
+6947	Purple rug
+6948	Painting of the Dark Entity
+6949	Adventure museum
+6950	Go down to the cellar
+6951	Invite a friend
+6952	Pieces displayed: 
+6953	No new pieces to display
+6954	Is this really the trophy of %s? My grandpa wouldn't believe it.
+6955	I came just to see the %s one. It's scary even behind glass.
+6956	That %s… Doctor Selma would pay anything for it.
+6957	Was that your first weapon? We all start somewhere.
+6958	I told the whole village to come. Hope you don't mind.
+6959	It smells like adventure in here. And a bit like dust.
+6960	That %s shines brighter than my future.
+6961	Equip weapons and the first one of each class will be kept here.
+6962	Museum score
+6963	Trophies
+6964	Finds
+6965	Medals
+6966	Display what I carry
+6967	Boss trophies
+6968	Archaeological finds
+6969	Festival memories
+6970	First weapons
+6971	Secret cellar
+6972	Tap something in your bag to store it and something in the cellar to take it out.
+6973	Cellar
+6974	Bag
+6975	The cellar is full
+6976	Treatise on threads
+6977	Everything alive is tied. What is cut falls into the Veil; what is knotted comes back.
+6978	Diary of a Warden
+6979	A thousand years waiting for a mark of light. My father waited, I wait. Perhaps my children will see it.
+6980	Albor cookbook
+6981	For a good stew: patience, low heat, and don't let the hero dip in early.
+6982	Selma's bestiary
+6983	Slimes aren't evil: they just find shiny things at the wrong time.
+6984	Songs of Nerea
+6985	Beneath the waves a king still sings. If you fish in the abyss, don't shout at him.
+6986	Magic gardener's manual
+6987	The moonflower only grows at night; the storm root, with rain. Listen to the sky before planting.
+6988	World chronicles
+6989	Today's book
+6990	You already read today. Come back tomorrow.
+6991	Read (experience)
+6992	You learned something new
+6993	grows three times faster at night and glows in the dark

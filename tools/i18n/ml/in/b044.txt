@@ -1,0 +1,147 @@
+8345	Sell 100 items in your shop.
+8346	Museum Patron
+8347	Complete an Albor Museum collection.
+8348	Crafts Champion
+8349	Win 5 crafts tournaments.
+8350	Fish of the realms
+8351	Finds and relics
+8352	Gems and sea treasures
+8353	Craft masterpieces
+8354	Farm pantry
+8355	Museum statue: 
+8356	Curator Elvira
+8357	Albor Museum
+8358	Albor was an observatory. Now we keep what the world makes with its hands.
+8359	Someone will see every piece you donate tomorrow.
+8360	Museum collections
+8361	Donate one of each piece to complete a collection. When complete: gold, a title and a statue for your home.
+8362	Reward
+8363	Gold border: you have it and can donate it.
+8364	Collection complete!
+8365	Short route (Albor - Port)
+8366	Desert route
+8367	Five realms route
+8368	Caravan on the road
+8369	Back in
+8370	minutos (cuenta aunque no juegues).
+8371	minutes (it counts even while you are away).
+8372	The caravan is back!
+8373	You earned
+8374	Great
+8375	Trade caravan
+8376	Choose crafted goods, dishes or farm goods and a route. The caravan sells them far away and comes back with more gold; on long routes, sometimes with something rare.
+8377	You have no goods.
+8378	Cargo value
+8379	rare chance
+8380	Send
+8381	The caravan has left!
+8382	 bought 
+8383	Purchase received: 
+8384	The offer was gone. Your gold is refunded.
+8385	The seller did not answer. Your gold is refunded.
+8386	Player market
+8387	Post offers and players connected with you (WiFi or online) can buy them. Gold changes hands only when the seller delivers.
+8388	You are not connected to anyone: your offers will show once you connect.
+8389	Other players’ offers
+8390	Nobody is selling right now.
+8391	Your offers
+8392	Offer
+8393	Fair price
+8394	Order sent to the seller…
+8395	Brok Deepdelve
+8396	Apprentice Tomi
+8397	Tournament over
+8398	Your score
+8399	Prize
+8400	Crafts tournament
+8401	Today's challenge
+8402	You have 2 minutes to work as much as you can at that job. Beat the three guild rivals to win the medal; your connected friends also appear on the board.
+8403	Start!
+8404	Go! Work at 
+8405	I get nervous before every show. A gentle sound in the dressing room calms me… would you bring me a little bell?
+8406	Sora is always late to rehearsals. Can you go and fetch her?
+8407	I want the stage to shine like never before. An opened geode full of crystals would be perfect.
+8408	Let's shine together, always!
+8409	I want a feather fan for the sky song. Celestia feathers are the best!
+8410	Mei says I can't dance and fan at the same time. Go tell her I can!
+8411	The cloud cup… they say whoever wins it never stops dreaming. Will you help?
+8412	The sky is our stage. And you are part of my favourite crowd.
+8413	I'm one hundred percent hungry! Bread with homemade jam and I'm full of energy again.
+8414	Yuzu keeps the group’s sweets. Ask her if she’ll let us have one… or two.
+8415	STELLA☆LINK's birthday is soon. We need a huge box of biscuits!
+8416	Energy at one hundred! And thanks to you, one hundred and one.
+8417	I sing for whoever really listens… but my throat hurts today. A herbal tea, please.
+8418	Hikari wants to change my part of the chorus. Talk to her before I say something mean.
+8419	On stage I smell the spotlights and fear. A moonflower perfume would help me forget them.
+8420	Now I know someone really listens to me.
+8421	I want to give something to the fans in the front row. I am making little wooden boxes: will you bring me planed boards?
+8422	Rin is sad today. Please go and talk to her.
+8423	I make dolls of every fan who comes to every concert. I’m missing one… yours.
+8424	Thanks for coming today! And yesterday. And tomorrow, right?
+8425	The stage is where I feel free. I want a mic with a silver stand, will you bring me an ingot?
+8426	Hana says I am too serious. Ask her what she means.
+8427	In the final number I draw an ornamental sword. Make it truly beautiful.
+8428	Free. That is how I feel when you sing with me.
+8429	Did you know shells keep the sound of the sea? I want a shell necklace!
+8430	Sena dances barefoot and cut herself on a shell. Go and see if she is all right!
+8431	A ship in a bottle is like a tiny sea. Will you make me one?
+8432	Starfish have no brain… but I have a friend like you.
+8433	I dance barefoot and my feet always get dirty. Some embroidered handkerchiefs, please.
+8434	Umi gave me a shell… so I cut myself again, I think. Talk to her.
+8435	I want a silk fan for the moon dance. It should float like a feather.
+8436	When I dance barefoot I feel the whole world. Today I feel it more.
+8437	No fear, that’s how you sing. But a ruby brooch gives a little more courage.
+8438	Kira apologised and I don’t know what to do. Will you tell her it’s fine?
+8439	My mother sang wearing a pearl necklace. I want to wear one in her honour.
+8440	No fear. It’s easier with you.
+8441	I talk little. Matcha tea. Please.
+8442	Jun. Rehearsal. Call her.
+8443	Wagashi sweets. For the group. Thank you.
+8444	…Thank you. Really.
+8445	Team PRISM, go for it! The stage broke and we need nails. Lots!
+8446	Nene is hiding to skip rehearsal! Find her.
+8447	For the group award I want something huge. A mounted swordfish? Yes!
+8448	Go! You are part of team PRISM too!
+8449	Simple things are beautiful too. A clay cup for my tea.
+8450	Ryo wrote me a three-word note. Can you ask her what it means?
+8451	A blue vase for the dressing room. With a single flower.
+8452	Simple. Like a good friend.
+8453	Kawaii is a way of life! I need coloured yarn to knit little ears.
+8454	Mika found me… Tell her I was rehearsing in secret!
+8455	I want a rag doll to sleep with on tour. The cutest one!
+8456	You are officially kawaii!
+8457	Signed photo of 
+8458	A keepsake of your friendship with her.
+8459	A favour for 
+8460	Made at the Guild crafts workshop.
+8461	Thank you! You are a ray of sunshine.
+8462	Rehearsal with 
+8463	We're all here. Let's rehearse!
+8464	The gift for 
+8465	Friend of the Idols
+8466	Complete the story of all 13 idols.
+8467	Idol keepsakes
+8468	Bucket hat with lures
+8469	Velvet jacket with brooch
+8470	Mask and snorkel
+8471	Runner shirt with bib
+8472	Visor with flower
+8473	Painter beret with brush
+8474	Merchant coat with sash
+8475	Boots with gaiters
+8476	Zori with tabi socks
+8477	The Guild Clerk is in Albor, Coral Port, Arxar, Sahrim, Yarakai and Ember (orange anvil icon on the map).
+8478	Guild orders: 3 new orders every day. Deliver crafted goods for lots of gold, job experience and sometimes a gift piece of furniture.
+8479	Crafts workshop: goods from every job are made here (including jobs without their own table).
+8480	Job masteries: each rank raises the job cap by 10 levels (up to 105) and gives +15% XP. Woodcutting, Mining, Fishing and Farming have their own masters.
+8481	It also opens the Player market, the Crafts tournament and the Trade caravan.
+8482	Jobs: unlocks every 5 levels
+8483	Every job unlocks something every 5 levels: goods to sell or gift, furniture (Workbench), the job’s own clothing (straight to the Wardrobe), campfire dishes (Cooking 55-85) and gold and XP perks. The next one shows in the Jobs panel.
+8484	From level 20 you need less experience (from 50 to 75, half) and the first 30 actions of each job per day give +50%.
+8485	Each job at level 50 gives +0.1% attack, at most +1%: you do not need to level them all.
+8486	Home farm
+8487	At the Workbench › Farm: Henhouse (Farming 10), Cow stable (20), Sheep pen (30), Beehive (40), Truffle dog kennel (50), Fish pond (55) and Greenhouse (65).
+8488	Place them in your house and tap them once per game day: eggs, milk and cheese, wool, honey, truffles, fish and vegetables. Higher Farming gives more.
+8489	Your home shop
+8490	Make Your shop counter at the Workbench › Furniture and place it in your house. Tap it to put things on sale (up to 8 kinds).
+8491	Neighbours buy on their own over time, even while you are away. Crafted goods and dishes sell at nearly their value; the rest at 60%. Trading sells faster. Collect what is in the till.

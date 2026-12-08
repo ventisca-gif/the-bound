@@ -1,0 +1,145 @@
+11512	When finished, the stairway (or Brisa) takes you up to the Isle of Dawn whenever you like. Reward: Diadem of the Song.
+11513	level 247, after defeating Nihil and telling Mira («After Nihil»). Lys asks you on the Isle of the Loom. The echo is by the Loom. Touch 3 knots of golden thread: Celestial Garden, Isle of Dawn and Crown of the Sky. Take his words to Lys. Reward: Aurel's Thread Cape.
+11514	How they start: when you reach the level, Nilo (young Watchers apprentice, in Albor next to Elder Mira's house) alerts you with a banner and sends you to the place with the golden arrow.
+11515	Each story opens a new chapter in the Book of the Bond (era «Today») with its cutscene 🎬, a clue and a character. The active quest has a golden arrow in the world; on the sky isles use this guide.
+11516	Velmira (Dawn Graveyard)
+11517	Cloud Stairway (north of Albor)
+11518	⚒ Gear upgrade at the blacksmith: from +1 to +4.
+11519	⚒ Gear upgrade at the blacksmith: from +5 to +7.
+11520	⚒ Gear upgrade at the blacksmith: from +8 to +10.
+11521	🏘 Donate it at a town board to repair houses and raise prosperity.
+11522	✨ Ancestral weapons: 20 stone + 5 Arcane Dust to restore their stele.
+11523	🛩 Airship: 50 stone (sky quest).
+11524	🏟 Colosseum currency: trade it at the Colosseum for prizes.
+11525	🎪 Festival currency: trade it at the festival stall and play the bets (2 tokens).
+11526	🐚 Nerea quests (seabed) ask for pearls.
+11527	📿 Perlina strings a Golden Pearl Necklace with 6 pearls, 5 pink and 3 golden.
+11528	📿 Perlina: Golden Pearl Necklace (5 pink + 6 pearls + 3 golden).
+11529	📿 Perlina: Golden Pearl Necklace (3 golden + 6 pearls + 5 pink).
+11530	🌙 Currency of the Impossible Shopkeeper (Broken Veil): items that exist nowhere else.
+11531	👻 Veil pets: 5 essences + gold.
+11532	⛩ Portal Tower currency: elixirs, potions, diamonds and hunter clothes (12 per piece).
+11533	📚 Arcane Academy: buy magic books, brooms and lessons.
+11534	✨ Ancestral weapons: 5 dust + 20 stone to restore their stele.
+11535	🎨 Give 10 drops to Mael, the Painter of the Edge: your thread gains colour (Unpainted Lands progress).
+11536	☾ Sleep in your bed from 22:00 to 4:00 with it and you always dream (Dream World). Uses one.
+11537	☾ Oniria's currency in the Dream World: elixirs, potions and dream herb.
+11538	🗺 Gather 4 and decipher them with the archaeologist: opens the ancient tomb.
+11539	🗺 Join 4 Map Fragments to make a Sky Map.
+11540	🗺 Take it to a marked sky isle: chest with cores, a scale and 25,000 gold.
+11541	💍 Give it to someone with many hearts to ask them to be your partner.
+11542	💒 You need it for the wedding with your partner.
+11543	🪁 Use it in an open place: fly the kite with ⬆/⬇. You earn gold by height (used up).
+11544	🪽 Seraph Wings: 10 wind cores + 20 Dawn Feathers.
+11545	🪽 Seraph Wings: 20 feathers + 10 wind cores.
+11546	☁ The Cloud Stairway: 5 feathers + gold per section.
+11547	🐺 Half-Wolf subrace: an offering of 8 fangs (and 200,000 gold).
+11548	Material to craft
+11549	Ingredient to cook at the campfire
+11550	To build (build mode)
+11551	Artisan forge: weapon core (5)
+11552	Artisan forge: engrave rune (3)
+11553	Job mastery
+11554	Subrace offering
+11555	Learn spell (Ilvaine)
+11556	Hatch it at the stable: the mount is born
+11557	Oniria's shop
+11558	Tower shop
+11559	Needed by the quest
+11560	Museum: donate it to the collection
+11561	Florist (nursery): 3 flowers = a bouquet
+11562	Your home aquarium (up to 8 fish)
+11563	Crafted with the job
+11564	en
+11565	weapon
+11566	ring
+11567	amulet
+11568	Equip it (Equip button) in the slot: 
+11569	only 
+11570	Upgrade it at the blacksmith from +1 to +10 with Upgrade stones and gold.
+11571	Artisan forge (blacksmith): give it an ore core and engrave a rune.
+11572	Ancestral weapon: it awakens by restoring its stele, talking to someone who knew its bearer and defeating its maker.
+11573	You can also give it to your kids or partner if they have the level.
+11574	Tool for 
+11575	power 
+11576	more power = higher-level resources, faster. Equip it in the bag and use it with its slot on the bottom bar (🪓 axe, ⛏ pick, 🎣 rod).
+11577	Use it to store it in your wardrobe and wear it any time (visible online).
+11578	Use it to heal 
+11579	 HP
+11580	 (you can set it as your quick potion).
+11581	Restores 
+11582	 mana.
+11583	Food: +
+11584	% attack for 3 min.
+11585	% experience · 
+11586	Festival food: 
+11587	Cures poison and illnesses.
+11588	Takes you back to the last town instantly.
+11589	Dish: heals and gives a food boost. Perfect ★ dishes give more. They also sell in your shop or caravan, and fill orders.
+11590	Legendary fish: eat it for a 20-min boost, or keep it in your fish collection.
+11591	Experimental alchemy potion: use it for its effect.
+11592	Magic book: use it and it flies by your side for 1 minute attacking.
+11593	Use it to read it (not used up).
+11594	Consumable: press Use.
+11595	Quest item: keep it until you hand it in.
+11596	Bouquet: the gift almost everyone likes (romance and friendship).
+11597	Plant it in a field (farming). It takes 
+11598	 min to grow.
+11599	Building piece: place it with build mode (house, town, farm).
+11600	Display it in your home museum (Showcase or Pedestal).
+11601	Fish: cook it, put it in your home aquarium, enter it in the fishing tournament or use it in alchemy.
+11602	Logs: houses, barricades, kingdom supplies and the airship.
+11603	Job product: guild orders, your shop, the caravan or decoration.
+11604	You can send it with the trade caravan.
+11605	Experimental alchemy: mix it with 1 or 2 more ingredients.
+11606	Food to tame wild animals.
+11607	 more
+11608	Treasure or loot: not used in recipes. It is for selling (good price), gifting or your shop.
+11609	You can gift it to someone you like or your partner (rare ones count more).
+11610	Put it on sale in your home shop: neighbours buy it on their own.
+11611	Magnifier
+11612	Sell it at any shop for 
+11613	Shops, chests, events or rewards (see the Magnifier).
+11614	Open in the Magnifier (with arrow)
+11615	What it's for
+11616	Potions
+11617	Runes and gems
+11618	Building
+11619	Everything you can keep in your bag: materials, food, potions, picks, runes, gems, building pieces and quest items. Pick one to see what it is for and where to get it. ✓ = you have it.
+11620	Shops, chests, events or quest rewards.
+11621	Search item…
+11622	Nothing with that name.
+11623	Items
+11624	What each item is for
+11625	Tap any item in your bag: next to it, «What it's for» lists all its uses (crafting, cooking, building, forge, quests, museum, gifts, your shop and how much it is worth).
+11626	Magnifier › 🎒 Items: search anything you can keep (materials, food, potions, picks, runes, gems, building pieces, quest items) and see what it is for and where to get it, with the golden arrow.
+11627	Items with ✓ are the ones you already have. Before dropping something, check whether it is useful.
+11628	the sea
+11629	the desert oasis
+11630	the jungle
+11631	crystal caves
+11632	the seabed (diving)
+11633	the ice (Frozen Peaks)
+11634	the abyss
+11635	the sky
+11636	the swamp
+11637	in storms
+11638	in fog
+11639	in rain
+11640	in snow
+11641	in clear weather
+11642	at night
+11643	At night thieves steal from house storage: catch them to get the sack back.
+11644	Win fights at the Colosseum (3 tokens, 5 in duo).
+11645	Play at the town festival stalls.
+11646	Eclipse enemies (when the sun darkens): 6% when defeated.
+11647	Cursed Fog enemies: 35% when defeated.
+11648	Aurora phenomenon: pick the Aurora Flowers that sprout those nights.
+11649	Rain Flowers sprout when it rains: pick them.
+11650	Blood Moon: pick Blood Mushrooms and get 3 for saving a town from the siege.
+11651	Meteor shower: mine the craters that fall. Also in deep mines and from the Ancient Rock Worm.
+11652	Digging mounds (8%) and defeating enemies on the Isle of Ruins (6%).
+11653	Mining: any rock with the pickaxe. Also from breaking rocks and chests.
+11654	Giant clams on the seabed (diving from Ember Isle).
+11655	Giant clams on the seabed and Nerea's lost pearls.
+11656	Giant clams on the seabed at night (very rare).

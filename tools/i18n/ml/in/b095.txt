@@ -1,0 +1,153 @@
+16435	Isshin Dojo student
+16436	One, two! One, two! Master says a thousand cuts a day.
+16437	Zoro trains with two bamboo swords at once. He’s crazy!
+16438	Kuina never loses. Never.
+16439	Shimotsuki rice is the best in the East Blue.
+16440	Every morning you hear the shouts from the dojo. Kiai!
+16441	That green-haired boy spends all day training by the river.
+16442	Now and then boats leave the pier for Loguetown.
+16443	The stone steps climb up to the dojo gate.
+16444	Tea and rice sweets. Try them before training!
+16445	I’m going to beat Kuina. Today for sure.
+16446	Two swords aren’t enough. Some day I’ll use three.
+16447	Best student of the Isshin Dojo
+16448	Two thousand and one bouts, Zoro. Want number two thousand and two?
+16449	They say a girl can’t be the world’s greatest swordsman. We’ll see.
+16450	Isshin Dojo
+16451	Young Zoro
+16452	Dojo training
+16453	Beat four of Koshiro’s students
+16454	Practice duel · Level 
+16455	Koshiro: "Get up. The sword begins again every day."
+16456	Training cleared · +
+16457	Again! One more! …I refuse to lose to anyone but Kuina.
+16458	You have a fine sword arm. Now go face the best in the dojo.
+16459	…You beat me. Fine. But it already happens with Zoro: boys grow up and get stronger.
+16460	That’s no excuse! Promise me, Kuina! One of us will be the world’s greatest swordsman.
+16461	And what if it’s me, crybaby? …Okay. It’s a promise.
+16462	The Wado Ichimonji will be waiting for whoever keeps that promise.
+16463	You again. I like it. Come back tomorrow.
+16464	Training: four students
+16465	Practice duel with young Zoro
+16466	Duel with Kuina
+16467	Kiai! …Well, a visitor. Welcome to the Isshin Dojo.
+16468	Kuina! Today I’ll beat you for sure!
+16469	That’s what you said yesterday. And the day before. And the other two thousand days.
+16470	If you want to train with us, talk to me.
+16471	Medium island in the southwest of the Dawn Sea, below Orange Town. Land at its pier with the Devil Fruit.
+16472	Japanese village with tiled roofs, a stone wall and master Koshiro’s Isshin Dojo. The students train in the yard with bamboo swords.
+16473	Training with four students (80,000 gold the first time, then 30,000).
+16474	Practice duel with young Zoro (584).
+16475	Duel with Kuina (592): the first time, Zoro and Kuina’s promise.
+16476	Navy Headquarters
+16477	Navy HQ · pier
+16478	Headquarters gate
+16479	West restricted zone · elite marines
+16480	East restricted zone · elite marines
+16481	Navy Headquarters watches over the East Blue. The gate leads into the hall; the side passages lead to the restricted zones, patrolled by very strong elite marines.
+16482	Land at Navy HQ
+16483	Where the East Blue’s Justice keeps watch
+16484	Notice · restricted zone
+16485	Restricted zone
+16486	"No entry. Elite marines on guard." Level 690-700 marines patrol here and come back after a while: only for the strongest. They give lots of experience, gold and bounty.
+16487	HQ elite marine
+16488	HQ guard
+16489	The side passages lead to elite marine zones
+16490	Welcome to Headquarters. The gate leads into the hall.
+16491	Stay away from the sides: that’s where the elite marines are.
+16492	Vice Admiral Garp is visiting. They say he likes rice crackers.
+16493	Vice Admiral · Navy Hero
+16494	Bwahahaha! Here to enlist? I’ll make a real marine of you with my Fist of Love!
+16495	My grandson wants to be a pirate. A PIRATE! …Well, at least he’s strong.
+16496	Rice crackers? I always keep some in my pocket!
+16497	Navy receptionist
+16498	Navy Headquarters. The side zones are restricted: that’s where the elite marines train.
+16499	Vice Admiral Garp accepts training duels… if you dare.
+16500	Enter Headquarters
+16501	Main hall
+16502	Go out to the courtyard
+16503	Garp: "Come back when you’re stronger. Level 680 at least!"
+16504	Fist duel · Level 700
+16505	Garp: "Bwahaha! Nice try. Eat something and come back."
+16506	BWAHAHA! You beat me! You have the fists of a vice admiral! …Don’t tell Sengoku.
+16507	You again! I love youngsters who like a good fight!
+16508	Fist duel with Garp
+16509	Island in the south of the Dawn Sea, between Shimotsuki and Syrup Village. Land at its pier with the Devil Fruit.
+16510	White fortress with the two great arches and Navy ships. The gate leads into the hall (reception, marines and Garp).
+16511	Restricted zones on the sides (through the wall passages): level 690-700 elite marines who respawn. Lots of experience, gold and bounty.
+16512	Fist duel with Garp (700, from level 680): 500,000 gold the first time, then 80,000.
+16513	night
+16514	dawn
+16515	morning
+16516	midday
+16517	afternoon
+16518	My father, Yasopp, sails with Red-Haired Shanks. They say he can hit an ant in the eye from a hundred metres.
+16519	Kaya gave us the Going Merry. Merry, her butler, designed it.
+16520	Zoro was tied up in the Shells Town courtyard for almost a month without eating.
+16521	Sanji was the sous-chef of the Baratie, a restaurant floating on the sea.
+16522	Nami wants to draw a map of the whole world. All of it!
+16523	Luffy ate a Devil Fruit as a kid and now his body is made of rubber.
+16524	In Syrup Village I shouted every morning that pirates were coming. One day they really came.
+16525	At Reverse Mountain there’s a huge whale, Laboon, waiting for some pirates.
+16526	I have eighty thousand men under my command. They’re on holiday.
+16527	Once a golden fish the size of an island swallowed me and I came out through its nose.
+16528	I beat a Sea King with a single lead star. I didn’t even blink.
+16529	On my home island there are ants as big as elephants. I used to tame them.
+16530	I can hold my breath for three days at the bottom of the sea.
+16531	Captain Kuro begged my forgiveness on his knees and gave me his cat.
+16532	I’m the one who taught Zoro to use three swords. He used to use a spoon.
+16533	Sanji asks me for my recipes. Everything he knows, I taught him.
+16534	Want to hear a story? This one’s true… I think.
+16535	It’s true!
+16536	That’s a lie!
+16537	Bye
+16538	Well, yes! It was true. Sometimes I tell the truth, you know?
+16539	You caught me! The great Usopp… exaggerates a tiny bit.
+16540	But it was true! Nobody ever believes me…
+16541	Hahaha! You believed it! Captain Usopp strikes again.
+16542	streak reset
+16543	Another story
+16544	Usopp’s stories: true or lie?
+16545	Fishing off the stern
+16546	Press ⚔ when a float bites (6 casts)
+16547	Let’s fish! I want a fish as big as the ship!
+16548	An old boot!
+16549	It’s the captain’s boot from my story!
+16550	A BABY SEA KING!
+16551	Hahaha! It’s huge! …Let’s let it go, it’s a baby.
+16552	Too soon! It got scared.
+16553	Fishing done
+16554	 · Sanji will cook the catch
+16555	Cast
+16556	BITE
+16557	Feast waiting on the Going Merry for 
+16558	Feast!
+16559	The crew dances · press ⚔ to toast
+16560	MEAT!! Sanji, more meat!
+16561	Ladies first. Nami, your tangerine dessert.
+16562	And now the great Usopp’s chopstick dance!
+16563	…Pass me another bottle.
+16564	What a crew! Not a single berry saved… but fine, today we celebrate.
+16565	What a feast!
+16566	gold · captain’s meat ★★★ 20 min
+16567	Feast
+16568	Crew feast!
+16569	arc cleared
+16570	Foosha Village and Goa
+16571	Navy HQ
+16572	Nami notes on her map: 
+16573	Map finished: 
+16574	Nami: "Beautiful! Another island on my world map." +
+16575	The Dawn Sea map is complete!
+16576	Nami’s maps
+16577	Visit every place on each island and I’ll draw all of it. 
+16578	Bwahaha! Still sailing with my grandson? Come to Navy HQ, I’ll treat you to crackers.
+16579	Hi! Could you bring 3 Dawn Sea fish to Partys Bar? Customers keep asking for them.
+16580	Baratie here. I’m 4 Dawn fish short for today’s menu. Bring them, brat.
+16581	Aniki! There are pirates all over the Dawn Sea. Take down 12 and we’ll split the bounty!
+16582	Hey! The rare animals are nervous. Could you stop by my island and see what’s up?
+16583	It’s Kaya. How is Usopp? Stop by Syrup Village when you can, I have something for the crew.
+16584	…I’ve got you located. My men are coming for you. Let’s see how many you take down.
+16585	Task from 
+16586	Cancel task
+16587	The snail is asleep. Nobody else will call today (3 calls a day).

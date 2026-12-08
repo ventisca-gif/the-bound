@@ -1,0 +1,120 @@
+13024	Tanuki ears with leaf (autumn)
+13025	Seasonal stall (Albor Village and Asakusa)
+13026	Seasonal accessory. Appearance only. Sold in its season.
+13027	Tsubaki
+13028	Seasonal stall
+13029	Each season brings its dish, its fish and its accessory. Today's things won't be here tomorrow!
+13030	Stall of 
+13031	Seasons change with the game calendar (a month is 7 game days). Each brings its dish, its accessory and a seasonal fish that only bites then (
+13032	See this season's goods
+13033	Everything played with other players. They need internet. Players on your map: 
+13034	Compete
+13035	Together
+13036	Caravans and bandits
+13037	Visit and write
+13038	territory assaults today!
+13039	High seas
+13040	Archaeologist
+13041	Complete museum
+13042	Train detective
+13043	Each town has a banner (it shows on the map with its owner). Saturdays and Sundays (UTC), with a guild: ⚔ at the banner, hold out 60 s next to it and defeat the 4 waves of defenders. Each assault adds points for your guild in that town.
+13044	The guild with the most points of the week owns it all next week: its flag and tag show on the banner and its members collect the market tax every day (gold).
+13045	Albor Village banner
+13046	Online caravans and bandits
+13047	The caravan you escort with the Caravan masters shows online. In 🌐 Online modes › Caravans you can become a bandit 🏴: ⚔ next to another player's caravan takes cargo; if you empty it, you take its loot.
+13048	Escorts can hit bandits prowling around a caravan. 5 successful raids: «Road bandit» frame.
+13049	Every Saturday at 20:00 Lima time (Sunday 01:00 UTC), for an hour, in the festival square of Asakusa (Japan). From 🌐 Online modes › Festival you go straight there.
+13050	Yagura tower with lanterns, people dancing in a ring and fireworks. ⚔ at the tower: Bon Odori (follow the lantern and press ⚔ with the taiko). Costume contest: vote for another player; the most voted wins the «Festival star» frame and 1,000,000 gold. Attending a festival: «Matsuri» frame.
+13051	Festival square
+13052	In Albor Village. Open it (300,000) and invite up to 2 online partners. In each shift (⚔ at the counter): customers order; ⚔ at that dish's stove and wait, then ⚔ at their table.
+13053	If a partner works at the same time: you cook faster and +50% tips. The place goes up to level 5 with what you all serve: more tables, plants, lanterns, aquarium and fountain.
+13054	Mail with gifts
+13055	🌐 Online modes › Mail: write to anyone you have seen online or to your guild, and attach gold or an item. It arrives even if they are offline: the Sky Courier flies down to hand it over.
+13056	In the Coliseum (Lanista or 🌐 Online modes) bet Coliseum tokens on a player fighting in PvP: if they down another, you win double; if they fall, you lose them. While betting you are a spectator (nobody attacks you). 3 free tokens a day. 5 wins: «Bettor's eye» frame.
+13057	Up to 8 players on the same map. One becomes the Loom Beast (faster, ⚔ = area swipe) and must last 150 s; the others hunt it with ⚔. Gold prize for the winners; «Beast hunter» frame.
+13058	Deep-sea fishing (job)
+13059	Captain Orza, Puerto Coral pier. You steer the boat with the joystick; ⚔ throws the net on the fish patches. The huge shadows are giant fish: tug with the joystick opposite to the arrow and ⚔ on green. 8 new fish (giant tuna, sailfish, colossal grouper, giant squid…).
+13060	Archaeologist and museum
+13061	Job at Chan Chan (Trujillo) and Chichén Itzá (Mexico). Shovel (⚔) for the earth; if a piece appears, brush: push the joystick toward the dust. 3 fragments of a piece → restoration table (⚔ when it fits).
+13062	8 pieces (Moche vessel, tumi, Chimú vessel, Sipán ear ornament, jade mask, Maya vessel, sun stone and Olmec head) for your museum, which online players can visit (🌐 Online modes › Museums).
+13063	Chan Chan dig
+13064	Night train mystery
+13065	On the Japanese bullet train, at night, ask the conductor «What happened tonight?». Find 3 glowing clues in the carriages (footprints, smell and ticket), talk to the 4 passengers (where they are going, their shoes and smell) and accuse the culprit. One case per night; 3 cases: «Train detective» frame.
+13066	Seasons of the year
+13067	Seasons change with the game calendar. Each brings a fish that only bites then, a dish and its own accessory at Tsubaki's stall (Albor Village and Asakusa), and its landscape in Japan: cherry petals, fireflies, maple leaves or snow.
+13068	▦ Shortcuts › 🌐: all modes with other players in one place, in three groups. Compete: faction war, territories, forms tournament, Colossus ranking and Coliseum bets. Together: guilds, live festival, hunt the prey, caravans and bandits, restaurant. Visit and write: mail, floating island and museums. And the blood brotherhood.
+13069	It also shows the next Loom Eclipse and the next festival.
+13070	Loom of memories
+13071	No new threads: defeat another boss and come back.
+13072	Each boss you defeat leaves a coloured thread. Defeat one and come back to weave.
+13073	«Legend tapestry» frame
+13074	It tangled
+13075	Press ⚔ when the shuttle crosses the centre.
+13076	Tapestry
+13077	 threads
+13078	You wove 
+13079	 new memories
+13080	The threads did not cooperate today
+13081	Tapestry of 
+13082	 memories
+13083	Tapestries of memories
+13084	Each boss you defeat leaves a thread of its colour. You weave them on your house loom into a tapestry of your story. Your online friends can see it.
+13085	Your tapestry: 
+13086	threads to weave: 
+13087	See my tapestry
+13088	Upside-down dream
+13089	Pink dream
+13090	Starry dream
+13091	Paper dream
+13092	Why are you walking upside down? Oh no, it's me…
+13093	Bring me 5 stars and I'll tell you a secret.
+13094	Everything here smells of candyfloss!
+13095	The pink stars run off if you don't hurry.
+13096	Look at the sky: today the stars came down to play.
+13097	Catch 5 and you'll wake with a present.
+13098	Everything is made of paper… don't get me wet!
+13099	The stars are folded like cranes.
+13100	Collect 5 dream stars (your pet is waiting)
+13101	5 dream stars!
+13102	+3 dream dust · dreams noted: 
+13103	«Dreamer» frame
+13104	Your shadow came loose!
+13105	It takes 
+13106	 gold. Catch it!
+13107	Your shadow came back to you and returned the gold.
+13108	You caught your shadow!
+13109	Returns the gold and +
+13110	 as a tip
+13111	«Shadow catcher» frame
+13112	Your shadow got tired and returned half the gold.
+13113	Canvas pigment
+13114	Colour you recovered from an erased zone. Tinta, Mael's apprentice, trades it in Albor Village.
+13115	You left the colourless zone.
+13116	Colour restored!
+13117	 gold and 2 Canvas pigments
+13118	«Restored canvas» frame
+13119	Colourless zone
+13120	The Blank Canvas erased it. Walk all over the zone to repaint it.
+13121	Mael's apprentice
+13122	Mael follows the Ventisca's strokes at the edge. I stay here: the Blank Canvas also erases things close to home.
+13123	Where are today's colourless zones?
+13124	Walk through them until the colour returns.
+13125	Trade pigments (
+13126	You have no pigments. Repaint colourless zones.
+13127	With this Mael will paint a piece of the edge. Here: 
+13128	Keeper of the Veil Clock
+13129	The Veil remembers what the world forgets. My clock does not travel in time: it opens one of those memories.
+13130	Founder of Albor (Mira's ancestor)
+13131	We are building the village over the Weavers' observatory. My family will keep their book… always.
+13132	First smith of Albor
+13133	There is no iron here yet, only stone and will.
+13134	Founders' child
+13135	I saw little lights in the grass! They are seeds that glow.
+13136	Veil Clock
+13137	Open the memory of Albor
+13138	Albor, 5,000 years ago
+13139	A memory kept by the Veil
+13140	Talk to Miren: she wants to plant the first tree of the square.
+13141	Back to the present
+13142	Plant the seeds of light
+13143	Seeds of light missing. Nia saw them glowing in the grass.

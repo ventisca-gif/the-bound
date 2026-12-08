@@ -1,0 +1,141 @@
+17729	The route through the snow
+17730	I drew Dalton’s trail here. See the mark that says “pier”?
+17731	I see it. In my defense, the other mark looked like a pier too.
+17732	Deck watch
+17733	I’ll watch the bow. That wind is bringing snow again.
+17734	Take this cup before you go. It’s broth. Call it tea and you give it back.
+17735	The Merry’s soup
+17736	The pot is in the galley. Can you take Nami a bowl?
+17737	A high-risk mission! The captain is already on his third attempt to intercept it.
+17738	The ship’s medicine kit
+17739	I made a clasp for your medicine kit. The bandages won’t fly out if the Merry tilts.
+17740	Thanks! I saved you extra bandages. I saw where you left the slingshot stones.
+17741	The new doctor
+17742	Can I keep my medicine kit near the dining room? I’ll be able to look after everyone there.
+17743	Yes! And when you’re done, come have dinner with us. We saved you a seat.
+17744	Listen to 
+17745	Ask for the Drum coat
+17746	Here you go. You’ll find it under Wardrobe, in Torso. You’ll need it the next time it snows!
+17747	First desert duel
+17748	Explosive baseballs
+17749	Underground strikes
+17750	Ballet kick
+17751	Crown of spikes
+17752	Crossed steel blades
+17753	Water rematch
+17754	Hook, sand and poison
+17755	The war began with a lie. If we reach Alubarna in time, I can still stop it.
+17756	The kingdom is its people. If the palace must fall to save them, let it fall.
+17757	The Sandora crossing is still open. The guards are watching the north road.
+17758	I’ll watch the tower from above. If you see a signal in the sky, leave the square.
+17759	Someone is posing as royal soldiers. My men are watching the gate, not looking for a fight.
+17760	Vivi, listen. Many of us crossed the desert because we thought nobody would help us.
+17761	Crocodile is wrong about what’s in that tomb. I’m looking for something else.
+17762	If you see my brother, tell him to save some water for the road.
+17763	Yuba’s water is still here. Sometimes you just need to dig a little deeper.
+17764	Alabasta · Nanohana
+17765	Land at Nanohana
+17766	Talk to Vivi in Nanohana.
+17767	Alabasta · level 670
+17768	You need level 670.
+17769	Wardrobe · Alabasta
+17770	Choose what I wear. Your choice is saved for future voyages.
+17771	Match the island
+17772	Usual outfit
+17773	Alabasta outfit
+17774	Vivi: I’ll talk to Koza before the rebels reach the palace. Ace shows us a safe path to Yuba.
+17775	Sand on the straw hat
+17776	Crocodile’s hook strikes through Luffy’s side. Crocodile leaves him to sink and heads for the palace.
+17777	Robin’s hand
+17778	Robin pulls Luffy from the sand. Pell carries him to safety. Water and rest restore his strength while his friends hold back Baroque Works.
+17779	Usopp and Chopper sound the alarm. Sanji, Zoro and Nami cover the streets. Pell flies toward the tower while Vivi looks for Koza.
+17780	Water binds the sand
+17781	Luffy wets the sand to force Crocodile to take shape. Crocodile flees into the royal tomb, where Cobra and Robin are trapped.
+17782	Rain returns
+17783	Crocodile falls and Vivi’s voice finally reaches the square. The rain stops the fighting. Vivi stays in Alabasta. Robin leaves the palace and seeks the Merry.
+17784	Archaeologist aboard. Select her in Manage crew.
+17785	Invite Robin aboard
+17786	Flower-Flower techniques
+17787	Alabasta’s Poneglyph
+17788	Cobra protected his family’s secret. I’m looking for the story of the people who made those stones.
+17789	Nami and the Sandora charts
+17790	Nami: If you find a route through the dunes, tell me. Robin: Only if you come help me read the marks on the bridge.
+17791	Chopper in the library
+17792	Chopper: Can books keep medicinal plants, too? Robin: Yes. We’ll start with the ones that grow by the river.
+17793	Follow the route to 
+17794	Replay the expedition
+17795	Help Vivi
+17796	Leave the expedition
+17797	Alabasta loot
+17798	Ask about the Poneglyph
+17799	Some histories cannot be protected by locking them away. Tonight I’d rather find my own way.
+17800	Talk about Luffy
+17801	Tell him to come back with his whole crew. Everything else can wait.
+17802	Sandora Guard
+17803	Sands of Rainbase
+17804	Armor for every class.
+17805	Weapon from Alabasta.
+17806	guarantee 
+17807	Grand Line · Land at Nanohana from level 670 and talk to Vivi. Completing the expedition adds one permanent crew bonus on top of earlier arcs.
+17808	After the final victory, invite Robin at the royal tomb. She has four Flower-Flower techniques and takes one shore slot.
+17809	Desert Spada, Sables and Desert Girasole
+17810	hook
+17811	collected
+17812	LOGIA · SAND
+17813	Sand Logia: a 20% chance to evade eligible physical hits on dry land. It does not evade elemental attacks, Haki or PvP.
+17814	Crocodile can also drop it in the royal tomb.
+17815	Final Crocodile: 12% per win, guaranteed on the tenth.
+17816	Level 680. Talk to Cricket on Jaya and sail the Merry into the Knock Up Stream.
+17817	Merry’s Knock Up Stream
+17818	Heaven’s Gate
+17819	Jaya · Level 680
+17820	Level 680 required.
+17821	Land on Jaya
+17822	Return to the Merry
+17823	Ride into the sky aboard the Merry
+17824	Talk to Amazon · Heaven’s Gate
+17825	Descend through the White Sea
+17826	Land on Angel Island
+17827	The Log Pose points upward. Bellamy took the gold we found. Help me recover it and I will show you how to read the current.
+17828	You are at Heaven’s Gate. Follow the white channel to Angel Island.
+17829	Dials hold wind, sound and fire. In Upper Yard you will encounter the priests’ combat dials.
+17830	I used to protect these roads. The priests make a trial out of every path.
+17831	His Mantra is still overhead. I hear Enel near the ark, beyond the ruins.
+17832	The bell Cricket seeks is still here. Shandora never sank.
+17833	The channel from the gate to the pier is safe. On foot, follow the stone road.
+17834	We reinforced the Merry for the climb.
+17835	Look for the stream east of Jaya once Cricket is ready.
+17836	Nami: The Log Pose points at the sky. Cricket: First get the gold back from Bellamy. Then watch the current to the east.
+17837	Nami: Sails up! That wave is no wall. It is how we get up there.
+17838	Amazon records the Merry’s name. The arch opens onto the White Sea and the homes of Angel Island.
+17839	Conis: I can get the neighbors to the dock. Follow the path to the ruins before the priests close it.
+17840	Robin: This is where the city’s gold was kept. Wyper: The bell can still ring. But Enel is already starting the ark.
+17841	Luffy: Your lightning can’t hurt me! Enel melts the gold, traps Luffy’s arm and lifts the Maxim to prepare Raigo.
+17842	Shandora’s Bell
+17843	The bell rings. Below, Cricket looks up. Above, the crew reunites on the Merry.
+17844	Rematch Bellamy
+17845	Recover Cricket’s gold
+17846	Mark the Knock Up Stream
+17847	Knock Up Stream
+17848	Replay the Skypiea trials
+17849	Enter Upper Yard
+17850	Boss loot
+17851	Remember Shandora’s bell
+17852	Amaru Palms
+17853	Amaru Storm
+17854	Enel’s lightning staff
+17855	Your next hit against a monster calls lightning. Four-second cooldown.
+17856	Jaya (level 680): land in Mock Town. Help Cricket recover the gold, then sail the Merry east to the stream.
+17857	Cross Heaven’s Gate and land at Angel Island. Conis starts the trials. Winning both Enel fights gives the crew a bonus on the first clear.
+17858	Your class staff: 22%, guaranteed by 8. Goro Goro: 12%, guaranteed by 10. 
+17859	Clothes: 16% per piece, guaranteed by 9.
+17860	Jaya and Skypiea
+17861	Zoro: His sword extends like cloud. Cover me while I find a gap in the spikes.
+17862	Enel traps Luffy’s arm in a gold ball and knocks him off the Maxim. Usopp and Sanji cover Nami’s escape. Luffy comes back dragging the gold as Enel assumes Amaru form.
+17863	Luffy stretches his arm and swings the gold ball. The blow defeats Enel and rings Shandora’s bell. Far below, Cricket hears it.
+17864	Signal Luffy · Golden Rifle
+17865	Amaru defeated
+17866	Approach the bell and signal Luffy.
+17867	Enel also drops it in Skypiea.
+17868	Amaru: 12% per win, guaranteed by the tenth.
+17869	Amaru at level 680: +12% Goro Goro damage against monsters for 10 s. Costs 30 mana, 45 s cooldown.

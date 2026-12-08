@@ -1,0 +1,216 @@
+10493	Trujillo (La Libertad) · tap to see its map
+10494	Main Square and Liberty Monument
+10495	Trujillo Cathedral
+10496	Huanchaco Pier
+10497	Reed boats
+10498	Golf (3 holes)
+10499	Salaverry square and gazebo
+10500	Sandboarding on Cerro Carretas (job)
+10501	Bus Terminal (bus to Lima)
+10502	Intercity bus to Trujillo (5,000)
+10503	Open the map of Trujillo
+10504	TERMINAL
+10505	Trujillo (La Libertad, Peru)
+10506	Intercity bus from Lima (La Victoria, by Gamarra) or North Lima (Plaza Norte): 5,000 gold. You sit on the bus and see the sea and the desert through the window (or «Arrive now»).
+10507	Historic Centre: Main Square with the yellow cathedral, the Liberty Monument, palms and colourful mansions with grilles; pedestrian Jirón Pizarro. Huanchaco: beach, pier and reed boats. Chan Chan: adobe walls with reliefs. El Golf: houses with gardens and a golf course (3 holes). Salaverry: square with a gazebo, blue pergola, church and port.
+10508	Sandboarding job: climb to the top of Cerro Carretas (dunes east of Salaverry) and ride down between the flags. Golf and sandboarding give a cultural seal (+0.5% damage).
+10509	Houses to move into: Japan (250,000), Miraflores flat, Lima (180,000), Mexico City (200,000), Madrid flat (260,000) and El Golf house, Trujillo (150,000). They work like your usual house: sleep, chest, wardrobe and decorating.
+10510	Bus to Trujillo
+10511	Intercity bus (to Trujillo / to Lima)
+10512	BUS TO
+10513	Bus to Trujillo (Plaza Norte)
+10514	Bus to Trujillo (La Victoria)
+10515	Tap to follow it with the arrow
+10516	Tap a place to go there with the golden arrow.
+10517	You are at your house in 
+10518	Charro horse
+10519	Peruvian Paso horse
+10520	Andalusian horse
+10521	Your own Beetle
+10522	Madrid Vespa
+10523	Ride with the «Mount» button. It also works in the countries.
+10524	New mount!
+10525	Xoloitzcuintle
+10526	Chihuahua with a tiny sombrero
+10527	Axolotl
+10528	Alpaca
+10529	Peruvian hairless dog
+10530	Guinea pig in a chullo
+10531	Huanchaco pelican
+10532	Iberian lynx
+10533	Plush little bull
+10534	Madrid cat
+10535	Travel companion. Follows you everywhere.
+10536	Local pets
+10537	Maneki-neko (lucky cat)
+10538	Red daruma
+10539	Wall charro sombrero
+10540	Star piñata
+10541	Talavera vase
+10542	Ayacucho retablo
+10543	Pucará bull
+10544	Plush alpaca
+10545	Miniature reed boat
+10546	Mochica portrait vessel
+10547	Sevillian fan
+10548	Spanish guitar
+10549	Souvenir paella pan
+10550	Travel souvenir. Place it in your house with build mode.
+10551	Souvenir album
+10552	Every souvenir you buy goes into the album. Complete a country and you get 20,000 gold.
+10553	Album complete!
+10554	Catrina make-up (with flowers)
+10555	Day of the Dead make-up artist (Zócalo)
+10556	Catrín make-up
+10557	Silver Saint mask
+10558	Blue Lightning mask
+10559	Red Devil mask
+10560	Golden Jaguar mask
+10561	Lucha libre at the Arena (Mexico City)
+10562	Catrina make-up artist
+10563	Day of the Dead
+10564	Sugar skulls sweeten the memory. Shall I paint you as a catrina?
+10565	Arena promoter
+10566	Lucha libre
+10567	Rudos against técnicos! Win the bout and you keep your rival's mask.
+10568	Xochimilco boatman
+10569	Hop on the trajinera! There is a mariachi aboard and corn on the canal.
+10570	Charro stable keeper
+10571	A fine charro horse and, if you prefer an engine, your own Beetle.
+10572	Pet shop
+10573	Xolos, chihuahuas and axolotls. All very loving!
+10574	Souvenir shop
+10575	Sombreros, piñatas and talavera so you can take Mexico home.
+10576	Day of the Dead altar
+10577	Lucha libre arena
+10578	Xochimilco trajineras
+10579	Mexican pets and souvenirs
+10580	🕯 Make the offering
+10581	Marigolds
+10582	Candles
+10583	Pan de muerto
+10584	Papel picado
+10585	Photo of a loved one
+10586	Offering complete
+10587	You already made your offering today. The candles light the way home.
+10588	Day of the Dead offering
+10589	Each thing costs 300 gold. Complete the offering (5 things) and receive a blessing.
+10590	The souls smile at you · +
+10591	The Silver Saint
+10592	Blue Lightning
+10593	Red Devil
+10594	Golden Jaguar
+10595	🤼 Wrestle at the Arena
+10596	Flying splash
+10597	You beat 
+10598	You keep their mask · +2,500 gold
+10599	 won
+10600	The rematch awaits!
+10601	crouches to grab you
+10602	stands still waiting
+10603	looks at the ropes
+10604	stares at you without blinking
+10605	Your hit!
+10606	Down you go!
+10607	Round tied
+10608	🛶 Trajinera ride (500)
+10609	Canals, chinampas and mariachi. Back in 40 seconds.
+10610	Charro stable
+10611	See pets
+10612	Wrestle (rival 
+10613	Board the trajinera (500)
+10614	See my souvenir album
+10615	Doña Pepa nougat
+10616	The October sweet with coloured sprinkles. Heals 900 HP.
+10617	Pollada plate
+10618	Fried chicken with potatoes from the neighbourhood pollada. Heals 1,200 HP.
+10619	October devotee
+10620	Every October Lima dresses in purple. Join us!
+10621	Nougat seller
+10622	Doña Pepa nougat! The good one, with fruit syrup.
+10623	Magic Water Circuit guide
+10624	Parque de la Reserva
+10625	At night the fountains dance with lights and music. Will you stay for the show?
+10626	Chalán (horse rider)
+10627	Paso horse
+10628	The Paso horse does not trot: it walks so smoothly it seems to float. It is Peru's heritage.
+10629	Alpacas, hairless dogs and guinea pigs in chullos.
+10630	Ayacucho retablos, Pucará bulls and plush alpacas.
+10631	Volleyball captain
+10632	In Comas volleyball is sacred! Can you keep the rally going?
+10633	Pollada host
+10634	Dance pollada! Buy your ticket and help the neighbourhood. Cumbia till late.
+10635	October procession (around the square)
+10636	Magic Water Circuit (at night)
+10637	Paso horse, pets and souvenirs
+10638	⛲ Watch the fountain show
+10639	Magic Water Circuit
+10640	Lights and music for 25 seconds
+10641	Volleyball and dance pollada in Comas
+10642	Volleyball in Comas
+10643	Tap «Bump!» when the ball reaches the golden zone. 3 misses and it is over.
+10644	Bump!
+10645	Rally: 
+10646	Rally 
+10647	Buy a Paso horse
+10648	Watch the show
+10649	Play volleyball
+10650	Dance cumbia at the pollada
+10651	Dance the cumbia!
+10652	Trujillo chalán
+10653	Trujillo is the land of Paso horses and marinera on horseback.
+10654	Pelican rescuer
+10655	This pelican lost its flock. Will you give it a home?
+10656	Miniature reed boats and Mochica vessels.
+10657	Huanchaco surfer
+10658	Huanchaco waves are long and good. Fancy it?
+10659	National Contest judge
+10660	Gran Chimú Coliseum
+10661	Only the best couples reach the final of the National Marinera Contest.
+10662	Paddle a reed boat
+10663	Surf in Huanchaco
+10664	National Marinera Contest (Coliseum)
+10665	Chan Chan at night: the mystery of Takaynamo
+10666	🛶 Paddle a reed boat (200)
+10667	Reed boat
+10668	Paddle out to sea. Tap «Back to shore» to get off.
+10669	Paddling
+10670	Back to shore
+10671	Back on the beach
+10672	🏆 National Marinera Contest
+10673	National Marinera Contest · Final
+10674	The hardest final: more and faster steps. Marinera clothing scores better with the judges.
+10675	National marinera champion!
+10676	Trophy for your house · +
+10677	Good contest
+10678	You need 75% to win the final. +500 gold
+10679	National Marinera Contest trophy
+10680	A relief of waves and a raft: «From the sea came Takaynamo with his court».
+10681	Fish and birds in a row: «He founded the mud city by the Moche river and called it Chan Chan».
+10682	A moon over the walls: «The Chimú worshipped the moon, which shines at night and does not burn».
+10683	A pelican with a gold collar: «Their treasure is what the sea gives every day».
+10684	Look at the relief
+10685	A relief (best read at night)
+10686	You cannot make it out in the sun. Come back at night.
+10687	The mystery of Takaynamo
+10688	Chimú headdress and +8,000 gold
+10689	Relief 
+10690	Golden Chimú headdress
+10691	Chan Chan mystery (Trujillo)
+10692	Adopt the pelican
+10693	Dance the final
+10694	Valencia fallero
+10695	We build the falla all year and burn it in one night. That is Las Fallas!
+10696	San Fermín lad
+10697	Watch out for the big-heads, they hit with bladders! Dodge them if you can.
+10698	Summer cinema usher
+10699	Tonight, open-air film and then a verbena with chotis.
+10700	Verbena chulapa
+10701	A chotis, danced on a single brick! I will teach you.
+10702	Pilgrim Office
+10703	Take your credential and stamp it in all 10 regions. When you return I will give you the Compostela.
+10704	Jerez stud farm
+10705	The Andalusian horse is noble and elegant. And if you prefer the city, a Vespa.
+10706	Lynxes, Madrid cats and plush little bulls that follow you everywhere.
+10707	Fans, guitars and paella pans for your home.
+10708	Giant King

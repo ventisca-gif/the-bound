@@ -1,0 +1,190 @@
+6001	Family story: 
+6002	Family story complete
+6003	Nochebruma
+6004	Family
+6005	at home
+6006	at your home
+6007	adult
+6008	Call
+6009	Your family
+6010	Call any of your kids or grandkids: they will come to you and you can talk to them to have them follow you, send them on an expedition, equip them and everything else, even if they already have their own home.
+6011	You have no kids yet.
+6012	Here I am!
+6013	Did you call me?
+6014	Let's go on an adventure!
+6015	Weapon at your level: +10% attack
+6016	Upgrading weapons
+6017	A weapon at your level (up to 10 levels below) gives +10% attack.
+6018	A weapon more than 12 levels below loses 2.5% per level (up to −55%). Change weapons often: smithing, bosses, shops and the artisan forge.
+6019	The copper look is just the art for tiers 1-6: damage comes from the weapon tier.
+6020	Each weapon type has its own experience up to 50. It rises by defeating enemies and hitting the dummies and targets at the Training Grounds.
+6021	It goes with the type, not the specific weapon: switching to a better sword keeps your sword mastery.
+6022	Level 5, 15 and 30: stances. 10: master counter. 20: special technique (✦ button). 40: technique +50%. 50: +5% damage. Hold ◇ to see your mastery.
+6023	Training Grounds
+6024	Stances
+6025	Tap ◇ to switch: offensive (+10% attack, −10% defence), defensive (+15% defence, −8% attack) and swift (+10% attack speed, −5% attack). Your character changes pose when standing still.
+6026	Elemental reactions
+6027	Enemies get wet in the rain, in water or from the fish's hits (💧 above).
+6028	Lightning + wet = chain Discharge. Ice + wet = Frozen. Fire + ice = Steam. Fire + lightning = Overload. Water + fire = Doused.
+6029	Fire burns the thorny roots blocking chests and ice freezes water so you can cross it (ice bridge).
+6030	Thorny roots
+6031	Boss weak points
+6032	Frost Golem: break its crystal (fire does double) or it regenerates.
+6033	King Vael: his shield blocks a lot; a perfect counter breaks it.
+6034	Gruk: break the drum or orcs keep coming. Ent: only fire burns its heart root. Slime King: knock off his crown and he slows down.
+6035	The small bar under the coloured diamond is the part's HP.
+6036	Teamwork enemies
+6037	🛡 Guardian: enemies next to it take half damage. Defeat it first or pull them away.
+6038	✚ Healer: heals its allies every 4 seconds and runs from you.
+6039	Combined techniques
+6040	Online or on local WiFi: if you and a nearby player use a skill almost at the same time (1.5 s), a technique triggers based on your classes. At most every 12 seconds.
+6041	Living towns and mayor
+6042	Every town has a board in the plaza: news, rumours, market, town hall and bazaar.
+6043	Prosperity: rises with jobs, defence, donations and selling what it needs; drops if you ignore attacks. Below 25: abandoned houses. 75+: bazaar.
+6044	Mayor: you need 600 standing (Hero). Collect taxes at the board; on Tribute Day (every 7 days) they pay extra.
+6045	Talk to a blacksmith › Artisan forge. Choose the core (5 ores) and temper it: three hits in the red zone = 3 stars. Then engrave a rune (only works against monsters).
+6046	It stays on that weapon: if you switch weapons, forge the new one.
+6047	At an alchemist › Experimental alchemy. Mix 2 or 3 different ingredients. The same mix always gives the same potion; discoveries stay in your grimoire.
+6048	Sleep in your home bed between 22:00 and 4:00. Sometimes you dream; with Dream herb, always (once per game day).
+6049	You have 8 minutes: Mirror, Echo and Shadow trials. Trade dream dust with Oniria. The dream bed wakes you up.
+6050	Climbing and Depths
+6051	Ropes on cliffs take you up or down (not while mounted).
+6052	Every cave has a rope pit next to the boss that goes down 5 harder depths, each with a daily chest.
+6053	Climbing spot
+6054	Family and legacy
+6055	Your two partners can always come with you (ask each one) and at most 2 of your kids, grandkids or great-grandkids at once.
+6056	At 20 days kids are adults: job (gifts in the mailbox), wedding, their own home marked on the map and grandkids with every system.
+6057	❤ button at the top: call anyone; if there is room they join your team and other players see them. From there you throw the family party.
+6058	Your house grows up to 4 floors with the stairs in the corner.
+6059	Play time and top
+6060	The main menu counts your play time (menu included). The world top stores hours and highest level; hours can't go up faster than real time.
+6061	Everything new explained step by step. Pick a system: how it works and, if there is a place, the golden arrow to go there.
+6062	Systems
+6063	Can't find them right now.
+6064	 comes with you too ♥
+6065	 heads home
+6066	Go home
+6067	Come with me too ♥
+6068	Here I am! Let's go!
+6069	You called? I'm coming with you!
+6070	 joins your team
+6071	2 family members already follow you: they visit, but can't join.
+6072	Family party
+6073	Family bedrooms
+6074	Party hall
+6075	Lookout terrace
+6076	Go up to floor 
+6077	Build floor 
+6078	You need 
+6079	Floor 
+6080	 built!
+6081	You need a house for the party.
+6082	The party costs 3,000 gold.
+6083	There was a party today already. Another one tomorrow!
+6084	Family party!
+6085	 at the party
+6086	What a party! Family joy: +10% experience and +5% attack for 30 minutes.
+6087	Cheers to the family!
+6088	This ceviche is delicious!
+6089	Let's dance!
+6090	Love you lots!
+6091	Another song!
+6092	Party
+6093	Already 2 with you: 
+6094	 returns from the expedition and waits at home.
+6095	Soul captured!
+6096	Captured the soul of 
+6097	Forged 
+6098	Pick up to 4. They use them in combat by themselves based on level; new ones are added automatically while there is room.
+6099	None yet
+6100	Captures souls when defeating enemies. Summons the ★ ones (or the strongest). Up to 3 at once from level 150.
+6101	Delete
+6102	Already 4: remove one first.
+6103	Rock
+6104	Air
+6105	Water
+6106	Mind
+6107	I'll close three portals before dinner. Bet anything.
+6108	The ranking doesn't lie: whoever trains, climbs.
+6109	I don't like going in alone… but monsters don't wait.
+6110	If you see a red crack, stay away. Not just anyone closes those.
+6111	My power awoke at fifteen. I almost burned the school down.
+6112	Astral rankers don't even eat here. They live inside the portals.
+6113	Team up? You pull, I finish.
+6114	A good healer is worth more than ten swords.
+6115	Receptionist Selene knows everyone's rank… even yours.
+6116	I've seen things in the Veil portals I wouldn't tell you even drunk.
+6117	Rank 
+6118	Red Golem
+6119	Rock Elemental
+6120	Portal Spider
+6121	Night Wolf
+6122	Corrupted Hunter
+6123	Igneous Lizard
+6124	Fire Elemental
+6125	Ice Elemental
+6126	Steel Beetle
+6127	Abyssal Toad
+6128	Portal Wraith
+6129	Void Golem
+6130	Crimson Titan
+6131	Night Alpha
+6132	Portal Spider Queen
+6133	Abyssal Toad King
+6134	Lord of Storms
+6135	Elemental Lord
+6136	The Fallen Hunter
+6137	Void Monarch
+6138	Portal essence
+6139	Red Golem Crypt
+6140	Night Wolf Forest
+6141	Spider Queen's Nest
+6142	Elemental Sanctuary
+6143	Monarch's Abyss
+6144	Abyssal Toad Grotto
+6145	Storm Tower
+6146	Fallen Hunter Cathedral
+6147	Team
+6148	A dungeon inside a portal. Defeat the boss to close it.
+6149	You need level 
+6150	Team of 4
+6151	Solo
+6152	Portal closed!
+6153	 closed 
+6154	 with their team
+6155	 solo
+6156	 closed the portal: 
+6157	Open the portal chest
+6158	Leave by the south exit to go back.
+6159	Back up!
+6160	Down!
+6161	Selene
+6162	Tower Receptionist
+6163	Welcome to the Portal Tower. Have you measured your power yet?
+6164	Portals change every day. Choose one at your level.
+6165	Bram
+6166	Portal Shop
+6167	Portal essences in exchange for good things. That's how it works.
+6168	Talk to Selene
+6169	Measure your power
+6170	Hunter ranking
+6171	Watch broadcasts
+6172	Reception
+6173	Invite to your portal team
+6174	Portal Tower
+6175	Hunters' hub
+6176	Tower Reception
+6177	Your current rank is 
+6178	power
+6179	You can go in alone or with a team of 4: three hunters will go with you.
+6180	Main world
+6181	Archipelago
+6182	cleared
+6183	Your team: 
+6184	Talk to a hunter to invite them.
+6185	Enemies: 
+6186	Enter solo
+6187	Enter as a team of 4
+6188	) joins your portal team.
+6189	Power meter
+6190	Put your hand on the crystal…

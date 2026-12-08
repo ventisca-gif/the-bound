@@ -1,0 +1,174 @@
+8171	Trips: 
+8172	🍶 Work at the sakagura
+8173	Stir!
+8174	Miss
+8175	Sakagura
+8176	 sake bottles · +
+8177	🍵 Tea ceremony
+8178	Tea ceremony
+8179	The guest bows: a perfect tea.
+8180	Good tea, with fine foam.
+8181	A bit lumpy… but the guest smiles.
+8182	🏺 Shape on the wheel
+8183	Centre!
+8184	Centred: 
+8185	You made: 
+8186	🍎 Morning market
+8187	Hida products:
+8188	Jobs (rickshaw, sake, tea, pottery)
+8189	Rickshaw (job)
+8190	Sakagura (sake job)
+8191	Teahouse (tea ceremony)
+8192	Higashiyama pagoda
+8193	Takayama red bridge
+8194	Japan: Takayama, Higashiyama and jobs
+8195	Japan grew east, across the river (bridges from Shinjuku and Tokyo). Japan's map can now be zoomed with + and − and moved with your finger.
+8196	Takayama · Edo town (north): streets of wooden lattice houses, gutters, lanterns and hydrangeas, the morning market (apples, miso and sarubobo dolls) and the red bridge.
+8197	Higashiyama · Old Kyoto (south): a slope with terraces, stone walls and stairs climbing to the pagoda, with weeping cherries, red parasols, teahouses and lots of people in kimono.
+8198	New jobs (gold and items, no power): Rickshaw puller (carry tourists following the arrow; tip if you arrive within a minute), Sake brewer (stir the rice in the cedar-ball sakagura), Tea master (whisk matcha to the beat) and Potter (keep the clay centred on the wheel: bowls to sell or decorate).
+8199	Hairstyle dye
+8200	Original dye
+8201	Custom
+8202	Original dye restores the design colors. Colors and highlights above enable custom dye; accessories keep their color.
+8203	 · detailed
+8204	Orange gi · jacket
+8205	Akihabara comic shop
+8206	Orange gi · trousers
+8207	Orange gi · bare feet
+8208	Comic shopkeeper, western Akihabara (Japan)
+8209	Complete orange gi
+8210	Already owned
+8211	You already own the complete gi in your wardrobe.
+8212	Orange gi added to your wardrobe! Includes jacket, trousers and bare feet. Equip it in Wardrobe.
+8213	Akihabara orange gi
+8214	The comic shopkeeper in western Akihabara (Japan) sells the complete orange gi for 24,000 gold.
+8215	Three Wardrobe pieces: sleeveless jacket with blue sash, trousers and bare feet. Fits all five female and five male structures; appearance only.
+8216	Comic shop · Orange gi
+8217	Ado · detailed
+8218	Guest singer · Blue rose
+8219	On stage I can say what gets stuck in my throat elsewhere.
+8220	The blue rose does not need to look like the other flowers. I like that thought.
+8221	I am warming up my voice. Will you stay for rehearsal?
+8222	Miku taught me to enjoy the lights. Teto says the important thing is not to forget snacks.
+8223	Sometimes a song ends and I still need a few seconds of silence.
+8224	I like walking around Akihabara when the shops are about to close.
+8225	That blue brooch comes with me to every rehearsal. It is not armor, but it gives me courage.
+8226	You do not need to sing perfectly to sing with someone.
+8227	We share the hall today. Every artist needs space and every audience its moment.
+8228	Do you also hear the rain as if it had a rhythm?
+8229	If you see me in the little outfit, do not laugh: it is comfortable for walks.
+8230	Thank you for listening to the very last note.
+8231	blue flowers and crystals
+8232	STELLA☆LINK hall, Akihabara (Japan), blue rose corner
+8233	Ado · game style
+8234	Today I do not want to sing for a full hall. I want to sing softly for you. ♥
+8235	Your hand makes no sound, but when you give it to me everything becomes quiet.
+8236	I rehearsed how to say I missed you. When I saw you I forgot the words.
+8237	When the concert ends, shall we go home together?
+8238	If our family were a song, I would want to hear it every morning.
+8239	I do not need spotlights when you smile like that. ♥
+8240	End the current performance or say goodbye to Ado before the concert.
+8241	Ado is performing. End her show with Akane.
+8242	End Ado concert
+8243	Watch Ado · Blue rose
+8244	Talk about the next concert
+8245	Akane reserves this same stage for me. The others perform first; when my turn comes, there will be space to hear my voice.
+8246	Ado waits on the right side of STELLA☆LINK in Akihabara, Japan. Talk to Akane for her 90-second show on the existing stage.
+8247	Her detailed design is the default. As your partner her Wardrobe also includes the small style. She shares trust, love, gifts, walks, hugs, kisses, carrying, marriage and family.
+8248	The Ado hairstyle is appended to both catalogs and fits all five bodies. Original or custom dye. Children mix both parents hair, eyes and skin.
+8249	That was not in rehearsal… You made me blush.
+8250	If you say it while looking at me like that, I will forget the chorus.
+8251	Stay a little longer. I do not want this conversation to end yet.
+8252	Give me a little time. I would rather get to know you slowly.
+8253	The blue rose
+8254	It reminds me that being different can also be beautiful.
+8255	You do not need to bring me an impossible rose. Coming back to say hello is enough.
+8256	After the stage
+8257	I take off my shoes, make something warm and stop counting beats.
+8258	I find it hard to sleep right after singing. Will you walk with me?
+8259	Her dream family
+8260	A house where nobody is afraid of singing off key. That is how I imagine it.
+8261	If we have children someday, I want to hear their own songs. They do not have to sing like me.
+8262	Equipped appearance
+8263	Front, left, right and back
+8264	GOLD
+8265	Fine timber: your Woodcutting goods are worth 20% more
+8266	Streak: 15% double goods in the workshop
+8267	Nuggets: 6% chance to find gold when mining
+8268	Pure metal: Mining goods worth 20% more
+8269	Giant fish on the wall
+8270	Fish market: Fishing goods worth 20% more
+8271	Coins in the net: 6% chance of gold
+8272	Masterpiece: garden in a bottle
+8273	Apothecary: Herbalism goods worth 20% more
+8274	Box of nails
+8275	Guild seal: Smithing goods worth 20% more
+8276	Secret formula: Alchemy goods worth 20% more
+8277	Box of biscuits
+8278	Regulars: Cooking goods worth 20% more
+8279	Tips: 6% chance of gold when cooking
+8280	Collectors: Digging goods worth 20% more
+8281	Buried treasure: 6% chance of gold
+8282	Farmers market: Farming goods worth 20% more
+8283	Maker's mark: Jewelcrafting goods worth 20% more
+8284	Haute couture: Tailoring goods worth 20% more
+8285	Ship in a bottle
+8286	Reef treasure: 6% chance of gold
+8287	Sea collector: Diving goods worth 20% more
+8288	Portrait of the queen
+8289	Keepsake: 
+8290	Cap: 
+8291	Uniform: 
+8292	Shoes: 
+8293	+10% XP in this job
+8294	Pricier keepsakes: goods worth 20% more
+8295	Tips: 6% chance of gold while working
+8296	Requires Cooking 
+8297	Crafted good: sell it, gift it, use it for orders or put it in your shop.
+8298	Double!
+8299	+0.1% attack (max +1% with 10 jobs)
+8300	…and 
+8301	 more unlocks (see Jobs).
+8302	Good
+8303	Clothing
+8304	Perk
+8305	Dish
+8306	guild unlocks
+8307	Guild Clerk
+8308	Crafters Guild
+8309	Every job has its reward. Even the humblest one.
+8310	Looking for work? I have fresh orders every day.
+8311	Guild orders
+8312	Crafts workshop
+8313	Job masteries
+8314	Worth
+8315	Goods from every job. They sell well and are used for orders and your shop. Furniture and clothes: Workbench and Wardrobe.
+8316	Each rank raises the job cap by 10 levels (up to 105) and gives +15% XP for that job. Woodcutting, Mining, Fishing and Farming have their own masters.
+8317	View
+8318	Three new orders every day. They pay more than the shop and give job XP.
+8319	job XP
+8320	Deliver
+8321	Wool
+8322	Honey jar
+8323	Black truffle
+8324	Guild medal
+8325	Already collected today. Come back tomorrow.
+8326	Collect: 
+8327	Your shop counter
+8328	Your shop
+8329	Put goods on sale: neighbours come by and buy on their own, even while you are away. Crafted goods and dishes sell at nearly full value (the rest at 60%). Trading sells faster.
+8330	You sold
+8331	items since your last visit.
+8332	In the till
+8333	On sale
+8334	each
+8335	Nothing on sale.
+8336	Your inventory
+8337	Stock
+8338	Artisan
+8339	Raise a job to level 50.
+8340	Grand Master Artisan
+8341	Raise a job to level 75.
+8342	Pride of the Guild
+8343	Have 10 jobs at level 50.
+8344	Neighbourhood Grocer

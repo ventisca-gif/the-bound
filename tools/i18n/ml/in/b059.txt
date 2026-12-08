@@ -1,0 +1,70 @@
+11216	Stones that need no mortar
+11217	The Incas carved every stone to fit its neighbours without mortar: not even a sheet of paper slips between them. The twelve-angled stone on Hatun Rumiyoc street was part of Inca Roca's palace. When the great earthquakes of 1650 and 1950 brought down churches and colonial houses, the Inca walls underneath stayed standing.
+11218	Churches on palaces
+11219	The Spanish reached Cusco in 1533. On top of the Qorikancha, the Temple of the Sun whose walls were covered in gold plates, they built the Santo Domingo convent. The Cathedral was built between 1560 and 1654 on Inca Viracocha's palace, partly with stones brought from Sacsayhuamán, and the Church of the Society of Jesus on Huayna Cápac's palace. That is why Cusco shows two cities at once: the Inca one below and the colonial one on top.
+11220	Sacsayhuamán and Inti Raymi
+11221	The zigzag walls of Sacsayhuamán have stones of more than a hundred tonnes, moved without wheels or draught animals. The Inti Raymi, the Festival of the Sun, was held there at the winter solstice. Since 1944 it has been re-enacted every 24 June and visitors come from all over the world.
+11222	The Sacred Valley
+11223	The Urubamba river waters the Incas' Sacred Valley. At Moray, the circular terraces drop like an amphitheatre: there can be up to 15 degrees between the top and the bottom, and it is believed crops were tested there. Pisac has terraces on the hill and a textile market. At Ollantaytambo, in 1537, Manco Inca defeated the Spanish by flooding the plain at the foot of the fortress.
+11224	The Rainbow Mountain
+11225	Vinicunca was covered in snow for centuries. When the ice withdrew its stripes appeared: the red is iron oxide, the yellow sulphur and the green, copper. It stands at about 5,200 metres, and the local herders climb it with their horses and llamas.
+11226	Machu Picchu, Pachacútec's city
+11227	Machu Picchu («old mountain» in Quechua) was built around 1450, in the time of Inca Pachacútec, as a royal residence and sanctuary among the clouds. It has farming terraces, an upper and a lower sector, the main plaza, the Temple of the Sun, the Temple of the Three Windows and the Intihuatana, a carved stone that marked the path of the Sun. Behind it rises Huayna Picchu, the «young mountain».
+11228	The city they never found
+11229	Machu Picchu was abandoned in the 16th century and the Spanish never found it. Local farmers did know it: in 1902 Agustín Lizárraga wrote his name on a wall, and in 1911 Melchor Arteaga guided the explorer Hiram Bingham there, who found families farming the terraces. Bingham's photos made it known to the world.
+11230	A wonder of the world
+11231	In 1983 UNESCO declared Machu Picchu a World Heritage Site, and in 2007 it was chosen as one of the new seven wonders of the world. Today people arrive by train at Aguas Calientes and climb the path or take the bus. Tickets are limited to protect the stones… and the llamas, who still stroll across the terraces as if they owned the place.
+11232	Peru extra story: new chapter in the Book
+11233	Extra stories
+11234	Stories apart from The Bound's lore: the real history of the places the Ventisca painted. Unlock them by visiting, with the Cusco Main Square guide and by guiding groups at Machu Picchu.
+11235	Peru: Cusco and Machu Picchu
+11236	Tell me the story
+11237	Open the Book
+11238	☀ Look at the Intihuatana
+11239	«Where the Sun is tied»: with its shadow the Incas followed the solstices.
+11240	🏔 Photo at the Huayna Picchu summit
+11241	Huayna Picchu summit!
+11242	Below, Machu Picchu among the clouds. +1,000 gold (once a day).
+11243	The groups wait here. Lead them without losing anyone and tell them the story at each place.
+11244	A group of 6 tourists follows you. Go to the 5 places (the golden arrow shows the next one). When everyone is close, press ⚔ to tell the story of the place. Some stop to take photos: if they fall behind (📷), go back for them. More attentive tourists = bigger tips. Rewards: Andean chullo, poncho and vest.
+11245	From here you see the whole city, like in postcards: terraces, houses and Huayna Picchu behind.
+11246	The Temple of the Sun is a curved tower: at the solstice, light comes right through its window.
+11247	The plaza separates the upper sector, of nobles and priests, from the lower one, where working people lived.
+11248	The Intihuatana, «where the Sun is tied»: its shadow marked the seasons.
+11249	Three trapezoidal windows face the sunrise. Pachacútec had this city built around 1450.
+11250	Take them to: 
+11251	Wait for the group to gather (
+11252	 attentive tourists in total
+11253	Group on the move!
+11254	First stop: 
+11255	Coming!
+11256	Visiting time is over
+11257	Llamas carry loads, but at their own pace. Tire them out and they sit down and no one can move them.
+11258	Four loaded llamas follow you tied with a rope (those are yours). Walk to the 3 red flags 📍 on the path (the golden arrow guides you): Pisac exit, Mountain pass and Ollantaytambo square. They get tired while you walk (🦙 bar): if it goes over 70%, stand still a moment. If it reaches 100%, a llama sits down (💢): go next to it and press ⚔ three times. Rewards: alpaca chullo, red poncho and montera.
+11259	Pisac exit
+11260	Mountain pass
+11261	Ollantaytambo square
+11262	It got up!
+11263	Caravan on the move!
+11264	Take your 4 llamas (the ones on the rope) to the 3 flags 📍 following the arrow. If the 🦙 bar fills up, stand still for a moment.
+11265	It sat down!
+11266	A llama sat down! Go next to it (💢) and press ⚔ 3 times
+11267	tired
+11268	stand still a moment!
+11269	/3 points · sat down 
+11270	Cochineal for red, q'olle for yellow, indigo for blue. If it boils too much, the colour fades.
+11271	Three pots dye the wool. Each pot must be in the green temperature band for its dye to progress. The fire dies down little by little: take firewood from the pile (⚔) and put it in a pot (⚔) to heat it up. If it goes past the band, the wool burns and loses progress. Finish all three. Rewards: lliclla and pollera skirts.
+11272	Cochineal
+11273	Indigo
+11274	You are already carrying wood
+11275	Bring wood from the pile
+11276	Let's dye!
+11277	Keep all three pots in the green band with firewood (⚔).
+11278	Burning!
+11279	no wood
+11280	/3 skeins dyed
+11281	Cusco, Sacred Valley and Machu Picchu (5.29)
+11282	How to get there: Lima → bus to Trujillo (5,000) → Andean Train to Cusco from the Trujillo Terminal (8,000). The train to Machu Picchu (Aguas Calientes, 3,000) leaves from Cusco station. On the train you sit looking out of the window (or «Arrive now»).
+11283	Cusco: Main Square with the Cathedral, the Church of the Society of Jesus, the Inca fountain, flags and arcades; San Blas (white houses with blue doors and the Andean clothes shop); the twelve-angled stone on Hatun Rumiyoc; Qorikancha; San Pedro Market; Sacsayhuamán with its zigzag walls, the White Christ and the llama stable.
+11284	Sacred Valley: Pisac (terraces and textile market), Moray (circular terraces) and Ollantaytambo (terraced fortress). Vinicunca, the Rainbow Mountain, with a summit photo (+800 a day). Machu Picchu: terraces, stone houses, plaza, Temple of the Sun, Three Windows, Intihuatana, and the climb up Huayna Picchu (+1,000 a day at the summit).
+11285	Altitude sickness: climbing Vinicunca, Huayna Picchu or around Sacsayhuamán fills the altitude bar. It recovers while you stand still; if it fills you get dizzy and slower. Coca tea (Main Square seller, 40) removes it and protects you for 5 minutes.

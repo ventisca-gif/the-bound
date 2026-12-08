@@ -1,0 +1,135 @@
+18312	🛠 Kitchens: Gas cooker (2,500), Steel range (9,000) and Chef's kitchen (30,000). Each gives a wider perfect zone, slower burning, more XP and sometimes an extra dish. They belong to each house.
+18313	📖 100 recipes: the 50 campfire ones, 9 guild ones and 43 new home ones (chaufa fried rice, steak a lo pobre, rotisserie chicken, carapulcra, adobo, green noodles, lasagna, homemade pizza, brownie, lemon pie…), almost all with 4 or 5 ingredients. 5 are secret: discover them in 🧪 Combine or after 25 home dishes.
+18314	🧪 Combine: pick up to 5 ingredients from your bag and fridge and press Try. If it is a recipe it gets cooked; if it is close to one, it tells you what is missing or extra.
+18315	🥓 New ingredients: beef sirloin, pork, lamb, turkey, duck, chorizo, bacon, garlic, butter, oil, beans, noodles, bell pepper, mushrooms, cream, flour, chocolate and spinach. Order them in the fridge (🛒) or at campfires; fish, vegetables and herbs come from your jobs.
+18316	🧊 Fridge (next to the kitchen): stores your ingredients without using bag space, a shopping list (recipes pinned with 📝 and single ingredients, with what is missing and a button to order it) and notes. 📚 The shelf is the cookbook: recipes, your ingredients and products, and the chef's diary with rewards (10 dishes: Kitchen headscarf; 25: secret recipes; 50: Apron; 100 and 200: gold).
+18317	💳 Supermarket till (MERCAPLAZA, VERDEMÁS and the konbini in Japan): stand behind a till and tap ⚔. Drag each item over the SCANNER; fruit and veg onto the SCALE and pick what it is; then into the BAG (heavy first, fragile 🥚 last). Then give the exact change with coins and notes. 5 customers per shift; if you are slow, they leave.
+18318	Go into your house to move the furniture
+18319	🪑 Drag any furniture with your finger to move it. Walls and doors stay.
+18320	The house furniture goes back to its place
+18321	Move furniture
+18322	New: tap 🪑 (top) to move any furniture in your house
+18323	House furniture back in place
+18324	Carrying 
+18325	 in your hand · ⚔ to eat (or give it to whoever is next to you)
+18326	You gave 
+18327	 to 
+18328	 (to your fridge)
+18329	 gave you 
+18330	Nobody is online right now
+18331	Give
+18332	It arrives right away, wherever they are. You have 
+18333	near you
+18334	Put away
+18335	Carry in hand
+18336	Give to a friend
+18337	 Dishes can be carried in your hand (Inventory › 🍽 Carry): ⚔ to eat or give it to whoever is next to you.
+18338	Move furniture and dishes in hand (7.27)
+18339	🪑 In your house tap 🪑 (top, next to the hammer) or the desk › Decorate › "Move furniture". Drag any furniture with your finger: counter, pot, cupboard, chest, desk, table, chairs, barrels, fridge, oven and the Decorate ones. The yellow outline shows what can be moved. Walls, doors and stairs stay.
+18340	↺ Desk › Decorate › "House furniture back in place" puts the house furniture back where it was.
+18341	🍽 Dishes in hand: in the Inventory tap a dish › "Carry in hand". You see it in your hands (and so do other players). ⚔ eats it; if another player is right next to you, you give it to them.
+18342	🎁 Online: "Give to a friend" in the Inventory sends the dish to any online player, wherever they are. If their bag is full, it goes to their fridge. Only dishes can be given.
+18343	🍳 When someone cooks full screen, the others see a frying pan over their head.
+18344	⭐ The home kitchen gives more XP: each dish gives a share of what the next level needs (about 4 to 7 dishes per level). The Cooking bar shows after each dish.
+18345	Gear: 
+18346	My base clothes
+18347	No pieces match that filter.
+18348	Your gear
+18349	Your base clothes
+18350	You are wearing it
+18351	You own it · tap "Wear"
+18352	How to get: 
+18353	bosses and events
+18354	Tap a piece to see it on you. Even the ones you don't have yet.
+18355	Trying on: 
+18356	you don't have it yet
+18357	Your look
+18358	Worn
+18359	Wear
+18360	Stop trying
+18361	Outfits
+18362	Hide helmet
+18363	Back to the pieces
+18364	Save what you are wearing on a hanger and put it all on with one tap. You can also dye this tab's piece here.
+18365	Owned 
+18366	New wardrobe (7.28)
+18367	👕 Menu › Wardrobe. At the top pick the tab: Head, Torso, Legs, Feet, Back, Auras, Face, Titles, Dances or Stylist.
+18368	👁 Tap any piece to see it on you in big, even the ones you don't have yet (grey with 🔒). "How to get it" tells you where it comes from.
+18369	✓ If you own it, tap "Wear" (or tap it again). ⭐ marks what you are wearing. ⟲ ⟳ turn your character.
+18370	🔎 Filter with All / Owned / Missing or search by name. "💾 Outfits" saves what you wear on a hanger and has the dye.
+18371	🗡 The 21 assassin skills have new icons, a different one for each.
+18372	Icons and clothes without repeats (7.29)
+18373	🎨 Warrior, mage, archer, bard, summoner and fish have 85 new skill icons: no two are the same within a class (the assassin was fixed in 7.28).
+18374	👢 43 pieces that looked like another now have their own colours and detail: boots with fur cuff, star, laces or platform sole; trousers with stripe, knee pads or belt; Volcanic Crown, Blue Rose Crown, double Golden Halo, flamenca comb, wings in different colours...
+18375	Season over · rewards locked
+18376	{0} days {1} h left
+18377	{0} h left
+18378	Battle Pass 2 · Winter
+18379	Reindeer Hop
+18380	Snowball
+18381	Crimson Crescents
+18382	Frost Edge
+18383	Candy Cane
+18384	Christmas Lights
+18385	Star Trail
+18386	Northern Lights
+18387	Shadow Cut
+18388	Weapon effect: 
+18389	Little Lantern Reindeer
+18390	Rodolfo the Reindeer
+18391	Flying Sleigh
+18392	Battle Pass 2
+18393	Throw gifts
+18394	Magic snowfall
+18395	Tree of lights
+18396	Mistletoe
+18397	Party lights
+18398	Christmas gestures
+18399	Get them in Battle Pass 2.
+18400	Mount: 
+18401	Gesture: 
+18402	Pass 2 · level 
+18403	Pass 1 · Volcano
+18404	Pass 2 · Winter
+18405	Earned
+18406	Season over
+18407	Level up the pass to get it
+18408	Try in wardrobe
+18409	Winter Season
+18410	You can no longer earn BP
+18411	The BP you earn count for both passes at once. Each pass lasts 55 days; when it ends, missing rewards are locked and the ones you have stay forever.
+18412	Pass missions
+18413	The Volcano season is over: the pass no longer levels up or gives rewards. What you earned stays.
+18414	Your weapon
+18415	Tap a look or an effect to preview it. Effects work with any weapon and your friends see them online.
+18416	You are using it
+18417	You own it
+18418	Portal Shop (Portal Tower): {0} essences · also in portal chests
+18419	Active on your weapon
+18420	Weapon looks · Portal Tower
+18421	Weapon effects · for any weapon
+18422	Battle Pass 2 and weapon effects (7.30)
+18423	❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.
+18424	🛷 Final rewards of pass 2: 
+18425	 and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.
+18426	⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.
+18427	⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.
+18428	💃 All dances move the arms with elbows; with arms up the hands show beside the head.
+18429	Defeat {n} elite enemies
+18430	Chop {n} trees
+18431	Complete {n} quest
+18432	Talk to {n} people
+18433	Defeat {n} enemies in a cave
+18434	Ride the train {n} time
+18435	Dig {n} mounds
+18436	This pack is only in the Google Play version.
+18437	Golden Pass · Winter
+18438	Founder Pack
+18439	Golden Crescents
+18440	Royal Slash
+18441	Royal Golden Sleigh
+18442	Founder
+18443	Founder Pack from the shop.
+18444	Title: 
+18445	Golden Pass · level 
+18446	You get 

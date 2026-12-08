@@ -1,0 +1,156 @@
+13471	Cosmetic auras
+13472	Wardrobe › Auras: cosmetic effects, bought with gold and permanently collected per character. Use Preview to try without paying.
+13473	They adapt to all female and male bodies and the final hair and clothing frame. Equip one or remove it. No stat changes; visible in multiplayer.
+13474	Red Hair sailor
+13475	Red Hair lookout
+13476	Brawling pirate
+13477	Dawn · Foosha Village
+13478	In Foosha the windmills never stop facing the sea.
+13479	A good captain looks after his crew. The sea can wait for a toast.
+13480	Luffy wants to sail with us. He still has plenty to learn on land.
+13481	Keep trouble away from the village. These are families, not rivals.
+13482	Food first! We can talk about adventure afterwards.
+13483	From these docks you can see where a good story begins.
+13484	Welcome to Partys Bar. Shanks and his crew are resting by the harbour.
+13485	One day I will have my own ship and crew!
+13486	Devil Fruit · Dawn
+13487	Future requirement for landing at Foosha, Little Garden and Shells Town. It cannot be obtained or handed in yet.
+13488	A Devil Fruit is required to land at Foosha, Little Garden or Shells Town. It cannot be obtained or handed in yet.
+13489	You can sail the Dawn Sea at level 500.
+13490	Dawn islands · Devil Fruit
+13491	Romance Dawn · the beginning
+13492	This is the first stop in our story: Foosha, Makino, the windmills and Luffy’s dream. When the voyage opens, you will find us here.
+13493	Dawn · Foosha Village (closed)
+13494	Talk to Captain Marina in Puerto Coral. Devil Fruit: future requirement; voyage still closed.
+13495	Pirates · level 500
+13496	720 × 360 tiles, the same size as Lima. Soft grass, windmills, Partys Bar, harbour, coastal palms and paths toward Colubo and Goa.
+13497	Shanks and his crew are friendly. Level-500 brawling pirates are outside the village; they use the current Obsidian Golem balance. The level cap remains 500.
+13498	First setting prepared for Romance Dawn. The route remains closed and the full chapter is not yet playable.
+13499	Thriller · zombie
+13500	Claws, side steps and shoulders.
+13501	Hand by the face and hip steps.
+13502	Arm swings and crossing steps.
+13503	Alternating knees and sliding feet.
+13504	T-step and shifting weight.
+13505	Toes, heels and alternating kicks.
+13506	Rasputin · Cossack
+13507	Squat and side kicks.
+13508	Four arm shapes.
+13509	Disco · 70s
+13510	Point up and down while stepping.
+13511	Stiff hands and short steps.
+13512	Dance unlocked: 
+13513	Dances
+13514	Preview for free and buy with gold. Then choose your dance in the existing gestures and dances button.
+13515	Open my dances
+13516	Permanent purchase for this character. Preview spends no gold. Your existing dances are kept.
+13517	In your collection ✓
+13518	Owned ✓
+13519	Wardrobe dances
+13520	Wardrobe › Dances: ten new dances, free preview and permanent purchase with existing gold.
+13521	Use them in the existing gestures and dances button. They work with all five female and five male bodies, your hair and clothing, in four directions; visible online.
+13522	Aurorite Ore
+13523	Cloud Tree Log
+13524	Ceruleite Ore
+13525	Aurora Willow Log
+13526	Veilite Ore
+13527	Veiled Oak Log
+13528	Quilla Ore
+13529	Vinicunca Quartz
+13530	Palo Santo Log
+13531	Fire Opal
+13532	Ahuehuete Log
+13533	Weaverite Ore
+13534	Loom Tree Log
+13535	Sky Isles (Celestia)
+13536	Altavela, the Celestial Continent
+13537	North Lima (Peru) · hills
+13538	Cusco (Peru) · mountains
+13539	 Axe
+13540	 Pickaxe
+13541	 Rod
+13542	Eye of Nhar
+13543	New tool: equip it in the bag to use it.
+13544	axe
+13545	pickaxe
+13546	Equip an 
+13547	 in the bag (tap the tool › Equip).
+13548	You have no 
+13549	: ask Old Mira for one, buy it at the shop or craft it at the smithy.
+13550	Get close to water (river, lake or sea) and tap the rod.
+13551	No tree nearby: walk up to one and tap the axe.
+13552	No ore vein nearby: walk up to an ore rock and tap the pickaxe.
+13553	You need a better tool (power 
+13554	Equip an axe in the bag, walk up to a tree and tap the 🪓 slot on the bottom bar.
+13555	Equip a pickaxe in the bag, walk up to an ore vein and tap the ⛏ slot on the bottom bar.
+13556	Equip a rod in the bag, walk up to water and tap the 🎣 slot on the bottom bar (tap again when it bites and hold to reel in).
+13557	Still eating: 
+13558	Potion cooling down: 
+13559	None left: 
+13560	 (long-press to change)
+13561	Free slot
+13562	Choose what you want at hand: food, potions, books, kites, bait… or a tool to swap quickly. Long-press the slot to change it again.
+13563	You have no consumables or tools.
+13564	Clear slot
+13565	Axe: chop
+13566	Pickaxe: mine
+13567	Rod: fish
+13568	Equipped weapon · Character
+13569	In the free slot
+13570	Put in the free slot
+13571	High-level veins and trees
+13572	Worms
+13573	Bait: 10 min of faster fishing, +20% Fishing XP and bigger fish. Also the bait seller's currency.
+13574	Golden bait
+13575	Fine bait: 15 min of much faster fishing, +40% Fishing XP and more high-level fish.
+13576	: bait on (
+13577	Old Anselmo
+13578	Dock bait seller
+13579	With good bait even the wariest fish bites. Bring me worms and I'll trade you rare fish for your aquarium.
+13580	Bait
+13581	Aquarium fish
+13582	You also find worms when chopping trees and digging mounds.
+13583	Old Anselmo, bait seller
+13584	You have 
+13585	Use the bait from the bag before fishing.
+13586	Bait and fish
+13587	Mining (pickaxe power 
+13588	Woodcutting (axe power 
+13589	, job level 
+13590	 (enter that map once to get the arrow)
+13591	Peru (Lima coast, North Lima, Trujillo)
+13592	Cusco and the Andes
+13593	Mexico (coast, Xochimilco)
+13594	rivers
+13595	lakes
+13596	the Crystal Forest
+13597	the Eclipse Lands
+13598	the frozen Peaks
+13599	the volcano
+13600	lava (Fireproof Rod or better)
+13601	Nhar
+13602	Fishing (rod power 
+13603	Old Anselmo, the bait seller in Puerto Coral (gold or worms)
+13604	Old Anselmo, the bait seller in Puerto Coral
+13605	When chopping trees (15%) and digging mounds (25%)
+13606	🪱 Fishing bait (use it before fishing) and Old Anselmo's currency for aquarium fish.
+13607	🪱 Fine fishing bait: faster, more XP and higher-level fish for 15 min.
+13608	Tools, bottom bar, new ores and fish
+13609	🪓 Axes, ⛏ pickaxes and 🎣 rods are equipped in the bag: tap the tool › Equip (the one you wear shows an «E»).
+13610	▦ Bottom bar: axe · potion · pickaxe · rod · ★ free slot · bag · your weapon (Character) · quests. A slot glows when a tree, vein or water is next to you.
+13611	⚔ no longer chops, mines or fishes: walk up and tap the tool slot. To fish, tap the rod again when it bites and hold to reel in. On PC: Z axe, X pickaxe, C rod, V free slot.
+13612	★ Free slot: tap to use what you set (food, bait, book…); long-press to pick something else.
+13613	🧪 Potions: 30 s cooldown between uses (healing, mana and tonics are separate). The quick potion can be any of them.
+13614	⛏ 7 new ores and 🪵 7 new woods (job level 78-114): Aurorite and Cloud Tree (Celestia), Ceruleite and Aurora Willow (Altavela), Veilite and Veiled Oak (Broken Veil), Quilla and Queñua (North Lima, Peru), Vinicunca Quartz and Palo Santo (Cusco, Peru), Fire Opal and Ahuehuete (Mexico), Weaverite and Loom Tree (Broken Veil, very rare).
+13615	⚒ 7 new axes, 7 pickaxes and 7 rods at the smithy (level 170-450). Each pickaxe opens the next ore, which makes the following pickaxe.
+13616	📈 Woodcutting, Mining and Fishing now go up to level 120 (+30 with mastery).
+13617	🐟 40 new fish (level 12-18) in the world, Peru, Mexico and Japan: they appear in the bestiary and go in the aquarium. 🎣 Old Anselmo, on the Puerto Coral dock, sells worms and golden bait (faster fishing, more XP and bigger fish) and trades fish for gold or worms.
+13618	Your mounts
+13619	Choose which one to ride. Other players see the one you ride.
+13620	flies
+13621	vehicle
+13622	Riding
+13623	Choose a mount
+13624	🐴 If you own several mounts, the mount button opens the list: pick the one you want (or switch without getting off). Other players see the one you ride.
+13625	🧪 Potions: 30 s cooldown and heal at most 40% of your HP (elixir 60%). Dishes and drinks: 20 s cooldown and at most 25%.
+13626	⛏ High-level veins and trees grow back after 3 s in the same spot.

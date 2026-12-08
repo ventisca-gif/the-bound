@@ -1,0 +1,136 @@
+6994	grows three times faster in rain or storms
+6995	grows three times faster in snow or cold
+6996	grows three times faster on clear days
+6997	grows three times faster while you are in caves, the Veil or the Spirit World
+6998	only sprouts under a clear night sky (three times faster); rare alchemy plant
+6999	Magic plant for alchemy.
+7000	Magic seed: 
+7001	Once a day the planter gives a magic seed. Plant them in farm soil: each grows faster in its weather.
+7002	You already collected today's seed.
+7003	Collect today's seed
+7004	+25% defence for 10 min
+7005	+20% attack for 10 min
+7006	+15% defence and +10% attack for 10 min
+7007	Heals a lot and cures poison (counts as a healing potion)
+7008	+60% experience for 15 min
+7009	+25% attack and defence for 15 min
+7010	Make
+7011	Rival's strike
+7012	Rival's guard
+7013	Rival's stamina
+7014	Brienne's lesson: steady cut
+7015	Mira's lesson: strong thread
+7016	Lys's lesson: inner loom
+7017	Selma's lesson: archaeologist's eye
+7018	Ysolde's lesson: see the blow
+7019	Rival
+7020	Mentor
+7021	Acquaintance
+7022	Stranger
+7023	Technique learned
+7024	Friendship
+7025	Thanks for stopping by. You made my day.
+7026	You again? I'm getting used to it.
+7027	Tell me something about your travels.
+7028	We already talked today. Come back tomorrow!
+7029	You've come far. Let me teach you something only I know.
+7030	Propose a friendly rivalry
+7031	Rivals? I love it. May the best one win… meaning me.
+7032	Rival duel
+7033	wins
+7034	Invite a friend (40 friendship) to stay the night: +10 friendship and a gift in the morning. Once a day.
+7035	You have no friends yet. Chat with villagers every day.
+7036	 stayed the night and left you a gift
+7037	Festival token
+7038	Won at festivals. Used at the workshop and for betting.
+7039	A festival memory. Display it in the museum.
+7040	Festival today!
+7041	Festival today in the towns: talk to any villager
+7042	Town festival
+7043	Each event can be played once per festival. With 70 points or more you win its medal (for the museum). Tokens are used at the workshop and for betting.
+7044	Tokens
+7045	Music contest
+7046	Tap when the note reaches the golden line
+7047	Cooking tournament
+7048	Pick 3 ingredients that go together
+7049	Repeat the steps shown
+7050	Tap as fast as you can
+7051	Snail race betting
+7052	Bet tokens on a snail
+7053	Play
+7054	Result
+7055	You nailed it! The crowd cheers.
+7056	Not bad. Next time, the medal.
+7057	Well… at least you had fun.
+7058	Back to the festival
+7059	Now!
+7060	Pick 3. Judges' hint: "today we want something from the garden"
+7061	Tap nonstop for 5 seconds!
+7062	Snail race
+7063	Bet 2 tokens. If your snail wins, you get 6.
+7064	Bet
+7065	You need 2 tokens
+7066	Winner
+7067	You got it! +6 tokens
+7068	Better luck next time.
+7069	Ignaroth forged it while still one of the Winged, before the Seal turned it into a dragon. A warden of Arxar wielded it.
+7070	Staff of Broken Silence
+7071	Morgana carved it to stop hearing Nihil's voice. It didn't work, but the staff learned to silence others.
+7072	Bow of the Elder Ent
+7073	Made from a branch of the Ent before it guarded any shard. Its string is a root that never snaps.
+7074	The Sahrim pharaoh's dagger: with it he tried to cut the heroes' thread. Trapped in amber, it still remembers.
+7075	Lute of the Tides
+7076	The king of Nerea played this lute before hiding his shard in the sea and becoming the Kraken.
+7077	Scythe of the King of Vael
+7078	The king of Vael used it to reap the days he didn't want to live. It still rests beside him on the throne.
+7079	When the Fish folk were a single clan, the Leviathan gifted them these fins. Then the sea changed it.
+7080	Shrine restored
+7081	Bearer remembered
+7082	Creator defeated: awakened
+7083	Ancestral weapon
+7084	Restore the shrine (20 stone, 5 arcane dust)
+7085	Ask about the ancestral weapon
+7086	I know that weapon… its last bearer told me about it. They said it would only awaken before whoever made it. Go and face its creator.
+7087	Restore its shrine: ancient stele 
+7088	Defeat its creator: 
+7089	Awakened
+7090	Nothing yet
+7091	level
+7092	Book chapters
+7093	Finds in the museum
+7094	Veiled Weapon: path 
+7095	Chosen subrace: 
+7096	Broken Veil ending: 
+7097	Everything you have done in the world, written down by Elder Mira.
+7098	Bosses defeated
+7099	Towns you have helped
+7100	Friends, rivals and mentors
+7101	Discoveries
+7102	Decisions and techniques
+7103	Ancestral weapons
+7104	Unsolved secrets
+7105	Useful house: furniture with functions
+7106	At the Workbench (Furniture, Decoration and Farm) there is new furniture for your house. Place it inside and tap it:
+7107	Trophy case and Pedestal: open the Adventure museum. Artisan workshop: makes Imbue essences, lanterns and statues. Library: World chronicles and one book a day with experience.
+7108	Cellar trapdoor: a secret cellar with 40 more slots. Guest bed: invite a friend to sleep over (+friendship and a gift). Magic planter: one magic seed a day. Alchemy table: elixirs from magic plants.
+7109	Adventure museum and trophies
+7110	Every boss drops its trophy the first time you defeat it (then, 10%). There is one per boss: 
+7111	At the Display case or Pedestal in your house press "Display what I carry": you see trophies with the boss drawing, archaeological finds (from digging), festival medals and your first weapon of each class.
+7112	Every day villagers visit your collection and comment on it. With 8 trophies displayed, the museum gives you your class's ancestral weapon.
+7113	They don't level with experience: they awaken by completing their story, with the weapon equipped. 1) Restore its shrine at an ancient stele. 2) Talk to whoever knew its former bearer. 3) Defeat its creator. Each step gives +12% attack.
+7114	You see them in the Book of the Bond › World, with the next step. They were forged by the seven guardians before the Seal twisted them, and by kings of the Age of Kings.
+7115	Friendships, rivals and mentors
+7116	Talk to any character and press "Friendship": one chat a day gives +8. At 20 you can propose a friendly rivalry: rival duels, and every 3 wins you learn a technique (+attack, +defence or +HP).
+7117	At 40 you are friends and can invite them to your guest bed. Mentors: Brienne, Elder Mira, Lys, Doctor Selma and Ysolde teach you their own technique at 60.
+7118	Festivals
+7119	Every 3 days there is a festival in the towns: talk to any villager. Music contest, cooking tournament, dance and race (once per festival; with 70 points you win its medal) and snail race betting.
+7120	Festival tokens are used at the Artisan workshop and for betting. Medals go to the museum.
+7121	Magic gardening
+7122	Magic seeds: from the Magic planter in your house (one a day or by buying them). Plant them in farm soil.
+7123	They react to the weather: Moonflower (night, glows in the dark), Storm Root (rain), Frost Rose (snow or cold), Solar Sunflower (clear day), Veil Mushroom (caves and the Veil) and Star Lily (clear night, rare). In their weather they grow three times faster.
+7124	At the Alchemy table they become elixirs (attack, defence, experience, healing).
+7125	Imbued weapons and reactions
+7126	Your weapon looks imbued (fire, ice, lightning or water) when you use a skill of that element, with a blacksmith rune or with an Imbue essence (5 min, made at the Workshop). Every hit carries the element and triggers reactions: water + lightning = discharge, water + ice = frozen, water + fire = extinguished.
+7127	Healing potions now have an 8 second cooldown (the button shows the countdown). Mastery and the awakened weapon level up much faster.
+7128	Nihil, the Dark Entity: where it is and how to beat it
+7129	Where it is: in Celestia, the world above the clouds, on the highest island, the Crown of the Sky (level 240-250 area, ash ground and dusk sky), a little north of the island's centre. It never appears in towns.

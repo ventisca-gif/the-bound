@@ -1,0 +1,210 @@
+8911	⚡ In storms the Storm Fish may bite (very valuable). ⛄ When it snows, snow piles appear: tap them to build snowmen (others see them). 🌠 At night in Altavela shooting stars fall: walk to the sparkles.
+8912	🛒 Your home shop: you can now set each product cheap, normal or pricey, and read what customers say.
+8913	Shinkansen Bay
+8914	Bay
+8915	Shinkansen South Coast
+8916	South Coast
+8917	Bay Central
+8918	Down to the platform · 
+8919	Bullet train platform · ticket 
+8920	Station master
+8921	Bullet train
+8922	The bullet train leaves perfectly on time. Not a second late!
+8923	The ticket costs 5,000 and takes you to any station in Japan.
+8924	Ekiben seller
+8925	Food for the trip
+8926	Fresh ekiben! Food tastes better looking out the window.
+8927	Bullet train attendant
+8928	Anything from the trolley? We have green tea and very hard ice cream.
+8929	Conductor
+8930	This train goes 320 km/h. Hold on through the tunnels.
+8931	Bay guide
+8932	Tourism
+8933	Underground, the bullet train reaches every area; above the city, the elevated metro. And around the island the bullet train never stops!
+8934	Train fan
+8935	Train photographer
+8936	Here comes the white and blue one! Then the green and pink. I know them by heart.
+8937	Flight attendant
+8938	Albor-Tokyo Airline
+8939	Please fasten your seatbelt when the sign is on.
+8940	Today we fly over a sea of clouds. Beautiful!
+8941	Purser
+8942	Welcome aboard. The flight takes a few minutes, enjoy the view!
+8943	Traveller
+8944	I am going to see Fuji. They say it is clear today!
+8945	I always fall asleep on the train and miss my stop.
+8946	The Osaka ekiben is the best.
+8947	Coming back from work in Shinjuku.
+8948	Buy food (
+8949	Here you go! Have a nice trip.
+8950	When is the next bullet train?
+8951	It is at the platform now! It leaves in 
+8952	The next one arrives in 
+8953	 seconds. Destinations: every station in Japan.
+8954	At platform - leaves in 
+8955	Next in 
+8956	Board the bullet train (
+8957	The ticket costs 
+8958	At every station we will ask if you want to get off.
+8959	getting off at 
+8960	Get off here
+8961	Get off at 
+8962	Pick destination
+8963	Which station?
+8964	Elevated metro
+8965	Take the stairs at the bottom to go up to the street
+8966	Get off here? Tap «Get off here» or leave by a carriage door
+8967	The doors open at the next station.
+8968	North Shinjuku
+8969	South Shinjuku
+8970	Tower Park
+8971	Ueno-Asakusa
+8972	Board the elevated metro (
+8973	next in 
+8974	The elevated metro arrives in 
+8975	 seconds. Wait by the stairs.
+8976	Up you go! See the city from the elevated metro.
+8977	 · Get off here?
+8978	Find your seat or walk the aisle. Landing in 1 minute.
+8979	Fasten your seatbelt · taking off
+8980	Landing in 
+8981	Landing…
+8982	Arrive now
+8983	Japan trains and plane
+8984	Underground bullet train: 13 blue metro entrances (新幹線) in Fuji, Kyoto, Akihabara, Tokyo, Shinjuku, Asakusa, Airport, Osaka, Nagasaki, Okinawa, Takayama, Higashiyama and Bay Central. Go down, wait on the platform and board when the doors open. Ticket: 5,000.
+8985	Inside the bullet train you can walk through the carriages. At each station it asks if you want to get off («Get off here»), or pick a destination.
+8986	Two bullet trains (white and blue, green and pink) circle the whole island non-stop on the coastal viaduct and the new Shinkansen Bay (east and south, with 6 bridges).
+8987	Elevated metro: a loop over Akihabara, Shinjuku, Tokyo and Asakusa. Climb the green stairs (5,000): you see the city from above and the inside of the carriage.
+8988	Plane: you now travel inside the cabin, with passengers and attendants. You land in a minute (or «Arrive now»).
+8989	Flood Fish
+8990	Paper kite
+8991	Use it outdoors when it is windy or stormy.
+8992	Fair goldfish
+8993	Cotton candy
+8994	Street food
+8995	Shooting gallery
+8996	Goldfish scooping
+8997	Kites
+8998	Use it from your bag when it is windy or stormy, outdoors. Keep it in the wind to fly it higher. Other players see it fly.
+8999	Buy kite (800)
+9000	Your record: 
+9001	Each game costs 300 gold.
+9002	Hits
+9003	Shots
+9004	Tap the target before it moves.
+9005	Prize! +
+9006	Better luck next time!
+9007	Paper net
+9008	Tap a goldfish to scoop it. Miss and the net tears a little.
+9009	You take them home in a little bag!
+9010	The net tore…
+9011	Open fog chest
+9012	Chest hidden in the fog!
+9013	Flood Fish! It only bites in the rain.
+9014	Kites are flown outdoors.
+9015	No wind today. Try another day, with wind or a storm.
+9016	Kite
+9017	Pull
+9018	Let out
+9019	Max height · +
+9020	Deer
+9021	Fox
+9022	Stray cat
+9023	Feed: 
+9024	You need some food in your bag (any food).
+9025	Already ate today
+9026	 trusts you
+9027	It will live in your house. Choose who follows you in Logbook › Pet.
+9028	Animals that trust you
+9029	Let them stay home
+9030	Deer in forests, foxes in meadows and stray cats in towns. Feed them on 3 different days.
+9031	Unpainted Lands
+9032	Kingdom railway
+9033	Plane
+9034	Yacht
+9035	Station 
+9036	Travel stamp: 
+9037	 stamps
+9038	Page complete · +
+9039	Stamps
+9040	One stamp for each town, world, bullet train station and transport. Every 10 stamps, a prize. 
+9041	Japan temple stamp rally (stamped at each temple): 
+9042	Aquarium
+9043	Stone lantern
+9044	Bamboo
+9045	Bonsai
+9046	Raked sand
+9047	Koi pond
+9048	Little red bridge
+9049	Little torii
+9050	Your aquarium
+9051	The fish you put in swim in the aquarium (your visitors see them too).
+9052	Your fish
+9053	Add
+9054	Catch something first.
+9055	Master gardener Sato
+9056	Zen gardens
+9057	A garden is never finished. It is only cared for.
+9058	Buy zen garden decor
+9059	Zen garden
+9060	Place them in your house with the Workbench (Place), like other furniture.
+9061	Fair night
+9062	Play 10 times at the night market.
+9063	Up to the clouds
+9064	Fly a kite up to 60 m.
+9065	Eyes in the fog
+9066	Open 5 chests hidden in the fog.
+9067	Flood fishing
+9068	Catch 5 Flood Fish in the rain.
+9069	Friend of animals
+9070	Win the trust of all 3 wild animals.
+9071	Full passport
+9072	Collect 30 travel stamps.
+9073	Full aquarium
+9074	Put 8 fish in your aquarium.
+9075	Night market, weather, animals, stamps, aquarium and zen garden
+9076	🏮 Night market: Saturdays and Sundays 19:00-02:00 in the square of the 6 towns (food, shooting gallery, goldfish). The kite stall opens every day.
+9077	🌧 Rain brings puddles and the Flood Fish may bite. 🌫 Fog hides chests (only visible up close). 🪁 With wind or storm, fly a kite from your bag.
+9078	🦌 Deer, foxes and stray cats: feed them on 3 different days and they will live in your house; one can follow you (Logbook › Pet).
+9079	📮 Logbook › Stamps: travel stamps for towns, worlds, stations and transports. 🐟 Aquarium: made at the Workbench. 🎋 Zen garden: master Sato, in Kyoto.
+9080	Postal worker
+9081	Deliver parcels from the Post Office to people in other towns.
+9082	Talk to the Post Office in any town: you get 3 parcels. Follow the arrow and talk to each recipient. The sooner, the bigger the tip.
+9083	Post Office
+9084	Postwoman Paula
+9085	Mail for the whole realm! Will you help me deliver?
+9086	Lucía, editor
+9087	The Bond Gazette
+9088	A good photo is worth a thousand headlines.
+9089	Flor, the nursery keeper
+9090	Flor’s Nursery
+9091	Cross flowers patiently and colours no one has seen appear.
+9092	You still have parcels to deliver: 
+9093	No mail today.
+9094	Here are 
+9095	 parcels: 
+9096	. The sooner, the bigger the tip!
+9097	Deliver parcels
+9098	Deliver parcel
+9099	My parcel! Here, 
+9100	 tip for being quick.
+9101	Round complete!
+9102	Photo commissions for the newspaper, with the Logbook photo mode.
+9103	Lucía, the editor, is in Albor. She has 3 commissions a day. Take the photo with Logbook › Album › Take a photo meeting what she asks.
+9104	Gold and published photos. No power.
+9105	A boss up close
+9106	Three monsters at once
+9107	A passing bullet train
+9108	A town at night
+9109	In the rain
+9110	With 2 more players
+9111	With your partner
+9112	The night market
+9113	A wild animal
+9114	Today’s photo commissions
+9115	Today I need: 
+9116	. Take them with the Logbook photo mode.
+9117	Photo published!
+9118	Lucía’s commissions today: 
+9119	Cross flowers at Flor’s Nursery and make bouquets to give.
+9120	At Flor’s Nursery (Albor) buy seeds, cross two flowers (takes 5 real minutes) and with 3 of a kind make a bouquet. Bouquets can be given to anyone (rare ones are worth more).

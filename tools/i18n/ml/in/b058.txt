@@ -1,0 +1,189 @@
+11027	The basket is empty
+11028	This tree is already harvested
+11029	Beat the trees!
+11030	⚔ the tree, collect nets and ground, then to the mill.
+11031	mill
+11032	 kilos to the mill
+11033	MILL
+11034	A thousand lanterns on the fair street and some always go out. Watch out for the horse carriages!
+11035	The lanterns on the Fair street keep going out. Stand under one that's out and press ⚔ with the pole to light it. Horse carriages go along the street: if one hits you, you fall and lose time. The more lanterns you keep lit, the better the pay.
+11036	Keep the Fair lit!
+11037	⚔ under an unlit lantern. Dodge the horse carriages.
+11038	Ouch!
+11039	Fair lit at 
+11040	The sheep run from you and the dog. Use it: circle around them and push them to the pen.
+11041	The sheep move away when you or your dog get close. Circle behind them and push them into the stone pen (the rectangle with the open gate). Those that get in stay inside. Pen as many as you can in 90 seconds.
+11042	Hey, hey!
+11043	To the pen!
+11044	Push the sheep with your dog into the pen. ⚔ shouts and startles them a bit.
+11045	 sheep in the pen
+11046	Spain jobs (5.28)
+11047	Mexico jobs (5.28)
+11048	Trujillo jobs (5.28)
+11049	Lima jobs (5.28)
+11050	Everything is played on the map with the joystick and ⚔, no windows. Talk to the person in charge or tap the stall sign. Each job shows on the map (Jobs) and gives gold, job experience (×3) and small perks: +0.1% damage, +0.2% defense, HP, crit, dodge or speed depending on level.
+11051	🌉 Bridge of Sighs (next to the Barranco murals): cross it without stopping within 6 seconds and make a wish (once a day).
+11052	+6% defense. House guardian since Aztec times.
+11053	+6% movement speed.
+11054	Heals you 1% HP every 5 seconds (it regenerates, like itself).
+11055	+6% max HP. Its wool keeps you warm in the puna.
+11056	+4% crit chance.
+11057	+10% job experience.
+11058	+8% gold from enemies.
+11059	+3% crit and +3% speed.
+11060	+4% defense and +3% HP.
+11061	+6% experience.
+11062	Cusco llama
+11063	«Toro Bravo» supercar
+11064	«Toro Bravo» dealership
+11065	The fastest and most expensive car in Spain. Our own design, a bull's engine. Want it?
+11066	«Toro Bravo» dealership (supercar)
+11067	Buy the supercar
+11068	Cusco chullo
+11069	Alpaca chullo (earth tones)
+11070	Cusco montera
+11071	Maroon Andean poncho
+11072	Red Chinchero poncho
+11073	Woven lliclla
+11074	Colourful pollera skirt
+11075	Turquoise pollera skirt
+11076	Embroidered vest
+11077	Cusco
+11078	Andean clothes from Cusco. Appearance only.
+11079	Cusco Main Square
+11080	Huacaypata, the heart of the Tawantinsuyu
+11081	Hatun Rumiyoc Street
+11082	The twelve-angled stone
+11083	San Blas quarter
+11084	Steep streets and artisans
+11085	The Temple of the Sun under the Santo Domingo convent
+11086	San Pedro Market
+11087	Juices, breads and fruit from all over Peru
+11088	Wanchaq Station
+11089	Andean Train and train to Machu Picchu
+11090	Giant stone walls · Inti Raymi every 24 June
+11091	White Christ
+11092	Lookout over the city
+11093	Pisac · Sacred Valley
+11094	Craft market and terraces
+11095	Terraced fortress · Sacred Valley
+11096	Circular terraces: the Inca farming lab
+11097	Vinicunca · Rainbow Mountain
+11098	5,200 metres · beware of altitude sickness!
+11099	Imperial city · 3,399 metres
+11100	Cusco region, Peru
+11101	SAN PEDRO MARKET
+11102	WANCHAQ STATION
+11103	Allinllachu! Welcome to Cusco, the navel of the world.
+11104	Drink coca tea if you are short of breath. We are at 3,399 metres here.
+11105	The best artisans work in San Blas. The doors are blue.
+11106	Have you seen the twelve-angled stone? It is on Hatun Rumiyoc, two blocks away.
+11107	My grandmother knitted my chullo in Chinchero.
+11108	The train to Machu Picchu leaves from the station. You have to get up early.
+11109	The Rainbow Mountain is over 5,000 metres. Climb slowly!
+11110	In Moray the Incas tested their crops: it is warmer at the bottom than at the top.
+11111	A photo with my little llama? Her name is Rosita.
+11112	Inca walls have no mortar and they withstand earthquakes.
+11113	What a nice chullo! Did you buy it in Pisac?
+11114	Cusqueña
+11115	Cusqueño
+11116	Visiting
+11117	How wonderful! I took a thousand photos.
+11118	I am short of breath… but it is worth it.
+11119	Where is the guide?
+11120	Main Square guide
+11121	Cusco was the capital of the Tawantinsuyu. Shall I tell you its story?
+11122	Andean Train ticket office
+11123	Andean Train to Trujillo and train to Machu Picchu (Aguas Calientes).
+11124	Llama stable herder
+11125	A riding llama: strong, stubborn and faster than a Paso horse.
+11126	Andean clothes shop
+11127	Hand-woven chullos, monteras, ponchos, llicllas and pollera skirts.
+11128	Coca tea seller
+11129	Altitude sickness? A little coca tea and it goes away, young one.
+11130	San Pedro juice seller
+11131	Mixed juice, papaya, strawberry with milk! Which one, my dear?
+11132	Girl with her little llama
+11133	A photo with Rosita? She is the prettiest llama in Cusco!
+11134	Pisac muleteer
+11135	The llamas carry loads to Ollantaytambo, but they do not like to be rushed.
+11136	Pisac dyer
+11137	Cochineal for red, q'olle for yellow, indigo for blue. The fire is everything.
+11138	Machu Picchu guide coordinator
+11139	The groups are waiting at the Guardhouse. Will you guide one?
+11140	Aguas Calientes ticket office
+11141	Train back to Cusco. Have a lovely trip!
+11142	Machu Picchu ranger
+11143	Climb Huayna Picchu slowly: the path is steep and the air is thin.
+11144	Llama
+11145	Mmmmh! (it eyes you sideways and keeps eating grass)
+11146	🪨 Look at the twelve-angled stone
+11147	Twelve corners that fit their neighbours without mortar. It was part of Inca Roca's palace.
+11148	🌱 Look at the Moray terraces
+11149	There can be up to 15 °C between the top and bottom terraces: the Incas tested their seeds here.
+11150	🏔 Photo at the Vinicunca summit
+11151	5,200 metres!
+11152	The coloured stripes are minerals: red iron, yellow sulphur, green copper. +800 gold (once a day).
+11153	Twelve-angled stone
+11154	Andean Train
+11155	Guardhouse
+11156	Temple of the Sun
+11157	Main Plaza
+11158	Temple of the Three Windows
+11159	2,720 metres · very steep Inca staircase
+11160	Machu Picchu · Main Plaza
+11161	Pachacútec's Inca city · 2,430 metres
+11162	Path up
+11163	Bends between jungle and clouds
+11164	Aguas Calientes
+11165	Machu Picchu town and train station
+11166	Historic sanctuary · Peru
+11167	The train goes down the Sacred Valley beside the Urubamba river.
+11168	Through the window: snowy peaks, puna and llamas.
+11169	Cusco (Wanchaq Station)
+11170	Machu Picchu (Aguas Calientes)
+11171	Trujillo (Terminal)
+11172	Window seat. From Lima: bus to Trujillo and the train to Cusco from here; the train to Machu Picchu leaves from Cusco.
+11173	Arriving at the station…
+11174	Climb the Inca path up to Machu Picchu.
+11175	Welcome to Cusco!
+11176	Wanchaq Station · 3,399 metres
+11177	🚆 Train to Machu Picchu or Trujillo
+11178	🚆 Train back to Cusco
+11179	🚆 Andean Train to Cusco (8,000)
+11180	Buy a ticket
+11181	Train to Cusco
+11182	Andean Train to Cusco
+11183	Buy a riding llama
+11184	Llama stable
+11185	Drink a coca tea (40)
+11186	Coca tea
+11187	Your altitude sickness goes away. For 5 minutes the altitude barely affects you.
+11188	Photo with Rosita (20)
+11189	Click!
+11190	Rosita looks lovely. So do you.
+11191	Altitude sickness! You are short of breath: rest still or drink coca tea.
+11192	Altitude
+11193	Cusco and the Sacred Valley
+11194	Andean Train from the Trujillo Terminal: 8,000 gold. (Lima → bus to Trujillo → train to Cusco)
+11195	Machu Picchu and Aguas Calientes
+11196	Train from Cusco station: 3,000 gold.
+11197	Cusco · tap to see its map
+11198	Main Square and Inca fountain
+11199	Cusco Cathedral
+11200	Church of the Society of Jesus
+11201	San Blas
+11202	Station: train to Machu Picchu and Andean Train to Trujillo
+11203	Llama stable (mount)
+11204	Andean clothes (chullos, ponchos, skirts)
+11205	Coca tea (against altitude sickness)
+11206	Pisac market
+11207	Vinicunca summit (Rainbow Mountain)
+11208	Huayna Picchu summit
+11209	Aguas Calientes station
+11210	Andean Train to Cusco (8,000)
+11211	Open the map of Cusco
+11212	Open Machu Picchu
+11213	STATION
+11214	Qosqo, the navel of the world
+11215	Legend says Manco Cápac and Mama Ocllo came out of Lake Titicaca with a golden staff and founded the city where the staff sank into the earth. Qosqo means «navel» in Quechua: it was the centre of the Tawantinsuyu, the empire of the four regions, which stretched from southern Colombia to Chile and Argentina. They say the city was shaped like a puma, with Sacsayhuamán as its head. The Main Square was Huacaypata, the great square of festivals.
