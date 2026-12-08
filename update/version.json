@@ -1,33 +1,27 @@
 {
- "build": 377,
- "ver": "7.55",
+ "build": 378,
+ "ver": "7.56",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92007103,
- "sha256": "cdd80570368da7695d09e22cb6195cec88ed67509aaf51357290e9ed2c56e043",
+ "size": 92014080,
+ "sha256": "ca52a5a15e9bfced0d724cb1063e4f39da24d0dded1de9dd3d005886f5173617",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63472788,
- "gzSha256": "c6fa8e63fa492cf549297d03dacae13e312b169f769683d2142cdcd6b24cec45",
+ "gzSize": 63476219,
+ "gzSha256": "6ef63f5c3bd25a640a4411db44291f3400279261ad60e738404dadf8a48f8411",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛡 Gremios 2.0: al fundar eliges color del estandarte, emblema (32), color del emblema, descripción y si es abierto o por solicitud. La lista muestra nivel, miembros, poder y un botón «Inspeccionar».",
-   "👑 Rangos: el jefe nombra hasta 2 oficiales ⭐ (pueden expulsar y aceptar solicitudes), cede el puesto y expulsa. Cada miembro muestra su última conexión (en línea, hace 2 h, hace 3 días).",
-   "🗳 Votaciones del gremio de 72 h con hasta 4 opciones. Más miembros con el nivel (de 30 a 60).",
-   "🏰 La sede es ahora una casona de 44×30: gran salón con el estandarte en vuestros colores, trono, sala de trofeos, sala de entrenamiento (muñecos, nivel 5), cofre diario (nivel 3), comedor, biblioteca y 24 huecos para decorar.",
-   "🏡 Catálogo de casas (cartel a la izquierda del jardín): Casa de campo, Casona y Mansión. Cambian paredes y suelo y abren un ala nueva al norte del salón con taller, patio de granja vallado estilo Stardew y, en las grandes, biblioteca, comedor, salón de baile y galería. Quien te visita la ve igual.",
-   "⚙ Máquinas artesanas en el taller del ala: barril (vino, zumo, néctar, hidromiel), tarro (conservas y salsas), prensa de queso y telar.",
-   "🛋 61 muebles y decoraciones nuevos en la Mesa de trabajo (sofás, piano de cola, arpa, reloj de pie, acuario, bañera, cocina, nevera, plantas, lámparas con luz, alfombras, cuadros…) y 12 suelos nuevos; 8 también en Decorar casa. Muebles que se veían iguales (planta y jarrón, secadero y armero, espantapájaros, maniquí y ancla) tienen dibujo propio."
+   "🛠 Gremio: el botón ✖ para expulsar, 👑 para ceder el jefe y «Dejar gremio» ahora preguntan con una ventana del juego (en la app el aviso del navegador no salía y no hacían nada). Guardar la descripción dos veces ya no da error.",
+   "🗼 Salir de la Torre Infinita por la puerta vuelve a funcionar en la app (pregunta con una ventana del juego).",
+   "💬 En los diálogos, las misiones (! y ?) salen siempre primero.",
+   "⚡ El modo optimizado automático se activa antes si el juego va lento (menos de ~28 imágenes por segundo) y los suelos nuevos de la casa se dibujan de una vez (más fluido)."
   ],
   "en": [
-   "🛡 Guilds 2.0: when founding you choose banner colour, emblem (32), emblem colour, description and whether it is open or by request. The list shows level, members, power and an «Inspect» button.",
-   "👑 Ranks: the leader names up to 2 officers ⭐ (they can kick and accept requests), hands over leadership and kicks. Each member shows their last connection (online, 2 h ago, 3 days ago).",
-   "🗳 72-hour guild votes with up to 4 options. More members with level (from 30 to 60).",
-   "🏰 The hall is now a 44×30 manor: great hall with the banner in your colours, throne, trophy room, training room (dummies, level 5), daily chest (level 3), dining room, library and 24 decoration spots.",
-   "🏡 House catalogue (sign on the left of the garden): Country house, Manor and Mansion. They change walls and floor and open a new wing north of the living room with a workshop, a Stardew-style fenced farm patio and, in the big ones, library, dining room, ballroom and gallery. Visitors see it too.",
-   "⚙ Artisan machines in the wing's workshop: keg (wine, juice, nectar, mead), jar (preserves and sauces), cheese press and loom.",
-   "🛋 61 new furniture and decorations at the Workbench (sofas, grand piano, harp, grandfather clock, aquarium, bathtub, stove, fridge, plants, glowing lamps, rugs, paintings…) and 12 new floors; 8 also in Decorate house. Furniture that looked the same (plant and vase, drying rack and weapon rack, scarecrow, mannequin and anchor) now has its own sprite."
+   "🛠 Guild: the ✖ kick button, 👑 hand over leadership and «Leave guild» now ask with an in-game window (in the app the browser prompt never showed and they did nothing). Saving the description twice no longer errors.",
+   "🗼 Leaving the Infinite Tower through the door works again in the app (asks with an in-game window).",
+   "💬 In dialogues, quests (! and ?) always come first.",
+   "⚡ Automatic optimized mode turns on sooner when the game lags (under ~28 frames per second) and the new house floors are drawn in one go (smoother)."
   ]
  }
 }

@@ -1,0 +1,22 @@
+x2418	en	Cosy
+x2419	en	Pretty
+x2420	en	Lovely
+x2421	en	Palace
+x2422	en	Neighbourhood legend
+x2423	en	gold for resting in it
+x2424	en	Variety (different pieces)
+x2425	en	Pretty floors
+x2426	en	Total beauty
+x2427	en	Go into your house to see it.
+x2428	en	House beauty
+x2429	en	Every piece of furniture, floor and upgrade adds points. The more different pieces, the better. A pretty house gives you gold every day when you come in.
+x2430	en	Different
+x2431	en	at
+x2432	en	Level rewards
+x2433	en	daily
+x2434	en	House contest of the week
+x2435	en	The neighbours decorate too. Finish in the top three and claim the prize once a week. The theme changes every week.
+x2436	en	This week's prize claimed
+x2437	en	Claim prize
+x2438	en	Not on the podium yet
+x2439	en	House contest
