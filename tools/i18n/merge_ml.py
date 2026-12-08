@@ -17,13 +17,28 @@ for f in sorted(glob.glob(os.path.join(M, 'keys_*.json'))): K = json.load(open(f
 RUNS = []
 for f in sorted(glob.glob(os.path.join(M, 'runs_*.json'))): RUNS = json.load(open(f, encoding='utf-8'))
 bad = n = 0
+# 7.53: textos extra. ml/in/bNNN.txt con «x<n>\t<en|es>\t<texto>»; los de origen español llevan su inglés en la salida
+XIN, EXTRA, ENX = {}, [], {}
+for f in sorted(glob.glob(os.path.join(M, 'in', '*.txt'))):
+    for line in open(f, encoding='utf-8'):
+        q = line.rstrip('\n').split('\t')
+        if len(q) == 3 and q[0][:1] == 'x': XIN[q[0]] = (q[1], q[2])
 for f in sorted(glob.glob(os.path.join(M, 'out', '*.tsv'))):
     for ln, line in enumerate(open(f, encoding='utf-8'), 1):
         line = line.rstrip('\n')
         if not line.strip(): continue
         p = line.split('\t') if '\t' in line else line.split('¦')   # «¦» vale como separador
-        if len(p) != 6 or not (p[0].isdigit() or (p[0][:1] == 'r' and p[0][1:].isdigit())): print('COLUMNAS', os.path.basename(f), ln, line[:80]); bad += 1; continue
-        k = RUNS[int(p[0][1:])] if p[0][0] == 'r' else K[int(p[0])]
+        if p[0][:1] == 'x' and p[0][1:].isdigit():   # 7.53: textos extra (fuera del catálogo de ml.js): id¦inglés¦pt¦ja¦tr¦fr¦de
+            if len(p) != 7: print('COLUMNAS', os.path.basename(f), ln, line[:80]); bad += 1; continue
+            src = XIN.get(p[0])
+            if src is None or p[1].strip() in ('', '-'): continue
+            k = p[1] if src[0] == 'en' else p[1].strip()
+            if src[0] == 'en' and k != src[1]: print('INGLÉS CAMBIADO', p[0], repr(src[1][:60]), repr(k[:60])); bad += 1; continue
+            if src[0] == 'es': ENX[src[1]] = k
+            if k not in EXTRA: EXTRA.append(k)
+            p = [p[0]] + p[2:]
+        elif len(p) != 6 or not (p[0].isdigit() or (p[0][:1] == 'r' and p[0][1:].isdigit())): print('COLUMNAS', os.path.basename(f), ln, line[:80]); bad += 1; continue
+        k = RUNS[int(p[0][1:])] if p[0][0] == 'r' else (EXTRA[-1] if p[0][0] == 'x' else K[int(p[0])])
         for l, t in zip(LG, p[1:]):
             t = t.replace('⏎', '\n').replace('⇥', '\t')
             if l == 'ja': t = jfix(t)
@@ -60,5 +75,10 @@ for k in K:
             if vars_(t) == vars_(k): D[l][k] = t; nc += 1
         except KeyError: pass
 print('armados con HTML', nc)
+json.dump(EXTRA, open(os.path.join(M, 'extra_7.53.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+if ENX:   # frases que solo estaban en español: su inglés va también a en.json (tr.js las cambia en el código)
+    EN = json.load(open(os.path.join(H, 'en.json'), encoding='utf-8')); EN.update({a: b for a, b in ENX.items() if a not in EN})
+    json.dump(EN, open(os.path.join(H, 'en.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+print('extra', len(EXTRA), '· inglés nuevo', len(ENX))
 for l in LG: json.dump(D[l], open(os.path.join(H, l + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 print('traducciones', n, 'avisos', bad, '·', ', '.join('%s %d/%d' % (l, sum(1 for k in K if k in D[l]), len(K)) for l in LG))

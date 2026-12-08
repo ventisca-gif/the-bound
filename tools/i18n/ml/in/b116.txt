@@ -1,0 +1,126 @@
+x630	en	TELAS
+x631	en	BODEGA
+x632	en	BAZAR
+x633	en	CABINAS
+x634	en	FARMACIA
+x635	en	+10% fares
+x636	en	+15% fares
+x637	en	+10% pay
+x638	en	Month-end bonus
+x639	en	Tamale
+x640	en	Horchata
+x641	en	Returning customers
+x642	en	Nihil Sand
+x643	en	Yokai Ash
+x644	en	Soul Obsidian
+x645	en	TAPAS
+x646	en	Valencian paella
+x647	en	Spanish omelette
+x648	en	Calamari sandwich
+x649	en	The Madrid classic. Heals 3,500 HP.
+x650	en	Tiger nut horchata
+x651	en	Galician octopus
+x652	en	+10% bonus
+x653	en	+15% bonus
+x654	en	+10% profit
+x655	en	+15% profit
+x656	en	Loyal regulars
+x657	en	Inti Ore
+x658	en	Tonatiuh Ore
+x659	en	Toledo Ore
+x660	en	Cordovan Leather
+x661	en	+10% prize
+x662	en	+15% prize
+x663	en	Board sponsor
+x664	en	+0.1% damage
+x665	en	+0.2% defense
+x666	en	+0.2% HP
+x667	en	+0.2% damage
+x668	en	+0.3% defense
+x669	en	+0.1% crit
+x670	en	+0.3% HP
+x671	en	+0.1% dodge
+x672	en	+0.2% speed
+x673	en	+0.2% crit
+x674	en	+0.2% dodge
+x675	en	+0.3% speed
+x676	en	+0.3% crit
+x677	en	Ember Isle (lava)
+x678	en	#idropq
+x679	en	+0.1% defense
+x680	en	Mei
+x681	en	Takumi
+x682	en	Emi
+x683	en	Haruto
+x684	en	Nami
+x685	en	Dawn · locations
+x686	en	Aurorite
+x687	en	Ceruleite
+x688	en	Veilite
+x689	en	Opal
+x690	en	Weaverite
+x691	en	Croaker
+x692	en	Sole
+x693	en	Silverside
+x694	en	Grunt
+x695	en	Titicaca Suche
+x696	en	Rainbow Trout
+x697	en	Tambaqui
+x698	en	Tiger Catfish
+x699	en	Jau Catfish
+x700	en	Red Snapper
+x701	en	Snook
+x702	en	Cenote Blind Fish
+x703	en	Blue Marlin
+x704	en	Mountain Iwana
+x705	en	Yellowtail
+x706	en	Red Sea Bream
+x707	en	Golden-eye Snapper
+x708	en	Cloud Fish
+x709	en	Comet Fish
+x710	en	Rune Fish
+x711	en	Veiled Fish
+x712	en	Weaver Fish
+x713	en	Glacier Fish
+x714	en	Amber Fish
+x715	en	Jade Fish
+x716	en	Lightning Fish
+x717	en	Ash Fish
+x718	en	Phoenix Fish
+x719	en	Siren Fish
+x720	en	Royal Coral Fish
+x721	en	Firefly Fish
+x722	en	Clock Fish
+x723	en	Kraken Hatchling
+x724	en	Fern jungle
+x725	en	Green Tooth caves
+x726	en	Fossil Valley
+x727	en	Caldera Lookout
+x728	en	Eastern Lagoon
+x729	en	Galleon deckhand
+x730	en	Galleon boarder
+x731	en	Shells Town · landing closed
+x732	en	Rooftop Quarter
+x733	en	Town Stairs
+x734	en	Marine Courtyard
+x735	en	153rd Branch Base
+x736	en	Winter cabbage
+x737	en	Snow orange
+x738	en	Strawberry
+x739	en	Garden pea
+x740	en	Watermelon
+x741	en	Red apple
+x742	en	Threadite Ore
+x743	en	Dyestone Ore
+x744	en	Silkstone Ore
+x745	en	Threadite
+x746	en	Dyestone
+x747	en	Silkstone
+x748	en	Loose Thread
+x749	en	Moth Queen Wing
+x750	en	Blind Knot
+x751	en	Spinning Wheel Gear
+x752	en	Bouncing Yarnball
+x753	en	Silk Moth
+x754	en	Living Needle
+x755	en	Weaver Spider

@@ -50,6 +50,10 @@ try: ML_KEYS
 except NameError: ML_KEYS = []
 for _v in json.loads(tpl_en).values():   # textos de la página HTML (I18N_TPL): se traducen con i18nRun
     if _v not in ML_KEYS: ML_KEYS.append(_v)
+# 7.53: textos extra que ml.js no saca (nombres en tablas de datos…): se traducen con i18nRun al pintarse
+for _f in sorted(glob.glob('tools/i18n/ml/extra_*.json')):
+    for _v in json.load(open(_f, encoding='utf-8')):
+        if _v not in ML_KEYS: ML_KEYS.append(_v)
 # 7.52: en Play, fuera del diccionario los textos ingleses con nombres de franquicias (tools/play/franquicias.txt)
 FQ_OUT = set()
 if PLAY and os.path.exists('tools/play/franquicias.txt'):

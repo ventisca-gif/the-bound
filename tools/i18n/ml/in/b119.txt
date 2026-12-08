@@ -1,0 +1,126 @@
+x1008	en	Wax Wall
+x1009	en	Candle Champion
+x1010	en	Ice Saber
+x1011	en	Ice Time
+x1012	en	Ice Age
+x1013	en	Sango · Discharge
+x1014	en	Jamboule · Thunder Dragon
+x1015	en	Raigo
+x1016	en	A charged sphere explodes after a warning, dealing heavy area damage.
+x1017	en	Desert Spada
+x1018	en	Sables
+x1019	en	Desert Girasole
+x1020	en	Ground Death
+x1021	en	A desiccation wave bursts over a wide area. Bosses take damage but resist knockback.
+x1022	en	Pad Cannon
+x1023	en	Tsuppari Pad Cannon
+x1024	en	Repulsion Guard
+x1025	en	Ursus Shock
+x1026	en	Five-Color Strings
+x1027	en	Overheat
+x1028	en	Parasite
+x1029	en	God Thread
+x1030	en	Control
+x1031	en	Ember
+x1032	en	Ranged fire
+x1033	en	Prism
+x1034	en	Tough crystal
+x1035	en	Overdrive
+x1036	en	Star shower
+x1037	en	Insect
+x1038	en	Green spit
+x1039	en	Sticky resin
+x1040	en	Low flight
+x1041	en	Evasive step
+x1042	en	Jade Tide
+x1043	en	Arcane Clockwork
+x1044	en	Lava Heart
+x1045	en	Festival Ribbons
+x1046	en	Azure Dragon
+x1047	en	A blue dragon spirit among energy flames.
+x1048	en	Fox Awakening
+x1049	en	Sakura Whisper
+x1050	en	Abyssal Realm
+x1051	en	Double Hammer
+x1052	en	Colossal Sweep
+x1053	en	Compressed Impact
+x1054	en	Final impact
+x1055	en	Heavy Point · Heavy Strike
+x1056	en	Horn Point · Antler Rush
+x1057	en	Arm Point · Hoof Stampede
+x1058	en	Guard Point · Fur Guard
+x1059	en	Gum-Gum Stamp
+x1060	en	Gum-Gum Rocket
+x1061	en	Dorry’s Greatsword
+x1062	en	Brogy’s Battle Axe
+x1063	en	Dorry’s Purple Cape
+x1064	en	Brogy’s Blue Cape
+x1065	en	Brogy’s Striped Trousers
+x1066	en	Mr. 5’s Coat
+x1067	en	Miss Valentine’s Yellow Outfit
+x1068	en	Miss Goldenweek’s Hat
+x1069	en	Miss Goldenweek’s Painted Blouse
+x1070	en	Galdino’s Striped Vest
+x1071	en	Quack!
+x1072	en	Daz Steel Blade
+x1073	en	Dune Rod
+x1074	en	Slugger’s Bow
+x1075	en	Doublefinger’s Spikes
+x1076	en	Bon Clay’s Fan
+x1077	en	Sandora Scepter
+x1078	en	Rainbase Trident
+x1079	en	Crocodile’s Hook
+x1080	en	Slugger
+x1081	en	Digger
+x1082	en	Swan
+x1083	en	Spikes
+x1084	en	Scarf
+x1085	en	Robin’s Hat
+x1086	en	Robin’s Coat
+x1087	en	Crocodile’s Cape
+x1088	en	Headwrap
+x1089	en	Bellamy’s spring boots
+x1090	en	Sky Rider’s boots
+x1091	en	Iron Trial boots
+x1092	en	Wyper’s sandals
+x1093	en	Enel’s top
+x1094	en	Enel’s billowing trousers
+x1095	en	Amaru’s top
+x1096	en	Amaru’s billowing trousers
+x1097	en	Bellamy’s headband
+x1098	en	Bellamy’s open vest
+x1099	en	Bellamy’s trousers
+x1100	en	Satori’s hat
+x1101	en	Satori’s orb robe
+x1102	en	Satori’s trousers
+x1103	en	Satori’s sandals
+x1104	en	Shura’s flight cap
+x1105	en	Shura’s flight jacket
+x1106	en	Shura’s trousers
+x1107	en	Gedatsu’s circlet
+x1108	en	Gedatsu’s violet jacket
+x1109	en	Gedatsu’s trousers
+x1110	en	Gedatsu’s boots
+x1111	en	Ohm’s dark glasses
+x1112	en	Ohm’s trousers
+x1113	en	Wyper’s headband
+x1114	en	Wyper’s war paint
+x1115	en	Wyper’s fringe skirt
+x1116	en	Satori’s wings
+x1117	en	Shura’s wings
+x1118	en	Gedatsu’s wings
+x1119	en	Ohm’s wings
+x1120	en	Wyper’s Shandian wings
+x1121	en	Beef sirloin
+x1122	en	Pork
+x1123	en	Lamb
+x1124	en	Turkey
+x1125	en	Duck
+x1126	en	Bacon
+x1127	en	Butter
+x1128	en	Beans
+x1129	en	Noodles
+x1130	en	Bell pepper
+x1131	en	Cream
+x1132	en	Flour
+x1133	en	Spinach

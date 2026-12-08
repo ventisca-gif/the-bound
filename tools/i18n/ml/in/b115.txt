@@ -1,0 +1,126 @@
+x504	en	Feather fan
+x505	en	Cloud cup
+x506	en	Celestial bronze medal
+x507	en	Olympic diploma
+x508	en	Athlete statuette
+x509	en	Celestial gold medal
+x510	en	Shell keyring
+x511	en	Mini surfboard
+x512	en	Beach sand jar
+x513	en	Big wave poster
+x514	en	Framed sketch
+x515	en	Oil landscape
+x516	en	Painted vase
+x517	en	Goods lot
+x518	en	Trade route map
+x519	en	Exotic spice box
+x520	en	Royal merchant seal
+x521	en	Glued amphora
+x522	en	Inscription rubbing
+x523	en	Guardian replica
+x524	en	Ancient bust
+x525	en	Goddess print
+x526	en	Painted clay figure
+x527	en	Starry painting
+x528	en	Light sculpture
+x529	en	Souvenir uchiwa
+x530	en	Takayama guide
+x531	en	Passenger doll
+x532	en	Rickshaw lantern
+x533	en	Young rice sake
+x534	en	Sake cup
+x535	en	Plum sake
+x536	en	Cedar cask
+x537	en	Matcha tea
+x538	en	Tea bowl
+x539	en	Wagashi box
+x540	en	Imperial ceremony tea
+x541	en	Clay cup
+x542	en	Blue vase
+x543	en	Plate set
+x544	en	Dragon vase
+x545	en	Guild ramen
+x546	en	Sailor's rice
+x547	en	Spice curry
+x548	en	Grandma's omelette
+x549	en	Wood-fired pizza
+x550	en	Japanese bento
+x551	en	Starfruit crêpes
+x552	en	Guild banquet
+x553	en	Master's cake
+x554	en	Henhouse
+x555	en	Cow stable
+x556	en	Sheep pen
+x557	en	Beehive
+x558	en	Truffle dog kennel
+x559	en	Fish pond
+x560	en	Greenhouse
+x561	en	Trapper hat
+x562	en	Flannel shirt
+x563	en	Patched work trousers
+x564	en	Lamp hard hat
+x565	en	Hi-vis jacket
+x566	en	Steel-toe boots
+x567	en	Fisher raincoat
+x568	en	Tall wellies
+x569	en	Sprig crown
+x570	en	Herbalist apron
+x571	en	Forge goggles
+x572	en	Smith bib apron
+x573	en	Buckled boots
+x574	en	Vial headband
+x575	en	Curled-toe shoes
+x576	en	Tall chef toque
+x577	en	Double-breasted chef jacket
+x578	en	Houndstooth trousers
+x579	en	Pith helmet
+x580	en	Safari shirt
+x581	en	Cargo shorts
+x582	en	Wide straw hat
+x583	en	Farm denim overalls
+x584	en	Wooden clogs
+x585	en	Jeweller loupe band
+x586	en	Jewelled capelet
+x587	en	Pinned pillbox hat
+x588	en	Pinstripe waistcoat
+x589	en	Slit pencil skirt
+x590	en	Diving fins
+x591	en	Winged headband
+x592	en	Winged sandals
+x593	en	Golden laurel wreath
+x594	en	Olympic toga
+x595	en	Gladiator sandals
+x596	en	Wave rash guard
+x597	en	Beach flip-flops
+x598	en	Paint-splattered smock
+x599	en	Paint-splashed sneakers
+x600	en	Merchant fez
+x601	en	Pointed babouches
+x602	en	Dented fedora
+x603	en	Many-pocket field vest
+x604	en	Paintbrush hairpins
+x605	en	Starry robe
+x606	en	Star slippers
+x607	en	Conical straw kasa
+x608	en	Happi coat
+x609	en	Jika-tabi boots
+x610	en	Knotted tenugui
+x611	en	Maekake apron
+x612	en	Wooden geta
+x613	en	Ceremony cap
+x614	en	Crested haori
+x615	en	Potter headwrap
+x616	en	Potter tunic
+x617	en	Straw waraji
+x618	en	One extra parcel
+x619	en	+25% tips
+x620	en	+15% pay
+x621	en	+30% pay
+x622	en	+10% rare flowers
+x623	en	Two flowers per cross
+x624	en	More patient customers
+x625	en	+20% tips
+x626	en	VIP customers (pay double)
+x627	en	MODA
+x628	en	JEANS
+x629	en	POLOS

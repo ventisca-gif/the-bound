@@ -1,0 +1,126 @@
+x1134	en	Stir-fried noodles
+x1135	en	Stir-fried chicken
+x1136	en	Mushroom omelette
+x1137	en	Fried fish
+x1138	en	Pancakes
+x1139	en	Beef fajitas
+x1140	en	Pork chop
+x1141	en	Grilled steak
+x1142	en	Homemade burger
+x1143	en	Chicken skewers
+x1144	en	Mixed grill
+x1145	en	Peruvian rotisserie chicken
+x1146	en	Roast suckling pork
+x1147	en	Christmas turkey
+x1148	en	Lasagna
+x1149	en	Homemade pizza
+x1150	en	Homemade bread
+x1151	en	Lemon pie
+x1152	en	Spinach quiche
+x1153	en	Baked fish
+x1154	en	Green noodles
+x1155	en	Arequipa pork adobo
+x1156	en	Spaghetti bolognese
+x1157	en	Fish stew
+x1158	en	Rice pudding
+x1159	en	Caesar salad
+x1160	en	Triple sandwich
+x1161	en	Chef's tenderloin
+x1162	en	Chocolate cake
+x1163	en	Homemade ramen
+x1164	en	Home feast
+x1165	en	Bananas
+x1166	en	Tomatoes
+x1167	en	Tuna
+x1168	en	Melon bread
+x1169	en	Instant ramen
+x1170	en	Pudding
+x1171	en	Apples
+x1172	en	Mandarins
+x1173	en	Persimmons
+x1174	en	Santa Hat
+x1175	en	Mrs. Claus Hat
+x1176	en	Elf Hat
+x1177	en	Elf Girl Hat
+x1178	en	Reindeer Antlers
+x1179	en	Snowy Beanie
+x1180	en	Snow Earmuffs
+x1181	en	Holly Wreath
+x1182	en	Snowflake Tiara
+x1183	en	Crimson Halo
+x1184	en	Santa Suit
+x1185	en	Mrs. Claus Dress
+x1186	en	Elf Tunic
+x1187	en	Elf Dress
+x1188	en	Reindeer Sweater
+x1189	en	Tree Sweater
+x1190	en	Snow Coat
+x1191	en	Reindeer Suit
+x1192	en	Ice Fairy Dress
+x1193	en	Crimson Robe
+x1194	en	Santa Trousers
+x1195	en	Striped Elf Tights
+x1196	en	Mrs. Claus Skirt
+x1197	en	Elf Skirt
+x1198	en	Reindeer Trousers
+x1199	en	Crimson Leggings
+x1200	en	Santa Boots
+x1201	en	Elf Shoes
+x1202	en	Snow Boots
+x1203	en	Reindeer Hoof Boots
+x1204	en	Crimson Boots
+x1205	en	Gift Sack
+x1206	en	Snowflake Cape
+x1207	en	Mrs. Claus Cape
+x1208	en	Frost Wings
+x1209	en	Crimson Demon Wings
+x1210	en	Carol
+x1211	en	Jingle Bells
+x1212	en	Ice Skating
+x1213	en	Shooting Star
+x1214	en	Golden Santa Hat
+x1215	en	Golden Night Sweater
+x1216	en	Royal Winter Coat
+x1217	en	Winter Gala Dress
+x1218	en	Golden Night Trousers
+x1219	en	Winter Gala Skirt
+x1220	en	Royal Snow Boots
+x1221	en	Starry Night Cape
+x1222	en	Golden Star Halo
+x1223	en	Golden Angel Wings
+x1224	en	Founder Cape
+x1225	en	Founder Diadem
+x1226	en	Founder Tunic
+x1227	en	Founder Trousers
+x1228	en	Founder Boots
+x1229	en	Obsidian Embers
+x1230	en	Holly Trail
+x1231	en	Surface
+x1232	en	Dimensions
+x1233	es	La, la, la…
+x1234	es	¡Hola! Bienvenido a Japón.
+x1235	es	Los trenes siempre llegan a su hora.
+x1236	es	¡He comprado figuras en Akihabara!
+x1237	es	¿Vamos al karaoke? Hay uno en Kabukichō.
+x1238	es	¡El mejor ramen es el de tonkotsu!
+x1239	es	Los cerezos son preciosos, ¿verdad?
+x1240	es	¿Has subido alguna vez al monte Fuji? Está al noroeste.
+x1241	es	Perdone, ¿dónde está la estación?
+x1242	es	Buen trabajo (se dice al terminar la jornada).
+x1243	es	El Pabellón Dorado está en Kioto, al suroeste.
+x1244	es	El farol de la Puerta del Trueno (Asakusa) es enorme.
+x1245	es	¡De noche la Torre de Tokio se ve preciosa!
+x1246	es	Me encantan los onigiri de la konbini.
+x1247	es	¿Ya te compraste el juego nuevo?
+x1248	es	¡Muchas gracias!
+x1249	es	Ten cuidado con los coches.
+x1250	es	Encantado de conocerte.
+x1251	es	¡Nos vemos!
+x1252	es	Gracias (en el dialecto de Kioto).
+x1253	es	Bienvenido a Gion, el barrio de las geishas.
+x1254	es	Voy de camino a una fiesta de té.
+x1255	es	Gracias por volar con nosotros. El vuelo de vuelta a Albor es gratis.
+x1256	es	¿Le apetece un café?
+x1257	es	¡Bienvenido! El caldo lleva dieciocho horas al fuego.
+x1258	es	¡Bienvenido! Abierto las veinticuatro horas.
+x1259	es	¿Cuántas horas va a cantar? Toque la pantalla para elegir canción.
