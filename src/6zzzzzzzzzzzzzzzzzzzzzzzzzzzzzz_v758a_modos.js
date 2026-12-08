@@ -1,14 +1,14 @@
 // ================= v7.58: MODOS DE JUEGO (las dos ediciones) =================
 // Al crear un personaje se elige el modo:
 //  - Normal: el juego de siempre.
-//  - Supervivencia: mundo propio sin fin hecho con una semilla (src/…_v758b_survival.js). Se desbloquea con un personaje de nivel 300.
+//  - Supervivencia: mundo propio sin fin hecho con una semilla (src/…_v758b_survival.js). Se desbloquea con un personaje de nivel 200 (300 en la 7.58).
 //  - Muerte permanente: el mundo normal, pero al morir el personaje se pierde para siempre (queda como fantasma que solo mira).
 // También: modo daltónico en Ajustes.
 // Estado en la partida: P.gm ('sv' | 'pd' | sin definir = normal), P.sv (supervivencia), P.pdDead (muerte permanente).
 SAVEKEYS.push('gm', 'sv', 'pdDead');
 const GM = { pick: null, pending: null };
 const gmIs = m => !!(G.P && G.P.gm === m);
-const SV_UNLOCK_LV = 300;
+const SV_UNLOCK_LV = 200;
 function svUnlocked() {
   try { if (storage.get('thebound.sv300')) return true; let mx = 0;
     for (let i = 0; i < NSLOTS; i++) { const s = loadLocal(i); if (s && (s.lv | 0) > mx) mx = s.lv | 0; }
@@ -16,7 +16,7 @@ function svUnlocked() {
     if (G.P && !G.P.ghost && (G.P.lv | 0) > mx) mx = G.P.lv | 0;
     if (mx >= SV_UNLOCK_LV) { storage.set('thebound.sv300', '1'); return true; } } catch (e) { }
   return false; }
-// un personaje que llega a nivel 300 deja la Supervivencia abierta para siempre en este aparato
+// un personaje que llega a nivel 200 deja la Supervivencia abierta para siempre en este aparato
 hookAfter('gainXp', () => { try { const P = G.P; if (P && !P.ghost && (P.lv | 0) >= SV_UNLOCK_LV && !storage.get('thebound.sv300')) { storage.set('thebound.sv300', '1'); toast('⛏ ' + L2('¡Modo Supervivencia desbloqueado para tus personajes nuevos!', 'Survival mode unlocked for your new characters!'), 'quest', 6); } } catch (e) { } });
 
 // ---------- selector de modo (al tocar «Crear» en la creación de personaje) ----------
@@ -38,7 +38,7 @@ function gmPicker(sel) {
   o.innerHTML = `<div class="gmBox frame"><h2>${L2('Elige el modo de juego', 'Choose the game mode')}</h2>
     <div class="gmCards">
       ${card('normal', '🗡', L2('Normal', 'Normal'), L2('El juego que conoces: historia, ciudades, oficios, gremios y todas sus mecánicas.', 'The game you know: story, cities, jobs, guilds and all its mechanics.'))}
-      ${card('sv', '⛏', L2('Supervivencia', 'Survival'), L2('Un mundo sin fin creado con una semilla. Tala, pica, fabrica y construye. Sin historia; tu fuerza sale del equipo, no de los puntos. Hasta 4 amigos en tu mundo (online o local).', 'An endless world made from a seed. Chop, mine, craft and build. No story; your strength comes from gear, not points. Up to 4 friends in your world (online or local).'), unl ? '' : L2('Llega a nivel 300 con un personaje', 'Reach level 300 with a character'))}
+      ${card('sv', '⛏', L2('Supervivencia', 'Survival'), L2('Un mundo sin fin creado con una semilla. Tala, pica, fabrica y construye. Sin historia; tu fuerza sale del equipo, no de los puntos. Hasta 4 amigos en tu mundo (online o local).', 'An endless world made from a seed. Chop, mine, craft and build. No story; your strength comes from gear, not points. Up to 4 friends in your world (online or local).'), unl ? '' : L2('Llega a nivel 200 con un personaje', 'Reach level 200 with a character'))}
       ${card('pd', '💀', L2('Muerte permanente', 'Permadeath'), L2('El mundo normal, pero si mueres (por lo que sea, también online) pierdes el personaje para siempre y te quedas como fantasma.', 'The normal world, but if you die (from anything, online too) you lose the character forever and stay as a ghost.'))}
     </div>
     ${S.mode === 'sv' ? `<div class="gmOpts"><p><b>${L2('Dificultad', 'Difficulty')}</b> <small>${L2('(solo cambia los monstruos de tu mundo de Supervivencia)', '(only changes the monsters of your Survival world)')}</small></p>
@@ -48,7 +48,7 @@ function gmPicker(sel) {
     ${S.mode === 'pd' ? `<p class="gmWarn">⚠ ${L2('No hay vuelta atrás: al morir no podrás revivir ni recuperar nada.', 'There is no going back: when you die you cannot revive or recover anything.')}</p>` : ''}
     <div class="gmRow end"><button class="btn" id="gmBack">${L2('Volver', 'Back')}</button><button class="btn gold" id="gmGo">${L2('Empezar', 'Start')}</button></div></div>`;
   o.hidden = false;
-  o.querySelectorAll('[data-gm]').forEach(b => b.onclick = () => { const k = b.dataset.gm; if (k === 'sv' && !unl) { sfx('hurt'); toast(L2('Se desbloquea al llegar a nivel 300 con cualquier personaje.', 'Unlocks when any of your characters reaches level 300.'), 'warn', 4); return; } sfx('ui'); gmPicker(k); });
+  o.querySelectorAll('[data-gm]').forEach(b => b.onclick = () => { const k = b.dataset.gm; if (k === 'sv' && !unl) { sfx('hurt'); toast(L2('Se desbloquea al llegar a nivel 200 con cualquier personaje.', 'Unlocks when any of your characters reaches level 200.'), 'warn', 4); return; } sfx('ui'); gmPicker(k); });
   o.querySelectorAll('[data-gmd]').forEach(b => b.onclick = () => { S.diff = b.dataset.gmd; sfx('ui'); gmPicker(); });
   const si = o.querySelector('#gmSeed'); if (si) si.oninput = () => { S.seed = svCleanSeed(si.value) || S.seed; };
   const rd = o.querySelector('#gmRnd'); if (rd) rd.onclick = () => { S.seed = svRandSeed(); sfx('ui'); gmPicker(); };
@@ -115,7 +115,7 @@ function cbApply() { const k = SETTINGS.cb || ''; let svg = document.getElementB
   if (!svg) { svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.id = 'cbSvg'; svg.setAttribute('width', '0'); svg.setAttribute('height', '0'); svg.style.position = 'absolute';
     svg.innerHTML = Object.keys(CB_MAT).map(m => `<filter id="cbF${m}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="${CB_MAT[m]}"/></filter>`).join(''); document.body.appendChild(svg); }
   document.documentElement.classList.remove('cbp', 'cbd', 'cbt'); if (k) document.documentElement.classList.add('cb' + k); }
-{ const st = document.createElement('style'); st.textContent = `.cbp #game,.cbp #hud,.cbp #modal,.cbp #panel{filter:url(#cbFp)}.cbd #game,.cbd #hud,.cbd #modal,.cbd #panel{filter:url(#cbFd)}.cbt #game,.cbt #hud,.cbt #modal,.cbt #panel{filter:url(#cbFt)}`; document.head.appendChild(st); }
+{ const st = document.createElement('style'); st.textContent = `html.cbp{filter:url(#cbFp)}html.cbd{filter:url(#cbFd)}html.cbt{filter:url(#cbFt)}`; /* 7.60: en la raíz para todo el juego (título, creación, ventanas, mapa…); en la raíz no rompe los position:fixed */ document.head.appendChild(st); }
 hookAfter('loadSettings', () => { try { cbApply(); } catch (e) { } });
 hookAfter('renderOpts', (r, B) => { try { if (!B || B.querySelector('#oCb')) return; const h = [...B.querySelectorAll('h3')].find(x => /Partida|Save|Game data/i.test(x.textContent)) || B.querySelector('h3:last-of-type'); const d = document.createElement('div');
   d.innerHTML = `<h3>${L2('Accesibilidad', 'Accessibility')}</h3><label>${L2('Modo daltónico', 'Colour-blind mode')} <select id="oCb">${CB_MODES.map(([k, n]) => `<option value="${k}" ${(SETTINGS.cb || '') === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select></label><p class="hint">${L2('Ajusta los colores para distinguir mejor rojo, verde o azul. En teléfonos lentos puede bajar un poco la fluidez.', 'Adjusts colours so red, green or blue are easier to tell apart. On slow phones it may lower smoothness a little.')}</p>`;
@@ -134,37 +134,37 @@ const GM_SHARED = ['v', 'name', 'cls', 'app', 'tbid', 'shopOwn', 'pdGot', 'pdDay
 const gmCur = P => P && P.gm === 'sv' ? 'sv' : 'normal';
 function gmSwitchPicker(sel) {
   const P = G.P; if (!P || P.gm === 'pd' || P.ghost) return; const cur = gmCur(P), st = P.gmStash || {}, unl = svUnlocked();
-  const S = GM.sw = GM.sw && sel === undefined ? GM.sw : Object.assign(GM.sw || { diff: 'normal', seed: svRandSeed() }, { mode: sel || (GM.sw && GM.sw.mode) || (cur === 'sv' ? 'normal' : 'sv') });
+  const S = GM.sw = GM.sw && sel === undefined ? GM.sw : Object.assign(GM.sw || { diff: 'normal', seed: svRandSeed() }, { mode: sel || (GM.sw && GM.sw.mode) || (cur === 'sv' || !(unl || st.sv) ? 'normal' : 'sv') });
   let o = document.getElementById('gmPick'); if (!o) { o = document.createElement('div'); o.id = 'gmPick'; document.body.appendChild(o); }
   const info = k => k === cur ? L2('Estás jugando este modo.', 'You are playing this mode.') : st[k] ? L2('Sigues tu progreso de este modo (nivel {n}).', 'You continue your progress in this mode (level {n}).').replace('{n}', st[k].lv | 0) : L2('Empiezas de cero en este modo; tu progreso actual queda guardado.', 'You start from scratch in this mode; your current progress stays saved.');
-  const card = (k, ic, n, lock) => `<button class="gmCard ${S.mode === k ? 'on' : ''} ${lock ? 'lock' : ''}" data-gm="${k}" ${lock ? 'aria-disabled="true"' : ''}><b>${ic} ${esc(n)}${k === cur ? ` · ${L2('Actual', 'Current')}` : ''}</b>${lock ? `<em>🔒 ${esc(lock)}</em>` : `<small>${esc(info(k))}</small>`}</button>`;
-  const fresh = S.mode === 'sv' && cur !== 'sv' && !st.sv;
+  const card = (k, ic, n, lock) => `<button class="gmCard ${S.mode === k ? 'on' : ''} ${lock ? 'lock' : ''}" data-gm="${k}" ${lock ? 'aria-disabled="true"' : ''}><b>${ic} ${esc(n)}${k === cur ? ` · ${L2('Jugando ahora', 'Playing now')}` : ''}</b>${lock ? `<em>🔒 ${esc(lock)}</em>` : `<small>${esc(info(k))}</small>`}</button>`;
+  const fresh = S.mode === 'sv' && cur !== 'sv' && !st.sv && unl;
   o.innerHTML = `<div class="gmBox frame"><h2>${L2('Cambiar de modo', 'Change mode')}</h2>
     <p class="hint">${L2('Cada modo tiene su propio progreso: nivel, objetos, oro, misiones y casa. Se comparten tu aspecto, compras, cosméticos, títulos y gremio.', 'Each mode has its own progress: level, items, gold, quests and house. Your look, purchases, cosmetics, titles and guild are shared.')}</p>
     <div class="gmCards">
       ${card('normal', '🗡', L2('Normal', 'Normal'))}
-      ${card('sv', '⛏', L2('Supervivencia', 'Survival'), unl || cur === 'sv' || st.sv ? '' : L2('Llega a nivel 300 con un personaje', 'Reach level 300 with a character'))}
+      ${card('sv', '⛏', L2('Supervivencia', 'Survival'), unl || cur === 'sv' || st.sv ? '' : L2('Llega a nivel 200 con un personaje', 'Reach level 200 with a character'))}
       ${card('pd', '💀', L2('Muerte permanente', 'Permadeath'), L2('Solo al crear un personaje nuevo', 'Only when creating a new character'))}
     </div>
     ${fresh ? `<div class="gmOpts"><p><b>${L2('Dificultad', 'Difficulty')}</b> <small>${L2('(solo cambia los monstruos de tu mundo de Supervivencia)', '(only changes the monsters of your Survival world)')}</small></p>
       <div class="gmRow">${SV_DIFF.map(d => `<button class="btn sm ${S.diff === d[0] ? 'gold' : ''}" data-gmd="${d[0]}">${esc(d[1])}</button>`).join('')}</div>
       <p><b>${L2('Semilla del mundo', 'World seed')}</b></p>
       <div class="gmRow"><input id="gmSeed" maxlength="12" value="${esc(S.seed)}" autocomplete="off" spellcheck="false"><button class="btn sm" id="gmRnd">🎲</button></div></div>` : ''}
-    <p class="gmWarn" id="gmMsg"></p><div class="gmRow end"><button class="btn" id="gmBack">${L2('Volver', 'Back')}</button><button class="btn gold" id="gmGo" ${S.mode === cur ? 'disabled' : ''}>${L2('Cambiar', 'Change')}</button></div></div>`;
+    <p class="gmWarn" id="gmMsg"></p><div class="gmRow end"><button class="btn" id="gmBack">${L2('Volver', 'Back')}</button><button class="btn gold" id="gmGo" ${S.mode === cur || (S.mode === 'sv' && !unl && !st.sv) ? 'disabled' : ''}>${L2('Cambiar', 'Change')}</button></div></div>`;
   o.hidden = false;
   const say = t => { const m = o.querySelector('#gmMsg'); if (m) m.textContent = '🔒 ' + t; };
   o.querySelectorAll('[data-gm]').forEach(b => b.onclick = () => { const k = b.dataset.gm;
     if (k === 'pd') { sfx('hurt'); say(L2('La muerte permanente solo se puede elegir al crear un personaje nuevo, antes de entrar al juego.', 'Permadeath can only be chosen when creating a new character, before entering the game.')); return; }
-    if (k === 'sv' && !unl && cur !== 'sv' && !st.sv) { sfx('hurt'); say(L2('Se desbloquea al llegar a nivel 300 con cualquier personaje.', 'Unlocks when any of your characters reaches level 300.')); return; }
+    if (k === 'sv' && !unl && cur !== 'sv' && !st.sv) { sfx('hurt'); say(L2('Se desbloquea al llegar a nivel 200 con cualquier personaje.', 'Unlocks when any of your characters reaches level 200.')); return; }
     sfx('ui'); S.mode = k; gmSwitchPicker(k); });
   o.querySelectorAll('[data-gmd]').forEach(b => b.onclick = () => { S.diff = b.dataset.gmd; sfx('ui'); gmSwitchPicker(S.mode); });
   const si = o.querySelector('#gmSeed'); if (si) si.oninput = () => { S.seed = svCleanSeed(si.value) || S.seed; };
   const rd = o.querySelector('#gmRnd'); if (rd) rd.onclick = () => { S.seed = svRandSeed(); sfx('ui'); gmSwitchPicker(S.mode); };
   o.querySelector('#gmBack').onclick = () => { o.hidden = true; GM.sw = null; };
-  o.querySelector('#gmGo').onclick = () => { if (S.mode === cur) return; if (si) S.seed = svCleanSeed(si.value) || svRandSeed(); o.hidden = true; gmSwitch(S.mode, { seed: S.seed, diff: S.diff }); };
+  o.querySelector('#gmGo').onclick = () => { if (S.mode === cur) return; if (S.mode === 'pd' || (S.mode === 'sv' && !unl && !st.sv)) { sfx('hurt'); say(S.mode === 'pd' ? L2('La muerte permanente solo se puede elegir al crear un personaje nuevo, antes de entrar al juego.', 'Permadeath can only be chosen when creating a new character, before entering the game.') : L2('Se desbloquea al llegar a nivel 200 con cualquier personaje.', 'Unlocks when any of your characters reaches level 200.')); return; } if (si) S.seed = svCleanSeed(si.value) || svRandSeed(); o.hidden = true; gmSwitch(S.mode, { seed: S.seed, diff: S.diff }); };
 }
 function gmSwitch(target, opt) {
-  const P = G.P; if (!P || P.gm === 'pd' || P.ghost || P.dead || P.downed) return false; const cur = gmCur(P); if (target === cur || (target !== 'sv' && target !== 'normal')) return false;
+  const P = G.P; if (!P || P.gm === 'pd' || P.ghost || P.dead || P.downed) return false; const cur = gmCur(P); if (target === cur || (target !== 'sv' && target !== 'normal')) return false; if (target === 'sv' && !svUnlocked() && !(P.gmStash && P.gmStash.sv)) return false;
   if (G.duel || (P.fishing && typeof stopFishing === 'function' && (stopFishing(), false))) return false;
   saveGame(true); const now = serializeP(P), stash = Object.assign({}, P.gmStash || {}), keep = {}, mine = {};
   for (const k in now) { if (k === 'gmStash') continue; if (GM_SHARED.includes(k)) keep[k] = now[k]; else mine[k] = now[k]; }

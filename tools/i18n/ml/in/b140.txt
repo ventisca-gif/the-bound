@@ -1,0 +1,44 @@
+x2582	en	Boat
+x2583	en	Carry it in your inventory: on water you ride the boat, much faster than swimming. Survival only.
+x2584	en	Respawn point saved at your bed. You can only sleep at night.
+x2585	en	You cannot sleep: there are monsters nearby.
+x2586	en	Good morning
+x2587	en	You slept until dawn.
+x2588	en	Zombie
+x2589	en	Skeleton archer
+x2590	en	Night spider
+x2591	en	Nilo the guide
+x2592	en	Survival guide
+x2593	en	Come on! I will go with you.
+x2594	en	You are hungry. Fish, gather crops or cook next to your workbench; you can also eat raw fish from the ⛏ button.
+x2595	en	It is night: zombies, skeleton archers and spiders come out. They do not appear on your floors or near your torches. If you have a bed, sleep until dawn.
+x2596	en	Chop trees until you have 4 logs and craft a Workbench (⛏ › Craft › Blocks and furniture). Place it with the build hammer.
+x2597	en	Craft a bed with logs: sleeping at night takes you to the morning and sets your respawn point.
+x2598	en	Water can be crossed by swimming (slow and makes you hungry) or by boat: 6 logs at the workbench.
+x2599	en	Build your house: floors (also grass, sand, dirt, snow…), walls, doors and torches with the hammer. In ⛏ › Craft there are hut blueprints that build themselves.
+x2600	en	The farther from the start, the better the ores and trees, but the stronger the monsters. What you craft is your strength.
+x2601	en	Stop following me
+x2602	en	You can call Nilo again from the ⛏ button.
+x2603	en	Grass
+x2604	en	Sand floor
+x2605	en	Dirt floor
+x2606	en	Snow floor
+x2607	en	Brick floor
+x2608	en	Mossy stone
+x2609	en	Light planks
+x2610	en	Wooden hut (5×5)
+x2611	en	Stone hut (5×5)
+x2612	en	Wooden house (7×6) with windows
+x2613	en	You are missing materials
+x2614	en	It does not fit here: find a flat, clear spot in front of you (no trees or rocks) inside the area where you can build.
+x2615	en	Your hut is ready!
+x2616	en	Boat ready! Carry it in your inventory and go into the water.
+x2617	en	to cross water quickly
+x2618	en	builds in front of you
+x2619	en	Call the guide
+x2620	en	In Survival progress is separate: items cannot be passed to or from Normal mode.
+x2621	en	Reach level 200 with a character
+x2622	en	Unlocks when any of your characters reaches level 200.
+x2623	en	Hunger
+x2624	en	Que no me siga
+x2625	en	Playing now
