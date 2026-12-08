@@ -1,29 +1,25 @@
 {
- "build": 385,
- "ver": "7.63",
+ "build": 386,
+ "ver": "7.64",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92377950,
- "sha256": "4ff948ad27114bb8a48d626888d01b6f4610ba9fe08eff13b8579877b7fc34db",
+ "size": 92410383,
+ "sha256": "52da4fcd1cb3b354f68ac459bfca2d74b7a9d76bd8fd48521112c1bf41ced19d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63625894,
- "gzSha256": "2f344f8ec73dc0ef6d99965874aa845d4052580ddd734a366e1a2a7fed7480a0",
+ "gzSize": 63639523,
+ "gzSha256": "a778d7916142b38978e377810766f6b74e311369ca050943f0340039b1631120",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⛏ Supervivencia bajo tierra: palas (madera, piedra, hierro, oro, diamante e ignita) en la casilla 🧱 para cavar hoyos y bajar al Subsuelo, las Cavernas, el Abismo y el Inframundo, todos infinitos.",
-   "🕳 Cava donde quieras: según el sitio caes en una cueva hecha al azar o en roca maciza, donde abres túneles con la pala o el pico. Sube por la escalera.",
-   "💎 Minerales nuevos (cuarzo, ignita y diamantes), herramientas, armas y armadura de ignita, poción de brasa y lámparas de ignita.",
-   "👾 Monstruos nuevos: murciélagos, babosas, arañas de cueva, el hongo bomba que explota, esqueletos negros, almas ígneas que lanzan fuego y trasgos que cambian cosas por oro.",
-   "🧭 Nilo te explica cada capa y te dice dónde está cada monstruo, con su nivel y coordenadas (en los 7 idiomas)."
+   "🛤 Supervivencia: minas abandonadas en el Subsuelo, las Cavernas y el Abismo, con raíles, postes y faroles. Los vagones con carga tienen botín y en los vacíos te montas para recorrer el raíl.",
+   "🧱 Subir con bloques: ponte bajo el hueco de luz, lleva un bloque (pared de madera o de piedra) en 🧱 y toca a tu personaje: cada toque apila un bloque bajo tus pies y con 3 sales. Sin hueco, la pala o el pico abren el techo. Con Romper, o moviéndote, recoges los bloques.",
+   "🕳 Al bajar por un hoyo caes desde arriba y queda el hueco de luz por donde caíste. Si caes en roca, Nilo te dice hacia dónde está la cueva más cercana."
   ],
   "en": [
-   "⛏ Survival underground: shovels (wood, stone, iron, gold, diamond and ignite) in the 🧱 slot to dig holes and go down to the Subsoil, the Caverns, the Abyss and the Underworld, all endless.",
-   "🕳 Dig anywhere: depending on the spot you fall into a random cave or solid rock, where you open tunnels with the shovel or pickaxe. Climb back up the ladder.",
-   "💎 New ores (quartz, ignite and diamonds), ignite tools, weapons and armor, ember potion and ignite lamps.",
-   "👾 New monsters: bats, cave slimes and spiders, the exploding bomb fungus, black skeletons, fire wisps that throw fire and goblins that trade things for gold.",
-   "🧭 Nilo explains each layer and tells you where every monster is, with its level and coordinates (in the 7 languages)."
+   "🛤 Survival: abandoned mines in the Underground, the Caverns and the Abyss, with rails, posts and lanterns. Loaded minecarts have loot and you ride the empty ones along the rail.",
+   "🧱 Climb with blocks: stand under the light hole, carry a block (wood or stone wall) in 🧱 and tap your character: each tap stacks a block under your feet and with 3 you climb out. Without a hole, the shovel or pickaxe opens the ceiling. With Break, or by moving, you pick the blocks up.",
+   "🕳 Going down a hole you fall from above and the light hole you fell through stays. If you land in rock, Nilo tells you where the nearest cave is."
   ]
  }
 }
