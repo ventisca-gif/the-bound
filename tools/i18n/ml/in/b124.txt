@@ -1,0 +1,181 @@
+x2028	en	A pillar of light falls from the sky: {m}% area damage.
+x2029	en	A shield of light that absorbs {p}% of your health.
+x2030	en	Three giant runes fall in an area: {m}% each.
+x2031	en	A vortex that pulls and damages ({m}% per hit).
+x2032	en	A wind arrow that pierces everything: {m}%.
+x2033	en	Four bursts of sharp feathers: {m}% each.
+x2034	en	Seven lightning-fast cuts ({m}% each).
+x2035	en	You pass through the enemy like a shadow: {m}%.
+x2036	en	A hymn that heals {p}% of your health.
+x2037	en	A musical wave that explodes: {m}%.
+x2038	en	You spin the scythe 5 times: {m}% per hit.
+x2039	en	A wave falls from the sky: {m}% area damage.
+x2040	en	Three claws ahead: {m}% damage and bleeding.
+x2041	en	You howl at the moon: {m}% damage around you, stun 1 s and your party gets +20% attack for 10 s.
+x2042	en	You pounce on the enemy: {m}% area damage.
+x2043	en	Three icy souls that pierce: {m}% each and slow.
+x2044	en	You pass through enemies untouched: {m}% damage and 1.2 s untouchable.
+x2045	en	A cry from beyond: {m}% damage around you and enemies flee in terror for 2 s.
+x2046	en	You burst into bats: 6 hits of {m}% that steal life.
+x2047	en	For 3 s you drink from everything around you: {m}% every half second and heal half of it.
+x2048	en	Walked
+x2049	en	Coming, {p}! Nobody touches our town!
+x2050	en	{p}, I've got your back!
+x2051	en	Just like you taught me, {p}!
+x2052	en	{p}, they're hitting me hard!
+x2053	en	We did it, {p}!
+x2054	en	Where to now, {p}?
+x2055	en	{n} wants to learn to fish: take them to the water and catch 3 fish together
+x2056	en	{n} got lost near {w}. Go find them!
+x2057	en	It's {n}'s birthday! Give them a dish you cooked
+x2058	en	{n} says there is a monster under their bed… defeat 10 enemies so they feel safe
+x2059	en	National
+x2060	en	{p} came back muddy up to the ears and very proud of itself.
+x2061	en	{p} chased a butterfly for an hour. The butterfly won.
+x2062	en	{p} befriended a goat in the hills. Says it is very wise.
+x2063	en	{p} found a huge puddle and decided it was the sea.
+x2064	en	{p} stole a sausage from the inn. Don’t ask.
+x2065	en	{p} napped under a tree and dreamt of you.
+x2066	en	{p} saw a slime and ran away… then came back for it.
+x2067	en	{p} brings a flower in its mouth. It is for you.
+x2068	en	{p} got lost, but an Arxar guard brought it back.
+x2069	en	{p} dug up something shiny near a river.
+x2070	en	Shoeshiner
+x2071	en	Barranco muralist
+x2072	en	Mural wall (Barranco)
+x2073	en	Ceviche cook
+x2074	en	Combi fare collector
+x2075	en	Combi stop (Downtown)
+x2076	en	Chorrillos fish market
+x2077	en	Chorrillos fish market (beach)
+x2078	en	Paso horse rider
+x2079	en	Paso horse contest track
+x2080	en	Spring parade
+x2081	en	Reed-boat net fisher
+x2082	en	Huanchaco (reed-boat shore)
+x2083	en	Port crane operator
+x2084	en	Salaverry port crane
+x2085	en	Maya ballgame
+x2086	en	Papantla flyer
+x2087	en	Flyers' pole (Veracruz)
+x2088	en	Castell climber
+x2089	en	Castells square (Barcelona)
+x2090	en	Giant paella cook
+x2091	en	Giant paella pan (Valencia)
+x2092	en	Olive harvester
+x2093	en	Olive grove (Andalusia)
+x2094	en	April Fair lamplighter
+x2095	en	Fair street (Seville)
+x2096	en	Transhumant shepherd
+x2097	en	Machu Picchu guide
+x2098	en	Guardhouse (Machu Picchu)
+x2099	en	Llama muleteer
+x2100	en	Llama corral (Pisac)
+x2101	en	Natural dyes (Pisac)
+x2102	en	Temple gardener
+x2103	en	Kinkaku-ji garden (Kyoto)
+x2104	en	Boat fisher
+x2105	en	Asakusa pond (Tokyo)
+x2106	en	Bike courier
+x2107	en	Courier office (Tokyo)
+x2108	en	You breathe a cone of fire: 3 blasts of {m}% that burn.
+x2109	en	Claw swipe: {m}% damage ahead.
+x2110	en	A beat of your wings: {m}% damage around you and pushes enemies far away.
+x2111	en	Takoyaki cook
+x2112	en	Irasshaimase! Nine holes, nine balls: don't let them burn.
+x2113	en	Takoyaki stall (Dōtonbori, Osaka)
+x2114	en	River fireworks master
+x2115	en	Riverbank (Asakusa, Tokyo)
+x2116	en	Five feathers of light ahead: {m}% each.
+x2117	en	A burst of light: {m}% damage around you and you heal 8% HP.
+x2118	en	You dive through enemies: {m}% damage.
+x2119	en	A cone of ink: {m}% damage and slows.
+x2120	en	You erase yourself and reappear further on: {m}% damage to whoever you cross.
+x2121	en	You throw 4 pages in a fan: {m}% each.
+x2122	en	You draw a circle and erase it: {m}% damage around you and enemies are stunned 1 s.
+x2123	en	Paso horse tamer
+x2124	en	Paso horse corral (Trujillo)
+x2125	en	Sky courier
+x2126	en	Five ice lances ahead: {m}% each and they slow.
+x2127	en	A blizzard around you: {m}% damage and enemies are slowed for 3 s.
+x2128	en	You slide on the ice through enemies: {m}% damage.
+x2129	en	You freeze the ground: {m}% damage around you and enemies are frozen 1.5 s.
+x2130	en	Five lightning-fast punches ahead: {m}% each.
+x2131	en	You vanish into steam and pass through enemies: {m}% damage.
+x2132	en	Ten hits around you in one second: {m}% each.
+x2133	en	The steam bursts: {m}% damage around you and enemies are stunned for 1 s.
+x2134	en	You stretch your arm and hit far away (up to 10 tiles): {m}% damage.
+x2135	en	A storm of fourteen stretched punches ahead: {m}% each.
+x2136	en	You raise your leg up to the sky and drop it: {m}% area damage and 1 s stun.
+x2137	en	You push with both palms stretched: {m}% damage and knock enemies far back.
+x2138	en	You inflate like a balloon for 4 s: you take 65% less damage and push nearby enemies away ({m}%).
+x2139	en	You turn invisible for 6 s: enemies cannot see you and your first hit deals {m}% more.
+x2140	en	Show’s over! Let’s eat.
+x2141	en	Power: {m}% per hit.
+x2142	en	You detach your fist and fire it in a straight line (170 px): it pierces every enemy, {m}% damage.
+x2143	en	You split apart for 3 s: your pieces spin around you and hit everything nearby 10 times ({m}% each). While split you take 40% less damage.
+x2144	en	Your legs detach and stomp the target 4 times ({m}% each); the last stomp stuns ordinary enemies.
+x2145	en	Your body comes apart and each piece flies with a knife at a different enemy (up to 5): {m}% damage each.
+x2146	en	You vanish, appear behind the nearest enemy and strike: {m}% damage and 0.6 s stun on ordinary foes. You stay invisible for 1.5 s.
+x2147	en	A transparent wave: {m}% damage around you, ordinary enemies lose your trail and for 4 s you take 35% less damage.
+x2148	en	Hear Nami’s story
+x2149	en	Approach Nami
+x2150	en	Replay Conomi’s story
+x2151	en	White smoke!
+x2152	en	Any last words, Straw Hat?
+x2153	en	Lightning?!
+x2154	en	Hahaha! I’m still alive! Lucky!
+x2155	en	Power: {m}% of attack.
+x2156	en	Ace! Wait!
+x2157	en	You recover {p}% of your max HP and gain +20% defence for 8 s.
+x2158	en	For 25 s: +{defP}% defence.
+x2159	en	A sand vortex briefly traps ordinary foes without modifying map collisions.
+x2160	en	Power per hit: {m}% of total attack.
+x2161	en	Angel Island
+x2162	en	Christmas Staff
+x2163	en	Candy Cane Staff
+x2164	en	Founder Sword
+x2165	en	Chop {n} trees
+x2166	en	Mine {n} veins
+x2167	en	Gather {n} herbs
+x2168	en	Catch {n} fish
+x2169	en	Defeat {n} enemies in a cave
+x2170	en	Dig {n} mounds
+x2171	en	Dawn Warden Scout
+x2172	en	Dawn Warden Healer
+x2173	en	Dawn Warden Recruit
+x2174	en	Sword Instructor
+x2175	en	Stool in the Plaza de Armas
+x2176	en	Silver workshop (Taxco)
+x2177	en	Black thick-rim glasses
+x2178	en	Aviator glasses
+x2179	en	Heart glasses
+x2180	en	Party star glasses
+x2181	en	Half-moon reading glasses
+x2182	en	Cat-eye glasses
+x2183	en	Cyber visor
+x2184	en	3D cardboard glasses
+x2185	en	Masquerade mask
+x2186	en	Classic fake moustache
+x2187	en	Walrus moustache
+x2188	en	Long fake wizard beard
+x2189	en	Gold hoop earrings
+x2190	en	Pearl earrings
+x2191	en	Cross earring
+x2192	en	Nose ring
+x2193	en	Beauty mark
+x2194	en	Star stickers
+x2195	en	Eye patch
+x2196	en	Clown nose
+x2197	en	Puppy snout
+x2198	en	Long wooden nose
+x2199	en	Piggy nose
+x2200	en	Battle scratches
+x2201	en	War paint
+x2202	en	Glitter stickers
+x2203	en	Hypnotist’s heart glasses
+x2204	en	Obsidian Crimson
+x2205	en	Ember Crimson
+x2206	en	Holly Christmas
+x2207	en	Candy Snowfall
+x2208	en	Crimson Embers

@@ -1,0 +1,208 @@
+x1820	en	Trophy:
+x1821	en	Keepsake:
+x1822	en	Magic seed:
+x1823	en	Museum statue:
+x1824	en	Photo card:
+x1825	en	Flower:
+x1826	en	Bouquet:
+x1827	en	Seeds:
+x1828	en	Seasonal:
+x1829	en	Copper Fishing Rod
+x1830	en	Iron Fishing Rod
+x1831	en	Mithril Fishing Rod
+x1832	en	Runic Fishing Rod
+x1833	en	Celestial Fishing Rod
+x1834	en	Eclipse Fishing Rod
+x1835	en	Oak Log
+x1836	en	Pine Log
+x1837	en	Birch Log
+x1838	en	Ebony Log
+x1839	en	Willow Log
+x1840	en	Frosted Pine Log
+x1841	en	Ash Log
+x1842	en	Acacia Log
+x1843	en	Mahogany Log
+x1844	en	Crystal Log
+x1845	en	Shadow Log
+x1846	en	Queñua Log
+x1847	en	Iron Ore
+x1848	en	Silver Ore
+x1849	en	Gold Ore
+x1850	en	Mithril Ore
+x1851	en	Adamantite Ore
+x1852	en	Orichalcum Ore
+x1853	en	Astralite Ore
+x1854	en	Abyssalite Ore
+x1855	en	Eclipsite Ore
+x1856	en	Shard of the Seal I
+x1857	en	Shard of the Seal II
+x1858	en	Shard of the Seal III
+x1859	en	Shard of the Seal IV
+x1860	en	Shard of the Seal V
+x1861	en	Shard of the Seal VI
+x1862	en	Shard of the Seal VII
+x1863	en	Arapaima
+x1864	en	Barracuda
+x1865	en	Ceviche
+x1866	en	Tiradito
+x1867	en	Causa limeña
+x1868	en	Suspiro limeño
+x1869	en	Lomo saltado
+x1870	en	Ají de gallina
+x1871	en	Anticuchos
+x1872	en	Picarones
+x1873	en	Chicha morada
+x1874	en	Huancaína potatoes
+x1875	en	Pachamanca
+x1876	en	Juane
+x1877	en	Patarashca
+x1878	en	Chicharrón with sweet potato
+x1879	en	Tamal
+x1880	en	Alfajor
+x1881	en	Empanada
+x1882	en	Casts fireballs. It flies by your side for 1 minute. Its power adapts to yours.
+x1883	en	Casts freezing icicles. It flies by your side for 1 minute. Its power adapts to yours.
+x1884	en	Lightning that jumps to 3 enemies. It flies by your side for 1 minute. Its power adapts to yours.
+x1885	en	Arcane blasts in an area. It flies by your side for 1 minute. Its power adapts to yours.
+x1886	en	Heals you 4% HP every 2 s. It flies by your side for 1 minute. Its power adapts to yours.
+x1887	en	You take 30% less damage. It flies by your side for 1 minute. Its power adapts to yours.
+x1888	en	Onigiri
+x1889	en	Bento
+x1890	en	Takoyaki
+x1891	en	Yakitori
+x1892	en	Okonomiyaki
+x1893	en	Kushikatsu
+x1894	en	Neko latte
+x1895	en	Sarubobo
+x1896	en	Bonsai
+x1897	en	Emoliente
+x1898	en	Al pastor tacos
+x1899	en	Churros
+x1900	en	Horchata
+x1901	en	Pozole
+x1902	en	Mole poblano
+x1903	en	Chiles en nogada
+x1904	en	Gazpacho
+x1905	en	Bonito
+x1906	en	Kakigōri
+x1907	en	Anchoveta
+x1908	en	Cojinova
+x1909	en	Carachi
+x1910	en	Tambaqui
+x1911	en	Charal
+x1912	en	Mojarra
+x1913	en	Totoaba
+x1914	en	Chiriuchu
+x1915	en	Feijoada
+x1916	en	Brigadeiro
+x1917	en	Coxinha
+x1918	en	Chorizo
+x1919	en	Bacon
+x1920	en	Chocolate
+x1921	en	Steak «a lo pobre»
+x1922	en	Choripán
+x1923	en	Brownie
+x1924	en	Carapulcra
+x1925	en	Chicken salpicón
+x1926	en	Log Pose
+x1927	en	Fragmento titánico
+x1928	en	Enel’s white headwrap
+x1929	en	Amaru’s headwrap
+x1930	en	Kettle Hat of the Herald of Castile
+x1931	en	Brigandine of the Herald of Castile
+x1932	en	Hose and Surcoat of the Herald of Castile
+x1933	en	Boots of the Herald of Castile
+x1934	en	Headdress of the Lord of Sipán
+x1935	en	Plated Pectoral of the Lord of Sipán
+x1936	en	Belled Kilt of the Lord of Sipán
+x1937	en	Gold Sandals of the Lord of Sipán
+x1938	en	Feathered Helmet of the Inca Warrior
+x1939	en	War Uncu of the Inca Warrior
+x1940	en	Kilt and Fringes of the Inca Warrior
+x1941	en	Usutas of the Inca Warrior
+x1942	en	Sun Headdress of the Sun Warrior
+x1943	en	Turquoise Pectoral of the Sun Warrior
+x1944	en	Fret Kilt of the Sun Warrior
+x1945	en	Sandals of the Sun Warrior
+x1946	en	Jaguar Helm of the Jaguar Warrior
+x1947	en	War Pelt of the Jaguar Warrior
+x1948	en	Kilt and Legs of the Jaguar Warrior
+x1949	en	Claws of the Jaguar Warrior
+x1950	en	Burgonet of the Toledo Tercio
+x1951	en	Cuirass of the Toledo Tercio
+x1952	en	Tassets and Greaves of the Toledo Tercio
+x1953	en	Sabatons of the Toledo Tercio
+x1954	en	Cooked at home with your family. +12 % attack, +8 % defence for 30 min (stronger than normal food).
+x1955	en	Cooked at home with your family. +8 % attack, +8 % speed for 30 min (stronger than normal food).
+x1956	en	Cooked at home with your family. +15 % defence, +5 % attack for 30 min (stronger than normal food).
+x1957	en	Cooked at home with your family. +15 % attack, +12 % defence, +5 % speed for 30 min (stronger than normal food).
+x1958	en	Seasonal: in winter it grows twice as fast and yields one more; out of season it grows at half speed.
+x1959	en	Seasonal: in spring it grows twice as fast and yields one more; out of season it grows at half speed.
+x1960	en	Seasonal: in summer it grows twice as fast and yields one more; out of season it grows at half speed.
+x1961	en	Seasonal: in autumn it grows twice as fast and yields one more; out of season it grows at half speed.
+x1962	en	Wardrobe cosmetic. Dropped by Pearl · Baratie
+x1963	en	Wardrobe cosmetic. Dropped by Gin · Baratie
+x1964	en	Wardrobe cosmetic. Dropped by Don Krieg · Baratie
+x1965	en	Winter armour for every class. Dropped by Chessmarimo.
+x1966	en	Winter armour for every class. Dropped by Wapol.
+x1967	en	Swims among the reefs of Foosha and Shells Town. Caught in the Dawn Sea.
+x1968	en	Hunts in the calm waters of Dawn’s eastern sea. Caught in the Dawn Sea.
+x1969	en	Its scales shine like Nacrite. Caught in the Dawn Sea.
+x1970	en	Leaps beside ships bound for Baratie. Caught in the Dawn Sea.
+x1971	en	Lives under Seastone rocks; they say it weakens whoever touches it. Caught in the Dawn Sea.
+x1972	en	A hatchling of the giant sea beasts. Very rare. Caught in the Dawn Sea.
+x1973	en	Sea armour combination: Desert Dancer + Black-Coat Captain. Any class.
+x1974	en	Sea armour combination: Serpent Empress + Sea King’s Kimono. Any class.
+x1975	en	Sea armour combination: Black-Coat Captain + Future Suit. Any class.
+x1976	en	Sea armour combination: Desert Dancer + Sea King’s Kimono. Any class.
+x1977	en	Sea armour combination: Serpent Empress + Future Suit. Any class.
+x1978	en	Isla Drum · Lapahn
+x1979	en	Isla Drum · Chess
+x1980	en	Isla Drum · Kuromarimo
+x1981	en	Isla Drum · Chessmarimo
+x1982	en	Isla Drum · Wapol
+x1983	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Obsidian Colossus · Mage: Stellar Arcanist · Archer: Storm Falcon · Assassin: Crimson Blade · Bard: Golden Symphony · Summoner: Lord of Pacts · Merfolk: Abyssal Leviathan
+x1984	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Frost Bastion · Mage: Winter Sage · Archer: Glacier Hunter · Assassin: Ice Edge · Bard: Winter Ballad · Summoner: Frost Pactbinder · Merfolk: Polar Narwhal
+x1985	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Root Guardian · Mage: Root Druid · Archer: Old Forest Ranger · Assassin: Moss Shadow · Bard: Oak Troubadour · Summoner: Root Hierophant · Merfolk: Mangrove Turtle
+x1986	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Gear Colossus · Mage: Chronomancer · Archer: Clockwork Marksman · Assassin: Silent Mechanism · Bard: Music Box Maestro · Summoner: Soul Clockmaker · Merfolk: Brass Nautilus
+x1987	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Prismatic Aegis · Mage: Prism Sorcerer · Archer: Rainbow Archer · Assassin: Broken Reflection · Bard: Crystal Song · Summoner: Prism Seer · Merfolk: Prismatic Pearl
+x1988	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Phoenix Paladin · Mage: Ash Pyromancer · Archer: Ember Wing · Assassin: Wandering Ash · Bard: Phoenix Hymn · Summoner: Ash Priest · Merfolk: Volcano Fish
+x1989	en	Armour of the Woven Lands. Each class wears it with its own design. Warrior: Aurora Champion · Mage: Aurora Archmage · Archer: Dawn Arrow · Assassin: Dawn Eclipse · Bard: Aurora Choir · Summoner: Aurora Oracle · Merfolk: Aurora Whale
+x1990	en	Level 700 sea armour. Each class wears it with its own design. Warrior: White Sea Vice Admiral · Mage: Storm Navigator · Archer: Overseas Sharpshooter · Assassin: White Shadow Agent · Bard: Ghost Ship Gentleman · Summoner: Winter Doctor · Merfolk: Sea Karate Master
+x1991	en	Cosmetic from Shanks's clothes. Duel with Shanks (Foosha): 30% per win, guaranteed by the 15th.
+x1992	en	Cosmetic from Smoker’s clothes. Smoker (Loguetown arc, level 612): 25% per win, guaranteed by the 12th.
+x1993	en	Cosmetic from the three brothers’ clothes. Memory of the brothers (Dadan’s house, Foosha Village): the first time drops the straw hat, Ace’s tank top and Sabo’s top hat; on replays, 20% per piece and guaranteed by the 8th.
+x1994	en	Four Wax-Wax techniques inspired by Mr. 3. Damage uses total attack, fruit rank and skill bonus.
+x1995	en	Four Ice-Ice techniques inspired by Kuzan. Damage uses total attack, fruit rank and skill bonus.
+x1996	en	Four Paw-Paw techniques inspired by Kuma. Damage uses total attack, fruit rank and skill bonus.
+x1997	en	Four String-String techniques inspired by Doflamingo. Damage uses total attack, fruit rank and skill bonus.
+x1998	en	Four Rumble-Rumble techniques inspired by Enel. Damage uses total attack, fruit rank and skill bonus. Amaru at level 680: +12% Goro Goro damage against monsters for 10 s. Costs 30 mana, 45 s cooldown.
+x1999	en	Four Sand-Sand techniques inspired by Crocodile. Damage uses total attack, fruit rank and skill bonus. Sand Logia: a 20% chance to evade eligible physical hits on dry land. It does not evade elemental attacks, Haki or PvP.
+x2000	en	Idol dress Hikari
+x2001	en	Frilly skirt Hikari
+x2002	en	Signed photo card of Hikari (STELLA☆LINK).
+x2003	en	Idol dress Sora
+x2004	en	Frilly skirt Sora
+x2005	en	Signed photo card of Sora (STELLA☆LINK).
+x2006	en	Idol dress Mei
+x2007	en	Frilly skirt Mei
+x2008	en	Signed photo card of Mei (STELLA☆LINK).
+x2009	en	Idol dress Rin
+x2010	en	Frilly skirt Rin
+x2011	en	Signed photo card of Rin (STELLA☆LINK).
+x2012	en	Idol dress Yuzu
+x2013	en	Frilly skirt Yuzu
+x2014	en	Signed photo card of Yuzu (STELLA☆LINK).
+x2015	en	Signed photo of Hikari
+x2016	en	Signed photo of Sora
+x2017	en	Signed photo of Mei
+x2018	en	Signed photo of Rin
+x2019	en	Signed photo of Yuzu
+x2020	en	Signed photo of Kira
+x2021	en	Signed photo of Umi
+x2022	en	Signed photo of Sena
+x2023	en	Signed photo of Hana
+x2024	en	Signed photo of Ryo
+x2025	en	Signed photo of Mika
+x2026	en	Signed photo of Jun
+x2027	en	Signed photo of Nene

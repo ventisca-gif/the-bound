@@ -1,0 +1,444 @@
+x1376	en	Wooden Sword
+x1377	en	Wooden Staff
+x1378	en	Wooden Bow
+x1379	en	Wooden Daggers
+x1380	en	Wooden Lute
+x1381	en	Wooden Scythe
+x1382	en	Wooden Helmet
+x1383	en	Wooden Armor
+x1384	en	Wooden Greaves
+x1385	en	Wooden Boots
+x1386	en	Copper Sword
+x1387	en	Copper Staff
+x1388	en	Copper Bow
+x1389	en	Copper Daggers
+x1390	en	Copper Lute
+x1391	en	Copper Scythe
+x1392	en	Copper Helmet
+x1393	en	Copper Armor
+x1394	en	Copper Greaves
+x1395	en	Copper Boots
+x1396	en	Iron Sword
+x1397	en	Iron Staff
+x1398	en	Iron Bow
+x1399	en	Iron Daggers
+x1400	en	Iron Lute
+x1401	en	Iron Scythe
+x1402	en	Iron Helmet
+x1403	en	Iron Armor
+x1404	en	Iron Greaves
+x1405	en	Iron Boots
+x1406	en	Steel Sword
+x1407	en	Steel Staff
+x1408	en	Steel Bow
+x1409	en	Steel Daggers
+x1410	en	Steel Lute
+x1411	en	Steel Scythe
+x1412	en	Steel Helmet
+x1413	en	Steel Armor
+x1414	en	Steel Greaves
+x1415	en	Steel Boots
+x1416	en	Silver Sword
+x1417	en	Silver Staff
+x1418	en	Silver Bow
+x1419	en	Silver Daggers
+x1420	en	Silver Lute
+x1421	en	Silver Scythe
+x1422	en	Silver Helmet
+x1423	en	Silver Armor
+x1424	en	Silver Greaves
+x1425	en	Silver Boots
+x1426	en	Golden Sword
+x1427	en	Golden Staff
+x1428	en	Golden Bow
+x1429	en	Golden Daggers
+x1430	en	Golden Lute
+x1431	en	Golden Scythe
+x1432	en	Golden Helmet
+x1433	en	Golden Armor
+x1434	en	Golden Greaves
+x1435	en	Golden Boots
+x1436	en	Mithril Sword
+x1437	en	Mithril Staff
+x1438	en	Mithril Bow
+x1439	en	Mithril Daggers
+x1440	en	Mithril Lute
+x1441	en	Mithril Scythe
+x1442	en	Mithril Helmet
+x1443	en	Mithril Armor
+x1444	en	Mithril Greaves
+x1445	en	Mithril Boots
+x1446	en	Adamantite Sword
+x1447	en	Adamantite Staff
+x1448	en	Adamantite Bow
+x1449	en	Adamantite Daggers
+x1450	en	Adamantite Lute
+x1451	en	Adamantite Scythe
+x1452	en	Adamantite Helmet
+x1453	en	Adamantite Armor
+x1454	en	Adamantite Greaves
+x1455	en	Adamantite Boots
+x1456	en	Runic Sword
+x1457	en	Runic Staff
+x1458	en	Runic Bow
+x1459	en	Runic Daggers
+x1460	en	Runic Lute
+x1461	en	Runic Scythe
+x1462	en	Runic Helmet
+x1463	en	Runic Armor
+x1464	en	Runic Greaves
+x1465	en	Runic Boots
+x1466	en	Draconic Sword
+x1467	en	Draconic Staff
+x1468	en	Draconic Bow
+x1469	en	Draconic Daggers
+x1470	en	Draconic Lute
+x1471	en	Draconic Scythe
+x1472	en	Draconic Helmet
+x1473	en	Draconic Greaves
+x1474	en	Draconic Boots
+x1475	en	Bond Sword
+x1476	en	Bond Staff
+x1477	en	Bond Bow
+x1478	en	Bond Daggers
+x1479	en	Bond Lute
+x1480	en	Bond Scythe
+x1481	en	Bond Helmet
+x1482	en	Bond Armor
+x1483	en	Bond Greaves
+x1484	en	Bond Boots
+x1485	en	Orichalcum Sword
+x1486	en	Orichalcum Staff
+x1487	en	Orichalcum Bow
+x1488	en	Orichalcum Daggers
+x1489	en	Orichalcum Lute
+x1490	en	Orichalcum Scythe
+x1491	en	Orichalcum Helmet
+x1492	en	Orichalcum Armor
+x1493	en	Orichalcum Greaves
+x1494	en	Orichalcum Boots
+x1495	en	Celestial Sword
+x1496	en	Celestial Staff
+x1497	en	Celestial Bow
+x1498	en	Celestial Daggers
+x1499	en	Celestial Lute
+x1500	en	Celestial Scythe
+x1501	en	Celestial Helmet
+x1502	en	Celestial Armor
+x1503	en	Celestial Greaves
+x1504	en	Celestial Boots
+x1505	en	Abyssal Sword
+x1506	en	Abyssal Staff
+x1507	en	Abyssal Bow
+x1508	en	Abyssal Daggers
+x1509	en	Abyssal Lute
+x1510	en	Abyssal Scythe
+x1511	en	Abyssal Helmet
+x1512	en	Abyssal Armor
+x1513	en	Abyssal Greaves
+x1514	en	Abyssal Boots
+x1515	en	Eclipse Bow
+x1516	en	Eclipse Daggers
+x1517	en	Eclipse Lute
+x1518	en	Eclipse Scythe
+x1519	en	Eclipse Helmet
+x1520	en	Eclipse Armor
+x1521	en	Eclipse Greaves
+x1522	en	Eclipse Boots
+x1523	en	Copper Axe
+x1524	en	Copper Pickaxe
+x1525	en	Iron Axe
+x1526	en	Iron Pickaxe
+x1527	en	Mithril Axe
+x1528	en	Mithril Pickaxe
+x1529	en	Runic Axe
+x1530	en	Runic Pickaxe
+x1531	en	Celestial Axe
+x1532	en	Celestial Pickaxe
+x1533	en	Eclipse Axe
+x1534	en	Eclipse Pickaxe
+x1535	en	Copper Shovel
+x1536	en	Iron Shovel
+x1537	en	Mithril Shovel
+x1538	en	Runic Shovel
+x1539	en	Celestial Shovel
+x1540	en	Eclipse Shovel
+x1541	en	Stellar Sword
+x1542	en	Stellar Staff
+x1543	en	Stellar Bow
+x1544	en	Stellar Daggers
+x1545	en	Stellar Lute
+x1546	en	Stellar Scythe
+x1547	en	Stellar Helmet
+x1548	en	Stellar Armor
+x1549	en	Stellar Greaves
+x1550	en	Stellar Boots
+x1551	en	Primordial Sword
+x1552	en	Primordial Staff
+x1553	en	Primordial Bow
+x1554	en	Primordial Daggers
+x1555	en	Primordial Lute
+x1556	en	Primordial Scythe
+x1557	en	Primordial Helmet
+x1558	en	Primordial Armor
+x1559	en	Primordial Greaves
+x1560	en	Primordial Boots
+x1561	en	Divine Sword
+x1562	en	Divine Staff
+x1563	en	Divine Bow
+x1564	en	Divine Daggers
+x1565	en	Divine Lute
+x1566	en	Divine Scythe
+x1567	en	Divine Helmet
+x1568	en	Divine Armor
+x1569	en	Divine Greaves
+x1570	en	Divine Boots
+x1571	en	Wooden Combat Fins
+x1572	en	Copper Combat Fins
+x1573	en	Iron Combat Fins
+x1574	en	Steel Combat Fins
+x1575	en	Silver Combat Fins
+x1576	en	Golden Combat Fins
+x1577	en	Mithril Combat Fins
+x1578	en	Adamantite Combat Fins
+x1579	en	Runic Combat Fins
+x1580	en	Draconic Combat Fins
+x1581	en	Bond Combat Fins
+x1582	en	Orichalcum Combat Fins
+x1583	en	Celestial Combat Fins
+x1584	en	Abyssal Combat Fins
+x1585	en	Eclipse Combat Fins
+x1586	en	Stellar Combat Fins
+x1587	en	Primordial Combat Fins
+x1588	en	Divine Combat Fins
+x1589	en	Winged Sword
+x1590	en	Winged Staff
+x1591	en	Winged Bow
+x1592	en	Winged Daggers
+x1593	en	Winged Lute
+x1594	en	Winged Scythe
+x1595	en	Winged Fins
+x1596	en	Helmet Winged
+x1597	en	Armor Winged
+x1598	en	Greaves Winged
+x1599	en	Boots Winged
+x1600	en	Seraphic Sword
+x1601	en	Seraphic Staff
+x1602	en	Seraphic Bow
+x1603	en	Seraphic Daggers
+x1604	en	Seraphic Lute
+x1605	en	Seraphic Scythe
+x1606	en	Seraphic Fins
+x1607	en	Helmet Seraphic
+x1608	en	Armor Seraphic
+x1609	en	Greaves Seraphic
+x1610	en	Boots Seraphic
+x1611	en	of the Eternal Dawn Sword
+x1612	en	of the Eternal Dawn Staff
+x1613	en	of the Eternal Dawn Bow
+x1614	en	of the Eternal Dawn Daggers
+x1615	en	of the Eternal Dawn Lute
+x1616	en	of the Eternal Dawn Scythe
+x1617	en	of the Eternal Dawn Fins
+x1618	en	Helmet of the Eternal Dawn
+x1619	en	Armor of the Eternal Dawn
+x1620	en	Greaves of the Eternal Dawn
+x1621	en	Boots of the Eternal Dawn
+x1622	en	Sword of the Night Wolf
+x1623	en	Staff of the Night Wolf
+x1624	en	Bow of the Night Wolf
+x1625	en	Daggers of the Night Wolf
+x1626	en	Violin of the Night Wolf
+x1627	en	Scythe of the Night Wolf
+x1628	en	Fins of the Night Wolf
+x1629	en	Helmet of the Night Wolf
+x1630	en	Armor of the Night Wolf
+x1631	en	Greaves of the Night Wolf
+x1632	en	Boots of the Night Wolf
+x1633	en	Sword Sepulchral
+x1634	en	Staff Sepulchral
+x1635	en	Bow Sepulchral
+x1636	en	Daggers Sepulchral
+x1637	en	Violin Sepulchral
+x1638	en	Scythe Sepulchral
+x1639	en	Fins Sepulchral
+x1640	en	Helmet Sepulchral
+x1641	en	Armor Sepulchral
+x1642	en	Greaves Sepulchral
+x1643	en	Boots Sepulchral
+x1644	en	Greatsword of the Broken Veil
+x1645	en	Staff of the Broken Veil
+x1646	en	Bow of the Broken Veil
+x1647	en	Daggers of the Broken Veil
+x1648	en	Violin of the Broken Veil
+x1649	en	Lunar Scythe of the Broken Veil
+x1650	en	Fins of the Broken Veil
+x1651	en	Helmet of the Broken Veil
+x1652	en	Armor of the Broken Veil
+x1653	en	Greaves of the Broken Veil
+x1654	en	Boots of the Broken Veil
+x1655	en	Greatsword Eclipsed
+x1656	en	Staff Eclipsed
+x1657	en	Bow Eclipsed
+x1658	en	Daggers Eclipsed
+x1659	en	Violin Eclipsed
+x1660	en	Lunar Scythe Eclipsed
+x1661	en	Fins Eclipsed
+x1662	en	Helmet Eclipsed
+x1663	en	Armor Eclipsed
+x1664	en	Greaves Eclipsed
+x1665	en	Boots Eclipsed
+x1666	en	Lady's Sword of the Smiling Moon
+x1667	en	Staff of the Smiling Moon
+x1668	en	Bow of the Smiling Moon
+x1669	en	Daggers of the Smiling Moon
+x1670	en	Violin of the Smiling Moon
+x1671	en	Scythe of the Smiling Moon
+x1672	en	Fins of the Smiling Moon
+x1673	en	Helmet of the Smiling Moon
+x1674	en	Armor of the Smiling Moon
+x1675	en	Greaves of the Smiling Moon
+x1676	en	Boots of the Smiling Moon
+x1677	en	Veiled Weapon (Warrior)
+x1678	en	Veiled Weapon (Mage)
+x1679	en	Veiled Weapon (Archer)
+x1680	en	Veiled Weapon (Assassin)
+x1681	en	Veiled Weapon (Bard)
+x1682	en	Veiled Weapon (Summoner)
+x1683	en	Veiled Weapon (Merfolk)
+x1684	en	Amethyst Spear
+x1685	en	Venomous Spear
+x1686	en	Bloodsoaked Spear
+x1687	en	Lunar Spear
+x1688	en	Thorned Spear
+x1689	en	Cathedral Spear
+x1690	en	Bone Spear
+x1691	en	Smiling Sun Spear
+x1692	en	Amethyst Axe
+x1693	en	Venomous Axe
+x1694	en	Bloodsoaked Axe
+x1695	en	Lunar Axe
+x1696	en	Thorned Axe
+x1697	en	Cathedral Axe
+x1698	en	Bone Axe
+x1699	en	Smiling Sun Axe
+x1700	en	Amethyst Mace
+x1701	en	Venomous Mace
+x1702	en	Bloodsoaked Mace
+x1703	en	Lunar Mace
+x1704	en	Thorned Mace
+x1705	en	Cathedral Mace
+x1706	en	Bone Mace
+x1707	en	Smiling Sun Mace
+x1708	en	Helmet of Chalk
+x1709	en	Armor of Chalk
+x1710	en	Greaves of Chalk
+x1711	en	Boots of Chalk
+x1712	en	Helmet of the Stroke
+x1713	en	Armor of the Stroke
+x1714	en	Greaves of the Stroke
+x1715	en	Boots of the Stroke
+x1716	en	Helmet of Lime
+x1717	en	Armor of Lime
+x1718	en	Greaves of Lime
+x1719	en	Boots of Lime
+x1720	en	Helmet of the Canvas
+x1721	en	Armor of the Canvas
+x1722	en	Greaves of the Canvas
+x1723	en	Boots of the Canvas
+x1724	en	Aurorite Axe
+x1725	en	Aurorite Pickaxe
+x1726	en	Aurorite Rod
+x1727	en	Ceruleite Axe
+x1728	en	Ceruleite Pickaxe
+x1729	en	Ceruleite Rod
+x1730	en	Veilite Axe
+x1731	en	Veilite Pickaxe
+x1732	en	Veilite Rod
+x1733	en	Quilla Axe
+x1734	en	Quilla Pickaxe
+x1735	en	Quilla Rod
+x1736	en	Vinicunca Axe
+x1737	en	Vinicunca Pickaxe
+x1738	en	Vinicunca Rod
+x1739	en	Opal Axe
+x1740	en	Opal Pickaxe
+x1741	en	Opal Rod
+x1742	en	Weaverite Axe
+x1743	en	Weaverite Pickaxe
+x1744	en	Weaverite Rod
+x1745	en	Threadite Axe
+x1746	en	Threadite Pickaxe
+x1747	en	Threadite Rod
+x1748	en	Dyestone Axe
+x1749	en	Dyestone Pickaxe
+x1750	en	Dyestone Rod
+x1751	en	Spindle Silver Axe
+x1752	en	Spindle Silver Pickaxe
+x1753	en	Spindle Silver Rod
+x1754	en	Silkstone Axe
+x1755	en	Silkstone Pickaxe
+x1756	en	Silkstone Rod
+x1757	en	Helm of the Legacy
+x1758	en	Cuirass of the Legacy
+x1759	en	Greaves of the Legacy
+x1760	en	Boots of the Legacy
+x1761	en	Weapon of the Woven Lands (of the Legacy).
+x1762	en	Helm of Eternal Frost
+x1763	en	Cuirass of Eternal Frost
+x1764	en	Greaves of Eternal Frost
+x1765	en	Boots of Eternal Frost
+x1766	en	Weapon of the Woven Lands (of Eternal Frost).
+x1767	en	Helm of the Ancestral Root
+x1768	en	Cuirass of the Ancestral Root
+x1769	en	Greaves of the Ancestral Root
+x1770	en	Boots of the Ancestral Root
+x1771	en	Weapon of the Woven Lands (of the Ancestral Root).
+x1772	en	Helm of the Gear of Time
+x1773	en	Cuirass of the Gear of Time
+x1774	en	Greaves of the Gear of Time
+x1775	en	Boots of the Gear of Time
+x1776	en	Weapon of the Woven Lands (of the Gear of Time).
+x1777	en	Helm of the Veiled Prism
+x1778	en	Cuirass of the Veiled Prism
+x1779	en	Greaves of the Veiled Prism
+x1780	en	Boots of the Veiled Prism
+x1781	en	Weapon of the Woven Lands (of the Veiled Prism).
+x1782	en	Helm of the Ash Phoenix
+x1783	en	Cuirass of the Ash Phoenix
+x1784	en	Greaves of the Ash Phoenix
+x1785	en	Boots of the Ash Phoenix
+x1786	en	Weapon of the Woven Lands (of the Ash Phoenix).
+x1787	en	Helm of the Divine Aurora
+x1788	en	Cuirass of the Divine Aurora
+x1789	en	Greaves of the Divine Aurora
+x1790	en	Boots of the Divine Aurora
+x1791	en	Weapon of the Woven Lands (of the Divine Aurora).
+x1792	en	Coralite Axe
+x1793	en	Coralite Pickaxe
+x1794	en	Coralite Rod
+x1795	en	Nacrite Axe
+x1796	en	Nacrite Pickaxe
+x1797	en	Nacrite Rod
+x1798	en	Seastone Axe
+x1799	en	Seastone Pickaxe
+x1800	en	Seastone Rod
+x1801	en	Obsidian Crimson Halo
+x1802	en	Obsidian Crimson Chestplate
+x1803	en	Obsidian Crimson Leggings
+x1804	en	Obsidian Crimson Boots
+x1805	en	Obsidian Crimson Wings
+x1806	en	Ember Crimson Halo
+x1807	en	Ember Crimson Chestplate
+x1808	en	Ember Crimson Leggings
+x1809	en	Ember Crimson Boots
+x1810	en	Ember Crimson Wings
+x1811	en	Holly Chestplate
+x1812	en	Holly Leggings
+x1813	en	Holly Boots
+x1814	en	Holly Cape
+x1815	en	Candy Cane Wreath
+x1816	en	Candy Cane Chestplate
+x1817	en	Candy Cane Leggings
+x1818	en	Candy Cane Boots
+x1819	en	Candy Cane Cape

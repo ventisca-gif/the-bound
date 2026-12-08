@@ -1,0 +1,444 @@
+x1376¦Wooden Sword¦Espada de Madeira¦木の剣¦Tahta Kılıç¦Épée en bois¦Holzschwert
+x1377¦Wooden Staff¦Cajado de Madeira¦木の杖¦Tahta Asa¦Bâton en bois¦Holzstab
+x1378¦Wooden Bow¦Arco de Madeira¦木の弓¦Tahta Yay¦Arc en bois¦Holzbogen
+x1379¦Wooden Daggers¦Adagas de Madeira¦木のダガー¦Tahta Hançerler¦Dagues en bois¦Holzdolche
+x1380¦Wooden Lute¦Alaúde de Madeira¦木のリュート¦Tahta Ut¦Luth en bois¦Holzlaute
+x1381¦Wooden Scythe¦Foice de Madeira¦木の大鎌¦Tahta Tırpan¦Faux en bois¦Holzsense
+x1382¦Wooden Helmet¦Capacete de Madeira¦木の兜¦Tahta Miğfer¦Casque en bois¦Holzhelm
+x1383¦Wooden Armor¦Armadura de Madeira¦木の鎧¦Tahta Zırh¦Armure en bois¦Holzrüstung
+x1384¦Wooden Greaves¦Grevas de Madeira¦木のすね当て¦Tahta Dizlik¦Jambières en bois¦Holzbeinschienen
+x1385¦Wooden Boots¦Botas de Madeira¦木のブーツ¦Tahta Çizme¦Bottes en bois¦Holzstiefel
+x1386¦Copper Sword¦Espada de Cobre¦銅の剣¦Bakır Kılıç¦Épée en cuivre¦Kupferschwert
+x1387¦Copper Staff¦Cajado de Cobre¦銅の杖¦Bakır Asa¦Bâton en cuivre¦Kupferstab
+x1388¦Copper Bow¦Arco de Cobre¦銅の弓¦Bakır Yay¦Arc en cuivre¦Kupferbogen
+x1389¦Copper Daggers¦Adagas de Cobre¦銅のダガー¦Bakır Hançerler¦Dagues en cuivre¦Kupferdolche
+x1390¦Copper Lute¦Alaúde de Cobre¦銅のリュート¦Bakır Ut¦Luth en cuivre¦Kupferlaute
+x1391¦Copper Scythe¦Foice de Cobre¦銅の大鎌¦Bakır Tırpan¦Faux en cuivre¦Kupfersense
+x1392¦Copper Helmet¦Capacete de Cobre¦銅の兜¦Bakır Miğfer¦Casque en cuivre¦Kupferhelm
+x1393¦Copper Armor¦Armadura de Cobre¦銅の鎧¦Bakır Zırh¦Armure en cuivre¦Kupferrüstung
+x1394¦Copper Greaves¦Grevas de Cobre¦銅のすね当て¦Bakır Dizlik¦Jambières en cuivre¦Kupferbeinschienen
+x1395¦Copper Boots¦Botas de Cobre¦銅のブーツ¦Bakır Çizme¦Bottes en cuivre¦Kupferstiefel
+x1396¦Iron Sword¦Espada de Ferro¦鉄の剣¦Demir Kılıç¦Épée en fer¦Eisenschwert
+x1397¦Iron Staff¦Cajado de Ferro¦鉄の杖¦Demir Asa¦Bâton en fer¦Eisenstab
+x1398¦Iron Bow¦Arco de Ferro¦鉄の弓¦Demir Yay¦Arc en fer¦Eisenbogen
+x1399¦Iron Daggers¦Adagas de Ferro¦鉄のダガー¦Demir Hançerler¦Dagues en fer¦Eisendolche
+x1400¦Iron Lute¦Alaúde de Ferro¦鉄のリュート¦Demir Ut¦Luth en fer¦Eisenlaute
+x1401¦Iron Scythe¦Foice de Ferro¦鉄の大鎌¦Demir Tırpan¦Faux en fer¦Eisensense
+x1402¦Iron Helmet¦Capacete de Ferro¦鉄の兜¦Demir Miğfer¦Casque en fer¦Eisenhelm
+x1403¦Iron Armor¦Armadura de Ferro¦鉄の鎧¦Demir Zırh¦Armure en fer¦Eisenrüstung
+x1404¦Iron Greaves¦Grevas de Ferro¦鉄のすね当て¦Demir Dizlik¦Jambières en fer¦Eisenbeinschienen
+x1405¦Iron Boots¦Botas de Ferro¦鉄のブーツ¦Demir Çizme¦Bottes en fer¦Eisenstiefel
+x1406¦Steel Sword¦Espada de Aço¦鋼の剣¦Çelik Kılıç¦Épée en acier¦Stahlschwert
+x1407¦Steel Staff¦Cajado de Aço¦鋼の杖¦Çelik Asa¦Bâton en acier¦Stahlstab
+x1408¦Steel Bow¦Arco de Aço¦鋼の弓¦Çelik Yay¦Arc en acier¦Stahlbogen
+x1409¦Steel Daggers¦Adagas de Aço¦鋼のダガー¦Çelik Hançerler¦Dagues en acier¦Stahldolche
+x1410¦Steel Lute¦Alaúde de Aço¦鋼のリュート¦Çelik Ut¦Luth en acier¦Stahllaute
+x1411¦Steel Scythe¦Foice de Aço¦鋼の大鎌¦Çelik Tırpan¦Faux en acier¦Stahlsense
+x1412¦Steel Helmet¦Capacete de Aço¦鋼の兜¦Çelik Miğfer¦Casque en acier¦Stahlhelm
+x1413¦Steel Armor¦Armadura de Aço¦鋼の鎧¦Çelik Zırh¦Armure en acier¦Stahlrüstung
+x1414¦Steel Greaves¦Grevas de Aço¦鋼のすね当て¦Çelik Dizlik¦Jambières en acier¦Stahlbeinschienen
+x1415¦Steel Boots¦Botas de Aço¦鋼のブーツ¦Çelik Çizme¦Bottes en acier¦Stahlstiefel
+x1416¦Silver Sword¦Espada de Prata¦銀の剣¦Gümüş Kılıç¦Épée en argent¦Silberschwert
+x1417¦Silver Staff¦Cajado de Prata¦銀の杖¦Gümüş Asa¦Bâton en argent¦Silberstab
+x1418¦Silver Bow¦Arco de Prata¦銀の弓¦Gümüş Yay¦Arc en argent¦Silberbogen
+x1419¦Silver Daggers¦Adagas de Prata¦銀のダガー¦Gümüş Hançerler¦Dagues en argent¦Silberdolche
+x1420¦Silver Lute¦Alaúde de Prata¦銀のリュート¦Gümüş Ut¦Luth en argent¦Silberlaute
+x1421¦Silver Scythe¦Foice de Prata¦銀の大鎌¦Gümüş Tırpan¦Faux en argent¦Silbersense
+x1422¦Silver Helmet¦Capacete de Prata¦銀の兜¦Gümüş Miğfer¦Casque en argent¦Silberhelm
+x1423¦Silver Armor¦Armadura de Prata¦銀の鎧¦Gümüş Zırh¦Armure en argent¦Silberrüstung
+x1424¦Silver Greaves¦Grevas de Prata¦銀のすね当て¦Gümüş Dizlik¦Jambières en argent¦Silberbeinschienen
+x1425¦Silver Boots¦Botas de Prata¦銀のブーツ¦Gümüş Çizme¦Bottes en argent¦Silberstiefel
+x1426¦Golden Sword¦Espada de Ouro¦金の剣¦Altın Kılıç¦Épée en or¦Goldschwert
+x1427¦Golden Staff¦Cajado de Ouro¦金の杖¦Altın Asa¦Bâton en or¦Goldstab
+x1428¦Golden Bow¦Arco de Ouro¦金の弓¦Altın Yay¦Arc en or¦Goldbogen
+x1429¦Golden Daggers¦Adagas de Ouro¦金のダガー¦Altın Hançerler¦Dagues en or¦Golddolche
+x1430¦Golden Lute¦Alaúde de Ouro¦金のリュート¦Altın Ut¦Luth en or¦Goldlaute
+x1431¦Golden Scythe¦Foice de Ouro¦金の大鎌¦Altın Tırpan¦Faux en or¦Goldsense
+x1432¦Golden Helmet¦Capacete de Ouro¦金の兜¦Altın Miğfer¦Casque en or¦Goldhelm
+x1433¦Golden Armor¦Armadura de Ouro¦金の鎧¦Altın Zırh¦Armure en or¦Goldrüstung
+x1434¦Golden Greaves¦Grevas de Ouro¦金のすね当て¦Altın Dizlik¦Jambières en or¦Goldbeinschienen
+x1435¦Golden Boots¦Botas de Ouro¦金のブーツ¦Altın Çizme¦Bottes en or¦Goldstiefel
+x1436¦Mithril Sword¦Espada de Mithril¦ミスリルの剣¦Mithril Kılıç¦Épée en mithril¦Mithrilschwert
+x1437¦Mithril Staff¦Cajado de Mithril¦ミスリルの杖¦Mithril Asa¦Bâton en mithril¦Mithrilstab
+x1438¦Mithril Bow¦Arco de Mithril¦ミスリルの弓¦Mithril Yay¦Arc en mithril¦Mithrilbogen
+x1439¦Mithril Daggers¦Adagas de Mithril¦ミスリルのダガー¦Mithril Hançerler¦Dagues en mithril¦Mithrildolche
+x1440¦Mithril Lute¦Alaúde de Mithril¦ミスリルのリュート¦Mithril Ut¦Luth en mithril¦Mithrillaute
+x1441¦Mithril Scythe¦Foice de Mithril¦ミスリルの大鎌¦Mithril Tırpan¦Faux en mithril¦Mithrilsense
+x1442¦Mithril Helmet¦Capacete de Mithril¦ミスリルの兜¦Mithril Miğfer¦Casque en mithril¦Mithrilhelm
+x1443¦Mithril Armor¦Armadura de Mithril¦ミスリルの鎧¦Mithril Zırh¦Armure en mithril¦Mithrilrüstung
+x1444¦Mithril Greaves¦Grevas de Mithril¦ミスリルのすね当て¦Mithril Dizlik¦Jambières en mithril¦Mithrilbeinschienen
+x1445¦Mithril Boots¦Botas de Mithril¦ミスリルのブーツ¦Mithril Çizme¦Bottes en mithril¦Mithrilstiefel
+x1446¦Adamantite Sword¦Espada de Adamantita¦アダマンタイトの剣¦Adamantit Kılıç¦Épée en adamantite¦Adamantitschwert
+x1447¦Adamantite Staff¦Cajado de Adamantita¦アダマンタイトの杖¦Adamantit Asa¦Bâton en adamantite¦Adamantitstab
+x1448¦Adamantite Bow¦Arco de Adamantita¦アダマンタイトの弓¦Adamantit Yay¦Arc en adamantite¦Adamantitbogen
+x1449¦Adamantite Daggers¦Adagas de Adamantita¦アダマンタイトのダガー¦Adamantit Hançerler¦Dagues en adamantite¦Adamantitdolche
+x1450¦Adamantite Lute¦Alaúde de Adamantita¦アダマンタイトのリュート¦Adamantit Ut¦Luth en adamantite¦Adamantitlaute
+x1451¦Adamantite Scythe¦Foice de Adamantita¦アダマンタイトの大鎌¦Adamantit Tırpan¦Faux en adamantite¦Adamantitsense
+x1452¦Adamantite Helmet¦Capacete de Adamantita¦アダマンタイトの兜¦Adamantit Miğfer¦Casque en adamantite¦Adamantithelm
+x1453¦Adamantite Armor¦Armadura de Adamantita¦アダマンタイトの鎧¦Adamantit Zırh¦Armure en adamantite¦Adamantitrüstung
+x1454¦Adamantite Greaves¦Grevas de Adamantita¦アダマンタイトのすね当て¦Adamantit Dizlik¦Jambières en adamantite¦Adamantitbeinschienen
+x1455¦Adamantite Boots¦Botas de Adamantita¦アダマンタイトのブーツ¦Adamantit Çizme¦Bottes en adamantite¦Adamantitstiefel
+x1456¦Runic Sword¦Espada Rúnica¦ルーンの剣¦Rünik Kılıç¦Épée runique¦Runenschwert
+x1457¦Runic Staff¦Cajado Rúnico¦ルーンの杖¦Rünik Asa¦Bâton runique¦Runenstab
+x1458¦Runic Bow¦Arco Rúnico¦ルーンの弓¦Rünik Yay¦Arc runique¦Runenbogen
+x1459¦Runic Daggers¦Adagas Rúnicas¦ルーンのダガー¦Rünik Hançerler¦Dagues runiques¦Runendolche
+x1460¦Runic Lute¦Alaúde Rúnico¦ルーンのリュート¦Rünik Ut¦Luth runique¦Runenlaute
+x1461¦Runic Scythe¦Foice Rúnica¦ルーンの大鎌¦Rünik Tırpan¦Faux runique¦Runensense
+x1462¦Runic Helmet¦Capacete Rúnico¦ルーンの兜¦Rünik Miğfer¦Casque runique¦Runenhelm
+x1463¦Runic Armor¦Armadura Rúnica¦ルーンの鎧¦Rünik Zırh¦Armure runique¦Runenrüstung
+x1464¦Runic Greaves¦Grevas Rúnicas¦ルーンのすね当て¦Rünik Dizlik¦Jambières runiques¦Runenbeinschienen
+x1465¦Runic Boots¦Botas Rúnicas¦ルーンのブーツ¦Rünik Çizme¦Bottes runiques¦Runenstiefel
+x1466¦Draconic Sword¦Espada Dracônica¦竜の剣¦Ejder Kılıcı¦Épée draconique¦Drachenschwert
+x1467¦Draconic Staff¦Cajado Dracônico¦竜の杖¦Ejder Asası¦Bâton draconique¦Drachenstab
+x1468¦Draconic Bow¦Arco Dracônico¦竜の弓¦Ejder Yayı¦Arc draconique¦Drachenbogen
+x1469¦Draconic Daggers¦Adagas Dracônicas¦竜のダガー¦Ejder Hançerleri¦Dagues draconiques¦Drachendolche
+x1470¦Draconic Lute¦Alaúde Dracônico¦竜のリュート¦Ejder Udu¦Luth draconique¦Drachenlaute
+x1471¦Draconic Scythe¦Foice Dracônica¦竜の大鎌¦Ejder Tırpanı¦Faux draconique¦Drachensense
+x1472¦Draconic Helmet¦Capacete Dracônico¦竜の兜¦Ejder Miğferi¦Casque draconique¦Drachenhelm
+x1473¦Draconic Greaves¦Grevas Dracônicas¦竜のすね当て¦Ejder Dizliği¦Jambières draconiques¦Drachenbeinschienen
+x1474¦Draconic Boots¦Botas Dracônicas¦竜のブーツ¦Ejder Çizmesi¦Bottes draconiques¦Drachenstiefel
+x1475¦Bond Sword¦Espada do Vínculo¦絆の剣¦Bağ Kılıcı¦Épée du Lien¦Bandschwert
+x1476¦Bond Staff¦Cajado do Vínculo¦絆の杖¦Bağ Asası¦Bâton du Lien¦Bandstab
+x1477¦Bond Bow¦Arco do Vínculo¦絆の弓¦Bağ Yayı¦Arc du Lien¦Bandbogen
+x1478¦Bond Daggers¦Adagas do Vínculo¦絆のダガー¦Bağ Hançerleri¦Dagues du Lien¦Banddolche
+x1479¦Bond Lute¦Alaúde do Vínculo¦絆のリュート¦Bağ Udu¦Luth du Lien¦Bandlaute
+x1480¦Bond Scythe¦Foice do Vínculo¦絆の大鎌¦Bağ Tırpanı¦Faux du Lien¦Bandsense
+x1481¦Bond Helmet¦Capacete do Vínculo¦絆の兜¦Bağ Miğferi¦Casque du Lien¦Bandhelm
+x1482¦Bond Armor¦Armadura do Vínculo¦絆の鎧¦Bağ Zırhı¦Armure du Lien¦Bandrüstung
+x1483¦Bond Greaves¦Grevas do Vínculo¦絆のすね当て¦Bağ Dizliği¦Jambières du Lien¦Bandbeinschienen
+x1484¦Bond Boots¦Botas do Vínculo¦絆のブーツ¦Bağ Çizmesi¦Bottes du Lien¦Bandstiefel
+x1485¦Orichalcum Sword¦Espada de Oricalco¦オリハルコンの剣¦Orikalkum Kılıç¦Épée en orichalque¦Orichalkumschwert
+x1486¦Orichalcum Staff¦Cajado de Oricalco¦オリハルコンの杖¦Orikalkum Asa¦Bâton en orichalque¦Orichalkumstab
+x1487¦Orichalcum Bow¦Arco de Oricalco¦オリハルコンの弓¦Orikalkum Yay¦Arc en orichalque¦Orichalkumbogen
+x1488¦Orichalcum Daggers¦Adagas de Oricalco¦オリハルコンのダガー¦Orikalkum Hançerler¦Dagues en orichalque¦Orichalkumdolche
+x1489¦Orichalcum Lute¦Alaúde de Oricalco¦オリハルコンのリュート¦Orikalkum Ut¦Luth en orichalque¦Orichalkumlaute
+x1490¦Orichalcum Scythe¦Foice de Oricalco¦オリハルコンの大鎌¦Orikalkum Tırpan¦Faux en orichalque¦Orichalkumsense
+x1491¦Orichalcum Helmet¦Capacete de Oricalco¦オリハルコンの兜¦Orikalkum Miğfer¦Casque en orichalque¦Orichalkumhelm
+x1492¦Orichalcum Armor¦Armadura de Oricalco¦オリハルコンの鎧¦Orikalkum Zırh¦Armure en orichalque¦Orichalkumrüstung
+x1493¦Orichalcum Greaves¦Grevas de Oricalco¦オリハルコンのすね当て¦Orikalkum Dizlik¦Jambières en orichalque¦Orichalkumbeinschienen
+x1494¦Orichalcum Boots¦Botas de Oricalco¦オリハルコンのブーツ¦Orikalkum Çizme¦Bottes en orichalque¦Orichalkumstiefel
+x1495¦Celestial Sword¦Espada Celestial¦天空の剣¦Göksel Kılıç¦Épée céleste¦Himmelsschwert
+x1496¦Celestial Staff¦Cajado Celestial¦天空の杖¦Göksel Asa¦Bâton céleste¦Himmelsstab
+x1497¦Celestial Bow¦Arco Celestial¦天空の弓¦Göksel Yay¦Arc céleste¦Himmelsbogen
+x1498¦Celestial Daggers¦Adagas Celestiais¦天空のダガー¦Göksel Hançerler¦Dagues célestes¦Himmelsdolche
+x1499¦Celestial Lute¦Alaúde Celestial¦天空のリュート¦Göksel Ut¦Luth céleste¦Himmelslaute
+x1500¦Celestial Scythe¦Foice Celestial¦天空の大鎌¦Göksel Tırpan¦Faux céleste¦Himmelssense
+x1501¦Celestial Helmet¦Capacete Celestial¦天空の兜¦Göksel Miğfer¦Casque céleste¦Himmelshelm
+x1502¦Celestial Armor¦Armadura Celestial¦天空の鎧¦Göksel Zırh¦Armure céleste¦Himmelsrüstung
+x1503¦Celestial Greaves¦Grevas Celestiais¦天空のすね当て¦Göksel Dizlik¦Jambières célestes¦Himmelsbeinschienen
+x1504¦Celestial Boots¦Botas Celestiais¦天空のブーツ¦Göksel Çizme¦Bottes célestes¦Himmelsstiefel
+x1505¦Abyssal Sword¦Espada Abissal¦深淵の剣¦Dipsiz Kılıç¦Épée abyssale¦Abgrundschwert
+x1506¦Abyssal Staff¦Cajado Abissal¦深淵の杖¦Dipsiz Asa¦Bâton abyssal¦Abgrundstab
+x1507¦Abyssal Bow¦Arco Abissal¦深淵の弓¦Dipsiz Yay¦Arc abyssal¦Abgrundbogen
+x1508¦Abyssal Daggers¦Adagas Abissais¦深淵のダガー¦Dipsiz Hançerler¦Dagues abyssales¦Abgrunddolche
+x1509¦Abyssal Lute¦Alaúde Abissal¦深淵のリュート¦Dipsiz Ut¦Luth abyssal¦Abgrundlaute
+x1510¦Abyssal Scythe¦Foice Abissal¦深淵の大鎌¦Dipsiz Tırpan¦Faux abyssale¦Abgrundsense
+x1511¦Abyssal Helmet¦Capacete Abissal¦深淵の兜¦Dipsiz Miğfer¦Casque abyssal¦Abgrundhelm
+x1512¦Abyssal Armor¦Armadura Abissal¦深淵の鎧¦Dipsiz Zırh¦Armure abyssale¦Abgrundrüstung
+x1513¦Abyssal Greaves¦Grevas Abissais¦深淵のすね当て¦Dipsiz Dizlik¦Jambières abyssales¦Abgrundbeinschienen
+x1514¦Abyssal Boots¦Botas Abissais¦深淵のブーツ¦Dipsiz Çizme¦Bottes abyssales¦Abgrundstiefel
+x1515¦Eclipse Bow¦Arco do Eclipse¦日蝕の弓¦Tutulma Yayı¦Arc de l'Éclipse¦Finsternisbogen
+x1516¦Eclipse Daggers¦Adagas do Eclipse¦日蝕のダガー¦Tutulma Hançerleri¦Dagues de l'Éclipse¦Finsternisdolche
+x1517¦Eclipse Lute¦Alaúde do Eclipse¦日蝕のリュート¦Tutulma Udu¦Luth de l'Éclipse¦Finsternislaute
+x1518¦Eclipse Scythe¦Foice do Eclipse¦日蝕の大鎌¦Tutulma Tırpanı¦Faux de l'Éclipse¦Finsternissense
+x1519¦Eclipse Helmet¦Capacete do Eclipse¦日蝕の兜¦Tutulma Miğferi¦Casque de l'Éclipse¦Finsternishelm
+x1520¦Eclipse Armor¦Armadura do Eclipse¦日蝕の鎧¦Tutulma Zırhı¦Armure de l'Éclipse¦Finsternisrüstung
+x1521¦Eclipse Greaves¦Grevas do Eclipse¦日蝕のすね当て¦Tutulma Dizliği¦Jambières de l'Éclipse¦Finsternisbeinschienen
+x1522¦Eclipse Boots¦Botas do Eclipse¦日蝕のブーツ¦Tutulma Çizmesi¦Bottes de l'Éclipse¦Finsternisstiefel
+x1523¦Copper Axe¦Machado de Cobre¦銅の斧¦Bakır Balta¦Hache en cuivre¦Kupferaxt
+x1524¦Copper Pickaxe¦Picareta de Cobre¦銅のツルハシ¦Bakır Kazma¦Pioche en cuivre¦Kupferspitzhacke
+x1525¦Iron Axe¦Machado de Ferro¦鉄の斧¦Demir Balta¦Hache en fer¦Eisenaxt
+x1526¦Iron Pickaxe¦Picareta de Ferro¦鉄のツルハシ¦Demir Kazma¦Pioche en fer¦Eisenspitzhacke
+x1527¦Mithril Axe¦Machado de Mithril¦ミスリルの斧¦Mithril Balta¦Hache en mithril¦Mithrilaxt
+x1528¦Mithril Pickaxe¦Picareta de Mithril¦ミスリルのツルハシ¦Mithril Kazma¦Pioche en mithril¦Mithrilspitzhacke
+x1529¦Runic Axe¦Machado Rúnico¦ルーンの斧¦Rünik Balta¦Hache runique¦Runenaxt
+x1530¦Runic Pickaxe¦Picareta Rúnica¦ルーンのツルハシ¦Rünik Kazma¦Pioche runique¦Runenspitzhacke
+x1531¦Celestial Axe¦Machado Celestial¦天空の斧¦Göksel Balta¦Hache céleste¦Himmelsaxt
+x1532¦Celestial Pickaxe¦Picareta Celestial¦天空のツルハシ¦Göksel Kazma¦Pioche céleste¦Himmelsspitzhacke
+x1533¦Eclipse Axe¦Machado do Eclipse¦日蝕の斧¦Tutulma Baltası¦Hache de l'Éclipse¦Finsternisaxt
+x1534¦Eclipse Pickaxe¦Picareta do Eclipse¦日蝕のツルハシ¦Tutulma Kazması¦Pioche de l'Éclipse¦Finsternisspitzhacke
+x1535¦Copper Shovel¦Pá de Cobre¦銅のシャベル¦Bakır Kürek¦Pelle en cuivre¦Kupferschaufel
+x1536¦Iron Shovel¦Pá de Ferro¦鉄のシャベル¦Demir Kürek¦Pelle en fer¦Eisenschaufel
+x1537¦Mithril Shovel¦Pá de Mithril¦ミスリルのシャベル¦Mithril Kürek¦Pelle en mithril¦Mithrilschaufel
+x1538¦Runic Shovel¦Pá Rúnica¦ルーンのシャベル¦Rünik Kürek¦Pelle runique¦Runenschaufel
+x1539¦Celestial Shovel¦Pá Celestial¦天空のシャベル¦Göksel Kürek¦Pelle céleste¦Himmelsschaufel
+x1540¦Eclipse Shovel¦Pá do Eclipse¦日蝕のシャベル¦Tutulma Küreği¦Pelle de l'Éclipse¦Finsternisschaufel
+x1541¦Stellar Sword¦Espada Estelar¦星の剣¦Yıldız Kılıcı¦Épée stellaire¦Sternenschwert
+x1542¦Stellar Staff¦Cajado Estelar¦星の杖¦Yıldız Asası¦Bâton stellaire¦Sternenstab
+x1543¦Stellar Bow¦Arco Estelar¦星の弓¦Yıldız Yayı¦Arc stellaire¦Sternenbogen
+x1544¦Stellar Daggers¦Adagas Estelares¦星のダガー¦Yıldız Hançerleri¦Dagues stellaires¦Sternendolche
+x1545¦Stellar Lute¦Alaúde Estelar¦星のリュート¦Yıldız Udu¦Luth stellaire¦Sternenlaute
+x1546¦Stellar Scythe¦Foice Estelar¦星の大鎌¦Yıldız Tırpanı¦Faux stellaire¦Sternensense
+x1547¦Stellar Helmet¦Capacete Estelar¦星の兜¦Yıldız Miğferi¦Casque stellaire¦Sternenhelm
+x1548¦Stellar Armor¦Armadura Estelar¦星の鎧¦Yıldız Zırhı¦Armure stellaire¦Sternenrüstung
+x1549¦Stellar Greaves¦Grevas Estelares¦星のすね当て¦Yıldız Dizliği¦Jambières stellaires¦Sternenbeinschienen
+x1550¦Stellar Boots¦Botas Estelares¦星のブーツ¦Yıldız Çizmesi¦Bottes stellaires¦Sternenstiefel
+x1551¦Primordial Sword¦Espada Primordial¦原初の剣¦İlkel Kılıç¦Épée primordiale¦Urschwert
+x1552¦Primordial Staff¦Cajado Primordial¦原初の杖¦İlkel Asa¦Bâton primordial¦Urstab
+x1553¦Primordial Bow¦Arco Primordial¦原初の弓¦İlkel Yay¦Arc primordial¦Urbogen
+x1554¦Primordial Daggers¦Adagas Primordiais¦原初のダガー¦İlkel Hançerler¦Dagues primordiales¦Urdolche
+x1555¦Primordial Lute¦Alaúde Primordial¦原初のリュート¦İlkel Ut¦Luth primordial¦Urlaute
+x1556¦Primordial Scythe¦Foice Primordial¦原初の大鎌¦İlkel Tırpan¦Faux primordiale¦Ursense
+x1557¦Primordial Helmet¦Capacete Primordial¦原初の兜¦İlkel Miğfer¦Casque primordial¦Urhelm
+x1558¦Primordial Armor¦Armadura Primordial¦原初の鎧¦İlkel Zırh¦Armure primordiale¦Urrüstung
+x1559¦Primordial Greaves¦Grevas Primordiais¦原初のすね当て¦İlkel Dizlik¦Jambières primordiales¦Urbeinschienen
+x1560¦Primordial Boots¦Botas Primordiais¦原初のブーツ¦İlkel Çizme¦Bottes primordiales¦Urstiefel
+x1561¦Divine Sword¦Espada Divina¦神の剣¦İlahi Kılıç¦Épée divine¦Götterschwert
+x1562¦Divine Staff¦Cajado Divino¦神の杖¦İlahi Asa¦Bâton divin¦Götterstab
+x1563¦Divine Bow¦Arco Divino¦神の弓¦İlahi Yay¦Arc divin¦Götterbogen
+x1564¦Divine Daggers¦Adagas Divinas¦神のダガー¦İlahi Hançerler¦Dagues divines¦Götterdolche
+x1565¦Divine Lute¦Alaúde Divino¦神のリュート¦İlahi Ut¦Luth divin¦Götterlaute
+x1566¦Divine Scythe¦Foice Divina¦神の大鎌¦İlahi Tırpan¦Faux divine¦Göttersense
+x1567¦Divine Helmet¦Capacete Divino¦神の兜¦İlahi Miğfer¦Casque divin¦Götterhelm
+x1568¦Divine Armor¦Armadura Divina¦神の鎧¦İlahi Zırh¦Armure divine¦Götterrüstung
+x1569¦Divine Greaves¦Grevas Divinas¦神のすね当て¦İlahi Dizlik¦Jambières divines¦Götterbeinschienen
+x1570¦Divine Boots¦Botas Divinas¦神のブーツ¦İlahi Çizme¦Bottes divines¦Götterstiefel
+x1571¦Wooden Combat Fins¦Nadadeiras de Combate de Madeira¦木の戦闘用ヒレ¦Tahta Savaş Yüzgeçleri¦Palmes de combat en bois¦Holzkampfflossen
+x1572¦Copper Combat Fins¦Nadadeiras de Combate de Cobre¦銅の戦闘用ヒレ¦Bakır Savaş Yüzgeçleri¦Palmes de combat en cuivre¦Kupferkampfflossen
+x1573¦Iron Combat Fins¦Nadadeiras de Combate de Ferro¦鉄の戦闘用ヒレ¦Demir Savaş Yüzgeçleri¦Palmes de combat en fer¦Eisenkampfflossen
+x1574¦Steel Combat Fins¦Nadadeiras de Combate de Aço¦鋼の戦闘用ヒレ¦Çelik Savaş Yüzgeçleri¦Palmes de combat en acier¦Stahlkampfflossen
+x1575¦Silver Combat Fins¦Nadadeiras de Combate de Prata¦銀の戦闘用ヒレ¦Gümüş Savaş Yüzgeçleri¦Palmes de combat en argent¦Silberkampfflossen
+x1576¦Golden Combat Fins¦Nadadeiras de Combate de Ouro¦金の戦闘用ヒレ¦Altın Savaş Yüzgeçleri¦Palmes de combat en or¦Goldkampfflossen
+x1577¦Mithril Combat Fins¦Nadadeiras de Combate de Mithril¦ミスリルの戦闘用ヒレ¦Mithril Savaş Yüzgeçleri¦Palmes de combat en mithril¦Mithrilkampfflossen
+x1578¦Adamantite Combat Fins¦Nadadeiras de Combate de Adamantita¦アダマンタイトの戦闘用ヒレ¦Adamantit Savaş Yüzgeçleri¦Palmes de combat en adamantite¦Adamantitkampfflossen
+x1579¦Runic Combat Fins¦Nadadeiras de Combate Rúnicas¦ルーンの戦闘用ヒレ¦Rünik Savaş Yüzgeçleri¦Palmes de combat runiques¦Runenkampfflossen
+x1580¦Draconic Combat Fins¦Nadadeiras de Combate Dracônicas¦竜の戦闘用ヒレ¦Ejder Savaş Yüzgeçleri¦Palmes de combat draconiques¦Drachenkampfflossen
+x1581¦Bond Combat Fins¦Nadadeiras de Combate do Vínculo¦絆の戦闘用ヒレ¦Bağ Savaş Yüzgeçleri¦Palmes de combat du Lien¦Bandkampfflossen
+x1582¦Orichalcum Combat Fins¦Nadadeiras de Combate de Oricalco¦オリハルコンの戦闘用ヒレ¦Orikalkum Savaş Yüzgeçleri¦Palmes de combat en orichalque¦Orichalkumkampfflossen
+x1583¦Celestial Combat Fins¦Nadadeiras de Combate Celestiais¦天空の戦闘用ヒレ¦Göksel Savaş Yüzgeçleri¦Palmes de combat célestes¦Himmelskampfflossen
+x1584¦Abyssal Combat Fins¦Nadadeiras de Combate Abissais¦深淵の戦闘用ヒレ¦Dipsiz Savaş Yüzgeçleri¦Palmes de combat abyssales¦Abgrundkampfflossen
+x1585¦Eclipse Combat Fins¦Nadadeiras de Combate do Eclipse¦日蝕の戦闘用ヒレ¦Tutulma Savaş Yüzgeçleri¦Palmes de combat de l'Éclipse¦Finsterniskampfflossen
+x1586¦Stellar Combat Fins¦Nadadeiras de Combate Estelares¦星の戦闘用ヒレ¦Yıldız Savaş Yüzgeçleri¦Palmes de combat stellaires¦Sternenkampfflossen
+x1587¦Primordial Combat Fins¦Nadadeiras de Combate Primordiais¦原初の戦闘用ヒレ¦İlkel Savaş Yüzgeçleri¦Palmes de combat primordiales¦Urkampfflossen
+x1588¦Divine Combat Fins¦Nadadeiras de Combate Divinas¦神の戦闘用ヒレ¦İlahi Savaş Yüzgeçleri¦Palmes de combat divines¦Götterkampfflossen
+x1589¦Winged Sword¦Espada Alada¦翼ある剣¦Kanatlı Kılıç¦Épée ailée¦Flügelschwert
+x1590¦Winged Staff¦Cajado Alado¦翼ある杖¦Kanatlı Asa¦Bâton ailé¦Flügelstab
+x1591¦Winged Bow¦Arco Alado¦翼ある弓¦Kanatlı Yay¦Arc ailé¦Flügelbogen
+x1592¦Winged Daggers¦Adagas Aladas¦翼あるダガー¦Kanatlı Hançerler¦Dagues ailées¦Flügeldolche
+x1593¦Winged Lute¦Alaúde Alado¦翼あるリュート¦Kanatlı Ut¦Luth ailé¦Flügellaute
+x1594¦Winged Scythe¦Foice Alada¦翼ある大鎌¦Kanatlı Tırpan¦Faux ailée¦Flügelsense
+x1595¦Winged Fins¦Nadadeiras Aladas¦翼あるヒレ¦Kanatlı Yüzgeçler¦Palmes ailées¦Flügelflossen
+x1596¦Helmet Winged¦Capacete Alado¦翼ある兜¦Kanatlı Miğfer¦Casque ailé¦Flügelhelm
+x1597¦Armor Winged¦Armadura Alada¦翼ある鎧¦Kanatlı Zırh¦Armure ailée¦Flügelrüstung
+x1598¦Greaves Winged¦Grevas Aladas¦翼あるすね当て¦Kanatlı Dizlik¦Jambières ailées¦Flügelbeinschienen
+x1599¦Boots Winged¦Botas Aladas¦翼あるブーツ¦Kanatlı Çizme¦Bottes ailées¦Flügelstiefel
+x1600¦Seraphic Sword¦Espada Seráfica¦熾天使の剣¦Serafik Kılıç¦Épée séraphique¦Seraphenschwert
+x1601¦Seraphic Staff¦Cajado Seráfico¦熾天使の杖¦Serafik Asa¦Bâton séraphique¦Seraphenstab
+x1602¦Seraphic Bow¦Arco Seráfico¦熾天使の弓¦Serafik Yay¦Arc séraphique¦Seraphenbogen
+x1603¦Seraphic Daggers¦Adagas Seráficas¦熾天使のダガー¦Serafik Hançerler¦Dagues séraphiques¦Seraphendolche
+x1604¦Seraphic Lute¦Alaúde Seráfico¦熾天使のリュート¦Serafik Ut¦Luth séraphique¦Seraphenlaute
+x1605¦Seraphic Scythe¦Foice Seráfica¦熾天使の大鎌¦Serafik Tırpan¦Faux séraphique¦Seraphensense
+x1606¦Seraphic Fins¦Nadadeiras Seráficas¦熾天使のヒレ¦Serafik Yüzgeçler¦Palmes séraphiques¦Seraphenflossen
+x1607¦Helmet Seraphic¦Capacete Seráfico¦熾天使の兜¦Serafik Miğfer¦Casque séraphique¦Seraphenhelm
+x1608¦Armor Seraphic¦Armadura Seráfica¦熾天使の鎧¦Serafik Zırh¦Armure séraphique¦Seraphenrüstung
+x1609¦Greaves Seraphic¦Grevas Seráficas¦熾天使のすね当て¦Serafik Dizlik¦Jambières séraphiques¦Seraphenbeinschienen
+x1610¦Boots Seraphic¦Botas Seráficas¦熾天使のブーツ¦Serafik Çizme¦Bottes séraphiques¦Seraphenstiefel
+x1611¦of the Eternal Dawn Sword¦Espada da Aurora Eterna¦永遠の夜明けの剣¦Sonsuz Şafak Kılıcı¦Épée de l'Aube Éternelle¦Schwert der Ewigen Morgenröte
+x1612¦of the Eternal Dawn Staff¦Cajado da Aurora Eterna¦永遠の夜明けの杖¦Sonsuz Şafak Asası¦Bâton de l'Aube Éternelle¦Stab der Ewigen Morgenröte
+x1613¦of the Eternal Dawn Bow¦Arco da Aurora Eterna¦永遠の夜明けの弓¦Sonsuz Şafak Yayı¦Arc de l'Aube Éternelle¦Bogen der Ewigen Morgenröte
+x1614¦of the Eternal Dawn Daggers¦Adagas da Aurora Eterna¦永遠の夜明けのダガー¦Sonsuz Şafak Hançerleri¦Dagues de l'Aube Éternelle¦Dolche der Ewigen Morgenröte
+x1615¦of the Eternal Dawn Lute¦Alaúde da Aurora Eterna¦永遠の夜明けのリュート¦Sonsuz Şafak Udu¦Luth de l'Aube Éternelle¦Laute der Ewigen Morgenröte
+x1616¦of the Eternal Dawn Scythe¦Foice da Aurora Eterna¦永遠の夜明けの大鎌¦Sonsuz Şafak Tırpanı¦Faux de l'Aube Éternelle¦Sense der Ewigen Morgenröte
+x1617¦of the Eternal Dawn Fins¦Nadadeiras da Aurora Eterna¦永遠の夜明けのヒレ¦Sonsuz Şafak Yüzgeçleri¦Palmes de l'Aube Éternelle¦Flossen der Ewigen Morgenröte
+x1618¦Helmet of the Eternal Dawn¦Capacete da Aurora Eterna¦永遠の夜明けの兜¦Sonsuz Şafak Miğferi¦Casque de l'Aube Éternelle¦Helm der Ewigen Morgenröte
+x1619¦Armor of the Eternal Dawn¦Armadura da Aurora Eterna¦永遠の夜明けの鎧¦Sonsuz Şafak Zırhı¦Armure de l'Aube Éternelle¦Rüstung der Ewigen Morgenröte
+x1620¦Greaves of the Eternal Dawn¦Grevas da Aurora Eterna¦永遠の夜明けのすね当て¦Sonsuz Şafak Dizliği¦Jambières de l'Aube Éternelle¦Beinschienen der Ewigen Morgenröte
+x1621¦Boots of the Eternal Dawn¦Botas da Aurora Eterna¦永遠の夜明けのブーツ¦Sonsuz Şafak Çizmesi¦Bottes de l'Aube Éternelle¦Stiefel der Ewigen Morgenröte
+x1622¦Sword of the Night Wolf¦Espada do Lobo Noturno¦夜狼の剣¦Gece Kurdu Kılıcı¦Épée du Loup Nocturne¦Schwert des Nachtwolfs
+x1623¦Staff of the Night Wolf¦Cajado do Lobo Noturno¦夜狼の杖¦Gece Kurdu Asası¦Bâton du Loup Nocturne¦Stab des Nachtwolfs
+x1624¦Bow of the Night Wolf¦Arco do Lobo Noturno¦夜狼の弓¦Gece Kurdu Yayı¦Arc du Loup Nocturne¦Bogen des Nachtwolfs
+x1625¦Daggers of the Night Wolf¦Adagas do Lobo Noturno¦夜狼のダガー¦Gece Kurdu Hançerleri¦Dagues du Loup Nocturne¦Dolche des Nachtwolfs
+x1626¦Violin of the Night Wolf¦Violino do Lobo Noturno¦夜狼のバイオリン¦Gece Kurdu Kemanı¦Violon du Loup Nocturne¦Geige des Nachtwolfs
+x1627¦Scythe of the Night Wolf¦Foice do Lobo Noturno¦夜狼の大鎌¦Gece Kurdu Tırpanı¦Faux du Loup Nocturne¦Sense des Nachtwolfs
+x1628¦Fins of the Night Wolf¦Nadadeiras do Lobo Noturno¦夜狼のヒレ¦Gece Kurdu Yüzgeçleri¦Palmes du Loup Nocturne¦Flossen des Nachtwolfs
+x1629¦Helmet of the Night Wolf¦Capacete do Lobo Noturno¦夜狼の兜¦Gece Kurdu Miğferi¦Casque du Loup Nocturne¦Helm des Nachtwolfs
+x1630¦Armor of the Night Wolf¦Armadura do Lobo Noturno¦夜狼の鎧¦Gece Kurdu Zırhı¦Armure du Loup Nocturne¦Rüstung des Nachtwolfs
+x1631¦Greaves of the Night Wolf¦Grevas do Lobo Noturno¦夜狼のすね当て¦Gece Kurdu Dizliği¦Jambières du Loup Nocturne¦Beinschienen des Nachtwolfs
+x1632¦Boots of the Night Wolf¦Botas do Lobo Noturno¦夜狼のブーツ¦Gece Kurdu Çizmesi¦Bottes du Loup Nocturne¦Stiefel des Nachtwolfs
+x1633¦Sword Sepulchral¦Espada Sepulcral¦墓所の剣¦Mezar Kılıcı¦Épée sépulcrale¦Gruftschwert
+x1634¦Staff Sepulchral¦Cajado Sepulcral¦墓所の杖¦Mezar Asası¦Bâton sépulcral¦Gruftstab
+x1635¦Bow Sepulchral¦Arco Sepulcral¦墓所の弓¦Mezar Yayı¦Arc sépulcral¦Gruftbogen
+x1636¦Daggers Sepulchral¦Adagas Sepulcrais¦墓所のダガー¦Mezar Hançerleri¦Dagues sépulcrales¦Gruftdolche
+x1637¦Violin Sepulchral¦Violino Sepulcral¦墓所のバイオリン¦Mezar Kemanı¦Violon sépulcral¦Gruftgeige
+x1638¦Scythe Sepulchral¦Foice Sepulcral¦墓所の大鎌¦Mezar Tırpanı¦Faux sépulcrale¦Gruftsense
+x1639¦Fins Sepulchral¦Nadadeiras Sepulcrais¦墓所のヒレ¦Mezar Yüzgeçleri¦Palmes sépulcrales¦Gruftflossen
+x1640¦Helmet Sepulchral¦Capacete Sepulcral¦墓所の兜¦Mezar Miğferi¦Casque sépulcral¦Grufthelm
+x1641¦Armor Sepulchral¦Armadura Sepulcral¦墓所の鎧¦Mezar Zırhı¦Armure sépulcrale¦Gruftrüstung
+x1642¦Greaves Sepulchral¦Grevas Sepulcrais¦墓所のすね当て¦Mezar Dizliği¦Jambières sépulcrales¦Gruftbeinschienen
+x1643¦Boots Sepulchral¦Botas Sepulcrais¦墓所のブーツ¦Mezar Çizmesi¦Bottes sépulcrales¦Gruftstiefel
+x1644¦Greatsword of the Broken Veil¦Montante do Véu Rompido¦破れたヴェールの大剣¦Yırtık Peçe Büyük Kılıcı¦Espadon du Voile Brisé¦Zweihänder des Zerrissenen Schleiers
+x1645¦Staff of the Broken Veil¦Cajado do Véu Rompido¦破れたヴェールの杖¦Yırtık Peçe Asası¦Bâton du Voile Brisé¦Stab des Zerrissenen Schleiers
+x1646¦Bow of the Broken Veil¦Arco do Véu Rompido¦破れたヴェールの弓¦Yırtık Peçe Yayı¦Arc du Voile Brisé¦Bogen des Zerrissenen Schleiers
+x1647¦Daggers of the Broken Veil¦Adagas do Véu Rompido¦破れたヴェールのダガー¦Yırtık Peçe Hançerleri¦Dagues du Voile Brisé¦Dolche des Zerrissenen Schleiers
+x1648¦Violin of the Broken Veil¦Violino do Véu Rompido¦破れたヴェールのバイオリン¦Yırtık Peçe Kemanı¦Violon du Voile Brisé¦Geige des Zerrissenen Schleiers
+x1649¦Lunar Scythe of the Broken Veil¦Foice Lunar do Véu Rompido¦破れたヴェールの月の大鎌¦Yırtık Peçe Ay Tırpanı¦Faux lunaire du Voile Brisé¦Mondsense des Zerrissenen Schleiers
+x1650¦Fins of the Broken Veil¦Nadadeiras do Véu Rompido¦破れたヴェールのヒレ¦Yırtık Peçe Yüzgeçleri¦Palmes du Voile Brisé¦Flossen des Zerrissenen Schleiers
+x1651¦Helmet of the Broken Veil¦Capacete do Véu Rompido¦破れたヴェールの兜¦Yırtık Peçe Miğferi¦Casque du Voile Brisé¦Helm des Zerrissenen Schleiers
+x1652¦Armor of the Broken Veil¦Armadura do Véu Rompido¦破れたヴェールの鎧¦Yırtık Peçe Zırhı¦Armure du Voile Brisé¦Rüstung des Zerrissenen Schleiers
+x1653¦Greaves of the Broken Veil¦Grevas do Véu Rompido¦破れたヴェールのすね当て¦Yırtık Peçe Dizliği¦Jambières du Voile Brisé¦Beinschienen des Zerrissenen Schleiers
+x1654¦Boots of the Broken Veil¦Botas do Véu Rompido¦破れたヴェールのブーツ¦Yırtık Peçe Çizmesi¦Bottes du Voile Brisé¦Stiefel des Zerrissenen Schleiers
+x1655¦Greatsword Eclipsed¦Montante Eclipsado¦蝕まれし大剣¦Tutulmuş Büyük Kılıç¦Espadon éclipsé¦Finsterniszweihänder
+x1656¦Staff Eclipsed¦Cajado Eclipsado¦蝕まれし杖¦Tutulmuş Asa¦Bâton éclipsé¦Finsternisstab
+x1657¦Bow Eclipsed¦Arco Eclipsado¦蝕まれし弓¦Tutulmuş Yay¦Arc éclipsé¦Finsternisbogen
+x1658¦Daggers Eclipsed¦Adagas Eclipsadas¦蝕まれしダガー¦Tutulmuş Hançerler¦Dagues éclipsées¦Finsternisdolche
+x1659¦Violin Eclipsed¦Violino Eclipsado¦蝕まれしバイオリン¦Tutulmuş Keman¦Violon éclipsé¦Finsternisgeige
+x1660¦Lunar Scythe Eclipsed¦Foice Lunar Eclipsada¦蝕まれし月の大鎌¦Tutulmuş Ay Tırpanı¦Faux lunaire éclipsée¦Finsternismondsense
+x1661¦Fins Eclipsed¦Nadadeiras Eclipsadas¦蝕まれしヒレ¦Tutulmuş Yüzgeçler¦Palmes éclipsées¦Finsternisflossen
+x1662¦Helmet Eclipsed¦Capacete Eclipsado¦蝕まれし兜¦Tutulmuş Miğfer¦Casque éclipsé¦Finsternishelm
+x1663¦Armor Eclipsed¦Armadura Eclipsada¦蝕まれし鎧¦Tutulmuş Zırh¦Armure éclipsée¦Finsternisrüstung
+x1664¦Greaves Eclipsed¦Grevas Eclipsadas¦蝕まれしすね当て¦Tutulmuş Dizlik¦Jambières éclipsées¦Finsternisbeinschienen
+x1665¦Boots Eclipsed¦Botas Eclipsadas¦蝕まれしブーツ¦Tutulmuş Çizme¦Bottes éclipsées¦Finsternisstiefel
+x1666¦Lady's Sword of the Smiling Moon¦Espada da Dama da Lua Sorridente¦微笑む月の貴婦人の剣¦Gülen Ay Leydi Kılıcı¦Épée de la Dame de la Lune Souriante¦Damenschwert des Lächelnden Mondes
+x1667¦Staff of the Smiling Moon¦Cajado da Lua Sorridente¦微笑む月の杖¦Gülen Ay Asası¦Bâton de la Lune Souriante¦Stab des Lächelnden Mondes
+x1668¦Bow of the Smiling Moon¦Arco da Lua Sorridente¦微笑む月の弓¦Gülen Ay Yayı¦Arc de la Lune Souriante¦Bogen des Lächelnden Mondes
+x1669¦Daggers of the Smiling Moon¦Adagas da Lua Sorridente¦微笑む月のダガー¦Gülen Ay Hançerleri¦Dagues de la Lune Souriante¦Dolche des Lächelnden Mondes
+x1670¦Violin of the Smiling Moon¦Violino da Lua Sorridente¦微笑む月のバイオリン¦Gülen Ay Kemanı¦Violon de la Lune Souriante¦Geige des Lächelnden Mondes
+x1671¦Scythe of the Smiling Moon¦Foice da Lua Sorridente¦微笑む月の大鎌¦Gülen Ay Tırpanı¦Faux de la Lune Souriante¦Sense des Lächelnden Mondes
+x1672¦Fins of the Smiling Moon¦Nadadeiras da Lua Sorridente¦微笑む月のヒレ¦Gülen Ay Yüzgeçleri¦Palmes de la Lune Souriante¦Flossen des Lächelnden Mondes
+x1673¦Helmet of the Smiling Moon¦Capacete da Lua Sorridente¦微笑む月の兜¦Gülen Ay Miğferi¦Casque de la Lune Souriante¦Helm des Lächelnden Mondes
+x1674¦Armor of the Smiling Moon¦Armadura da Lua Sorridente¦微笑む月の鎧¦Gülen Ay Zırhı¦Armure de la Lune Souriante¦Rüstung des Lächelnden Mondes
+x1675¦Greaves of the Smiling Moon¦Grevas da Lua Sorridente¦微笑む月のすね当て¦Gülen Ay Dizliği¦Jambières de la Lune Souriante¦Beinschienen des Lächelnden Mondes
+x1676¦Boots of the Smiling Moon¦Botas da Lua Sorridente¦微笑む月のブーツ¦Gülen Ay Çizmesi¦Bottes de la Lune Souriante¦Stiefel des Lächelnden Mondes
+x1677¦Veiled Weapon (Warrior)¦Arma Velada (Guerreiro)¦ヴェールの武器（戦士）¦Peçeli Silah (Savaşçı)¦Arme voilée (Guerrier)¦Verschleierte Waffe (Krieger)
+x1678¦Veiled Weapon (Mage)¦Arma Velada (Mago)¦ヴェールの武器（魔法使い）¦Peçeli Silah (Büyücü)¦Arme voilée (Mage)¦Verschleierte Waffe (Magier)
+x1679¦Veiled Weapon (Archer)¦Arma Velada (Arqueiro)¦ヴェールの武器（弓使い）¦Peçeli Silah (Okçu)¦Arme voilée (Archer)¦Verschleierte Waffe (Bogenschütze)
+x1680¦Veiled Weapon (Assassin)¦Arma Velada (Assassino)¦ヴェールの武器（暗殺者）¦Peçeli Silah (Suikastçı)¦Arme voilée (Assassin)¦Verschleierte Waffe (Assassine)
+x1681¦Veiled Weapon (Bard)¦Arma Velada (Bardo)¦ヴェールの武器（吟遊詩人）¦Peçeli Silah (Ozan)¦Arme voilée (Barde)¦Verschleierte Waffe (Barde)
+x1682¦Veiled Weapon (Summoner)¦Arma Velada (Invocador)¦ヴェールの武器（召喚士）¦Peçeli Silah (Çağırıcı)¦Arme voilée (Invocateur)¦Verschleierte Waffe (Beschwörer)
+x1683¦Veiled Weapon (Merfolk)¦Arma Velada (Tritão)¦ヴェールの武器（人魚）¦Peçeli Silah (Deniz Halkı)¦Arme voilée (Triton)¦Verschleierte Waffe (Meervolk)
+x1684¦Amethyst Spear¦Lança de Ametista¦アメジストの槍¦Ametist Mızrak¦Lance d'améthyste¦Amethystspeer
+x1685¦Venomous Spear¦Lança Venenosa¦猛毒の槍¦Zehirli Mızrak¦Lance venimeuse¦Giftspeer
+x1686¦Bloodsoaked Spear¦Lança Ensanguentada¦血塗れの槍¦Kana Bulanmış Mızrak¦Lance ensanglantée¦Blutspeer
+x1687¦Lunar Spear¦Lança Lunar¦月の槍¦Ay Mızrağı¦Lance lunaire¦Mondspeer
+x1688¦Thorned Spear¦Lança Espinhosa¦茨の槍¦Dikenli Mızrak¦Lance épineuse¦Dornenspeer
+x1689¦Cathedral Spear¦Lança da Catedral¦大聖堂の槍¦Katedral Mızrağı¦Lance de la Cathédrale¦Kathedralenspeer
+x1690¦Bone Spear¦Lança de Osso¦骨の槍¦Kemik Mızrak¦Lance en os¦Knochenspeer
+x1691¦Smiling Sun Spear¦Lança do Sol Sorridente¦微笑む太陽の槍¦Gülen Güneş Mızrağı¦Lance du Soleil Souriant¦Speer der Lächelnden Sonne
+x1692¦Amethyst Axe¦Machado de Ametista¦アメジストの斧¦Ametist Balta¦Hache d'améthyste¦Amethystaxt
+x1693¦Venomous Axe¦Machado Venenoso¦猛毒の斧¦Zehirli Balta¦Hache venimeuse¦Giftaxt
+x1694¦Bloodsoaked Axe¦Machado Ensanguentado¦血塗れの斧¦Kana Bulanmış Balta¦Hache ensanglantée¦Blutaxt
+x1695¦Lunar Axe¦Machado Lunar¦月の斧¦Ay Baltası¦Hache lunaire¦Mondaxt
+x1696¦Thorned Axe¦Machado Espinhoso¦茨の斧¦Dikenli Balta¦Hache épineuse¦Dornenaxt
+x1697¦Cathedral Axe¦Machado da Catedral¦大聖堂の斧¦Katedral Baltası¦Hache de la Cathédrale¦Kathedralenaxt
+x1698¦Bone Axe¦Machado de Osso¦骨の斧¦Kemik Balta¦Hache en os¦Knochenaxt
+x1699¦Smiling Sun Axe¦Machado do Sol Sorridente¦微笑む太陽の斧¦Gülen Güneş Baltası¦Hache du Soleil Souriant¦Axt der Lächelnden Sonne
+x1700¦Amethyst Mace¦Maça de Ametista¦アメジストのメイス¦Ametist Gürz¦Masse d'améthyste¦Amethyststreitkolben
+x1701¦Venomous Mace¦Maça Venenosa¦猛毒のメイス¦Zehirli Gürz¦Masse venimeuse¦Giftstreitkolben
+x1702¦Bloodsoaked Mace¦Maça Ensanguentada¦血塗れのメイス¦Kana Bulanmış Gürz¦Masse ensanglantée¦Blutstreitkolben
+x1703¦Lunar Mace¦Maça Lunar¦月のメイス¦Ay Gürzü¦Masse lunaire¦Mondstreitkolben
+x1704¦Thorned Mace¦Maça Espinhosa¦茨のメイス¦Dikenli Gürz¦Masse épineuse¦Dornenstreitkolben
+x1705¦Cathedral Mace¦Maça da Catedral¦大聖堂のメイス¦Katedral Gürzü¦Masse de la Cathédrale¦Kathedralenstreitkolben
+x1706¦Bone Mace¦Maça de Osso¦骨のメイス¦Kemik Gürz¦Masse en os¦Knochenstreitkolben
+x1707¦Smiling Sun Mace¦Maça do Sol Sorridente¦微笑む太陽のメイス¦Gülen Güneş Gürzü¦Masse du Soleil Souriant¦Streitkolben der Lächelnden Sonne
+x1708¦Helmet of Chalk¦Capacete de Giz¦チョークの兜¦Tebeşir Miğferi¦Casque de Craie¦Helm aus Kreide
+x1709¦Armor of Chalk¦Armadura de Giz¦チョークの鎧¦Tebeşir Zırhı¦Armure de Craie¦Rüstung aus Kreide
+x1710¦Greaves of Chalk¦Grevas de Giz¦チョークのすね当て¦Tebeşir Dizliği¦Jambières de Craie¦Beinschienen aus Kreide
+x1711¦Boots of Chalk¦Botas de Giz¦チョークのブーツ¦Tebeşir Çizmesi¦Bottes de Craie¦Stiefel aus Kreide
+x1712¦Helmet of the Stroke¦Capacete do Traço¦筆致の兜¦Fırça Darbesi Miğferi¦Casque du Trait¦Helm des Strichs
+x1713¦Armor of the Stroke¦Armadura do Traço¦筆致の鎧¦Fırça Darbesi Zırhı¦Armure du Trait¦Rüstung des Strichs
+x1714¦Greaves of the Stroke¦Grevas do Traço¦筆致のすね当て¦Fırça Darbesi Dizliği¦Jambières du Trait¦Beinschienen des Strichs
+x1715¦Boots of the Stroke¦Botas do Traço¦筆致のブーツ¦Fırça Darbesi Çizmesi¦Bottes du Trait¦Stiefel des Strichs
+x1716¦Helmet of Lime¦Capacete de Cal¦石灰の兜¦Kireç Miğferi¦Casque de Chaux¦Helm aus Kalk
+x1717¦Armor of Lime¦Armadura de Cal¦石灰の鎧¦Kireç Zırhı¦Armure de Chaux¦Rüstung aus Kalk
+x1718¦Greaves of Lime¦Grevas de Cal¦石灰のすね当て¦Kireç Dizliği¦Jambières de Chaux¦Beinschienen aus Kalk
+x1719¦Boots of Lime¦Botas de Cal¦石灰のブーツ¦Kireç Çizmesi¦Bottes de Chaux¦Stiefel aus Kalk
+x1720¦Helmet of the Canvas¦Capacete da Tela¦キャンバスの兜¦Tuval Miğferi¦Casque de la Toile¦Helm der Leinwand
+x1721¦Armor of the Canvas¦Armadura da Tela¦キャンバスの鎧¦Tuval Zırhı¦Armure de la Toile¦Rüstung der Leinwand
+x1722¦Greaves of the Canvas¦Grevas da Tela¦キャンバスのすね当て¦Tuval Dizliği¦Jambières de la Toile¦Beinschienen der Leinwand
+x1723¦Boots of the Canvas¦Botas da Tela¦キャンバスのブーツ¦Tuval Çizmesi¦Bottes de la Toile¦Stiefel der Leinwand
+x1724¦Aurorite Axe¦Machado de Aurorita¦オーロライトの斧¦Aurorit Balta¦Hache en aurorite¦Auroritaxt
+x1725¦Aurorite Pickaxe¦Picareta de Aurorita¦オーロライトのツルハシ¦Aurorit Kazma¦Pioche en aurorite¦Auroritspitzhacke
+x1726¦Aurorite Rod¦Vara de Aurorita¦オーロライトの釣り竿¦Aurorit Olta¦Canne en aurorite¦Auroritrute
+x1727¦Ceruleite Axe¦Machado de Ceruleíta¦セルレアイトの斧¦Serüleit Balta¦Hache en céruléite¦Ceruleitaxt
+x1728¦Ceruleite Pickaxe¦Picareta de Ceruleíta¦セルレアイトのツルハシ¦Serüleit Kazma¦Pioche en céruléite¦Ceruleitspitzhacke
+x1729¦Ceruleite Rod¦Vara de Ceruleíta¦セルレアイトの釣り竿¦Serüleit Olta¦Canne en céruléite¦Ceruleitrute
+x1730¦Veilite Axe¦Machado de Velita¦ヴェーライトの斧¦Peçeit Balta¦Hache en voilite¦Schleieritaxt
+x1731¦Veilite Pickaxe¦Picareta de Velita¦ヴェーライトのツルハシ¦Peçeit Kazma¦Pioche en voilite¦Schleieritspitzhacke
+x1732¦Veilite Rod¦Vara de Velita¦ヴェーライトの釣り竿¦Peçeit Olta¦Canne en voilite¦Schleieritrute
+x1733¦Quilla Axe¦Machado de Quilla¦キリャの斧¦Quilla Balta¦Hache de Quilla¦Quillaaxt
+x1734¦Quilla Pickaxe¦Picareta de Quilla¦キリャのツルハシ¦Quilla Kazma¦Pioche de Quilla¦Quillaspitzhacke
+x1735¦Quilla Rod¦Vara de Quilla¦キリャの釣り竿¦Quilla Olta¦Canne de Quilla¦Quillarute
+x1736¦Vinicunca Axe¦Machado de Vinicunca¦ビニクンカの斧¦Vinicunca Balta¦Hache de Vinicunca¦Vinicuncaaxt
+x1737¦Vinicunca Pickaxe¦Picareta de Vinicunca¦ビニクンカのツルハシ¦Vinicunca Kazma¦Pioche de Vinicunca¦Vinicuncaspitzhacke
+x1738¦Vinicunca Rod¦Vara de Vinicunca¦ビニクンカの釣り竿¦Vinicunca Olta¦Canne de Vinicunca¦Vinicuncarute
+x1739¦Opal Axe¦Machado de Opala¦オパールの斧¦Opal Balta¦Hache en opale¦Opalaxt
+x1740¦Opal Pickaxe¦Picareta de Opala¦オパールのツルハシ¦Opal Kazma¦Pioche en opale¦Opalspitzhacke
+x1741¦Opal Rod¦Vara de Opala¦オパールの釣り竿¦Opal Olta¦Canne en opale¦Opalrute
+x1742¦Weaverite Axe¦Machado de Tecelita¦織り手石の斧¦Dokumacıt Balta¦Hache en tisserandite¦Weberitaxt
+x1743¦Weaverite Pickaxe¦Picareta de Tecelita¦織り手石のツルハシ¦Dokumacıt Kazma¦Pioche en tisserandite¦Weberitspitzhacke
+x1744¦Weaverite Rod¦Vara de Tecelita¦織り手石の釣り竿¦Dokumacıt Olta¦Canne en tisserandite¦Weberitrute
+x1745¦Threadite Axe¦Machado de Fiotita¦糸鉱の斧¦İplikit Balta¦Hache en filite¦Fadenitaxt
+x1746¦Threadite Pickaxe¦Picareta de Fiotita¦糸鉱のツルハシ¦İplikit Kazma¦Pioche en filite¦Fadenitspitzhacke
+x1747¦Threadite Rod¦Vara de Fiotita¦糸鉱の釣り竿¦İplikit Olta¦Canne en filite¦Fadenitrute
+x1748¦Dyestone Axe¦Machado de Pedra-tinta¦染石の斧¦Boyataş Balta¦Hache en pierre-teinte¦Färbsteinaxt
+x1749¦Dyestone Pickaxe¦Picareta de Pedra-tinta¦染石のツルハシ¦Boyataş Kazma¦Pioche en pierre-teinte¦Färbsteinspitzhacke
+x1750¦Dyestone Rod¦Vara de Pedra-tinta¦染石の釣り竿¦Boyataş Olta¦Canne en pierre-teinte¦Färbsteinrute
+x1751¦Spindle Silver Axe¦Machado de Prata-fuso¦紡錘銀の斧¦İğ Gümüşü Balta¦Hache en argent-fuseau¦Spindelsilberaxt
+x1752¦Spindle Silver Pickaxe¦Picareta de Prata-fuso¦紡錘銀のツルハシ¦İğ Gümüşü Kazma¦Pioche en argent-fuseau¦Spindelsilberspitzhacke
+x1753¦Spindle Silver Rod¦Vara de Prata-fuso¦紡錘銀の釣り竿¦İğ Gümüşü Olta¦Canne en argent-fuseau¦Spindelsilberrute
+x1754¦Silkstone Axe¦Machado de Pedra-seda¦絹石の斧¦İpektaş Balta¦Hache en pierre-soie¦Seidensteinaxt
+x1755¦Silkstone Pickaxe¦Picareta de Pedra-seda¦絹石のツルハシ¦İpektaş Kazma¦Pioche en pierre-soie¦Seidensteinspitzhacke
+x1756¦Silkstone Rod¦Vara de Pedra-seda¦絹石の釣り竿¦İpektaş Olta¦Canne en pierre-soie¦Seidensteinrute
+x1757¦Helm of the Legacy¦Elmo do Legado¦遺産の兜¦Miras Miğferi¦Heaume de l'Héritage¦Helm des Vermächtnisses
+x1758¦Cuirass of the Legacy¦Couraça do Legado¦遺産の胸甲¦Miras Göğüslüğü¦Cuirasse de l'Héritage¦Kürass des Vermächtnisses
+x1759¦Greaves of the Legacy¦Grevas do Legado¦遺産のすね当て¦Miras Dizliği¦Jambières de l'Héritage¦Beinschienen des Vermächtnisses
+x1760¦Boots of the Legacy¦Botas do Legado¦遺産のブーツ¦Miras Çizmesi¦Bottes de l'Héritage¦Stiefel des Vermächtnisses
+x1761¦Weapon of the Woven Lands (of the Legacy).¦Arma das Terras Tecidas (do Legado).¦織られし地の武器（遺産）。¦Dokunmuş Diyarlar silahı (Miras).¦Arme des Terres Tissées (de l'Héritage).¦Waffe der Gewobenen Lande (des Vermächtnisses).
+x1762¦Helm of Eternal Frost¦Elmo da Geada Eterna¦永久凍土の兜¦Ebedi Ayaz Miğferi¦Heaume du Givre Éternel¦Helm des Ewigen Frosts
+x1763¦Cuirass of Eternal Frost¦Couraça da Geada Eterna¦永久凍土の胸甲¦Ebedi Ayaz Göğüslüğü¦Cuirasse du Givre Éternel¦Kürass des Ewigen Frosts
+x1764¦Greaves of Eternal Frost¦Grevas da Geada Eterna¦永久凍土のすね当て¦Ebedi Ayaz Dizliği¦Jambières du Givre Éternel¦Beinschienen des Ewigen Frosts
+x1765¦Boots of Eternal Frost¦Botas da Geada Eterna¦永久凍土のブーツ¦Ebedi Ayaz Çizmesi¦Bottes du Givre Éternel¦Stiefel des Ewigen Frosts
+x1766¦Weapon of the Woven Lands (of Eternal Frost).¦Arma das Terras Tecidas (da Geada Eterna).¦織られし地の武器（永久凍土）。¦Dokunmuş Diyarlar silahı (Ebedi Ayaz).¦Arme des Terres Tissées (du Givre Éternel).¦Waffe der Gewobenen Lande (des Ewigen Frosts).
+x1767¦Helm of the Ancestral Root¦Elmo da Raiz Ancestral¦太古の根の兜¦Kadim Kök Miğferi¦Heaume de la Racine Ancestrale¦Helm der Uralten Wurzel
+x1768¦Cuirass of the Ancestral Root¦Couraça da Raiz Ancestral¦太古の根の胸甲¦Kadim Kök Göğüslüğü¦Cuirasse de la Racine Ancestrale¦Kürass der Uralten Wurzel
+x1769¦Greaves of the Ancestral Root¦Grevas da Raiz Ancestral¦太古の根のすね当て¦Kadim Kök Dizliği¦Jambières de la Racine Ancestrale¦Beinschienen der Uralten Wurzel
+x1770¦Boots of the Ancestral Root¦Botas da Raiz Ancestral¦太古の根のブーツ¦Kadim Kök Çizmesi¦Bottes de la Racine Ancestrale¦Stiefel der Uralten Wurzel
+x1771¦Weapon of the Woven Lands (of the Ancestral Root).¦Arma das Terras Tecidas (da Raiz Ancestral).¦織られし地の武器（太古の根）。¦Dokunmuş Diyarlar silahı (Kadim Kök).¦Arme des Terres Tissées (de la Racine Ancestrale).¦Waffe der Gewobenen Lande (der Uralten Wurzel).
+x1772¦Helm of the Gear of Time¦Elmo da Engrenagem do Tempo¦時の歯車の兜¦Zaman Çarkı Miğferi¦Heaume de l'Engrenage du Temps¦Helm des Zahnrads der Zeit
+x1773¦Cuirass of the Gear of Time¦Couraça da Engrenagem do Tempo¦時の歯車の胸甲¦Zaman Çarkı Göğüslüğü¦Cuirasse de l'Engrenage du Temps¦Kürass des Zahnrads der Zeit
+x1774¦Greaves of the Gear of Time¦Grevas da Engrenagem do Tempo¦時の歯車のすね当て¦Zaman Çarkı Dizliği¦Jambières de l'Engrenage du Temps¦Beinschienen des Zahnrads der Zeit
+x1775¦Boots of the Gear of Time¦Botas da Engrenagem do Tempo¦時の歯車のブーツ¦Zaman Çarkı Çizmesi¦Bottes de l'Engrenage du Temps¦Stiefel des Zahnrads der Zeit
+x1776¦Weapon of the Woven Lands (of the Gear of Time).¦Arma das Terras Tecidas (da Engrenagem do Tempo).¦織られし地の武器（時の歯車）。¦Dokunmuş Diyarlar silahı (Zaman Çarkı).¦Arme des Terres Tissées (de l'Engrenage du Temps).¦Waffe der Gewobenen Lande (des Zahnrads der Zeit).
+x1777¦Helm of the Veiled Prism¦Elmo do Prisma Velado¦ヴェールの宝珠の兜¦Peçeli Prizma Miğferi¦Heaume du Prisme Voilé¦Helm des Verschleierten Prismas
+x1778¦Cuirass of the Veiled Prism¦Couraça do Prisma Velado¦ヴェールの宝珠の胸甲¦Peçeli Prizma Göğüslüğü¦Cuirasse du Prisme Voilé¦Kürass des Verschleierten Prismas
+x1779¦Greaves of the Veiled Prism¦Grevas do Prisma Velado¦ヴェールの宝珠のすね当て¦Peçeli Prizma Dizliği¦Jambières du Prisme Voilé¦Beinschienen des Verschleierten Prismas
+x1780¦Boots of the Veiled Prism¦Botas do Prisma Velado¦ヴェールの宝珠のブーツ¦Peçeli Prizma Çizmesi¦Bottes du Prisme Voilé¦Stiefel des Verschleierten Prismas
+x1781¦Weapon of the Woven Lands (of the Veiled Prism).¦Arma das Terras Tecidas (do Prisma Velado).¦織られし地の武器（ヴェールの宝珠）。¦Dokunmuş Diyarlar silahı (Peçeli Prizma).¦Arme des Terres Tissées (du Prisme Voilé).¦Waffe der Gewobenen Lande (des Verschleierten Prismas).
+x1782¦Helm of the Ash Phoenix¦Elmo da Fênix de Cinzas¦灰の不死鳥の兜¦Kül Ankası Miğferi¦Heaume du Phénix de Cendres¦Helm des Aschephönix
+x1783¦Cuirass of the Ash Phoenix¦Couraça da Fênix de Cinzas¦灰の不死鳥の胸甲¦Kül Ankası Göğüslüğü¦Cuirasse du Phénix de Cendres¦Kürass des Aschephönix
+x1784¦Greaves of the Ash Phoenix¦Grevas da Fênix de Cinzas¦灰の不死鳥のすね当て¦Kül Ankası Dizliği¦Jambières du Phénix de Cendres¦Beinschienen des Aschephönix
+x1785¦Boots of the Ash Phoenix¦Botas da Fênix de Cinzas¦灰の不死鳥のブーツ¦Kül Ankası Çizmesi¦Bottes du Phénix de Cendres¦Stiefel des Aschephönix
+x1786¦Weapon of the Woven Lands (of the Ash Phoenix).¦Arma das Terras Tecidas (da Fênix de Cinzas).¦織られし地の武器（灰の不死鳥）。¦Dokunmuş Diyarlar silahı (Kül Ankası).¦Arme des Terres Tissées (du Phénix de Cendres).¦Waffe der Gewobenen Lande (des Aschephönix).
+x1787¦Helm of the Divine Aurora¦Elmo da Aurora Divina¦神聖なる極光の兜¦İlahi Aurora Miğferi¦Heaume de l'Aurore Divine¦Helm der Göttlichen Aurora
+x1788¦Cuirass of the Divine Aurora¦Couraça da Aurora Divina¦神聖なる極光の胸甲¦İlahi Aurora Göğüslüğü¦Cuirasse de l'Aurore Divine¦Kürass der Göttlichen Aurora
+x1789¦Greaves of the Divine Aurora¦Grevas da Aurora Divina¦神聖なる極光のすね当て¦İlahi Aurora Dizliği¦Jambières de l'Aurore Divine¦Beinschienen der Göttlichen Aurora
+x1790¦Boots of the Divine Aurora¦Botas da Aurora Divina¦神聖なる極光のブーツ¦İlahi Aurora Çizmesi¦Bottes de l'Aurore Divine¦Stiefel der Göttlichen Aurora
+x1791¦Weapon of the Woven Lands (of the Divine Aurora).¦Arma das Terras Tecidas (da Aurora Divina).¦織られし地の武器（神聖なる極光）。¦Dokunmuş Diyarlar silahı (İlahi Aurora).¦Arme des Terres Tissées (de l'Aurore Divine).¦Waffe der Gewobenen Lande (der Göttlichen Aurora).
+x1792¦Coralite Axe¦Machado de Coralita¦コーラライトの斧¦Mercanit Balta¦Hache en coralite¦Korallitaxt
+x1793¦Coralite Pickaxe¦Picareta de Coralita¦コーラライトのツルハシ¦Mercanit Kazma¦Pioche en coralite¦Korallitspitzhacke
+x1794¦Coralite Rod¦Vara de Coralita¦コーラライトの釣り竿¦Mercanit Olta¦Canne en coralite¦Korallitrute
+x1795¦Nacrite Axe¦Machado de Nacrita¦真珠層石の斧¦Sedefit Balta¦Hache en nacrite¦Nakritaxt
+x1796¦Nacrite Pickaxe¦Picareta de Nacrita¦真珠層石のツルハシ¦Sedefit Kazma¦Pioche en nacrite¦Nakritspitzhacke
+x1797¦Nacrite Rod¦Vara de Nacrita¦真珠層石の釣り竿¦Sedefit Olta¦Canne en nacrite¦Nakritrute
+x1798¦Seastone Axe¦Machado de Pedra-marinha¦海楼石の斧¦Deniz Taşı Balta¦Hache en granit marin¦Seesteinaxt
+x1799¦Seastone Pickaxe¦Picareta de Pedra-marinha¦海楼石のツルハシ¦Deniz Taşı Kazma¦Pioche en granit marin¦Seesteinspitzhacke
+x1800¦Seastone Rod¦Vara de Pedra-marinha¦海楼石の釣り竿¦Deniz Taşı Olta¦Canne en granit marin¦Seesteinrute
+x1801¦Obsidian Crimson Halo¦Auréola de Obsidiana Carmesim¦黒曜の紅の光輪¦Obsidyen Kızıl Hale¦Auréole d'obsidienne écarlate¦Obsidian-Karmesin-Heiligenschein
+x1802¦Obsidian Crimson Chestplate¦Peitoral de Obsidiana Carmesim¦黒曜の紅の胸当て¦Obsidyen Kızıl Göğüslük¦Plastron d'obsidienne écarlate¦Obsidian-Karmesin-Brustpanzer
+x1803¦Obsidian Crimson Leggings¦Perneiras de Obsidiana Carmesim¦黒曜の紅のレギンス¦Obsidyen Kızıl Tozluk¦Jambières d'obsidienne écarlate¦Obsidian-Karmesin-Beinlinge
+x1804¦Obsidian Crimson Boots¦Botas de Obsidiana Carmesim¦黒曜の紅のブーツ¦Obsidyen Kızıl Çizme¦Bottes d'obsidienne écarlate¦Obsidian-Karmesin-Stiefel
+x1805¦Obsidian Crimson Wings¦Asas de Obsidiana Carmesim¦黒曜の紅の翼¦Obsidyen Kızıl Kanatlar¦Ailes d'obsidienne écarlate¦Obsidian-Karmesin-Flügel
+x1806¦Ember Crimson Halo¦Auréola de Brasa Carmesim¦残り火の紅の光輪¦Kor Kızıl Hale¦Auréole de braise écarlate¦Glut-Karmesin-Heiligenschein
+x1807¦Ember Crimson Chestplate¦Peitoral de Brasa Carmesim¦残り火の紅の胸当て¦Kor Kızıl Göğüslük¦Plastron de braise écarlate¦Glut-Karmesin-Brustpanzer
+x1808¦Ember Crimson Leggings¦Perneiras de Brasa Carmesim¦残り火の紅のレギンス¦Kor Kızıl Tozluk¦Jambières de braise écarlate¦Glut-Karmesin-Beinlinge
+x1809¦Ember Crimson Boots¦Botas de Brasa Carmesim¦残り火の紅のブーツ¦Kor Kızıl Çizme¦Bottes de braise écarlate¦Glut-Karmesin-Stiefel
+x1810¦Ember Crimson Wings¦Asas de Brasa Carmesim¦残り火の紅の翼¦Kor Kızıl Kanatlar¦Ailes de braise écarlate¦Glut-Karmesin-Flügel
+x1811¦Holly Chestplate¦Peitoral de Azevinho¦ヒイラギの胸当て¦Çobanpüskülü Göğüslüğü¦Plastron de houx¦Stechpalmenbrustpanzer
+x1812¦Holly Leggings¦Perneiras de Azevinho¦ヒイラギのレギンス¦Çobanpüskülü Tozluğu¦Jambières de houx¦Stechpalmenbeinlinge
+x1813¦Holly Boots¦Botas de Azevinho¦ヒイラギのブーツ¦Çobanpüskülü Çizmesi¦Bottes de houx¦Stechpalmenstiefel
+x1814¦Holly Cape¦Capa de Azevinho¦ヒイラギのマント¦Çobanpüskülü Pelerini¦Cape de houx¦Stechpalmenumhang
+x1815¦Candy Cane Wreath¦Guirlanda de Bengala Doce¦キャンディケインのリース¦Baston Şeker Çelengi¦Couronne en sucre d'orge¦Zuckerstangenkranz
+x1816¦Candy Cane Chestplate¦Peitoral de Bengala Doce¦キャンディケインの胸当て¦Baston Şeker Göğüslüğü¦Plastron en sucre d'orge¦Zuckerstangenbrustpanzer
+x1817¦Candy Cane Leggings¦Perneiras de Bengala Doce¦キャンディケインのレギンス¦Baston Şeker Tozluğu¦Jambières en sucre d'orge¦Zuckerstangenbeinlinge
+x1818¦Candy Cane Boots¦Botas de Bengala Doce¦キャンディケインのブーツ¦Baston Şeker Çizmesi¦Bottes en sucre d'orge¦Zuckerstangenstiefel
+x1819¦Candy Cane Cape¦Capa de Bengala Doce¦キャンディケインのマント¦Baston Şeker Pelerini¦Cape en sucre d'orge¦Zuckerstangenumhang
