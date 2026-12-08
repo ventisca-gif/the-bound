@@ -1,43 +1,25 @@
 {
- "build": 373,
- "ver": "7.51",
- "date": "2026-12-07",
+ "build": 374,
+ "ver": "7.52",
+ "date": "2026-12-08",
  "file": "thebound.html",
- "size": 88845540,
- "sha256": "a10c29bf77297a9783eeddbbf837e3eb723221e4a65665af35e7aab17b792070",
+ "size": 91723928,
+ "sha256": "5fdb796dbad7ead71df5cb3c5cdcad659e8ede6958eb67d5430b052d9603e51e",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61266812,
- "gzSha256": "22a61e32d377239b9113b2c349c529c0e469b29a24527e2e9a85a1afcea14f77",
+ "gzSize": 63315959,
+ "gzSha256": "56d1fc55c059f889c1a9cd035e862f30954711628e4399d73c3e774bb5f1c423",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "Torre de los Portales: el vestíbulo vuelve a ser blanco con sus cuadros y los 13 portales vuelven a estar en él. Las mazmorras tienen 3 caminos + la sala del jefe, son más largas y cada camino esconde un cofre.",
-   "La torre ya no sube de nivel tan rápido: los monstruos de las mazmorras dan un 45 % menos de experiencia y el cofre final, un 65 % menos.",
-   "Más oro en los encargos: tablón del gremio (Kael), encargos de facción y misiones semanales del gremio (×3).",
-   "Bodas: la ceremonia se monta en un sitio despejado del pueblo, aparta a los vecinos y adornos que estaban en medio y no deja pasar a los monstruos.",
-   "Los rankings, gremios y jugadores online ocultan nombres groseros (español e inglés) o polémicos, y no se pueden usar al crear personaje.",
-   "Mundo espiritual: al encender las tres llamas, la flecha amarilla te lleva al portal de salida.",
-   "🩹 Si tienes heridas, contusiones o enfermedades sale un botón junto a la Bitácora con dónde curarte y la flecha hasta Iris.",
-   "Casa: cartel en el jardín para ampliar el terreno (huerto trasero, corral con animales y granja completa). Quien te visita lo ve.",
-   "Escaleras de la casa arregladas: ya no salen dos juntas; los pisos extra se suben desde la planta alta.",
-   "Pantalla de muerte nueva: «Despierta, héroe…» en blanco. Fama: los vecinos recuerdan tus hazañas y te lo dicen al pasar.",
-   "Idioma: la primera vez el juego sale en el idioma del teléfono (español o inglés).",
-   "Aura del Conquistador con su icono pintado."
+   "🌐 Cinco idiomas nuevos: portugués, japonés, turco, francés y alemán, además de español e inglés. Todo el juego está traducido: menús, misiones, diálogos, historia, tienda y guías.",
+   "Elige el idioma en Opciones (un botón por idioma) o con 🌐 en la pantalla de título. Tu partida no cambia al cambiar de idioma.",
+   "Los rótulos del mapa muestran los acentos de esos idiomas y, en japonés, los kana y kanji; los globos de diálogo se ajustan en japonés."
   ],
   "en": [
-   "Portal Tower: the lobby is white with its tiles again and all 13 portals are back in it. Dungeons now have 3 paths + the boss room, are longer and every path hides a chest.",
-   "The tower no longer levels you up so fast: dungeon monsters give 45% less experience and the final chest 65% less.",
-   "More gold from orders: guild board (Kael), faction orders and weekly guild missions (×3).",
-   "Weddings: the ceremony is set up in a clear spot of the town, moves aside villagers and decorations in the way and keeps monsters out.",
-   "Rankings, guilds and online players hide rude (Spanish and English) or controversial names, and they can't be used when creating a character.",
-   "Spirit world: after lighting the three flames, the yellow arrow leads you to the exit portal.",
-   "🩹 If you have injuries, bruises or illnesses a button next to the Logbook shows where to heal and points the arrow to Iris.",
-   "House: a sign in the garden expands your land (back garden, animal pen and full farm). Visitors see it too.",
-   "House stairs fixed: no more two staircases together; extra floors are reached from the upper floor.",
-   "New death screen: «Wake up, hero…» in white. Fame: villagers remember your deeds and mention them as you pass.",
-   "Language: the first time, the game uses the phone's language (Spanish or English).",
-   "Conqueror's Aura with its painted icon."
+   "🌐 Five new languages: Portuguese, Japanese, Turkish, French and German, besides Spanish and English. The whole game is translated: menus, quests, dialogue, story, shop and guides.",
+   "Choose the language in Options (one button per language) or with 🌐 on the title screen. Your save does not change when you switch language.",
+   "Map labels show the accents of those languages and, in Japanese, kana and kanji; speech bubbles adjust in Japanese."
   ]
  }
 }

@@ -29,7 +29,7 @@ def main():
     os.makedirs(os.path.join(AND, 'app', 'src', 'main', 'assets'), exist_ok=True)
     open(os.path.join(AND, 'app', 'src', 'main', 'assets', 'index.html'), 'wb').write(html)
     ic = os.path.join(ROOT, 'tools', 'play', 'icon.png')
-    shutil.copy(ic, os.path.join(AND, 'app', 'src', 'main', 'res', 'drawable', 'icon.png'))
+    os.makedirs(os.path.join(AND, 'app', 'src', 'main', 'res', 'drawable'), exist_ok=True); shutil.copy(ic, os.path.join(AND, 'app', 'src', 'main', 'res', 'drawable', 'icon.png'))
     props = ['-PtbVersionCode=%d' % vc, '-PtbVersionName=' + vn, '-PtbProducts=' + ','.join(cfg.get('products', [])),
              '-PtbAdsTest=' + ('true' if cfg.get('ads_test', True) or not cfg.get('rewarded_unit') else 'false')]
     if cfg.get('admob_app_id') and cfg.get('rewarded_unit') and not cfg.get('ads_test', True):

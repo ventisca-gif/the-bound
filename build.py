@@ -50,10 +50,17 @@ try: ML_KEYS
 except NameError: ML_KEYS = []
 for _v in json.loads(tpl_en).values():   # textos de la página HTML (I18N_TPL): se traducen con i18nRun
     if _v not in ML_KEYS: ML_KEYS.append(_v)
-pk, ntr = {'keys': _pk([_repl(k) for k in ML_KEYS])}, {}
+# 7.52: en Play, fuera del diccionario los textos ingleses con nombres de franquicias (tools/play/franquicias.txt)
+FQ_OUT = set()
+if PLAY and os.path.exists('tools/play/franquicias.txt'):
+    _fq = [l.strip() for l in open('tools/play/franquicias.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    _fr = re.compile('(?<![A-Za-zÁÉÍÓÚÜáéíóúüñÑ_])(' + '|'.join(re.escape(t) for t in sorted(_fq, key=len, reverse=True)) + ')(?![A-Za-zÁÉÍÓÚÜáéíóúüñÑ_])')
+    FQ_OUT = {k for k in ML_KEYS if _fr.search(k)}   # con el nombre en el inglés original; las traducciones se miran abajo
+    print('idiomas extra: textos con franquicias', len(FQ_OUT))
+pk, ntr = {'keys': _pk([('' if k in FQ_OUT and _fr.search(_repl(k)) else _repl(k)) for k in ML_KEYS])}, {}
 for lg in ML_LANGS:
     f = 'tools/i18n/' + lg + '.json'; Dl = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
-    arr = [(_repl(Dl[k]) if k in Dl else None) for k in ML_KEYS]; ntr[lg] = sum(1 for x in arr if x is not None); pk[lg] = _pk(arr)
+    arr = [(_repl(Dl[k]) if k in Dl and not (k in FQ_OUT and _fr.search(_repl(Dl[k]))) else None) for k in ML_KEYS]; ntr[lg] = sum(1 for x in arr if x is not None); pk[lg] = _pk(arr)
 print('idiomas extra:', ', '.join('%s %d/%d' % (lg, ntr[lg], len(ML_KEYS)) for lg in ML_LANGS), '· datos', sum(len(v) for v in pk.values()) // 1024, 'KB')
 pre = ("const I18N_PK = " + json.dumps(pk) + ";\n" + open('tools/i18n/lang_pre.js', encoding='utf-8').read() + "\n"
        "const I18N_TPL = " + tpl_en + ";\n")
