@@ -1,0 +1,9 @@
+x2441	en	You sit on the stool in the Plaza de Armas. Rub the customer's shoe by moving the joystick ◀▶ fast until the dust is gone; then press ⚔ when the shine ring is on the golden circle (3 times).
+x2442	en	At the board press ⚔ when the knife crosses the green band (each hit is a cut). At the limes press ⚔ many times in a row to fill the juice. At the bowl plate it with ⚔ and take it to the customer at the counter. Ceviche: 3 cuts + 1 lime; tiradito: 5 thin cuts + 1 lime; leche de tigre: 2 limes and no cuts.
+x2443	en	In the excavation grid, stand on a square and press ⚔ to dig with the shovel (2 hits). If a piece appears, you switch to the brush: a dust patch shows on one side (up, down, left or right); push the joystick to that side in time. 4 strokes and the piece comes out whole; 2 mistakes and it breaks. With 3 fragments of the same piece, go to the restoration table: the fragment spins and you press ⚔ when it fits. Complete pieces go to your museum, which your online friends can visit. There is also a dig at Chichén Itzá (Mexico).
+x2444	en	Miraflores cevichería
+x2445	en	Huaca de la Luna restorer
+x2446	en	Parade start (Plaza de Armas avenue)
+x2447	en	Chichén Itzá ballcourt
+x2448	en	Garibaldi mariachi
+x2449	en	Chan Chan dig (Trujillo) and Chichén Itzá dig (Mexico)
