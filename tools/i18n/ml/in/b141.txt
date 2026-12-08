@@ -161,3 +161,10 @@ x2785	en	with furniture and light
 x2786	en	Creative
 x2787	en	Chill
 x2788	en	More health and strength · +1 skill
+x2789	en	Platinum Bond
+x2790	en	No gold is earned in Survival: the currency is the Platinum Bond, dropped by monsters.
+x2791	en	Nice place to live! If you need materials, I have them for Platinum Bonds.
+x2792	en	Silver Platinum Bond coins come from monsters. The stronger they are, the more they give.
+x2793	en	If you build a house with a bed, a door, walls and a light, someone will move in: first Bruno the builder (sells materials for Platinum Bonds); with 2 houses, Tita the cook; with 3, Lía the healer.
+x2794	en	A house with a bed, a door, 8 walls and a light near the bed attracts a neighbour. Bruno sells materials, Tita food and Lía cures, all for Platinum Bonds.
+x2795	en	The currency of this mode is the silver Platinum Bond coins (VP). They are only earned by defeating monsters: more for stronger, elite and night ones. You buy from your neighbours with them. Normal mode gold is not earned or spent here, and it is not lost.

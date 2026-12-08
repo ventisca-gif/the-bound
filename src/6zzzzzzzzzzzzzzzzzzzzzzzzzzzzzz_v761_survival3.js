@@ -6,8 +6,8 @@
 //  - Monstruos fuertes y de la noche que rompen poco a poco tus paredes y puertas.
 //  - Resfriado: pasar la noche al raso (sin suelo tuyo ni fuego cerca) enfría; con frío lleno te resfrías.
 //  - Unos 100 objetos que solo existen aquí: suelos, paredes, muebles, hoguera (240 s), TNT, trampas, comida, materiales.
-//  - Casas medianas con cocina, vecinos que se mudan a tus casas (constructor, cocinera, curandera) y venden por oro.
-//  - El oro de este modo sale solo de los monstruos, en una cantidad estable.
+//  - Casas medianas con cocina, vecinos que se mudan a tus casas (constructor, cocinera, curandera) y venden por Vínculo Platinum.
+//  - Moneda propia, el Vínculo Platinum (plateada, P.sv.vp): sale solo de los monstruos; el oro no se gana ni se gasta aquí.
 //  - Se ve la armadura que llevas (sin casco ni cosméticos) y cualquier clase usa cualquier arma o armadura.
 //  - Comandos (/help…) y modo creativo (inmortal, materiales sin fin, sin armas ni armaduras).
 const SV3 = { t: 0, t2: 0, t5: 0, bd: new Map(), gWarn: -1e9, wWarn: -1e9, plObj: new Map(), log: [], fuse: [], keys: null, gl: undefined, sleepTry: -1, mute: null, sneeze: 0 };
@@ -40,8 +40,10 @@ function svIcoPix(id) { const d = SV3_ICO[id], p = new Pix(16, 16); if (!d) retu
     case 'band': p.ell(7, 9, 5, 4, c[0]); p.ell(7, 9, 2, 2, c[1]); p.rect(10, 10, 5, 3, c[0]); p.hl(11, 11, 3, c[1]); break;
     case 'bottle': p.rect(6, 1, 4, 3, c[2]); p.rect(4, 4, 8, 10, c[0]); p.rect(5, 7, 6, 6, c[1]); break;
     case 'flare': p.rect(7, 5, 2, 10, c[0]); p.rect(6, 3, 4, 3, c[1]); p.set(5, 1, c[2]); p.set(10, 2, c[2]); p.set(8, 0, c[2]); break;
+    case 'coin': p.ball(8, 8, 6, 6, [c[0], c[1], c[2], c[3]]); p.ell(8, 8, 4, 4, c[1]); p.ell(8, 8, 3, 3, c[2]); p.line(6, 6, 8, 11, c[0]); p.line(10, 6, 8, 11, c[0]); p.set(5, 4, c[3]); p.set(4, 5, c[3]); break;
     case 'bag': p.ell(8, 10, 5, 4, c[0]); p.rect(6, 4, 4, 3, c[0]); p.hl(6, 5, 4, c[1]); p.set(8, 10, c[2]); p.set(7, 11, c[2]); break; }
   p.outline(OUTL); return p; }
+SV3_ICO.vp = ['coin', ['#4a5260', '#8e98a8', '#c8d0dc', '#f4f8ff']]; UI_ICONS.push('sv3:vp');
 hookAround('genIcon', (next, spec) => spec && spec[0] === 'sv3' ? svIcoPix(spec[1]) : next(spec));
 
 // ---------- materiales y consumibles (solo se consiguen aquí) ----------
@@ -321,14 +323,26 @@ function svCure(msg) { const S = G.P.sv; const was = (S.sick || 0) > 0; S.sick =
 hookBefore('svSleep', () => { SV3.sleepTry = G.t; });
 hookAround('transition', (next, fn) => { if (SV3.sleepTry === G.t && svOn()) { SV3.sleepTry = -1; return next(() => { fn(); svCure(true); }); } return next(fn); });
 
-// ---------- el oro de Supervivencia solo sale de los monstruos (cantidad estable) ----------
+// ---------- moneda de Supervivencia: Vínculo Platinum (plateada, P.sv.vp), solo de los monstruos; el oro no se mueve aquí ----------
 const svKillGold = m => Math.max(1, Math.round((2 + (m.lv || 1) * 0.6) * (m.elite ? 3 : 1) * (m.svNight ? 1.4 : 1)));
-hookAround('killMob', (next, m, ...a) => { if (!svOn() || !m) return next(m, ...a); const P = G.P; m.gold = svCr() ? 0 : svKillGold(m); const g0 = P.gold; const r = next(m, ...a); P.gold = g0 + m.gold; SV3.gl = P.gold; return r; });
-function svGoldTick() { const P = G.P; if (SV3.gl === undefined) { SV3.gl = P.gold; return; } if (P.gold > SV3.gl) { P.gold = SV3.gl; uiDirty.hud = true; if (G.t - SV3.gWarn > 30) { SV3.gWarn = G.t; toast('💰 ' + L2('En Supervivencia el oro solo se gana venciendo monstruos.', 'In Survival gold is only earned by defeating monsters.'), 'info', 4); } } else SV3.gl = P.gold; }
+const svVP = () => (G.P && G.P.sv && G.P.sv.vp) | 0;
+const svVPName = () => L2('Vínculo Platinum', 'Platinum Bond');
+const svVPIco = sz => iconHTML(['sv3', 'vp'], sz || 14);
+function svVPAdd(n) { const S = G.P.sv; S.vp = Math.max(0, (S.vp | 0) + (n | 0)); uiDirty.hud = true; svVPBox(); }
+hookAround('killMob', (next, m, ...a) => { if (!svOn() || !m) return next(m, ...a); const P = G.P, v = svCr() ? 0 : svKillGold(m); m.gold = 0; const g0 = P.gold; const r = next(m, ...a); P.gold = g0; SV3.gl = P.gold;
+  if (v > 0) { svVPAdd(v); floatText(m.x, m.y - 26, '+' + v + ' VP', '#dfe6f2'); } return r; });
+function svGoldTick() { const P = G.P; if (SV3.gl === undefined) { SV3.gl = P.gold; return; } if (P.gold > SV3.gl) { P.gold = SV3.gl; uiDirty.hud = true; if (G.t - SV3.gWarn > 30) { SV3.gWarn = G.t; toast('🪙 ' + L2('En Supervivencia no se gana oro: la moneda es el Vínculo Platinum, que sueltan los monstruos.', 'No gold is earned in Survival: the currency is the Platinum Bond, dropped by monsters.'), 'info', 4); } } else SV3.gl = P.gold; }
+/* en la mochila también se ve el Vínculo Platinum en lugar del oro */
+hookAfter('renderInv', () => { if (!svOn()) return; for (const g of $$('.goldline:not(.vpline)')) if (/\d+\/\d+\s*$/.test(g.textContent)) { g.classList.add('vpline'); g.innerHTML = `${svVPIco(18)} ${fmt(svVP())} VP · ${G.P.inv.length}/${INV_MAX}`; } });
+/* contador plateado en lugar del oro de arriba */
+function svVPBox() { const gb = $('#goldbox'); if (!gb) return; let b = $('#vpbox'); if (!svOn()) { if (b) b.remove(); return; }
+  if (!b) { b = document.createElement('div'); b.id = 'vpbox'; b.title = svVPName(); b.innerHTML = svVPIco(14) + '<span id="vpT"></span> VP'; gb.parentNode.insertBefore(b, gb.nextSibling); }
+  const t = $('#vpT'), v = fmt(svVP()); if (t && t.textContent !== v) t.textContent = v; }
 hookBefore('dailyCheck', () => { if (svOn()) return HOOK_SKIP; });
-hookAfter('startGame', () => { const P = G.P; SV3.gl = undefined; SV3.keys = null; if (!svOn()) return;
+hookAfter('startGame', () => { const P = G.P; SV3.gl = undefined; SV3.keys = null; svVPBox(); if (!svOn()) return;
   if (!P.sv.g2) { P.sv.g2 = 1; const cap = 150 * Math.max(1, P.lv | 0); if (P.gold > cap) P.gold = cap; }
-  SV3.gl = P.gold; SV3.keys = new Set(bldMine().keys()); try { P.atlas = playerAtlas(P); } catch (e) { } svSlotEnsure(); });
+  if (!P.sv.vp3) { P.sv.vp3 = 1; P.sv.vp = (P.sv.vp | 0) + Math.min(P.gold | 0, 150 * Math.max(1, P.lv | 0)); } /* el oro ganado antes en Supervivencia pasa a Vínculo Platinum */
+  SV3.gl = P.gold; SV3.keys = new Set(bldMine().keys()); try { P.atlas = playerAtlas(P); } catch (e) { } svSlotEnsure(); svVPBox(); });
 
 // ---------- aspecto: siempre la armadura que llevas, sin casco ni cosméticos (también en los demás jugadores) ----------
 hookAround('playerAtlas', (next, P, ...a) => { if (!P || P !== G.P || !svOn()) return next(P, ...a); const c = P.cos, h = P.hideHelm, t = P.cosTint; P.cos = {}; P.hideHelm = 1; P.cosTint = null; try { return next(P, ...a); } finally { P.cos = c; P.hideHelm = h; P.cosTint = t; } });
@@ -374,7 +388,7 @@ function svBuildHouse(h) { const P = G.P, M = G.map; if (!M || !M.svr) return; c
 const SV3_RES = [
   ['sv_constructor', 1, L2('Bruno, el constructor', 'Bruno the builder'), L2('Constructor', 'Builder'), LK({ hair: HAIRS.negro, hairStyle: 'short', outfit: 'smith', main: P5(['#3a2a10', '#6a4a1a', '#9a6a28', '#c08a3a', '#e0b060']), sec: P5(['#1a2a4a', '#2a3a6a', '#3a5a8a', '#4a6aa8', '#6a8ac8']) }),
     [['log1', 5, 15], ['piedra', 5, 12], ['sv_tablon', 8, 14], ['sv_cuerda', 2, 10], ['sv_vidrio', 2, 18], ['sv_ladrillo', 4, 16], ['sv_semilla', 1, 8], ['bk_torch', 4, 12], ['bk_w_wood', 4, 20], ['bk_door_wood', 1, 10], ['bk_fl_wood', 8, 16], ['bk_sv_hoguera', 1, 25]],
-    [L2('¡Buen sitio para vivir! Si necesitas materiales, aquí los tienes por oro.', 'Nice place to live! If you need materials, I have them for gold.'), L2('El oro sale de los monstruos. Cuanto más fuertes, más dan.', 'Gold comes from monsters. The stronger they are, the more they give.')]],
+    [L2('¡Buen sitio para vivir! Si necesitas materiales, aquí los tienes por Vínculo Platinum.', 'Nice place to live! If you need materials, I have them for Platinum Bonds.'), L2('Las monedas plateadas de Vínculo Platinum salen de los monstruos. Cuanto más fuertes, más dan.', 'Silver Platinum Bond coins come from monsters. The stronger they are, the more they give.')]],
   ['sv_cocinera', 2, L2('Tita, la cocinera', 'Tita the cook'), L2('Cocinera', 'Cook'), LK({ g: 'f', hair: HAIRS.castano, hairStyle: 'long', outfit: 'apron', main: P5(['#5a1a1a', '#8a2a2a', '#b84040', '#d86060', '#f0a0a0']), sec: P5(['#e0dcd0', '#ece8e0', '#f6f2ea', '#ffffff', '#ffffff']) }),
     [['pan', 2, 10], ['sv_sopa', 1, 22], ['sv_pan_bellota', 2, 14], ['sv_te', 1, 14], ['sv_zumo', 1, 12], ['sv_miel', 1, 15], ['food1', 1, 18], ['sv_agua', 2, 6]],
     [L2('Una sopa caliente cura el resfriado y quita el hambre.', 'A hot soup cures colds and stops hunger.'), L2('Cocina junto a una hoguera encendida, un horno o un caldero.', 'Cook next to a lit campfire, an oven or a cauldron.')]],
@@ -411,10 +425,10 @@ hookBefore('updateNPC', (e, dt) => { if (!e || !e.svRes) return; const M = G.map
   if (night && !walking && Math.random() < dt * 0.4) floatText(e.x + 6, e.y - 30, 'z', '#c8d8ff'); return HOOK_SKIP; });
 function svResTalk(e) { const P = G.P, d = SV3_RES.find(q => q[0] === e.svRes); if (!d) return; sfx('ui'); e.dir = dirFromVec(P.x - e.x, P.y - e.y); const shop = d[5].filter(([id]) => ITEMS[id]);
   const line = d[6][Math.floor(Math.random() * d[6].length)];
-  openModal(`<div class="frame"><h3>🏠 ${esc(d[2])}</h3><p>«${esc(line)}»</p><div class="goldline">${iconHTML(['coin'], 16)} ${fmt(P.gold)} ${L2('oro', 'gold')}</div>${svCr() ? `<p class="hint">${L2('En el modo creativo ya tienes de todo.', 'In creative mode you already have everything.')}</p>` : ''}
-    <div class="slist">${shop.map(([id, q, pr], i) => `<div class="srow ${P.gold >= pr && !svCr() ? '' : 'dim'}">${iconHTML(ITEMS[id].icon, 22)}<div class="sn"><b>${esc(ITEMS[id].n)} ×${q}</b><small>${L2('tienes', 'you have')} ${countItem(id)}</small></div><button class="btn sm gold" data-svb="${i}" ${P.gold >= pr && !svCr() ? '' : 'disabled'}>${iconHTML(['coin'], 12)} ${pr}</button></div>`).join('')}</div>
+  openModal(`<div class="frame"><h3>🏠 ${esc(d[2])}</h3><p>«${esc(line)}»</p><div class="goldline vpline">${svVPIco(16)} ${fmt(svVP())} ${esc(svVPName())}</div>${svCr() ? `<p class="hint">${L2('En el modo creativo ya tienes de todo.', 'In creative mode you already have everything.')}</p>` : ''}
+    <div class="slist">${shop.map(([id, q, pr], i) => `<div class="srow ${svVP() >= pr && !svCr() ? '' : 'dim'}">${iconHTML(ITEMS[id].icon, 22)}<div class="sn"><b>${esc(ITEMS[id].n)} ×${q}</b><small>${L2('tienes', 'you have')} ${countItem(id)}</small></div><button class="btn sm vpbtn" data-svb="${i}" ${svVP() >= pr && !svCr() ? '' : 'disabled'}>${svVPIco(12)} ${pr}</button></div>`).join('')}</div>
     <div class="row"><button class="btn" id="mclose">${L2('Adiós', 'Bye')}</button></div></div>`);
-  $('#mclose').onclick = closeModal; $$('#modal [data-svb]').forEach(b => b.onclick = () => { const [id, q, pr] = shop[+b.dataset.svb]; if (svCr() || P.gold < pr) return; if (!giveItem(id, q)) { toast(L2('Inventario lleno', 'Inventory full'), 'warn'); return; } P.gold -= pr; SV3.gl = P.gold; sfx('coin'); markDirty(); svResTalk(e); }); }
+  $('#mclose').onclick = closeModal; $$('#modal [data-svb]').forEach(b => b.onclick = () => { const [id, q, pr] = shop[+b.dataset.svb]; if (svCr() || svVP() < pr) return; if (!giveItem(id, q)) { toast(L2('Inventario lleno', 'Inventory full'), 'warn'); return; } svVPAdd(-pr); sfx('coin'); markDirty(); svResTalk(e); }); }
 
 // ---------- hoguera (240 s, se aviva con leña), TNT, colmena, compostera, barril de lluvia, pozo, reloj y mesa de mapas ----------
 const svFKey = o => bkey(G.map.id, o.tx, o.ty, 1);
@@ -544,7 +558,7 @@ hookBefore('useItem', idx => { const P = G.P, s = P.inv[idx], I = s && ITEMS[s.i
 hookAfter('svGuideTips', tips => { const P = G.P, S = P.sv, add = []; if (!Array.isArray(tips)) return;
   if ((S.sick || 0) > 0) add.push('🤧 ' + L2('Estás resfriado: no recuperas vida sola y te da más hambre. Duerme en una cama, quédate junto al fuego o toma sopa, té o jarabe.', 'You have a cold: you do not regain health on your own and you get hungrier. Sleep in a bed, stay by the fire or have soup, tea or syrup.'));
   else if ((S.cold || 0) > 30) add.push('❄ ' + L2('Tienes frío. Pasar la noche al raso, en la nieve o en el agua enfría; sobre tus suelos, en casa o junto al fuego te calientas. Con el frío lleno te resfrías.', 'You are cold. Nights outdoors, snow or water chill you; on your floors, at home or by a fire you warm up. When the chill is full you catch a cold.'));
-  if (!Object.keys(S.res || {}).length) add.push('🏠 ' + L2('Si construyes una casa con cama, puerta, paredes y una luz, alguien vendrá a vivir en ella: primero Bruno, el constructor (vende materiales por oro); con 2 casas, Tita, la cocinera; con 3, Lía, la curandera.', 'If you build a house with a bed, a door, walls and a light, someone will move in: first Bruno the builder (sells materials for gold); with 2 houses, Tita the cook; with 3, Lía the healer.'));
+  if (!Object.keys(S.res || {}).length) add.push('🏠 ' + L2('Si construyes una casa con cama, puerta, paredes y una luz, alguien vendrá a vivir en ella: primero Bruno, el constructor (vende materiales por Vínculo Platinum); con 2 casas, Tita, la cocinera; con 3, Lía, la curandera.', 'If you build a house with a bed, a door, walls and a light, someone will move in: first Bruno the builder (sells materials for Platinum Bonds); with 2 houses, Tita the cook; with 3, Lía the healer.'));
   if (!S.slot) add.push('🧱 ' + L2('Usa la casilla 🧱 de la barra de abajo: equipa un bloque o una semilla y tócala para ponerlo delante de ti. Con 🔨 rompes.', 'Use the 🧱 slot in the bottom bar: equip a block or a seed and tap it to place it in front of you. With 🔨 you break.'));
   return add.concat(tips).slice(0, 5); });
 hookAfter('svGuideTalk', () => { try { const row = document.querySelector('#modal .row'); if (!row || row.querySelector('#svGArm')) return; const mk = (id, t, f) => { const b = document.createElement('button'); b.className = 'btn'; b.id = id; b.textContent = t; b.onclick = f; row.insertBefore(b, row.firstChild.nextSibling); };
@@ -555,8 +569,8 @@ function svGuideAll() { const sec = [
   ['🧟', L2('Monstruos', 'Monsters'), L2('De noche salen zombis, esqueletos y arañas. Los monstruos fuertes y los de la noche rompen poco a poco tus paredes y puertas: la piedra y la obsidiana aguantan más. Las trampas, la TNT y las bengalas ayudan.', 'At night zombies, skeletons and spiders come out. Strong and night monsters slowly break your walls and doors: stone and obsidian last longer. Traps, TNT and flares help.')],
   ['🤧', L2('Resfriado', 'Colds'), L2('La noche al raso, la nieve y el agua enfrían. Con el frío lleno te resfrías: no recuperas vida sola y tienes más hambre. Se cura durmiendo en una cama o con sopa, té o jarabe; junto al fuego o en casa se pasa antes.', 'Nights outdoors, snow and water chill you. When the chill is full you catch a cold: you do not regain health on your own and get hungrier. It is cured by sleeping in a bed or with soup, tea or syrup; by the fire or at home it passes sooner.')],
   ['🔥', L2('Fuego y cocina', 'Fire and cooking'), L2('La hoguera arde 4 minutos (añádele troncos), da luz, calor y aleja a los monstruos. Junto a ella, un horno o un caldero se cocina. Sopa, estofado, brochetas, pan, té…', 'The campfire burns for 4 minutes (add logs), gives light and warmth and keeps monsters away. Next to it, an oven or a cauldron you can cook. Soup, stew, skewers, bread, tea…')],
-  ['🏠', L2('Vecinos', 'Neighbours'), L2('Una casa con cama, puerta, 8 paredes y una luz cerca de la cama atrae a un vecino. Bruno vende materiales, Tita comida y Lía curas, todo por oro.', 'A house with a bed, a door, 8 walls and a light near the bed attracts a neighbour. Bruno sells materials, Tita food and Lía cures, all for gold.')],
-  ['💰', L2('Oro', 'Gold'), L2('El oro de este modo va aparte del modo Normal y solo se gana venciendo monstruos: más cuanto más fuertes, élites y de noche.', 'Gold in this mode is separate from Normal mode and is only earned by defeating monsters: more for stronger, elite and night ones.')],
+  ['🏠', L2('Vecinos', 'Neighbours'), L2('Una casa con cama, puerta, 8 paredes y una luz cerca de la cama atrae a un vecino. Bruno vende materiales, Tita comida y Lía curas, todo por Vínculo Platinum.', 'A house with a bed, a door, 8 walls and a light near the bed attracts a neighbour. Bruno sells materials, Tita food and Lía cures, all for Platinum Bonds.')],
+  ['🪙', L2('Vínculo Platinum', 'Platinum Bond'), L2('La moneda de este modo son las monedas plateadas de Vínculo Platinum (VP). Solo se ganan venciendo monstruos: más cuanto más fuertes, élites y de noche. Con ellas compras a tus vecinos. El oro del modo Normal no se gana ni se gasta aquí y no se pierde.', 'The currency of this mode is the silver Platinum Bond coins (VP). They are only earned by defeating monsters: more for stronger, elite and night ones. You buy from your neighbours with them. Normal mode gold is not earned or spent here, and it is not lost.')],
   ['⌨', L2('Comandos', 'Commands'), L2('Toca ⌨ arriba o escribe «/» en el chat: /ayuda, /casa, /coords, /dificultad… y /creativo para un modo creativo inmortal con materiales sin fin (lo de creativo no pasa a Supervivencia).', 'Tap ⌨ at the top or type «/» in the chat: /help, /home, /coords, /difficulty… and /creative for an immortal creative mode with endless materials (creative items do not carry over to Survival).')],
   ['🛡', L2('Aspecto', 'Looks'), L2('Aquí siempre se ve la armadura que llevas, sin casco, y no se ven los cosméticos. Cualquier clase puede usar las armas y armaduras de todas las clases.', 'Here you always see the armour you wear, without the helmet, and cosmetics are not shown. Any class can use the weapons and armour of every class.')]];
   openModal(`<div class="frame"><h3>📖 ${esc(NPCS.sv_guia.n)}</h3>${sec.map(([i, t, d]) => `<p><b>${i} ${esc(t)}</b><br>${esc(d)}</p>`).join('')}<div class="row"><button class="btn gold" id="mclose">${L2('¡Entendido!', 'Got it!')}</button><button class="btn" id="svGb">↩</button></div></div>`);
@@ -579,15 +593,15 @@ hookAfter('svMenu', () => { try { const row = document.querySelector('#modal .ro
   if (svCr()) { const c = document.createElement('button'); c.className = 'btn gold'; c.id = 'svCrB'; c.textContent = '🎨 ' + L2('Objetos', 'Items'); c.onclick = svCrMenu; row.appendChild(c); } } catch (e) { } });
 hookAfter('svHud', () => { try { const e = $('#svHud'); if (!e || !svOn()) return; const S = G.P.sv; let x = '';
   if (S.cr) x += `<span class="svCr">🎨 ${L2('Creativo', 'Creative')}</span>`; else if ((S.sick || 0) > 0) x += `<span class="svSick" title="${L2('Resfriado', 'Cold')}">🤧 ${Math.floor(S.sick / 60)}:${String(Math.floor(S.sick % 60)).padStart(2, '0')}</span>`; else if ((S.cold || 0) >= 20) x += `<span class="svCold" title="${L2('Frío', 'Chill')}">❄ ${Math.round(S.cold)}</span>`;
-  x += `<span>💰 ${fmt(G.P.gold)}</span>`; e.insertAdjacentHTML('beforeend', x); svCmdBtn(); } catch (er) { } });
+  x += `<span class="svVp" title="${esc(svVPName())}">${svVPIco(12)} ${fmt(svVP())}</span>`; e.insertAdjacentHTML('beforeend', x); svCmdBtn(); } catch (er) { } });
 function svCmdBtn() { if ($('#bSvCmd')) return; const tr = $('#tr'), sv = $('#bSv'); if (!tr || !sv) return; const b = document.createElement('button'); b.className = 'mini'; b.id = 'bSvCmd'; b.title = L2('Comandos', 'Commands'); b.setAttribute('aria-label', b.title); b.textContent = '⌨'; tr.insertBefore(b, sv.nextSibling); b.onclick = e => { e.stopPropagation(); svCmdOpen(); }; }
-{ const st = document.createElement('style'); st.textContent = `body:not(.gmsv) #hbBld,body:not(.gmsv) #bSvCmd{display:none!important}#hbBld em{font-style:normal}#svHud .svSick{color:#a8d8ff}#svHud .svCold{color:#c8e8ff}#svHud .svCr{color:#ffd86a}
+{ const st = document.createElement('style'); st.textContent = `#vpbox{position:absolute;right:calc(9.6em + env(safe-area-inset-right,0px));top:calc(.8em + env(safe-area-inset-top,0px));font-size:.9em;color:#e8eef8;background:rgba(20,24,32,.78);border:1px solid #8e98a8;padding:.15em .6em;border-radius:.6em;display:flex;gap:.3em;align-items:center;pointer-events:none;text-shadow:0 1px 0 #000}body.gmsv #goldbox{display:none!important}#svHud .svVp{color:#dfe6f2}.vpline{color:#dfe6f2!important}.btn.vpbtn{background:linear-gradient(#9aa4b4,#5a6474);color:#fff;border-color:#c8d0dc}body:not(.gmsv) #hbBld,body:not(.gmsv) #bSvCmd{display:none!important}#hbBld em{font-style:normal}#svHud .svSick{color:#a8d8ff}#svHud .svCold{color:#c8e8ff}#svHud .svCr{color:#ffd86a}
 #svCmdLog{max-height:9em;overflow:auto;background:rgba(0,0,0,.35);border-radius:6px;padding:.3em .5em;font:12px/1.35 monospace;margin:.3em 0;text-align:left}#svCmdIn{flex:1;min-width:0;font:14px monospace;padding:.35em .5em;border-radius:6px;border:1px solid #6a5a3a;background:#1a140e;color:#ffe8c0}
 .crgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6em,1fr));gap:.25em;max-height:46vh;overflow:auto;margin:.4em 0}.crgrid .crit{height:2.6em;border-radius:6px;border:1px solid #6a5a3a;background:#2a2016;display:flex;align-items:center;justify-content:center;cursor:pointer}.crgrid .crit:active{filter:brightness(1.4)}
 .svgear details{margin:.25em 0;text-align:left}.svgear summary{cursor:pointer}`; document.head.appendChild(st); }
 
 // ---------- tick ----------
-V33_TICKS.push(dt => { const P = G.P; if (!P || !svOn()) return; dt = dt || 0.016; svSlotEnsure(); svSlotRefresh(); svGoldTick();
+V33_TICKS.push(dt => { const P = G.P; if (!P || !svOn()) return; dt = dt || 0.016; svSlotEnsure(); svSlotRefresh(); svGoldTick(); svVPBox();
   const M = G.map; if (!M || !M.svr || G.paused) return;
   if (svCr()) { P.hp = P.S.maxhp; P.poison = P.burn = 0; P.sv.hun = 100; P.sv.cold = 0; P.sv.sick = 0; }
   for (const m of G.ents) if (m.svRoot && m.svRootP) { if (G.t > m.svRoot) { m.svRoot = 0; m.svRootP = null; } else { m.x = m.svRootP[0]; m.y = m.svRootP[1]; } }
