@@ -19,7 +19,7 @@ with sync_playwright() as pw:
     b = pw.chromium.launch(args=['--allow-file-access-from-files']); pg = b.new_page(viewport={'width': 1000, 'height': 560}); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
     pg.goto(URL); pg.wait_for_timeout(2500); pg.click('#tNew'); pg.wait_for_timeout(400); pg.fill('#ccName', 'Sergio'); pg.click('#ccGo'); pg.wait_for_timeout(1500); pg.click('#introOk'); pg.wait_for_timeout(400)
-    pg.evaluate(MOCK); pg.evaluate("G.P.gold = 5e6; G.P.lv = 120; window.confirm = () => true; 1")
+    pg.evaluate(MOCK); pg.evaluate("G.P.gold = 5e6; G.P.lv = 120; window.confirm = () => true; saveGame(true); 1"); pg.wait_for_timeout(800)  # el id del invitado sale de la partida guardada
     R = {}
     def ev(js): return pg.evaluate(js)
     def shot(n):

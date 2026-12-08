@@ -1,27 +1,27 @@
 {
- "build": 378,
- "ver": "7.56",
+ "build": 379,
+ "ver": "7.57",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92014080,
- "sha256": "ca52a5a15e9bfced0d724cb1063e4f39da24d0dded1de9dd3d005886f5173617",
+ "size": 92030325,
+ "sha256": "fbc2f940823e6670600c5fa59710807ef1304b136d3c15456837f2bad4f75cc4",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63476219,
- "gzSha256": "6ef63f5c3bd25a640a4411db44291f3400279261ad60e738404dadf8a48f8411",
+ "gzSize": 63484604,
+ "gzSha256": "50fa4925fa23853ed59bb9732dec02e4ebf090c452e7b1a8a58e48cb45ce6712",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛠 Gremio: el botón ✖ para expulsar, 👑 para ceder el jefe y «Dejar gremio» ahora preguntan con una ventana del juego (en la app el aviso del navegador no salía y no hacían nada). Guardar la descripción dos veces ya no da error.",
-   "🗼 Salir de la Torre Infinita por la puerta vuelve a funcionar en la app (pregunta con una ventana del juego).",
-   "💬 En los diálogos, las misiones (! y ?) salen siempre primero.",
-   "⚡ El modo optimizado automático se activa antes si el juego va lento (menos de ~28 imágenes por segundo) y los suelos nuevos de la casa se dibujan de una vez (más fluido)."
+   "🏆 Belleza de la casa: cada mueble, suelo y mejora suma puntos (más si son piezas distintas). Toca la copa de tu casa: premios por nivel (Acogedora, Bonita, Preciosa, Palacio, Leyenda) y oro cada día al entrar.",
+   "🏅 Concurso de casas de la semana: cada semana un tema (muebles, decoración, variedad, granja, suelos o belleza total). Queda entre los tres primeros del barrio y cobra el premio.",
+   "🍷 Los productos de las máquinas (vino, zumo, néctar, hidromiel, conservas, salsa, crema, masa madre) se venden en tu tienda de casa y en la caravana, y el gremio de oficios pide uno cada día si tienes máquinas.",
+   "🌐 Traducidos los textos de los oficios de Lima, Trujillo y México que salían en inglés, y los saludos de los vecinos."
   ],
   "en": [
-   "🛠 Guild: the ✖ kick button, 👑 hand over leadership and «Leave guild» now ask with an in-game window (in the app the browser prompt never showed and they did nothing). Saving the description twice no longer errors.",
-   "🗼 Leaving the Infinite Tower through the door works again in the app (asks with an in-game window).",
-   "💬 In dialogues, quests (! and ?) always come first.",
-   "⚡ Automatic optimized mode turns on sooner when the game lags (under ~28 frames per second) and the new house floors are drawn in one go (smoother)."
+   "🏆 House beauty: every piece of furniture, floor and upgrade adds points (more for different pieces). Tap the cup in your house: level rewards (Cosy, Pretty, Lovely, Palace, Legend) and gold every day when you come in.",
+   "🏅 House contest of the week: a new theme every week (furniture, decoration, variety, farm, floors or total beauty). Finish in the neighbourhood's top three and claim the prize.",
+   "🍷 Machine products (wine, juice, nectar, mead, preserves, sauce, soup, sourdough) sell in your home shop and the caravan, and the crafters guild asks for one every day if you have machines.",
+   "🌐 Translated the Lima, Trujillo and Mexico job texts that showed in English, and the neighbours' greetings."
   ]
  }
 }
