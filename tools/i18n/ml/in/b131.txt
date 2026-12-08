@@ -1,0 +1,122 @@
+x2225	en	Leader
+x2226	en	Officer
+x2227	en	Member
+x2228	en	Online
+x2229	en	The guild server does not have this feature yet (its rules need updating).
+x2230	en	You were accepted into the guild!
+x2231	en	The name needs 3-20 letters (and no rude words).
+x2232	en	Founding a guild costs 
+x2233	en	Request sent. You will be told when you are accepted.
+x2234	en	made an officer: 
+x2235	en	removed the officer rank from 
+x2236	en	kicked 
+x2237	en	handed leadership to 
+x2238	en	The guild is full.
+x2239	en	accepted 
+x2240	en	Guild updated.
+x2241	en	Write the question and at least 2 options.
+x2242	en	There are already 5 open votes.
+x2243	en	opened a vote: 
+x2244	en	No guild has that exact name.
+x2245	en	+1% monster experience and gold per level (max 10%)
+x2246	en	Members: 
+x2247	en	Daily chest in the hall (more gold with level)
+x2248	en	Training dummies in the hall
+x2249	en	Trophy room lit up
+x2250	en	Golden banner in the hall
+x2251	en	By request
+x2252	en	Inspect
+x2253	en	Sent
+x2254	en	Request
+x2255	en	Remove officer
+x2256	en	Make officer
+x2257	en	Hand leadership
+x2258	en	Kick
+x2259	en	Lead your own team: invite players, choose who can join and name officers.
+x2260	en	Name (3-20 letters)
+x2261	en	Banner colour
+x2262	en	Emblem
+x2263	en	Emblem colour
+x2264	en	Description (optional)
+x2265	en	By request only
+x2266	en	The name cannot be changed later.
+x2267	en	Join a guild
+x2268	en	Request sent to 
+x2269	en	Guild name
+x2270	en	Search
+x2271	en	Votes
+x2272	en	Requests
+x2273	en	Ends in 
+x2274	en	Closed
+x2275	en	votes
+x2276	en	No votes yet. The leader and officers can open one.
+x2277	en	Question
+x2278	en	Option 
+x2279	en	Open vote
+x2280	en	No pending requests.
+x2281	en	This is how your emblem looks in the list and in the hall.
+x2282	en	Description
+x2283	en	By request only (leader and officers accept)
+x2284	en	Save
+x2285	en	Perks by level
+x2286	en	Donate gold to level up (10 gold = 1 experience).
+x2287	en	Leader's throne
+x2288	en	Pillar
+x2289	en	Guild chest
+x2290	en	The chest opens at guild level 3.
+x2291	en	You already opened the chest today. Come back tomorrow.
+x2292	en	 gold and guild medals
+x2293	en	The dummies unlock at guild level 5.
+x2294	en	You already trained today.
+x2295	en	Good training!
+x2296	en	Level trophy 
+x2297	en	Guilds 2.0
+x2298	en	Found: choose banner colour, emblem, emblem colour, description and whether it is open or by request.
+x2299	en	Ranks: the leader 👑 names up to 2 officers ⭐, hands over leadership and kicks; officers accept requests and kick members.
+x2300	en	Members: each one shows their last connection. 72-hour votes opened by the leader and officers.
+x2301	en	Classic house
+x2302	en	The usual one.
+x2303	en	Country house
+x2304	en	Light walls and a wing with a workshop and a fenced farm patio (plots, kegs and jars).
+x2305	en	Manor
+x2306	en	Bigger wing: workshop, library, guest dining room and a wider farm patio.
+x2307	en	The biggest: ballroom, gallery, library, dining room, workshop and the full farm patio.
+x2308	en	House catalogue
+x2309	en	Go to the new wing
+x2310	en	Back to the house
+x2311	en	Switch
+x2312	en	Your house has a new wing: door north of the living room
+x2313	en	Back to the classic house
+x2314	en	Keg
+x2315	en	Preserves jar
+x2316	en	Cheese press
+x2317	en	It belongs to your host.
+x2318	en	Still: 
+x2319	en	Put in up to 5 at once. When it is ready, tap the machine again. The product is worth much more than the crop.
+x2320	en	Put in 
+x2321	en	House models and new wing
+x2322	en	Grape wine
+x2323	en	Melon juice
+x2324	en	Star nectar
+x2325	en	Mead
+x2326	en	Pickled carrots
+x2327	en	Tomato sauce
+x2328	en	Pumpkin soup jar
+x2329	en	Sourdough
+x2330	en	{n} min ago
+x2331	en	{n} h ago
+x2332	en	{n} days ago
+x2333	en	1 day ago
+x2334	en	There can only be {n} officers.
+x2335	en	Kick {n} from the guild?
+x2336	en	Hand leadership to {n}? You will become an officer.
+x2337	en	{n} is no longer in the guild.
+x2338	en	New vote ({n} h)
+x2339	en	Your guild reached level {n}.
+x2340	en	Lights up at guild level {n}.
+x2341	en	👑 The leader names up to {n} officers ⭐. Leader and officers can kick (officers, only members).
+x2342	en	Level: more members (30 to 60), daily chest (level 3), training dummies (level 5), trophies and golden banner. The hall is now a manor with great hall, trophies, training, dining room, library and 24 decoration spots.
+x2343	en	Each model changes walls and floor and opens a door north of the living room to a new wing. Your furniture, family and land stay where they are. Visitors see it too.
+x2344	en	In your garden (left side) is the House catalogue: Country house (90,000), Manor (280,000) and Mansion (850,000). You can switch back to a model you already bought for free.
+x2345	en	Each model changes walls and floor and opens a door north of the living room to the new wing: workshop with artisan machines, fenced farm patio with plots and a scarecrow and, in the Manor and Mansion, library, dining room, ballroom and gallery.
+x2346	en	Machines: keg (grape, melon, star fruit, honey → wine, juice, nectar, mead), jar (carrot, tomato, pumpkin, wheat → preserves), press (milk → cheese) and loom (wool → cloth). Put in up to 5 and come back when it is ready.

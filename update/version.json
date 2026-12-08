@@ -1,25 +1,33 @@
 {
- "build": 376,
- "ver": "7.54",
+ "build": 377,
+ "ver": "7.55",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 91878314,
- "sha256": "91455f8f5a835b2313357ad1f39c50b31d47bf3f9b175d45754557dc44ef8ea9",
+ "size": 92007103,
+ "sha256": "cdd80570368da7695d09e22cb6195cec88ed67509aaf51357290e9ed2c56e043",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63421943,
- "gzSha256": "826b6c55ea87e8adcaebd3d4c8e9fc99a09e491162b041b8f41c51da7967827e",
+ "gzSize": 63472788,
+ "gzSha256": "c6fa8e63fa492cf549297d03dacae13e312b169f769683d2142cdcd6b24cec45",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🌐 Idiomas: revisadas todas las pantallas en portugués, japonés, turco, francés y alemán; traducidos los últimos textos sueltos (frases en japonés con su explicación, peinados y descripciones).",
-   "Jaya y Skypiea: el pirata de Mock Town, la Boina Blanca y la vecina de Angel Island ya tienen qué decir (antes su diálogo fallaba).",
-   "Crónicas: los capítulos a partir del XII ya muestran su número (antes salía «undefined»)."
+   "🛡 Gremios 2.0: al fundar eliges color del estandarte, emblema (32), color del emblema, descripción y si es abierto o por solicitud. La lista muestra nivel, miembros, poder y un botón «Inspeccionar».",
+   "👑 Rangos: el jefe nombra hasta 2 oficiales ⭐ (pueden expulsar y aceptar solicitudes), cede el puesto y expulsa. Cada miembro muestra su última conexión (en línea, hace 2 h, hace 3 días).",
+   "🗳 Votaciones del gremio de 72 h con hasta 4 opciones. Más miembros con el nivel (de 30 a 60).",
+   "🏰 La sede es ahora una casona de 44×30: gran salón con el estandarte en vuestros colores, trono, sala de trofeos, sala de entrenamiento (muñecos, nivel 5), cofre diario (nivel 3), comedor, biblioteca y 24 huecos para decorar.",
+   "🏡 Catálogo de casas (cartel a la izquierda del jardín): Casa de campo, Casona y Mansión. Cambian paredes y suelo y abren un ala nueva al norte del salón con taller, patio de granja vallado estilo Stardew y, en las grandes, biblioteca, comedor, salón de baile y galería. Quien te visita la ve igual.",
+   "⚙ Máquinas artesanas en el taller del ala: barril (vino, zumo, néctar, hidromiel), tarro (conservas y salsas), prensa de queso y telar.",
+   "🛋 61 muebles y decoraciones nuevos en la Mesa de trabajo (sofás, piano de cola, arpa, reloj de pie, acuario, bañera, cocina, nevera, plantas, lámparas con luz, alfombras, cuadros…) y 12 suelos nuevos; 8 también en Decorar casa. Muebles que se veían iguales (planta y jarrón, secadero y armero, espantapájaros, maniquí y ancla) tienen dibujo propio."
   ],
   "en": [
-   "🌐 Languages: every screen checked in Portuguese, Japanese, Turkish, French and German; the last loose texts are translated (Japanese phrases with their explanation, hairstyles and descriptions).",
-   "Jaya and Skypiea: the Mock Town pirate, the White Beret and the Angel Island resident now have something to say (their dialogue used to fail).",
-   "Chronicles: chapters from XII onwards now show their number (it used to say «undefined»)."
+   "🛡 Guilds 2.0: when founding you choose banner colour, emblem (32), emblem colour, description and whether it is open or by request. The list shows level, members, power and an «Inspect» button.",
+   "👑 Ranks: the leader names up to 2 officers ⭐ (they can kick and accept requests), hands over leadership and kicks. Each member shows their last connection (online, 2 h ago, 3 days ago).",
+   "🗳 72-hour guild votes with up to 4 options. More members with level (from 30 to 60).",
+   "🏰 The hall is now a 44×30 manor: great hall with the banner in your colours, throne, trophy room, training room (dummies, level 5), daily chest (level 3), dining room, library and 24 decoration spots.",
+   "🏡 House catalogue (sign on the left of the garden): Country house, Manor and Mansion. They change walls and floor and open a new wing north of the living room with a workshop, a Stardew-style fenced farm patio and, in the big ones, library, dining room, ballroom and gallery. Visitors see it too.",
+   "⚙ Artisan machines in the wing's workshop: keg (wine, juice, nectar, mead), jar (preserves and sauces), cheese press and loom.",
+   "🛋 61 new furniture and decorations at the Workbench (sofas, grand piano, harp, grandfather clock, aquarium, bathtub, stove, fridge, plants, glowing lamps, rugs, paintings…) and 12 new floors; 8 also in Decorate house. Furniture that looked the same (plant and vase, drying rack and weapon rack, scarecrow, mannequin and anchor) now has its own sprite."
   ]
  }
 }
