@@ -1,35 +1,25 @@
 {
- "build": 383,
- "ver": "7.61",
+ "build": 384,
+ "ver": "7.62",
  "date": "2026-12-08",
  "file": "thebound.html",
- "size": 92310691,
- "sha256": "a2dcb9a146ad1f7f31f9c1185b79ee200821d93361b04d589f84ce89241ab829",
+ "size": 92312022,
+ "sha256": "886adac873e2a9ac7afa8839de7206e945900f3d72035a1e383347dc8a8ffe79",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63597375,
- "gzSha256": "39bad08a44103b9218ef03b78feff4f388f70cfc61bc1b3f471b64d8bf6a52c5",
+ "gzSize": 63598101,
+ "gzSha256": "8793162d5e8bff9e5dddaae3c90e0cd94c06b6ecb40e015ca6162a4826eb6ca5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🧱 Supervivencia: casilla de construir en la barra de abajo. Equipa un bloque, mueble o semilla y colócalo delante, donde quieras; 🔨 rompe lo que tienes delante.",
-   "🌱 Aquí los árboles talados ya no vuelven: sueltan semillas para replantarlos (abono para que crezcan al momento). En el modo Normal todo sigue igual.",
-   "🏠 Casas medianas con cocina (madera, piedra y abedul de dos cuartos), 12 suelos, 5 materiales de pared y 55 muebles y objetos nuevos: hoguera de 4 min, TNT, horno, caldero, colmena, trampas, pozo, sacos de dormir y más.",
-   "👥 Vecinos: Bruno el constructor (vende materiales), Tita la cocinera y Lía la curandera se mudan a tus casas y viven de día y duermen de noche.",
-   "🧟 Los monstruos fuertes y los de la noche rompen poco a poco tus paredes y puertas. 🤧 Resfriado: dormir a la intemperie enfría; se cura con cama, sopa, té o jarabe.",
-   "🪙 Moneda nueva de Supervivencia: el Vínculo Platinum, monedas plateadas que solo sueltan los monstruos (con ellas compras a tus vecinos; el oro del modo Normal no se toca). Aquí se ve tu armadura (sin el casco ni cosméticos) y cualquier clase usa las armas y armaduras de todas.",
-   "⌨ Comandos: toca ⌨ o escribe «/» en el chat (/ayuda, /casa, /coords…) y /creativo para un modo creativo inmortal con materiales sin fin (sin armas ni armaduras).",
-   "📖 El guía Nilo lo explica todo, también las armas y armaduras que se pueden forjar. 21 objetos nuevos de Supervivencia, todo traducido a los 7 idiomas."
+   "🛏 Supervivencia: ya no se puede dormir con cualquier monstruo cerca (antes solo contaban los de la noche o los que te perseguían).",
+   "⌨ Los comandos salen con su nombre en inglés en los idiomas que no son español (/help, /home…; el nombre en español sigue sirviendo).",
+   "✅ Revisión completa antes de publicar: todas las pruebas, los 7 idiomas, partidas antiguas y fluidez (60 fps con 320 bloques, 120 árboles plantados y la noche)."
   ],
   "en": [
-   "🧱 Survival: build slot in the bottom bar. Equip a block, furniture or seed and place it in front of you, anywhere; 🔨 breaks what is in front.",
-   "🌱 Chopped trees no longer come back here: they drop seeds to replant (fertilizer makes them grow at once). Normal mode is unchanged.",
-   "🏠 Medium houses with a kitchen (wood, stone and two-room birch), 12 floors, 5 wall materials and 55 new furniture and objects: 4-minute campfire, TNT, oven, cauldron, beehive, traps, well, sleeping bags and more.",
-   "👥 Neighbours: Bruno the builder (sells materials), Tita the cook and Lía the healer move into your houses, live by day and sleep at night.",
-   "🧟 Strong and night monsters slowly break your walls and doors. 🤧 Colds: sleeping outdoors chills you; a bed, soup, tea or syrup cures it.",
-   "🪙 New Survival currency: the Platinum Bond, silver coins dropped only by monsters (you buy from your neighbours with them; Normal mode gold is untouched). Here your armour shows (without the helmet or cosmetics) and any class can use every class's weapons and armour.",
-   "⌨ Commands: tap ⌨ or type «/» in the chat (/help, /home, /coords…) and /creative for an immortal creative mode with endless materials (no weapons or armour).",
-   "📖 Nilo the guide explains everything, including the weapons and armour you can forge. 21 new Survival items, all translated into the 7 languages."
+   "🛏 Survival: you can no longer sleep with any monster nearby (before, only night monsters or chasing ones counted).",
+   "⌨ Commands show their English name in every language other than Spanish (/help, /home…; the Spanish name still works).",
+   "✅ Full check before release: all tests, the 7 languages, old saves and smoothness (60 fps with 320 blocks, 120 planted trees and night)."
   ]
  }
 }
