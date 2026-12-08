@@ -11,14 +11,19 @@
 // del equipo), sin historia, sin viajes al mundo normal. Hambre, cofres, tumbas (difícil/imposible), punto de reaparición,
 // mesa de trabajo para fabricar y hasta 4 amigos en la misma semilla (online o local).
 const SV_RC = 96, SV_B = 32, SV_MW = SV_RC + SV_B * 2, SV_HALF = SV_RC >> 1;
-const SV = { bl: {}, rem: new Map(), allow: 0, seedN: 0, key: '', last: 0, eatId: null, eatN: 0, hunT: 0, starveT: 0 };
+const SV = { bl: {}, rem: new Map(), allow: 0, lay: 0, seedN: 0, key: '', last: 0, eatId: null, eatN: 0, hunT: 0, starveT: 0 };
 const svOn = () => !!(G.P && G.P.gm === 'sv' && G.P.sv);
 const svhSeed = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return h; };
 function svSeedSet(seed) { SV.seedN = svhSeed(seed) % 1000000007; SV.key = (svhSeed('k' + seed) % 2176782336).toString(36).padStart(6, '0'); }
 const svEnc = n => (n < 0 ? 'm' : 'p') + Math.abs(n).toString(36);
 const svDec = s => (s[0] === 'm' ? -1 : 1) * parseInt(s.slice(1), 36);
-const svMapId = (rx, ry) => 'sv' + SV.key + '_' + svEnc(rx) + '_' + svEnc(ry);
-function svParse(id) { const m = /^sv([0-9a-z]{6})_([mp][0-9a-z]+)_([mp][0-9a-z]+)$/.exec(id || ''); return m ? { k: m[1], rx: svDec(m[2]), ry: svDec(m[3]) } : null; }
+// 7.63: capas bajo tierra (SV.lay: 0 superficie, 1-3 subsuelo, 9 Inframundo; el resto en v763_subsuelo.js). Mismas regiones y coordenadas en todas.
+const svLaySuf = L => !L ? '' : L >= 9 ? '_n' : '_u' + L;
+const svMapId = (rx, ry, L = SV.lay) => 'sv' + SV.key + '_' + svEnc(rx) + '_' + svEnc(ry) + svLaySuf(L);
+function svParse(id) { const m = /^sv([0-9a-z]{6})_([mp][0-9a-z]+)_([mp][0-9a-z]+)(?:_(n|u[1-8]))?$/.exec(id || ''); return m ? { k: m[1], rx: svDec(m[2]), ry: svDec(m[3]), L: !m[4] ? 0 : m[4] === 'n' ? 9 : +m[4].slice(1) } : null; }
+const SV_LAYB = { 0: 0, 1: 6, 2: 14, 3: 24, 9: 40 };   // niveles de más de los monstruos en cada capa
+const svLayOk = L => SV_LAYB[L] !== undefined ? L : 0;
+const svLvAt = (d, L = SV.lay) => clamp(svLv(d) + (SV_LAYB[L] || 0), 1, MAXLV);
 const svX0 = r => r * SV_RC - SV_HALF;               // primera casilla del mundo del núcleo de la región r
 const svRegOf = w => Math.floor((w + SV_HALF) / SV_RC);
 const svDiff = () => SV_DIFF.find(d => d[0] === ((G.P && G.P.sv && G.P.sv.diff) || 'normal')) || SV_DIFF[1];
@@ -39,7 +44,7 @@ const SVB = { // bioma: [región del mundo normal que da los colores y la decora
 const SV_BK = Object.keys(SVB);
 const SV_BN = { valle: L2('Pradera', 'Meadow'), llanuras: L2('Llanura', 'Plains'), bosque: L2('Bosque', 'Forest'), selva: L2('Selva', 'Jungle'), desierto: L2('Desierto', 'Desert'), picos: L2('Montañas nevadas', 'Snowy mountains'), pantano: L2('Pantano', 'Swamp'), colinas: L2('Colinas', 'Hills'), volcan: L2('Tierras volcánicas', 'Volcanic lands'), cristal: L2('Bosque de cristal', 'Crystal forest'), eclipse: L2('Tierras del eclipse', 'Eclipse lands'), costa: L2('Costa', 'Coast'),
   ruinas: L2('Ruinas antiguas', 'Ancient ruins'), nhar: L2('Tierras de ceniza', 'Ash wastes'), sabana: L2('Sabana', 'Savanna'), taiga: L2('Taiga', 'Taiga'), cerezal: L2('Bosque de cerezos', 'Cherry grove'), setas: L2('Bosque de setas', 'Mushroom forest'), tejidas: L2('Tierras tejidas', 'Woven lands') };
-const svBName = (M, i) => WATERY[M.ter[i]] ? L2('Agua', 'Water') : M.bio && M.bio[i] < SV_BK.length ? SV_BN[SV_BK[M.bio[i]]] : REGIONS[M.reg[i]].n;
+const svBName = (M, i) => M.svr && M.svr.L && typeof svLayName === 'function' ? svLayName(M.svr.L) : WATERY[M.ter[i]] ? L2('Agua', 'Water') : M.bio && M.bio[i] < SV_BK.length ? SV_BN[SV_BK[M.bio[i]]] : REGIONS[M.reg[i]].n;
 const SV_LADDER = [0, 40, 100, 180, 300];
 // árboles de cada región como en el mundo normal (nature() en src/11_place.js)
 const SV_TREES = { valle: [['roble', 9], ['cerezo', 1]], llanuras: [['abedul', 3], ['roble', 1]], bosque: [['pino', 5], ['roble', 5]], selva: [['caoba', 7], ['palma', 2], ['sauce', 1]], desierto: [['acacia', 6], ['palma', 3]], picos: [['pinonev', 8], ['pino', 2]], pantano: [['sauce', 6], ['muerto', 4]], colinas: [['ebano', 6], ['roble', 4]], volcan: [['palma', 6], ['roble', 1]], cristal: [['arbolcristal', 7], ['abedul', 3]], eclipse: [['umbrio', 7], ['muerto', 3]], costa: [['palma', 1]],
@@ -80,7 +85,7 @@ const svCell = (wx, wy, cs, k) => { const cx = Math.floor(wx / cs), cy = Math.fl
 let SV_MOBS = null;
 function svMobsFor(rk) { if (!SV_MOBS) { SV_MOBS = {}; for (const id in MOBS) { const m = MOBS[id]; if (!m.reg || m.boss || BOSSES[id]) continue; for (const r of m.reg) (SV_MOBS[r] = SV_MOBS[r] || []).push(id); } } return SV_MOBS[rk] || SV_MOBS.valle || []; }
 function svMakeMap(rx, ry) {
-  const id = svMapId(rx, ry); if (G.maps[id]) return G.maps[id];
+  const id = svMapId(rx, ry); if (G.maps[id]) return G.maps[id]; if (SV.lay && typeof svMakeDeep === 'function') return svMakeDeep(rx, ry, SV.lay, id);
   const w = SV_MW, h = SV_MW, N = w * h, I = (x, y) => y * w + x, X0 = svX0(rx) - SV_B, Y0 = svX0(ry) - SV_B;
   const M = { id, w, h, ter: new Uint8Array(N), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), isWorld: false, chunks: new Map(), dark: 0, music: 'field', I, svr: { rx, ry, X0, Y0 }, camps: [], overviewMinimap: true, hudName: '', wdist: new Uint8Array(N).fill(9) };
   G.ents = G.ents.filter(e => e.map !== id || e.follow);
@@ -139,7 +144,7 @@ function svMakeMap(rx, ry) {
     c = svCell(wx, wy, 13, 900); if (c >= 0 && c < 0.55 && B.d > 16) { const lst = SVB[rk][1], lv = svLv(B.d); let li = 0; SV_LADDER.forEach((t, k) => { if (lv >= t) li = k; }); const pool = svMobsFor(lst[Math.min(li, lst.length - 1)]); if (pool.length) { const mob = pool[Math.floor(hash2(wx, wy, s + 901) * pool.length)]; M.camps.push({ x, y, mob, lv, n: clamp((MOBS[mob].group || 2) + (c < 0.06 ? 2 : 0), 1, 5), r: 3, alive: [], dead: [], L: M.lvl[i], elite: c < 0.06 }); } }
   }
   // tumbas que dejaste al morir (difícil e imposible)
-  for (const [gi, g] of (S.graves || []).entries()) { const x = g.wx - X0, y = g.wy - Y0; if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue; const i = I(x, y); if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); }
+  for (const [gi, g] of (S.graves || []).entries()) { if (g.L) continue; const x = g.wx - X0, y = g.wy - Y0; if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue; const i = I(x, y); if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); }
   svOverview(M); M.lights = []; G.maps[id] = M; FISH_MAP[id] = 'lago';   /* se puede pescar (el hábitat de verdad sale de habitatAt) */ try { bldApply(M); bldHookMap(M); } catch (e) { errOnce('sv bld', e); }
   return M; }
 const SV_OVC = { valle: '#5a9a3a', llanuras: '#8aa83a', bosque: '#3a7a32', selva: '#2a8a3a', desierto: '#d8c088', picos: '#e6eef8', pantano: '#4a6a3a', colinas: '#6a8a3a', volcan: '#4a3e3a', cristal: '#6ab8a8', eclipse: '#5a4a7a', costa: '#d8c088', ruinas: '#7a8a5a', nhar: '#4a3e3a', sabana: '#a8a848', taiga: '#3a6a4a', cerezal: '#8ab05a', setas: '#5a6a3a', tejidas: '#8a7aa8' };
@@ -152,7 +157,7 @@ function svOverview(M) { const c = mkCanvas(M.w, M.h), x = c.getContext('2d'), i
     const o = M.objAt[i]; if (o >= 0 && M.objs[o] && M.objs[o].k === 'tree') col = uMul(col, 0.72); d[i] = col; }
   x.putImageData(im, 0, 0); MAP_OV[M.id] = MAP_OV['pretty:' + M.id] = { c, w: M.w }; }
 XSPR.sv_tumba = () => { const [c, g] = XC(14, 16); g.fillStyle = '#4a4a52'; g.fillRect(3, 3, 8, 12); g.fillRect(2, 5, 10, 10); g.fillStyle = '#7a7a86'; g.fillRect(4, 4, 6, 10); g.fillStyle = '#2a2a30'; g.fillRect(6, 6, 2, 6); g.fillRect(4, 8, 6, 2); g.fillStyle = '#5a3a1a'; g.fillRect(1, 14, 12, 2); return { c, ax: 7, ay: 15 }; };
-hookAround('darkness', next => { const M = G.map; if (M && M.svr) { const hh = (G.time / 60) % 24; let d; if (hh >= 20 || hh < 5) d = 1; else if (hh >= 18) d = (hh - 18) / 2; else if (hh < 7) d = 1 - (hh - 5) / 2; else d = 0; return d * 0.66; } return next(); });
+hookAround('darkness', next => { const M = G.map; if (M && M.svr && M.svr.L) return M.svr.L >= 9 ? 0.42 : 0.5 + M.svr.L * 0.06; if (M && M.svr) { const hh = (G.time / 60) % 24; let d; if (hh >= 20 || hh < 5) d = 1; else if (hh >= 18) d = (hh - 18) / 2; else if (hh < 7) d = 1 - (hh - 5) / 2; else d = 0; return d * 0.66; } return next(); });
 hookAround('habitatAt', (next, tx, ty) => { const M = G.map; if (M && M.svr) { const i = tileAt(M, tx, ty), rk0 = i >= 0 ? (M.bio && M.bio[i] < SV_BK.length ? SV_BK[M.bio[i]] : REGIONS[M.reg[i]].k) : 'valle', rk = rk0 === 'taiga' ? 'picos' : rk0 === 'setas' ? 'pantano' : rk0; if (i >= 0 && M.ter[i] === T.DEEP) return 'mar'; return rk === 'desierto' ? 'oasis' : rk === 'picos' ? 'hielo' : rk === 'pantano' ? 'pantano' : ['selva', 'cristal', 'eclipse'].includes(rk) ? rk : (hash2(tx >> 3, ty >> 3, 9) < 0.5 ? 'rio' : 'lago'); } return next(tx, ty); });
 
 // ---------- posición en el mundo ----------
@@ -163,7 +168,7 @@ function svGoWorld(wpx, wpy, dir) { // píxeles del mundo
   if (i < 0 || blockedFor(M, Math.floor(x / 16), Math.floor(y / 16), 0)) { const p = svFreeNear(M, Math.floor(x / 16), Math.floor(y / 16)); x = p[0] * 16 + 8; y = p[1] * 16 + 10; }
   svEnter(M, x, y, dir || G.P.dir); }
 function svFreeNear(M, tx, ty) { for (let r = 0; r < 30; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue; const x = tx + dx, y = ty + dy; if (x < 2 || y < 2 || x >= M.w - 2 || y >= M.h - 2) continue; if (!blockedFor(M, x, y, 0) && M.ter[M.I(x, y)] !== T.LAVA) return [x, y]; } return [tx, ty]; }
-function svEnter(M, x, y, dir) { const P = G.P, old = G.map; if (P.fishing && old !== M && typeof stopFishing === 'function') stopFishing(); SV.allow++; try { setMap(M, x, y, dir); } finally { SV.allow--; } P.inside = null; svZone(M); svTrim(M); if (old && old.svr && old !== M) svDropMobs(old); }
+function svEnter(M, x, y, dir) { const P = G.P, old = G.map; if (P.fishing && old !== M && typeof stopFishing === 'function') stopFishing(); SV.allow++; try { setMap(M, x, y, dir); } finally { SV.allow--; } P.inside = null; if (M.svr) { SV.lay = svLayOk(M.svr.L | 0); P.sv.lay = SV.lay; } svZone(M); svTrim(M); if (old && old.svr && old !== M) svDropMobs(old); }
 // la región de al lado se prepara antes de llegar al borde (en un rato libre), así el cruce no da tirón
 function svPregen(M) { const P = G.P, tx = P.x / 16, ty = P.y / 16, m = 26, dx = tx < SV_B + m ? -1 : tx > SV_B + SV_RC - m ? 1 : 0, dy = ty < SV_B + m ? -1 : ty > SV_B + SV_RC - m ? 1 : 0;
   const want = []; if (dx) want.push([dx, 0]); if (dy) want.push([0, dy]); if (dx && dy) want.push([dx, dy]);
@@ -199,8 +204,8 @@ V33_TICKS.push(dt => { const P = G.P; if (!svOn() || !P.S) return; if (P.apts) P
 hookAround('startGame', (next, ...a) => { SV.allow++; try { return next(...a); } finally { SV.allow--; } });   // la carga de siempre pasa por el mundo normal antes de llegar aquí
 hookAfter('startGame', (r, save, isNew) => { const P = G.P; if (!svOn()) { document.body.classList.remove('gmsv'); return; } document.body.classList.add('gmsv'); svSeedSet(P.sv.seed);
   if (!P.sv.init) { P.sv.init = 1; P.gold = 0; P.inv = [{ id: 'hacha1' }, { id: 'pico1' }, { id: 'cana1' }, { id: 'pocion1', q: 3 }, { id: 'pan', q: 5 }].filter(s => ITEMS[s.id]); P.track = null; P.sv.hun = 100; P.sv.home = [8, 10]; P.sv.ch = {}; P.sv.graves = []; P.lastTown = null;
-    try { closeModal(); } catch (e) { } svGoWorld(8, 10, 'down'); setTimeout(svIntro, 400); markDirty(true); }
-  else { const a = P.sv.at || P.sv.home || [8, 10]; svGoWorld(a[0], a[1], P.dir); banner('⛏ ' + L2('Supervivencia', 'Survival'), L2('Semilla ', 'Seed ') + P.sv.seed); }
+    try { closeModal(); } catch (e) { } SV.lay = P.sv.lay = 0; svGoWorld(8, 10, 'down'); setTimeout(svIntro, 400); markDirty(true); }
+  else { const a = P.sv.at || P.sv.home || [8, 10]; SV.lay = P.sv.at ? svLayOk(P.sv.lay | 0) : svLayOk(P.sv.homeL | 0); svGoWorld(a[0], a[1], P.dir); banner('⛏ ' + L2('Supervivencia', 'Survival'), L2('Semilla ', 'Seed ') + P.sv.seed); }
   svHud(); });
 function svIntro() { openModal(`<div class="frame"><h3>⛏ ${L2('Supervivencia', 'Survival')}</h3>
   <p>${L2('Tu mundo no tiene fin. Cuanto más lejos vayas del inicio, más fuertes son los monstruos y mejores las menas.', 'Your world has no end. The farther you go from the start, the stronger the monsters and the better the ores.')}</p>
@@ -217,9 +222,9 @@ hookBefore('showDeath', () => { const P = G.P; if (!svOn()) return; const D = sv
 hookBefore('revive', () => { if (svOn()) { svRespawn(); return HOOK_SKIP; } });
 function svRespawn() { const P = G.P; if (!P.dead) return; const D = svDiff(), w = svWorldPos();
   if ((D[0] === 'dificil' || D[0] === 'imposible') && w) { const items = [], rest = []; for (const s of P.inv) { const it = ITEMS[s.id]; (it && (it.t === 'tool' || it.t === 'quest') ? rest : items).push(s); }
-    if (items.length) { P.sv.graves = (P.sv.graves || []).slice(-5); const g = { id: Date.now().toString(36), wx: Math.floor(w[0] / 16), wy: Math.floor(w[1] / 16), items }; P.sv.graves.push(g); P.inv = rest; const M = G.map, x = g.wx - M.svr.X0, y = g.wy - M.svr.Y0, i = tileAt(M, x, y); if (i >= 0) { if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); } } }
+    if (items.length) { P.sv.graves = (P.sv.graves || []).slice(-5); const g = { id: Date.now().toString(36), wx: Math.floor(w[0] / 16), wy: Math.floor(w[1] / 16), items }; if (SV.lay) g.L = SV.lay; P.sv.graves.push(g); P.inv = rest; const M = G.map, x = g.wx - M.svr.X0, y = g.wy - M.svr.Y0, i = tileAt(M, x, y); if (i >= 0) { if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); } } }
   const loss = Math.floor(P.xp * 0.1); P.xp -= loss; P.dead = false; P.hp = Math.round(P.S.maxhp * (D[0] === 'imposible' ? 0.4 : 0.7)); P.mp = Math.round(P.S.maxmp * 0.6); P.poison = P.burn = 0; P.sv.hun = Math.max(P.sv.hun || 0, 60); setAnim(P, 'idle');
-  const h = P.sv.home || [8, 10]; svGoWorld(h[0], h[1], 'down'); P.ifr = 2; uiDirty.inv = uiDirty.hud = true; markDirty(true); if (loss) toast(L2('Has perdido ', 'You lost ') + loss + ' XP', 'warn'); }
+  const h = P.sv.home || [8, 10]; SV.lay = P.sv.home ? svLayOk(P.sv.homeL | 0) : 0; svGoWorld(h[0], h[1], 'down'); P.ifr = 2; uiDirty.inv = uiDirty.hud = true; markDirty(true); if (loss) toast(L2('Has perdido ', 'You lost ') + loss + ' XP', 'warn'); }
 XACT.svgrave = [() => '🪦 ' + L2('Tu tumba', 'Your grave'), 'gather', o => { const P = G.P, gs = P.sv.graves || [], gi = gs.findIndex(g => g.id === o.svg); if (gi < 0) { svHide(o); return; }
   const g = gs[gi]; let n = 0; while (g.items.length && P.inv.length < INV_MAX) { P.inv.push(g.items.shift()); n++; } if (!g.items.length) { gs.splice(gi, 1); svHide(o); }
   sfx('pickup'); toast(n ? '🪦 ' + L2('Recuperas ', 'You recover ') + n + L2(' cosas', ' items') + (g.items.length ? ' · ' + L2('inventario lleno', 'inventory full') : '') : L2('Inventario lleno', 'Inventory full'), n ? 'loot' : 'warn', 3); uiDirty.inv = true; markDirty(true); }];
@@ -243,7 +248,7 @@ hookAfter('useItem', () => { const P = G.P; if (!svOn() || !SV.eatId) return; co
 function svEatRaw(id) { const P = G.P, it = ITEMS[id]; if (!it || !countItem(id)) return; takeItem(id, 1); const v = it.fish ? 10 : 7; P.sv.hun = Math.min(100, (P.sv.hun || 0) + v); P.hp = Math.min(P.S.maxhp, P.hp + Math.round(P.S.maxhp * 0.03)); sfx('eat'); toast('🍗 +' + v, 'info', 2); svHud(); markDirty(); }
 function svHud() { if (!svOn()) { const e = $('#svHud'); if (e) e.remove(); return; } let e = $('#svHud'); if (!e) { const host = $('#tl .pbars') || $('#tl'); if (!host) return; e = document.createElement('div'); e.id = 'svHud'; e.onclick = () => svMenu(); host.appendChild(e); }
   const P = G.P, h = Math.round(P.sv.hun === undefined ? 100 : P.sv.hun), w = svWorldPos(), d = w ? Math.round(Math.hypot(w[0] / 16, w[1] / 16)) : 0;
-  e.innerHTML = `<span class="svHun ${h < 25 ? 'low' : ''}" title="${L2('Hambre', 'Hunger')}">🍗<b><i style="width:${h}%"></i></b>${h}</span><span>🧭 ${fmt(d)}</span><span>⚔ ${svLv(d)}</span>`; svBtn(); }
+  e.innerHTML = `<span class="svHun ${h < 25 ? 'low' : ''}" title="${L2('Hambre', 'Hunger')}">🍗<b><i style="width:${h}%"></i></b>${h}</span><span>🧭 ${fmt(d)}</span>${SV.lay ? `<span>${SV.lay >= 9 ? '🔥' : '⬇' + SV.lay}</span>` : ''}<span>⚔ ${svLvAt(d)}</span>`; svBtn(); }
 function svBtn() { if ($('#bSv')) return; const tr = $('#tr'), row = $('#tr .trbtns'); if (!tr || !row) return; const b = document.createElement('button'); b.className = 'mini'; b.id = 'bSv'; b.title = L2('Supervivencia', 'Survival'); b.setAttribute('aria-label', b.title); b.textContent = '⛏'; tr.insertBefore(b, row); b.onclick = e => { e.stopPropagation(); svMenu(); }; }
 { const st = document.createElement('style'); st.textContent = `#bSv{font-size:1.1em}#svHud{cursor:pointer;pointer-events:auto;display:flex;gap:6px;font-size:11px;margin-top:2px;color:#ffe8c0;text-shadow:0 1px 0 #000,1px 0 0 #000,-1px 0 0 #000,0 -1px 0 #000}#svHud .low{color:#ff8a6a;animation:svp 1s infinite}#svHud .svHun{display:flex;align-items:center;gap:3px}#svHud .svHun b{display:inline-block;width:56px;height:6px;border:1px solid #2a1a0a;border-radius:3px;background:#3a2414;overflow:hidden}#svHud .svHun i{display:block;height:100%;background:linear-gradient(#ffc070,#d8782a)}#svHud .svHun.low i{background:linear-gradient(#ff8a6a,#c83a2a)}@keyframes svp{50%{opacity:.4}}body.gmsv #tracker{display:none!important}body:not(.gmsv) #bSv{display:none}`; document.head.appendChild(st); }
 // ---------- historia bloqueada ----------
@@ -252,7 +257,7 @@ hookAfter('renderPanel', () => { if (!svOn() || panelTab !== 'quest') return; co
 hookAround('bldZone', (next, M, x, y) => M && M.svr ? (svOn() && x >= SV_B && y >= SV_B && x < SV_B + SV_RC && y < SV_B + SV_RC) : next(M, x, y));
 hookAfter('bldRecs', (out, mid) => { const p = svParse(mid); if (!p || !out || !svOn() || p.k !== SV.key) return; const mine = bldMine();
   for (const st of SV.rem.values()) if (st.m === mid) for (const [k, q] of st.act) if (!out.has(k)) out.set(k, Object.assign({ remote: 'sv' }, q));
-  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const nid = svMapId(p.rx + dx, p.ry + dy);
+  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const nid = svMapId(p.rx + dx, p.ry + dy, p.L);
     for (const r of mine.values()) { if (r.m !== nid) continue; const x = r.x + dx * SV_RC, y = r.y + dy * SV_RC; if (x < 0 || y < 0 || x >= SV_MW || y >= SV_MW) continue; out.set(bkey(mid, x, y, r.L), Object.assign({}, r, { m: mid, x, y, remote: 'svn' })); } } });
 // ---------- fabricar junto a una mesa de trabajo ----------
 function svNearBench() { const P = G.P, M = G.map; if (!M || !M.objs) return false; return M.objs.some(o => o.k === 'furn' && o.f === 'workbench' && !o.hidden && Math.abs(o.px - P.x) < 6 * 16 && Math.abs(o.py - P.y) < 6 * 16); }
@@ -267,14 +272,14 @@ function svCraftMenu() { const near = svNearBench();
     ${near ? `<div class="srow"><div class="sn"><b>🛏 ${L2('Punto de reaparición', 'Respawn point')}</b><small>${L2('Reaparecerás aquí al caer.', 'You will respawn here when you fall.')}</small></div><button class="btn sm" data-svc="home">${L2('Fijar aquí', 'Set here')}</button></div>` : ''}</div>
     <div class="row"><button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div></div>`);
   $('#mclose').onclick = closeModal;
-  $$('#modal [data-svc]').forEach(b => b.onclick = () => { const k = b.dataset.svc; if (k === 'wb') { closeModal(); openWorkbench(); return; } if (k === 'home') { const w = svWorldPos(); if (w) { G.P.sv.home = [Math.round(w[0]), Math.round(w[1])]; toast('🛏 ' + L2('Punto de reaparición guardado', 'Respawn point saved'), 'quest'); markDirty(true); } return; } if (!svNearBench()) return; closeModal(); openCraft(k); }); }
+  $$('#modal [data-svc]').forEach(b => b.onclick = () => { const k = b.dataset.svc; if (k === 'wb') { closeModal(); openWorkbench(); return; } if (k === 'home') { const w = svWorldPos(); if (w) { G.P.sv.home = [Math.round(w[0]), Math.round(w[1])]; G.P.sv.homeL = SV.lay; toast('🛏 ' + L2('Punto de reaparición guardado', 'Respawn point saved'), 'quest'); markDirty(true); } return; } if (!svNearBench()) return; closeModal(); openCraft(k); }); }
 // ---------- menú ⛏ ----------
 function svMenu() { if (!svOn()) return; const P = G.P, S = P.sv, w = svWorldPos() || [0, 0], d = Math.round(Math.hypot(w[0] / 16, w[1] / 16)), D = svDiff(), M = G.map, i = M && M.svr ? tileAt(M, Math.floor(P.x / 16), Math.floor(P.y / 16)) : -1, rk = i >= 0 ? svBName(M, i) : '';
   const raw = P.inv.filter(s => ITEMS[s.id] && (ITEMS[s.id].fish || ITEMS[s.id].crop)).map(s => s.id).filter((v, k, a) => a.indexOf(v) === k).slice(0, 8);
   const food = P.inv.filter(s => svFoodVal(ITEMS[s.id])).map(s => s.id).filter((v, k, a) => a.indexOf(v) === k).slice(0, 8);
   const fr = [...G.remote.values()].filter(r => r.svs);
   openModal(`<div class="frame"><h3>⛏ ${L2('Supervivencia', 'Survival')}</h3>
-    <div class="gsrc"><span><b>🌍 ${L2('Semilla', 'Seed')}: ${esc(S.seed)}</b><br><small>${L2('Dificultad', 'Difficulty')}: ${esc(D[1])} · ${esc(rk)} · 🧭 ${fmt(d)} ${L2('del inicio', 'from the start')} · ⚔ ${L2('monstruos nivel', 'monsters level')} ~${svLv(d)}</small></span></div>
+    <div class="gsrc"><span><b>🌍 ${L2('Semilla', 'Seed')}: ${esc(S.seed)}</b><br><small>${L2('Dificultad', 'Difficulty')}: ${esc(D[1])} · ${esc(rk)} · 🧭 ${fmt(d)} ${L2('del inicio', 'from the start')} · ⚔ ${L2('monstruos nivel', 'monsters level')} ~${svLvAt(d)}</small></span></div>
     <div class="row"><button class="btn gold" id="svCraft">⚒ ${L2('Fabricar', 'Craft')}</button><button class="btn" id="svHome">🛏 ${L2('Volver a mi punto', 'Back to my point')}</button></div>
     <h4>🍗 ${L2('Comer', 'Eat')} · ${Math.round(S.hun === undefined ? 100 : S.hun)}/100</h4>
     ${food.length || raw.length ? `<div class="row">${food.map(id => `<button class="btn sm" data-sve="${id}">${esc(ITEMS[id].n)} ×${countItem(id)}</button>`).join('')}${raw.map(id => `<button class="btn sm" data-svr="${id}">${esc(ITEMS[id].n)} ×${countItem(id)} · ${L2('crudo', 'raw')}</button>`).join('')}</div>` : `<p class="hint">${L2('No tienes comida. Pesca, recoge cultivos o cocina junto a tu mesa de trabajo.', 'You have no food. Fish, gather crops or cook next to your workbench.')}</p>`}
@@ -283,13 +288,13 @@ function svMenu() { if (!svOn()) return; const P = G.P, S = P.sv, w = svWorldPos
     ${fr.length ? fr.map(r => `<div class="gsrc"><span><b>${esc(r.name || '?')}</b> · ${L2('nivel', 'level')} ${r.lv || 1}<br><small>${L2('Semilla', 'Seed')}: ${esc(r.svs)}${r.svs === S.seed ? ' · ' + L2('tu mundo', 'your world') : ''}</small></span><button class="btn sm gold" data-svj="${esc(r.id || r.name)}">${r.svs === S.seed ? L2('Ir allí', 'Go there') : L2('Unirse', 'Join')}</button></div>`).join('') : `<p class="hint">${L2('No hay amigos de Supervivencia conectados ahora.', 'No Survival friends online right now.')}</p>`}
     <div class="row">${typeof netOnline === 'function' && netOnline() ? `<button class="btn" id="svInv">📣 ${L2('Invitar por el chat', 'Invite via chat')}</button>` : ''}<button class="btn" id="mclose">${L2('Cerrar', 'Close')}</button></div></div>`);
   $('#mclose').onclick = closeModal; $('#svCraft').onclick = () => { closeModal(); svCraftMenu(); };
-  $('#svHome').onclick = () => { if (G.t - (SV.homeT || -1e9) < 300) return toast(L2('Espera un poco antes de volver otra vez.', 'Wait a bit before going back again.'), 'warn'); if (P.combatT && G.t - P.combatT < 8) return toast(L2('No puedes en pleno combate.', 'Not in the middle of a fight.'), 'warn'); SV.homeT = G.t; closeModal(); const h = S.home || [8, 10]; transition(() => svGoWorld(h[0], h[1], 'down')); };
+  $('#svHome').onclick = () => { if (G.t - (SV.homeT || -1e9) < 300) return toast(L2('Espera un poco antes de volver otra vez.', 'Wait a bit before going back again.'), 'warn'); if (P.combatT && G.t - P.combatT < 8) return toast(L2('No puedes en pleno combate.', 'Not in the middle of a fight.'), 'warn'); SV.homeT = G.t; closeModal(); const h = S.home || [8, 10]; transition(() => { SV.lay = S.home ? svLayOk(S.homeL | 0) : 0; svGoWorld(h[0], h[1], 'down'); }); };
   $$('#modal [data-sve]').forEach(b => b.onclick = () => { const k = P.inv.findIndex(s => s.id === b.dataset.sve); if (k >= 0) { useItem(k); svMenu(); } });
   $$('#modal [data-svr]').forEach(b => b.onclick = () => { svEatRaw(b.dataset.svr); svMenu(); });
   const iv = $('#svInv'); if (iv) iv.onclick = () => { netChat('⛏ ' + L2('¡Únete a mi mundo de Supervivencia! Semilla: ', 'Join my Survival world! Seed: ') + S.seed); toast(L2('Invitación enviada al chat.', 'Invite sent to the chat.'), 'info'); };
   $$('#modal [data-svj]').forEach(b => b.onclick = () => { const r = fr.find(q => (q.id || q.name) === b.dataset.svj); if (!r) return; const n = [...G.remote.values()].filter(q => q.svs === r.svs).length + (S.seed === r.svs ? 1 : 0);
     if (S.seed !== r.svs && n >= 5) return toast(L2('Ese mundo ya tiene 5 jugadores.', 'That world already has 5 players.'), 'warn');
-    const go = () => { if (S.seed !== r.svs) { S.seed = r.svs; svSeedSet(S.seed); S.home = null; S.ch = {}; S.graves = []; } const p = svParse(r.map); closeModal(); transition(() => { if (p && p.k === SV.key) { const M = svMakeMap(p.rx, p.ry); svGoWorld(M.svr.X0 * 16 + r.x, M.svr.Y0 * 16 + r.y, 'down'); } else svGoWorld(8, 10, 'down'); if (!S.home) S.home = [8, 10]; markDirty(true); banner('⛏ ' + L2('Mundo de ', 'World of ') + (r.name || '?'), L2('Semilla ', 'Seed ') + S.seed); }); };
+    const go = () => { if (S.seed !== r.svs) { S.seed = r.svs; svSeedSet(S.seed); S.home = null; S.homeL = 0; S.ch = {}; S.graves = []; if (typeof svDeepReset === 'function') svDeepReset(); } const p = svParse(r.map); closeModal(); transition(() => { SV.lay = p && p.k === SV.key ? svLayOk(p.L) : 0; if (p && p.k === SV.key) { const M = svMakeMap(p.rx, p.ry); svGoWorld(M.svr.X0 * 16 + r.x, M.svr.Y0 * 16 + r.y, 'down'); } else { SV.lay = 0; svGoWorld(8, 10, 'down'); } if (!S.home) S.home = [8, 10]; markDirty(true); banner('⛏ ' + L2('Mundo de ', 'World of ') + (r.name || '?'), L2('Semilla ', 'Seed ') + S.seed); }); };
     if (S.seed !== r.svs) askYes(L2('¿Cambiar tu mundo al de ', 'Switch your world to ') + (r.name || '?') + '? ' + L2('Tus construcciones del mundo actual se quedan allí.', 'Your builds in the current world stay there.'), go); else go(); }); }
 // presencia: la semilla viaja con el jugador (online y local)
 hookAfter('socialPresence', (r, o) => { if (!o || !svOn() || !G.map || !G.map.svr) return; o.svs = G.P.sv.seed;

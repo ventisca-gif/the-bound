@@ -35,7 +35,7 @@ const svNight = () => { const h = (G.time / 60) % 24; return h >= 19 || h < 6; }
 function svBedNear() { const P = G.P, M = G.map; if (!M || !M.objs) return null; const dv = DIRV[P.dir], fx = P.x + dv[0] * 12, fy = P.y + dv[1] * 10 - 2;
   return M.objs.find(o => o.k === 'furn' && SV_BEDS.has(o.f) && !o.hidden && (o.fp || [[0, 0]]).some(([dx, dy]) => dist2(o.px + dx * 16, o.py + dy * 16 - 4, fx, fy) < 22 * 22)) || null; }
 function svSleep(o) { const P = G.P, M = G.map; if (!M || !M.svr || P.dead) return;
-  P.sv.home = [M.svr.X0 * 16 + o.px, M.svr.Y0 * 16 + o.py + 20]; markDirty(true);
+  P.sv.home = [M.svr.X0 * 16 + o.px, M.svr.Y0 * 16 + o.py + 20]; P.sv.homeL = SV.lay; markDirty(true);
   if (!svNight()) { toast('🛏 ' + L2('Punto de reaparición guardado en tu cama. Solo se puede dormir de noche.', 'Respawn point saved at your bed. You can only sleep at night.'), 'quest', 4); return; }
   const near = G.ents.some(m => m.type === 'mob' && m.map === M.id && !m.remove && !m.dying && m.hp > 0 && !m.passive && dist2(m.x, m.y, P.x, P.y) < 160 * 160);
   if (near) { sfx('hurt'); toast(L2('No puedes dormir: hay monstruos cerca.', 'You cannot sleep: there are monsters nearby.'), 'warn', 3); return; }
@@ -53,14 +53,14 @@ function svTorchNear(M, tx, ty, r) { for (const o of M.objs) if (o.k === 'furn' 
 function svNightTick(dt) { const P = G.P, M = G.map; if (!M || !M.svr || P.dead || G.paused) return;
   const mine = G.ents.filter(e => e.type === 'mob' && e.svNight && !e.remove && e.hp > 0);
   for (const m of mine) if (m.map !== M.id || dist2(m.x, m.y, P.x, P.y) > 720 * 720) m.remove = true;
-  if (!svNight() || darkness() < 0.3) { if (mine.length) for (const m of mine) if (!m.remove) { m.remove = true; burst(m.x, m.y - 10, 8, { sp: 30, up: 40, g: -20, life: 0.8, c: ['#ffb040', '#5a5a5a', '#2a2a2a'] }); } return; }
+  if (!svNight() || darkness() < 0.3 || M.svr.L) { if (mine.length) for (const m of mine) if (!m.remove) { m.remove = true; burst(m.x, m.y - 10, 8, { sp: 30, up: 40, g: -20, life: 0.8, c: ['#ffb040', '#5a5a5a', '#2a2a2a'] }); } return; }
   SV.nt = (SV.nt || 0) + dt; if (SV.nt < 3.5) return; SV.nt = 0;
   const D = svDiff(), cap = { facil: 3, normal: 5, dificil: 7, imposible: 9 }[D[0]] || 5; if (mine.length >= cap) return;
   const w = svWorldPos(); if (!w) return; const d = Math.hypot(w[0] / 16, w[1] / 16);
   for (let k = 0; k < 14; k++) { const a = Math.random() * 6.283, r = 10 + Math.random() * 7, tx = Math.floor(P.x / 16 + Math.cos(a) * r), ty = Math.floor(P.y / 16 + Math.sin(a) * r), i = tileAt(M, tx, ty);
     if (i < 0 || tx < 2 || ty < 2 || tx > M.w - 3 || ty > M.h - 3) continue; const t = M.ter[i];
     if (SOLID_T[t] || WATERY[t] || t === T.LAVA || t === T.STAIRS || M.solidO[i] || M.objAt[i] >= 0 || bldAt(M, tx, ty, 0) || svTorchNear(M, tx, ty, 5)) continue;
-    const q = Math.random(), mid = q < 0.5 ? 'sv_zombi' : q < 0.8 ? 'sv_esqueleto' : 'sv_arana', lv = clamp(svLv(d) + 1, 1, MAXLV);
+    const q = Math.random(), mid = q < 0.45 ? 'sv_zombi' : q < 0.7 ? 'sv_esqueleto' : q < 0.88 || !MOBS.sv_hongob ? 'sv_arana' : 'sv_hongob', lv = clamp(svLv(d) + 1, 1, MAXLV);
     const m = spawnMob(mid, lv, tx * 16 + 8, ty * 16 + 8, M.lvl[i], null); m.map = M.id; m.home = { x: m.x, y: m.y }; m.svNight = 1; m.svm = 1; m.aggroR = Math.max(m.aggroR || 0, 150); m.elite = 0;
     burst(m.x, m.y - 6, 6, { sp: 20, up: 20, g: 40, life: 0.5, c: ['#3a2a1a', '#5a4a3a'] }); break; } }
 

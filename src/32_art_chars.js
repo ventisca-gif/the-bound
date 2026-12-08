@@ -208,7 +208,7 @@ function drawHumanoid(p, L, dir, anim, f) {
     if (up && L.ponytail) { for (let y = hy - 5; y < hy + 15; y++) { const w2 = y < hy ? 3 : 2; for (let x = hx - 1; x < hx - 1 + w2; x++) p.set(x + (y > hy + 8 ? (f % 2) : 0), y, x === hx - 1 ? HP[2] : HP[1]); } p.rect(hx - 2, hy - 6, 4, 2, sec[3] || C('#c02030')); p.set(hx - 3, hy - 7, sec[2]); p.set(hx + 2, hy - 7, sec[2]); }
   };
   const drawHead = () => { TG(5);
-    const rx = B.hrx, ry = B.hry, sk = OF === 'skeleton' ? MSKIN.bone : SK, BTS = L.btS || {};   // v4.4 estructura de cuerpo (6zw_bodies)
+    const rx = B.hrx, ry = B.hry, sk = OF === 'skeleton' ? (L.skull || MSKIN.bone) : SK, BTS = L.btS || {};   // v4.4 estructura de cuerpo (6zw_bodies)
     // skin
     for (let y = Math.floor(hy - ry); y <= Math.ceil(hy + ry); y++) for (let x = Math.floor(hx - rx); x <= Math.ceil(hx + rx); x++) { const dx = (x + 0.5 - hx) / rx, dy = (y + 0.5 - hy) / ry; if (BTS.jaw && dy > 0 ? Math.pow(Math.abs(dx), BTS.jaw) + Math.pow(dy, BTS.jaw) > 1 : dx * dx + dy * dy > 1) continue; let v = 2; if (dx > 0.45 || dy > 0.6) v = 1; if (dx < -0.4 && dy < 0) v = 3; p.set(x, y, sk[v]); }
     if (up) return;

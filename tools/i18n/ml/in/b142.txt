@@ -1,0 +1,94 @@
+x2796	en	Trees need sunlight: plant them on the surface.
+x2797	en	Underground
+x2798	en	Caverns
+x2799	en	Underworld
+x2800	en	Crystal from the Underworld. Used for blocks, lamps and emberite gear.
+x2801	en	The hardest ore in the Underworld: it needs a power 5 pickaxe. At the fire, with charcoal, it makes ingots.
+x2802	en	Dropped by the Underworld fire wisps.
+x2803	en	Dropped by magma slimes. Used for the ember potion.
+x2804	en	For 3 minutes you do not burn and fire hurts you less.
+x2805	en	Heals more than half your health.
+x2806	en	Igneous quartz floor
+x2807	en	Igneous lamp
+x2808	en	Climb up
+x2809	en	You have dug a huge amount: new tunnels are no longer saved.
+x2810	en	You cannot dig here.
+x2811	en	The Underworld has no bottom: you cannot dig any deeper.
+x2812	en	To dig down to 
+x2813	en	 you need a better shovel
+x2814	en	Face free, flat ground to dig a hole.
+x2815	en	Hole ready! Use it to go down to: 
+x2816	en	You need a pickaxe of power 
+x2817	en	 or better)
+x2818	en	Monsters of level ~
+x2819	en	Back in the sunlight
+x2820	en	Nilo: «Down here it is all rock. Dig tunnels with the shovel or pickaxe and look for ores. The ladder takes you up.»
+x2821	en	Nilo: «In the Caverns there are gold and diamond veins. Beware of bomb mushrooms: if they get close, move away.»
+x2822	en	Nilo: «The Abyss is the deepest place before the Underworld. With a diamond shovel you can keep digging.»
+x2823	en	Nilo: «The Underworld! Lava lakes, igneous quartz and emberite. Ember goblins trade things for Gold Ore.»
+x2824	en	Trade Gold Ore
+x2825	en	The ember goblin only wants Gold Ore. Mine gold and come back.
+x2826	en	You trade 1 Gold Ore for 
+x2827	en	For 3 minutes fire does not burn you.
+x2828	en	Shovels and underground gear
+x2829	en	Shovels go in the 🧱 slot to dig holes and tunnels. Each layer needs a better shovel. Emberite gear comes from the Underworld.
+x2830	en	Digging shovels, diamond and emberite pickaxes and axes, weapons, armour and potions
+x2831	en	go back up by the ladder (⬆ Climb up). The shovel or pickaxe opens tunnels in the rock.
+x2832	en	Craft a shovel in ⛏ › Craft › Shovels and underground gear and equip it in the 🧱 slot: dig a hole and go down to the caves.
+x2833	en	you are here
+x2834	en	or better
+x2835	en	Equip a shovel in the 🧱 slot, face free ground and tap it: you dig a hole. Use it (⬇ Go down) and you appear right below, next to a ladder to come back (⬆ Climb up). Down there, the shovel or the pickaxe ⛏ opens tunnels in the rock and gives stone, charcoal and ores. Each layer lies under the same coordinates, has no end and its monsters are stronger. The gold shovel digs faster.
+x2836	en	The Underworld has lava lakes. Igneous quartz needs a power 3 pickaxe and emberite a power 5 one (diamond pickaxe). Emberite ingots make the best tools, weapons and armour of this mode. Ember goblins do not attack unless you hit them and trade things for Gold Ore.
+x2837	en	At night on the surface
+x2838	en	explodes if it gets close
+x2839	en	trades things for Gold Ore
+x2840	en	spits fireballs
+x2841	en	Where each monster is
+x2842	en	Levels are for where you are now: they go up 1 every 6 steps away from the start (X 0 · Y 0) and more on each lower layer. On the surface, each biome has its own monsters of level ~
+x2843	en	Which layer you are on
+x2844	en	Go to a layer (0 surface … 4 Underworld)
+x2845	en	Use: /layer 0-4
+x2846	en	Igneous quartz
+x2847	en	Emberite ore
+x2848	en	Emberite ingot
+x2849	en	Fire tear
+x2850	en	Magma cream
+x2851	en	Ember potion
+x2852	en	Tear potion
+x2853	en	Wooden shovel
+x2854	en	Stone shovel
+x2855	en	Iron shovel
+x2856	en	Gold shovel
+x2857	en	Diamond shovel
+x2858	en	Emberite shovel
+x2859	en	Diamond pickaxe
+x2860	en	Diamond axe
+x2861	en	Emberite pickaxe
+x2862	en	Emberite axe
+x2863	en	Emberite sword
+x2864	en	Emberite staff
+x2865	en	Emberite bow
+x2866	en	Emberite daggers
+x2867	en	Emberite lute
+x2868	en	Emberite scythe
+x2869	en	Emberite helmet
+x2870	en	Emberite chestplate
+x2871	en	Emberite greaves
+x2872	en	Emberite boots
+x2873	en	Crevice bat
+x2874	en	Cave slime
+x2875	en	Crevice spider
+x2876	en	Bomb mushroom
+x2877	en	Grotto skeleton
+x2878	en	Lost miner
+x2879	en	Rock golem
+x2880	en	Crevice echo
+x2881	en	Abyss spider
+x2882	en	Fire wisp
+x2883	en	Black skeleton
+x2884	en	Ember goblin
+x2885	en	Magma slime
+x2886	en	Ash bat
+x2887	en	Ladder
+x2888	en	You fell into a cave!
+x2889	en	Solid rock: dig tunnels to find caves

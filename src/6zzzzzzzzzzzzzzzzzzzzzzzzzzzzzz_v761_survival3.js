@@ -235,7 +235,7 @@ function svRcpMake(r) { const P = G.P, [out, n, ing, need] = r; if (!svNeedOk(ne
   for (const [id, q] of ing) { if (id === 'log') takeLogs(q); else takeItem(id, q); } if (!giveItem(out, n)) toast(L2('Inventario lleno', 'Inventory full'), 'warn'); sfx(need === 'fire' ? 'fire' : 'equip'); uiDirty.inv = true; markDirty(); }
 
 // ---------- casilla de construir (🧱) en la barra de abajo ----------
-const svSlotOk = id => !!(ITEMS[id] && (ITEMS[id].bk && BK[ITEMS[id].bk] && BK[ITEMS[id].bk].cat !== 'x' && !BK[ITEMS[id].bk].sys || id === 'sv_semilla'));
+const svSlotOk = id => !!(ITEMS[id] && (ITEMS[id].bk && BK[ITEMS[id].bk] && BK[ITEMS[id].bk].cat !== 'x' && !BK[ITEMS[id].bk].sys || id === 'sv_semilla' || ITEMS[id].svDig));   // 7.63: también las palas
 function svSlotEnsure() { if ($('#hbBld') || !svOn()) return; const bar = $('#hotbar'); if (!bar) return; const b = document.createElement('button'); b.className = 'hb'; b.id = 'hbBld'; b.title = L2('Construir: colocar delante (mantén pulsado para elegir)', 'Build: place in front (long-press to choose)'); b.setAttribute('aria-label', b.title);
   bar.insertBefore(b, $('#hbFree') || null); let lp = null, done = false;
   b.addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); b.classList.add('down'); done = false; lp = setTimeout(() => { done = true; svSlotPick(); }, 550); });
@@ -280,14 +280,14 @@ hookAround('bldRemoveAt', (next, x, y) => { const M = G.map, P = G.P; if (!svOn(
   if (tree && tree.hidden) { tree.svDone = 1; svTreeDrops(tree); }
   return r; });
 function svPlantSp(M, i) { const rk = M.bio && M.bio[i] < SV_BK.length ? SV_BK[M.bio[i]] : 'valle', L = SV_TREES[rk] || SV_TREES.valle, tot = L.reduce((a, q) => a + q[1], 0); let r = Math.random() * tot; for (const [k, w] of L) { r -= w; if (r < 0) return k; } return L[0][0]; }
-function svPlantAdd(rec) { for (const id in G.maps) { const M = G.maps[id]; if (!M || !M.svr || svParse(id).k !== SV.key) continue; const x = rec.w[0] - M.svr.X0, y = rec.w[1] - M.svr.Y0; if (x < 1 || y < 1 || x >= M.w - 1 || y >= M.h - 1) continue;
+function svPlantAdd(rec) { for (const id in G.maps) { const M = G.maps[id]; if (!M || !M.svr || svParse(id).k !== SV.key || (rec.L | 0) !== (M.svr.L | 0)) continue; const x = rec.w[0] - M.svr.X0, y = rec.w[1] - M.svr.Y0; if (x < 1 || y < 1 || x >= M.w - 1 || y >= M.h - 1) continue;
   if (M.objs.some(o => o.svPlant === rec.id && !o.hidden)) continue; const i = tileAt(M, x, y); if (M.objAt[i] >= 0) continue; const o = addObj(M, 'tree', x, y, { sp: rec.sp, v: 0, svPlant: rec.id }); if (!rec.g) o.st = 'sapling'; } }
 function svPlantDel(id) { const P = G.P; P.sv.pl = (P.sv.pl || []).filter(q => q.id !== id); for (const k in G.maps) { const M = G.maps[k]; if (!M || !M.svr) continue; for (const o of M.objs) if (o.svPlant === id && !o.hidden) { const m0 = G.map; G.map = M; try { svHide(o); } finally { G.map = m0; } } } }
-function svPlant(M, x, y) { const P = G.P, i = tileAt(M, x, y); if (i < 0) return; const t = M.ter[i];
+function svPlant(M, x, y) { const P = G.P, i = tileAt(M, x, y); if (i < 0) return; const t = M.ter[i]; if (M.svr && M.svr.L) { sfx('hurt'); toast('🌱 ' + L2('Los árboles necesitan el sol: plántalos en la superficie.', 'Trees need sunlight: plant them on the surface.'), 'warn', 3); return; }
   const ok = (t === T.GRASS || t === T.DIRT || t === T.SNOW || t === T.SAND || t === T.MUD || t === T.ASH || t === T.DUSK) && M.objAt[i] < 0 && !bldAt(M, x, y, 0) && bldZone(M, x, y) && bldGroundOk(M, x, y);
   if (!ok) { sfx('hurt'); toast(L2('Planta la semilla delante de ti, en tierra libre (hierba, tierra, arena o nieve), sin suelos construidos.', 'Plant the seed in front of you on free ground (grass, dirt, sand or snow), not on built floors.'), 'warn', 4); return; }
   P.sv.pl = P.sv.pl || []; if (P.sv.pl.length >= 400) { toast(L2('Ya tienes demasiados árboles plantados.', 'You already have too many planted trees.'), 'warn'); return; }
-  const rec = { id: svNow().toString(36) + Math.floor(Math.random() * 1296).toString(36), w: [M.svr.X0 + x, M.svr.Y0 + y], t: svNow(), sp: svPlantSp(M, i) };
+  const rec = { id: svNow().toString(36) + Math.floor(Math.random() * 1296).toString(36), w: [M.svr.X0 + x, M.svr.Y0 + y], t: svNow(), sp: svPlantSp(M, i) }; if (M.svr.L) rec.L = M.svr.L;
   P.sv.pl.push(rec); if (!svCr()) takeItem('sv_semilla', 1); svPlantAdd(rec); sfx('equip'); burst(x * 16 + 8, y * 16 + 12, 8, { sp: 25, up: 25, g: 60, life: 0.5, c: ['#6ab03a', '#8a5a2a'] }); toast('🌱 ' + L2('Retoño plantado: crecerá en unos minutos.', 'Sapling planted: it will grow in a few minutes.'), 'job', 3); markDirty(); }
 hookAfter('svMakeMap', M => { if (!M || !M.svr || M._svPl || !svOn()) return; M._svPl = 1; for (const rec of G.P.sv.pl || []) svPlantAdd(rec); });
 function svPlantTick() { const P = G.P, now = svNow(); for (const rec of P.sv.pl || []) { if (rec.g || now - rec.t < 150000) continue; rec.g = 1; markDirty();
@@ -312,7 +312,8 @@ function svWarm() { return !!svNearF(SV3_WARM, 3, true) || !!svNearF(new Set(['c
 function svColdTick(dt) { const P = G.P, S = P.sv, M = G.map; if (P.dead) return; S.cold = S.cold || 0; S.sick = S.sick || 0; const [px, py] = svPTile(), i = tileAt(M, px, py);
   const home = !!bldAt(M, px, py, 0), warm = svWarm(), night = svNight(), rk = i >= 0 && M.bio && M.bio[i] < SV_BK.length ? SV_BK[M.bio[i]] : '', snowy = rk === 'picos' || rk === 'taiga', wet = svWaterAt(M, P.x, P.y) && !svBoat();
   const D = svDiff()[0], f = D === 'facil' ? 0.6 : D === 'imposible' ? 1.5 : D === 'dificil' ? 1.2 : 1; let dc;
-  if (warm) dc = -4; else if (home) dc = night ? -1 : -2; else { dc = (night ? 0.8 : -0.5) + (snowy ? 0.35 : 0) + (wet ? (night ? 1.2 : 0.4) : 0); if (dc > 0) dc *= f; }
+  const lay = (M.svr && M.svr.L) | 0;   // 7.63: bajo tierra no hace frío y el Inframundo calienta
+  if (warm || lay >= 9) dc = -4; else if (home || lay) dc = night ? -1 : -2; else { dc = (night ? 0.8 : -0.5) + (snowy ? 0.35 : 0) + (wet ? (night ? 1.2 : 0.4) : 0); if (dc > 0) dc *= f; }
   S.cold = clamp(S.cold + dc * dt, 0, 100);
   if (S.cold >= 100 && S.sick <= 0) { S.sick = 240; S.cold = 60; banner('🤧 ' + L2('Te has resfriado', 'You caught a cold'), L2('Sin casa ni fuego, la noche enfría. Duerme en una cama o toma sopa, té o jarabe.', 'Without a house or fire, the night chills you. Sleep in a bed or have soup, tea or syrup.')); sfx('hurt'); }
   if (S.sick > 0) { S.sick = Math.max(0, S.sick - dt * (warm ? 3 : home ? 1.5 : 1)); S.hun = Math.max(0, (S.hun === undefined ? 100 : S.hun) - dt * 0.08);
@@ -400,7 +401,7 @@ function svHouses() { const out = [], by = new Map(); for (const r of bldMine().
   for (const [m, L] of by) { const p = svParse(m), X0 = svX0(p.rx) - SV_B, Y0 = svX0(p.ry) - SV_B;
     for (const r of L) { const b = BK[r.k]; if (!b || !SV_BEDS.has(b.f)) continue; let walls = 0, door = 0, light = 0;
       for (const q of L) { if (Math.abs(q.x - r.x) > 5 || Math.abs(q.y - r.y) > 5) continue; const c = BK[q.k]; if (!c) continue; if (c.door) door++; else if (c.wall) walls++; if (SV3_LIGHTF.has(c.f)) light++; }
-      if (door && walls >= 8 && light) out.push({ key: bkey(m, r.x, r.y, 1), m, x: r.x, y: r.y, wx: X0 + r.x, wy: Y0 + r.y }); } }
+      if (door && walls >= 8 && light) out.push({ key: bkey(m, r.x, r.y, 1), m, x: r.x, y: r.y, wx: X0 + r.x, wy: Y0 + r.y, L: p.L | 0 }); } }
   return out; }
 function svResTick() { const P = G.P, S = P.sv; S.res = S.res || {}; const hs = svHouses(), keys = new Set(hs.map(h => h.key));
   for (const id in S.res) if (!keys.has(S.res[id])) { const d = SV3_RES.find(q => q[0] === id); delete S.res[id]; if (d) toast('🏚 ' + L2('Se ha quedado sin casa: ', 'Lost their home: ') + d[2], 'warn', 4); markDirty(); }
@@ -410,7 +411,7 @@ function svResTick() { const P = G.P, S = P.sv; S.res = S.res || {}; const hs = 
 // el vecino aparece en el mapa donde está su cama (o en el margen del mapa de al lado)
 function svResSpawn() { const P = G.P, M = G.map, S = P.sv; SV3.resE = SV3.resE || {}; const hs = new Map(svHouses().map(h => [h.key, h]));
   for (const d of SV3_RES) { const id = d[0], key = S.res && S.res[id], h = key && hs.get(key); let e = SV3.resE[id];
-    const lx = h ? h.wx - M.svr.X0 : -99, ly = h ? h.wy - M.svr.Y0 : -99, inside = h && lx > 1 && ly > 1 && lx < M.w - 2 && ly < M.h - 2;
+    const lx = h ? h.wx - M.svr.X0 : -99, ly = h ? h.wy - M.svr.Y0 : -99, inside = h && (h.L | 0) === (M.svr.L | 0) && lx > 1 && ly > 1 && lx < M.w - 2 && ly < M.h - 2;
     if (!inside) { if (e) { e.remove = true; G.ents = G.ents.filter(q => q !== e); delete SV3.resE[id]; } continue; }
     const hx = lx * 16 + 8, hy = ly * 16 + 14;
     if (e && G.ents.includes(e) && e.map === M.id) { e.svHome = { x: hx, y: hy }; continue; }
@@ -485,7 +486,7 @@ function svCreative(on) { const P = G.P, S = P.sv; if (!svOn() || !!S.cr === !!o
 function svCrCatalog() { const cat = { blk: [], fur: [], mat: [], food: [], tool: [] };
   for (const k of BK_KEYS) { const b = BK[k]; if (!b || b.sys || b.cat === 'x' || !ITEMS['bk_' + k]) continue; (b.L === 0 || b.wall || b.fence ? cat.blk : cat.fur).push('bk_' + k); }
   for (const id in ITEMS) { const I = ITEMS[id]; if (!I || I.bk || I.quest || I.cos || I.slot || I.t === 'weapon' || I.t === 'armor' || I.t === 'acc' || /^(ev_|pass|tb_|vip|pack|pd_)/.test(id)) continue;
-    if (I.t === 'tool' && ['tala', 'mineria', 'pesca'].includes(I.tool)) cat.tool.push(id);
+    if (I.t === 'tool' && (['tala', 'mineria', 'pesca'].includes(I.tool) || I.svDig)) cat.tool.push(id);
     else if (I.t === 'mat' && (/^(log\d+|ore\d+|herb\d+|piedra|hueso|seda|sv_)/.test(id) || I.fish || I.crop)) cat.mat.push(id);
     else if (I.t === 'cons' && (svFoodVal(I) || /^(sv_|pocion\d$|antidoto)/.test(id))) cat.food.push(id); }
   return cat; }
@@ -517,7 +518,7 @@ const SV3_CMDS = [
   [['help', 'ayuda', 'h', '?'], '', () => L2('Lista de comandos', 'List of commands'), 0, () => SV3_CMDS.map(c => { const es = c[0][1] || c[0][0], a = LANG_EN ? c[0][0] : es, b = LANG_EN ? es : c[0][0]; return '/' + a + (a !== b ? ' (/' + b + ')' : ''); }).map((h, i) => { const c = SV3_CMDS[i]; return h + (c[1] ? ' ' + c[1] : '') + ' · ' + c[2]() + (c[3] ? ' · 🎨' : ''); })],
   [['seed', 'semilla'], '', () => L2('La semilla de tu mundo', 'Your world seed'), 0, () => [L2('Semilla: ', 'Seed: ') + G.P.sv.seed]],
   [['coords', 'pos'], '', () => L2('Dónde estás y tu punto de reaparición', 'Where you are and your respawn point'), 0, () => { const w = svWorldPos() || [0, 0], h = G.P.sv.home || [8, 10]; return ['X ' + Math.round(w[0] / 16) + ' · Y ' + Math.round(w[1] / 16) + ' · 🛏 X ' + Math.round(h[0] / 16) + ' · Y ' + Math.round(h[1] / 16)]; }],
-  [['home', 'casa'], '', () => L2('Volver a tu cama o punto de reaparición', 'Go back to your bed or respawn point'), 0, () => svCmdGo(G.P.sv.home || [8, 10])],
+  [['home', 'casa'], '', () => L2('Volver a tu cama o punto de reaparición', 'Go back to your bed or respawn point'), 0, () => svCmdGo(G.P.sv.home || [8, 10], G.P.sv.home ? G.P.sv.homeL : 0)],
   [['spawn', 'inicio'], '', () => L2('Volver al inicio del mundo', 'Go back to the start of the world'), 0, () => svCmdGo([8, 10])],
   [['guide', 'guia'], '', () => L2('Llamar al guía y ver sus consejos', 'Call the guide and see his tips'), 0, () => { G.P.sv.noGuide = 0; markDirty(); setTimeout(svGuideTalk, 50); return [L2('Nilo viene contigo.', 'Nilo is coming with you.')]; }],
   [['difficulty', 'dificultad'], L2('fácil|normal|difícil|imposible', 'easy|normal|hard|impossible'), () => L2('Cambiar la dificultad de tu mundo', 'Change your world difficulty'), 0, a => { const m = { facil: 'facil', 'fácil': 'facil', easy: 'facil', normal: 'normal', dificil: 'dificil', 'difícil': 'dificil', hard: 'dificil', imposible: 'imposible', impossible: 'imposible' }[(a[0] || '').toLowerCase()]; if (!m) return [L2('Usa: /dificultad fácil, normal, difícil o imposible', 'Use: /difficulty easy, normal, hard or impossible')]; G.P.sv.diff = m; markDirty(true); return [L2('Dificultad: ', 'Difficulty: ') + svDiff()[1]]; }],
@@ -531,7 +532,7 @@ const SV3_CMDS = [
   [['tp'], 'X Y', () => L2('Ir a unas coordenadas', 'Go to some coordinates'), 1, a => { const x = parseInt(a[0], 10), y = parseInt(a[1], 10); if (!isFinite(x) || !isFinite(y) || Math.abs(x) > 1e6 || Math.abs(y) > 1e6) return [L2('Usa: /tp X Y', 'Use: /tp X Y')]; setTimeout(() => { closeModal(); transition(() => svGoWorld(x * 16 + 8, y * 16 + 10, 'down')); }, 300); return ['🧭 X ' + x + ' · Y ' + y]; }],
   [['heal', 'curar'], '', () => L2('Vida, hambre y resfriado a tope', 'Full health, hunger and no cold'), 1, () => { const P = G.P; P.hp = P.S.maxhp; P.mp = P.S.maxmp; P.sv.hun = 100; svCure(false); return ['❤ 100%']; }],
   [['clear', 'limpiar'], '', () => L2('Quitar los monstruos de alrededor', 'Remove the monsters around you'), 1, () => { let n = 0; for (const m of G.ents) if (m.type === 'mob' && m.map === G.map.id && dist2(m.x, m.y, G.P.x, G.P.y) < 480 * 480) { m.remove = true; n++; } return ['✨ ' + n]; }]];
-function svCmdGo(h) { const P = G.P; if (!svCr()) { if (G.t - (SV.homeT || -1e9) < 120) return [L2('Espera un poco antes de volver otra vez.', 'Wait a bit before going back again.')]; if (P.combatT && G.t - P.combatT < 8) return [L2('No puedes en pleno combate.', 'Not in the middle of a fight.')]; SV.homeT = G.t; } setTimeout(() => { closeModal(); transition(() => svGoWorld(h[0], h[1], 'down')); }, 300); return ['🧭 …']; }
+function svCmdGo(h, L) { const P = G.P; if (!svCr()) { if (G.t - (SV.homeT || -1e9) < 120) return [L2('Espera un poco antes de volver otra vez.', 'Wait a bit before going back again.')]; if (P.combatT && G.t - P.combatT < 8) return [L2('No puedes en pleno combate.', 'Not in the middle of a fight.')]; SV.homeT = G.t; } setTimeout(() => { closeModal(); transition(() => { SV.lay = svLayOk(L | 0); svGoWorld(h[0], h[1], 'down'); }); }, 300); return ['🧭 …']; }
 function svCmdExec(txt) { const t = String(txt || '').trim().replace(/^\//, ''); if (!t) return; const [w, ...a] = t.split(/\s+/), c = SV3_CMDS.find(q => q[0].includes(w.toLowerCase()));
   SV3.log.push('> /' + t); let out;
   if (!c) out = [L2('Comando desconocido. Escribe /ayuda.', 'Unknown command. Type /help.')]; else if (c[3] && !svCr()) out = [L2('Ese comando es del modo creativo: escribe /creativo.', 'That is a creative mode command: type /creative.')]; else { try { out = c[4](a) || []; } catch (e) { errOnce('sv cmd', e); out = ['!']; } }
@@ -549,6 +550,7 @@ hookBefore('netChat', txt => { if (svOn() && typeof txt === 'string' && /^\s*\//
 hookBefore('useItem', idx => { const P = G.P, s = P.inv[idx], I = s && ITEMS[s.id]; if (!I || !I.svOnly || I.t !== 'cons') return; if (!svOn()) { toast(L2('Solo funciona en Supervivencia.', 'Only works in Survival.'), 'warn'); return HOOK_SKIP; }
   if (I.svFx === 'grow') { const [x, y] = svFront(), M = G.map, i = tileAt(M, x, y), o = i >= 0 && M.objAt[i] >= 0 ? M.objs[M.objAt[i]] : null, rec = o && o.svPlant && (P.sv.pl || []).find(q => q.id === o.svPlant);
     if (!rec || rec.g) { toast(L2('Mira a un retoño que hayas plantado.', 'Face a sapling you planted.'), 'warn', 3); return HOOK_SKIP; } rec.t = 0; svPlantTick(); }
+  else if (I.svFx && typeof SV4 !== 'undefined' && SV4.fx[I.svFx]) { if (SV4.fx[I.svFx](I) === false) return HOOK_SKIP; }   // 7.63
   else if (I.svFx === 'flare') { let n = 0; for (const m of G.ents) if (m.svNight && !m.remove && dist2(m.x, m.y, P.x, P.y) < 160 * 160) { m.remove = true; n++; burst(m.x, m.y - 10, 8, { sp: 40, up: 40, g: -20, life: 0.8, c: ['#ff4a2a', '#ffd040', '#3a3a3a'] }); } burst(P.x, P.y - 30, 24, { sp: 80, up: 120, g: 60, life: 1.2, c: ['#ff4a2a', '#ffd040', '#fff4a0'] }); sfx('fire'); toast('🎆 ' + (n ? L2('Los monstruos huyen: ', 'The monsters flee: ') + n : L2('No hay monstruos de la noche cerca.', 'No night monsters nearby.')), 'info', 3); }
   if (I.svHp) { const h = Math.round(P.S.maxhp * I.svHp); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 40, '+' + h, '#6aff7a'); }
   if (I.mana) P.mp = Math.min(P.S.maxmp, P.mp + I.mana); if (I.svHun) P.sv.hun = Math.min(100, (P.sv.hun || 0) + I.svHun); if (I.food) addBuff(P, 'food', { food: I.food }, 180); if (I.svFx === 'cure') svCure(true);
