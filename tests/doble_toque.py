@@ -12,6 +12,7 @@ JS = r"""(() => {
   const out = { npcs: 0, opts: 0, fails: [], errs: [] };
   const ids = Object.keys(NPCS);
   for (const id of ids) {
+    if (!NPCS[id].lines && typeof BOSSES !== 'undefined' && BOSSES[id]) continue;   // solo aspecto de jefe, no se habla con él
     let e = null;
     try { e = spawnNPC(id, P.x + 20, P.y, G.map.id, { face: 'up' }); if (!e) continue; e.v74vis = 1; out.npcs++;
       openDialog(e); if (!dlg) { e.remove = true; continue; }

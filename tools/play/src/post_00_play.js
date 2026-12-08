@@ -33,6 +33,7 @@ if (typeof ROM !== 'undefined') for (const k of Object.keys(ROM)) if (!NPCS[k]) 
 { const R = { 'Flequillo Rukia': ['Flequillo partido', 'Parted fringe'], 'Sailor Moon': ['Coletas de moño', 'Bun twin tails'], 'Frieren': ['Coletas de maga', 'Mage twin tails'],
     'Kanna': ['Melena con adornos', 'Adorned bob'], 'Zero Two': ['Melena larga con cuernos', 'Long horned hair'], 'Senku': ['Erizado de inventor', 'Inventor spikes'],
     'Yuichiro': ['Desordenado oscuro', 'Dark messy'], '2B': ['Bob con cinta', 'Ribbon bob'], 'Lina': ['Melena de hechicera', 'Sorceress mane'] };
+  R['Rukia bangs'] = R['Flequillo Rukia'];   // con idioma distinto del español el nombre llega en inglés
   for (const A of [typeof HS_F !== 'undefined' ? HS_F : [], typeof HS_M !== 'undefined' ? HS_M : []]) for (const h of A) { if (!h || typeof h.n !== 'string') continue;
     const [base, det] = h.n.split(' · '); const k = Object.keys(R).find(x => base === x); if (k) h.n = L2(R[k][0], R[k][1]) + (det ? ' · ' + L2('detallado', 'detailed') : ''); } }
 // los cazadores con IA no se transforman en formas quitadas (Engranaje 2 = 'vapor')

@@ -158,13 +158,14 @@ const LORE_LINES = [
   [10, 'Llevo todo el día aquí de pie esperando a que alguien me hable. Gracias por pulsar el botón.'],
 ];
 LIFE_SAY.push('¿Nos están mirando?', 'Qué dedos tan grandes…', 'Hoy el mundo se ha actualizado.', '¡Guarda la partida!', 'Dicen que la Ventisca escribe de noche.', '¿Tú también ves cuadraditos?');
+function cronRom(n) { let r = ''; for (const [v, l] of [[50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) while (n >= v) { r += l; n -= v; } return r; }
 function loreUnlock(ch) { const P = G.P; P.loreU = P.loreU || []; if (!P.loreU.includes(ch)) { P.loreU.push(ch); toast('Crónicas del Vínculo: «' + CRON[ch][0] + '» (' + P.loreU.length + '/' + CRON.length + ')', 'quest', 4); markDirty(); return true; } return false; }
 function dailyLore(id) { const d = calDay(), i = Math.floor(hash2(id.length * 13 + id.charCodeAt(3), d * 5 + 1, 66) * LORE_LINES.length) % LORE_LINES.length; return LORE_LINES[i]; }
 DLG_HOOKS.push((npc, opts) => { if (!npc.def || !npc.def.tf) return; opts.unshift({ label: '¿Qué se cuenta hoy?', icon: ['book'], fn: () => { const [ch, s] = dailyLore(npc.id); typeText(s); loreUnlock(ch); } }); });
 function openChronicles() {
   const P = G.P, U = P.loreU || [];
   openModal(`<h2>${iconHTML(['book'], 22)} Crónicas del Vínculo</h2><p class="hint">${U.length}/${CRON.length} capítulos. Los aldeanos cuentan un trozo distinto cada día («¿Qué se cuenta hoy?») y la Anciana Mira te narra uno por día.</p>
-    <div class="cron">${CRON.map(([t, x], i) => U.includes(i) ? `<details><summary><b>${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'][i]}. ${esc(t)}</b></summary><p>${esc(x)}</p></details>` : `<div class="cron-l">${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'][i]}. ???</div>`).join('')}</div>
+    <div class="cron">${CRON.map(([t, x], i) => U.includes(i) ? `<details><summary><b>${cronRom(i + 1)}. ${esc(t)}</b></summary><p>${esc(x)}</p></details>` : `<div class="cron-l">${cronRom(i + 1)}. ???</div>`).join('')}</div>
     <div class="row"><button class="btn" id="mclose">Cerrar</button></div>`, 'party');
   $('#mclose').onclick = closeModal;
 }

@@ -1,0 +1,4 @@
+x2218	en	Ore from the distant islands. Used to forge the sea armours (level 620-700).
+x2219	en	Sea armour (distant sea). Any class. Forged with ores and woods from the distant islands.
+x2220	en	Wood from the distant islands.
+x2221	en	Has the concert started? Tell me when they get to the duet.
