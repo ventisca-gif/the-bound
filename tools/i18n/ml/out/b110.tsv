@@ -1,0 +1,93 @@
+r153¦Prêmios do Coliseu¦闘技場の賞品¦Kolezyum ödülleri¦Prix du Colisée¦Kolosseum-Preise
+r154¦{4} fichas¦{4} トークン¦{4} jeton¦{4} jetons¦{4} Marken
+r155¦Decifre a língua antiga ({0}/3)¦古代語を解読する（{0}/3）¦Eski dili çöz ({0}/3)¦Déchiffre la langue ancienne ({0}/3)¦Entziffere die alte Sprache ({0}/3)
+r156¦A arqueóloga ensinou a você: {1}¦考古学者が教えてくれた：{1}¦Arkeolog sana öğretti: {1}¦L'archéologue t'a appris : {1}¦Die Archäologin hat dir beigebracht: {1}
+r157¦Online pela internet¦インターネットでオンライン¦İnternet üzerinden çevrim içi¦En ligne par Internet¦Online über das Internet
+r158¦Jogue com amigos em qualquer lugar, sem estar no mesmo WiFi. Tudo do modo WiFi (grupo, PvP, casamentos, mina, trens…) funciona igual. Plano grátis: até 20 jogadores conectados ao mesmo tempo no jogo todo.¦同じWiFiでなくても、どこにいる友だちとも遊べる。WiFiモードの機能（パーティー、PvP、結婚式、鉱山、電車…）はすべて同じように使える。無料プラン：ゲーム全体で同時接続は最大20人。¦Aynı WiFi'da olmadan arkadaşlarınla her yerden oyna. WiFi modundaki her şey (grup, PvP, düğünler, maden, trenler…) aynı şekilde çalışır. Ücretsiz plan: tüm oyunda aynı anda en fazla 20 bağlı oyuncu.¦Joue avec tes amis n'importe où, sans être sur le même WiFi. Tout ce qui marche en mode WiFi (groupe, PvP, mariages, mine, trains…) fonctionne pareil. Offre gratuite : jusqu'à 20 joueurs connectés en même temps dans tout le jeu.¦Spiel mit Freunden überall, ohne im selben WLAN zu sein. Alles aus dem WLAN-Modus (Gruppe, PvP, Hochzeiten, Mine, Züge …) funktioniert genauso. Gratis-Tarif: bis zu 20 gleichzeitig verbundene Spieler im ganzen Spiel.
+r159¦Código da sua sala¦あなたの部屋コード¦Oda kodun¦Code de ta salle¦Dein Raumcode
+r160¦{1}/{2} jogadores · {3}¦{1}/{2}人 · {3}¦{1}/{2} oyuncu · {3}¦{1}/{2} joueurs · {3}¦{1}/{2} Spieler · {3}
+r161¦Sair da sala¦部屋を出る¦Odadan ayrıl¦Quitter la salle¦Raum verlassen
+r162¦Seus amigos vão em¦友だちはこちらへ：¦Arkadaşların şuraya gider:¦Tes amis vont dans¦Deine Freunde gehen zu
+r163¦Grupo → Online pela internet → Entrar com código¦パーティー → インターネットでオンライン → コードで参加¦Grup → İnternet üzerinden çevrim içi → Kodla katıl¦Groupe → En ligne par Internet → Rejoindre avec un code¦Gruppe → Online über das Internet → Mit Code beitreten
+r164¦e digitam o código. Precisam escolher a mesma região.¦コードを入力する。同じ地域を選ぶ必要がある。¦ve kodu yazar. Aynı bölgeyi seçmeleri gerekir.¦et tapent le code. Ils doivent choisir la même région.¦und geben den Code ein. Sie müssen dieselbe Region wählen.
+r165¦Sair do mundo¦ワールドを出る¦Dünyadan ayrıl¦Quitter le monde¦Welt verlassen
+r166¦Região do servidor (todos precisam usar a mesma)¦サーバー地域（全員同じ地域を使う必要がある）¦Sunucu bölgesi (herkes aynısını kullanmalı)¦Région du serveur (tout le monde doit utiliser la même)¦Serverregion (alle müssen dieselbe nutzen)
+r167¦Sala privada¦プライベートルーム¦Özel oda¦Salle privée¦Privater Raum
+r168¦Criar sala privada¦プライベートルームを作る¦Özel oda oluştur¦Créer une salle privée¦Privaten Raum erstellen
+r169¦Entrar com código¦コードで参加¦Kodla katıl¦Rejoindre avec un code¦Mit Code beitreten
+r170¦Ex.: K7P2QX¦例：K7P2QX¦Örn.: K7P2QX¦Ex. : K7P2QX¦Z. B.: K7P2QX
+r171¦Mundos públicos¦公開ワールド¦Herkese açık dünyalar¦Mondes publics¦Öffentliche Welten
+r172¦Mundo {0}¦ワールド {0}¦Dünya {0}¦Monde {0}¦Welt {0}
+r173¦Ver mundos¦ワールドを見る¦Dünyaları gör¦Voir les mondes¦Welten ansehen
+r174¦Os outros jogadores veem seus emotes e danças.¦他のプレイヤーにもあなたのエモートとダンスが見える。¦Diğer oyuncular ifadelerini ve danslarını görür.¦Les autres joueurs voient tes émotes et tes danses.¦Andere Spieler sehen deine Emotes und Tänze.
+r175¦vai se casar com¦が結婚する。相手は¦şununla evleniyor:¦se marie avec¦heiratet
+r176¦em {2}. Quer ir ao casamento?¦、場所は{2}。結婚式に行く？¦, {2}'de. Düğüne gitmek ister misin?¦à {2}. Tu veux aller au mariage ?¦in {2}. Willst du zur Hochzeit gehen?
+r177¦Ir ao casamento¦結婚式に行く¦Düğüne git¦Aller au mariage¦Zur Hochzeit gehen
+r178¦Não, obrigado¦いいえ、結構です¦Hayır, teşekkürler¦Non, merci¦Nein, danke
+r179¦Encontrar um grupo¦パーティーを探す¦Bir grup bul¦Trouver un groupe¦Gruppe finden
+r180¦Entre num grupo de jogadores (máx. {0}). Em grupo vocês veem os mesmos monstros no mesmo lugar, dividem experiência e missões, e o dano aos chefes se soma.¦プレイヤーのパーティーに参加（最大{0}人）。パーティーでは同じ場所に同じモンスターが見え、経験値とクエストを共有し、ボスへのダメージは合算される。¦Bir oyuncu grubuna katıl (en fazla {0}). Grupta aynı canavarları aynı yerde görür, tecrübeyi ve görevleri paylaşırsınız ve patron hasarı toplanır.¦Rejoins un groupe de joueurs (max. {0}). En groupe, vous voyez les mêmes monstres au même endroit, partagez l'expérience et les quêtes, et les dégâts aux boss s'additionnent.¦Tritt einer Spielergruppe bei (max. {0}). In einer Gruppe seht ihr dieselben Monster am selben Ort, teilt Erfahrung und Quests, und der Schaden an Bossen wird zusammengezählt.
+r181¦Grupo de {0}¦{0}のパーティー¦{0} grubu¦Groupe de {0}¦Gruppe von {0}
+r182¦{1}/{2} jogadores · {3} Nv.{4}¦{1}/{2}人 · {3} Lv.{4}¦{1}/{2} oyuncu · {3} Sv.{4}¦{1}/{2} joueurs · {3} Niv.{4}¦{1}/{2} Spieler · {3} St.{4}
+r183¦Ainda não há grupos abertos.¦まだ募集中のパーティーはない。¦Henüz açık grup yok.¦Il n'y a pas encore de groupes ouverts.¦Es gibt noch keine offenen Gruppen.
+r184¦Criar um grupo¦パーティーを作る¦Grup oluştur¦Créer un groupe¦Gruppe erstellen
+r185¦Mude seu penteado, cores, corpo e roupa base. Sua classe, nível e equipamento não mudam. Preço:¦髪型、色、体型、基本の服を変えられる。クラス、レベル、装備は変わらない。価格：¦Saç modelini, renklerini, vücudunu ve temel kıyafetini değiştir. Sınıfın, seviyen ve teçhizatın değişmez. Fiyat:¦Change ta coiffure, tes couleurs, ton corps et tes vêtements de base. Ta classe, ton niveau et ton équipement ne changent pas. Prix :¦Ändere Frisur, Farben, Körper und Grundkleidung. Klasse, Stufe und Ausrüstung bleiben gleich. Preis:
+r186¦{0} de ouro¦{0} ゴールド¦{0} altın¦{0} or¦{0} Gold
+r187¦(você tem {1}).¦（所持：{1}）。¦({1} var).¦(tu as {1}).¦(du hast {1}).
+r188¦Salvar alterações¦変更を保存¦Değişiklikleri kaydet¦Enregistrer les modifications¦Änderungen speichern
+r189¦Ascensão!¦覚醒！¦Yükseliş!¦Ascension !¦Aufstieg!
+r190¦Você despertou como¦あなたの覚醒：¦Şu olarak uyandın:¦Tu t'es éveillé en¦Du bist erwacht als
+r191¦Além disso: +{3}% de ataque, +{4}% de vida e +{5}% de defesa. Sua aparência muda para sempre e os outros jogadores a veem.¦さらに攻撃+{3}%、体力+{4}%、防御+{5}%。見た目は永久に変わり、他のプレイヤーにも見える。¦Ayrıca: +%{3} saldırı, +%{4} can ve +%{5} savunma. Görünüşün sonsuza dek değişir ve diğer oyuncular da görür.¦En plus : +{3} % d'attaque, +{4} % de vie et +{5} % de défense. Ton apparence change pour toujours et les autres joueurs la voient.¦Außerdem: +{3} % Angriff, +{4} % Leben und +{5} % Verteidigung. Dein Aussehen ändert sich für immer und andere Spieler sehen es.
+r192¦Glória!¦栄光！¦Zafer!¦Gloire !¦Ruhm!
+r193¦Animação de ataque¦攻撃アニメーション¦Saldırı animasyonu¦Animation d'attaque¦Angriffsanimation
+r194¦Beijo ♥¦キス ♥¦Öpücük ♥¦Bisou ♥¦Kuss ♥
+r195¦Vida:¦体力：¦Can:¦Vie :¦Leben:
+r196¦Descansando ({0} min)¦休憩中（{0}分）¦Dinleniyor ({0} dk)¦Au repos ({0} min)¦Ruht sich aus ({0} Min.)
+r197¦Ficou em casa com sua família. O que você quer fazer?¦家族と一緒に家に残っている。どうする？¦Ailenle evde kaldı. Ne yapmak istersin?¦Il est resté à la maison avec ta famille. Que veux-tu faire ?¦Es ist bei deiner Familie zu Hause geblieben. Was möchtest du tun?
+r198¦Levar numa aventura¦冒険に連れていく¦Maceraya götür¦L'emmener à l'aventure¦Mit auf Abenteuer nehmen
+r199¦Nada¦何もしない¦Hiçbir şey¦Rien¦Nichts
+r200¦Deixar {0} em casa¦{0}を家に置いていく¦{0} evde kalsın¦Laisser {0} à la maison¦{0} zu Hause lassen
+r201¦Em casa brinca com seus filhos e você pode brincar com ele.¦家では子どもたちと遊び、あなたも一緒に遊べる。¦Evde çocuklarınla oynar, sen de onunla oynayabilirsin.¦À la maison, il joue avec tes enfants et tu peux jouer avec lui.¦Zu Hause spielt es mit deinen Kindern und du kannst mit ihm spielen.
+r202¦{0} está na sua casa. Vá vê-lo para brincar ou levá-lo com você.¦{0}は家にいる。会いに行って遊ぶか、連れていこう。¦{0} evinde. Oynamak ya da yanına almak için onu görmeye git.¦{0} est chez toi. Va le voir pour jouer ou l'emmener avec toi.¦{0} ist bei dir zu Hause. Besuche es, um zu spielen oder es mitzunehmen.
+r203¦{0} Bancada¦{0} 作業台¦{0} Tezgâh¦{0} Établi¦{0} Werkbank
+r204¦Fabrique blocos e móveis. Depois toque no¦ブロックや家具を作ろう。その後、町の近くか家で¦Blok ve mobilya yap. Sonra bir kasabanın yakınında ya da evinde¦Fabrique des blocs et des meubles. Puis touche le¦Stelle Blöcke und Möbel her. Tippe dann auf den
+r205¦martelo¦ハンマー¦çekiç¦marteau¦Hammer
+r206¦perto de uma cidade ou na sua casa e arraste-os com o dedo para colocá-los. Você tem {1} toras · {2} pedra · {3} ouro.¦をタップし、指でドラッグして配置しよう。所持：丸太{1} · 石{2} · ゴールド{3}。¦simgesine dokun ve yerleştirmek için parmağınla sürükle. {1} kütük · {2} taş · {3} altının var.¦près d'une ville ou dans ta maison et fais-les glisser avec ton doigt pour les placer. Tu as {1} bûches · {2} pierre · {3} or.¦in der Nähe einer Stadt oder in deinem Haus und zieh sie mit dem Finger an ihren Platz. Du hast {1} Stämme · {2} Stein · {3} Gold.
+r207¦{2} · {3} {4}+ para remover · você tem {5}¦{2} · 撤去には{3} {4}+ · 所持 {5}¦{2} · kaldırmak için {3} {4}+ · sende {5}¦{2} · {3} {4}+ pour le retirer · tu as {5}¦{2} · {3} {4}+ zum Entfernen · du hast {5}
+r208¦Mover¦移動¦Taşı¦Déplacer¦Verschieben
+r209¦Fabrique blocos numa bancada¦作業台でブロックを作ろう¦Tezgâhta blok yap¦Fabrique des blocs à un établi¦Stelle Blöcke an einer Werkbank her
+r210¦{0} Maestria em {1}¦{0} {1}の熟練¦{0} {1} Ustalığı¦{0} Maîtrise : {1}¦{0} Meisterschaft: {1}
+r211¦Rank atual:¦現在のランク：¦Şu anki rütbe:¦Rang actuel :¦Aktueller Rang:
+r212¦· {3} nível {4}/{5}¦· {3} レベル {4}/{5}¦· {3} seviye {4}/{5}¦· {3} niveau {4}/{5}¦· {3} Stufe {4}/{5}
+r213¦Agora: {0}¦現在：{0}¦Şu an: {0}¦Actuellement : {0}¦Jetzt: {0}
+r214¦Próximo rank: {0}¦次のランク：{0}¦Sonraki rütbe: {0}¦Rang suivant : {0}¦Nächster Rang: {0}
+r215¦Requisitos: {2} nível {3} · {4} de ouro{5}¦条件：{2} レベル {3} · {4} ゴールド{5}¦Gereksinimler: {2} seviye {3} · {4} altın{5}¦Conditions : {2} niveau {3} · {4} or{5}¦Voraussetzungen: {2} Stufe {3} · {4} Gold{5}
+r216¦Treinar¦修行する¦Eğit¦S'entraîner¦Trainieren
+r217¦Você já é Grão-Mestre. Não há mais nada para te ensinar.¦あなたはもうグランドマスターだ。教えることは何も残っていない。¦Zaten Büyük Ustasın. Sana öğretecek bir şey kalmadı.¦Tu es déjà Grand Maître. Il n'y a plus rien à t'apprendre.¦Du bist schon Großmeister. Es gibt nichts mehr, was man dir beibringen könnte.
+r218¦{0} Guarda-roupa de {1}¦{0} {1}のクローゼット¦{0} {1} gardırobu¦{0} Garde-robe de {1}¦{0} Kleiderschrank von {1}
+r219¦Escolha o que {2} veste. Muda na hora, inclusive enquanto vocês caminham juntos.¦{2}の服を選ぼう。一緒に歩いている間もすぐに変わる。¦{2} ne giyeceğini seç. Hemen değişir, birlikte yürürken bile.¦Choisis ce que porte {2}. Ça change tout de suite, même pendant que vous marchez ensemble.¦Wähle, was {2} trägt. Es ändert sich sofort, auch während ihr zusammen geht.
+r220¦{0} Crônicas do Vínculo¦{0} 絆の年代記¦{0} Bağ Vakayinameleri¦{0} Chroniques du Lien¦{0} Chroniken des Bandes
+r221¦{1}/{2} capítulos. Os moradores contam um pedaço diferente a cada dia ("Quais são as novidades hoje?") e a Anciã Mira narra um por dia.¦{1}/{2}章。村人は毎日違う話をしてくれ（「今日の知らせは？」）、長老Miraは1日に1章語る。¦{1}/{2} bölüm. Köylüler her gün farklı bir parça anlatır ("Bugün ne haber?") ve Yaşlı Mira günde bir tane anlatır.¦{1}/{2} chapitres. Les villageois racontent un morceau différent chaque jour (« Quelles sont les nouvelles ? ») et l'Ancienne Mira en raconte un par jour.¦{1}/{2} Kapitel. Die Dorfbewohner erzählen jeden Tag ein anderes Stück („Was gibt es Neues?“) und die Älteste Mira erzählt eines pro Tag.
+r222¦Você deixa uma vela acesa. Sente a mão dos que vieram antes:¦火を灯したろうそくを置く。先人たちの手を感じる：¦Yanan bir mum bırakıyorsun. Senden öncekilerin elini hissediyorsun:¦Tu laisses une bougie allumée. Tu sens la main de ceux qui sont venus avant :¦Du stellst eine brennende Kerze ab. Du spürst die Hand derer, die vor dir kamen:
+r223¦+8% de ataque e velocidade por 10 minutos¦攻撃と速度+8%（10分間）¦10 dakika +%8 saldırı ve hız¦+8 % d'attaque et de vitesse pendant 10 minutes¦+8 % Angriff und Tempo für 10 Minuten
+r224¦Nv. {1}¦Lv. {1}¦Sv. {1}¦Niv. {1}¦St. {1}
+r225¦"Fundador dos Vigias da Aurora. Encontrou o primeiro fio vazio."¦「暁の見張り番の創設者。最初の空の糸を見つけた。」¦"Şafak Bekçileri'nin kurucusu. İlk boş ipliği buldu."¦« Fondateur des Guetteurs de l'Aube. Il a trouvé le premier fil vide. »¦„Gründer der Wächter der Morgenröte. Fand den ersten leeren Faden.“
+r226¦Velmira se ajoelha ao seu lado e olha para você.¦Velmiraはあなたの隣にひざまずき、あなたを見つめる。¦Velmira yanına diz çöküp sana bakıyor.¦Velmira s'agenouille à côté de toi et te regarde.¦Velmira kniet sich neben dich und sieht dich an.
+r227¦Seu corpo vai virar¦あなたの体は¦Vücudun şuna dönüşecek:¦Ton corps va devenir du¦Dein Körper wird zu
+r228¦borracha¦ゴム¦lastik¦caoutchouc¦Gummi
+r229¦. Você ganha cinco técnicas novas, e os golpes corpo a corpo esticam seu braço.¦になる。新しい技を5つ覚え、近接攻撃では腕が伸びる。¦. Beş yeni teknik kazanırsın ve yakın dövüş vuruşları kolunu uzatır.¦. Tu gagnes cinq nouvelles techniques, et tes coups au corps à corps étirent ton bras.¦. Du erhältst fünf neue Techniken, und Nahkampftreffer dehnen deinen Arm.
+r230¦Você pode ficar¦あなたは¦Şu hâle gelebilirsin:¦Tu peux devenir¦Du kannst
+r231¦invisível¦透明¦görünmez¦invisible¦unsichtbar
+r232¦por seis segundos.¦に6秒間なれる。¦altı saniye boyunca.¦pendant six secondes.¦für sechs Sekunden werden.
+r233¦Seu corpo pode se dividir ao ser atingido. Cada golpe recebido tem¦攻撃を受けると体が分裂できる。被弾ごとに¦Vücudun vurulunca bölünebilir. Gelen her vuruşun¦Ton corps peut se diviser quand il est frappé. Chaque coup reçu a¦Dein Körper kann sich bei Treffern teilen. Jeder eingehende Treffer hat
+r234¦de chance de ser esquivado automaticamente.¦の確率で自動回避する。¦otomatik olarak savuşturulma şansı var.¦de chances d'être esquivé automatiquement.¦Chance, automatisch ausgewichen zu werden.
+r235¦As ferramentas são¦道具は¦Aletler¦Les outils s'¦Werkzeuge werden
+r236¦equipadas no Inventário¦インベントリで装備し¦Envanterde kuşanılır¦équipent dans l'Inventaire¦im Inventar ausgerüstet
+r237¦e usadas com sua casa na barra de baixo: 🪓 cortar, ⛏ minerar e 🎣 pescar. A Anciã Mira dá a você um machado, uma vara e uma picareta.¦、下のバーの枠で使う：🪓 伐採、⛏ 採掘、🎣 釣り。長老Miraが斧、釣り竿、つるはしをくれる。¦ve alt çubuktaki yuvalarıyla kullanılır: 🪓 kes, ⛏ kaz ve 🎣 balık tut. Yaşlı Mira sana bir balta, bir olta ve bir kazma verir.¦et s'utilisent avec leur case dans la barre du bas : 🪓 couper, ⛏ miner et 🎣 pêcher. L'Ancienne Mira te donne une hache, une canne et une pioche.¦und mit ihrem Feld in der unteren Leiste benutzt: 🪓 fällen, ⛏ abbauen und 🎣 angeln. Die Älteste Mira gibt dir eine Axt, eine Angel und eine Spitzhacke.
+r238¦Água: toque na casa 🎣 para lançar. Quando morder, toque de novo e¦水辺：🎣の枠をタップして投げる。食いついたらもう一度タップし、¦Su: atmak için 🎣 yuvasına dokun. Balık vurunca tekrar dokun ve¦Eau : touche la case 🎣 pour lancer. Quand ça mord, touche à nouveau et¦Wasser: Tippe auf das Feld 🎣, um auszuwerfen. Wenn einer anbeißt, tippe erneut und
+r239¦para manter o peixe na zona verde.¦で魚を緑のゾーンに保とう。¦ile balığı yeşil bölgede tut.¦pour garder le poisson dans la zone verte.¦, um den Fisch in der grünen Zone zu halten.
+r240¦Planta: chegue perto e toque em¦植物：近づいて¦Bitki: yanına git ve¦Plante : approche-toi et touche¦Pflanze: Geh hin und tippe auf
+r241¦para colher. É usada em poções e comida.¦をタップして摘む。ポーションや料理に使う。¦simgesine dokunarak topla. İksirlerde ve yemekte kullanılır.¦pour la cueillir. Elle sert pour les potions et la nourriture.¦, um sie zu pflücken. Sie wird für Tränke und Essen verwendet.
+r242¦{2} · Nível {3}{4}¦{2} · レベル {3}{4}¦{2} · Seviye {3}{4}¦{2} · Niveau {3}{4}¦{2} · Stufe {3}{4}
+r243¦Fale com¦話しかけよう：¦Şununla konuş:¦Parle à¦Sprich mit
+r244¦(tem um¦（頭上に¦(başının üstünde¦(il a un¦(hat ein
+r245¦sobre a cabeça) para começar.¦がある）で始まる。¦var) başlamak için.¦au-dessus de la tête) pour commencer.¦über dem Kopf), um zu beginnen.
