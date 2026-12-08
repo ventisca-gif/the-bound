@@ -1,0 +1,170 @@
+x2626	en	Drops when you chop trees. Put it in the 🧱 slot and plant it: a tree grows in a few minutes.
+x2627	en	Dropped by night skeletons and spiders. Used for TNT and flares.
+x2628	en	Scares away nearby night monsters.
+x2629	en	Use it facing a sapling: it grows at once.
+x2630	en	Birch wall
+x2631	en	Birch door
+x2632	en	Birch window
+x2633	en	Cherry wall
+x2634	en	Cherry door
+x2635	en	Cherry window
+x2636	en	Sandstone wall
+x2637	en	Sandstone door
+x2638	en	Obsidian wall
+x2639	en	Obsidian door
+x2640	en	Mossy stone wall
+x2641	en	Mossy stone door
+x2642	en	Birch fence
+x2643	en	herbs
+x2644	en	raw fish
+x2645	en	next to water (or a well)
+x2646	en	next to a lit fire, oven or cauldron
+x2647	en	next to the workbench
+x2648	en	Survival items
+x2649	en	Materials and food that only exist in this mode. Hot food and syrup cure colds.
+x2650	en	You need to be: 
+x2651	en	Build: place in front (long-press to choose)
+x2652	en	Build slot
+x2653	en	Equip a block, furniture or seed: tap it to place it in front of you, anywhere. With 🔨 Break you remove what is in front (your things go back to the inventory). Long-press the slot to change.
+x2654	en	Break
+x2655	en	Walls, floors, furniture, trees, rocks and saplings
+x2656	en	You have no blocks. Craft them in ⛏ › Craft › Blocks and furniture.
+x2657	en	Unequip
+x2658	en	There is nothing to break in front.
+x2659	en	You cannot build here.
+x2660	en	It does not fit there: you need a free, flat spot in front of you.
+x2661	en	Plant the seed in front of you on free ground (grass, dirt, sand or snow), not on built floors.
+x2662	en	You already have too many planted trees.
+x2663	en	Sapling planted: it will grow in a few minutes.
+x2664	en	A monster broke: 
+x2665	en	Te has resfriado
+x2666	en	You caught a cold
+x2667	en	Without a house or fire, the night chills you. Sleep in a bed or have soup, tea or syrup.
+x2668	en	Your cold is gone.
+x2669	en	Your cold is cured.
+x2670	en	In Survival gold is only earned by defeating monsters.
+x2671	en	Medium wooden house with kitchen (9×7)
+x2672	en	Medium stone house with kitchen (9×7)
+x2673	en	Two-room birch house (11×7)
+x2674	en	there is a slope or a cliff
+x2675	en	there is water, lava or stairs
+x2676	en	something is already built there
+x2677	en	there is something that is not cleared by itself (mushrooms, bones, chests…)
+x2678	en	it goes outside the area where you can build
+x2679	en	It does not fit here
+x2680	en	Face a flat, clear spot: it builds in front of you.
+x2681	en	Your house is ready! If it has a bed, a door and a light, someone will come to live in it.
+x2682	en	Bruno the builder
+x2683	en	Nice place to live! If you need materials, I have them for gold.
+x2684	en	Gold comes from monsters. The stronger they are, the more they give.
+x2685	en	Tita the cook
+x2686	en	A hot soup cures colds and stops hunger.
+x2687	en	Cook next to a lit campfire, an oven or a cauldron.
+x2688	en	Lía the healer
+x2689	en	Sleep under a roof: nights outdoors bring colds.
+x2690	en	If you catch a cold, you heal much slower. A syrup fixes it.
+x2691	en	Lost their home: 
+x2692	en	Has moved into one of your houses!
+x2693	en	Is back in one of your houses.
+x2694	en	In creative mode you already have everything.
+x2695	en	Campfire lit: it burns for 4 minutes. Add logs to make it last longer.
+x2696	en	You need 1 log.
+x2697	en	Campfire lit (4 min).
+x2698	en	Fire time left: 
+x2699	en	It gives light and warmth (removes the chill) and keeps night monsters away.
+x2700	en	Add wood (+2 min)
+x2701	en	Light TNT
+x2702	en	Get away! It explodes in 3 seconds.
+x2703	en	Collect honey
+x2704	en	The bees are still working: 
+x2705	en	Make fertilizer
+x2706	en	Put in 3 plant fiber to make fertilizer.
+x2707	en	Get water
+x2708	en	Still filling up: 
+x2709	en	Draw water
+x2710	en	Check the time
+x2711	en	Look at the map
+x2712	en	Creative mode
+x2713	en	You are immortal. Take materials and items from /items. /survival to go back.
+x2714	en	Your Survival inventory is back.
+x2715	en	Creative mode only (/creative).
+x2716	en	Blocks
+x2717	en	Creative items
+x2718	en	Tap an item to take a stack. No weapons or armour.
+x2719	en	Empty inventory
+x2720	en	Creative inventory emptied.
+x2721	en	No chest in creative: nothing from here goes to Survival.
+x2722	en	Weapons, armour and potions cannot be crafted in creative.
+x2723	en	Open chests and graves in Survival (/survival).
+x2724	en	List of commands
+x2725	en	Your world seed
+x2726	en	Seed: 
+x2727	en	Where you are and your respawn point
+x2728	en	Go back to your bed or respawn point
+x2729	en	Go back to the start of the world
+x2730	en	Call the guide and see his tips
+x2731	en	Nilo is coming with you.
+x2732	en	easy|normal|hard|impossible
+x2733	en	Change your world difficulty
+x2734	en	Use: /difficulty easy, normal, hard or impossible
+x2735	en	Difficulty: 
+x2736	en	Creative mode: immortal with endless materials
+x2737	en	You are already in creative mode.
+x2738	en	Creative mode on. Type /items.
+x2739	en	Back to Survival
+x2740	en	You are already in Survival.
+x2741	en	Back in Survival.
+x2742	en	Open the creative items
+x2743	en	item [amount]
+x2744	en	Give yourself a creative item
+x2745	en	I cannot find that item.
+x2746	en	Make it day
+x2747	en	Make it night
+x2748	en	Set an hour
+x2749	en	Use: /time 0-23
+x2750	en	Go to some coordinates
+x2751	en	Use: /tp X Y
+x2752	en	Full health, hunger and no cold
+x2753	en	Remove the monsters around you
+x2754	en	Unknown command. Type /help.
+x2755	en	That is a creative mode command: type /creative.
+x2756	en	Type /help to see the commands.
+x2757	en	Commands
+x2758	en	Only works in Survival.
+x2759	en	Face a sapling you planted.
+x2760	en	The monsters flee: 
+x2761	en	No night monsters nearby.
+x2762	en	You have a cold: you do not regain health on your own and you get hungrier. Sleep in a bed, stay by the fire or have soup, tea or syrup.
+x2763	en	You are cold. Nights outdoors, snow or water chill you; on your floors, at home or by a fire you warm up. When the chill is full you catch a cold.
+x2764	en	If you build a house with a bed, a door, walls and a light, someone will move in: first Bruno the builder (sells materials for gold); with 2 houses, Tita the cook; with 3, Lía the healer.
+x2765	en	Use the 🧱 slot in the bottom bar: equip a block or a seed and tap it to place it in front of you. With 🔨 you break.
+x2766	en	All about this mode
+x2767	en	Weapons and armour
+x2768	en	The 🧱 slot below places the block, furniture or seed you equip in front of you; 🔨 breaks what is in front. Long-press the slot to change. In ⛏ › Craft there are huts and medium houses with a kitchen that build themselves.
+x2769	en	Here what you chop does not grow back. Trees drop seeds: plant them with the 🧱 slot and in a few minutes you will have a tree (fertilizer makes it grow at once).
+x2770	en	Monsters
+x2771	en	At night zombies, skeletons and spiders come out. Strong and night monsters slowly break your walls and doors: stone and obsidian last longer. Traps, TNT and flares help.
+x2772	en	Colds
+x2773	en	Nights outdoors, snow and water chill you. When the chill is full you catch a cold: you do not regain health on your own and get hungrier. It is cured by sleeping in a bed or with soup, tea or syrup; by the fire or at home it passes sooner.
+x2774	en	Fire and cooking
+x2775	en	The campfire burns for 4 minutes (add logs), gives light and warmth and keeps monsters away. Next to it, an oven or a cauldron you can cook. Soup, stew, skewers, bread, tea…
+x2776	en	Neighbours
+x2777	en	A house with a bed, a door, 8 walls and a light near the bed attracts a neighbour. Bruno sells materials, Tita food and Lía cures, all for gold.
+x2778	en	Gold in this mode is separate from Normal mode and is only earned by defeating monsters: more for stronger, elite and night ones.
+x2779	en	Tap ⌨ at the top or type «/» in the chat: /help, /home, /coords, /difficulty… and /creative for an immortal creative mode with endless materials (creative items do not carry over to Survival).
+x2780	en	Looks
+x2781	en	Here you always see the armour you wear, without the helmet, and cosmetics are not shown. Any class can use the weapons and armour of every class.
+x2782	en	Survival weapons and armour
+x2783	en	They are forged in ⛏ › Craft › Smithing next to your workbench, with ores you find by mining (better the farther from the start). They also appear in chests around the world. Here any class can use the weapons and armour of every class; the helmet protects even though it is not shown.
+x2784	en	Planks, rope, charcoal, glass, gunpowder, hot food, bandages…
+x2785	en	with furniture and light
+x2786	en	Creative
+x2787	en	Chill
+x2788	en	More health and strength · +1 skill
+x2789	en	Platinum Bond
+x2790	en	No gold is earned in Survival: the currency is the Platinum Bond, dropped by monsters.
+x2791	en	Nice place to live! If you need materials, I have them for Platinum Bonds.
+x2792	en	Silver Platinum Bond coins come from monsters. The stronger they are, the more they give.
+x2793	en	If you build a house with a bed, a door, walls and a light, someone will move in: first Bruno the builder (sells materials for Platinum Bonds); with 2 houses, Tita the cook; with 3, Lía the healer.
+x2794	en	A house with a bed, a door, 8 walls and a light near the bed attracts a neighbour. Bruno sells materials, Tita food and Lía cures, all for Platinum Bonds.
+x2795	en	The currency of this mode is the silver Platinum Bond coins (VP). They are only earned by defeating monsters: more for stronger, elite and night ones. You buy from your neighbours with them. Normal mode gold is not earned or spent here, and it is not lost.
