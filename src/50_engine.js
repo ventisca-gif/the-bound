@@ -5,6 +5,7 @@ let VW = 400, VH = 225;
 // v4.0: la pantalla se dibuja al doble por dentro (HDS = 2) para que la ropa tenga píxeles finos; se puede apagar en Ajustes
 let HDS = (() => { try { return localStorage.getItem('thebound.hd') === '0' ? 1 : 2; } catch (e) { return 2; } })();
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
+const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 function resize() {
   const w = innerWidth, h = innerHeight; let s;
   if (w >= h) s = Math.min(h / 216, w / 380); else s = Math.min(w / 240, h / 300);
@@ -205,8 +206,12 @@ function render() {
     const lights = collectLights(M, cx, cy, drawList);
     for (const L of lights) { const g = glowSprite(L.r, 'rgba(255,255,255,1)'); lctx.drawImage(g, Math.round(L.x - cx - L.r), Math.round(L.y - cy - L.r)); }
     ctx.drawImage(lightCv, 0, 0);
-    ctx.globalCompositeOperation = 'lighter';
-    for (const L of lights) if (L.c) { const g = glowSprite(Math.round(L.r * 0.7), L.c); ctx.globalAlpha = dk * 0.9; ctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); }
+    // 7.75: los brillos de color se suman en una capa a resolución normal y se pegan de una vez (antes ~50 dibujos en HD con 'lighter': de noche en Albor era ~2,4 pantallas de mezcla por cuadro)
+    let nc = 0; for (const L of lights) if (L.c) nc++;
+    if (nc && nc < 10) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = dk * 0.9; for (const L of lights) if (L.c) { const g = glowSprite(Math.round(L.r * 0.7), L.c); ctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); } nc = 0; }   // con pocas luces sale más barato dibujarlas directas
+    let gl = 0; if (nc) for (const L of lights) if (L.c) { if (!gl) { gl = 1; if (glowCv.width !== VW || glowCv.height !== VH) { glowCv.width = VW; glowCv.height = VH; } gctx.globalCompositeOperation = 'source-over'; gctx.globalAlpha = 1; gctx.clearRect(0, 0, VW, VH); gctx.globalCompositeOperation = 'lighter'; gctx.globalAlpha = dk * 0.9; }
+      const g = glowSprite(Math.round(L.r * 0.7), L.c); gctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); }
+    if (gl) { ctx.globalCompositeOperation = 'lighter'; ctx.drawImage(glowCv, 0, 0); ctx.globalCompositeOperation = 'source-over'; }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   }
   drawWeather(cx, cy, 1);

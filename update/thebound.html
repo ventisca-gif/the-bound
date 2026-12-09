@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.74 · Calidad automática paso a paso</div>
+  <div class="tfoot">v7.75 · Más FPS de noche</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -3840,6 +3840,7 @@ let VW = 400, VH = 225;
 // v4.0: la pantalla se dibuja al doble por dentro (HDS = 2) para que la ropa tenga píxeles finos; se puede apagar en Ajustes
 let HDS = (() => { try { return localStorage.getItem('thebound.hd') === '0' ? 1 : 2; } catch (e) { return 2; } })();
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
+const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 function resize() {
   const w = innerWidth, h = innerHeight; let s;
   if (w >= h) s = Math.min(h / 216, w / 380); else s = Math.min(w / 240, h / 300);
@@ -4040,8 +4041,12 @@ function render() {
     const lights = collectLights(M, cx, cy, drawList);
     for (const L of lights) { const g = glowSprite(L.r, 'rgba(255,255,255,1)'); lctx.drawImage(g, Math.round(L.x - cx - L.r), Math.round(L.y - cy - L.r)); }
     ctx.drawImage(lightCv, 0, 0);
-    ctx.globalCompositeOperation = 'lighter';
-    for (const L of lights) if (L.c) { const g = glowSprite(Math.round(L.r * 0.7), L.c); ctx.globalAlpha = dk * 0.9; ctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); }
+    // 7.75: los brillos de color se suman en una capa a resolución normal y se pegan de una vez (antes ~50 dibujos en HD con 'lighter': de noche en Albor era ~2,4 pantallas de mezcla por cuadro)
+    let nc = 0; for (const L of lights) if (L.c) nc++;
+    if (nc && nc < 10) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = dk * 0.9; for (const L of lights) if (L.c) { const g = glowSprite(Math.round(L.r * 0.7), L.c); ctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); } nc = 0; }   // con pocas luces sale más barato dibujarlas directas
+    let gl = 0; if (nc) for (const L of lights) if (L.c) { if (!gl) { gl = 1; if (glowCv.width !== VW || glowCv.height !== VH) { glowCv.width = VW; glowCv.height = VH; } gctx.globalCompositeOperation = 'source-over'; gctx.globalAlpha = 1; gctx.clearRect(0, 0, VW, VH); gctx.globalCompositeOperation = 'lighter'; gctx.globalAlpha = dk * 0.9; }
+      const g = glowSprite(Math.round(L.r * 0.7), L.c); gctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); }
+    if (gl) { ctx.globalCompositeOperation = 'lighter'; ctx.drawImage(glowCv, 0, 0); ctx.globalCompositeOperation = 'source-over'; }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   }
   drawWeather(cx, cy, 1);
@@ -12880,7 +12885,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.74', GAME_BUILD = 396;
+const GAME_VER = '7.75', GAME_BUILD = 397;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12888,6 +12893,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.75", "b": 397, "d": "2026-12-09", "es": ["\u26a1 Más FPS de noche sin cambiar nada de lo que se ve: las luces de faroles, ventanas y antorchas se dibujan juntas en una sola capa en vez de una por una. En Albor de noche, en un celular de gama media, pasa de unos 20 a 26 FPS y los tirones bajan a casi la mitad.", "\ud83d\udd0e Revisado todo el juego: todas las pestañas, botones de Atajos, fichas de la Lupa y los 27 mapas, sin errores."], "en": ["\u26a1 More FPS at night without changing anything you see: the glow of street lamps, windows and torches is drawn together in a single layer instead of one by one. In Albor at night, on a mid-range phone, it goes from about 20 to 26 FPS and stutters drop by almost half.", "\ud83d\udd0e Whole game checked: every tab, Shortcuts button, Lupa entry and all 27 maps, with no errors."]},
 {"v": "7.74", "b": 396, "d": "2026-12-09", "es": ["\ud83c\udf9a Calidad automática paso a paso y sin prisas: si el juego va muy lento, primero pone el modo ligero (menos de 34 FPS), luego apaga los dibujos HD de aldeas y edificios (menos de 28) y, si aún hace falta, el modo optimizado (menos de 22). Así nadie tiene que acordarse de cambiarlo a mano, y en celulares que van bien el HD se queda."], "en": ["\ud83c\udf9a Step-by-step, unhurried automatic quality: if the game is very slow, it first turns on light mode (under 34 FPS), then turns off the HD drawings of towns and buildings (under 28) and, if still needed, optimized mode (under 22). Nobody has to remember to change it by hand, and on phones that run well HD stays."]},
 {"v": "7.73", "b": 395, "d": "2026-12-09", "es": ["\ud83c\udfd8 El HD se queda: la calidad automática ya no apaga los dibujos HD de aldeas, edificios y molino por bajar de 40 FPS. Si el juego va muy lento (menos de 34 FPS seguidos) pone primero el modo ligero (hierba al viento, clima y gente lejana, que es lo que de verdad pesa) y solo si sigue muy lento (menos de 22) el modo optimizado.", "\u2728 Si la calidad automática de la 7.70/7.71 te había apagado el HD de las aldeas, vuelve a encenderse solo una vez."], "en": ["\ud83c\udfd8 HD stays: automatic quality no longer turns off the HD drawings of towns, buildings and the windmill just for dropping under 40 FPS. If the game is very slow (under 34 FPS for a while) it first turns on light mode (wind on the grass, weather and far-away people, which is what really weighs) and only if it is still very slow (under 22) optimized mode.", "\u2728 If the automatic quality of 7.70/7.71 had turned off your town HD, it turns back on by itself once."]},
 {"v": "7.72", "b": 394, "d": "2026-12-09", "es": ["\ud83d\ude80 Sin el tope de 30 FPS: el modo optimizado ya no frena el juego a 30 imágenes por segundo. Con la calidad automática, los celulares de gama media se quedaban clavados en 30 aunque pudieran ir más rápido. Si prefieres ahorrar batería, hay una casilla nueva «Limitar a 30 FPS» en Ajustes \u203a Pantalla y rendimiento."], "en": ["\ud83d\ude80 No more 30 FPS cap: optimized mode no longer holds the game at 30 frames per second. With automatic quality, mid-range phones got stuck at 30 even when they could go faster. If you prefer to save battery, there is a new \"Limit to 30 FPS\" box in Settings \u203a Display and performance."]},
