@@ -1,21 +1,27 @@
 {
- "build": 389,
- "ver": "7.67",
+ "build": 390,
+ "ver": "7.68",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92492525,
- "sha256": "53f8c13e27ffa2a403ff36e8aa115beccc17be44ae0214c4c3aa08033b381d5d",
+ "size": 92583111,
+ "sha256": "cabe61427f93a9dc47c098204ceb57a0f63af0d30da646d3435436c8a4228e1a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63668467,
- "gzSha256": "dc884995ced27b0e64d6fb1062bd60376605481bfede5f072e1fcccf1ef21192",
+ "gzSize": 63697526,
+ "gzSha256": "164cffd24fe019e6d73b7da9eeb5c0ff9f99c91636ac2a53657b632bedc28bc9",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⚡ Restaurante y sede del gremio más fluidos: el suelo HD sale directo (entrar ya no da tirón: de ~0,3 s a ~0,07 s en móviles lentos), el arte se prepara en ratos libres y los pedidos y la luz de las lámparas se dibujan desde imágenes guardadas."
+   "🏘 Aldeas de Tierra Vínculo en HD: todas las casas, tiendas, posadas, herrerías y el molino redibujados a doble resolución (tejas, pizarra o paja con sombreado, paredes de yeso, piedra o troncos, ventanas con contraventanas y macetas, puertas en arco y letreros colgantes). Las casas iguales ahora cambian de techo, color y adornos para que el pueblo no se vea repetido.",
+   "⛲ Objetos de la calle y del mundo en HD: reloj, fuente animada, faroles, pozos, bancos, puestos, carros, vallas, barriles, estatuas, fogatas y braseros con fuego animado, forjas, faro, tótems y mucho más.",
+   "🏠 Por dentro también: suelo de roble y paredes de piedra HD en casas y tiendas, y mostradores, estanterías, chimeneas, camas, mesas, cofres y calderos nuevos.",
+   "⚡ Sin lag: el arte HD se prepara poco a poco en ratos libres y el pueblo cercano se adelanta. Arreglado un tirón de casi 1 s al ver por primera vez a alguien en el Lobo de Escarcha o el Draco de Brasa."
   ],
   "en": [
-   "⚡ Smoother restaurant and guild hall: the HD floor is drawn directly (entering no longer stutters: from ~0.3 s to ~0.07 s on slow phones), the art is prepared in idle moments and the orders and lamp light are drawn from saved images."
+   "🏘 Bond Land villages in HD: every house, shop, inn, smithy and the windmill redrawn at double resolution (shaded clay tiles, slate or thatch, plaster, stone or log walls, windows with shutters and flower boxes, arched doors and hanging signs). Identical houses now get different roofs, colours and details so the town does not look repetitive.",
+   "⛲ Street and world objects in HD: clock, animated fountain, lamps, wells, benches, stalls, carts, fences, barrels, statues, campfires and braziers with animated fire, forges, lighthouse, totems and much more.",
+   "🏠 Inside too: HD oak floors and stone walls in houses and shops, plus new counters, shelves, fireplaces, beds, tables, chests and cauldrons.",
+   "⚡ No lag: the HD art is prepared little by little in idle moments and the nearby town is prepared ahead. Fixed a stutter of almost 1 s the first time you saw someone on the Frost Wolf or the Ember Drake."
   ]
  }
 }
