@@ -50,7 +50,7 @@ function optGC(force) {
 V33_TICKS.push(dt => { OPT_GCT += dt; if (OPT_GCT > 25) { OPT_GCT = 0; optGC(false); } });
 // ---- Ajustes: casilla del modo optimizado ----
 { const _ro = renderOpts; renderOpts = function (B) { _ro(B); const q = $('#oQ'); if (!q || $('#oOpt')) return; const lb = q.closest('label');
-  lb.insertAdjacentHTML('beforebegin', `<label class="tg"><input type="checkbox" id="oOpt" ${OPT.on ? 'checked' : ''}> ${L2('Modo optimizado: para celulares de pocos recursos o con lag (sin clima ni lluvia, efectos simples, sin HD, 30 imágenes por segundo)', 'Optimized mode: for low-end phones or lag (no weather or rain, simple effects, no HD, 30 frames per second)')}</label>`);
+  lb.insertAdjacentHTML('beforebegin', `<label class="tg"><input type="checkbox" id="oOpt" ${OPT.on ? 'checked' : ''}> ${L2('Modo optimizado: para celulares de pocos recursos o con lag (sin clima ni lluvia, efectos simples, sin HD)', 'Optimized mode: for low-end phones or lag (no weather or rain, simple effects, no HD)')}</label>`);
   $('#oOpt').onchange = e => { if (!e.target.checked) optManual(); optApply(e.target.checked, false); renderPanel(); }; }; }
 if (OPT.on) { try { SETTINGS.quality = 0; SETTINGS.weather = false; } catch (e) { } }
 { const _ls = loadSettings; loadSettings = function () { _ls(); if (OPT.on) { SETTINGS.quality = 0; SETTINGS.weather = false; G.quality = 0; } }; }

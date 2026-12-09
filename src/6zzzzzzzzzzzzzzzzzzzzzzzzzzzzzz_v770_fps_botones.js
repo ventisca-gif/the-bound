@@ -98,6 +98,7 @@ hookAfter('renderOpts', (r, B) => { try { if (!B || B.querySelector('#oFps7')) r
 <label class="tg"><input type="checkbox" id="oFps7" ${a7Get('fps', '1') === '1' ? 'checked' : ''}> ${L2('Mostrar los FPS (imágenes por segundo) junto al oro', 'Show FPS (frames per second) next to the gold')}</label>
 <label class="tg"><input type="checkbox" id="oAq7" ${a7Get('aq', '1') === '1' ? 'checked' : ''}> ${L2('Calidad automática (recomendado): si el juego va lento, cambia los gráficos solo, paso a paso: dibujos HD de aldeas → modo ligero → modo optimizado. Quítala si prefieres elegir tú', 'Automatic quality (recommended): if the game is slow, it changes the graphics by itself, step by step: HD town drawings → light mode → optimized mode. Turn it off if you prefer to choose yourself')}</label>
 <label class="tg"><input type="checkbox" id="oLite7" ${A7.lite ? 'checked' : ''}> ${L2('Modo ligero: sin hierba al viento ni clima dibujado y menos gente lejos (el HD de los personajes se queda)', 'Light mode: no wind on the grass, no weather effects and fewer far-away people (character HD stays)')}</label>
+<label class="tg"><input type="checkbox" id="oCap7" ${a7Get('cap30', '0') === '1' ? 'checked' : ''}> ${L2('Limitar a 30 FPS (ahorra batería; el modo optimizado ya no lo limita solo)', 'Limit to 30 FPS (saves battery; optimized mode no longer limits it by itself)')}</label>
 <label class="tg"><input type="checkbox" id="oArt7" ${A8.off ? '' : 'checked'}> ${L2('Dibujos HD de aldeas, objetos y edificios (apágalo si tu celular va lento en los pueblos)', 'HD drawings of towns, objects and buildings (turn it off if your phone is slow in towns)')}</label>
 <h3>🎮 ${L2('Botones', 'Buttons')}</h3>
 <div class="row" id="oSz7"><span>${L2('Tamaño:', 'Size:')}</span> ${[L2('Pequeño', 'Small'), L2('Normal', 'Normal'), L2('Grande', 'Large')].map((t, i) => `<button class="btn sm${A7B.sz === i ? ' gold' : ''}" data-sz="${i}">${t}</button>`).join('')}</div>
@@ -107,6 +108,7 @@ hookAfter('renderOpts', (r, B) => { try { if (!B || B.querySelector('#oFps7')) r
   d.querySelector('#oAq7').onchange = e => a7Set('aq', e.target.checked ? '1' : '0');
   d.querySelector('#oArt7').onchange = e => a7Art(e.target.checked);
   d.querySelector('#oLite7').onchange = e => a7Lite(e.target.checked);
+  d.querySelector('#oCap7').onchange = e => { a7Set('cap30', e.target.checked ? '1' : '0'); A7.cap30 = e.target.checked; };
   for (const b of d.querySelectorAll('#oSz7 button')) b.onclick = () => { a7BtnSize(+b.dataset.sz); for (const x of d.querySelectorAll('#oSz7 button')) x.classList.toggle('gold', x === b); };
   d.querySelector('#oMv7').onclick = a7EditStart;
   d.querySelector('#oRs7').onclick = () => { a7BtnReset(); toast(L2('Botones en su sitio original.', 'Buttons back to their original place.'), 'info', 3); };
