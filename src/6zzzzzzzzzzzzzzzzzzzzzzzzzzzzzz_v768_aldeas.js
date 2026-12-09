@@ -300,7 +300,7 @@ function a8Need(r, f, gen) { const c = r && r.c; if (!c || c.h2 || c.a8q) return
 function a8Anim(key, r, n, fps, paint) { let A = A8.an[key]; const t = G.t;
   if (A && A.ok) return A.fr[Math.floor(t * fps) % n];
   if (!A) { A = A8.an[key] = { fr: [], ok: 0 }; const src = r.c, extra = r;
-    for (let f = 0; f < n; f++) a8Job((function* () { const c1 = mkCanvas(src.width, src.height); c1.getContext('2d').drawImage(src, 0, 0); c1.h2 = paint(f); A.fr[f] = Object.assign({}, extra, { c: c1 }); if (A.fr.filter(Boolean).length === n) A.ok = 1; })()); }
+    for (let f = 0; f < n; f++) a8Job((function* () { const c1 = mkCanvas(src.width, src.height); c1.getContext('2d').drawImage(src, 0, 0); const pv = paint(f); if (pv && typeof pv.next === 'function') { let st; while (!(st = pv.next()).done) yield; c1.h2 = st.value; } else c1.h2 = pv; A.fr[f] = Object.assign({}, extra, { c: c1 }); if (A.fr.filter(Boolean).length === n) A.ok = 1; })()); }
   return r; }
 A8.an = {};
 function a8Mill(r) { return a8Anim('windmill', r, 12, 9, f => { if (!A8.wmT) A8.wmT = a8MillTower(); return a8MillFrame(f, A8.wmT); }); }
@@ -315,7 +315,7 @@ hookAfter('objSprite', (r, o) => {
   if (k === 'windmill') return a8Mill(r);
   if (k === 'lantern') { a8Need(r, () => a8Lamp(o.kind)); return; }
   const key = k === 'furn' ? 'furn:' + o.f : k, D = A8_OBJ[key];
-  if (D) { const v = D.v ? D.v(o) : ''; if (D.n) return a8Anim(key + '|' + v, r, D.n, D.fps, f => D.p(o, r.c, f)); a8Need(r, () => D.p(o, r.c, 0)); return; }
+  if (D) { const v = D.v ? D.v(o) : ''; if (D.n) return a8Anim(key + '|' + v, r, D.n, D.fps, f => D.p(o, r.c, f)); a8Need(r, () => D.g ? D.g(o, r.c) : D.p(o, r.c, 0), !!D.g); return; }
   if (key === 'furn:rs_door') { a8Need(r, a8Resto); return; }
   if (r.c && !r.trunk && !A8_SKIP.has(key) && !/_inv$/.test(key)) a8Need(r, () => a8RemasterG(r.c, A8_MAT[key] || 'flat'), 1);
 });
@@ -324,7 +324,9 @@ V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now();
   while (A8.q.length && performance.now() - t0 < 3) { const j = A8.q[0]; let d = true; try { d = j.next().done; } catch (e) { if (typeof errOnce === 'function') errOnce('a8', e); } if (d) A8.q.shift(); } });
 // en ratos libres: prepara lo de la aldea antes de llegar
 function a8Warm() { const W = G.world; if (!W || !G.map || !G.map.isWorld || HDS < 2 || A8.q.length) return; const P = G.P, d = t => Math.hypot((t.x0 + t.x1) * 8 - P.x, (t.y0 + t.y1) * 8 - P.y), t = TOWNS.filter(t => !A8.wd[t.k] && d(t) < 1400).sort((a, b) => d(a) - d(b))[0]; if (!t) return; A8.wd[t.k] = 1;
-  for (const o of W.objs) if (o.tx >= t.x0 - 4 && o.tx <= t.x1 + 4 && o.ty >= t.y0 - 4 && o.ty <= t.y1 + 4 && (o.k === 'bld' || o.k === 'windmill' || o.k === 'lantern' || A8_OBJ[o.k === 'furn' ? 'furn:' + o.f : o.k] || (o.k === 'furn' && o.f === 'rs_door'))) objSprite(o); }
+  // 7.69: un objeto por paso de la cola (antes todos en el mismo fotograma: ~0,2 s a CPU×4 al acercarse a un pueblo)
+  const L = W.objs.filter(o => o.tx >= t.x0 - 4 && o.tx <= t.x1 + 4 && o.ty >= t.y0 - 4 && o.ty <= t.y1 + 4 && (o.k === 'bld' || o.k === 'windmill' || o.k === 'lantern' || A8_OBJ[o.k === 'furn' ? 'furn:' + o.f : o.k] || (o.k === 'furn' && o.f === 'rs_door')));
+  a8Job((function* () { for (const o of L) { if (G.map !== W) return; objSprite(o); yield; } })()); }
 A8.wd = {}; A8.wt = 0; V33_TICKS.push(dt => { A8.wt += dt || 0; if (A8.wt < 2.5) return; A8.wt = 0; if (G.t > 6) try { a8Warm(); } catch (e) {} });
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -334,12 +336,21 @@ A8.wd = {}; A8.wt = 0; V33_TICKS.push(dt => { A8.wt += dt || 0; if (A8.wt < 2.5)
 // ---------------------------------------------------------------------------------------------------------------
 const A8_SRM = { want: new Set() };
 function a8SrmReady(k) { return !!srmAtlas['_srm' + k]; }
+// 7.69: el atlas se arma a trozos en la cola A8.q y solo con lo que usa genMount (caminar, 3 direcciones × 4
+// fotogramas), con el mismo aspecto que srmAtlas. Hasta que está listo se ve un caballo (también la tuya, que se
+// prepara al cargar la partida).
+function* a8SrmG(k) { const P = G.P; if (!P) return; let L; try { L = heroLook(P.cls, P.app, { weapon: 1, sr: k === 'lobo_escarcha' ? 'lobo' : 'dragon', sf: 2 }); } catch (e) { return; }
+  const wolf = k === 'lobo_escarcha', FW = wolf ? 48 : 80, FH = wolf ? 48 : 64, idx = {}; let col = 0; for (const a of HERO_ANIMS) { idx[a] = col; col += (ANIMS[a] || [0, 1])[1]; }
+  let Q; if (wolf) { L.srFur = MNT_ICE.map(c => C(c)); L.eyes = 'celeste'; } else { L.hair = MNT_FIRE.map(c => C(c)); Q = drgPal(L); }
+  const lo = mkCanvas(FW * col, FH * 4), lx = lo.getContext('2d'); lx.imageSmoothingEnabled = false; yield;
+  for (const di of [0, 1, 3]) { const dir = DIRS[di]; for (let f = 0; f < 4; f++) { const x = (idx.walk + f) * FW, y = di * FH;
+      if (wolf) { const p = new Pix(FW * 2, FH * 2); drawWolf(p, L, dir, 'walk', f); p.outline(OUTL, false); lx.drawImage(p.canvas(), x, y, FW, FH); }
+      else lx.drawImage(drgForm(dir, DRG_A.walk || 'idle', f, Q).canvas(), x, y);
+      yield; } }
+  srmAtlas['_srm' + k] = { img: lo, fw: FW, fh: FH, idx, ax: FW >> 1, ay: FH - (wolf ? 4 : 5) };}
 hookAround('genMount', (next, k, dir, f) => {
   if ((k !== 'lobo_escarcha' && k !== 'draco_brasa') || typeof srmAtlas !== 'function' || a8SrmReady(k)) return next(k, dir, f);
-  const P = G.P; if (P && P.mount === k && A8_SRM.own !== false) return next(k, dir, f);
-  A8_SRM.want.add(k); return next('caballo', dir, f); });
-V33_TICKS.push(() => { const P = G.P; if (!P || G.t < 4) return;
-  if (!A8_SRM.init) { A8_SRM.init = 1; for (const k of ['lobo_escarcha', 'draco_brasa']) if ((P.mounts || []).includes(k)) A8_SRM.want.add(k); }
-  if (!A8_SRM.want.size || (P.anim === 'walk') || (A8_SRM.t && G.t - A8_SRM.t < 1.5)) return;
-  const k = A8_SRM.want.values().next().value; A8_SRM.want.delete(k); A8_SRM.t = G.t;
-  if (!a8SrmReady(k)) try { srmAtlas(k); } catch (e) { if (typeof errOnce === 'function') errOnce('a8srm', e); } });
+  if (!A8_SRM.q) A8_SRM.q = {}; if (!A8_SRM.q[k] && G.P) { A8_SRM.q[k] = 1; a8Job(a8SrmG(k)); }
+  return next('caballo', dir, f); });
+V33_TICKS.push(() => { const P = G.P; if (!P || G.t < 4 || A8_SRM.init) return; A8_SRM.init = 1; A8_SRM.q = A8_SRM.q || {};
+  for (const k of ['lobo_escarcha', 'draco_brasa']) if ((P.mounts || []).includes(k) && !A8_SRM.q[k] && !a8SrmReady(k)) { A8_SRM.q[k] = 1; a8Job(a8SrmG(k)); } });
