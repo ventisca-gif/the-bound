@@ -1,27 +1,27 @@
 {
- "build": 390,
- "ver": "7.68",
+ "build": 391,
+ "ver": "7.69",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92583111,
- "sha256": "cabe61427f93a9dc47c098204ceb57a0f63af0d30da646d3435436c8a4228e1a",
+ "size": 92610838,
+ "sha256": "668afad53121ccdddd7132b374eb45f17e842f555ec77f7245ab21b9dc601c27",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63697526,
- "gzSha256": "164cffd24fe019e6d73b7da9eeb5c0ff9f99c91636ac2a53657b632bedc28bc9",
+ "gzSize": 63707536,
+ "gzSha256": "79352a95742b4e6efc9f3838ad7e8a1f4864a6012bb607243c77f876cd1caee0",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏘 Aldeas de Tierra Vínculo en HD: todas las casas, tiendas, posadas, herrerías y el molino redibujados a doble resolución (tejas, pizarra o paja con sombreado, paredes de yeso, piedra o troncos, ventanas con contraventanas y macetas, puertas en arco y letreros colgantes). Las casas iguales ahora cambian de techo, color y adornos para que el pueblo no se vea repetido.",
-   "⛲ Objetos de la calle y del mundo en HD: reloj, fuente animada, faroles, pozos, bancos, puestos, carros, vallas, barriles, estatuas, fogatas y braseros con fuego animado, forjas, faro, tótems y mucho más.",
-   "🏠 Por dentro también: suelo de roble y paredes de piedra HD en casas y tiendas, y mostradores, estanterías, chimeneas, camas, mesas, cofres y calderos nuevos.",
-   "⚡ Sin lag: el arte HD se prepara poco a poco en ratos libres y el pueblo cercano se adelanta. Arreglado un tirón de casi 1 s al ver por primera vez a alguien en el Lobo de Escarcha o el Draco de Brasa."
+   "🏰 El castillo, en HD: torres con tejados cónicos de pizarra azul, corona de matacanes, banderas que ondean, estandartes con ribete dorado, ventanas en arco encendidas, hiedra, portón de roble con rastrillo de hierro y antorchas.",
+   "🔮 La torre del mago, en HD: tejado morado con estrellas y luna doradas, runas talladas que brillan y laten, ventanas con marco dorado, puerta en arco con runas y un orbe flotante que pulsa.",
+   "🌋 El volcán, en HD: ríos de lava que corren, cráter incandescente, humo y brasas, y la roca iluminada por la lava. 🧙 La choza de la bruja: paja con musgo, pilotes con setas, escalera, calavera, hierbas colgando, ventana verde que parpadea y humo verdoso. ⛵ El barco: casco de tablas, ojos de buey dorados, velas con costuras y jarcia.",
+   "⚡ Menos tirones: al acercarte a un pueblo ya no se prepara todo de golpe, la ropa del día de los aldeanos se cambia poco a poco y las monturas Lobo de Escarcha y Draco de Brasa se preparan a trozos (antes casi 1 s de parón)."
   ],
   "en": [
-   "🏘 Bond Land villages in HD: every house, shop, inn, smithy and the windmill redrawn at double resolution (shaded clay tiles, slate or thatch, plaster, stone or log walls, windows with shutters and flower boxes, arched doors and hanging signs). Identical houses now get different roofs, colours and details so the town does not look repetitive.",
-   "⛲ Street and world objects in HD: clock, animated fountain, lamps, wells, benches, stalls, carts, fences, barrels, statues, campfires and braziers with animated fire, forges, lighthouse, totems and much more.",
-   "🏠 Inside too: HD oak floors and stone walls in houses and shops, plus new counters, shelves, fireplaces, beds, tables, chests and cauldrons.",
-   "⚡ No lag: the HD art is prepared little by little in idle moments and the nearby town is prepared ahead. Fixed a stutter of almost 1 s the first time you saw someone on the Frost Wolf or the Ember Drake."
+   "🏰 The castle in HD: towers with blue slate cone roofs, machicolation crowns, waving flags, banners with gold trim, lit arched windows, ivy, an oak gate with an iron portcullis and torches.",
+   "🔮 The mage tower in HD: purple roof with gold stars and moon, carved runes that glow and pulse, gold-framed windows, an arched door with runes and a floating, pulsing orb.",
+   "🌋 The volcano in HD: flowing lava rivers, a glowing crater, smoke and embers, and rock lit by the lava. 🧙 The witch hut: mossy thatch, stilts with mushrooms, a ladder, a skull, hanging herbs, a flickering green window and greenish smoke. ⛵ The ship: plank hull, gold portholes, stitched sails and rigging.",
+   "⚡ Fewer stutters: getting close to a town no longer prepares everything at once, villagers change their daily outfits little by little, and the Frost Wolf and Ember Drake mounts are prepared in pieces (before, almost 1 s of freeze)."
   ]
  }
 }
