@@ -1,21 +1,23 @@
 {
- "build": 396,
- "ver": "7.74",
+ "build": 397,
+ "ver": "7.75",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92679509,
- "sha256": "fff37f7ce5674be894d93cd9bb47d62d799b0178f00111044082c7f59c83ce01",
+ "size": 92681402,
+ "sha256": "0a53990aa63bb2d99940cc2d4999b5c0523a47c30f06530762f10ca5eba92540",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63732189,
- "gzSha256": "3f62b9996761a93908a55d59fbcadbf6d337973559245945485bc25798986f94",
+ "gzSize": 63732893,
+ "gzSha256": "a005c4b6bc3e61c6ca032ac284b3808afdfa37f1f57992ccd0370859ff4c91a5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎚 Calidad automática paso a paso y sin prisas: si el juego va muy lento, primero pone el modo ligero (menos de 34 FPS), luego apaga los dibujos HD de aldeas y edificios (menos de 28) y, si aún hace falta, el modo optimizado (menos de 22). Así nadie tiene que acordarse de cambiarlo a mano, y en celulares que van bien el HD se queda."
+   "⚡ Más FPS de noche sin cambiar nada de lo que se ve: las luces de faroles, ventanas y antorchas se dibujan juntas en una sola capa en vez de una por una. En Albor de noche, en un celular de gama media, pasa de unos 20 a 26 FPS y los tirones bajan a casi la mitad.",
+   "🔎 Revisado todo el juego: todas las pestañas, botones de Atajos, fichas de la Lupa y los 27 mapas, sin errores."
   ],
   "en": [
-   "🎚 Step-by-step, unhurried automatic quality: if the game is very slow, it first turns on light mode (under 34 FPS), then turns off the HD drawings of towns and buildings (under 28) and, if still needed, optimized mode (under 22). Nobody has to remember to change it by hand, and on phones that run well HD stays."
+   "⚡ More FPS at night without changing anything you see: the glow of street lamps, windows and torches is drawn together in a single layer instead of one by one. In Albor at night, on a mid-range phone, it goes from about 20 to 26 FPS and stutters drop by almost half.",
+   "🔎 Whole game checked: every tab, Shortcuts button, Lupa entry and all 27 maps, with no errors."
   ]
  }
 }
