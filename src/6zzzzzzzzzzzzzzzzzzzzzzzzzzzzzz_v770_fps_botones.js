@@ -37,11 +37,13 @@ function a7Auto(v, now) { const Q = A7.aq;
   // 7.71: la cola de dibujos HD solo frena 15 s (en un celular muy lento nunca se vacía y la calidad automática no actuaba)
   if (A8.q.length) Q.qT = Q.qT || now; else Q.qT = 0;
   if (a7Get('aq', '1') !== '1' || !G.P || (typeof titleMode !== 'undefined' && titleMode) || G.paused || now - OPT.bootT < 20000 || now - OPT.lastIn > 80000 || OPT.on || (Q.qT && now - Q.qT < 15000)) { Q.low = 0; return; }
-  // 7.73 (pedido de Sergio: «el HD no causa lag, mantenlo»): el HD de aldeas, edificios y personajes ya no se apaga solo por bajar a 40.
-  // 1) < 34 FPS 8 s → modo ligero (hierba al viento, clima y gente lejana: lo que de verdad pesa). 2) solo si sigue < 22 FPS 12 s → modo optimizado.
+  // 7.73-7.74: paso a paso y sin prisas. 1) < 34 FPS 8 s → modo ligero (hierba al viento, clima y gente lejana: lo que de verdad pesa).
   if (!A7.lite) { if (v < 34) Q.low++; else Q.low = Math.max(0, Q.low - 2); if (Q.low < 8) return; Q.low = 0; a7Lite(true); Q.t = now;
-    toast(L2('El juego iba lento: se activó el modo ligero (sin hierba al viento ni clima dibujado, menos gente lejos). El HD se queda. Puedes quitarlo en Ajustes.', 'The game was slow: light mode turned on (no wind on the grass, no weather effects, fewer far-away people). HD stays. You can turn it off in Settings.'), 'info', 7); return; }
+    toast(L2('El juego iba lento: se activó el modo ligero (sin hierba al viento ni clima dibujado, menos gente lejos). Puedes quitarlo en Ajustes.', 'The game was slow: light mode turned on (no wind on the grass, no weather effects, fewer far-away people). You can turn it off in Settings.'), 'info', 7); return; }
   if (now - Q.t < 15000) { Q.low = 0; return; }
+  // 7.74 (Sergio: «mejor que sí apague el HD, muchos no se acordarán»): 2) < 28 FPS 10 s → se apagan los dibujos HD de aldeas; 3) < 22 FPS 12 s → modo optimizado
+  if (HDS > 1 && !A8.off) { if (v < 28) Q.low++; else Q.low = Math.max(0, Q.low - 2); if (Q.low < 10) return; Q.low = 0; Q.t = now; a7Art(false);
+    toast(L2('El juego iba lento: se apagaron los dibujos HD de aldeas y edificios. Puedes volver a encenderlos en Ajustes.', 'The game was slow: the HD drawings of towns and buildings were turned off. You can turn them back on in Settings.'), 'info', 7); return; }
   if (v < 22) Q.low++; else Q.low = Math.max(0, Q.low - 2); if (Q.low < 12) return; Q.low = 0; Q.t = now;
   optApply(true, true); toast(L2('Se activó el modo optimizado porque el juego iba lento. Puedes quitarlo en Ajustes.', 'Optimized mode turned on because the game was lagging. You can turn it off in Settings.'), 'info', 6); }
 function a7Art(on) { A8.off = !on; a7Set('hdart', on ? '1' : '0'); if (!on) a7Free(); }
@@ -99,7 +101,7 @@ hookAfter('renderOpts', (r, B) => { try { if (!B || B.querySelector('#oFps7')) r
   const before = hs.find(x => /Partida|Save|Game data/i.test(x.textContent)) || null; const d = document.createElement('div');
   d.innerHTML = `<h3>🖥 ${L2('Pantalla y rendimiento', 'Display and performance')}</h3>
 <label class="tg"><input type="checkbox" id="oFps7" ${a7Get('fps', '1') === '1' ? 'checked' : ''}> ${L2('Mostrar los FPS (imágenes por segundo) junto al oro', 'Show FPS (frames per second) next to the gold')}</label>
-<label class="tg"><input type="checkbox" id="oAq7" ${a7Get('aq', '1') === '1' ? 'checked' : ''}> ${L2('Calidad automática (recomendado): si el juego va muy lento, primero pone el modo ligero y, solo si sigue muy lento, el modo optimizado. El HD no se apaga solo. Quítala si prefieres elegir tú', 'Automatic quality (recommended): if the game is very slow, it first turns on light mode and, only if it is still very slow, optimized mode. HD is never turned off by itself. Turn it off if you prefer to choose yourself')}</label>
+<label class="tg"><input type="checkbox" id="oAq7" ${a7Get('aq', '1') === '1' ? 'checked' : ''}> ${L2('Calidad automática (recomendado): si el juego va muy lento, cambia los gráficos solo, paso a paso: modo ligero → dibujos HD de aldeas → modo optimizado. Quítala si prefieres elegir tú', 'Automatic quality (recommended): if the game is very slow, it changes the graphics by itself, step by step: light mode → HD town drawings → optimized mode. Turn it off if you prefer to choose yourself')}</label>
 <label class="tg"><input type="checkbox" id="oLite7" ${A7.lite ? 'checked' : ''}> ${L2('Modo ligero: sin hierba al viento ni clima dibujado y menos gente lejos (el HD de los personajes se queda)', 'Light mode: no wind on the grass, no weather effects and fewer far-away people (character HD stays)')}</label>
 <label class="tg"><input type="checkbox" id="oCap7" ${a7Get('cap30', '0') === '1' ? 'checked' : ''}> ${L2('Limitar a 30 FPS (ahorra batería; el modo optimizado ya no lo limita solo)', 'Limit to 30 FPS (saves battery; optimized mode no longer limits it by itself)')}</label>
 <label class="tg"><input type="checkbox" id="oArt7" ${A8.off ? '' : 'checked'}> ${L2('Dibujos HD de aldeas, objetos y edificios (apágalo si tu celular va lento en los pueblos)', 'HD drawings of towns, objects and buildings (turn it off if your phone is slow in towns)')}</label>
