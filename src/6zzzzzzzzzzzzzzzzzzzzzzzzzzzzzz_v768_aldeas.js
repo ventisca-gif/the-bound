@@ -4,7 +4,7 @@
 // y el lienzo principal la dibuja a la mitad (misma posición y tamaño). Se pinta en ratos libres (cola A8.q, ~4 ms por
 // fotograma), nunca de golpe al entrar; sin HDS 2 no se usa.
 const A8 = { q: [], wm: [], warm: 0 };
-const A8_STYLE = new Set(['albor', 'smith']);
+const A8_STYLE = new Set(['albor', 'smith', 'puerto', 'arxar', 'sahrim', 'yarakai', 'brasa']);
 function a8On() { return HDS > 1; }
 const a8rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
 const a8mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
@@ -32,21 +32,36 @@ function a8Buf(w, h) {
 const A8_ROOF = { red: { k: 'clay', c: ['#4e1a12', '#7e2e20', '#a8442e', '#cc6644', '#eb9a6c'] }, brown: { k: 'clay', c: ['#2e1c12', '#4e3220', '#6e4a2e', '#92683e', '#b88a58'] },
   sand: { k: 'clay', c: ['#5a2a10', '#84461f', '#a8622f', '#cc8648', '#e8b072'] }, green: { k: 'slate', c: ['#122a1c', '#1e4430', '#2e6044', '#46805a', '#72aa84'] },
   blue: { k: 'slate', c: ['#101e36', '#1c3460', '#2a4c86', '#3e68aa', '#6a96d2'] }, slate: { k: 'slate', c: ['#161a28', '#262e44', '#38445e', '#52617e', '#7a8aa8'] },
-  purple: { k: 'slate', c: ['#1e1030', '#34204e', '#4c3070', '#684a92', '#9478c0'] }, thatch: { k: 'thatch', c: ['#3e2c10', '#634a1c', '#8a6a2c', '#b08e44', '#d8bc72'] } };
+  purple: { k: 'slate', c: ['#1e1030', '#34204e', '#4c3070', '#684a92', '#9478c0'] }, thatch: { k: 'thatch', c: ['#3e2c10', '#634a1c', '#8a6a2c', '#b08e44', '#d8bc72'] },
+  terra: { k: 'clay', c: ['#5e2410', '#8e3c1c', '#b4562a', '#d47a44', '#eea46a'] }, moss: { k: 'clay', c: ['#2e2414', '#4a3a22', '#665234', '#86704a', '#a8946a'], moss: 0.16 },
+  teal: { k: 'slate', c: ['#0e2a2e', '#184448', '#246064', '#3a8084', '#64aaa8'] }, thatch2: { k: 'thatch', c: ['#2e2010', '#4a3418', '#6a4c24', '#8a6834', '#ac8a50'] },
+  thatch3: { k: 'thatch', c: ['#4a2a10', '#70401a', '#965a28', '#ba7a3c', '#dca060'] }, lava: { k: 'slate', c: ['#120606', '#24100c', '#3a1a14', '#54281e', '#74402e'], lava: 1 } };
 const A8_WALL = { albor: { k: 'plaster', c: '#ecdfbe', tim: ['#24160e', '#3e2818', '#5a3a24', '#74502f', '#8e663c'], sh: ['#4e7a4c', '#3e6a8a', '#8a3a30'] },
   puerto: { k: 'plaster', c: '#eef0ec', tim: ['#0e1a2e', '#1a2e4e', '#28467a', '#3a5e98', '#5a7eb8'], sh: ['#2a5a8a', '#2a7a7a', '#8a3a30'] },
   sahrim: { k: 'plaster', c: '#e6c896', sh: ['#2a7a8a', '#a8642a', '#7a3a5a'] }, smith: { k: 'stone', c: '#8a7c6c', m: '#3e3630', sh: ['#5a4a3a'] },
-  arxar: { k: 'stone', c: '#868a98', m: '#33353f', sh: ['#2a4a8a', '#8a2a2a'] }, yarakai: { k: 'log', c: '#a07646', sh: ['#5a3a1a'] } };
+  arxar: { k: 'stone', c: '#868a98', m: '#33353f', sh: ['#2a4a8a', '#8a2a2a'] }, yarakai: { k: 'log', c: '#a07646', sh: ['#5a3a1a'] },
+  brasa: { k: 'stone', c: '#5e4038', m: '#24120e', sh: ['#3a2a26'], lava: 1 } };
+// variantes para que las casas iguales no se repitan (solo viviendas: las tiendas con letrero conservan su color)
+const A8_VAR = { albor: { roof: ['red', 'brown', 'terra', 'moss', 'slate', 'red'], wall: ['#ecdfbe', '#f3eee2', '#e9d3a9', '#efdcd0', '#e4e0c8'] },
+  puerto: { roof: ['blue', 'teal', 'slate', 'red', 'blue'], wall: ['#eef0ec', '#e2ecf2', '#f2ecd6', '#f4e4e0'] },
+  sahrim: { roof: ['sand', 'terra', 'red', 'sand'], wall: ['#e6c896', '#ecd6aa', '#dcb486', '#f0dcc0'] },
+  arxar: { roof: ['slate', 'blue', 'red', 'teal', 'slate'], wall: ['#868a98', '#8e8a84', '#7c8290', '#94949c'] },
+  yarakai: { roof: ['thatch', 'thatch2', 'thatch3'], wall: ['#a07646', '#8e6a3e', '#b0844e'] },
+  brasa: { roof: ['lava'], wall: ['#5e4038', '#54403a', '#664436'] } };
+function a8Hid(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h >>> 0; }
 const A8_STONE = a8rgb('#8e877a'), A8_MORT = a8rgb('#4a453e');
 // ---------- casas (mismo plano que genBuilding: ancho, alto, puerta, ventanas y luces en el mismo sitio) ----------
-function a8House(spec, src) {
+function a8House(spec, src, vs) { const it = a8HouseG(spec, src, vs); let r; while (!(r = it.next()).done); return r.value; }
+function* a8HouseG(spec, src, vs) {
   const W = spec.w * 16, extra = spec.extra != null ? spec.extra : 14, H = spec.h * 16 + extra, OV = 4, SW = W + OV * 2, wallH = spec.wallH || 34, wallTop = H - wallH, roofBot = wallTop + 4, rinset = Math.min(10, W * 0.08);
-  const B = a8Buf(SW * 2, H * 2), ws = A8_WALL[spec.style] || A8_WALL.albor, hs = R7.h, seed = ((spec.v || 0) * 131 + spec.w * 17 + spec.h * 7 + spec.style.length) | 0;
+  let ws = A8_WALL[spec.style] || A8_WALL.albor, roofK = spec.roof, brM = 0, shI = -1; const VR = A8_VAR[spec.style];
+  if (vs != null && VR && !spec.sign && spec.roof !== 'purple') { roofK = VR.roof[vs % VR.roof.length]; ws = Object.assign({}, ws, { c: VR.wall[(vs >>> 4) % VR.wall.length] }); brM = (vs >>> 8) % 4; shI = (vs >>> 12) % 3; }
+  const B = a8Buf(SW * 2, H * 2), hs = R7.h, seed = ((spec.v || 0) * 131 + spec.w * 17 + spec.h * 7 + spec.style.length + (vs || 0) % 997) | 0;
   const X0 = OV * 2, X1 = (OV + W) * 2, WT = wallTop * 2, HB = H * 2, RB = roofBot * 2, base = a8rgb(ws.c), tim = ws.tim && ws.tim.map(a8rgb);
   const wallPx = (x, y) => {
     const lx = x - X0, ly = y - WT; let k, c;
     if (ws.k === 'stone') { const row = Math.floor(ly / 10), off = (row % 2) * 11, bw = 22, bx = Math.floor((lx + off) / bw), bl = (lx + off) % bw, by = ly % 10;
-      if (by === 9 || bl === 0) return a8mix(a8rgb(ws.m), base, 0.25 + hs(x, y, seed) * 0.1);
+      if (by === 9 || bl === 0) { if (ws.lava && hs(bx, row, seed + 5) < 0.3) return a8mix(a8rgb('#ff5a14'), a8rgb('#ffc040'), hs(x, y, seed) * 0.6); return a8mix(a8rgb(ws.m), base, 0.25 + hs(x, y, seed) * 0.1); }
       k = 0.86 + hs(bx, row, seed) * 0.24; if (by === 0) k += 0.16; else if (by === 1) k += 0.06; if (bl === 1) k += 0.08; if (by === 8) k -= 0.14; if (bl === bw - 1) k -= 0.1;
       k += (hs(x, y, seed + 1) - 0.5) * 0.08 + (a8vn(x, y, seed + 2, 5) - 0.5) * 0.1; c = a8mul(base, k); if (hs(bx, row, seed + 3) < 0.12) c = a8mix(c, [96, 112, 70], 0.18); }
     else if (ws.k === 'log') { const by = ly % 9, t = by / 8; if (by === 8) return a8mul(base, 0.42); k = 0.66 + 0.46 * Math.sin(Math.PI * Math.min(1, t * 1.1)) + (a8vn(x * 0.25, y * 2, seed + Math.floor(ly / 9), 3) - 0.5) * 0.2; c = a8mul(base, k); }
@@ -56,7 +71,7 @@ function a8House(spec, src) {
     return c;
   };
   // 1) paredes
-  B.fill(X0, WT, X1 - X0, HB - WT, (lx, ly, x, y) => wallPx(x, y));
+  for (let y0 = WT; y0 < HB; y0 += 14) { B.fill(X0, y0, X1 - X0, Math.min(14, HB - y0), (lx, ly, x, y) => wallPx(x, y)); yield; }
   // 2) entramado de madera (albor / puerto)
   if (tim && ws.k === 'plaster') {
     const beam = (x, y, w, h, vert) => B.fill(x, y, w, h, (lx, ly, X, Y) => { const a = vert ? lx : ly, n = vert ? w : h, t = a / (n - 1);
@@ -68,11 +83,15 @@ function a8House(spec, src) {
     for (let k = 1; k < nPost + 1; k++) posts.push((OV + Math.round(k * W / (nPost + 1)) - 1) * 2);
     // tornapuntas en los paneles altos (\ /) y en cruz en los bajos libres
     const dcx = (OV + (W >> 1) + (spec.doorOff || 0) * 16) * 2;
-    posts.forEach((x, k) => { if (k % 2 === 0) { brace(x + 6, WT + 6, x + 22, WT + 29); brace(x - 5, WT + 6, x - 21, WT + 29); }
-    });
+    const bx = brM === 3 ? [X0, ...posts] : posts;
+    bx.forEach((x, k) => { if (brM === 0 && k % 2 === 0) { brace(x + 6, WT + 6, x + 22, WT + 29); brace(x - 5, WT + 6, x - 21, WT + 29); }
+      else if (brM === 1 && Math.abs(x - dcx) > 44) { brace(x + 6, WT + 36, x + 18, HB - 10); brace(x + 18, WT + 36, x + 6, HB - 10); }
+      else if (brM === 3) { brace(x + 6, WT + 29, x + 20, WT + 6); } });
+    if (brM === 2) for (let x = X0 + 16; x < X1 - 16; x += 16) if (Math.abs(x - dcx) > 30) B.fill(x, WT + 35, 3, HB - WT - 43, (lx) => tim[lx === 0 ? 3 : 1]);
     beam(X0, WT, X1 - X0, 6, 0); beam(X0, WT + 30, X1 - X0, 5, 0);
     for (const x of [X0, X1 - 6, ...posts]) beam(x, WT, 6, HB - WT - 8, 1);
     for (const x of [X0, X1 - 6, ...posts]) { peg(x + 2, WT + 2); peg(x + 2, WT + 31); peg(x + 2, HB - 12); }
+    yield;
   } else if (ws.k === 'stone') { // esquinas de sillería clara
     for (const x of [X0, X1 - 8]) for (let y = WT; y < HB - 8; y += 10) { const wq = ((y - WT) / 10) % 2 ? 8 : 12, xx = x === X0 ? X0 : X1 - wq; B.fill(xx, y, wq, 9, (lx, ly, X, Y) => a8mul(base, 1.18 + (ly === 0 ? 0.12 : ly === 8 ? -0.16 : 0) + (hs(X, Y, seed) - 0.5) * 0.06)); B.rect(xx, y + 9, wq, 1, a8rgb(ws.m)); }
   }
@@ -84,7 +103,7 @@ function a8House(spec, src) {
   // 4) puerta y ventanas
   const dcx1 = OV + (W >> 1) + (spec.doorOff || 0) * 16, dw1 = spec.big ? 16 : 12, dh1 = spec.big ? 22 : 18;
   const winY1 = wallTop + 6, wins = []; for (let x = OV + 10; x + 10 < OV + W - 6; x += 22) { if (Math.abs(x + 5 - dcx1) < 16) continue; wins.push(x); }
-  const shC = a8rgb(ws.sh[Math.floor(hs(spec.w, spec.v || 0, 77) * ws.sh.length)]), WD = [a8rgb('#2a180e'), a8rgb('#4a2c18'), a8rgb('#6e4426'), a8rgb('#946036'), a8rgb('#b8834e')];
+  const shC = a8rgb(ws.sh[shI >= 0 ? shI % ws.sh.length : Math.floor(hs(spec.w, spec.v || 0, 77) * ws.sh.length)]), WD = [a8rgb('#2a180e'), a8rgb('#4a2c18'), a8rgb('#6e4426'), a8rgb('#946036'), a8rgb('#b8834e')];
   const doorL = (dcx1 - (dw1 >> 1) - 3) * 2, doorR = (dcx1 + (dw1 >> 1) + 3) * 2;
   const shutter = (x, y, w, h) => B.fill(x, y, w, h, (lx, ly) => { if (lx === w - 1 || ly === 0 || ly === h - 1) return a8mul(shC, 0.55); let k = 1 + (lx % 4 === 0 ? -0.18 : lx % 4 === 1 ? 0.1 : 0) + (ly < 2 ? 0.1 : 0);
     if (Math.abs(ly - (h >> 1)) < 1 || Math.abs(ly - lx * h / w) < 1) k -= 0.12; if ((ly === 3 || ly === h - 4) && lx === 1) return [40, 40, 44]; return a8mul(shC, k); });
@@ -102,7 +121,8 @@ function a8House(spec, src) {
       const fc = ['#ff5a7a', '#ffd040', '#c070ff', '#ffffff', '#ff8a3a'].map(a8rgb);
       for (let i = 0; i < w + 6; i += 3) { const yy = y + h + 5 - Math.floor(hs(i, x, seed) * 3); B.ell(x - 3 + i, yy, 2, 2, a8rgb(i % 2 ? '#3e7a34' : '#5a9a40')); if (i % 2 === 0) { const f = fc[Math.floor(hs(i, y, seed) * fc.length)]; B.rect(x - 3 + i, yy - 2, 2, 2, f); B.px(x - 3 + i, yy - 2, a8mix(f, [255, 255, 255], 0.5)); } } }
   };
-  for (const x of wins) win(x, winY1, 10, 10, spec.box, hs(x, 1, seed) < 0.4);
+  for (const x of wins) win(x, winY1, 10, 10, spec.box || (vs != null && (vs >>> 14) % 3 === 0), hs(x, 1, seed) < 0.4);
+  yield;
   // puerta en arco con dovelas
   { const cx = dcx1 * 2, by = (H - 2) * 2, dw = dw1 * 2, dh = dh1 * 2, x0 = cx - dw / 2, y0 = by - dh, r = dw / 2, ac = y0 + r, ring = ws.k === 'log' ? 3 : 5;
     B.fill(x0 - ring, y0 - ring, dw + ring * 2, dh + ring, (lx, ly, X, Y) => {
@@ -122,7 +142,8 @@ function a8House(spec, src) {
   // sombra del alero sobre la pared
   for (let y = RB + 2; y < RB + 18; y++) { const k = 0.6 + 0.4 * (y - RB - 2) / 16; for (let x = X0; x < X1; x++) B.mul(x, y, k); }
   // 5) tejado a cuatro aguas
-  const RS = A8_ROOF[spec.roof] || A8_ROOF.red, rp = RS.c.map(a8rgb), RK = RS.k;
+  yield;
+  const RS = A8_ROOF[roofK] || A8_ROOF.red, rp = RS.c.map(a8rgb), RK = RS.k, mossP = RS.moss || 0.025;
   const tone = k => k >= 1 ? a8mix(rp[2], rp[4], Math.min(1, (k - 1) * 2.6)) : a8mix(rp[0], rp[2], Math.max(0, (k - 0.45) / 0.55));
   const roofPx = (x, y, x0, x1) => {
     const ry = RB - 1 - y; let k;
@@ -130,19 +151,20 @@ function a8House(spec, src) {
       k = (0.8 + 0.34 * Math.sin(Math.PI * u) - 0.14 * u) * (0.9 + hs(ti, row, seed + 9) * 0.18);
       if (ly >= 8) k *= ly === 9 ? 0.6 : 0.74; else if (ly === 0) k *= (u < 0.14 || u > 0.86) ? 0.55 : 0.8; else if (ly === 1) k *= 1.1;
       if (lx === 0) k *= 0.66; else if (lx === 13) k *= 0.8;
-      var moss = hs(ti, row, seed + 4) < 0.025; }
+      var moss = hs(ti, row, seed + 4) < mossP; }
     else if (RK === 'slate') { const row = Math.floor(ry / 8), ly = ry % 8, off = (row % 2) * 6, tx = x + off, ti = Math.floor(tx / 12), lx = tx % 12;
       k = 0.86 + hs(ti, row, seed + 9) * 0.24 + (a8vn(x, y, seed, 6) - 0.5) * 0.06; if (ly === 7) k *= 0.62; else if (ly === 6) k *= 0.82; else if (ly === 0) k *= 1.16; if (lx === 0) k *= 0.66; else if (lx === 1) k *= 1.06;
       var moss = hs(ti, row, seed + 4) < 0.025; }
     else { const row = Math.floor(ry / 12), ly = ry % 12; k = 0.72 + 0.46 * a8vn(x * 1.7, y * 0.22, seed + row, 3) + (hs(x, y, seed) - 0.5) * 0.1; if (ly < 3) k *= 0.72 + ly * 0.08; if (ly >= 10) k *= 1.12; var moss = false; }
-    let c = tone(k); if (moss) c = a8mix(c, [100, 128, 64], 0.2);
+    let c = tone(k); if (moss) c = a8mix(c, [100, 128, 64], RS.moss ? 0.34 : 0.2);
+    if (RS.lava && RK === 'slate') { const row = Math.floor(ry / 8), ly = ry % 8, ti = Math.floor((x + (row % 2) * 6) / 12); if ((ly === 7 || (x + (row % 2) * 6) % 12 === 0) && hs(ti, row, seed + 6) < 0.35) c = a8mix(a8rgb('#ff5010'), a8rgb('#ffb040'), hs(x, y, 3) * 0.7); }
     const ux = (x - x0) / Math.max(1, x1 - x0); c = a8mul(c, 1.07 - ux * 0.14);
     const dl = x - x0, dr = x1 - 1 - x;
     if (y >= 6 && (dl < 6 || dr < 6)) { const left = dl < 6, e = left ? dl : dr, seg = (y + (left ? 0 : 3)) % 8; let kk = left ? 1.14 : 0.8; if (e === 0) kk = 0.5; else if (e === 5) kk *= 0.82; if (seg === 0) kk *= 0.7; else if (seg === 1) kk *= 1.08; c = tone(kk * (RK === 'thatch' ? 0.95 : 1)); }
     if (y < 6) { const seg = x % 12; let kk = y === 0 ? 1.2 : y < 3 ? 1.08 : y === 5 ? 0.62 : 0.92; if (seg === 0) kk *= 0.7; c = tone(kk); }
     return c;
   };
-  for (let y = 0; y < RB; y++) { const t = y / RB, ins = Math.round(rinset * 2 * (1 - t)), x0 = ins, x1 = SW * 2 - ins; for (let x = x0; x < x1; x++) B.px(x, y, roofPx(x, y, x0, x1)); }
+  for (let y = 0; y < RB; y++) { const t = y / RB, ins = Math.round(rinset * 2 * (1 - t)), x0 = ins, x1 = SW * 2 - ins; for (let x = x0; x < x1; x++) B.px(x, y, roofPx(x, y, x0, x1)); if (y % 16 === 15) yield; }
   B.rect(0, RB, SW * 2, 2, rp[0]); B.rect(0, RB, SW * 2, 1, a8mul(rp[1], 0.9));
   if (RK === 'thatch') for (let x = 0; x < SW * 2; x += 2) B.rect(x, RB + 1, 1, 1 + Math.floor(hs(x, 9, seed) * 3), rp[1]);
   // buhardilla frontal
@@ -267,21 +289,34 @@ function a8Lamp(kind) {
   B.outline('#1a1418'); return B.canvas();
 }
 // ---------- enganche: sprite normal + su HD colgada ----------
-function a8Need(r, f) { const c = r && r.c; if (!c || c.h2 || c.a8q) return; c.a8q = 1; A8.q.push(() => { try { c.h2 = f(); } catch (e) { errOnce && errOnce('a8', e); } }); }
-function a8Mill(r) { if (A8.wm.length === 12) return A8.wm[Math.floor(G.t * 9) % 12];
-  if (!A8.wmq) { A8.wmq = 1; A8.q.push(() => { A8.wmT = a8MillTower(); }); for (let f = 0; f < 12; f++) A8.q.push(() => { const c1 = mkCanvas(56, 76); c1.getContext('2d').drawImage(r.c, 0, 0); c1.h2 = a8MillFrame(f, A8.wmT); A8.wm.push({ c: c1, ax: 28, ay: 74 }); }); }
+// A8_OBJ[clave] = { p(o, src, f) -> lienzo 2×, n: fotogramas (animados), fps, v(o) -> variante } (se rellena en v768b)
+const A8_OBJ = {};
+function a8Job(it) { A8.q.push(it); }
+function a8Need(r, f, gen) { const c = r && r.c; if (!c || c.h2 || c.a8q) return; c.a8q = 1;
+  a8Job((function* () { if (gen) { const it = f(); let x; while (!(x = it.next()).done) yield; c.h2 = x.value; } else c.h2 = f(); })()); }
+// animados: fotogramas propios (se devuelven en lugar del sprite normal cuando están todos listos)
+function a8Anim(key, r, n, fps, paint) { let A = A8.an[key]; const t = G.t;
+  if (A && A.ok) return A.fr[Math.floor(t * fps) % n];
+  if (!A) { A = A8.an[key] = { fr: [], ok: 0 }; const src = r.c, extra = r;
+    for (let f = 0; f < n; f++) a8Job((function* () { const c1 = mkCanvas(src.width, src.height); c1.getContext('2d').drawImage(src, 0, 0); c1.h2 = paint(f); A.fr[f] = Object.assign({}, extra, { c: c1 }); if (A.fr.filter(Boolean).length === n) A.ok = 1; })()); }
   return r; }
+A8.an = {};
+function a8Mill(r) { return a8Anim('windmill', r, 12, 9, f => { if (!A8.wmT) A8.wmT = a8MillTower(); return a8MillFrame(f, A8.wmT); }); }
 hookAfter('objSprite', (r, o) => {
   if (!r || !o || HDS < 2) return;
   const k = o.k;
-  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8House(o.spec, r.c)); }
-  else if (k === 'windmill') return a8Mill(r);
-  else if (k === 'lantern') a8Need(r, () => a8Lamp(o.kind));
-  else if (k === 'furn' && o.f === 'rs_door') a8Need(r, a8Resto);
+  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(o.id || '')), 1); return; }
+  if (k === 'windmill') return a8Mill(r);
+  if (k === 'lantern') { a8Need(r, () => a8Lamp(o.kind)); return; }
+  const key = k === 'furn' ? 'furn:' + o.f : k, D = A8_OBJ[key];
+  if (D) { const v = D.v ? D.v(o) : ''; if (D.n) return a8Anim(key + '|' + v, r, D.n, D.fps, f => D.p(o, r.c, f)); a8Need(r, () => D.p(o, r.c, 0)); return; }
+  if (key === 'furn:rs_door') { a8Need(r, a8Resto); return; }
+  if (r.c && !r.trunk && !A8_SKIP.has(key) && !/_inv$/.test(key)) a8Need(r, () => a8RemasterG(r.c, A8_MAT[key] || 'flat'), 1);
 });
 { const D = ctx.drawImage; ctx.drawImage = function (i, a, b, c) { if (c === undefined && i && i.h2 && HDS > 1) return D.call(this, i.h2, a, b, i.width, i.height); return D.apply(this, arguments); }; }
-V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now(); do A8.q.shift()(); while (A8.q.length && performance.now() - t0 < 4); });
+V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now();
+  while (A8.q.length && performance.now() - t0 < 3) { const j = A8.q[0]; let d = true; try { d = j.next().done; } catch (e) { if (typeof errOnce === 'function') errOnce('a8', e); } if (d) A8.q.shift(); } });
 // en ratos libres: prepara lo de la aldea antes de llegar
-function a8Warm() { const W = G.world; if (!W || !G.map || !G.map.isWorld || HDS < 2) return; const t = TOWNS.find(x => x.k === 'albor'); if (!t) return;
-  for (const o of W.objs) if (o.tx >= t.x0 - 4 && o.tx <= t.x1 + 4 && o.ty >= t.y0 - 4 && o.ty <= t.y1 + 4 && (o.k === 'bld' || o.k === 'windmill' || o.k === 'lantern' || (o.k === 'furn' && o.f === 'rs_door'))) objSprite(o); }
-hookAfter('startGame', () => { if (!A8.warm) { A8.warm = 1; setTimeout(() => { try { a8Warm(); } catch (e) {} }, 6000); } });
+function a8Warm() { const W = G.world; if (!W || !G.map || !G.map.isWorld || HDS < 2 || A8.q.length) return; const P = G.P, d = t => Math.hypot((t.x0 + t.x1) * 8 - P.x, (t.y0 + t.y1) * 8 - P.y), t = TOWNS.filter(t => !A8.wd[t.k] && d(t) < 1400).sort((a, b) => d(a) - d(b))[0]; if (!t) return; A8.wd[t.k] = 1;
+  for (const o of W.objs) if (o.tx >= t.x0 - 4 && o.tx <= t.x1 + 4 && o.ty >= t.y0 - 4 && o.ty <= t.y1 + 4 && (o.k === 'bld' || o.k === 'windmill' || o.k === 'lantern' || A8_OBJ[o.k === 'furn' ? 'furn:' + o.f : o.k] || (o.k === 'furn' && o.f === 'rs_door'))) objSprite(o); }
+A8.wd = {}; A8.wt = 0; V33_TICKS.push(dt => { A8.wt += dt || 0; if (A8.wt < 2.5) return; A8.wt = 0; if (G.t > 6) try { a8Warm(); } catch (e) {} });
