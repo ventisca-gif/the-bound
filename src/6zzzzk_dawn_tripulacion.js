@@ -6,7 +6,7 @@
 
 // ---------- 1) el compañero caído se levanta ----------
 const CREW_UP_S = 15, CREW_UP_HP = 1 / 3;
-V33_TICKS.push(() => { try { const M = G.map; if (!M) return;
+let CREW_UP_T = 0; V33_TICKS.push(() => { try { const M = G.map; if (!M || (G.t < CREW_UP_T && CREW_UP_T - G.t < 1)) return; CREW_UP_T = G.t + 0.2;
   for (const e of G.ents) { if (e.type !== 'npc' || e.shellsDefense === undefined || e.remove || e.map !== M.id || !(e.maxhp > 0)) continue;
     if (e.hp > 0) { e.crewDownAt = 0; continue; }
     if (!e.crewDownAt) { e.crewDownAt = G.t; floatText(e.x, e.y - 70, L2('Se levanta en 15 s', 'Back up in 15 s'), '#ffe2a0'); continue; }
