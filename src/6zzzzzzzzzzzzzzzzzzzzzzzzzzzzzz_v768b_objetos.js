@@ -281,3 +281,89 @@ function* a8RemasterG(src, mat) {
       B.px(x, y, c); } if (y % 24 === 23) yield; }
   B.outline('#120c10'); return B.canvas();
 }
+
+// ---------- interiores de Tierra Vínculo: suelo y paredes HD (casillas de la sede, v766) ----------
+function a8Interior(M) { try { if (!M || M.rs7 || M.sd7 || M.isWorld) return; const ok = new Set([T.FLOOR, T.IWALL, T.CARPET, T.COBBLE]);
+    for (let i = 0; i < M.ter.length; i++) if (!ok.has(M.ter[i])) return; M.sd7 = 1; if (M.chunks) M.chunks.clear(); } catch (e) {} }
+hookAfter('makeInterior', M => { a8Interior(M); });
+hookAfter('makeHome', M => { a8Interior(M); });
+
+// ---------- muebles de interior pintados a mano ----------
+A8_OBJ['furn:counter'] = { p: () => { const B = a8Buf(128, 44);
+  a8Wood(B, 2, 12, 124, 28, A8W.wd, 1, 6, 60); for (let x = 8; x < 120; x += 24) { a8Box(B, x, 18, 18, 16, a8mul(A8W.wd, 0.85)); B.rect(x + 3, 21, 12, 10, a8mul(A8W.wd, 1.08)); }
+  a8Wood(B, 0, 4, 128, 9, A8W.wdL, 0, 4, 61, (k, lx, ly) => ly === 0 ? 1.35 : ly === 8 ? 0.6 : k); B.rect(2, 40, 124, 3, A8W.wdD);
+  B.rect(16, 0, 7, 5, A8K('#e8e4d8')); B.rect(17, 1, 5, 3, A8K('#c87a3a')); a8Cyl(B, 92, 0, 6, 5, A8K('#7a8a9a')); B.rect(104, 1, 10, 3, A8K('#f0e0b0'));
+  return a8Done(B); } };
+function a8Shelf(kind) { const B = a8Buf(64, 80);
+  a8Wood(B, 2, 4, 60, 74, A8W.wdD, 1, 8, 62); a8Box(B, 0, 0, 64, 6, A8W.wdL); for (const x of [2, 58]) a8Wood(B, x, 4, 4, 74, A8W.wd, 1, 4, 63);
+  for (let s = 0; s < 3; s++) { const y = 8 + s * 24; B.fill(6, y, 52, 18, (lx, ly) => a8mul(A8K('#2a1810'), 0.8 + ly * 0.02)); a8Box(B, 4, y + 18, 56, 4, A8W.wdL);
+    for (let k = 0; k < 8; k++) { const x = 8 + k * 6, R = R7.h(k, s, kind.length);
+      if (kind === 'potshelf') { const c = A8K(['#d02a3a', '#3a6ad8', '#3ac04a', '#c040e0', '#e8a020'][(k + s) % 5]); a8Sph(B, x + 2.5, y + 13, 3, 4, c); B.rect(x + 1, y + 6, 3, 4, A8K('#d8e8f0')); B.rect(x + 1, y + 5, 3, 1, A8K('#8a6a40')); }
+      else if (kind === 'bookshelf') { const c = A8K(['#8a2a2a', '#2a4a8a', '#2a6a3a', '#8a6a2a', '#5a2a6a', '#3a3a3a'][Math.floor(R * 6)]), hh = 12 + Math.floor(R * 5); B.fill(x, y + 18 - hh, 5, hh, (lx, ly) => a8Sh(c, lx === 0 ? 1.3 : lx === 4 ? 0.7 : 1)); B.rect(x + 1, y + 20 - hh, 3, 1, A8W.gd); B.rect(x + 1, y + 14, 3, 1, A8W.gd); }
+      else if (kind === 'weaprack') { B.fill(x + 2, y, 2, 16, (lx) => a8Sh(A8K('#b8bcc8'), lx ? 0.8 : 1.4)); B.rect(x, y + 12, 6, 2, A8W.gd); B.rect(x + 2, y + 14, 2, 4, A8W.wdD); }
+      else { const c = A8K(['#c8a060', '#a06a3a', '#e0d0b0', '#7a8a9a'][(k * 3 + s) % 4]); a8Box(B, x, y + 8, 5, 10, c); } } }
+  return a8Done(B); }
+for (const k of ['shelf', 'potshelf', 'bookshelf', 'weaprack']) A8_OBJ['furn:' + k] = { p: () => a8Shelf(k) };
+A8_OBJ['furn:fireplace'] = { n: 3, fps: 6, p: (o, s, f) => { const B = a8Buf(72, 72);
+  a8Stone(B, 2, 4, 68, 64, A8W.st, 12, 8, 64, (k, lx) => k < 0 ? k : k * (lx < 4 ? 1.15 : lx > 63 ? 0.78 : 1));
+  B.fill(16, 28, 40, 38, (lx, ly) => a8mix(A8K('#0e0604'), A8K('#3a1206'), ly / 38)); a8Glow(B, 36, 56, 22, '#ff8a2a', 0.45);
+  B.line(20, 62, 52, 58, A8W.wdD, 3); B.line(22, 58, 50, 62, A8W.wd, 3); a8Fire(B, 36, 62, 28, 28, f, 65);
+  a8Wood(B, 0, 20, 72, 8, A8W.wdL, 0, 4, 66, (k, lx, ly) => ly === 0 ? 1.35 : ly === 7 ? 0.6 : k);
+  B.rect(10, 14, 6, 6, A8K('#c8a060')); a8Cyl(B, 52, 12, 6, 8, A8K('#7a5a8a')); B.rect(30, 15, 12, 5, A8K('#e8dcc0'));
+  return a8Done(B); } };
+A8_OBJ['furn:table'] = { p: () => { const B = a8Buf(64, 44);
+  for (const x of [5, 55]) a8Wood(B, x, 22, 4, 20, A8W.wdD, 1, 4, 67);
+  a8Wood(B, 1, 8, 62, 16, A8W.wd, 0, 4, 68, (k, lx, ly) => ly === 0 ? 1.3 : ly >= 14 ? 0.62 : k); B.rect(1, 22, 62, 2, A8W.wdD);
+  B.ell(18, 8, 7, 3, A8K('#d8d4c8')); B.ell(18, 7, 5, 2, A8K('#f6f2e8')); B.ell(18, 7, 3, 1, A8K('#c87a3a')); a8Cyl(B, 38, 0, 6, 8, A8K('#a05a2a')); B.ell(41, 0, 3, 1, A8K('#fff0c0'));
+  a8Cyl(B, 48, 3, 4, 5, A8K('#e0b040'));
+  return a8Done(B); } };
+A8_OBJ['furn:chair'] = { p: () => { const B = a8Buf(24, 32);
+  a8Wood(B, 4, 2, 16, 14, A8W.wd, 1, 4, 69, (k, lx, ly) => ly === 0 ? 1.3 : k); a8Box(B, 3, 16, 18, 6, A8W.wdL); for (const x of [4, 17]) a8Wood(B, x, 22, 3, 10, A8W.wdD, 1, 3, 70);
+  return a8Done(B); } };
+A8_OBJ['furn:bed'] = { p: () => { const B = a8Buf(48, 72), RD = A8K('#a0283a');
+  a8Wood(B, 2, 4, 44, 66, A8W.wd, 1, 6, 71); a8Box(B, 0, 0, 48, 8, A8W.wdL);
+  B.fill(6, 8, 36, 58, (lx, ly) => a8Sh(A8K('#f2ece0'), 1 - lx * 0.004)); a8Sph(B, 24, 16, 14, 6, A8K('#ffffff'));
+  B.fill(5, 26, 38, 40, (lx, ly) => { let k = 0.92 + 0.22 * Math.sin(Math.PI * (lx + 0.5) / 38) - 0.08 * lx / 38; if (ly === 0) k = 1.3; if ((lx + ly) % 10 === 0 || (lx - ly + 100) % 10 === 0) k *= 0.88; return a8Sh(RD, k); });
+  B.rect(5, 29, 38, 2, A8K('#f2ece0')); a8Box(B, 0, 64, 48, 8, A8W.wdL);
+  return a8Done(B); } };
+A8_OBJ['furn:rug'] = { p: () => { const B = a8Buf(96, 60), C3 = ['#8a1a2a', '#e0b040', '#2a3a6a'].map(a8rgb);
+  B.fill(4, 6, 88, 50, (lx, ly, X, Y) => { const bd = Math.min(lx, 87 - lx, ly, 49 - ly); let c = bd < 3 ? C3[2] : bd < 6 ? C3[1] : C3[0]; const cx = lx - 44, cy = ly - 25;
+    if (bd >= 6 && (Math.abs(Math.abs(cx) * 0.55 + Math.abs(cy)) < 12 && Math.abs(Math.abs(cx) * 0.55 + Math.abs(cy)) > 9)) c = C3[1]; if (bd >= 6 && Math.abs(cx) * 0.55 + Math.abs(cy) < 5) c = C3[2];
+    if (bd >= 8 && (lx % 12 === 0 || ly % 12 === 0) && Math.abs(cx) * 0.55 + Math.abs(cy) > 14) c = a8mix(c, C3[1], 0.4); return a8Sh(c, 0.95 + (R7.h(X, Y, 72) - 0.5) * 0.1); });
+  for (let y = 7; y < 55; y += 2) { B.rect(0, y, 4, 1, A8K('#e8dcc0')); B.rect(92, y, 4, 1, A8K('#e8dcc0')); }
+  return a8Done(B); } };
+A8_OBJ['furn:plant'] = { p: () => { const B = a8Buf(24, 28), T = A8K('#a85a2a');
+  a8Poly(B, [[5, 16], [19, 16], [17, 27], [7, 27]], (x) => a8Sh(T, 0.66 + 0.56 * Math.sin(Math.PI * (x - 5) / 14))); a8Box(B, 4, 14, 16, 3, T);
+  for (let i = 0; i < 9; i++) { const a = -Math.PI / 2 + (i - 4) * 0.38, l = 9 + R7.h(i, 1, 73) * 4; for (let t = 0; t < l; t++) { const w = Math.sin(t / l * Math.PI) * 2.2; B.rect(12 + Math.cos(a) * t - w / 2, 14 + Math.sin(a) * t, Math.max(1, w), 1.5, a8Sh(A8W.grn, 0.8 + t / l * 0.5)); } }
+  return a8Done(B); } };
+A8_OBJ['furn:armorstand'] = { p: () => { const B = a8Buf(36, 68), S = A8K('#a8acb8');
+  a8Cyl(B, 16, 40, 4, 22, A8W.wd); a8Box(B, 8, 62, 20, 6, A8W.wdD);
+  a8Poly(B, [[6, 18], [30, 18], [27, 44], [9, 44]], (x, y) => a8Sh(S, (0.7 + 0.55 * Math.sin(Math.PI * (x - 6) / 24) - 0.22 * (x - 6) / 24) * (y === 30 ? 0.75 : 1)));
+  a8Sph(B, 6, 20, 5, 4, S); a8Sph(B, 30, 20, 5, 4, a8mul(S, 0.9)); a8Sph(B, 18, 10, 7, 8, S); B.rect(13, 10, 10, 2, a8mul(S, 0.3)); B.rect(17, 2, 2, 4, A8K('#a01a2a')); B.rect(9, 33, 18, 3, A8K('#7a4c29')); B.rect(16, 33, 4, 3, A8W.gd);
+  return a8Done(B, '#141418'); } };
+A8_OBJ['furn:chest'] = { p: () => { const B = a8Buf(36, 28);
+  a8Wood(B, 2, 12, 32, 14, A8W.wd, 0, 4, 74); a8Poly(B, [[2, 12], [2, 6], [6, 2], [30, 2], [34, 6], [34, 12]], (x, y) => a8Sh(A8W.wdL, 1.2 - (y - 2) * 0.04 - (x > 30 ? 0.2 : 0)));
+  for (const x of [6, 28]) B.fill(x, 2, 3, 24, (lx) => a8Sh(A8W.gd, lx === 0 ? 1.3 : 0.85)); B.rect(2, 12, 32, 2, A8W.gd); B.rect(15, 11, 6, 7, A8W.gd); B.rect(17, 14, 2, 2, [40, 30, 10]);
+  return a8Done(B); } };
+A8_OBJ['furn:barrels'] = { p: () => { const B = a8Buf(56, 36);
+  for (const [bx, by] of [[2, 8], [28, 8]]) for (let y = 0; y < 26; y++) { const t = y / 25, bul = Math.sin(t * Math.PI) * 2, x0 = bx + 2 - bul, x1 = bx + 24 + bul; for (let x = Math.floor(x0); x < x1; x++) { const u = (x + 0.5 - x0) / (x1 - x0); let k = 0.6 + 0.56 * Math.pow(Math.sin(Math.PI * u), 0.7) - 0.22 * u; if ((u * 7) % 1 < 0.1) k *= 0.75; const hoop = y === 4 || y === 5 || y === 20 || y === 21; B.px(x, by + y, hoop ? a8Sh(A8W.ir, k * (y === 4 || y === 20 ? 1.3 : 1)) : a8Sh(A8W.wd, k)); } }
+  for (const bx of [2, 28]) { B.ell(bx + 13, 8, 11, 4, A8W.wd); B.ell(bx + 13, 8, 9, 3, A8W.wdL); }
+  return a8Done(B); } };
+A8_OBJ['furn:cauldron'] = { n: 3, fps: 6, p: (o, s, f) => { const B = a8Buf(48, 44);
+  a8Glow(B, 24, 38, 14, '#ff8a2a', 0.3); B.ell(24, 40, 10, 2, A8K('#ff6a1a')); a8Fire(B, 24, 42, 16, 10, f, 75);
+  a8Sph(B, 24, 24, 20, 15, A8K('#3a3a44')); B.ell(24, 14, 17, 5, A8K('#2a2a30')); B.ell(24, 14, 15, 4, A8K('#3ac04a')); B.ell(20, 13, 6, 1, A8K('#9aff9a'));
+  for (let i = 0; i < 4; i++) a8Sph(B, 14 + i * 7, 12 - ((f + i) % 3) * 3, 2, 2, A8K('#a0ffa0'));
+  return a8Done(B, '#141418'); } };
+A8_OBJ['furn:board'] = { p: () => { const B = a8Buf(72, 60);
+  for (const x of [6, 60]) a8Wood(B, x, 6, 6, 54, A8W.wd, 1, 6, 76); a8Wood(B, 2, 4, 68, 42, A8W.wdD, 0, 6, 77);
+  B.fill(6, 8, 60, 34, (lx, ly, X, Y) => a8Sh(A8K('#b88a58'), 0.92 + R7.h(X, Y, 78) * 0.16));
+  [[10, 11, 14, 18], [27, 10, 13, 13], [43, 12, 18, 12], [27, 26, 14, 13], [45, 27, 15, 12]].forEach(([x, y, w, h], i) => { B.rect(x + 1, y + 1, w, h, [0, 0, 0], 0.25); B.rect(x, y, w, h, A8K(['#f6f0e0', '#fff4c0', '#ffe0e0'][i % 3])); for (let yy = y + 3; yy < y + h - 2; yy += 2) B.rect(x + 2, yy, w - 4, 1, A8K('#8a8070')); B.ell(x + (w >> 1), y + 1, 1, 1, A8K('#d82a2a')); });
+  return a8Done(B); } };
+A8_OBJ['furn:throne'] = { p: () => { const B = a8Buf(68, 92), GD = A8W.gd, RD = A8K('#8a1626');
+  a8Box(B, 10, 2, 48, 62, GD); B.fill(16, 10, 36, 48, (lx, ly) => a8Sh(RD, 0.85 + 0.3 * Math.sin(Math.PI * (lx + 0.5) / 36) + ((lx + ly) % 8 === 0 ? 0.1 : 0)));
+  a8Sph(B, 34, 4, 6, 6, GD); a8Sph(B, 12, 6, 4, 4, GD); a8Sph(B, 56, 6, 4, 4, GD); a8Sph(B, 34, 4, 2, 2, A8K('#d82a4a'));
+  a8Box(B, 4, 52, 60, 14, GD); B.fill(10, 58, 48, 10, (lx, ly) => a8Sh(RD, 1.1 - ly * 0.03)); a8Box(B, 4, 68, 60, 20, GD); for (const x of [8, 54]) a8Cyl(B, x, 52, 6, 36, GD);
+  return a8Done(B); } };
+A8_OBJ['furn:pillar'] = { p: () => { const B = a8Buf(32, 88), S = A8K('#a8a4a0');
+  a8Box(B, 0, 0, 32, 8, S); a8Box(B, 2, 8, 28, 4, S); a8Cyl(B, 6, 12, 20, 64, S, (k, lx) => (lx % 5 === 0 ? 0.8 : 1) * k); a8Box(B, 2, 76, 28, 4, S); a8Box(B, 0, 80, 32, 8, S);
+  return a8Done(B); } };

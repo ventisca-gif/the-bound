@@ -61,7 +61,7 @@ function* a8HouseG(spec, src, vs) {
   const wallPx = (x, y) => {
     const lx = x - X0, ly = y - WT; let k, c;
     if (ws.k === 'stone') { const row = Math.floor(ly / 10), off = (row % 2) * 11, bw = 22, bx = Math.floor((lx + off) / bw), bl = (lx + off) % bw, by = ly % 10;
-      if (by === 9 || bl === 0) { if (ws.lava && hs(bx, row, seed + 5) < 0.3) return a8mix(a8rgb('#ff5a14'), a8rgb('#ffc040'), hs(x, y, seed) * 0.6); return a8mix(a8rgb(ws.m), base, 0.25 + hs(x, y, seed) * 0.1); }
+      if (by === 9 || bl === 0) { if (ws.lava && hs(bx, row, seed + 5) < 0.09) return a8mix(a8rgb('#ff5a14'), a8rgb('#ffc040'), hs(x, y, seed) * 0.6); return a8mix(a8rgb(ws.m), base, 0.25 + hs(x, y, seed) * 0.1); }
       k = 0.86 + hs(bx, row, seed) * 0.24; if (by === 0) k += 0.16; else if (by === 1) k += 0.06; if (bl === 1) k += 0.08; if (by === 8) k -= 0.14; if (bl === bw - 1) k -= 0.1;
       k += (hs(x, y, seed + 1) - 0.5) * 0.08 + (a8vn(x, y, seed + 2, 5) - 0.5) * 0.1; c = a8mul(base, k); if (hs(bx, row, seed + 3) < 0.12) c = a8mix(c, [96, 112, 70], 0.18); }
     else if (ws.k === 'log') { const by = ly % 9, t = by / 8; if (by === 8) return a8mul(base, 0.42); k = 0.66 + 0.46 * Math.sin(Math.PI * Math.min(1, t * 1.1)) + (a8vn(x * 0.25, y * 2, seed + Math.floor(ly / 9), 3) - 0.5) * 0.2; c = a8mul(base, k); }
@@ -157,7 +157,7 @@ function* a8HouseG(spec, src, vs) {
       var moss = hs(ti, row, seed + 4) < 0.025; }
     else { const row = Math.floor(ry / 12), ly = ry % 12; k = 0.72 + 0.46 * a8vn(x * 1.7, y * 0.22, seed + row, 3) + (hs(x, y, seed) - 0.5) * 0.1; if (ly < 3) k *= 0.72 + ly * 0.08; if (ly >= 10) k *= 1.12; var moss = false; }
     let c = tone(k); if (moss) c = a8mix(c, [100, 128, 64], RS.moss ? 0.34 : 0.2);
-    if (RS.lava && RK === 'slate') { const row = Math.floor(ry / 8), ly = ry % 8, ti = Math.floor((x + (row % 2) * 6) / 12); if ((ly === 7 || (x + (row % 2) * 6) % 12 === 0) && hs(ti, row, seed + 6) < 0.35) c = a8mix(a8rgb('#ff5010'), a8rgb('#ffb040'), hs(x, y, 3) * 0.7); }
+    if (RS.lava && RK === 'slate') { const row = Math.floor(ry / 8), ly = ry % 8, ti = Math.floor((x + (row % 2) * 6) / 12); if ((ly === 7 || (x + (row % 2) * 6) % 12 === 0) && hs(ti, row, seed + 6) < 0.07) c = a8mix(a8rgb('#e04010'), a8rgb('#ffa030'), hs(x, y, 3) * 0.6); }
     const ux = (x - x0) / Math.max(1, x1 - x0); c = a8mul(c, 1.07 - ux * 0.14);
     const dl = x - x0, dr = x1 - 1 - x;
     if (y >= 6 && (dl < 6 || dr < 6)) { const left = dl < 6, e = left ? dl : dr, seg = (y + (left ? 0 : 3)) % 8; let kk = left ? 1.14 : 0.8; if (e === 0) kk = 0.5; else if (e === 5) kk *= 0.82; if (seg === 0) kk *= 0.7; else if (seg === 1) kk *= 1.08; c = tone(kk * (RK === 'thatch' ? 0.95 : 1)); }
@@ -305,7 +305,7 @@ function a8Mill(r) { return a8Anim('windmill', r, 12, 9, f => { if (!A8.wmT) A8.
 hookAfter('objSprite', (r, o) => {
   if (!r || !o || HDS < 2) return;
   const k = o.k;
-  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(o.id || '')), 1); return; }
+  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(String(o.id) + ':' + o.tx + ':' + o.ty)), 1); return; }
   if (k === 'windmill') return a8Mill(r);
   if (k === 'lantern') { a8Need(r, () => a8Lamp(o.kind)); return; }
   const key = k === 'furn' ? 'furn:' + o.f : k, D = A8_OBJ[key];
