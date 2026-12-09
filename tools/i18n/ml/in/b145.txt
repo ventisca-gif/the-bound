@@ -1,0 +1,47 @@
+x2919	en	Dining hall
+x2920	en	Grand hall
+x2921	en	Palace of flavour
+x2922	en	Chef
+x2923	en	cooks what the tables order by himself and leaves it at the pass
+x2924	en	takes the dishes from the pass to the tables
+x2925	en	Curry
+x2926	en	Pizza
+x2927	en	Seafood soup
+x2928	en	Order up!
+x2929	en	The stoves never rest.
+x2930	en	Table for how many?
+x2931	en	I'll bring it right away!
+x2932	en	The restaurant till has 
+x2933	en	 gold: collect it at the shift stand.
+x2934	en	Restaurant till
+x2935	en	Collect the till
+x2936	en	Restaurant open!
+x2937	en	Your staff cook and serve. 
+x2938	en	Stove (⚔ and wait) or pass (⚔) → customer's table (⚔).
+x2939	en	Go to a stove, the pass or a table
+x2940	en	Menu and management
+x2941	en	customers served
+x2942	en	 left
+x2943	en	Tips
+x2944	en	Staff wages
+x2945	en	Profit
+x2946	en	prestige
+x2947	en	Open your restaurant first.
+x2948	en	tables
+x2949	en	Only the owner expands and hires.
+x2950	en	Expand the place
+x2951	en	Needs level 
+x2952	en	Expand
+x2953	en	Your place is already the biggest.
+x2954	en	wage 
+x2955	en	 per shift
+x2956	en	Hire
+x2957	en	Dismiss
+x2958	en	With a chef and a waiter the place opens by itself while you are away: 
+x2959	en	 gold per hour (max 
+x2960	en	Hire at least a chef and a waiter so the place opens by itself while you are away.
+x2961	en	Place expanded!
+x2962	en	Hired! 
+x2963	en	Open your restaurant, expand it, hire chefs and waiters and invite your friends as partners. In each shift customers arrive in groups, sit down and order: cook at the stoves (⚔ and wait) or take what your chef made from the pass, and take it to their table with ⚔. Each customer pays for the dish and tips if they did not wait long. If a partner works at the same time, you cook faster and tips go up 50%.
+x2964	en	Manage
+x2965	en	Restaurant staff

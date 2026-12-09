@@ -1,27 +1,29 @@
 {
- "build": 387,
- "ver": "7.65",
+ "build": 388,
+ "ver": "7.66",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92421540,
- "sha256": "8dc340375974d09ebdb622f756ca42777a507f46413791f91e72257f77ccf8b7",
+ "size": 92489563,
+ "sha256": "630bd069e0c40639f71e3d8e13efcb4c730ac618317f4523e2c4a6b844d726f6",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63643167,
- "gzSha256": "072bedab8fcded1c1eef595ee457d45bca17b295cb76a9165e01f2e8a05d6161",
+ "gzSize": 63667295,
+ "gzSha256": "9304c6f9c6f134b662bfafce4404bb7890f621a862d3089712817725b8da8f0e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⚙ Tuerca de Ajustes debajo del oro (o de las monedas VP en Supervivencia): abre la configuración con un toque.",
-   "🧑‍🤝‍🧑 Ajustes › Juego: nueva casilla para quitar los Jugadores cazadores (los personajes de la IA que farmean y charlan por los mapas).",
-   "🧪 Al elegir Supervivencia se avisa de que el modo está en beta: cualquier fallo o mejora, cuéntaselo al creador.",
-   "⚡ Menos tirones: el suelo se pinta casi el doble de rápido, los mapas grandes cargan antes y en Supervivencia cruzar de región ya no congela el juego (de ~1 s a ~0,2 s en móviles lentos)."
+   "🍜 Tu restaurante, renovado: local elegante en HD con cocina aparte (damero y fogones de verdad), pase con lámparas, parqué, pared verde con moldura dorada, alfombra roja, barra, pizarra con la carta y mesas con mantel, vela y rosa.",
+   "🏗 Amplía el local: Local (6 mesas) → Salón (10) → Gran salón (14) → Palacio del sabor (20). Contrata chefs que cocinan solos y meseros que sirven solos; con los dos el local abre sin ti y la caja junta oro (máx. 12 h).",
+   "💰 Mucho más dinero: 8 platos con precio según el nivel, clientes en grupos y propinas. Hasta 5 socios.",
+   "🛡 La sede del gremio también en HD: suelo de roble, alfombra carmesí con ribete dorado, losas de piedra, columnas de mármol, trono dorado, estanterías, armeros, armaduras, chimenea, trofeos y muñecos nuevos.",
+   "⚔ PvP: mientras peleas con otro jugador, el dash tarda 2 s en volver (se ve en el botón)."
   ],
   "en": [
-   "⚙ Settings gear under the gold (or the VP coins in Survival): opens the settings with one tap.",
-   "🧑‍🤝‍🧑 Settings › Game: new box to remove the Player hunters (the AI characters that farm and chat around the maps).",
-   "🧪 Choosing Survival now warns that the mode is in beta: tell the creator about any bug or improvement.",
-   "⚡ Less stutter: the ground is painted almost twice as fast, big maps load sooner and in Survival crossing into another region no longer freezes the game (from ~1 s to ~0.2 s on slow phones)."
+   "🍜 Your restaurant, renewed: an elegant HD place with a separate kitchen (checkered floor and real stoves), a pass with lamps, parquet, a green wall with gold moulding, a red carpet, a bar, a menu board and tables with tablecloth, candle and rose.",
+   "🏗 Expand the place: Eatery (6 tables) → Dining hall (10) → Grand hall (14) → Palace of flavour (20). Hire chefs who cook by themselves and waiters who serve by themselves; with both the place opens without you and the till collects gold (max 12 h).",
+   "💰 Much more money: 8 dishes priced by level, customers in groups and tips. Up to 5 partners.",
+   "🛡 The guild hall in HD too: oak floor, crimson carpet with gold trim, stone flags, marble columns, a golden throne and new bookcases, weapon racks, armour, fireplace, trophies and dummies.",
+   "⚔ PvP: while you fight another player, the dash takes 2 s to come back (shown on the button)."
   ]
  }
 }
