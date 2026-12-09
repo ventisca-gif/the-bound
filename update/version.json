@@ -1,25 +1,27 @@
 {
- "build": 386,
- "ver": "7.64",
- "date": "2026-12-08",
+ "build": 387,
+ "ver": "7.65",
+ "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92410383,
- "sha256": "52da4fcd1cb3b354f68ac459bfca2d74b7a9d76bd8fd48521112c1bf41ced19d",
+ "size": 92421540,
+ "sha256": "8dc340375974d09ebdb622f756ca42777a507f46413791f91e72257f77ccf8b7",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63639523,
- "gzSha256": "a778d7916142b38978e377810766f6b74e311369ca050943f0340039b1631120",
+ "gzSize": 63643167,
+ "gzSha256": "072bedab8fcded1c1eef595ee457d45bca17b295cb76a9165e01f2e8a05d6161",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛤 Supervivencia: minas abandonadas en el Subsuelo, las Cavernas y el Abismo, con raíles, postes y faroles. Los vagones con carga tienen botín y en los vacíos te montas para recorrer el raíl.",
-   "🧱 Subir con bloques: ponte bajo el hueco de luz, lleva un bloque (pared de madera o de piedra) en 🧱 y toca a tu personaje: cada toque apila un bloque bajo tus pies y con 3 sales. Sin hueco, la pala o el pico abren el techo. Con Romper, o moviéndote, recoges los bloques.",
-   "🕳 Al bajar por un hoyo caes desde arriba y queda el hueco de luz por donde caíste. Si caes en roca, Nilo te dice hacia dónde está la cueva más cercana."
+   "⚙ Tuerca de Ajustes debajo del oro (o de las monedas VP en Supervivencia): abre la configuración con un toque.",
+   "🧑‍🤝‍🧑 Ajustes › Juego: nueva casilla para quitar los Jugadores cazadores (los personajes de la IA que farmean y charlan por los mapas).",
+   "🧪 Al elegir Supervivencia se avisa de que el modo está en beta: cualquier fallo o mejora, cuéntaselo al creador.",
+   "⚡ Menos tirones: el suelo se pinta casi el doble de rápido, los mapas grandes cargan antes y en Supervivencia cruzar de región ya no congela el juego (de ~1 s a ~0,2 s en móviles lentos)."
   ],
   "en": [
-   "🛤 Survival: abandoned mines in the Underground, the Caverns and the Abyss, with rails, posts and lanterns. Loaded minecarts have loot and you ride the empty ones along the rail.",
-   "🧱 Climb with blocks: stand under the light hole, carry a block (wood or stone wall) in 🧱 and tap your character: each tap stacks a block under your feet and with 3 you climb out. Without a hole, the shovel or pickaxe opens the ceiling. With Break, or by moving, you pick the blocks up.",
-   "🕳 Going down a hole you fall from above and the light hole you fell through stays. If you land in rock, Nilo tells you where the nearest cave is."
+   "⚙ Settings gear under the gold (or the VP coins in Survival): opens the settings with one tap.",
+   "🧑‍🤝‍🧑 Settings › Game: new box to remove the Player hunters (the AI characters that farm and chat around the maps).",
+   "🧪 Choosing Survival now warns that the mode is in beta: tell the creator about any bug or improvement.",
+   "⚡ Less stutter: the ground is painted almost twice as fast, big maps load sooner and in Survival crossing into another region no longer freezes the game (from ~1 s to ~0.2 s on slow phones)."
   ]
  }
 }

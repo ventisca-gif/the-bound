@@ -2732,5 +2732,9 @@
 "Nearest cave to the west",
 "Nearest cave to the northwest",
 "Nearest cave to the north",
-"Nearest cave to the northeast"
+"Nearest cave to the northeast",
+"Player hunters turned off.",
+"Player hunters turned on.",
+"Player hunters: the AI characters that farm, chop and chat around the maps (turn it off if they bother you or the game is slow)",
+"🧪 Survival is in beta: it may still have bugs and things to polish. If you find a bug or think of an improvement, tell the game's creator."
 ]

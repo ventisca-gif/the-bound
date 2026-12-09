@@ -222,20 +222,31 @@ function prepPalettes(M) {
   const NR = REGIONS.length, cnt = new Float32Array(NR), WT = new Float64Array((2 * R + 1) * (2 * R + 1)), isMar = new Uint8Array(NR);
   for (let dy = -R, k = 0; dy <= R; dy++) for (let dx = -R; dx <= R; dx++) WT[k++] = 1 / (1 + dx * dx + dy * dy);
   for (let r = 0; r < NR; r++) isMar[r] = keys[r] === 'mar' ? 1 : 0;
-  const reg = M.reg; let uni = true; for (let i = 1; i < N; i++) if (reg[i] !== reg[0]) { uni = false; break; }
+  const uniP = new Array(NR); const reg = M.reg; let uni = true; for (let i = 1; i < N; i++) if (reg[i] !== reg[0]) { uni = false; break; }
   const mix = (x, y) => {
-    cnt.fill(0); let tot = 0, k = 0; const own = reg[y * w + x], inner = x >= R && y >= R && x < w - R && y < h - R;
+    cnt.fill(0); let tot = 0, k = 0, r0 = -1, one = true; const own = reg[y * w + x], inner = x >= R && y >= R && x < w - R && y < h - R;
     for (let dy = -R; dy <= R; dy++) { const yy = inner ? y + dy : clamp(y + dy, 0, h - 1), row = yy * w;
-      for (let dx = -R; dx <= R; dx++) { const wt = WT[k++]; let r = reg[row + (inner ? x + dx : clamp(x + dx, 0, w - 1))]; if (isMar[r]) r = own; cnt[r] += wt; tot += wt; } }
+      for (let dx = -R; dx <= R; dx++) { const wt = WT[k++]; let r = reg[row + (inner ? x + dx : clamp(x + dx, 0, w - 1))]; if (isMar[r]) r = own; if (r !== r0) { if (r0 < 0) r0 = r; else one = false; } cnt[r] += wt; tot += wt; } }
+    // 7.65: entorno de una sola región (lo normal): misma clave y misma paleta, sin armar el texto
+    if (one && uniP[r0]) return uniP[r0];
     let key = ''; for (let r = 0; r < NR; r++) if (cnt[r] > 0) key += r + ':' + Math.round(cnt[r] / tot * 24) + ',';
     let p = cache.get(key);
     if (!p) { p = new Uint32Array(5); for (let s = 0; s < 5; s++) { let cr = 0, cg = 0, cb = 0; for (let r = 0; r < NR; r++) if (cnt[r] > 0) { const f = cnt[r] / tot; cr += rgb[r][s][0] * f; cg += rgb[r][s][1] * f; cb += rgb[r][s][2] * f; } p[s] = rgbU(cr, cg, cb); } cache.set(key, p); }
-    return p; };
+    if (one) uniP[r0] = p; return p; };
   if (uni && N) { const p = mix(0, 0); M.gpal.fill(p); }
-  else for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) M.gpal[y * w + x] = mix(x, y);
+  else { // 7.65: sumas acumuladas de los bordes entre regiones: si en la ventana de 9×9 no hay ninguno, la mezcla es la de una sola región (mismo resultado)
+    const W1 = w + 1, SH = new Int32Array(W1 * (h + 1)), SV2 = new Int32Array(W1 * (h + 1));
+    for (let y = 0; y < h; y++) { let rh = 0, rv = 0; for (let x = 0; x < w; x++) { const i = y * w + x; rh += x < w - 1 && reg[i] !== reg[i + 1] ? 1 : 0; rv += y < h - 1 && reg[i] !== reg[i + w] ? 1 : 0; SH[(y + 1) * W1 + x + 1] = SH[y * W1 + x + 1] + rh; SV2[(y + 1) * W1 + x + 1] = SV2[y * W1 + x + 1] + rv; } }
+    const box = (A, x0, y0, x1, y1) => A[(y1 + 1) * W1 + x1 + 1] - A[y0 * W1 + x1 + 1] - A[(y1 + 1) * W1 + x0] + A[y0 * W1 + x0];
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x;
+      if (x >= R && y >= R && x < w - R && y < h - R && uniP[reg[i]] && !box(SH, x - R, y - R, x + R - 1, y + R) && !box(SV2, x - R, y - R, x + R, y + R - 1)) M.gpal[i] = uniP[reg[i]];
+      else M.gpal[i] = mix(x, y); } }
   M.gpalF = new Uint32Array(N * 5); for (let i = 0; i < N; i++) M.gpalF.set(M.gpal[i], i * 5);
   const FC = t => t === T.FACE || t === T.FALL || t === T.STAIRS;
   M.ftop = new Int16Array(N); M.fbot = new Int16Array(N);
   for (let x = 0; x < w; x++) for (let y = 0; y < h; y++) { const i = y * w + x, c = M.ter[i]; if (!FC(c)) continue; let t = y; while (t > 0 && (c === T.STAIRS ? M.ter[(t - 1) * w + x] === T.STAIRS : (M.ter[(t - 1) * w + x] === T.FACE || M.ter[(t - 1) * w + x] === T.FALL))) t--; let b = y; while (b < h - 1 && FC(M.ter[(b + 1) * w + x])) b++; M.ftop[i] = t; M.fbot[i] = b; }
-  M.mac = new Float32Array(N); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) M.mac[y * w + x] = fbm(x / 7, y / 7, 77, 3);
+  // 7.65: solo depende del tamaño del mapa (coordenadas locales y semilla fija): se calcula una vez por tamaño y se copia
+  const mk = w + 'x' + h; let mc = MAC_CACHE.get(mk); if (!mc) { mc = new Float32Array(N); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) mc[y * w + x] = fbm(x / 7, y / 7, 77, 3); if (MAC_CACHE.size > 6) MAC_CACHE.delete(MAC_CACHE.keys().next().value); MAC_CACHE.set(mk, mc); }
+  M.mac = mc.slice();
 }
+const MAC_CACHE = new Map();
