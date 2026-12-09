@@ -1,5 +1,7 @@
 # The Bound: notas para continuar en otro chat
 
+> **Regla permanente de Sergio (9 dic 2026):** todo lo nuevo con la máxima calidad HD posible y siempre revisar el lag antes de publicar. Detalle en `AGENTS.md` › «Regla permanente de Sergio: máxima calidad HD y sin lag». Sergio usa dos cuentas de Claude: estas reglas viven en el repositorio para que las lean las dos.
+
 ## ⭐ ESTADO ACTUAL (9 dic 2026) — leer primero
 
 **Últimas versiones (comprobar siempre antes de trabajar):**
