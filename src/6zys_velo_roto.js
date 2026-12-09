@@ -126,17 +126,25 @@ const VR_SKY = mkCanvas(480, 120);
   g.fillStyle = '#100a2a'; g.beginPath(); g.moveTo(150, 120); g.lineTo(210, 92); g.lineTo(300, 96); g.lineTo(360, 120); g.fill(); g.fillStyle = '#1a1840';
   for (const [tx, tw, th] of [[205, 14, 52], [222, 22, 40], [248, 16, 60], [268, 20, 36]]) { g.fillRect(tx, 112 - th, tw, th); g.beginPath(); g.moveTo(tx - 2, 112 - th); g.lineTo(tx + tw / 2, 96 - th); g.lineTo(tx + tw + 2, 112 - th); g.fill(); }
   g.fillStyle = '#5aff6a'; for (const [wx, wy] of [[209, 74], [229, 84], [253, 64], [253, 76], [273, 90], [214, 90]]) g.fillRect(wx, wy, 3, 5); }
+const VR_SKYL = { c: mkCanvas(2, 2), key: '', t: -9, cx: 0, h: 1 };
+const VR_LOWF = mkCanvas(1, 64); { const g = VR_LOWF.getContext('2d'), lf = g.createLinearGradient(0, 0, 0, 64); lf.addColorStop(0, 'rgba(90,60,140,0)'); lf.addColorStop(1, 'rgba(90,60,140,0.32)'); g.fillStyle = lf; g.fillRect(0, 0, 1, 64); }
 function vrSky(M, cx, cy) { const H = Math.round(VH * (OPT && OPT.on ? 0.2 : 0.26)), P = G.P, boss = G.ents.find(e => e.mid === 'luna_sonriente' && !e.dying && e.map === M.id), open = boss && boss.eyes;
   ctx.fillStyle = 'rgba(30,10,60,0.14)'; ctx.fillRect(0, 0, VW, VH);   // noche
-  const off = -((cx * 0.1) % 480 + 480) % 480; for (let k = -1; k < Math.ceil(VW / 480) + 1; k++) ctx.drawImage(VR_SKY, Math.round(off + k * 480), 0, 480, H);
-  for (let k = 0; k < 6; k++) { ctx.fillStyle = `rgba(${200 + k * 8},40,${200 + k * 6},0.42)`; const y0 = H * 0.18 + k * H * 0.11; ctx.beginPath(); for (let i = 0; i <= 24; i++) { const xx = i * VW / 24, yy = y0 + Math.sin(i * 0.6 + k + G.t * 0.15) * 4; i ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); } for (let i = 24; i >= 0; i--) ctx.lineTo(i * VW / 24, y0 + 5 + Math.sin(i * 0.5 + k * 2 + G.t * 0.1) * 2); ctx.fill(); }
-  { const mx = VW * 0.72, my = H * 0.42, r = H * 0.26; const gr = ctx.createRadialGradient(mx, my, 2, mx, my, r * 2); gr.addColorStop(0, 'rgba(255,170,60,0.55)'); gr.addColorStop(1, 'rgba(255,80,40,0)'); ctx.fillStyle = gr; ctx.fillRect(mx - r * 2, my - r * 2, r * 4, r * 4);
-    ctx.fillStyle = '#ffb83a'; ctx.beginPath(); ctx.arc(mx, my, r, 0, 7); ctx.fill(); ctx.fillStyle = '#e0701a'; ctx.beginPath(); ctx.arc(mx, my, r, 0, 7); ctx.lineWidth = 2; ctx.strokeStyle = '#c8501a'; ctx.stroke();
-    ctx.fillStyle = '#7a2a0a'; for (const s of [-1, 1]) { ctx.beginPath(); if (open) ctx.arc(mx + s * r * 0.35, my - r * 0.2, r * 0.16, 0, 7); else ctx.ellipse(mx + s * r * 0.35, my - r * 0.2, r * 0.22, r * 0.1, 0, Math.PI, 0); ctx.fill(); }
-    if (open) { ctx.fillStyle = '#fff4c0'; for (const s of [-1, 1]) ctx.fillRect(mx + s * r * 0.35 - 1 + (P.x - cx - mx) * 0.004, my - r * 0.2 - 1, 2, 2); }
-    ctx.fillStyle = '#5a1a06'; ctx.beginPath(); ctx.ellipse(mx, my + r * 0.28, r * 0.55, r * 0.34, 0, 0, Math.PI); ctx.fill(); ctx.fillStyle = '#fff0c0'; for (let i = -4; i <= 3; i++) ctx.fillRect(Math.round(mx + i * r * 0.12), Math.round(my + r * 0.28), Math.max(1, Math.round(r * 0.08)), Math.max(2, Math.round(r * 0.12))); }
-  for (let k = 0; k < 4; k++) { const fg = ctx.createLinearGradient(0, H * 0.75 + k * 6, 0, H * 1.35 + k * 6); fg.addColorStop(0, 'rgba(120,80,170,0)'); fg.addColorStop(0.5, 'rgba(140,100,190,0.4)'); fg.addColorStop(1, 'rgba(60,30,90,0)'); ctx.fillStyle = fg; ctx.fillRect(0, H * 0.7 + k * 6, VW, H * 0.7); }
-  const lf = ctx.createLinearGradient(0, VH * 0.75, 0, VH); lf.addColorStop(0, 'rgba(90,60,140,0)'); lf.addColorStop(1, 'rgba(90,60,140,0.32)'); ctx.fillStyle = lf; ctx.fillRect(0, VH * 0.75, VW, VH * 0.25);
+  // 7.71: cielo, nubes, luna y niebla en un lienzo que se repinta ~8 veces por segundo (antes degradados y trazados en cada cuadro)
+  const L = VR_SKYL, key = VW + ':' + H + ':' + HDS + ':' + (open ? 1 : 0);
+  if (L.key !== key || G.t - L.t > 0.12 || Math.abs(cx - L.cx) > 40) { L.key = key; L.t = G.t; L.cx = cx; const hh = Math.ceil(H * 2.1);
+    if (L.c.width !== VW * HDS || L.c.height !== hh * HDS) { L.c.width = VW * HDS; L.c.height = hh * HDS; } const g = L.c.getContext('2d'); g.setTransform(HDS, 0, 0, HDS, 0, 0); g.clearRect(0, 0, VW, hh); g.imageSmoothingEnabled = false; L.h = hh;
+  const off = -((cx * 0.1) % 480 + 480) % 480; for (let k = -1; k < Math.ceil(VW / 480) + 1; k++) g.drawImage(VR_SKY, Math.round(off + k * 480), 0, 480, H);
+  for (let k = 0; k < 6; k++) { g.fillStyle = `rgba(${200 + k * 8},40,${200 + k * 6},0.42)`; const y0 = H * 0.18 + k * H * 0.11; g.beginPath(); for (let i = 0; i <= 24; i++) { const xx = i * VW / 24, yy = y0 + Math.sin(i * 0.6 + k + G.t * 0.15) * 4; i ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } for (let i = 24; i >= 0; i--) g.lineTo(i * VW / 24, y0 + 5 + Math.sin(i * 0.5 + k * 2 + G.t * 0.1) * 2); g.fill(); }
+  { const mx = VW * 0.72, my = H * 0.42, r = H * 0.26; const gr = g.createRadialGradient(mx, my, 2, mx, my, r * 2); gr.addColorStop(0, 'rgba(255,170,60,0.55)'); gr.addColorStop(1, 'rgba(255,80,40,0)'); g.fillStyle = gr; g.fillRect(mx - r * 2, my - r * 2, r * 4, r * 4);
+    g.fillStyle = '#ffb83a'; g.beginPath(); g.arc(mx, my, r, 0, 7); g.fill(); g.fillStyle = '#e0701a'; g.beginPath(); g.arc(mx, my, r, 0, 7); g.lineWidth = 2; g.strokeStyle = '#c8501a'; g.stroke();
+    g.fillStyle = '#7a2a0a'; for (const s of [-1, 1]) { g.beginPath(); if (open) g.arc(mx + s * r * 0.35, my - r * 0.2, r * 0.16, 0, 7); else g.ellipse(mx + s * r * 0.35, my - r * 0.2, r * 0.22, r * 0.1, 0, Math.PI, 0); g.fill(); }
+    if (open) { g.fillStyle = '#fff4c0'; for (const s of [-1, 1]) g.fillRect(mx + s * r * 0.35 - 1 + (P.x - cx - mx) * 0.004, my - r * 0.2 - 1, 2, 2); }
+    g.fillStyle = '#5a1a06'; g.beginPath(); g.ellipse(mx, my + r * 0.28, r * 0.55, r * 0.34, 0, 0, Math.PI); g.fill(); g.fillStyle = '#fff0c0'; for (let i = -4; i <= 3; i++) g.fillRect(Math.round(mx + i * r * 0.12), Math.round(my + r * 0.28), Math.max(1, Math.round(r * 0.08)), Math.max(2, Math.round(r * 0.12))); }
+  for (let k = 0; k < 4; k++) { const fg = g.createLinearGradient(0, H * 0.75 + k * 6, 0, H * 1.35 + k * 6); fg.addColorStop(0, 'rgba(120,80,170,0)'); fg.addColorStop(0.5, 'rgba(140,100,190,0.4)'); fg.addColorStop(1, 'rgba(60,30,90,0)'); g.fillStyle = fg; g.fillRect(0, H * 0.7 + k * 6, VW, H * 0.7); }
+  }
+  ctx.drawImage(L.c, 0, 0, L.c.width, L.c.height, 0, 0, VW, L.h);
+  ctx.imageSmoothingEnabled = true; ctx.drawImage(VR_LOWF, 0, 0, 1, 64, 0, VH * 0.75, VW, VH * 0.25); ctx.imageSmoothingEnabled = false;
   const zb = G.ents.find(e => e.mid === 'rey_campanas' && e.dark > G.t && e.map === M.id); if (zb) { ctx.fillStyle = 'rgba(0,0,0,0.5)'; ctx.fillRect(0, 0, VW, VH); }
   if (!(OPT && OPT.on) && Math.random() < 0.5) part(cx + Math.random() * VW, cy + VH * (0.3 + Math.random() * 0.7), { vy: -6, vx: (Math.random() - 0.5) * 8, vz: 4, life: 3, c: Math.random() < 0.5 ? '#9aff7a' : '#d090ff', s: 1 }); }
 // objetos del Velo

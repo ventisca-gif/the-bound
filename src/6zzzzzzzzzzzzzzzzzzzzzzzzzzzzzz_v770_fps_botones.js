@@ -34,7 +34,9 @@ function a7FpsPlace() { const el = A7.fps.el, g = document.getElementById('goldb
   if (el.style.right !== R) el.style.right = R; if (el.style.top !== T) el.style.top = T; }
 // ---------- calidad automática ----------
 function a7Auto(v, now) { const Q = A7.aq;
-  if (a7Get('aq', '1') !== '1' || !G.P || (typeof titleMode !== 'undefined' && titleMode) || G.paused || now - OPT.bootT < 20000 || now - OPT.lastIn > 80000 || OPT.on || A8.q.length) { Q.low = 0; return; }
+  // 7.71: la cola de dibujos HD solo frena 15 s (en un celular muy lento nunca se vacía y la calidad automática no actuaba)
+  if (A8.q.length) Q.qT = Q.qT || now; else Q.qT = 0;
+  if (a7Get('aq', '1') !== '1' || !G.P || (typeof titleMode !== 'undefined' && titleMode) || G.paused || now - OPT.bootT < 20000 || now - OPT.lastIn > 80000 || OPT.on || (Q.qT && now - Q.qT < 15000)) { Q.low = 0; return; }
   if (v < 38) Q.low++; else Q.low = Math.max(0, Q.low - 2); if (Q.low < 6) return; Q.low = 0;
   if (HDS > 1 && !A8.off) { a7Art(false); Q.t = now; toast(L2('El juego iba lento: se apagaron los dibujos HD de aldeas y edificios. Puedes volver a encenderlos en Ajustes.', 'The game was slow: the HD drawings of towns and buildings were turned off. You can turn them back on in Settings.'), 'info', 7); return; }
   if (!A7.lite && now - Q.t > 12000) { a7Lite(true); Q.t = now; toast(L2('El juego seguía lento: se activó el modo ligero (sin hierba al viento ni clima dibujado, menos gente lejos). Puedes quitarlo en Ajustes.', 'The game was still slow: light mode turned on (no wind on the grass, no weather effects, fewer far-away people). You can turn it off in Settings.'), 'info', 7); return; }

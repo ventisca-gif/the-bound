@@ -1,29 +1,29 @@
 {
- "build": 392,
- "ver": "7.70",
+ "build": 393,
+ "ver": "7.71",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92636702,
- "sha256": "b9e174ca3fb0019741fca8276442759f5131329674928e7d4d7d0379cd704df6",
+ "size": 92675391,
+ "sha256": "64f68d64150d38a2cea81e98929673230355eab0da93535ee1982722fa61fc01",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63716841,
- "gzSha256": "96a72af14e89f83defaab7180115eb50586218bf27ac28f1464d824a381944dd",
+ "gzSize": 63731043,
+ "gzSha256": "16cb13bcd6240a1738e08efea8d28aa41f1811351e8d3dec8128eb0885443445",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "📈 FPS a la vista junto al oro (verde, amarillo o rojo según vaya el juego). Se puede ocultar en Ajustes › Pantalla y rendimiento.",
-   "⚡ Calidad automática: si el juego va lento seguido, primero apaga los dibujos HD de aldeas y edificios y, si sigue lento, activa el modo optimizado. Funciona también si tocaste el modo a mano, y se puede desactivar.",
-   "🏘 Los pueblos HD gastan mucho menos: el dibujo de cada cuadro es más rápido, los dibujos HD que no ves desde hace rato se liberan de la memoria (la mitad en celulares con poca memoria) y se pintan más despacio cuando el juego va justo. Nueva opción para apagar los dibujos HD de aldeas, objetos y edificios.",
-   "🎮 Botones a tu medida: tres tamaños (pequeño, normal y grande) y «Mover botones» para arrastrar el ataque, las habilidades, el joystick y la barra adonde quieras, con «Botones en su sitio original» para volver a como estaban.",
-   "🌀 Mundo espiritual: al encender las tres velas se abre un portal en el centro (anillo de piedra con una runa por llama y remolino de luz). Entra en él para volver a la vida como siempre. Los braseros espirituales, en HD con fuego azul."
+   "⚡ Más fluido en todas partes: cada cuadro hace menos trabajo (ganchos más rápidos, textos del mapa guardados como dibujo, hierba al viento más ligera y la pantalla de botones ya no se reescribe sin cambios). En pueblos y zonas con muchos gráficos se nota sobre todo en celulares de gama media y baja.",
+   "🎚 Calidad automática por pasos (activada de fábrica): si el juego va lento seguido, primero apaga los dibujos HD de aldeas, luego activa el nuevo modo ligero (sin hierba al viento ni clima dibujado y menos gente lejos) y, si aún hace falta, el modo optimizado. Puedes desactivarla en Ajustes › Pantalla y rendimiento y elegir tú; el modo ligero también se puede poner a mano. Arreglado: en celulares muy lentos la calidad automática no llegaba a actuar nunca.",
+   "🌑 El Velo Roto, en HD: árboles muertos retorcidos (tres formas), sauces de ramas colgantes con luciérnagas, lápidas y tumbas talladas con musgo, faroles y velas con fuego verde que se mueve, el campanario con su campana de bronce, el Castillo de la Luna Sonriente con torres de pizarra y ventanas verdes, y columnas de mármol.",
+   "🏚 La Aldea de las Campanas Muertas por fin tiene casas: casas en ruinas con tejado hundido, ventanas tapiadas con luz verde, telarañas y una campanita en la puerta.",
+   "🌊 El mar hundido y Nerea, en HD: algas que se mecen, corales con pólipos, anémonas que ondulan, coral luminoso, chimeneas del fondo con burbujas, rocas con percebes y la cuerda con su boya. El suelo de Nerea, del fondo del mar y del Velo Roto tiene relieve, juntas entre adoquines, brillo mojado y luz del agua (cáusticas)."
   ],
   "en": [
-   "📈 FPS shown next to your gold (green, yellow or red depending on how the game runs). You can hide it in Settings › Display and performance.",
-   "⚡ Automatic quality: if the game keeps lagging, it first turns off the HD drawings of towns and buildings and, if it is still slow, turns on optimized mode. It also works if you changed the mode by hand, and it can be turned off.",
-   "🏘 HD towns cost much less: each frame draws faster, HD drawings you haven't seen for a while are freed from memory (half as much on low-memory phones) and they are painted more slowly when the game is struggling. New option to turn off the HD drawings of towns, objects and buildings.",
-   "🎮 Buttons your way: three sizes (small, normal and large) and \"Move buttons\" to drag attack, skills, joystick and the bar wherever you want, with \"Buttons back to their original place\" to undo it.",
-   "🌀 Spirit world: lighting the three candles opens a portal in the centre (a stone ring with one rune per flame and a swirl of light). Step into it to come back to life as always. The spirit braziers are now HD with blue fire."
+   "⚡ Smoother everywhere: each frame does less work (faster hooks, map labels kept as pictures, lighter wind on the grass and the button screen is no longer rewritten when nothing changed). It shows most in towns and busy areas on mid and low-end phones.",
+   "🎚 Step-by-step automatic quality (on by default): if the game keeps lagging, it first turns off the HD town drawings, then the new light mode (no wind on the grass, no weather effects, fewer far-away people) and, if still needed, optimized mode. You can turn it off in Settings › Display and performance and choose yourself; light mode can also be set by hand. Fixed: on very slow phones automatic quality never kicked in.",
+   "🌑 The Broken Veil in HD: twisted dead trees (three shapes), weeping willows with fireflies, carved mossy headstones and graves, lanterns and candles with moving green fire, the bell tower with its bronze bell, the Castle of the Smiling Moon with slate towers and green windows, and marble columns.",
+   "🏚 The Village of the Dead Bells finally has houses: ruined houses with sunken roofs, boarded windows with green light, cobwebs and a little bell by the door.",
+   "🌊 The sunken sea and Nerea in HD: swaying kelp, corals with polyps, rippling anemones, glowing coral, seabed vents with bubbles, rocks with barnacles and the rope with its buoy. The ground of Nerea, the seabed and the Broken Veil now has relief, cobble joints, a wet sheen and light from the water (caustics)."
   ]
  }
 }
