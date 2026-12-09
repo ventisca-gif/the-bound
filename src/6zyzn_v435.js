@@ -200,7 +200,7 @@ WORLD_DRAW.push((cx, cy) => { for (const m of G.ents) { if (!m.boss || !m.bp || 
     const pulse = 0.6 + 0.4 * Math.sin(G.t * 5); ctx.globalAlpha = pulse; ctx.fillStyle = B.col; ctx.beginPath(); ctx.moveTo(x, y - 6); ctx.lineTo(x + 5, y); ctx.lineTo(x, y + 6); ctx.lineTo(x - 5, y); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1; ctx.stroke();
     const w = 34, f = Math.max(0, m.bp.hp / m.bp.max); ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(Math.round(x - w / 2), Math.round(y + 10), w, 4); ctx.fillStyle = B.col; ctx.fillRect(Math.round(x - w / 2), Math.round(y + 10), Math.round(w * f), 4); } });
 // al aparecer un jefe con parte vulnerable, se explica
-let bpSeen = new Set(); V33_TICKS.push(() => { for (const m of G.ents) if (m.boss && m.bp && m.bp.on && !bpSeen.has(m) && G.P && dist2(m.x, m.y, G.P.x, G.P.y) < 200 * 200) { bpSeen.add(m); toast('🎯 ' + BP[m.mid].n + ': ' + BP[m.mid].d, 'quest', 6); } });
+let bpSeen = new Set(), bpSeenT = 0; V33_TICKS.push(() => { if (G.t < bpSeenT && bpSeenT - G.t < 1) return; bpSeenT = G.t + 0.25; for (const m of G.ents) if (m.boss && m.bp && m.bp.on && !bpSeen.has(m) && G.P && dist2(m.x, m.y, G.P.x, G.P.y) < 200 * 200) { bpSeen.add(m); toast('🎯 ' + BP[m.mid].n + ': ' + BP[m.mid].d, 'quest', 6); } });
 
 // =====================================================================================
 // ENEMIGOS QUE TRABAJAN EN EQUIPO: guardianes (protegen) y curanderos (curan). Los arqueros ya se alejan.

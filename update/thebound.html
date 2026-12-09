@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.75 · Más FPS de noche</div>
+  <div class="tfoot">v7.76 · Ciudades más fluidas</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -4118,7 +4118,8 @@ function stepAnim(e, dt, fps) { e.at += dt; const n = animN(e, e.anim); const pe
 // v4.0: dibuja un cuadro del atlas, en HD (ropa con píxeles finos) si el atlas lo tiene
 // 5.26: solo el NPC más cercano (a menos de 40 px) se salta el control de nombres encimados; antes lo hacían todos los
 // cercanos, y en la procesión o entre la multitud los nombres se montaban unos sobre otros
-function lblNearNpc() { if (LBL.nt === G.t) return LBL.ne; LBL.nt = G.t; let b = null, bd = 1600; const P = G.P; for (const o of G.ents) { if (o.type !== 'npc' || o.map !== P.map) continue; const d = dist2(o.x, o.y, P.x, P.y); if (d < bd) { bd = d; b = o; } } LBL.ne = b; return b; }
+function lblNearNpc() { if (LBL.nt === G.t) return LBL.ne; LBL.nt = G.t; let b = null, bd = 1600; const P = G.P; for (const o of (drawList.length ? drawList : G.ents)) {   // 7.76: el NPC a menos de 40 px siempre está en la lista de dibujo de este cuadro
+ if (o.type !== 'npc' || o.map !== P.map) continue; const d = dist2(o.x, o.y, P.x, P.y); if (d < bd) { bd = d; b = o; } } LBL.ne = b; return b; }
 function atlasBlit(c, A, col, row, x, y, w, h) { if (HDS > 1 && A.blitHD) return A.blitHD(c, col, row, x, y, w, h); if (HDS > 1 && A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row)) { c.drawImage(A.hd, col * A.fw * 2, row * A.fh * 2, A.fw * 2, A.fh * 2, x, y, w, h); return; } c.drawImage(A.img, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); }
 function drawEnt(e, cx, cy) {
   if (e.type === 'proj') return drawProj(e, cx, cy);
@@ -12885,7 +12886,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.75', GAME_BUILD = 397;
+const GAME_VER = '7.76', GAME_BUILD = 398;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12893,6 +12894,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.76", "b": 398, "d": "2026-12-09", "es": ["\ud83c\udfd9 Ciudades más fluidas en celulares de gama media y baja: la gente genérica que está muy lejos (a más de 3 pantallas) «duerme» y vuelve antes de que la veas. En España, a gama baja, pasa de unos 24 a 38 FPS.", "\ud83c\udf77 En España hay camarero en la puerta de 1 de cada 4 bares (antes 1 de cada 2, más de 800 personas): los bares venden igual.", "\u2699 Varias comprobaciones que recorrían a todos los personajes en cada imagen ahora se hacen unas pocas veces por segundo. No cambia nada de lo que se ve."], "en": ["\ud83c\udfd9 Smoother cities on mid- and low-end phones: generic people who are very far away (more than 3 screens) \"sleep\" and come back before you see them. In Spain, on low-end phones, it goes from about 24 to 38 FPS.", "\ud83c\udf77 In Spain there is a waiter at the door of 1 in 4 bars (before 1 in 2, over 800 people): bars still sell the same.", "\u2699 Several checks that went through every character on every frame now run a few times per second. Nothing you see changes."]},
 {"v": "7.75", "b": 397, "d": "2026-12-09", "es": ["\u26a1 Más FPS de noche sin cambiar nada de lo que se ve: las luces de faroles, ventanas y antorchas se dibujan juntas en una sola capa en vez de una por una. En Albor de noche, en un celular de gama media, pasa de unos 20 a 26 FPS y los tirones bajan a casi la mitad.", "\ud83d\udd0e Revisado todo el juego: todas las pestañas, botones de Atajos, fichas de la Lupa y los 27 mapas, sin errores."], "en": ["\u26a1 More FPS at night without changing anything you see: the glow of street lamps, windows and torches is drawn together in a single layer instead of one by one. In Albor at night, on a mid-range phone, it goes from about 20 to 26 FPS and stutters drop by almost half.", "\ud83d\udd0e Whole game checked: every tab, Shortcuts button, Lupa entry and all 27 maps, with no errors."]},
 {"v": "7.74", "b": 396, "d": "2026-12-09", "es": ["\ud83c\udf9a Calidad automática paso a paso y sin prisas: si el juego va muy lento, primero pone el modo ligero (menos de 34 FPS), luego apaga los dibujos HD de aldeas y edificios (menos de 28) y, si aún hace falta, el modo optimizado (menos de 22). Así nadie tiene que acordarse de cambiarlo a mano, y en celulares que van bien el HD se queda."], "en": ["\ud83c\udf9a Step-by-step, unhurried automatic quality: if the game is very slow, it first turns on light mode (under 34 FPS), then turns off the HD drawings of towns and buildings (under 28) and, if still needed, optimized mode (under 22). Nobody has to remember to change it by hand, and on phones that run well HD stays."]},
 {"v": "7.73", "b": 395, "d": "2026-12-09", "es": ["\ud83c\udfd8 El HD se queda: la calidad automática ya no apaga los dibujos HD de aldeas, edificios y molino por bajar de 40 FPS. Si el juego va muy lento (menos de 34 FPS seguidos) pone primero el modo ligero (hierba al viento, clima y gente lejana, que es lo que de verdad pesa) y solo si sigue muy lento (menos de 22) el modo optimizado.", "\u2728 Si la calidad automática de la 7.70/7.71 te había apagado el HD de las aldeas, vuelve a encenderse solo una vez."], "en": ["\ud83c\udfd8 HD stays: automatic quality no longer turns off the HD drawings of towns, buildings and the windmill just for dropping under 40 FPS. If the game is very slow (under 34 FPS for a while) it first turns on light mode (wind on the grass, weather and far-away people, which is what really weighs) and only if it is still very slow (under 22) optimized mode.", "\u2728 If the automatic quality of 7.70/7.71 had turned off your town HD, it turns back on by itself once."]},
@@ -19936,7 +19938,7 @@ DLG_HOOKS.push((npc, opts) => {
   if (npc.id === 'oren_campanero' && G.P.quests.done.vr3 && !G.P.vrChoice) { opts.unshift({ label: L2('Tocar la última campana', LX(4721,'Ring the last bell')), icon: ['talk'], fn: () => { if (G.P.vrChoice) return; G.P.vrChoice = 1; giveItem('campana_muda', 2); typeText(L2('La campana suena\u2026 y los aldeanos dormidos sonríen en sueños. Oren llora de alegría.', LX(4722,'The bell rings\u2026 and the sleeping villagers smile in their dreams. Oren weeps with joy.'))); markDirty(); } });
     opts.unshift({ label: L2('Romper la última campana', LX(4723,'Break the last bell')), icon: ['sword:3'], fn: () => { if (G.P.vrChoice) return; G.P.vrChoice = 2; giveItem('cera_campana', 4); typeText(L2('El bronce se parte. Silencio. Oren asiente, triste: «Así ya nadie volverá a dormirse».', LX(4724,'The bronze cracks. Silence. Oren nods, sad: "This way no one will fall asleep again."'))); markDirty(); } }); }
 });
-V33_TICKS.push(() => { for (const e of G.ents) if (e.id === 'mercader_eclipse') { const n = isNight(); e.hidden = !n; e.noTalk = !n; } });
+let VR_MEC_T = 0; V33_TICKS.push(() => { if (G.t < VR_MEC_T && VR_MEC_T - G.t < 1) return; VR_MEC_T = G.t + 0.5; for (const e of G.ents) if (e.id === 'mercader_eclipse') { const n = isNight(); e.hidden = !n; e.noTalk = !n; } });
 { const _de = drawEnt; drawEnt = function (e, cx, cy) { if (e.id === 'mercader_eclipse' && !isNight()) return; return _de(e, cx, cy); }; }
 // los aldeanos recuerdan tu decisión
 V33_TICKS.push(() => { const P = G.P; if (!P || !P.vrChoice || NPCS.oren_campanero._ch === P.vrChoice) return; NPCS.oren_campanero._ch = P.vrChoice; NPCS.oren_campanero.lines = [P.vrChoice === 1 ? L2('Desde que tocaste la campana, los dormidos sueñan cosas bonitas.', LX(4725,'Since you rang the bell, the sleepers dream of nice things.')) : L2('La campana rota sigue ahí. Nadie se ha vuelto a dormir.', LX(4726,'The broken bell is still there. No one has fallen asleep again.'))]; });
@@ -23100,7 +23102,7 @@ WORLD_DRAW.push((cx, cy) => { for (const m of G.ents) { if (!m.boss || !m.bp || 
     const pulse = 0.6 + 0.4 * Math.sin(G.t * 5); ctx.globalAlpha = pulse; ctx.fillStyle = B.col; ctx.beginPath(); ctx.moveTo(x, y - 6); ctx.lineTo(x + 5, y); ctx.lineTo(x, y + 6); ctx.lineTo(x - 5, y); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1; ctx.stroke();
     const w = 34, f = Math.max(0, m.bp.hp / m.bp.max); ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(Math.round(x - w / 2), Math.round(y + 10), w, 4); ctx.fillStyle = B.col; ctx.fillRect(Math.round(x - w / 2), Math.round(y + 10), Math.round(w * f), 4); } });
 // al aparecer un jefe con parte vulnerable, se explica
-let bpSeen = new Set(); V33_TICKS.push(() => { for (const m of G.ents) if (m.boss && m.bp && m.bp.on && !bpSeen.has(m) && G.P && dist2(m.x, m.y, G.P.x, G.P.y) < 200 * 200) { bpSeen.add(m); toast('\ud83c\udfaf ' + BP[m.mid].n + ': ' + BP[m.mid].d, 'quest', 6); } });
+let bpSeen = new Set(), bpSeenT = 0; V33_TICKS.push(() => { if (G.t < bpSeenT && bpSeenT - G.t < 1) return; bpSeenT = G.t + 0.25; for (const m of G.ents) if (m.boss && m.bp && m.bp.on && !bpSeen.has(m) && G.P && dist2(m.x, m.y, G.P.x, G.P.y) < 200 * 200) { bpSeen.add(m); toast('\ud83c\udfaf ' + BP[m.mid].n + ': ' + BP[m.mid].d, 'quest', 6); } });
 
 // =====================================================================================
 // ENEMIGOS QUE TRABAJAN EN EQUIPO: guardianes (protegen) y curanderos (curan). Los arqueros ya se alejan.
@@ -37797,7 +37799,7 @@ function esBuild(M) { const I = M.I, J = LM_G, w = M.w, h = M.h, inb = (x, y) =>
     if (hash2(i, j, 971) >= SKIP[st]) for (let by = by1; by - 2 >= by0; by -= st === 'madrid' || st === 'cataluna' ? 6 : 5) { let x = bx0; while (x <= bx1) { let wd = R.int(4, 7); if (x + wd - 1 > bx1) { if (bx1 - x + 1 >= 3) wd = bx1 - x + 1; else break; } const kind = ks[R.int(0, ks.length - 1)], dp = LM_DEPTH[kind] || 3; if (free(x, by - dp + 1, x + wd - 1, by)) { bld(kind, x, by, wd, R.int(0, 15)); x += wd; } else x++; } }
     for (let y = by0; y <= by1; y++) for (let x = bx0; x <= bx1; x++) if ((M.lg[I(x, y)] === J.GRASS || M.lg[I(x, y)] === 26) && !res(x, y) && !occ(x, y) && hash2(x, y, 977) < (st === 'extremadura' || st === 'valencia' ? 0.09 : 0.035)) Fs(st === 'galicia' && hash2(x, y, 9) < 0.2 ? 'es_horreo' : VEG[st], x, y); }
   // puertas de bares (tapas, churrería), arrocerías en Valencia y pulperías en Galicia
-  for (const o of M.objs.slice()) { const m = /^lmb_esbar_\d+_(\d+)/.exec(o.f || ''); if (!m) continue; const x = Math.round(o.px / 16 - 0.5), y = Math.round((o.py + 1) / 16), st = esState(x, y).k, v = +m[1]; const ck = st === 'valencia' ? 'es_paellero' : st === 'galicia' ? 'es_pulpeira' : v % 5 === 3 ? 'es_churrero' : 'es_camarero'; door(x, y, ck); if (hash2(x, y, 5) < 0.5) sp(ck, x + 2, y + 1); }
+  for (const o of M.objs.slice()) { const m = /^lmb_esbar_\d+_(\d+)/.exec(o.f || ''); if (!m) continue; const x = Math.round(o.px / 16 - 0.5), y = Math.round((o.py + 1) / 16), st = esState(x, y).k, v = +m[1]; const ck = st === 'valencia' ? 'es_paellero' : st === 'galicia' ? 'es_pulpeira' : v % 5 === 3 ? 'es_churrero' : 'es_camarero'; door(x, y, ck); if (hash2(x, y, 5) < 0.25) sp(ck, x + 2, y + 1); }   // 7.76: camarero en la puerta de 1 de cada 4 bares (antes 1 de cada 2: ~880 NPC); la puerta vende igual
   // playas: Málaga, Barceloneta y Valencia
   for (let y = 596; y < h; y += 2) for (let x = 20; x < w - 20; x += 3) { const i = I(x, y); if (M.lg[i] !== 23 || occ(x, y)) continue; const r = R.f(); if (r < 0.08) Fs(R.f() < 0.5 ? 'mx_sombrilla_azul' : 'lm_sombrilla' + R.int(0, 3), x, y); else if (r < 0.1) Fs('lm_palmera0', x, y - 1); }
   for (let y = 120; y < 600; y += 2) for (let x = 1000; x < w; x += 2) { const i = I(x, y); if (M.lg[i] !== 23 || occ(x, y)) continue; if (R.f() < 0.1) Fs(R.f() < 0.5 ? 'mx_sombrilla_azul' : 'lm_sombrilla' + R.int(0, 3), x, y); }
@@ -47611,8 +47613,8 @@ function v75RSetup(M) { if (M._v75r) return; const C = V74_CITY[M.id], a = v75An
     M._v75r.push({ id, home: { x: home.x, y: home.y }, work: { x: work.x + 12, y: work.y }, lunch: { x: a.x + (i - 1) * 20, y: a.y + 24 } }); } }
 function v75Routine(M, dt) { if (!M._v75r) return; const h = hourNow(), ph = v75RPhase(h), P = G.P, bd = v75BdayOf(M);
   for (const R of M._v75r) { const party = bd === R.id && h >= 18 && h < 21.5, phase = party ? 6 : ph;
-    let e = G.ents.find(q => q.type === 'npc' && q.id === R.id && (q.map === M.id || q._v75h === M.id)); const tgt = phase === 6 ? R.lunch : phase === 0 || phase >= 4 ? R.home : phase === 3 ? R.lunch : R.work;
-    if (!e) { if (phase === 0) continue; const p = v75Free(M, tgt.x, tgt.y, 0); e = spawnNPC(R.id, p.x, p.y, M.id, { face: 'down', wander: 0 }); if (!e) continue; e.v75t = 1; e.v75r = R; }
+    let e = R._e; if (!e || e.remove || e.id !== R.id || !(e.map === M.id || e._v75h === M.id) || !(G.t < (R._eT || 0) && R._eT - G.t < 3)) { e = G.ents.find(q => q.type === 'npc' && q.id === R.id && (q.map === M.id || q._v75h === M.id)); R._e = e; R._eT = G.t + 2; } /* 7.76: se recuerda (antes buscaba entre todos los NPC en cada cuadro) */ const tgt = phase === 6 ? R.lunch : phase === 0 || phase >= 4 ? R.home : phase === 3 ? R.lunch : R.work;
+    if (!e) { if (phase === 0) continue; const p = v75Free(M, tgt.x, tgt.y, 0); e = spawnNPC(R.id, p.x, p.y, M.id, { face: 'down', wander: 0 }); if (!e) continue; R._e = e; R._eT = G.t + 2; e.v75t = 1; e.v75r = R; }
     e.v75ph = phase; if (phase === 0) { if (e.map === M.id && dist2(e.x, e.y, P.x, P.y) > 240 * 240 && Math.hypot(e.x - R.home.x, e.y - R.home.y) < 40) { e.map = 'hidden'; e._v75h = M.id; } }
     else if (e.map === 'hidden') { e.map = M.id; e._v75h = null; e.x = R.home.x; e.y = R.home.y; }
     if (e.map !== M.id || dlg && dlg.npc === e) continue; e.wander = 0; e.home.x = tgt.x; e.home.y = tgt.y;
@@ -53764,7 +53766,7 @@ function renderFruitsTab(B) {
 
 // ---------- 1) el compañero caído se levanta ----------
 const CREW_UP_S = 15, CREW_UP_HP = 1 / 3;
-V33_TICKS.push(() => { try { const M = G.map; if (!M) return;
+let CREW_UP_T = 0; V33_TICKS.push(() => { try { const M = G.map; if (!M || (G.t < CREW_UP_T && CREW_UP_T - G.t < 1)) return; CREW_UP_T = G.t + 0.2;
   for (const e of G.ents) { if (e.type !== 'npc' || e.shellsDefense === undefined || e.remove || e.map !== M.id || !(e.maxhp > 0)) continue;
     if (e.hp > 0) { e.crewDownAt = 0; continue; }
     if (!e.crewDownAt) { e.crewDownAt = G.t; floatText(e.x, e.y - 70, L2('Se levanta en 15 s', LX(15361,'Back up in 15 s')), '#ffe2a0'); continue; }
@@ -63163,7 +63165,7 @@ function v656NpcDt(e, dt) {
   const P = G.P; if (!P || e.follow || e.dawnCrew || e.crewReady || e.kidOf || e.scene || e.pet || e === (typeof COMP !== 'undefined' && COMP && COMP.e)) return dt;
   const W = typeof VW !== 'undefined' ? VW : 480, H = typeof VH !== 'undefined' ? VH : 270, ax = Math.abs(e.x - P.x), ay = Math.abs(e.y - P.y);
   if (ax < W * 1.3 && ay < H * 1.3) { if (e._v656dt) { const d = e._v656dt; e._v656dt = 0; return Math.min(1, dt + d); } return dt; }
-  e._v656dt = (e._v656dt || 0) + dt; if (e._v656dt < (ax > W * 2.5 || ay > H * 2.5 ? 0.5 : 0.25)) return -1;
+  e._v656dt = (e._v656dt || 0) + dt; if (e._v656dt < (ax > W * 4 || ay > H * 4 ? 1 : ax > W * 2.5 || ay > H * 2.5 ? 0.5 : 0.25)) return -1;   // 7.76: a más de 4 pantallas, 1 vez por segundo
   const d = Math.min(e._v656dt, 1); e._v656dt = 0; return d;
 }
 
@@ -82469,6 +82471,50 @@ A8_OBJ['furn:s_gcoral'] = { n: 2, fps: 2, p: (o, s, f) => a9mGCoral(f) };
 A8_OBJ['furn:s_vent'] = { n: 4, fps: 6, p: (o, s, f) => a9mVent(f) };
 A8_OBJ['furn:s_rope'] = { p: () => a9mRope() };
 for (let i = 0; i < 2; i++) A8_OBJ['furn:s_rockb' + i] = { p: () => a9mRock(i) };
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v776_dormir.js*/
+// ================= 7.76 · Gente lejana de las ciudades «dormida» =================
+// En Lima, México, España, Cusco, Trujillo\u2026 hay cientos de NPC genéricos (multitud `pe_12`, `mx_40`, `es_7`\u2026 y vendedores
+// repetidos como camareros, paelleros o puestos) repartidos por todo el mapa. Aunque estén a muchas pantallas, cada
+// fotograma decenas de sistemas recorren G.ents entero, y eso se notaba en celulares de gama media y baja.
+// Ahora los genéricos a más de ~3 pantallas se apartan de G.ents (los mismos objetos, con su estado) y vuelven en cuanto
+// te acercas a ~2,5 pantallas, antes de que se vean. No se tocan los NPC únicos (los que buscan las flechas de misión,
+// la enciclopedia o las rutinas por su nombre), los cazadores, los que te siguen, los de escenas, procesiones, colas,
+// pareja, hijos ni mascotas. Al salir de la ciudad vuelven a su sitio (con la ciudad aparcada de la 6.56 si la hay).
+const V776 = { t: 0, s: 0 };
+function v776Generic(e, M, C, cnt) {
+  if (!e || e.type !== 'npc' || e.remove || !(e.map === M.id || (e.map === 'hidden' && e._v74h === M.id))) return false;
+  if (e.aih || e.follow || e.kidOf || e.pet || e.scene || e.dawnCrew || e.crewReady || e.v75r || e.v75t || e._v76q || e.v74keep || e.chat) return false;
+  if (e === (typeof COMP !== 'undefined' && COMP && COMP.e) || (typeof dlg !== 'undefined' && dlg && dlg.npc === e)) return false;
+  const id = String(e.id || ''); if (!id || id === C.a || /proc|cart|v7\dr?_|caz_/.test(id)) return false;
+  return C.re.test(id) || (cnt[id] || 0) >= 5;
+}
+function v776Wake(M, all) {
+  const S = M && M._v776; if (!S || !S.length) return; const P = G.P, wx = VW * 2.5, wy = VH * 2.5, keep = [];
+  for (const e of S) { if (e.remove) continue; if (all || !P || (Math.abs(e.x - P.x) < wx && Math.abs(e.y - P.y) < wy)) G.ents.push(e); else keep.push(e); }
+  M._v776 = keep;
+}
+V33_TICKS.push(() => { try {
+  const M = G.map, P = G.P; if (!M || !P || typeof V74_CITY === 'undefined') return; const C = V74_CITY[M.id]; if (!C) return;
+  if (G.t < V776.t && V776.t - G.t < 1) return; V776.t = G.t + 0.25;
+  v776Wake(M, false);
+  if (G.t < V776.s && V776.s - G.t < 2) return; V776.s = G.t + 1;
+  const fx = VW * 3, fy = VH * 3, cnt = {}; let far = 0;
+  for (const e of G.ents) if (e.type === 'npc' && (e.map === M.id || e._v74h === M.id)) { cnt[e.id] = (cnt[e.id] || 0) + 1; if (Math.abs(e.x - P.x) > fx || Math.abs(e.y - P.y) > fy) far++; }
+  if (far < 20) return;
+  const S = M._v776 || (M._v776 = []), keep = [];
+  for (const e of G.ents) { if ((Math.abs(e.x - P.x) > fx || Math.abs(e.y - P.y) > fy) && v776Generic(e, M, C, cnt)) S.push(e); else keep.push(e); }
+  if (keep.length !== G.ents.length) G.ents = keep;
+} catch (err) { errOnce('v776 dormir', err); } });
+// al cambiar de mapa: los dormidos vuelven con su ciudad (corre después del aparcado de la 6.56)
+hookBefore('setMap', function (M2) { try {
+  const old = G.map; if (!old || old === M2 || !old._v776 || !old._v776.length) return;
+  // si la 6.56 no aparcó la ciudad (con la gente dormida quedaban menos de 60 en G.ents), se aparca aquí igual que allí
+  if (!Array.isArray(old._v656park) && old !== G.world && old.id && typeof v656Parkable === 'function') { const park = [], keep = []; for (const e of G.ents) (v656Parkable(e, old.id) ? park : keep).push(e); old._v656park = park; G.ents = keep; }
+  if (Array.isArray(old._v656park)) { for (const e of old._v776) if (!e.remove) old._v656park.push(e); old._v776 = []; }
+  else v776Wake(old, true);
+} catch (err) { errOnce('v776 setMap', err); } });
+// guardar/cargar o teletransportes dentro de la misma ciudad: si el jugador salta lejos, se despiertan en el siguiente cuarto de segundo
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================

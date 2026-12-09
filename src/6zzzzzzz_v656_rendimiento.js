@@ -47,7 +47,7 @@ function v656NpcDt(e, dt) {
   const P = G.P; if (!P || e.follow || e.dawnCrew || e.crewReady || e.kidOf || e.scene || e.pet || e === (typeof COMP !== 'undefined' && COMP && COMP.e)) return dt;
   const W = typeof VW !== 'undefined' ? VW : 480, H = typeof VH !== 'undefined' ? VH : 270, ax = Math.abs(e.x - P.x), ay = Math.abs(e.y - P.y);
   if (ax < W * 1.3 && ay < H * 1.3) { if (e._v656dt) { const d = e._v656dt; e._v656dt = 0; return Math.min(1, dt + d); } return dt; }
-  e._v656dt = (e._v656dt || 0) + dt; if (e._v656dt < (ax > W * 2.5 || ay > H * 2.5 ? 0.5 : 0.25)) return -1;
+  e._v656dt = (e._v656dt || 0) + dt; if (e._v656dt < (ax > W * 4 || ay > H * 4 ? 1 : ax > W * 2.5 || ay > H * 2.5 ? 0.5 : 0.25)) return -1;   // 7.76: a más de 4 pantallas, 1 vez por segundo
   const d = Math.min(e._v656dt, 1); e._v656dt = 0; return d;
 }
 

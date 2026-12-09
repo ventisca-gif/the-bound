@@ -115,8 +115,8 @@ function v75RSetup(M) { if (M._v75r) return; const C = V74_CITY[M.id], a = v75An
     M._v75r.push({ id, home: { x: home.x, y: home.y }, work: { x: work.x + 12, y: work.y }, lunch: { x: a.x + (i - 1) * 20, y: a.y + 24 } }); } }
 function v75Routine(M, dt) { if (!M._v75r) return; const h = hourNow(), ph = v75RPhase(h), P = G.P, bd = v75BdayOf(M);
   for (const R of M._v75r) { const party = bd === R.id && h >= 18 && h < 21.5, phase = party ? 6 : ph;
-    let e = G.ents.find(q => q.type === 'npc' && q.id === R.id && (q.map === M.id || q._v75h === M.id)); const tgt = phase === 6 ? R.lunch : phase === 0 || phase >= 4 ? R.home : phase === 3 ? R.lunch : R.work;
-    if (!e) { if (phase === 0) continue; const p = v75Free(M, tgt.x, tgt.y, 0); e = spawnNPC(R.id, p.x, p.y, M.id, { face: 'down', wander: 0 }); if (!e) continue; e.v75t = 1; e.v75r = R; }
+    let e = R._e; if (!e || e.remove || e.id !== R.id || !(e.map === M.id || e._v75h === M.id) || !(G.t < (R._eT || 0) && R._eT - G.t < 3)) { e = G.ents.find(q => q.type === 'npc' && q.id === R.id && (q.map === M.id || q._v75h === M.id)); R._e = e; R._eT = G.t + 2; } /* 7.76: se recuerda (antes buscaba entre todos los NPC en cada cuadro) */ const tgt = phase === 6 ? R.lunch : phase === 0 || phase >= 4 ? R.home : phase === 3 ? R.lunch : R.work;
+    if (!e) { if (phase === 0) continue; const p = v75Free(M, tgt.x, tgt.y, 0); e = spawnNPC(R.id, p.x, p.y, M.id, { face: 'down', wander: 0 }); if (!e) continue; R._e = e; R._eT = G.t + 2; e.v75t = 1; e.v75r = R; }
     e.v75ph = phase; if (phase === 0) { if (e.map === M.id && dist2(e.x, e.y, P.x, P.y) > 240 * 240 && Math.hypot(e.x - R.home.x, e.y - R.home.y) < 40) { e.map = 'hidden'; e._v75h = M.id; } }
     else if (e.map === 'hidden') { e.map = M.id; e._v75h = null; e.x = R.home.x; e.y = R.home.y; }
     if (e.map !== M.id || dlg && dlg.npc === e) continue; e.wander = 0; e.home.x = tgt.x; e.home.y = tgt.y;
