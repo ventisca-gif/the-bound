@@ -1,27 +1,29 @@
 {
- "build": 391,
- "ver": "7.69",
+ "build": 392,
+ "ver": "7.70",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92610838,
- "sha256": "668afad53121ccdddd7132b374eb45f17e842f555ec77f7245ab21b9dc601c27",
+ "size": 92636702,
+ "sha256": "b9e174ca3fb0019741fca8276442759f5131329674928e7d4d7d0379cd704df6",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63707536,
- "gzSha256": "79352a95742b4e6efc9f3838ad7e8a1f4864a6012bb607243c77f876cd1caee0",
+ "gzSize": 63716841,
+ "gzSha256": "96a72af14e89f83defaab7180115eb50586218bf27ac28f1464d824a381944dd",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏰 El castillo, en HD: torres con tejados cónicos de pizarra azul, corona de matacanes, banderas que ondean, estandartes con ribete dorado, ventanas en arco encendidas, hiedra, portón de roble con rastrillo de hierro y antorchas.",
-   "🔮 La torre del mago, en HD: tejado morado con estrellas y luna doradas, runas talladas que brillan y laten, ventanas con marco dorado, puerta en arco con runas y un orbe flotante que pulsa.",
-   "🌋 El volcán, en HD: ríos de lava que corren, cráter incandescente, humo y brasas, y la roca iluminada por la lava. 🧙 La choza de la bruja: paja con musgo, pilotes con setas, escalera, calavera, hierbas colgando, ventana verde que parpadea y humo verdoso. ⛵ El barco: casco de tablas, ojos de buey dorados, velas con costuras y jarcia.",
-   "⚡ Menos tirones: al acercarte a un pueblo ya no se prepara todo de golpe, la ropa del día de los aldeanos se cambia poco a poco y las monturas Lobo de Escarcha y Draco de Brasa se preparan a trozos (antes casi 1 s de parón)."
+   "📈 FPS a la vista junto al oro (verde, amarillo o rojo según vaya el juego). Se puede ocultar en Ajustes › Pantalla y rendimiento.",
+   "⚡ Calidad automática: si el juego va lento seguido, primero apaga los dibujos HD de aldeas y edificios y, si sigue lento, activa el modo optimizado. Funciona también si tocaste el modo a mano, y se puede desactivar.",
+   "🏘 Los pueblos HD gastan mucho menos: el dibujo de cada cuadro es más rápido, los dibujos HD que no ves desde hace rato se liberan de la memoria (la mitad en celulares con poca memoria) y se pintan más despacio cuando el juego va justo. Nueva opción para apagar los dibujos HD de aldeas, objetos y edificios.",
+   "🎮 Botones a tu medida: tres tamaños (pequeño, normal y grande) y «Mover botones» para arrastrar el ataque, las habilidades, el joystick y la barra adonde quieras, con «Botones en su sitio original» para volver a como estaban.",
+   "🌀 Mundo espiritual: al encender las tres velas se abre un portal en el centro (anillo de piedra con una runa por llama y remolino de luz). Entra en él para volver a la vida como siempre. Los braseros espirituales, en HD con fuego azul."
   ],
   "en": [
-   "🏰 The castle in HD: towers with blue slate cone roofs, machicolation crowns, waving flags, banners with gold trim, lit arched windows, ivy, an oak gate with an iron portcullis and torches.",
-   "🔮 The mage tower in HD: purple roof with gold stars and moon, carved runes that glow and pulse, gold-framed windows, an arched door with runes and a floating, pulsing orb.",
-   "🌋 The volcano in HD: flowing lava rivers, a glowing crater, smoke and embers, and rock lit by the lava. 🧙 The witch hut: mossy thatch, stilts with mushrooms, a ladder, a skull, hanging herbs, a flickering green window and greenish smoke. ⛵ The ship: plank hull, gold portholes, stitched sails and rigging.",
-   "⚡ Fewer stutters: getting close to a town no longer prepares everything at once, villagers change their daily outfits little by little, and the Frost Wolf and Ember Drake mounts are prepared in pieces (before, almost 1 s of freeze)."
+   "📈 FPS shown next to your gold (green, yellow or red depending on how the game runs). You can hide it in Settings › Display and performance.",
+   "⚡ Automatic quality: if the game keeps lagging, it first turns off the HD drawings of towns and buildings and, if it is still slow, turns on optimized mode. It also works if you changed the mode by hand, and it can be turned off.",
+   "🏘 HD towns cost much less: each frame draws faster, HD drawings you haven't seen for a while are freed from memory (half as much on low-memory phones) and they are painted more slowly when the game is struggling. New option to turn off the HD drawings of towns, objects and buildings.",
+   "🎮 Buttons your way: three sizes (small, normal and large) and \"Move buttons\" to drag attack, skills, joystick and the bar wherever you want, with \"Buttons back to their original place\" to undo it.",
+   "🌀 Spirit world: lighting the three candles opens a portal in the centre (a stone ring with one rune per flame and a swirl of light). Step into it to come back to life as always. The spirit braziers are now HD with blue fire."
   ]
  }
 }
