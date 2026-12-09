@@ -48,16 +48,16 @@ const A8_VAR = { albor: { roof: ['red', 'brown', 'terra', 'moss', 'slate', 'red'
   puerto: { roof: ['blue', 'teal', 'slate', 'red', 'blue'], wall: ['#eef0ec', '#e2ecf2', '#f2ecd6', '#f4e4e0'] },
   sahrim: { roof: ['sand', 'terra', 'red', 'sand'], wall: ['#e6c896', '#ecd6aa', '#dcb486', '#f0dcc0'] },
   arxar: { roof: ['slate', 'blue', 'red', 'teal', 'slate'], wall: ['#868a98', '#8e8a84', '#7c8290', '#94949c'] },
-  yarakai: { roof: ['thatch', 'thatch2', 'thatch3'], wall: ['#a07646', '#8e6a3e', '#b0844e'] },
+  yarakai: { roof: ['thatch', 'moss', 'thatch2', 'brown', 'thatch3', 'green'], wall: ['#a07646', '#8e6a3e', '#b0844e'] },
   brasa: { roof: ['lava'], wall: ['#5e4038', '#54403a', '#664436'] } };
 function a8Hid(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h >>> 0; }
 const A8_STONE = a8rgb('#8e877a'), A8_MORT = a8rgb('#4a453e');
 // ---------- casas (mismo plano que genBuilding: ancho, alto, puerta, ventanas y luces en el mismo sitio) ----------
 function a8House(spec, src, vs) { const it = a8HouseG(spec, src, vs); let r; while (!(r = it.next()).done); return r.value; }
-function* a8HouseG(spec, src, vs) {
+function* a8HouseG(spec, src, vs, ri) {
   const W = spec.w * 16, extra = spec.extra != null ? spec.extra : 14, H = spec.h * 16 + extra, OV = 4, SW = W + OV * 2, wallH = spec.wallH || 34, wallTop = H - wallH, roofBot = wallTop + 4, rinset = Math.min(10, W * 0.08);
   let ws = A8_WALL[spec.style] || A8_WALL.albor, roofK = spec.roof, brM = 0, shI = -1; const VR = A8_VAR[spec.style];
-  if (vs != null && VR && !spec.sign && spec.roof !== 'purple') { roofK = VR.roof[vs % VR.roof.length]; ws = Object.assign({}, ws, { c: VR.wall[(vs >>> 4) % VR.wall.length] }); brM = (vs >>> 8) % 4; shI = (vs >>> 12) % 3; }
+  if (vs != null && VR && (!spec.sign || spec.style === 'yarakai') && spec.roof !== 'purple') { roofK = VR.roof[(ri != null ? ri : vs) % VR.roof.length]; ws = Object.assign({}, ws, { c: VR.wall[(vs >>> 4) % VR.wall.length] }); brM = (vs >>> 8) % 4; shI = (vs >>> 12) % 3; }
   const B = a8Buf(SW * 2, H * 2), hs = R7.h, seed = ((spec.v || 0) * 131 + spec.w * 17 + spec.h * 7 + spec.style.length + (vs || 0) % 997) | 0;
   const X0 = OV * 2, X1 = (OV + W) * 2, WT = wallTop * 2, HB = H * 2, RB = roofBot * 2, base = a8rgb(ws.c), tim = ws.tim && ws.tim.map(a8rgb);
   const wallPx = (x, y) => {
@@ -304,10 +304,14 @@ function a8Anim(key, r, n, fps, paint) { let A = A8.an[key]; const t = G.t;
   return r; }
 A8.an = {};
 function a8Mill(r) { return a8Anim('windmill', r, 12, 9, f => { if (!A8.wmT) A8.wmT = a8MillTower(); return a8MillFrame(f, A8.wmT); }); }
+// techo por orden dentro de cada estilo (los vecinos nunca repiten el mismo, cosa que el hash sí podía hacer)
+function a8Rank(o) { const M = G.map; if (!M || !M.objs) return null; if (A8.rkM !== M) { A8.rkM = M; A8.rk = {}; const n = {};
+    for (const b of M.objs.filter(b => b.k === 'bld' && b.spec && A8_VAR[b.spec.style]).sort((a, b) => a.ty - b.ty || a.tx - b.tx)) { const st = b.spec.style; A8.rk[b.id] = n[st] = (n[st] == null ? (a8Hid(st) % 7) : n[st] + 1); } }
+  return A8.rk[o.id] != null ? A8.rk[o.id] : null; }
 hookAfter('objSprite', (r, o) => {
   if (!r || !o || HDS < 2) return;
   const k = o.k;
-  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(String(o.id) + ':' + o.tx + ':' + o.ty)), 1); return; }
+  if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(String(o.id) + ':' + o.tx + ':' + o.ty), a8Rank(o)), 1); return; }
   if (k === 'windmill') return a8Mill(r);
   if (k === 'lantern') { a8Need(r, () => a8Lamp(o.kind)); return; }
   const key = k === 'furn' ? 'furn:' + o.f : k, D = A8_OBJ[key];
