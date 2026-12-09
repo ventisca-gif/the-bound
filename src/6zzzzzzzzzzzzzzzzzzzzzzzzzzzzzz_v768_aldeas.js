@@ -3,7 +3,7 @@
 // El sprite de siempre sigue mandando en medidas, colisión, luces y puertas: solo se le cuelga su versión HD (c.h2)
 // y el lienzo principal la dibuja a la mitad (misma posición y tamaño). Se pinta en ratos libres (cola A8.q, ~4 ms por
 // fotograma), nunca de golpe al entrar; sin HDS 2 no se usa.
-const A8 = { q: [], wm: [], warm: 0 };
+const A8 = { q: [], wm: [], warm: 0, live: new Set(), fr: 0, off: false };
 const A8_STYLE = new Set(['albor', 'smith', 'puerto', 'arxar', 'sahrim', 'yarakai', 'brasa']);
 function a8On() { return HDS > 1; }
 const a8rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
@@ -295,12 +295,12 @@ function a8Lamp(kind) {
 const A8_OBJ = {};
 function a8Job(it) { A8.q.push(it); }
 function a8Need(r, f, gen) { const c = r && r.c; if (!c || c.h2 || c.a8q) return; c.a8q = 1;
-  a8Job((function* () { if (gen) { const it = f(); let x; while (!(x = it.next()).done) yield; c.h2 = x.value; } else c.h2 = f(); })()); }
+  a8Job((function* () { if (A8.off) { c.a8q = 0; return; } if (gen) { const it = f(); let x; while (!(x = it.next()).done) { yield; if (A8.off) { c.a8q = 0; return; } } c.h2 = x.value; } else c.h2 = f(); c.h2u = A8.fr; A8.live.add(c); })()); }
 // animados: fotogramas propios (se devuelven en lugar del sprite normal cuando están todos listos)
 function a8Anim(key, r, n, fps, paint) { let A = A8.an[key]; const t = G.t;
-  if (A && A.ok) return A.fr[Math.floor(t * fps) % n];
-  if (!A) { A = A8.an[key] = { fr: [], ok: 0 }; const src = r.c, extra = r;
-    for (let f = 0; f < n; f++) a8Job((function* () { const c1 = mkCanvas(src.width, src.height); c1.getContext('2d').drawImage(src, 0, 0); const pv = paint(f); if (pv && typeof pv.next === 'function') { let st; while (!(st = pv.next()).done) yield; c1.h2 = st.value; } else c1.h2 = pv; A.fr[f] = Object.assign({}, extra, { c: c1 }); if (A.fr.filter(Boolean).length === n) A.ok = 1; })()); }
+  if (A && A.ok) { A.u = A8.fr; return A.fr[Math.floor(t * fps) % n]; }
+  if (!A) { A = A8.an[key] = { fr: [], ok: 0, n, fps, u: A8.fr }; const src = r.c, extra = r;
+    for (let f = 0; f < n; f++) a8Job((function* () { if (A.dead || A8.off) return; const c1 = mkCanvas(src.width, src.height); c1.getContext('2d').drawImage(src, 0, 0); const pv = paint(f); if (pv && typeof pv.next === 'function') { let st; while (!(st = pv.next()).done) yield; c1.h2 = st.value; } else c1.h2 = pv; if (A.dead) return; A.fr[f] = Object.assign({}, extra, { c: c1 }); if (A.fr.filter(Boolean).length === n) A.ok = 1; })()); }
   return r; }
 A8.an = {};
 function a8Mill(r) { return a8Anim('windmill', r, 12, 9, f => { if (!A8.wmT) A8.wmT = a8MillTower(); return a8MillFrame(f, A8.wmT); }); }
@@ -309,19 +309,24 @@ function a8Rank(o) { const M = G.map; if (!M || !M.objs) return null; if (A8.rkM
     for (const b of M.objs.filter(b => b.k === 'bld' && b.spec && A8_VAR[b.spec.style]).sort((a, b) => a.ty - b.ty || a.tx - b.tx)) { const st = b.spec.style; A8.rk[b.id] = n[st] = (n[st] == null ? (a8Hid(st) % 7) : n[st] + 1); } }
   return A8.rk[o.id] != null ? A8.rk[o.id] : null; }
 hookAfter('objSprite', (r, o) => {
-  if (!r || !o || HDS < 2) return;
+  if (!r || !o || HDS < 2 || A8.off) return;
+  // 7.70: camino rápido (cada objeto visible pasa por aquí en cada fotograma): animación ya lista o dibujo ya hecho/en cola
+  const a = o._a8a; if (a) { if (!a.dead) { a.u = A8.fr; return a.fr[Math.floor(G.t * a.fps) % a.n]; } o._a8a = null; }
+  const c0 = r.c; if (c0 && (c0.h2 || c0.a8q)) return;
   const k = o.k;
   if (k === 'bld') { if (o.spec && A8_STYLE.has(o.spec.style)) a8Need(r, () => a8HouseG(o.spec, r.c, a8Hid(String(o.id) + ':' + o.tx + ':' + o.ty), a8Rank(o)), 1); return; }
-  if (k === 'windmill') return a8Mill(r);
+  if (k === 'windmill') { const res = a8Mill(r), A = A8.an.windmill; if (A && A.ok) o._a8a = A; return res; }
   if (k === 'lantern') { a8Need(r, () => a8Lamp(o.kind)); return; }
   const key = k === 'furn' ? 'furn:' + o.f : k, D = A8_OBJ[key];
-  if (D) { const v = D.v ? D.v(o) : ''; if (D.n) return a8Anim(key + '|' + v, r, D.n, D.fps, f => D.p(o, r.c, f)); a8Need(r, () => D.g ? D.g(o, r.c) : D.p(o, r.c, 0), !!D.g); return; }
+  if (D) { const v = D.v ? D.v(o) : ''; if (D.n) { const kk = key + '|' + v, res = a8Anim(kk, r, D.n, D.fps, f => D.p(o, r.c, f)), A = A8.an[kk]; if (A && A.ok) o._a8a = A; return res; } a8Need(r, () => D.g ? D.g(o, r.c) : D.p(o, r.c, 0), !!D.g); return; }
   if (key === 'furn:rs_door') { a8Need(r, a8Resto); return; }
   if (r.c && !r.trunk && !A8_SKIP.has(key) && !/_inv$/.test(key)) a8Need(r, () => a8RemasterG(r.c, A8_MAT[key] || 'flat'), 1);
 });
-{ const D = ctx.drawImage; ctx.drawImage = function (i, a, b, c) { if (c === undefined && i && i.h2 && HDS > 1) return D.call(this, i.h2, a, b, i.width, i.height); return D.apply(this, arguments); }; }
-V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now();
-  while (A8.q.length && performance.now() - t0 < 3) { const j = A8.q[0]; let d = true; try { d = j.next().done; } catch (e) { if (typeof errOnce === 'function') errOnce('a8', e); } if (d) A8.q.shift(); } });
+{ const D = ctx.drawImage; ctx.drawImage = function (i, a, b, c, d, e, f, g, h) { const n = arguments.length;   // 7.70: sin `arguments.apply` (cada drawImage del juego pasa por aquí)
+    if (n === 3) { if (i && i.h2 && HDS > 1 && !A8.off) { i.h2u = A8.fr; return D.call(this, i.h2, a, b, i.width, i.height); } return D.call(this, i, a, b); }
+    return n === 5 ? D.call(this, i, a, b, c, d) : D.call(this, i, a, b, c, d, e, f, g, h); }; }
+V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now(), bud = OPT.on || (typeof A7 !== 'undefined' && A7.fps.v && A7.fps.v < 40) ? 1.2 : 3;
+  while (A8.q.length && performance.now() - t0 < bud) { const j = A8.q[0]; let d = true; try { d = j.next().done; } catch (e) { if (typeof errOnce === 'function') errOnce('a8', e); } if (d) A8.q.shift(); } });
 // en ratos libres: prepara lo de la aldea antes de llegar
 function a8Warm() { const W = G.world; if (!W || !G.map || !G.map.isWorld || HDS < 2 || A8.q.length) return; const P = G.P, d = t => Math.hypot((t.x0 + t.x1) * 8 - P.x, (t.y0 + t.y1) * 8 - P.y), t = TOWNS.filter(t => !A8.wd[t.k] && d(t) < 1400).sort((a, b) => d(a) - d(b))[0]; if (!t) return; A8.wd[t.k] = 1;
   // 7.69: un objeto por paso de la cola (antes todos en el mismo fotograma: ~0,2 s a CPU×4 al acercarse a un pueblo)
