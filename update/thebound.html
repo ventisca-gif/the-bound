@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.66 · Restaurante y sede del gremio en HD, chefs y meseros</div>
+  <div class="tfoot">v7.67 · Restaurante y sede del gremio más fluidos</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12875,7 +12875,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.66', GAME_BUILD = 388;
+const GAME_VER = '7.67', GAME_BUILD = 389;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12883,6 +12883,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.67", "b": 389, "d": "2026-12-09", "es": ["\u26a1 Restaurante y sede del gremio más fluidos: el suelo HD sale directo (entrar ya no da tirón: de ~0,3 s a ~0,07 s en móviles lentos), el arte se prepara en ratos libres y los pedidos y la luz de las lámparas se dibujan desde imágenes guardadas."], "en": ["\u26a1 Smoother restaurant and guild hall: the HD floor is drawn directly (entering no longer stutters: from ~0.3 s to ~0.07 s on slow phones), the art is prepared in idle moments and the orders and lamp light are drawn from saved images."]},
 {"v": "7.66", "b": 388, "d": "2026-12-09", "es": ["\ud83c\udf5c Tu restaurante, renovado: local elegante en HD con cocina aparte (damero y fogones de verdad), pase con lámparas, parqué, pared verde con moldura dorada, alfombra roja, barra, pizarra con la carta y mesas con mantel, vela y rosa.", "\ud83c\udfd7 Amplía el local: Local (6 mesas) \u2192 Salón (10) \u2192 Gran salón (14) \u2192 Palacio del sabor (20). Contrata chefs que cocinan solos y meseros que sirven solos; con los dos el local abre sin ti y la caja junta oro (máx. 12 h).", "\ud83d\udcb0 Mucho más dinero: 8 platos con precio según el nivel, clientes en grupos y propinas. Hasta 5 socios.", "\ud83d\udee1 La sede del gremio también en HD: suelo de roble, alfombra carmesí con ribete dorado, losas de piedra, columnas de mármol, trono dorado, estanterías, armeros, armaduras, chimenea, trofeos y muñecos nuevos.", "\u2694 PvP: mientras peleas con otro jugador, el dash tarda 2 s en volver (se ve en el botón)."], "en": ["\ud83c\udf5c Your restaurant, renewed: an elegant HD place with a separate kitchen (checkered floor and real stoves), a pass with lamps, parquet, a green wall with gold moulding, a red carpet, a bar, a menu board and tables with tablecloth, candle and rose.", "\ud83c\udfd7 Expand the place: Eatery (6 tables) \u2192 Dining hall (10) \u2192 Grand hall (14) \u2192 Palace of flavour (20). Hire chefs who cook by themselves and waiters who serve by themselves; with both the place opens without you and the till collects gold (max 12 h).", "\ud83d\udcb0 Much more money: 8 dishes priced by level, customers in groups and tips. Up to 5 partners.", "\ud83d\udee1 The guild hall in HD too: oak floor, crimson carpet with gold trim, stone flags, marble columns, a golden throne and new bookcases, weapon racks, armour, fireplace, trophies and dummies.", "\u2694 PvP: while you fight another player, the dash takes 2 s to come back (shown on the button)."]},
 {"v": "7.65", "b": 387, "d": "2026-12-09", "es": ["\u2699 Tuerca de Ajustes debajo del oro (o de las monedas VP en Supervivencia): abre la configuración con un toque.", "\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1 Ajustes \u203a Juego: nueva casilla para quitar los Jugadores cazadores (los personajes de la IA que farmean y charlan por los mapas).", "\ud83e\uddea Al elegir Supervivencia se avisa de que el modo está en beta: cualquier fallo o mejora, cuéntaselo al creador.", "\u26a1 Menos tirones: el suelo se pinta casi el doble de rápido, los mapas grandes cargan antes y en Supervivencia cruzar de región ya no congela el juego (de ~1 s a ~0,2 s en móviles lentos)."], "en": ["\u2699 Settings gear under the gold (or the VP coins in Survival): opens the settings with one tap.", "\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1 Settings \u203a Game: new box to remove the Player hunters (the AI characters that farm and chat around the maps).", "\ud83e\uddea Choosing Survival now warns that the mode is in beta: tell the creator about any bug or improvement.", "\u26a1 Less stutter: the ground is painted almost twice as fast, big maps load sooner and in Survival crossing into another region no longer freezes the game (from ~1 s to ~0.2 s on slow phones)."]},
 {"v": "7.64", "b": 386, "d": "2026-12-08", "es": ["\ud83d\udee4 Supervivencia: minas abandonadas en el Subsuelo, las Cavernas y el Abismo, con raíles, postes y faroles. Los vagones con carga tienen botín y en los vacíos te montas para recorrer el raíl.", "\ud83e\uddf1 Subir con bloques: ponte bajo el hueco de luz, lleva un bloque (pared de madera o de piedra) en \ud83e\uddf1 y toca a tu personaje: cada toque apila un bloque bajo tus pies y con 3 sales. Sin hueco, la pala o el pico abren el techo. Con Romper, o moviéndote, recoges los bloques.", "\ud83d\udd73 Al bajar por un hoyo caes desde arriba y queda el hueco de luz por donde caíste. Si caes en roca, Nilo te dice hacia dónde está la cueva más cercana."], "en": ["\ud83d\udee4 Survival: abandoned mines in the Underground, the Caverns and the Abyss, with rails, posts and lanterns. Loaded minecarts have loot and you ride the empty ones along the rail.", "\ud83e\uddf1 Climb with blocks: stand under the light hole, carry a block (wood or stone wall) in \ud83e\uddf1 and tap your character: each tap stacks a block under your feet and with 3 you climb out. Without a hole, the shovel or pickaxe opens the ceiling. With Break, or by moving, you pick the blocks up.", "\ud83d\udd73 Going down a hole you fall from above and the light hole you fell through stays. If you land in rock, Nilo tells you where the nearest cave is."]},
@@ -80805,14 +80806,20 @@ function rs7End(fin) { const B = ACT, P = G.P, M = G.map; if (B.k !== 'rest7') r
     <div class="row"><button class="btn gold" id="rs7Ok">${L2('Seguir', LX(4827,'Continue'))}</button></div></div>`); $('#rs7Ok').onclick = closeModal; sfx('quest'); markDirty(true);
   if (R && evNet()) clanReq('ev/rs/' + R.o + '/xp').then(x => { const nx = Math.max(0, +x || 0) + add; C.xp = Math.max(C.xp, nx); return clanReq('ev/rs/' + R.o + '/xp', { m: 'PUT', b: nx }); }).catch(() => { });
   if (lv1 > lv0 && M && M.resto) setTimeout(() => { if (G.map === M) rsGo(M.resto, lv1); }, 400); }
+// textos y emojis de los pedidos guardados como imagen (dibujar emojis con fillText en cada fotograma es caro en móviles)
+const R7TX = new Map();
+function r7Txt(t, x, y, col, sz) { sz = sz || 9; const k = t + '|' + col + '|' + sz; let c = R7TX.get(k);
+  if (!c) { if (R7TX.size > 200) R7TX.clear(); const s2 = 2, m = mkCanvas(4, 4).getContext('2d'); m.font = 'bold ' + sz + 'px sans-serif'; const W = Math.ceil(m.measureText(t).width) + 8, H = Math.ceil(sz * 1.5) + 6;
+    c = mkCanvas(W * s2, H * s2); const g = c.getContext('2d'); g.scale(s2, s2); g.font = 'bold ' + sz + 'px sans-serif'; g.textAlign = 'center'; g.lineWidth = 3; g.strokeStyle = 'rgba(10,6,4,0.9)'; g.strokeText(t, W / 2, sz + 3); g.fillStyle = col; g.fillText(t, W / 2, sz + 3); c.w2 = W; c.h2 = H; c.by = sz + 3; R7TX.set(k, c); }
+  ctx.drawImage(c, Math.round(x - c.w2 / 2), Math.round(y - c.by), c.w2, c.h2); }
 WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7) return; const B = ACT, on = B.k === 'rest7';
-  if (M.pass.list.length) M.pass.list.slice(0, 6).forEach((d, i) => drawTxt(RS7_DISH[d][0], M.pass.x - cx - 15 + (i % 3) * 15, M.pass.ky - cy + 6 - Math.floor(i / 3) * 9, '#fff', 10));
+  if (M.pass.list.length) M.pass.list.slice(0, 6).forEach((d, i) => r7Txt(RS7_DISH[d][0], M.pass.x - cx - 15 + (i % 3) * 15, M.pass.ky - cy + 6 - Math.floor(i / 3) * 9, '#fff', 10));
   if (!on) return;
-  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); drawTxt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, c.pat / (RS7_PAT + M._lv * 2)), 2); }
-  for (const s of M.stoves) drawTxt(RS7_DISH[s.i][0], s.x - cx, s.y - cy - 36, '#ffffff', B.cook && B.cook.s === s ? 13 : 9);
-  for (const e of M.staff || []) { const j = e.job7; if (!j) continue; if (e.rs7s === 'chef' && j.ph === 'cook') { const x = j.s.x - cx, y = j.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 3); ctx.fillStyle = '#ff9a3a'; ctx.fillRect(x - 14, y, 28 * j.p, 3); } else if (j.ph === 'carry' || j.ph === 'pass') drawTxt(RS7_DISH[j.dish][0], e.x - cx + 9, e.y - cy - 28, '#fff', 10); }
+  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); r7Txt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, c.pat / (RS7_PAT + M._lv * 2)), 2); }
+  for (const s of M.stoves) r7Txt(RS7_DISH[s.i][0], s.x - cx, s.y - cy - 36, '#ffffff', B.cook && B.cook.s === s ? 13 : 9);
+  for (const e of M.staff || []) { const j = e.job7; if (!j) continue; if (e.rs7s === 'chef' && j.ph === 'cook') { const x = j.s.x - cx, y = j.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 3); ctx.fillStyle = '#ff9a3a'; ctx.fillRect(x - 14, y, 28 * j.p, 3); } else if (j.ph === 'carry' || j.ph === 'pass') r7Txt(RS7_DISH[j.dish][0], e.x - cx + 9, e.y - cy - 28, '#fff', 10); }
   if (B.cook) { const x = B.cook.s.x - cx, y = B.cook.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 4); ctx.fillStyle = '#ffd040'; ctx.fillRect(x - 14, y, 28 * B.cook.p, 4); }
-  if (B.hand !== null) drawTxt(RS7_DISH[B.hand][0], G.P.x - cx + 10, G.P.y - cy - 30, '#fff', 11); });
+  if (B.hand !== null) r7Txt(RS7_DISH[B.hand][0], G.P.x - cx + 10, G.P.y - cy - 30, '#fff', 11); });
 
 // ---------- gestión: ampliar, contratar, carta ----------
 function rs7Manage() { const P = G.P, R = rsMe(); if (!R) return toast(L2('Primero abre tu restaurante.', LX(19451,'Open your restaurant first.')), 'warn'); const C = rs7C(), lv = rsLv(C.xp), own = rs7Own(), E = RS7_EX[C.ex], NX = RS7_EX[C.ex + 1], DN = RS7_DN(), nd = rs7Dishes(lv), box = rs7Box(C);
@@ -80938,11 +80945,23 @@ function rs7Tile(key, sc) { const id = key + '@' + sc; if (R7T[id]) return R7T[i
 function rs7Chunk(M, cx, cy) { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, S = CHP * sc, T16 = 16 * sc, c = mkCanvas(S, S), g = c.getContext('2d'); g.fillStyle = '#2e1c12'; g.fillRect(0, 0, S, S);
   for (let ty = cy * 8; ty < cy * 8 + 8 && ty < M.h; ty++) for (let tx = cx * 8; tx < cx * 8 + 8 && tx < M.w; tx++) g.drawImage(rs7Tile(rs7TileKey(M, tx, ty), sc), (tx - cx * 8) * T16, (ty - cy * 8) * T16);
   c.v723 = 1; return c; }
-hookAfter('storeChunk', (r, M, k) => { if (!M || !M.rs7) return; try { const e = M.chunks.get(k); if (e && !e.rs7) { e.cv = rs7Chunk(M, k % 4096, Math.floor(k / 4096)); e.rs7 = 1; } } catch (err) { errOnce('rs7chunk', err); } });
+// el trozo HD sale directamente de renderChunk (sin pintar antes el suelo normal ni pasarlo por la pasada HD de la 7.16)
+hookAround('renderChunk', (next, M, cx, cy) => { if (M && (M.rs7 || M.sd7)) { try { return M.rs7 ? rs7Chunk(M, cx, cy) : sd7Chunk(M, cx, cy); } catch (err) { errOnce('r7chunk', err); } } return next(M, cx, cy); });
 // luz cálida de las lámparas colgantes sobre las mesas
-WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7 || !M.tables) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
-  for (const tb of M.tables) { const x = tb.x - cx, y = tb.y - cy - 14; if (x < -40 || y < -40 || x > VW + 40 || y > VH + 40) continue; const gr = ctx.createRadialGradient(x, y, 2, x, y, 30); gr.addColorStop(0, 'rgba(255,190,110,.16)'); gr.addColorStop(1, 'rgba(255,190,110,0)'); ctx.fillStyle = gr; ctx.fillRect(x - 30, y - 30, 60, 60); }
-  ctx.restore(); });
+// (el brillo se pinta una vez en un lienzo y se copia: crear degradados en cada fotograma costaba ~3 ms a CPU ×4)
+function r7Glow() { if (R7.glow) return R7.glow; const c = mkCanvas(60, 60), g = c.getContext('2d'), gr = g.createRadialGradient(30, 30, 2, 30, 30, 30); gr.addColorStop(0, 'rgba(255,190,110,.16)'); gr.addColorStop(1, 'rgba(255,190,110,0)'); g.fillStyle = gr; g.fillRect(0, 0, 60, 60); return (R7.glow = c); }
+WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7 || !M.tables || (typeof OPT !== 'undefined' && OPT.on)) return; const gl = r7Glow(), op = ctx.globalCompositeOperation; ctx.globalCompositeOperation = 'lighter';
+  for (const tb of M.tables) { const x = tb.x - cx, y = tb.y - cy - 14; if (x < -40 || y < -40 || x > VW + 40 || y > VH + 40) continue; ctx.drawImage(gl, x - 30, y - 30); }
+  ctx.globalCompositeOperation = op; });
+// el arte HD y las casillas se preparan en ratos libres después de empezar la partida (antes, al entrar por primera vez: tirón de ~200 ms)
+function r7Warm() { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, jobs = [];
+  for (const k in RS7_ART) jobs.push(() => r7Hd(k)); jobs.push(() => r7Hd('chairL'));
+  for (const k of ['eL', 'eR', 'eB', 'k0', 'k1', 'd', 'ds', 'c', 'r-1', 'r0', 'r1']) jobs.push(() => rs7Tile(k, sc)); for (let h = 0; h < 2; h++) for (let v = 0; v < 6; v++) jobs.push(() => rs7Tile('p' + h + v, sc));
+  for (const k of ['Wb', 'Wf', 'Wc00', 'Wc10', 'Wc01', 'Wc11', 'S0', 'S1', 'S2', 'S3']) jobs.push(() => sd7Tile(k, sc)); for (let v = 0; v < 6; v++) for (let o = 0; o < 2; o++) jobs.push(() => sd7Tile('P' + v + o, sc));
+  for (let m = 0; m < 16; m++) jobs.push(() => sd7Tile('C' + m.toString(2).padStart(4, '0'), sc));
+  const step = dl => { const t0 = performance.now(); while (jobs.length && performance.now() - t0 < 6) { try { jobs.shift()(); } catch (e) { errOnce('r7warm', e); jobs.length = 0; } } if (jobs.length) idle(); }, idle = () => window.requestIdleCallback ? requestIdleCallback(step, { timeout: 3000 }) : setTimeout(step, 200);
+  idle(); }
+hookAfter('startGame', () => { if (!R7.warm) { R7.warm = 1; setTimeout(r7Warm, 8000); } });
 
 // =====================================================================================
 // Sede del gremio en HD (pedido de Sergio, misma técnica que el restaurante): suelo de roble, alfombra carmesí con
@@ -81015,7 +81034,7 @@ function sd7Tile(key, sc) { const id = 'sd' + key + '@' + sc; if (R7T[id]) retur
 function sd7Chunk(M, cx, cy) { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, S = CHP * sc, T16 = 16 * sc, c = mkCanvas(S, S), g = c.getContext('2d'); g.fillStyle = '#2a1c14'; g.fillRect(0, 0, S, S);
   for (let ty = cy * 8; ty < cy * 8 + 8 && ty < M.h; ty++) for (let tx = cx * 8; tx < cx * 8 + 8 && tx < M.w; tx++) g.drawImage(sd7Tile(sd7TileKey(M, tx, ty), sc), (tx - cx * 8) * T16, (ty - cy * 8) * T16);
   c.v723 = 1; return c; }
-hookAfter('storeChunk', (r, M, k) => { if (!M || !M.sd7) return; try { const e = M.chunks.get(k); if (e && !e.sd7) { e.cv = sd7Chunk(M, k % 4096, Math.floor(k / 4096)); e.sd7 = 1; } } catch (err) { errOnce('sd7chunk', err); } });
+
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================

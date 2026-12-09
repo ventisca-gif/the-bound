@@ -140,14 +140,20 @@ function rs7End(fin) { const B = ACT, P = G.P, M = G.map; if (B.k !== 'rest7') r
     <div class="row"><button class="btn gold" id="rs7Ok">${L2('Seguir', 'Continue')}</button></div></div>`); $('#rs7Ok').onclick = closeModal; sfx('quest'); markDirty(true);
   if (R && evNet()) clanReq('ev/rs/' + R.o + '/xp').then(x => { const nx = Math.max(0, +x || 0) + add; C.xp = Math.max(C.xp, nx); return clanReq('ev/rs/' + R.o + '/xp', { m: 'PUT', b: nx }); }).catch(() => { });
   if (lv1 > lv0 && M && M.resto) setTimeout(() => { if (G.map === M) rsGo(M.resto, lv1); }, 400); }
+// textos y emojis de los pedidos guardados como imagen (dibujar emojis con fillText en cada fotograma es caro en móviles)
+const R7TX = new Map();
+function r7Txt(t, x, y, col, sz) { sz = sz || 9; const k = t + '|' + col + '|' + sz; let c = R7TX.get(k);
+  if (!c) { if (R7TX.size > 200) R7TX.clear(); const s2 = 2, m = mkCanvas(4, 4).getContext('2d'); m.font = 'bold ' + sz + 'px sans-serif'; const W = Math.ceil(m.measureText(t).width) + 8, H = Math.ceil(sz * 1.5) + 6;
+    c = mkCanvas(W * s2, H * s2); const g = c.getContext('2d'); g.scale(s2, s2); g.font = 'bold ' + sz + 'px sans-serif'; g.textAlign = 'center'; g.lineWidth = 3; g.strokeStyle = 'rgba(10,6,4,0.9)'; g.strokeText(t, W / 2, sz + 3); g.fillStyle = col; g.fillText(t, W / 2, sz + 3); c.w2 = W; c.h2 = H; c.by = sz + 3; R7TX.set(k, c); }
+  ctx.drawImage(c, Math.round(x - c.w2 / 2), Math.round(y - c.by), c.w2, c.h2); }
 WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7) return; const B = ACT, on = B.k === 'rest7';
-  if (M.pass.list.length) M.pass.list.slice(0, 6).forEach((d, i) => drawTxt(RS7_DISH[d][0], M.pass.x - cx - 15 + (i % 3) * 15, M.pass.ky - cy + 6 - Math.floor(i / 3) * 9, '#fff', 10));
+  if (M.pass.list.length) M.pass.list.slice(0, 6).forEach((d, i) => r7Txt(RS7_DISH[d][0], M.pass.x - cx - 15 + (i % 3) * 15, M.pass.ky - cy + 6 - Math.floor(i / 3) * 9, '#fff', 10));
   if (!on) return;
-  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); drawTxt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, c.pat / (RS7_PAT + M._lv * 2)), 2); }
-  for (const s of M.stoves) drawTxt(RS7_DISH[s.i][0], s.x - cx, s.y - cy - 36, '#ffffff', B.cook && B.cook.s === s ? 13 : 9);
-  for (const e of M.staff || []) { const j = e.job7; if (!j) continue; if (e.rs7s === 'chef' && j.ph === 'cook') { const x = j.s.x - cx, y = j.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 3); ctx.fillStyle = '#ff9a3a'; ctx.fillRect(x - 14, y, 28 * j.p, 3); } else if (j.ph === 'carry' || j.ph === 'pass') drawTxt(RS7_DISH[j.dish][0], e.x - cx + 9, e.y - cy - 28, '#fff', 10); }
+  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); r7Txt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, c.pat / (RS7_PAT + M._lv * 2)), 2); }
+  for (const s of M.stoves) r7Txt(RS7_DISH[s.i][0], s.x - cx, s.y - cy - 36, '#ffffff', B.cook && B.cook.s === s ? 13 : 9);
+  for (const e of M.staff || []) { const j = e.job7; if (!j) continue; if (e.rs7s === 'chef' && j.ph === 'cook') { const x = j.s.x - cx, y = j.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 3); ctx.fillStyle = '#ff9a3a'; ctx.fillRect(x - 14, y, 28 * j.p, 3); } else if (j.ph === 'carry' || j.ph === 'pass') r7Txt(RS7_DISH[j.dish][0], e.x - cx + 9, e.y - cy - 28, '#fff', 10); }
   if (B.cook) { const x = B.cook.s.x - cx, y = B.cook.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 4); ctx.fillStyle = '#ffd040'; ctx.fillRect(x - 14, y, 28 * B.cook.p, 4); }
-  if (B.hand !== null) drawTxt(RS7_DISH[B.hand][0], G.P.x - cx + 10, G.P.y - cy - 30, '#fff', 11); });
+  if (B.hand !== null) r7Txt(RS7_DISH[B.hand][0], G.P.x - cx + 10, G.P.y - cy - 30, '#fff', 11); });
 
 // ---------- gestión: ampliar, contratar, carta ----------
 function rs7Manage() { const P = G.P, R = rsMe(); if (!R) return toast(L2('Primero abre tu restaurante.', 'Open your restaurant first.'), 'warn'); const C = rs7C(), lv = rsLv(C.xp), own = rs7Own(), E = RS7_EX[C.ex], NX = RS7_EX[C.ex + 1], DN = RS7_DN(), nd = rs7Dishes(lv), box = rs7Box(C);
@@ -273,11 +279,23 @@ function rs7Tile(key, sc) { const id = key + '@' + sc; if (R7T[id]) return R7T[i
 function rs7Chunk(M, cx, cy) { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, S = CHP * sc, T16 = 16 * sc, c = mkCanvas(S, S), g = c.getContext('2d'); g.fillStyle = '#2e1c12'; g.fillRect(0, 0, S, S);
   for (let ty = cy * 8; ty < cy * 8 + 8 && ty < M.h; ty++) for (let tx = cx * 8; tx < cx * 8 + 8 && tx < M.w; tx++) g.drawImage(rs7Tile(rs7TileKey(M, tx, ty), sc), (tx - cx * 8) * T16, (ty - cy * 8) * T16);
   c.v723 = 1; return c; }
-hookAfter('storeChunk', (r, M, k) => { if (!M || !M.rs7) return; try { const e = M.chunks.get(k); if (e && !e.rs7) { e.cv = rs7Chunk(M, k % 4096, Math.floor(k / 4096)); e.rs7 = 1; } } catch (err) { errOnce('rs7chunk', err); } });
+// el trozo HD sale directamente de renderChunk (sin pintar antes el suelo normal ni pasarlo por la pasada HD de la 7.16)
+hookAround('renderChunk', (next, M, cx, cy) => { if (M && (M.rs7 || M.sd7)) { try { return M.rs7 ? rs7Chunk(M, cx, cy) : sd7Chunk(M, cx, cy); } catch (err) { errOnce('r7chunk', err); } } return next(M, cx, cy); });
 // luz cálida de las lámparas colgantes sobre las mesas
-WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7 || !M.tables) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
-  for (const tb of M.tables) { const x = tb.x - cx, y = tb.y - cy - 14; if (x < -40 || y < -40 || x > VW + 40 || y > VH + 40) continue; const gr = ctx.createRadialGradient(x, y, 2, x, y, 30); gr.addColorStop(0, 'rgba(255,190,110,.16)'); gr.addColorStop(1, 'rgba(255,190,110,0)'); ctx.fillStyle = gr; ctx.fillRect(x - 30, y - 30, 60, 60); }
-  ctx.restore(); });
+// (el brillo se pinta una vez en un lienzo y se copia: crear degradados en cada fotograma costaba ~3 ms a CPU ×4)
+function r7Glow() { if (R7.glow) return R7.glow; const c = mkCanvas(60, 60), g = c.getContext('2d'), gr = g.createRadialGradient(30, 30, 2, 30, 30, 30); gr.addColorStop(0, 'rgba(255,190,110,.16)'); gr.addColorStop(1, 'rgba(255,190,110,0)'); g.fillStyle = gr; g.fillRect(0, 0, 60, 60); return (R7.glow = c); }
+WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7 || !M.tables || (typeof OPT !== 'undefined' && OPT.on)) return; const gl = r7Glow(), op = ctx.globalCompositeOperation; ctx.globalCompositeOperation = 'lighter';
+  for (const tb of M.tables) { const x = tb.x - cx, y = tb.y - cy - 14; if (x < -40 || y < -40 || x > VW + 40 || y > VH + 40) continue; ctx.drawImage(gl, x - 30, y - 30); }
+  ctx.globalCompositeOperation = op; });
+// el arte HD y las casillas se preparan en ratos libres después de empezar la partida (antes, al entrar por primera vez: tirón de ~200 ms)
+function r7Warm() { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, jobs = [];
+  for (const k in RS7_ART) jobs.push(() => r7Hd(k)); jobs.push(() => r7Hd('chairL'));
+  for (const k of ['eL', 'eR', 'eB', 'k0', 'k1', 'd', 'ds', 'c', 'r-1', 'r0', 'r1']) jobs.push(() => rs7Tile(k, sc)); for (let h = 0; h < 2; h++) for (let v = 0; v < 6; v++) jobs.push(() => rs7Tile('p' + h + v, sc));
+  for (const k of ['Wb', 'Wf', 'Wc00', 'Wc10', 'Wc01', 'Wc11', 'S0', 'S1', 'S2', 'S3']) jobs.push(() => sd7Tile(k, sc)); for (let v = 0; v < 6; v++) for (let o = 0; o < 2; o++) jobs.push(() => sd7Tile('P' + v + o, sc));
+  for (let m = 0; m < 16; m++) jobs.push(() => sd7Tile('C' + m.toString(2).padStart(4, '0'), sc));
+  const step = dl => { const t0 = performance.now(); while (jobs.length && performance.now() - t0 < 6) { try { jobs.shift()(); } catch (e) { errOnce('r7warm', e); jobs.length = 0; } } if (jobs.length) idle(); }, idle = () => window.requestIdleCallback ? requestIdleCallback(step, { timeout: 3000 }) : setTimeout(step, 200);
+  idle(); }
+hookAfter('startGame', () => { if (!R7.warm) { R7.warm = 1; setTimeout(r7Warm, 8000); } });
 
 // =====================================================================================
 // Sede del gremio en HD (pedido de Sergio, misma técnica que el restaurante): suelo de roble, alfombra carmesí con
@@ -350,4 +368,4 @@ function sd7Tile(key, sc) { const id = 'sd' + key + '@' + sc; if (R7T[id]) retur
 function sd7Chunk(M, cx, cy) { const sc = HDS > 1 && !(typeof OPT !== 'undefined' && OPT.on) ? 2 : 1, S = CHP * sc, T16 = 16 * sc, c = mkCanvas(S, S), g = c.getContext('2d'); g.fillStyle = '#2a1c14'; g.fillRect(0, 0, S, S);
   for (let ty = cy * 8; ty < cy * 8 + 8 && ty < M.h; ty++) for (let tx = cx * 8; tx < cx * 8 + 8 && tx < M.w; tx++) g.drawImage(sd7Tile(sd7TileKey(M, tx, ty), sc), (tx - cx * 8) * T16, (ty - cy * 8) * T16);
   c.v723 = 1; return c; }
-hookAfter('storeChunk', (r, M, k) => { if (!M || !M.sd7) return; try { const e = M.chunks.get(k); if (e && !e.sd7) { e.cv = sd7Chunk(M, k % 4096, Math.floor(k / 4096)); e.sd7 = 1; } } catch (err) { errOnce('sd7chunk', err); } });
+
