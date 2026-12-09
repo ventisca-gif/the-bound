@@ -25,8 +25,10 @@ function a8Buf(w, h) {
   const line = (x0, y0, x1, y1, c, t, a) => { const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)))); t = t || 1; for (let i = 0; i <= n; i++) { const x = x0 + (x1 - x0) * i / n, y = y0 + (y1 - y0) * i / n; rect(Math.round(x - t / 2), Math.round(y - t / 2), t, t, c, a); } };
   const outline = col => { const o = new Uint8ClampedArray(d), c = a8rgb(col); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = (y * w + x) * 4; if (d[i + 3] > 40) continue;
       if ((x > 0 && d[i - 1] > 40) || (x < w - 1 && d[i + 7] > 40) || (y > 0 && d[i - w * 4 + 3] > 40) || (y < h - 1 && d[i + w * 4 + 3] > 40)) { o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; o[i + 3] = 255; } } d.set(o); };
+  const outlineG = function* (col) { const o = new Uint8ClampedArray(d), c = a8rgb(col), ry = Math.max(1, Math.floor(5000 / w)); for (let y = 0; y < h; y++) { for (let x = 0; x < w; x++) { const i = (y * w + x) * 4; if (d[i + 3] > 40) continue;
+      if ((x > 0 && d[i - 1] > 40) || (x < w - 1 && d[i + 7] > 40) || (y > 0 && d[i - w * 4 + 3] > 40) || (y < h - 1 && d[i + w * 4 + 3] > 40)) { o[i] = c[0]; o[i + 1] = c[1]; o[i + 2] = c[2]; o[i + 3] = 255; } } if (y % ry === 0) yield; } d.set(o); };
   const canvas = () => { const c = mkCanvas(w, h), g = c.getContext('2d'), im = g.createImageData(w, h); im.data.set(d); g.putImageData(im, 0, 0); return c; };
-  return { w, h, d, px, mul, has, rect, fill, ell, line, outline, canvas };
+  return { w, h, d, px, mul, has, rect, fill, ell, line, outline, outlineG, canvas };
 }
 // ---------- paletas ----------
 const A8_ROOF = { red: { k: 'clay', c: ['#4e1a12', '#7e2e20', '#a8442e', '#cc6644', '#eb9a6c'] }, brown: { k: 'clay', c: ['#2e1c12', '#4e3220', '#6e4a2e', '#92683e', '#b88a58'] },
@@ -71,7 +73,7 @@ function* a8HouseG(spec, src, vs) {
     return c;
   };
   // 1) paredes
-  for (let y0 = WT; y0 < HB; y0 += 14) { B.fill(X0, y0, X1 - X0, Math.min(14, HB - y0), (lx, ly, x, y) => wallPx(x, y)); yield; }
+  for (let y0 = WT; y0 < HB; y0 += 6) { B.fill(X0, y0, X1 - X0, Math.min(6, HB - y0), (lx, ly, x, y) => wallPx(x, y)); yield; }
   // 2) entramado de madera (albor / puerto)
   if (tim && ws.k === 'plaster') {
     const beam = (x, y, w, h, vert) => B.fill(x, y, w, h, (lx, ly, X, Y) => { const a = vert ? lx : ly, n = vert ? w : h, t = a / (n - 1);
@@ -164,7 +166,7 @@ function* a8HouseG(spec, src, vs) {
     if (y < 6) { const seg = x % 12; let kk = y === 0 ? 1.2 : y < 3 ? 1.08 : y === 5 ? 0.62 : 0.92; if (seg === 0) kk *= 0.7; c = tone(kk); }
     return c;
   };
-  for (let y = 0; y < RB; y++) { const t = y / RB, ins = Math.round(rinset * 2 * (1 - t)), x0 = ins, x1 = SW * 2 - ins; for (let x = x0; x < x1; x++) B.px(x, y, roofPx(x, y, x0, x1)); if (y % 16 === 15) yield; }
+  for (let y = 0; y < RB; y++) { const t = y / RB, ins = Math.round(rinset * 2 * (1 - t)), x0 = ins, x1 = SW * 2 - ins; for (let x = x0; x < x1; x++) B.px(x, y, roofPx(x, y, x0, x1)); if (y % 6 === 5) yield; }
   B.rect(0, RB, SW * 2, 2, rp[0]); B.rect(0, RB, SW * 2, 1, a8mul(rp[1], 0.9));
   if (RK === 'thatch') for (let x = 0; x < SW * 2; x += 2) B.rect(x, RB + 1, 1, 1 + Math.floor(hs(x, 9, seed) * 3), rp[1]);
   // buhardilla frontal
@@ -193,7 +195,7 @@ function* a8HouseG(spec, src, vs) {
   if (spec.banner) for (const bx1 of [OV + 6, OV + W - 12]) { const bx = bx1 * 2, by = (wallTop + 3) * 2, R_ = a8rgb('#8a1626');
     B.fill(bx, by, 12, 30, (lx, ly) => { if (ly > 25 && Math.abs(lx - 5.5) < (ly - 25) * 1.2) return null; let c = a8mul(R_, 1 + (lx < 2 ? 0.18 : lx > 9 ? -0.2 : 0)); if ((lx === 5 || lx === 6) && ly > 4 && ly < 22) c = a8rgb('#ece4d2'); if (ly > 9 && ly < 12 && lx > 1 && lx < 10) c = a8rgb('#ece4d2'); return c; });
     B.rect(bx - 1, by - 2, 14, 2, a8rgb('#e0b040')); }
-  B.outline('#24160f');
+  yield* B.outlineG('#24160f'); yield;
   const cv = B.canvas(); if (spec._a8sg && src) { const g = cv.getContext('2d'), [sx, sy] = spec._a8sg; g.imageSmoothingEnabled = false; g.drawImage(src, sx / 2 + 1, sy / 2 + 2, 11, 9, sx + 2, sy + 4, 22, 18); }
   return cv;
 }
@@ -320,3 +322,20 @@ V33_TICKS.push(() => { if (!A8.q.length) return; const t0 = performance.now();
 function a8Warm() { const W = G.world; if (!W || !G.map || !G.map.isWorld || HDS < 2 || A8.q.length) return; const P = G.P, d = t => Math.hypot((t.x0 + t.x1) * 8 - P.x, (t.y0 + t.y1) * 8 - P.y), t = TOWNS.filter(t => !A8.wd[t.k] && d(t) < 1400).sort((a, b) => d(a) - d(b))[0]; if (!t) return; A8.wd[t.k] = 1;
   for (const o of W.objs) if (o.tx >= t.x0 - 4 && o.tx <= t.x1 + 4 && o.ty >= t.y0 - 4 && o.ty <= t.y1 + 4 && (o.k === 'bld' || o.k === 'windmill' || o.k === 'lantern' || A8_OBJ[o.k === 'furn' ? 'furn:' + o.f : o.k] || (o.k === 'furn' && o.f === 'rs_door'))) objSprite(o); }
 A8.wd = {}; A8.wt = 0; V33_TICKS.push(dt => { A8.wt += dt || 0; if (A8.wt < 2.5) return; A8.wt = 0; if (G.t > 6) try { a8Warm(); } catch (e) {} });
+
+// ---------------------------------------------------------------------------------------------------------------
+// Tirones: la montura de forma (Lobo de Escarcha / Draco de Brasa) construía su atlas entero dentro del render la
+// primera vez que se veía (≈0,2 s en un teléfono rápido, casi 1 s en uno lento). Ahora, si quien la lleva no eres
+// tú, se ve un caballo un momento y el atlas se prepara cuando estás quieto; las tuyas se preparan al cargar.
+// ---------------------------------------------------------------------------------------------------------------
+const A8_SRM = { want: new Set() };
+function a8SrmReady(k) { return !!srmAtlas['_srm' + k]; }
+hookAround('genMount', (next, k, dir, f) => {
+  if ((k !== 'lobo_escarcha' && k !== 'draco_brasa') || typeof srmAtlas !== 'function' || a8SrmReady(k)) return next(k, dir, f);
+  const P = G.P; if (P && P.mount === k && A8_SRM.own !== false) return next(k, dir, f);
+  A8_SRM.want.add(k); return next('caballo', dir, f); });
+V33_TICKS.push(() => { const P = G.P; if (!P || G.t < 4) return;
+  if (!A8_SRM.init) { A8_SRM.init = 1; for (const k of ['lobo_escarcha', 'draco_brasa']) if ((P.mounts || []).includes(k)) A8_SRM.want.add(k); }
+  if (!A8_SRM.want.size || (P.anim === 'walk') || (A8_SRM.t && G.t - A8_SRM.t < 1.5)) return;
+  const k = A8_SRM.want.values().next().value; A8_SRM.want.delete(k); A8_SRM.t = G.t;
+  if (!a8SrmReady(k)) try { srmAtlas(k); } catch (e) { if (typeof errOnce === 'function') errOnce('a8srm', e); } });

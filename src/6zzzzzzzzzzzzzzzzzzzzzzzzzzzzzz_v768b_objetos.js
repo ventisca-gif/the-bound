@@ -247,26 +247,27 @@ const A8_MAT = { rock: 'rock', ore: 'rock', mound: 'rock', bones: 'flat', obsidi
 const A8_SKIP = new Set(['tree', 'rail', 'plot', 'bld', 'furn:terr_flag', 'furn:rs7_inv', 'furn:sd7_inv']);
 function* a8RemasterG(src, mat) {
   const w = src.width, h = src.height; if (w < 3 || h < 3 || w * h > 140000) return null;
-  const d = src.getContext('2d').getImageData(0, 0, w, h).data, n = w * h, K = new Int32Array(n);
+  const RY1 = Math.max(1, Math.floor(3000 / w)), RY = Math.max(1, Math.floor(4000 / (w * 2))); yield; const d = src.getContext('2d').getImageData(0, 0, w, h).data, n = w * h, K = new Int32Array(n);
   for (let i = 0; i < n; i++) K[i] = d[i * 4 + 3] < 40 ? -1 : (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2];
   const lum = k => ((k >> 16) & 255) * 0.3 + ((k >> 8) & 255) * 0.59 + (k & 255) * 0.11;
   // contorno oscuro -> color vecino oscurecido (mantiene la silueta)
   const K2 = K.slice(); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x, k = K[i]; if (k < 0 || lum(k) > 46) continue;
     let edge = false, best = -1; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= w || yy >= h || K[yy * w + xx] < 0) { edge = true; continue; } const kk = K[yy * w + xx]; if (lum(kk) > 46) best = kk; }
     if (edge && best >= 0) K2[i] = (((best >> 16) & 255) * 0.62) << 16 | (((best >> 8) & 255) * 0.62) << 8 | ((best & 255) * 0.62); }
+  yield;
   // EPX
   const W = w * 2, H = h * 2, E = new Int32Array(W * H), at = (x, y) => (x < 0 || y < 0 || x >= w || y >= h) ? -1 : K2[y * w + x];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const P = at(x, y), A = at(x, y - 1), Bq = at(x + 1, y), C_ = at(x - 1, y), D = at(x, y + 1); let p1 = P, p2 = P, p3 = P, p4 = P;
     if (C_ === A && C_ !== D && A !== Bq) p1 = A; if (A === Bq && A !== C_ && Bq !== D) p2 = Bq; if (D === C_ && D !== Bq && C_ !== A) p3 = C_; if (Bq === D && Bq !== A && D !== C_) p4 = D;
-    const o = y * 2 * W + x * 2; E[o] = p1; E[o + 1] = p2; E[o + W] = p3; E[o + W + 1] = p4; }
+    const o = y * 2 * W + x * 2; E[o] = p1; E[o + 1] = p2; E[o + W] = p3; E[o + W + 1] = p4; if (x === w - 1 && y % RY1 === RY1 - 1) yield; }
   yield;
   // distancia al borde (chaflán)
   const DS = new Float32Array(W * H); for (let i = 0; i < W * H; i++) DS[i] = E[i] < 0 ? 0 : 1e4;
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x; if (!DS[i]) continue; let v = DS[i]; if (x > 0) v = Math.min(v, DS[i - 1] + 1); if (y > 0) v = Math.min(v, DS[i - W] + 1); if (x > 0 && y > 0) v = Math.min(v, DS[i - W - 1] + 1.41); if (x < W - 1 && y > 0) v = Math.min(v, DS[i - W + 1] + 1.41); if (x === 0 || y === 0 || x === W - 1 || y === H - 1) v = Math.min(v, 1); DS[i] = v; }
-  for (let y = H - 1; y >= 0; y--) for (let x = W - 1; x >= 0; x--) { const i = y * W + x; if (!DS[i]) continue; let v = DS[i]; if (x < W - 1) v = Math.min(v, DS[i + 1] + 1); if (y < H - 1) v = Math.min(v, DS[i + W] + 1); if (x < W - 1 && y < H - 1) v = Math.min(v, DS[i + W + 1] + 1.41); if (x > 0 && y < H - 1) v = Math.min(v, DS[i + W - 1] + 1.41); DS[i] = v; }
+  for (let y = 0; y < H; y++) { for (let x = 0; x < W; x++) { const i = y * W + x; if (!DS[i]) continue; let v = DS[i]; if (x > 0) v = Math.min(v, DS[i - 1] + 1); if (y > 0) v = Math.min(v, DS[i - W] + 1); if (x > 0 && y > 0) v = Math.min(v, DS[i - W - 1] + 1.41); if (x < W - 1 && y > 0) v = Math.min(v, DS[i - W + 1] + 1.41); if (x === 0 || y === 0 || x === W - 1 || y === H - 1) v = Math.min(v, 1); DS[i] = v; } if (y % RY === 0) yield; }
+  for (let y = H - 1; y >= 0; y--) { for (let x = W - 1; x >= 0; x--) { const i = y * W + x; if (!DS[i]) continue; let v = DS[i]; if (x < W - 1) v = Math.min(v, DS[i + 1] + 1); if (y < H - 1) v = Math.min(v, DS[i + W] + 1); if (x < W - 1 && y < H - 1) v = Math.min(v, DS[i + W + 1] + 1.41); if (x > 0 && y < H - 1) v = Math.min(v, DS[i + W - 1] + 1.41); DS[i] = v; } if (y % RY === 0) yield; }
   yield;
   const Rr = mat === 'rock' ? Math.max(4, Math.min(14, Math.min(W, H) * 0.3)) : mat === 'leaf' ? 5 : 2.5, HT = new Float32Array(W * H), sd = (w * 31 + h * 17) | 0;
-  for (let i = 0; i < W * H; i++) { if (E[i] < 0) continue; const x = i % W, y = (i / W) | 0; let t = Math.min(1, DS[i] / Rr); t = Math.sqrt(t * (2 - t));
+  for (let i = 0; i < W * H; i++) { if (i % (W * RY) === 0) yield; if (E[i] < 0) continue; const x = i % W, y = (i / W) | 0; let t = Math.min(1, DS[i] / Rr); t = Math.sqrt(t * (2 - t));
     if (mat === 'leaf') t = t * 0.55 + a8vn(x, y, sd, 3.2) * 0.6; else if (mat === 'rock') t = t + (a8vn(x, y, sd, 6) - 0.5) * 0.25; HT[i] = t * Rr; }
   const B = a8Buf(W, H), L = [-0.5, -0.62, 0.6];
   for (let y = 0; y < H; y++) { for (let x = 0; x < W; x++) { const i = y * W + x, k = E[i]; if (k < 0) continue;
@@ -278,8 +279,8 @@ function* a8RemasterG(src, mat) {
       let c = [r, g, b]; if (glow) s = Math.max(1, s); c = a8Sh(c, s);
       if (mat === 'leaf') c = s > 1.02 ? a8mix(c, [230, 240, 140], Math.min(0.3, (s - 1) * 0.8)) : a8mix(c, [10, 30, 30], Math.min(0.35, (1 - s) * 0.6));
       if (mat === 'gem' && dot > 0.75 && R7.h(x, y, sd + 1) < 0.15) c = [255, 255, 255];
-      B.px(x, y, c); } if (y % 24 === 23) yield; }
-  B.outline('#120c10'); return B.canvas();
+      B.px(x, y, c); } if (y % RY === 0) yield; }
+  yield* B.outlineG('#120c10'); yield; return B.canvas();
 }
 
 // ---------- interiores de Tierra Vínculo: suelo y paredes HD (casillas de la sede, v766) ----------
