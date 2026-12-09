@@ -1,23 +1,25 @@
 {
- "build": 397,
- "ver": "7.75",
+ "build": 398,
+ "ver": "7.76",
  "date": "2026-12-09",
  "file": "thebound.html",
- "size": 92681402,
- "sha256": "0a53990aa63bb2d99940cc2d4999b5c0523a47c30f06530762f10ca5eba92540",
+ "size": 92687074,
+ "sha256": "6f59cd6929870b19791320c0870b88f0c937902eccfbd10fd5aa41bed5ee5856",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63732893,
- "gzSha256": "a005c4b6bc3e61c6ca032ac284b3808afdfa37f1f57992ccd0370859ff4c91a5",
+ "gzSize": 63735150,
+ "gzSha256": "42d3a87cffded6f91c6dd3d0adb20bdafd9b78a71f16826842578f36fdd259c1",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⚡ Más FPS de noche sin cambiar nada de lo que se ve: las luces de faroles, ventanas y antorchas se dibujan juntas en una sola capa en vez de una por una. En Albor de noche, en un celular de gama media, pasa de unos 20 a 26 FPS y los tirones bajan a casi la mitad.",
-   "🔎 Revisado todo el juego: todas las pestañas, botones de Atajos, fichas de la Lupa y los 27 mapas, sin errores."
+   "🏙 Ciudades más fluidas en celulares de gama media y baja: la gente genérica que está muy lejos (a más de 3 pantallas) «duerme» y vuelve antes de que la veas. En España, a gama baja, pasa de unos 24 a 38 FPS.",
+   "🍷 En España hay camarero en la puerta de 1 de cada 4 bares (antes 1 de cada 2, más de 800 personas): los bares venden igual.",
+   "⚙ Varias comprobaciones que recorrían a todos los personajes en cada imagen ahora se hacen unas pocas veces por segundo. No cambia nada de lo que se ve."
   ],
   "en": [
-   "⚡ More FPS at night without changing anything you see: the glow of street lamps, windows and torches is drawn together in a single layer instead of one by one. In Albor at night, on a mid-range phone, it goes from about 20 to 26 FPS and stutters drop by almost half.",
-   "🔎 Whole game checked: every tab, Shortcuts button, Lupa entry and all 27 maps, with no errors."
+   "🏙 Smoother cities on mid- and low-end phones: generic people who are very far away (more than 3 screens) \"sleep\" and come back before you see them. In Spain, on low-end phones, it goes from about 24 to 38 FPS.",
+   "🍷 In Spain there is a waiter at the door of 1 in 4 bars (before 1 in 2, over 800 people): bars still sell the same.",
+   "⚙ Several checks that went through every character on every frame now run a few times per second. Nothing you see changes."
   ]
  }
 }
