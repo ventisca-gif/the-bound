@@ -41,3 +41,5 @@ hookBefore('v718DrawGrass', (M, cx, cy) => { const k = V718.wind; if (k < 0.22 |
 // 7.72: el modo optimizado ya no frena a 30 FPS (con la calidad automática dejaba a los celulares de gama media clavados en 30); es una casilla aparte
 A7.cap30 = a7Get('cap30', '0') === '1';
 hookAfter('optFpsCap', r => r === 30 && !A7.cap30 ? 0 : r === 0 && A7.cap30 && G.P ? 30 : undefined);
+// 7.73: el HD de aldeas que apagó la calidad automática de la 7.70/7.71 vuelve a encenderse una vez (Sergio: «el HD no causa lag, mantenlo»)
+if (a7Get('hdart773', '') !== '1') { a7Set('hdart773', '1'); if (a7Get('hdart', '1') === '0') { a7Set('hdart', '1'); A8.off = false; } }
