@@ -37,3 +37,7 @@ hookBefore('v718DrawGrass', (M, cx, cy) => { const k = V718.wind; if (k < 0.22 |
       const dx = Math.round(Math.sin(w + X * 0.09 + Y * 0.05) * a + b * (1.2 - tips[i + 5] * 0.25)); if (!dx) continue;
       const c = cs[j]; if (c !== last) { ctx.fillStyle = c; last = c; } ctx.fillRect(sx + dx, sy, 1, 1); } }
   return HOOK_SKIP; });
+
+// 7.72: el modo optimizado ya no frena a 30 FPS (con la calidad automática dejaba a los celulares de gama media clavados en 30); es una casilla aparte
+A7.cap30 = a7Get('cap30', '0') === '1';
+hookAfter('optFpsCap', r => r === 30 && !A7.cap30 ? 0 : r === 0 && A7.cap30 && G.P ? 30 : undefined);
