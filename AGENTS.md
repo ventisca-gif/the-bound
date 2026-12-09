@@ -82,6 +82,13 @@ Reglas:
 - Los oficios y actividades se juegan dentro del mapa (joystick, ⚔, NPCs y objetos en el mundo), nunca en ventanas/modales. Solo la lotería y la piñata pueden usar ventana. Usa el estado `ACT` de `src/6zz9zzzz_enjuego.js`.
 - Excepción pedida por Sergio (7.26): la cocina de casa y la caja del supermercado se juegan a pantalla entera, con el dedo, en el lienzo `CK` de `src/6zzzzzzzzzzzzz_v726b_pantalla.js` (`ckOpen(pantalla)`, botones con `ckBtn`, mano con `ckHand`). Un oficio nuevo a pantalla entera solo si Sergio lo pide; usa ese mismo lienzo, no ventanas HTML.
 
+## Regla permanente de Sergio: máxima calidad HD y sin lag (desde 7.66-7.67)
+
+- Todo lo nuevo o renovado (mapas, interiores, muebles, suelos, paredes, objetos, NPCs, efectos) se hace con la **mejor calidad posible en HD**, como el restaurante y la sede del gremio de la 7.66 (`src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v766_restaurante.js`): pixel art moderno a doble resolución, con sombreado suave, brillos, contorno y detalles (mantel, vela, vetas de madera, ribetes dorados…), nunca bloques planos.
+- Técnica de referencia: suelo y paredes por casillas precalculadas a 2× (`rs7TileKey`/`rs7Tile`, `sd7Tile`) que salen directas de `hookAround('renderChunk')`; muebles como entidades `type: 'rs7f'` dibujadas a 2× en `hookBefore('drawEnt')` (`RS7_ART`, `r7Art`), con el objeto del mapa invisible (`rs7_inv`) para la colisión y la acción. Reutiliza esas funciones en lugar de crear otras.
+- **Siempre revisar que no cause lag** antes de publicar: medir con CPU ×4 (CDP `Emulation.setCPUThrottlingRate`) los fps, el tiempo de `update`/`render` y el peor fotograma al entrar, y compararlo con la versión anterior (ver `perf766.py` en la 7.67 de `docs/NOTAS.md`). Nada de degradados, `getImageData` ni texto/emojis con `fillText` en cada fotograma: guárdalos en lienzos (`r7Glow`, `r7Txt`); el arte pesado se prepara en ratos libres (`r7Warm`) y se respeta el modo optimizado (`OPT.on`) y `HDS`.
+- Muestra el resultado con capturas a `deviceScaleFactor: 2` antes de publicar.
+
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 
 - Todo personaje, cosmético, pelo y aura debe seguir las **estructuras femeninas y masculinas (todas las de `BODY_T`)**, en cuatro direcciones, con el motor original (`drawHero`, `hdDetail`, atlas y anclajes). No sustituir caras, proporciones ni sprites por figuras genéricas.
