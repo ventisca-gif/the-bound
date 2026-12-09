@@ -28,13 +28,18 @@ function hookInstall(name) {
   const H = HOOKS[name]; if (!H || H.base) return;
   const base = globalThis[name]; if (typeof base !== 'function') { hookWarn(name, new Error('no es una función global')); return; }
   H.base = base;
+  // 7.71: sin crear cierres ni copias de argumentos en cada llamada cuando no hace falta (drawEnt pasa por aquí cientos
+  // de veces por fotograma con ~30 ganchos). Mismo orden y mismo comportamiento ante errores que antes.
+  const BF = H.before, AR = H.around, AF = H.after;
+  const fcall = (f, self, x, a) => { switch (a.length) { case 0: return f.call(self, x); case 1: return f.call(self, x, a[0]); case 2: return f.call(self, x, a[0], a[1]);
+    case 3: return f.call(self, x, a[0], a[1], a[2]); case 4: return f.call(self, x, a[0], a[1], a[2], a[3]); default: return f.call(self, x, ...a); } };
+  const run = (k, self, args) => { if (k >= AR.length) return base.apply(self, args); const f = AR[k]; const next = function () { return run(k + 1, self, arguments); };
+    try { return fcall(f, self, next, args); } catch (e) { hookWarn(name, e); return run(k + 1, self, args); } };
   const disp = function () {
     const self = this, a = arguments;
-    for (let i = 0; i < H.before.length; i++) { let v; try { v = H.before[i].apply(self, a); } catch (e) { hookWarn(name, e); } if (v === HOOK_SKIP) return undefined; }
-    let r;
-    if (!H.around.length) r = base.apply(self, a);
-    else { const call = (k, args) => k >= H.around.length ? base.apply(self, args) : (() => { try { return H.around[k].call(self, (...x) => call(k + 1, x), ...args); } catch (e) { hookWarn(name, e); return call(k + 1, args); } })(); r = call(0, Array.from(a)); }
-    for (let i = 0; i < H.after.length; i++) { try { const v = H.after[i].call(self, r, ...a); if (v !== undefined) r = v; } catch (e) { hookWarn(name, e); } }
+    for (let i = 0; i < BF.length; i++) { let v; try { v = BF[i].apply(self, a); } catch (e) { hookWarn(name, e); } if (v === HOOK_SKIP) return undefined; }
+    let r = AR.length ? run(0, self, a) : base.apply(self, a);
+    for (let i = 0; i < AF.length; i++) { try { const v = fcall(AF[i], self, r, a); if (v !== undefined) r = v; } catch (e) { hookWarn(name, e); } }
     return r;
   };
   disp.hookOf = name; globalThis[name] = disp;

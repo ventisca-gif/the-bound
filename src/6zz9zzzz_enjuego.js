@@ -120,7 +120,14 @@ if (typeof GSIS !== 'undefined') GSIS.unshift(['enjuego524', '🎮 ' + L2('Juego
 
 // ================= v5.25: TAQUERO, CAJERO, TOMATINA Y GOLF DENTRO DEL MAPA (mecánicas propias) =================
 const actHud = h => mgHud(h);
-const drawTxt = (t, x, y, col, sz) => { ctx.font = 'bold ' + (sz || 9) + 'px sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(10,6,4,0.9)'; ctx.strokeText(t, x, y); ctx.fillStyle = col; ctx.fillText(t, x, y); };
+// 7.71: el texto se prepara una vez en un lienzo (a 2x) y se reutiliza: antes cada fotograma hacía strokeText/fillText
+// (las banderas de territorio del mundo lo llamaban siempre: ~2 % del tiempo de CPU en Albor)
+const DRAWTXT_C = new Map();
+const drawTxt = (t, x, y, col, sz) => { sz = sz || 9; t = String(t); const k = t + '|' + col + '|' + sz; let c = DRAWTXT_C.get(k);
+  if (!c) { const S = 2, f = 'bold ' + (sz * S) + 'px sans-serif', m = document.createElement('canvas').getContext('2d'); m.font = f; const w = Math.ceil(m.measureText(t).width) + 8 * S, h = Math.ceil(sz * 1.5 * S) + 6 * S;
+    c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); g.font = f; g.textAlign = 'center'; g.lineWidth = 3 * S; g.lineJoin = 'round'; g.strokeStyle = 'rgba(10,6,4,0.9)'; g.fillStyle = col;
+    c.by = Math.ceil(sz * 1.1 * S) + 3 * S; g.strokeText(t, w / 2, c.by); g.fillText(t, w / 2, c.by); if (DRAWTXT_C.size > 400) DRAWTXT_C.clear(); DRAWTXT_C.set(k, c); }
+  ctx.drawImage(c, 0, 0, c.width, c.height, x - c.width / 4, y - c.by / 2, c.width / 2, c.height / 2); };
 const bubble = (x, y, w, h) => { ctx.fillStyle = '#ffffff'; ctx.fillRect(x - w / 2, y - h, w, h); ctx.strokeStyle = '#1a1a1e'; ctx.lineWidth = 1; ctx.strokeRect(x - w / 2 + 0.5, y - h + 0.5, w - 1, h - 1); ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.moveTo(x - 3, y); ctx.lineTo(x + 3, y); ctx.lineTo(x, y + 4); ctx.fill(); };
 
 // ---------- TAQUERO: puesto con estaciones; los clientes piden con un globo ----------
