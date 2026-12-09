@@ -129,6 +129,8 @@ function v716HD(M, cv, cx, cy) {
       if (t === T.DUSK && h(gx, gy, 590) < 0.3) { const X = ox + Math.floor(h(gx, gy, 591) * 30), Y = oy + Math.floor(h(gx, gy, 592) * 30); put(X, Y, [230, 190, 255], 0.9); put(X + 1, Y, [180, 120, 240], 0.6); }
     }
   }
+  // 7.65: el pasto suave de 7.23 en esta misma pasada (antes volvía a leer y escribir el bloque entero)
+  try { if (typeof v723Mask === 'function') { const m = v723Mask(M, cx, cy, S, S); if (m) v723Data(d, m); v723Tips(M, cx, cy); H.v723 = 1; } } catch (e) { if (typeof errOnce === 'function') errOnce('v716 pasto', e); }
   x.putImageData(im, 0, 0); return H;
 }
 hookAround('storeChunk', (next, M, k, cv) => {

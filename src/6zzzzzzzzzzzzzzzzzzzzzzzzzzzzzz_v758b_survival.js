@@ -84,14 +84,20 @@ const svLv = d => clamp(Math.round(2 + d / 6), 1, MAXLV);
 const svCell = (wx, wy, cs, k) => { const cx = Math.floor(wx / cs), cy = Math.floor(wy / cs), s = SV.seedN + k; return wx === cx * cs + Math.floor(hash2(cx, cy, s) * cs) && wy === cy * cs + Math.floor(hash2(cy, cx, s + 1) * cs) ? hash2(cx, cy, s + 2) : -1; };
 let SV_MOBS = null;
 function svMobsFor(rk) { if (!SV_MOBS) { SV_MOBS = {}; for (const id in MOBS) { const m = MOBS[id]; if (!m.reg || m.boss || BOSSES[id]) continue; for (const r of m.reg) (SV_MOBS[r] = SV_MOBS[r] || []).push(id); } } return SV_MOBS[rk] || SV_MOBS.valle || []; }
+// 7.65: la región se genera con un generador que se detiene cada pocas filas: svMakeMap lo ejecuta entero (como antes) y
+// svPregen lo avanza a ratos (unos 6 ms cada vez) para que preparar la región de al lado no dé tirones.
 function svMakeMap(rx, ry) {
   const id = svMapId(rx, ry); if (G.maps[id]) return G.maps[id]; if (SV.lay && typeof svMakeDeep === 'function') return svMakeDeep(rx, ry, SV.lay, id);
+  const g = svMakeMapG(rx, ry); let r; do r = g.next(); while (!r.done); return r.value; }
+function* svMakeMapG(rx, ry) {
+  const id = svMapId(rx, ry); if (G.maps[id]) return G.maps[id];
   const w = SV_MW, h = SV_MW, N = w * h, I = (x, y) => y * w + x, X0 = svX0(rx) - SV_B, Y0 = svX0(ry) - SV_B;
   const M = { id, w, h, ter: new Uint8Array(N), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), isWorld: false, chunks: new Map(), dark: 0, music: 'field', I, svr: { rx, ry, X0, Y0 }, camps: [], overviewMinimap: true, hudName: '', wdist: new Uint8Array(N).fill(9) };
   G.ents = G.ents.filter(e => e.map !== id || e.follow);
   // se calcula con 6 casillas de más alrededor: las caras de los acantilados dependen de las casillas de abajo y así coinciden con las de las regiones vecinas
   const E = 6, WE = w + E * 2, HE = h + E * 2, IE = (x, y) => y * WE + x, NE = WE * HE, BE = new Array(NE), raw = new Uint8Array(NE), lv = new Uint8Array(NE), tE = new Uint8Array(NE);
-  for (let y = 0; y < HE; y++) for (let x = 0; x < WE; x++) { const wx = X0 - E + x, wy = Y0 - E + y, B = svBiome(wx, wy), j = IE(x, y); BE[j] = B; raw[j] = svRawLvl(wx, wy, B); }
+  for (let y = 0; y < HE; y++) { for (let x = 0; x < WE; x++) { const wx = X0 - E + x, wy = Y0 - E + y, B = svBiome(wx, wy), j = IE(x, y); BE[j] = B; raw[j] = svRawLvl(wx, wy, B); } if (y % 16 === 15) yield; }
+  yield;
   for (let y = 0; y < HE; y++) for (let x = 0; x < WE; x++) { const j = IE(x, y); let L = raw[j]; if (x > 0 && y > 0 && x < WE - 1 && y < HE - 1) { const c = [0, 0, 0]; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) c[raw[IE(x + dx, y + dy)]]++; for (let k = 0; k < 3; k++) if (c[k] >= 5) L = k; } lv[j] = L; const B = BE[j]; tE[j] = L > 0 ? B.g : B.t; }
   for (let x = 0; x < WE; x++) for (let y = 0; y < HE - 1; y++) { const L = lv[IE(x, y)], Bv = lv[IE(x, y + 1)]; if (L <= Bv) continue; const rows = 2 * (L - Bv); for (let k = 0; k < rows; k++) { const yy = y - k; if (yy < 0) break; const j = IE(x, yy); if (lv[j] !== L) break; tE[j] = T.FACE; } }
   // escaleras: cada 13 casillas del mundo, dos columnas de escalones que bajan la cara entera
@@ -102,12 +108,12 @@ function svMakeMap(rx, ry) {
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const j = IE(x + E, y + E), B = BE[j], i = I(x, y); bio[i] = B; M.ter[i] = tE[j]; M.lvl[i] = lv[j]; const rk = B.b === 'agua' ? 'costa' : SVB[B.b][0]; M.reg[i] = RI[rk] !== undefined ? RI[rk] : 0; if (B.b !== 'agua') M.bio[i] = SV_BK.indexOf(B.b); cnt[B.b] = (cnt[B.b] || 0) + 1; }
   const top = Object.entries(cnt).filter(([k]) => k !== 'agua').sort((a, b) => b[1] - a[1])[0]; M.music = top && ['bosque', 'selva', 'pantano', 'setas', 'taiga', 'cerezal'].includes(top[0]) ? 'forest' : top && ['volcan', 'eclipse', 'picos', 'colinas', 'nhar', 'ruinas'].includes(top[0]) ? 'wild' : 'field';
   for (let i = 0; i < N; i++) if (WATERY[M.ter[i]]) { const x = i % w, y = (i / w) | 0; let dd = 9; for (let r = 1; r <= 2 && dd === 9; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < w && yy < h && !WATERY[M.ter[I(xx, yy)]]) dd = Math.min(dd, r); } M.wdist[i] = dd; }
-  prepPalettes(M); initMapObjs(M); decorateWorld(M);
+  yield; prepPalettes(M); yield; initMapObjs(M); decorateWorld(M);
   const free = i => !SOLID_T[M.ter[i]] && M.ter[i] !== T.LAVA && M.ter[i] !== T.STAIRS && M.objAt[i] < 0;
   const okG = t => t === T.GRASS || t === T.SNOW || t === T.SAND || t === T.MUD || t === T.ASH || t === T.DUSK || t === T.DIRT;
   const S = G.P && G.P.sv || {}, chests = S.ch || {}, s = SV.seedN;
   const chest = (x, y, wx, wy, d) => { const key = wx + '_' + wy; if (!chests[key]) addObj(M, 'furn', x, y, { f: 'chest', fp: [[0, 0]], xact: 'svchest', svk: key, svd: d }); };
-  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+  for (let y = 1; y < h - 1; y++) { if (y % 24 === 0) yield; for (let x = 1; x < w - 1; x++) {
     const i = I(x, y), B = bio[i]; if (!free(i) || B.b === 'agua' || B.d < 3.5) continue; const wx = X0 + x, wy = Y0 + y, rk = B.b, t = M.ter[i];
     let c = svCell(wx, wy, 3, 100);
     if (c >= 0 && c < SV_TDENS[rk] && okG(t) && y > 3 && free(I(x, y - 1)) && ![1, 2, 3].some(k => M.ter[I(x, y - k)] === T.FACE || M.ter[I(x, y - k)] === T.STAIRS) && !(t === T.DIRT && rk !== 'colinas' && rk !== 'sabana')) {
@@ -142,7 +148,8 @@ function svMakeMap(rx, ry) {
     c = svCell(wx, wy, 11, 700); if (c >= 0 && c < 0.35) { addObj(M, 'mound', x, y, { tier: clamp(1 + Math.floor(B.d / 95), 1, 11), solid: false }); continue; }
     c = svCell(wx, wy, rk === 'ruinas' ? 18 : 40, 800); if (c >= 0 && c < 0.55 && B.d > 14) { chest(x, y, wx, wy, B.d); continue; }
     c = svCell(wx, wy, 13, 900); if (c >= 0 && c < 0.55 && B.d > 16) { const lst = SVB[rk][1], lv = svLv(B.d); let li = 0; SV_LADDER.forEach((t, k) => { if (lv >= t) li = k; }); const pool = svMobsFor(lst[Math.min(li, lst.length - 1)]); if (pool.length) { const mob = pool[Math.floor(hash2(wx, wy, s + 901) * pool.length)]; M.camps.push({ x, y, mob, lv, n: clamp((MOBS[mob].group || 2) + (c < 0.06 ? 2 : 0), 1, 5), r: 3, alive: [], dead: [], L: M.lvl[i], elite: c < 0.06 }); } }
-  }
+  } }
+  yield; if (G.maps[id]) return G.maps[id];   // ya se creó entera mientras tanto (el jugador llegó antes)
   // tumbas que dejaste al morir (difícil e imposible)
   for (const [gi, g] of (S.graves || []).entries()) { if (g.L) continue; const x = g.wx - X0, y = g.wy - Y0; if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue; const i = I(x, y); if (M.objAt[i] >= 0) { const o = M.objs[M.objAt[i]]; o.hidden = true; M.objAt[i] = -1; M.solidO[i] = 0; } addObj(M, 'furn', x, y, { f: 'sv_tumba', fp: [[0, 0]], xact: 'svgrave', svg: g.id, solid: false }); }
   svOverview(M); M.lights = []; G.maps[id] = M; FISH_MAP[id] = 'lago';   /* se puede pescar (el hábitat de verdad sale de habitatAt) */ try { bldApply(M); bldHookMap(M); } catch (e) { errOnce('sv bld', e); }
@@ -170,10 +177,16 @@ function svGoWorld(wpx, wpy, dir) { // píxeles del mundo
 function svFreeNear(M, tx, ty) { for (let r = 0; r < 30; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue; const x = tx + dx, y = ty + dy; if (x < 2 || y < 2 || x >= M.w - 2 || y >= M.h - 2) continue; if (!blockedFor(M, x, y, 0) && M.ter[M.I(x, y)] !== T.LAVA) return [x, y]; } return [tx, ty]; }
 function svEnter(M, x, y, dir) { const P = G.P, old = G.map; if (P.fishing && old !== M && typeof stopFishing === 'function') stopFishing(); SV.allow++; try { setMap(M, x, y, dir); } finally { SV.allow--; } P.inside = null; if (M.svr) { SV.lay = svLayOk(M.svr.L | 0); P.sv.lay = SV.lay; } svZone(M); svTrim(M); if (old && old.svr && old !== M) svDropMobs(old); }
 // la región de al lado se prepara antes de llegar al borde (en un rato libre), así el cruce no da tirón
-function svPregen(M) { const P = G.P, tx = P.x / 16, ty = P.y / 16, m = 26, dx = tx < SV_B + m ? -1 : tx > SV_B + SV_RC - m ? 1 : 0, dy = ty < SV_B + m ? -1 : ty > SV_B + SV_RC - m ? 1 : 0;
+function svPregen(M) { const P = G.P, tx = P.x / 16, ty = P.y / 16, m = 40, dx = tx < SV_B + m ? -1 : tx > SV_B + SV_RC - m ? 1 : 0, dy = ty < SV_B + m ? -1 : ty > SV_B + SV_RC - m ? 1 : 0;
   const want = []; if (dx) want.push([dx, 0]); if (dy) want.push([0, dy]); if (dx && dy) want.push([dx, dy]);
   const id = want.map(([a, b]) => [M.svr.rx + a, M.svr.ry + b]).find(([a, b]) => !G.maps[svMapId(a, b)]); if (!id || SV.pg) return; SV.pg = 1;
-  const run = () => { SV.pg = 0; if (svOn() && G.map === M) svMakeMap(id[0], id[1]); }; if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 1500 }); else setTimeout(run, 50); }
+  if (SV.lay) { const run = () => { SV.pg = 0; if (svOn() && G.map === M) svMakeMap(id[0], id[1]); }; if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 1500 }); else setTimeout(run, 50); return; }
+  SV.pgJob = { gen: svMakeMapG(id[0], id[1]), M, lay: SV.lay, id }; }
+// un trocito por fotograma (con el móvil cargado casi nunca hay ratos libres y requestIdleCallback llegaba tarde)
+function svPregenStep() { const J = SV.pgJob; if (!J) return; if (!svOn() || G.map !== J.M || SV.lay !== J.lay) { SV.pgJob = null; SV.pg = 0; return; }
+  const t0 = performance.now(); let r; try { do r = J.gen.next(); while (!r.done && performance.now() - t0 < 4); } catch (e) { SV.pgJob = null; SV.pg = 0; errOnce('svPregen', e); return; }
+  if (r.done) { SV.pgJob = null; SV.pg = 0; try { svMakeMap(J.id[0], J.id[1]); } catch (e) { } } }
+V33_TICKS.push(() => { if (SV.pgJob) svPregenStep(); });
 function svZone(M) { const P = G.P, i = tileAt(M, Math.floor(P.x / 16), Math.floor(P.y / 16)); if (i < 0) return; const n = svBName(M, i); if (M.hudName !== n) { M.hudName = n; uiDirty.hud = true; } }
 function svDropMobs(M) { for (const e of G.ents) if (e.type === 'mob' && e.map === M.id) e.remove = true; for (const c of M.camps || []) { c.alive = []; } }
 function svTrim(M) { const keep = new Set(); for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) keep.add(svMapId(M.svr.rx + dx, M.svr.ry + dy)); for (const k in G.maps) if (/^sv[0-9a-z]{6}_/.test(k) && !keep.has(k)) { svDropMobs(G.maps[k]); delete G.maps[k]; if (typeof MAP_OV !== 'undefined') { delete MAP_OV[k]; delete MAP_OV['pretty:' + k]; } delete FISH_MAP[k]; } }
@@ -183,6 +196,7 @@ hookAfter('updatePlayer', () => { const P = G.P, M = G.map; if (!M || !M.svr || 
   const N = svMakeMap(M.svr.rx + dx, M.svr.ry + dy), nx = P.x - dx * SV_RC * 16, ny = P.y - dy * SV_RC * 16, sh = SV_RC / CH;
   for (const [k, v] of M.chunks) { const cx = k % 4096, cy = Math.floor(k / 4096); if (cx < 1 || cy < 1 || cx >= M.cw - 1 || cy >= M.chh - 1) continue; const nx2 = cx - dx * sh, ny2 = cy - dy * sh; if (nx2 < 0 || ny2 < 0 || nx2 >= N.cw || ny2 >= N.chh) continue; const nk = ny2 * 4096 + nx2; if (!N.chunks.has(nk)) N.chunks.set(nk, { cv: v.cv, t: G.frame }); }
   const keep = G.ents.filter(e => e.type === 'mob' && e.map === M.id && !e.dying && e.state === 'chase' && Math.abs(e.x - P.x) < 300 && Math.abs(e.y - P.y) < 200);
+  G.cam.x -= dx * SV_RC * 16; G.cam.y -= dy * SV_RC * 16;   // la cámara pasa al mapa nuevo antes de prewarm: así no pinta trozos lejos de la vista (tirón de ~1 s al cruzar)
   svEnter(N, nx, ny, P.dir);
   for (const e of keep) { e.remove = false; e.map = N.id; e.x -= dx * SV_RC * 16; e.y -= dy * SV_RC * 16; if (e.home) { e.home.x -= dx * SV_RC * 16; e.home.y -= dy * SV_RC * 16; } e.camp = null; if (!G.ents.includes(e)) G.ents.push(e); } });
 // ---------- monstruos ----------

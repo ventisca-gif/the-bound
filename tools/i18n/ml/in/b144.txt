@@ -1,0 +1,4 @@
+x2915	en	Player hunters turned off.
+x2916	en	Player hunters turned on.
+x2917	en	Player hunters: the AI characters that farm, chop and chat around the maps (turn it off if they bother you or the game is slow)
+x2918	en	🧪 Survival is in beta: it may still have bugs and things to polish. If you find a bug or think of an improvement, tell the game's creator.

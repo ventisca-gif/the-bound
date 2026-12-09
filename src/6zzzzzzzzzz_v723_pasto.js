@@ -24,12 +24,16 @@ function v723Rgb(r, g, b) {
 function v723Data(d, mask) { for (let i = 0, p = 0; i < d.length; i += 4, p++) { if (d[i + 3] === 0 || (mask && !mask[p])) continue; const o = v723Rgb(d[i], d[i + 1], d[i + 2]); d[i] = o >> 16; d[i + 1] = (o >> 8) & 255; d[i + 2] = o & 255; } }
 function v723Canvas(cv) { if (!cv || !cv.getContext || !cv.width || !cv.height) return; const x = cv.getContext('2d'), img = x.getImageData(0, 0, cv.width, cv.height); v723Data(img.data); x.putImageData(img, 0, 0); }
 // suelo: el bloque ya terminado (pasto de 7.13, matas, flores y detalles), solo en sus casillas de pasto
-function v723Chunk(cv, M, cx, cy) { if (!cv || !cv.getContext || !M || !M.ter) return; try {
-  const W = cv.width, Hh = cv.height, ts = W / 8, mask = new Uint8Array(W * Hh); let any = 0;
-  for (let ty = 0; ty < 8; ty++) for (let tx = 0; tx < 8; tx++) { const i = tileAt(M, cx * 8 + tx, cy * 8 + ty); if (i < 0 || !v713IsG(M, i)) continue; any = 1;
+// 7.65: la máscara y las puntas por separado, para que el HD de 7.16 (v716HD) lo aplique en su misma pasada de píxeles
+function v723Mask(M, cx, cy, W, Hh) { const ts = W / 8; let mask = null;
+  for (let ty = 0; ty < 8; ty++) for (let tx = 0; tx < 8; tx++) { const i = tileAt(M, cx * 8 + tx, cy * 8 + ty); if (i < 0 || !v713IsG(M, i)) continue; if (!mask) mask = new Uint8Array(W * Hh);
     for (let y = ty * ts; y < ty * ts + ts; y++) mask.fill(1, y * W + tx * ts, y * W + tx * ts + ts); }
-  if (!any) return; const x = cv.getContext('2d'), img = x.getImageData(0, 0, W, Hh); v723Data(img.data, mask); x.putImageData(img, 0, 0);
-  const tips = M._v718g && M._v718g.get(cx + ',' + cy); if (tips && !tips.v723) { tips.v723 = 1; for (let k = 0; k < tips.length; k += 6) { const o = v723Rgb(tips[k + 2], tips[k + 3], tips[k + 4]); tips[k + 2] = o >> 16; tips[k + 3] = (o >> 8) & 255; tips[k + 4] = o & 255; } }
+  return mask; }
+function v723Tips(M, cx, cy) { const tips = M._v718g && M._v718g.get(cx + ',' + cy); if (tips && !tips.v723) { tips.v723 = 1; for (let k = 0; k < tips.length; k += 6) { const o = v723Rgb(tips[k + 2], tips[k + 3], tips[k + 4]); tips[k + 2] = o >> 16; tips[k + 3] = (o >> 8) & 255; tips[k + 4] = o & 255; } } }
+function v723Chunk(cv, M, cx, cy) { if (!cv || !cv.getContext || !M || !M.ter) return; try {
+  const W = cv.width, Hh = cv.height, mask = v723Mask(M, cx, cy, W, Hh);
+  if (!mask) return; const x = cv.getContext('2d'), img = x.getImageData(0, 0, W, Hh); v723Data(img.data, mask); x.putImageData(img, 0, 0);
+  v723Tips(M, cx, cy);
 } catch (e) { if (typeof errOnce === 'function') errOnce('v723 pasto', e); } }
 // el bloque definitivo: storeChunk lo guarda (también los del worker y los países) y, en HD, 7.16 lo cambia por la
 // versión al doble con sus propias matas (v716HD); se filtra ese, una sola vez
