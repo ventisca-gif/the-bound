@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.76 · Ciudades más fluidas</div>
+  <div class="tfoot">v7.77 · Torre y noche más fluidas</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -3957,8 +3957,9 @@ function part(x, y, o) { if (G.parts.length > 260) G.parts.shift(); G.parts.push
 function burst(x, y, n, o) { for (let k = 0; k < n; k++) { const a = Math.random() * Math.PI * 2, sp = (o.sp || 40) * (0.4 + Math.random() * 0.8); part(x, y, Object.assign({}, o, { vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.6, vz: (o.up || 0) * (0.5 + Math.random()), life: (o.life || 0.5) * (0.6 + Math.random() * 0.6), c: Array.isArray(o.c) ? o.c[(Math.random() * o.c.length) | 0] : o.c })); } }
 function floatText(x, y, str, col, big) { G.texts.push({ x: x + (Math.random() - 0.5) * 6, y, str: String(str), col, t: 0, life: big ? 1.2 : 0.9, big }); if (G.texts.length > 40) G.texts.shift(); }
 function addFx(o) { G.fx.push(Object.assign({ t: 0 }, o)); }
-const GLOW = {};
-function glowSprite(r, col) { const k = r + col; if (GLOW[k]) return GLOW[k]; const c = mkCanvas(r * 2, r * 2), x = c.getContext('2d'); const g = x.createRadialGradient(r, r, 0, r, r, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, r * 2, r * 2); GLOW[k] = c; return c; }
+const GLOW = {}; let GLOW_N = 0;
+function glowSprite(r, col) { r = Math.max(1, Math.round(r)); const k = r + col; if (GLOW[k]) return GLOW[k]; if (++GLOW_N > 600) { for (const q in GLOW) delete GLOW[q]; GLOW_N = 1; }   // 7.76: radio entero (una luz que parpadea creaba un lienzo nuevo en cada cuadro y no se borraba nunca) y tope de la caché
+ const c = mkCanvas(r * 2, r * 2), x = c.getContext('2d'); const g = x.createRadialGradient(r, r, 0, r, r, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, r * 2, r * 2); GLOW[k] = c; return c; }
 // ---------- camera ----------
 function updateCamera(dt, snap) {
   const P = G.P, M = G.map; let tx = P.x - VW / 2, ty = P.y - 12 - VH / 2;
@@ -12886,7 +12887,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.76', GAME_BUILD = 398;
+const GAME_VER = '7.77', GAME_BUILD = 399;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12894,6 +12895,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.77", "b": 399, "d": "2026-12-09", "es": ["\ud83c\udfdb Torre de los Portales mucho más fluida: cada cazador tenía un dibujo HD enorme y el celular lo subía entero a la tarjeta gráfica en cada imagen. Ahora solo sube el trozo que se ve (se ve exactamente igual). Ayuda también en pueblos y ciudades con mucha gente.", "\ud83c\udf19 Arreglada una fuga de memoria de noche: una luz que parpadea creaba un dibujo nuevo en cada imagen (unos 3 MB por segundo), lo que daba tirones en Albor de noche.", "\ud83c\udf0d En el mundo abierto, los personajes genéricos muy lejanos (a más de 5 pantallas) «duermen» y vuelven antes de que llegues. Los de misiones, familia y vida diaria no se tocan.", "\u23f1 Tiempo jugado: si recuperas la partida con el código o la nube, el Top mundial ya no vuelve a empezar de cero; toma como mínimo las horas de tus personajes."], "en": ["\ud83c\udfdb Portal Tower much smoother: every hunter had a huge HD drawing and the phone uploaded all of it to the graphics card every frame. Now only the visible piece is uploaded (it looks exactly the same). Also helps in busy towns and cities.", "\ud83c\udf19 Fixed a memory leak at night: a flickering light created a new drawing every frame (about 3 MB per second), which caused stutters in Albor at night.", "\ud83c\udf0d In the open world, generic characters very far away (more than 5 screens) \"sleep\" and come back before you arrive. Quest, family and daily-life characters are untouched.", "\u23f1 Play time: if you restore your save with the code or the cloud, the world Top no longer starts from zero; it takes at least your characters' hours."]},
 {"v": "7.76", "b": 398, "d": "2026-12-09", "es": ["\ud83c\udfd9 Ciudades más fluidas en celulares de gama media y baja: la gente genérica que está muy lejos (a más de 3 pantallas) «duerme» y vuelve antes de que la veas. En España, a gama baja, pasa de unos 24 a 38 FPS.", "\ud83c\udf77 En España hay camarero en la puerta de 1 de cada 4 bares (antes 1 de cada 2, más de 800 personas): los bares venden igual.", "\u2699 Varias comprobaciones que recorrían a todos los personajes en cada imagen ahora se hacen unas pocas veces por segundo. No cambia nada de lo que se ve."], "en": ["\ud83c\udfd9 Smoother cities on mid- and low-end phones: generic people who are very far away (more than 3 screens) \"sleep\" and come back before you see them. In Spain, on low-end phones, it goes from about 24 to 38 FPS.", "\ud83c\udf77 In Spain there is a waiter at the door of 1 in 4 bars (before 1 in 2, over 800 people): bars still sell the same.", "\u2699 Several checks that went through every character on every frame now run a few times per second. Nothing you see changes."]},
 {"v": "7.75", "b": 397, "d": "2026-12-09", "es": ["\u26a1 Más FPS de noche sin cambiar nada de lo que se ve: las luces de faroles, ventanas y antorchas se dibujan juntas en una sola capa en vez de una por una. En Albor de noche, en un celular de gama media, pasa de unos 20 a 26 FPS y los tirones bajan a casi la mitad.", "\ud83d\udd0e Revisado todo el juego: todas las pestañas, botones de Atajos, fichas de la Lupa y los 27 mapas, sin errores."], "en": ["\u26a1 More FPS at night without changing anything you see: the glow of street lamps, windows and torches is drawn together in a single layer instead of one by one. In Albor at night, on a mid-range phone, it goes from about 20 to 26 FPS and stutters drop by almost half.", "\ud83d\udd0e Whole game checked: every tab, Shortcuts button, Lupa entry and all 27 maps, with no errors."]},
 {"v": "7.74", "b": 396, "d": "2026-12-09", "es": ["\ud83c\udf9a Calidad automática paso a paso y sin prisas: si el juego va muy lento, primero pone el modo ligero (menos de 34 FPS), luego apaga los dibujos HD de aldeas y edificios (menos de 28) y, si aún hace falta, el modo optimizado (menos de 22). Así nadie tiene que acordarse de cambiarlo a mano, y en celulares que van bien el HD se queda."], "en": ["\ud83c\udf9a Step-by-step, unhurried automatic quality: if the game is very slow, it first turns on light mode (under 34 FPS), then turns off the HD drawings of towns and buildings (under 28) and, if still needed, optimized mode (under 22). Nobody has to remember to change it by hand, and on phones that run well HD stays."]},
@@ -82515,6 +82517,100 @@ hookBefore('setMap', function (M2) { try {
   else v776Wake(old, true);
 } catch (err) { errOnce('v776 setMap', err); } });
 // guardar/cargar o teletransportes dentro de la misma ciudad: si el jugador salta lejos, se despiertan en el siguiente cuarto de segundo
+
+// ================= 7.76 · «Tiempo jugado» de la cuenta que no vuelve a cero =================
+// El contador del menú se guarda solo en este móvil (thebound.pt.<cuenta>) y la nube no lo trae: al reinstalar y cargar
+// la partida con el código salía «2 min» aunque el héroe llevaba 80 h. Ahora nunca baja de la suma del tiempo de los
+// héroes de la cuenta en este móvil, ni de lo que tu propia cuenta ya tenía en el top en línea.
+function v776HrsFloor() { try {
+  if (!HRS.k) return; let sum = 0; const slots = typeof accSlots === 'function' ? accSlots(ACC || '') : [];
+  for (const v of slots) { if (!v) continue; try { const s = typeof v === 'string' ? JSON.parse(v) : v; sum += Math.max(0, +(s && s.playT) || 0); } catch (e) { } }
+  if (sum > HRS.s) { HRS.s = Math.min(HRS_CAP, sum); hrsSave(); }
+} catch (err) { errOnce('v776 hrs', err); } }
+hookAround('hrsLoad', function (next) { const k0 = HRS.k, r = next(); if (HRS.k !== k0) v776HrsFloor(); return r; });
+hookAfter('refreshTitle', function () { v776HrsFloor(); });
+hookBefore('hrsMerge', function (arr) { try {
+  if (!Array.isArray(arr) || !ACC) return; const me = hrsSelfEntry(ACC); if (!me || !me.id) return;
+  for (const raw of arr.slice(0, 40)) { const e = hrsClean(raw); if (e && e.id === me.id && e.h > HRS.s + 60) { hrsLoad(); HRS.s = Math.min(HRS_CAP, e.h); hrsSave(); hrsUI(); } }
+} catch (err) { errOnce('v776 hrs top', err); } });
+
+// ================= 7.76 · Mundo abierto: los NPC de pueblos lejanos también «duermen» =================
+// En el mundo hay ~240 NPC de todos los pueblos y casi todos están a muchas pantallas; cada fotograma decenas de sistemas
+// recorrían también a esos (en Albor, quitarlos subía de 33 a 44 FPS a CPU×4). Ahora los que están a más de 5 pantallas
+// salen de G.ents y vuelven a 4 pantallas. Son NPC con nombre (misiones, enciclopedia), así que las búsquedas por
+// G.ents.find / some / includes los siguen encontrando (no se pierden ni se duplican). No duermen los de vida diaria,
+// tabernas, bodas, trenes, escenas, familia, cazadores, los que te siguen ni el NPC con el que hablas.
+const V776W = { s: [], t: 0, u: 0 };
+const V776_AP = Array.prototype;
+function v776Patch(a) {
+  if (!Array.isArray(a) || a._v776) return a;
+  Object.defineProperty(a, '_v776', { value: 1 });
+  Object.defineProperty(a, 'find', { value: function (f, t) { const r = V776_AP.find.call(this, f, t); return r !== undefined || !V776W.s.length ? r : V776_AP.find.call(V776W.s, f, t); }, writable: true, configurable: true });
+  Object.defineProperty(a, 'some', { value: function (f, t) { return V776_AP.some.call(this, f, t) || (V776W.s.length > 0 && V776_AP.some.call(V776W.s, f, t)); }, writable: true, configurable: true });
+  Object.defineProperty(a, 'includes', { value: function (x, i) { return V776_AP.includes.call(this, x, i) || (V776W.s.length > 0 && V776_AP.includes.call(V776W.s, x)); }, writable: true, configurable: true });
+  return a;
+}
+{ let cur = v776Patch(G.ents); Object.defineProperty(G, 'ents', { get() { return cur; }, set(v) { cur = v776Patch(v); }, enumerable: true, configurable: true }); }
+function v776WSleepable(e) {
+  if (!e || e.type !== 'npc' || e.map !== 'world' || e.remove || e.hidden) return false;
+  if (e.aih || e.follow || e.kidOf || e.pet || e.scene || e.dawnCrew || e.crewReady || e.life || e.tav || e.wedTmp || e.weddingNpc || e.paxSt || e.goal || e.seatO || e.barrOf || e.infHome || e.chat || e.flash || e.yacht || e.mt || e.ai || e.v719 || e.trT || e.loopAnim) return false;
+  if (e.def && e.def.tf) return false;
+  if (e === (typeof COMP !== 'undefined' && COMP && COMP.e) || (typeof dlg !== 'undefined' && dlg && dlg.npc === e)) return false;
+  return true;
+}
+function v776WWake(all) { const S = V776W.s; if (!S.length) return; const P = G.P, wx = VW * 4, wy = VH * 4, keep = [], add = [];
+  for (const e of S) { if (e.remove) continue; if (all || !P || e.map !== 'world' || (Math.abs(e.x - P.x) < wx && Math.abs(e.y - P.y) < wy)) add.push(e); else keep.push(e); }
+  V776W.s = keep; if (add.length) { const a = G.ents; for (const e of add) if (!V776_AP.includes.call(a, e)) a.push(e); } }
+V33_TICKS.push(() => { try {
+  const M = G.map, P = G.P; if (!M || !P || !M.isWorld) return;
+  if (G.t < V776W.t && V776W.t - G.t < 1) return; V776W.t = G.t + 0.25;
+  v776WWake(false);
+  if (G.t < V776W.u && V776W.u - G.t < 2) return; V776W.u = G.t + 1;
+  const fx = VW * 5, fy = VH * 5; let n = 0;
+  for (const e of G.ents) if (e.type === 'npc' && (Math.abs(e.x - P.x) > fx || Math.abs(e.y - P.y) > fy) && v776WSleepable(e)) n++;
+  if (n < 15) return;
+  const keep = [];
+  for (const e of G.ents) { if ((Math.abs(e.x - P.x) > fx || Math.abs(e.y - P.y) > fy) && v776WSleepable(e)) V776W.s.push(e); else keep.push(e); }
+  G.ents = keep;
+} catch (err) { errOnce('v776 mundo', err); } });
+// partida nueva o cargada: los dormidos de la anterior se olvidan; al volver al mundo se despiertan los cercanos enseguida
+hookBefore('startGame', function () { V776W.s = []; V776W.t = V776W.u = 0; });
+hookAfter('setMap', function () { V776W.t = 0; });
+// la posición en el mundo de un NPC (flechas de misión) también mira a los dormidos
+hookAfter('npcWorldPos', function (r, id) { if (r || !V776W.s.length) return; for (const e of V776W.s) if (e.type === 'npc' && typeof sameNpc === 'function' && sameNpc(e.id, id) && e.map === 'world') return [e.x / 16, e.y / 16]; });
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v777_fotogramas.js*/
+// ================= 7.77: FOTOGRAMAS RECORTADOS =================
+// Cada personaje HD tiene su atlas grande (p. ej. 1248x384 por cazador). Al dibujar un trozo de un atlas que no está
+// en la memoria de la GPU (o que el navegador pasó a CPU por leer sus píxeles), el móvil sube el atlas ENTERO en cada
+// dibujo: en la Torre de los Portales (~40 cazadores, ~120 MB de atlas) eso daba 13 fps. Ahora cada fotograma que se usa
+// se copia una vez a un lienzo pequeño y se dibuja ese: mismo dibujo, píxel a píxel, pero subiendo ~18 KB en vez de 2 MB.
+// Solo atlas normales y grandes: los que se pintan a trozos (r133, r143, ídolos, habilidades) y el del aura cosmética
+// siguen su camino de siempre.
+const FRC = { m: new Map(), n: 0, LIM: 1000, MIN: 256 * 256, on: 1 };
+function frcTrim() { const L = [...FRC.m.entries()].sort((a, b) => a[1].lu - b[1].lu); for (const [src, v] of L) { if (FRC.n <= FRC.LIM >> 1) break; FRC.n -= v.f.size; FRC.m.delete(src); } }
+function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof G !== 'undefined' ? G.t || 0 : 0;
+  if (!L) { L = { f: new Map(), lu: t }; FRC.m.set(src, L); } L.lu = t;
+  const k = sy * 16384 + sx; let c = L.f.get(k);
+  if (!c) { if (FRC.n >= FRC.LIM) { frcTrim(); if (!FRC.m.has(src)) { L = { f: new Map(), lu: t }; FRC.m.set(src, L); } }
+    c = mkCanvas(sw, sh); const g = c.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(src, sx, sy, sw, sh, 0, 0, sw, sh); L.f.set(k, c); FRC.n++; }
+  return c; }
+hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
+  if (!FRC.on || !A || !c || A.r133 || A.r143 || A.blitHD || A.idolHD || A.svDone || A.ready === false) return;
+  if (typeof WDA !== 'undefined' && WDA.active && A === WDA.active.atlas) return;
+  let src, s = 2;
+  if (A.hi && HDS > 1) src = A.hi;
+  else if (HDS > 1 && A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row)) src = A.hd;
+  else { src = A.img; s = 1; }
+  if (!src || !src.width || src.width * src.height < FRC.MIN || !(A.fw > 0)) return;
+  A.lu = G.t;
+  const fw = A.fw * s, fh = A.fh * s, sx = col * fw, sy = row * fh;
+  if (sx + fw > src.width || sy + fh > src.height) return;
+  c.drawImage(frcGet(src, sx, sy, fw, fh), x, y, w, h);
+  return HOOK_SKIP;
+});
+// al liberar memoria (calidad automática / cambio de mapa grande) se sueltan también los recortes
+hookAfter('a7Free', function () { FRC.m.clear(); FRC.n = 0; });
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================

@@ -122,8 +122,9 @@ function part(x, y, o) { if (G.parts.length > 260) G.parts.shift(); G.parts.push
 function burst(x, y, n, o) { for (let k = 0; k < n; k++) { const a = Math.random() * Math.PI * 2, sp = (o.sp || 40) * (0.4 + Math.random() * 0.8); part(x, y, Object.assign({}, o, { vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.6, vz: (o.up || 0) * (0.5 + Math.random()), life: (o.life || 0.5) * (0.6 + Math.random() * 0.6), c: Array.isArray(o.c) ? o.c[(Math.random() * o.c.length) | 0] : o.c })); } }
 function floatText(x, y, str, col, big) { G.texts.push({ x: x + (Math.random() - 0.5) * 6, y, str: String(str), col, t: 0, life: big ? 1.2 : 0.9, big }); if (G.texts.length > 40) G.texts.shift(); }
 function addFx(o) { G.fx.push(Object.assign({ t: 0 }, o)); }
-const GLOW = {};
-function glowSprite(r, col) { const k = r + col; if (GLOW[k]) return GLOW[k]; const c = mkCanvas(r * 2, r * 2), x = c.getContext('2d'); const g = x.createRadialGradient(r, r, 0, r, r, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, r * 2, r * 2); GLOW[k] = c; return c; }
+const GLOW = {}; let GLOW_N = 0;
+function glowSprite(r, col) { r = Math.max(1, Math.round(r)); const k = r + col; if (GLOW[k]) return GLOW[k]; if (++GLOW_N > 600) { for (const q in GLOW) delete GLOW[q]; GLOW_N = 1; }   // 7.76: radio entero (una luz que parpadea creaba un lienzo nuevo en cada cuadro y no se borraba nunca) y tope de la caché
+ const c = mkCanvas(r * 2, r * 2), x = c.getContext('2d'); const g = x.createRadialGradient(r, r, 0, r, r, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, r * 2, r * 2); GLOW[k] = c; return c; }
 // ---------- camera ----------
 function updateCamera(dt, snap) {
   const P = G.P, M = G.map; let tx = P.x - VW / 2, ty = P.y - 12 - VH / 2;
