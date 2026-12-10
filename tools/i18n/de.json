@@ -21847,5 +21847,7 @@
 "% defence and HP (never above the next armour) · Radiance passive": " % Verteidigung und LP (nie über der nächsten Rüstung) · Passiv Strahlen",
 "Obtained on ": "Erhalten am ",
 "Clothes at luxury price ×": "Kleidung zum Luxuspreis ×",
-"(rises with your level)": "(steigt mit deiner Stufe)"
+"(rises with your level)": "(steigt mit deiner Stufe)",
+"Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passiv Strahlen: +2,5 % Schaden und −2,5 % erlittener Schaden gegen Monster (−0,75 % im PvP). Leuchtet um dich herum.",
+"Radiance": "Strahlen"
 }

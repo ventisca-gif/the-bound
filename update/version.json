@@ -1,25 +1,27 @@
 {
- "build": 412,
- "ver": "7.90",
+ "build": 413,
+ "ver": "7.91",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92871586,
- "sha256": "758b4ec5eac2f271f7f068d713f0f2c2115089748e82454a7a54a30cf2b2975c",
+ "size": 92882320,
+ "sha256": "a229d64027c768a84176baf3e793d9cd23ac1f8acf9ea2d59c0bd50c9aac89e1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63806929,
- "gzSha256": "c12f3da8fe5230eada6e0975afba553977781e8969c56febbe29efcca176f4ac",
+ "gzSize": 63810472,
+ "gzSha256": "b61fb517f8c3000cbd48c42a0dcbe12eb4fa7ba0534e7dfc90070fdfe1070c50",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "✨ Armaduras Shiny ahora salen con un 1 % (antes 0,5 %), igual que la calidad Excelente.",
-   "📅 Las armaduras de calidad especial (Mala, Buena, Excelente, Shiny) guardan el día en que las conseguiste y se ve en su detalle; también al recibirlas por intercambio.",
-   "💎 Precios de lujo: el oro se gana fácil a nivel alto, así que la ropa de las tiendas de moda y cosméticos, los tintes del armario, las auras, los bailes, la peluquería y los talleres de ropa cuestan más según tu nivel (×1 hasta nivel 20, ×2 a nivel 100, ×6 a 300, ×9 a 400, hasta ×20). Pociones, herramientas, armas y armaduras no cambian, y vender no cambia. La tienda muestra el multiplicador."
+   "🌈 Auras Shiny nuevas: cada pieza brilla con el color de su propia armadura en su zona (casco arriba, pechera en el torso, grebas en las piernas, botas abajo). Cuanto mejor la armadura, mejor el aura: las de nivel 60+ sueltan chispas que suben, las de 200+ un halo más grande y más chispas, y las de 450+ además una corona de luz y destellos. También en el online.",
+   "⚖ Excelente (y Buena) se ajustan como la Shiny: en las armaduras altas dan una parte de lo que da la Shiny, así la Shiny siempre vale más la pena.",
+   "🛡 Pasiva Resplandor revisada contra el jefe más fuerte y en PvP de las dos ediciones: ahora +2,5 % de daño y −2,5 % de daño recibido por pieza contra monstruos (en PvP −0,75 %). El set completo Shiny aguanta unos 15 % más golpes del jefe más fuerte y unos 6 % más en PvP.",
+   "🤝 En el intercambio cada armadura muestra su calidad en %, defensa, vida, la pasiva y la fecha en que se consiguió; la fecha se conserva al pasar de mano."
   ],
   "en": [
-   "✨ Shiny armour now drops at 1 % (was 0.5 %), the same as Excellent quality.",
-   "📅 Special-quality armour (Poor, Good, Excellent, Shiny) stores the day you got it and shows it in its details; also when received by trade.",
-   "💎 Luxury prices: gold comes easily at high level, so clothes in fashion and cosmetic shops, wardrobe dyes, auras, dances, the barber and clothing workshops cost more with your level (×1 up to level 20, ×2 at 100, ×6 at 300, ×9 at 400, up to ×20). Potions, tools, weapons and armour don't change, nor does selling. The shop shows the multiplier."
+   "🌈 New Shiny auras: each piece glows with its own armour's colour in its area (helmet on top, chest on the torso, greaves on the legs, boots at the bottom). Better armour, better aura: level 60+ gives rising sparkles, 200+ a bigger halo and more sparkles, and 450+ also a crown of light and glints. Also online.",
+   "⚖ Excellent (and Good) scale like Shiny: on high armour they give part of what Shiny gives, so Shiny is always worth more.",
+   "🛡 Radiance passive checked against the strongest boss and in PvP in both editions: now +2.5% damage and −2.5% damage taken per piece against monsters (−0.75% in PvP). A full Shiny set survives about 15% more hits from the strongest boss and about 6% more in PvP.",
+   "🤝 In trades each armour shows its quality %, defence, HP, the passive and the date it was obtained; the date is kept when it changes hands."
   ]
  }
 }

@@ -58,7 +58,7 @@ function s81CleanProf(d) {
 }
 function s81CleanTrade(t) {
   if (!t || typeof t !== 'object' || typeof t.w !== 'string' || typeof t.n !== 'string') return null;
-  const it = []; if (Array.isArray(t.it)) for (const e of t.it.slice(0, T81_SLOTS)) if (Array.isArray(e) && typeof e[0] === 'string' && e[0].length < 40) it.push(t81QlOk(e[3]) ? [e[0], s81Int(e[1], 1, 99999), s81Int(e[2], 0, 99), e[3]] : [e[0], s81Int(e[1], 1, 99999), s81Int(e[2], 0, 99)]);
+  const it = []; if (Array.isArray(t.it)) for (const e of t.it.slice(0, T81_SLOTS)) if (Array.isArray(e) && typeof e[0] === 'string' && e[0].length < 40) it.push(t81QlOk(e[3]) ? [e[0], s81Int(e[1], 1, 99999), s81Int(e[2], 0, 99), e[3], t81DtOk(e[4])] : [e[0], s81Int(e[1], 1, 99999), s81Int(e[2], 0, 99)]);
   return { w: t.w.slice(0, 16), n: t.n.slice(0, 12), ph: ['ask', 'on', 'done'].includes(t.ph) ? t.ph : 'ask', it, g: s81Int(t.g, 0, 1e12), ok: s81Str(t.ok, 16) || 0, v: s81Int(t.v, 0, 1e9), sv: s81Int(t.sv, 0, 1e9), sk: s81Str(t.sk, 16) || 0 };
 }
 V6_RECVS.push((r, pr) => {
@@ -197,6 +197,16 @@ const T81_QLV = { mala: 0.8, buena: 1.5, exc: 3, shiny: 12 };
 const t81QlOk = q => typeof q === 'string' && q !== 'normal' && typeof ARMQ !== 'undefined' && ARMQ.some(a => a[0] === q);
 const t81Ql = sl => sl && !ITEMS[sl.id]?.stack && t81QlOk(sl.ql) ? sl.ql : '';
 function t81QlTag(ql) { if (!t81QlOk(ql)) return ''; const q = armqOf(ql); return ` <span class="arq${ql === 'shiny' ? ' shq' : ''}" style="color:${q[4]}">${ql === 'shiny' ? '✦ ' : ''}${q[3]}</span>`; }
+// 7.91: fecha en que se consiguió (se conserva al pasar de mano) y datos de la armadura con su calidad
+const t81DtOk = v => { v = +v; return Number.isFinite(v) && v > 1.6e12 && v < Date.now() + 864e5 ? Math.round(v) : 0; };
+const t81Dt = sl => sl && t81Ql(sl) ? t81DtOk(sl.dt) : 0;
+function t81Info(id, up, ql, dt) { const I = ITEMS[id]; if (!I || I.t !== 'armor') return ''; const u = 1, out = [];
+  try { if (t81QlOk(ql)) { const pc = armqK(ql, I, 'def') * 100; out.push(`<span style="color:${armqOf(ql)[4]}">${pc > 0 ? '+' : ''}${pc < 10 && pc > -10 ? pc.toFixed(1).replace(/\.0$/, '') : Math.round(pc)} %</span>`); }
+    const k = t81QlOk(ql) ? 1 + armqK(ql, I, 'def') : 1, kh = t81QlOk(ql) ? 1 + armqK(ql, I, 'hpB') : 1;
+    if (I.def) out.push('🛡 ' + fmt(Math.round(I.def * k * u))); if (I.hpB) out.push('❤ ' + fmt(Math.round(I.hpB * kh * u)));
+    if (ql === 'shiny') out.push('✦ ' + L2('Resplandor', 'Radiance'));
+    if (t81DtOk(dt)) out.push('📅 ' + new Date(t81DtOk(dt)).toLocaleDateString()); } catch (e) { }
+  return out.length ? ' · ' + out.join(' · ') : ''; }
 function t81Why(r) {
   const P = G.P; if (!netOnline()) return L2('No estás conectado.', 'You are not connected.');
   if (!r || !r.id) return L2('Ese jugador no responde.', 'That player is not answering.');
@@ -231,22 +241,22 @@ function t81End(msg, kind) {
 // depósito: apartar lo que ofrezco (y guardar) / devolverlo / recibir lo suyo
 function t81EscPut(s, t) {
   const P = G.P;
-  for (const [id, q, up, ql] of s.it) if (q < 1 || t81Have(id, up, ql) < t81Offered(id, up, ql)) { toast(L2('Ya no tienes lo que ofrecías.', 'You no longer have what you offered.'), 'warn'); return false; }
+  for (const [id, q, up, ql, dt] of s.it) if (q < 1 || t81Have(id, up, ql, dt) < t81Offered(id, up, ql, dt)) { toast(L2('Ya no tienes lo que ofrecías.', 'You no longer have what you offered.'), 'warn'); return false; }
   if (t81Cur() < s.g) { toast(L2('No tienes ese dinero.', 'You do not have that money.'), 'warn'); return false; }
-  for (const [id, q, up, ql] of s.it) if (!t81Take(id, q, up, ql)) { toast(L2('Ya no tienes lo que ofrecías.', 'You no longer have what you offered.'), 'warn'); return false; }
+  for (const [id, q, up, ql, dt] of s.it) if (!t81Take(id, q, up, ql, dt)) { toast(L2('Ya no tienes lo que ofrecías.', 'You no longer have what you offered.'), 'warn'); return false; }
   if (s.g) t81CurAdd(-s.g);
   P.t81esc = { n: s.n, k: s.k, name: String(s.name || '?').slice(0, 20), mine: { it: s.it.map(e => e.slice()), g: s.g }, th: { it: t.it.map(e => e.slice()), g: t.g }, h: '', t: Date.now() };
   return true;
 }
 function t81EscBack() {
   const P = G.P, E = P.t81esc; if (!E) return; P.t81esc = null;
-  for (const [id, q, up, ql] of E.mine.it) t81Give(id, q, up, ql); if (E.mine.g) t81CurAdd(E.mine.g);
+  for (const [id, q, up, ql, dt] of E.mine.it) t81Give(id, q, up, ql, dt); if (E.mine.g) t81CurAdd(E.mine.g);
   calcStats(P); saveGame(false); toast('↩ ' + L2('Te devolvieron lo que habías apartado para el intercambio.', 'What you had set aside for the trade was returned.'), 'info', 4);
   if (T81.s && T81.s.n === E.n) { T81.s.rv = 0; t81Win(); }
 }
 function t81EscFin(name) {
   const P = G.P, E = P.t81esc; if (!E) return; P.t81esc = null;
-  for (const [id, q, up, ql] of E.th.it) if (ITEMS[id]) t81Give(id, q, up, ql); if (E.th.g) t81CurAdd(E.th.g);
+  for (const [id, q, up, ql, dt] of E.th.it) if (ITEMS[id]) t81Give(id, q, up, ql, dt); if (E.th.g) t81CurAdd(E.th.g);
   P.t81done = (Array.isArray(P.t81done) ? P.t81done : []).filter(e => e[0] !== E.n).concat([[E.n, Date.now()]]).slice(-100);
   calcStats(P); saveGame(false); sfx('chest');
   const got = E.th.it.filter(e => ITEMS[e[0]]).map(e => e[1] + '× ' + ITEMS[e[0]].n); if (E.th.g) got.push(fmt(E.th.g) + ' ' + t81CurN());
@@ -288,25 +298,25 @@ function t81Recv(r) {
   if (js !== T81.last) { T81.last = js; t81Win(); }
 }
 // lo que doy y recibo: [id, cantidad, mejora]
-function t81Have(id, up, ql) { let n = 0; for (const s of G.P.inv) if (s && s.id === id && t81SlotOk(s) && (ITEMS[id].stack || ((s.up | 0) === up && t81Ql(s) === (ql || '')))) n += s.q || 1; return n; }
-function t81Offered(id, up, ql) { let n = 0; for (const e of T81.s.it) if (e[0] === id && (ITEMS[id].stack || (e[2] === up && (e[3] || '') === (ql || '')))) n += e[1]; return n; }
+function t81Have(id, up, ql, dt) { let n = 0; for (const s of G.P.inv) if (s && s.id === id && t81SlotOk(s) && (ITEMS[id].stack || ((s.up | 0) === up && t81Ql(s) === (ql || '') && (!dt || t81Dt(s) === dt)))) n += s.q || 1; return n; }
+function t81Offered(id, up, ql, dt) { let n = 0; for (const e of T81.s.it) if (e[0] === id && (ITEMS[id].stack || (e[2] === up && (e[3] || '') === (ql || '') && (!dt || (e[4] || 0) === dt)))) n += e[1]; return n; }
 function t81Space(give, get) {
   const P = G.P; let freed = 0, need = 0; const left = new Map();
   for (const [id, q] of give) { if (ITEMS[id].stack) { left.set(id, (left.has(id) ? left.get(id) : countItem(id)) - q); if (left.get(id) <= 0) freed++; } else freed += q; }
   for (const [id, q] of get) { const I = ITEMS[id]; if (!I) return false; if (I.stack) { const has = P.inv.some(s => s && s.id === id) && !(left.has(id) && left.get(id) <= 0); if (!has) need++; } else need += q; }
   return P.inv.length - freed + need <= INV_MAX;
 }
-function t81Take(id, q, up, ql) {   // nunca toca casillas bloqueadas
+function t81Take(id, q, up, ql, dt) {   // nunca toca casillas bloqueadas
   const P = G.P, st = !!ITEMS[id].stack;
-  for (let i = P.inv.length - 1; i >= 0 && q > 0; i--) { const s = P.inv[i]; if (!s || s.id !== id || s.lock || (!st && ((s.up | 0) !== up || t81Ql(s) !== (ql || '')))) continue; const n = s.q || 1; if (n <= q) { q -= n; P.inv.splice(i, 1); } else { s.q -= q; q = 0; } }
+  for (let i = P.inv.length - 1; i >= 0 && q > 0; i--) { const s = P.inv[i]; if (!s || s.id !== id || s.lock || (!st && ((s.up | 0) !== up || t81Ql(s) !== (ql || '') || (dt && t81Dt(s) !== dt)))) continue; const n = s.q || 1; if (n <= q) { q -= n; P.inv.splice(i, 1); } else { s.q -= q; q = 0; } }
   uiDirty.inv = true; return q === 0;
 }
-function t81Give(id, q, up, ql) { const P = G.P, I = ITEMS[id]; if (!I) return; if (I.stack) { const s = P.inv.find(s => s && s.id === id && !s.lock); if (s) s.q = (s.q || 1) + q; else P.inv.push({ id, q }); } else for (let k = 0; k < q; k++) { const o = up ? { id, up } : { id }; if (I.t === 'armor') { o.ql = t81QlOk(ql) ? ql : 'normal'; if (o.ql !== 'normal') o.dt = Date.now(); } P.inv.push(o); } uiDirty.inv = true; }
+function t81Give(id, q, up, ql, dt) { const P = G.P, I = ITEMS[id]; if (!I) return; if (I.stack) { const s = P.inv.find(s => s && s.id === id && !s.lock); if (s) s.q = (s.q || 1) + q; else P.inv.push({ id, q }); } else for (let k = 0; k < q; k++) { const o = up ? { id, up } : { id }; if (I.t === 'armor') { o.ql = t81QlOk(ql) ? ql : 'normal'; if (o.ql !== 'normal') o.dt = t81DtOk(dt) || Date.now(); } P.inv.push(o); } uiDirty.inv = true; }
 function t81Edit() { const s = T81.s; return !!(s && s.ph === 'on' && !s.ok && !(G.P.t81esc && G.P.t81esc.n === s.n)); }
 function t81Add(i, all) {
-  const s = T81.s, P = G.P, sl = P.inv[i]; if (!t81Edit() || !t81SlotOk(sl)) return; const id = sl.id, I = ITEMS[id], up = sl.up | 0, ql = t81Ql(sl);
-  const free = t81Have(id, up, ql) - t81Offered(id, up, ql); if (free <= 0) return; const q = I.stack ? (all ? free : 1) : 1;
-  const e = s.it.find(e => e[0] === id && (I.stack || e[2] === up)); if (e && I.stack) e[1] += q; else { if (s.it.length >= T81_SLOTS) { toast(L2('Como mucho 8 objetos distintos.', 'At most 8 different items.'), 'warn'); return; } s.it.push(ql ? [id, q, up, ql] : [id, q, I.stack ? 0 : up]); }
+  const s = T81.s, P = G.P, sl = P.inv[i]; if (!t81Edit() || !t81SlotOk(sl)) return; const id = sl.id, I = ITEMS[id], up = sl.up | 0, ql = t81Ql(sl), dt = ql ? t81Dt(sl) : 0;
+  const free = t81Have(id, up, ql, dt) - t81Offered(id, up, ql, dt); if (free <= 0) return; const q = I.stack ? (all ? free : 1) : 1;
+  const e = s.it.find(e => e[0] === id && (I.stack || e[2] === up)); if (e && I.stack) e[1] += q; else { if (s.it.length >= T81_SLOTS) { toast(L2('Como mucho 8 objetos distintos.', 'At most 8 different items.'), 'warn'); return; } s.it.push(ql ? [id, q, up, ql, dt] : [id, q, I.stack ? 0 : up]); }
   t81Bump(s); s81Push(); t81Win();
 }
 function t81Rem(k) { const s = T81.s; if (!t81Edit()) return; s.it.splice(k, 1); t81Bump(s); s81Push(); t81Win(); }
@@ -334,7 +344,7 @@ function t81Verdict(give, get) {
   return ['⚠', L2('Pierdes valor', 'You lose value') + ` (−${pc}%)`];
 }
 function t81Rows(list, mine) {
-  return list.map((e, k) => { const I = ITEMS[e[0]], v = t81Val(e[0], e[1], e[2], e[3]); return `<div class="srow${e[3] === 'shiny' ? ' t81shiny' : ''}">${I ? iconHTML(I.icon, 22) : '❓'}<div class="sn"><b>${s81ItemName(e[0], e[2])}${t81QlTag(e[3])}${e[1] > 1 ? ' ×' + fmt(e[1]) : ''}</b><small>≈ ${fmt(v)} ${L2('oro', 'gold')}${I && I.lv ? ' · ' + L2('Nv.', 'Lv.') + ' ' + I.lv : ''}</small></div>${mine ? `<button class="btn sm" data-t81r="${k}">✖</button>` : ''}</div>`; }).join('');
+  return list.map((e, k) => { const I = ITEMS[e[0]], v = t81Val(e[0], e[1], e[2], e[3]); return `<div class="srow${e[3] === 'shiny' ? ' t81shiny' : ''}">${I ? iconHTML(I.icon, 22) : '❓'}<div class="sn"><b>${s81ItemName(e[0], e[2])}${t81QlTag(e[3])}${e[1] > 1 ? ' ×' + fmt(e[1]) : ''}</b><small>≈ ${fmt(v)} ${L2('oro', 'gold')}${I && I.lv ? ' · ' + L2('Nv.', 'Lv.') + ' ' + I.lv : ''}${t81Info(e[0], e[2], e[3], e[4])}</small></div>${mine ? `<button class="btn sm" data-t81r="${k}">✖</button>` : ''}</div>`; }).join('');
 }
 function t81Win() {
   const s = T81.s; if (!s) return; const P = G.P;
@@ -356,7 +366,7 @@ function t81Win() {
     <div class="t81v"><div>${L2('Das', 'You give')} ≈ <b>${fmt(give)}</b> · ${L2('Recibes', 'You get')} ≈ <b>${fmt(get)}</b> <small>(${L2('valor de tienda', 'shop value')})</small></div>${vi ? `<div class="t81verd">${vi} ${vt}</div>` : ''}${unknown ? `<div class="t81verd">❓ ${L2('Hay un objeto que tu juego no conoce: no se puede confirmar.', 'There is an item your game does not know: you cannot confirm.')}</div>` : ''}</div>
     <p class="hint">${s.ok ? '✔ ' + L2('Has confirmado (lo tuyo queda apartado).', 'You confirmed (your offer is set aside).') : back ? '↩ ' + L2('Devolviendo lo apartado…', 'Returning what was set aside…') : '○ ' + L2('No has confirmado.', 'You have not confirmed.')} · ${theirOk ? '✔ ' + esc(s.name) + ' ' + L2('confirmó.', 'confirmed.') : '○ ' + esc(s.name) + ' ' + L2('aún no confirma.', 'has not confirmed yet.')}</p>
     <div class="row"><button class="btn gold" id="t81ok" ${unknown || back ? 'disabled' : ''}>${s.ok ? '↩ ' + L2('Quitar confirmación', 'Unconfirm') : '✔ ' + L2('Confirmar', 'Confirm')}</button><button class="btn" id="t81x">${L2('Cancelar', 'Cancel')}</button></div>
-    ${ed ? `<h4>${L2('Tu inventario', 'Your inventory')}</h4><div class="slist" id="t81inv">${inv.map(([sl, i]) => { const I = ITEMS[sl.id], qq = t81Ql(sl), n = t81Have(sl.id, sl.up | 0, qq) - t81Offered(sl.id, sl.up | 0, qq); return `<div class="srow${qq === 'shiny' ? ' t81shiny' : ''}">${iconHTML(I.icon, 22)}<div class="sn"><b>${s81ItemName(sl.id, sl.up | 0)}${t81QlTag(qq)}${I.stack ? ' ×' + fmt(n) : ''}</b><small>≈ ${fmt(t81Val(sl.id, 1, sl.up, qq))} ${L2('oro c/u', 'gold each')}</small></div><button class="btn sm" data-t81a="${i}">+1</button>${I.stack && n > 1 ? `<button class="btn sm" data-t81all="${i}">${L2('Todo', 'All')}</button>` : ''}</div>`; }).join('') || `<p class="hint">${L2('No tienes nada que se pueda intercambiar.', 'You have nothing that can be traded.')}</p>`}</div>` : ''}</div>`, 'party');
+    ${ed ? `<h4>${L2('Tu inventario', 'Your inventory')}</h4><div class="slist" id="t81inv">${inv.map(([sl, i]) => { const I = ITEMS[sl.id], qq = t81Ql(sl), dq = t81Dt(sl), n = t81Have(sl.id, sl.up | 0, qq, dq) - t81Offered(sl.id, sl.up | 0, qq, dq); return `<div class="srow${qq === 'shiny' ? ' t81shiny' : ''}">${iconHTML(I.icon, 22)}<div class="sn"><b>${s81ItemName(sl.id, sl.up | 0)}${t81QlTag(qq)}${I.stack ? ' ×' + fmt(n) : ''}</b><small>≈ ${fmt(t81Val(sl.id, 1, sl.up, qq))} ${L2('oro c/u', 'gold each')}${t81Info(sl.id, sl.up, qq, dq)}</small></div><button class="btn sm" data-t81a="${i}">+1</button>${I.stack && n > 1 ? `<button class="btn sm" data-t81all="${i}">${L2('Todo', 'All')}</button>` : ''}</div>`; }).join('') || `<p class="hint">${L2('No tienes nada que se pueda intercambiar.', 'You have nothing that can be traded.')}</p>`}</div>` : ''}</div>`, 'party');
   const inb = $('#t81inv'); if (inb) inb.scrollTop = scr;
   $('#t81x').onclick = () => t81End(); $('#t81ok').onclick = t81Confirm;
   $$('#modal [data-t81a]').forEach(b => b.onclick = () => t81Add(+b.dataset.t81a, false));
