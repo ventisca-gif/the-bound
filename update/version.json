@@ -1,27 +1,27 @@
 {
- "build": 413,
- "ver": "7.91",
+ "build": 414,
+ "ver": "7.92",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92882320,
- "sha256": "a229d64027c768a84176baf3e793d9cd23ac1f8acf9ea2d59c0bd50c9aac89e1",
+ "size": 92894342,
+ "sha256": "2447c8ba8077c8209ff51f94bde05a4488dc2bdf7215623550fbf71cb026d543",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63810472,
- "gzSha256": "b61fb517f8c3000cbd48c42a0dcbe12eb4fa7ba0534e7dfc90070fdfe1070c50",
+ "gzSize": 63816179,
+ "gzSha256": "4d6e7661acb381e8d14ffc74ef19e4f72675cbd5555294e330b70b2cb627afe3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🌈 Auras Shiny nuevas: cada pieza brilla con el color de su propia armadura en su zona (casco arriba, pechera en el torso, grebas en las piernas, botas abajo). Cuanto mejor la armadura, mejor el aura: las de nivel 60+ sueltan chispas que suben, las de 200+ un halo más grande y más chispas, y las de 450+ además una corona de luz y destellos. También en el online.",
-   "⚖ Excelente (y Buena) se ajustan como la Shiny: en las armaduras altas dan una parte de lo que da la Shiny, así la Shiny siempre vale más la pena.",
-   "🛡 Pasiva Resplandor revisada contra el jefe más fuerte y en PvP de las dos ediciones: ahora +2,5 % de daño y −2,5 % de daño recibido por pieza contra monstruos (en PvP −0,75 %). El set completo Shiny aguanta unos 15 % más golpes del jefe más fuerte y unos 6 % más en PvP.",
-   "🤝 En el intercambio cada armadura muestra su calidad en %, defensa, vida, la pasiva y la fecha en que se consiguió; la fecha se conserva al pasar de mano."
+   "🎨 Variante Shiny: cada pieza Shiny equipada se ve con otro color, más vivo, y ribetes dorados (siempre la misma variante para la misma armadura), en todas las clases, estructuras de cuerpo y familias de armadura (también las del Lienzo y las de nivel 650-700). El aura se mantiene.",
+   "🌐 La variante y el aura de cada jugador se ven en el online y en el multijugador local.",
+   "🎒 El icono de una pieza Shiny también cambia de color en el inventario y en el intercambio.",
+   "🔍 Lupa › Sistemas › ✦ Armaduras Shiny y calidades: probabilidades, cuánto suben, pasiva, variante, aura, fecha e intercambio, en los 7 idiomas."
   ],
   "en": [
-   "🌈 New Shiny auras: each piece glows with its own armour's colour in its area (helmet on top, chest on the torso, greaves on the legs, boots at the bottom). Better armour, better aura: level 60+ gives rising sparkles, 200+ a bigger halo and more sparkles, and 450+ also a crown of light and glints. Also online.",
-   "⚖ Excellent (and Good) scale like Shiny: on high armour they give part of what Shiny gives, so Shiny is always worth more.",
-   "🛡 Radiance passive checked against the strongest boss and in PvP in both editions: now +2.5% damage and −2.5% damage taken per piece against monsters (−0.75% in PvP). A full Shiny set survives about 15% more hits from the strongest boss and about 6% more in PvP.",
-   "🤝 In trades each armour shows its quality %, defence, HP, the passive and the date it was obtained; the date is kept when it changes hands."
+   "🎨 Shiny variant: each equipped Shiny piece shows a different, brighter colour with golden trim (always the same variant for the same armour), for every class, body type and armour family (Canvas and level 650-700 sets too). The aura stays.",
+   "🌐 Every player's variant and aura are visible online and in local multiplayer.",
+   "🎒 A Shiny piece's icon changes colour too in the inventory and in trades.",
+   "🔍 Magnifier › Systems › ✦ Shiny armour and qualities: chances, how much they add, passive, variant, aura, date and trading, in all 7 languages."
   ]
  }
 }

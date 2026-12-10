@@ -21849,5 +21849,12 @@
 "Clothes at luxury price ×": "Kleidung zum Luxuspreis ×",
 "(rises with your level)": "(steigt mit deiner Stufe)",
 "Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passiv Strahlen: +2,5 % Schaden und −2,5 % erlittener Schaden gegen Monster (−0,75 % im PvP). Leuchtet um dich herum.",
-"Radiance": "Strahlen"
+"Radiance": "Strahlen",
+"Shiny armour and qualities": "Shiny-Rüstungen und Qualitäten",
+"Every armour you get (head, body, legs and feet) rolls a quality: Poor (12%, −5%), Normal (76%), Good (10%), Excellent (1%) or Shiny (1%). Quality raises its defence and HP.": "Jede Rüstung, die du bekommst (Kopf, Körper, Beine und Füße), erhält eine Qualität: Schlecht (12 %, −5 %), Normal (76 %), Gut (10 %), Exzellent (1 %) oder Shiny (1 %). Die Qualität erhöht Verteidigung und LP.",
+"Shiny gives up to +25%, but never goes above the next armour of its slot; Excellent and Good are trimmed the same way, so Shiny is always the best. The inventory detail shows the real %.": "Shiny gibt bis zu +25 %, übersteigt aber nie die nächste Rüstung ihres Platzes; Exzellent und Gut werden genauso gekürzt, also ist Shiny immer die beste. Das Inventar zeigt den echten %-Wert.",
+"Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "Passiv Strahlen für jedes angelegte Shiny-Teil: +2,5 % Schaden und −2,5 % erlittener Schaden gegen Monster; −0,75 % im PvP.",
+"Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "Shiny-Variante: Das Teil erscheint in einer anderen, kräftigeren Farbe mit goldenen Verzierungen (immer dieselbe Variante für dieselbe Rüstung). Auch das Symbol ändert die Farbe.",
+"Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "Shiny-Aura: Jedes Teil leuchtet in der Farbe seiner Rüstung an seiner Körperstelle; Rüstungen der Stufe 60, 200 und 450 haben bessere Auren (Funken, größerer Schein, Lichtkrone).",
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "Variante und Aura sind online und im lokalen Mehrspieler sichtbar. Rüstungen mit Qualität speichern das Datum, an dem du sie bekommen hast, und Tausche zeigen Qualität, Verteidigung, LP und Datum (bleibt beim Besitzerwechsel erhalten)."
 }

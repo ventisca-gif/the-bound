@@ -21849,5 +21849,12 @@
 "Clothes at luxury price ×": "Vêtements au prix de luxe ×",
 "(rises with your level)": "(augmente avec ton niveau)",
 "Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passif Rayonnement : +2,5 % de dégâts et −2,5 % de dégâts subis contre les monstres (−0,75 % en JcJ). Brille autour de toi.",
-"Radiance": "Rayonnement"
+"Radiance": "Rayonnement",
+"Shiny armour and qualities": "Armures Shiny et qualités",
+"Every armour you get (head, body, legs and feet) rolls a quality: Poor (12%, −5%), Normal (76%), Good (10%), Excellent (1%) or Shiny (1%). Quality raises its defence and HP.": "Chaque armure obtenue (tête, corps, jambes et pieds) tire une qualité : Médiocre (12 %, −5 %), Normale (76 %), Bonne (10 %), Excellente (1 %) ou Shiny (1 %). La qualité augmente sa défense et ses PV.",
+"Shiny gives up to +25%, but never goes above the next armour of its slot; Excellent and Good are trimmed the same way, so Shiny is always the best. The inventory detail shows the real %.": "Shiny donne jusqu'à +25 %, mais ne dépasse jamais l'armure suivante de son emplacement ; Excellente et Bonne sont réduites de la même façon, donc Shiny reste toujours la meilleure. Le détail de l'inventaire montre le % réel.",
+"Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "Passif Rayonnement pour chaque pièce Shiny équipée : +2,5 % de dégâts et −2,5 % de dégâts subis contre les monstres ; −0,75 % en JcJ.",
+"Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "Variante Shiny : la pièce prend une autre couleur, plus vive, avec des liserés dorés (toujours la même variante pour la même armure). Son icône change aussi de couleur.",
+"Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "Aura Shiny : chaque pièce brille de la couleur de son armure sur sa partie du corps ; les armures de niveau 60, 200 et 450 ont de meilleures auras (étincelles, halo plus grand, couronne de lumière).",
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "La variante et l'aura sont visibles en ligne et en multijoueur local. Les armures avec une qualité gardent la date d'obtention, et les échanges montrent qualité, défense, PV et date (conservée en changeant de main)."
 }

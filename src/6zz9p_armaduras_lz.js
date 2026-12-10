@@ -15,7 +15,7 @@ const LZA = {
   30: { c: P5(['#605a70', '#9890a8', '#c8c0d8', '#ece8f6', '#ffffff']), s: P5(['#300a50', '#5a1890', '#8a30d0', '#b868f0', '#e8c8ff']) },
 };
 const LZ_DARK = P5(['#0e0a14', '#1a1424', '#2a2236', '#3a3048', '#4e4460']);
-const lzp = s => LZA[s.t] || LZA[27];
+const lzp = s => s.lzv || LZA[s.t] || LZA[27];   // lzv: variante Shiny (7.92)
 const lzScarf = (p, A, S, tail) => { const { tx0, tw, torsoTop: ty, cx, side, up, d } = A, R = tx0 + tw - 1;
   for (let x = tx0 - 1; x <= R + 1; x++) { p.set(x, ty - 1, S[x & 1 ? 3 : 2]); p.set(x, ty, S[x & 1 ? 2 : 1]); }
   if (!tail) return; if (side) { for (let k = 0; k < 6; k++) p.set(cx - d * (2 + (k >> 1)), ty + 1 + k, S[k & 1 ? 1 : 2]); return; }

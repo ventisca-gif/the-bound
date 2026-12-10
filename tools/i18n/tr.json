@@ -21849,5 +21849,12 @@
 "Clothes at luxury price ×": "Kıyafetler lüks fiyatta ×",
 "(rises with your level)": "(seviyenle artar)",
 "Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Işıltı pasifi: canavarlara karşı +%2,5 hasar ve −%2,5 alınan hasar (PvP'de −%0,75). Etrafında parlar.",
-"Radiance": "Işıltı"
+"Radiance": "Işıltı",
+"Shiny armour and qualities": "Shiny zırhlar ve kaliteler",
+"Every armour you get (head, body, legs and feet) rolls a quality: Poor (12%, −5%), Normal (76%), Good (10%), Excellent (1%) or Shiny (1%). Quality raises its defence and HP.": "Aldığın her zırh (kafa, gövde, bacak ve ayak) bir kaliteyle gelir: Kötü (%12, −%5), Normal (%76), İyi (%10), Mükemmel (%1) veya Shiny (%1). Kalite savunmayı ve canı artırır.",
+"Shiny gives up to +25%, but never goes above the next armour of its slot; Excellent and Good are trimmed the same way, so Shiny is always the best. The inventory detail shows the real %.": "Shiny en fazla +%25 verir ama yuvasındaki bir sonraki zırhı asla geçmez; Mükemmel ve İyi de aynı şekilde kırpılır, böylece Shiny her zaman en iyisidir. Envanter ayrıntısı gerçek %'yi gösterir.",
+"Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "Kuşanılan her Shiny parça için Işıltı pasifi: canavarlara karşı +%2,5 hasar ve −%2,5 alınan hasar; PvP'de −%0,75.",
+"Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "Shiny varyant: parça farklı, daha parlak bir renkte ve altın süslemeli görünür (aynı zırh için hep aynı varyant). Simgesinin rengi de değişir.",
+"Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "Shiny aura: her parça vücudun kendi bölgesinde zırhının rengiyle parlar; 60, 200 ve 450. seviye zırhların auraları daha iyidir (kıvılcımlar, daha büyük hale, ışık tacı).",
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "Varyant ve aura çevrimiçi ve yerel çok oyunculuda görünür. Kaliteli zırhlar aldığın tarihi saklar; takaslarda kalite, savunma, can ve tarih (el değiştirince korunur) görünür."
 }

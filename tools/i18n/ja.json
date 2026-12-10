@@ -21849,5 +21849,12 @@
 "Clothes at luxury price ×": "服は高級価格 ×",
 "(rises with your level)": "(レベルに応じて上昇)",
 "Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "パッシブ「輝き」: モンスターへのダメージ +2.5%、受けるダメージ −2.5%（PvPでは −0.75%）。 あなたの周りが輝きます。",
-"Radiance": "輝き"
+"Radiance": "輝き",
+"Shiny armour and qualities": "シャイニー防具と品質",
+"Every armour you get (head, body, legs and feet) rolls a quality: Poor (12%, −5%), Normal (76%), Good (10%), Excellent (1%) or Shiny (1%). Quality raises its defence and HP.": "入手した防具（頭・胴・脚・足）には品質が付きます：粗悪（12%、−5%）、ノーマル（76%）、良品（10%）、極上（1%）、シャイニー（1%）。品質で防御とHPが上がります。",
+"Shiny gives up to +25%, but never goes above the next armour of its slot; Excellent and Good are trimmed the same way, so Shiny is always the best. The inventory detail shows the real %.": "シャイニーは最大+25%ですが、同じ部位の次の防具を超えることはありません。極上と良品も同じ割合で抑えられるので、常にシャイニーが最強です。インベントリの詳細に実際の%が表示されます。",
+"Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "装備したシャイニー1部位ごとにパッシブ「輝き」：モンスターへのダメージ+2.5%、受けるダメージ−2.5%。PvPでは−0.75%。",
+"Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "シャイニー版：部位が別の明るい色と金の縁取りで表示されます（同じ防具なら常に同じ色）。アイコンの色も変わります。",
+"Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "シャイニーオーラ：各部位が防具の色でその体の位置に輝きます。Lv60・200・450の防具はさらに豪華なオーラ（火花、大きな光輪、光の冠）になります。",
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "シャイニー版とオーラはオンラインとローカルマルチでも見えます。品質付きの防具は入手日を記録し、トレードでは品質・防御・HP・入手日（持ち主が変わっても保持）が表示されます。"
 }
