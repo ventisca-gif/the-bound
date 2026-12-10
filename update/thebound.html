@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.84 · Online más ligero</div>
+  <div class="tfoot">v7.85 · Familia en casa</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12897,7 +12897,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.84', GAME_BUILD = 406;
+const GAME_VER = '7.85', GAME_BUILD = 407;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12905,6 +12905,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.85", "b": 407, "d": "2026-12-10", "es": ["\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 Tus hijos ya no salen a pasear por la plaza de tu pueblo: cuando descansan lo hacen en casa. Con muchos hijos y nietos paseando el pueblo iba con lag (en Albor, en gama media, de unos 19 a 13 FPS y con muchos más tirones); ahora va igual que sin familia.", "\ud83c\udf72 Cena en familia: vienen todos a casa a la vez (hijos, nietos y las parejas de tus hijos casados), no solo unos pocos, y se sientan alrededor de la mesa. Aparecen poco a poco para que no dé tirones."], "en": ["\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 Your children no longer stroll around your town's plaza: when they rest, they do it at home. With many children and grandchildren strolling, the town lagged (in Albor, on mid-range phones, from about 19 to 13 FPS with many more hitches); now it runs the same as without a family.", "\ud83c\udf72 Family dinner: everyone comes home at once (children, grandchildren and your married children's spouses), not just a few, and they sit around the table. They appear little by little so there are no hitches."]},
 {"v": "7.84", "b": 406, "d": "2026-12-10", "es": ["\ud83d\udcf6 Online por internet con mensajes mucho más ligeros: tu personaje ya no manda su aspecto, equipo y rangos 5 veces por segundo, solo lo que cambia (casi siempre la posición). Unas 10 veces menos datos, gasta menos datos móviles y deja el online listo para crecer. Todo se ve igual que antes."], "en": ["\ud83d\udcf6 Internet online with much lighter messages: your character no longer sends its look, gear and ranks 5 times a second, only what changes (almost always its position). About 10 times less data, uses less mobile data and gets online ready to grow. Everything looks the same as before."]},
 {"v": "7.83", "b": 405, "d": "2026-12-10", "es": ["\ud83d\udca4 Online: si llevas 5 minutos sin tocar la pantalla ni moverte en un mundo (10 en sala privada), sales solo para dejar la plaza a otros, con aviso 30 s antes. Al volver a tocar o moverte, entras otra vez a la misma sala.", "\ud83c\udf10 Online lleno: ahora te dice que puedes seguir jugando sin conexión y lo vuelve a intentar solo cada minuto (hasta 30 veces). Cuando hay sitio, entras y te avisa."], "en": ["\ud83d\udca4 Online: if you go 5 minutes without touching the screen or moving in a world (10 in a private room), you leave by yourself to free the slot for others, with a warning 30 s before. When you touch or move again, you rejoin the same room.", "\ud83c\udf10 Online full: it now tells you that you can keep playing offline and tries again by itself every minute (up to 30 times). When a slot opens, you join and get a notice."]},
 {"v": "7.82", "b": 404, "d": "2026-12-10", "es": ["\ud83d\uddbc El perfil de otro jugador muestra la foto de su personaje tal como se ve ahora: su piel, peinado, armadura y cosméticos, con el mismo dibujo HD del juego.", "\u26a1 Su poder sale arriba, junto al nivel, en el menú y en el perfil (con perfil privado sale \ud83d\udd12)."], "en": ["\ud83d\uddbc Another player's profile shows a picture of their character exactly as it looks now: skin, hairstyle, armour and cosmetics, with the game's same HD drawing.", "\u26a1 Their power appears at the top, next to their level, in the menu and the profile (\ud83d\udd12 with a private profile)."]},
@@ -83231,6 +83232,47 @@ hookAround('phnRecv', function (next, code, content, actorNr) {
 hookAfter('phnLeftRoom', () => { LT84.rx.clear(); LT84.base = null; LT84.bj = null; LT84.force = 1; LT84.n = 0; });
 hookAfter('phnJoined', () => { LT84.force = 1; });
 V6_RECVS.push((r, pr) => { r.lt84 = !!pr.lt84; });
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v785_familia.js*/
+// ================= v7.85: LA FAMILIA DESCANSA EN CASA Y CENA TODA JUNTA (las dos ediciones, solo ganchos) =================
+// 1. Los hijos y nietos ya no pasean por la plaza del pueblo de tu casa (de día salían hasta 8 a la vez y cada uno
+//    armaba su dibujo HD al salir: medido en Albor con CPU ×4, 18,6 \u2192 13,3 fps y 5 \u2192 18 tirones de más de 150 ms).
+//    Descansan en casa (homeFamily, como siempre). Tu pareja sí puede seguir paseando (es una sola persona).
+// 2. Cena en familia (19:00-23:00 en casa, o al pulsar «Cenar en familia»): vienen TODOS los hijos y nietos que no te
+//    acompañan ni están de expedición, también los casados con su pareja, sentados alrededor de la mesa. Salen de uno en
+//    uno (uno cada 0,15 s) para no dar tirones; fuera de la cena sigue habiendo como mucho 10 en casa (7 en modo optimizado).
+hookBefore('famWalkQueue', () => HOOK_SKIP);
+const FAM85 = { q: [], t: 0, day: -1 };
+function fam85Seats(M, n) {
+  const P = G.P, out = [], cx = 16.5, cy = 6.8;
+  const C = []; for (let ty = 3; ty < Math.min(M.h - 2, 13); ty++) for (let tx = 2; tx < M.w - 2; tx++) C.push([tx, ty, (tx - cx) * (tx - cx) + (ty - cy) * (ty - cy) * 1.6]);
+  C.sort((a, b) => a[2] - b[2]);
+  const ptx = Math.floor(P.x / 16), pty = Math.floor(P.y / 16);
+  for (const pass of [0, 1]) for (const [tx, ty] of C) { if (out.length >= n) break; if (((tx + ty) & 1) !== pass || (tx === ptx && ty === pty)) continue; try { if (blockedFor(M, tx, ty, 0)) continue; } catch (e) { continue; } out.push([tx, ty]); }   // primero en damero para que no se pisen
+  return out;
+}
+function fam85All(M) {
+  const P = G.P; if (!M || !P || !P.kids || !P.kids.length) return;
+  const here = new Set(G.ents.filter(e => e.type === 'kid' && e.map === M.id && !e.remove).map(e => e.kid && e.kid.id));
+  const want = P.kids.filter(k => !k.follow && !k.explore && kidStage(k) >= 1);
+  const sp = []; for (const k of want) if (k.spouse && k.spouse.id && !here.has(k.spouse.id)) sp.push(k);
+  const total = G.ents.filter(e => e.type === 'kid' && e.map === M.id && !e.remove && !e.kid.follow).length + want.filter(k => !here.has(k.id)).length + sp.length;
+  const seats = fam85Seats(M, total); let si = 0;
+  const seat = (e, i) => { const s = seats[i] || [16 + (Math.random() * 4 - 2) | 0, 7 + (Math.random() * 2) | 0]; e.x = e.home.x = s[0] * 16 + 8; e.y = e.home.y = s[1] * 16 + 8; e.goal = null; e._v74ph = 'dinner'; e._sleep = false; e.dir = 'down'; };
+  for (const e of G.ents) if (e.type === 'kid' && e.map === M.id && !e.remove && !e.kid.follow) seat(e, si++);
+  FAM85.q.length = 0;
+  for (const k of want) if (!here.has(k.id)) { const s = si++; FAM85.q.push(() => { if (G.map !== M || k.follow || G.ents.some(e => e.type === 'kid' && e.kid === k && !e.remove && e.map === M.id)) return; const e = kidEnt(k, M.id, 0, 0); e.fam85 = 1; seat(e, s); }); }
+  for (const k of sp) { const s = si++; FAM85.q.push(() => { if (G.map !== M) return; const e = kidEnt({ id: k.spouse.id, name: k.spouse.name, g: k.spouse.g, app: k.spouse.app, born: -999, cls: 'bardo', equip: {} }, M.id, 0, 0); e.fam85 = 1; e.fam = 1; e.famOf = k; seat(e, s); }); }
+}
+function fam85Dinner() { const M = typeof v74HomeMap === 'function' ? v74HomeMap() : null; if (!M) return; FAM85.day = calDay(); fam85All(M); }
+hookAfter('v74Dinner', () => { try { fam85Dinner(); } catch (e) { errOnce('fam85 cena', e); } });
+// al entrar en casa a la hora de la cena (o si empieza estando dentro) también vienen todos
+hookAfter('setMap', () => { FAM85.q.length = 0; try { setTimeout(() => { if (typeof v74KidPhase === 'function' && v74KidPhase() === 'dinner') fam85Dinner(); }, 700); } catch (e) { } });
+V33_TICKS.push(dt => {
+  if (FAM85.q.length) { FAM85.t += dt; if (FAM85.t >= 0.15) { FAM85.t = 0; try { FAM85.q.shift()(); } catch (e) { errOnce('fam85 q', e); } } }
+  if (G.paused || FAM85.day === calDay() || typeof v74KidPhase !== 'function') return;
+  if ((G.t | 0) % 5 === 0 && v74KidPhase() === 'dinner' && v74HomeMap()) fam85Dinner();
+});
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
