@@ -23,7 +23,16 @@ hookAround('hurtPlayer', (next, base, src, ...a) => next(base * retoMul(src), sr
 const ARMQ = [['mala', 0.12, 0.95, L2('Mala', 'Poor'), '#b07a6a'], ['normal', 0.77, 1, L2('Normal', 'Normal'), '#c8c0b0'], ['buena', 0.10, 1.08, L2('Buena', 'Good'), '#7ae07a'], ['exc', 0.01, 1.15, L2('Excelente', 'Excellent'), '#ffd040']];
 const armqOf = k => ARMQ.find(q => q[0] === k) || ARMQ[1];
 function armqRoll() { let r = Math.random(); for (const q of ARMQ) { if (r < q[1]) return q[0]; r -= q[1]; } return 'normal'; }
-const armqTag = k => { const q = armqOf(k); return q[0] === 'normal' ? '' : `<span class="arq" style="color:${q[4]}">${q[3]} ${q[2] > 1 ? '+' : ''}${Math.round((q[2] - 1) * 100)} %</span>`; };
+// 7.88 (pedido de Sergio): una Shiny no pasa de la armadura siguiente de su ranura (ni salta dos). Cada estadística se
+// limita al siguiente valor más alto entre las armaduras de esa ranura de esta edición; en la última, a un escalón como
+// el anterior. Lo calcula sobre ITEMS, así que vale igual para el APK original y para Play (que tiene menos armaduras).
+const ARMQ_NX = {};
+function armqCap(it, st) { const v = it[st] || 0, key = it.slot + ':' + st + ':' + v; if (key in ARMQ_NX) return ARMQ_NX[key]; let cap = 0;
+  if (v > 0) { const vals = [...new Set(Object.values(ITEMS).filter(o => o && o.t === 'armor' && o.slot === it.slot).map(o => o[st] || 0))].sort((a, b) => a - b), i = vals.indexOf(v), nx = vals[i + 1];
+    cap = nx ? nx / v - 1 : (i > 0 ? v / vals[i - 1] - 1 : 0.25); }
+  return (ARMQ_NX[key] = cap); }
+function armqK(ql, it, st) { const k = armqOf(ql)[2] - 1; return ql === 'shiny' && it ? Math.max(0, Math.min(k, armqCap(it, st))) : k; }
+const armqTag = (k, it) => { const q = armqOf(k), pc = it ? armqK(k, it, 'def') * 100 : (q[2] - 1) * 100; return q[0] === 'normal' ? '' : `<span class="arq" style="color:${q[4]}">${q[3]} ${q[2] > 1 ? '+' : ''}${pc < 10 && pc > 0 ? pc.toFixed(1) : Math.round(pc)} %</span>`; };
 // al conseguir una armadura: las casillas nuevas sin calidad la reciben
 hookBefore('giveItem', (id) => { const it = ITEMS[id]; if (it && it.t === 'armor' && G.P) G.P.__arqN = G.P.inv.length; });
 hookAfter('giveItem', (r, id) => { const P = G.P, it = ITEMS[id]; if (!r || !it || it.t !== 'armor' || !P || P.__arqN === undefined) return; const from = P.__arqN; delete P.__arqN;
@@ -33,14 +42,14 @@ hookAround('equipFromInv', (next, idx, ...a) => { const P = G.P, s = P && P.inv[
   if (ql && slot && P.equip[slot] && P.equip[slot].id === id && !P.equip[slot].ql) { P.equip[slot].ql = ql; calcStats(P); } return r; });
 // efecto en las estadísticas
 hookAfter('calcStats', (r, P) => { if (!P || !P.S || !P.equip) return; let dd = 0, dh = 0;
-  for (const sl in P.equip) { const e = P.equip[sl]; if (!e || !e.ql || e.ql === 'normal') continue; const it = ITEMS[e.id]; if (!it || it.t !== 'armor') continue; const k = armqOf(e.ql)[2] - 1, up = 1 + 0.08 * (e.up || 0);
-    dd += (it.def || 0) * up * k; dh += (it.hpB || 0) * up * k; }
+  for (const sl in P.equip) { const e = P.equip[sl]; if (!e || !e.ql || e.ql === 'normal') continue; const it = ITEMS[e.id]; if (!it || it.t !== 'armor') continue; const up = 1 + 0.08 * (e.up || 0);
+    dd += (it.def || 0) * up * armqK(e.ql, it, 'def'); dh += (it.hpB || 0) * up * armqK(e.ql, it, 'hpB'); }
   if (dd || dh) { P.S.def = Math.max(0, Math.round(P.S.def + dd)); P.S.maxhp = Math.max(1, Math.round(P.S.maxhp + dh)); if (P.hp > P.S.maxhp) P.hp = P.S.maxhp; } });
 // en el inventario: etiqueta en el detalle y puntito en la casilla
 // renderPanel guarda renderInv en una tabla al cargar, así que se decora después de renderPanel (pestaña inventario)
 hookAfter('renderPanel', () => { try { const P = G.P, B = typeof panelTab !== 'undefined' && panelTab === 'inv' ? $('#panel') : null; if (!B || !P) return;
   for (const b of B.querySelectorAll('.slot[data-i]')) { const s = P.inv[+b.dataset.i]; if (s && s.ql && s.ql !== 'normal' && !b.querySelector('.arqd')) b.insertAdjacentHTML('beforeend', `<i class="arqd" style="background:${armqOf(s.ql)[4]}"></i>`); }
-  const s = P.inv[invSel], it = s && ITEMS[s.id]; if (it && it.t === 'armor') { const h = B.querySelector('.ihead small'); if (h && !h.querySelector('.arq')) h.insertAdjacentHTML('beforeend', ' · ' + (armqTag(s.ql || 'normal') || `<span class="arq">${L2('Calidad Normal', 'Normal quality')}</span>`)); } } catch (e) { } });
+  const s = P.inv[invSel], it = s && ITEMS[s.id]; if (it && it.t === 'armor') { const h = B.querySelector('.ihead small'); if (h && !h.querySelector('.arq')) h.insertAdjacentHTML('beforeend', ' · ' + (armqTag(s.ql || 'normal', it) || `<span class="arq">${L2('Calidad Normal', 'Normal quality')}</span>`)); } } catch (e) { } });
 { const st = document.createElement('style'); st.textContent = '.slot{position:relative}.slot .arqd{position:absolute;left:3px;bottom:3px;width:.5em;height:.5em;border-radius:50%;box-shadow:0 0 0 1px #000}.arq{font-weight:bold}'; document.head.appendChild(st); }
 if (typeof GSIS !== 'undefined') GSIS.unshift(['reto635', '⚔ ' + L2('Daño de los enemigos y calidad de armaduras', 'Enemy damage and armour quality'), () => [
   L2('Desde la 6.35 los enemigos de tu nivel sí hacen daño: monstruos ×1,6, jefes ×1,8 y súper jefes ×2,2 (sube poco a poco de nivel 15 a 60). Usa tus habilidades de cura, escudo y defensa, pociones y esquiva.', 'Since 6.35 enemies of your level really hurt: monsters ×1.6, bosses ×1.8 and super bosses ×2.2 (ramps up from level 15 to 60). Use your heal, shield and defence skills, potions and dodging.'),

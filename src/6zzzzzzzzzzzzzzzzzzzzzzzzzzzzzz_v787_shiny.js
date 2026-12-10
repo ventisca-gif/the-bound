@@ -24,7 +24,7 @@ function a87Count(P) { let n = 0; if (P && P.equip) for (const sl in P.equip) if
 hookAfter('calcStats', (r, P) => { if (P && P === G.P) { const n = a87Count(P); if (n !== P._shn) { P._shn = n; if (typeof netPresence === 'function') try { netPresence(true); } catch (e) { } } } });
 // aviso especial al conseguir una
 hookAfter('giveItem', (r, id) => { const P = G.P, I = ITEMS[id]; if (!r || !P || !I || I.t !== 'armor') return;
-  for (const s of P.inv) if (s && s.id === id && s.ql === 'shiny' && !s._sh87) { s._sh87 = 1; banner('✦ ' + L2('¡Armadura Shiny!', 'Shiny armour!'), I.n + ' · ' + L2('+25 % defensa y vida · pasiva Resplandor', '+25% defence and HP · Radiance passive')); sfx('level'); } });
+  for (const s of P.inv) if (s && s.id === id && s.ql === 'shiny' && !s._sh87) { s._sh87 = 1; banner('✦ ' + L2('¡Armadura Shiny!', 'Shiny armour!'), I.n + ' · ' + L2('+', '+') + (armqK('shiny', I, 'def') * 100).toFixed(1).replace(/\.0$/, '') + L2(' % defensa y vida (sin pasar de la armadura siguiente) · pasiva Resplandor', '% defence and HP (never above the next armour) · Radiance passive')); sfx('level'); } });
 // ---------- pasiva Resplandor ----------
 function a87Pvp(src) { const s = src || {}; return !!(s.pvp || (typeof DUEL !== 'undefined' && DUEL) || (typeof CREW_DUEL !== 'undefined' && CREW_DUEL)); }
 hookAround('hitMob', (next, m, base, ...a) => { const n = G.P && G.P._shn; return next(m, n && m && !m.crewRival ? base * (1 + 0.03 * n) : base, ...a); });
