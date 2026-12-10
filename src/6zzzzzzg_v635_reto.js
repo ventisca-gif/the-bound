@@ -36,10 +36,10 @@ const armqTag = (k, it) => { const q = armqOf(k), pc = it ? armqK(k, it, 'def') 
 // al conseguir una armadura: las casillas nuevas sin calidad la reciben
 hookBefore('giveItem', (id) => { const it = ITEMS[id]; if (it && it.t === 'armor' && G.P) G.P.__arqN = G.P.inv.length; });
 hookAfter('giveItem', (r, id) => { const P = G.P, it = ITEMS[id]; if (!r || !it || it.t !== 'armor' || !P || P.__arqN === undefined) return; const from = P.__arqN; delete P.__arqN;
-  for (let i = from; i < P.inv.length; i++) { const s = P.inv[i]; if (s && s.id === id && !s.ql) { s.ql = armqRoll(); if (s.ql !== 'normal') { const q = armqOf(s.ql); toast((q[2] > 1 ? '✨ ' : '') + it.n + ' · ' + L2('calidad ', 'quality ') + q[3] + ' (' + (q[2] > 1 ? '+' : '') + Math.round((q[2] - 1) * 100) + ' %)', q[2] > 1 ? 'quest' : 'info', 4); } } } });
+  for (let i = from; i < P.inv.length; i++) { const s = P.inv[i]; if (s && s.id === id && !s.ql) { s.ql = armqRoll(); if (s.ql !== 'normal') { s.dt = Date.now(); const q = armqOf(s.ql); toast((q[2] > 1 ? '✨ ' : '') + it.n + ' · ' + L2('calidad ', 'quality ') + q[3] + ' (' + (q[2] > 1 ? '+' : '') + Math.round((q[2] - 1) * 100) + ' %)', q[2] > 1 ? 'quest' : 'info', 4); } } } });
 // se conserva al equiparla (equipFromInv crea un objeto nuevo con id y up)
-hookAround('equipFromInv', (next, idx, ...a) => { const P = G.P, s = P && P.inv[idx], ql = s && s.ql, id = s && s.id, slot = s && ITEMS[s.id] && ITEMS[s.id].slot; const r = next(idx, ...a);
-  if (ql && slot && P.equip[slot] && P.equip[slot].id === id && !P.equip[slot].ql) { P.equip[slot].ql = ql; calcStats(P); } return r; });
+hookAround('equipFromInv', (next, idx, ...a) => { const P = G.P, s = P && P.inv[idx], ql = s && s.ql, dt = s && s.dt, id = s && s.id, slot = s && ITEMS[s.id] && ITEMS[s.id].slot; const r = next(idx, ...a);
+  if (ql && slot && P.equip[slot] && P.equip[slot].id === id && !P.equip[slot].ql) { P.equip[slot].ql = ql; if (dt) P.equip[slot].dt = dt; calcStats(P); } return r; });
 // efecto en las estadísticas
 hookAfter('calcStats', (r, P) => { if (!P || !P.S || !P.equip) return; let dd = 0, dh = 0;
   for (const sl in P.equip) { const e = P.equip[sl]; if (!e || !e.ql || e.ql === 'normal') continue; const it = ITEMS[e.id]; if (!it || it.t !== 'armor') continue; const up = 1 + 0.08 * (e.up || 0);
@@ -49,7 +49,7 @@ hookAfter('calcStats', (r, P) => { if (!P || !P.S || !P.equip) return; let dd = 
 // renderPanel guarda renderInv en una tabla al cargar, así que se decora después de renderPanel (pestaña inventario)
 hookAfter('renderPanel', () => { try { const P = G.P, B = typeof panelTab !== 'undefined' && panelTab === 'inv' ? $('#panel') : null; if (!B || !P) return;
   for (const b of B.querySelectorAll('.slot[data-i]')) { const s = P.inv[+b.dataset.i]; if (s && s.ql && s.ql !== 'normal' && !b.querySelector('.arqd')) b.insertAdjacentHTML('beforeend', `<i class="arqd" style="background:${armqOf(s.ql)[4]}"></i>`); }
-  const s = P.inv[invSel], it = s && ITEMS[s.id]; if (it && it.t === 'armor') { const h = B.querySelector('.ihead small'); if (h && !h.querySelector('.arq')) h.insertAdjacentHTML('beforeend', ' · ' + (armqTag(s.ql || 'normal', it) || `<span class="arq">${L2('Calidad Normal', 'Normal quality')}</span>`)); } } catch (e) { } });
+  const s = P.inv[invSel], it = s && ITEMS[s.id]; if (it && it.t === 'armor') { const h = B.querySelector('.ihead small'); if (h && !h.querySelector('.arq')) h.insertAdjacentHTML('beforeend', ' · ' + (armqTag(s.ql || 'normal', it) || `<span class="arq">${L2('Calidad Normal', 'Normal quality')}</span>`) + (s.dt ? ` · <span class="arq">📅 ${L2('Conseguida el ', 'Obtained on ')}${new Date(s.dt).toLocaleDateString()}</span>` : '')); } } catch (e) { } });
 { const st = document.createElement('style'); st.textContent = '.slot{position:relative}.slot .arqd{position:absolute;left:3px;bottom:3px;width:.5em;height:.5em;border-radius:50%;box-shadow:0 0 0 1px #000}.arq{font-weight:bold}'; document.head.appendChild(st); }
 if (typeof GSIS !== 'undefined') GSIS.unshift(['reto635', '⚔ ' + L2('Daño de los enemigos y calidad de armaduras', 'Enemy damage and armour quality'), () => [
   L2('Desde la 6.35 los enemigos de tu nivel sí hacen daño: monstruos ×1,6, jefes ×1,8 y súper jefes ×2,2 (sube poco a poco de nivel 15 a 60). Usa tus habilidades de cura, escudo y defensa, pociones y esquiva.', 'Since 6.35 enemies of your level really hurt: monsters ×1.6, bosses ×1.8 and super bosses ×2.2 (ramps up from level 15 to 60). Use your heal, shield and defence skills, potions and dodging.'),

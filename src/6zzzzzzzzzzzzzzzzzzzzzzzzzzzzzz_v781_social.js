@@ -301,7 +301,7 @@ function t81Take(id, q, up, ql) {   // nunca toca casillas bloqueadas
   for (let i = P.inv.length - 1; i >= 0 && q > 0; i--) { const s = P.inv[i]; if (!s || s.id !== id || s.lock || (!st && ((s.up | 0) !== up || t81Ql(s) !== (ql || '')))) continue; const n = s.q || 1; if (n <= q) { q -= n; P.inv.splice(i, 1); } else { s.q -= q; q = 0; } }
   uiDirty.inv = true; return q === 0;
 }
-function t81Give(id, q, up, ql) { const P = G.P, I = ITEMS[id]; if (!I) return; if (I.stack) { const s = P.inv.find(s => s && s.id === id && !s.lock); if (s) s.q = (s.q || 1) + q; else P.inv.push({ id, q }); } else for (let k = 0; k < q; k++) { const o = up ? { id, up } : { id }; if (I.t === 'armor') o.ql = t81QlOk(ql) ? ql : 'normal'; P.inv.push(o); } uiDirty.inv = true; }
+function t81Give(id, q, up, ql) { const P = G.P, I = ITEMS[id]; if (!I) return; if (I.stack) { const s = P.inv.find(s => s && s.id === id && !s.lock); if (s) s.q = (s.q || 1) + q; else P.inv.push({ id, q }); } else for (let k = 0; k < q; k++) { const o = up ? { id, up } : { id }; if (I.t === 'armor') { o.ql = t81QlOk(ql) ? ql : 'normal'; if (o.ql !== 'normal') o.dt = Date.now(); } P.inv.push(o); } uiDirty.inv = true; }
 function t81Edit() { const s = T81.s; return !!(s && s.ph === 'on' && !s.ok && !(G.P.t81esc && G.P.t81esc.n === s.n)); }
 function t81Add(i, all) {
   const s = T81.s, P = G.P, sl = P.inv[i]; if (!t81Edit() || !t81SlotOk(sl)) return; const id = sl.id, I = ITEMS[id], up = sl.up | 0, ql = t81Ql(sl);

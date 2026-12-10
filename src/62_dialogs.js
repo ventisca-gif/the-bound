@@ -81,7 +81,7 @@ function closeModal() { $('#modal').hidden = true; G.paused = !$('#panel').hidde
 let shopState = { kind: 'store', town: 'albor', sel: null, confirm: null };
 function openShop(kind, town) { shopState = { kind, town, sel: null, confirm: null }; renderShop(); }
 function renderShop() {
-  const bp = it => Math.max(1, Math.round(it.price * (shopState.kind === 'sell' ? 1 : townPriceMul(shopState.town))));
+  const bp = it => { const v = Math.max(1, Math.round(it.price * (shopState.kind === 'sell' ? 1 : townPriceMul(shopState.town)))); return shopState.kind !== 'sell' && it.t === 'cos' && typeof luxPr === 'function' ? luxPr(v) : v; };
   const P = G.P, S = shopState; let rows = '';
   if (S.kind === 'sell') {
     rows = P.inv.map((s, i) => { const it = ITEMS[s.id]; if (it.t === 'quest') return ''; const pr = Math.max(1, Math.floor(it.price * 0.4)); return `<div class="srow">${iconHTML(it.icon, 28)}<div class="sn"><b style="color:${RARC[it.rar || 0]}">${esc(it.n)}</b><small>${s.q > 1 ? '×' + s.q + ' · ' : ''}${pr} oro c/u</small></div><button class="btn sm" data-sell="${i}" data-n="1">Vender 1</button>${s.q > 1 ? `<button class="btn sm" data-sell="${i}" data-n="${s.q}">Todo</button>` : ''}</div>`; }).join('') || '<p class="hint">No tienes nada que vender.</p>';
