@@ -36,7 +36,7 @@ function s81Mine() {
   return o;
 }
 V6_PRES.push(o => {
-  const P = G.P, t = s81Now(); o.g81 = s81Mode(); o.k81 = s81Key(); if (P.priv81) o.pv81 = 1; if (P.notr81) o.nt81 = 1;
+  const P = G.P, t = s81Now(); o.g81 = s81Mode(); o.k81 = s81Key(); if (P.priv81) o.pv81 = 1; else if (P.S) o.pw81 = P.S.power | 0; if (P.notr81) o.nt81 = 1;
   const ask = []; for (const [id, w] of S81.want) { if (t - w < 6) ask.push(id); else S81.want.delete(id); } if (ask.length) o.pq81 = ask.slice(0, 4);
   if (t - S81.pfT < 6) o.pf81 = s81Mine();
   S81.fa = S81.fa.filter(f => t - f[1] < 8); if (S81.fa.length) o.fa81 = S81.fa.map(f => f[0]);
@@ -62,7 +62,7 @@ function s81CleanTrade(t) {
   return { w: t.w.slice(0, 16), n: t.n.slice(0, 12), ph: ['ask', 'on', 'done'].includes(t.ph) ? t.ph : 'ask', it, g: s81Int(t.g, 0, 1e12), ok: s81Str(t.ok, 16) || 0, v: s81Int(t.v, 0, 1e9), sv: s81Int(t.sv, 0, 1e9), sk: s81Str(t.sk, 16) || 0 };
 }
 V6_RECVS.push((r, pr) => {
-  const P = G.P, me = NET.myId; if (!P) return; r.g81 = s81Str(pr.g81, 1) || 'n'; r.pv81 = !!pr.pv81; r.nt81 = !!pr.nt81; r.k81 = s81Str(pr.k81, 40); r._s81 = s81Now();
+  const P = G.P, me = NET.myId; if (!P) return; r.g81 = s81Str(pr.g81, 1) || 'n'; r.pv81 = !!pr.pv81; r.nt81 = !!pr.nt81; r.k81 = s81Str(pr.k81, 40); r.pw81 = s81Int(pr.pw81, 0, 1e12); r._s81 = s81Now();
   if (Array.isArray(pr.pq81) && pr.pq81.includes(me)) { const fresh = s81Now() - S81.pfT > 3; S81.pfT = s81Now(); if (fresh) S81.pfAsk = 1; }
   if (pr.pf81 && r.id) { const d = s81CleanProf(pr.pf81); if (d) { const old = S81.prof.get(r.id), js = JSON.stringify(d); S81.prof.set(r.id, { d, t: s81Now(), js }); if (S81.view === r.id && (!old || old.js !== js) && s81Is('s81p')) s81Prof(); } }
   if (Array.isArray(pr.fa81) && pr.fa81.includes(me) && r.name && !S81.faSeen.has(r.name)) { S81.faSeen.add(r.name); toast('⭐ ' + r.name + ' ' + L2('te agregó como amigo.', 'added you as a friend.'), 'info', 4); }
@@ -98,7 +98,16 @@ const S81_SLOTN = { weapon: L2('Arma', 'Weapon'), head: L2('Cabeza', 'Head'), bo
 function s81ItemName(id, up) { const I = ITEMS[id]; return I ? esc(I.n) + (up ? ' +' + up : '') : '❓ ' + L2('Objeto desconocido', 'Unknown item'); }
 function s81Open(id) { const r = s81Remote(id); if (!r) return; S81.view = id; s81Render(); try { sfx('ui'); } catch (e) { } }
 function s81Refresh() { if (s81Is('s81')) s81Render(); else if (s81Is('s81p')) s81Prof(); }
-function s81Head(r) { const C = CLASSES[r.cls], fr = s81Friend(r); return `<h3>👤 ${esc(r.name || '?')}${fr ? ' ⭐' : ''}</h3><p class="hint">${L2('Nv.', 'Lv.')} ${r.lv | 0} · ${C ? esc(C.n) : '?'} · ${S81_MODEN[r.g81] || S81_MODEN.n}</p>`; }
+function s81Head(r, big) { const C = CLASSES[r.cls], fr = s81Friend(r), pw = r.pv81 ? '🔒' : r.pw81 ? fmt(r.pw81) : '…';
+  return `<div class="s81h"><canvas class="s81pic${big ? ' big' : ''}" width="96" height="96"></canvas><div><h3>${esc(r.name || '?')}${fr ? ' ⭐' : ''}</h3><p class="hint">${L2('Nv.', 'Lv.')} ${r.lv | 0} · ${C ? esc(C.n) : '?'} · ${S81_MODEN[r.g81] || S81_MODEN.n}</p><p class="s81pw">⚡ ${L2('Poder', 'Power')}: <b>${pw}</b></p></div></div>`; }
+// foto del personaje tal como se ve ahora en el mapa (piel, peinado, armadura y cosméticos), con el mismo dibujo HD que el juego
+function s81Pic(r) { try {
+  const cv = $('#mbody .s81pic'); if (!cv) return; let A = r.atlas; if (!A) { A = remoteAtlas(r); r.atlas = A; } if (!A || !(A.fw > 0)) return;
+  const x = cv.getContext('2d'); x.imageSmoothingEnabled = false; x.clearRect(0, 0, cv.width, cv.height);
+  const k = Math.max(1, Math.floor(Math.min(cv.width / A.fw, cv.height / A.fh))), w = A.fw * k, h = A.fh * k, col = A.idx && A.idx.idle != null ? A.idx.idle : 0;
+  atlasBlit(x, A, col, 0, Math.round((cv.width - w) / 2), cv.height - h, w, h);
+  if (A.ready === false || (A.hdL && !A.hd)) setTimeout(() => { if ($('#mbody .s81pic') === cv) s81Pic(r); }, 500);
+} catch (e) { errOnce('s81 pic', e); } }
 function s81Render() {
   const P = G.P, r = s81Remote(S81.view); if (!r) { if (s81Is('s81') || s81Is('s81p')) closeModal(); S81.view = null; return; }
   const fr = s81Friend(r), inv = S81.inv && S81.inv.id === r.id && T81.s === null ? S81.inv : null, diff = Math.abs((P.lv | 0) - (r.lv | 0));
@@ -109,7 +118,7 @@ function s81Render() {
     <button class="btn${fr ? '' : ' gold'}" id="s81fr">${fr ? '💔 ' + L2('Quitar amistad', 'Remove friend') : '⭐ ' + L2('Agregar amistad', 'Add friend')}</button>
     <button class="btn" id="s81tr" ${(why || inv) && !inTr ? 'disabled' : ''}>🤝 ${inTr ? L2('Volver al intercambio', 'Back to the trade') : L2('Intercambiar', 'Trade')}</button></div>
     ${why && !inv && !inTr ? `<p class="hint">${why}</p>` : diff ? `<p class="hint">${L2('Diferencia de nivel', 'Level difference')}: ${diff} / ${T81_LV}</p>` : ''}
-    <button class="btn sm" id="s81x">${L2('Cerrar', 'Close')}</button></div>`, 'party s81sm');
+    <button class="btn sm" id="s81x">${L2('Cerrar', 'Close')}</button></div>`, 'party s81sm'); s81Pic(r);
   $('#s81x').onclick = () => { S81.view = null; closeModal(); };
   $('#s81pv').onclick = () => { S81.want.set(r.id, s81Now()); s81Push(); s81Prof(); sfx('ui'); };
   $('#s81fr').onclick = () => { s81ToggleFriend(r); s81Render(); };
@@ -124,14 +133,14 @@ function s81Prof() {
   if (r.pv81 || (d && d.pv)) body = `<p class="hint">🔒 ${L2('Perfil privado: no muestra su equipo ni sus estadísticas.', 'Private profile: their gear and stats are hidden.')}</p>`;
   else if (!d) body = `<p class="hint">⏳ ${L2('Pidiendo su equipo y sus estadísticas…', 'Asking for their gear and stats…')}</p>`;
   else {
-    const st = [['⚡', L2('Poder', 'Power'), fmt(d.pw)], ['❤', L2('Vida', 'HP'), fmt(d.hp)], ['💧', L2('Maná', 'Mana'), fmt(d.mp)], ['⚔', L2('Ataque', 'Attack'), fmt(d.atk)], ['🛡', L2('Defensa', 'Defense'), fmt(d.def)], ['🎯', L2('Crítico', 'Critical'), d.cr + '%'], ['👟', L2('Velocidad', 'Speed'), d.sp]];
+    const st = [['❤', L2('Vida', 'HP'), fmt(d.hp)], ['💧', L2('Maná', 'Mana'), fmt(d.mp)], ['⚔', L2('Ataque', 'Attack'), fmt(d.atk)], ['🛡', L2('Defensa', 'Defense'), fmt(d.def)], ['🎯', L2('Crítico', 'Critical'), d.cr + '%'], ['👟', L2('Velocidad', 'Speed'), d.sp]];
     const eq = Object.entries(d.eq);
     body = `<div class="s81st">${st.map(s => `<div><span>${s[0]} ${s[1]}</span><b>${s[2]}</b></div>`).join('')}</div>
       <h4>${L2('Equipo', 'Gear')}</h4><div class="slist s81eq">${eq.map(([sl, e]) => `<div class="srow">${iconHTML(ITEMS[e[0]].icon, 20)}<div class="sn"><b>${s81ItemName(e[0], e[1])}</b><small>${S81_SLOTN[sl] || esc(sl)}${ITEMS[e[0]].lv ? ' · ' + L2('Nv.', 'Lv.') + ' ' + ITEMS[e[0]].lv : ''}</small></div></div>`).join('') || `<p class="hint">${L2('No lleva equipo.', 'No gear equipped.')}</p>`}</div>`;
   }
   const extra = [tit ? '«' + esc(tit[1] || r.title) + '»' : '', d && d.gd ? esc(d.gd[0]) + ' ' + esc(d.gd[1]) : ''].filter(Boolean).join(' · ');
-  openModal(`<div id="s81p">${s81Head(r)}${extra ? `<p class="hint">${extra}</p>` : ''}${body}
-    <div class="row"><button class="btn sm" id="s81b">← ${L2('Volver', 'Back')}</button><button class="btn sm" id="s81x">${L2('Cerrar', 'Close')}</button></div></div>`, 'party s81sm');
+  openModal(`<div id="s81p">${s81Head(r, 1)}${extra ? `<p class="hint">${extra}</p>` : ''}${body}
+    <div class="row"><button class="btn sm" id="s81b">← ${L2('Volver', 'Back')}</button><button class="btn sm" id="s81x">${L2('Cerrar', 'Close')}</button></div></div>`, 'party s81sm'); s81Pic(r);
   $('#s81b').onclick = () => s81Render();
   $('#s81x').onclick = () => { S81.view = null; closeModal(); };
 }
@@ -370,4 +379,4 @@ setInterval(() => { try {
   if (busy && G.paused) s81Push(); else if (S81.pfAsk) s81Push(); S81.pfAsk = 0;
 } catch (e) { errOnce('s81 pump', e); } }, 400);
 
-{ const st = document.createElement('style'); st.textContent = `#s81,#s81p,#t81,#t81n{font-variant-ligatures:none}.modal.s81sm #mbody{width:min(19em,100%)}#s81 h3,#s81p h3,#t81 h3{margin:2px 0 4px}.s81m{display:flex;flex-direction:column;gap:6px;margin:8px 0}.s81m .btn{width:100%}#s81>.btn,#s81p .row{margin-top:4px}.s81st{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:6px 0}.s81st>div span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.s81st>div{display:flex;justify-content:space-between;gap:4px;background:rgba(0,0,0,.25);border-radius:6px;padding:3px 6px;font-size:12px}.s81eq{max-height:170px;overflow:auto}.s81eq .srow{padding:2px 4px}.s81inv{background:rgba(255,210,120,.12);border:1px solid rgba(255,210,120,.4);border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}#t81n{position:fixed;left:50%;transform:translateX(-50%);top:calc(3.4em + env(safe-area-inset-top,0px));z-index:60;width:min(19em,92vw);box-sizing:border-box;background:rgba(30,16,30,.95);border:2px solid #e8b860;border-radius:10px;padding:7px 9px;color:#fff;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.6);animation:t81in .25s ease-out}#t81n .row{margin-top:5px;gap:5px}@keyframes t81in{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}.t81g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.t81g h4{margin:4px 0}.t81m{margin:4px 0;font-size:13px}.t81b .btn{padding:2px 6px}.t81v{background:rgba(0,0,0,.28);border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.t81verd{font-weight:bold;margin-top:3px}#t81inv{max-height:180px;overflow:auto}`; document.head.appendChild(st); }
+{ const st = document.createElement('style'); st.textContent = `#s81,#s81p,#t81,#t81n{font-variant-ligatures:none}.modal.s81sm #mbody{width:min(19em,100%)}#s81 h3,#s81p h3,#t81 h3{margin:2px 0 4px}.s81h{display:flex;gap:8px;align-items:center}.s81h h3{margin:0 0 2px}.s81h .hint{margin:0}.s81pic{width:60px;height:60px;flex:none;image-rendering:pixelated;background:radial-gradient(circle at 50% 70%,rgba(255,220,150,.22),rgba(0,0,0,.25) 70%);border:1px solid rgba(232,184,96,.5);border-radius:8px}.s81pic.big{width:84px;height:84px}.s81pw{margin:2px 0 0;font-size:13px;color:#ffd866}.s81m{display:flex;flex-direction:column;gap:6px;margin:8px 0}.s81m .btn{width:100%}#s81>.btn,#s81p .row{margin-top:4px}.s81st{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:6px 0}.s81st>div span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.s81st>div{display:flex;justify-content:space-between;gap:4px;background:rgba(0,0,0,.25);border-radius:6px;padding:3px 6px;font-size:12px}.s81eq{max-height:170px;overflow:auto}.s81eq .srow{padding:2px 4px}.s81inv{background:rgba(255,210,120,.12);border:1px solid rgba(255,210,120,.4);border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}#t81n{position:fixed;left:50%;transform:translateX(-50%);top:calc(3.4em + env(safe-area-inset-top,0px));z-index:60;width:min(19em,92vw);box-sizing:border-box;background:rgba(30,16,30,.95);border:2px solid #e8b860;border-radius:10px;padding:7px 9px;color:#fff;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.6);animation:t81in .25s ease-out}#t81n .row{margin-top:5px;gap:5px}@keyframes t81in{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}.t81g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.t81g h4{margin:4px 0}.t81m{margin:4px 0;font-size:13px}.t81b .btn{padding:2px 6px}.t81v{background:rgba(0,0,0,.28);border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.t81verd{font-weight:bold;margin-top:3px}#t81inv{max-height:180px;overflow:auto}`; document.head.appendChild(st); }
