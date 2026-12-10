@@ -1,27 +1,21 @@
 {
- "build": 399,
- "ver": "7.77",
- "date": "2026-12-09",
+ "build": 400,
+ "ver": "7.78",
+ "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92696859,
- "sha256": "611858f195165ee20278a3f1c5a31bc9fa0a23d0deaac30105a7bee56c3d3035",
+ "size": 92698011,
+ "sha256": "6587c2cc2294e0931db854aae77ed5989ac6262aa5d39851629fdfbad2557229",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63738706,
- "gzSha256": "b415f0c693e9e4faa0f2d0366981308da7945231aa595e098bcb99c739ae7235",
+ "gzSize": 63739178,
+ "gzSha256": "33c504babad712cb391d6d49e641145a943bfaad847977644cc686dc01da76c5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏛 Torre de los Portales mucho más fluida: cada cazador tenía un dibujo HD enorme y el celular lo subía entero a la tarjeta gráfica en cada imagen. Ahora solo sube el trozo que se ve (se ve exactamente igual). Ayuda también en pueblos y ciudades con mucha gente.",
-   "🌙 Arreglada una fuga de memoria de noche: una luz que parpadea creaba un dibujo nuevo en cada imagen (unos 3 MB por segundo), lo que daba tirones en Albor de noche.",
-   "🌍 En el mundo abierto, los personajes genéricos muy lejanos (a más de 5 pantallas) «duermen» y vuelven antes de que llegues. Los de misiones, familia y vida diaria no se tocan.",
-   "⏱ Tiempo jugado: si recuperas la partida con el código o la nube, el Top mundial ya no vuelve a empezar de cero; toma como mínimo las horas de tus personajes."
+   "⚡ Modo optimizado más rápido: los personajes, cazadores y armaduras se dibujan sin el atlas HD (más ligero) y se libera su memoria. En la Torre de los Portales, a gama baja, pasa de unos 35 a 45 FPS. Sin el modo optimizado se ve todo igual que antes."
   ],
   "en": [
-   "🏛 Portal Tower much smoother: every hunter had a huge HD drawing and the phone uploaded all of it to the graphics card every frame. Now only the visible piece is uploaded (it looks exactly the same). Also helps in busy towns and cities.",
-   "🌙 Fixed a memory leak at night: a flickering light created a new drawing every frame (about 3 MB per second), which caused stutters in Albor at night.",
-   "🌍 In the open world, generic characters very far away (more than 5 screens) \"sleep\" and come back before you arrive. Quest, family and daily-life characters are untouched.",
-   "⏱ Play time: if you restore your save with the code or the cloud, the world Top no longer starts from zero; it takes at least your characters' hours."
+   "⚡ Faster optimized mode: characters, hunters and armour are drawn without the HD atlas (lighter) and its memory is freed. In the Portal Tower on low-end phones it goes from about 35 to 45 FPS. Without optimized mode everything looks the same as before."
   ]
  }
 }
