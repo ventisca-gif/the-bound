@@ -21776,5 +21776,13 @@
 "You do not have that money.": "Você não tem esse dinheiro.",
 "What you had set aside for the trade was returned.": "O que você reservou para a troca foi devolvido.",
 "You confirmed (your offer is set aside).": "Você confirmou (sua oferta está reservada).",
-"Returning what was set aside…": "Devolvendo o que estava reservado…"
+"Returning what was set aside…": "Devolvendo o que estava reservado…",
+"Rejoining online…": "Voltando ao online…",
+"Online is still full. You can keep playing offline and try again later.": "O online continua cheio. Você pode continuar jogando sem conexão e tentar mais tarde.",
+"Online is full right now (free plan: 20 players at a time). You can keep playing offline: the game tries again by itself every minute.": "O online está cheio agora (plano grátis: 20 jogadores ao mesmo tempo). Você pode continuar jogando sem conexão: o jogo tenta de novo sozinho a cada minuto.",
+"Online full: retrying by itself every minute.": "Online cheio: tentando de novo a cada minuto.",
+"A slot opened! You are online now.": "Abriu uma vaga! Agora você está online.",
+"You have been idle for a while: in 30 s you will leave online to free a slot. Tap the screen to stay.": "Você está parado há um tempo: em 30 s sairá do online para liberar uma vaga. Toque na tela para continuar.",
+"You left online for being idle, to free a slot for others. Tap the screen or move and you rejoin by yourself.": "Você saiu do online por inatividade, para liberar vaga para outros. Toque na tela ou mova-se e você volta sozinho.",
+"Out of online for being idle. Tap to come back.": "Fora do online por inatividade. Toque para voltar."
 }

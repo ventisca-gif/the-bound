@@ -21776,5 +21776,13 @@
 "You do not have that money.": "そのお金を持っていません。",
 "What you had set aside for the trade was returned.": "取引のために預けていた物が戻りました。",
 "You confirmed (your offer is set aside).": "確定しました（差し出す物は預けています）。",
-"Returning what was set aside…": "預けた物を戻しています…"
+"Returning what was set aside…": "預けた物を戻しています…",
+"Rejoining online…": "オンラインに戻っています…",
+"Online is still full. You can keep playing offline and try again later.": "オンラインはまだ満員です。オフラインで遊び続けて、後でもう一度試してください。",
+"Online is full right now (free plan: 20 players at a time). You can keep playing offline: the game tries again by itself every minute.": "現在オンラインは満員です（無料プラン：同時に20人まで）。オフラインで遊び続けられます。ゲームが1分ごとに自動で再接続を試みます。",
+"Online full: retrying by itself every minute.": "オンライン満員：1分ごとに自動で再試行します。",
+"A slot opened! You are online now.": "空きが出ました！オンラインに接続しました。",
+"You have been idle for a while: in 30 s you will leave online to free a slot. Tap the screen to stay.": "しばらく操作がありません。30秒後に枠を空けるためオンラインから退出します。画面をタップすると残れます。",
+"You left online for being idle, to free a slot for others. Tap the screen or move and you rejoin by yourself.": "操作がなかったため、他の人に枠を空けるようオンラインから退出しました。画面をタップするか動くと自動で戻ります。",
+"Out of online for being idle. Tap to come back.": "操作がないためオンラインから退出しました。タップで戻ります。"
 }
