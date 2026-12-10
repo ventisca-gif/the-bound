@@ -5,7 +5,7 @@
 // se copia una vez a un lienzo pequeño y se dibuja ese: mismo dibujo, píxel a píxel, pero subiendo ~18 KB en vez de 2 MB.
 // Solo atlas normales y grandes: los que se pintan a trozos (r133, r143, ídolos, habilidades) y el del aura cosmética
 // siguen su camino de siempre.
-const FRC = { m: new Map(), n: 0, LIM: 1000, MIN: 256 * 256, on: 1 };
+const FRC = { m: new Map(), n: 0, LIM: 1000, MIN: 256 * 256, on: 1, npc: false };
 function frcTrim() { const L = [...FRC.m.entries()].sort((a, b) => a[1].lu - b[1].lu); for (const [src, v] of L) { if (FRC.n <= FRC.LIM >> 1) break; FRC.n -= v.f.size; FRC.m.delete(src); } }
 function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof G !== 'undefined' ? G.t || 0 : 0;
   if (!L) { L = { f: new Map(), lu: t }; FRC.m.set(src, L); } L.lu = t;
@@ -16,11 +16,12 @@ function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof 
 hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
   if (!FRC.on || !A || !c || A.r133 || A.r143 || A.blitHD || A.idolHD || A.svDone || A.ready === false) return;
   if (typeof WDA !== 'undefined' && WDA.active && A === WDA.active.atlas) return;
-  let src, s = 2; const lo = OPT.on;   // 7.78: en modo optimizado, personajes y armaduras sin el atlas HD (pedido de Sergio)
+  let src, s = 2; const lo = OPT.on || FRC.npc;   // 7.78: en modo optimizado, personajes y armaduras sin el atlas HD; 7.80: los NPC siempre sin HD (pedido de Sergio)
   if (lo) { src = A.img; s = 1; }
   else if (A.hi && HDS > 1) src = A.hi;
   else if (HDS > 1 && A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row)) src = A.hd;
   else { src = A.img; s = 1; }
+  if (lo && src && src.width && A.fw > 0 && src.width * src.height < FRC.MIN) { A.lu = G.t; c.drawImage(src, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); return HOOK_SKIP; }   // atlas pequeño: directo, pero sin HD
   if (!src || !src.width || src.width * src.height < FRC.MIN || !(A.fw > 0)) return;
   A.lu = G.t;
   const fw = A.fw * s, fh = A.fh * s, sx = col * fw, sy = row * fh;
@@ -33,3 +34,7 @@ hookAfter('a7Free', function () { FRC.m.clear(); FRC.n = 0; });
 // 7.78: al entrar en modo optimizado se sueltan los atlas HD de personajes ya hechos (se rehacen solos al salir)
 hookAfter('optApply', function (r, on) { if (!on || typeof HD_LIVE === 'undefined') return; for (const A of HD_LIVE) { A.hd = null; A.hdX = null; A.hdDone = null; } HD_LIVE.length = 0;
   for (const src of [...FRC.m.keys()]) if (src.width >= 1024) { FRC.n -= FRC.m.get(src).f.size; FRC.m.delete(src); } });
+// 7.80: Sergio: «los NPC se deben ver simples»: su ropa se dibuja con el atlas normal (sin HD). Jugadores, compañeros
+// de otros jugadores, mascotas y monstruos no cambian.
+hookBefore('drawEnt', function (e) { FRC.npc = !!(e && e.type === 'npc'); });
+hookAfter('drawEnt', function () { FRC.npc = false; });

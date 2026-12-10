@@ -1,25 +1,21 @@
 {
- "build": 401,
- "ver": "7.79",
+ "build": 402,
+ "ver": "7.80",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92705480,
- "sha256": "dddd22b07ae9dde878b9a69a8ce008d728efefea80b37d53d50f785cddd1f371",
+ "size": 92710647,
+ "sha256": "deff0014807b573b678d0668d3466d6a425655691d6458464b0403525d74fe93",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63742649,
- "gzSha256": "97accc1ae37dbafaaf467646002757c0b4011c13651051116b086f9e7f73743e",
+ "gzSize": 63744982,
+ "gzSha256": "ce8fe2eb353853c7c95a0884dd4734d50f0e656989eb41aef0a4d84f71562327",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🧵 Arreglado: en la casa con jardín el Telar de recuerdos aparecía fuera, pegado a la pared, y al tejer te metía dentro atravesando la pared. Ahora está dentro del salón y tejer nunca te mueve a través de una pared.",
-   "🧭 Si en tu casa quedas en un sitio sin salida (por un mueble o un bug), el juego te mueve solo a la casilla con salida más cercana.",
-   "🏘 Ajustes › ¿Atascado?: botón «Volver a la aldea principal» que te lleva a Aldea Albor estés donde estés (no en Supervivencia)."
+   "👥 NPC más ligeros: su ropa se dibuja sin el atlas HD (más simples) y los NPC normales se dibujan por un atajo directo en vez de pasar por decenas de capas en cada imagen. El juego comprueba solo cada NPC: si alguno lleva algo especial (paraguas, efectos, partículas), sigue dibujándose como antes. Dibujar cada NPC cuesta la mitad; en la Torre de los Portales, en gama media, pasa de unos 34 a 45 FPS."
   ],
   "en": [
-   "🧵 Fixed: in the house with a garden the Loom of memories appeared outside, against the wall, and weaving put you inside through the wall. It is now inside the living room and weaving never moves you through a wall.",
-   "🧭 If you end up somewhere with no way out in your house (because of furniture or a bug), the game moves you to the nearest tile with a way out.",
-   "🏘 Settings › Stuck?: a \"Return to the main village\" button takes you to Albor Village wherever you are (not in Survival)."
+   "👥 Lighter NPCs: their clothes are drawn without the HD atlas (simpler) and regular NPCs are drawn through a direct shortcut instead of going through dozens of layers every frame. The game checks each NPC on its own: if one has something special (umbrella, effects, particles), it keeps being drawn as before. Drawing each NPC costs half; in the Portal Tower on mid-range phones it goes from about 34 to 45 FPS."
   ]
  }
 }
