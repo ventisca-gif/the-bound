@@ -84,12 +84,13 @@ const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map(v => v 
 const CH = 8, CHP = CH * TS;
 function mapData(M) {
   if (M._D) return M._D;
-  M._D = { id: M.id, w: M.w, h: M.h, ter: M.ter, lvl: M.lvl, reg: M.reg, wdist: M.wdist || null, gpal: M.gpalF || null, mac: M.mac || null, ftop: M.ftop || null, fbot: M.fbot || null, regk: REGIONS.map(r => r.k) };
+  M._D = { id: M.id, w: M.w, h: M.h, ter: M.ter, lvl: M.lvl, reg: M.reg, wdist: M.wdist || null, wsw: M.wsw || null, gpal: M.gpalF || null, mac: M.mac || null, ftop: M.ftop || null, fbot: M.fbot || null, regk: REGIONS.map(r => r.k) };
   return M._D;
 }
 // pure per-pixel terrain shading (also runs inside a Web Worker)
 function chunkPixels(D, cx, cy) {
-  const w = D.w, h = D.h, ter = D.ter, lvl = D.lvl, reg = D.reg, RK = D.regk, gpal = D.gpal, mac = D.mac, wdist = D.wdist;
+  const w = D.w, h = D.h, ter = D.ter, lvl = D.lvl, reg = D.reg, RK = D.regk, gpal = D.gpal, mac = D.mac, wdist = D.wdist, wsw = D.wsw;
+  const WMIX = wsw ? (chunkPixels.wm || (chunkPixels.wm = Array.from({ length: 17 }, (_, l) => WP.map((c, i) => uMix(c, WPS[i], Math.min(1, l / 16)))))) : null;   // 7.81: agua entre normal y pantano
   const P = 128, B = 3, PW = P + B * 2, ox = cx * P - B, oy = cy * P - B;
   const tx0 = (ox >> 4) - 2, ty0 = (oy >> 4) - 2, GW = ((ox + PW) >> 4) + 3 - tx0;
   const tg = new Int32Array(GW * GW); for (let j = 0; j < GW; j++) for (let i = 0; i < GW; i++) { const tx = clamp(tx0 + i, 0, w - 1), ty = clamp(ty0 + j, 0, h - 1); tg[j * GW + i] = ty * w + tx; }
@@ -127,7 +128,8 @@ function chunkPixels(D, cx, cy) {
     let col = 0;
     if (c === T.WATER || c === T.DEEP || c === T.LAVA) {
       const isL = c === T.LAVA, WPAL = isL ? MP[T.LAVA] : rk === 'pantano' || rk === 'selva' ? WPS : rk === 'eclipse' ? WPE : WP;
-      let wd = 3; if (wdist) { const fx = px / 16 - 0.5, fy = py / 16 - 0.5, tx = Math.floor(fx), ty = Math.floor(fy), u = fx - tx, vv = fy - ty; wd = lerp(lerp(wdist[TI(tx, ty)], wdist[TI(tx + 1, ty)], u), lerp(wdist[TI(tx, ty + 1)], wdist[TI(tx + 1, ty + 1)], u), vv) + (n1[ni] - 0.5) * 1.4; }
+      let wd = 3, wfx = 0, wfy = 0, wtx = 0, wty = 0; if (wdist || wsw) { wfx = px / 16 - 0.5; wfy = py / 16 - 0.5; wtx = Math.floor(wfx); wty = Math.floor(wfy); wfx -= wtx; wfy -= wty; }
+      if (wdist) wd = lerp(lerp(wdist[TI(wtx, wty)], wdist[TI(wtx + 1, wty)], wfx), lerp(wdist[TI(wtx, wty + 1)], wdist[TI(wtx + 1, wty + 1)], wfx), wfy) + (n1[ni] - 0.5) * 1.4;
       let idx = wd >= 4.2 ? 0 : wd >= 3 ? 1 : wd >= 2 ? 2 : 3;
       let near = 0; for (let r = 1; r <= 3 && !near; r++) { if (isLand(cls[k - r * PW])) near = r; else if (isLand(cls[k + r * PW]) || isLand(cls[k - r]) || isLand(cls[k + r])) near = r + 1; }
       if (near === 1 || near === 2) idx = isL ? 4 : 5; else if (near === 3) idx = Math.max(idx, 3); else if (near === 4) idx = Math.max(idx, 2);
@@ -135,6 +137,9 @@ function chunkPixels(D, cx, cy) {
       if (isL) idx = clamp(idx + (n1[ni] > 0.6 ? 1 : 0) - (n2[ni] < 0.3 ? 1 : 0), 0, 4);
       if (!isL && isLand(cls[k - PW]) && isLand(cls[k - 2 * PW]) && idx === 5) idx = 2;
       col = WPAL[Math.min(idx, WPAL.length - 1)];
+      // 7.81: en Supervivencia (D.wsw = parte de pantano alrededor) el agua pasa poco a poco del color normal al del pantano, sin cortes rectos
+      if (wsw && !isL && WPAL !== WPE) { const q = Math.min(idx, 5), a = wsw[TI(wtx, wty)], b = wsw[TI(wtx + 1, wty)], c2 = wsw[TI(wtx, wty + 1)], d = wsw[TI(wtx + 1, wty + 1)];
+        if ((a | b | c2 | d) === 0) col = WP[q]; else if ((a & b & c2 & d) === 255) col = WPS[q]; else col = WMIX[Math.round(lerp(lerp(a, b, wfx), lerp(c2, d, wfx), wfy) / 16)][q]; }
     } else if (c === T.FACE || c === T.FALL || c === T.STAIRS) {
       const topY = D.ftop ? D.ftop[ti] : tY, botY = D.fbot ? D.fbot[ti] : tY; const fy = py - topY * 16, fh = (botY - topY + 1) * 16;
       const rp = rk === 'picos' ? RKPS : rk === 'nhar' || rk === 'eclipse' ? RKPA : rk === 'desierto' ? RKPD : rk === 'cristal' ? RKPC : RKP; const above = TI(tX, topY - 1), aboveT = ter[above];
