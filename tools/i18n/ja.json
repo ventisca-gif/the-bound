@@ -21685,5 +21685,12 @@
 "🪱 Fishing bait (use it before fishing) and Old Anselmo's currency for aquarium fish.": "🪱 釣りのエサ（釣る前に使う）。 Anselmoじいさんとの水槽の魚の交換通貨でもある。",
 "🪷 Temple gardener (Kinkaku-ji garden, Kyoto): rake the sand by walking in the pattern's direction, make circles next to the stones with ⚔ and prune the bonsais when a branch sprouts. Sometimes you get sand, a bonsai or a lantern for your home.": "🪷 寺の庭師（京都・金閣寺の庭）：模様の向きに歩いて砂を掃き、 石の隣で⚔を押して円を描き、 枝が伸びたら盆栽を剪定。 ときどき砂や盆栽、 家用の灯籠がもらえる。",
 "🪽 Seraph Wings: 10 wind cores + 20 Dawn Feathers.": "🪽 熾天使の翼：風のコア10個＋暁の羽根20枚。",
-"🪽 Seraph Wings: 20 feathers + 10 wind cores.": "🪽 熾天使の翼：羽根20枚＋風のコア10個。"
+"🪽 Seraph Wings: 20 feathers + 10 wind cores.": "🪽 熾天使の翼：羽根20枚＋風のコア10個。",
+"You were somewhere with no way out: we moved you next to it.": "出口のない場所にいたので、すぐ隣に移動しました。",
+"You cannot travel to the village in Survival.": "サバイバルでは村へ移動できません。",
+"You cannot travel right now.": "今は移動できません。",
+"You are back in Albor Village.": "アルボル村に戻りました。",
+"Stuck?": "動けない？",
+"Takes you to the Albor Village waystone, wherever you are.": "どこにいても、アルボル村の旅の石へ移動します。",
+"Return to the main village": "メインの村に戻る"
 }

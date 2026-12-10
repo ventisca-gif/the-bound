@@ -1,21 +1,25 @@
 {
- "build": 400,
- "ver": "7.78",
+ "build": 401,
+ "ver": "7.79",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92698011,
- "sha256": "6587c2cc2294e0931db854aae77ed5989ac6262aa5d39851629fdfbad2557229",
+ "size": 92705480,
+ "sha256": "dddd22b07ae9dde878b9a69a8ce008d728efefea80b37d53d50f785cddd1f371",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63739178,
- "gzSha256": "33c504babad712cb391d6d49e641145a943bfaad847977644cc686dc01da76c5",
+ "gzSize": 63742649,
+ "gzSha256": "97accc1ae37dbafaaf467646002757c0b4011c13651051116b086f9e7f73743e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⚡ Modo optimizado más rápido: los personajes, cazadores y armaduras se dibujan sin el atlas HD (más ligero) y se libera su memoria. En la Torre de los Portales, a gama baja, pasa de unos 35 a 45 FPS. Sin el modo optimizado se ve todo igual que antes."
+   "🧵 Arreglado: en la casa con jardín el Telar de recuerdos aparecía fuera, pegado a la pared, y al tejer te metía dentro atravesando la pared. Ahora está dentro del salón y tejer nunca te mueve a través de una pared.",
+   "🧭 Si en tu casa quedas en un sitio sin salida (por un mueble o un bug), el juego te mueve solo a la casilla con salida más cercana.",
+   "🏘 Ajustes › ¿Atascado?: botón «Volver a la aldea principal» que te lleva a Aldea Albor estés donde estés (no en Supervivencia)."
   ],
   "en": [
-   "⚡ Faster optimized mode: characters, hunters and armour are drawn without the HD atlas (lighter) and its memory is freed. In the Portal Tower on low-end phones it goes from about 35 to 45 FPS. Without optimized mode everything looks the same as before."
+   "🧵 Fixed: in the house with a garden the Loom of memories appeared outside, against the wall, and weaving put you inside through the wall. It is now inside the living room and weaving never moves you through a wall.",
+   "🧭 If you end up somewhere with no way out in your house (because of furniture or a bug), the game moves you to the nearest tile with a way out.",
+   "🏘 Settings › Stuck?: a \"Return to the main village\" button takes you to Albor Village wherever you are (not in Survival)."
   ]
  }
 }
