@@ -21762,5 +21762,19 @@
 "Lost connection with the other player: trade cancelled.": "A conexão com o outro jogador caiu: troca cancelada.",
 "Disconnected so you do not take a server slot: look at the worlds again when you want to join.": "Desconectado para não ocupar vaga no servidor: veja os mundos de novo quando quiser entrar.",
 "Ese jugador no responde.": "Esse jogador não está respondendo.",
-"No has confirmado.": "Você não confirmou."
+"No has confirmado.": "Você não confirmou.",
+"Wants to trade with you.": "Quer trocar com você.",
+"View profile": "Ver perfil",
+"Close the open window first.": "Feche a janela aberta primeiro.",
+"Do not receive trade requests": "Não receber pedidos de troca",
+"Pending trade with": "Troca pendente com",
+"the connection dropped while confirming. What you offered is set aside and will settle by itself (their items, or yours back) when you are online with that person again.": "a conexão caiu ao confirmar. O que você oferecia está reservado e se resolverá sozinho (os itens dele ou os seus de volta) quando estiverem online juntos de novo.",
+"You have a pending trade: it will settle when you are online with that person (Settings › Friends).": "Você tem uma troca pendente: ela se resolverá quando estiver online com essa pessoa (Ajustes › Amigos).",
+"That player does not accept trade requests.": "Esse jogador não aceita pedidos de troca.",
+"The trade was left halfway: what you offered is set aside until it is checked with": "A troca ficou pela metade: o que você oferecia está reservado até confirmar com",
+"You no longer have what you offered.": "Você já não tem o que oferecia.",
+"You do not have that money.": "Você não tem esse dinheiro.",
+"What you had set aside for the trade was returned.": "O que você reservou para a troca foi devolvido.",
+"You confirmed (your offer is set aside).": "Você confirmou (sua oferta está reservada).",
+"Returning what was set aside…": "Devolvendo o que estava reservado…"
 }

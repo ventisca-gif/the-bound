@@ -21762,5 +21762,19 @@
 "Lost connection with the other player: trade cancelled.": "Verbindung zum anderen Spieler verloren: Tausch abgebrochen.",
 "Disconnected so you do not take a server slot: look at the worlds again when you want to join.": "Getrennt, damit du keinen Serverplatz belegst: Sieh dir die Welten erneut an, wenn du beitreten willst.",
 "Ese jugador no responde.": "Dieser Spieler antwortet nicht.",
-"No has confirmado.": "Du hast nicht bestätigt."
+"No has confirmado.": "Du hast nicht bestätigt.",
+"Wants to trade with you.": "Möchte mit dir tauschen.",
+"View profile": "Profil ansehen",
+"Close the open window first.": "Schließe zuerst das offene Fenster.",
+"Do not receive trade requests": "Keine Tauschanfragen erhalten",
+"Pending trade with": "Offener Tausch mit",
+"the connection dropped while confirming. What you offered is set aside and will settle by itself (their items, or yours back) when you are online with that person again.": "die Verbindung brach beim Bestätigen ab. Dein Angebot ist zurückgelegt und klärt sich von selbst (seine Gegenstände oder deine zurück), sobald ihr wieder gemeinsam online seid.",
+"You have a pending trade: it will settle when you are online with that person (Settings › Friends).": "Du hast einen offenen Tausch: Er klärt sich, wenn du mit dieser Person online bist (Einstellungen › Freunde).",
+"That player does not accept trade requests.": "Dieser Spieler nimmt keine Tauschanfragen an.",
+"The trade was left halfway: what you offered is set aside until it is checked with": "Der Tausch blieb halb fertig: Dein Angebot ist zurückgelegt, bis es geklärt ist mit",
+"You no longer have what you offered.": "Du hast nicht mehr, was du angeboten hast.",
+"You do not have that money.": "Du hast dieses Geld nicht.",
+"What you had set aside for the trade was returned.": "Was du für den Tausch zurückgelegt hattest, wurde zurückgegeben.",
+"You confirmed (your offer is set aside).": "Du hast bestätigt (dein Angebot ist zurückgelegt).",
+"Returning what was set aside…": "Zurückgelegtes wird zurückgegeben…"
 }

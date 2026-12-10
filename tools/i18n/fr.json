@@ -21762,5 +21762,19 @@
 "Lost connection with the other player: trade cancelled.": "Connexion perdue avec l'autre joueur : échange annulé.",
 "Disconnected so you do not take a server slot: look at the worlds again when you want to join.": "Déconnecté pour ne pas occuper de place sur le serveur : regardez à nouveau les mondes quand vous voudrez entrer.",
 "Ese jugador no responde.": "Ce joueur ne répond pas.",
-"No has confirmado.": "Vous n'avez pas confirmé."
+"No has confirmado.": "Vous n'avez pas confirmé.",
+"Wants to trade with you.": "Veut échanger avec toi.",
+"View profile": "Voir le profil",
+"Close the open window first.": "Ferme d'abord la fenêtre ouverte.",
+"Do not receive trade requests": "Ne pas recevoir de demandes d'échange",
+"Pending trade with": "Échange en attente avec",
+"the connection dropped while confirming. What you offered is set aside and will settle by itself (their items, or yours back) when you are online with that person again.": "la connexion a coupé pendant la confirmation. Ce que tu offrais est mis de côté et se réglera tout seul (ses objets, ou les tiens rendus) quand vous serez de nouveau en ligne ensemble.",
+"You have a pending trade: it will settle when you are online with that person (Settings › Friends).": "Tu as un échange en attente : il se réglera quand tu seras en ligne avec cette personne (Réglages › Amis).",
+"That player does not accept trade requests.": "Ce joueur n'accepte pas les demandes d'échange.",
+"The trade was left halfway: what you offered is set aside until it is checked with": "L'échange est resté à moitié : ce que tu offrais est mis de côté jusqu'à vérification avec",
+"You no longer have what you offered.": "Tu n'as plus ce que tu offrais.",
+"You do not have that money.": "Tu n'as pas cet argent.",
+"What you had set aside for the trade was returned.": "Ce que tu avais mis de côté pour l'échange t'a été rendu.",
+"You confirmed (your offer is set aside).": "Tu as confirmé (ton offre est mise de côté).",
+"Returning what was set aside…": "Restitution de ce qui était mis de côté…"
 }

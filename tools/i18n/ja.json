@@ -21762,5 +21762,19 @@
 "Lost connection with the other player: trade cancelled.": "相手との接続が切れました:交換は中止されました。",
 "Disconnected so you do not take a server slot: look at the worlds again when you want to join.": "サーバーの枠を使わないよう切断しました。入りたいときにもう一度ワールドを見てください。",
 "Ese jugador no responde.": "そのプレイヤーは応答していません。",
-"No has confirmado.": "まだ確定していません。"
+"No has confirmado.": "まだ確定していません。",
+"Wants to trade with you.": "あなたと取引したがっています。",
+"View profile": "プロフィールを見る",
+"Close the open window first.": "先に開いているウィンドウを閉じてください。",
+"Do not receive trade requests": "取引の申し込みを受け取らない",
+"Pending trade with": "保留中の取引：",
+"the connection dropped while confirming. What you offered is set aside and will settle by itself (their items, or yours back) when you are online with that person again.": "確定中に接続が切れました。差し出した物は預けられており、その人と再びオンラインで会うと自動で決着します（相手の品か、自分の品が戻ります）。",
+"You have a pending trade: it will settle when you are online with that person (Settings › Friends).": "保留中の取引があります。その人とオンラインで会うと決着します（設定 › フレンド）。",
+"That player does not accept trade requests.": "そのプレイヤーは取引の申し込みを受け付けていません。",
+"The trade was left halfway: what you offered is set aside until it is checked with": "取引が途中で止まりました。差し出した物は確認が取れるまで預けられています：",
+"You no longer have what you offered.": "差し出した物をもう持っていません。",
+"You do not have that money.": "そのお金を持っていません。",
+"What you had set aside for the trade was returned.": "取引のために預けていた物が戻りました。",
+"You confirmed (your offer is set aside).": "確定しました（差し出す物は預けています）。",
+"Returning what was set aside…": "預けた物を戻しています…"
 }

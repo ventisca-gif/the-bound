@@ -21762,5 +21762,19 @@
 "Lost connection with the other player: trade cancelled.": "Diğer oyuncuyla bağlantı koptu: takas iptal edildi.",
 "Disconnected so you do not take a server slot: look at the worlds again when you want to join.": "Sunucuda yer kaplamaman için bağlantı kesildi: katılmak istediğinde dünyalara yeniden bak.",
 "Ese jugador no responde.": "O oyuncu yanıt vermiyor.",
-"No has confirmado.": "Onaylamadın."
+"No has confirmado.": "Onaylamadın.",
+"Wants to trade with you.": "Seninle takas yapmak istiyor.",
+"View profile": "Profili gör",
+"Close the open window first.": "Önce açık pencereyi kapat.",
+"Do not receive trade requests": "Takas isteklerini alma",
+"Pending trade with": "Bekleyen takas:",
+"the connection dropped while confirming. What you offered is set aside and will settle by itself (their items, or yours back) when you are online with that person again.": "onaylarken bağlantı koptu. Teklif ettiklerin ayrıldı; o kişiyle tekrar çevrimiçi olduğunda kendiliğinden çözülecek (onun eşyaları ya da seninkiler geri).",
+"You have a pending trade: it will settle when you are online with that person (Settings › Friends).": "Bekleyen bir takasın var: o kişiyle çevrimiçi olduğunda çözülecek (Ayarlar › Arkadaşlar).",
+"That player does not accept trade requests.": "Bu oyuncu takas isteklerini kabul etmiyor.",
+"The trade was left halfway: what you offered is set aside until it is checked with": "Takas yarım kaldı: teklif ettiklerin şu kişiyle doğrulanana kadar ayrıldı:",
+"You no longer have what you offered.": "Teklif ettiğin şeyler artık sende değil.",
+"You do not have that money.": "O kadar paran yok.",
+"What you had set aside for the trade was returned.": "Takas için ayırdıkların geri verildi.",
+"You confirmed (your offer is set aside).": "Onayladın (teklifin ayrıldı).",
+"Returning what was set aside…": "Ayrılanlar geri veriliyor…"
 }
