@@ -21847,5 +21847,7 @@
 "% defence and HP (never above the next armour) · Radiance passive": "% de defesa e vida (sem passar da armadura seguinte) · passiva Resplendor",
 "Obtained on ": "Obtida em ",
 "Clothes at luxury price ×": "Roupa a preço de luxo ×",
-"(rises with your level)": "(sobe com o seu nível)"
+"(rises with your level)": "(sobe com o seu nível)",
+"Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passiva Resplendor: +2,5% de dano e −2,5% de dano recebido contra monstros (−0,75% no PvP). Brilha ao seu redor.",
+"Radiance": "Resplendor"
 }

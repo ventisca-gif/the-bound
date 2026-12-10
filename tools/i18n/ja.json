@@ -21847,5 +21847,7 @@
 "% defence and HP (never above the next armour) · Radiance passive": "% 防御とHP（次の防具を超えない）・パッシブ「輝き」",
 "Obtained on ": "入手日 ",
 "Clothes at luxury price ×": "服は高級価格 ×",
-"(rises with your level)": "(レベルに応じて上昇)"
+"(rises with your level)": "(レベルに応じて上昇)",
+"Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "パッシブ「輝き」: モンスターへのダメージ +2.5%、受けるダメージ −2.5%（PvPでは −0.75%）。 あなたの周りが輝きます。",
+"Radiance": "輝き"
 }

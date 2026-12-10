@@ -31,12 +31,15 @@ function armqCap(it, st) { const v = it[st] || 0, key = it.slot + ':' + st + ':'
   if (v > 0) { const vals = [...new Set(Object.values(ITEMS).filter(o => o && o.t === 'armor' && o.slot === it.slot).map(o => o[st] || 0))].sort((a, b) => a - b), i = vals.indexOf(v), nx = vals[i + 1];
     cap = nx ? nx / v - 1 : (i > 0 ? v / vals[i - 1] - 1 : 0.25); }
   return (ARMQ_NX[key] = cap); }
-function armqK(ql, it, st) { const k = armqOf(ql)[2] - 1; return ql === 'shiny' && it ? Math.max(0, Math.min(k, armqCap(it, st))) : k; }
+// 7.91 (pedido de Sergio): Buena y Excelente también se encogen en la misma proporción que la Shiny, así Excelente
+// siempre queda por debajo de la Shiny (+15 frente a +25 en las bajas; en las altas, el 60 % de lo que da la Shiny).
+function armqK(ql, it, st) { const k = armqOf(ql)[2] - 1; if (!it || k <= 0) return k; const sq = ARMQ.find(q => q[0] === 'shiny'), sk = sq ? sq[2] - 1 : 0.25, cap = Math.max(0, armqCap(it, st));
+  return ql === 'shiny' ? Math.min(k, cap) : k * Math.min(1, cap / sk); }
 const armqTag = (k, it) => { const q = armqOf(k), pc = it ? armqK(k, it, 'def') * 100 : (q[2] - 1) * 100; return q[0] === 'normal' ? '' : `<span class="arq" style="color:${q[4]}">${q[3]} ${q[2] > 1 ? '+' : ''}${pc < 10 && pc > 0 ? pc.toFixed(1) : Math.round(pc)} %</span>`; };
 // al conseguir una armadura: las casillas nuevas sin calidad la reciben
 hookBefore('giveItem', (id) => { const it = ITEMS[id]; if (it && it.t === 'armor' && G.P) G.P.__arqN = G.P.inv.length; });
 hookAfter('giveItem', (r, id) => { const P = G.P, it = ITEMS[id]; if (!r || !it || it.t !== 'armor' || !P || P.__arqN === undefined) return; const from = P.__arqN; delete P.__arqN;
-  for (let i = from; i < P.inv.length; i++) { const s = P.inv[i]; if (s && s.id === id && !s.ql) { s.ql = armqRoll(); if (s.ql !== 'normal') { s.dt = Date.now(); const q = armqOf(s.ql); toast((q[2] > 1 ? '✨ ' : '') + it.n + ' · ' + L2('calidad ', 'quality ') + q[3] + ' (' + (q[2] > 1 ? '+' : '') + Math.round((q[2] - 1) * 100) + ' %)', q[2] > 1 ? 'quest' : 'info', 4); } } } });
+  for (let i = from; i < P.inv.length; i++) { const s = P.inv[i]; if (s && s.id === id && !s.ql) { s.ql = armqRoll(); if (s.ql !== 'normal') { s.dt = Date.now(); const q = armqOf(s.ql); toast((q[2] > 1 ? '✨ ' : '') + it.n + ' · ' + L2('calidad ', 'quality ') + q[3] + ' (' + armqTag(s.ql, it).replace(/<[^>]+>/g, '').replace(q[3], '').trim() + ')', q[2] > 1 ? 'quest' : 'info', 4); } } } });
 // se conserva al equiparla (equipFromInv crea un objeto nuevo con id y up)
 hookAround('equipFromInv', (next, idx, ...a) => { const P = G.P, s = P && P.inv[idx], ql = s && s.ql, dt = s && s.dt, id = s && s.id, slot = s && ITEMS[s.id] && ITEMS[s.id].slot; const r = next(idx, ...a);
   if (ql && slot && P.equip[slot] && P.equip[slot].id === id && !P.equip[slot].ql) { P.equip[slot].ql = ql; if (dt) P.equip[slot].dt = dt; calcStats(P); } return r; });

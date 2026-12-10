@@ -21847,5 +21847,7 @@
 "% defence and HP (never above the next armour) · Radiance passive": " % de défense et de vie (sans dépasser l'armure suivante) · passif Rayonnement",
 "Obtained on ": "Obtenue le ",
 "Clothes at luxury price ×": "Vêtements au prix de luxe ×",
-"(rises with your level)": "(augmente avec ton niveau)"
+"(rises with your level)": "(augmente avec ton niveau)",
+"Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passif Rayonnement : +2,5 % de dégâts et −2,5 % de dégâts subis contre les monstres (−0,75 % en JcJ). Brille autour de toi.",
+"Radiance": "Rayonnement"
 }
