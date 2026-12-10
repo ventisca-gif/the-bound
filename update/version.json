@@ -1,23 +1,23 @@
 {
- "build": 404,
- "ver": "7.82",
+ "build": 405,
+ "ver": "7.83",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92770760,
- "sha256": "4879ff8fdf23deaa0dbc7af5a9b496d9874ccc77c3b4e15cfcbb98bd1b29d9e6",
+ "size": 92778586,
+ "sha256": "124b3beae158681330a5d892cac9058c3f84f4cbae60928dc4beb1d4436287f1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63768260,
- "gzSha256": "bf14f385f96e53ba6ec93886065aef197236ba01091e10658711727c303b2e1c",
+ "gzSize": 63772193,
+ "gzSha256": "a40a78d0a7ada752a98468b68ad205230fd59fea166a329994614c4a213ffeed",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🖼 El perfil de otro jugador muestra la foto de su personaje tal como se ve ahora: su piel, peinado, armadura y cosméticos, con el mismo dibujo HD del juego.",
-   "⚡ Su poder sale arriba, junto al nivel, en el menú y en el perfil (con perfil privado sale 🔒)."
+   "💤 Online: si llevas 5 minutos sin tocar la pantalla ni moverte en un mundo (10 en sala privada), sales solo para dejar la plaza a otros, con aviso 30 s antes. Al volver a tocar o moverte, entras otra vez a la misma sala.",
+   "🌐 Online lleno: ahora te dice que puedes seguir jugando sin conexión y lo vuelve a intentar solo cada minuto (hasta 30 veces). Cuando hay sitio, entras y te avisa."
   ],
   "en": [
-   "🖼 Another player's profile shows a picture of their character exactly as it looks now: skin, hairstyle, armour and cosmetics, with the game's same HD drawing.",
-   "⚡ Their power appears at the top, next to their level, in the menu and the profile (🔒 with a private profile)."
+   "💤 Online: if you go 5 minutes without touching the screen or moving in a world (10 in a private room), you leave by yourself to free the slot for others, with a warning 30 s before. When you touch or move again, you rejoin the same room.",
+   "🌐 Online full: it now tells you that you can keep playing offline and tries again by itself every minute (up to 30 times). When a slot opens, you join and get a notice."
   ]
  }
 }
