@@ -21784,5 +21784,10 @@
 "A slot opened! You are online now.": "Yer açıldı! Artık çevrimiçisin.",
 "You have been idle for a while: in 30 s you will leave online to free a slot. Tap the screen to stay.": "Bir süredir hareketsizsin: 30 sn içinde yer açmak için çevrimiçinden çıkacaksın. Kalmak için ekrana dokun.",
 "You left online for being idle, to free a slot for others. Tap the screen or move and you rejoin by yourself.": "Başkalarına yer açmak için hareketsizlik nedeniyle çevrimiçinden çıktın. Ekrana dokun ya da hareket et, kendiliğinden geri dönersin.",
-"Out of online for being idle. Tap to come back.": "Hareketsizlik nedeniyle çevrimiçinden çıktın. Dönmek için dokun."
+"Out of online for being idle. Tap to come back.": "Hareketsizlik nedeniyle çevrimiçinden çıktın. Dönmek için dokun.",
+"Shiny armour!": "Shiny zırh!",
+"+25% defence and HP · Radiance passive": "+%25 savunma ve can · Işıltı pasifi",
+"Radiance passive: +3% damage and −3% damage taken against monsters (−1% in PvP). Glows around you.": "Işıltı pasifi: canavarlara karşı +%3 hasar ve −%3 alınan hasar (PvP'de −%1). Etrafında parlar.",
+"The Colossus unravels": "Dev ipliklere ayrılıyor",
+"10 minutes passed. Your damage counts for the weekly ranking; come back tomorrow (weekends).": "10 dakika geçti. Hasarın haftalık sıralamaya sayılır; yarın tekrar gel (hafta sonları)."
 }

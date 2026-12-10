@@ -21784,5 +21784,10 @@
 "A slot opened! You are online now.": "空きが出ました！オンラインに接続しました。",
 "You have been idle for a while: in 30 s you will leave online to free a slot. Tap the screen to stay.": "しばらく操作がありません。30秒後に枠を空けるためオンラインから退出します。画面をタップすると残れます。",
 "You left online for being idle, to free a slot for others. Tap the screen or move and you rejoin by yourself.": "操作がなかったため、他の人に枠を空けるようオンラインから退出しました。画面をタップするか動くと自動で戻ります。",
-"Out of online for being idle. Tap to come back.": "操作がないためオンラインから退出しました。タップで戻ります。"
+"Out of online for being idle. Tap to come back.": "操作がないためオンラインから退出しました。タップで戻ります。",
+"Shiny armour!": "シャイニー防具！",
+"+25% defence and HP · Radiance passive": "防御とHP +25%・パッシブ「輝き」",
+"Radiance passive: +3% damage and −3% damage taken against monsters (−1% in PvP). Glows around you.": "パッシブ「輝き」: モンスターへのダメージ +3%、受けるダメージ −3%（PvPでは −1%）。 あなたの周りが輝きます。",
+"The Colossus unravels": "巨像が糸となってほどける",
+"10 minutes passed. Your damage counts for the weekly ranking; come back tomorrow (weekends).": "10分が経ちました。 与えたダメージは週間ランキングに入ります。 また明日（週末）来てください。"
 }
