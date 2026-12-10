@@ -4,7 +4,7 @@
 // armadura) en todas las rarezas; el brillo no son puntitos sino un brillo bonito HD como un aura, sin lag; en el
 // intercambio te dice qué armadura y qué rareza; todo se ve en el online» y «el Coloso del Telar debe desaparecer a
 // los 10 minutos porque molesta si nadie lo puede matar».
-// · Rareza Shiny en la tabla de calidades de la 6.35 (ARMQ): 0,5 % de cada armadura que consigues (cualquier pieza),
+// · Rareza Shiny en la tabla de calidades de la 6.35 (ARMQ): 1 % de cada armadura que consigues (cualquier pieza),
 //   +25 % a su defensa y vida (Excelente es +15 %). Se conserva al equipar, al quitarla y en el intercambio (v781).
 // · Pasiva «Resplandor» por cada pieza Shiny equipada (máx. 4): +3 % de daño a monstruos y −3 % de daño recibido de
 //   monstruos y jefes. En PvP (duelos, tripulaciones, golpes de jugadores) solo −1 % de daño recibido por pieza.
@@ -16,8 +16,8 @@
 const A87 = { masks: new Map(), fx: new Map(), grad: null, tick: -1, built: 0, MAXN: 4 };
 // ---------- rareza ----------
 if (typeof ARMQ !== 'undefined' && !ARMQ.some(q => q[0] === 'shiny')) {
-  const nq = ARMQ.find(q => q[0] === 'normal'); if (nq) nq[1] = Math.max(0, nq[1] - 0.005);
-  ARMQ.push(['shiny', 0.005, 1.25, 'Shiny', '#ff86e6']);
+  const nq = ARMQ.find(q => q[0] === 'normal'); if (nq) nq[1] = Math.max(0, nq[1] - 0.01);
+  ARMQ.push(['shiny', 0.01, 1.25, 'Shiny', '#ff86e6']);
 }
 const a87Is = e => !!e && e.ql === 'shiny' && ITEMS[e.id] && ITEMS[e.id].t === 'armor';
 function a87Count(P) { let n = 0; if (P && P.equip) for (const sl in P.equip) if (a87Is(P.equip[sl])) n++; return Math.min(A87.MAXN, n); }

@@ -122,7 +122,7 @@ for (const k of Object.keys(ID_BLACK)) { const F0 = FITK[k === 'id_diva' || k ==
 NPCS.jp_moda = { n: L2('Estilista Mio', 'Stylist Mio'), title: L2('Ropa de idol', 'Idol fashion'), look: LK({ g: 'f' }), lines: [jlTxt(['かわいい衣装、あるよ！', 'Kawaii ishō, aru yo!', '¡Tengo trajes de idol monísimos! Valen para cualquier figura.', 'I have super cute idol outfits! They fit any figure.'])], quests: [] }; JP_NPC_LOOK.jp_moda = 4;
 { const _ml = makeLive; makeLive = function () { const had = G.maps.jp_live_in, M = _ml.apply(this, arguments); if (!had) spawnNPC('jp_moda', 26 * 16 + 8, 19 * 16 + 8, M.id, { face: 'left' }); return M; }; }
 DLG_HOOKS.push((npc, opts) => { const P = G.P; if (!P || npc.id !== 'jp_moda') return;
-  for (const S of IDOL_SETS.slice().reverse()) opts.unshift({ label: '👗 ' + S.n + ' · ' + S.price.toLocaleString() + L2(' oro', ' gold'), icon: ['hanger'], fn: () => { if (P.gold < S.price) { typeText(L2('No te llega el oro.', 'Not enough gold.')); return; } P.gold -= S.price; sfx('coin');
+  for (const S of IDOL_SETS.slice().reverse()) opts.unshift({ label: '👗 ' + S.n + ' · ' + luxPr(S.price).toLocaleString() + L2(' oro', ' gold'), icon: ['hanger'], fn: () => { if (P.gold < luxPr(S.price)) { typeText(L2('No te llega el oro.', 'Not enough gold.')); return; } P.gold -= luxPr(S.price); sfx('coin');
     for (const part of ['v', 'f', 'b', 'h']) if (COSM['c_idol_' + S.k + '_' + part]) giveItem('cosi_c_idol_' + S.k + '_' + part, 1); markDirty();
     typeText(L2('¡Aquí tienes el ', 'Here is the ') + S.n + L2('! Ya está en tu armario.', '! It is already in your wardrobe.')); } }); });
 

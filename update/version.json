@@ -1,21 +1,25 @@
 {
- "build": 411,
- "ver": "7.89",
+ "build": 412,
+ "ver": "7.90",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92867787,
- "sha256": "47071c901a99b6c14f5669ebeefaf38d7621c453a8ead2ba299cf55295d50595",
+ "size": 92871586,
+ "sha256": "758b4ec5eac2f271f7f068d713f0f2c2115089748e82454a7a54a30cf2b2975c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63805458,
- "gzSha256": "f2a886c5a675c9bbd53de6cd83ac761642b853527d610c3896a8618529744f65",
+ "gzSize": 63806929,
+ "gzSha256": "c12f3da8fe5230eada6e0975afba553977781e8969c56febbe29efcca176f4ac",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "⚖ Armaduras Shiny equilibradas: el extra de defensa y vida ya no pasa de la armadura siguiente de esa ranura (nunca salta dos). En las armaduras de nivel bajo sigue siendo +25 %; en las altas, que están muy juntas, es menor; la última de cada ranura sube como un escalón (unos +3 %). Vale igual en todas las ediciones. El detalle y el aviso muestran el % real de cada pieza. La pasiva Resplandor no cambia."
+   "✨ Armaduras Shiny ahora salen con un 1 % (antes 0,5 %), igual que la calidad Excelente.",
+   "📅 Las armaduras de calidad especial (Mala, Buena, Excelente, Shiny) guardan el día en que las conseguiste y se ve en su detalle; también al recibirlas por intercambio.",
+   "💎 Precios de lujo: el oro se gana fácil a nivel alto, así que la ropa de las tiendas de moda y cosméticos, los tintes del armario, las auras, los bailes, la peluquería y los talleres de ropa cuestan más según tu nivel (×1 hasta nivel 20, ×2 a nivel 100, ×6 a 300, ×9 a 400, hasta ×20). Pociones, herramientas, armas y armaduras no cambian, y vender no cambia. La tienda muestra el multiplicador."
   ],
   "en": [
-   "⚖ Balanced Shiny armour: the extra defence and HP no longer goes above the next armour of that slot (it never skips two). On low-level armour it is still +25%; on high-level armour, which is very close together, it is smaller; the last one of each slot goes up by one step (about +3%). Same in every edition. The details and the notice show each piece's real %. The Radiance passive is unchanged."
+   "✨ Shiny armour now drops at 1 % (was 0.5 %), the same as Excellent quality.",
+   "📅 Special-quality armour (Poor, Good, Excellent, Shiny) stores the day you got it and shows it in its details; also when received by trade.",
+   "💎 Luxury prices: gold comes easily at high level, so clothes in fashion and cosmetic shops, wardrobe dyes, auras, dances, the barber and clothing workshops cost more with your level (×1 up to level 20, ×2 at 100, ×6 at 300, ×9 at 400, up to ×20). Potions, tools, weapons and armour don't change, nor does selling. The shop shows the multiplier."
   ]
  }
 }
