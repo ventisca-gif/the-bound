@@ -1,21 +1,23 @@
 {
- "build": 406,
- "ver": "7.84",
+ "build": 407,
+ "ver": "7.85",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92782886,
- "sha256": "75498a71de76deb06733e998b10f38278c3f3117b9729d9deabb2d69b1a75cea",
+ "size": 92788094,
+ "sha256": "b56f6e55c9db5c073d1237768a56e4e00820def8354bd593cedc6ce95307b804",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63773758,
- "gzSha256": "00feb5ab7c551802c8583f0852168395ab5769c950b7bb7d852dc366da72fc9d",
+ "gzSize": 63775472,
+ "gzSha256": "73da020179364cc66ea5d32ccdc734988cc920328e8f4af4269e656ecc203545",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "📶 Online por internet con mensajes mucho más ligeros: tu personaje ya no manda su aspecto, equipo y rangos 5 veces por segundo, solo lo que cambia (casi siempre la posición). Unas 10 veces menos datos, gasta menos datos móviles y deja el online listo para crecer. Todo se ve igual que antes."
+   "👨‍👩‍👧 Tus hijos ya no salen a pasear por la plaza de tu pueblo: cuando descansan lo hacen en casa. Con muchos hijos y nietos paseando el pueblo iba con lag (en Albor, en gama media, de unos 19 a 13 FPS y con muchos más tirones); ahora va igual que sin familia.",
+   "🍲 Cena en familia: vienen todos a casa a la vez (hijos, nietos y las parejas de tus hijos casados), no solo unos pocos, y se sientan alrededor de la mesa. Aparecen poco a poco para que no dé tirones."
   ],
   "en": [
-   "📶 Internet online with much lighter messages: your character no longer sends its look, gear and ranks 5 times a second, only what changes (almost always its position). About 10 times less data, uses less mobile data and gets online ready to grow. Everything looks the same as before."
+   "👨‍👩‍👧 Your children no longer stroll around your town's plaza: when they rest, they do it at home. With many children and grandchildren strolling, the town lagged (in Albor, on mid-range phones, from about 19 to 13 FPS with many more hitches); now it runs the same as without a family.",
+   "🍲 Family dinner: everyone comes home at once (children, grandchildren and your married children's spouses), not just a few, and they sit around the table. They appear little by little so there are no hitches."
   ]
  }
 }
