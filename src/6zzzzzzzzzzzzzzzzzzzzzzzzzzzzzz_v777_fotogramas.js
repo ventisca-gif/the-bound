@@ -16,8 +16,9 @@ function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof 
 hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
   if (!FRC.on || !A || !c || A.r133 || A.r143 || A.blitHD || A.idolHD || A.svDone || A.ready === false) return;
   if (typeof WDA !== 'undefined' && WDA.active && A === WDA.active.atlas) return;
-  let src, s = 2;
-  if (A.hi && HDS > 1) src = A.hi;
+  let src, s = 2; const lo = OPT.on;   // 7.78: en modo optimizado, personajes y armaduras sin el atlas HD (pedido de Sergio)
+  if (lo) { src = A.img; s = 1; }
+  else if (A.hi && HDS > 1) src = A.hi;
   else if (HDS > 1 && A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row)) src = A.hd;
   else { src = A.img; s = 1; }
   if (!src || !src.width || src.width * src.height < FRC.MIN || !(A.fw > 0)) return;
@@ -29,3 +30,6 @@ hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
 });
 // al liberar memoria (calidad automática / cambio de mapa grande) se sueltan también los recortes
 hookAfter('a7Free', function () { FRC.m.clear(); FRC.n = 0; });
+// 7.78: al entrar en modo optimizado se sueltan los atlas HD de personajes ya hechos (se rehacen solos al salir)
+hookAfter('optApply', function (r, on) { if (!on || typeof HD_LIVE === 'undefined') return; for (const A of HD_LIVE) { A.hd = null; A.hdX = null; A.hdDone = null; } HD_LIVE.length = 0;
+  for (const src of [...FRC.m.keys()]) if (src.width >= 1024) { FRC.n -= FRC.m.get(src).f.size; FRC.m.delete(src); } });
