@@ -21849,5 +21849,12 @@
 "Clothes at luxury price ×": "Roupa a preço de luxo ×",
 "(rises with your level)": "(sobe com o seu nível)",
 "Radiance passive: +2.5% damage and −2.5% damage taken against monsters (−0.75% in PvP). Glows around you.": "Passiva Resplendor: +2,5% de dano e −2,5% de dano recebido contra monstros (−0,75% no PvP). Brilha ao seu redor.",
-"Radiance": "Resplendor"
+"Radiance": "Resplendor",
+"Shiny armour and qualities": "Armaduras Shiny e qualidades",
+"Every armour you get (head, body, legs and feet) rolls a quality: Poor (12%, −5%), Normal (76%), Good (10%), Excellent (1%) or Shiny (1%). Quality raises its defence and HP.": "Cada armadura que você consegue (cabeça, corpo, pernas e pés) sai com uma qualidade: Ruim (12%, −5%), Normal (76%), Boa (10%), Excelente (1%) ou Shiny (1%). A qualidade aumenta a defesa e a vida.",
+"Shiny gives up to +25%, but never goes above the next armour of its slot; Excellent and Good are trimmed the same way, so Shiny is always the best. The inventory detail shows the real %.": "Shiny dá até +25%, mas nunca passa da armadura seguinte do seu espaço; Excelente e Boa são cortadas do mesmo jeito, então a Shiny é sempre a melhor. O detalhe do inventário mostra o % real.",
+"Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "Passiva Resplendor para cada peça Shiny equipada: +2,5% de dano e −2,5% de dano recebido contra monstros; −0,75% no PvP.",
+"Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "Variante Shiny: a peça aparece com outra cor, mais viva, e detalhes dourados (sempre a mesma variante para a mesma armadura). O ícone também muda de cor.",
+"Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "Aura Shiny: cada peça brilha com a cor da sua armadura na sua parte do corpo; armaduras de nível 60, 200 e 450 têm auras melhores (faíscas, halo maior, coroa de luz).",
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "A variante e a aura aparecem no online e no multijogador local. Armaduras com qualidade guardam a data em que você as conseguiu, e a troca mostra qualidade, defesa, vida e data (que se mantém ao mudar de dono)."
 }
