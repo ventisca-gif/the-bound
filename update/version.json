@@ -1,33 +1,21 @@
 {
- "build": 410,
- "ver": "7.88",
+ "build": 411,
+ "ver": "7.89",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92865616,
- "sha256": "63fcc7ae9f3bc599ad520b7bf17c9ecc95c3ac5def03a392843025d70e2f20d4",
+ "size": 92867787,
+ "sha256": "47071c901a99b6c14f5669ebeefaf38d7621c453a8ead2ba299cf55295d50595",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63805314,
- "gzSha256": "e043db6788be8057de70abc2288833332ab3108f6bd165065325101a181aacb3",
+ "gzSize": 63805458,
+ "gzSha256": "f2a886c5a675c9bbd53de6cd83ac761642b853527d610c3896a8618529744f65",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🍷 Restaurante de dos pisos: dos ampliaciones nuevas, «Casa de dos pisos» (24 mesas) y «Gran casa del sabor» (28 mesas), con escalera HD al segundo piso, el Salón VIP: alfombra y papel pintado con damasco, ventanales con la ciudad de noche, piano de cola, barra y montaplatos. Los platos del VIP valen ×1,8.",
-   "🤵 Más personal: más chefs y meseros en cada ampliación y un puesto nuevo, el Mesero VIP, que atiende arriba. Los chefs de abajo mandan los platos por el montaplatos (y tú también puedes pedirlos).",
-   "🎩 Mecánicas nuevas: el crítico gastronómico (poca paciencia, paga ×3 y da prestigio), el plato del día (lo eliges en la carta: lo piden más y paga ×1,4) y la racha de propinas (sirve rápido varias mesas seguidas: hasta +50 %).",
-   "👥 Invita a comer a jugadores del online (🌐 › Restaurante): entran a tu restaurante, se sientan a una mesa y piden; quien hace el turno los ve como clientes y todos los ven sentados. Al servirles recuperan vida y maná y ganan +10 % de experiencia 20 min; tú cobras ×1,5 y ganas prestigio.",
-   "👨‍🍳 Uniforme de Chef Ejecutivo (gorro con banda dorada, chaqueta negra con botones dorados y pantalón con franja) por clientes servidos en tus turnos: 100, 300 y 600. Se ajusta a todos los cuerpos.",
-   "💰 El restaurante gana más: todos los platos pagan ×1,3 y la caja (el local abierto sin ti) junta 4 veces más y hasta 16 h.",
-   "🔧 Arreglo: el personal del restaurante vuelve a aparecer al regresar al local."
+   "⚖ Armaduras Shiny equilibradas: el extra de defensa y vida ya no pasa de la armadura siguiente de esa ranura (nunca salta dos). En las armaduras de nivel bajo sigue siendo +25 %; en las altas, que están muy juntas, es menor; la última de cada ranura sube como un escalón (unos +3 %). Vale igual en todas las ediciones. El detalle y el aviso muestran el % real de cada pieza. La pasiva Resplandor no cambia."
   ],
   "en": [
-   "🍷 Two-storey restaurant: two new expansions, «Two-storey house» (24 tables) and «Grand house of flavour» (28 tables), with HD stairs to the second floor, the VIP lounge: damask carpet and wallpaper, big windows with the city at night, a grand piano, a bar and a dumbwaiter. VIP dishes are worth ×1.8.",
-   "🤵 More staff: more chefs and waiters per expansion and a new job, the VIP waiter, who serves upstairs. The chefs downstairs send dishes up the dumbwaiter (you can order them too).",
-   "🎩 New mechanics: the food critic (little patience, pays ×3 and gives prestige), the dish of the day (pick it on the menu: ordered more and pays ×1.4) and the tip streak (serve several tables quickly in a row: up to +50%).",
-   "👥 Invite online players to eat (🌐 › Restaurant): they enter your restaurant, sit at a table and order; whoever runs the shift sees them as customers and everyone sees them seated. Once served they recover HP and mana and get +10% experience for 20 min; you earn ×1.5 and gain prestige.",
-   "👨‍🍳 Executive Chef uniform (toque with a gold band, black jacket with gold buttons and striped trousers) for customers served in your shifts: 100, 300 and 600. Fits every body.",
-   "💰 The restaurant earns more: every dish pays ×1.3 and the till (the place open without you) collects 4 times more, for up to 16 h.",
-   "🔧 Fix: the restaurant staff appear again when you come back to the place."
+   "⚖ Balanced Shiny armour: the extra defence and HP no longer goes above the next armour of that slot (it never skips two). On low-level armour it is still +25%; on high-level armour, which is very close together, it is smaller; the last one of each slot goes up by one step (about +3%). Same in every edition. The details and the notice show each piece's real %. The Radiance passive is unchanged."
   ]
  }
 }
