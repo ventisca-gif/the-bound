@@ -1,5 +1,5 @@
 # Edición Play Store: «texto viejo => texto nuevo», en el juego y en template.html (se aplica en python3 build.py --play)
-<div class="tfoot">v7.85 · Familia en casa</div> => <div class="tfoot">v1.0.56</div>
+<div class="tfoot">v7.86 · Países en HD</div> => <div class="tfoot">v1.0.57</div>
 const MAXLV = 700; => const MAXLV = 600;
 # sin apuestas (la clasificación por edades subía a 18 por «apuestas simuladas»): textos
 L2('Torneos y apuestas', 'Tournaments and bets') => L2('Torneos', 'Tournaments')

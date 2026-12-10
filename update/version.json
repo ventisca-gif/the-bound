@@ -1,23 +1,25 @@
 {
- "build": 407,
- "ver": "7.85",
+ "build": 408,
+ "ver": "7.86",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92788094,
- "sha256": "b56f6e55c9db5c073d1237768a56e4e00820def8354bd593cedc6ce95307b804",
+ "size": 92803417,
+ "sha256": "ff4e81603fe3e8f31594fbd9623ef30ffbde3ec42b5bc1a75e6d35cf11c8e566",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63775472,
- "gzSha256": "73da020179364cc66ea5d32ccdc734988cc920328e8f4af4269e656ecc203545",
+ "gzSize": 63781228,
+ "gzSha256": "4d9f6bbbb92fcbbe8e3774e3d7ed355521543bf1610820e476bbe390514fa5c3",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "👨‍👩‍👧 Tus hijos ya no salen a pasear por la plaza de tu pueblo: cuando descansan lo hacen en casa. Con muchos hijos y nietos paseando el pueblo iba con lag (en Albor, en gama media, de unos 19 a 13 FPS y con muchos más tirones); ahora va igual que sin familia.",
-   "🍲 Cena en familia: vienen todos a casa a la vez (hijos, nietos y las parejas de tus hijos casados), no solo unos pocos, y se sientan alrededor de la mesa. Aparecen poco a poco para que no dé tirones."
+   "🏙 Países en HD: todas las casas, edificios, monumentos y objetos de la calle de Japón, Lima, Lima Norte, México (con Acapulco), España, Trujillo, Cusco y Machu Picchu se repintan a doble resolución: ventanas con marco y cristal que refleja el cielo, ventanas encendidas con luz cálida, paredes de estuco con grano y sombra bajo cornisas, balcones y toldos, letreros con brillo y contorno suave.",
+   "🚕 Coches, taxis, combis, buses, el Metropolitano, el tren, motos, vochos y vespas también en HD.",
+   "⚡ Sin lag: se preparan poco a poco en ratos libres (la misma cola de las aldeas HD) y cuestan lo mismo que antes; los FPS en los países no cambian (60 en un móvil rápido)."
   ],
   "en": [
-   "👨‍👩‍👧 Your children no longer stroll around your town's plaza: when they rest, they do it at home. With many children and grandchildren strolling, the town lagged (in Albor, on mid-range phones, from about 19 to 13 FPS with many more hitches); now it runs the same as without a family.",
-   "🍲 Family dinner: everyone comes home at once (children, grandchildren and your married children's spouses), not just a few, and they sit around the table. They appear little by little so there are no hitches."
+   "🏙 Countries in HD: every house, building, monument and street object in Japan, Lima, North Lima, Mexico (with Acapulco), Spain, Trujillo, Cusco and Machu Picchu is repainted at double resolution: framed windows with glass reflecting the sky, warmly lit windows, stucco walls with grain and shade under cornices, balconies and awnings, glossy signs and a soft outline.",
+   "🚕 Cars, taxis, combis, buses, the Metropolitano, the train, motorbikes, Beetles and Vespas in HD too.",
+   "⚡ No lag: they are prepared little by little in spare time (the same queue as the HD villages) and cost the same as before; FPS in the countries doesn't change (60 on a fast phone)."
   ]
  }
 }
