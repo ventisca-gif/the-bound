@@ -1,27 +1,25 @@
 {
- "build": 414,
- "ver": "7.92",
+ "build": 415,
+ "ver": "7.93",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92894342,
- "sha256": "2447c8ba8077c8209ff51f94bde05a4488dc2bdf7215623550fbf71cb026d543",
+ "size": 92898404,
+ "sha256": "ae0dc02c67b8cfe21afa22e69ccbe557551337cb48459648967107815ade17be",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63816179,
- "gzSha256": "4d6e7661acb381e8d14ffc74ef19e4f72675cbd5555294e330b70b2cb627afe3",
+ "gzSize": 63819235,
+ "gzSha256": "8a24f81f0e35a93ddd6a1824996d407fb2735239cf99db937bc9011600755698",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎨 Variante Shiny: cada pieza Shiny equipada se ve con otro color, más vivo, y ribetes dorados (siempre la misma variante para la misma armadura), en todas las clases, estructuras de cuerpo y familias de armadura (también las del Lienzo y las de nivel 650-700). El aura se mantiene.",
-   "🌐 La variante y el aura de cada jugador se ven en el online y en el multijugador local.",
-   "🎒 El icono de una pieza Shiny también cambia de color en el inventario y en el intercambio.",
-   "🔍 Lupa › Sistemas › ✦ Armaduras Shiny y calidades: probabilidades, cuánto suben, pasiva, variante, aura, fecha e intercambio, en los 7 idiomas."
+   "🎨 Botón para quitar el color Shiny: en el detalle de una pieza Shiny (inventario) pulsa «🎨 Color Shiny» y tu armadura Shiny se ve con su color normal; el aura y la pasiva siguen. Los demás jugadores también la ven así. Se vuelve a activar con el mismo botón.",
+   "🌐 En el menú principal, el botón de idioma ahora dice «Lenguaje» (en cada idioma).",
+   "⚡ Revisado que lo nuevo de la 7.90-7.93 no dé lag: medido a CPU ×1, ×4 y ×6 en Albor, el Velo Roto, el mar y un interior con armadura Shiny completa."
   ],
   "en": [
-   "🎨 Shiny variant: each equipped Shiny piece shows a different, brighter colour with golden trim (always the same variant for the same armour), for every class, body type and armour family (Canvas and level 650-700 sets too). The aura stays.",
-   "🌐 Every player's variant and aura are visible online and in local multiplayer.",
-   "🎒 A Shiny piece's icon changes colour too in the inventory and in trades.",
-   "🔍 Magnifier › Systems › ✦ Shiny armour and qualities: chances, how much they add, passive, variant, aura, date and trading, in all 7 languages."
+   "🎨 Button to remove the Shiny colour: in a Shiny piece's details (inventory) tap «🎨 Shiny colour» and your Shiny armour shows its normal colour; the aura and passive stay. Other players see it that way too. Turn it back on with the same button.",
+   "🌐 On the main menu, the language button now says «Language» (in each language).",
+   "⚡ Checked that the 7.90-7.93 additions cause no lag: measured at CPU ×1, ×4 and ×6 in Albor, the Torn Veil, the sea and an interior with a full Shiny set."
   ]
  }
 }

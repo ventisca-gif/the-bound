@@ -21856,5 +21856,10 @@
 "Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "Kuşanılan her Shiny parça için Işıltı pasifi: canavarlara karşı +%2,5 hasar ve −%2,5 alınan hasar; PvP'de −%0,75.",
 "Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "Shiny varyant: parça farklı, daha parlak bir renkte ve altın süslemeli görünür (aynı zırh için hep aynı varyant). Simgesinin rengi de değişir.",
 "Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "Shiny aura: her parça vücudun kendi bölgesinde zırhının rengiyle parlar; 60, 200 ve 450. seviye zırhların auraları daha iyidir (kıvılcımlar, daha büyük hale, ışık tacı).",
-"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "Varyant ve aura çevrimiçi ve yerel çok oyunculuda görünür. Kaliteli zırhlar aldığın tarihi saklar; takaslarda kalite, savunma, can ve tarih (el değiştirince korunur) görünür."
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "Varyant ve aura çevrimiçi ve yerel çok oyunculuda görünür. Kaliteli zırhlar aldığın tarihi saklar; takaslarda kalite, savunma, can ve tarih (el değiştirince korunur) görünür.",
+"Shiny colour off: your Shiny armour shows its normal colour (the aura stays).": "Shiny rengi kapalı: Shiny zırhın normal renginde görünür (aura kalır).",
+"Shiny colour on.": "Shiny rengi açık.",
+"Shiny colour: off (aura only) · Turn on": "Shiny rengi: kapalı (sadece aura) · Aç",
+"Shiny colour: on · Turn off": "Shiny rengi: açık · Rengi kapat",
+"If you don't like the new colour, tap «🎨 Shiny colour» in the Shiny piece details (inventory) to show its normal colour; the aura stays and others see it that way too.": "Yeni rengi sevmezsen, Shiny parçanın ayrıntısında (envanter) «🎨 Shiny rengi»ne dokunarak normal rengini göster; aura kalır ve diğerleri de öyle görür."
 }

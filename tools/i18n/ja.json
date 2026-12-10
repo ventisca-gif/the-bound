@@ -21856,5 +21856,10 @@
 "Radiance passive for each Shiny piece equipped: +2.5% damage and −2.5% damage taken against monsters; −0.75% in PvP.": "装備したシャイニー1部位ごとにパッシブ「輝き」：モンスターへのダメージ+2.5%、受けるダメージ−2.5%。PvPでは−0.75%。",
 "Shiny variant: the piece looks a different, brighter colour with golden trim (always the same variant for the same armour). Its icon changes colour too.": "シャイニー版：部位が別の明るい色と金の縁取りで表示されます（同じ防具なら常に同じ色）。アイコンの色も変わります。",
 "Shiny aura: each piece glows with its armour's colour on its part of the body; level 60, 200 and 450 armour has better auras (sparkles, bigger halo, crown of light).": "シャイニーオーラ：各部位が防具の色でその体の位置に輝きます。Lv60・200・450の防具はさらに豪華なオーラ（火花、大きな光輪、光の冠）になります。",
-"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "シャイニー版とオーラはオンラインとローカルマルチでも見えます。品質付きの防具は入手日を記録し、トレードでは品質・防御・HP・入手日（持ち主が変わっても保持）が表示されます。"
+"The variant and the aura are visible online and in local multiplayer. Armour with a quality stores the date you got it, and trades show quality, defence, HP and date (kept when it changes hands).": "シャイニー版とオーラはオンラインとローカルマルチでも見えます。品質付きの防具は入手日を記録し、トレードでは品質・防御・HP・入手日（持ち主が変わっても保持）が表示されます。",
+"Shiny colour off: your Shiny armour shows its normal colour (the aura stays).": "シャイニーカラーをオフにしました：シャイニー防具は通常の色で表示されます（オーラはそのまま）。",
+"Shiny colour on.": "シャイニーカラーをオンにしました。",
+"Shiny colour: off (aura only) · Turn on": "シャイニーカラー：オフ（オーラのみ）・オンにする",
+"Shiny colour: on · Turn off": "シャイニーカラー：オン・色を外す",
+"If you don't like the new colour, tap «🎨 Shiny colour» in the Shiny piece details (inventory) to show its normal colour; the aura stays and others see it that way too.": "新しい色が気に入らなければ、インベントリのシャイニー部位の詳細で「🎨 シャイニーカラー」を押すと通常の色に戻せます。オーラはそのままで、他のプレイヤーにもそう見えます。"
 }
