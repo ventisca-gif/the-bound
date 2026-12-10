@@ -26,10 +26,10 @@ const RS7_ST = {
 // 8 platos: los 4 de siempre y 4 que se abren con el nivel del restaurante
 const RS7_DISH = [['🍜', 500], ['🍣', 650], ['🥘', 600], ['🍰', 550], ['🍛', 800], ['🥩', 1100], ['🍕', 900], ['🍲', 1300]];
 const RS7_DN = () => [L2('Ramen', 'Ramen'), L2('Sushi', 'Sushi'), L2('Guiso', 'Stew'), L2('Pastel', 'Cake'), L2('Curry', 'Curry'), L2('Filete', 'Steak'), L2('Pizza', 'Pizza'), L2('Sopa marina', 'Seafood soup')];
-const RS7_PAT = 32, RS7_SHIFT = 120, RS7_BOXH = 12;
+const RS7_PAT = 32, RS7_SHIFT = 120, RS7_BOXH = 16;
 const rs7Dishes = lv => Math.min(8, 3 + lv);
 const rs7Price = (d, lv) => Math.round(RS7_DISH[d][1] * (1 + 0.3 * (lv - 1)));
-function rs7C() { const P = G.P; P.restC = P.restC || { xp: 0 }; const C = P.restC; C.ex = clamp(C.ex | 0, 0, 3); C.st = C.st || {}; for (const k in RS7_ST) C.st[k] = clamp(C.st[k] | 0, 0, RS7_ST[k].max[3]); return C; }
+function rs7C() { const P = G.P; P.restC = P.restC || { xp: 0 }; const C = P.restC; C.ex = clamp(C.ex | 0, 0, RS7_EX.length - 1); C.st = C.st || {}; for (const k in RS7_ST) C.st[k] = clamp(C.st[k] | 0, 0, RS7_ST[k].max[RS7_ST[k].max.length - 1]); return C; }
 const rs7Own = () => { const R = rsMe(); return !!(R && R.o === evMe()); };
 const rs7Staffed = C => C.st.chef > 0 && C.st.mesero > 0;
 function rs7Rate(C) { const lv = rsLv(C.xp), tb = RS7_EX[C.ex].tb; if (!rs7Staffed(C)) return 0; const f = Math.min(1, (C.st.chef * 4 + C.st.mesero * 3) / tb); return Math.round(tb * 280 * (1 + 0.35 * (lv - 1)) * f); }   // oro por hora con el local abierto solo
@@ -58,7 +58,7 @@ function rs7Make(on, lv, ex) { const id = rsMapId(on); if (G.maps[id] && G.maps[
   rs7Put(M, 'plant', 1, h - 3); rs7Put(M, 'plant', w - 2, h - 3); rs7Put(M, 'plant', 1, KY + 1); if (lv >= 2) rs7Put(M, 'plant', w - 2, KY + 4); if (lv >= 3) for (const x of [1, w - 2]) rs7Put(M, 'lamp', x, KY + 8); if (lv >= 4) ipObj(M, 'rs_tank', cx + 4, h - 3); if (lv >= 5) ipObj(M, 'isl_fountain', w - 4, h - 4);
   const spots = []; for (let y = KY + 3; y <= h - 5; y += 4) for (let k = 4; k < w; k += 6) for (const x of [cx - k, cx + k]) if (x >= 3 && x <= w - 4) spots.push([x, y]);
   spots.sort((a, b) => Math.abs(a[0] - cx) - Math.abs(b[0] - cx) || a[1] - b[1]);
-  M.tables = []; M.seats = []; for (const [x, y] of spots.slice(0, E.tb)) { const o = rs7Put(M, 'table', x, y); const tb = { x: o.px, y: o.py + 6, seats: [] };
+  M.tables = []; M.seats = []; for (const [x, y] of spots.slice(0, E.tb)) { const o = rs7Put(M, 'table', x, y, { xact: 'rs8sit' }); const tb = { x: o.px, y: o.py + 6, seats: [] };
     for (const s of [-1, 1]) { const c = rs7Put(M, s < 0 ? 'chairR' : 'chairL', x + s, y, { solid: false }); const st = { x: c.px, y: c.py - 1, dir: s < 0 ? 'right' : 'left', tb, cust: null }; tb.seats.push(st); M.seats.push(st); }
     M.tables.push(tb); }
   M.door = { x: cx * 16 + 8, y: (h - 2) * 16 + 4 }; M.spawn = { x: cx * 16 + 8, y: (h - 3) * 16 + 4 };
@@ -72,7 +72,7 @@ hookBefore('rsGo', (on, lv) => { const P = G.P; if (actBusy()) return HOOK_SKIP;
   transition(() => { if (P.map === 'world') { P.retX = P.x; P.retY = P.y; } else if (!P.retX) { P.retX = RS6.door ? RS6.door.x : WAYSTONES[0].x * 16; P.retY = RS6.door ? RS6.door.y + 24 : WAYSTONES[0].y * 16; }
     P.inside = null; P.rsVisit = on; const M = makeResto(on, lv); setMap(M, M.spawn.x, M.spawn.y, 'up'); rs7StaffSpawn(M); banner('🍜 ' + on, RS_N[lv] + ' · ' + RS7_EX[ex].n()); rs7BoxHint(); }); return HOOK_SKIP; });
 // si se carga la partida dentro del restaurante, el personal vuelve
-hookAfter('setMap', M => { try { if (M && M.rs7 && !(M.staff || []).some(e => !e.remove && G.ents.includes(e))) rs7StaffSpawn(M); } catch (e) { errOnce('rs7staff', e); } });
+hookAfter('setMap', () => { const M = G.map; try { if (M && M.rs7 && !(M.staff || []).some(e => !e.remove && G.ents.includes(e))) rs7StaffSpawn(M); } catch (e) { errOnce('rs7staff', e); } });
 
 // ---------- caja (el local abre solo con personal) ----------
 function rs7BoxHint() { if (!rs7Own()) return; const C = rs7C(), b = rs7Box(C); if (b > 0) setTimeout(() => toast('💰 ' + L2('La caja del restaurante tiene ', 'The restaurant till has ') + fmt(b) + L2(' de oro: recógelo en el atril de turnos.', ' gold: collect it at the shift stand.'), 'quest', 5), 900); }
@@ -81,12 +81,12 @@ XACT.rsshift[0] = () => ACT.k ? '' : (rs7Own() && rs7Box(rs7C()) > 0 ? '💰 ' +
 
 // ---------- turno ----------
 hookBefore('rsShift', () => { const P = G.P, M = G.map; if (!M || !M.rs7) return; if (rs7Collect()) return HOOK_SKIP; if (actBusy()) return HOOK_SKIP;
-  const R = rsMe(); if (!R || rsMapId(R.on) !== M.id) { toast(L2('Solo los socios trabajan en este restaurante.', 'Only partners work in this restaurant.'), 'warn'); return HOOK_SKIP; }
+  const R = rsMe(); if (!R || (rsMapId(R.on) !== M.id && rsMapId(R.on) + '_vip' !== M.id)) { toast(L2('Solo los socios trabajan en este restaurante.', 'Only partners work in this restaurant.'), 'warn'); return HOOK_SKIP; }
   const C = rs7C(); Object.assign(ACT, { k: 'rest7', t: RS7_SHIFT, hand: null, cook: null, served: 0, earn: 0, tips: 0, lost: 0, next: 1, lv: M._lv, onAtk: () => { rs7Atk(); return true; } });
   M.pass.list = []; for (const e of M.staff || []) e.job7 = null;
   banner('🍽 ' + L2('¡Restaurante abierto!', 'Restaurant open!'), (M.staff && M.staff.length ? L2('Tu personal cocina y sirve. ', 'Your staff cook and serve. ') : '') + L2('Fogón (⚔ y espera) o pase (⚔) → mesa del cliente (⚔).', 'Stove (⚔ and wait) or pass (⚔) → customer\'s table (⚔).')); sfx('quest'); netPresence(true); return HOOK_SKIP; });
 V6_PRES.push(o => { if (ACT.k === 'rest7') o.rsb = 1; const P = G.P; if (P && P.rest && P.rest.o === evMe() && P.restC) { const C = rs7C(); o.rsx = [P.rest.o, C.ex, C.st.chef, C.st.mesero]; } });
-V6_RECVS.push((r, pr) => { const P = G.P; if (!P || !P.rest || P.rest.o === evMe() || !Array.isArray(pr.rsx) || pr.rsx[0] !== P.rest.o) return; const C = rs7C(), ex = clamp(pr.rsx[1] | 0, 0, 3);
+V6_RECVS.push((r, pr) => { const P = G.P; if (!P || !P.rest || P.rest.o === evMe() || !Array.isArray(pr.rsx) || pr.rsx[0] !== P.rest.o) return; const C = rs7C(), ex = clamp(pr.rsx[1] | 0, 0, RS7_EX.length - 1);
   const ch = clamp(pr.rsx[2] | 0, 0, RS7_ST.chef.max[ex]), ms = clamp(pr.rsx[3] | 0, 0, RS7_ST.mesero.max[ex]); if (C.ex !== ex || C.st.chef !== ch || C.st.mesero !== ms) { C.ex = ex; C.st.chef = ch; C.st.mesero = ms; markDirty(); } });
 const rs7Wait = M => M.seats.filter(s => s.cust && s.cust.ph === 'wait' && !s.cust.done);
 // lo que falta por cocinar: pedidos que esperan menos lo que ya está en el pase, en la mano o en el fuego
@@ -119,10 +119,12 @@ function rs7Staff(M, B, dt) { const team = rsTeam();
 V33_TICKS.push(dt => { if (ACT.k !== 'rest7') return; dt = Math.min(0.05, dt || 0.016); const B = ACT, P = G.P, M = G.map; if (!M || !M.rs7 || P.dead) { rs7End(false); return; } B.t -= dt; const team = rsTeam();
   if (B.cook) { if (Math.hypot(P.x - B.cook.s.x, P.y - B.cook.s.y) < 26) { B.cook.p += dt / (team ? 1.3 : 2.0); if (Math.random() < dt * 6) part(B.cook.s.x, B.cook.s.y - 30, { vz: 30, g: -20, life: 0.6, c: '#e8e8e8', s: 2 }); if (B.cook.p >= 1) { B.hand = B.cook.i; floatText(P.x, P.y - 44, RS7_DISH[B.hand][0] + ' ' + L2('¡listo!', 'ready!'), '#ffffff'); sfx('coin'); B.cook = null; } } }
   // llegan grupos de 1-2 a una mesa libre
-  B.next -= dt; if (B.next <= 0 && B.t > 10) { const free = M.tables.filter(t => t.seats.every(s => !s.cust)); if (free.length) { const tb = pick(free), n = Math.random() < 0.55 ? 2 : 1, nd = M.stoves.length;
-      for (let k = 0; k < n; k++) { const s = tb.seats[k], e = actNpc('parroquiano' + Math.floor(Math.random() * 6), M.door.x + (k ? 10 : -6), M.door.y, M.id); if (e) s.cust = { e, dish: Math.floor(Math.random() * nd), pat: RS7_PAT + M._lv * 2, ph: 'come' }; } }
-    B.next = Math.max(1.6, 6.5 - M._lv * 0.45 - M.tables.length * 0.18) * (0.75 + Math.random() * 0.5); }
+  B.next -= dt; if (B.next <= 0 && B.t > 10) { const free = M.tables.filter(t => t.seats.every(s => !s.cust)); if (free.length) { const tb = pick(free), n = Math.random() < 0.55 ? 2 : 1, nd = M.nd || M.stoves.length;
+      for (let k = 0; k < n; k++) { const s = tb.seats[k], crit = rs8Crit(M, B), e = actNpc(crit ? 'rs8_critic' : 'parroquiano' + Math.floor(Math.random() * 6), M.door.x + (k ? 10 : -6), M.door.y, M.id); const pt = (RS7_PAT + M._lv * 2) * (crit ? 0.7 : M.vip ? 1.3 : 1); if (e) s.cust = { e, dish: rs8Dish(M, nd), pat: pt, pm: pt, ph: 'come', crit }; } }
+    B.next = Math.max(1.6, 6.5 - M._lv * 0.45 - M.tables.length * 0.18) * (0.75 + Math.random() * 0.5) * (M.vip ? 2.6 : 1); }
+  rs8Guests(M, B);
   for (const s of M.seats) { const c = s.cust; if (!c) continue;
+    if (c.rem && (c.ph === 'leave' || c.ph === 'eat')) { s.cust = null; continue; }   // 7.88: jugador invitado (no se mueve ni se borra aquí)
     if (c.ph === 'come') { npcStep(c.e, s.x, s.y, 60, dt); if (aDist(c.e, s) < 3) { c.ph = 'wait'; c.e.dir = s.dir; setAnim(c.e, 'sit'); } }
     else if (c.ph === 'wait') { c.pat -= dt; c.e.dir = s.dir; if (c.pat <= 0) { B.lost++; floatText(s.x, s.y - 40, L2('Me voy…', 'I\'m leaving…'), '#ff8a8a'); c.ph = 'leave'; } }
     else if (c.ph === 'eat') { c.et -= dt; if (c.et <= 0) c.ph = 'leave'; }
@@ -130,7 +132,7 @@ V33_TICKS.push(dt => { if (ACT.k !== 'rest7') return; dt = Math.min(0.05, dt || 
   if (G.ents.some(e => e.remove && e.map === M.id)) G.ents = G.ents.filter(q => !q.remove);
   rs7Staff(M, B, dt);
   mgHud(`🍽 ${B.hand !== null ? RS7_DISH[B.hand][0] + ' ' : ''}${B.cook ? '🔥 ' + Math.round(B.cook.p * 100) + '% · ' : ''}😋 ${B.served} · 💰 ${fmt(B.earn + B.tips)}${team ? ' · 👥' : ''} · ${Math.ceil(B.t)} s`); if (B.t <= 0) rs7End(true); });
-function rs7End(fin) { const B = ACT, P = G.P, M = G.map; if (B.k !== 'rest7') return; if (M && M.seats) for (const s of M.seats) { if (s.cust && s.cust.e) s.cust.e.remove = true; s.cust = null; } if (M && M.pass) M.pass.list = []; for (const e of (M && M.staff) || []) e.job7 = null;
+function rs7End(fin) { const B = ACT, P = G.P, M = G.map; if (B.k !== 'rest7') return; if (M && M.seats) for (const s of M.seats) { if (s.cust && s.cust.e && !s.cust.rem) s.cust.e.remove = true; s.cust = null; } if (M && M.pass) M.pass.list = []; for (const e of (M && M.staff) || []) e.job7 = null;
   G.ents = G.ents.filter(q => !q.remove); const team = rsTeam(); actClean(); actEnd(); netPresence(true); if (!fin) return;
   const C = rs7C(), wage = rs7Own() ? C.st.chef * RS7_ST.chef.wage + C.st.mesero * RS7_ST.mesero.wage : 0, tot = Math.max(0, Math.round(B.earn + B.tips - wage));
   P.gold += tot; const R = rsMe(), add = B.served * 10 + (team ? B.served * 5 : 0), lv0 = rsLv(C.xp); C.xp += add; const lv1 = rsLv(C.xp);
@@ -149,7 +151,7 @@ function r7Txt(t, x, y, col, sz) { sz = sz || 9; const k = t + '|' + col + '|' +
 WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.rs7) return; const B = ACT, on = B.k === 'rest7';
   if (M.pass.list.length) M.pass.list.slice(0, 6).forEach((d, i) => r7Txt(RS7_DISH[d][0], M.pass.x - cx - 15 + (i % 3) * 15, M.pass.ky - cy + 6 - Math.floor(i / 3) * 9, '#fff', 10));
   if (!on) return;
-  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); r7Txt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, c.pat / (RS7_PAT + M._lv * 2)), 2); }
+  for (const s of M.seats) { const c = s.cust; if (!c || c.ph !== 'wait') continue; const x = s.x - cx, y = s.y - cy - 40; bubble(x, y, 22, 16); r7Txt(RS7_DISH[c.dish][0], x, y - 4, '#000', 10); ctx.fillStyle = c.pat > 10 ? '#3ac04a' : '#e83a3a'; ctx.fillRect(x - 11, y + 2, 22 * Math.max(0, Math.min(1, c.pat / (c.pm || RS7_PAT + M._lv * 2))), 2); }
   for (const s of M.stoves) r7Txt(RS7_DISH[s.i][0], s.x - cx, s.y - cy - 36, '#ffffff', B.cook && B.cook.s === s ? 13 : 9);
   for (const e of M.staff || []) { const j = e.job7; if (!j) continue; if (e.rs7s === 'chef' && j.ph === 'cook') { const x = j.s.x - cx, y = j.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 3); ctx.fillStyle = '#ff9a3a'; ctx.fillRect(x - 14, y, 28 * j.p, 3); } else if (j.ph === 'carry' || j.ph === 'pass') r7Txt(RS7_DISH[j.dish][0], e.x - cx + 9, e.y - cy - 28, '#fff', 10); }
   if (B.cook) { const x = B.cook.s.x - cx, y = B.cook.s.y - cy - 46; ctx.fillStyle = '#1a1a1e'; ctx.fillRect(x - 14, y, 28, 4); ctx.fillStyle = '#ffd040'; ctx.fillRect(x - 14, y, 28 * B.cook.p, 4); }
