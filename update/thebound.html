@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v7.83 · Online con más plazas libres</div>
+  <div class="tfoot">v7.84 · Online más ligero</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12897,7 +12897,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '7.83', GAME_BUILD = 405;
+const GAME_VER = '7.84', GAME_BUILD = 406;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound';
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12905,6 +12905,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "7.84", "b": 406, "d": "2026-12-10", "es": ["\ud83d\udcf6 Online por internet con mensajes mucho más ligeros: tu personaje ya no manda su aspecto, equipo y rangos 5 veces por segundo, solo lo que cambia (casi siempre la posición). Unas 10 veces menos datos, gasta menos datos móviles y deja el online listo para crecer. Todo se ve igual que antes."], "en": ["\ud83d\udcf6 Internet online with much lighter messages: your character no longer sends its look, gear and ranks 5 times a second, only what changes (almost always its position). About 10 times less data, uses less mobile data and gets online ready to grow. Everything looks the same as before."]},
 {"v": "7.83", "b": 405, "d": "2026-12-10", "es": ["\ud83d\udca4 Online: si llevas 5 minutos sin tocar la pantalla ni moverte en un mundo (10 en sala privada), sales solo para dejar la plaza a otros, con aviso 30 s antes. Al volver a tocar o moverte, entras otra vez a la misma sala.", "\ud83c\udf10 Online lleno: ahora te dice que puedes seguir jugando sin conexión y lo vuelve a intentar solo cada minuto (hasta 30 veces). Cuando hay sitio, entras y te avisa."], "en": ["\ud83d\udca4 Online: if you go 5 minutes without touching the screen or moving in a world (10 in a private room), you leave by yourself to free the slot for others, with a warning 30 s before. When you touch or move again, you rejoin the same room.", "\ud83c\udf10 Online full: it now tells you that you can keep playing offline and tries again by itself every minute (up to 30 times). When a slot opens, you join and get a notice."]},
 {"v": "7.82", "b": 404, "d": "2026-12-10", "es": ["\ud83d\uddbc El perfil de otro jugador muestra la foto de su personaje tal como se ve ahora: su piel, peinado, armadura y cosméticos, con el mismo dibujo HD del juego.", "\u26a1 Su poder sale arriba, junto al nivel, en el menú y en el perfil (con perfil privado sale \ud83d\udd12)."], "en": ["\ud83d\uddbc Another player's profile shows a picture of their character exactly as it looks now: skin, hairstyle, armour and cosmetics, with the game's same HD drawing.", "\u26a1 Their power appears at the top, next to their level, in the menu and the profile (\ud83d\udd12 with a private profile)."]},
 {"v": "7.81", "b": 403, "d": "2026-12-10", "es": ["\ud83d\udc64 Toca a otro jugador (online o WiFi): sale un menú pequeño con 3 opciones: Ver perfil (otra ventana pequeña con su título, gremio, equipo y estadísticas), Agregar amistad e Intercambiar.", "\ud83e\udd1d Intercambio entre jugadores con 30 niveles de diferencia como mucho y del mismo modo de juego: armas, armaduras, materiales y dinero (también puedes donar sin pedir nada). Cada objeto muestra su valor de tienda y abajo te dice si el cambio te conviene, es justo o pierdes. Solo se cambia cuando los dos confirman lo mismo; si alguien toca su oferta, hay que volver a confirmar. Sin duplicados: al confirmar, lo tuyo queda apartado y guardado; si se corta la conexión, se resuelve solo al volver a coincidir (lo suyo o lo tuyo de vuelta, nunca en los dos lados). En Supervivencia se intercambia con Vínculo Platinum.", "\ud83d\udd14 Cuando te piden un intercambio sale un aviso arriba con Aceptar y Rechazar, aunque tengas otra ventana abierta. \ud83d\udd12 Ajustes \u203a Amigos y perfil: perfil privado, «No recibir solicitudes de intercambio» y tu lista de amigos, con quién está conectado contigo.", "\ud83c\udf10 El online ocupa menos plazas: la pantalla de título ya no se conecta a Photon 25 s cada vez que abres el juego, en segundo plano se suelta la conexión a los 90 s (al volver entra solo a la misma sala) y mirando la lista de mundos sin entrar se desconecta a los 2 minutos.", "\u26cf Supervivencia: arreglada la «pared invisible» en los bordes de las regiones. Lo que construías, rompías o talabas cerca del borde no se actualizaba en la región de al lado: tus paredes bloqueaban sin verse, o lo roto seguía en pie. Ahora las dos regiones quedan iguales.", "\u26cf Supervivencia: el agua ya no cambia de color en línea recta entre un pantano y un lago normal; pasa poco a poco de un color al otro. Sin coste de fps."], "en": ["\ud83d\udc64 Tap another player (online or WiFi): a small menu with 3 options appears: View profile (another small window with their title, guild, gear and stats), Add friend and Trade.", "\ud83e\udd1d Trading between players at most 30 levels apart and in the same game mode: weapons, armour, materials and money (you can also donate without asking for anything). Each item shows its shop value and the bottom line tells you whether the deal is good for you, fair or a loss. Items change hands only when both confirm the same offers; if someone changes their offer, you must confirm again. No duplicates: when you confirm, your offer is set aside and saved; if the connection drops, it settles by itself when you meet again (their items or yours back, never on both sides). In Survival you trade with Platinum Bond.", "\ud83d\udd14 When someone asks you to trade, a notice with Accept and Decline appears at the top, even with another window open. \ud83d\udd12 Settings \u203a Friends and profile: private profile, «Do not receive trade requests» and your friends list, showing who is connected with you.", "\ud83c\udf10 Online uses fewer slots: the title screen no longer connects to Photon for 25 s every time you open the game, in the background the connection is released after 90 s (it rejoins the same room when you return) and looking at the worlds list without joining disconnects after 2 minutes.", "\u26cf Survival: fixed the «invisible wall» at region borders. What you built, broke or chopped near a border was not updated in the next region: your walls blocked without being seen, or broken things still stood. Now both regions match.", "\u26cf Survival: water no longer changes colour in a straight line between a swamp and a normal lake; it blends gradually. No fps cost."]},
@@ -83186,6 +83187,50 @@ setInterval(() => { try {
     toast('\ud83d\udca4 ' + L2('Fuera del online por inactividad. Toca para volver.', LX(19584,'Out of online for being idle. Tap to come back.')), 'info', 6); phnRefresh();
   }
 } catch (e) { errOnce('phn83 tick', e); } }, 5000);
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v784_ligero.js*/
+// ================= v7.84: ONLINE CON MENSAJES LIGEROS (las dos ediciones, solo ganchos, solo Photon) =================
+// Cada jugador mandaba su presencia entera (~0,8-1,5 KB: aspecto, equipo, rangos, todo lo de cada sistema) 5 veces por
+// segundo. Ahora, por internet (Photon), se manda entera solo cada 5 s, al entrar alguien en la sala o si cambia mucho
+// (mensaje «base», _f = número de base) y entre medias solo lo que cambió respecto a esa base (_d = número de la base,
+// _r = claves quitadas): casi siempre id, x, y, dirección y animación (~60-100 B). Quien recibe junta el cambio con la
+// última base de ese jugador y el juego ve exactamente el mismo objeto que antes. Si no tiene esa base (acaba de entrar,
+// o se perdió), ignora los cambios hasta la siguiente base (\u2264 5 s). Las bases siempre van a toda la sala, no solo al grupo
+// del mapa. Mismo número de mensajes, ~6-8 veces menos datos. Solo se mandan cambios si todos los de la sala tienen esta
+// versión (lt84 en la base); con alguien de una versión vieja se sigue mandando todo como antes. WiFi local no cambia.
+const LT84 = { base: null, bj: null, seq: 0, bt: -99, n: 0, force: 1, rx: new Map(), sent: 0, full: 0 };
+function lt84AllNew() { for (const r of G.remote.values()) if (r.phn && !r.lt84) return false; return true; }
+hookBefore('phnFlush', function () { try {
+  if (!phnIn() || !PHN.out || G.t - PHN.lastSend < PHN_RATE) return;
+  const o = PHN.out; if (o._f || o._d) return;   // ya preparado
+  let n = 0; try { n = PHN.c.myRoomActorCount ? PHN.c.myRoomActorCount() | 0 : 0; } catch (e) { }
+  if (n > LT84.n) LT84.force = 1; LT84.n = n;   // alguien entró: que reciba una base enseguida
+  const J = {}; for (const k in o) J[k] = JSON.stringify(o[k]);
+  let full = LT84.force || !LT84.base || performance.now() - LT84.bt > 5000 || !lt84AllNew(), d = null;
+  if (!full) {
+    d = { id: o.id, _d: LT84.seq }; let sz = 0, tot = 0; const B = LT84.bj, rm = [];
+    for (const k in J) { tot += J[k].length + k.length; if (k !== 'id' && J[k] !== B[k]) { d[k] = o[k]; sz += J[k].length + k.length; } }
+    for (const k in B) if (!(k in J)) rm.push(k); if (rm.length) d._r = rm;
+    if (sz > tot * 0.6) full = true;   // cambió casi todo: mejor una base nueva
+  }
+  if (full) {
+    LT84.seq = LT84.seq % 999999 + 1; LT84.base = o; LT84.bj = J; LT84.bt = performance.now(); LT84.force = 0;
+    PHN.out = Object.assign({}, o, { _f: LT84.seq, lt84: 1 }); PHN.lastAll = -99; LT84.full++;   // la base va a toda la sala
+  } else PHN.out = d;
+  LT84.sent++;
+} catch (e) { errOnce('lt84 send', e); } });
+hookAround('phnRecv', function (next, code, content, actorNr) {
+  if (code !== 1 || typeof content !== 'string' || (content.indexOf('"_d":') < 0 && content.indexOf('"_f":') < 0)) return next(code, content, actorNr);
+  let p; try { p = JSON.parse(content); } catch (e) { return; } if (!p || typeof p !== 'object' || Array.isArray(p)) return;
+  const an = actorNr | 0;
+  if (p._f) { LT84.rx.set(an, { s: p._f, o: p }); return next(code, content, actorNr); }
+  const c = LT84.rx.get(an); if (!c || c.s !== p._d) return;   // sin su base: esperar a la siguiente
+  const m = Object.assign({}, c.o, p); delete m._d; delete m._r; if (Array.isArray(p._r)) for (const k of p._r) if (typeof k === 'string' && k !== 'id') delete m[k];
+  return next(code, JSON.stringify(m), actorNr);
+});
+hookAfter('phnLeftRoom', () => { LT84.rx.clear(); LT84.base = null; LT84.bj = null; LT84.force = 1; LT84.n = 0; });
+hookAfter('phnJoined', () => { LT84.force = 1; });
+V6_RECVS.push((r, pr) => { r.lt84 = !!pr.lt84; });
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================

@@ -1,23 +1,21 @@
 {
- "build": 405,
- "ver": "7.83",
+ "build": 406,
+ "ver": "7.84",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92778586,
- "sha256": "124b3beae158681330a5d892cac9058c3f84f4cbae60928dc4beb1d4436287f1",
+ "size": 92782886,
+ "sha256": "75498a71de76deb06733e998b10f38278c3f3117b9729d9deabb2d69b1a75cea",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63772193,
- "gzSha256": "a40a78d0a7ada752a98468b68ad205230fd59fea166a329994614c4a213ffeed",
+ "gzSize": 63773758,
+ "gzSha256": "00feb5ab7c551802c8583f0852168395ab5769c950b7bb7d852dc366da72fc9d",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "💤 Online: si llevas 5 minutos sin tocar la pantalla ni moverte en un mundo (10 en sala privada), sales solo para dejar la plaza a otros, con aviso 30 s antes. Al volver a tocar o moverte, entras otra vez a la misma sala.",
-   "🌐 Online lleno: ahora te dice que puedes seguir jugando sin conexión y lo vuelve a intentar solo cada minuto (hasta 30 veces). Cuando hay sitio, entras y te avisa."
+   "📶 Online por internet con mensajes mucho más ligeros: tu personaje ya no manda su aspecto, equipo y rangos 5 veces por segundo, solo lo que cambia (casi siempre la posición). Unas 10 veces menos datos, gasta menos datos móviles y deja el online listo para crecer. Todo se ve igual que antes."
   ],
   "en": [
-   "💤 Online: if you go 5 minutes without touching the screen or moving in a world (10 in a private room), you leave by yourself to free the slot for others, with a warning 30 s before. When you touch or move again, you rejoin the same room.",
-   "🌐 Online full: it now tells you that you can keep playing offline and tries again by itself every minute (up to 30 times). When a slot opens, you join and get a notice."
+   "📶 Internet online with much lighter messages: your character no longer sends its look, gear and ranks 5 times a second, only what changes (almost always its position). About 10 times less data, uses less mobile data and gets online ready to grow. Everything looks the same as before."
   ]
  }
 }
