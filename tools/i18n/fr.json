@@ -21784,5 +21784,10 @@
 "A slot opened! You are online now.": "Une place s'est libérée ! Tu es en ligne.",
 "You have been idle for a while: in 30 s you will leave online to free a slot. Tap the screen to stay.": "Tu es inactif depuis un moment : dans 30 s tu quitteras le mode en ligne pour libérer une place. Touche l'écran pour rester.",
 "You left online for being idle, to free a slot for others. Tap the screen or move and you rejoin by yourself.": "Tu as quitté le mode en ligne pour inactivité, afin de libérer une place. Touche l'écran ou bouge et tu reviens tout seul.",
-"Out of online for being idle. Tap to come back.": "Hors ligne pour inactivité. Touche pour revenir."
+"Out of online for being idle. Tap to come back.": "Hors ligne pour inactivité. Touche pour revenir.",
+"Shiny armour!": "Armure Shiny !",
+"+25% defence and HP · Radiance passive": "+25 % de défense et de PV · passif Rayonnement",
+"Radiance passive: +3% damage and −3% damage taken against monsters (−1% in PvP). Glows around you.": "Passif Rayonnement : +3 % de dégâts et −3 % de dégâts subis contre les monstres (−1 % en JcJ). Brille autour de toi.",
+"The Colossus unravels": "Le Colosse se défait en fils",
+"10 minutes passed. Your damage counts for the weekly ranking; come back tomorrow (weekends).": "10 minutes sont passées. Tes dégâts comptent pour le classement hebdomadaire ; reviens demain (week-ends)."
 }

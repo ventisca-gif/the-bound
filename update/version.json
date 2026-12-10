@@ -1,25 +1,29 @@
 {
- "build": 408,
- "ver": "7.86",
+ "build": 409,
+ "ver": "7.87",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92803417,
- "sha256": "ff4e81603fe3e8f31594fbd9623ef30ffbde3ec42b5bc1a75e6d35cf11c8e566",
+ "size": 92816997,
+ "sha256": "f565b6b7e57180cc8b3608127a4309b1a28c821b77f1238afc5c0be0370b96b8",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63781228,
- "gzSha256": "4d9f6bbbb92fcbbe8e3774e3d7ed355521543bf1610820e476bbe390514fa5c3",
+ "gzSize": 63786338,
+ "gzSha256": "aa7f3264fa533b341a759772776aa428a927363206325b69b4b7d4793c785637",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏙 Países en HD: todas las casas, edificios, monumentos y objetos de la calle de Japón, Lima, Lima Norte, México (con Acapulco), España, Trujillo, Cusco y Machu Picchu se repintan a doble resolución: ventanas con marco y cristal que refleja el cielo, ventanas encendidas con luz cálida, paredes de estuco con grano y sombra bajo cornisas, balcones y toldos, letreros con brillo y contorno suave.",
-   "🚕 Coches, taxis, combis, buses, el Metropolitano, el tren, motos, vochos y vespas también en HD.",
-   "⚡ Sin lag: se preparan poco a poco en ratos libres (la misma cola de las aldeas HD) y cuestan lo mismo que antes; los FPS en los países no cambian (60 en un móvil rápido)."
+   "✦ Nueva rareza de armadura: Shiny (0,5 %, más rara que Excelente). Cualquier casco, armadura, pantalón o botas puede salir Shiny: +25 % de defensa y vida y la pasiva Resplandor.",
+   "🌈 Resplandor: +3 % de daño y −3 % de daño recibido contra monstruos por cada pieza Shiny (hasta 4). En PvP solo −1 % de daño recibido por pieza, para no romper los duelos.",
+   "✨ Las piezas Shiny dan un aura irisada HD que sigue tu silueta (no son puntitos); más piezas, más brillo. Se ve en el online y se prepara en ratos libres, sin lag.",
+   "🤝 En el intercambio se ve la rareza de cada armadura (Mala, Buena, Excelente o Shiny) y se pasa con ella; una Shiny vale mucho más.",
+   "🕸 El Coloso del Telar (jefe de fin de semana) se deshace a los 10 minutos si nadie lo mata; tu daño cuenta para la clasificación."
   ],
   "en": [
-   "🏙 Countries in HD: every house, building, monument and street object in Japan, Lima, North Lima, Mexico (with Acapulco), Spain, Trujillo, Cusco and Machu Picchu is repainted at double resolution: framed windows with glass reflecting the sky, warmly lit windows, stucco walls with grain and shade under cornices, balconies and awnings, glossy signs and a soft outline.",
-   "🚕 Cars, taxis, combis, buses, the Metropolitano, the train, motorbikes, Beetles and Vespas in HD too.",
-   "⚡ No lag: they are prepared little by little in spare time (the same queue as the HD villages) and cost the same as before; FPS in the countries doesn't change (60 on a fast phone)."
+   "✦ New armour rarity: Shiny (0.5%, rarer than Excellent). Any helmet, armour, trousers or boots can drop Shiny: +25% defence and HP and the Radiance passive.",
+   "🌈 Radiance: +3% damage and −3% damage taken against monsters per Shiny piece (up to 4). In PvP only −1% damage taken per piece, so duels stay fair.",
+   "✨ Shiny pieces give an HD iridescent aura that follows your silhouette (not dots); more pieces, more glow. It shows online and is prepared in spare time, without lag.",
+   "🤝 Trades show each armour's rarity (Poor, Good, Excellent or Shiny) and it is kept; a Shiny is worth much more.",
+   "🕸 The Loom Colossus (weekend boss) unravels after 10 minutes if nobody kills it; your damage counts for the ranking."
   ]
  }
 }
