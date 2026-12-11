@@ -1,29 +1,33 @@
 {
- "build": 418,
- "ver": "7.96",
+ "build": 419,
+ "ver": "7.97",
  "date": "2026-12-11",
  "file": "thebound.html",
- "size": 92931443,
- "sha256": "d34e1ec396dfa79fa9bc3a9914edc4d8177ff917cf891a33921648957b91ec92",
+ "size": 92983498,
+ "sha256": "1b193ac3d034a9c014ffe7fec4c0e508af9370db3d720d1b9e40e18b2bf766ca",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63833505,
- "gzSha256": "50532089d988cc33b8d52dad7a7a5cccc3bc60fa48bd23120536052dd3f1d00c",
+ "gzSize": 63850734,
+ "gzSha256": "4551873d0442cdd0442dd9dbbbcc22b563ec80391e8698b2244bcd1ca18c4c43",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🌙 Ropa gótica turquesa: La Luna Sonriente (jefe del Velo Roto, nivel 350) suelta la Peluca Gatuna de Coletas Turquesa, el Corsé Nocturno Turquesa con Sobrefalda y las Medias Negras con Encaje Blanco. 15 % por prenda en cada victoria y segura a los 20 intentos; la barra del jefe enseña lo que te falta.",
-   "🖤 Morwenna (Albor) vende el conjunto de dragón negro y morado: Torera Alada de Dragón Negro y Sobrefalda de Ala de Dragón. Es lo más caro de su taller.",
-   "💇 Armario › Pelucas: pestaña nueva con todas las pelucas (las góticas y la nueva), separadas de los sombreros de Cabeza.",
-   "✕ Barra de vida de los jefes: botón para ocultarla, vuelve si te alejas y te acercas otra vez. Arreglado: ya no se queda en pantalla si te vas del mapa en plena pelea.",
-   "🎁 Edición Play Store: el botín del jefe sale ahora bajo su barra de vida, como en el APK original."
+   "🧑‍🍳 Tu restaurante tiene equipo propio: cada chef, mesero, mesera y pianista tiene nombre, aspecto y nivel. Cada local sale con personal distinto, que no se parece a los demás NPC.",
+   "👗 Vestidor del personal (Carta y gestión › Tu equipo, o hablando con ellos): nombre, pelo, maquillaje, ojos, piel y uniforme, con vista en 4 direcciones. 10 estilos rápidos (entre ellos la mesera gótica de pelo negro azabache y maquillaje blanco) y 10 uniformes. Los socios y los invitados lo ven igual.",
+   "⭐ Niveles del personal (1 a 5): suben cocinando y sirviendo; cada nivel trabaja más rápido y sube la caja. Al nivel 5 su uniforme pasa a tu Armario (cofias, vestido gótico, de bistró, de café y VIP, chalecos y frac).",
+   "💬 Habla con ellos: el chef te deja probar el plato del día (+40 % de vida y maná, cada 3 min), los meseros te cuentan cómo va el local y puedes darles ánimos (+20 % de rapidez un turno).",
+   "🎉 Eventos en el turno: hora punta (20 s con más clientes y propinas dobles), familias de 4 (bonus del 50 % si los sirves a todos) y clientes que se quejan (ve a su mesa sin nada en las manos y pulsa ⚔ para invitarles al postre; un mesero de nivel 3 o más lo arregla solo).",
+   "🎹 Pianista para el salón VIP (se contrata en la gestión con el salón VIP abierto): los clientes VIP esperan un 20 % más y dejan un 25 % más de propina. Puedes pedirle una canción.",
+   "🖤 Pelo nuevo: Negro azabache, un negro puro que no tira a azul. Los dibujos del personal se preparan poco a poco para no dar tirones."
   ],
   "en": [
-   "🌙 Turquoise gothic clothes: The Smiling Moon (Broken Veil boss, level 350) drops the Turquoise Twin-Tail Wig with Cat Ears, the Turquoise Night Corset with Overskirt and the Black Socks with White Lace. 15% per piece on every win and guaranteed by the 20th try; the boss bar shows what you are missing.",
-   "🖤 Morwenna (Albor) sells the black and purple dragon outfit: Black Dragon Winged Bolero and Dragon Wing Overskirt. It is the priciest set in her workshop.",
-   "💇 Wardrobe › Wigs: a new tab with every wig (the gothic ones and the new one), apart from the hats in Head.",
-   "✕ Boss health bar: a button to hide it; it comes back if you walk away and come back. Fixed: it no longer stays on screen if you leave the map mid-fight.",
-   "🎁 Play Store edition: the boss loot now shows under its health bar, like in the original APK."
+   "🧑‍🍳 Your restaurant has its own team: every chef, waiter, waitress and pianist has a name, a look and a level. Each place starts with different staff that don't look like other NPCs.",
+   "👗 Staff wardrobe (Menu and management › Your team, or by talking to them): name, hair, makeup, eyes, skin and uniform, with a 4-direction preview. 10 quick styles (including the gothic waitress with jet-black hair and white makeup) and 10 uniforms. Partners and guests see them the same way.",
+   "⭐ Staff levels (1 to 5): they level up by cooking and serving; each level works faster and raises the till. At level 5 their uniform goes to your Wardrobe (maid caps, gothic, bistro, café and VIP dresses, waistcoats and tailcoat).",
+   "💬 Talk to them: the chef lets you taste the dish of the day (+40% HP and mana, every 3 min), waiters tell you how the place is doing and you can cheer them on (+20% speed for one shift).",
+   "🎉 Shift events: rush hour (20 s with more customers and double tips), families of 4 (50% bonus if you serve them all) and complaining customers (go to their table empty-handed and press ⚔ to offer dessert; a level 3+ waiter handles it alone).",
+   "🎹 Pianist for the VIP lounge (hire them in management once the VIP lounge is open): VIP customers wait 20% longer and tip 25% more. You can request a song.",
+   "🖤 New hair: Jet black, a pure black that doesn't look blue. Staff sprites are prepared bit by bit so there are no hitches."
   ]
  }
 }
