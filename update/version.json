@@ -1,21 +1,23 @@
 {
- "build": 416,
- "ver": "7.94",
- "date": "2026-12-10",
+ "build": 417,
+ "ver": "7.95",
+ "date": "2026-12-11",
  "file": "thebound.html",
- "size": 92900064,
- "sha256": "7e1b8df2168656a69f44cadcc39f5f95d48e192a8c0086b84c9a1e187132e7ed",
+ "size": 92901310,
+ "sha256": "0c78a8f23dede21e0077d8823a2770b1e01ef261f9ceb1d621ca2eba7bd1acdc",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63820050,
- "gzSha256": "04080cfb9ed4d621c0d0e8b415c2e38f8164fb0c73d4be048e71a322aa756dd7",
+ "gzSize": 63820788,
+ "gzSha256": "e9aa8f41ff4c0fbf62c1e0591e0df5b77568453d155f6c04199f0fcb76d522c1",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛡 Iconos de armadura arreglados: las armaduras de nivel 400 a 700 (100 piezas) usaban todas el mismo icono genérico, por eso en la Enciclopedia parecían repetidas y en el inventario no salía la pieza real. Ahora cada una tiene su icono dibujado con la propia armadura (y según tu clase), igual que las de nivel bajo."
+   "🛠 Edición Play Store: en las Tierras sin Pintar ya no salta un error en cada fotograma (esa edición no tiene Transmutador).",
+   "📶 Online: sin armadura Shiny, el juego ya no reenvía tu presencia completa cada vez que se recalculan tus estadísticas; menos mensajes al servidor y menos riesgo de llegar al límite. Las Shiny se ven igual: su color, el botón «🎨 Color Shiny» y el aura no cambian."
   ],
   "en": [
-   "🛡 Armour icons fixed: armour from level 400 to 700 (100 pieces) all used the same generic icon, so they looked repeated in the Encyclopedia and the inventory didn't show the real piece. Now each has its own icon drawn from the armour itself (and by your class), like the low-level ones."
+   "🛠 Play Store edition: the Unpainted Lands no longer throw an error every frame (that edition has no Transmuter).",
+   "📶 Online: without Shiny armour, the game no longer resends your full presence every time your stats are recalculated; fewer messages to the server and less risk of hitting the limit. Shiny armour looks the same: its colour, the «🎨 Shiny colour» button and the aura are unchanged."
   ]
  }
 }

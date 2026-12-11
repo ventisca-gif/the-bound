@@ -107,7 +107,7 @@ function a87Draw(c, A, col, row, x, y, w, h, ids) {
   try { c.drawImage(fx, Math.round(x - (COS_AURA_FX.padX + f.ox) * sx), Math.round(y - (COS_AURA_FX.padY + f.oy) * sy), Math.round(192 * sx), Math.round(176 * sy)); } finally { c.globalAlpha = o; c.globalCompositeOperation = op; } }
 hookBefore('atlasBlit', (c, A, col, row, x, y, w, h) => { const e = WDA.active; if (!e || WDA.capture || A !== e.atlas) return;
   const ids = e === G.P ? G.P._shi : e.shi; if (!ids || e.dead || e.dying || e.invis) return; try { a87Draw(c, A, col, row, x, y, w, h, ids); } catch (err) { errOnce('a87', err); } });
-hookAfter('calcStats', (r, P) => { if (P && P === G.P) { const s = a87Ids(P); if (s !== P._shi) { P._shi = /[^,]/.test(s) ? s : ''; if (typeof netPresence === 'function') try { netPresence(true); } catch (e) { } } } });
+hookAfter('calcStats', (r, P) => { if (P && P === G.P) { const s0 = a87Ids(P), s = /[^,]/.test(s0) ? s0 : ''; if (s !== (P._shi || '')) { P._shi = s;   /* 7.95: sin Shiny, ',,,' ya no se compara con '' (antes reenviaba la presencia en cada calcStats) */ if (typeof netPresence === 'function') try { netPresence(true); } catch (e) { } } } });
 // online: qué piezas Shiny lleva cada jugador (para pintar sus colores)
 hookAfter('extraPresence', (r, o) => { const P = G.P; if (P && P._shi && o) o.shi = P._shi; });
 hookAfter('extraRecv', (v, r, pr) => { if (!r || !pr) return; const s = typeof pr.shi === 'string' ? pr.shi.slice(0, 80).split(',').slice(0, 4).map(id => ITEMS[id] && ITEMS[id].t === 'armor' ? id : '').join(',') : '';
