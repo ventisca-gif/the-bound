@@ -21964,5 +21964,16 @@
 " has a new look": " の見た目が新しくなった",
 "max level": "最大レベル",
 "Each one levels up by cooking and serving (more speed and a bigger till). Talk to them in the restaurant to cheer them on or ask for something.": "それぞれ料理と配膳でレベルアップ（速度と売上がアップ）。 レストランで話しかけて励ましたり頼みごとをしよう。",
-"You have not hired anyone yet.": "まだ誰も雇っていない。"
+"You have not hired anyone yet.": "まだ誰も雇っていない。",
+"Rewards!": "報酬！",
+"You defeated ": "撃破：",
+"Portal chest": "ポータルの宝箱",
+"more": "その他",
+"bosses: ": "ボス：",
+"Bag full: the items marked ✕ did not fit.": "バッグがいっぱい：✕のアイテムは入りませんでした。",
+"OK!": "OK！",
+"🎁 When you beat a boss, a window shows everything you got: each item in its own square with its icon and amount, plus the gold and experience.": "🎁 ボスを倒すと、手に入れたものがすべてウィンドウに表示されます。アイテムごとにアイコンと数のマス、さらにゴールドと経験値も。",
+"🧥 New clothes show on your character (marked 🧥), armour shows its quality (Good, Excellent, Shiny) and anything that did not fit in the bag is crossed out with ✕.": "🧥 新しい服はキャラクターが着た姿で表示（🧥付き）、防具は品質（良、極上、Shiny）を表示し、バッグに入らなかったものは✕で示されます。",
+"✅ Press OK to close it. The portal chest also shows in this window.": "✅ OKを押すと閉じます。ポータルの宝箱もこのウィンドウに表示されます。",
+"Boss reward window (7.98)": "ボス報酬ウィンドウ（7.98）"
 }
