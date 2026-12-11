@@ -1,23 +1,29 @@
 {
- "build": 417,
- "ver": "7.95",
+ "build": 418,
+ "ver": "7.96",
  "date": "2026-12-11",
  "file": "thebound.html",
- "size": 92901310,
- "sha256": "0c78a8f23dede21e0077d8823a2770b1e01ef261f9ceb1d621ca2eba7bd1acdc",
+ "size": 92931443,
+ "sha256": "d34e1ec396dfa79fa9bc3a9914edc4d8177ff917cf891a33921648957b91ec92",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63820788,
- "gzSha256": "e9aa8f41ff4c0fbf62c1e0591e0df5b77568453d155f6c04199f0fcb76d522c1",
+ "gzSize": 63833505,
+ "gzSha256": "50532089d988cc33b8d52dad7a7a5cccc3bc60fa48bd23120536052dd3f1d00c",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🛠 Edición Play Store: en las Tierras sin Pintar ya no salta un error en cada fotograma (esa edición no tiene Transmutador).",
-   "📶 Online: sin armadura Shiny, el juego ya no reenvía tu presencia completa cada vez que se recalculan tus estadísticas; menos mensajes al servidor y menos riesgo de llegar al límite. Las Shiny se ven igual: su color, el botón «🎨 Color Shiny» y el aura no cambian."
+   "🌙 Ropa gótica turquesa: La Luna Sonriente (jefe del Velo Roto, nivel 350) suelta la Peluca Gatuna de Coletas Turquesa, el Corsé Nocturno Turquesa con Sobrefalda y las Medias Negras con Encaje Blanco. 15 % por prenda en cada victoria y segura a los 20 intentos; la barra del jefe enseña lo que te falta.",
+   "🖤 Morwenna (Albor) vende el conjunto de dragón negro y morado: Torera Alada de Dragón Negro y Sobrefalda de Ala de Dragón. Es lo más caro de su taller.",
+   "💇 Armario › Pelucas: pestaña nueva con todas las pelucas (las góticas y la nueva), separadas de los sombreros de Cabeza.",
+   "✕ Barra de vida de los jefes: botón para ocultarla, vuelve si te alejas y te acercas otra vez. Arreglado: ya no se queda en pantalla si te vas del mapa en plena pelea.",
+   "🎁 Edición Play Store: el botín del jefe sale ahora bajo su barra de vida, como en el APK original."
   ],
   "en": [
-   "🛠 Play Store edition: the Unpainted Lands no longer throw an error every frame (that edition has no Transmuter).",
-   "📶 Online: without Shiny armour, the game no longer resends your full presence every time your stats are recalculated; fewer messages to the server and less risk of hitting the limit. Shiny armour looks the same: its colour, the «🎨 Shiny colour» button and the aura are unchanged."
+   "🌙 Turquoise gothic clothes: The Smiling Moon (Broken Veil boss, level 350) drops the Turquoise Twin-Tail Wig with Cat Ears, the Turquoise Night Corset with Overskirt and the Black Socks with White Lace. 15% per piece on every win and guaranteed by the 20th try; the boss bar shows what you are missing.",
+   "🖤 Morwenna (Albor) sells the black and purple dragon outfit: Black Dragon Winged Bolero and Dragon Wing Overskirt. It is the priciest set in her workshop.",
+   "💇 Wardrobe › Wigs: a new tab with every wig (the gothic ones and the new one), apart from the hats in Head.",
+   "✕ Boss health bar: a button to hide it; it comes back if you walk away and come back. Fixed: it no longer stays on screen if you leave the map mid-fight.",
+   "🎁 Play Store edition: the boss loot now shows under its health bar, like in the original APK."
   ]
  }
 }
