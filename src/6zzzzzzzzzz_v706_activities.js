@@ -198,6 +198,8 @@ WORLD_DRAW.push((cx, cy) => {
       ctx.fillRect(left, y - 22 + i % 2 * 3, 8, 14 - i % 2 * 3);
       ctx.fillStyle = '#766478'; ctx.fillRect(left + 2, y - 10, 5, 2);
     }
+    // 7.95: la edición Play Store no tiene Transmutador (TM_FORM_IDS vacío): sin pedestal y sin error en cada fotograma
+    if (typeof TM_FORM_IDS === 'undefined' || !TM_FORM_IDS) return;
     const [bx, by] = screen(braceletAt);
     const forms = TM_FORM_IDS.filter(id => p.braceletTrials?.[id]);
     const rows = Math.max(1, Math.ceil(forms.length / 4));
