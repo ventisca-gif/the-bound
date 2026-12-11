@@ -1,25 +1,21 @@
 {
- "build": 415,
- "ver": "7.93",
+ "build": 416,
+ "ver": "7.94",
  "date": "2026-12-10",
  "file": "thebound.html",
- "size": 92898404,
- "sha256": "ae0dc02c67b8cfe21afa22e69ccbe557551337cb48459648967107815ade17be",
+ "size": 92900064,
+ "sha256": "7e1b8df2168656a69f44cadcc39f5f95d48e192a8c0086b84c9a1e187132e7ed",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63819235,
- "gzSha256": "8a24f81f0e35a93ddd6a1824996d407fb2735239cf99db937bc9011600755698",
+ "gzSize": 63820050,
+ "gzSha256": "04080cfb9ed4d621c0d0e8b415c2e38f8164fb0c73d4be048e71a322aa756dd7",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎨 Botón para quitar el color Shiny: en el detalle de una pieza Shiny (inventario) pulsa «🎨 Color Shiny» y tu armadura Shiny se ve con su color normal; el aura y la pasiva siguen. Los demás jugadores también la ven así. Se vuelve a activar con el mismo botón.",
-   "🌐 En el menú principal, el botón de idioma ahora dice «Lenguaje» (en cada idioma).",
-   "⚡ Revisado que lo nuevo de la 7.90-7.93 no dé lag: medido a CPU ×1, ×4 y ×6 en Albor, el Velo Roto, el mar y un interior con armadura Shiny completa."
+   "🛡 Iconos de armadura arreglados: las armaduras de nivel 400 a 700 (100 piezas) usaban todas el mismo icono genérico, por eso en la Enciclopedia parecían repetidas y en el inventario no salía la pieza real. Ahora cada una tiene su icono dibujado con la propia armadura (y según tu clase), igual que las de nivel bajo."
   ],
   "en": [
-   "🎨 Button to remove the Shiny colour: in a Shiny piece's details (inventory) tap «🎨 Shiny colour» and your Shiny armour shows its normal colour; the aura and passive stay. Other players see it that way too. Turn it back on with the same button.",
-   "🌐 On the main menu, the language button now says «Language» (in each language).",
-   "⚡ Checked that the 7.90-7.93 additions cause no lag: measured at CPU ×1, ×4 and ×6 in Albor, the Torn Veil, the sea and an interior with a full Shiny set."
+   "🛡 Armour icons fixed: armour from level 400 to 700 (100 pieces) all used the same generic icon, so they looked repeated in the Encyclopedia and the inventory didn't show the real piece. Now each has its own icon drawn from the armour itself (and by your class), like the low-level ones."
   ]
  }
 }
