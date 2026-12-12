@@ -146,7 +146,7 @@ const RZ9_KW = {
   rz8_gran_ogro: { k: 'ogro', lv: 215, tier: 9, rar: 5, n: ['de Grumak', 'Grumak\'s'], tint: ['#5a3a1a', '#a8743c', '#e8d8b0', '#f4ead0'], fx: L2('Rompehuesos: cada 6.º golpe aturde 0,8 s (jefes 0,25 s).', 'Bonebreaker: every 6th hit stuns for 0.8 s (bosses 0.25 s).') },
   rz8_caudillo_cv: { k: 'cv', lv: 285, tier: 11, rar: 5, n: ['de Urzhak', 'Urzhak\'s'], tint: ['#1e4a14', '#3a7a22', '#9aff7a', '#d83a24'], fx: L2('Tajo de caudillo: cada 5.º golpe da un segundo tajo del 50 %.', 'Warlord slash: every 5th hit lands a second 50% slash.') },
   rz8_esc_rey: { k: 'esc', lv: 322, tier: 13, rar: 6, n: ['de Ssarok', 'Ssarok\'s'], tint: ['#0e5a50', '#2a9a8a', '#a8ffe8', '#7ae04a'], fx: L2('Colmillo de rey: cada golpe envenena 4 s.', 'King\'s fang: every hit poisons for 4 s.') } };
-const RZ9_KWID = {}, RZ9_KW_EN = { guerrero: 'Sword', mago: 'Staff', arquero: 'Bow', asesino: 'Daggers', bardo: 'Lute', invocador: 'Scythe' };
+const RZ9_KWID = {}, RZ9_KW_EN = { guerrero: 'Sword', mago: 'Staff', arquero: 'Bow', asesino: 'Daggers', bardo: 'Lute', invocador: 'Scythe', pez: 'Fins' };
 for (const b in RZ9_KW) { const K = RZ9_KW[b]; for (const c in WBASE) { const [bn, g, art, mul] = WBASE[c], id = 'rz9_rw_' + K.k + '_' + c; RZ9_KWID[id] = K;
   it(id, { n: L2(bn + ' ' + K.n[0], K.n[1] + ' ' + RZ9_KW_EN[c]), t: 'weapon', slot: 'weapon', cls: c, lv: K.lv, tier: K.tier, atk: Math.round((8 + K.lv * 3.1 + K.tier * 5) * mul * 1.08), crit: c === 'arquero' ? 12 : c === 'asesino' ? 18 : 0, mpB: c === 'mago' || c === 'invocador' ? Math.round(K.lv * 0.45) : c === 'bardo' ? Math.round(K.lv * 0.33) : 0, price: K.lv * 3500, icon: ['rz9w', art, b], rar: K.rar,
     d: '👑 ' + K.fx + ' ' + L2('10 % con el rey, seguro a los 12 intentos. Se puede comerciar.', '10% from the king, guaranteed by the 12th try. Tradeable.') }); } }
@@ -324,3 +324,29 @@ function rz9MercOpen(t) { const P = G.P, k = rz9Rank(t), r = rz9Rep(t), nx = RZ9
 DLG_HOOKS.push((npc, opts) => { const m = /^rz9_merc_(ogro|cv|esc)$/.exec(npc.id); if (!m) return; const t = m[1];
   opts.unshift({ label: L2('Comerciar', 'Trade') + ' · ' + RZ9_RANK[rz9Rank(t)][1], icon: ['coin'], fn: () => { closeDialog(); rz9MercOpen(t); } }); });
 V33_TICKS.push(dt => { try { RZ9_W.acc += dt || 0; if (RZ9_W.acc < 0.25) return; RZ9_W.acc = 0; if (!G.P || !G.world || G.P.map !== 'world') return; rz9PatTick(); RZ9_W.wacc = (RZ9_W.wacc | 0) + 1; if (RZ9_W.wacc >= 4) { RZ9_W.wacc = 0; rz9WarTick(); } } catch (e) { errOnce('rz9world', e); } });
+
+// ---------- 8.02 · sección «Tribus» en el mapa del mundo ----------
+// Sergio: «en el mapa salga nueva sección tribus». En el mapa del mundo se marcan los campamentos de cada tribu (donde
+// están HOY, porque se mueven cada día), la guarida de su realeza con una corona, la patrulla y la guerra en curso; y en
+// la columna de la derecha sale la sección Tribus con nivel, región, realeza, reputación y la ira de la Reina Slime.
+let RZ9_MAPT = true; try { RZ9_MAPT = localStorage.getItem('thebound.rz9mapt') !== '0'; } catch (e) { }
+function rz9MapGroups(t) { const W = G.world, out = []; if (!W || !W.camps) return out;
+  for (const c of W.camps) { if (c.rz8 !== t || c.rz9pat) continue; if (!out.some(o => Math.abs(o.x - c.x) <= 4 && Math.abs(o.y - c.y) <= 4)) out.push({ x: c.x, y: c.y }); } return out; }
+function rz9MapCrown(x, X, Y, col) { x.fillStyle = '#ffd23a'; x.strokeStyle = '#2a1a08'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(X - 6, Y + 3); x.lineTo(X - 6, Y - 3); x.lineTo(X - 3, Y); x.lineTo(X, Y - 5); x.lineTo(X + 3, Y); x.lineTo(X + 6, Y - 3); x.lineTo(X + 6, Y + 3); x.closePath(); x.fill(); x.stroke(); x.fillStyle = col; x.fillRect(X - 1, Y, 2, 2); }
+function rz9MapDraw(x, sc) { const W = G.world;
+  for (const t of Object.keys(RZS_TRIBE)) { const T = RZS_TRIBE[t];
+    for (const g of rz9MapGroups(t)) { const X = g.x * sc, Y = g.y * sc; x.fillStyle = T.c; x.strokeStyle = '#120a06'; x.lineWidth = 2; x.beginPath(); x.moveTo(X, Y - 8); x.lineTo(X + 8, Y + 5); x.lineTo(X - 8, Y + 5); x.closePath(); x.stroke(); x.fill(); x.fillStyle = '#1a0e08'; x.fillRect(X - 1, Y - 1, 3, 6); }
+    for (const b of (W.bosses || [])) if (RZS_BOSS_OF[t].includes(b.id)) rz9MapCrown(x, b.x * sc, b.y * sc - 2, T.c);
+    for (const c of W.camps) if (c.rz8 === t && c.rz9pat) { x.fillStyle = T.c; x.strokeStyle = '#fff6d8'; x.lineWidth = 1.5; x.beginPath(); x.arc(c.x * sc, c.y * sc, 3, 0, 7); x.fill(); x.stroke(); } }
+  const w = RZ9_W.war; if (w && w.s) { const X = w.s.x * sc, Y = w.s.y * sc, r = 9 + Math.sin(G.t * 5) * 2; x.strokeStyle = '#ff3a2a'; x.lineWidth = 3; x.beginPath(); x.arc(X, Y, r, 0, 7); x.stroke(); x.fillStyle = '#ffe8c0'; x.font = 'bold 12px monospace'; x.textAlign = 'center'; x.fillText('⚔', X, Y - r - 3); } }
+function rz9MapHTML() { const P = G.P, S = rz8P(), w = RZ9_W.war;
+  const rows = Object.keys(RZS_TRIBE).map(t => { const T = RZS_TRIBE[t], R = REGIONS.find(r => r.k === T.reg), roy = RZS_BOSS_OF[t].map(id => (RZS_BOSSES[id] || BOSSES[id] || { n: id }).n).join(' · '), k = rz9Rank(t), war = w && (w.def === t || w.att === t);
+    return `<div class="mreg rz9mt"><b><i style="display:inline-block;width:.7em;height:.7em;background:${T.c};border:1px solid #000;margin-right:.3em"></i>${T.e} ${esc(T.n)}</b><small>Nv. ${T.lv[0]}–${T.lv[1]} · ${esc(R ? R.n : T.reg)} · ${rz9MapGroups(t).length} ${L2('campamentos', 'camps')}</small><small>👑 ${esc(roy)}</small><small>${L2('Reputación', 'Reputation')}: ${rz9Rep(t)} · ${esc(RZ9_RANK[k][1])}${war ? ' · <b style="color:#ff7a6a">⚔ ' + (w.def === t ? L2('le atacan', 'under attack') : L2('está atacando', 'attacking')) + '</b>' : ''}</small></div>`; }).join('');
+  const q = `<div class="mreg rz9mt"><b>👑 ${esc((RZS_BOSSES.rz8_reina_slime || { n: 'Reina Slime' }).n)}</b><small>Nv. 400 · ${L2('aparece donde matas slimes (mundo y cuevas)', 'appears where you kill slimes (world and caves)')}</small><small>${L2('Ira', 'Wrath')}: ${Math.min(S.ira | 0, RZS_IRA)} / ${RZS_IRA}${P.lv < RZS_REINA_LV ? ' · ' + L2('desde nivel ', 'from level ') + RZS_REINA_LV : ''}</small></div>`;
+  return `<h3 class="rz9mh" style="display:flex;justify-content:space-between;align-items:center">${L2('Tribus', 'Tribes')}<button class="btn sm" id="rz9mtg">${RZ9_MAPT ? L2('Ocultar', 'Hide') : L2('Mostrar', 'Show')}</button></h3>${RZ9_MAPT ? rows + q + `<p class="hint" style="margin:.2em 0">▲ ${L2('campamento (cambian de sitio cada día)', 'camp (they move every day)')} · 👑 ${L2('realeza', 'royals')} · ● ${L2('patrulla', 'patrol')} · ⚔ ${L2('guerra', 'war')}</p>` : ''}`; }
+hookAfter('renderMap', (r, B) => { try { const C = qolMapCur(), cvs = $('#wm'); if (!C || C.id !== 'world' || !cvs || !cvs.width || !G.P) return;
+    if (RZ9_MAPT) rz9MapDraw(cvs.getContext('2d'), cvs.width / C.M.w);
+    const host = (B && B.querySelector ? B : document).querySelector('.mapregs'); if (!host) return; host.querySelectorAll('.rz9mh,.rz9mt,.rz9mp').forEach(e => e.remove());
+    const box = document.createElement('div'); box.className = 'rz9mp'; box.innerHTML = rz9MapHTML(); const h = [...host.querySelectorAll('h3')].find(e => /Regiones|Regions/.test(e.textContent)); host.insertBefore(box, h || host.firstChild);
+    const tg = box.querySelector('#rz9mtg'); if (tg) tg.onclick = () => { RZ9_MAPT = !RZ9_MAPT; try { localStorage.setItem('thebound.rz9mapt', RZ9_MAPT ? '1' : '0'); } catch (e) { } sfx('ui'); renderMap(B); };
+  } catch (e) { errOnce('rz9map', e); } });

@@ -1,21 +1,35 @@
 {
- "build": 423,
- "ver": "8.01",
+ "build": 424,
+ "ver": "8.02",
  "date": "2026-12-12",
  "file": "thebound.html",
- "size": 93161979,
- "sha256": "660e8849d277d734f1fbe6b07a0e6f1fc4d9d738ae033b27606174681b896e74",
+ "size": 93243790,
+ "sha256": "1ffbb6c82f48e297854b5c4b5fb38559e510fdc94f16b30c0cdeb847e8b6a3d7",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63933911,
- "gzSha256": "16e63e83f21c9f1398ee903a430089762ad7e72a6ebde6a59ca1d4ec56fc962e",
+ "gzSize": 63969600,
+ "gzSha256": "a229aab42cf51c790cc7cc489adb710a162de6278160dcad9eb32e5b99047f25",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "👕 Corrección: los ogros, el Clan Colmillo Verde, los Escamados, los goblins y otros enemigos ya no tienen marcas en el pecho. Los guerreros llevan una correa de cuero cruzada y las mujeres de las tribus van siempre con el pecho tapado."
+   "🗡 Casilla nueva de arma secundaria, junto a las habilidades (botón con espada o tecla G; mantén pulsado para cambiarla). Unas no hacen daño: la Red de Gel pega al enemigo al suelo, las Burbujas lo aturden, el Yoyó lo trae hacia ti, y el Cuerno, el Tambor y el Espejo dan un buff corto. Otras pegan como un arma de su nivel: Hachas Arrojadizas, Látigo de Cadena y Bomba de Gel Real. Solo contra monstruos, no en PvP.",
+   "👑 Botín real: cada rey suelta un arma de tu clase con efecto propio (Grumak aturde cada 6.º golpe, Urzhak da un segundo tajo, Ssarok envenena). Cada reina suelta un regalo: Morgha un lobezno, Zhara un corcel de guerra, Sszara un lagarto y la Reina Slime un Slime Real. Todo con pity y se puede comerciar.",
+   "💎 Los 53 enemigos que solo soltaban una cosa tienen ahora un drop raro de su zona (cuevas, volcán, portales, Velo, zona sin pintar, Camino de los Bambúes y Torre Infinita): 1 %, seguro a los 150.",
+   "🏕 Campamentos más vivos: aldeanos y un mercader en cada tribu, reputación (Amigo, Aliado, Hermano) que abre su tienda y baja los precios, patrullas que van de campamento en campamento (más grandes de noche) y campamentos que cambian un poco de sitio cada día.",
+   "⚔ Guerras de tribus: a veces una tribu ataca el campamento de otra cerca de ti. Ayuda al bando que quieras; si gana, te da oro, materiales y reputación.",
+   "🩷 La Reina Slime en HD: cuerpo de gel brillante que gotea, pelo largo de slime y su vestido rosa.",
+   "👗 Las mujeres de las tribus vuelven a tener su figura de siempre, con el pecho tapado por la ropa; la Reina Slime también, bajo su vestido de gel, y con pelo largo hasta las rodillas.",
+   "🗺 Mapa del mundo: sección nueva «Tribus» con los campamentos de hoy, la guarida de cada realeza, la patrulla, la guerra en curso, tu reputación y la ira de la Reina Slime."
   ],
   "en": [
-   "👕 Fix: ogres, the Green Fang Clan, the Scaled, goblins and other enemies no longer have marks on their chest. The warriors wear a crossed leather strap, and the tribeswomen always have their chest covered."
+   "🗡 New secondary weapon slot next to your skills (sword button or key G; long-press to change it). Some do no damage: the Gel Net sticks the enemy to the ground, the Bubbles stun it, the Yo-yo pulls it to you, and the Horn, the Drum and the Mirror give a short buff. Others hit like a weapon of their level: Throwing Axes, Chain Whip and Royal Gel Bomb. Monsters only, not in PvP.",
+   "👑 Royal loot: each king drops a weapon of your class with its own effect (Grumak stuns every 6th hit, Urzhak lands a second slash, Ssarok poisons). Each queen drops a gift: Morgha a wolf pup, Zhara a war steed, Sszara a lizard and the Slime Queen a Royal Slime. All with pity and tradeable.",
+   "💎 The 53 enemies that only dropped one thing now have a rare drop from their zone (caves, volcano, portals, the Veil, the unpainted zone, the Bamboo Path and the Infinite Tower): 1%, guaranteed by 150.",
+   "🏕 Livelier camps: villagers and a merchant in each tribe, reputation (Friend, Ally, Sibling) that opens their shop and lowers prices, patrols that walk from camp to camp (bigger at night) and camps that move a little every day.",
+   "⚔ Tribe wars: sometimes a tribe attacks another tribe's camp near you. Help whichever side you want; if it wins, you get gold, materials and reputation.",
+   "🩷 The Slime Queen in HD: a glossy dripping gel body, long slime hair and her pink dress.",
+   "👗 The tribeswomen have their usual figure again, with their chest covered by their clothes; so does the Slime Queen, under her gel dress, now with knee-length hair.",
+   "🗺 World map: new «Tribes» section with today's camps, each royal lair, the patrol, the current war, your reputation and the Slime Queen's wrath."
   ]
  }
 }
