@@ -30,3 +30,8 @@ el actualizador y dejar lista la versión de Play; fotos de cómo se ve.
 
 ## Siguiente
 - Escribir `src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v798_romance_lilith.js`.
+
+## Hecho (12 dic 2026)
+- Archivo nuevo `src/..._v799b_romance_lilith.js` con todo el romance y las mecánicas nuevas; 72 textos en los 7 idiomas.
+- Pruebas en Node (harness en /home/user/rend, no guardado en el repo): 37 bien en amigos y en Play. Fotos en /mnt/project-files/the-bound/romance-mesera/.
+- Versión 7.99 (build 421), Play 1.0.70 (vc 80). La 7.98 la usó la ventana de recompensas de los jefes.
