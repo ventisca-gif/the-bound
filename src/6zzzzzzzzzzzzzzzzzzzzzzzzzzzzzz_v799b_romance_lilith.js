@@ -1,4 +1,4 @@
-// ================= 7.98: ROMANCE CON LILITH (LA MESERA GÓTICA) Y MECÁNICAS NUEVAS DE ROMANCE =================
+// ================= 7.99: ROMANCE CON LILITH (LA MESERA GÓTICA) Y MECÁNICAS NUEVAS DE ROMANCE =================
 // Lilith es la 2.ª mesera de TU restaurante (perfil C.sk.mesero[1] del 7.97: pelo Negro azabache, maquillaje
 // blanco, labios negros y ojos violeta). Usa el romance de siempre (Confianza y Amor, regalos, abrazo, beso,
 // pareja con Colgante de Promesa, boda, casa e hijos) con la clave 'rs9_lilith'. Su nombre y su aspecto son los del
@@ -102,7 +102,7 @@ const KISS9 = [
   { k: 'peli', n: () => L2('Beso de película', 'Movie kiss'), ok: R => R.a >= 800 && R.t >= 700, need: () => L2('Amor 8 y Confianza 7', 'Love 8 and Trust 7'), cd: 600, dt: 10, da: 25, dur: 4.2, c: ['#ff4a7a', '#ffd040', '#ffffff'], mv: 1,
     say: () => [L2('Eso ha sido… de película ♥', 'That was… straight out of a movie ♥'), L2('Se me ha parado el mundo un momento ♥', 'The world stopped for a moment ♥')] }];
 const KISS9_MILE = [[10, 'pastel', 2], [30, 'rosa_negra', 3], [60, 'ramo', 3], [100, 'colgante_amor', 1]];
-function kiss9Count(k, npc) { const P = G.P, R = rel(k); R.kn = (R.kn | 0) + 1; P.kiss9 = (P.kiss9 | 0) + 1;
+function kiss9Count(k, npc) { const P = G.P, R = rel(k); if (Date.now() - (R.kc9 || 0) < 30000) return; R.kc9 = Date.now(); R.kn = (R.kn | 0) + 1; P.kiss9 = (P.kiss9 | 0) + 1;
   for (const [n, id, q] of KISS9_MILE) if (R.kn === n) { if (ITEMS[id]) giveItem(id, q); addRel(k, 10, 20, npc ? npc.x : 0, npc ? npc.y - 44 : 0, !npc); banner('💋 ' + n + L2(' besos con ', ' kisses with ') + nick(k), L2('Regalo: ', 'Gift: ') + (ITEMS[id] ? ITEMS[id].n : '') + ' ×' + q); sfx('level'); }
   markDirty(); }
 function kiss9Menu(npc, msg) { const k = relKey(npc.id), R = rel(k), nm = nick(k), opts = [];
@@ -147,7 +147,7 @@ function lil9Dinner(npc) { const e = npc.lil9e || npc, M = G.map, P = G.P, R = r
   if (!best) return typeText(lil9Nm() + ': «' + L2('No queda ninguna mesa libre. Otro día.', 'There are no free tables left. Another day.') + '»');
   closeDialog(); lil9Ready(e); const [a, b] = best.seats, ox = e.x, oy = e.y, od = e.dir;
   P.x = a.x; P.y = a.y; P.dir = a.dir || 'right'; e.x = b.x; e.y = b.y; e.dir = b.dir || 'left'; P.emote = null; P.job = null;
-  setAnim(P, 'sit'); setAnim(e, 'sit'); P.loopAnim = true; e.loopAnim = true; e.scene = 1; sfx('quest');
+  setAnim(P, 'sit'); setAnim(e, 'sit'); e.scene = 1; sfx('quest');
   toast('🍷 ' + L2('Cenas con ', 'Dinner with ') + lil9Nm() + L2(' a la luz de las velas…', ' by candlelight…'), 'info', 4);
   SCENE = { e: lil9Proxy(e), kind: 'sit', t: 0, dur: 6, pt: 0, done: () => { e.x = ox; e.y = oy; e.dir = od; e.scene = 1; P.y = a.y + 14; R.dn9 = calDay();
     addRel(LIL9_ID, 15, 25, e.x, e.y - 40); if (P.S) { P.hp = P.S.maxhp; P.mp = P.S.maxmp; }
@@ -159,7 +159,7 @@ hookAfter('renderRel', (r, B) => { const P = G.P; if (!B || !P || !P.rel) return
   const w = B.querySelector('.relwrap') || B; w.appendChild(d); });
 
 // ---------- Lupa › Sistemas ----------
-if (typeof GSIS !== 'undefined') GSIS.unshift(['v798_romance', '💋 ' + L2('Romance con Lilith y besos nuevos (7.98)', 'Romance with Lilith and new kisses (7.98)'), () => [
+if (typeof GSIS !== 'undefined') GSIS.unshift(['v798_romance', '💋 ' + L2('Romance con Lilith y besos nuevos (7.99)', 'Romance with Lilith and new kisses (7.99)'), () => [
   L2('Lilith es la mesera gótica de tu restaurante (la 2.ª mesera que contratas; su nombre y su aspecto son los del Vestidor). Habla con ella en el local y elige Relación ♥: Confianza y Amor como con los demás.', 'Lilith is the gothic waitress at your restaurant (the 2nd waitress you hire; her name and look come from the Wardrobe). Talk to her in the restaurant and choose Relationship ♥: Trust and Love as with everyone else.'),
   L2('Le encantan las Rosas negras (tiendas y Alquimia), los cristales y las cosas antiguas; las flores de colores no le gustan.', 'She loves Black roses (shops and Alchemy), crystals and old things; she doesn\'t like colourful flowers.'),
   L2('Mientras hay turno no se puede abrazar ni besar, y no sale de paseo: está trabajando. Con 3 corazones de Amor, fuera de turno, puedes invitarla a cenar en una mesa libre (una vez al día: vida y maná al máximo y más cariño).', 'During a shift you can\'t hug or kiss her, and she won\'t go for walks: she\'s working. With 3 Love hearts, outside a shift, you can invite her to dinner at a free table (once a day: full HP and mana and more affection).'),
