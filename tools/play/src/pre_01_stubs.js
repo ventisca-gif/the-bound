@@ -1,6 +1,7 @@
 // Edición Play Store: generado por tools/play/stubs.py. Funciones de archivos quitados que el juego aún nombra;
 // no hacen nada (devuelven undefined).
 function baraDodge() { return false; }   // 6zzzz6_buggy_rewards.js
+function bossDropsText() { }   // 6zzzt_v583_frutas.js
 function buggyGloveBasic() { }   // 6zzzz6_buggy_rewards.js
 function crate() { }   // 6zzzzzzz_v663_reference.js
 function dawnHelm() { }   // 6zzzd_dawn_ships.js
@@ -18,6 +19,7 @@ function tmFormId() { return null; }   // 6zzzzzzzz_transmutador_play.js
 function tmFormName() { return ""; }   // 6zzzzzzzz_transmutador_play.js
 function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 // variables de archivos quitados: quedan sin valor (undefined)
+var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js

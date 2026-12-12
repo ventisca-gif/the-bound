@@ -124,10 +124,11 @@ const nm9 = k => nick(k);
 hookAfter('sceneUpdate', (r, dt) => { const S = SCENE; if (!S || !S.mv9) return; S.mp9 = (S.mp9 || 0) + (dt || 0); if (S.mp9 < 0.09) return; S.mp9 = 0; const P = G.P, e = S.e;
   burst((P.x + e.x) / 2 + (Math.random() - 0.5) * 60, Math.min(P.y, e.y) - 60, 1, { sp: 14, up: -8, g: 18, life: 1.6, c: ['#ff4a7a', '#ff9ac0', '#ffd040'] }); });
 // la opción «💋 Besos» dentro de Relación ♥ (antes de «Volver»)
-hookAround('romanceMenu', (next, npc, msg) => { const so = setOpts; setOpts = function (opts) { try { const k = relKey(npc.id), R = rel(k);
-    if (ROM[k] && Array.isArray(opts)) { const at = Math.max(0, opts.length - 1), o = R.t >= 300 ? { label: '💋 ' + L2('Besos', 'Kisses') + ((R.kn | 0) ? ' <small>· ' + (R.kn | 0) + '</small>' : ''), icon: ['heart', '#ff4a7a'], fn: () => kiss9Menu(npc) } : { label: '<i class="lk">🔒</i> 💋 ' + L2('Besos', 'Kisses') + ' <small>· ' + L2('Confianza 3', 'Trust 3') + '</small>', cls: 'locked', fn: () => typeText(L2('Aún no. Necesitas Confianza 3 con ', 'Not yet. You need Trust 3 with ') + nick(k) + '.') };
-      opts.splice(at, 0, o); } } catch (e) { errOnce('kiss9opt', e); } return so.apply(this, arguments); };
-  try { return next(npc, msg); } finally { setOpts = so; } });
+hookAround('romanceMenu', (next, npc, msg) => { const o = LIL9.rm; LIL9.rm = npc; try { return next(npc, msg); } finally { LIL9.rm = o; } });
+hookAround('setOpts', (next, opts) => { const npc = LIL9.rm; if (npc && Array.isArray(opts)) { LIL9.rm = null; try { const k = relKey(npc.id), R = rel(k);
+    if (ROM[k]) { const at = Math.max(0, opts.length - 1), o = R.t >= 300 ? { label: '💋 ' + L2('Besos', 'Kisses') + ((R.kn | 0) ? ' <small>· ' + (R.kn | 0) + '</small>' : ''), icon: ['heart', '#ff4a7a'], fn: () => kiss9Menu(npc) } : { label: '<i class="lk">🔒</i> 💋 ' + L2('Besos', 'Kisses') + ' <small>· ' + L2('Confianza 3', 'Trust 3') + '</small>', cls: 'locked', fn: () => typeText(L2('Aún no. Necesitas Confianza 3 con ', 'Not yet. You need Trust 3 with ') + nick(k) + '.') };
+      opts = opts.slice(); opts.splice(at, 0, o); } } catch (e) { errOnce('kiss9opt', e); } }
+  return next(opts); });
 
 // ---------- racha de cariño: días seguidos tratando a tu pareja ----------
 const RACHA9 = [[3, 'pastel', 2], [7, 'rosa_negra', 3], [14, 'ramo', 4], [30, 'colgante_amor', 1]];
