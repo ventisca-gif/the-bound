@@ -173,7 +173,12 @@ function drawHumanoid(p, L, dir, anim, f) {
     } else if (OF === 'rogue') {
       p.hl(tx0, ty + th - 2, tw, sec[1]); if (!up) { p.line(tx0, ty, tx0 + tw - 1, ty + th - 3, cloth[3]); }
     } else if (OF === 'orc' || OF === 'goblin') {
-      if (!up && !side) { p.ball(cx - 2, ty + 3, 2, 2, SK.slice(1)); p.ball(cx + 2, ty + 3, 2, 2, SK.slice(1)); }
+      // 8.01: sin los dos bultos color piel del pecho (se leían como senos). Las mujeres llevan siempre una banda que tapa el pecho;
+      // los hombres pueden ir con el torso al aire, y con L.strap llevan una correa de cuero cruzada.
+      if (OF === 'goblin' || L.bare) {
+        if (L.g === 'f') { const bh = Math.min(th - 3, 5); srect(p, tx0, ty + 1, tw, bh, cloth); p.hl(tx0, ty + 1, tw, cloth[4] || cloth[3]); if (!up && !side) p.vl(cx, ty + 2, bh - 1, cloth[1]); }
+        else if (L.strap) { if (side) { for (let y = ty; y < ty + th - 3; y++) { p.set(cx - 1, y, cloth[3]); p.set(cx, y, cloth[1]); } } else { const a = up ? tx0 + tw - 2 : tx0 + 1, b = up ? tx0 + 1 : tx0 + tw - 2; p.line(a, ty, b, ty + th - 4, cloth[3]); p.line(a + (up ? -1 : 1), ty, b + (up ? -1 : 1), ty + th - 4, cloth[1]); if (!up) p.set(Math.round((a + b) / 2), ty + ((th - 4) >> 1), cloth[4] || cloth[3]); } }
+      }
       p.hl(tx0, ty + th - 3, tw, cloth[1]); p.hl(tx0, ty + th - 2, tw, cloth[2]); for (let i = 0; i < tw; i += 2) p.vl(tx0 + i, ty + th - 1, 3, cloth[i % 4 ? 1 : 2]);
       if (OF === 'orc' && L.armor) { srect(p, tx0 + 1, ty, tw - 2, 5, L.armor); p.ball(tx0, ty + 1, 3, 2.5, L.armor.slice(1)); p.ball(tx0 + tw - 1, ty + 1, 3, 2.5, L.armor.slice(1)); }
     }
