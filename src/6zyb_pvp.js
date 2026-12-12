@@ -20,3 +20,7 @@ function pvpActive() { const P = G.P; return !!(P && P.pvpT && G.t - P.pvpT < PV
   e.dir = dirFromVec(dx, dy); e.pcd = (e.pcd || 0) - dt;
   if (e.pcd <= 0 && L < rng + 14) { e.pcd = e.rage > 0 ? 0.75 : 1.05; setAnim(e, e.atlas.idx.atk !== undefined ? 'atk' : 'idle'); pvpHit(r, P.S.atk * e.atkM * (1 + (e.rage > 0 ? e.rageP / 100 : 0))); addFx({ type: 'ring', x: r.x, y: r.y, r: 10, dur: 0.25, col: '#7ac8ff' }); }
 }; }
+// 8.03: la calidad de las armas y accesorios de las tribus (src/..._v803_calidad.js deja en P._rqAtk el ataque que
+// sale de su calidad) cuenta solo el PVP_RQ (30 %) en los duelos, así una Shiny se nota contra monstruos sin romper el PvP.
+const PVP_RQ = 0.3;
+hookAround('pvpHit', (next, r, dmg, ...a) => { const P = G.P, x = P && P._rqAtk; return next(r, x > 0 && P.S && P.S.atk > x ? dmg * (1 - (1 - PVP_RQ) * x / P.S.atk) : dmg, ...a); });

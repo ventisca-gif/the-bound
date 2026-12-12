@@ -55,7 +55,7 @@ const rz9Mul = () => typeof dropEventMul === 'function' ? dropEventMul() : 1;
 const rz9Pvp = () => !!(G.duel || (typeof pvpOn === 'function' && pvpOn()));
 function rz9Drop(key, id, chance, pity, x, y, why) { const S = rz9P(); S.pity[key] = (S.pity[key] | 0) + 1; if (Math.random() < chance * rz9Mul() || S.pity[key] >= pity) { S.pity[key] = 0; giveItem(id, 1); lootFx(x, y, id); if (ITEMS[id].rar >= 5) setTimeout(() => banner('✨ ' + ITEMS[id].n, why || ''), 1200); return true; } return false; }
 
-// ---------- 3) ARMA SECUNDARIA: una casilla nueva junto a las habilidades ----------
+// ---------- 3) ARMA SECUNDARIA: una casilla nueva (8.03: cuadrada, a la izquierda de la barra de abajo) ----------
 // «no todas hacen daño y equivalen a un arma de nivel existente»: las de apoyo sujetan o dan un buff corto; las de daño pegan
 // como un arma de su nivel (relativo a tu arma principal, entre ×0,5 y ×1,2). Solo contra monstruos: en PvP no se usa.
 const RZ9_SEC = {
@@ -109,14 +109,17 @@ function rz9SecPick() { const P = G.P, S = rz9P(), seen = new Set(), list = []; 
   $('#rz9sc').onclick = closeModal; const x = $('#rz9sx'); if (x) x.onclick = () => { rz9SecOff(); closeModal(); };
   $$('#modal [data-rz9s]').forEach(b => b.onclick = () => { rz9SecEquip(b.dataset.rz9s); closeModal(); }); }
 hookBefore('useItem', (idx) => { const P = G.P, s = P && P.inv[idx]; if (!s || !RZ9_SEC[s.id]) return; rz9SecEquip(s.id); return HOOK_SKIP; });
-function rz9SecMount() { if ($('#bSec')) return; const acts = $('#acts'); if (!acts) return; const st = document.createElement('style'); st.textContent = '#bSec{right:13.7em;bottom:.3em;width:3.2em;height:3.2em;overflow:hidden}#bSec u{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);pointer-events:none}#bSec em{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff;text-shadow:0 0 3px #000;pointer-events:none}#bSec i{position:absolute;right:.15em;top:.05em;font-size:.62em;font-style:normal;color:#ffe08a;pointer-events:none}';
-  document.head.appendChild(st); const b = document.createElement('button'); b.className = 'rb'; b.id = 'bSec'; b.hidden = true; b.title = L2('Arma secundaria (G) · mantén pulsado para cambiar', 'Secondary weapon (G) · long-press to change'); b.setAttribute('aria-label', b.title); acts.appendChild(b);
+// 8.03 (pedido de Sergio: «que sea una casilla cuadrada, sin tapar otro botón»): ya no es un botón redondo junto a las
+// habilidades; es una casilla cuadrada como las de la barra, pegada a la izquierda de la barra (en vertical, dentro de
+// la barra como primera casilla), donde no hay ningún otro botón.
+function rz9SecMount() { if ($('#bSec')) return; const bar = $('#hotbar'); if (!bar) return; const st = document.createElement('style'); st.textContent = '#hotbar #bSec{position:absolute;right:calc(100% + .55em);bottom:.3em;overflow:hidden;border-color:#ffcf5a;box-shadow:0 0 0 2px var(--ink),0 0 0 .3em rgba(14,9,7,.6),inset 0 0 0 1px #5a4320}@media (orientation:portrait){#hotbar #bSec{position:relative;right:auto;bottom:auto;order:-1}}#bSec .ico{pointer-events:none}#bSec u{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);pointer-events:none}#bSec em{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff;text-shadow:0 0 3px #000;pointer-events:none}#bSec i{position:absolute;right:.15em;top:.05em;font-size:.62em;font-style:normal;color:#ffe08a;pointer-events:none}';
+  document.head.appendChild(st); const b = document.createElement('button'); b.className = 'hb'; b.id = 'bSec'; b.hidden = true; b.title = L2('Arma secundaria (G) · mantén pulsado para cambiar', 'Secondary weapon (G) · long-press to change'); b.setAttribute('aria-label', b.title); bar.appendChild(b);
   let lp = null, done = false; b.addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); done = false; lp = setTimeout(() => { done = true; rz9SecPick(); }, 550); });
   const up = e => { clearTimeout(lp); if (!done && e.type === 'pointerup') rz9SecUse(); }; b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up); }
 function rz9SecRefresh(force) { const b = $('#bSec'), P = G.P; if (!b || !P) return; const S = P.rz9 || {}, has = S.sec || P.lv >= 150 || P.inv.some(s => s && RZ9_SEC[s.id]); if (b.hidden === has) b.hidden = !has; if (!has) return;
   const left = Math.max(0, RZ9.cd - G.t), pc = left > 0 ? Math.ceil(left / RZ9.cdMax * 10) * 10 : 0, key = (S.sec || '-') + pc;
   if (!force && b.dataset.k === key) return; b.dataset.k = key;
-  b.innerHTML = (S.sec ? iconHTML(ITEMS[S.sec].icon, 26) : '<b style="color:#ffe08a;font-size:1.3em">🗡</b>') + (pc ? `<u style="height:${pc}%"></u><em>${Math.ceil(left)}</em>` : '') + '<i>G</i>'; }
+  b.innerHTML = (S.sec ? iconHTML(ITEMS[S.sec].icon, 34) : '<b style="color:#ffe08a;font-size:1.3em">🗡</b>') + (pc ? `<u style="height:${pc}%"></u><em>${Math.ceil(left)}</em>` : '') + '<i>G</i>'; }
 V33_TICKS.push(() => { try { rz9SecMount(); rz9SecRefresh(); } catch (e) { errOnce('rz9sec', e); } });
 window.addEventListener('keydown', e => { if (e.code !== 'KeyG' || e.repeat || !G.P || (document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName)) || !$('#modal').hidden) return; rz9SecUse(); });
 // iconos propios de las armas secundarias (cada una con su dibujo; ninguno repite uno del juego)
