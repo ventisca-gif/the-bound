@@ -1,35 +1,21 @@
 {
- "build": 422,
- "ver": "8.00",
+ "build": 423,
+ "ver": "8.01",
  "date": "2026-12-12",
  "file": "thebound.html",
- "size": 93159304,
- "sha256": "0222b77b1bc065666d7449a049bce98d35d9ec608901075a5e02106fbbf729bd",
+ "size": 93161979,
+ "sha256": "660e8849d277d734f1fbe6b07a0e6f1fc4d9d738ae033b27606174681b896e74",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63933105,
- "gzSha256": "7dfdf71c4f2e546be3e1a95924a42ce4091297e984ca1cb7b2eef237b7679f17",
+ "gzSize": 63933911,
+ "gzSha256": "16e63e83f21c9f1398ee903a430089762ad7e72a6ebde6a59ca1d4ec56fc962e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🧬 Enciclopedia › Razas: todos los enemigos y jefes agrupados por raza (slimes, ogros, orcos, reptiles…) y por zona. El bestiario también dice la raza.",
-   "👹 Tres tribus nuevas con campamentos fijos (los ves igual que los demás jugadores online): Ogros (Colinas Orcas, nv 198-215), Clan Colmillo Verde, la más grande (Pantano Gris, nv 250-285) y Escamados (Selva, nv 300-325). Cada tribu tiene rey y reina.",
-   "🎬 La realeza entra como en una cinemática: camina hacia ti mientras habla y luego empieza la pelea.",
-   "👑 La Reina Slime (nv 400): si matas 40 slimes siendo nivel 200 o más, viene a vengarlos. Charcos que frenan, abrazo de gel que te pega al suelo (el dash te suelta) y una ola con un solo hueco. Después puedes enamorarla.",
-   "👗 Ropa de gel de la Reina (25 % por prenda, segura a los 8) y coronas de la realeza de cada tribu (15 %, seguras a las 10). Caen a tu mochila: guárdalas en el armario o intercámbialas con otros jugadores.",
-   "📿 Collares de fuerza nuevos de nivel 210, 270, 320 y 400 (1 % en las tribus, 10 % con sus jefes, seguro a los 120). Se pueden comerciar.",
-   "🟣 Arma pegajosa de Gel Real para cada clase: 5 capas de gel dejan al enemigo pegado al suelo.",
-   "✨ 53 enemigos que no tenían botín ahora sueltan Esencias de su raza: 25 dan +3 % de daño contra esa raza (hasta +15 %)."
+   "👕 Corrección: los ogros, el Clan Colmillo Verde, los Escamados, los goblins y otros enemigos ya no tienen marcas en el pecho. Los guerreros llevan una correa de cuero cruzada y las mujeres de las tribus van siempre con el pecho tapado."
   ],
   "en": [
-   "🧬 Encyclopedia › Races: every enemy and boss grouped by race (slimes, ogres, orcs, reptiles…) and by zone. The bestiary also shows the race.",
-   "👹 Three new tribes in fixed camps (other online players see them in the same place): Ogres (Orc Hills, lv 198-215), the Green Fang Clan, the biggest (Grey Swamp, lv 250-285) and the Scaled (Jungle, lv 300-325). Each tribe has a king and a queen.",
-   "🎬 Royalty make a cinematic entrance: they walk up to you while they talk, then the fight begins.",
-   "👑 The Slime Queen (lv 400): kill 40 slimes at level 200 or higher and she comes to avenge them. Slowing puddles, a gel hug that sticks you to the ground (dash breaks free) and a wave with a single gap. Afterwards you can win her heart.",
-   "👗 The Queen's gel clothes (25% per piece, guaranteed by 8) and crowns from each tribe's royalty (15%, guaranteed by 10). They drop into your bag: add them to your wardrobe or trade them with other players.",
-   "📿 New strength necklaces at level 210, 270, 320 and 400 (1% from the tribes, 10% from their bosses, guaranteed by 120). Tradeable.",
-   "🟣 Sticky Royal Gel weapon for every class: 5 layers of gel stick the enemy to the ground.",
-   "✨ 53 enemies that had no loot now drop their race's Essences: 25 give +3% damage against that race (up to +15%)."
+   "👕 Fix: ogres, the Green Fang Clan, the Scaled, goblins and other enemies no longer have marks on their chest. The warriors wear a crossed leather strap, and the tribeswomen always have their chest covered."
   ]
  }
 }
