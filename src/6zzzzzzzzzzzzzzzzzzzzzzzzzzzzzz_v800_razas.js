@@ -102,11 +102,33 @@ HLOOKS.rz8_esc_escupidor = { body: 'normal', skin: pal(['#2a3a0e', '#4a6a1a', '#
 HLOOKS.rz8_esc_acechador = { body: 'normal', skin: pal(['#0a1a2a', '#14304a', '#22506a', '#4a809a']), hair: null, eyes: 'brillo', outfit: 'rogue', main: RZSC.escCl, sec: RZSC.escSk, cloth: RZSC.escCl, weapon: { k: 'dagger', tier: 9 }, blush: false };
 HLOOKS.rz8_esc_jefa = { body: 'big', g: 'f', skin: RZSC.escSk, hair: null, eyes: 'dorado', outfit: 'orc', cloth: pal(['#3a2a0a', '#6a4a14', '#9a7020', '#c8a038', '#f0d070']), armor: TIERP[12], hat: 'crown', weapon: { k: 'spear', tier: 12 }, cape: { out: pal(['#0a2a2a', '#124a4a', '#1e6a68', '#2e8a86', '#4aaaa4']), in: pal(['#3a2a0a', '#6a4a14', '#9a7020', '#c8a038', '#f0d070']) }, blush: false };
 // realeza de cada tribu: todos humanoides como tu personaje y los NPC, vestidos y con corona
-HLOOKS.rz8_ogra_reina = { body: 'normal', g: 'f', skin: RZSC.ogroSk, hair: HAIRS.negro, hairStyle: 'long', eyes: 'ambar', tusks: true, outfit: 'dress', main: pal(['#2a1a0e', '#4a3018', '#6a4a26', '#8a6436', '#a87e48']), sec: pal(['#3a0a08', '#6a1410', '#9a2418', '#c83a24', '#e86a4a']), hat: 'crown', weapon: { k: 'staff', tier: 8 }, cape: { out: pal(['#4a3e34', '#6a5a48', '#8a7a62', '#a8987c', '#c4b096']), in: pal(['#3a0a08', '#6a1410', '#9a2418', '#c83a24', '#e86a4a']) }, blush: false };
+// Morgha viste como cavernícola: vestido de piel con manchas, borde desflecado, tira de piel al hombro, cinturón de cuerda, collar y tiara de hueso (todo cubierto, apto para +10)
+RZSC.piel = pal(['#3a2410', '#5e3c1c', '#86582a', '#ac7a40', '#d0a060']); RZSC.pielOsc = pal(['#20140a', '#3a2412', '#56361a', '#704a24', '#8a5e30']); RZSC.hueso = pal(['#6a6050', '#a89c84', '#d8ceb4', '#f0e8d4', '#fffaf0']);
+HLOOKS.rz8_ogra_reina = { body: 'normal', g: 'f', skin: RZSC.ogroSk, hair: HAIRS.negro, hairStyle: 'long', eyes: 'ambar', tusks: true, outfit: 'dress', main: RZSC.piel, sec: RZSC.pielOsc, cloth: RZSC.piel, sash: RZSC.pielOsc[1], hat: 'crown', hatC: RZSC.hueso, weapon: { k: 'club', tier: 8 }, cape: { out: pal(['#4a4038', '#6e6252', '#968670', '#bcac90', '#e0d4b8']), in: RZSC.pielOsc }, blush: false, rz8cave: 1 };
+// capa extra de cavernícola, dibujada sobre el vestido con los anclajes del cuerpo (sirve para todas las estructuras)
+function rz8Cave(p, L, dir) { const M = p.meta; if (!M) return; const { tx0, tw, torsoTop, th, base, side, up, cx } = M, x0 = Math.round(tx0), hem = base - 1, F = L.sec, B = RZSC.hueso;
+  const ok = (x, y) => { const v = p.get ? p.get(x, y) : 1; return v; };
+  // manchas de la piel
+  const sp = [[1, 2], [tw - 3, 4], [2, th + 2], [tw - 2, th + 4], [Math.floor(tw / 2) + 1, th + 6], [1, th + 7]];
+  for (const [dx, dy] of sp) { const x = x0 + dx, y = torsoTop + dy; if (y < hem - 1 && ok(x, y)) { p.set(x, y, F[1]); if (ok(x + 1, y)) p.set(x + 1, y, F[2]); } }
+  // borde desflecado: dientes de piel clara y oscura
+  for (let x = x0 - 2; x < x0 + tw + 2; x++) { if (!ok(x, hem)) continue; p.set(x, hem, (x & 1) ? F[1] : L.main[4]); if ((x % 3) === 0 && ok(x, hem - 1)) p.set(x, hem - 1, F[2]); }
+  // la corona pasa a ser una tiara de hueso
+  if (typeof GOLD !== 'undefined') { const gm = new Map([[GOLD[3], B[2]], [GOLD[4], B[3]], [GOLD[5], B[4]], [GOLD[2], B[1]]]); for (let y = 0; y < torsoTop; y++) for (let x = 0; x < p.w; x++) { const v = p.get(x, y), n = gm.get(v); if (n !== undefined) p.set(x, y, n); } }
+  if (up) return;
+  // tira de piel cruzada al hombro
+  if (!side) { for (let i = 0; i < th - 1; i++) { const x = x0 + 1 + Math.round(i * (tw - 3) / (th - 2)), y = torsoTop + i; p.set(x, y, L.main[4]); p.set(x + 1, y, L.main[3]); } }
+  // collar de colmillos y huesos
+  const ny = torsoTop + 1; if (!side) { for (let x = cx - 3; x <= cx + 2; x++) p.set(x, ny, F[0]); for (const x of [cx - 3, cx - 1, cx + 1]) { p.set(x, ny + 1, B[3]); } p.set(cx, ny + 1, B[4]); p.set(cx, ny + 2, B[2]); }
+  else { const x = cx + (dir === 'left' ? -2 : 1); p.set(x, ny, F[0]); p.set(x, ny + 1, B[3]); }
+}
+hookAfter('drawHumanoid', (r, p, L, dir) => { try { if (L && L.rz8cave) rz8Cave(p, L, dir); } catch (e) { errOnce('rz8cave', e); } return r; });
 HLOOKS.rz8_cv_reina = { body: 'normal', g: 'f', skin: RZSC.cvSk, hair: HAIRS.negro, hairStyle: 'long', eyes: 'dorado', ears: 'pointy', tusks: true, outfit: 'dress', main: RZSC.cvCl, sec: RZSC.cvRed, hat: 'crown', weapon: { k: 'bow', tier: 11 }, cape: { out: pal(['#0e2a0a', '#1a4a12', '#2a6a1e', '#3e8a2e', '#5aaa44']), in: RZSC.cvRed }, blush: false };
 HLOOKS.rz8_esc_rey = { body: 'big', skin: pal(['#0a2a3a', '#14506a', '#227a9a', '#4aaac8']), hair: null, eyes: 'dorado', outfit: 'orc', cloth: pal(['#3a2a0a', '#6a4a14', '#9a7020', '#c8a038', '#f0d070']), armor: TIERP[12], hat: 'crown', weapon: { k: 'greatsword', tier: 12 }, cape: { out: pal(['#0a2a2a', '#124a4a', '#1e6a68', '#2e8a86', '#4aaaa4']), in: pal(['#3a2a0a', '#6a4a14', '#9a7020', '#c8a038', '#f0d070']) }, blush: false };
 // La Reina Slime: mujer de gel rosa con melena, corona y VESTIDO largo de gel azul (no se ve desnuda en ninguna dirección)
-const RZS_REINA_LOOK = { body: 'normal', g: 'f', skin: RZSC.gelSk, hair: RZSC.gelHair, hairStyle: 'long', eyes: 'rosa', outfit: 'dress', main: RZSC.gelDress, sec: RZSC.gelPink, cloth: RZSC.gelDress, hat: 'crown', weapon: null, blush: true };
+// La Reina Slime: mujer de gel rosa con pelo magenta, ojos violeta, corona y VESTIDO largo de gel fucsia de su mismo color (no se ve desnuda en ninguna dirección)
+RZSC.gelHair2 = pal(['#5a0e3a', '#8a1e5a', '#b8347e', '#e060a8']); RZSC.gelDress2 = pal(['#4a0a32', '#7a1452', '#a8246e', '#d0408c', '#f070b0']); RZSC.gelTrim = pal(['#8a3a6a', '#c870a0', '#ffb0d8', '#ffd8ec', '#ffffff']);
+const RZS_REINA_LOOK = { body: 'normal', g: 'f', skin: RZSC.gelSk, hair: RZSC.gelHair2, hairStyle: 'larga', eyes: 'violeta', outfit: 'dress', main: RZSC.gelDress2, sec: RZSC.gelTrim, cloth: RZSC.gelDress2, hat: 'crown', weapon: null, blush: true };
 HLOOKS.rz8_reina = Object.assign({}, RZS_REINA_LOOK);
 
 // estadísticas: «hazlo difícil» (más vida y ataque que los enemigos normales de su nivel)
@@ -173,7 +195,24 @@ function rz8Icon(k) { const p = new Pix(16, 16), cord = C(k === 'gel' ? '#e8c060
     if (k === 'esc') for (const x of [4, 6, 10, 12]) { p.set(x, cy(x) + 2, C('#3a9a8a')); p.set(x, cy(x) + 3, C('#1e5a50')); }
     p.ball(8, 11, 3.4, 3.4, [gd, gc, gl]); p.set(7, 10, C('#ffffff')); if (k === 'gel') { p.set(8, 7, GOLD[4]); p.set(7, 8, GOLD[3]); p.set(9, 8, GOLD[3]); p.set(4, 14, gc); p.set(12, 14, gc); } }
   return p; }
-hookAround('genIcon', (next, spec) => spec && spec[0] === 'rz8i' ? rz8Icon(spec[1]) : next(spec));
+// iconos propios de la ropa de gel y de las coronas reales (cada uno distinto, para que no se confundan en el inventario)
+const RZS_CO_IC = { c_rz8_corona_ogro: ['#7a4f14', '#d39e2e', '#fff0a0', '#f4ead0', 'p'], c_rz8_tiara_ogra: ['#6a6050', '#d8ceb4', '#fffaf0', '#c83a24', 't'], c_rz8_corona_cv: ['#5a3a1e', '#a87e48', '#e0c08a', '#3ac83a', 'p'], c_rz8_tiara_cv: ['#3a2414', '#7a522c', '#c89a5a', '#e86a4a', 'f'],
+  c_rz8_corona_esc: ['#0e5a50', '#2a9a8a', '#a8ffe8', '#f0c84a', 'p'], c_rz8_tiara_esc: ['#7a4f14', '#d39e2e', '#fff0a0', '#2ab8a0', 't'] };
+function rz8IconCos(id) { const p = new Pix(16, 16), K = RZS_CO_IC[id], ol = C('#1a1220');
+  if (K) { const [d, m, l, g, st] = K.map(v => v.length > 1 ? C(v) : v);
+    p.rect(3, 8, 10, 4, m); p.hl(3, 8, 10, l); p.hl(3, 11, 10, d); p.hl(2, 12, 12, ol);
+    if (st === 'p') for (const x of [3, 7, 11]) { p.set(x, 7, m); p.set(x + 1, 7, m); p.set(x, 6, l); p.set(x + 1, 5, l); }
+    if (st === 't') { p.set(8, 6, m); p.set(7, 7, m); p.set(8, 7, l); p.set(9, 7, m); for (const x of [4, 12]) p.set(x, 7, l); }
+    if (st === 'f') for (const [x, c] of [[4, g], [8, C('#5aaa44')], [11, g]]) { p.vl(x, 3, 5, c); p.set(x + 1, 4, c); p.set(x, 2, l); }
+    p.set(8, 9, g); p.set(5, 10, g); p.set(11, 10, g); return p; }
+  const D = RZSC.gelDress2, T = RZSC.gelTrim, P2 = RZSC.gelPink;
+  if (id === 'c_rz8_vestido_gel') { for (let y = 3; y <= 14; y++) { const w = y < 8 ? 3 : 3 + Math.round((y - 8) * 0.7); for (let x = 8 - w; x < 8 + w; x++) p.set(x, y, D[x < 8 - w + 1 ? 3 : x >= 8 + w - 1 ? 1 : 2]); } p.hl(5, 8, 6, T[2]); p.vl(8, 9, 5, T[3]); p.hl(1, 14, 14, T[2]); p.set(6, 2, D[3]); p.set(9, 2, D[3]); return p; }
+  if (id === 'c_rz8_tiara_gel') { for (let x = 3; x <= 12; x++) p.set(x, Math.round(9 + Math.pow((x - 7.5) / 4.5, 2) * 2), P2[2]); p.ball(8, 7, 2, 2, [P2[1], P2[3], P2[4]]); p.set(7, 6, C('#ffffff')); p.set(4, 9, P2[3]); p.set(11, 9, P2[3]); return p; }
+  if (id === 'c_rz8_falda_gel') { for (let y = 5; y <= 13; y++) { const w = 3 + Math.round((y - 5) * 0.6); for (let x = 8 - w; x < 8 + w; x++) p.set(x, y, P2[(x + y) % 4 === 0 ? 1 : 2]); } p.hl(5, 5, 6, P2[3]); p.hl(3, 13, 10, P2[4]); return p; }
+  if (id === 'c_rz8_botas_gel') { for (const bx of [3, 9]) { p.rect(bx + 1, 4, 3, 8, D[2]); p.vl(bx + 1, 4, 8, D[3]); p.rect(bx, 11, 5, 3, D[1]); p.hl(bx, 13, 5, D[0]); p.hl(bx + 1, 4, 3, T[3]); } return p; }
+  if (id === 'c_rz8_capa_gel') { for (let y = 3; y <= 14; y++) { const w = 3 + Math.round((y - 3) * 0.45); for (let x = 8 - w; x < 8 + w; x++) p.set(x, y, (x === 8 - w || x === 8 + w - 1) ? P2[1] : P2[2]); } p.rect(6, 3, 4, 3, D[2]); p.hl(4, 3, 8, GOLD[4]); p.set(8, 4, GOLD[5]); return p; }
+  return p; }
+hookAround('genIcon', (next, spec) => spec && spec[0] === 'rz8i' ? (String(spec[1]).startsWith('c_') ? rz8IconCos(spec[1]) : rz8Icon(spec[1])) : next(spec));
 
 // ---------- 4) CAMPAMENTOS FIJOS DE LAS TRIBUS (mismas casillas para todos; se crean solo cerca del jugador) ----------
 const RZS_CAMP_MOBS = { ogro: ['rz8_ogro_bruto', 'rz8_ogro_chaman', 'rz8_ogro_bruto'], cv: ['rz8_cv_guerrero', 'rz8_cv_arquera', 'rz8_cv_chaman', 'rz8_cv_berserker', 'rz8_cv_guerrero', 'rz8_cv_arquera', 'rz8_cv_guerrero'], esc: ['rz8_esc_lancero', 'rz8_esc_escupidor', 'rz8_esc_acechador', 'rz8_esc_lancero'] };
@@ -274,15 +313,18 @@ V33_TICKS.push(() => { const m = RZS.reina; if (!m) return; const P = G.P; if (m
 // ropa slime: 25 % por prenda con la Reina (segura a los 8) y 0,3 % en slimes de nivel 100+ (una segura cada 400 slimes)
 const RZS_SL_SRC = L2('La Reina Slime · 25 % por prenda (segura a los 8 intentos) · slimes de nivel 100+ 0,3 % (una segura cada 400)', 'The Slime Queen · 25% per piece (guaranteed by the 8th try) · level 100+ slimes 0.3% (one guaranteed every 400)');
 const RZS_SL_COS = [
-  ['c_rz8_vestido_gel', L2('Vestido de Gel Real', 'Royal Gel Gown'), 'body', () => ({ k: 'dress', m: RZSC.gelDress, s: RZSC.gelPink })],
+  ['c_rz8_vestido_gel', L2('Vestido de Gel Real', 'Royal Gel Gown'), 'body', () => ({ k: 'dress', m: RZSC.gelDress2, s: RZSC.gelTrim })],
   ['c_rz8_tiara_gel', L2('Tiara de Gel Rosa', 'Pink Gel Tiara'), 'head', () => ({ k: 'circlet', s: RZSC.gelPink, cover: 'hat' })],
   ['c_rz8_falda_gel', L2('Falda Viscosa', 'Slimy Skirt'), 'legs', () => ({ k: 'skirt', m: RZSC.gelPink })],
-  ['c_rz8_botas_gel', L2('Botas de Gelatina', 'Jelly Boots'), 'feet', () => ({ k: 'boots', m: RZSC.gelDress })],
-  ['c_rz8_capa_gel', L2('Capa de Gel Real', 'Royal Gel Cape'), 'back', () => ({ k: 'cape', o: RZSC.gelPink, i: RZSC.gelDress, tr: GOLD.slice(1) })]];
+  ['c_rz8_botas_gel', L2('Botas de Gelatina', 'Jelly Boots'), 'feet', () => ({ k: 'boots', m: RZSC.gelDress2 })],
+  ['c_rz8_capa_gel', L2('Capa de Gel Real', 'Royal Gel Cape'), 'back', () => ({ k: 'cape', o: RZSC.gelPink, i: RZSC.gelDress2, tr: GOLD.slice(1) })]];
 const RZS_SL_IDS = RZS_SL_COS.map(c => c[0]);
-for (const [id, n, slot, vis] of RZS_SL_COS) { cosm(id, n, slot, vis, { src: RZS_SL_SRC }); it('cosi_' + id, { n, t: 'cos', cos: id, price: 60000, icon: ['hanger'], rar: 5, d: L2('Ropa de gel de la Reina Slime. Solo cambia el aspecto.', 'Gel clothes from the Slime Queen. Appearance only.') }); }
+for (const [id, n, slot, vis] of RZS_SL_COS) { cosm(id, n, slot, vis, { src: RZS_SL_SRC }); it('cosi_' + id, { n, t: 'cos', cos: id, price: 60000, icon: ['rz8i', id], rar: 5, d: L2('Ropa de gel de la Reina Slime. Solo cambia el aspecto.', 'Gel clothes from the Slime Queen. Appearance only.') }); }
 const rz8SlMiss = () => { const W = (G.P && G.P.wardrobe) || []; return RZS_SL_IDS.filter(id => !W.includes(id)); };
-function rz8GiveSl(id, x, y) { giveCosmetic(id); lootFx(x, y, 'cosi_' + id); setTimeout(() => toast('🧥 ' + L2('Nuevo cosmético: ', 'New cosmetic: ') + COSM[id].n, 'quest', 6), 1200); }
+// la ropa y las coronas caen a la mochila como objeto: se usan para guardarlas en el armario o se intercambian con otros jugadores
+function rz8GiveSl(id, x, y) { const P = G.P, iid = 'cosi_' + id; lootFx(x, y, iid);
+  if (P && Array.isArray(P.inv) && P.inv.length < INV_MAX) { P.inv.push({ id: iid }); if (typeof markDirty === 'function') markDirty(); setTimeout(() => toast('🧥 ' + COSM[id].n + ': ' + L2('a tu mochila. Úsalo para ponértelo o intercámbialo.', 'into your bag. Use it to wear it, or trade it.'), 'quest', 6), 1200); }
+  else { giveCosmetic(id); setTimeout(() => toast('🧥 ' + L2('Nuevo cosmético: ', 'New cosmetic: ') + COSM[id].n, 'quest', 6), 1200); } }
 hookAfter('killMob', (r, m) => { try { const P = G.P; if (!P || !rz8IsSlime(m) || m.boss || m.lv < 100) return; const miss = rz8SlMiss(); if (!miss.length) return; const S = rz8P(); S.pity.slK = (S.pity.slK | 0) + 1;
   const mul = typeof dropEventMul === 'function' ? dropEventMul() : 1; if (Math.random() < 0.003 * mul || S.pity.slK >= 400) { S.pity.slK = 0; rz8GiveSl(pick(miss), m.x, m.y); } } catch (e) { errOnce('rz8slime', e); } });
 // botín y premios de la Reina
@@ -406,7 +448,7 @@ const RZS_CROWN = { rz8_gran_ogro: ['c_rz8_corona_ogro', L2('Corona del Rey Ogro
 const RZS_CROWN_PAL = { ogro: TIERP[7], cv: pal(['#0e2a0a', '#1a4a12', '#2a6a1e', '#3e8a2e', '#5aaa44']), esc: pal(['#0a2a2a', '#124a4a', '#1e6a68', '#2e8a86', '#4aaaa4']) };
 for (const b in RZS_CROWN) { const [id, n] = RZS_CROWN[b], t = RZS_BOSSES[b].tribu, tiara = id.includes('tiara'), src = RZS_BOSSES[b].n + ' · 15 % (' + L2('segura a las 10 victorias', 'guaranteed by 10 wins') + ')';
   cosm(id, n, 'head', tiara ? () => ({ k: 'circlet', s: RZS_CROWN_PAL[t], cover: 'hat' }) : () => ({ k: 'crown', cover: 'hat' }), { src });
-  it('cosi_' + id, { n, t: 'cos', cos: id, price: 50000, icon: ['crown'], rar: 5, d: L2('Cosmético de la realeza de una tribu. Solo cambia el aspecto.', 'Cosmetic from a tribe\'s royalty. Appearance only.') }); }
+  it('cosi_' + id, { n, t: 'cos', cos: id, price: 50000, icon: ['rz8i', id], rar: 5, d: L2('Cosmético de la realeza de una tribu. Solo cambia el aspecto.', 'Cosmetic from a tribe\'s royalty. Appearance only.') }); }
 hookAfter('bossKilled', (r, m) => { try { const P = G.P, c = m && RZS_CROWN[m.mid]; if (!P || !c) return; const id = c[0]; if ((P.wardrobe || []).includes(id)) return; const S = rz8P(); S.pity[id] = (S.pity[id] | 0) + 1;
   if (Math.random() < 0.15 * (typeof dropEventMul === 'function' ? dropEventMul() : 1) || S.pity[id] >= 10) { S.pity[id] = 0; rz8GiveSl(id, m.x, m.y); } } catch (e) { errOnce('rz8crown', e); } });
 
@@ -425,3 +467,16 @@ if (typeof GSIS !== 'undefined') GSIS.unshift(['rz800_razas', '🧬 ' + L2('Raza
   L2('👑 La Reina Slime (nivel 400): si matas 40 slimes siendo nivel 200 o más, viene a vengarlos. Charcos que frenan, abrazo de gel que te pega al suelo (el dash te suelta), lluvia de gel y una ola que solo deja un hueco brillante. Si te alejas o cambias de mapa, se va.', '👑 The Slime Queen (level 400): kill 40 slimes at level 200 or higher and she comes to avenge them. Puddles that slow you, a gel hug that sticks you to the ground (dash breaks free), gel rain and a wave that leaves only one shining gap. If you run far away or change map, she leaves.'),
   L2('Tras vencerla vive en la Charca Real, junto al Rey Slime: Relación ♥ como con las demás (le encanta el Gel Real). Ropa de gel: 25 % por prenda (segura a los 8) y 0,3 % en slimes de nivel 100+. Arma pegajosa de tu clase: 10 % (segura a los 12).', 'After you beat her, she lives at the Royal Pond, next to the Slime King: Relationship ♥ like the others (she loves Royal Gel). Gel clothes: 25% per piece (guaranteed by 8) and 0.3% from level 100+ slimes. Sticky weapon for your class: 10% (guaranteed by 12).'),
   L2('PvP: el dash tarda 2 s en volver mientras peleas con otro jugador (8 s desde el último golpe dado o recibido); contra monstruos sigue en menos de 1 s.', 'PvP: the dash takes 2 s to recharge while you fight another player (8 s from the last hit dealt or taken); against monsters it is still under 1 s.')], () => null]);
+
+// ---------- 11) LA ROPA Y LAS CORONAS DE LAS TRIBUS SE PUEDEN INTERCAMBIAR ----------
+// Son drops de jefes (no se compran con dinero real), así que mientras sigan sin usar en la mochila se pueden pasar en el intercambio y vender en el mercado.
+const RZS_TRADE_RX = /^cosi_c_rz8_/;
+hookAround('t81ItemOk', (next, id) => RZS_TRADE_RX.test(String(id)) && !!ITEMS[id] || next(id));
+hookBefore('useItem', (idx) => { const P = G.P, sl = P && P.inv[idx]; if (!sl || !RZS_TRADE_RX.test(sl.id)) return; const it = ITEMS[sl.id]; P.inv.splice(idx, 1);
+  if (!giveCosmetic(it.cos)) { const g = Math.round(it.price / 4); P.gold += g; toast(L2('Ya tenías ', 'You already had ') + it.n + ': +' + fmt(g) + L2(' oro', ' gold'), 'loot'); }
+  if (typeof markDirty === 'function') markDirty(); if (typeof renderInv === 'function') try { renderInv(); } catch (e) { } return HOOK_SKIP; });
+// botón «Ponérmelo» en la mochila para esa ropa (el inventario solo da botón a equipo y consumibles)
+hookAfter('renderInv', () => { try { const P = G.P, sl = P && P.inv[invSel]; if (!sl || !RZS_TRADE_RX.test(sl.id) || document.getElementById('rz8use')) return; const h = document.querySelector('.ihead'); if (!h) return;
+  const b = document.createElement('button'); b.className = 'btn gold'; b.id = 'rz8use'; b.textContent = L2('Guardar en el armario', 'Add to wardrobe'); b.style.margin = '6px 0';
+  b.onclick = () => { useItem(invSel); invSel = -1; renderPanel(); }; h.parentNode.insertBefore(b, h.nextSibling); } catch (e) { errOnce('rz8inv', e); } });
+hookAround('openMarket', (next, ...a) => { const sw = []; for (const id in ITEMS) if (RZS_TRADE_RX.test(id) && ITEMS[id].t === 'cos') { ITEMS[id].t = 'cosx'; sw.push(id); } try { return next(...a); } finally { for (const id of sw) ITEMS[id].t = 'cos'; } });
