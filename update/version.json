@@ -1,25 +1,29 @@
 {
- "build": 420,
- "ver": "7.98",
- "date": "2026-12-11",
+ "build": 421,
+ "ver": "7.99",
+ "date": "2026-12-12",
  "file": "thebound.html",
- "size": 93003230,
- "sha256": "ca2971f606fcdf40cd9837e3b760177e174e2cbcc89eab66e86bf7198b1732f6",
+ "size": 93044771,
+ "sha256": "9f6d9c9b63ef40922d6b64717a5c0ede364fcb85eecd0331af5301dae4f575b7",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63859730,
- "gzSha256": "dbc206b2fd0c0d299cda68999d58f7af77828e35da3654b527cdb7b43b5691e7",
+ "gzSize": 63880614,
+ "gzSha256": "4cf6cbcfec6fb6c05189c90e29e3dc73d361d12c71df8bdde9b1521437e3618e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎁 Ventana de recompensas al vencer a un jefe: sale todo lo que te tocó, cada objeto en su cuadro con su icono y cantidad, más el oro y la experiencia. Pulsa «¡OK!» para cerrarla. Vale para todos los jefes y también para el cofre de los portales; si vences a varios jefes seguidos, salen juntos en la misma ventana.",
-   "🧥 La ropa nueva sale puesta en tu personaje, las armaduras enseñan su calidad (Buena, Excelente, Shiny) y lo que no cupo en la mochila sale tachado con ✕. Si el jefe abre un diálogo o un cartel, la ventana espera a que lo cierres. En la Torre Infinita no sale (tiene sus propias recompensas).",
-   "⚡ Sin lag: la ventana no hace nada mientras juegas; se prepara una sola vez y la ropa se dibuja de una prenda en una mientras está abierta."
+   "💋 Ahora puedes enamorar a Lilith, la mesera gótica de tu restaurante (la 2.ª mesera; su nombre y su aspecto son los del Vestidor). Habla con ella en el local y elige «Relación ♥». Le encantan las Rosas negras, nuevas en las tiendas y en Alquimia. Con un Colgante de Promesa puede ser tu pareja: vive en tu casa, se casa contigo y tienen hijos con su pelo Negro azabache, sus ojos violeta y su piel pálida mezclados con los tuyos.",
+   "🍷 Cena tras el turno: con 3 corazones de Amor y fuera del turno, invitas a Lilith a cenar a una mesa libre de tu local (una vez al día: vida y maná al máximo). Durante el turno no se la puede abrazar ni besar, y no sale de paseo: está trabajando.",
+   "💋 Besos nuevos para todas las parejas, en «Relación ♥ › Besos»: en la mano, en la mejilla, en la frente (cura), de buenas noches (con tu pareja y de noche: vida y maná al máximo) y de película, con pétalos. Cada uno tiene su espera, y hay regalos a los 10, 30, 60 y 100 besos.",
+   "🔥 Racha de cariño: cada día seguido que pasas con tu pareja suma uno, con regalos a los 3, 7, 14 y 30 días. 👶 Los hijos ahora pueden heredar heterocromía (un ojo de cada uno) y la piel pálida.",
+   "⚡ Sin lag: el dibujo de Lilith con abrazo y beso se prepara por partes cuando el juego está libre; mientras tanto se ve su sprite de siempre."
   ],
   "en": [
-   "🎁 Reward window when you beat a boss: it shows everything you got, each item in its own square with its icon and amount, plus the gold and experience. Press «OK!» to close it. It works for every boss and for the portal chest too; if you beat several bosses in a row, they show together in the same window.",
-   "🧥 New clothes show on your character, armour shows its quality (Good, Excellent, Shiny) and anything that did not fit in the bag is crossed out with ✕. If the boss opens a dialogue or a poster, the window waits until you close it. It doesn't show in the Infinite Tower (it has its own rewards).",
-   "⚡ No lag: the window does nothing while you play; it is built once and clothes are drawn one piece at a time while it is open."
+   "💋 You can now romance Lilith, the gothic waitress at your restaurant (the 2nd waitress; her name and look come from the Wardrobe). Talk to her in the restaurant and choose «Relationship ♥». She loves Black roses, new in shops and in Alchemy. With a Promise Pendant she can become your partner: she lives in your house, marries you and you can have children with her Jet black hair, violet eyes and pale skin mixed with yours.",
+   "🍷 After-shift dinner: with 3 Love hearts and outside a shift, invite Lilith to dinner at a free table in your restaurant (once a day: full HP and mana). During a shift you can't hug or kiss her, and she won't go for walks: she's working.",
+   "💋 New kisses for every partner, in «Relationship ♥ › Kisses»: on the hand, on the cheek, on the forehead (heals), goodnight (with your partner, at night: full HP and mana) and a movie kiss with petals. Each one has its own wait, and there are gifts at 10, 30, 60 and 100 kisses.",
+   "🔥 Affection streak: every day in a row you spend with your partner adds one, with gifts at 3, 7, 14 and 30 days. 👶 Children can now inherit heterochromia (one eye from each parent) and pale skin.",
+   "⚡ No lag: Lilith's hug and kiss sprites are drawn bit by bit while the game is idle; until then she shows her usual sprite."
   ]
  }
 }
