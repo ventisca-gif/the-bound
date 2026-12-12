@@ -267,7 +267,7 @@ function ofCatchUp() { const P = G.P; if (!P || !P.jobs) return; for (const id i
 V33_TICKS.push(() => { const P = G.P; if (!P || P._ofCU) return; P._ofCU = 1; try { for (const k in JOBS) if (!P.jobs[k]) P.jobs[k] = { lv: 1, xp: 0 }; ofCatchUp(); } catch (e) { } });
 
 // ---------- panel de oficios: lo nuevo de cada oficio ----------
-const OF_TYPE = { p: L2('Producto', 'Good'), f: L2('Mueble', 'Furniture'), c: L2('Ropa', 'Clothing'), k: L2('Ventaja', 'Perk'), d: L2('Plato', 'Dish'), a: L2('Ataque', 'Attack') };
+const OF_TYPE = { p: L2('Producto', 'Product'), f: L2('Mueble', 'Furniture'), c: L2('Ropa', 'Clothing'), k: L2('Ventaja', 'Perk'), d: L2('Plato', 'Dish'), a: L2('Ataque', 'Attack') };
 { const _pl = perkLine; perkLine = function (job) { const base = _pl.apply(this, arguments), J = (G.P.jobs[job] || { lv: 1 }), nx = []; for (let lv = 5; lv <= 85; lv += 5) for (const [t, n] of ofUnlocksAt(job, lv)) nx.push([lv, t, n]);
   const done = nx.filter(v => J.lv >= v[0]).length, next = nx.find(v => J.lv < v[0]);
   return base + `<span class="perk ${done ? 'on' : ''}">${done ? '✓ ' : ''}${done}/${nx.length} ${L2('desbloqueos del gremio', 'guild unlocks')}</span>` + (next ? `<span class="perk">${L2('Nv.', 'Lv.')}${next[0]} ${esc(OF_TYPE[next[1]])}: ${esc(next[2])}</span>` : ''); }; }
