@@ -1,29 +1,25 @@
 {
- "build": 426,
- "ver": "8.04",
+ "build": 427,
+ "ver": "8.05",
  "date": "2026-12-13",
  "file": "thebound.html",
- "size": 93305787,
- "sha256": "66329d999676e527746077fc24c9d197b9c399f275adc611bdf126832803ce7f",
+ "size": 93313519,
+ "sha256": "a4af4f19ab250bae8806164e7275188736a682ab6f111d7900091f6c2ebda929",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63998877,
- "gzSha256": "ac587281c2e37d48e4232ae23d512eba7c43349191d47f694c1c2e40e4e6d960",
+ "gzSize": 64002997,
+ "gzSha256": "3f8b2b4026af6132fe8d7dbe4e19b550722343b8bfc8bc027546d04fc174cbf4",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🩺 Nuevo: Seguro Médico del Gremio. Fermín, agente del seguro, te espera en el Gremio de Arxar (el de Kael). Cuesta 500 de oro al contratarlo y otros 500 cada 7 días de juego (unos 35 minutos).",
-   "💊 Con el seguro, Iris (Albor) te cura gratis el resfriado y las contusiones, y el resto de curas cuesta un 10 % menos. Al comprar pociones de vida y maná, antídotos y elixires te devuelven el 10 %. Cada semana pagada trae 3 Pociones de Vida Pequeñas y 1 Antídoto.",
-   "🩹 El Dr. Remiendo hace una revisión gratis al día (+5 % de vida) con diagnósticos muy dudosos. La atención es deplorable y a veces te cobran recargos absurdos, como «recargo por existir» (75 de oro como mucho).",
-   "🧾 Si un día antes del cobro no te alcanza el oro, te avisan; si el día del cobro sigue sin alcanzar, la póliza se cancela sin deudas. Darse de baja es gratis. En Supervivencia el seguro queda en pausa.",
-   "👔 Ropa nueva: el traje de agente de seguros (Fermín), la bata manchada y el espejo frontal de médico (Dr. Remiendo)."
+   "🧑‍🤝‍🧑 Nueva casilla en Ajustes › Juego, la primera: «Jugadores cazadores en el mapa». Si la apagas, desaparecen todos al momento de todos los mapas y no vuelven a salir.",
+   "💾 La casilla ahora se guarda también con tu partida, así no vuelven a aparecer al reinstalar el juego o recuperar la partida de la nube.",
+   "🗼 El equipo de 4 de la Torre Infinita sigue funcionando igual, porque ese modo lo eliges tú."
   ],
   "en": [
-   "🩺 New: Guild Medical Insurance. Fermín, the insurance agent, waits for you in the Arxar Guild (Kael’s). It costs 500 gold to sign up and another 500 every 7 game days (about 35 minutes).",
-   "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.",
-   "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).",
-   "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.",
-   "👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo)."
+   "🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.",
+   "💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.",
+   "🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself."
   ]
  }
 }
