@@ -1,27 +1,29 @@
 {
- "build": 425,
- "ver": "8.03",
- "date": "2026-12-12",
+ "build": 426,
+ "ver": "8.04",
+ "date": "2026-12-13",
  "file": "thebound.html",
- "size": 93260415,
- "sha256": "b59a22ef6875b8f1e3742ed07e8d4c15d5fd62654050f9953117010a0746c49c",
+ "size": 93305787,
+ "sha256": "66329d999676e527746077fc24c9d197b9c399f275adc611bdf126832803ce7f",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63978182,
- "gzSha256": "ea928148ad37a38650a2d121c8d0553eccccca7549e08a384e911449e78bc751",
+ "gzSize": 63998877,
+ "gzSha256": "ac587281c2e37d48e4232ae23d512eba7c43349191d47f694c1c2e40e4e6d960",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "✦ Las armas y accesorios de las tribus y de la Reina Slime (armas de gel, armas reales, collares y anillos de zona) ahora salen con calidad, igual que las armaduras: Mala, Normal, Buena, Excelente o Shiny. Nunca pasan al arma o accesorio siguiente.",
-   "🌈 Un arma Shiny se ve con otro color en tu personaje, también en el online, y su icono cambia de color. En PvP, el ataque extra de la calidad cuenta solo el 30 %.",
-   "🤝 Se pueden intercambiar en el online con su calidad, su % y la fecha en que las conseguiste.",
-   "🗡 El arma secundaria ahora es una casilla cuadrada a la izquierda de la barra de abajo (en vertical, la primera de la barra): ya no tapa las habilidades ni el botón de atacar. Se usa igual: tócala o pulsa G, y mantén pulsado para cambiarla."
+   "🩺 Nuevo: Seguro Médico del Gremio. Fermín, agente del seguro, te espera en el Gremio de Arxar (el de Kael). Cuesta 500 de oro al contratarlo y otros 500 cada 7 días de juego (unos 35 minutos).",
+   "💊 Con el seguro, Iris (Albor) te cura gratis el resfriado y las contusiones, y el resto de curas cuesta un 10 % menos. Al comprar pociones de vida y maná, antídotos y elixires te devuelven el 10 %. Cada semana pagada trae 3 Pociones de Vida Pequeñas y 1 Antídoto.",
+   "🩹 El Dr. Remiendo hace una revisión gratis al día (+5 % de vida) con diagnósticos muy dudosos. La atención es deplorable y a veces te cobran recargos absurdos, como «recargo por existir» (75 de oro como mucho).",
+   "🧾 Si un día antes del cobro no te alcanza el oro, te avisan; si el día del cobro sigue sin alcanzar, la póliza se cancela sin deudas. Darse de baja es gratis. En Supervivencia el seguro queda en pausa.",
+   "👔 Ropa nueva: el traje de agente de seguros (Fermín), la bata manchada y el espejo frontal de médico (Dr. Remiendo)."
   ],
   "en": [
-   "✦ Tribe and Slime Queen weapons and accessories (gel weapons, royal weapons, necklaces and zone rings) now roll a quality, like armour: Poor, Normal, Good, Excellent or Shiny. They never go above the next weapon or accessory.",
-   "🌈 A Shiny weapon shows a different colour on your character, also online, and its icon changes colour. In PvP, the extra attack from quality only counts 30%.",
-   "🤝 They can be traded online with their quality, their % and the date you got them.",
-   "🗡 The secondary weapon is now a square slot to the left of the bottom bar (in portrait, the first slot of the bar): it no longer covers your skills or the attack button. It works the same: tap it or press G, and long-press to change it."
+   "🩺 New: Guild Medical Insurance. Fermín, the insurance agent, waits for you in the Arxar Guild (Kael’s). It costs 500 gold to sign up and another 500 every 7 game days (about 35 minutes).",
+   "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.",
+   "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).",
+   "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.",
+   "👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo)."
   ]
  }
 }
