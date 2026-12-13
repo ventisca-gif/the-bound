@@ -12817,8 +12817,8 @@
 "Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.": "Joue avec tes amis n'importe où, sans être sur le même WiFi. Tout ce qui marche en mode WiFi (groupe, PvP, mariages, mine, trains…) fonctionne pareil. Offre gratuite : jusqu'à 20 joueurs connectés en même temps dans tout le jeu.",
 "Player and fashion top": "Top des joueurs et mode",
 "Player cards, parties, treasures and relays": "Cartes entre joueurs, fêtes, trésors et relais",
-"Player hunter": "Chasseur de joueurs",
-"Player hunters": "Chasseurs de joueurs",
+"Player hunter": "Joueur chasseur",
+"Player hunters": "Joueurs chasseurs",
 "Player hunters turned off.": "Joueurs chasseurs désactivés.",
 "Player hunters turned on.": "Joueurs chasseurs activés.",
 "Player hunters: the AI characters that farm, chop and chat around the maps (turn it off if they bother you or the game is slow)": "Joueurs chasseurs : les personnages de l'IA qui farment, coupent du bois et discutent sur les cartes (désactive-les s'ils te gênent ou si le jeu rame)",
@@ -22538,5 +22538,12 @@
 "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.": "💊 Avec l’assurance, Iris (Albor) soigne gratuitement le rhume et les hématomes, et tous les autres soins coûtent 10 % de moins. En achetant des potions de soin et de mana, des antidotes et des élixirs, on vous rembourse 10 %. Chaque semaine payée apporte 3 Petites Potions de Soin et 1 Antidote.",
 "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).": "🩹 Le Dr Remiendo vous fait une consultation gratuite par jour (+5 % PV) avec des diagnostics très douteux. Les soins sont déplorables et il y a parfois des suppléments absurdes, comme le « supplément pour exister » (75 or au maximum).",
 "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.": "🧾 S’il vous manque de l’or la veille du prélèvement, vous êtes prévenu ; s’il en manque encore le jour même, le contrat est résilié sans dette. Résilier est gratuit. En Survie, l’assurance est en pause.",
-"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Nouveaux vêtements : le costume d’agent d’assurance (Fermín), la blouse tachée et le miroir frontal de médecin (Dr Remiendo)."
+"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Nouveaux vêtements : le costume d’agent d’assurance (Fermín), la blouse tachée et le miroir frontal de médecin (Dr Remiendo).",
+"Player hunters on the map": "Joueurs chasseurs sur la carte",
+"Remembered when you open the game again and saved with your game.": "Mémorisé quand tu rouvres le jeu et enregistré avec ta partie.",
+"If you don't want them, turn them off in Settings › Game › \"Player hunters on the map\": they all disappear at once from every map and stay off even after you close the game.": "Si tu n'en veux pas, désactive-les dans Options › Jeu › « Joueurs chasseurs sur la carte » : ils disparaissent tout de suite de toutes les cartes et restent désactivés même si tu fermes le jeu.",
+"The AI characters that farm, chop and chat around the maps. Turn it off if they bother you or the game is slow: they all disappear at once.": "Les personnages de l'IA qui farment, coupent du bois et discutent sur les cartes. Désactive-les s'ils te gênent ou si le jeu rame : ils disparaissent tous tout de suite.",
+"🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.": "🧑‍🤝‍🧑 Nouvelle case dans Options › Jeu, la première : « Joueurs chasseurs sur la carte ». Décoche-la et ils disparaissent tous d'un coup de toutes les cartes, sans revenir.",
+"💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.": "💾 La case est désormais aussi enregistrée avec ta partie : ils ne reviennent plus après une réinstallation du jeu ou une récupération de la partie depuis le cloud.",
+"🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself.": "🗼 L'équipe de 4 de la Tour Infinie fonctionne toujours pareil, car c'est toi qui choisis ce mode."
 }

@@ -22538,5 +22538,12 @@
 "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.": "💊 保険があれば、Iris（Albor）が風邪と打撲を無料で治し、ほかの治療は10%安くなります。回復薬・マナ薬・解毒剤・エリクサーを買うと10%返金。支払った週ごとに小さな回復薬3個と解毒剤1個がもらえます。",
 "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).": "🩹 Remiendo医師が1日1回無料で診察してくれます（HP+5%）。診断はかなり怪しいです。対応はひどく、ときどき「存在料」のようなばかげた追加料金がかかります（最大75ゴールド）。",
 "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.": "🧾 請求の前日にゴールドが足りなければ警告され、当日も足りなければ借金なしで解約されます。解約は無料。サバイバルでは保険は一時停止します。",
-"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 新しい服：保険屋のスーツ（Fermín）、しみだらけの白衣と医者の額帯鏡（Remiendo医師）。"
+"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 新しい服：保険屋のスーツ（Fermín）、しみだらけの白衣と医者の額帯鏡（Remiendo医師）。",
+"Player hunters on the map": "マップのプレイヤーハンター",
+"Remembered when you open the game again and saved with your game.": "ゲームを開き直しても覚えていて、セーブデータにも保存されます。",
+"If you don't want them, turn them off in Settings › Game › \"Player hunters on the map\": they all disappear at once from every map and stay off even after you close the game.": "いらない場合は「設定 › ゲーム › マップのプレイヤーハンター」でオフにできます。すべてのマップからすぐに全員いなくなり、ゲームを閉じてもオフのままです。",
+"The AI characters that farm, chop and chat around the maps. Turn it off if they bother you or the game is slow: they all disappear at once.": "マップで狩りや伐採をしたり、おしゃべりしたりするAIキャラクターです。邪魔なときや重いときはオフにすると、すぐに全員いなくなります。",
+"🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.": "🧑‍🤝‍🧑 設定 › ゲーム の一番上に新しいチェックボックス「マップ上のハンタープレイヤー」。オフにすると、すべてのマップから一斉に消え、二度と出てきません。",
+"💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.": "💾 このチェックボックスはセーブデータにも保存されるようになりました。ゲームを再インストールしたり、クラウドからセーブを戻しても元に戻りません。",
+"🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself.": "🗼 無限の塔の4人チームはこれまで通り使えます。そのモードは自分で選ぶからです。"
 }

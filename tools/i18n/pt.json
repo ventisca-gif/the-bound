@@ -12817,8 +12817,8 @@
 "Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.": "Jogue com amigos em qualquer lugar, sem estar no mesmo WiFi. Tudo do modo WiFi (grupo, PvP, casamentos, mina, trens…) funciona igual. Plano grátis: até 20 jogadores conectados ao mesmo tempo no jogo todo.",
 "Player and fashion top": "Top de jogadores e moda",
 "Player cards, parties, treasures and relays": "Cartas entre jogadores, festas, tesouros e revezamentos",
-"Player hunter": "Caçador de jogadores",
-"Player hunters": "Caçadores de jogadores",
+"Player hunter": "Jogador caçador",
+"Player hunters": "Jogadores caçadores",
 "Player hunters turned off.": "Jogadores caçadores desativados.",
 "Player hunters turned on.": "Jogadores caçadores ativados.",
 "Player hunters: the AI characters that farm, chop and chat around the maps (turn it off if they bother you or the game is slow)": "Jogadores caçadores: os personagens da IA que farmam, cortam árvores e conversam pelos mapas (desative se incomodarem ou se o jogo ficar lento)",
@@ -22538,5 +22538,12 @@
 "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.": "💊 Com o seguro, Iris (Albor) cura resfriados e hematomas de graça, e o resto dos tratamentos custa 10 % menos. Ao comprar poções de vida e mana, antídotos e elixires, você recebe 10 % de volta. Cada semana paga traz 3 Poções de Vida Pequenas e 1 Antídoto.",
 "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).": "🩹 O Dr. Remiendo faz uma consulta grátis por dia (+5 % de vida) com diagnósticos muito duvidosos. O atendimento é deplorável e às vezes há taxas extras absurdas, como a «taxa extra por existir» (no máximo 75 de ouro).",
 "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.": "🧾 Se faltar ouro um dia antes da cobrança, você recebe um aviso; se ainda faltar no dia, a apólice é cancelada sem dívidas. Cancelar é grátis. Na Sobrevivência o seguro fica pausado.",
-"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Roupas novas: o terno de agente de seguros (Fermín), o jaleco manchado e o espelho frontal de médico (Dr. Remiendo)."
+"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Roupas novas: o terno de agente de seguros (Fermín), o jaleco manchado e o espelho frontal de médico (Dr. Remiendo).",
+"Player hunters on the map": "Jogadores caçadores no mapa",
+"Remembered when you open the game again and saved with your game.": "Fica lembrado ao abrir o jogo de novo e é salvo com o seu jogo.",
+"If you don't want them, turn them off in Settings › Game › \"Player hunters on the map\": they all disappear at once from every map and stay off even after you close the game.": "Se não os quiser, desative-os em Opções › Jogo › «Jogadores caçadores no mapa»: todos desaparecem na hora de todos os mapas e não voltam mesmo que você feche o jogo.",
+"The AI characters that farm, chop and chat around the maps. Turn it off if they bother you or the game is slow: they all disappear at once.": "Os personagens da IA que farmam, cortam árvores e conversam pelos mapas. Desative se incomodarem ou se o jogo ficar lento: todos desaparecem na hora.",
+"🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.": "🧑‍🤝‍🧑 Nova caixa em Opções › Jogo, a primeira: «Jogadores caçadores no mapa». Se a desligar, desaparecem todos de imediato de todos os mapas e não voltam.",
+"💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.": "💾 A caixa agora também é salva com a sua partida, para que não voltem ao reinstalar o jogo ou recuperar a partida da nuvem.",
+"🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself.": "🗼 A equipe de 4 da Torre Infinita continua igual, porque esse modo é você quem escolhe."
 }

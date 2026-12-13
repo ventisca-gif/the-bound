@@ -12817,8 +12817,8 @@
 "Play with friends anywhere, without being on the same WiFi. Everything from WiFi mode (party, PvP, weddings, mine, trains…) works the same. Free plan: up to 20 players connected at the same time across the whole game.": "Aynı WiFi'da olmadan arkadaşlarınla her yerden oyna. WiFi modundaki her şey (grup, PvP, düğünler, maden, trenler…) aynı şekilde çalışır. Ücretsiz plan: tüm oyunda aynı anda en fazla 20 bağlı oyuncu.",
 "Player and fashion top": "Oyuncu ve moda sıralaması",
 "Player cards, parties, treasures and relays": "Oyuncu kartları, partiler, hazineler ve bayrak yarışları",
-"Player hunter": "Oyuncu avcısı",
-"Player hunters": "Oyuncu avcıları",
+"Player hunter": "Oyuncu avcı",
+"Player hunters": "Oyuncu avcılar",
 "Player hunters turned off.": "Oyuncu avcılar kapatıldı.",
 "Player hunters turned on.": "Oyuncu avcılar açıldı.",
 "Player hunters: the AI characters that farm, chop and chat around the maps (turn it off if they bother you or the game is slow)": "Oyuncu avcılar: haritalarda farm yapan, ağaç kesen ve sohbet eden yapay zekâ karakterleri (rahatsız ederlerse ya da oyun yavaşlarsa kapat)",
@@ -22538,5 +22538,12 @@
 "💊 With the insurance, Iris (Albor) cures colds and bruises for free, and every other treatment costs 10% less. Buying health and mana potions, antidotes and elixirs gives you 10% back. Every paid week brings 3 Small Health Potions and 1 Antidote.": "💊 Sigortayla Iris (Albor) soğuk algınlığını ve morlukları ücretsiz tedavi eder, diğer tüm tedaviler %10 daha ucuzdur. Can ve mana iksirleri, panzehir ve iksir alınca %10 iade alırsınız. Ödenen her hafta 3 Küçük Can İksiri ve 1 Panzehir getirir.",
 "🩹 Dr. Remiendo gives you a free checkup once a day (+5% HP) with very doubtful diagnoses. The care is deplorable and sometimes there are absurd surcharges, like a “surcharge for existing” (75 gold at most).": "🩹 Dr. Remiendo günde bir kez ücretsiz muayene yapar (+%5 can), teşhisleri çok şüphelidir. Hizmet berbat ve bazen \"var olma ek ücreti\" gibi saçma ek ücretler olur (en fazla 75 altın).",
 "🧾 If you are short of gold the day before the charge, you get a warning; if you are still short on the day, the policy is cancelled with no debt. Cancelling is free. In Survival the insurance is paused.": "🧾 Ödemeden bir gün önce altınınız yetmezse uyarı alırsınız; o gün de yetmezse poliçe borçsuz iptal edilir. İptal ücretsizdir. Hayatta Kalma modunda sigorta duraklatılır.",
-"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Yeni kıyafetler: sigorta acentesi takımı (Fermín), lekeli önlük ve doktor alın aynası (Dr. Remiendo)."
+"👔 New clothes: the insurance agent suit (Fermín), the stained coat and the doctor’s head mirror (Dr. Remiendo).": "👔 Yeni kıyafetler: sigorta acentesi takımı (Fermín), lekeli önlük ve doktor alın aynası (Dr. Remiendo).",
+"Player hunters on the map": "Haritadaki oyuncu avcılar",
+"Remembered when you open the game again and saved with your game.": "Oyunu yeniden açtığında hatırlanır ve kaydınla birlikte saklanır.",
+"If you don't want them, turn them off in Settings › Game › \"Player hunters on the map\": they all disappear at once from every map and stay off even after you close the game.": "İstemiyorsan Ayarlar › Oyun › «Haritadaki oyuncu avcılar» bölümünden kapat: hepsi tüm haritalardan hemen kaybolur ve oyunu kapatsan bile kapalı kalır.",
+"The AI characters that farm, chop and chat around the maps. Turn it off if they bother you or the game is slow: they all disappear at once.": "Haritalarda farm yapan, ağaç kesen ve sohbet eden yapay zekâ karakterleri. Rahatsız ederlerse ya da oyun yavaşlarsa kapat: hepsi hemen kaybolur.",
+"🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.": "🧑‍🤝‍🧑 Ayarlar › Oyun'da yeni ve ilk onay kutusu: «Haritadaki oyuncu avcılar». Kapatırsan hepsi tüm haritalardan anında kaybolur ve geri gelmez.",
+"💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.": "💾 Bu kutu artık oyun kaydınla birlikte de saklanıyor; oyunu yeniden yüklesen ya da kaydını buluttan geri alsan da geri gelmezler.",
+"🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself.": "🗼 Sonsuz Kule'nin 4 kişilik takımı aynı şekilde çalışmaya devam ediyor, çünkü o modu sen seçiyorsun."
 }
