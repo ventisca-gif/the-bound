@@ -63,14 +63,14 @@ function sg4Quit() { const s = sg4St(); if (!s || !s.on) return; s.on = 0; sg4Lo
   banner('📄 ' + L2('Póliza cancelada', 'Policy cancelled'), L2('Fermín: «Lamentamos su marcha. Bueno, no mucho.»', 'Fermín: "We are sorry to see you go. Well, not very."')); }
 // cobro semanal (y aviso el día antes)
 function sg4Bill() { const P = G.P, s = sg4St(); if (!s || !s.on) return; const d = calDay();
-  if (d < s.next) { if (d === s.next - 1 && s.warn !== d && P.gold < SG4.FEE) { s.warn = d; banner('⚠ ' + L2('Aviso del Seguro del Gremio', 'Guild Insurance notice'), L2('Mañana cobramos 500 de oro y no te llega. Si no llega, cancelamos la póliza (sin deudas).', 'Tomorrow we charge 500 gold and you are short. If you still are, the policy is cancelled (no debt).')); } return; }
+  if (d < s.next) { if (d === s.next - 1 && s.warn !== d && P.gold < SG4.FEE) { s.warn = d; banner('⚠ ' + L2('Aviso del Seguro del Gremio', 'Guild Insurance notice'), L2('Mañana cobramos 500 de oro y no te alcanza. Si mañana sigue sin alcanzar, cancelamos la póliza (sin deudas).', 'Tomorrow we charge 500 gold and you are short. If you still are, the policy is cancelled (no debt).')); } return; }
   s.next = d + SG4.DAYS; s.warn = -1;
   if (!Number.isFinite(P.gold) || P.gold < SG4.FEE) { s.on = 0; sg4Log('out', 0, L2('Cancelada: no llegó el oro', 'Cancelled: not enough gold')); markDirty(true);
     banner('📄 ' + L2('Póliza cancelada por falta de oro', 'Policy cancelled for lack of gold'), L2('Tu salud ya no nos concierne. No debes nada. Vuelve cuando quieras con Fermín (Gremio de Arxar).', 'Your health no longer concerns us. You owe nothing. Come back any time to Fermín (Arxar Guild).')); return; }
   let sur = sg4Surcharge(), waived = false; if (sur && P.gold < SG4.FEE + sur[1]) { waived = true; }
   const tot = SG4.FEE + (sur && !waived ? sur[1] : 0); P.gold -= tot; sg4Log('fee', SG4.FEE, L2('Cuota semanal', 'Weekly fee')); if (sur && !waived) sg4Log('sur', sur[1], sur[0]);
   const k = sg4Kit(); sfx('coin'); markDirty(true);
-  banner('🧾 ' + L2('Seguro del Gremio: ', 'Guild Insurance: ') + '−' + fmt(tot) + ' ' + L2('oro', 'gold'), sur ? (waived ? sur[0] + ': ' + L2('perdonado (no te llegaba).', 'waived (you were short).') : sur[0] + ': ' + fmt(sur[1]) + ' ' + L2('oro.', 'gold.')) : L2('Cuota semanal. Sin recargos esta vez. Qué raro.', 'Weekly fee. No surcharges this time. How odd.'));
+  banner('🧾 ' + L2('Seguro del Gremio: ', 'Guild Insurance: ') + '−' + fmt(tot) + ' ' + L2('oro', 'gold'), sur ? (waived ? sur[0] + ': ' + L2('perdonado (no te alcanzaba).', 'waived (you were short).') : sur[0] + ': ' + fmt(sur[1]) + ' ' + L2('oro.', 'gold.')) : L2('Cuota semanal. Sin recargos esta vez. Qué raro.', 'Weekly fee. No surcharges this time. How odd.'));
   if (k) toast('🧰 ' + L2('Botiquín semanal: 3 Pociones de Vida Pequeñas y 1 Antídoto.', 'Weekly kit: 3 Small Health Potions and 1 Antidote.'), 'loot', 5); }
 hookAfter('newDay', () => { try { if (sg4On()) sg4Bill(); } catch (e) { errOnce('sg4bill', e); } });
 
@@ -106,17 +106,17 @@ fitKind('body', 'sg4_bata', (p, A, s) => { const { tx0, tw, torsoTop: ty, cx, si
   for (let y = legTop - 1; y <= legTop + 4; y++) { const e = y > legTop ? 1 : 0; if (side) { const x0 = d > 0 ? cx - 4 - e : cx + 1, x1 = d > 0 ? cx - 1 : cx + 3 + e; for (let x = x0; x <= x1; x++) p.set(x, y, x === x0 ? m[2] : m[3]); continue; }
     for (let x = tx0 - e; x <= R + e; x++) { if (!up && y > legTop && (x === cx - 1 || x === cx)) continue; p.set(x, y, x === tx0 - e ? m[4] : x === R + e ? m[2] : m[3]); } }
   if (up) { for (let y = ty + 2; y <= legTop + 3; y++) p.set(cx - 1, y, m[2]); return; }
-  if (side) { const fx = d > 0 ? R : tx0; p.set(fx, ty + 1, ST[1]); p.set(fx, ty + 2, ST[1]); p.set(fx, ty + 3, ST[2]); p.set(fx - d, waistY + 2, s.k[0]); return; }
+  if (side) { const fx = d > 0 ? R : tx0; p.set(fx, ty + 1, ST[1]); p.set(fx, ty + 2, ST[1]); p.set(fx, ty + 3, ST[2]); p.set(fx - d, waistY + 2, s.sp[0]); return; }
   for (let y = ty + 1; y <= legTop + 4; y++) p.set(cx - 1, y, m[1]);
   p.set(cx - 3, ty, ST[1]); p.set(cx + 2, ty, ST[1]); p.set(cx - 3, ty + 1, ST[1]); p.set(cx + 2, ty + 1, ST[1]); p.set(cx - 2, ty + 2, ST[1]); p.set(cx + 1, ty + 2, ST[1]); p.set(cx + 1, ty + 3, ST[1]); p.set(cx + 1, ty + 4, ST[2]); p.set(cx + 2, ty + 4, ST[3]);
   p.set(R - 2, ty + 3, s.pen); p.set(R - 2, ty + 2, s.pen); p.hl(R - 3, ty + 4, 3, m[1]);
-  p.set(tx0 + 1, waistY - 1, s.k[0]); p.set(tx0 + 2, waistY, s.k[1]); p.set(R - 1, legTop + 2, s.k[2]); p.set(tx0 + 1, legTop + 3, s.k[1]); });
+  p.set(tx0 + 1, waistY - 1, s.sp[0]); p.set(tx0 + 2, waistY, s.sp[1]); p.set(R - 1, legTop + 2, s.sp[2]); p.set(tx0 + 1, legTop + 3, s.sp[1]); });
 fitKind('head', 'sg4_espejo', (p, A, s) => { if (A.up) return; const top = Math.round(A.headTop), cx = A.side ? Math.round(A.hx + A.d * 2) : Math.round(A.hx); const m = s.m;
   p.hl(Math.round(A.hx - A.hrx * 0.9), top + 1, Math.round(A.hrx * 1.8) + 1, s.b);
   p.set(cx - 1, top - 1, m[1]); p.set(cx, top - 1, m[2]); p.set(cx + 1, top - 1, m[1]); p.set(cx - 1, top, m[2]); p.set(cx, top, m[4]); p.set(cx + 1, top, m[3]); p.set(cx, top + 1, m[2]); });
 const SG4C = { suit: P5(['#1c2028', '#2a303a', '#3a4250', '#4e5868', '#6a7688']), shirt: P5(['#b8c0cc', '#d4dae2', '#e8ecf0', '#f6f8fa', '#ffffff']), tie: P5(['#4a0a14', '#8a1426', '#c8243a', '#ee4a5a', '#ff8a90']), coat: P5(['#a8b0b8', '#c8ced4', '#e2e6ea', '#f2f4f6', '#ffffff']), steth: P5(['#141418', '#2a2a30', '#8a96a4', '#c8d0da', '#ffffff']) };
 cosm('c_sg4_traje', L2('Traje de agente de seguros', 'Insurance agent suit'), 'body', () => ({ k: 'sg4_traje', m: SG4C.suit, w: SG4C.shirt, t: SG4C.tie, g: C('#c8a040'), pen: C('#2a5ad0') }), { src: L2('Fermín, Gremio de Arxar', 'Fermín, Arxar Guild') });
-cosm('c_sg4_bata', L2('Bata manchada del Dr. Remiendo', 'Dr. Remiendo’s stained coat'), 'body', () => ({ k: 'sg4_bata', m: SG4C.coat, st: SG4C.steth, pen: C('#d82a3a'), k: [C('#8a6a3a'), C('#6a8a3a'), C('#a04a3a')] }), { src: L2('Dr. Remiendo, Gremio de Arxar', 'Dr. Remiendo, Arxar Guild') });
+cosm('c_sg4_bata', L2('Bata manchada del Dr. Remiendo', 'Dr. Remiendo’s stained coat'), 'body', () => ({ k: 'sg4_bata', m: SG4C.coat, st: SG4C.steth, pen: C('#d82a3a'), sp: [C('#8a6a3a'), C('#6a8a3a'), C('#a04a3a')] }), { src: L2('Dr. Remiendo, Gremio de Arxar', 'Dr. Remiendo, Arxar Guild') });
 cosm('c_sg4_espejo', L2('Espejo frontal de médico', 'Doctor’s head mirror'), 'head', () => ({ k: 'sg4_espejo', m: SG4C.steth, b: C('#2a2a30') }), { src: L2('Dr. Remiendo, Gremio de Arxar', 'Dr. Remiendo, Arxar Guild') });
 const SG4_SELL = { sg4_fermin: [['c_sg4_traje', 9000]], sg4_remiendo: [['c_sg4_bata', 7000], ['c_sg4_espejo', 3000]] };
 for (const k in SG4_SELL) for (const [id, pr] of SG4_SELL[k]) it('cosi_' + id, { n: COSM[id].n, t: 'cos', cos: id, price: pr, icon: ['hanger'], rar: 3 });
