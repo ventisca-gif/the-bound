@@ -1,25 +1,27 @@
 {
- "build": 427,
- "ver": "8.05",
- "date": "2026-12-13",
+ "build": 428,
+ "ver": "8.06",
+ "date": "2026-12-23",
  "file": "thebound.html",
- "size": 93313519,
- "sha256": "a4af4f19ab250bae8806164e7275188736a682ab6f111d7900091f6c2ebda929",
+ "size": 93325257,
+ "sha256": "7bf3dac2b4b27dee0698b436cda66681f0685c9419ebd4360057f6b532ddfc6e",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64002997,
- "gzSha256": "3f8b2b4026af6132fe8d7dbe4e19b550722343b8bfc8bc027546d04fc174cbf4",
+ "gzSize": 64007999,
+ "gzSha256": "4cc127b547f3e4f14410d99dafd08f9124b44a68a1cb1ff8f31696bc7cacbb04",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🧑‍🤝‍🧑 Nueva casilla en Ajustes › Juego, la primera: «Jugadores cazadores en el mapa». Si la apagas, desaparecen todos al momento de todos los mapas y no vuelven a salir.",
-   "💾 La casilla ahora se guarda también con tu partida, así no vuelven a aparecer al reinstalar el juego o recuperar la partida de la nube.",
-   "🗼 El equipo de 4 de la Torre Infinita sigue funcionando igual, porque ese modo lo eliges tú."
+   "🗡 Arma secundaria: toca su casilla cuadrada (o pulsa G) para activarla. Se ilumina en verde con «ON», tu personaje la lleva en la mano y tu ataque la usa cada vez que está lista.",
+   "⚔ Tócala otra vez para volver a tu arma principal. Mientras recarga, el ataque sigue con tu arma principal, y si mantienes pulsado puedes cambiarla o quitarla.",
+   "👥 Se recuerda al guardar y los demás jugadores la ven en tu mano. En duelos y PvP se apaga sola.",
+   "🔧 Arreglado: si cargabas la partida con un arma secundaria puesta, su casilla podía no verse."
   ],
   "en": [
-   "🧑‍🤝‍🧑 New checkbox in Settings › Game, the first one: \"Player hunters on the map\". Turn it off and they all disappear at once from every map and don't come back.",
-   "💾 The checkbox is now also saved with your game, so they don't come back after reinstalling the game or restoring your save from the cloud.",
-   "🗼 The Infinite Tower team of 4 still works the same, because you choose that mode yourself."
+   "🗡 Secondary weapon: tap its square slot (or press G) to turn it on. It glows green with \"ON\", your character holds it and your attack uses it whenever it is ready.",
+   "⚔ Tap it again to go back to your main weapon. While it recharges, your attack still uses your main weapon, and a long press lets you change or remove it.",
+   "👥 It is remembered when you save and other players see it in your hand. In duels and PvP it turns off by itself.",
+   "🔧 Fixed: if you loaded your game with a secondary weapon equipped, its slot could stay hidden."
   ]
  }
 }

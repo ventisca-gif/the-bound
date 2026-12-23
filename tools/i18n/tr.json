@@ -22557,5 +22557,6 @@
 "It is remembered when you save and other players see it in your hand. In duels and PvP it turns off by itself: there your main weapon is used.": "Kaydettiğinde hatırlanır ve diğer oyuncular onu elinde görür. Düellolarda ve PvP'de kendiliğinden kapanır: orada ana silah kullanılır.",
 "🗡 Secondary weapon: tap its square slot (or press G) to turn it on. It glows green with \"ON\", your character holds it and your attack uses it whenever it is ready.": "🗡 İkincil silah: açmak için kare yuvasına dokun (veya G'ye bas). «ON» yazısıyla yeşil parlar, karakterin onu eline alır ve saldırın hazır olduğunda onu kullanır.",
 "⚔ Tap it again to go back to your main weapon. While it recharges, your attack still uses your main weapon, and a long press lets you change or remove it.": "⚔ Ana silahına dönmek için tekrar dokun. Yeniden dolarken saldırı ana silahınla devam eder; basılı tutarak değiştirebilir veya çıkarabilirsin.",
-"👥 It is remembered when you save and other players see it in your hand. In duels and PvP it turns off by itself.": "👥 Kaydettiğinde hatırlanır ve diğer oyuncular onu elinde görür. Düellolarda ve PvP'de kendiliğinden kapanır."
+"👥 It is remembered when you save and other players see it in your hand. In duels and PvP it turns off by itself.": "👥 Kaydettiğinde hatırlanır ve diğer oyuncular onu elinde görür. Düellolarda ve PvP'de kendiliğinden kapanır.",
+"🔧 Fixed: if you loaded your game with a secondary weapon equipped, its slot could stay hidden.": "🔧 Düzeltildi: ikincil silah takılıyken oyunu yüklediğinde yuvası görünmeyebiliyordu."
 }
