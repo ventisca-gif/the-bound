@@ -1,23 +1,27 @@
 {
- "build": 430,
- "ver": "8.08",
+ "build": 431,
+ "ver": "8.09",
  "date": "2026-12-23",
  "file": "thebound.html",
- "size": 93442800,
- "sha256": "a8fd015bf5b2f702ba343cebd9ea9669c6c85939aa610230f311a97646ec9269",
+ "size": 93464387,
+ "sha256": "8ce299e5f13e0cdd97df63b645fe3a1a3b2092d831e7719f5c8892a96a2a7e47",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64074000,
- "gzSha256": "0d1b94db0dbf56c9a9b40b86fd70f1c34cb039ff805671e7c76a156ca710fa3d",
+ "gzSize": 64082212,
+ "gzSha256": "43aecbef76fa69d2cfff16b62d0a0a90be1f9d4b328c9c2dd816cf8d94d7d02e",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🗑 Eliminar cuenta y datos: en el título (barra de la cuenta › «Eliminar cuenta», o «Borrar mis datos» si juegas como invitado) y en Ajustes. Borra para siempre la cuenta y sus héroes, la copia en la nube y tus datos del top mundial, los eventos, la Torre, el restaurante, el buzón y tu plaza en el gremio.",
-   "🌐 Página web para pedir el borrado sin el juego y política de privacidad al día (anuncios con recompensa y compras de Google Play). Las compras no se pierden al borrar la cuenta."
+   "🎒 Iconos HD: armas, armaduras, joyas, pociones, minerales, herramientas, trofeos y demás objetos del inventario se ven a 64 px con bordes redondeados, brillo y volumen (se preparan en ratos libres, sin tirones). La comida y la percha de la ropa siguen como siempre.",
+   "✦ El equipo Shiny (armaduras, armas y accesorios) lleva un marco arcoíris en el inventario, en el equipo puesto y en el intercambio.",
+   "🎥 La cámara ya no tiembla al caminar (el héroe bailaba 1 píxel adelante y atrás).",
+   "🧭 Flecha guía más precisa: en «mata slimes verdes» te lleva a los slimes verdes (antes al prado del Rey Slime) y en la misión del Rey Slime sigue al jefe aunque se mueva. Vale para todas las misiones de cazar monstruos y de jefes."
   ],
   "en": [
-   "🗑 Delete account and data: on the title screen (account bar › “Delete account”, or “Delete my data” if you play as a guest) and in Settings. Permanently deletes the account and its heroes, the cloud backup and your data in the world ranking, events, Tower, restaurant, mailbox and your guild place.",
-   "🌐 Web page to request deletion without the game, and an updated privacy policy (rewarded ads and Google Play purchases). Purchases are not lost when you delete the account."
+   "🎒 HD icons: weapons, armour, jewels, potions, ores, tools, trophies and the other inventory items are now 64 px with rounded edges, highlights and volume (prepared in idle time, no stutter). Food and the clothes hanger stay as before.",
+   "✦ Shiny gear (armour, weapons and accessories) has a rainbow frame in the inventory, equipped gear and trades.",
+   "🎥 The camera no longer shakes while walking (the hero jittered 1 pixel back and forth).",
+   "🧭 More accurate guide arrow: “kill green slimes” now leads to green slimes (it used to point to the Slime King's meadow), and the Slime King quest follows the boss as it moves. This works for every monster-hunting and boss quest."
   ]
  }
 }
