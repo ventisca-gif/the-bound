@@ -3,6 +3,8 @@
 Sergio pidió (23 dic 2026) que otro Claude, el que usa en su PC, construya y firme la última versión de Play. Estos son
 los pasos. **Nunca pongas la contraseña ni el keystore en el repositorio ni en el chat.**
 
+> **Estado (23 dic 2026): la 1.0.78 ya está firmada** en `play/TheBound-play-1.0.78-firmado.aab`. Solo falta subirla en Play Console.
+
 ## Qué versión
 
 - La que diga `tools/play/src/pre_02_version.js` en `main` (`PLAY_VER` / `PLAY_BUILD`). Con la 8.07 es
