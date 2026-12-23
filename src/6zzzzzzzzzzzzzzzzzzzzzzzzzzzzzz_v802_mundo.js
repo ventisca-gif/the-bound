@@ -116,7 +116,7 @@ function rz9SecMount() { if ($('#bSec')) return; const bar = $('#hotbar'); if (!
   document.head.appendChild(st); const b = document.createElement('button'); b.className = 'hb'; b.id = 'bSec'; b.hidden = true; b.title = L2('Arma secundaria (G) · mantén pulsado para cambiar', 'Secondary weapon (G) · long-press to change'); b.setAttribute('aria-label', b.title); bar.appendChild(b);
   let lp = null, done = false; b.addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); done = false; lp = setTimeout(() => { done = true; rz9SecPick(); }, 550); });
   const up = e => { clearTimeout(lp); if (!done && e.type === 'pointerup') rz9SecUse(); }; b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up); }
-function rz9SecRefresh(force) { const b = $('#bSec'), P = G.P; if (!b || !P) return; const S = P.rz9 || {}, has = S.sec || P.lv >= 150 || P.inv.some(s => s && RZ9_SEC[s.id]); if (b.hidden === has) b.hidden = !has; if (!has) return;
+function rz9SecRefresh(force) { const b = $('#bSec'), P = G.P; if (!b || !P) return; const S = P.rz9 || {}, has = !!(S.sec || P.lv >= 150 || P.inv.some(s => s && RZ9_SEC[s.id])); if (b.hidden === has) b.hidden = !has;   // 8.06: !! (con S.sec texto la casilla no volvía a verse) if (!has) return;
   const left = Math.max(0, RZ9.cd - G.t), pc = left > 0 ? Math.ceil(left / RZ9.cdMax * 10) * 10 : 0, key = (S.sec || '-') + pc;
   if (!force && b.dataset.k === key) return; b.dataset.k = key;
   b.innerHTML = (S.sec ? iconHTML(ITEMS[S.sec].icon, 34) : '<b style="color:#ffe08a;font-size:1.3em">🗡</b>') + (pc ? `<u style="height:${pc}%"></u><em>${Math.ceil(left)}</em>` : '') + '<i>G</i>'; }
