@@ -2,19 +2,19 @@
 // 8.09 · Iconos HD de objetos (las dos ediciones, solo ganchos)
 // Sergio: «todos los objetos y armaduras… iconos más HD (como las joyas de la 8.07), bien adaptados a sus cuadros, que
 // no cause lag… priorizando los que se ven fatal». Los ~4.300 iconos del juego son de 16 px (genIcon). Aquí cada icono
-// se convierte a 48 px (×3) con un método propio para pixel art:
+// se convierte a 64 px (×4) con un método propio para pixel art:
 //   1. Se quita el contorno negro de 1 px (se vuelve a poner fino al final).
-//   2. Escalado ×3 tipo Scale3x (redondea diagonales sin emborronar) y relleno suave: dentro de una misma zona de color
+//   2. Escalado ×4 con dos pasadas de Scale2x (redondea diagonales sin emborronar) y relleno suave: dentro de una misma zona de color
 //      el tono se interpola (degradado suave); entre colores distintos se mantiene el borde nítido.
 //   3. Luz desde arriba a la izquierda: bisel claro en los bordes de arriba/izquierda, sombra abajo/derecha, brillo
 //      especular en las zonas claras y un poco de volumen general.
 //   4. Contorno de color oscuro (no negro puro) de 2 px con el borde exterior suavizado y sombra muy suave.
-// Rendimiento: nada por fotograma. Los iconos se hacen por páginas de 16 (4×4 de 48 px, ~10 ms cada una) en ratos
+// Rendimiento: nada por fotograma. Los iconos se hacen por páginas de 16 (4×4 de 64 px), icono a icono (máx. 6 ms seguidos) en ratos
 // libres, la primera vez que se muestran o al abrir el inventario; mientras tanto se ve el de 16 px y luego se cambia.
 // Cada página es un blob (sin data: gigantes). Los iconos que ya traen su propio dibujo HD (comida 7.36, joyas 8.07,
 // oficios, etc.) no se tocan: solo se cambia lo que sale del atlas de 16 px.
 // ============================================================
-const IHD = { S: 3, PER: 16, COLS: 4, page: {}, url: {}, queue: [], qset: new Set(), busy: false, off: false, made: 0, ms: 0 };
+const IHD = { S: 4, PER: 16, COLS: 4, page: {}, part: {}, url: {}, queue: [], qset: new Set(), busy: false, off: false, made: 0, ms: 0 };
 const ihdOn = () => !IHD.off && typeof ICON !== 'undefined' && ICON.list && ICON.list.length > 0 && typeof document !== 'undefined';
 // --- conversión de un icono de 16 px (Pix) a 48 px (RGBA Uint8ClampedArray) ---
 function ihdConvert(p) {
@@ -30,16 +30,17 @@ function ihdConvert(p) {
   if (inner >= 6) for (let i = 0; i < n; i++) if (isOut[i]) A[i] = 0;
   const at = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? -1 : (A[y * W + x] ? y * W + x : -1);
   const same = (i, j) => i === j || (i >= 0 && j >= 0 && Math.abs(R[i] - R[j]) + Math.abs(G[i] - G[j]) + Math.abs(B[i] - B[j]) < 6) || (i < 0 && j < 0);
-  // 2) Scale3x: índice de origen de cada píxel grande
-  const src = new Int32Array(w * h).fill(-1);
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    const E = at(x, y), Bq = at(x, y - 1), D = at(x - 1, y), F = at(x + 1, y), Hq = at(x, y + 1), Aq = at(x - 1, y - 1), Cq = at(x + 1, y - 1), Gq = at(x - 1, y + 1), Iq = at(x + 1, y + 1);
-    const o = Array(9).fill(E);
-    if (!same(Bq, Hq) && !same(D, F)) {
-      o[0] = same(D, Bq) ? D : E; o[1] = (same(D, Bq) && !same(E, Cq)) || (same(Bq, F) && !same(E, Aq)) ? Bq : E; o[2] = same(Bq, F) ? F : E;
-      o[3] = (same(D, Bq) && !same(E, Gq)) || (same(D, Hq) && !same(E, Aq)) ? D : E; o[5] = (same(Bq, F) && !same(E, Iq)) || (same(Hq, F) && !same(E, Cq)) ? F : E;
-      o[6] = same(D, Hq) ? D : E; o[7] = (same(D, Hq) && !same(E, Iq)) || (same(Hq, F) && !same(E, Gq)) ? Hq : E; o[8] = same(Hq, F) ? F : E; }
-    for (let k = 0; k < 9; k++) src[(y * S + ((k / 3) | 0)) * w + x * S + (k % 3)] = o[k]; }
+  // 2) escalado ×4 con dos pasadas de Scale2x (EPX): redondea diagonales y curvas sin emborronar. src = píxel de origen
+  let cur = new Int32Array(n), cw = W, chh = H; for (let i = 0; i < n; i++) cur[i] = A[i] ? i : -1;
+  const sameI = (i, j) => same(i, j);
+  for (let pass = 0; pass < 2; pass++) { const nw = cw * 2, nh = chh * 2, nx = new Int32Array(nw * nh), g = (x, y) => (x < 0 || y < 0 || x >= cw || y >= chh) ? -1 : cur[y * cw + x];
+    for (let y = 0; y < chh; y++) for (let x = 0; x < cw; x++) { const P0 = g(x, y), Aq = g(x, y - 1), Bq = g(x + 1, y), Cq = g(x - 1, y), Dq = g(x, y + 1);
+      let e0 = P0, e1 = P0, e2 = P0, e3 = P0;
+      if (sameI(Cq, Aq) && !sameI(Cq, Dq) && !sameI(Aq, Bq)) e0 = Aq; if (sameI(Aq, Bq) && !sameI(Aq, Cq) && !sameI(Bq, Dq)) e1 = Bq;
+      if (sameI(Dq, Cq) && !sameI(Dq, Bq) && !sameI(Cq, Aq)) e2 = Cq; if (sameI(Bq, Dq) && !sameI(Bq, Aq) && !sameI(Dq, Cq)) e3 = Dq;
+      const o = (y * 2) * nw + x * 2; nx[o] = e0; nx[o + 1] = e1; nx[o + nw] = e2; nx[o + nw + 1] = e3; }
+    cur = nx; cw = nw; chh = nh; }
+  const src = cur;
   const out = new Uint8ClampedArray(w * h * 4), M = new Float32Array(w * h);
   for (let i = 0; i < w * h; i++) if (src[i] >= 0) M[i] = 1;
   // borrosidad de la máscara (para el bisel)
@@ -63,6 +64,9 @@ function ihdConvert(p) {
     // brillo especular en los bordes claros de arriba a la izquierda
     const lum = (cr * 0.3 + cg * 0.59 + cb * 0.11);
     if (lit > 0.18 && edge > 0.2 && lum > 70) { const k = Math.min(0.38, (lit - 0.18) * 0.9) * (lum > 150 ? 1 : 0.6); cr += (255 - cr) * k; cg += (255 - cg) * k; cb += (255 - cb) * k; }
+    // reflejo suave abajo a la derecha (luz rebotada) y un poco más de color
+    if (lit < -0.2 && edge > 0.25) { const k = Math.min(0.14, (-lit - 0.2) * 0.3); cr += (200 - cr) * k * 0.5; cg += (215 - cg) * k * 0.5; cb += (255 - cb) * k; }
+    const av = (cr + cg + cb) / 3, sat = 1.12; cr = av + (cr - av) * sat; cg = av + (cg - av) * sat; cb = av + (cb - av) * sat;
     out[i * 4] = cr; out[i * 4 + 1] = cg; out[i * 4 + 2] = cb; out[i * 4 + 3] = 255; }
   // 4) contorno oscuro de color (2 px, el de fuera suave) y sombra
   const near = (x, y, rad) => { let best = -1, bd = 99; for (let dy = -rad; dy <= rad; dy++) for (let dx = -rad; dx <= rad; dx++) { const X = x + dx, Y = y + dy; if (X < 0 || Y < 0 || X >= w || Y >= h) continue; const j = Y * w + X; if (src[j] < 0) continue; const dd = dx * dx + dy * dy; if (dd < bd) { bd = dd; best = j; } } return [best, bd]; };
@@ -71,8 +75,8 @@ function ihdConvert(p) {
     const [j2, d2] = near(x - 2, y - 3, 2); if (j2 >= 0 && d2 <= 4) { out[i * 4 + 3] = 46; } }
   return out;
 }
-// --- la comida se queda como está (pedido de Sergio: «la comida, sus iconos actuales, eso no cambies») ---
-const IHD_FOODK = new Set(['comida', 'food', 'cake', 'coc736', 'ofi', 'crop', 'fruit', 'meat', 'fish', 'bread', 'sv3']);
+// --- la comida y la percha de la ropa se quedan como están (Sergio: «la comida, sus iconos actuales, eso no cambies»; ropa «los de siempre») ---
+const IHD_FOODK = new Set(['hanger', 'comida', 'food', 'cake', 'coc736', 'ofi', 'crop', 'fruit', 'meat', 'fish', 'bread', 'sv3']);
 const IHD_NOFOOD = new Set(['potion', 'potion2', 'scroll', 'book', 'gem', 'card', 'flag', 'star', 'gel']);
 let IHD_SKIP = null;
 function ihdSkip(gi) { if (!IHD_SKIP) { IHD_SKIP = new Set(); for (const id in ITEMS) { const I = ITEMS[id], sp = I && I.icon; if (!sp) continue; const k = sp[0];
@@ -80,14 +84,18 @@ function ihdSkip(gi) { if (!IHD_SKIP) { IHD_SKIP = new Set(); for (const id in I
   return IHD_SKIP.has(gi); }
 // --- páginas ---
 function ihdIdx(spec) { return ICON.keys[iconKey(spec)]; }
-function ihdBuild(pg) { if (IHD.page[pg]) return; const t0 = performance.now(), S = IHD.S, sz = 16 * S, C8 = IHD.COLS;
-  const cvs = document.createElement('canvas'); cvs.width = C8 * sz; cvs.height = Math.ceil(IHD.PER / C8) * sz; const x = cvs.getContext('2d'); const img = x.createImageData(sz, sz);
-  for (let k = 0; k < IHD.PER; k++) { const gi = pg * IHD.PER + k, s = ICON.list[gi]; if (!s) break; if (ihdSkip(gi)) continue; let p = null; try { p = genIcon(s); } catch (e) { }
-    if (!p || p.w !== 16) continue; try { img.data.set(ihdConvert(p)); x.putImageData(img, (k % C8) * sz, ((k / C8) | 0) * sz); } catch (e) { errOnce('ihd1', e); } }
-  IHD.page[pg] = cvs; IHD.made++; IHD.ms += performance.now() - t0;
-  cvs.toBlob(b => { if (!b) return; IHD.url[pg] = URL.createObjectURL(b); ihdSwap(pg); }, 'image/png'); }
-function ihdPump() { IHD.busy = false; const t0 = performance.now();
-  while (IHD.queue.length && performance.now() - t0 < 12) { const pg = IHD.queue.shift(); IHD.qset.delete(pg); try { ihdBuild(pg); } catch (e) { errOnce('ihd2', e); IHD.page[pg] = 1; } }
+// una página se hace icono a icono (se puede dejar a medias y seguir en el siguiente rato libre: ningún paso largo)
+function ihdStep(pg, t0, lim) { if (IHD.page[pg]) return true; const S = IHD.S, sz = 16 * S, C8 = IHD.COLS;
+  let st = IHD.part[pg]; if (!st) { const cvs = document.createElement('canvas'); cvs.width = C8 * sz; cvs.height = Math.ceil(IHD.PER / C8) * sz; st = IHD.part[pg] = { cvs, x: cvs.getContext('2d'), img: null, k: 0 }; st.img = st.x.createImageData(sz, sz); }
+  while (st.k < IHD.PER) { const k = st.k++, gi = pg * IHD.PER + k, s = ICON.list[gi]; if (!s) { st.k = IHD.PER; break; } if (ihdSkip(gi)) continue; const ti = performance.now(); let p = null; try { p = genIcon(s); } catch (e) { }
+    if (p && p.w === 16) try { st.img.data.set(ihdConvert(p)); st.x.putImageData(st.img, (k % C8) * sz, ((k / C8) | 0) * sz); } catch (e) { errOnce('ihd1', e); }
+    IHD.ms += performance.now() - ti; if (performance.now() - t0 > lim) break; }
+  if (st.k < IHD.PER) return false;
+  const cvs = st.cvs; delete IHD.part[pg]; IHD.page[pg] = cvs; IHD.made++;
+  cvs.toBlob(b => { if (!b) return; IHD.url[pg] = URL.createObjectURL(b); ihdSwap(pg); }, 'image/png'); return true; }
+function ihdPump(dl) { IHD.busy = false; const t0 = performance.now(), lim = Math.min(6, dl && dl.timeRemaining ? Math.max(2, dl.timeRemaining() - 1) : 6);
+  while (IHD.queue.length && performance.now() - t0 < lim) { const pg = IHD.queue[0]; let done = true; try { done = ihdStep(pg, t0, lim); } catch (e) { errOnce('ihd2', e); IHD.page[pg] = 1; }
+    if (done) { IHD.queue.shift(); IHD.qset.delete(pg); } }
   if (IHD.queue.length) ihdKick(); }
 function ihdKick() { if (IHD.busy) return; IHD.busy = true; (window.requestIdleCallback ? requestIdleCallback(ihdPump, { timeout: 300 }) : setTimeout(ihdPump, 30)); }
 function ihdWant(pg) { if (IHD.page[pg] || IHD.qset.has(pg)) return; IHD.qset.add(pg); IHD.queue.push(pg); ihdKick(); }
@@ -108,56 +116,4 @@ hookAfter('startGame', () => { try { const P = G.P; if (!P || !ihdOn()) return; 
   for (const id of ids) { const I = ITEMS[id]; if (!I || !I.icon) continue; const gi = ihdIdx(I.icon); if (gi !== undefined) ihdWant((gi / IHD.PER) | 0); } } catch (e) { errOnce('ihd5', e); } });
 { const st = document.createElement('style'); st.textContent = '.ico.ihd{image-rendering:auto!important;background-repeat:no-repeat}'; document.head.appendChild(st); }
 
-// ---------- cosméticos: cada prenda con su propio dibujo (antes 513 tenían la misma percha) ----------
-// El icono es un maniquí: la silueta suave de tu cuerpo (tu género y tu estructura, sin armadura, quieto) y encima la
-// prenda a todo color. Para saber qué píxeles son la prenda se dibuja el personaje con y sin el cosmético con dos juegos
-// de colores de piel, pelo y ropa (así no se pierden las partes del mismo color que la ropa de base). Usa el motor HD del
-// juego (heroLook/drawHero, como el Armario 7.28), de espaldas para capas y alas, y se encuadra en la zona de la prenda.
-// Se dibujan pocas a la vez, en ratos libres, y se guardan (máx. 600).
-const CSI = { th: new Map(), q: [], qs: new Set(), run: false };
-function csiFix() { for (const id in ITEMS) { const I = ITEMS[id]; if (I && I.t === 'cos' && I.cos && I.icon && I.icon[0] === 'hanger' && typeof COSM !== 'undefined' && COSM[I.cos]) I.icon = ['cosi', I.cos]; } }
-csiFix();
-hookAround('genIcon', (next, spec) => spec && spec[0] === 'cosi' ? next(['hanger']) : next(spec));
-function csiKey(cid) { const a = (G.P && G.P.app) || {}; return cid + '|' + (a.g || '') + '|' + JSON.stringify(a.body || a.bt || 0) + '|' + (a.hs | 0); }
-function csiApp(base, alt) { const a = Object.assign({}, base), ck = Object.keys(CLOTH), hk = Object.keys(HAIRS);
-  const pick = (L, avoid, k) => L.find((v, i) => i % 3 === k && v !== avoid) || L.find(v => v !== avoid);
-  a.skin = alt ? (a.skin + 3) % SKINS.length : a.skin; a.hair = alt ? pick(hk, a.hair, 1) : a.hair; delete a.hair2;
-  a.top = [a.top[0], alt ? pick(ck, a.top[1], 2) : a.top[1]]; a.bot = [a.bot[0], alt ? pick(ck, a.bot[1], 1) : a.bot[1]]; a.shoe = [a.shoe[0], alt ? pick(ck, a.shoe[1], 0) : a.shoe[1]]; return a; }
-function csiThumb(cid) { const P = G.P, c = COSM[cid]; if (!P || !c) return null; const k = csiKey(cid); let u = CSI.th.get(k); if (u) return u;
-  const slot = c.slot, base = normApp(P.app), gear = gearTiers(Object.assign({}, P, { equip: {} })), row = slot === 'back' ? 3 : 0;
-  // capa HD a 2× del motor (hdEnsure, la misma que se ve en el juego) si está; si no, la normal
-  const px = (app, cos) => { const A = buildAtlas(heroLook(P.cls, app, gear, cos, { hideHelm: 1 }), ['idle'], drawHero), col = A.idx.idle;
-    const hd = !!(A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row, true) && A.hd), hl = typeof HD_LIVE !== 'undefined' ? HD_LIVE.indexOf(A) : -1; if (hl >= 0) HD_LIVE.splice(hl, 1); const k = hd ? 2 : 1, w = A.fw * k, h = A.fh * k, t = mkCanvas(w, h), g = t.getContext('2d');
-    g.drawImage(hd ? A.hd : A.img, col * w, row * h, w, h, 0, 0, w, h); return { w, h, d: new Uint32Array(g.getImageData(0, 0, w, h).data.buffer) }; };
-  const a0 = csiApp(base, 0), a1 = csiApp(base, 1), A1 = px(a0, { [slot]: cid }), A0 = px(a0, {}), B1 = px(a1, { [slot]: cid }), B0 = px(a1, {});
-  const w = A1.w, h = A1.h, out = new Uint32Array(w * h); let x0 = w, y0 = h, x1 = -1, y1 = -1, bx0 = w, bx1 = -1, by0 = h, by1 = -1;
-  const MAN = [0x9a, 0x8e, 0xb0];   // maniquí: gris lila translúcido (que no tape las prendas oscuras)
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x, p = A1.d[i]; if (!(p >>> 24)) continue;
-    if (x < bx0) bx0 = x; if (x > bx1) bx1 = x; if (y < by0) by0 = y; if (y > by1) by1 = y;
-    if (p !== A0.d[i] || (B1.d[i] !== B0.d[i] && (B1.d[i] >>> 24))) { out[i] = p; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
-    else { const l = ((p & 255) * 0.3 + ((p >>> 8) & 255) * 0.59 + ((p >>> 16) & 255) * 0.11) / 255, f = 0.8 + l * 0.4; out[i] = (0x48 << 24 | Math.min(255, MAN[2] * f) << 16 | Math.min(255, MAN[1] * f) << 8 | Math.min(255, MAN[0] * f)) >>> 0; } }
-  if (x1 < 0) { x0 = bx0; x1 = bx1; y0 = by0; y1 = by1; }
-  // prendas oscuras (negro, azul noche…): se aclaran un poco y llevan un borde claro suave para verse en el cuadro oscuro
-  let sl = 0, sn = 0; const isG = new Uint8Array(w * h);
-  for (let i = 0; i < w * h; i++) { const p = out[i]; if ((p >>> 24) === 255 && p !== A0.d[i] || ((p >>> 24) === 255 && B1.d[i] !== B0.d[i])) { isG[i] = 1; sl += ((p & 255) * 0.3 + ((p >>> 8) & 255) * 0.59 + ((p >>> 16) & 255) * 0.11) / 255; sn++; } }
-  const lift = sn && sl / sn < 0.3 ? Math.min(2.2, 0.3 / Math.max(0.05, sl / sn)) : 1;
-  if (lift > 1) for (let i = 0; i < w * h; i++) if (isG[i]) { const p = out[i], r = Math.min(255, (p & 255) * lift + 10), gg = Math.min(255, ((p >>> 8) & 255) * lift + 10), bb = Math.min(255, ((p >>> 16) & 255) * lift + 14); out[i] = (0xff << 24 | bb << 16 | gg << 8 | r) >>> 0; }
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (isG[i]) continue; if ((x > 0 && isG[i - 1]) || (x < w - 1 && isG[i + 1]) || (y > 0 && isG[i - w]) || (y < h - 1 && isG[i + w])) out[i] = 0x70e8dcd8 >>> 0; }
-  // encuadre: la prenda con un margen de cuerpo alrededor (cuadrado), sin salir del personaje
-  let cw = x1 - x0 + 1, ch = y1 - y0 + 1, side = Math.max(cw, ch, Math.round((by1 - by0 + 1) * (slot === 'feet' ? 0.24 : slot === 'legs' ? 0.3 : 0))) + Math.round(w / 14); side = Math.min(side, Math.max(bx1 - bx0 + 1, by1 - by0 + 1));
-  let cx = Math.round((x0 + x1) / 2 - side / 2), cy = Math.round((y0 + y1) / 2 - side / 2); cx = clamp(cx, Math.min(bx0, x0), Math.max(Math.min(bx0, x0), Math.max(bx1, x1) - side + 1)); cy = clamp(cy, Math.min(by0, y0), Math.max(Math.min(by0, y0), Math.max(by1, y1) - side + 1));
-  const src = mkCanvas(w, h), sg = src.getContext('2d'), im = sg.createImageData(w, h); new Uint32Array(im.data.buffer).set(out); sg.putImageData(im, 0, 0);
-  const Z = 96, cv = mkCanvas(Z, Z), g = cv.getContext('2d'), sc = (Z - 6) / side, kk = sc >= 1 ? Math.floor(sc) : sc, dw = Math.round(side * kk), o = ((Z - dw) / 2) | 0;
-  g.imageSmoothingEnabled = kk < 1; g.drawImage(src, cx, cy, side, side, o, o, dw, dw);
-  u = cv.toDataURL(); if (CSI.th.size > 600) CSI.th.delete(CSI.th.keys().next().value); CSI.th.set(k, u); return u; }
-function csiStyle(u, size) { return `width:${size}px;height:${size}px;background-image:url(${u});background-size:100% 100%;background-position:0 0`; }
-function csiPump() { const t0 = performance.now();
-  while (CSI.q.length && performance.now() - t0 < 10) { const cid = CSI.q.shift(); CSI.qs.delete(cid); let u = null; try { u = csiThumb(cid); } catch (e) { errOnce('csi1', e); }
-    if (u) for (const el of document.querySelectorAll('i.ico[data-csi="' + cid + '"]')) { const size = parseFloat(el.style.width) || 32, fl = el.style.filter; el.setAttribute('style', csiStyle(u, size)); if (fl) el.style.filter = fl; el.classList.add('csi'); el.removeAttribute('data-csi'); } }
-  if (CSI.q.length) setTimeout(csiPump, 24); else CSI.run = false; }
-hookAround('iconHTML', (next, spec, size = 32, extra = '') => {
-  if (!spec || spec[0] !== 'cosi' || !G.P || typeof COSM === 'undefined' || !COSM[spec[1]]) return next(spec, size, extra);
-  const u = CSI.th.get(csiKey(spec[1])); if (u) return `<i class="ico csi ${extra}" style="${csiStyle(u, size)}"></i>`;
-  if (!CSI.qs.has(spec[1])) { CSI.qs.add(spec[1]); CSI.q.push(spec[1]); if (!CSI.run) { CSI.run = true; setTimeout(csiPump, 0); } }
-  return next(['hanger'], size, extra).replace('<i class="ico', `<i data-csi="${spec[1]}" class="ico`); });
-{ const st = document.createElement('style'); st.textContent = '.ico.csi{image-rendering:pixelated;background-repeat:no-repeat}'; document.head.appendChild(st); }
+// La ropa (cosméticos) se queda con la percha de siempre: va directa al armario y no está en el inventario (Sergio, 8.09).
