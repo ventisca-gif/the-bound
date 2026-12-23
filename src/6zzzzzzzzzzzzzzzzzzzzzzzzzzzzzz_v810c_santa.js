@@ -62,12 +62,12 @@ function xmEnterPolo(M) { const S = xmS(); G.ents = G.ents.filter(e => !(e.map =
   if (!S.st && !XCN.on) setTimeout(() => { if (G.map === M && !xmS().st) xmIntro(); }, 700);
   else xmHudSet(); }
 function xmEnterFab(M) { G.ents = G.ents.filter(e => !(e.map === M.id && e.xmNpc));
-  xmNpc('xm_ramita', M, 15, 5);
+  const ra = xmNpc('xm_ramita', M, 16, 5); ra.dir = 'down';
   XMFP.benches.forEach(([x, y], i) => { const e = xmNpc('xm_elf' + (i + 2), M, x + (i % 2), y + 1, { work: 'chop' }); e.dir = 'up'; e.xmMute = 1; });
-  const a = xmNpc('xm_elf0', M, 5, 7); a.xmPath = [[5, 7], [25, 7]]; a.xmWork = 'gather'; a.xmSp = 26;
-  const b = xmNpc('xm_elf1', M, 12, 5, { work: 'gather' }); b.dir = 'up'; b.xmMute = 1;
-  const c = xmNpc('xm_elf6', M, 19, 5, { work: 'cheer' }); c.dir = 'up'; c.xmMute = 1;
-  const d = xmNpc('xm_elf7', M, 26, 12); d.xmPath = [[26, 12], [26, 8], [20, 14], [8, 14]]; d.xmWork = 'gather';
+  const a = xmNpc('xm_elf0', M, 3, 11); a.xmPath = [[3, 11], [12, 11]]; a.xmWork = 'gather'; a.xmSp = 26;
+  const b = xmNpc('xm_elf1', M, 19, 5, { work: 'gather' }); b.dir = 'up'; b.xmMute = 1;
+  const c = xmNpc('xm_elf6', M, 9, 6, { work: 'gather' }); c.dir = 'up'; c.xmMute = 1;
+  const d = xmNpc('xm_elf7', M, 17, 18); d.xmPath = [[17, 18], [17, 9], [14, 9], [14, 18]]; d.xmWork = 'gather';
   xmHudSet(); }
 // juguetes que avanzan por la cinta (arte guardado, se dibuja como una lista corta)
 const XM_TOYS = ['tren', 'oso', 'robot', 'pelota', 'cubo'];
@@ -129,10 +129,10 @@ body.xmcine #hud{opacity:0!important;pointer-events:none!important}body.xmcine #
 // S.ok = la misión actual ya está hecha (vuelve con Papá Noel)
 // ============================================================
 const XM_MIS = [null,
-  { n: () => L2('Ayuda a envolver regalos', 'Help wrap gifts'), go: () => L2('Ve a la Fábrica de Santa y habla con Ramita. Envuelve 8 regalos en las mesas.', 'Go to Santa\'s Factory and talk to Twig. Wrap 8 gifts at the tables.'), at: () => G.map.id === 'xm_fab' ? [8, 12] : XMP.fabDoor },
+  { n: () => L2('Ayuda a envolver regalos', 'Help wrap gifts'), go: () => L2('Ve a la Fábrica de Santa y habla con Ramita. Envuelve 8 regalos en las mesas.', 'Go to Santa\'s Factory and talk to Twig. Wrap 8 gifts at the tables.'), at: () => G.map.id === 'xm_fab' ? [21, 16] : XMP.fabDoor },
   { n: () => L2('Los renos perdidos', 'The lost reindeer'), go: () => L2('Copito, Avellana y Trueno se han escapado. Búscalos por el Polo Norte y tócalos para que vuelvan al establo.', 'Snowflake, Hazel and Thunder have run away. Find them around the North Pole and touch them so they go back to the stable.'), at: () => { const S = xmS(), i = [0, 1, 2].find(k => !S.rn[k]); return i === undefined ? XMP.stable : XM_REN_LOST[i]; } },
-  { n: () => L2('Guerra de bolas de nieve', 'Snowball fight'), go: () => L2('Gana la guerra de bolas de nieve contra los duendes en el campo del suroeste.', 'Win the snowball fight against the elves in the south-west field.'), at: () => [12, 37] },
-  { n: () => L2('Estrellas en el lago helado', 'Stars on the frozen lake'), go: () => L2('Patina por el lago helado del este y recoge 12 estrellas antes de que se acabe el tiempo.', 'Skate across the frozen lake to the east and collect 12 stars before time runs out.'), at: () => [44, 26] },
+  { n: () => L2('Guerra de bolas de nieve', 'Snowball fight'), go: () => L2('Gana la guerra de bolas de nieve contra los duendes en el campo del suroeste.', 'Win the snowball fight against the elves in the south-west field.'), at: () => [14, 42] },
+  { n: () => L2('Estrellas en el lago helado', 'Stars on the frozen lake'), go: () => L2('Patina por el lago helado del este y recoge 12 estrellas antes de que se acabe el tiempo.', 'Skate across the frozen lake to the east and collect 12 stars before time runs out.'), at: () => [43, 21] },
   { n: () => L2('Reparte regalos en Albor', 'Deliver gifts in Albor'), go: () => L2('Lleva un regalo a Mira, Rolf, Pip y Marta en Aldea Albor.', 'Take a gift to Mira, Rolf, Pip and Marta in Albor Village.'), at: null },
   { n: () => L2('¡Krampus se llevó la Estrella!', 'Krampus took the Star!'), go: () => L2('Ve a la cueva del noreste y derrota a Krampus para recuperar la Estrella del Gran Árbol.', 'Go to the cave in the north-east and defeat Krampus to get the Great Tree\'s Star back.'), at: () => XMP.arena },
   { n: () => L2('La Estrella del Gran Árbol', 'The Great Tree\'s Star'), go: () => L2('Lleva la Estrella a Papá Noel, en la plaza del Gran Árbol.', 'Take the Star to Santa, in the Great Tree square.'), at: () => XMP.santa },
@@ -146,7 +146,7 @@ function xmHudSet() { const M = G.map, show = xmLive() && M && (M.id === 'xm_pol
 let _xmHudT = 0; V33_TICKS.push(dt => { _xmHudT += dt || 0; if (_xmHudT < 0.5) return; _xmHudT = 0; if (G.P) xmHudSet(); });
 // flecha guía hacia el objetivo de la misión
 function xmGuide() { const S = xmS(), M = G.map; if (!xmLive() || !M) return null; if (S.st >= 8) { const D = xmDaily(); if (D && !D.done && M.isWorld) { const w = D.who.find(k => !D.got.includes(k)); return w ? { npc: w } : null; } return null; }
-  if (!S.st) return M.isWorld ? { loc: XM_ALB.portal } : null; if (M.id === 'xm_polo' || M.id === 'xm_fab') { if (S.ok || S.st === 7) return M.id === 'xm_fab' ? { loc: [15, 16] } : { loc: XMP.santa }; if (S.st === 5) return { loc: XMP.portal }; const m = XM_MIS[S.st]; if (m && m.at) { if (M.id === 'xm_fab' && S.st !== 1) return { loc: [15, 16] }; return { loc: m.at() }; } return null; }
+  if (!S.st) return M.isWorld ? { loc: XM_ALB.portal } : null; if (M.id === 'xm_polo' || M.id === 'xm_fab') { if (S.ok || S.st === 7) return M.id === 'xm_fab' ? { loc: [15, 20] } : { loc: XMP.santa }; if (S.st === 5) return { loc: XMP.portal }; const m = XM_MIS[S.st]; if (m && m.at) { if (M.id === 'xm_fab' && S.st !== 1) return { loc: [15, 20] }; return { loc: m.at() }; } return null; }
   if (M.isWorld) { if (S.st === 5 && !S.ok) { const w = XM_DELIV.find(k => !S.dl[k]); return w ? { npc: w } : { loc: XM_ALB.portal }; } if (S.st < 8) return { loc: XM_ALB.portal }; } return null; }
 hookBefore('drawGuide', (cx, cy) => { const M = G.map; if (!M || M.isWorld || !(M.id === 'xm_polo' || M.id === 'xm_fab')) return; const t = xmGuide(); if (t && t.loc && typeof drawWpArrow === 'function') drawWpArrow(cx, cy, t.loc); return HOOK_SKIP; });
 // en el mundo: si no sigues otra misión, la flecha apunta a lo de Navidad (cuando estás en Albor o tienes reparto)

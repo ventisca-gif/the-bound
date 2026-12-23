@@ -119,8 +119,8 @@ hookBefore('drawEnt', (e, cx, cy) => { if (e.type !== 'xmf') return; try {
   const P = G.P; let a = 1;
   if (e.fade && P && P.y < e.y - 4 && P.y > e.y - e.fade[1] && Math.abs(P.x - e.x) < e.fade[0]) a = 0.42;   // si el héroe está detrás, se vuelve transparente (no tapa)
   if (a < 1) ctx.globalAlpha = a;
-  if (e.fk === 'arbolG') { const s = xmHd('arbol'); const x = Math.round(e.x - s.ax - cx), y = Math.round(e.y - s.ay - cy); ctx.drawImage(s.c, x, y, s.c.width / 2, s.c.height / 2);
-    const n = e.lit ? e.lit() : 6; if (n > 0) { const L = xmTreeLights(n, (Math.floor(G.t * 1.6) % 2)); ctx.drawImage(L.c, x, y, L.c.width / 2, L.c.height / 2); } }
+  if (e.fk === 'arbolG') { const s = xmHd('arbol'), K = e.K || 0.72; const x = Math.round(e.x - s.ax * 2 * K - cx), y = Math.round(e.y - s.ay * 2 * K - cy); ctx.drawImage(s.c, x, y, Math.round(s.c.width * K), Math.round(s.c.height * K));
+    const n = e.lit ? e.lit() : 6; if (n > 0) { const L = xmTreeLights(n, (Math.floor(G.t * 1.6) % 2)); ctx.drawImage(L.c, x, y, Math.round(L.c.width * K), Math.round(L.c.height * K)); } }
   else if (e.fk === 'portal') { const s = xmHd('portal'); const x = Math.round(e.x - s.ax - cx), y = Math.round(e.y - s.ay - cy); ctx.drawImage(xmSwirl(Math.floor(G.t * 8) % 6), x + 10, y + 8); ctx.drawImage(s.c, x, y, s.c.width / 2, s.c.height / 2); }
   else { const s = xmHd(e.fk); if (s) ctx.drawImage(s.c, Math.round(e.x - s.ax - cx), Math.round(e.y - s.ay - cy), s.c.width / 2, s.c.height / 2); }
   if (a < 1) ctx.globalAlpha = 1;
@@ -131,7 +131,7 @@ hookBefore('drawEnt', (e, cx, cy) => { if (e.type !== 'xmf') return; try {
 // M.xk: 0 nieve · 1 camino · 2 hielo · 3 nieve profunda (borde, sólido) · 4 plaza · 5 roca de la cueva (sólida)
 // interior (fábrica): 10 tablas · 11 alfombra · 12 pared · 13 zócalo
 // ============================================================
-const XM_P = { sn: [232, 240, 250], sn2: [214, 226, 242], sh: [196, 212, 234], pa: [204, 214, 228], pa2: [184, 196, 214], ic: [150, 206, 236], ic2: [190, 228, 248], dp: [222, 232, 246], pz: [150, 154, 170], pz2: [176, 180, 196], rk: [62, 54, 70] };
+const XM_P = { sn: [232, 240, 250], sn2: [214, 226, 242], sh: [196, 212, 234], pa: [172, 186, 210], pa2: [162, 176, 202], ic: [150, 206, 236], ic2: [190, 228, 248], dp: [222, 232, 246], pz: [150, 154, 170], pz2: [176, 180, 196], rk: [62, 54, 70] };
 function xmTileKey(M, tx, ty) { const at = (x, y) => (x < 0 || y < 0 || x >= M.w || y >= M.h) ? 3 : M.xk[y * M.w + x], k = at(tx, ty);
   if (k === 1 || k === 2 || k === 4) { const m = (at(tx, ty - 1) === k ? 1 : 0) | (at(tx + 1, ty) === k ? 2 : 0) | (at(tx, ty + 1) === k ? 4 : 0) | (at(tx - 1, ty) === k ? 8 : 0); return 'k' + k + 'm' + m + 'v' + ((xmH(tx, ty, 5) * 4) | 0); }
   if (k >= 10) { if (k === 12) return 'w' + (ty % 3 === 0 ? 'a' : ty % 3 === 1 ? 'b' : 'c') + (tx % 4); if (k === 11) { const m = (at(tx, ty - 1) === 11 ? 1 : 0) | (at(tx + 1, ty) === 11 ? 2 : 0) | (at(tx, ty + 1) === 11 ? 4 : 0) | (at(tx - 1, ty) === 11 ? 8 : 0); return 'r' + m; } return 'f' + ((tx + ty) % 2) + ((xmH(tx, ty, 9) * 5) | 0); }
@@ -143,9 +143,9 @@ function xmTile(key, sc) { const id = key + '@' + sc; if (XMA.t[id]) return XMA.
     const n1 = xmH((v * 16 + lx) | 0, ly | 0, 21), n2 = xmH(lx >> 2, ly >> 2, v + 7);
     // distancia al borde de la zona (para mezclar con la nieve)
     const eT = (m & 1) ? 99 : ly, eR = (m & 2) ? 99 : 15.99 - lx, eB = (m & 4) ? 99 : 15.99 - ly, eL = (m & 8) ? 99 : lx, ed = Math.min(eT, eR, eB, eL);
-    if (kk === 'k' && (k === 0 || k === 3)) { rgb = k === 3 ? XM_P.dp : (n2 < 0.3 ? XM_P.sn2 : XM_P.sn); f = 0.97 + n1 * 0.05 + Math.sin((lx + v * 3) * 0.7 + ly * 0.35) * 0.012;
-      if (k === 3) f *= 0.92 + 0.08 * Math.sin(lx * 0.4 + ly * 0.9 + v); if (n1 > 0.985) { rgb = [255, 255, 255]; f = 1; } else if (n1 > 0.97) { rgb = [200, 230, 255]; f = 1; } }
-    else if (kk === 'k' && k === 1) { const sh = (Math.sin(lx * 1.3 + v) + Math.sin(ly * 1.1)) * 0.012; rgb = n2 < 0.4 ? XM_P.pa2 : XM_P.pa; f = 0.98 + n1 * 0.04 + sh;
+    if (kk === 'k' && (k === 0 || k === 3)) { const T2 = 6.2832 / 16, wv = Math.sin(lx * T2 + v) * Math.sin(ly * T2 * 2 + v * 0.7) * 0.012 + Math.sin((lx + ly) * T2 + v * 1.3) * 0.008; rgb = k === 3 ? XM_P.dp : XM_P.sn; f = 0.99 + wv + (n1 - 0.5) * 0.012;
+      if (k === 3) f -= 0.025 + 0.02 * Math.sin(ly * T2 * 2 + lx * T2); if (n1 > 0.993) { rgb = [255, 255, 255]; f = 1; } else if (n1 > 0.986) { rgb = [214, 234, 255]; f = 1; } }
+    else if (kk === 'k' && k === 1) { const sh = (Math.sin(lx * 0.39 + v) * Math.sin(ly * 0.39)) * 0.02; rgb = XM_P.pa; f = 0.985 + (n1 - 0.5) * 0.02 + sh;
       if (((lx + v * 5) % 8 < 2 && (ly + v) % 6 < 2) && n1 > 0.5) f *= 0.92;   // huellas
       if (ed < 2.5) { const t = ed / 2.5; rgb = [XM_P.sn[0] + (rgb[0] - XM_P.sn[0]) * t, XM_P.sn[1] + (rgb[1] - XM_P.sn[1]) * t, XM_P.sn[2] + (rgb[2] - XM_P.sn[2]) * t]; if (ed > 2 && ed < 2.5) f *= 0.96; } }
     else if (kk === 'k' && k === 2) { rgb = n2 < 0.5 ? XM_P.ic : XM_P.ic2; f = 0.97 + n1 * 0.05; const st = (lx + ly * 0.6 + v * 4) % 11; if (st < 0.9) { rgb = [236, 250, 255]; f = 1; } if (xmH(lx | 0, ly | 0, v + 40) > 0.992) { rgb = [110, 160, 200]; }
@@ -193,7 +193,7 @@ function xmMakePolo() { if (G.maps[XM_POLO]) return G.maps[XM_POLO]; G.ents = G.
   // lago helado
   for (let y = XMP.lake[1]; y <= XMP.lake[3]; y++) for (let x = XMP.lake[0]; x <= XMP.lake[2]; x++) if (Math.hypot((x - 50.5) / 7.2, (y - 26) / 5.4) <= 1) set(x, y, 2);
   // roca de la cueva
-  for (let y = 2; y <= 7; y++) for (let x = 49; x <= 58; x++) set(x, y, 5, true);
+  for (let y = 2; y <= 7; y++) for (let x = 49; x <= 59; x++) set(x, y, 3, true);
   M.exit = { x: -9, y: -9 }; prepPalettes(M); initMapObjs(M);
   // --- edificios ---
   xmPut(M, 'fab', 32, 11, { fp: (() => { const a = []; for (let dy = -5; dy <= 0; dy++) for (let dx = -8; dx <= 8; dx++) if (!(dy === 0 && Math.abs(dx) <= 1)) a.push([dx, dy]); return a; })() });
@@ -202,7 +202,7 @@ function xmMakePolo() { if (G.maps[XM_POLO]) return G.maps[XM_POLO]; G.ents = G.
   xmPut(M, 'establo', 9, 22, { fp: (() => { const a = []; for (let dy = -3; dy <= 0; dy++) for (let dx = -4; dx <= 4; dx++) a.push([dx, dy]); return a; })() });
   xmPut(M, 'trineo', 11, 32, { fp: [[-3, 0], [-2, 0], [-1, 0], [0, 0], [1, 0], [2, 0], [3, 0], [-2, -1], [-1, -1], [0, -1], [1, -1], [2, -1]], xact: 'xm_trineo' });
   xmPut(M, 'cueva', 54, 8, { fp: [[-3, 0], [-2, 0], [2, 0], [3, 0]] });
-  const tree = xmPut(M, 'arbol', 32, 23, { fp: [[-1, 0], [0, 0], [1, 0]], xact: 'xm_arbol', fade: [70, 230] }); tree.xmE.fk = 'arbolG'; tree.xmE.lit = () => Math.min(6, xmS().st >= 8 ? 6 : Math.max(0, (xmS().st | 0) - 1)); M.tree = tree.xmE;
+  const tree = xmPut(M, 'arbol', 32, 23, { fp: [[-1, 0], [0, 0], [1, 0]], xact: 'xm_arbol', fade: [100, 330] }); tree.xmE.fk = 'arbolG'; tree.xmE.lit = () => Math.min(6, xmS().st >= 8 ? 6 : Math.max(0, (xmS().st | 0) - 1)); M.tree = tree.xmE;
   xmPut(M, 'puesto', 23, 27, { fp: [[-2, 0], [-1, 0], [0, 0], [1, 0], [2, 0]], xact: 'xm_puesto' });
   // portal de vuelta
   const pe = xmDeco(M, 'portal', XMP.portal[0], XMP.portal[1]); ipObj(M, 'rs7_inv', XMP.portal[0], XMP.portal[1], { solid: false, xact: 'xm_portal_back' });
@@ -222,29 +222,109 @@ function xmMakePolo() { if (G.maps[XM_POLO]) return G.maps[XM_POLO]; G.ents = G.
   for (const [x, y] of [[7, 36], [11, 40], [17, 38]]) xmPut(M, 'fuerte', x, y, { fp: [[-1, 0], [0, 0], [1, 0]] });
   for (let x = 4; x <= 16; x += 2) xmPut(M, 'valla', x, 27); xmPut(M, 'cartel', 34, 37, { xact: 'xm_cartel' }); xmPut(M, 'cartel', 47, 16, { xact: 'xm_cartel_k' });
   M.spawn = { x: XMP.portal[0] * 16 + 8, y: (XMP.portal[1] - 1) * 16 + 4 }; M.wdist = null; G.maps[XM_POLO] = M; return M; }
-// Fábrica de Santa por dentro (30×18): cintas con juguetes, mesas donde trabajan los duendes, mesas de envolver,
-// estanterías de juguetes, la lista de Papá Noel, horno de galletas y tobogán de regalos.
-const XMFP = { belt: [4, 6, 25], wrap: [[7, 13], [14, 13], [21, 13]], benches: [[5, 10], [10, 10], [19, 10], [24, 10]] };
+// Fábrica de Santa por dentro (32×22), como las fotos de Sergio: pared de ladrillo rojo con guirnalda y luces, estanterías
+// llenas de juguetes, escalera roja, letrero grande con engranaje, pizarras, mostrador con osito, caballito balancín,
+// postes con flechas, árbol decorado, tambores gigantes, oso grande, cajas de cuadros, estante con toldo de rayas, puerta
+// roja con corona; suelo de madera oscura brillante con camino de piedra. Abajo, el taller: cinta de juguetes, mesas de
+// los duendes y mesas de envolver.
+const XMFP = { belt: [12, 3, 12], wrap: [[20, 15], [24, 15], [28, 15]], benches: [[4, 16], [9, 16], [4, 19], [9, 19]] };
 function xmMakeFab() { if (G.maps[XM_FAB]) return G.maps[XM_FAB]; G.ents = G.ents.filter(e => e.map !== XM_FAB);
-  const w = 30, h = 18, N = w * h, I = (x, y) => y * w + x;
+  const w = 32, h = 22, N = w * h, I = (x, y) => y * w + x;
   const M = { id: XM_FAB, w, h, ter: new Uint8Array(N).fill(T.FLOOR), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), isWorld: false, chunks: new Map(), dark: 0, music: 'town', I, camps: [], bossAt: [], halos: [], temples: [], xm: 1, xk: new Uint8Array(N).fill(10) };
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { if (y < 3) { M.xk[I(x, y)] = 12; M.ter[I(x, y)] = T.IWALL; } if (x === 0 || x === w - 1 || y === h - 1) { M.ter[I(x, y)] = T.IWALL; M.xk[I(x, y)] = 12; } }
-  for (let y = 8; y <= 16; y++) for (let x = 13; x <= 16; x++) M.xk[I(x, y)] = 11;   // alfombra roja hasta la puerta
-  for (let y = 15; y <= 16; y++) for (let x = 3; x <= 26; x++) M.xk[I(x, y)] = 11;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { if (y < 4) { M.xk[I(x, y)] = 12; M.ter[I(x, y)] = T.IWALL; } if (x === 0 || x === w - 1 || y === h - 1) { M.ter[I(x, y)] = T.IWALL; if (y >= 4) M.xk[I(x, y)] = 13; } }
+  for (let y = 7; y <= 20; y++) for (let x = 14; x <= 17; x++) M.xk[I(x, y)] = 14;   // camino de piedra hasta el mostrador
+  for (let y = 4; y <= 8; y++) for (let x = 11; x <= 20; x++) if (y >= 7 || x < 13 || x > 18) M.xk[I(x, y)] = 14;
+  for (let x = 1; x < w - 1; x++) M.xk[I(x, h - 1)] = 14;
   M.exit = { x: -9, y: -9 }; prepPalettes(M); initMapObjs(M);
-  // cinta transportadora (fila 6) y máquina de juguetes al principio; cesta al final
-  for (let x = XMFP.belt[1]; x <= XMFP.belt[2]; x++) xmPut(M, 'cinta', x, XMFP.belt[0]);
-  xmPut(M, 'maquina', 3, 5, { fp: [[0, 0], [1, 0], [0, 1], [1, 1]] }); xmPut(M, 'cesta', 27, 6, { xact: 'xm_cesta' });
-  for (const [x, y] of XMFP.benches) xmPut(M, 'mesa', x, y, { fp: [[0, 0], [1, 0]] });
-  XMFP.wrap.forEach(([x, y], i) => xmPut(M, 'envolver' + i, x, y, { fp: [[0, 0], [1, 0]], xact: 'xm_envolver', wi: i }));
-  for (const x of [3, 8, 21, 26]) xmPut(M, 'estante', x, 3, { fp: [[0, 0], [1, 0]] });
-  xmPut(M, 'lista', 15, 3, { fp: [[0, 0], [1, 0]], xact: 'xm_lista' }); xmPut(M, 'horno', 12, 3, { fp: [[0, 0], [1, 0]] }); xmPut(M, 'tobogan', 18, 4, { fp: [[0, 0], [1, 0]] });
-  for (const x of [2, 27]) xmPut(M, 'pineL', x, 15); xmPut(M, 'regalos', 5, 15, { fp: [[-1, 0], [0, 0], [1, 0]] }); xmPut(M, 'regalos', 24, 15, { fp: [[-1, 0], [0, 0], [1, 0]] });
-  ipObj(M, 'rs7_inv', 14, h - 2, { solid: false, xact: 'xm_fab_out' }); ipObj(M, 'rs7_inv', 15, h - 2, { solid: false, xact: 'xm_fab_out' });
-  M.spawn = { x: 15 * 16, y: (h - 3) * 16 + 4 }; M.wdist = null; G.maps[XM_FAB] = M; return M; }
-// --- arte de la fábrica ---
+  const D = (k, x, y, o) => xmDeco(M, k, x, y, o), F = (k, x, y, fp, o) => xmPut(M, k, x, y, Object.assign({ fp: fp || [[0, 0]] }, o || {}));
+  // pared del fondo: guirnalda de punta a punta, letrero, pizarras, puerta roja con corona y bastones de caramelo
+  for (let x = 1; x < w - 1; x += 2) D('guirn', x, 0, { y: 1 * 16 + 4, tw: 1 });
+  D('letrero', 16, 2, { y: 3 * 16 - 2, x: 16 * 16 }); D('pizarra', 12, 3, { y: 3 * 16 + 12 }); D('pizarra', 20, 3, { y: 3 * 16 + 12, x: 20 * 16 + 8 });
+  D('puerta', 26, 3, { y: 3 * 16 + 15 }); D('columna', 10, 3, { y: 3 * 16 + 15 }); D('columna', 22, 3, { y: 3 * 16 + 15, x: 22 * 16 + 8 });
+  // estanterías de juguetes y escalera (pegadas a la pared)
+  F('estanteJ', 3, 4, [[-1, 0], [0, 0], [1, 0]]); F('estanteJ', 7, 4, [[-1, 0], [0, 0], [1, 0]]); F('escalera', 9, 4);
+  F('toldo', 23, 4, [[-1, 0], [0, 0], [1, 0]]); F('arbolD', 29, 5, [[0, 0], [1, 0], [-1, 0]]);
+  // mostrador con osito (Ramita atiende detrás), la lista y el horno
+  F('mostrador', 16, 6, [[-2, 0], [-1, 0], [0, 0], [1, 0], [2, 0]]); F('lista', 13, 4, [[0, 0], [1, 0]], { xact: 'xm_lista' }); F('horno', 19, 4, [[0, 0], [1, 0]]);
+  // juguetes grandes por el suelo
+  F('tambor', 21, 9); F('tambor', 29, 10); F('tamborS', 23, 10); F('osoG', 20, 7, [[0, 0], [1, 0]]); F('caballo', 12, 9, [[0, 0], [1, 0]]); F('poste', 3, 9);
+  for (const [x, y] of [[27, 9], [19, 11], [30, 12], [11, 7], [7, 9]]) F('cajaEsc', x, y);
+  F('regalos', 5, 7, [[-1, 0], [0, 0], [1, 0]]); F('regalos', 27, 19, [[-1, 0], [0, 0], [1, 0]]); F('arbolD', 2, 20, [[0, 0], [1, 0]]); F('arbolD', 30, 20, [[0, 0], [-1, 0]]);
+  // más juguetes y regalos (que no quede vacío)
+  F('osoG', 25, 12, [[0, 0], [1, 0]]); F('tamborS', 30, 15); F('caballo', 22, 19, [[0, 0], [1, 0]]); F('columna', 18, 19); F('columna', 13, 19);
+  for (const [x, y] of [[19, 13], [27, 13], [30, 17], [24, 18], [7, 13], [12, 15], [1, 15], [6, 21 - 1]]) F('cajaEsc', x, y);
+  F('regalos', 21, 12, [[-1, 0], [0, 0], [1, 0]]); F('regalos', 12, 20, [[-1, 0], [0, 0]]); F('estanteJ', 26, 7, [[-1, 0], [0, 0], [1, 0]]);
+  // el taller: máquina, cinta, mesas de los duendes y mesas de envolver
+  F('maquina', 2, 12, [[0, 0], [0, -1]]); for (let x = XMFP.belt[1]; x <= XMFP.belt[2]; x++) xmPut(M, 'cinta', x, XMFP.belt[0]); F('cesta', 13, 12, [[0, 0]], { xact: 'xm_cesta' });
+  for (const [x, y] of XMFP.benches) F('mesa', x, y, [[0, 0], [1, 0]]);
+  XMFP.wrap.forEach(([x, y], i) => F('envolver' + i, x, y, [[0, 0], [1, 0]], { xact: 'xm_envolver', wi: i })); F('tobogan', 29, 18, [[0, 0], [1, 0]]);
+  ipObj(M, 'rs7_inv', 15, h - 1, { solid: false, xact: 'xm_fab_out' }); ipObj(M, 'rs7_inv', 16, h - 1, { solid: false, xact: 'xm_fab_out' }); M.ter[I(15, h - 1)] = T.FLOOR; M.ter[I(16, h - 1)] = T.FLOOR;
+  M.spawn = { x: 16 * 16, y: (h - 3) * 16 + 4 }; M.wdist = null; G.maps[XM_FAB] = M; return M; }
+// --- arte de la fábrica (todo a 2×, con sombreado, brillos y contorno) ---
+function xmBear(r, el, x, y, s, bow) { const B = '#8a5428', L = '#b07438', H = '#d09a5a'; el(x, y + 12 * s, 10 * s, 10 * s, B); el(x - 1 * s, y + 11 * s, 8 * s, 8 * s, L); el(x, y + 14 * s, 5 * s, 5 * s, '#e8c89a');
+  for (const sx of [-1, 1]) { el(x + sx * 9 * s, y + 10 * s, 3.5 * s, 5 * s, B); el(x + sx * 6 * s, y + 21 * s, 4.5 * s, 3 * s, B); el(x + sx * 6 * s, y + 21 * s, 2.5 * s, 1.8 * s, '#e8c89a'); }
+  el(x, y, 8 * s, 7 * s, B); el(x - 1 * s, y - 1 * s, 6.5 * s, 5.5 * s, L); for (const sx of [-1, 1]) { el(x + sx * 6.5 * s, y - 6 * s, 3 * s, 3 * s, B); el(x + sx * 6.5 * s, y - 6 * s, 1.6 * s, 1.6 * s, H); }
+  el(x, y + 3 * s, 3.5 * s, 2.5 * s, '#e8c89a'); r(x - 1 * s, y + 1.5 * s, 2 * s, 1.5 * s, '#2a1a10'); r(x - 4 * s, y - 2 * s, 1.6 * s, 1.6 * s, '#1a1010'); r(x + 2.5 * s, y - 2 * s, 1.6 * s, 1.6 * s, '#1a1010'); r(x - 3.6 * s, y - 2 * s, 0.6 * s + 0.5, 0.6 * s + 0.5, '#ffffff');
+  if (bow) { el(x - 3 * s, y + 6 * s, 3 * s, 2 * s, bow); el(x + 3 * s, y + 6 * s, 3 * s, 2 * s, bow); el(x, y + 6 * s, 1.5 * s, 1.5 * s, xmK(bow, 0.7)); } }
+function xmPlaid(r, x, y, w, h, base, line, rib) { r(x, y, w, h, xmK(base, 0.7)); r(x + 1, y, w - 2, h - 2, base); for (let k = x + 3; k < x + w - 1; k += 6) r(k, y, 2, h - 2, line); for (let k = y + 3; k < y + h - 2; k += 6) r(x + 1, k, w - 2, 2, line); r(x + 1, y, w - 2, 2, xmK(base, 1.25));
+  const rx = x + (w >> 1) - 2; r(rx, y, 4, h, rib); r(rx + 1, y, 1, h, '#ffffff'); r(x, y + (h >> 1) - 2, w, 4, rib); r(rx - 5, y - 5, 5, 5, rib); r(rx + 4, y - 5, 5, 5, rib); }
+function xmDrum(g, r, el, poly, cx, by, rw, hh, c1, c2) { el(cx, by, rw + 2, rw * 0.32 + 1, 'rgba(0,0,0,.28)'); r(cx - rw, by - hh, rw * 2, hh, c1); const n = 6;
+  for (let k = 0; k < n; k++) { const x0 = cx - rw + (k / n) * rw * 2, x1 = cx - rw + ((k + 1) / n) * rw * 2; poly([x0, by - hh + 6, (x0 + x1) / 2, by - hh / 2, x0, by - 6], c2); poly([x1, by - hh + 6, (x0 + x1) / 2, by - hh / 2, x1, by - 6], c2); }
+  r(cx - rw, by - hh, rw * 2, hh, 'rgba(0,0,0,0)'); r(cx - rw, by - hh, rw * 0.35, hh, 'rgba(255,255,255,.16)'); r(cx + rw * 0.6, by - hh, rw * 0.4, hh, 'rgba(0,0,0,.18)');
+  for (const yy of [by - hh, by - 5]) { r(cx - rw - 1, yy, rw * 2 + 2, 5, '#b8860e'); r(cx - rw - 1, yy, rw * 2 + 2, 2, '#ffd84a'); } el(cx, by - hh, rw, rw * 0.3, '#f4ead8'); el(cx - 2, by - hh - 1, rw * 0.7, rw * 0.18, '#ffffff'); }
 Object.assign(XM_ART, {
+  guirn: [16, 10, 8, 4, (g, r, el) => { g.strokeStyle = '#1e5a34'; g.lineWidth = 7; g.beginPath(); g.moveTo(0, 4); g.quadraticCurveTo(16, 16, 32, 4); g.stroke(); g.strokeStyle = '#2e7a48'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, 3); g.quadraticCurveTo(16, 14, 32, 3); g.stroke();
+    for (let k = 0; k < 8; k++) { const t = k / 7, x = t * 32, y = 4 + Math.sin(t * Math.PI) * 6; r(x - 1, y - 3, 2, 2, '#4a9a5a'); } for (let k = 0; k < 4; k++) { const t = (k + 0.5) / 4, x = t * 32, y = 5 + Math.sin(t * Math.PI) * 6; el(x, y + 2, 2, 2, XM_LIGHTS[k % 5]); r(x - 1, y + 1, 1, 1, '#ffffff'); } el(16, 11, 3, 2.5, '#d8283a'); el(15, 10, 1, 1, '#ff8a8a'); }],
+  letrero: [64, 22, 32, 20, (g, r, el) => { r(2, 2, 124, 40, '#4a2a14'); r(5, 5, 118, 34, '#1c3a26'); r(5, 5, 118, 2, '#2e5a3a'); for (const [x, y] of [[7, 7], [119, 7], [7, 35], [119, 35]]) el(x, y, 2, 2, '#ffd84a');
+    el(64, 22, 12, 12, '#b8860e'); el(64, 22, 9, 9, '#ffd84a'); for (let k = 0; k < 8; k++) { const a = k * 0.785; r(64 + Math.cos(a) * 12 - 2.5, 22 + Math.sin(a) * 12 - 2.5, 5, 5, '#d8a420'); } el(64, 22, 4, 4, '#1c3a26');
+    g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'bold 11px sans-serif'; g.fillStyle = '#1a0a0a'; const t1 = L2('FÁBRICA DE', 'SANTA\'S TOY'), t2 = L2('JUGUETES', 'FACTORY'); g.fillText(t1, 30, 23); g.fillText(t2, 98, 23); g.fillStyle = '#f4ead8'; g.fillText(t1, 29, 22); g.fillStyle = '#ff4a54'; g.fillText(t2, 97, 22);
+    el(64, 2, 60, 3, '#2e7a48'); for (let k = 0; k < 10; k++) el(8 + k * 12.4, 3, 1.8, 1.8, XM_LIGHTS[k % 5]); }],
+  pizarra: [18, 14, 9, 13, (g, r) => { r(0, 0, 36, 26, '#6a4428'); r(3, 3, 30, 20, '#1e3a2e'); r(3, 3, 30, 2, '#2e4e3e'); g.strokeStyle = 'rgba(240,240,230,.85)'; g.lineWidth = 1; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 2.5 : 5.5; g.lineTo(11 + Math.cos(a) * rr, 12 + Math.sin(a) * rr); } g.closePath(); g.stroke();
+    g.font = 'bold 9px sans-serif'; g.fillStyle = 'rgba(240,240,230,.9)'; g.fillText('25', 19, 16); r(4, 22, 28, 2, '#8a5a34'); r(8, 21, 4, 1, '#ffffff'); }],
+  puerta: [20, 34, 10, 33, (g, r, el) => { r(0, 0, 40, 68, '#3a1e10'); r(3, 3, 34, 65, '#b81e24'); r(3, 3, 34, 3, '#e8404a'); r(6, 10, 12, 24, '#a0161c'); r(22, 10, 12, 24, '#a0161c'); r(6, 40, 12, 24, '#a0161c'); r(22, 40, 12, 24, '#a0161c'); r(7, 11, 10, 2, '#d03038');
+    el(20, 20, 9, 9, '#1e5a34'); el(20, 20, 5, 5, '#b81e24'); for (let k = 0; k < 8; k++) { const a = k * 0.785; el(20 + Math.cos(a) * 7, 20 + Math.sin(a) * 7, 1.5, 1.5, k % 2 ? '#ff3a4a' : '#ffd84a'); } r(17, 27, 6, 5, '#d8283a'); el(31, 38, 2, 2, '#ffd84a'); }],
+  columna: [8, 34, 4, 33, (g, r) => { for (let y = 0; y < 68; y += 4) r(2, y, 12, 4, ((y >> 2) % 3 === 0) ? '#d8283a' : '#f8f0f0'); r(2, 0, 3, 68, 'rgba(255,255,255,.3)'); r(12, 0, 2, 68, 'rgba(0,0,0,.15)'); r(0, 0, 16, 4, '#b8860e'); r(0, 64, 16, 4, '#b8860e'); }],
+  estanteJ: [42, 62, 21, 60, (g, r, el, poly) => { el(42, 122, 40, 4, 'rgba(0,0,0,.3)'); r(2, 4, 80, 118, '#2a1a12'); r(5, 7, 74, 112, '#3e281a'); for (const x of [5, 76]) r(x, 7, 3, 112, '#5a3a24');
+    const rows = [10, 38, 66, 94]; for (const y0 of rows) { r(5, y0 + 24, 74, 4, '#6a4428'); r(5, y0 + 24, 74, 1, '#8a5a34'); }
+    // fila 1: ositos; fila 2: muñecas y soldaditos; fila 3: coches y cubos; fila 4: cajas y pelotas
+    xmBear(r, el, 18, 18, 0.55, '#d8283a'); xmBear(r, el, 42, 18, 0.5, '#2a8a4a'); xmBear(r, el, 64, 18, 0.55, '#3a7ae0');
+    for (let k = 0; k < 4; k++) { const x = 13 + k * 18; r(x - 3, 46, 6, 14, k % 2 ? '#d8283a' : '#1e3a8a'); r(x - 3, 46, 6, 3, '#ffd84a'); el(x, 42, 3, 3, '#f0c8a0'); r(x - 3, 36, 6, 4, '#1a1a22'); r(x - 1, 60, 2, 2, '#1a1a1a'); }
+    for (let k = 0; k < 2; k++) { const x = 12 + k * 34; r(x, 80, 18, 7, k ? '#ffd84a' : '#d8283a'); r(x + 4, 76, 9, 5, k ? '#ffd84a' : '#d8283a'); r(x + 5, 77, 7, 3, '#bfe0ff'); el(x + 4, 88, 2.5, 2.5, '#1a1a1a'); el(x + 14, 88, 2.5, 2.5, '#1a1a1a'); }
+    r(32, 80, 8, 8, '#2a8a4a'); r(33, 81, 6, 2, '#5ac07a'); r(64, 78, 8, 10, '#3a7ae0'); r(65, 79, 6, 2, '#7ab0ff');
+    xmGiftBox(r, 9, 106, 14, 12, '#d8283a', '#8a1420', '#ffd23a'); xmGiftBox(r, 27, 104, 16, 14, '#2a8a4a', '#185a2e', '#ffffff'); el(54, 112, 6, 6, '#ff7ad0'); r(51, 111, 6, 2, '#ffffff'); xmGiftBox(r, 63, 107, 12, 11, '#ffd23a', '#b08a10', '#d8283a');
+    el(42, 4, 40, 3, '#2e7a48'); for (let k = 0; k < 9; k++) el(6 + k * 9, 5, 1.6, 1.6, XM_LIGHTS[k % 5]); }],
+  escalera: [12, 52, 6, 50, (g, r) => { r(2, 2, 4, 100, '#a01820'); r(18, 2, 4, 100, '#a01820'); r(3, 2, 1, 100, '#e04048'); r(19, 2, 1, 100, '#e04048'); for (let y = 10; y < 100; y += 12) { r(2, y, 20, 4, '#c8242c'); r(2, y, 20, 1, '#ff5a60'); } }],
+  toldo: [44, 46, 22, 44, (g, r, el) => { el(44, 90, 40, 4, 'rgba(0,0,0,.3)'); r(4, 18, 80, 72, '#3a2618'); r(7, 20, 74, 68, '#4e3422'); for (const y of [44, 66]) { r(7, y, 74, 4, '#7a5030'); }
+    xmBear(r, el, 22, 28, 0.45, '#ffd84a'); xmBear(r, el, 44, 26, 0.5, '#d8283a'); xmBear(r, el, 66, 28, 0.45, '#2a8a4a'); for (let k = 0; k < 5; k++) { el(16 + k * 14, 58, 4, 4, ['#d8283a', '#ffd84a', '#3a7ae0', '#2a8a4a', '#ff7ad0'][k]); r(14 + k * 14, 55, 2, 2, '#ffffff'); }
+    for (let k = 0; k < 4; k++) xmGiftBox(r, 12 + k * 17, 74, 12, 12, ['#d8283a', '#2a8a4a', '#3a7ae0', '#ffd23a'][k], '#3a1a10', '#ffffff');
+    for (let k = 0; k < 8; k++) { r(2 + k * 11, 4, 11, 14, k % 2 ? '#f8f0f0' : '#d8283a'); el(7.5 + k * 11, 18, 5.5, 3, k % 2 ? '#f8f0f0' : '#d8283a'); } r(2, 2, 88, 4, '#b8860e'); for (let k = 0; k < 8; k++) el(7 + k * 11, 22, 1.5, 1.5, '#ffe8a0'); }],
+  arbolD: [40, 74, 20, 72, (g, r, el, poly) => { el(40, 146, 28, 5, 'rgba(0,0,0,.3)'); r(34, 128, 12, 16, '#5a3418'); r(26, 136, 28, 10, '#b81e24'); r(26, 136, 28, 3, '#e8404a');
+    for (let t = 0; t < 5; t++) { const y0 = 132 - t * 24, hw = 34 - t * 6; poly([40, y0 - 34, 40 - hw, y0, 40 + hw, y0], '#14402a'); poly([40, y0 - 32, 40 - hw + 5, y0 - 2, 40, y0 - 4], '#2a7448'); poly([40, y0 - 32, 40, y0 - 4, 40 + hw - 5, y0 - 2], '#1e5a38');
+      g.strokeStyle = '#ffd84a'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(40 - hw + 6, y0 - 8); g.quadraticCurveTo(40, y0 - 2, 40 + hw - 6, y0 - 14); g.stroke();
+      for (let j = 0; j < 3; j++) { const x = 40 + (j - 1) * hw * 0.55, y = y0 - 12 + (j % 2) * 5; el(x, y, 3.2, 3.2, ['#d8283a', '#ffd84a', '#c0c8d8'][(j + t) % 3]); r(x - 1.5, y - 1.5, 1.5, 1.5, '#ffffff'); }
+      for (let j = 0; j < 2; j++) { const x = 40 + (j ? 1 : -1) * hw * 0.3, y = y0 - 20; el(x - 2.5, y, 2.5, 1.8, '#d8283a'); el(x + 2.5, y, 2.5, 1.8, '#d8283a'); r(x - 0.5, y - 1, 1.5, 4, '#a01820'); }
+      for (let j = 0; j < 5; j++) el(40 - hw + 6 + j * (hw * 2 - 12) / 4, y0 - 5 - (j % 2) * 3, 1.3, 1.3, '#fff2b0'); }
+    g.fillStyle = '#ffd84a'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 3.2 : 7.5; g.lineTo(40 + Math.cos(a) * rr, 12 + Math.sin(a) * rr); } g.fill(); el(38, 10, 1.5, 1.5, '#ffffff'); }],
+  mostrador: [68, 30, 34, 28, (g, r, el) => { el(68, 58, 64, 4, 'rgba(0,0,0,.3)'); r(4, 22, 128, 36, '#4a2a16'); r(6, 24, 124, 32, '#6a4224'); for (let k = 0; k < 4; k++) { r(10 + k * 30, 28, 26, 24, '#5a361c'); r(10 + k * 30, 28, 26, 2, '#8a5a32'); r(12 + k * 30, 30, 22, 1, '#7a4c2a'); }
+    r(0, 16, 136, 8, '#8a5a32'); r(0, 16, 136, 2, '#b07a44'); r(0, 22, 136, 2, '#3a1e0e');
+    xmBear(r, el, 36, -1, 0.6, '#d8283a'); xmGiftBox(r, 56, 4, 14, 12, '#2a8a4a', '#185a2e', '#ffd23a'); xmGiftBox(r, 74, 6, 12, 10, '#d8283a', '#8a1420', '#ffffff'); r(98, 2, 3, 14, '#3a3a44'); el(99.5, 2, 6, 3, '#2a5a3a'); el(99.5, 4, 3, 2, '#ffe8a0');
+    r(108, 8, 18, 8, '#f4ead8'); r(110, 10, 12, 1, '#5a4a40'); r(110, 12, 9, 1, '#5a4a40'); r(16, 10, 10, 6, '#b81e24'); r(17, 9, 8, 2, '#ffd84a'); }],
+  tambor: [22, 28, 11, 26, (g, r, el, poly) => xmDrum(g, r, el, poly, 22, 52, 18, 40, '#c81e2a', '#f8f0e8')],
+  tamborS: [16, 20, 8, 18, (g, r, el, poly) => xmDrum(g, r, el, poly, 16, 36, 12, 26, '#1e6a40', '#f8f0e8')],
+  osoG: [30, 34, 15, 32, (g, r, el) => { el(30, 66, 24, 4, 'rgba(0,0,0,.3)'); xmBear(r, el, 30, 20, 1.6, '#d8283a'); }],
+  caballo: [28, 26, 14, 24, (g, r, el, poly) => { el(28, 50, 24, 3, 'rgba(0,0,0,.3)'); g.strokeStyle = '#3a3a44'; g.lineWidth = 4; g.beginPath(); g.moveTo(4, 40); g.quadraticCurveTo(28, 54, 52, 40); g.stroke(); g.strokeStyle = '#8a8a96'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(4, 39); g.quadraticCurveTo(28, 52, 52, 39); g.stroke();
+    for (const x of [14, 20, 34, 40]) r(x, 30, 3, 13, '#c81e2a'); el(28, 26, 15, 7, '#c81e2a'); el(27, 24, 12, 5, '#e8404a'); r(38, 10, 7, 16, '#c81e2a'); el(44, 10, 7, 6, '#c81e2a'); el(48, 12, 3, 3, '#e8404a'); r(44, 7, 2, 2, '#1a1a1a');
+    for (let k = 0; k < 6; k++) r(36 - k, 5 + k * 3, 4, 3, '#f4ead8'); g.strokeStyle = '#f4ead8'; g.lineWidth = 2; g.beginPath(); g.moveTo(13, 24); g.quadraticCurveTo(4, 26, 6, 36); g.stroke();
+    for (const [x, y] of [[20, 24], [28, 27], [34, 23], [24, 29], [41, 18]]) el(x, y, 1.4, 1.4, '#ffffff'); r(24, 18, 10, 3, '#ffd84a'); }],
+  poste: [22, 48, 11, 46, (g, r) => { r(19, 10, 6, 84, '#5a3418'); r(20, 10, 2, 84, '#8a5a32'); r(14, 88, 16, 6, '#3a2010');
+    const arr = (y, dir, col, txt) => { g.fillStyle = col; g.beginPath(); if (dir > 0) { g.moveTo(4, y); g.lineTo(36, y); g.lineTo(42, y + 6); g.lineTo(36, y + 12); g.lineTo(4, y + 12); } else { g.moveTo(40, y); g.lineTo(8, y); g.lineTo(2, y + 6); g.lineTo(8, y + 12); g.lineTo(40, y + 12); } g.closePath(); g.fill();
+      g.font = 'bold 6px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffffff'; g.fillText(txt, 22, y + 6.5); };
+    arr(4, 1, '#c81e2a', L2('POLO NORTE', 'NORTH POLE')); arr(22, -1, '#1e6a40', L2('FÁBRICA', 'FACTORY')); arr(40, 1, '#c81e2a', L2('TIENDA', 'TOY SHOP')); arr(58, -1, '#1e6a40', L2('TRINEOS', 'SLEIGHS')); }],
+  cajaEsc: [14, 14, 7, 12, (g, r, el) => { el(14, 26, 12, 2, 'rgba(0,0,0,.3)'); xmPlaid(r, 2, 8, 24, 18, '#b81e24', '#1e5a34', '#ffd84a'); }],
   cinta: [16, 14, 8, 10, (g, r) => { r(0, 6, 32, 16, '#3a3a44'); r(0, 8, 32, 10, '#5a5a66'); r(0, 8, 32, 2, '#7a7a88'); for (let x = 0; x < 32; x += 8) r(x, 10, 4, 6, '#4a4a54'); r(0, 22, 32, 4, '#2a2a30'); for (const x of [4, 20]) r(x, 22, 6, 6, '#c8a040'); }],
+});
+// taller: máquina, cesta, mesas de los duendes, mesas de envolver, lista, horno y tobogán
+Object.assign(XM_ART, {
   cesta: [20, 18, 10, 16, (g, r, el) => { el(20, 34, 18, 3, 'rgba(0,0,0,.25)'); r(4, 12, 32, 22, '#8a5a30'); for (let x = 6; x < 36; x += 5) r(x, 12, 2, 22, '#6a4020'); r(2, 10, 36, 4, '#a8723f'); xmGiftBox(r, 8, 2, 12, 10, '#d8283a', '#8a1420', '#ffd23a'); xmGiftBox(r, 20, 0, 12, 12, '#3a7ae0', '#1e4a9a', '#fff6f6'); }],
   maquina: [32, 34, 8, 30, (g, r, el) => { r(2, 8, 56, 56, '#3a4a6a'); r(4, 10, 52, 52, '#5a6a8e'); r(4, 10, 52, 4, '#7a8ab0'); el(20, 30, 10, 10, '#c8a040'); el(20, 30, 6, 6, '#3a4a6a'); el(40, 40, 8, 8, '#d8b048'); el(40, 40, 4, 4, '#3a4a6a'); for (let k = 0; k < 8; k++) { const a = k * 0.785; r(20 + Math.cos(a) * 11 - 2, 30 + Math.sin(a) * 11 - 2, 4, 4, '#c8a040'); }
     r(10, 50, 40, 8, '#2a2a34'); for (let k = 0; k < 4; k++) el(16 + k * 9, 54, 2, 2, XM_LIGHTS[k]); r(26, 0, 8, 10, '#6a6a74'); el(30, 0, 6, 3, '#cfcfd8'); }],
@@ -258,6 +338,23 @@ Object.assign(XM_ART, {
   horno: [32, 40, 8, 38, (g, r, el) => { r(2, 8, 60, 68, '#8a3a2a'); for (let y = 10; y < 76; y += 6) for (let x = 2; x < 62; x += 10) r(x + ((y / 6) % 2) * 5, y, 9, 5, '#a84a36'); r(14, 34, 36, 28, '#1a0e0a'); el(32, 52, 14, 8, '#ff7a2a'); el(32, 54, 9, 5, '#ffd23a'); r(10, 30, 44, 4, '#5a5a66'); r(22, 0, 20, 10, '#5a5a66'); for (let k = 0; k < 4; k++) { el(18 + k * 9, 26, 3, 3, '#c07a3a'); } }],
   tobogan: [32, 36, 8, 34, (g, r, el) => { r(4, 4, 18, 64, '#c81e2a'); r(6, 4, 4, 64, '#ff4a5a'); g.fillStyle = '#ffd23a'; g.beginPath(); g.moveTo(22, 20); g.lineTo(60, 62); g.lineTo(52, 70); g.lineTo(22, 36); g.closePath(); g.fill(); xmGiftBox(r, 44, 50, 12, 12, '#2a8a4a', '#185a2e', '#fff6f6'); }],
 });
+// suelo de la fábrica: madera oscura brillante (10), zócalo (13), piedra (14) y pared de ladrillo rojo con viga (12)
+hookAround('xmTile', (next, key, sc) => { if (!/^(F|S|B)/.test(key)) return next(key, sc); const id = key + '@' + sc; if (XMA.t[id]) return XMA.t[id];
+  const S = 16 * sc, c = mkCanvas(S, S), g = c.getContext('2d'), im = g.createImageData(S, S), d = im.data, v = +key.slice(2) || 0, kind = key[0], sub = key[1];
+  for (let Y = 0; Y < S; Y++) for (let X = 0; X < S; X++) { const lx = X / sc, ly = Y / sc, i = (Y * S + X) * 4; let rgb, f = 1;
+    if (kind === 'F') { const pl = Math.floor(ly / 4), off = (pl * 7 + v * 3) % 16, seam = ly % 4 < 0.5 || ((lx + off) % 16) < 0.5; const P = [[96, 58, 38], [88, 52, 34], [104, 64, 42], [92, 56, 36]][(pl + v) % 4];
+      const grain = Math.sin((lx + off) * 0.9 + Math.sin(ly * 2.1 + pl) * 1.6) * 0.035; rgb = P; f = seam ? 0.62 : 0.97 + grain + (ly % 4 < 1.2 ? 0.1 : 0) + (ly % 4 > 3 ? -0.06 : 0); if (!seam && ((lx + ly * 1.7 + v * 5) % 23) < 1.2) f += 0.12; }
+    else if (kind === 'S') { const bx = Math.floor((lx + (Math.floor(ly / 8) % 2) * 4) / 8), by = Math.floor(ly / 8), ex = (lx + (Math.floor(ly / 8) % 2) * 4) % 8, ey = ly % 8; const seam = ex < 0.7 || ey < 0.7; const tone = xmH(bx + v * 3, by, 41);
+      rgb = seam ? [70, 72, 84] : tone < 0.33 ? [150, 152, 164] : tone < 0.66 ? [138, 140, 154] : [160, 160, 170]; f = seam ? 1 : (ex < 2 && ey < 2 ? 1.12 : ex > 6.6 || ey > 6.6 ? 0.86 : 1) * (0.98 + (xmH(lx | 0, ly | 0, v + 9) - 0.5) * 0.04); }
+    else { // pared: viga de madera arriba (fila a), ladrillo rojo (b, c) y zócalo de madera abajo (c)
+      const row = sub, brick = () => { const bh = 4, by2 = Math.floor(ly / bh), ex = (lx + (by2 % 2) * 4 + v * 2) % 8, ey = ly % bh, seam = ex < 0.8 || ey < 0.8; const t = xmH(Math.floor((lx + (by2 % 2) * 4 + v * 2) / 8) + v * 5, by2 + (row === 'c' ? 9 : row === 'b' ? 4 : 0), 13);
+        return seam ? [[176, 160, 150], 1] : [t < 0.3 ? [150, 46, 36] : t < 0.7 ? [168, 54, 40] : [132, 40, 32], ey < 1.6 ? 1.12 : ey > 3.2 ? 0.88 : 1]; };
+      if (row === 'a') { if (ly < 5) { rgb = [70, 42, 26]; f = ly < 1.2 ? 1.25 : ly > 4 ? 0.7 : 1 + Math.sin(lx * 0.8) * 0.03; } else [rgb, f] = brick(); }
+      else if (row === 'b') [rgb, f] = brick(); else { if (ly < 10) [rgb, f] = brick(); else if (ly < 11.5) { rgb = [200, 160, 60]; f = 1; } else { rgb = [86, 50, 30]; f = ly > 15 ? 0.6 : 0.95 + (ly < 12.5 ? 0.15 : 0); } } }
+    d[i] = Math.min(255, rgb[0] * f); d[i + 1] = Math.min(255, rgb[1] * f); d[i + 2] = Math.min(255, rgb[2] * f); d[i + 3] = 255; }
+  g.putImageData(im, 0, 0); return (XMA.t[id] = c); });
+hookAround('xmTileKey', (next, M, tx, ty) => { if (M.id !== XM_FAB) return next(M, tx, ty); const k = M.xk[ty * M.w + tx];
+  if (k === 12) return 'B' + (ty === 0 ? 'a' : ty === 3 ? 'c' : 'b') + (tx % 4); if (k === 14) return 'S_' + ((tx >> 1) % 2); if (k === 13) return 'S_0'; return 'F_' + ((xmH(tx, ty, 9) * 4) | 0); });
 // --- entrar y salir ---
 function xmGoPolo(from) { const P = G.P; if (!xmLive()) { toast(L2('El portal navideño ya se cerró. ¡Hasta la próxima Navidad!', 'The Christmas portal has closed. See you next Christmas!'), 'info'); return; } if (actBusy()) return; if (P.mount) { P.mount = null; calcStats(P); if (typeof mountBtn === 'function') mountBtn(); }
   closeModal(); transition(() => { if (P.map === 'world') { P.retX = P.x; P.retY = P.y + 20; } P.inside = null; P.xmVisit = 1; const M = xmMakePolo(); setMap(M, M.spawn.x, M.spawn.y, 'up'); if (typeof xmEnterPolo === 'function') xmEnterPolo(M); }); }
@@ -265,10 +362,10 @@ function xmBackWorld() { const P = G.P; transition(() => { P.xmVisit = 0; P.insi
 SAVEKEYS.push('xmVisit');
 XACT.xm_portal_back = [() => '🌀 ' + L2('Volver a Albor', 'Back to Albor'), 'ways', () => xmBackWorld()];
 XACT.xm_fab_in = [() => '🏭 ' + L2('Entrar a la Fábrica de Santa', 'Enter Santa\'s Factory'), 'ways', () => { const P = G.P; if (actBusy()) return; transition(() => { const M = xmMakeFab(); setMap(M, M.spawn.x, M.spawn.y, 'up'); if (typeof xmEnterFab === 'function') xmEnterFab(M); }); }];
-XACT.xm_fab_out = [() => '⤵ ' + L2('Salir al Polo Norte', 'Go out to the North Pole'), 'ways', () => { if (ACT.k) return; transition(() => { const M = xmMakePolo(); setMap(M, (XMP.fabDoor[0]) * 16 + 8, (XMP.fabDoor[1] + 1) * 16 + 8, 'down'); }); }];
+XACT.xm_fab_out = [() => '⤵ ' + L2('Salir al Polo Norte', 'Go out to the North Pole'), 'ways', () => { if (ACT.k) return; transition(() => { const M = xmMakePolo(); setMap(M, (XMP.fabDoor[0]) * 16 + 8, (XMP.fabDoor[1] + 1) * 16 + 8, 'down'); if (typeof xmEnterPolo === 'function') xmEnterPolo(M); }); }];
 XACT.xm_cartel = [() => '🪧 ' + L2('Leer el cartel', 'Read the sign'), 'book', () => xMsg('🪧 ' + XMT.polo(), L2('↑ Fábrica de Santa · ← Casa de Papá Noel y establo · → Lago helado · ↗ Cueva de Krampus · ↙ Campo de bolas de nieve · ↓ Portal a Albor', '↑ Santa\'s Factory · ← Santa\'s house and stable · → Frozen lake · ↗ Krampus\'s cave · ↙ Snowball field · ↓ Portal to Albor'))];
 XACT.xm_cartel_k = [() => '🪧 ' + L2('Leer el cartel', 'Read the sign'), 'book', () => xMsg('⚠ ' + L2('Cueva de Krampus', 'Krampus\'s cave'), L2('«Prohibido el paso a niños traviesos». Alguien ha tachado «niños» y ha escrito «héroes».', '"No naughty children allowed." Someone crossed out "children" and wrote "heroes".'))];
 // al cargar una partida guardada dentro del Polo Norte o la fábrica: vuelves al Polo Norte (o a Albor si el evento terminó)
 hookAround('selvaRestoreStay', (next, P) => { const r = next(P); if (r) return r; try { if (P && (P.map === XM_POLO || P.map === XM_FAB)) { if (xmLive()) { const M = xmMakePolo(); return { map: M, x: M.spawn.x, y: M.spawn.y }; } const p = XM_ALB.portal; P.xmVisit = 0; return { map: G.world, x: p[0] * 16 + 8, y: (p[1] + 1) * 16 + 8 }; } } catch (e) { errOnce('xmstay', e); } return r; });
 // Albor: dónde van el portal y el árbol (hierba libre junto a la plaza, sin tapar caminos)
-const XM_ALB = { portal: [132, 153], tree: [129, 148] };
+const XM_ALB = { portal: [123, 138], tree: [104, 129] };
