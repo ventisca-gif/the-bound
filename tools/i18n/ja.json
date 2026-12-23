@@ -22605,5 +22605,8 @@
 "The Magnifier now explains what tribe and Survival materials are for, and where Survival and home workshop items come from.": "ルーペで、部族の素材とサバイバルの素材の使い道、サバイバルと家の工房のアイテムの入手方法がわかるようになりました。",
 "💍 12 new jewels at the blacksmith (6 rings and 6 necklaces, level 104 to 440), each with its own HD art. They are forged from the 26 treasures that used to be only for selling, roll a quality (up to Shiny) and can be traded.": "💍 鍛冶屋に新しいジュエリー12個（指輪6個と首飾り6個、レベル104〜440）。どれも専用のHDデザインです。売るだけだった26種の宝物から作れ、品質（Shinyまで）が付き、交換もできます。",
 "🏛 Your home's Adventure museum: collection rewards. Trophies 10, 25, 50 and all (+1% boss damage each), all finds (+3% experience) and all medals (+3% job experience), with gold.": "🏛 家の冒険博物館：コレクション報酬。トロフィー10・25・50・全部（それぞれボスへのダメージ+1%）、発見物すべて（経験値+3%）、メダルすべて（生産職の経験値+3%）、ゴールド付き。",
-"🔍 The Magnifier explains what tribe and Survival materials are for, and where Survival and home workshop items come from.": "🔍 ルーペで、部族とサバイバルの素材の使い道、サバイバルと家の工房のアイテムの入手方法がわかります。"
+"🔍 The Magnifier explains what tribe and Survival materials are for, and where Survival and home workshop items come from.": "🔍 ルーペで、部族とサバイバルの素材の使い道、サバイバルと家の工房のアイテムの入手方法がわかります。",
+"Hide rings and necklaces": "指輪と首飾りを隠す",
+"💍 Rings and necklaces now show on your character: the necklace on the chest and the ring on the hand, in the colours of the jewel (also online). To hide them: Wardrobe › \"Hide rings and necklaces\".": "💍 指輪と首飾りがキャラに表示されるようになりました。首飾りは胸に、指輪は手に、宝石の色で（オンラインでも）。隠すには：クローゼット ›「指輪と首飾りを隠す」。",
+"Rings and necklaces show on your character (necklace on the chest, ring on the hand) in the colours of the jewel, also online. Wardrobe › «Hide rings and necklaces» hides them without removing their stats.": "指輪と首飾りはキャラに表示されます（首飾りは胸、指輪は手）。宝石の色で、オンラインでも見えます。クローゼット ›「指輪と首飾りを隠す」で、能力値はそのままで隠せます。"
 }

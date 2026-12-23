@@ -86,4 +86,39 @@ if (typeof GSIS !== 'undefined') GSIS.unshift(['tzj807', '💍 ' + L2('Joyas de 
   L2('Los 26 tesoros que antes solo se vendían (Diente de Tiburón, Núcleo de Aeris, Jade de Ixtal, Campana Muda…) ahora sirven para forjar 12 joyas en la herrería: 6 anillos y 6 collares, de nivel 104 a 440.', 'The 26 treasures that used to be only for selling (Shark Tooth, Aeris Core, Ixtal Jade, Silent Bell…) now forge 12 jewels at the blacksmith: 6 rings and 6 necklaces, level 104 to 440.'),
   L2('Cada joya tiene su propio dibujo HD, sale con calidad (hasta Shiny) y se puede intercambiar en el online.', 'Each jewel has its own HD art, rolls a quality (up to Shiny) and can be traded online.'),
   L2('Museo de aventuras (tu casa): nuevos premios por colección. Trofeos 10, 25, 50 y todos (+1 % de daño a jefes cada uno), todos los hallazgos (+3 % de experiencia) y todas las medallas (+3 % de experiencia de oficios), con oro.', 'Adventure museum (your home): new collection rewards. Trophies 10, 25, 50 and all (+1% boss damage each), all finds (+3% experience) and all medals (+3% job experience), with gold.'),
-  L2('La Lupa explica ahora para qué sirven los materiales de las tribus y los de Supervivencia, y dónde se consiguen los objetos de Supervivencia y del taller de tu casa.', 'The Magnifier now explains what tribe and Survival materials are for, and where Survival and home workshop items come from.')]]);
+  L2('La Lupa explica ahora para qué sirven los materiales de las tribus y los de Supervivencia, y dónde se consiguen los objetos de Supervivencia y del taller de tu casa.', 'The Magnifier now explains what tribe and Survival materials are for, and where Survival and home workshop items come from.'),
+  L2('Los anillos y collares se ven en tu personaje (collar en el pecho, anillo en la mano) con los colores de su joya, también online. Armario › «Ocultar anillos y collares» los esconde sin quitarte sus estadísticas.', 'Rings and necklaces show on your character (necklace on the chest, ring on the hand) in the colours of the jewel, also online. Wardrobe › «Hide rings and necklaces» hides them without removing their stats.')]]);
+
+// ---------- 4) anillos y collares visibles en el personaje (todas las joyas del juego) ----------
+// Pedido de Sergio: «que en el personaje se dibujen los anillos y collares… lo más similares al HD… y que se pueda ocultar».
+// Colores sacados del propio icono de cada joya (metal, gema y brillo), así cada una se ve distinta sin dibujarlas a mano:
+// collar = cadena en V desde los hombros y colgante de 3×3 en el pecho; anillo = destello de 2 píxeles en la mano del arma.
+// Viaja al online en gear.nk / gear.rg (solo ids de joyas reales). Armario › «Ocultar anillos y collares» (P.hideJw).
+const JW_PAL = {};
+function jwPal(id) { if (JW_PAL[id]) return JW_PAL[id]; const I = ITEMS[id]; let p = null; try { p = I && genIcon(I.icon); } catch (e) { }
+  const cnt = new Map(); let gem = 0, gs = -1;
+  if (p) for (const c of p.d) { if (uA(c) < 120) continue; const r = uR(c), g = uG(c), b = uB(c), mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, s = mx ? (mx - mn) / mx : 0;
+    if (l < 40) continue; if (s * (l / 255) > gs) { gs = s * (l / 255); gem = c; } if (s < 0.55 || l > 150) cnt.set(c, (cnt.get(c) || 0) + 1); }
+  let metal = 0, mc = -1; for (const [c, n] of cnt) if (n > mc && c !== gem) { mc = n; metal = c; }
+  if (!metal) metal = C('#e0a838'); if (!gem) gem = C('#5ab0ff');
+  const o = { m: metal | 0xff000000, md: uMul(metal, 0.55) | 0xff000000, g: gem | 0xff000000, gd: uMul(gem, 0.6) | 0xff000000, gl: uMix(gem, C('#ffffff'), 0.55) | 0xff000000 };
+  return JW_PAL[id] = o; }
+const jwOk = (id, slot) => !!(id && ITEMS[id] && ITEMS[id].t === 'acc' && ITEMS[id].slot === slot);
+hookAfter('gearTiers', (g, P) => { if (!g || !P || !P.equip || P.hideJw) return; const n = P.equip.neck && P.equip.neck.id, r = P.equip.acc && P.equip.acc.id;
+  if (jwOk(n, 'neck')) g.nk = n; if (jwOk(r, 'acc')) g.rg = r; });
+hookAfter('cleanGear', (o, g) => { if (!o || !g) return; if (typeof g.nk === 'string' && jwOk(g.nk, 'neck')) o.nk = g.nk; if (typeof g.rg === 'string' && jwOk(g.rg, 'acc')) o.rg = g.rg; });
+hookAfter('heroLook', (L, cls, app, gear) => { if (!L || !gear) return; if (jwOk(gear.nk, 'neck')) L.jwN = gear.nk; if (jwOk(gear.rg, 'acc')) L.jwR = gear.rg; });
+hookBefore('drawHero', (p) => { if (p) p._jwH = null; });
+hookBefore('drawWeapon', (p, W, hx, hy) => { if (p && p.meta && p._jwH === null) p._jwH = [Math.round(hx), Math.round(hy)]; });
+hookAfter('drawHero', (r, p, L) => { const m = p && p.meta; if (!m || !L || (!L.jwN && !L.jwR)) return;
+  if (L.jwN && !m.up) { const P_ = jwPal(L.jwN), y0 = m.torsoTop + 1;
+    if (m.side) { const s = m.dir === 'left' ? -1 : 1, x = Math.round(m.cx) + s; p.set(x, y0, P_.m); p.set(x + s, y0 + 1, P_.m); const px = x + s, py = y0 + 2;
+      p.set(px, py, P_.gl); p.set(px + s, py, P_.g); p.set(px, py + 1, P_.g); p.set(px + s, py + 1, P_.gd); }
+    else { const cx = Math.round(m.cx); for (let k = 0; k < 3; k++) { p.set(cx - 3 + k, y0 + k, P_.m); p.set(cx + 3 - k, y0 + k, P_.m); }
+      const py = y0 + 3;   // colgante 3×3 con brillo arriba a la izquierda, como la gema del icono
+      p.set(cx, py - 1, P_.m); p.set(cx - 1, py, P_.gl); p.set(cx, py, P_.g); p.set(cx + 1, py, P_.g); p.set(cx - 1, py + 1, P_.g); p.set(cx, py + 1, P_.g); p.set(cx + 1, py + 1, P_.gd); p.set(cx, py + 2, P_.gd); } }
+  if (L.jwR && p._jwH) { const P_ = jwPal(L.jwR), [hx, hy] = p._jwH, s = m.dir === 'left' ? -1 : 1; p.set(hx, hy, P_.g); p.set(hx + s, hy, P_.gl); p.set(hx, hy + 1, P_.m); } });
+SAVEKEYS.push('hideJw');
+hookAfter('renderWardrobe', () => { const h = $('#wdHelm'); if (!h || $('#wdJw')) return; const lb = h.closest('label'); if (!lb) return; const P = G.P;
+  const l2 = document.createElement('label'); l2.className = 'tg'; l2.innerHTML = `<input type="checkbox" id="wdJw" ${P.hideJw ? 'checked' : ''}> ${L2('Ocultar anillos y collares', 'Hide rings and necklaces')}`; lb.after(l2);
+  $('#wdJw').onchange = e => { P.hideJw = e.target.checked ? 1 : 0; refreshLook(); markDirty(true); }; });
