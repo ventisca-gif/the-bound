@@ -110,14 +110,36 @@ hookAfter('cleanGear', (o, g) => { if (!o || !g) return; if (typeof g.nk === 'st
 hookAfter('heroLook', (L, cls, app, gear) => { if (!L || !gear) return; if (jwOk(gear.nk, 'neck')) L.jwN = gear.nk; if (jwOk(gear.rg, 'acc')) L.jwR = gear.rg; });
 hookBefore('drawHero', (p) => { if (p) p._jwH = null; });
 hookBefore('drawWeapon', (p, W, hx, hy) => { if (p && p.meta && p._jwH === null) p._jwH = [Math.round(hx), Math.round(hy)]; });
+// 8.07b (Sergio: «¿y si lo hace igual a sus iconos?»): en vez de un punto de color, una copia en miniatura del propio
+// icono de la joya, con contorno para que se lea sobre cualquier ropa. Joyas HD: miniatura sacada del dibujo HD (TZJ_MINI);
+// el resto: del icono de 16 px (collar = la parte del colgante; anillo = el anillo entero).
+const TZJ_MINI = {"rz9_tz_dunas": [4, 5, "AAAAAMK2iP+cbSX/AAAAAAAAAAD45bH/m1sR/wAAAAD7+sf/nXM1/4BWGv/VnTP/y51D/wAAAAAAAAAAn2se/wAAAACyfSf/kVwR/wAAAAA="], "rz9_tz_astral": [4, 5, "Pzc5/wAAAAAAAAAAmIlr/3pxaP/L2uv/Ojc9/+bg1P8AAAAAr8j4/xs1gv8AAAAAmKK2/wAAAAAAAAAAiZWs/wAAAACwuMj/sLjI/wAAAAA="], "rz9_tz_umbrio": [4, 5, "AAAAAAAAAAAAAAAAAAAAAAAAAADzs///WEBb/wAAAABDQ1H/LCkr/7VjIv9AQE//WFdo/wAAAAAAAAAAKio2/wAAAAApKjX/l5ei/wAAAAA="], "rz9_tz_fungico": [4, 5, "AAAAAPyurv+hDxz/AAAAAAAAAACFEBz/agkU/wAAAACCUzD/k2E6/2YADf+XWiv/jVoz/wAAAAAAAAAAaz0e/wAAAABtPR3/UigP/wAAAAA="], "rz9_tz_tormenta": [5, 5, "fk6X/wAAAAAAAAAAAAAAAAAAAAAAAAAAUSNk/6LI+f+Usc//AAAAAAAAAAB/m7r/rM/1/+jOV/97n8f/AAAAAHOStf8AAAAAAAAAAEJki/8AAAAAZouz/0Nnkv/P2+f/N1qD/w=="], "rz9_tz_solar": [4, 5, "AAAAADwyLP9sTSH/AAAAAP/ttf80I1P/ZGY9/8i6lP+0iz7/Jx46/1I0FP+baR3/tIc2/wAAAAAAAAAAmmYc/9GfPP+1fyT/iFUP//jntP8="], "rz9_tz_arrecife": [6, 4, "I11o/4KvuP8+OkT/Qjxb/6Tb5f8SQUn/AAAAAOXf0P8cMzf/hXpu/xJWXP/r48//AAAAAAAAAAAAAAAAwbWa/wAAAABXUFH/AAAAAAAAAAAAAAAAuKyQ/wAAAAAAAAAA"], "rz9_tz_aurora": [6, 5, "LS48/zQ0Qv9kZHD/O0xV/zo/Uf9SYn3/AAAAANHb7f9oZm//goSF/z04Pf8AAAAAu8PU/7bC2/9nRn3/t/X//zc9VP8AAAAAAAAAAAAAAAA0Okv/OzdV/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"], "rz9_tz_ambar": [6, 5, "OThC/+3Be//onzj/5pQn/7BnE/+STg3/pZF4/+miQP/emj3/6ZAa/7ZqE/+ZUg7/nox0/+abNP/eljb/kFQR/7FmE/+DQwz/PDQ1/8S2mP/MfRj/t2oT/244Cv9LJAf/AAAAAFEvDv9xTSX/b0wk/5eHZP+vn3//"], "rz9_tz_aeris": [6, 4, "iIOF/yc6RP8qJS3/Hys7/ztCT/+KhYf/09vo/1FNUv+x3fX/I4DI/xZJfv+vra//ysjK/z07Qv8jhM3/Bzly/w08cf89ODv/uMXb/wAAAAAAAAAAAAAAAAAAAADCzuD/"], "rz9_tz_velo": [6, 6, "AAAAADceQ/9zQpb/ZjaH/zsZVP8AAAAAAAAAAMuo5f9sPIP/TyNv/zAURf8AAAAAAAAAANKu7P9bKn3/NhNX/zcWT/8AAAAAAAAAALic0/+fgrr/WThz/2xUgP8AAAAAAAAAAAAAAADfrfT/WB9w/wAAAAAAAAAAAAAAAAAAAAAAAAAAFA0Q/wAAAAAAAAAA"], "rz9_tz_jade": [6, 4, "AAAAACc6Mv+bxq//GmRF/0xdVf/677n/AAAAAJ7Ls/+vndD/Zk8p/whZN/8AAAAAAAAAAKDSuP81I1D/LR1C/4liI/8AAAAAAAAAAAAAAADMljD/TTYZ/7LpzP8AAAAA"]};
+const JW_MINI = {};
+function jwMini(id, slot) { const key = id + slot; if (JW_MINI[key] !== undefined) return JW_MINI[key]; let o = null;
+  const M = TZJ_MINI[id];
+  if (M) { const [w, h, b] = M, s = atob(b), d = new Uint32Array(w * h); for (let i = 0; i < w * h; i++) { const a = s.charCodeAt(i * 4 + 3); if (a) d[i] = rgbU(s.charCodeAt(i * 4), s.charCodeAt(i * 4 + 1), s.charCodeAt(i * 4 + 2), 255); } o = { w, h, d }; }
+  else { let p = null; try { p = genIcon(ITEMS[id].icon); } catch (e) { } if (p) {
+    const y0 = slot === 'neck' ? 6 : 0; let x0 = 16, x1 = -1, ya = 16, yb = -1;
+    for (let y = y0; y < 16; y++) for (let x = 0; x < 16; x++) if (uA(p.d[y * 16 + x]) > 100) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < ya) ya = y; if (y > yb) yb = y; }
+    if (x1 >= 0) { const T = slot === 'neck' ? 6 : 5, bw = x1 - x0 + 1, bh = yb - ya + 1, f = Math.max(1, Math.max(bw, bh) / T), w = Math.max(1, Math.round(bw / f)), h = Math.max(1, Math.round(bh / f)), d = new Uint32Array(w * h);
+      for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { let r = 0, g = 0, b = 0, n = 0, t = 0;
+        for (let yy = Math.floor(ya + j * f); yy < Math.min(yb + 1, Math.floor(ya + (j + 1) * f + 0.001) || ya + j + 1); yy++) for (let xx = Math.floor(x0 + i * f); xx < Math.min(x1 + 1, Math.floor(x0 + (i + 1) * f + 0.001) || x0 + i + 1); xx++) { t++; const c = p.d[yy * 16 + xx]; if (uA(c) > 100) { r += uR(c); g += uG(c); b += uB(c); n++; } }
+        if (n && n * 2 >= t) d[j * w + i] = rgbU(r / n, g / n, b / n, 255); }
+      o = { w, h, d }; } } }
+  return JW_MINI[key] = o; }
+const JW_OL = C('#140c10');
+function jwStamp(p, S, x0, y0, flip) { if (!S) return; const { w, h, d } = S, at = (i, j) => i >= 0 && j >= 0 && i < w && j < h && d[j * w + (flip ? w - 1 - i : i)];
+  for (let j = -1; j <= h; j++) for (let i = -1; i <= w; i++) if (!at(i, j) && (at(i - 1, j) || at(i + 1, j) || at(i, j - 1) || at(i, j + 1))) p.set(x0 + i, y0 + j, JW_OL);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const c = at(i, j); if (c) p.set(x0 + i, y0 + j, c); } }
 hookAfter('drawHero', (r, p, L) => { const m = p && p.meta; if (!m || !L || (!L.jwN && !L.jwR)) return;
-  if (L.jwN && !m.up) { const P_ = jwPal(L.jwN), y0 = m.torsoTop + 1;
-    if (m.side) { const s = m.dir === 'left' ? -1 : 1, x = Math.round(m.cx) + s; p.set(x, y0, P_.m); p.set(x + s, y0 + 1, P_.m); const px = x + s, py = y0 + 2;
-      p.set(px, py, P_.gl); p.set(px + s, py, P_.g); p.set(px, py + 1, P_.g); p.set(px + s, py + 1, P_.gd); }
-    else { const cx = Math.round(m.cx); for (let k = 0; k < 3; k++) { p.set(cx - 3 + k, y0 + k, P_.m); p.set(cx + 3 - k, y0 + k, P_.m); }
-      const py = y0 + 3;   // colgante 3×3 con brillo arriba a la izquierda, como la gema del icono
-      p.set(cx, py - 1, P_.m); p.set(cx - 1, py, P_.gl); p.set(cx, py, P_.g); p.set(cx + 1, py, P_.g); p.set(cx - 1, py + 1, P_.g); p.set(cx, py + 1, P_.g); p.set(cx + 1, py + 1, P_.gd); p.set(cx, py + 2, P_.gd); } }
-  if (L.jwR && p._jwH) { const P_ = jwPal(L.jwR), [hx, hy] = p._jwH, s = m.dir === 'left' ? -1 : 1; p.set(hx, hy, P_.g); p.set(hx + s, hy, P_.gl); p.set(hx, hy + 1, P_.m); } });
+  if (L.jwN && !m.up) { const P_ = jwPal(L.jwN), S = jwMini(L.jwN, 'neck'), y0 = m.torsoTop + 1, cx = Math.round(m.cx);
+    if (m.side) { const s = m.dir === 'left' ? -1 : 1, x = cx + s; p.set(x, y0, P_.m); p.set(x + s, y0 + 1, P_.m);
+      if (S) jwStamp(p, { w: Math.min(S.w, 4), h: S.h, d: S.w <= 4 ? S.d : S.d.filter((v, k) => (k % S.w) >= (S.w - 4) / 2 && (k % S.w) < (S.w - 4) / 2 + 4) }, x + s - (s < 0 ? 3 : 0), y0 + 2, s < 0); }
+    else { const w = S ? S.w : 3; for (let k = 0; k < 3; k++) { p.set(cx - 3 + k, y0 + k, P_.m); p.set(cx + 3 - k, y0 + k, P_.m); }
+      if (S) jwStamp(p, S, cx - Math.floor(w / 2), y0 + 3); } }
+  if (L.jwR && p._jwH) { const S = jwMini(L.jwR, 'acc'), [hx, hy] = p._jwH; if (S) jwStamp(p, { w: Math.min(S.w, 3), h: Math.min(S.h, 3), d: jwShrink(S, 3) }, hx - 1, hy - 2, m.dir === 'left'); } });
+function jwShrink(S, T) { if (S.w <= T && S.h <= T) return S.d; const w = Math.min(S.w, T), h = Math.min(S.h, T), d = new Uint32Array(w * h), fx = S.w / w, fy = S.h / h;
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const c = S.d[Math.min(S.h - 1, Math.floor((j + 0.5) * fy)) * S.w + Math.min(S.w - 1, Math.floor((i + 0.5) * fx))]; d[j * w + i] = c; } return d; }
 SAVEKEYS.push('hideJw');
 hookAfter('renderWardrobe', () => { const h = $('#wdHelm'); if (!h || $('#wdJw')) return; const lb = h.closest('label'); if (!lb) return; const P = G.P;
   const l2 = document.createElement('label'); l2.className = 'tg'; l2.innerHTML = `<input type="checkbox" id="wdJw" ${P.hideJw ? 'checked' : ''}> ${L2('Ocultar anillos y collares', 'Hide rings and necklaces')}`; lb.after(l2);
