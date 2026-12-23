@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bound · Eliminar cuenta y datos / Delete account and data</title>
+<style>
+:root{--bg:#f7f4ee;--fg:#1e1a16;--mut:#5a524a;--acc:#7a3a1a;--card:#fff;--bd:#d9d0c4}
+@media (prefers-color-scheme:dark){:root{--bg:#16130f;--fg:#efe8dd;--mut:#b4a996;--acc:#e8a060;--card:#211d18;--bd:#3a332b}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.7em;margin:.2em 0}h2{font-size:1.2em;margin-top:1.4em;color:var(--acc)}
+.card{background:var(--card);border-radius:12px;padding:4px 18px 14px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+small,.mut{color:var(--mut)}a{color:var(--acc)}li{margin:.3em 0}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px}nav a.on{font-weight:700;text-decoration:none}
+label{display:block;margin:.6em 0 .2em;font-weight:600}
+input,textarea{box-sizing:border-box;width:100%;padding:.55em .7em;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+button{margin-top:.9em;padding:.6em 1.2em;border:0;border-radius:8px;background:#a3271b;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+button:disabled{opacity:.6}.msg{margin-top:.6em;font-weight:600}
+.js section{display:none}.js section.on{display:block}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<main>
+<nav><a href="#es" onclick="return ver('es')">Español</a><a href="#en" onclick="return ver('en')">English</a><a href="#pt" onclick="return ver('pt')">Português</a><a href="#ja" onclick="return ver('ja')">日本語</a><a href="#tr" onclick="return ver('tr')">Türkçe</a><a href="#fr" onclick="return ver('fr')">Français</a><a href="#de" onclick="return ver('de')">Deutsch</a></nav>
+<section id="es" lang="es">
+<h1>Eliminar tu cuenta y tus datos de The Bound</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · desarrollador: The Bound</p>
+<div class="card"><h2>Opción 1 · Desde el juego (al momento)</h2><ol><li>Abre The Bound.</li><li>En la pantalla de título, en la barra de la cuenta, toca <b>«🗑 Eliminar cuenta»</b> (si juegas sin cuenta: <b>«🗑 Borrar mis datos»</b>). Dentro de una partida también está en <b>Ajustes › «Eliminar cuenta y datos»</b>.</li><li>Escribe la contraseña de la cuenta, marca <b>«Entiendo que no se puede deshacer»</b> y toca <b>«Eliminar para siempre»</b>.</li></ol><p>Se borra al momento lo del teléfono. Lo de internet se borra en ese momento o, si no hay conexión, la próxima vez que abras el juego.</p></div>
+<div class="card"><h2>Opción 2 · Sin el juego (pedir el borrado)</h2><p>Si ya desinstalaste el juego o cambiaste de teléfono, pide aquí el borrado. Escribe tu <b>código de nube</b> (8 letras, p. ej. K7QF-92MX) y/o el <b>nombre de tu personaje</b>. Lo borramos en un plazo de <b>30 días</b>.</p>
+<form id="fes" onsubmit="return pedir('es')">
+<label for="ces">Código de nube (si tienes)</label><input id="ces" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="nes">Nombre del personaje o de la cuenta</label><input id="nes" maxlength="40" autocomplete="off">
+<label for="tes">Algo más (opcional)</label><textarea id="tes" rows="2" maxlength="500"></textarea>
+<button id="bes">Pedir el borrado</button><div class="msg" id="mes"></div>
+</form>
+<p class="mut">¿No funciona el formulario? Escribe a <a href="mailto:thebound.soporte@gmail.com?subject=Eliminar%20cuenta%20The%20Bound">thebound.soporte@gmail.com</a> con el asunto «Eliminar cuenta» y tu código de nube o el nombre del personaje.</p></div>
+<div class="card"><h2>Qué se borra</h2><ul><li>La cuenta del juego (nombre y contraseña) y todos sus héroes y partidas.</li><li>La copia de la partida en la nube (Supabase) y el código para recuperarla.</li><li>El nombre del personaje, el nivel, la clase y las horas en el top mundial, los eventos semanales, la Torre, el restaurante y el buzón (Firebase).</li><li>Tu plaza en el gremio (si eras el último miembro, el gremio entero).</li></ul><h2>Qué no se borra o se guarda un tiempo</h2><ul><li>Los mensajes que escribiste en el chat de un gremio que sigue activo se quedan en ese chat; si quieres que los borremos, dilo en «Algo más».</li><li>Las compras se hacen con Google Play y pertenecen a tu cuenta de Google: no se borran y se recuperan con «Restaurar compras». Google conserva sus propios registros de pago.</li><li>Las solicitudes de esta página se guardan hasta 90 días después de atenderlas, solo para comprobar que se cumplieron.</li><li>Los datos de anuncios los trata Google AdMob según su propia política.</li></ul><p>Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p></div>
+</section>
+<section id="en" lang="en">
+<h1>Delete your The Bound account and data</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · developer: The Bound</p>
+<div class="card"><h2>Option 1 · In the game (instant)</h2><ol><li>Open The Bound.</li><li>On the title screen, in the account bar, tap <b>“🗑 Delete account”</b> (if you play without an account: <b>“🗑 Delete my data”</b>). In a game it is also in <b>Settings › “Delete account and data”</b>.</li><li>Type the account password, tick <b>“I understand this cannot be undone”</b> and tap <b>“Delete forever”</b>.</li></ol><p>Data on the phone is deleted at once. Online data is deleted at that moment or, without a connection, the next time you open the game.</p></div>
+<div class="card"><h2>Option 2 · Without the game (request deletion)</h2><p>If you already uninstalled the game or changed phones, request deletion here. Enter your <b>cloud code</b> (8 characters, e.g. K7QF-92MX) and/or your <b>character name</b>. We delete it within <b>30 days</b>.</p>
+<form id="fen" onsubmit="return pedir('en')">
+<label for="cen">Cloud code (if you have one)</label><input id="cen" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="nen">Character or account name</label><input id="nen" maxlength="40" autocomplete="off">
+<label for="ten">Anything else (optional)</label><textarea id="ten" rows="2" maxlength="500"></textarea>
+<button id="ben">Request deletion</button><div class="msg" id="men"></div>
+</form>
+<p class="mut">Form not working? Email <a href="mailto:thebound.soporte@gmail.com?subject=Delete%20account%20The%20Bound">thebound.soporte@gmail.com</a> with the subject “Delete account” and your cloud code or character name.</p></div>
+<div class="card"><h2>What is deleted</h2><ul><li>The game account (name and password) and all its heroes and saves.</li><li>The cloud copy of the save (Supabase) and the code to restore it.</li><li>The character name, level, class and hours in the world ranking, weekly events, Tower, restaurant and mailbox (Firebase).</li><li>Your place in the guild (if you were the last member, the whole guild).</li></ul><h2>What is not deleted or is kept for a while</h2><ul><li>Messages you wrote in the chat of a guild that is still active stay in that chat; if you want us to delete them, say so in “Anything else”.</li><li>Purchases are made through Google Play and belong to your Google account: they are not deleted and come back with “Restore purchases”. Google keeps its own payment records.</li><li>Requests from this page are kept for up to 90 days after they are handled, only to check they were completed.</li><li>Ad data is handled by Google AdMob under its own policy.</li></ul><p>More details in the <a href="privacidad.html#en">privacy policy</a>.</p></div>
+</section>
+<section id="pt" lang="pt">
+<h1>Excluir sua conta e seus dados do The Bound</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · desenvolvedor: The Bound</p>
+<div class="card"><h2>Opção 1 · No jogo (na hora)</h2><ol><li>Abra o The Bound.</li><li>Na tela de título, na barra da conta, toque em <b>“🗑 Excluir conta”</b> (se joga sem conta: <b>“🗑 Apagar meus dados”</b>). Durante uma partida também está em <b>Ajustes › “Excluir conta e dados”</b>.</li><li>Digite a senha da conta, marque <b>“Entendo que não dá para desfazer”</b> e toque em <b>“Apagar para sempre”</b>.</li></ol><p>O que está no celular é apagado na hora. O que está na internet é apagado nesse momento ou, sem conexão, da próxima vez que abrir o jogo.</p></div>
+<div class="card"><h2>Opção 2 · Sem o jogo (pedir a exclusão)</h2><p>Se já desinstalou o jogo ou trocou de celular, peça a exclusão aqui. Escreva seu <b>código da nuvem</b> (8 caracteres, ex. K7QF-92MX) e/ou o <b>nome do seu personagem</b>. Excluímos em até <b>30 dias</b>.</p>
+<form id="fpt" onsubmit="return pedir('pt')">
+<label for="cpt">Código da nuvem (se tiver)</label><input id="cpt" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="npt">Nome do personagem ou da conta</label><input id="npt" maxlength="40" autocomplete="off">
+<label for="tpt">Mais alguma coisa (opcional)</label><textarea id="tpt" rows="2" maxlength="500"></textarea>
+<button id="bpt">Pedir a exclusão</button><div class="msg" id="mpt"></div>
+</form>
+<p class="mut">O formulário não funciona? Escreva para <a href="mailto:thebound.soporte@gmail.com?subject=Excluir%20conta%20The%20Bound">thebound.soporte@gmail.com</a> com o assunto “Excluir conta” e seu código da nuvem ou o nome do personagem.</p></div>
+<div class="card"><h2>O que é apagado</h2><ul><li>A conta do jogo (nome e senha) e todos os seus heróis e partidas.</li><li>A cópia da partida na nuvem (Supabase) e o código para recuperá-la.</li><li>O nome do personagem, nível, classe e horas no ranking mundial, eventos semanais, Torre, restaurante e caixa de correio (Firebase).</li><li>Sua vaga na guilda (se era o último membro, a guilda inteira).</li></ul><h2>O que não é apagado ou fica guardado por um tempo</h2><ul><li>As mensagens que escreveu no chat de uma guilda que continua ativa ficam nesse chat; se quiser que as apaguemos, diga em “Mais alguma coisa”.</li><li>As compras são feitas pelo Google Play e pertencem à sua conta Google: não são apagadas e voltam com “Restaurar compras”. O Google guarda seus próprios registros de pagamento.</li><li>Os pedidos desta página ficam guardados até 90 dias depois de atendidos, só para comprovar que foram cumpridos.</li><li>Os dados de anúncios são tratados pelo Google AdMob segundo a política dele.</li></ul><p>Mais detalhes na <a href="privacidad.html#en">política de privacidade</a>.</p></div>
+</section>
+<section id="ja" lang="ja">
+<h1>The Bound のアカウントとデータを削除する</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · 開発者: The Bound</p>
+<div class="card"><h2>方法 1 · ゲーム内で（すぐに）</h2><ol><li>The Bound を開きます。</li><li>タイトル画面のアカウントバーで <b>「🗑 アカウントを削除」</b> をタップします（アカウントなしで遊んでいる場合は <b>「🗑 データを削除」</b>）。ゲーム中は <b>設定 › 「アカウントとデータを削除」</b> にもあります。</li><li>アカウントのパスワードを入力し、<b>「元に戻せないことを理解しました」</b> にチェックを入れて <b>「永久に削除」</b> をタップします。</li></ol><p>スマホのデータはすぐに削除されます。オンラインのデータはその場で、接続がない場合は次にゲームを開いたときに削除されます。</p></div>
+<div class="card"><h2>方法 2 · ゲームなしで（削除を依頼）</h2><p>すでにゲームをアンインストールした、またはスマホを変えた場合は、ここで削除を依頼してください。<b>クラウドのコード</b>（8 文字、例：K7QF-92MX）と／または <b>キャラクター名</b> を入力してください。<b>30 日以内</b> に削除します。</p>
+<form id="fja" onsubmit="return pedir('ja')">
+<label for="cja">クラウドのコード（あれば）</label><input id="cja" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="nja">キャラクター名またはアカウント名</label><input id="nja" maxlength="40" autocomplete="off">
+<label for="tja">その他（任意）</label><textarea id="tja" rows="2" maxlength="500"></textarea>
+<button id="bja">削除を依頼する</button><div class="msg" id="mja"></div>
+</form>
+<p class="mut">フォームが動かない場合は、件名「アカウント削除」で、クラウドのコードまたはキャラクター名を <a href="mailto:thebound.soporte@gmail.com?subject=Delete%20account%20The%20Bound">thebound.soporte@gmail.com</a> へ送ってください。</p></div>
+<div class="card"><h2>削除されるもの</h2><ul><li>ゲームのアカウント（名前とパスワード）と、そのすべての勇者とセーブデータ。</li><li>クラウド上のセーブのコピー（Supabase）と、復元用のコード。</li><li>世界ランキング、週間イベント、塔、レストラン、郵便受け（Firebase）にあるキャラクター名、レベル、職業、プレイ時間。</li><li>ギルドでの席（最後のメンバーだった場合はギルド全体）。</li></ul><h2>削除されないもの・一定期間保存されるもの</h2><ul><li>活動中のギルドのチャットに書いたメッセージはそのチャットに残ります。削除を希望する場合は「その他」に書いてください。</li><li>購入は Google Play を通じて行われ、Google アカウントに属します。削除されず、「購入を復元」で戻ります。Google は独自の支払い記録を保管します。</li><li>このページからの依頼は、対応後最大 90 日間、完了を確認するためだけに保存されます。</li><li>広告のデータは Google AdMob が独自のポリシーに従って扱います。</li></ul><p>詳しくは <a href="privacidad.html#en">プライバシーポリシー</a> をご覧ください。</p></div>
+</section>
+<section id="tr" lang="tr">
+<h1>The Bound hesabını ve verilerini sil</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · geliştirici: The Bound</p>
+<div class="card"><h2>Seçenek 1 · Oyunda (anında)</h2><ol><li>The Bound'u aç.</li><li>Başlık ekranında, hesap çubuğunda <b>“🗑 Hesabı sil”</b>e dokun (hesapsız oynuyorsan: <b>“🗑 Verilerimi sil”</b>). Oyun içinde <b>Ayarlar › “Hesabı ve verileri sil”</b> bölümünde de var.</li><li>Hesap şifresini yaz, <b>“Bunun geri alınamayacağını anlıyorum”</b> kutusunu işaretle ve <b>“Sonsuza dek sil”</b>e dokun.</li></ol><p>Telefondaki veriler hemen silinir. Çevrim içi veriler o anda ya da bağlantı yoksa oyunu bir sonraki açışında silinir.</p></div>
+<div class="card"><h2>Seçenek 2 · Oyun olmadan (silme isteği)</h2><p>Oyunu zaten kaldırdıysan ya da telefonunu değiştirdiysen, silme isteğini buradan gönder. <b>Bulut kodunu</b> (8 karakter, ör. K7QF-92MX) ve/veya <b>karakter adını</b> yaz. <b>30 gün</b> içinde sileriz.</p>
+<form id="ftr" onsubmit="return pedir('tr')">
+<label for="ctr">Bulut kodu (varsa)</label><input id="ctr" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="ntr">Karakter ya da hesap adı</label><input id="ntr" maxlength="40" autocomplete="off">
+<label for="ttr">Başka bir şey (isteğe bağlı)</label><textarea id="ttr" rows="2" maxlength="500"></textarea>
+<button id="btr">Silme iste</button><div class="msg" id="mtr"></div>
+</form>
+<p class="mut">Form çalışmıyor mu? <a href="mailto:thebound.soporte@gmail.com?subject=Delete%20account%20The%20Bound">thebound.soporte@gmail.com</a> adresine “Hesabı sil” konusuyla bulut kodunu ya da karakter adını yaz.</p></div>
+<div class="card"><h2>Neler silinir</h2><ul><li>Oyun hesabı (ad ve şifre) ile tüm kahramanları ve kayıtları.</li><li>Kaydın buluttaki kopyası (Supabase) ve onu geri yükleme kodu.</li><li>Dünya sıralaması, haftalık etkinlikler, Kule, restoran ve posta kutusundaki (Firebase) karakter adı, seviye, sınıf ve saatler.</li><li>Loncadaki yerin (son üye idiysen loncanın tamamı).</li></ul><h2>Neler silinmez ya da bir süre saklanır</h2><ul><li>Hâlâ aktif olan bir loncanın sohbetine yazdığın mesajlar o sohbette kalır; silmemizi istersen “Başka bir şey” kısmına yaz.</li><li>Satın alımlar Google Play üzerinden yapılır ve Google hesabına aittir: silinmez, “Satın alımları geri yükle” ile geri gelir. Google kendi ödeme kayıtlarını saklar.</li><li>Bu sayfadan gelen istekler, yalnızca yerine getirildiğini doğrulamak için işlendikten sonra en fazla 90 gün saklanır.</li><li>Reklam verileri Google AdMob tarafından kendi politikasına göre işlenir.</li></ul><p>Ayrıntılar <a href="privacidad.html#en">gizlilik politikası</a> sayfasında.</p></div>
+</section>
+<section id="fr" lang="fr">
+<h1>Supprimer ton compte et tes données The Bound</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · développeur: The Bound</p>
+<div class="card"><h2>Option 1 · Dans le jeu (immédiat)</h2><ol><li>Ouvre The Bound.</li><li>Sur l’écran titre, dans la barre du compte, touche <b>« 🗑 Supprimer le compte »</b> (si tu joues sans compte : <b>« 🗑 Supprimer mes données »</b>). En partie, c’est aussi dans <b>Réglages › « Supprimer le compte et les données »</b>.</li><li>Saisis le mot de passe du compte, coche <b>« Je comprends que c’est irréversible »</b> et touche <b>« Supprimer pour toujours »</b>.</li></ol><p>Ce qui est sur le téléphone est supprimé immédiatement. Ce qui est en ligne est supprimé au même moment ou, sans connexion, à la prochaine ouverture du jeu.</p></div>
+<div class="card"><h2>Option 2 · Sans le jeu (demander la suppression)</h2><p>Si tu as déjà désinstallé le jeu ou changé de téléphone, demande la suppression ici. Indique ton <b>code cloud</b> (8 caractères, ex. K7QF-92MX) et/ou le <b>nom de ton personnage</b>. Nous supprimons tout sous <b>30 jours</b>.</p>
+<form id="ffr" onsubmit="return pedir('fr')">
+<label for="cfr">Code cloud (si tu en as un)</label><input id="cfr" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="nfr">Nom du personnage ou du compte</label><input id="nfr" maxlength="40" autocomplete="off">
+<label for="tfr">Autre chose (facultatif)</label><textarea id="tfr" rows="2" maxlength="500"></textarea>
+<button id="bfr">Demander la suppression</button><div class="msg" id="mfr"></div>
+</form>
+<p class="mut">Le formulaire ne marche pas ? Écris à <a href="mailto:thebound.soporte@gmail.com?subject=Delete%20account%20The%20Bound">thebound.soporte@gmail.com</a> avec l’objet « Supprimer le compte » et ton code cloud ou le nom du personnage.</p></div>
+<div class="card"><h2>Ce qui est supprimé</h2><ul><li>Le compte du jeu (nom et mot de passe) et tous ses héros et sauvegardes.</li><li>La copie de la sauvegarde dans le cloud (Supabase) et le code pour la récupérer.</li><li>Le nom du personnage, le niveau, la classe et les heures dans le classement mondial, les événements hebdomadaires, la Tour, le restaurant et la boîte aux lettres (Firebase).</li><li>Ta place dans la guilde (si tu étais le dernier membre, la guilde entière).</li></ul><h2>Ce qui n’est pas supprimé ou est conservé un temps</h2><ul><li>Les messages écrits dans le chat d’une guilde encore active restent dans ce chat ; si tu veux qu’on les supprime, dis-le dans « Autre chose ».</li><li>Les achats passent par Google Play et appartiennent à ton compte Google : ils ne sont pas supprimés et reviennent avec « Restaurer les achats ». Google conserve ses propres registres de paiement.</li><li>Les demandes de cette page sont conservées jusqu’à 90 jours après leur traitement, uniquement pour vérifier qu’elles ont été faites.</li><li>Les données publicitaires sont traitées par Google AdMob selon sa propre politique.</li></ul><p>Plus de détails dans la <a href="privacidad.html#en">politique de confidentialité</a>.</p></div>
+</section>
+<section id="de" lang="de">
+<h1>Dein The-Bound-Konto und deine Daten löschen</h1>
+<p class="mut">The Bound (Google Play: <code>com.thebound.play</code>) · Entwickler: The Bound</p>
+<div class="card"><h2>Option 1 · Im Spiel (sofort)</h2><ol><li>Öffne The Bound.</li><li>Tippe auf dem Titelbildschirm in der Kontoleiste auf <b>„🗑 Konto löschen“</b> (ohne Konto: <b>„🗑 Meine Daten löschen“</b>). Im Spiel findest du es auch unter <b>Einstellungen › „Konto und Daten löschen“</b>.</li><li>Gib das Kontopasswort ein, hake <b>„Ich verstehe, dass das nicht rückgängig zu machen ist“</b> an und tippe auf <b>„Für immer löschen“</b>.</li></ol><p>Was auf dem Handy ist, wird sofort gelöscht. Online-Daten werden im selben Moment gelöscht oder, ohne Verbindung, beim nächsten Öffnen des Spiels.</p></div>
+<div class="card"><h2>Option 2 · Ohne das Spiel (Löschung anfordern)</h2><p>Wenn du das Spiel schon deinstalliert oder das Handy gewechselt hast, fordere die Löschung hier an. Gib deinen <b>Cloud-Code</b> (8 Zeichen, z. B. K7QF-92MX) und/oder den <b>Namen deines Charakters</b> ein. Wir löschen innerhalb von <b>30 Tagen</b>.</p>
+<form id="fde" onsubmit="return pedir('de')">
+<label for="cde">Cloud-Code (falls vorhanden)</label><input id="cde" maxlength="12" autocomplete="off" placeholder="K7QF-92MX" style="text-transform:uppercase">
+<label for="nde">Name des Charakters oder Kontos</label><input id="nde" maxlength="40" autocomplete="off">
+<label for="tde">Sonst noch etwas (optional)</label><textarea id="tde" rows="2" maxlength="500"></textarea>
+<button id="bde">Löschung anfordern</button><div class="msg" id="mde"></div>
+</form>
+<p class="mut">Formular geht nicht? Schreib an <a href="mailto:thebound.soporte@gmail.com?subject=Delete%20account%20The%20Bound">thebound.soporte@gmail.com</a> mit dem Betreff „Konto löschen“ und deinem Cloud-Code oder Charakternamen.</p></div>
+<div class="card"><h2>Was gelöscht wird</h2><ul><li>Das Spielkonto (Name und Passwort) und alle seine Helden und Spielstände.</li><li>Die Cloud-Kopie des Spielstands (Supabase) und der Code zum Wiederherstellen.</li><li>Charaktername, Level, Klasse und Spielstunden in der Weltrangliste, bei Wochen-Events, im Turm, im Restaurant und im Postfach (Firebase).</li><li>Dein Platz in der Gilde (warst du das letzte Mitglied, die ganze Gilde).</li></ul><h2>Was nicht gelöscht oder eine Zeit lang aufbewahrt wird</h2><ul><li>Nachrichten im Chat einer noch aktiven Gilde bleiben dort; wenn wir sie löschen sollen, schreib es unter „Sonst noch etwas“.</li><li>Käufe laufen über Google Play und gehören zu deinem Google-Konto: Sie werden nicht gelöscht und kommen mit „Käufe wiederherstellen“ zurück. Google bewahrt eigene Zahlungsdaten auf.</li><li>Anfragen über diese Seite werden nach der Bearbeitung bis zu 90 Tage aufbewahrt, nur um zu prüfen, dass sie erledigt wurden.</li><li>Werbedaten verarbeitet Google AdMob nach seiner eigenen Richtlinie.</li></ul><p>Mehr dazu in der <a href="privacidad.html#en">Datenschutzerklärung</a>.</p></div>
+</section>
+</main>
+<script>
+var SB='https://pwlifmvuvisvdtukrdot.supabase.co',KEY='sb_publishable_Yk8jhKzFoxurp_0fxrDyvA_6PGKVaZp',LS=["es", "en", "pt", "ja", "tr", "fr", "de"];
+var T={"es": {"need": "Escribe tu código de nube o el nombre del personaje.", "fmt": "El código tiene 8 letras y números (por ejemplo K7QF-92MX).", "ok": "Solicitud recibida. Borraremos tus datos en un plazo de 30 días.", "err": "No se pudo enviar. Inténtalo más tarde o escríbenos por correo.", "wait": "Enviando…"}, "en": {"need": "Enter your cloud code or character name.", "fmt": "The code has 8 letters and digits (for example K7QF-92MX).", "ok": "Request received. We will delete your data within 30 days.", "err": "Could not send. Try later or email us.", "wait": "Sending…"}, "pt": {"need": "Escreva seu código da nuvem ou o nome do personagem.", "fmt": "O código tem 8 letras e números (por exemplo K7QF-92MX).", "ok": "Pedido recebido. Vamos apagar seus dados em até 30 dias.", "err": "Não foi possível enviar. Tente mais tarde ou escreva por e-mail.", "wait": "Enviando…"}, "ja": {"need": "クラウドのコードかキャラクター名を入力してください。", "fmt": "コードは英数字 8 文字です（例：K7QF-92MX）。", "ok": "依頼を受け付けました。30 日以内にデータを削除します。", "err": "送信できませんでした。後でもう一度試すか、メールでご連絡ください。", "wait": "送信中…"}, "tr": {"need": "Bulut kodunu ya da karakter adını yaz.", "fmt": "Kod 8 harf ve rakamdan oluşur (örneğin K7QF-92MX).", "ok": "İstek alındı. Verilerini 30 gün içinde sileceğiz.", "err": "Gönderilemedi. Daha sonra dene ya da bize e-posta yaz.", "wait": "Gönderiliyor…"}, "fr": {"need": "Indique ton code cloud ou le nom du personnage.", "fmt": "Le code fait 8 lettres et chiffres (par exemple K7QF-92MX).", "ok": "Demande reçue. Nous supprimerons tes données sous 30 jours.", "err": "Envoi impossible. Réessaie plus tard ou écris-nous par e-mail.", "wait": "Envoi…"}, "de": {"need": "Gib deinen Cloud-Code oder Charakternamen ein.", "fmt": "Der Code hat 8 Buchstaben und Ziffern (zum Beispiel K7QF-92MX).", "ok": "Anfrage erhalten. Wir löschen deine Daten innerhalb von 30 Tagen.", "err": "Senden nicht möglich. Versuch es später oder schreib uns per E-Mail.", "wait": "Wird gesendet…"}};
+function ver(l){if(LS.indexOf(l)<0)l='en';LS.forEach(function(x){document.getElementById(x).className=x===l?'on':''});
+[].forEach.call(document.querySelectorAll('nav a'),function(a){a.className=a.getAttribute('href')==='#'+l?'on':''});document.documentElement.lang=l;if(history.replaceState)history.replaceState(null,'','#'+l);return false}
+ver((location.hash||'').slice(1)||((navigator.language||'es').slice(0,2).toLowerCase()));
+window.addEventListener('hashchange',function(){var h=(location.hash||'').slice(1);if(LS.indexOf(h)>=0)ver(h)});
+function pedir(l){var t=T[l],g=function(i){return document.getElementById(i+l)},m=g('m'),b=g('b');
+var c=g('c').value.toUpperCase().replace(/[^A-Z0-9]/g,''),n=g('n').value.trim(),x=g('t').value.trim();
+if(!c&&!n){m.textContent=t.need;return false}if(c&&!/^[A-Z2-9]{8}$/.test(c)){m.textContent=t.fmt;return false}
+b.disabled=true;m.textContent=t.wait;
+fetch(SB+'/rest/v1/rpc/tb_delete_request',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({p_code:c||null,p_name:n||null,p_note:x||null,p_app:'web-'+l})})
+.then(function(r){return r.ok?r.json():Promise.reject(r.status)}).then(function(r){if(r==='ok'){m.textContent=t.ok;g('f').reset()}else if(r==='fmt'){m.textContent=t.fmt;b.disabled=false}else if(r==='empty'){m.textContent=t.need;b.disabled=false}else{m.textContent=t.err;b.disabled=false}})
+.catch(function(){m.textContent=t.err;b.disabled=false});return false}
+</script>
+</body>
+</html>

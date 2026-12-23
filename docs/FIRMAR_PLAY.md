@@ -3,7 +3,7 @@
 Sergio pidió (23 dic 2026) que otro Claude, el que usa en su PC, construya y firme la última versión de Play. Estos son
 los pasos. **Nunca pongas la contraseña ni el keystore en el repositorio ni en el chat.**
 
-> **Estado (23 dic 2026): la 1.0.78 ya está firmada** en `play/TheBound-play-1.0.78-firmado.aab`. Solo falta subirla en Play Console.
+> **Estado (23 dic 2026): la 1.0.79 (vc 89, con la 8.08) ya está firmada** en `play/TheBound-play-1.0.79-firmado.aab`. Google rechazó la 1.0.78 por la eliminación de cuenta: antes de subir la 1.0.79 haz los pasos de `docs/BORRAR_CUENTA.md`.
 
 ## Qué versión
 

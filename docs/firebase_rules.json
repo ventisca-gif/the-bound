@@ -9,7 +9,7 @@
         "lv"
       ],
       "$id": {
-        ".write": "newData.exists() && $id.length <= 48",
+        ".write": "$id.length <= 48",
         ".validate": "newData.hasChildren(['n', 'h', 'lv', 't'])",
         "n": {
           ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
@@ -37,7 +37,7 @@
         "m"
       ],
       "$id": {
-        ".write": "newData.exists() && $id.length <= 48",
+        ".write": "$id.length <= 48",
         ".validate": "newData.hasChildren(['n', 'm', 'k', 't'])",
         "n": {
           ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
@@ -305,7 +305,7 @@
       "fe": {
         "$f": {
           "$pid": {
-            ".write": "$pid.length <= 48 && !data.exists()",
+            ".write": "$pid.length <= 48 && (!data.exists() || !newData.exists())",
             ".validate": "newData.hasChildren(['n', 'v'])",
             "n": {
               ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
@@ -348,7 +348,7 @@
       "ln": {
         "$w": {
           "$pid": {
-            ".write": "$pid.length <= 48 && !data.exists()",
+            ".write": "$pid.length <= 48 && (!data.exists() || !newData.exists())",
             ".validate": "newData.hasChildren(['n', 'w'])",
             "n": {
               ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
@@ -440,7 +440,7 @@
       "sav": {
         "$w": {
           "$pid": {
-            ".write": "$pid.length <= 48 && !data.exists()",
+            ".write": "$pid.length <= 48 && (!data.exists() || !newData.exists())",
             ".validate": "newData.hasChildren(['n', 'v'])",
             "n": {
               ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20"
