@@ -5,10 +5,10 @@ los pasos. **Nunca pongas la contraseña ni el keystore en el repositorio ni en 
 
 ## Qué versión
 
-- La que diga `tools/play/src/pre_02_version.js` en `main` (`PLAY_VER` / `PLAY_BUILD`). Con la 8.06 es
-  **Play 1.0.77 (versionCode 87)**, y es la única que hace falta firmar: lleva todo lo de las anteriores.
-- La última firmada y subida es la **1.0.65** (`play/TheBound-play-1.0.65-firmado.aab`). La 1.0.77 va **12 versiones por delante**
-  (de la 1.0.66 a la 1.0.77 no se firmó ninguna).
+- La que diga `tools/play/src/pre_02_version.js` en `main` (`PLAY_VER` / `PLAY_BUILD`). Con la 8.07 es
+  **Play 1.0.78 (versionCode 88)**, y es la única que hace falta firmar: lleva todo lo de las anteriores.
+- La última firmada y subida es la **1.0.65** (`play/TheBound-play-1.0.65-firmado.aab`). La 1.0.78 va **13 versiones por delante**
+  (de la 1.0.66 a la 1.0.78 no se firmó ninguna).
 
 ## Qué hace falta en el PC
 
@@ -47,7 +47,7 @@ python tools/play/build_gradle.py --sdk "$env:LOCALAPPDATA\Android\Sdk" --firmar
 Remove-Item Env:THEBOUND_PLAY_PASSWORD
 ```
 
-3. El script deja el AAB en `dist/TheBound-play.aab` y escribe una línea como `aab … versión 1.0.77 ( 87 ) anuncios reales firmado`.
+3. El script deja el AAB en `dist/TheBound-play.aab` y escribe una línea como `aab … versión 1.0.78 ( 88 ) anuncios reales firmado`.
    Comprueba que dice la versión de `PLAY_VER`, «anuncios reales» y «firmado».
    Antes de subirlo, si tienes Playwright: `python3 tools/play/franquicias.py file://$PWD/dist/play_test.html` debe dar 0 avisos.
 4. Sergio lo sube en Play Console (Producción o la pista que use). Subirlo y publicarlo es paso suyo.
