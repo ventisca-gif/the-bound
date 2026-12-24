@@ -3,8 +3,8 @@
 // puede tradear, sale en el inventario con rareza exclusiva; demonio con cola y cuernos y otra con la ropa navideña
 // integrada (capucha); igual de fuerte que la transformación más fuerte pero con diferencia y un buff navideño,
 // variante curiosa y estratégica»).
-// - Objeto «Transformación Krampus» (xm_tr_krampus, Exclusiva, intercambiable): lo suelta Krampus (seguro la primera
-//   vez; 8 % en cada reto diario). Al usarlo se guarda la forma (P.srOwn) como las demás; si ya la tienes, no se gasta
+// - Objeto «Transformación Krampus» (xm_tr_krampus, Exclusiva, intercambiable): lo suelta Krampus (8 % por victoria,
+//   segura como mucho a las 30). Al usarlo se guarda la forma (P.srOwn) como las demás; si ya la tienes, no se gasta
 //   y lo puedes intercambiar.
 // - Estados (botón 😈 o 🌀 Transformaciones): Mitad (cuernitos y cola) → Krampus (pelaje negro, cuernos de carnero,
 //   patas de cabra con pezuñas, cadenas) → Krampus Navideño (además capucha roja con piel blanca, barba blanca y
@@ -22,7 +22,7 @@
 // ============================================================
 const XKR = { hit: 0, heal: 0, fx: [], sack: [], night: 0 };
 const XKR_FUR = ['#0e090c', '#1a1216', '#271c20', '#38292c', '#52403f'].map(h => C(h));
-const XKR_FACE = ['#22181a', '#30232a', '#3e2e34', '#54434a', '#6e5a5e'].map(h => C(h));
+const XKR_FACE = ['#08050a', '#0e0a0d', '#151013', '#1d161a', '#271d22'].map(h => C(h));   // 8.13: negro (antes se veía gris)
 const XKR_HORN = ['#1a120e', '#3a281e', '#6a4c36', '#a08462', '#e2d2b4'].map(h => C(h));
 const XKR_RED = ['#3e060e', '#6a0e1a', '#9a1626', '#c82434', '#ec4c56'].map(h => C(h));
 const XKR_WH = ['#9aa4b4', '#c8d0dc', '#e8ecf2', '#ffffff'].map(h => C(h));
@@ -52,10 +52,10 @@ hookBefore('useItem', (i) => { const P = G.P, s = P && P.inv[i]; if (!s || s.id 
   banner('😈 ' + L2('¡Transformación Krampus!', 'Krampus Transformation!'), L2('Guardada en 🌀 Transformaciones. Toca 😈 para transformarte.', 'Saved in 🌀 Transformations. Tap 😈 to transform.')); sfx('quest'); markDirty(true); renderPanel && renderPanel(); return HOOK_SKIP; });
 // ---------- la forma ----------
 SR.krampus = { n: L2('Mitad Krampus', 'Half-Krampus'), f: L2('Forma Krampus', 'Krampus Form'), ic: '😈', col: '#c82434', cost: [['xm_tr_krampus', 1]], lv: 1, xmEv: 1,
-  pas: L2('Cuernitos negros y cola. +5 % de ataque, vida y defensa. Krampus: pelaje negro, cuernos de carnero, patas de cabra y cadenas; +30 % de ataque, +10 % de defensa, +12 % de vida y +12 % de velocidad; «Castigo»: +30 % de daño a enemigos ralentizados, congelados o aturdidos y cada 4 golpes los encadenas. Krampus Navideño: con capucha roja, barba y túnica; +24 % de ataque, +22 % de defensa y de vida, +6 % de velocidad; «Lista de traviesos»: golpear a enemigos ralentizados o congelados te cura y tu frío dura un 50 % más. En esta forma el Saco y la Noche pasan a ser Cencerros de Krampus y Lista de Traviesos.',
-    'Small black horns and a tail. +5% attack, HP and defense. Krampus: black fur, ram horns, goat legs and chains; +30% attack, +10% defense, +12% HP and +12% speed; «Punishment»: +30% damage to slowed, frozen or stunned enemies and every 4 hits you chain them. Christmas Krampus: red hood, beard and robe; +24% attack, +22% defense and HP, +6% speed; «Naughty list»: hitting slowed or frozen enemies heals you and your cold lasts 50% longer. In this form the Sack and the Night become Krampus Bells and Naughty List.'),
+  get pas() { return this._pas.replace('{lv}', XKR_FULL_LV); }, _pas: L2('Su poder crece con tu nivel: 25 % en el nivel 1 y 100 % en el nivel {lv} (tan fuerte como la transformación más fuerte). Valores al 100 %: Mitad: cuernitos negros y cola, +5 % de ataque, vida y defensa. Krampus: pelaje negro, cuernos de carnero, patas de cabra y cadenas; +36 % de ataque, +12 % de defensa, +14 % de vida y +16 % de velocidad; «Castigo»: +30 % de daño a enemigos ralentizados, congelados o aturdidos y cada 4 golpes los encadenas. Krampus Navideño: con capucha roja, barba y túnica; +26 % de ataque, +22 % de defensa, +24 % de vida y +8 % de velocidad; «Lista de traviesos»: golpear a enemigos ralentizados o congelados te cura y tu frío dura un 50 % más. En esta forma el Saco y la Noche pasan a ser Cencerros de Krampus y Lista de Traviesos.',
+    'Its power grows with your level: 25% at level 1 and 100% at level {lv} (as strong as the strongest transformation). Values at 100%: Half: small black horns and a tail, +5% attack, HP and defense. Krampus: black fur, ram horns, goat legs and chains; +36% attack, +12% defense, +14% HP and +16% speed; «Punishment»: +30% damage to slowed, frozen or stunned enemies and every 4 hits you chain them. Christmas Krampus: red hood, beard and robe; +26% attack, +22% defense, +24% HP and +8% speed; «Naughty list»: hitting slowed or frozen enemies heals you and your cold lasts 50% longer. In this form the Sack and the Night become Krampus Bells and Naughty List.'),
   forms: () => [[1, L2('Krampus', 'Krampus')], [2, L2('Krampus Navideño', 'Christmas Krampus')]],
-  why: () => L2('Exclusiva del evento de Navidad: derrota a Krampus en su cueva del noreste del Polo Norte (portal junto al gran árbol de Albor). Suelta el objeto «Transformación Krampus» (seguro la primera vez; 8 % en cada reto diario) y se puede intercambiar.', 'Christmas event exclusive: defeat Krampus in his cave in the north-east of the North Pole (portal by the big tree in Albor). He drops the «Krampus Transformation» item (guaranteed the first time; 8% on each daily challenge) and it can be traded.') };
+  why: () => L2('Exclusiva del evento de Navidad: derrota a Krampus en su cueva del noreste del Polo Norte (portal junto al gran árbol de Albor). Suelta el objeto «Transformación Krampus» (15 % en cada victoria y segura como mucho a las 30; al usarlo se gasta) y se puede intercambiar.', 'Christmas event exclusive: defeat Krampus in his cave in the north-east of the North Pole (portal by the big tree in Albor). He drops the «Krampus Transformation» item (15% per win, guaranteed by the 30th at most; it is used up when you activate it) and it can be traded.') };
 SRSK.krampus = ['srk1', 'srk2', 'srk3', 'srk4'];
 for (const [id, n, cd, mp, icon, eff, d] of [
   ['srk1', L2('Látigo de Abedul', 'Birch Switch'), 3, 12, ['xmi', 'trkramp'], { k: 'kwhip', m: 2.3, mr: 0.2 }, L2('Un latigazo de ramas de abedul al frente: {m}% de daño y ralentiza 1,5 s.', 'A lash of birch twigs ahead: {m}% damage and slows for 1.5 s.')],
@@ -69,17 +69,23 @@ hookBefore('srToggle', () => { const P = G.P; if (!P || P.sr !== 'krampus') retu
   const F = P.srF || 0; srSet(F === 0 ? 1 : F === 1 ? 2 : 0); xkrFx(); return HOOK_SKIP; });
 hookAfter('transSet', () => { const P = G.P; if (P && P.sr === 'krampus' && P.srF) xkrFx(); });
 function xkrFx() { const P = G.P; addFx({ type: 'ring', x: P.x, y: P.y, r: 44, dur: 0.6, col: '#c82434' }); burst(P.x, P.y - 14, 34, { sp: 90, up: 60, g: 30, life: 0.9, c: ['#1a1216', '#3e2e34', '#c82434', '#ffffff'] }); G.shake = Math.max(G.shake || 0, 3); sfx(P.srF ? 'buff' : 'ui');
-  if (P.srF) banner(P.srF === 1 ? '😈 Krampus' : '🎅😈 ' + L2('Krampus Navideño', 'Christmas Krampus'), P.srF === 1 ? L2('+30 % de ataque · Castigo: +30 % a enemigos ralentizados o congelados', '+30% attack · Punishment: +30% vs slowed or frozen enemies') : L2('+22 % de defensa y vida · Lista de traviesos: te curas al golpear a enemigos ralentizados', '+22% defense and HP · Naughty list: you heal when hitting slowed enemies')); }
+  if (P.srF) banner(P.srF === 1 ? '😈 Krampus' : '🎅😈 ' + L2('Krampus Navideño', 'Christmas Krampus'), (P.srF === 1 ? L2('Ataque · Castigo: más daño a enemigos ralentizados o congelados', 'Attack · Punishment: more damage vs slowed or frozen enemies') : L2('Aguante · Lista de traviesos: te curas al golpear a enemigos ralentizados', 'Endurance · Naughty list: you heal when hitting slowed enemies')) + ' · ⚡ ' + Math.round(xkrPow(P) * 100) + '%'); }
 // fuerza
-hookAfter('calcStats', (S, P) => { if (!P || !S || P.sr !== 'krampus' || !srOk()) return; const F = P.srF || 0;
-  S.atk = Math.round(S.atk * (F === 1 ? 1.30 : F === 2 ? 1.24 : 1.05)); S.maxhp = Math.round(S.maxhp * (F === 1 ? 1.12 : F === 2 ? 1.22 : 1.05)); S.def = Math.round(S.def * (F === 1 ? 1.10 : F === 2 ? 1.22 : 1.05));
-  if (F === 1) S.spd *= 1.12; if (F === 2) S.spd *= 1.06; if (P.hp > S.maxhp) P.hp = S.maxhp; S.power = Math.round(S.atk * 2 + S.def * 1.5 + S.maxhp / 10); P.S = S; });
+// 8.13 (Sergio: «la pueden conseguir al principio: que su poder crezca hasta la forma más fuerte cuando llegues al nivel de la
+// última forma»): el poder va del 25 % en el nivel 1 al 100 % en el nivel 600 (Engranaje 2, la transformación más fuerte que
+// se puede conseguir; la del Tejedor, nivel 1000, aún no; en Play, sin Engranaje 2, es Dragón/Hielo nivel 450). Al 100 % suma
+// lo mismo que la más fuerte (+80 % repartido).
+const XKR_FULL_LV = typeof VAP_LV !== 'undefined' ? VAP_LV : typeof HIE_LV !== 'undefined' ? Math.max(HIE_LV, typeof DRG_LV !== 'undefined' ? DRG_LV : 0) : 450;   // Play: sin Engranaje 2 → Dragón/Hielo (450)
+function xkrPow(P) { const lv = (P || G.P || {}).lv || 1; return 0.25 + 0.75 * Math.max(0, Math.min(1, (lv - 1) / (XKR_FULL_LV - 1))); }
+const XKR_MUL = { 0: [0.05, 0.05, 0.05, 0], 1: [0.36, 0.14, 0.12, 0.16], 2: [0.26, 0.24, 0.22, 0.08] };   // atk, vida, def, vel
+hookAfter('calcStats', (S, P) => { if (!P || !S || P.sr !== 'krampus' || !srOk()) return; const F = P.srF || 0, k = xkrPow(P), M = XKR_MUL[F] || XKR_MUL[0];
+  S.atk = Math.round(S.atk * (1 + M[0] * k)); S.maxhp = Math.round(S.maxhp * (1 + M[1] * k)); S.def = Math.round(S.def * (1 + M[2] * k)); S.spd *= 1 + M[3] * k; if (P.hp > S.maxhp) P.hp = S.maxhp; S.power = Math.round(S.atk * 2 + S.def * 1.5 + S.maxhp / 10); P.S = S; });
 const xkrCold = m => m && ((m.slow || 0) > 0 || (m.freeze || 0) > 0 || (m.stun || 0) > 0 || (m.root || 0) > 0);
 hookAround('hitMob', (next, m, base, src, ...rest) => { const P = G.P; if (!P || P.sr !== 'krampus' || !P.srF || !m || m.dying || !srOk()) return next(m, base, src, ...rest); const F = P.srF;
-  let k = 1; if (F === 1 && xkrCold(m)) k += 0.30; if ((m.xkN || 0) > G.t) k += 0.20;   // Castigo y Noche de Krampus
+  const kp = xkrPow(P); let k = 1; if (F === 1 && xkrCold(m)) k += 0.30 * kp; if ((m.xkN || 0) > G.t) k += 0.20 * kp;   // Castigo y Noche de Krampus
   if (!(src && src.dot)) {
     if (F === 1) { XKR.hit = (XKR.hit + 1) % 4; if (XKR.hit === 0) { m.slow = Math.max(m.slow || 0, 1.5); XKR.fx.push({ t: 0, x: m.x, y: m.y, m }); } }
-    if (F === 2 && xkrCold(m) && XKR.heal < G.t) { XKR.heal = G.t + 0.4; const h = Math.max(1, Math.round(P.S.maxhp * 0.015)); P.hp = Math.min(P.S.maxhp, P.hp + h); } }
+    if (F === 2 && xkrCold(m) && XKR.heal < G.t) { XKR.heal = G.t + 0.4; const h = Math.max(1, Math.round(P.S.maxhp * 0.015 * xkrPow(P))); P.hp = Math.min(P.S.maxhp, P.hp + h); } }
   return next(m, base * k, src, ...rest); });
 hookAfter('xskChill', (r, m) => { const P = G.P; if (P && P.sr === 'krampus' && P.srF === 2 && m && srOk()) { m.slow = (m.slow || 0) * 1.5; if (m.freeze > 0) m.freeze *= 1.5; } });
 // habilidades
@@ -125,21 +131,28 @@ function xkrHorns(p, m, big) { const hx = m.hx - 0.5, top = m.headTop, side = m.
     for (let i = 0; i <= N; i++) { const t = i / N, u = 1 - t, x = u * u * P0[0] + 2 * u * t * P1[0] + t * t * P2[0], y = u * u * P0[1] + 2 * u * t * P1[1] + t * t * P2[1], w = w0 + (w1 - w0) * t;
       for (let yy = Math.floor(y - w); yy <= Math.ceil(y + w); yy++) for (let xx = Math.floor(x - w); xx <= Math.ceil(x + w); xx++) { const dd = (xx + 0.5 - x) ** 2 + (yy + 0.5 - y) ** 2; if (dd > w * w + 0.25) continue;
         const ridge = Math.floor(t * (big ? 7 : 3)) % 2 === 1, edge = (xx + 0.5 - x) * s > 0.2 || (yy + 0.5 - y) < -0.3; p.set(xx, yy, t > 0.9 ? H[4] : edge ? (ridge ? H[3] : H[2]) : (ridge ? H[2] : H[1])); } } } }
-function xkrTail(p, m, anim, f) { const up = m.up, side = m.side, d = m.d, empty = (x, y) => !uA(p.get(x, y)), put = (x, y, c) => { if (up || empty(x, y)) p.set(x, y, c); };
-  const tail = up ? [[0, 0], [0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [3, 6], [4, 6]] : side ? [[-d * 2, 0], [-d * 3, 0], [-d * 4, -1], [-d * 5, -2], [-d * 6, -3], [-d * 6, -4], [-d * 7, -5]] : [[4, 1], [5, 1], [6, 1], [7, 0], [8, -1], [9, -2], [9, -3]];
-  const tx0 = Math.round(m.cx), ty0 = Math.round(m.legTop) - 1, wag = anim === 'walk' ? (f % 2 ? 1 : -1) : 0;
-  tail.forEach(([dx, dy], k) => { put(tx0 + dx + (k > 3 ? wag : 0), ty0 + dy, k % 2 ? XKR_FUR[2] : XKR_FUR[1]); });
-  const [lx, ly] = tail[tail.length - 1], ex = tx0 + lx + wag, ey = ty0 + ly; for (const [ax, ay, c] of [[0, -1, 1], [-1, 0, 0], [1, 0, 2], [0, 0, 3], [-1, -1, 1], [1, -1, 0], [0, -2, 2]]) put(ex + ax, ey + ay, XKR_FUR[c]); }
+function xkrTail(p, m, anim, f, F) { const up = m.up, side = m.side, d = m.d, empty = (x, y) => !uA(p.get(x, y)), put = (x, y, c) => { if (up || empty(x, y)) p.set(x, y, c); };
+  // 8.13 (Sergio: «espero que tenga su cola», postal de Krampus): cola larga de cabra que sale del cuerpo (o de la túnica),
+  // baja un poco y se enrosca hacia arriba con una borla de pelo. Se busca el borde del cuerpo para que siempre se vea.
+  const wag = anim === 'walk' ? (f % 2 ? 1 : -1) : 0, ty0 = Math.round(m.legTop) + (F === 2 ? 1 : -1), cx = Math.round(m.cx);
+  const dirx = up ? 1 : side ? -d : 1;
+  let tx0 = cx; if (!up) { for (let k = 0; k < 16; k++) { const x = cx + dirx * k; if (empty(x, ty0)) { tx0 = x - dirx; break; } } }
+  const path = up ? [[0, 0], [0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 6], [7, 6], [8, 6], [9, 5], [10, 4], [11, 3], [11, 2], [11, 1]]
+    : [[1, 0], [2, 1], [3, 1], [4, 1], [5, 0], [6, -1], [6, -2], [7, -3], [7, -4], [6, -5], [6, -6]];
+  path.forEach(([dx, dy], k) => { const w = k > 3 ? wag : 0, x = tx0 + dirx * dx + w, y = ty0 + dy; put(x, y, up ? XKR_FUR[k % 2 ? 4 : 3] : k % 3 === 0 ? XKR_FUR[3] : k % 2 ? XKR_FUR[2] : XKR_FUR[1]); if (k < 5 || up) put(x, y + 1, XKR_FUR[up ? 1 : 0]); });   // de espaldas, más clara para que se lea sobre el pelaje
+  const [lx, ly] = path[path.length - 1], ex = tx0 + dirx * lx + wag, ey = ty0 + ly;
+  for (const [ax, ay, c] of [[0, -1, 2], [-1, 0, 1], [1, 0, 2], [0, 0, 3], [-1, -1, 1], [1, -1, 1], [0, -2, 2], [-1, -2, 0], [1, -2, 1], [0, -3, 1]]) put(ex + ax, ey + ay, XKR_FUR[c]); }
 function xkrDraw(p, L, dir, anim, f, F) { const m = p.meta; if (!m || m.hrx === undefined) return; const tg = p.tg; if (p.t) p.tg = 5;
   try {
-    xkrTail(p, m, anim, f);
     // pelo: se ve el peinado que lleves, pero negro (en las tres formas; Sergio: «no te deje calvo, todos se vuelven negros»)
     const HR = new Set(Array.from(L.hair || []).map(c => typeof c === 'string' ? C(c) : c)), hairAt = new Set(), hy0 = Math.round(m.hy + m.hry + 2);
     if (HR.size) for (let y = 0; y < p.h; y++) for (let x = 0; x < p.w; x++) { const c = p.get(x, y); if (uA(c) && HR.has(c)) { p.set(x, y, xkrPick(XKR_FUR, c)); if (y <= hy0) hairAt.add(y * p.w + x); } }
     if (F >= 1) { const SKN = new Set(Array.from(L.skin || []).map(c => typeof c === 'string' ? C(c) : c)), chin = Math.round(m.chin || m.hy + 8), lt = Math.round(m.legTop), base = Math.round(m.base);
       const x0 = Math.round(m.tx0) - 5, x1 = Math.round(m.tx0 + m.tw) + 5;
       // pelaje negro en la piel (cara algo más clara para que se lea)
-      for (let y = 0; y < p.h; y++) for (let x = 0; x < p.w; x++) { const c = p.get(x, y); if (!uA(c) || !SKN.has(c)) continue; p.set(x, y, xkrPick(y < chin ? XKR_FACE : XKR_FUR, c)); }
+      const hands = [], wy = Math.round(m.waistY || m.torsoTop + 5), tx0 = Math.round(m.tx0), tx1 = tx0 + Math.round(m.tw);
+      for (let y = 0; y < p.h; y++) for (let x = 0; x < p.w; x++) { const c = p.get(x, y); if (!uA(c) || !SKN.has(c)) continue; p.set(x, y, xkrPick(y < chin ? XKR_FACE : XKR_FUR, c));
+        if (y >= wy - 1 && y <= lt + 4 && (m.side || x < tx0 || x >= tx1)) hands.push([x, y, xkrLum(c)]); }
       // cuello de pelo largo y desgreñado sobre los hombros
       if (!m.side || true) { const ny = Math.round(m.shY) - 1, nx0 = m.side ? Math.round(m.cx) - 3 : Math.round(m.shL), nx1 = m.side ? Math.round(m.cx) + 2 : Math.round(m.shR);
         for (let x = nx0; x <= nx1; x++) { const len = 2 + ((x * 7) % 3); for (let k = 0; k < len; k++) { const y = ny + k; if (!uA(p.get(x, y)) && k > 0) continue; p.set(x, y, XKR_FUR[k === 0 ? 3 : k === len - 1 ? 1 : 2]); } } }
@@ -151,18 +164,91 @@ function xkrDraw(p, L, dir, anim, f, F) { const m = p.meta; if (!m || m.hrx === 
         p.set(x, y, hoof ? (xkrLum(c) > 110 ? C('#6a5a4a') : C('#2a2420')) : ((x * 3 + y * 5) % 7 === 0 ? XKR_FUR[3] : xkrPick(XKR_FUR, c))); }
       // mechones de pelo en los hombros y rodillas
       for (const s of m.side ? [m.d] : [-1, 1]) { const sx = m.side ? Math.round(m.cx) + m.d * 2 : (s < 0 ? Math.round(m.shL) : Math.round(m.shR)), sy = Math.round(m.shY); p.set(sx + s, sy, XKR_FUR[2]); p.set(sx + s * 2, sy + 1, XKR_FUR[1]); p.set(sx + s, sy - 1, XKR_FUR[3]); }
-      // cadenas
-      if (F === 1) { if (!m.side) { const a0 = Math.round(m.shL) + 1, a1 = Math.round(m.shR) - 1, y0 = Math.round(m.shY) + 2, y1 = lt - 1; for (let k = 0; k <= a1 - a0; k++) { const x = m.up ? a1 - k : a0 + k, y = Math.round(y0 + (y1 - y0) * k / Math.max(1, a1 - a0)); if (uA(p.get(x, y))) p.set(x, y, XKR_CH[k % 2]); } }
-        else { const y = lt - 1; for (let x = Math.round(m.cx) - 3; x <= Math.round(m.cx) + 3; x++) if (uA(p.get(x, y))) p.set(x, y, XKR_CH[x % 2 ? 0 : 1]); } }
+      xkrHorse(p, m, lt, base);
+      if (F === 1) xkrF1(p, m, hands, lt, base);
+      else xkrHands(p, m, hands);
       if (F === 2) xkrRobe(p, m, L, lt, base, x0, x1, SKN, anim, f);
       // ojos ámbar
       if (!m.up && m.eyes) { const ey = Math.round(m.ey); for (const ex of m.eyes) { p.set(ex, ey, XKR_EYE); if (!m.side) p.set(ex + 1, ey, XKR_EYE); p.set(ex, ey + 1, XKR_EYE2); if (!m.side) p.set(ex + 1, ey + 1, XKR_EYE2); } }
       if (F === 2) xkrHood(p, m, hairAt); }
+    xkrTail(p, m, anim, f, F);   // 8.13: al final, para que se vea fuera de la túnica
     xkrHorns(p, m, F >= 1);
   } finally { p.tg = tg; } }
 // túnica larga que llega al suelo y se arrastra (Sergio, con fotos: «que la ropa se vea arrastrada por abajo»):
 // se ensancha hacia abajo, con pliegues, piel blanca desgreñada en la abertura y un bajo deshilachado que roza el
 // suelo, se mece al andar y de perfil se arrastra por detrás.
+// ============================================================
+// 8.13 · Forma Krampus nueva (Sergio, con la postal clásica de Krampus: «una forma tenga esta ropa, las manos se vean como
+// esta foto y las patas estilo caballo… un pixel art más avanzado», «que tenga esas canastas atrás en su espalda»).
+// Todo con los anclajes del dibujo (tx0, tw, shY, waistY, legTop, base, hx, ey…), así vale para todas las estructuras.
+// ============================================================
+const XKR_GD = ['#4a300c', '#8a6218', '#c8982c', '#ecc650', '#fff0a0'].map(h => C(h));
+const XKR_HND = ['#141012', '#262022', '#3c3436', '#585052'].map(h => C(h));
+const XKR_WK = ['#2e1c0c', '#5a3818', '#84582a', '#ac7c42', '#d0a464'].map(h => C(h));
+const XKR_BIRCH = ['#2a1c12', '#5a4434', '#8a7462', '#bcae9c'].map(h => C(h));
+// manos oscuras con garras
+function xkrHands(p, m, hands) { if (!hands || !hands.length) return; const low = {};
+  for (const [x, y, l] of hands) { p.set(x, y, XKR_HND[l < 90 ? 0 : l < 140 ? 1 : l < 190 ? 2 : 3]); if (!(x in low) || y > low[x]) low[x] = y; }
+  for (const x in low) { const y = low[x] + 1; if (!uA(p.get(+x, y))) p.set(+x, y, (+x + y) % 2 ? XKR_HORN[4] : XKR_HORN[3]); } }
+// patas de caballo: muslo peludo y ancho, caña fina, mechón en el menudillo y casco grande partido
+function xkrHorse(p, m, lt, base) { const cx = Math.round(m.cx), side = m.side, d = m.d || 1, xa = cx - (side ? 5 : 6), xb = cx + (side ? 5 : 6), H = base - lt;
+  const runs = y => { const r = []; let st = -1; for (let x = xa; x <= xb + 1; x++) { const on = x <= xb && uA(p.get(x, y)); if (on && st < 0) st = x; if (!on && st >= 0) { r.push([st, x - 1]); st = -1; } } return r; };
+  const put = (x, y, c) => { if (!uA(p.get(x, y))) p.set(x, y, c); };
+  const R = {}; for (let y = lt + 1; y <= base + 1; y++) R[y] = runs(y);
+  for (let y = lt + 1; y <= base + 1; y++) { const t = (y - lt) / H;
+    for (const [a, b] of R[y]) {
+      if (t < 0.45) { put(a - 1, y, XKR_FUR[(y % 2) ? 2 : 1]); put(b + 1, y, XKR_FUR[(y % 2) ? 1 : 2]); if (y % 2) { put(a - 2, y, XKR_FUR[1]); put(b + 2, y, XKR_FUR[1]); } }   // muslo
+      if (side && t >= 0.45 && t < 0.62) put(d > 0 ? a - 1 : b + 1, y, XKR_FUR[2]);   // corvejón hacia atrás
+      if (y === base - 2) { put(a - 1, y, XKR_FUR[3]); put(b + 1, y, XKR_FUR[3]); put(a - 1, y + 1, XKR_FUR[2]); put(b + 1, y + 1, XKR_FUR[2]); }   // mechón del menudillo
+      if (y >= base - 1) { for (let x = a - 1; x <= b + 1; x++) p.set(x, y, y === base - 1 ? XKR_HND[2] : XKR_HND[0]); p.set(a - 1 + (side && d < 0 ? 1 : 0), y, y === base - 1 ? XKR_HND[3] : XKR_HND[1]);
+        if (!side && y === base + 1 && b - a >= 1) p.set(Math.round((a + b) / 2), y, XKR_FUR[0]);   // casco partido
+        if (side) p.set(d > 0 ? b + 2 : a - 2, y, XKR_HND[y === base - 1 ? 1 : 0]); } } } }
+// ropa de la postal: estola dorada en H, faja roja con rombo dorado, faldones dorados, orejas, lengua, cadena y canasta
+function xkrF1(p, m, hands, lt, base) { const side = m.side, up = m.up, d = m.d || 1, cx = Math.round(m.cx), tx0 = Math.round(m.tx0), tw = Math.round(m.tw), tx1 = tx0 + tw - 1;
+  const tt = Math.round(m.torsoTop), sy = Math.round(m.shY), wy = Math.round(m.waistY || tt + 5), on = (x, y) => uA(p.get(x, y)), G5 = XKR_GD;
+  const put = (x, y, c) => { if (!on(x, y)) p.set(x, y, c); }, over = (x, y, c) => { if (on(x, y)) p.set(x, y, c); };
+  // canasta de mimbre a la espalda con varas de abedul (detrás del cuerpo: solo en lo vacío; de espaldas, encima y al final)
+  const basket = () => { const bw = up ? tw + 3 : 7, bh = Math.max(9, wy - sy + 6), by0 = sy - 5, bx0 = up ? cx - Math.floor(bw / 2) : side ? (d > 0 ? cx - 9 : cx + 3) : tx1 - 1;
+    for (let y = by0; y < by0 + bh; y++) { const k = (y - by0) / bh, wv = Math.round(bw - k * 1.5); for (let x = bx0; x < bx0 + wv; x++) {
+      const edge = x === bx0 || x === bx0 + wv - 1, rim = y <= by0 + 1, c = rim ? XKR_WK[y === by0 ? 4 : 3] : edge ? XKR_WK[1] : XKR_WK[((x + (((y - by0) >> 1) % 2)) % 2) ? 2 : 3 - ((y % 3) === 0 ? 1 : 0)];
+      if (up) p.set(x, y, c); else put(x, y, c); } }
+    if (!up) { const bandY = by0 + Math.round(bh * 0.55); for (let x = bx0 + 1; x < bx0 + bw - 2; x++) put(x, bandY, XKR_RED[2]); }
+    else { const bandY = by0 + Math.round(bh * 0.55); for (let x = bx0 + 1; x < bx0 + bw - 1; x++) p.set(x, bandY, (x % 3) ? XKR_RED[3] : G5[3]); }
+    // varas de abedul que asoman por arriba
+    for (let i = 0; i < 5; i++) { const x0 = bx0 + 1 + i * Math.max(1, Math.floor((bw - 2) / 5)), len = 4 + (i * 7) % 3, lean = (i - 2) * 0.35;
+      for (let k = 1; k <= len; k++) { const x = Math.round(x0 + lean * k), y = by0 - k; (up ? (q, r, c) => { if (!on(q, r) || k > 1) put(q, r, c); } : put)(x, y, XKR_BIRCH[k === len ? 3 : (k + i) % 2 ? 1 : 2]); } } };
+  if (!up) basket();
+  if (side) {   // de perfil: estola en el pecho y faja
+    const fx = cx + d * 1; for (let y = tt; y < wy; y++) { over(fx, y, G5[(y % 2) ? 3 : 2]); over(fx + d, y, G5[1]); }
+    for (let y = wy; y <= wy + 2; y++) for (let x = cx - 4; x <= cx + 4; x++) over(x, y, y === wy + 1 ? XKR_RED[3] : y === wy ? XKR_RED[4] : XKR_RED[1]);
+    over(fx, wy + 1, G5[4]); for (let y = wy + 3; y <= wy + 5; y++) { over(fx, y, G5[y === wy + 5 ? 1 : 3]); over(fx + d, y, G5[2]); }
+  } else {
+    const lb = tx0 + 1, rb = tx1 - 1;
+    if (!up) {   // estola en H con bordado
+      for (let y = tt; y < wy; y++) for (const bx of [lb, rb]) { over(bx - 1, y, G5[3]); over(bx, y, (y % 2) ? G5[4] : G5[2]); }
+      const cy = tt + 2; for (let x = lb; x <= rb; x++) { over(x, cy, G5[3]); over(x, cy + 1, (x % 2) ? G5[2] : G5[1]); }
+      over(cx, cy + 1, G5[4]);
+    } else for (let y = tt; y < wy; y++) for (const bx of [lb, rb]) over(bx, y, G5[2]);   // de espaldas: tirantes de la canasta
+    // faja roja con bordes claros y rombo dorado
+    for (let x = tx0 - 1; x <= tx1 + 1; x++) { over(x, wy, XKR_WH[1]); over(x, wy + 1, XKR_RED[3]); over(x, wy + 2, XKR_RED[2]); over(x, wy + 3, XKR_WH[0]); }
+    if (!up) { over(cx, wy + 1, G5[4]); over(cx - 1, wy + 2, G5[2]); over(cx + 1, wy + 2, G5[2]); over(cx, wy + 2, G5[1]); over(cx - 1, wy + 1, G5[1]); over(cx + 1, wy + 1, G5[1]); }
+    // faldones dorados bajo la faja
+    for (let y = wy + 4; y <= Math.min(lt + 2, wy + 7); y++) for (const bx of [lb, rb]) { over(bx - 1, y, G5[2]); over(bx, y, y === Math.min(lt + 2, wy + 7) ? XKR_WH[1] : G5[3]); }
+    // orejas puntiagudas a los lados de la cabeza
+    const ey = Math.round(m.ey); for (const s of [-1, 1]) { const ex = Math.round(m.hx - 0.5 + s * (m.hrx + 0.5));
+      [[0, 0, 1], [1, -1, 2], [2, -1, 1], [2, -2, 2], [3, -2, 1], [4, -3, 1], [1, 0, 0]].forEach(([ax, ay, c]) => p.set(ex + s * ax, ey + ay, XKR_FUR[c]));
+      if (!up) p.set(ex + s * 1, ey - 1 + 1, XKR_RED[1]); }
+    // lengua larga y roja
+    if (!up) { const my = Math.round(m.ey) + 4, tx = Math.round(m.hx) - 1, ln = Math.max(5, sy + 3 - my);
+      for (let k = 0; k <= ln; k++) { const y = my + k, x = tx + (k > ln * 0.6 ? 1 : 0); p.set(x, y, k === ln ? XKR_RED[2] : XKR_RED[3]); if (k < ln - 1) p.set(x + 1, y, k < 2 ? XKR_RED[2] : XKR_RED[4]); }
+      p.set(tx - 1, my, XKR_RED[0]); p.set(tx + 2, my, XKR_RED[0]); }
+  }
+  if (up) basket();
+  xkrHands(p, m, hands);
+  // cadena colgando de una mano hasta el suelo
+  if (hands.length && !up) { let hx = null, hy = 0; for (const [x, y] of hands) if (hx === null || (side ? x * d > hx * d : x < hx) || (x === hx && y > hy)) { hx = x; hy = y; }
+    for (let y = hy + 1, k = 0; y <= base + 1; y++, k++) put(hx + ((k >> 1) % 2 ? 0 : 0), y, XKR_CH[k % 2 ? 0 : 1]);
+    for (let k = 1; k <= 3; k++) put(hx - (side ? -d : 1) * k, base + 1, XKR_CH[k % 2 ? 1 : 0]); } }
 const XKR_ROBE = ['#2a0a0e', '#4a1016', '#6e1820', '#94222c', '#b8343c'].map(h => C(h));
 function xkrRobe(p, m, L, lt, base, x0, x1, SKN, anim, f) { const ty = Math.round(m.torsoTop), side = m.side, up = m.up, d = m.d || 1, cx = Math.round(m.cx) - (side ? 0 : 1);
   const sway = anim === 'walk' ? ((f | 0) % 2 ? 1 : -1) : 0, H = p.h;
@@ -187,21 +273,41 @@ function xkrRobe(p, m, L, lt, base, x0, x1, SKN, anim, f) { const ty = Math.roun
 function xkrHood(p, m, hairAt) { const hx = m.hx - 0.5, hy = m.hy, rx = m.hrx + 1.6, ry = m.hry + 1.4, side = m.side, up = m.up, d = m.d, ey = m.ey;
   const fx = hx + (side ? d * 1.6 : 0), fy = ey + 2.2, frx = side ? m.hrx * 0.62 : m.hrx - 1.2, fry = m.hry * 0.82;
   for (let y = Math.floor(hy - ry - 1); y <= Math.ceil(hy + ry); y++) for (let x = Math.floor(hx - rx - 1); x <= Math.ceil(hx + rx + 1); x++) {
-    const a = ((x - hx) / rx) ** 2 + ((y - hy) / ry) ** 2; if (a > 1) continue; if (hairAt && hairAt.has(y * p.w + x)) continue; const inFace = !up && (((x - fx) / frx) ** 2 + ((y - fy) / fry) ** 2) <= 1; if (inFace) continue;
+    const a = ((x - hx) / rx) ** 2 + ((y - hy) / ry) ** 2; if (a > 1) continue; const inFace = !up && (((x - fx) / frx) ** 2 + ((y - fy) / fry) ** 2) <= 1; if (inFace) continue;
     const rim = !up && (((x - fx) / (frx + 1.3)) ** 2 + ((y - fy) / (fry + 1.3)) ** 2) <= 1;
+    if (rim && hairAt && hairAt.has(y * p.w + x) && y > fy - fry) continue;   // 8.13: la capucha tapa el pelo; solo el flequillo asoma por el borde
     if (rim) { p.set(x, y, (x + y) % 3 ? XKR_WH[2] : XKR_WH[3]); continue; }
     const sh = (x - hx) / rx * (side ? -d : 1); p.set(x, y, y < hy - ry * 0.55 ? XKR_RED[sh < -0.2 ? 4 : 3] : sh > 0.45 ? XKR_RED[1] : XKR_RED[2]); }
   // punta de la capucha caída hacia atrás
   const tipX = Math.round(hx + (side ? -d * (rx + 1) : rx * 0.6)), tipY = Math.round(hy - ry * 0.4); for (let k = 0; k < 4; k++) { p.set(tipX + (side ? -d * k : k), tipY + k, XKR_RED[k < 2 ? 2 : 1]); }
   p.set(tipX + (side ? -d * 4 : 4), tipY + 4, XKR_WH[3]); p.set(tipX + (side ? -d * 4 : 4), tipY + 5, XKR_WH[2]);
-  // barba blanca desgreñada
-  if (!up) { const by = Math.round(ey + 4), bx = Math.round(fx), w = side ? 3 : Math.max(3, Math.round(m.hrx * 0.8)); for (let k = 0; k < 7; k++) { const ww = Math.max(1, Math.round(w * (1 - k / 8))); for (let x = bx - ww; x <= bx + ww - (side ? 0 : 1); x++) { if (k > 3 && (x + k) % 3 === 0) continue; p.set(x + (side ? d : 0), by + k, (x + k) % 4 === 0 ? XKR_WH[1] : k < 2 ? XKR_WH[3] : XKR_WH[2]); } }
-    // boca y lengua (sin sangre)
-    const my = Math.round(ey + 3); if (!side) { p.set(bx - 1, my, C('#0a0608')); p.set(bx, my, C('#0a0608')); p.set(bx, my + 1, C('#e8506a')); } else p.set(bx + d * 2, my, C('#0a0608')); } }
+  // 8.13 (Sergio, con fotos de Krampus de capucha: «una barba mejor y que se vea la lengua, siguiendo el negro»): barba larga
+  // gris y blanca en mechones que llega a la cintura, bigote caído, boca abierta con colmillos y la lengua roja colgando.
+  if (!up) { const BD = XKR_BD, by = Math.round(ey + 3), bx = Math.round(fx) + (side ? d : 0), wy = Math.round(m.waistY || m.torsoTop + 5) + 2, L0 = Math.max(7, wy - by);
+    const w = side ? 3 : Math.max(3, Math.round(m.hrx * 0.85));
+    for (let x = bx - w; x <= bx + w - (side ? 0 : 1); x++) { const t = Math.abs(x - bx + 0.5) / (w + 0.5), len = Math.round(L0 * (1 - t * 0.55) - ((x * 5) % 3));
+      for (let k = 0; k <= len; k++) { const y = by + k, xx = x + (k > len * 0.6 ? Math.sign(bx - x) : 0), sh = (x + 40) % 3;
+        p.set(xx, y, k === len ? BD[1] : k < 2 ? BD[4] : sh === 0 ? BD[2] : sh === 1 ? BD[3] : BD[4]); } }
+    // bigote caído a los lados de la boca
+    const my = Math.round(ey + 3);
+    if (!side) { for (const s2 of [-1, 1]) { const mx = bx + (s2 < 0 ? -2 : 1); p.set(mx, my, BD[3]); p.set(mx + s2, my + 1, BD[3]); p.set(mx + s2 * 2, my + 2, BD[2]); p.set(mx + s2 * 2, my + 3, BD[1]); }
+      // boca abierta con colmillos y lengua larga
+      p.set(bx - 1, my, C('#0a0608')); p.set(bx, my, C('#0a0608')); p.set(bx - 1, my + 1, C('#2a0408')); p.set(bx, my + 1, C('#2a0408'));
+      p.set(bx - 2, my, XKR_WH[3]); p.set(bx + 1, my, XKR_WH[3]);
+      const ln = Math.max(6, Math.round(L0 * 0.75)); for (let k = 1; k <= ln; k++) { const y = my + k, x = bx - 1 + (k > ln * 0.7 ? 1 : 0); p.set(x, y, k === ln ? XKR_RED[2] : XKR_RED[3]); if (k < ln - 1) p.set(x + 1, y, k < 2 ? XKR_RED[2] : XKR_RED[4]); } }
+    else { const mx = bx + d * 1; p.set(mx, my, C('#0a0608')); p.set(mx + d, my, XKR_WH[3]); p.set(mx + d, my + 1, BD[3]);
+      for (let k = 1; k <= 6; k++) { p.set(mx + d * (1 + (k > 3 ? 1 : 0)), my + k, k === 6 ? XKR_RED[2] : XKR_RED[3]); } } } }
+const XKR_BD = ['#4a4646', '#7a7674', '#a6a29e', '#d0ccc6', '#f2eee8'].map(h => C(h));
 hookAfter('drawHero', (r, p, L, dir, anim, f) => { if (!L || L.sr !== 'krampus' || !p) return; try { xkrDraw(p, L, dir, anim, f, L.srF | 0); } catch (e) { errOnce('xkr1', e); } });
 // ---------- botín: Krampus la suelta ----------
-hookAfter('killMob', (r, m) => { if (!m || m.mid !== 'xm_krampus') return; const S = xmS(); const first = !S.krT; if (first || Math.random() < 0.08) { S.krT = (S.krT | 0) + 1; giveItem('xm_tr_krampus', 1, true);
-  banner('😈 ' + L2('¡Transformación Krampus!', 'Krampus Transformation!'), L2('Krampus soltó su forma. Úsala en el inventario (también se puede intercambiar).', 'Krampus dropped his form. Use it in the inventory (it can also be traded).')); markDirty(true); } });
+// 8.13 (Sergio: «no sea asegurado, salga el drop con un asegurado de 30 veces»): 15 % en cada victoria y, si no ha
+// salido, segura en la 30.ª (S.krP cuenta las victorias sin ella; vuelve a 0 al salir)
+const XKR_PITY = 30;
+hookAfter('killMob', (r, m) => { if (!m || m.mid !== 'xm_krampus') return; const S = xmS(); S.krP = (S.krP | 0) + 1;
+  if (S.krP >= XKR_PITY || Math.random() < 0.15) { S.krT = (S.krT | 0) + 1; S.krP = 0; giveItem('xm_tr_krampus', 1, true);
+    banner('😈 ' + L2('¡Transformación Krampus!', 'Krampus Transformation!'), L2('Krampus soltó su forma. Úsala en el inventario (también se puede intercambiar).', 'Krampus dropped his form. Use it in the inventory (it can also be traded).')); }
+  else toast('😈 ' + L2('Transformación Krampus: 15 % por victoria · segura en ', 'Krampus Transformation: 15% per win · guaranteed in ') + (XKR_PITY - S.krP) + L2(' victorias más', ' more wins'), 'info');
+  markDirty(true); });
 // tienda de Santa: también con caramelos (como «pity», la más cara)
 hookAfter('xmCarShop', (rows) => Array.isArray(rows) && !rows.some(r => r[0] === 'xm_tr_krampus') ? rows.concat([['xm_tr_krampus', 600]]) : rows);
 // ---------- 2 habilidades propias del Krampus Navideño (Sergio: «unas 2 habilidades buenas que se vean referentes a

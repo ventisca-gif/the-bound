@@ -28,8 +28,15 @@ hookAround('updateCamera', (next, dt, snap) => {
     let qx = hx - rx, qy = hy - ry; const mw = M.w * 16, mh = M.h * 16;
     // en los bordes del mapa, o si la cámara no sigue al héroe (cinemática), se usa su valor en medios píxeles
     const follow = !(typeof XCN !== 'undefined' && XCN.on && XCN.cam && XCN.cam !== 'P');
-    if (!follow || mw <= VW || c.x <= 0.01 || c.x >= mw - VW - 0.01) qx = cam12q(c.x);
-    if (!follow || mh <= VH || c.y <= 0.01 || c.y >= mh - VH - 0.01) qy = cam12q(c.y);
+    // 8.13 (Sergio: «camino por acá [Polo Norte] y tiembla la pantalla»): antes, cerca del borde del mapa se cambiaba de
+    // redondeo (cámara del motor ↔ héroe) y la cámara iba ±0,5 px adelante y atrás. El Polo es pequeño (64 casillas) y
+    // se llega mucho al borde. Ahora: un solo redondeo, recortado al borde ya en medios píxeles, y nunca retrocede
+    // contra el movimiento real de la cámara.
+    if (!follow || mw <= VW) qx = cam12q(c.x); else qx = Math.max(0, Math.min(Math.floor((mw - VW) * HDS) / HDS, qx));
+    if (!follow || mh <= VH) qy = cam12q(c.y); else qy = Math.max(0, Math.min(Math.floor((mh - VH) * HDS) / HDS, qy));
+    if (F && F.m === M && !snap && follow) { const dx = c.x - F.x, dy = c.y - F.y;
+      if ((qx - F.qx) * dx < 0 || (!dx && Math.abs(qx - F.qx) <= u)) qx = F.qx;
+      if ((qy - F.qy) * dy < 0 || (!dy && Math.abs(qy - F.qy) <= u)) qy = F.qy; }
     G.CAMF = { x: c.x, y: c.y, rx, ry, qx, qy, m: M }; c.x = qx; c.y = qy;
   } catch (e) { errOnce('cam9', e); }
   return r; });
