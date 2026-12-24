@@ -22964,5 +22964,18 @@
 "Krampus Transformation: 15% per win · guaranteed in ": "Krampus Dönüşümü: zafer başına %15 · kesin olarak ",
 "Its power grows with your level: 25% at level 1 and 100% at level {lv} (as strong as the strongest transformation). Values at 100%: Half: small black horns and a tail, +5% attack, HP and defense. Krampus: black fur, ram horns, goat legs and chains; +36% attack, +12% defense, +14% HP and +16% speed; «Punishment»: +30% damage to slowed, frozen or stunned enemies and every 4 hits you chain them. Christmas Krampus: red hood, beard and robe; +26% attack, +22% defense, +24% HP and +8% speed; «Naughty list»: hitting slowed or frozen enemies heals you and your cold lasts 50% longer. In this form the Sack and the Night become Krampus Bells and Naughty List.": "Gücü seviyenle artar: 1. seviyede %25, {lv}. seviyede %100 (en güçlü dönüşüm kadar güçlü). %100'deki değerler: Yarım: küçük siyah boynuzlar ve kuyruk, +%5 saldırı, can ve savunma. Krampus: siyah kürk, koç boynuzları, keçi bacakları ve zincirler; +%36 saldırı, +%12 savunma, +%14 can ve +%16 hız; «Ceza»: yavaşlamış, donmuş veya sersemlemiş düşmanlara +%30 hasar ve her 4 vuruşta onları zincirlersin. Noel Krampus'u: kırmızı başlık, sakal ve cüppe; +%26 saldırı, +%22 savunma, +%24 can ve +%8 hız; «Yaramazlar listesi»: yavaşlamış veya donmuş düşmanlara vurmak seni iyileştirir ve soğuğun %50 daha uzun sürer. Bu formda Çuval ve Gece, Krampus Çanları ve Yaramazlar Listesi olur.",
 "You again? This time you won't escape: into my sack!": "Yine mi sen? Bu sefer kaçamazsın: çuvalıma!",
-"I beat you once. I'll do it again!": "Seni bir kez yendim. Yine yenerim!"
+"I beat you once. I'll do it again!": "Seni bir kez yendim. Yine yenerim!",
+"They cost no points and work for every class. Equip them in the 4 slots like any skill.": "Puan harcamaz ve her sınıf kullanabilir. Diğer yetenekler gibi 4 yuvaya takılır.",
+"slot ": "yuva ",
+"Krampus passives: Punishment (each hit on you raises his damage) and Night Fur (he heals if you stop hitting him).": "Krampus pasifleri: Ceza (sana her vuruşu hasarını artırır) ve Gece Kürkü (ona vurmayı bırakırsan iyileşir).",
+"Birch lash!": "Huş kamçısı!",
+"Chain!": "Zincir!",
+"CAUGHT!": "YAKALANDIN!",
+"Into the sack!": "Çuvala!",
+"IN THE SACK!": "ÇUVALDA!",
+"Dodge to escape": "Kaçmak için atıl",
+"Coal shower!": "Kömür yağmuru!",
+"Krampus Night!": "Krampus Gecesi!",
+"Cowbells!": "Çanlar!",
+"Punishment ×": "Ceza ×"
 }

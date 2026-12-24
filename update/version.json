@@ -1,37 +1,29 @@
 {
- "build": 435,
- "ver": "8.13",
+ "build": 436,
+ "ver": "8.14",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93867350,
- "sha256": "1abe74ebf3a855379ae85094eb76b595a1c965f49d7954b721150a77ec785d89",
+ "size": 93892310,
+ "sha256": "1158f173a10fbacee360a320085085ab2e196293a9caa0d71f7cfce3b394bdda",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64234754,
- "gzSha256": "0be323f64662323bbde39f2bfda0f3e640d2a361c96a186abe4094677d7ccdd1",
+ "gzSize": 64244844,
+ "gzSha256": "2baf613776d825536bf31aed6347174f256b52554d94cb7f2bca83a349b4af0b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "📷 La pantalla ya no tiembla al caminar cerca de los bordes del Polo Norte (y de cualquier mapa pequeño)",
-   "😈 Transformación Krampus: 15 % de que la suelte Krampus en cada victoria y segura como mucho a las 30 (ya no es segura la primera vez)",
-   "😈 Su poder crece con tu nivel: 25 % al nivel 1 y 100 % al nivel de la transformación más fuerte (600), igual de fuerte que ella",
-   "😈 Al activarla en el inventario se gasta; si no la activas puedes intercambiarla",
-   "🖤 Krampus (jefe y transformación) con la cara negra de verdad, ya no gris",
-   "🎄 En el Polo Norte sale arriba hasta cuándo dura el evento (20 de enero) y los días que quedan",
-   "😈 Forma Krampus renovada como la postal clásica: estola dorada, faja roja con rombo, manos con garras, patas de caballo con cascos, orejas, lengua, cadena y canasta de mimbre a la espalda",
-   "🎅 Krampus Navideño: la capucha roja se ve aunque lleves pelo largo, barba larga gris y blanca, lengua fuera y la cola en todas las formas",
-   "🎬 Las cinemáticas de Navidad se repiten: la llegada al Polo Norte cada vez que entras desde Albor y la entrada de Krampus en cada pelea (botón «Saltar ⏭»)"
+   "✨ Habilidades › botón «Habilidades de temporada»: una vista propia con todas las de temporada en orden (las de Navidad primero), con su icono, recarga, maná y botones 1-4 para equiparlas o ✕ para quitarlas. Las temporadas futuras saldrán ahí mismo.",
+   "😈 Krampus es un jefe de verdad: su vida y su daño se ajustan a tu fuerza real (ataque, crítico, vida y defensa con tu equipo), en cualquier nivel. Anda moviendo piernas y brazos, alza los brazos al preparar un golpe y los baja al atacar.",
+   "😈 Habilidades nuevas de Krampus con efectos: Azote de abedul (latigazos delante), Cadena (te atrae hacia él), ¡Al saco! (cae un saco y te atrapa: esquiva para salir), Lluvia de carbón (trozos ardiendo que queman), Cencerros (anillos de campanas doradas), golpe con grieta en el suelo y, con poca vida, Noche de Krampus (se oscurece la pantalla).",
+   "😈 Pasivas de Krampus: Castigo (cada golpe que te da sube su daño un 6 %, hasta 5 veces) y Pelaje de la noche (si dejas de pegarle 4 s, se cura).",
+   "🏃 El botón de esquivar muestra cuánto le falta para volver (número y barrido); si lo pulsas antes, tiembla."
   ],
   "en": [
-   "📷 The screen no longer shakes when walking near the edges of the North Pole (and any small map)",
-   "😈 Krampus Transformation: 15% drop chance per win, guaranteed by the 30th at most (no longer guaranteed the first time)",
-   "😈 Its power grows with your level: 25% at level 1 and 100% at the level of the strongest transformation (600), just as strong",
-   "😈 Activating it in the inventory uses it up; if you don't activate it you can trade it",
-   "🖤 Krampus (boss and transformation) now has a truly black face, no longer grey",
-   "🎄 At the North Pole the top of the screen shows until when the event lasts (January 20) and the days left",
-   "😈 Krampus Form redesigned like the classic postcard: golden stole, red sash with a diamond, clawed hands, horse legs with hooves, ears, tongue, chain and a wicker basket on the back",
-   "🎅 Christmas Krampus: the red hood shows even with long hair, long grey-white beard, tongue out, and the tail in every form",
-   "🎬 Christmas cutscenes repeat: the North Pole arrival every time you come from Albor and Krampus's entrance in every fight («Skip ⏭» button)"
+   "✨ Skills › 'Seasonal skills' button: its own view with every seasonal skill in order (Christmas first), with icon, cooldown, mana and 1-4 buttons to equip them or ✕ to remove them. Future seasons will appear there too.",
+   "😈 Krampus is a real boss now: his HP and damage match your real strength (attack, crits, HP and defence with your gear) at any level. He walks moving legs and arms, raises his arms to wind up and slams them down to attack.",
+   "😈 New Krampus skills with effects: Birch lash (lashes in front), Chain (pulls you to him), Into the sack! (a sack falls and traps you: dodge to escape), Coal shower (burning coal), Cowbells (rings of golden bells), a ground-cracking slam and, at low HP, Krampus Night (the screen goes dark).",
+   "😈 Krampus passives: Punishment (each hit on you raises his damage by 6%, up to 5 times) and Night Fur (he heals if you stop hitting him for 4 s).",
+   "🏃 The dodge button shows when it's back (number and sweep); pressing it too early makes it shake."
   ]
  }
 }

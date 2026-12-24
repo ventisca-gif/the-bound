@@ -191,8 +191,8 @@ function rs7Open() { const P = G.P, R = rsMe(), invs = [...G.remote.values()].fi
 const PVP_DASHCD = 2; let _rs7dcd = 0;
 hookBefore('dodgeRoll', () => { _rs7dcd = G.P ? (G.P.dashCd || 0) : 0; });
 hookAfter('dodgeRoll', () => { const P = G.P; if (!P || _rs7dcd > 0 || !(P.dashCd > 0) || typeof pvpActive !== 'function' || !pvpActive()) return; P.dashCd = Math.max(P.dashCd, PVP_DASHCD); });
-V33_TICKS.push(() => { const b = document.getElementById('bDash'); if (!b) return; const P = G.P, cd = P && P.dashCd > 0.9 && typeof pvpActive === 'function' && pvpActive() ? Math.ceil(P.dashCd * 10) / 10 : 0; const t = cd ? cd.toFixed(1) : '';
-  if (b.dataset.cd7 === t) return; b.dataset.cd7 = t; let s = b.querySelector('.cd7'); if (!t) { if (s) s.remove(); return; } if (!s) { s = document.createElement('span'); s.className = 'cd7'; s.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55);border-radius:50%;color:#fff;font-weight:bold;font-size:.9em;pointer-events:none'; b.appendChild(s); } s.textContent = t; });
+V33_TICKS.push(() => { const b = document.getElementById('bDash'); if (!b) return; const P = G.P, cd = P && P.dashCd > 0.05 ? Math.ceil(P.dashCd * 10) / 10 : 0; /* 8.14: el número sale siempre (antes solo en PvP) */ const t = cd ? cd.toFixed(1) : '';
+  if (b.dataset.cd7 === t) return; b.dataset.cd7 = t; let s = b.querySelector('.cd7'); if (!t) { if (s) s.remove(); return; } if (!s) { s = document.createElement('span'); s.className = 'cd7'; s.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55);border-radius:50%;color:#fff;font-weight:bold;font-size:.9em;pointer-events:none'; b.appendChild(s); } s.textContent = t; const fr = Math.min(1, cd / (P.dashCdM || cd || 1)); s.style.background = `conic-gradient(rgba(0,0,0,.62) ${Math.round(fr * 360)}deg, rgba(0,0,0,.22) 0)`; });
 
 // =====================================================================================
 // Aspecto HD del local (pedido de Sergio: «restaurante refinado HD, otra textura de suelo y paredes, mesas con un pixel

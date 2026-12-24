@@ -12,13 +12,14 @@ const XMK = { atl: null, hi: null };
 function xmKrampusDraw(g, ox, oy, d, f, pose) { const r = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(ox + x, oy + y, w, h); }, el = (x, y, rx, ry, c) => { g.fillStyle = c; g.beginPath(); g.ellipse(ox + x, oy + y, Math.max(0.5, rx), Math.max(0.5, ry), 0, 0, 7); g.fill(); };
   const poly = (pts, c) => { g.fillStyle = c; g.beginPath(); for (let i = 0; i < pts.length; i += 2) g[i ? 'lineTo' : 'moveTo'](ox + pts[i], oy + pts[i + 1]); g.closePath(); g.fill(); };
   const FUR = '#1c1418', FUR2 = '#2e2228', FUR3 = '#46363c', SK = '#1a1214', HORN = '#8a7a64', HORN2 = '#c4b498', HORN3 = '#5e5040', EYE = '#ffd23a', TONG = '#d8465a', CH = '#8a8a96', CH2 = '#c8c8d4';
-  const up = d === 'up', side = d === 'left', step = pose === 'walk' ? [0, 1, 0, -1][f % 4] : 0, lift = pose === 'atk' ? [-6, 4, 0][f] || 0 : 0, bob = pose === 'idle' ? (f ? 1 : 0) : Math.abs(step);
+  const up = d === 'up', side = d === 'left', step = pose === 'walk' ? [0, 1, 0, -1][f % 4] : 0, lift = pose === 'atk' ? [-6, 4, 0][f] || 0 : 0, bob = pose === 'idle' ? (f ? 1 : 0) : Math.abs(step) * 3;
   const cx = 60, by = 156; g.save(); if (side) { g.translate(ox * 2 + 120, 0); g.scale(-1, 1); g.translate(-0, 0); }
   // sombra
   el(cx, by, 34, 7, 'rgba(0,0,0,.3)');
   // piernas de cabra con pezuñas
-  for (const s of [-1, 1]) { const sx = cx + s * 14 + (side ? s * -4 : 0), st = s * step * 4; poly([sx - 9, by - 52, sx + 9, by - 52, sx + 7 + st * 0.3, by - 28, sx + 4 + st, by - 8, sx - 5 + st, by - 8, sx - 6 + st * 0.3, by - 28], FUR);
-    for (let k = 0; k < 5; k++) r(sx - 9 + k * 4 + st * 0.3, by - 34 + (k % 2) * 3, 3, 7, FUR2); r(sx - 5 + st, by - 10, 10, 8, '#141012'); r(sx - 5 + st, by - 10, 10, 2, '#3a3236'); r(sx - 1 + st, by - 10, 1, 8, '#000000'); }
+  for (const s of [-1, 1]) { const sx = cx + s * 14 + (side ? s * -4 : 0), st = s * step * 8, lf = s * step > 0 ? 5 : 0, fy = by - 8 - lf;   // 8.14: zancada más larga y el pie que avanza se levanta
+    poly([sx - 9, by - 52, sx + 9, by - 52, sx + 7 + st * 0.3, by - 28, sx + 4 + st, fy, sx - 5 + st, fy, sx - 6 + st * 0.3, by - 28], FUR);
+    for (let k = 0; k < 5; k++) r(sx - 9 + k * 4 + st * 0.3, by - 34 + (k % 2) * 3, 3, 7, FUR2); r(sx - 5 + st, fy - 2, 10, 8, '#141012'); r(sx - 5 + st, fy - 2, 10, 2, '#3a3236'); r(sx - 1 + st, fy - 2, 1, 8, '#000000'); }
   // cesto de mimbre a la espalda (detrás si mira abajo, delante si mira arriba)
   const basket = () => { const bx = cx - 26, by0 = by - 120 - bob; r(bx, by0, 52, 44, '#7a5428'); for (let k = 0; k < 6; k++) r(bx + 2, by0 + 4 + k * 7, 48, 3, '#a8763c'); for (let k = 0; k < 7; k++) r(bx + 4 + k * 7, by0, 2, 44, '#5a3a1a');
     r(bx - 2, by0 - 3, 56, 6, '#b8864a'); r(bx - 2, by0 - 3, 56, 2, '#d8a868'); for (let k = 0; k < 5; k++) { r(bx + 8 + k * 9, by0 - 16 + (k % 2) * 5, 2, 16, '#6a4a2a'); r(bx + 7 + k * 9, by0 - 18 + (k % 2) * 5, 4, 3, '#4a3218'); } };
@@ -32,10 +33,10 @@ function xmKrampusDraw(g, ox, oy, d, f, pose) { const r = (x, y, w, h, c) => { g
   // cencerros colgando del cinturón de cadena
   r(cx - 28, ty - 2, 56, 4, '#5a5a66'); for (const [x, s] of [[-16, 1], [0, 1.2], [16, 1]]) { const bx = cx + x, bb = ty + 2 + (pose === 'walk' ? (f % 2) * 2 : 0); poly([bx - 4 * s, bb, bx + 4 * s, bb, bx + 6 * s, bb + 10 * s, bx - 6 * s, bb + 10 * s], '#b8860e'); poly([bx - 3 * s, bb + 1, bx, bb + 1, bx - 2 * s, bb + 9 * s, bx - 5 * s, bb + 9 * s], '#ffd84a'); el(bx, bb + 10 * s, 1.8 * s, 1.8 * s, '#3a2a10'); }
   // brazos: el izquierdo con las varas de abedul, el derecho con la cadena; garras grises
-  const ar = pose === 'atk' ? [-30, 18, 0][f] || 0 : step * 3;
-  for (const s of [-1, 1]) { const sx = cx + s * 30, sy = ty - 36, hy = sy + 34 + (s < 0 ? ar : -ar * 0.4); poly([sx - 7, sy, sx + 7, sy, sx + 6 + s * 4, hy, sx - 6 + s * 4, hy], FUR); for (let k = 0; k < 4; k++) poly([sx - 7 + k * 4, hy - 6, sx - 4 + k * 4, hy - 6, sx - 5 + k * 4 + s * 3, hy + 4], FUR2);
-    el(sx + s * 4, hy + 2, 6, 5, SK); for (let k = 0; k < 3; k++) poly([sx + s * 4 - 5 + k * 4, hy + 4, sx + s * 4 - 3 + k * 4, hy + 4, sx + s * 4 - 4 + k * 4, hy + 10], '#c8c0b8');
-    if (s < 0) { for (let k = 0; k < 6; k++) { g.strokeStyle = k % 2 ? '#6a4a2a' : '#4a3218'; g.lineWidth = 2; g.beginPath(); g.moveTo(ox + sx - 4, oy + hy + 2); g.lineTo(ox + sx - 18 - k * 3, oy + hy - 40 - k * 4 + (pose === 'atk' && f === 1 ? 30 : 0)); g.stroke(); } r(sx - 7, hy - 2, 7, 5, '#a8763c'); }
+  const atk = pose === 'atk', ar = step * 9;   // 8.14: brazos que se balancean al andar y se alzan al atacar
+  for (const s of [-1, 1]) { const sx = cx + s * 30, sy = ty - 36, hy = atk ? sy + [-30, 44, 30][f] : sy + 34 + s * -ar; poly([sx - 7, sy, sx + 7, sy, sx + 6 + s * 4, hy, sx - 6 + s * 4, hy], FUR); for (let k = 0; k < 4; k++) poly([sx - 7 + k * 4, hy - 6, sx - 4 + k * 4, hy - 6, sx - 5 + k * 4 + s * 3, hy + 4], FUR2);
+    el(sx + s * 4, hy + 2, 6, 5, SK); const cu = atk && f === 0 ? -1 : 1; for (let k = 0; k < 3; k++) poly([sx + s * 4 - 5 + k * 4, hy + 2 + cu * 2, sx + s * 4 - 3 + k * 4, hy + 2 + cu * 2, sx + s * 4 - 4 + k * 4, hy + 2 + cu * 8], '#c8c0b8');
+    if (s < 0) { for (let k = 0; k < 6; k++) { g.strokeStyle = k % 2 ? '#6a4a2a' : '#4a3218'; g.lineWidth = 2; g.beginPath(); g.moveTo(ox + sx - 4, oy + hy + 2); if (atk && f === 0) g.lineTo(ox + sx - 32 - k * 3, oy + hy - 10 - k * 3); else g.lineTo(ox + sx - 18 - k * 3, oy + hy - 40 - k * 4 + (atk && f === 1 ? 30 : 0)); g.stroke(); } r(sx - 7, hy - 2, 7, 5, '#a8763c'); }
     else for (let k = 0; k < 7; k++) { el(sx + 6, hy + 10 + k * 6, 2.6, 3.2, CH); el(sx + 5, hy + 9 + k * 6, 1.2, 1.4, CH2); } }
   // cabeza: hocico de cabra, cuernos de carnero retorcidos, orejas puntiagudas, ojos amarillos, lengua larga, colmillos
   const hx = cx, hy = ty - 62 + (pose === 'atk' ? [-4, 6, 0][f] || 0 : 0);
