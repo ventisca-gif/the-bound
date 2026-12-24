@@ -1,23 +1,21 @@
 {
- "build": 441,
- "ver": "8.19",
+ "build": 442,
+ "ver": "8.20",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94057107,
- "sha256": "e0ca7360cec89875fc233e2c8ec058eba71a099a345b82228507f061349ee517",
+ "size": 94059020,
+ "sha256": "003087b9e736ff76a8830d4bb8fb58f7d8b12f9e8c80bc1646b089025335bc9b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64316201,
- "gzSha256": "63fa0dff1bfa717837487b847685ace39b3dd77a015977789060f2adaf3c87ac",
- "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
+ "gzSize": 64316648,
+ "gzSha256": "b87779602377b206c8a541231b347c78c457d93a870a815f31a5389e5207d135",
+ "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎄 El evento de Navidad dura más: el Polo Norte, Krampus, los regalos, el árbol de Albor y el panetón en las ciudades siguen hasta el 31 de enero.",
-   "🎟 Los dos pases de batalla duran 20 días más: ahora terminan el 16 de febrero de 2027 (75 días en total)."
+   "🔄 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."
   ],
   "en": [
-   "🎄 The Christmas event lasts longer: the North Pole, Krampus, the gifts, the Albor tree and the panettone in the cities stay until 31 January.",
-   "🎟 Both battle passes last 20 more days: they now end on 16 February 2027 (75 days in total)."
+   "🔄 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."
   ]
  }
 }

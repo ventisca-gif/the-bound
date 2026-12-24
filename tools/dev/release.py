@@ -50,7 +50,7 @@ def main():
         'build': build, 'ver': ver, 'date': entry.get('d', ''), 'file': 'thebound.html',
         'size': len(html), 'sha256': hashlib.sha256(html).hexdigest(), 'minApk': min_apk,
         'gz': 'thebound.html.gz', 'gzSize': len(gz), 'gzSha256': hashlib.sha256(gz).hexdigest(),
-        'apk': 'https://github.com/ventisca-gif/the-bound/releases/latest',
+        'apk': 'https://github.com/ventisca-gif/the-bound-update/releases/latest',
         'notes': {'es': entry.get('es', []), 'en': entry.get('en', [])},
     }
     open(os.path.join(OUT, 'version.json'), 'w', encoding='utf-8').write(json.dumps(info, ensure_ascii=False, indent=1) + '\n')

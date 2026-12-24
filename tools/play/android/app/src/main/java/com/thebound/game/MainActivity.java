@@ -4,9 +4,13 @@ package com.thebound.game;
 // (WebView a pantalla completa con file:///android_asset/index.html, «atrás» va al juego) y además:
 //   - Google Play Billing: compras únicas (Pase Dorado, packs) que se recuperan solas al reinstalar.
 //   - AdMob: anuncios con recompensa que el jugador elige ver (nunca saltan solos) y el aviso de consentimiento (UMP).
+//   - Actualizaciones de Play dentro de la app (1.0.89): 3+ versiones atrás = obligatoria (pantalla de Google, no deja jugar);
+//     1-2 atrás = aviso que se puede saltar (una vez al día), se baja en segundo plano y el juego pregunta si reiniciar.
 // El juego habla con esto a través de window.TBPlay (métodos de abajo) y recibe respuestas en window.tbPlayEv(tipo, json).
 
 import android.app.Activity;
+import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
@@ -35,6 +39,14 @@ import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
 import com.google.android.gms.ads.rewarded.RewardedAd;
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
+import com.google.android.play.core.appupdate.AppUpdateInfo;
+import com.google.android.play.core.appupdate.AppUpdateManager;
+import com.google.android.play.core.appupdate.AppUpdateManagerFactory;
+import com.google.android.play.core.appupdate.AppUpdateOptions;
+import com.google.android.play.core.install.InstallStateUpdatedListener;
+import com.google.android.play.core.install.model.AppUpdateType;
+import com.google.android.play.core.install.model.InstallStatus;
+import com.google.android.play.core.install.model.UpdateAvailability;
 import com.google.android.ump.ConsentInformation;
 import com.google.android.ump.ConsentRequestParameters;
 import com.google.android.ump.UserMessagingPlatform;
@@ -56,6 +68,12 @@ public class MainActivity extends Activity {
     private final AtomicBoolean adsStarted = new AtomicBoolean(false);
     private RewardedAd rewarded;
     private boolean loadingAd;
+    // actualizaciones dentro de la app
+    private static final int UPD_FORCE_BEHIND = 3;      // versiones de diferencia a partir de las que es obligatoria
+    private static final int UPD_REQ = 7301;
+    private AppUpdateManager upd;
+    private boolean updForced;                           // hay una obligatoria pendiente: se vuelve a mostrar hasta que actualice
+    private final InstallStateUpdatedListener updListener = st -> { if (st.installStatus() == InstallStatus.DOWNLOADED) emit("updReady", "{}"); };
 
     @Override
     protected void onCreate(Bundle b) {
@@ -77,6 +95,7 @@ public class MainActivity extends Activity {
         w.loadUrl("file:///android_asset/index.html");
         startBilling();
         startConsentAndAds();
+        startUpdateCheck();
     }
 
     @Override
@@ -95,10 +114,60 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume(); w.onResume();
         if (billing != null && billing.isReady()) queryOwned();   // compras pendientes que se pagaron fuera (p. ej. en efectivo)
+        resumeUpdate();
     }
 
     @Override
-    protected void onDestroy() { if (billing != null) billing.endConnection(); super.onDestroy(); }
+    protected void onDestroy() { if (billing != null) billing.endConnection(); if (upd != null) upd.unregisterListener(updListener); super.onDestroy(); }
+
+    // ---------- actualizaciones de Google Play dentro de la app ----------
+    // Solo funciona si la app se instaló desde Play; si algo falla (sin internet, sin Play) se deja jugar normal.
+    private void startUpdateCheck() {
+        try {
+            upd = AppUpdateManagerFactory.create(this);
+            upd.registerListener(updListener);
+            upd.getAppUpdateInfo().addOnSuccessListener(this::onUpdateInfo);
+        } catch (Throwable t) { upd = null; }
+    }
+
+    private void onUpdateInfo(AppUpdateInfo i) {
+        if (i.installStatus() == InstallStatus.DOWNLOADED) { emit("updReady", "{}"); return; }
+        if (i.updateAvailability() != UpdateAvailability.UPDATE_AVAILABLE) return;
+        int behind = i.availableVersionCode() - BuildConfig.VERSION_CODE;
+        if (behind >= UPD_FORCE_BEHIND && i.isUpdateTypeAllowed(AppUpdateType.IMMEDIATE)) {
+            updForced = true; emit("updForce", "{\"behind\":" + behind + "}"); launchUpdate(i, AppUpdateType.IMMEDIATE);
+        } else if (behind >= 1 && i.isUpdateTypeAllowed(AppUpdateType.FLEXIBLE)) {
+            SharedPreferences sp = getSharedPreferences("tbupd", MODE_PRIVATE);
+            long day = System.currentTimeMillis() / 86400000L;
+            if (sp.getLong("askDay", -1) == day) return;   // el aviso suave, como mucho una vez al día
+            sp.edit().putLong("askDay", day).apply();
+            launchUpdate(i, AppUpdateType.FLEXIBLE);
+        }
+    }
+
+    private void launchUpdate(AppUpdateInfo i, int type) {
+        try { upd.startUpdateFlowForResult(i, this, AppUpdateOptions.newBuilder(type).build(), UPD_REQ); }
+        catch (Throwable t) { updForced = false; }
+    }
+
+    // al volver a la app: si la obligatoria se canceló o quedó a medias, se vuelve a pedir
+    private void resumeUpdate() {
+        if (upd == null) return;
+        upd.getAppUpdateInfo().addOnSuccessListener(i -> {
+            if (i.installStatus() == InstallStatus.DOWNLOADED) emit("updReady", "{}");
+            else if (i.updateAvailability() == UpdateAvailability.DEVELOPER_TRIGGERED_UPDATE_IN_PROGRESS && updForced) launchUpdate(i, AppUpdateType.IMMEDIATE);
+            else if (updForced && i.updateAvailability() == UpdateAvailability.UPDATE_AVAILABLE) launchUpdate(i, AppUpdateType.IMMEDIATE);
+        });
+    }
+
+    @Override
+    protected void onActivityResult(int req, int res, Intent data) {
+        super.onActivityResult(req, res, data);
+        if (req != UPD_REQ || !updForced || res == RESULT_OK) return;
+        // canceló la obligatoria (botón atrás): se vuelve a mostrar; si Play dio error, se deja jugar para no bloquear a nadie
+        if (res == RESULT_CANCELED) upd.getAppUpdateInfo().addOnSuccessListener(i -> { if (i.updateAvailability() == UpdateAvailability.UPDATE_AVAILABLE) launchUpdate(i, AppUpdateType.IMMEDIATE); });
+        else updForced = false;
+    }
 
     // ---------- avisos al juego ----------
     private void emit(String type, Object data) {
@@ -234,6 +303,7 @@ public class MainActivity extends Activity {
                 return o.toString();
             } catch (Exception e) { return "{}"; }
         }
+        @JavascriptInterface public void updInstall() { if (upd != null) runOnUiThread(() -> upd.completeUpdate()); }
         @JavascriptInterface public void prices() { if (billing != null && billing.isReady()) queryProducts(); }
         @JavascriptInterface public void owned() { if (billing != null && billing.isReady()) queryOwned(); }
         @JavascriptInterface public void buy(String id) { MainActivity.this.buy(id); }
