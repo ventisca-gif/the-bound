@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '8.21', GAME_BUILD = 443;
+const GAME_VER = '8.22', GAME_BUILD = 444;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound-update';   // 8.20: el actualizador lee del repositorio público de descargas (el del código pasa a privado)
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "8.22", "b": 444, "d": "2026-12-24", "es": ["🐾 Los 95 enemigos y jefes con dibujo HD (Rey Slime, Kraken, Faraón, Mantis de jade, los de la Torre…) ahora miran y atacan hacia donde van: antes muchos se veían siempre de frente y atacaban solo hacia un lado.", "💥 Mejor animación con el mismo dibujo: se aplastan y estiran al caminar, toman impulso y brillan al golpear, embisten hacia ti de frente y de espaldas, y retroceden al recibir daño. Se preparan en ratos libres para que no den tirones."], "en": ["🐾 The 95 enemies and bosses with HD art (Slime King, Kraken, Pharaoh, Jade Mantis, the Tower bosses…) now face and attack the way they move: many used to always face front and attack to one side only.", "💥 Better animation with the same art: they squash and stretch as they walk, wind up and flash when they strike, lunge at you from the front and back, and recoil when hit. They are prepared in spare moments so they do not cause stutters."]},
 {"v": "8.21", "b": 443, "d": "2026-12-24", "es": ["👆 Arreglado: al tocar «Hablar» con un NPC (o el ataque, el dash o una habilidad) se elegía sola la opción del diálogo que quedaba debajo del dedo. Ahora un toque corto abre el diálogo y puedes elegir con calma."], "en": ["👆 Fixed: tapping «Talk» with an NPC (or attack, dash or a skill) picked the dialogue option that ended up under your finger. Now a quick tap opens the dialogue and you can choose calmly."]},
 {"v": "8.20", "b": 442, "d": "2026-12-24", "es": ["🔄 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."], "en": ["🔄 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."]},
 {"v": "8.19", "b": 441, "d": "2026-12-24", "es": ["🎄 El evento de Navidad dura más: el Polo Norte, Krampus, los regalos, el árbol de Albor y el panetón en las ciudades siguen hasta el 31 de enero.", "🎟 Los dos pases de batalla duran 20 días más: ahora terminan el 16 de febrero de 2027 (75 días en total)."], "en": ["🎄 The Christmas event lasts longer: the North Pole, Krampus, the gifts, the Albor tree and the panettone in the cities stay until 31 January.", "🎟 Both battle passes last 20 more days: they now end on 16 February 2027 (75 days in total)."]},

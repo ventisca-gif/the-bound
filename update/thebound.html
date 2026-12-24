@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v8.21 · La Aldea de los Elfos</div>
+  <div class="tfoot">v8.22 · La Aldea de los Elfos</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12902,7 +12902,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '8.21', GAME_BUILD = 443;
+const GAME_VER = '8.22', GAME_BUILD = 444;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound-update';   // 8.20: el actualizador lee del repositorio público de descargas (el del código pasa a privado)
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12910,6 +12910,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "8.22", "b": 444, "d": "2026-12-24", "es": ["\ud83d\udc3e Los 95 enemigos y jefes con dibujo HD (Rey Slime, Kraken, Faraón, Mantis de jade, los de la Torre\u2026) ahora miran y atacan hacia donde van: antes muchos se veían siempre de frente y atacaban solo hacia un lado.", "\ud83d\udca5 Mejor animación con el mismo dibujo: se aplastan y estiran al caminar, toman impulso y brillan al golpear, embisten hacia ti de frente y de espaldas, y retroceden al recibir daño. Se preparan en ratos libres para que no den tirones."], "en": ["\ud83d\udc3e The 95 enemies and bosses with HD art (Slime King, Kraken, Pharaoh, Jade Mantis, the Tower bosses\u2026) now face and attack the way they move: many used to always face front and attack to one side only.", "\ud83d\udca5 Better animation with the same art: they squash and stretch as they walk, wind up and flash when they strike, lunge at you from the front and back, and recoil when hit. They are prepared in spare moments so they do not cause stutters."]},
 {"v": "8.21", "b": 443, "d": "2026-12-24", "es": ["\ud83d\udc46 Arreglado: al tocar «Hablar» con un NPC (o el ataque, el dash o una habilidad) se elegía sola la opción del diálogo que quedaba debajo del dedo. Ahora un toque corto abre el diálogo y puedes elegir con calma."], "en": ["\ud83d\udc46 Fixed: tapping «Talk» with an NPC (or attack, dash or a skill) picked the dialogue option that ended up under your finger. Now a quick tap opens the dialogue and you can choose calmly."]},
 {"v": "8.20", "b": 442, "d": "2026-12-24", "es": ["\ud83d\udd04 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."], "en": ["\ud83d\udd04 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."]},
 {"v": "8.19", "b": 441, "d": "2026-12-24", "es": ["\ud83c\udf84 El evento de Navidad dura más: el Polo Norte, Krampus, los regalos, el árbol de Albor y el panetón en las ciudades siguen hasta el 31 de enero.", "\ud83c\udf9f Los dos pases de batalla duran 20 días más: ahora terminan el 16 de febrero de 2027 (75 días en total)."], "en": ["\ud83c\udf84 The Christmas event lasts longer: the North Pole, Krampus, the gifts, the Albor tree and the panettone in the cities stay until 31 January.", "\ud83c\udf9f Both battle passes last 20 more days: they now end on 16 February 2027 (75 days in total)."]},
@@ -89534,6 +89535,137 @@ document.addEventListener('click', e => {
   TQ21.el = null;   // solo el primer clic tras el toque
   if (fresh && !inside) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
 }, true);
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v822_enemigos_anim.js*/
+// 8.22 (las dos ediciones): mejor animación para los enemigos y jefes con dibujo HD de una sola imagen, sin cambiar
+// el dibujo. Pedido de Sergio: «solo atacan de un lado como un png».
+//  a) Los 92 rediseños de la 7.11 (animados por partes en la 7.12, `v712Atlas`): se arma de nuevo el atlas con las
+//     mismas partes y poses de la 7.12, pero
+//       - la fila «derecha» es siempre el espejo de la «izquierda»: todos miran (y atacan) hacia donde van; antes los
+//         75 dibujados de frente no se volteaban nunca;
+//       - de frente y de espaldas, los dibujados de frente embisten hacia delante (abajo/arriba) en vez de siempre a la
+//         derecha; los de perfil siguen embistiendo hacia su cabeza;
+//       - aplastar y estirar suave de todo el cuerpo al caminar y al atacar, destello en el golpe y retroceso al
+//         recibir daño (los blandos ya se aplastaban en la 7.12).
+//  b) Los 4 jefes de la torre de la 7.10 (`v710Atlas`, una imagen que solo se movía): miran hacia donde van y se
+//     aplastan, inclinan, toman impulso y retroceden con destello.
+// Como antes, cada atlas se arma una sola vez por enemigo, con las mismas medidas y el mismo anclaje en los pies:
+// no cuesta nada por fotograma. No cambian vida, daño, alcance, tiempos ni botín. `X822.off = 1` vuelve al de antes.
+const X822 = { atl: {}, prep: {}, gen: {}, off: 0 };
+// la 7.12 recorta las partes de cada dibujo con getImageData: se guarda para no hacerlo dos veces
+hookAround('v712Prep', (next, id, I, R) => X822.prep[id] || (X822.prep[id] = next(id, I, R)));
+// escala de todo el cuerpo (desde los pies) por animación y cuadro
+const X822_SQ = { idle: [[1, 1], [1.015, 0.985]], walk: [[1.03, 0.97], [0.98, 1.03], [1, 1], [1.02, 0.985]], atk: [[0.96, 1.05], [1.06, 0.95], [1.01, 0.99]], hurt: [[1.05, 0.94]] };
+// se arma por trozos (un cuadro cada vez): x822Rig lo termina de golpe si hace falta ya; x822Next (abajo) lo adelanta en
+// ratos libres cuando el jugador se acerca a su zona, para que no dé tirón al aparecer
+function* x822RigGen(id) {
+  const R = V712_RIG[id], I = V711.img[id]; if (!R || !I) return null;
+  const P = v712Prep(id, I, R); yield;
+  const W = P.W, H = P.H, pad = Math.max(12, Math.round(Math.max(W, H) * 0.22)), bigArm = (R.p || []).some(p => p[0] === 'arm' && Math.abs((p[4] || {}).w || 0) >= 40), padX = Math.round(pad * (bigArm ? 1.45 : 1)), top = pad, BM = 8 + (Math.round(pad * 0.35) & ~1), FWh = (W + padX * 2) & ~1, FHh = (H + top + 8 + BM) & ~1, FW = FWh >> 1, FH = FHh >> 1;
+  const A = Math.max(1.5, H * 0.035), front = R.f !== 'L' && R.f !== 'R', still = R.k === 'still', blob = R.k === 'blob';
+  let N = 0; for (const a in MOBANIM) N = Math.max(N, MOBANIM[a][0] + MOBANIM[a][1]);
+  const hi = mkCanvas(FWh * N, FHh * 4), x = hi.getContext('2d'); x.imageSmoothingEnabled = false;
+  const t = mkCanvas(FWh, FHh), tx = t.getContext('2d'); tx.imageSmoothingEnabled = false;
+  const rowOf = d => DIRS.indexOf(d), LR = rowOf('left'), RR = rowOf('right');
+  for (const dir of ['down', 'left', 'up']) {
+    const oy = rowOf(dir) * FHh, side = dir === 'left';
+    // como en la 7.12: en la fila izquierda los dibujados hacia la derecha se voltean
+    const flip = side && R.f === 'R', fs = side ? (flip ? 1 : -1) : (front ? 0 : (R.f === 'R' ? 1 : -1));
+    const fwd = dir === 'down' ? 1 : -1;   // hacia delante en pantalla para los de frente
+    for (const an in MOBANIM) for (let f = 0; f < MOBANIM[an][1]; f++) {
+      const ox = (MOBANIM[an][0] + f) * FWh, s = v712Pose(R, an, f, A);
+      let [sx, sy] = still || (blob && an !== 'hurt') ? [1, 1] : ((X822_SQ[an] || [])[f] || [1, 1]), dy = 0, fl = s.flash || 0;
+      if (an === 'atk' && f === 1) fl = Math.max(fl, 0.14);
+      if (fs === 0 && !still) {   // de frente o de espaldas: embestida hacia delante y retroceso hacia atrás
+        if (an === 'atk') { dy = [-0.8, 1.6, 0.4][f] * A * fwd; const k = [0.98, 1.05, 1][f] ** fwd; sx *= k; sy *= k; }
+        if (an === 'hurt') dy = -1.2 * A * fwd;
+        dy = Math.min(dy, 3);   // hacia abajo, sin salirse del cuadro
+      }
+      tx.setTransform(1, 0, 0, 1, 0, 0); tx.clearRect(0, 0, FWh, FHh);
+      const footX = FWh / 2, footY = FHh - BM;
+      tx.translate(footX, footY + dy); tx.scale(sx, sy); tx.translate(-footX, -footY);
+      tx.translate(padX, FHh - BM - H); if (flip) { tx.translate(W, 0); tx.scale(-1, 1); }
+      v712Draw(tx, P, R, s, fs);
+      tx.setTransform(1, 0, 0, 1, 0, 0);
+      if (fl) { tx.globalCompositeOperation = 'source-atop'; tx.fillStyle = `rgba(255,255,255,${fl})`; tx.fillRect(0, 0, FWh, FHh); tx.globalCompositeOperation = 'source-over'; }
+      x.drawImage(t, ox, oy); yield;
+    }
+  }
+  // derecha = espejo de la izquierda, cuadro a cuadro
+  for (let c = 0; c < N; c++) { x.save(); x.translate((2 * c + 1) * FWh, 0); x.scale(-1, 1); x.drawImage(hi, c * FWh, LR * FHh, FWh, FHh, c * FWh, RR * FHh, FWh, FHh); x.restore(); }
+  yield; delete X822.prep[id];   // las partes ya no hacen falta
+  const img = mkCanvas(FW * N, FH * 4), ix = img.getContext('2d'); ix.imageSmoothingEnabled = true; ix.drawImage(hi, 0, 0, img.width, img.height);
+  const idx = {}, frames = {}; for (const a in MOBANIM) { idx[a] = MOBANIM[a][0]; frames[a] = MOBANIM[a][1]; }
+  return X822.atl['r:' + id] = { img, hi, fw: FW, fh: FH, idx, frames, ax: FW >> 1, ay: FH - (BM >> 1) };
+}
+function x822Run(key, mk, ms) {   // avanza el trabajo de `key`; ms = tiempo máximo (sin límite: lo termina)
+  if (X822.atl[key]) return X822.atl[key];
+  let g = X822.gen[key]; if (!g) g = X822.gen[key] = mk();
+  const t0 = performance.now();
+  for (;;) { let r; try { r = g.next(); } catch (e) { delete X822.gen[key]; throw e; }
+    if (r.done) { delete X822.gen[key]; return r.value; }
+    if (ms !== undefined && performance.now() - t0 > ms) return null; }
+}
+function x822Rig(id) { return x822Run('r:' + id, () => x822RigGen(id)); }
+hookAround('v712Atlas', (next, id) => {
+  if (X822.off) return next(id);
+  try { const A = x822Rig(id); if (A) return A; } catch (e) { errOnce('x822 ' + id, e); }
+  return next(id);
+});
+// jefes de la torre (7.10): una sola imagen
+function x822Boss(id) { return x822Run('j:' + id, () => x822BossGen(id)); }
+function* x822BossGen(id) {
+  const I = V710J.img[id]; if (!I) return null;
+  const W = I.width, H = I.height, fly = !!V710J.fly[id], FWh = (W + 40 + Math.round(W * 0.14)) & ~1, FHh = (H + 48 + Math.round(H * 0.1)) & ~1, FW = FWh >> 1, FH = FHh >> 1, b = Math.max(2, Math.round(H * 0.035));
+  let N = 0; for (const a in MOBANIM) N = Math.max(N, MOBANIM[a][0] + MOBANIM[a][1]);
+  const K = (sx, sy, sh, dx, dy, fl) => ({ sx, sy, sh, dx, dy, fl: fl || 0 });
+  const POSE = {
+    idle: [K(1, 1, 0, 0, 0), K(1.02, 0.975, 0, 0, 0)],
+    walk: [K(1.03, 0.97, 0, 0, 0), K(0.98, 1.03, -0.05, -b * 0.5, -b * 1.5), K(1, 1, -0.025, 0, -b * 0.7), K(1.02, 0.98, 0.015, 0, 0)],
+    atk: [K(0.96, 1.05, 0.1, b, -b), K(1.06, 0.94, -0.13, -b * 2.2, b * 0.5, 0.18), K(1.01, 0.99, -0.03, -b * 0.8, 0)],
+    hurt: [K(1.05, 0.94, 0.08, b * 1.6, 0, 0.38)],
+  };
+  const hi = mkCanvas(FWh * N, FHh * 4), x = hi.getContext('2d'); x.imageSmoothingEnabled = false;
+  const t = mkCanvas(FWh, FHh), tx = t.getContext('2d'); tx.imageSmoothingEnabled = false;
+  for (let di = 0; di < 4; di++) { const dir = DIRS[di], side = dir === 'left' || dir === 'right', flip = dir === 'right';
+    for (const a in MOBANIM) for (let f = 0; f < MOBANIM[a][1]; f++) {
+      const q = POSE[a][f] || POSE[a][0], ox = (MOBANIM[a][0] + f) * FWh, oy = di * FHh;
+      // de frente/espaldas no se inclina de lado: embiste hacia delante
+      const sh = side ? q.sh : 0, dx = side ? q.dx : 0, fwd = dir === 'up' ? -1 : 1;
+      let dy = q.dy + (side ? 0 : (a === 'atk' ? [-0.6, 1.4, 0.3][f] * b * fwd : a === 'hurt' ? -b * fwd : 0));
+      dy = Math.min(dy, 3);
+      if (fly) dy += a === 'idle' ? (f ? -b * 2.2 : -b) : -b * 1.4;
+      const w2 = Math.round(W * q.sx), h2 = Math.round(H * q.sy), footX = FWh / 2 + dx, footY = FHh - 8 + dy;
+      tx.setTransform(1, 0, 0, 1, 0, 0); tx.clearRect(0, 0, FWh, FHh);
+      tx.setTransform(1, 0, sh, 1, -sh * footY, 0); tx.drawImage(I, 0, 0, W, H, Math.round(footX - w2 / 2), Math.round(footY - h2), w2, h2); tx.setTransform(1, 0, 0, 1, 0, 0);
+      if (q.fl) { tx.globalCompositeOperation = 'source-atop'; tx.fillStyle = `rgba(255,255,255,${q.fl})`; tx.fillRect(0, 0, FWh, FHh); tx.globalCompositeOperation = 'source-over'; }
+      if (flip) { x.save(); x.translate(ox + FWh, oy); x.scale(-1, 1); x.drawImage(t, 0, 0); x.restore(); } else x.drawImage(t, ox, oy);
+      yield;
+    } }
+  const img = mkCanvas(FW * N, FH * 4), ix = img.getContext('2d'); ix.imageSmoothingEnabled = true; ix.drawImage(hi, 0, 0, img.width, img.height);
+  const idx = {}, frames = {}; for (const a in MOBANIM) { idx[a] = MOBANIM[a][0]; frames[a] = MOBANIM[a][1]; }
+  return X822.atl['j:' + id] = { img, hi, fw: FW, fh: FH, idx, frames, ax: FW >> 1, ay: FH - 4 };
+}
+hookAround('v710Atlas', (next, id) => {
+  if (X822.off) return next(id);
+  try { const A = x822Boss(id); if (A) return A; } catch (e) { errOnce('x822 ' + id, e); }
+  return next(id);
+});
+// ratos libres: prepara los dibujos de los enemigos HD de los campamentos y jefes cercanos (hasta 4 ms cada 100 ms)
+function x822Next() {
+  const P = G.P, W = G.world; if (!P || P.map !== 'world' || !W || !W.camps) return null;
+  const px = P.x / 16, py = P.y / 16, near = (o, r) => Math.abs(o.x - px) + Math.abs(o.y - py) < r;
+  const want = (D) => { const h = D && D.art && D.art[4] && D.art[4].hi; if (typeof h !== 'string') return null;
+    if (h.startsWith('v711:')) { const id = h.slice(5); return V711.img[id] && V712_RIG[id] && !X822.atl['r:' + id] ? ['r:' + id, () => x822RigGen(id)] : null; }
+    if (h.startsWith('v710:')) { const id = h.slice(5); return V710J.img[id] && !X822.atl['j:' + id] ? ['j:' + id, () => x822BossGen(id)] : null; }
+    return null; };
+  for (const b of W.bosses || []) if (near(b, 48)) { const w = want(BOSSES[b.id]); if (w) return w; }
+  for (const c of W.camps) if (near(c, 50)) { const w = want(MOBS[c.mob]); if (w) return w; }
+  return null;
+}
+setInterval(() => {
+  try { if (X822.off || document.hidden || G.paused) return; const w = x822Next(); if (w) x822Run(w[0], w[1], 4); } catch (e) { errOnce('x822w', e); }
+}, 100);
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================

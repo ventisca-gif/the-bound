@@ -1,21 +1,23 @@
 {
- "build": 443,
- "ver": "8.21",
+ "build": 444,
+ "ver": "8.22",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94060726,
- "sha256": "5e4fa7190ec89570cf38c2df0b3bd14294dc45ee3bad6cb0d5b26c5fcd42f645",
+ "size": 94072078,
+ "sha256": "f9fe67c5e77e7c5a7b7664b3d7409be06087590e9cee06bd322c2337e7d67f31",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64317325,
- "gzSha256": "860a242c9865333fe3bbb5a3df1435a74e9439f4f790f59124633c520ade037f",
+ "gzSize": 64321280,
+ "gzSha256": "61da23a25f1cf7a94112d1f3ebae1a2d4ef38d39deb002dc352b3e539eb26bd2",
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "👆 Arreglado: al tocar «Hablar» con un NPC (o el ataque, el dash o una habilidad) se elegía sola la opción del diálogo que quedaba debajo del dedo. Ahora un toque corto abre el diálogo y puedes elegir con calma."
+   "🐾 Los 95 enemigos y jefes con dibujo HD (Rey Slime, Kraken, Faraón, Mantis de jade, los de la Torre…) ahora miran y atacan hacia donde van: antes muchos se veían siempre de frente y atacaban solo hacia un lado.",
+   "💥 Mejor animación con el mismo dibujo: se aplastan y estiran al caminar, toman impulso y brillan al golpear, embisten hacia ti de frente y de espaldas, y retroceden al recibir daño. Se preparan en ratos libres para que no den tirones."
   ],
   "en": [
-   "👆 Fixed: tapping «Talk» with an NPC (or attack, dash or a skill) picked the dialogue option that ended up under your finger. Now a quick tap opens the dialogue and you can choose calmly."
+   "🐾 The 95 enemies and bosses with HD art (Slime King, Kraken, Pharaoh, Jade Mantis, the Tower bosses…) now face and attack the way they move: many used to always face front and attack to one side only.",
+   "💥 Better animation with the same art: they squash and stretch as they walk, wind up and flash when they strike, lunge at you from the front and back, and recoil when hit. They are prepared in spare moments so they do not cause stutters."
   ]
  }
 }
