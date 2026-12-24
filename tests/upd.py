@@ -27,7 +27,7 @@ def make(build, ver, broken=False, min_apk=0, bad_sha=False, gz=True, gz_bad=Fal
     open(os.path.join(srv_dir, 'thebound.html'), 'wb').write(h)
     info = {'build': build, 'ver': ver, 'date': '2026-11-20', 'file': 'thebound.html', 'size': len(h),
             'sha256': hashlib.sha256(h + (b'x' if bad_sha else b'')).hexdigest(), 'minApk': min_apk,
-            'apk': 'https://github.com/ventisca-gif/the-bound/releases/latest',
+            'apk': 'https://github.com/ventisca-gif/the-bound-update/releases/latest',
             'notes': {'es': ['Novedad de prueba ' + ver, 'Otra novedad'], 'en': ['Test change ' + ver]}}
     if gz:   # 6.56: copia comprimida
         z = gzip.compress(h, 6, mtime=0)
