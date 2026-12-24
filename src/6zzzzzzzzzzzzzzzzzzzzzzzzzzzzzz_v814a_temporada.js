@@ -7,7 +7,7 @@
 // ============================================================
 const SEASON_SK = [
   { id: 'navidad', ico: '🎄', n: () => L2('Navidad', 'Christmas'), keys: () => Object.keys(XSK).map(k => 'xs_' + k),
-    has: id => !!(xmS().sk || {})[id.slice(3)], how: () => L2('Consíguela en los regalos de Papá Noel (o intercámbiala).', 'Get it from Santa\'s gifts (or trade for it).'),
+    has: id => !!(xmS().sk || {})[id.slice(3)], how: () => L2('Krampus la suelta (20 % por victoria) o intercámbiala.', 'Krampus drops it (20% per win), or trade for it.'),
     desc: id => XSK[id.slice(3)].d() }
 ];
 let seaView = 0;

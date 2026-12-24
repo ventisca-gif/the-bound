@@ -12,7 +12,7 @@
 // Sin degradados ni texto por fotograma: la viñeta y el saco son lienzos guardados.
 // ============================================================
 BOSSES.xm_krampus.moves = ['birch', 'chain', 'sack', 'coal', 'bells', 'charge', 'slam'];
-const XKB = { hits: [100, 150], dmg: [0.11, 0.16], night: 0, chain: null };
+const XKB = { hits: [70, 110], dmg: [0.075, 0.11], night: 0, chain: null };   // 8.15: antes 100-150 golpes y 11-16 %
 const xkbOn = m => m && m.mid === 'xm_krampus' && !m.dying && !m.remove;
 function xkbScale(m) { const P = G.P, S = P && P.S; if (!S) return; const t = clamp(((P.lv | 0) - 1) / ((MAXLV || 700) - 1), 0, 1);
   const crit = 1 + Math.min(100, S.crit || 0) / 100 * Math.max(0, ((S.critD || 150) - 100) / 100), hit = Math.max(1, S.atk * dmgRedM(m.df, m.lv) * crit);
@@ -38,7 +38,7 @@ const XKB_MV = {
   sack(m) { const P = G.P, x = P.x, y = P.y; xkbName(m, '¡Al saco!', 'Into the sack!'); xkbPose(m, 0.95); m.kSackCd = G.t + 11;
     xkbFx('sackfall', x, y, 0.95); telegraph({ shape: 'circle', x, y, r: 30, dur: 0.95, col: 'rgba(120,70,30,0.25)', cb: () => { const P = G.P; xkbDust(x, y, ['#7a5428', '#a8763c', '#d8a868']); addFx({ type: 'ring', x, y, r: 40, dur: 0.4, col: '#d8a868' }); G.shake = Math.max(G.shake, 3);
       if (dist2(P.x, P.y, x, y) < 30 * 30 && !(P.ifr > 0)) { P.rootT = Math.max(P.rootT || 0, 1.8); P.kSack = G.t + 1.8; floatText(P.x, P.y - 44, L2('¡EN EL SACO!', 'IN THE SACK!'), '#ffd86a', true); floatText(P.x, P.y - 30, L2('Esquiva para salir', 'Dodge to escape'), '#ffffff');
-        let n = 0; const tick = () => { const P = G.P; if (!(P.kSack > G.t) || P.dead || !xkbOn(m)) { P.kSack = 0; return; } xkbHurt(m, 0.45); m.hp = Math.min(m.maxhp, m.hp + m.maxhp * 0.02); if (++n < 3) setTimeout(tick, 550); }; setTimeout(tick, 450); } } }); m.busyT = 1.1; },
+        let n = 0; const tick = () => { const P = G.P; if (!(P.kSack > G.t) || P.dead || !xkbOn(m)) { P.kSack = 0; return; } xkbHurt(m, 0.3); m.hp = Math.min(m.maxhp, m.hp + m.maxhp * 0.015); if (++n < 3) setTimeout(tick, 550); }; setTimeout(tick, 450); } } }); m.busyT = 1.1; },
   coal(m) { xkbName(m, '¡Lluvia de carbón!', 'Coal shower!'); xkbPose(m, 0.5); const n = m.enraged ? 9 : 7;
     for (let k = 0; k < n; k++) setTimeout(() => { if (!xkbOn(m)) return; const P = G.P, x = P.x + (Math.random() - 0.5) * 100, y = P.y + (Math.random() - 0.5) * 66;
       xkbFx('coal', x, y, 0.8); telegraph({ shape: 'circle', x, y, r: 22, dur: 0.8, col: 'rgba(40,30,30,0.3)', cb: () => { const P = G.P; if (dist2(P.x, P.y, x, y) < 22 * 22) xkbHurt(m, 0.9, { burn: 1 }); xkbDust(x, y, ['#1a1214', '#3a2e30', '#ff8a2a']); addFx({ type: 'boom', x, y, r: 16, dur: 0.35, col: '#ff7a2a' }); if (!xkbLow()) burst(x, y - 4, 5, { sp: 50, up: 70, g: 60, life: 0.7, c: ['#ffd84a', '#ff8a2a', '#ff4a1a'], s: 1 }); xkbFx('scorch', x, y, 2.2); } }); }, k * 140); m.busyT = 0.9; },
@@ -57,13 +57,13 @@ hookAround('pickBossMove', (next, m, d) => { if (!xkbOn(m)) return next(m, d);
   if (pool.length > 1) pool = pool.filter(x => x !== m.lastMv); return pool[Math.floor(Math.random() * pool.length)] || 'birch'; });
 // --- pasivas ---
 hookAfter('hurtPlayer', () => { const m = XMK_ST.m, P = G.P; if (!xkbOn(m) || P.lastHurt !== G.t || P.map !== m.map) return;
-  m.kSt = Math.min(5, (m.kSt | 0) + 1); m.kStT = G.t; m.atk = Math.round(m.kAtk0 * (1 + 0.06 * m.kSt)); if (m.kSt > 1) floatText(m.x, m.y - (m.hgt || 70) + 4, L2('Castigo ×', 'Punishment ×') + m.kSt, '#ff9a5a'); });
+  m.kSt = Math.min(4, (m.kSt | 0) + 1); m.kStT = G.t; m.atk = Math.round(m.kAtk0 * (1 + 0.04 * m.kSt)); if (m.kSt > 1) floatText(m.x, m.y - (m.hgt || 70) + 4, L2('Castigo ×', 'Punishment ×') + m.kSt, '#ff9a5a'); });
 { let acc = 0; V33_TICKS.push(dt => { const m = XMK_ST.m; if (!xkbOn(m)) return; dt = dt || 0.016;
   // pose de ataque sostenida
   if (m.kRaise > G.t) { m.anim = 'atk'; m.af = 0; m.at = 0; } else if (m.kStrike > G.t) { m.anim = 'atk'; m.af = 1; m.at = 0; }
   if (m.kSt && G.t - m.kStT > 6) { m.kSt = 0; m.atk = m.kAtk0; }
   acc += dt; if (acc < 0.5) return; acc = 0;
-  if (m.state === 'fight' && m.hp < m.maxhp && G.t - (m.lastHit || 0) > 4) { const h = Math.round(m.maxhp * 0.01); m.hp = Math.min(m.maxhp, m.hp + h); floatText(m.x, m.y - (m.hgt || 70), '+' + h, '#7aff8a'); } }); }
+  if (m.state === 'fight' && m.hp < m.maxhp && G.t - (m.lastHit || 0) > 5) { const h = Math.round(m.maxhp * 0.005); m.hp = Math.min(m.maxhp, m.hp + h); floatText(m.x, m.y - (m.hgt || 70), '+' + h, '#7aff8a'); } }); }
 // --- dibujos: cadena lanzada, saco sobre el jugador y viñeta de la Noche de Krampus ---
 const XKB_ART = {};
 function xkbSackSpr() { return XKB_ART.sack || (XKB_ART.sack = xmArt(20, 22, (g, r, el, poly) => { el(20, 26, 15, 16, '#5a3a1a'); el(19, 25, 13, 14, '#7a5428'); el(15, 21, 6, 7, '#a8763c'); r(12, 8, 16, 6, '#6a4a2a'); r(10, 12, 20, 3, '#c8a050');
