@@ -1,29 +1,41 @@
 {
- "build": 437,
- "ver": "8.15",
+ "build": 438,
+ "ver": "8.16",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93902776,
- "sha256": "a1e2968b1e9e09d3b7310245de0f74d69e03a219c51a738d1d72d7fe942629ea",
+ "size": 94040850,
+ "sha256": "a1a2ca33f4102f542fe3ad38fe2481fa5b25600f0595cc2c6439b99c4da23f3a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64250502,
- "gzSha256": "22478aa7f9902dd4122ff0319841448e6afd6e4279382d27973d46d2108185be",
+ "gzSize": 64311257,
+ "gzSha256": "d976815f452e4ee8b86f7eca6c2c83363133e36bc89b98efe9444c31d4af4e03",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "💬 Arreglado: los diálogos de Krampus (y de quien no está en el mapa) no se podían pasar tocando; solo dejaba Saltar.",
-   "😈 Krampus es más fácil: menos vida (70-110 golpes tuyos) y menos daño; Castigo sube un 4 % por golpe (máximo 4) y se cura más lento. La Noche de Krampus ahora tiene nieve oscura cayendo.",
-   "🏃 Esquivar ya no tiene recarga, salvo en PvP (cuando te pega otro jugador online o en el multijugador local): ahí vuelve en 2 s y sale el número.",
-   "🎁 Recompensas más difíciles: el Regalo de Navidad da 18 % una prenda navideña, 5 % un arma secundaria y si no Carbón; el Regalo sorpresa también da Carbón. Las habilidades navideñas ya no salen en regalos ni en la tienda: las suelta Krampus (20 % por victoria). La ropa en la tienda de Santa cuesta 450 🍬 y los regalos más.",
-   "🦊 Mascotas: el animal domesticado que te sigue (ciervo, zorro o gato callejero) sale ahora en 🐾 Mascotas, donde puedes mandarlo a casa, elegir otro para que te siga o dejarlo libre."
+   "🏘 El Polo Norte crece: al este está la Aldea de los Elfos, con cabañas de troncos con torre, la Casa del Taller con murales de Papá Noel, farolas de piedra y el establo de Rodolfo. De noche todo se oscurece y se encienden ventanas, farolas y luces de colores.",
+   "🧝 8 duendes y duendas nuevos con frases nuevas, y frases nuevas para los de siempre.",
+   "⭐ Mascota exclusiva Estrellita Polar (+6 % de ataque y +4 % de crítico, ilumina la noche): sale en «Chocolate para los duendes» de la Señora Noel, que se repite. 1 % por intento y segura al intento 40. Las mascotas exclusivas tienen recuadro rojo.",
+   "🦌 Misión extra de Rodolfo con cinemáticas y su historia: de noche te sigue alumbrando con su nariz y bajas por las 7 chimeneas de la aldea. Primera vez: la mascota Rodolfito (segura), Astas y Jersey de Rodolfo y el arma secundaria Faro de Rodolfo. Durante la ronda vas montado en Rodolfo, volando de tejado en tejado. Luego se repite por cascabeles.",
+   "📖 Lo que completas en Navidad (misiones de la historia, Krampus, el reparto, el chocolate y la ronda) sale en Misiones › Hechas con la fecha, y el Libro › Historias extra tiene 8 capítulos nuevos de Navidad en el Polo Norte que se abren al descubrirlos.",
+   "🎁 Reparto de regalos arreglado: los 4 vecinos están siempre en la plaza de Albor (de día y de noche), llevan un regalo encima, la flecha dorada va a ellos aunque sigas otra misión y Papá Noel te dice dónde están.",
+   "📖 Papá Noel te deja repetir toda la historia de la Estrella cuando la terminas.",
+   "💨 Dash: 0,5 s de enfriamiento fuera de los duelos.",
+   "🐎 Si te pegan o atacas, te bajas de la montura (también en PvP) y no puedes volver a subir durante 3 s.",
+   "🗡 Las armas secundarias navideñas se ven en la mano (sin el palo) y, activadas, ya no atacas a la vez con tu arma principal.",
+   "🐾 En la tienda y en Mascotas ya no salen precios «0 oro» o «NaN oro» de las que no se compran."
   ],
   "en": [
-   "💬 Fixed: Krampus's lines (and those of anyone not on the map) couldn't be advanced by tapping; only Skip worked.",
-   "😈 Krampus is easier: less HP (70-110 of your hits) and less damage; Punishment adds 4% per hit (up to 4) and he heals slower. Krampus Night now has dark snow falling.",
-   "🏃 Dodge has no cooldown anymore, except in PvP (when another online or local-multiplayer player hits you): there it's back in 2 s with the number.",
-   "🎁 Harder rewards: the Christmas gift gives 18% a Christmas outfit piece, 5% a secondary weapon, otherwise Coal; the Surprise gift can also give Coal. Christmas skills are no longer in gifts or the shop: Krampus drops them (20% per win). Outfits in Santa's shop cost 450 🍬 and gifts cost more.",
-   "🦊 Pets: the tamed animal following you (deer, fox or stray cat) now shows up in 🐾 Pets, where you can send it home, pick another to follow you or set it free."
+   "🏘 The North Pole grows: to the east is the Elf Village, with log cabins with towers, the Workshop House with Santa murals, stone lanterns and Rudolph's stable. At night everything goes dark and windows, lanterns and coloured lights come on.",
+   "🧝 8 new elves with new lines, and new lines for the old ones.",
+   "⭐ Exclusive pet Little Polar Star (+6% attack and +4% crit, lights up the night): it comes from Mrs. Claus's repeatable «Hot chocolate for the elves». 1% per try, guaranteed on try 40. Exclusive pets have a red frame.",
+   "🦌 Extra Rudolph quest with cutscenes and his story: at night he follows you lighting the way with his nose and you go down the village's 7 chimneys. First time: the Little Rudolph pet (guaranteed), Rudolph's Antlers and Sweater and the Rudolph's Beacon secondary weapon. During the round you ride Rudolph, flying from roof to roof. Then it repeats for bells.",
+   "📖 What you complete at Christmas (story quests, Krampus, deliveries, the chocolate and the round) shows in Quests › Done with the date, and Book › Extra stories has 8 new Christmas at the North Pole chapters that open as you discover them.",
+   "🎁 Gift delivery fixed: the 4 neighbours are always in Albor's square (day and night), have a gift above them, the golden arrow points to them even if you track another quest and Santa tells you where they are.",
+   "📖 Santa lets you replay the whole Star story once you finish it.",
+   "💨 Dash: 0.5 s cooldown outside duels.",
+   "🐎 If you get hit or attack, you get off your mount (also in PvP) and can't get back on for 3 s.",
+   "🗡 Christmas secondary weapons show in your hand (no staff) and, when on, you no longer attack with your main weapon at the same time.",
+   "🐾 The shop and Pets no longer show «0 gold» or «NaN gold» prices for pets that can't be bought."
   ]
  }
 }

@@ -133,8 +133,8 @@ DLG_HOOKS.push((npc, opts) => { if (!xmLive() || npc.id !== 'xm_santa') return; 
 // ---------------- dash: recarga de 1,5 s ----------------
 let _xmDcd = 0;
 hookBefore('dodgeRoll', () => { _xmDcd = G.P ? (G.P.dashCd || 0) : 0; });
-// 8.15 (Sergio: «el dash ya no tenga cooldown, solo en PvP»): fuera de un duelo (online o local) solo dura la voltereta
-hookAfter('dodgeRoll', () => { const P = G.P; if (!P || _xmDcd > 0 || !(P.dashCd > 0)) return; if (typeof pvpActive === 'function' && pvpActive()) { if (P.dashCd < 1.5) P.dashCd = 1.5; } else P.dashCd = Math.min(P.dashCd, 0.3); });
+// 8.15 (Sergio: «el dash ya no tenga cooldown, solo en PvP»); 8.16 («mejor 0,5 s de cooldown, sin nada es muy OP»): fuera de un duelo 0,5 s
+hookAfter('dodgeRoll', () => { const P = G.P; if (!P || _xmDcd > 0 || !(P.dashCd > 0)) return; if (typeof pvpActive === 'function' && pvpActive()) { if (P.dashCd < 1.5) P.dashCd = 1.5; } else P.dashCd = Math.min(P.dashCd, 0.5); });
 
 // ---------------- 8.11 (Sergio: «cuando pase la habilidad salga en el brazo el cañón o las otras armas secundarias por unos
 // segundos»): al usar un arma secundaria el personaje la saca en la mano con su dibujo (el del icono) durante 1,5 s.

@@ -180,7 +180,7 @@ const XM_POLO = 'xm_polo', XM_FAB = 'xm_fab';
 // noroeste, cueva de Krampus al noreste, establo y trineo al oeste, lago helado al este, campo de bolas de nieve al suroeste.
 const XMP = { portal: [32, 42], tree: [32, 23], santa: [36, 26], fabDoor: [32, 12], casa: [12, 11], cave: [54, 8], arena: [50, 15], stable: [10, 25], sleigh: [11, 33], lake: [44, 21, 57, 31], field: [5, 34, 20, 41], stall: [23, 27] };
 function xmMakePolo() { if (G.maps[XM_POLO]) return G.maps[XM_POLO]; G.ents = G.ents.filter(e => e.map !== XM_POLO);
-  const w = 64, h = 46, N = w * h, I = (x, y) => y * w + x;
+  const w = 100, h = 46, N = w * h, I = (x, y) => y * w + x;   // 8.16: 64 → 100 (la Aldea de los Elfos, al este; v816b)
   const M = { id: XM_POLO, w, h, ter: new Uint8Array(N).fill(T.FLOOR), lvl: new Uint8Array(N), reg: new Uint8Array(N), flags: new Uint8Array(N), isWorld: false, chunks: new Map(), dark: 0, music: 'town', I, camps: [], bossAt: [], halos: [], temples: [], xm: 1, xk: new Uint8Array(N) };
   const set = (x, y, k, solid) => { if (x < 0 || y < 0 || x >= w || y >= h) return; M.xk[I(x, y)] = k; if (solid) M.ter[I(x, y)] = T.IWALL; };
   // borde: nieve profunda (sólida) de 2 casillas con un bosque de pinos encima

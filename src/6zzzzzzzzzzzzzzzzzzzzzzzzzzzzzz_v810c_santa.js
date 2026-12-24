@@ -139,6 +139,8 @@ const XM_MIS = [null,
   { n: () => L2('La Estrella del Gran Árbol', 'The Great Tree\'s Star'), go: () => L2('Lleva la Estrella a Papá Noel, en la plaza del Gran Árbol.', 'Take the Star to Santa, in the Great Tree square.'), at: () => XMP.santa },
 ];
 const XM_DELIV = ['mira', 'rolf', 'pip', 'marta'];
+// 8.16 (Sergio: «no te guía, de noche y de día desaparecen»): el reparto diario solo con vecinos que siempre están en la plaza de Albor
+const XM_DPOOL = ['mira', 'rolf', 'pip', 'marta', 'greta', 'tomas'];
 function xmMisText() { const S = xmS(); if (!xmLive()) return ''; if (S.st >= 8) { const D = xmDaily(); return D && !D.done ? '🎁 ' + L2('Reparto del día: ', 'Today\'s delivery: ') + D.got.length + '/' + D.who.length : ''; }
   if (!S.st) return '🎄 ' + L2('Entra al portal navideño de Albor', 'Go through the Christmas portal in Albor'); const m = XM_MIS[S.st]; if (!m) return '';
   if (S.ok) return '🎄 ' + L2('Vuelve con Papá Noel', 'Go back to Santa'); let ex = ''; if (S.st === 2) ex = ' ' + Object.keys(S.rn).length + '/3'; if (S.st === 5) ex = ' ' + Object.keys(S.dl).length + '/4'; if (S.st === 1) ex = ' ' + (S.wr | 0) + '/8'; return '🎄 ' + m.n() + ex; }
@@ -179,7 +181,7 @@ function xmIntro() { const M = G.map, P = G.P, S = xmS(); if (M.id !== 'xm_polo'
 }
 
 // ---------------- diálogos ----------------
-const XM_REW = (n) => { for (let k = 0; k < (n || 1); k++) giveItem('xm_regalo', 1); giveItem('xm_cascabel', 10 * (n || 1)); if (typeof xmMis === 'function') xmMis(); };
+const XM_REW = (n) => { if (!xmS().rep) for (let k = 0; k < (n || 1); k++) giveItem('xm_regalo', 1); giveItem('xm_cascabel', 10 * (n || 1)); /* 8.16: al repetir la historia, solo cascabeles */ if (typeof xmMis === 'function') xmMis(); };
 function xmSantaTalk() { const S = xmS(), PN = XM_NPC.xm_santa[0], M = G.map, santa = G.ents.find(e => e.id === 'xm_santa' && e.map === M.id);
   closeDialog(); if (!santa) return;
   const line = (tx) => ({ say: santa, n: PN, tx }), pl = (tx) => ({ say: 'P', tx });
@@ -237,7 +239,7 @@ function xmFinale() { const M = G.map, S = xmS(), santa = M.santa, PN = XM_NPC.x
     { fn: () => { XM_REW(2); } }, { anim: 'P', an: 'cheer', tt: 1.4 }], () => { for (const e of elves) { e.anim = e.xmWork || 'idle'; e.xcHold = 0; } banner('⭐ ' + L2('¡Navidad salvada!', 'Christmas saved!'), L2('Cada día Papá Noel tiene un reparto nuevo. Los minijuegos dan cascabeles.', 'Every day Santa has a new delivery. The minigames give bells.')); xmHudSet(); }); }
 
 // ---------------- después de la historia: el reparto del día (fecha real) ----------------
-function xmDaily() { const S = xmS(); if (S.st < 8) return null; const day = xmToday(); if (!S.dy || S.dy.d !== day) { const pool = ['mira', 'rolf', 'pip', 'marta', 'greta', 'cuidadora', 'tinta_aprendiz', 'medica_iris', 'caravanero', 'fotografa'].filter(k => NPCS[k]); const who = []; let h = day; while (who.length < 3 && pool.length) { h = (h * 1103515245 + 12345) >>> 0; who.push(pool.splice(h % pool.length, 1)[0]); } S.dy = { d: day, who, got: [], done: 0, on: 0 }; }
+function xmDaily() { const S = xmS(); if (S.st < 8) return null; const day = xmToday(); if (!S.dy || S.dy.d !== day) { const pool = XM_DPOOL.filter(k => NPCS[k]); const who = []; let h = day; while (who.length < 4 && pool.length) { h = (h * 1103515245 + 12345) >>> 0; who.push(pool.splice(h % pool.length, 1)[0]); } S.dy = { d: day, who, got: [], done: 0, on: 0 }; }
   return S.dy.on ? S.dy : null; }
 function xmDailyTalk() { const S = xmS(); closeDialog(); xmDaily(); const D = S.dy, santa = G.ents.find(e => e.id === 'xm_santa' && e.map === G.map.id), PN = XM_NPC.xm_santa[0];
   if (D.done) { xmCine([{ say: santa, n: PN, tx: L2('¡Hoy ya repartiste todo! Vuelve mañana. Mientras, los minijuegos dan cascabeles para el puesto de mi esposa.', 'You\'ve delivered everything today! Come back tomorrow. Meanwhile, the minigames give bells for my wife\'s stall.') }]); return; }
