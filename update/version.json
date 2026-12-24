@@ -1,27 +1,39 @@
 {
- "build": 431,
- "ver": "8.09",
+ "build": 432,
+ "ver": "8.10",
  "date": "2026-12-23",
  "file": "thebound.html",
- "size": 93464387,
- "sha256": "8ce299e5f13e0cdd97df63b645fe3a1a3b2092d831e7719f5c8892a96a2a7e47",
+ "size": 93730418,
+ "sha256": "d0a09da124678bf07f1d0ecc24adb0c0b066727f3961454709f7334d95ac6afb",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64082212,
- "gzSha256": "43aecbef76fa69d2cfff16b62d0a0a90be1f9d4b328c9c2dd816cf8d94d7d02e",
+ "gzSize": 64187037,
+ "gzSha256": "57991553ac46e1499c6727e5e377876543c13c7c55385649a861f20635b1c8e5",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎒 Iconos HD: armas, armaduras, joyas, pociones, minerales, herramientas, trofeos y demás objetos del inventario se ven a 64 px con bordes redondeados, brillo y volumen (se preparan en ratos libres, sin tirones). La comida y la percha de la ropa siguen como siempre.",
-   "✦ El equipo Shiny (armaduras, armas y accesorios) lleva un marco arcoíris en el inventario, en el equipo puesto y en el intercambio.",
-   "🎥 La cámara ya no tiembla al caminar (el héroe bailaba 1 píxel adelante y atrás).",
-   "🧭 Flecha guía más precisa: en «mata slimes verdes» te lleva a los slimes verdes (antes al prado del Rey Slime) y en la misión del Rey Slime sigue al jefe aunque se mueva. Vale para todas las misiones de cazar monstruos y de jefes."
+   "🎄 Navidad en el Polo Norte (hasta el 20 de enero, fecha real): entra por el portal navideño de Aldea Albor (junto al camino del norte). Papá Noel, la Señora Noel, los duendes y los renos te esperan en un mapa HD nevado con trineos, árboles con luces, lago helado y la cueva de Krampus.",
+   "🎬 Historia «La Estrella del Gran Árbol» con cinemáticas en pleno juego (los personajes caminan y hablan): envolver regalos, buscar los renos perdidos, guerra de bolas de nieve, patinaje con estrellas, repartir regalos en Albor y vencer a Krampus. Después, un reparto de regalos nuevo cada día.",
+   "🏭 Fábrica de Santa por dentro: pared de ladrillo con guirnaldas, estanterías llenas de juguetes, mostrador, caballito, tambores, oso gigante, árbol decorado y duendes trabajando en la cinta y en las mesas.",
+   "❄ Bolas de nieve: recógelas en los montones de nieve y lánzalas con ⚔. Minijuegos en el mapa: envolver regalos, guerra de bolas de nieve y patinaje en el lago (dan cascabeles y un regalo al día).",
+   "😈 Krampus, jefe HD sin sangre que se adapta a tu nivel. Se puede volver a retar cada día.",
+   "🎁 Regalos de Papá Noel: dan ropa única e intercambiable (disfraz de árbol, botarga de galleta cabezona, vestido de galleta con medias de rayas y lazo, pijama de galleta) o habilidades de temporada. Nunca se repiten.",
+   "✨ Habilidades de temporada (Tormenta de Nieve, Trineo Fugaz, Lluvia de Regalos y Estrella de Navidad): objetos únicos e intercambiables; al usarlos se activan, salen en Habilidades › Habilidades de temporada y se equipan. Su fuerza y su icono crecen con tu nivel (7 marcos del 1 al 700).",
+   "🌲 Árbol de Navidad HD en Albor y adornos con puesto de panetón en Lima, Lima Norte, Trujillo, Cusco, México y España. Todo se quita solo el 20 de enero.",
+   "🍬 Tienda de Santa: los caramelos se ganan cada 3 misiones de Santa (historia, minijuegos ganados, reparto, Krampus o el encargo repetible de envolver 4 regalos) y compran todo lo del Polo Norte: trajes, habilidades de temporada, armas secundarias y regalos.",
+   "🗡 Armas secundarias de Navidad (se pueden intercambiar): Galleta Navideña (infinita, cura el 40 % de la vida, recarga 60 s; Ramita te la regala en la misión de envolver) y Lanzador de Regalos (a distancia, pega según tu poder; 10 % en los regalos). Nueva habilidad de temporada: Cañón de Bolas de Nieve, que congela poco a poco. El dash ahora recarga en 1,5 s."
   ],
   "en": [
-   "🎒 HD icons: weapons, armour, jewels, potions, ores, tools, trophies and the other inventory items are now 64 px with rounded edges, highlights and volume (prepared in idle time, no stutter). Food and the clothes hanger stay as before.",
-   "✦ Shiny gear (armour, weapons and accessories) has a rainbow frame in the inventory, equipped gear and trades.",
-   "🎥 The camera no longer shakes while walking (the hero jittered 1 pixel back and forth).",
-   "🧭 More accurate guide arrow: “kill green slimes” now leads to green slimes (it used to point to the Slime King's meadow), and the Slime King quest follows the boss as it moves. This works for every monster-hunting and boss quest."
+   "🎄 Christmas at the North Pole (until 20 January, real date): go through the Christmas portal in Albor Village (by the north road). Santa, Mrs. Claus, the elves and the reindeer are waiting on a snowy HD map with sleighs, trees with lights, a frozen lake and Krampus's cave.",
+   "🎬 Story \"The Great Tree's Star\" with in-game cutscenes (characters walk and talk): wrap gifts, find the lost reindeer, snowball fight, skating for stars, deliver gifts in Albor and defeat Krampus. Afterwards, a new gift delivery every day.",
+   "🏭 Inside Santa's Factory: brick wall with garlands, shelves full of toys, counter, rocking horse, drums, giant teddy bear, a decorated tree and elves working on the belt and at the tables.",
+   "❄ Snowballs: pick them up from snow piles and throw them with ⚔. Minigames on the map: gift wrapping, snowball fight and lake skating (they give bells and one gift a day).",
+   "😈 Krampus, an HD boss without blood that adapts to your level. You can challenge him again every day.",
+   "🎁 Santa's gifts: unique tradeable clothes (tree costume, big-head gingerbread mascot, gingerbread dress with striped tights and bow, gingerbread onesie) or seasonal skills. They never repeat.",
+   "✨ Seasonal skills (Snowstorm, Comet Sleigh, Gift Shower and Christmas Star): unique tradeable items; using one activates it, it appears in Skills › Seasonal skills and can be equipped. Their power and icon grow with your level (7 frames from 1 to 700).",
+   "🌲 HD Christmas tree in Albor and decorations with a panettone stall in Lima, Lima Norte, Trujillo, Cusco, Mexico and Spain. Everything goes away by itself on 20 January.",
+   "🍬 Santa's shop: candies are earned every 3 Santa quests (story, won minigames, deliveries, Krampus or the repeatable errand of wrapping 4 gifts) and buy everything from the North Pole: costumes, seasonal skills, secondary weapons and gifts.",
+   "🗡 Christmas secondary weapons (tradeable): Christmas Cookie (infinite, heals 40% of your HP, 60 s cooldown; Twig gives it to you in the wrapping quest) and Gift Launcher (ranged, hits according to your power; 10% in gifts). New seasonal skill: Snowball Cannon, which freezes little by little. Dash cooldown is now 1.5 s."
   ]
  }
 }
