@@ -1,23 +1,25 @@
 {
- "build": 444,
- "ver": "8.22",
+ "build": 445,
+ "ver": "8.23",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94072078,
- "sha256": "f9fe67c5e77e7c5a7b7664b3d7409be06087590e9cee06bd322c2337e7d67f31",
+ "size": 94362971,
+ "sha256": "a8471de005f01b3092157748a72158c2a8c66ef5982313c63c431e6d75c08ed2",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64321280,
- "gzSha256": "61da23a25f1cf7a94112d1f3ebae1a2d4ef38d39deb002dc352b3e539eb26bd2",
+ "gzSize": 64538281,
+ "gzSha256": "b8c7f6565a443887ff3fea5dae0fd80fd04392ff29c0bfeef6cdf38c9657c48e",
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐾 Los 95 enemigos y jefes con dibujo HD (Rey Slime, Kraken, Faraón, Mantis de jade, los de la Torre…) ahora miran y atacan hacia donde van: antes muchos se veían siempre de frente y atacaban solo hacia un lado.",
-   "💥 Mejor animación con el mismo dibujo: se aplastan y estiran al caminar, toman impulso y brillan al golpear, embisten hacia ti de frente y de espaldas, y retroceden al recibir daño. Se preparan en ratos libres para que no den tirones."
+   "🦌 Jefe nuevo: el Guardián Astado, en un claro del Bosque Susurrante, junto al camino al oeste del prado del Rey Slime. Es el primer enemigo esculpido en 3D y pasado a pixel art: frente, perfil y espalda de verdad, con 8 cuadros de caminata y 8 de ataque. Se adapta a tu fuerza, así que sirve a cualquier nivel.",
+   "🌿 Sus ataques: Zarpazo del bosque (cono delante), Raíces vivas (una línea de raíces que te atrapa) y Bramido del claro (dos anillos que frenan). Además embiste.",
+   "💥 Arreglado: los jefes y enemigos cortaban la animación de su golpe normal en el primer cuadro si estabas cerca. Ahora se ve entera (el daño y los tiempos no cambian)."
   ],
   "en": [
-   "🐾 The 95 enemies and bosses with HD art (Slime King, Kraken, Pharaoh, Jade Mantis, the Tower bosses…) now face and attack the way they move: many used to always face front and attack to one side only.",
-   "💥 Better animation with the same art: they squash and stretch as they walk, wind up and flash when they strike, lunge at you from the front and back, and recoil when hit. They are prepared in spare moments so they do not cause stutters."
+   "🦌 New boss: the Antlered Guardian, in a clearing of the Whispering Forest, by the road west of the Slime King's meadow. It is the first enemy sculpted in 3D and turned into pixel art: real front, side and back views, with 8 walking and 8 attack frames. It adapts to your strength, so it suits any level.",
+   "🌿 Its attacks: Forest Swipe (cone in front), Living Roots (a line of roots that traps you) and Glade Roar (two rings that slow you). It charges too.",
+   "💥 Fixed: bosses and enemies cut their basic attack animation on its first frame when you were close. Now you see all of it (damage and timing are unchanged)."
   ]
  }
 }

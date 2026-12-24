@@ -1,0 +1,12 @@
+# px3d: enemigos esculpidos en 3D y pasados a pixel art
+
+Cada enemigo es un modelo de formas suaves (SDF) con huesos. Se dibuja con trazado de rayos a la resolución final y se cuantiza a rampas de color a mano: sale pixel art con frente, perfil y espalda de verdad, y animación por huesos.
+
+- `motor.py`: formas básicas, trazado, luz, rampas (`mat`) y contorno.
+- `px3d.py`: más formas (`Rock`, `Cry`, `Poly`, `Cone`, `chain`), texturas, estado de la animación (`St`) y modelo (`Mdl`, `@modelo`). Animaciones: idle 4, walk 8, atk 8 (golpe en el cuadro 4), hurt 1.
+- `modelos_*.py`: los modelos por familias. `modelos_01_blobs.py` (slimes y nube) **no se usa en el juego**: Sergio pidió dejarlos como estaban.
+- `prueba.py id1,id2 salida.png`: vista rápida junto al original. `lamina.py "Título" ids salida.png`: lámina de antes y después para enseñar. Las dos necesitan `ORIG` = carpeta con los dibujos originales (`<id>.png`).
+- `hornear.py`: hoja de fotogramas → webp sin pérdida + JS del juego (`PX3_SRC`). Lo carga `PX3` (`src/..._v823b_astado.js`).
+
+Reglas: diseños propios, conservar el diseño de cada enemigo y sustituir un dibujo solo si el nuevo gana de frente al original.
+- `astado.py`, `astado_anim.py`, `motor_astado.py`: el Guardián Astado tal como se hizo (primera versión del motor). `astado_anim.py` escribe `atlas21.png`; luego `hornear.py atlas21.png 208 190 104 174 astado <js>`.
