@@ -90,6 +90,13 @@ Reglas:
 - Muestra el resultado con capturas a `deviceScaleFactor: 2` antes de publicar.
 - **En cada actualización (pedido de Sergio, 7.73):** compara los fps con la versión anterior antes de publicar, con la calidad automática apagada, a CPU ×1, ×4 y ×6 (gama alta, media y baja) en un pueblo con mucha gente (Albor), el Velo Roto, el mar y un interior (`ab.py`/`tiers.sh` de la 7.71 en `docs/NOTAS.md`). Si lo nuevo baja los fps o da tirones, arréglalo antes de publicar. La calidad automática va paso a paso (7.74): modo ligero (< 34 fps) → dibujos HD de aldeas apagados (< 28) → modo optimizado (< 22), y ningún modo frena a 30 fps salvo la casilla «Limitar a 30 FPS».
 
+## Regla permanente de Sergio: diseño de los enemigos (24 dic 2026)
+
+- Los enemigos y jefes van **bien diseñados y detallados, como los dibujos HD de la 7.11 (Rey Slime, Ent, Ignaroth, Faraón, Seraviel…) y el Guardián Astado de la 8.23**: que cada uno **se distinga** a primera vista por su silueta, sus colores y sus detalles. No importa que parezcan algo 3D por la profundidad.
+- **Solo los enemigos.** Los NPC y los jugadores siguen con su diseño normal (chibi HD del motor), igual que lo demás.
+- Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
+- Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
+
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 
 - Todo personaje, cosmético, pelo y aura debe seguir las **estructuras femeninas y masculinas (todas las de `BODY_T`)**, en cuatro direcciones, con el motor original (`drawHero`, `hdDetail`, atlas y anclajes). No sustituir caras, proporciones ni sprites por figuras genéricas.
