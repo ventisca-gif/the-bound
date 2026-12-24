@@ -1,6 +1,6 @@
 // Edición Play Store: sin actualizador interno (se actualiza por la tienda). Versión propia de esta edición:
 // PLAY_VER / PLAY_BUILD (versionName / versionCode del paquete de Play Store). Súbela en cada publicación.
-const PLAY_VER = '1.0.89', PLAY_BUILD = 99;
+const PLAY_VER = '1.0.90', PLAY_BUILD = 100;
 const GAME_VER = PLAY_VER, GAME_BUILD = PLAY_BUILD;
 const PLAY_EDITION = true;
 function tbStart(go) { go(); }

@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v8.20 · La Aldea de los Elfos</div>
+  <div class="tfoot">v8.21 · La Aldea de los Elfos</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -12902,7 +12902,7 @@ function partnerServes() { const P = G.P; if (!P || !P.partner) return false; co
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '8.20', GAME_BUILD = 442;
+const GAME_VER = '8.21', GAME_BUILD = 443;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound-update';   // 8.20: el actualizador lee del repositorio público de descargas (el del código pasa a privado)
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -12910,6 +12910,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "8.21", "b": 443, "d": "2026-12-24", "es": ["\ud83d\udc46 Arreglado: al tocar «Hablar» con un NPC (o el ataque, el dash o una habilidad) se elegía sola la opción del diálogo que quedaba debajo del dedo. Ahora un toque corto abre el diálogo y puedes elegir con calma."], "en": ["\ud83d\udc46 Fixed: tapping «Talk» with an NPC (or attack, dash or a skill) picked the dialogue option that ended up under your finger. Now a quick tap opens the dialogue and you can choose calmly."]},
 {"v": "8.20", "b": 442, "d": "2026-12-24", "es": ["\ud83d\udd04 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."], "en": ["\ud83d\udd04 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."]},
 {"v": "8.19", "b": 441, "d": "2026-12-24", "es": ["\ud83c\udf84 El evento de Navidad dura más: el Polo Norte, Krampus, los regalos, el árbol de Albor y el panetón en las ciudades siguen hasta el 31 de enero.", "\ud83c\udf9f Los dos pases de batalla duran 20 días más: ahora terminan el 16 de febrero de 2027 (75 días en total)."], "en": ["\ud83c\udf84 The Christmas event lasts longer: the North Pole, Krampus, the gifts, the Albor tree and the panettone in the cities stay until 31 January.", "\ud83c\udf9f Both battle passes last 20 more days: they now end on 16 February 2027 (75 days in total)."]},
 {"v": "8.18", "b": 440, "d": "2026-12-24", "es": ["\ud83d\udc87 Peinados arreglados de frente: «Capas abiertas», «Liso largo diagonal», «Ondas a los hombros», «Tirabuzones con flequillo», «Ondas largas abiertas», «Dos trenzas bajas» y los dos bobs ya no tapan los ojos ni la boca con pelo, ni dejan puntos sueltos flotando encima de la cabeza.", "\ud83d\udc87 «Capas abiertas» se veía con huecos y motas: ahora usa de frente el mismo peinado HD que de lado y de espaldas, igual en todas las estructuras de cuerpo."], "en": ["\ud83d\udc87 Front view of hairstyles fixed: Layered curtains, Long straight fringe, Shoulder waves, Ringlets with bangs, Long open waves, Two low braids and both bobs no longer cover the eyes or mouth with hair or leave loose dots floating above the head.", "\ud83d\udc87 Layered curtains looked patchy and speckled: from the front it now uses the same HD hairstyle as from the side and back, on every body type."]},
@@ -89515,6 +89516,24 @@ hookAround('drawHero', (next, p, L, dir, anim, f) => {
   const had = Object.prototype.hasOwnProperty.call(HS, 'ah'); HS.ah = REF_AH[1]; delete HS.refHair;
   try { return next(p, L, dir, anim, f); } finally { HS.refHair = 1; if (!had) delete HS.ah; }
 });
+
+/*@F 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v821_toque.js*/
+// 8.21 (las dos ediciones): «toque fantasma». Los botones del HUD que actúan al apoyar el dedo (Hablar/acción, ataque,
+// dash y habilidades, `hold` de 60_ui.js) abren a veces un diálogo o una ventana justo debajo del dedo; al levantarlo,
+// el teléfono manda el «clic» a lo que quedó debajo (p. ej. una opción del diálogo de un NPC) y se elegía sola.
+// Con el dedo mantenido Android no manda ese clic, por eso solo pasaba con un toque corto. Aquí se descarta el clic
+// que llega poco después de pulsar uno de esos botones si cae fuera del propio botón.
+const TQ21 = { el: null, t: 0, MS: 700, SEL: '#bAct, #bAtk, #bDash, .sk' };
+document.addEventListener('pointerdown', e => {
+  const b = e.target && e.target.closest ? e.target.closest(TQ21.SEL) : null;
+  TQ21.el = b; TQ21.t = b ? performance.now() : 0;
+}, true);
+document.addEventListener('click', e => {
+  if (!TQ21.el) return;
+  const fresh = performance.now() - TQ21.t < TQ21.MS, inside = TQ21.el.contains(e.target);
+  TQ21.el = null;   // solo el primer clic tras el toque
+  if (fresh && !inside) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
+}, true);
 
 /*@F 70_main.js*/
 // ================= BOOT, TITLE, CHARACTER CREATION, LOOP =================
