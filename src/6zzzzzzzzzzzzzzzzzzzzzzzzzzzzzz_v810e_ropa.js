@@ -137,7 +137,8 @@ fitKind('body', 'xm_santasuit', (p, A, s) => { const { tx0, tw, torsoTop: ty, th
   const wy = ty + th - 2; for (let x = Math.floor(bx - rx); x <= Math.ceil(bx + rx); x++) for (let y = wy; y <= wy + 1; y++) if (xmOpaque(p, x, y)) p.set(x, y, K[y === wy ? 2 : 1]);
   if (!up) { const hx2 = side ? Math.round(bx + d * (rx - 2)) : cx - 2; p.rect(hx2, wy - 1, 4, 4, XMC.Au[3]); p.rect(hx2 + 1, wy, 2, 2, K[1]); }
   // pantalón rojo y botas negras
-  for (let y = legTop + 4; y < base; y++) for (let x = tx0 - 2; x <= Rr + 2; x++) if (xmOpaque(p, x, y)) p.set(x, y, y >= base - 4 ? K[y === base - 4 ? 3 : 1] : R[(x <= tx0 + 1) ? 3 : 2]);
+  let fb = base + 4; const rowOp = y => { for (let x = tx0 - 2; x <= Rr + 2; x++) if (xmOpaque(p, x, y)) return true; return false; }; while (fb > legTop + 6 && !rowOp(fb - 1)) fb--;
+  for (let y = legTop + 4; y < fb - 2; y++) for (let x = tx0 - 2; x <= Rr + 2; x++) if (xmOpaque(p, x, y)) p.set(x, y, y >= base - 4 ? K[y === base - 4 ? 3 : 1] : R[(x <= tx0 + 1) ? 3 : 2]);   // 8.11: la suela original se queda (no flota)
 }, {});
 // ---------------- TRAJE Y GORRO DE DUENDE ----------------
 fitKind('body', 'xm_elfo', (p, A, s) => { const { tx0, tw, torsoTop: ty, th, cx, side, up, d, legTop, base } = A, G = XMC.G, R = XMC.R, W = XMC.W, Rr = tx0 + tw - 1;
@@ -152,7 +153,7 @@ fitKind('body', 'xm_elfo', (p, A, s) => { const { tx0, tw, torsoTop: ty, th, cx,
 }, {});
 fitKind('head', 'xm_elfhat', (p, A, s) => { const { hx, hy, hrx, hry, side, up, d, ey } = A, G = XMC.G, R = XMC.R, W = XMC.W, top = hy - hry, cx = hx - 0.5, sk = p.meta && p.meta.sk;
   // orejas puntiagudas
-  if (!up && sk) { const sides = side ? [d] : [-1, 1]; for (const sg of sides) { const ex = Math.round(cx + sg * (hrx + 0.5)); for (let k = 0; k < 4; k++) { p.set(ex + sg * k, ey + 1 - k, sk[k < 2 ? 2 : 3]); if (k < 3) p.set(ex + sg * k, ey + 2 - k, sk[1]); } } }
+  if (!up && sk) { const sides = side ? [d] : [-1, 1]; for (const sg of sides) { const ex = Math.round(cx + sg * (hrx + 0.5)); p.set(ex - sg, ey + 2, sk[1]); p.set(ex - sg, ey + 1, sk[2]); p.set(ex - 2 * sg, ey + 2, sk[1]); p.set(ex - 2 * sg, ey + 1, sk[2]); /* 8.11: raíz de la oreja dentro de la cabeza (no flota) */ for (let k = 0; k < 4; k++) { p.set(ex + sg * k, ey + 1 - k, sk[k < 2 ? 2 : 3]); if (k < 3) p.set(ex + sg * k, ey + 2 - k, sk[1]); } } }
   // banda de rayas
   for (let y = Math.round(top + 1); y <= Math.round(top + 2); y++) for (let x = Math.round(cx - hrx - 0.5); x <= Math.round(cx + hrx + 0.5); x++) p.set(x, y, ((x + y) % 2) ? R[2] : W[3]);
   // cono verde con punta doblada y cascabel
@@ -182,21 +183,28 @@ const XM_ICON_EXTRA = {
     for (let y = 48; y < 62; y += 3) { r(22, y, 6, 2, '#c81e2a'); r(36, y, 6, 2, '#c81e2a'); r(22, y + 2, 6, 1, '#fafcff'); r(36, y + 2, 6, 1, '#fafcff'); } el(46, 6, 5, 4, '#c81e2a'); el(54, 6, 5, 4, '#c81e2a'); el(50, 7, 2, 2, '#9a1620'); r(44, 5, 1, 1, '#ffffff'); r(55, 4, 1, 1, '#ffffff'); },
   c_pijama: (g, r, el, poly) => { r(18, 16, 28, 26, '#7a3e1a'); r(19, 16, 26, 25, '#b86e34'); r(22, 42, 8, 18, '#9a5626'); r(34, 42, 8, 18, '#9a5626'); r(10, 18, 8, 18, '#9a5626'); r(46, 18, 8, 18, '#9a5626'); r(24, 20, 16, 18, '#c81e2a'); for (let y = 20; y < 38; y += 2) { r(22, y, 2, 1, '#ffffff'); r(40, y, 2, 1, '#ffffff'); }
     el(27, 23, 1.5, 1.5, '#ffffff'); el(37, 23, 1.5, 1.5, '#ffffff'); for (const x of [22, 34]) for (let k = 0; k < 4; k++) r(x + k * 2, 56 + (k % 2), 2, 1, '#ffffff'); poly([22, 12, 42, 12, 50, 2, 34, 4], '#a8622e'); r(20, 10, 24, 4, '#fafcff'); el(51, 3, 3, 3, '#ffffff'); for (let x = 24; x < 46; x += 4) el(x, 7, 1.5, 1, '#ffffff'); },
-  _c_santa: (g, r, el, poly) => { el(32, 34, 13, 12, '#f0b48a'); poly([18, 26, 46, 26, 40, 6, 56, 14, 50, 4, 30, 2], '#c81e2a'); r(16, 24, 32, 6, '#fafcff'); el(55, 13, 4, 4, '#ffffff'); poly([18, 36, 46, 36, 42, 54, 32, 62, 22, 54], '#eef2f8'); poly([20, 38, 44, 38, 40, 52, 32, 58, 24, 52], '#ffffff');
+  c_santa: (g, r, el, poly) => { el(32, 34, 13, 12, '#f0b48a'); poly([18, 26, 46, 26, 40, 6, 56, 14, 50, 4, 30, 2], '#c81e2a'); r(16, 24, 32, 6, '#fafcff'); el(55, 13, 4, 4, '#ffffff'); poly([18, 36, 46, 36, 42, 54, 32, 62, 22, 54], '#eef2f8'); poly([20, 38, 44, 38, 40, 52, 32, 58, 24, 52], '#ffffff');
     r(24, 36, 7, 3, '#ffffff'); r(33, 36, 7, 3, '#ffffff'); r(26, 31, 3, 3, '#2a1a12'); r(35, 31, 3, 3, '#2a1a12'); el(31.5, 35, 2.5, 2, '#e8888a'); r(25, 29, 4, 1, '#ffffff'); r(35, 29, 4, 1, '#ffffff'); },
-  _c_elfo: (g, r, el, poly) => { el(32, 38, 12, 12, '#f0b48a'); poly([20, 34, 12, 26, 22, 38], '#e8a07a'); poly([44, 34, 52, 26, 42, 38], '#e8a07a'); poly([20, 30, 44, 30, 50, 6, 58, 10, 36, 2], '#1d6a40'); poly([22, 29, 36, 29, 46, 8, 36, 4], '#3ea064');
+  c_elfo: (g, r, el, poly) => { el(32, 38, 12, 12, '#f0b48a'); poly([20, 34, 12, 26, 22, 38], '#e8a07a'); poly([44, 34, 52, 26, 42, 38], '#e8a07a'); poly([20, 30, 44, 30, 50, 6, 58, 10, 36, 2], '#1d6a40'); poly([22, 29, 36, 29, 46, 8, 36, 4], '#3ea064');
     for (let x = 18; x < 46; x += 4) { r(x, 28, 2, 4, '#c81e2a'); r(x + 2, 28, 2, 4, '#fafcff'); } el(58, 11, 3.5, 3.5, '#e8b020'); el(57, 10, 1.5, 1.5, '#fff2a0'); r(27, 37, 3, 3, '#2a1a12'); r(35, 37, 3, 3, '#2a1a12'); g.strokeStyle = '#c84a4a'; g.lineWidth = 1.5; g.beginPath(); g.arc(32, 42, 4, 0.3, Math.PI - 0.3); g.stroke(); },
 };
 // trajes de Papá Noel, Señora Noel y duende: SOLO para los NPCs (el Pase de Invierno ya trae ropa de Papá Noel y de elfo;
 // no se repiten ni se regalan). Se registran un momento mientras se dibuja el NPC y se quitan después.
-const XM_NPC_COS = { c_xm_santa: ['body', () => ({ k: 'xm_santasuit', m: XMC.R, s: XMC.W, hand: XMC.W })], c_xm_santa_cab: ['head', () => ({ k: 'xm_santab', m: XMC.R })],
+const XM_NPC_COS = { c_xm_santa: ['body', () => ({ k: 'xm_santasuit', m: XMC.R, s: XMC.W })], c_xm_santa_cab: ['head', () => ({ k: 'xm_santab', m: XMC.R })],
   c_xm_noel_cab: ['head', () => ({ k: 'xm_noelcap', m: XMC.R })], c_xm_elfo: ['body', () => ({ k: 'xm_elfo', m: XMC.G, s: XMC.R })], c_xm_elfo_cab: ['head', () => ({ k: 'xm_elfhat', m: XMC.G })] };
 fitKind('head', 'xm_noelcap', (p, A) => { xmSantaHat(p, A, false); if (A.up || A.side) return; for (const ex of A.eyes) { const g2 = XMC.Au[2], ey = A.ey; p.set(ex - 1, ey, g2); p.set(ex + 2, ey, g2); p.set(ex - 1, ey + 1, g2); p.set(ex + 2, ey + 1, g2); p.hl(ex, ey + 2, 2, g2); } }, {});
 function xmNpcCos(fn) { const add = []; for (const id in XM_NPC_COS) if (!COSM[id]) { COSM[id] = { id, n: id, slot: XM_NPC_COS[id][0], vis: XM_NPC_COS[id][1], npc: 1 }; add.push(id); } try { return fn(); } finally { for (const id of add) delete COSM[id]; } }
+// 8.11 (Sergio: «revisa si el traje no está en las dos compras integradas»): el traje no está en el Pase Dorado ni en el
+// Pack Fundador, así que el de Papá Noel del Polo Norte y el de duende vuelven como regalos únicos (son distintos del Pase 2).
+const XM_NPC_N = { c_xm_santa: L2('Traje de Papá Noel del Polo Norte', 'North Pole Santa suit'), c_xm_santa_cab: L2('Gorro con barba de Papá Noel', 'Santa hat with beard'), c_xm_noel_cab: L2('Gorro y gafas de la Señora Noel', 'Mrs. Claus hat and glasses'),
+  c_xm_elfo: L2('Traje de duende de la fábrica', 'Factory elf suit'), c_xm_elfo_cab: L2('Gorro de duende con orejas', 'Elf hat with ears') };
+for (const id in XM_NPC_COS) cosm(id, XM_NPC_N[id], XM_NPC_COS[id][0], XM_NPC_COS[id][1], { src: XMCOS_SRC(), xm: 1 });
 // los objetos únicos de ropa (cada uno con sus dos piezas)
 for (const [id, n, cos, ic, d] of [
   ['xmc_arbol', L2('Disfraz de árbol de Navidad', 'Christmas tree costume'), ['c_xm_arbol', 'c_xm_arbol_cab'], 'c_arbol', L2('Fieltro verde, espumillón dorado, bolas de colores y una estrella en la cabeza.', 'Green felt, gold tinsel, colourful baubles and a star on your head.')],
   ['xmc_galleta', L2('Botarga de galleta de jengibre', 'Gingerbread mascot costume'), ['c_xm_galleta', 'c_xm_galleta_cab'], 'c_galleta', L2('Una cabezota de galleta con glaseado y el cuerpo de galleta con botones de caramelo.', 'A big glazed gingerbread head and a cookie body with candy buttons.')],
   ['xmc_vestido', L2('Vestido de galleta con lazo', 'Gingerbread dress with bow'), ['c_xm_vestido', 'c_xm_lazo'], 'c_vestido', L2('Vestido de jengibre con glaseado ondulado, bolsillos de corazón, medias de rayas y un lazo rojo.', 'Gingerbread dress with wavy icing, heart pockets, striped tights and a red bow.')],
+  ['xmc_santa', L2('Traje de Papá Noel del Polo Norte', 'North Pole Santa suit'), ['c_xm_santa', 'c_xm_santa_cab', 'c_xm_noel_cab'], 'c_santa', L2('El traje rojo de Papá Noel con cinturón y pelo blanco, el gorro con barba y el gorro con gafas de la Señora Noel.', 'Santa\'s red suit with belt and white fur, the hat with beard and Mrs. Claus\'s hat with glasses.')],
+  ['xmc_elfo', L2('Traje de duende de la fábrica', 'Factory elf suit'), ['c_xm_elfo', 'c_xm_elfo_cab'], 'c_elfo', L2('Ropa de los duendes de la fábrica de juguetes: túnica verde con rayas y gorro con orejas puntiagudas.', 'Clothes of the toy factory elves: a striped green tunic and a hat with pointy ears.')],
   ['xmc_pijama', L2('Pijama de galleta con gorro', 'Gingerbread onesie with hat'), ['c_xm_pijama', 'c_xm_gorro'], 'c_pijama', L2('Mono de jengibre con peto rojo, glaseado en los tobillos y gorro de galleta con glaseado.', 'Gingerbread onesie with a red bib, icing on the ankles and an iced gingerbread hat.')]]) {
   xmUni(id, { n, icon: ['xmi', ic], xcos: cos, d: d + ' ' + L2('Solo cambia el aspecto.', 'Appearance only.') }); }

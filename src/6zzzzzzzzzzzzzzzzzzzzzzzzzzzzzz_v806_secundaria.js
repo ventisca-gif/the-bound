@@ -18,13 +18,12 @@ function sec6Set(on, why) { const S = rz9P(); on = !!on; if (!!S.on === on) retu
 hookAround('rz9SecUse', (next) => { const P = G.P; if (!P || G.paused) return; const S = rz9P(), D = S.sec && RZ9_SEC[S.sec];
   if (!D) { if (S.on) sec6Set(false); rz9SecPick(); return; }
   if (S.on) { const w = P.equip && P.equip.weapon && ITEMS[P.equip.weapon.id]; sec6Set(false, '⚔ ' + L2('Vuelves a tu arma principal', 'Back to your main weapon') + (w ? ' · ' + w.n : '')); return; }
-  if (rz9Pvp()) { toast(L2('El arma secundaria no se usa en PvP', 'Secondary weapons can\'t be used in PvP'), 'warn'); return; }
   if (P.lv < D.lv) { toast(L2('Requiere nivel ', 'Requires level ') + D.lv, 'warn'); return; }
   sec6Set(true, '🗡 ' + ITEMS[S.sec].n + ' · ' + L2('activa: tu ataque la usa cada vez que está lista', 'active: your attack uses it whenever it is ready')); });
 // El botón de ataque usa la secundaria cuando está lista; si recarga o no hay a quién, ataca con el arma principal.
 hookAround('basicAttack', (next) => { const P = G.P; if (!P || !sec6On()) return next();
   if (P.dead || P.busy > 0 || P.atkCd > 0 || P.job || P.fishing || G.paused) return next();
-  const S = P.rz9, id = S.sec, D = RZ9_SEC[id]; if (rz9Pvp() || P.lv < D.lv || RZ9.cd > G.t) return next();
+  const S = P.rz9, id = S.sec, D = RZ9_SEC[id]; if (P.lv < D.lv || RZ9.cd > G.t) return next();   // 8.11: también en PvP (acompañamiento: menos daño y más recarga, ver sec11 en v810k)
   const m = nearestMob(P.x, P.y, 220); if (m) { P.dir = dirFromVec(m.x - P.x, m.y - P.y); P.target = m; }
   if (RZ9_FX[D.k](P, D, id) === false) return next();
   setAnim(P, 'atk'); P.loopAnim = false; P.atkCd = P.S.aspd; P.busy = Math.min(0.28, P.S.aspd * 0.8); P.combatT = G.t;
@@ -34,7 +33,7 @@ hookAfter('rz9SecOff', () => { if (!rz9P().sec) sec6Set(false); });
 hookAfter('rz9SecEquip', () => { if (sec6On()) sec6Look(); });
 // Se apaga sola en PvP, sin arma o sin nivel (también al cargar una partida vieja).
 let sec6T = 0; V33_TICKS.push(dt => { sec6T += dt || 0; if (sec6T < 0.5) return; sec6T = 0; const P = G.P, S = P && P.rz9; if (!S || !S.on) return;
-  const D = S.sec && RZ9_SEC[S.sec]; if (!D) sec6Set(false); else if (rz9Pvp()) sec6Set(false, L2('Arma secundaria desactivada: en PvP se usa el arma principal', 'Secondary weapon off: PvP uses your main weapon')); else if (P.lv < D.lv) sec6Set(false); });
+  const D = S.sec && RZ9_SEC[S.sec]; if (!D) sec6Set(false); else if (P.lv < D.lv) sec6Set(false); });
 // Dibujo: con la secundaria activa el personaje la lleva en la mano (también lo ven los demás jugadores).
 hookAfter('gearTiers', (g, P) => { if (!g || !P || P !== G.P || !sec6On()) return; const k = RZ9_SEC[P.rz9.sec].k; if (SEC6_LOOK[k]) { g.sec = k; g.secLv = RZ9_SEC[P.rz9.sec].lv; } });
 hookAfter('cleanGear', (o, g) => { if (o && g && typeof g.sec === 'string' && SEC6_LOOK[g.sec]) { o.sec = g.sec; o.secLv = clamp(+g.secLv | 0, 1, 999); } });
@@ -50,5 +49,5 @@ hookAfter('rz9SecPick', () => { const h = $('#modal .hint'); if (h) h.textConten
 if (typeof GSIS !== 'undefined') GSIS.unshift(['sec806', '🗡 ' + L2('Arma secundaria: activar y desactivar', 'Secondary weapon: on and off'), () => [
   L2('Toca la casilla cuadrada del arma secundaria (a la izquierda de la barra de abajo) o pulsa G para activarla: se ilumina en verde con «ON», tu personaje la lleva en la mano y el botón de ataque la usa cada vez que está lista.', 'Tap the square secondary weapon slot (left of the bottom bar) or press G to turn it on: it glows green with «ON», your character holds it and the attack button uses it whenever it is ready.'),
   L2('Mientras recarga, tu ataque sigue siendo el de tu arma principal. Tócala otra vez para volver a tu arma normal. Mantén pulsado para cambiarla o quitarla.', 'While it recharges, your attack is still your main weapon. Tap it again to go back to your normal weapon. Long-press to change or remove it.'),
-  L2('Se recuerda al guardar y los demás jugadores la ven en tu mano. En duelos y PvP se apaga sola: ahí se usa el arma principal.', 'It is remembered when you save and other players see it in your hand. In duels and PvP it turns off by itself: there your main weapon is used.')
+  L2('Se recuerda al guardar y los demás jugadores la ven en tu mano. En duelos y PvP también sirve, como acompañamiento: hace menos daño y tarda más en recargar.', 'It is remembered when you save and other players see it in your hand. In duels and PvP it also works, as a backup: it deals less damage and takes longer to recharge.')
 ]]);
