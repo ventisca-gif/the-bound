@@ -14,8 +14,7 @@ const XSK = {
   nevada: { n: L2('Tormenta de Nieve', 'Snowstorm'), mp: 30, cd: 16, d: () => L2('Un remolino de nieve gira a tu alrededor 4 s: golpea 6 veces a los enemigos cercanos y los ralentiza.', 'A snow whirl spins around you for 4 s: it hits nearby enemies 6 times and slows them.') },
   trineo: { n: L2('Trineo Fugaz', 'Comet Sleigh'), mp: 24, cd: 12, d: () => L2('Cruzas en un trineo dorado hacia delante y arrollas a todos los enemigos del camino.', 'You dash forward on a golden sleigh and run over every enemy in your path.') },
   regalos: { n: L2('Lluvia de Regalos', 'Gift Shower'), mp: 36, cd: 20, d: () => L2('Caen 8 regalos sobre los enemigos cercanos y estallan en confeti.', '8 gifts fall on nearby enemies and burst into confetti.') },
-  estrella: { n: L2('Estrella de Navidad', 'Christmas Star'), mp: 40, cd: 40, d: () => L2('Una estrella te cura un 30 % de la vida y te da +25 % de ataque y defensa durante 15 s.', 'A star heals 30% of your HP and gives +25% attack and defence for 15 s.') },
-  canon: { n: L2('Cañón de Bolas de Nieve', 'Snowball Cannon'), mp: 28, cd: 14, d: () => L2('Disparas 6 bolas de nieve gigantes seguidas: cada una pega y enfría al enemigo; con 4 impactos se queda congelado (los jefes, menos tiempo).', 'You fire 6 giant snowballs in a row: each one hits and chills the enemy; after 4 hits it freezes solid (bosses for less time).') }
+  estrella: { n: L2('Estrella de Navidad', 'Christmas Star'), mp: 40, cd: 40, d: () => L2('Una estrella te cura un 30 % de la vida y te da +25 % de ataque y defensa durante 15 s.', 'A star heals 30% of your HP and gives +25% attack and defence for 15 s.') }
 };
 // dibujos de los iconos (32×32 a 2×): cada nivel de marco añade detalles
 function xskIconArt(k, t) { return (g, r, el, poly, ln) => { const F = XSK_FRAME[t];

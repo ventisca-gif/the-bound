@@ -34,9 +34,29 @@ XM_ICON_EXTRA.seclanza = (g, r, el, poly, ln) => { el(32, 56, 24, 4, 'rgba(0,0,0
 // las armas (nivel 1: crecen con tu poder)
 RZ9_SEC.xm_sec_galleta = { lv: 1, cd: 60, k: 'xmgal', rar: 5, src: 'xm', n: L2('Galleta Navideña', 'Christmas Cookie'), d: L2('Apoyo: al tocar la casilla te la comes y te cura el 40 % de la vida. Nunca se gasta. Recarga 60 s.', 'Support: tap the slot to eat it and heal 40% of your HP. It never runs out. Cooldown 60 s.') };
 RZ9_SEC.xm_sec_lanza = { lv: 1, cd: 4, k: 'xmlanza', rar: 6, src: 'xm', dmg: 1, n: L2('Lanzador de Regalos', 'Gift Launcher'), d: L2('Daño a distancia: dispara un regalo que estalla en confeti sobre el enemigo y daña a los de alrededor. Pega según tu poder. Recarga 4 s.', 'Ranged damage: fires a gift that bursts into confetti on the enemy and hurts those around it. It hits according to your power. Cooldown 4 s.') };
-const XM_SEC_SRC = { xm_sec_galleta: L2('Se gana en la misión de Papá Noel (envolver regalos) y está en su tienda', 'Earned in Santa\'s quest (wrapping gifts) and sold in his shop'), xm_sec_lanza: L2('10 % en los regalos de Navidad; también en la tienda de Santa', '10% in Christmas gifts; also in Santa\'s shop') };
-for (const id of ['xm_sec_galleta', 'xm_sec_lanza']) { const D = RZ9_SEC[id]; it(id, { n: D.n, t: 'cons', lv: 1, price: 2000, icon: ['xmi', id === 'xm_sec_lanza' ? 'seclanza' : 'secgal'], rar: D.rar, rz9sec: 1,
+RZ9_SEC.xm_sec_canon = { lv: 1, cd: 10, k: 'xmcanon', rar: 6, src: 'xm', dmg: 1, n: L2('Cañón de Bolas de Nieve', 'Snowball Cannon'), d: L2('Daño a distancia: dispara 6 bolas de nieve gigantes seguidas; cada una pega y enfría al enemigo y con 4 impactos se queda congelado (los jefes, menos tiempo). Pega según tu poder. Recarga 10 s.', 'Ranged damage: fires 6 giant snowballs in a row; each one hits and chills the enemy, and after 4 hits it freezes solid (bosses for less time). It hits according to your power. Cooldown 10 s.') };
+const XM_SEC_SRC = { xm_sec_galleta: L2('Se gana en la misión de Papá Noel (envolver regalos) y está en su tienda', 'Earned in Santa\'s quest (wrapping gifts) and sold in his shop'), xm_sec_lanza: L2('10 % en los regalos de Navidad; también en la tienda de Santa', '10% in Christmas gifts; also in Santa\'s shop'), xm_sec_canon: L2('10 % en los regalos de Navidad; también en la tienda de Santa', '10% in Christmas gifts; also in Santa\'s shop') };
+for (const id of ['xm_sec_galleta', 'xm_sec_lanza', 'xm_sec_canon']) { const D = RZ9_SEC[id]; it(id, { n: D.n, t: 'cons', lv: 1, price: 2000, icon: ['xmi', { xm_sec_lanza: 'seclanza', xm_sec_canon: 'seccanon' }[id] || 'secgal'], rar: D.rar, rz9sec: 1,
   d: '🗡 ' + L2('Arma secundaria', 'Secondary weapon') + ' · ' + D.d + ' ' + L2('No se usa en PvP. «Usar» la pone en la casilla secundaria. Se puede intercambiar. ', 'Not usable in PvP. «Use» puts it in the secondary slot. Tradeable. ') + XM_SEC_SRC[id] + '.' }); }
+SEC6_LOOK.xmcanon = { k: 'staff', orb: ['#1a2a4a', '#3a5a8a', '#8ac8ff', '#e4f2ff', '#ffffff'] };
+XM_ICON_EXTRA.seccanon = (g, r, el, poly, ln) => { el(32, 56, 24, 4, 'rgba(0,0,0,.22)'); ln(14, 50, 26, 42, '#5a3a1a', 5); ln(50, 50, 38, 42, '#5a3a1a', 5);
+  g.save(); g.translate(30, 36); g.rotate(-0.55); r(-18, -9, 36, 18, '#1a2438'); r(-18, -9, 36, 5, '#5a6e92'); r(-18, -4, 36, 7, '#34466a'); r(-18, 4, 36, 5, '#141c2c'); for (const x of [-12, 2]) { r(x, -10, 4, 20, '#b08a10'); r(x + 1, -10, 2, 20, '#ffd23a'); } r(16, -11, 7, 22, '#c8a020'); r(17, -11, 5, 22, '#ffe080'); r(-21, -6, 4, 12, '#c81e2a'); g.restore();
+  for (const [x, y, w] of [[24, 54, 7], [40, 54, 7]]) { el(x, y, w, w, '#3a2410'); el(x, y, w - 2.5, w - 2.5, '#8a5a2a'); el(x, y, 2, 2, '#3a2410'); }
+  for (let i = 0; i < 3; i++) { const x = 46 + i * 5, y = 18 - i * 5, rr = 5.5 - i; el(x, y, rr, rr, '#9ab0cc'); el(x - 0.7, y - 0.7, rr - 1, rr - 1, '#f4f8ff'); }
+  for (let a = 0; a < 6; a++) ln(14 + Math.cos(a) * 2, 14 + Math.sin(a) * 2, 14 + Math.cos(a) * 7, 14 + Math.sin(a) * 7, '#bff0ff', 1.6); xmSpark(r, 56, 34, 2, '#ffffff'); };
+RZ9_FX.xmcanon = (P) => { if (!nearestMob(P.x, P.y, 240)) return false; const dmg = P.S.atk * (0.42 + Math.min(700, P.lv) / 700 * 0.22);
+  for (let i = 0; i < 6; i++) delayAct(i * 0.16, () => { const m = nearestMob(P.x, P.y, 240), a = m ? Math.atan2(m.y - P.y, m.x - P.x) : Math.atan2(DIRV[P.dir][1], DIRV[P.dir][0]);
+    XSKC.push({ x: P.x + Math.cos(a) * 10, y: P.y - 6 + Math.sin(a) * 8, vx: Math.cos(a) * 260, vy: Math.sin(a) * 260, t: 0, map: G.map.id, dmg }); burst(P.x + Math.cos(a) * 14, P.y - 8 + Math.sin(a) * 10, 5, { sp: 40, up: 10, g: 0, life: 0.3, c: ['#ffffff', '#e4f2ff'], s: 2 }); sfx('swing'); }); };
+// 8.11: el cañón era una habilidad de temporada en la 8.10; quien la tuviera (objeto o ya activada) recibe el arma
+it('xsk_canon', { n: L2('Cañón de Bolas de Nieve', 'Snowball Cannon'), t: 'cons', price: 0, rar: 6, icon: ['xmi', 'seccanon'], d: L2('Se convierte en el arma secundaria.', 'It turns into the secondary weapon.') });
+sk('xs_canon', 'temporada', 0, 0, RZ9_SEC.xm_sec_canon.n, 'act', 1, null, { mp: 28, cd: 14, icon: ['xmi', 'seccanon'], eff: { k: 'xmsk', m: 1 }, max: 1, xs: 'canon', d: RZ9_SEC.xm_sec_canon.d });   // solo para partidas de la 8.10 (no sale en la lista)
+function xmCanonMigrate() { const P = G.P; if (!P || !P.inv) return; let ch = 0;
+  for (const s of P.inv) if (s && s.id === 'xsk_canon') { s.id = 'xm_sec_canon'; ch = 1; }
+  if (P.xm && P.xm.sk && P.xm.sk.canon) { delete P.xm.sk.canon; giveItem('xm_sec_canon', 1, true); ch = 1; }
+  if (P.skills && P.skills.xs_canon) { delete P.skills.xs_canon; ch = 1; } if (P.slots && P.slots.includes('xs_canon')) { P.slots = P.slots.map(x => x === 'xs_canon' ? null : x); uiDirty.hud = true; ch = 1; }
+  if (ch) { uiDirty.inv = true; markDirty(true); } }
+hookAfter('startGame', () => { try { xmCanonMigrate(); } catch (e) { errOnce('xmcanon', e); } });
+{ let acc = 0; V33_TICKS.push(dt => { acc += dt || 0.016; if (acc < 2) return; acc = 0; xmCanonMigrate(); }); }
 SEC6_LOOK.xmlanza = { k: 'staff', orb: ['#7a1018', '#c81e2a', '#ff5a64', '#ffd23a', '#ffffff'] };
 // galleta: se come al tocar la casilla (no se «activa» como las de ataque)
 function xmEatCookie() { const P = G.P, left = RZ9.cd - G.t; if (left > 0) { toast(ITEMS.xm_sec_galleta.n + ': ' + Math.ceil(left) + ' s', 'info'); return; }
@@ -69,17 +89,18 @@ hookAfter('xmPrize', (r, k, bells, best) => { if (k === 'wrap' ? (best | 0) >= 3
 
 // ---------------- encargo repetible de Santa (envolver 4 regalos → regalo sorpresa) ----------------
 it('xm_regalo2', { n: L2('Regalo sorpresa', 'Surprise gift'), t: 'cons', stack: true, price: 60, rar: 4, icon: ['xmi', 'gift2'], xmGift2: 1,
-  d: L2('Un regalo del encargo de Santa: 10 % Lanzador de Regalos, 5 % algo único de Navidad que te falte; si no, dulces y cascabeles. Ábrelo con «Usar».', 'A gift from Santa\'s errand: 10% Gift Launcher, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».') });
+  d: L2('Un regalo del encargo de Santa: 10 % Lanzador de Regalos, 10 % Cañón de Bolas de Nieve, 5 % algo único de Navidad que te falte; si no, dulces y cascabeles. Ábrelo con «Usar».', 'A gift from Santa\'s errand: 10% Gift Launcher, 10% Snowball Cannon, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».') });
 function xmGiftBanner(txt) { const P = G.P; burst(P.x, P.y - 20, 26, { sp: 80, up: 70, g: 80, life: 1.1, c: ['#ff3a4a', '#ffd23a', '#3ad06a', '#ffffff', '#7a3ae0'] }); sfx('level'); banner('🎁 ' + L2('¡Regalo abierto!', 'Gift opened!'), txt); uiDirty.inv = true; markDirty(true); }
 hookBefore('useItem', (idx) => { const P = G.P, s = P && P.inv[idx], I = s && ITEMS[s.id]; if (!I || !I.xmGift2) return;
   if (P.inv.length >= INV_MAX && (s.q || 1) > 1) { toast(L2('Haz sitio en el inventario para abrir el regalo.', 'Make room in your inventory to open the gift.'), 'warn'); return HOOK_SKIP; }
   if (s.q > 1) s.q--; else P.inv.splice(idx, 1); const R = Math.random(), miss = XM_UNI.filter(id => !xmHas(id)); let txt;
   if (R < 0.10) { giveItem('xm_sec_lanza', 1, true); txt = '🗡 ' + ITEMS.xm_sec_lanza.n + ' (10 %)'; }
-  else if (R < 0.15 && miss.length) { const id = miss[(Math.random() * miss.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n + ' (5 %)'; }
+  else if (R < 0.20) { giveItem('xm_sec_canon', 1, true); txt = '🗡 ' + ITEMS.xm_sec_canon.n + ' (10 %)'; }
+  else if (R < 0.25 && miss.length) { const id = miss[(Math.random() * miss.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n + ' (5 %)'; }
   else { const b = 8 + ((Math.random() * 10) | 0); giveItem('xm_cascabel', b); giveItem('xm_galleta', 1); txt = b + ' 🔔 ' + L2('y una galleta', 'and a cookie'); }
   xmGiftBanner(txt); if (typeof renderPanel === 'function' && !$('#panel').hidden) renderPanel(); return HOOK_SKIP; });
 // el Regalo de Papá Noel: además de lo de siempre, 10 % de Lanzador de Regalos
-hookAfter('xmOpenGift', (txt) => { if (Math.random() >= 0.10) return; giveItem('xm_sec_lanza', 1, true); toast('🗡 ' + L2('¡Y dentro venía un ', 'And inside there was a ') + ITEMS.xm_sec_lanza.n + '! (10 %)', 'ok'); });
+hookAfter('xmOpenGift', (txt) => { for (const id of ['xm_sec_lanza', 'xm_sec_canon']) { if (Math.random() >= 0.10) continue; giveItem(id, 1, true); toast('🗡 ' + L2('¡Y dentro venía un ', 'And inside there was a ') + ITEMS[id].n + '! (10 %)', 'ok'); } });
 hookAfter('xmPrize', (r, k, bells, best) => { const S = xmS(); if (k !== 'wrap' || !S.enc) return; S.encN = (S.encN | 0) + (best | 0);
   if (S.encN >= 4) { S.enc = 0; S.encN = 0; giveItem('xm_regalo2', 1, true); banner('🎁 ' + L2('¡Encargo de Santa listo!', 'Santa\'s errand done!'), L2('Te llevas un Regalo sorpresa. Puedes pedir otro encargo cuando quieras.', 'You get a Surprise gift. You can ask for another errand any time.')); xmMis(); }
   else toast('🎁 ' + L2('Encargo: ', 'Errand: ') + S.encN + '/4', 'quest'); markDirty(true); });
@@ -93,9 +114,9 @@ function xmErrand() { const S = xmS(); closeDialog(); const santa = G.ents.find(
   S.gal = 1; giveItem('xm_sec_galleta', 1, true); markDirty(true); banner('🍪 ' + ITEMS.xm_sec_galleta.n, L2('Ramita te la regala por envolver. Úsala en el inventario y toca la casilla cuadrada para curarte.', 'Twig gives it to you for wrapping. Use it in the inventory and tap the square slot to heal.')); }); }
 
 // ---------------- tienda de Santa (caramelos) ----------------
-function xmCarShop() { const rows = []; const pr = id => { const I = ITEMS[id]; if (id === 'xm_regalo2') return 20; if (id === 'xm_regalo') return 60; if (id === 'xm_sec_galleta') return 80; if (id === 'xm_sec_lanza') return 400;
-    if (I.xsk) return I.xsk === 'canon' ? 280 : 250; return 150; };
-  return ['xm_regalo2', 'xm_regalo', 'xm_sec_galleta', 'xm_sec_lanza'].concat(XM_UNI).filter(id => ITEMS[id]).map(id => [id, pr(id)]); }
+function xmCarShop() { const rows = []; const pr = id => { const I = ITEMS[id]; if (id === 'xm_regalo2') return 20; if (id === 'xm_regalo') return 60; if (id === 'xm_sec_galleta') return 80; if (id === 'xm_sec_lanza') return 400; if (id === 'xm_sec_canon') return 350;
+    if (I.xsk) return 250; return 150; };
+  return ['xm_regalo2', 'xm_regalo', 'xm_sec_galleta', 'xm_sec_lanza', 'xm_sec_canon'].concat(XM_UNI).filter(id => ITEMS[id]).map(id => [id, pr(id)]); }
 function xmSantaShop() { const P = G.P, S = xmS(), have = countItem('xm_caramelo');
   const rows = xmCarShop().map(([id, c]) => { const own = ITEMS[id].xmUni && xmHas(id);
     return `<button class="btn xmcb" data-i="${id}" data-c="${c}" ${have < c ? 'disabled' : ''} style="display:flex;align-items:center;gap:.5em;width:100%;margin:.25em 0">${iconHTML(ITEMS[id].icon, 32)}<span style="flex:1;text-align:left">${esc(ITEMS[id].n)}${own ? ' <small style="opacity:.7">✓ ' + L2('ya la tienes', 'owned') + '</small>' : ''}</span><b>${c} 🍬</b></button>`; }).join('');
@@ -110,3 +131,18 @@ DLG_HOOKS.push((npc, opts) => { if (!xmLive() || npc.id !== 'xm_santa') return; 
 let _xmDcd = 0;
 hookBefore('dodgeRoll', () => { _xmDcd = G.P ? (G.P.dashCd || 0) : 0; });
 hookAfter('dodgeRoll', () => { const P = G.P; if (P && _xmDcd <= 0 && P.dashCd > 0 && P.dashCd < 1.5) P.dashCd = 1.5; });
+
+// ---------------- 8.11 (Sergio: «cuando pase la habilidad salga en el brazo el cañón o las otras armas secundarias por unos
+// segundos»): al usar un arma secundaria el personaje la saca en la mano con su dibujo (el del icono) durante 1,5 s.
+// Coste: un drawImage de una imagen ya hecha mientras dura; nada si no se usa.
+const XMHOLD = { id: null, t: 0, img: {} };
+function xmHoldImg(id) { if (XMHOLD.img[id]) return XMHOLD.img[id]; const sp = ITEMS[id] && ITEMS[id].icon; let c = null;
+  try { if (sp && sp[0] === 'xmi') c = xmIconCanvas(sp[1]); else if (sp && sp[0] === 'rz9s' && typeof rz9IconSec === 'function') { c = mkCanvas(16, 16); rz9IconSec(sp[1]).toCtx(c.getContext('2d'), 0, 0); } } catch (e) { c = null; }
+  return (XMHOLD.img[id] = c); }
+function xmHoldSet(id) { if (!id || !ITEMS[id]) return; XMHOLD.id = id; XMHOLD.t = G.t + 1.5; }
+for (const k in RZ9_FX) { const f = RZ9_FX[k]; if (f.xmh) continue; const w = function (P, D, id) { const r = f.apply(this, arguments); if (r !== false) xmHoldSet(id || (P && P.rz9 && P.rz9.sec)); return r; }; w.xmh = 1; RZ9_FX[k] = w; }
+hookAfter('xmEatCookie', () => { const P = G.P; if (P && RZ9.cd > G.t + 59) xmHoldSet('xm_sec_galleta'); });
+WORLD_DRAW.push((cx, cy) => { if (!XMHOLD.id) return; const P = G.P, left = XMHOLD.t - G.t; if (!P || left <= 0 || P.dead) { XMHOLD.id = null; return; } const img = xmHoldImg(XMHOLD.id); if (!img) return;
+  const d = P.dir || 'down', sx = d === 'left' ? -1 : 1, hx = Math.round(P.x - cx + (d === 'left' ? -7 : d === 'up' ? 6 : 7)), hy = Math.round(P.y - cy - (d === 'up' ? 15 : 12)), S = 20;
+  ctx.save(); ctx.globalAlpha = Math.min(1, left / 0.25) * (d === 'up' ? 0.85 : 1); ctx.imageSmoothingEnabled = false; ctx.translate(hx, hy); ctx.scale(sx, 1); ctx.rotate(d === 'down' ? 0.25 : d === 'up' ? -0.5 : -0.15);
+  ctx.drawImage(img, -S / 2, -S / 2, S, S); ctx.restore(); });
