@@ -178,7 +178,7 @@ function xmIntro() { const M = G.map, P = G.P, S = xmS(); if (M.id !== 'xm_polo'
 }
 
 // ---------------- diálogos ----------------
-const XM_REW = (n) => { for (let k = 0; k < (n || 1); k++) giveItem('xm_regalo', 1); giveItem('xm_cascabel', 10 * (n || 1)); };
+const XM_REW = (n) => { for (let k = 0; k < (n || 1); k++) giveItem('xm_regalo', 1); giveItem('xm_cascabel', 10 * (n || 1)); if (typeof xmMis === 'function') xmMis(); };
 function xmSantaTalk() { const S = xmS(), PN = XM_NPC.xm_santa[0], M = G.map, santa = G.ents.find(e => e.id === 'xm_santa' && e.map === M.id);
   closeDialog(); if (!santa) return;
   const line = (tx) => ({ say: santa, n: PN, tx }), pl = (tx) => ({ say: 'P', tx });

@@ -15,6 +15,7 @@ const XSK = {
   trineo: { n: L2('Trineo Fugaz', 'Comet Sleigh'), mp: 24, cd: 12, d: () => L2('Cruzas en un trineo dorado hacia delante y arrollas a todos los enemigos del camino.', 'You dash forward on a golden sleigh and run over every enemy in your path.') },
   regalos: { n: L2('Lluvia de Regalos', 'Gift Shower'), mp: 36, cd: 20, d: () => L2('Caen 8 regalos sobre los enemigos cercanos y estallan en confeti.', '8 gifts fall on nearby enemies and burst into confetti.') },
   estrella: { n: L2('Estrella de Navidad', 'Christmas Star'), mp: 40, cd: 40, d: () => L2('Una estrella te cura un 30 % de la vida y te da +25 % de ataque y defensa durante 15 s.', 'A star heals 30% of your HP and gives +25% attack and defence for 15 s.') },
+  canon: { n: L2('Cañón de Bolas de Nieve', 'Snowball Cannon'), mp: 28, cd: 14, d: () => L2('Disparas 6 bolas de nieve gigantes seguidas: cada una pega y enfría al enemigo; con 4 impactos se queda congelado (los jefes, menos tiempo).', 'You fire 6 giant snowballs in a row: each one hits and chills the enemy; after 4 hits it freezes solid (bosses for less time).') }
 };
 // dibujos de los iconos (32×32 a 2×): cada nivel de marco añade detalles
 function xskIconArt(k, t) { return (g, r, el, poly, ln) => { const F = XSK_FRAME[t];
@@ -35,6 +36,10 @@ function xskIconArt(k, t) { return (g, r, el, poly, ln) => { const F = XSK_FRAME
   if (k === 'estrella') { const s = 13 + t; g.fillStyle = '#b8860e'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? s * 0.45 : s; g.lineTo(32 + Math.cos(a) * rr, 33 + Math.sin(a) * rr); } g.fill();
     g.fillStyle = '#ffd84a'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? s * 0.34 : s - 2.5; g.lineTo(32 + Math.cos(a) * rr, 33 + Math.sin(a) * rr); } g.fill(); el(29, 29, 3, 2, '#fff8d0');
     for (let i = 0; i < 2 + t; i++) { const a = i * (6.283 / (2 + t)); xmSpark(r, 32 + Math.cos(a) * 21, 33 + Math.sin(a) * 21, 1 + (t >= 4), '#ffffff'); } }
+  if (k === 'canon') { ln(14, 46, 26, 40, '#5a3a1a', 5); ln(50, 46, 38, 40, '#5a3a1a', 5); el(22, 48, 6, 6, '#3a2410'); el(22, 48, 4, 4, '#8a5a2a'); el(42, 48, 6, 6, '#3a2410'); el(42, 48, 4, 4, '#8a5a2a');
+    g.save(); g.translate(30, 36); g.rotate(-0.55); r(-14, -7, 30, 14, '#24324a'); r(-14, -7, 30, 4, t >= 3 ? '#ffd84a' : '#5a6e92'); r(-14, 3, 30, 4, '#141c2c'); r(12, -9, 6, 18, t >= 3 ? '#c8a020' : '#3a4a6a'); r(-16, -5, 3, 10, '#c81e2a'); g.restore();
+    for (let i = 0; i < 2 + (t >> 1); i++) { const x = 44 + i * 5, y = 20 - i * 4; el(x, y, 5 - i * 0.6, 5 - i * 0.6, '#9ab0cc'); el(x - 0.6, y - 0.6, 4 - i * 0.6, 4 - i * 0.6, '#f4f8ff'); }
+    if (t >= 2) for (let a = 0; a < 6; a++) ln(18 + Math.cos(a) * 2, 16 + Math.sin(a) * 2, 18 + Math.cos(a) * 6, 16 + Math.sin(a) * 6, '#bff0ff', 1.5); }
   // número romano del nivel de marco abajo a la derecha (pequeño)
   for (let i = 0; i <= t; i++) r(52 - i * 3, 52, 2, 4, F[1]); }; }
 // icono: ['xmi', 'xsk_<k>_<t>'] se dibuja bajo demanda y se guarda (7 marcos × 4 habilidades como mucho)
@@ -66,8 +71,21 @@ function xskCast(k) { const P = G.P, pw = xskPow(P.lv), atk = P.S.atk * (1 + (P.
     P.x = tx; P.y = ty; P.inv0 = Math.max(P.inv0 || 0, 0.4); G.shake = 3; sfx('swing'); }
   if (k === 'regalos') { const T = G.ents.filter(m => m.type === 'mob' && !m.dying && m.map === G.map.id && Math.hypot(m.x - P.x, m.y - P.y) < 150).slice(0, 8);
     for (let i = 0; i < 8; i++) { const m = T[i % Math.max(1, T.length)], x = m ? m.x : P.x + Math.cos(i * 0.785) * 50, y = m ? m.y : P.y + Math.sin(i * 0.785) * 40; XSKG.push({ x, y, z: 120 + i * 18, c: ['#d8283a', '#2a8a4a', '#3a7ae0', '#ffd23a'][i % 4], map: G.map.id, dmg: atk * 0.6 * pw }); } sfx('buff'); }
+  if (k === 'canon') { for (let i = 0; i < 6; i++) delayAct(i * 0.16, () => { const m = nearestMob(P.x, P.y, 220), a = m ? Math.atan2(m.y - P.y, m.x - P.x) : ang;
+      XSKC.push({ x: P.x + Math.cos(a) * 10, y: P.y - 6 + Math.sin(a) * 8, vx: Math.cos(a) * 260, vy: Math.sin(a) * 260, t: 0, map: G.map.id, dmg: atk * 0.42 * pw }); burst(P.x + Math.cos(a) * 14, P.y - 8 + Math.sin(a) * 10, 5, { sp: 40, up: 10, g: 0, life: 0.3, c: ['#ffffff', '#e4f2ff'], s: 2 }); sfx('swing'); }); }
   if (k === 'estrella') { const h = Math.round(P.S.maxhp * 0.3); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 40, '+' + h, '#6aff7a'); addBuff(P, 'xs_estrella', { atkP: 25, defP: 25 }, 15);
     addFx({ type: 'ring', x: P.x, y: P.y, r: 34, dur: 0.6, col: 'rgba(255,220,90,0.9)' }); burst(P.x, P.y - 30, 24 + t * 3, { sp: 50, up: 40, g: -20, life: 1.1, c: ['#ffd84a', '#ffffff', '#fff2b0'], s: 2 }); sfx('buff'); } }
+// las bolas del cañón: congelan poco a poco (4 impactos = congelado, con el hielo del motor: m.freeze)
+const XSKC = [];
+function xskChill(m) { m.xmFr = (m.xmFr || 0) + 1; m.slow = Math.max(m.slow || 0, 0.8 + m.xmFr * 0.5); if (m.xmFr >= 4) { m.xmFr = 0; m.freeze = Math.max(m.freeze || 0, m.boss ? 0.7 : 2.2);
+    floatText(m.x, m.y - (m.hgt || 30) - 6, '❄ ' + L2('¡Congelado!', 'Frozen!'), '#bff0ff', true); addFx({ type: 'ring', x: m.x, y: m.y, r: 20, dur: 0.6, col: '#bff0ff' }); burst(m.x, m.y - 10, 16, { sp: 50, up: 30, g: 60, life: 0.8, c: ['#ffffff', '#bff0ff', '#8ad0ff'], s: 2 }); }
+  else floatText(m.x, m.y - (m.hgt || 30) - 6, '❄'.repeat(m.xmFr), '#bfe6ff'); }
+V33_TICKS.push(dt => { if (!XSKC.length) return; dt = dt || 0.016; const M = G.map; for (const b of XSKC) { if (b.map !== M.id) { b.dead = 1; continue; } b.t += dt; b.x += b.vx * dt; b.y += b.vy * dt;
+    const ti = tileAt(M, Math.floor(b.x / 16), Math.floor(b.y / 16)); if (b.t > 0.9 || ti < 0 || M.solidO[ti] || SOLID_T[M.ter[ti]]) { b.dead = 1; burst(b.x, b.y - 4, 8, { sp: 50, up: 30, g: 100, life: 0.45, c: ['#ffffff', '#e4eefa'], s: 2 }); continue; }
+    for (const m of G.ents) { if (m.type !== 'mob' || m.dying || m.hp <= 0 || m.map !== M.id || m.friendly) continue; if (Math.hypot(m.x - b.x, m.y - 6 - b.y) > 12 + (m.rad || 8)) continue;
+      b.dead = 1; hitMob(m, b.dmg, {}); xskChill(m); burst(b.x, b.y - 4, 12, { sp: 70, up: 40, g: 100, life: 0.5, c: ['#ffffff', '#e4eefa', '#bfe6ff'], s: 2 }); sfx('hit'); break; } }
+  for (let i = XSKC.length - 1; i >= 0; i--) if (XSKC[i].dead) XSKC.splice(i, 1); });
+WORLD_DRAW.push((cx, cy) => { if (!XSKC.length || typeof xmBallSpr !== 'function') return; const s = xmBallSpr(); for (const b of XSKC) if (b.map === G.map.id) { const x = Math.round(b.x - cx), y = Math.round(b.y - cy); ctx.fillStyle = 'rgba(60,80,110,.25)'; ctx.fillRect(x - 5, y + 5, 10, 2); ctx.drawImage(s, x - 7, y - 7, 14, 14); } });
 // los regalos que caen
 const XSKG = [];
 V33_TICKS.push(dt => { if (!XSKG.length) return; dt = dt || 0.016; for (const g of XSKG) { if (g.map !== G.map.id) { g.dead = 1; continue; } g.z -= 260 * dt; if (g.z <= 0) { g.dead = 1; xskHit(g.x, g.y, 30, g.dmg); burst(g.x, g.y - 6, 16, { sp: 70, up: 60, g: 90, life: 0.8, c: ['#ff3a4a', '#ffd23a', '#3ad06a', '#4aa8ff', '#ffffff'], s: 2 }); sfx('hit'); } }
@@ -77,6 +95,6 @@ V33_TICKS.push(dt => { if (!XSKG.length) return; dt = dt || 0.016; for (const g 
 hookAfter('renderSkills', (r, B) => { const P = G.P, S = xmS(); if (!P || svOn()) return; const own = Object.keys(XSK).filter(k => S.sk[k]); const t = xskTier(P.lv), nx = XSK_TIER[t + 1];
   const rows = Object.keys(XSK).map(k => { const id = 'xs_' + k, s = SK[id], has = !!S.sk[k];
     return `<div class="gsrc" style="${has ? '' : 'opacity:.55'}"><span>${iconHTML(s.icon, 34)} <b>${esc(s.n)}</b> · ${s.cd} s · ${s.mp} ${L2('maná', 'mana')}<br><small>${esc(XSK[k].d())}</small>${has ? `<div class="row">${[0, 1, 2, 3].map(i => `<button class="btn sm" data-xsq="${id}" data-i="${i}">${i + 1}${P.slots[i] === id ? ' ✓' : ''}</button>`).join('')}</div>` : `<br><small>🔒 ${L2('Consíguela en los regalos de Papá Noel (o intercámbiala).', 'Get it from Santa\'s gifts (or trade for it).')}</small>`}</span></div>`; }).join('');
-  const h = `<div class="cqsk xsk"><h3>🎄 ${L2('Habilidades de temporada', 'Seasonal skills')} · ${own.length}/4</h3><p class="hint">${L2('Fuerza ×', 'Power ×')}${xskPow(P.lv).toFixed(2)} · ${L2('marco ', 'frame ')}${t + 1}/7${nx ? ' · ' + L2('el siguiente, a nivel ', 'next one at level ') + nx : ''}</p>${rows}</div>`;
+  const h = `<div class="cqsk xsk"><h3>🎄 ${L2('Habilidades de temporada', 'Seasonal skills')} · ${own.length}/${Object.keys(XSK).length}</h3><p class="hint">${L2('Fuerza ×', 'Power ×')}${xskPow(P.lv).toFixed(2)} · ${L2('marco ', 'frame ')}${t + 1}/7${nx ? ' · ' + L2('el siguiente, a nivel ', 'next one at level ') + nx : ''}</p>${rows}</div>`;
   const R = B.querySelector('.skR') || B; R.insertAdjacentHTML('beforeend', h);
   B.querySelectorAll('[data-xsq]').forEach(b => b.onclick = () => { const id = b.dataset.xsq, i = +b.dataset.i, prev = P.slots.indexOf(id); if (prev >= 0) P.slots[prev] = null; P.slots[i] = id; uiDirty.hud = true; sfx('equip'); renderPanel(); }); });

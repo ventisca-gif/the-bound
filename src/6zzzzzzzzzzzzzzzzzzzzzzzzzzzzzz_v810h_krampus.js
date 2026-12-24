@@ -87,6 +87,6 @@ hookAfter('xmMakePolo', (M) => { if (!M || M.xmKr) return; M.xmKr = 1; xmPut(M, 
 hookAfter('killMob', (r, m) => { if (!m || m.mid !== 'xm_krampus') return; const S = xmS(); XMK_ST.m = null; showBoss(null); setMusic(null);
   if (S.st === 6 && !S.ok) { S.st = 7; S.ok = 0; markDirty(true); setTimeout(() => xmCine([{ say: null, n: 'Krampus', tx: L2('¡Uf! Vale, vale... toma tu estrellita. Pero el año que viene vuelvo.', 'Oof! Fine, fine... take your little star. But I\'ll be back next year.') },
     { fn: () => { burst(G.P.x, G.P.y - 30, 24, { sp: 60, up: 60, g: 60, life: 1.1, c: ['#ffd84a', '#ffffff', '#fff2b0'] }); sfx('coin'); } }, { anim: 'P', an: 'cheer', tt: 1 }], () => { banner('⭐ ' + L2('¡La Estrella del Gran Árbol!', 'The Great Tree\'s Star!'), XM_MIS[7].go()); xmHudSet(); }), 700); }
-  else { S.kd = xmToday(); giveItem('xm_regalo', 1); markDirty(true); } });
+  else { S.kd = xmToday(); giveItem('xm_regalo', 1); if (typeof xmMis === 'function') xmMis(); markDirty(true); } });
 // si sales del Polo Norte en plena pelea, Krampus vuelve a su cueva
 hookBefore('setMap', () => { if (XMK_ST.m) { XMK_ST.m.remove = true; XMK_ST.m = null; showBoss(null); } });

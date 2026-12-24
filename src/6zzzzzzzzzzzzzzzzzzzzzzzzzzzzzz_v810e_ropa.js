@@ -10,7 +10,11 @@
 // ============================================================
 const XMC = { G: pal(['#0e3a22', '#155232', '#1d6a40', '#2a8450', '#3ea064']), Gb: pal(['#5a2c12', '#7a3e1a', '#9a5626', '#b86e34', '#d08a48']), R: pal(['#6a0e16', '#9a1620', '#c81e2a', '#e8404a', '#ff7078']),
   W: pal(['#b8c4d4', '#d8e0ea', '#eef2f8', '#fafcff', '#ffffff']), Au: pal(['#8a5a08', '#c08a10', '#e8b020', '#ffd84a', '#fff2a0']), K: pal(['#0e0a0c', '#1e1418', '#2e2228', '#40343a', '#5a4c52']) };
-const xmOpaque = (p, x, y) => uA(p.get(x, y));
+// píxel opaco del personaje que no es del arma (el arma que cruza las piernas no se pinta de galleta)
+const xmOpaque = (p, x, y) => { const c = p.get(x, y); if (!uA(c)) return false; const W = p.wcol; return !(W && W[y * p.w + x] === c); };
+// recuerda qué píxeles pintó el arma (y con qué color) para no teñirlos con la ropa
+hookAround('drawWeapon', (next, p, ...a) => { if (!p || !p.d || p.d.length > 9216) return next(p, ...a); const b = p.d.slice(), r = next(p, ...a), W = p.wcol || (p.wcol = new Uint32Array(p.d.length));
+  for (let i = 0; i < b.length; i++) if (p.d[i] !== b[i]) W[i] = p.d[i]; return r; });
 // glaseado ondulado (una fila clara que sube y baja)
 function xmIcing(p, x0, x1, y, col, col2) { for (let x = x0; x <= x1; x++) { const w = (x & 3); p.set(x, y + (w === 1 ? -1 : w === 3 ? 1 : 0), col); if (col2 && w === 2) p.set(x, y + 1, col2); } }
 // ---------------- ÁRBOL DE NAVIDAD ----------------
@@ -27,7 +31,7 @@ fitKind('body', 'xm_tree', (p, A, s) => { const { tx0, tw, torsoTop: ty, cx, sid
   const cols = [XMC.R, pal(['#123a8a', '#1e5ac8', '#3a7ae0', '#6aa0ff', '#a8c8ff']), XMC.Au, pal(['#5a1a6a', '#8a2aa0', '#b04ad0', '#d07af0', '#ecb0ff'])];
   let n = 0; for (let y = y0 + 4; y < y1 - 1; y += 3) for (let x = tx0 - 3; x < tx0 + tw + 3; x += 3) { if (hash2(x + (up ? 50 : 0), y, 33) > 0.42 || !xmOpaque(p, x - 1, y) || !xmOpaque(p, x + 2, y)) continue; const B = cols[n++ % 4]; p.set(x, y, B[3]); p.set(x + 1, y, B[2]); p.set(x, y + 1, B[2]); p.set(x + 1, y + 1, B[1]); p.set(x, y, B[4]); }
 }, {});
-fitKind('head', 'xm_treehead', (p, A, s) => { const { hx, hy, hrx, hry, side, up, d, ey, headTop } = A, G = XMC.G, rx = hrx + 1.5, ry = hry + 1.5, cx = hx - 0.5 + (side ? d * 0.5 : 0);
+fitKind('head', 'xm_treehead', (p, A, s) => { const { hx, hy, hrx, hry, side, up, d, ey, headTop } = A, G = XMC.G, rx = hrx * 1.21, ry = hry * 1.2, cx = hx - 0.5 + (side ? d * 0.5 : 0);
   // capucha de fieltro con un hueco para la cara
   const fx = side ? hx + d * 2 - 0.5 : hx - 0.5, fy = ey + 1.6, frx = side ? 3.6 : hrx - 1.6, fry = 3.9;
   for (let y = Math.floor(hy - ry); y <= Math.ceil(hy + ry + 1); y++) for (let x = Math.floor(cx - rx); x <= Math.ceil(cx + rx); x++) { const u = (x + 0.5 - cx) / rx, v = (y + 0.5 - hy) / ry; if (u * u + v * v > 1) continue;
@@ -56,7 +60,7 @@ fitKind('head', 'xm_ginghead', (p, A, s) => { const { hx, hy, hrx, hry, side, up
 }, { face: true });
 fitKind('body', 'xm_gingbody', (p, A, s) => { const { tx0, tw, torsoTop: ty, th, cx, side, up, legTop, base } = A, Gb = XMC.Gb, R = tx0 + tw - 1, W = XMC.W[4];
   for (let y = ty; y < ty + th; y++) for (let x = tx0 - 1; x <= R + 1; x++) { if (!xmOpaque(p, x, y) && (x < tx0 || x > R)) continue; p.set(x, y, Gb[x <= tx0 ? (side ? 2 : 3) : x >= R ? 1 : 2 + ((y + x) % 7 === 0 ? 1 : 0)]); }
-  for (let y = legTop; y < base - 1; y++) for (let x = tx0 - 1; x <= R + 1; x++) if (xmOpaque(p, x, y)) p.set(x, y, Gb[(x <= tx0 + 1) ? 3 : 2]);   // piernas de galleta
+  for (let y = legTop; y < base - 2; y++) for (let x = tx0 - 1; x <= R + 1; x++) if (xmOpaque(p, x, y)) p.set(x, y, Gb[(x <= tx0 + 1) ? 3 : 2]);   // piernas de galleta (los zapatos se quedan)
   xmIcing(p, tx0, R, ty + 1, W);   // glaseado en el cuello
   for (let x = tx0 - 1; x <= R + 1; x++) if (xmOpaque(p, x, base - 3) && ((x & 1) || true)) p.set(x, base - 3, (x & 1) ? W : XMC.W[2]);   // glaseado en los tobillos
   if (!up) { const bx = side ? cx + A.d : cx - 1, B = pal(['#1a3aa0', '#2a5ae0', '#5a8aff', '#a0c0ff']); for (let k = 0; k < 3; k++) { const by = ty + 3 + k * Math.max(2, Math.round((th - 4) / 3)); p.set(bx, by, B[2]); p.set(bx + 1, by, B[1]); p.set(bx, by + 1, B[1]); p.set(bx, by, B[3]); } }
@@ -103,7 +107,7 @@ function xmSantaHat(p, A, beard, Rp, Wp) { const { hx, hy, hrx, hry, side, up, d
   // el cono, doblado hacia un lado (al lado contrario de donde mira)
   const fold = side ? -d : 1, h = 7;
   for (let k = 0; k <= h; k++) { const y = Math.round(top + 1 - k), w = Math.max(1, (hrx + 0.5) * (1 - k / (h + 1.5))), sh = fold * k * k * 0.07; for (let x = Math.round(cx - w + sh); x <= Math.round(cx + w + sh); x++) { const l = (x - (cx + sh)) / Math.max(1, w); p.set(x, y, R[l < -0.4 ? 4 : l < 0.3 ? 3 : 2]); } }
-  const tipX = Math.round(cx + fold * (hrx * 0.9 + 1.5)), tipY = Math.round(top - h + 3); for (let k = 0; k < 4; k++) p.set(Math.round(cx + fold * (hrx * 0.4 + k * 0.7)), Math.round(top - h + 1 + k * 0.6), R[2]);
+  const tipX = Math.round(cx + fold * (hrx * 0.9 + 1.5)), tipY = Math.round(top - h + 3), x0 = Math.round(cx + fold * h * h * 0.07), y0 = Math.round(top + 1 - h); p.line(x0, y0, tipX, tipY, R[2]); p.line(x0, y0 + 1, tipX, tipY + 1, R[3]);
   p.ball(tipX + 0.5, tipY + 0.5, 1.8, 1.8, [W[1], W[2], W[3], W[4]]);
   if (beard && !up) { const ey = A.ey, by0 = ey + 2, by1 = Math.round(hy + hry + 7), bw = side ? 5 : hrx + 1; const bcx = side ? hx - 0.5 + d * 2 : cx;
     for (let y = by0; y <= by1; y++) { const t = (y - by0) / Math.max(1, by1 - by0), w = bw * (1 - Math.pow(t, 2.2) * 0.75) + (t < 0.25 ? 1 : 0); for (let x = Math.round(bcx - w); x <= Math.round(bcx + w); x++) { const n = hash2(x, y, 19); p.set(x, y, W[n < 0.18 ? 1 : n < 0.5 ? 2 : n < 0.85 ? 3 : 4]); } }
@@ -118,7 +122,7 @@ function xmSantaHat(p, A, beard, Rp, Wp) { const { hx, hy, hrx, hry, side, up, d
     if (!side) for (const ex of A.eyes) p.hl(ex - 1, ey - 1, 3, W[4]); else p.hl(A.eyes[0] - 1, ey - 1, 3, W[4]); }
 }
 const XMC_GH = pal(['#4a2410', '#6a3418', '#8a4a22', '#a8622e', '#c07a3a']);
-fitKind('head', 'xm_gingcap', (p, A) => { xmSantaHat(p, A, false, XMC_GH, XMC.W); if (A.up) return; const top = Math.round(A.hy - A.hry); for (let x = Math.round(A.hx - A.hrx); x <= Math.round(A.hx + A.hrx - 1); x++) p.set(x, top - 1 + ((x & 3) === 1 ? -1 : (x & 3) === 3 ? 1 : 0), XMC.W[4]); }, {});
+fitKind('head', 'xm_gingcap', (p, A) => { xmSantaHat(p, A, false, XMC_GH, XMC.W); if (A.up) return; const top = Math.round(A.hy - A.hry); for (let x = Math.round(A.hx - A.hrx); x <= Math.round(A.hx + A.hrx - 1); x++) { const y = top - 1 + ((x & 3) === 1 ? -1 : (x & 3) === 3 ? 1 : 0); if (xmOpaque(p, x, y)) p.set(x, y, XMC.W[4]); } }, {});
 fitKind('head', 'xm_santab', (p, A) => xmSantaHat(p, A, true), {});
 // ---------------- TRAJE DE PAPÁ NOEL ----------------
 fitKind('body', 'xm_santasuit', (p, A, s) => { const { tx0, tw, torsoTop: ty, th, cx, side, up, d, legTop, base } = A, R = XMC.R, W = XMC.W, K = XMC.K, Rr = tx0 + tw - 1;
@@ -159,7 +163,7 @@ fitKind('head', 'xm_elfhat', (p, A, s) => { const { hx, hy, hrx, hry, side, up, 
 const XMCOS_SRC = () => L2('Navidad del Polo Norte (8.10)', 'North Pole Christmas (8.10)');
 cosm('c_xm_arbol', L2('Disfraz de árbol de Navidad', 'Christmas tree costume'), 'body', () => ({ k: 'xm_tree', m: XMC.G, s: XMC.Au }), { src: XMCOS_SRC(), xm: 1 });
 cosm('c_xm_arbol_cab', L2('Capucha de árbol con estrella', 'Tree hood with star'), 'head', () => ({ k: 'xm_treehead', m: XMC.G }), { src: XMCOS_SRC(), xm: 1 });
-cosm('c_xm_galleta', L2('Cuerpo de galleta de jengibre', 'Gingerbread body'), 'body', () => ({ k: 'xm_gingbody', m: XMC.Gb, s: XMC.Gb, hand: XMC.Gb }), { src: XMCOS_SRC(), xm: 1 });
+cosm('c_xm_galleta', L2('Cuerpo de galleta de jengibre', 'Gingerbread body'), 'body', () => ({ k: 'xm_gingbody', m: XMC.Gb, s: XMC.Gb }), { src: XMCOS_SRC(), xm: 1 });
 cosm('c_xm_galleta_cab', L2('Cabezota de galleta de jengibre (botarga)', 'Big gingerbread head (mascot)'), 'head', () => ({ k: 'xm_ginghead', m: XMC.Gb }), { src: XMCOS_SRC(), xm: 1 });
 cosm('c_xm_vestido', L2('Vestido de galleta con medias de rayas', 'Gingerbread dress with striped tights'), 'body', () => ({ k: 'xm_gingdress', m: XMC.Gb, s: XMC.R }), { src: XMCOS_SRC(), xm: 1 });
 cosm('c_xm_lazo', L2('Diadema con lazo navideño', 'Christmas bow headband'), 'head', () => ({ k: 'xm_bow', m: XMC.R }), { src: XMCOS_SRC(), xm: 1 });
