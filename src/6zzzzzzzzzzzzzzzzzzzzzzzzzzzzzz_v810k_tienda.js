@@ -89,18 +89,21 @@ hookAfter('xmPrize', (r, k, bells, best) => { if (k === 'wrap' ? (best | 0) >= 3
 
 // ---------------- encargo repetible de Santa (envolver 4 regalos → regalo sorpresa) ----------------
 it('xm_regalo2', { n: L2('Regalo sorpresa', 'Surprise gift'), t: 'cons', stack: true, price: 60, rar: 4, icon: ['xmi', 'gift2'], xmGift2: 1,
-  d: L2('Un regalo del encargo de Santa: 10 % Lanzador de Regalos, 10 % Cañón de Bolas de Nieve, 5 % algo único de Navidad que te falte; si no, dulces y cascabeles. Ábrelo con «Usar».', 'A gift from Santa\'s errand: 10% Gift Launcher, 10% Snowball Cannon, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».') });
+  d: L2('Un regalo del encargo de Santa: 5 % Lanzador de Regalos, 5 % Cañón de Bolas de Nieve, 5 % una prenda navideña que te falte, 30 % cascabeles; si no, Carbón. Ábrelo con «Usar».', 'A gift from Santa\'s errand: 5% Gift Launcher, 5% Snowball Cannon, 5% a Christmas outfit piece you lack, 30% bells; otherwise Coal. Open it with «Use».') });
 function xmGiftBanner(txt) { const P = G.P; burst(P.x, P.y - 20, 26, { sp: 80, up: 70, g: 80, life: 1.1, c: ['#ff3a4a', '#ffd23a', '#3ad06a', '#ffffff', '#7a3ae0'] }); sfx('level'); banner('🎁 ' + L2('¡Regalo abierto!', 'Gift opened!'), txt); uiDirty.inv = true; markDirty(true); }
 hookBefore('useItem', (idx) => { const P = G.P, s = P && P.inv[idx], I = s && ITEMS[s.id]; if (!I || !I.xmGift2) return;
   if (P.inv.length >= INV_MAX && (s.q || 1) > 1) { toast(L2('Haz sitio en el inventario para abrir el regalo.', 'Make room in your inventory to open the gift.'), 'warn'); return HOOK_SKIP; }
   if (s.q > 1) s.q--; else P.inv.splice(idx, 1); const R = Math.random(), miss = XM_UNI.filter(id => !xmHas(id)); let txt;
-  if (R < 0.10) { giveItem('xm_sec_lanza', 1, true); txt = '🗡 ' + ITEMS.xm_sec_lanza.n + ' (10 %)'; }
-  else if (R < 0.20) { giveItem('xm_sec_canon', 1, true); txt = '🗡 ' + ITEMS.xm_sec_canon.n + ' (10 %)'; }
-  else if (R < 0.25 && miss.length) { const id = miss[(Math.random() * miss.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n + ' (5 %)'; }
-  else { const b = 8 + ((Math.random() * 10) | 0); giveItem('xm_cascabel', b); giveItem('xm_galleta', 1); txt = b + ' 🔔 ' + L2('y una galleta', 'and a cookie'); }
+  const outfits = miss.filter(id => !ITEMS[id].xsk);   // 8.15: sin habilidades (las suelta Krampus) y casi siempre Carbón
+  if (R < 0.05) { giveItem('xm_sec_lanza', 1, true); txt = '🗡 ' + ITEMS.xm_sec_lanza.n + ' (5 %)'; }
+  else if (R < 0.10) { giveItem('xm_sec_canon', 1, true); txt = '🗡 ' + ITEMS.xm_sec_canon.n + ' (5 %)'; }
+  else if (R < 0.15 && outfits.length) { const id = outfits[(Math.random() * outfits.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n + ' (5 %)'; }
+  else if (R < 0.45) { const b = 4 + ((Math.random() * 6) | 0); giveItem('xm_cascabel', b); txt = b + ' 🔔'; }
+  else { giveItem('xm_carbon', 1); txt = '🪨 ' + L2('Carbón... ¡otra vez será!', 'Coal... better luck next time!'); }
   xmGiftBanner(txt); if (typeof renderPanel === 'function' && !$('#panel').hidden) renderPanel(); return HOOK_SKIP; });
 // el Regalo de Papá Noel: además de lo de siempre, 10 % de Lanzador de Regalos
-hookAfter('xmOpenGift', (txt) => { for (const id of ['xm_sec_lanza', 'xm_sec_canon']) { if (Math.random() >= 0.10) continue; giveItem(id, 1, true); toast('🗡 ' + L2('¡Y dentro venía un ', 'And inside there was a ') + ITEMS[id].n + '! (10 %)', 'ok'); } });
+hookAfter('xmOpenGift', (txt) => { for (const id of []) { if (Math.random() >= 0.10) continue;   // 8.15: las armas ya van dentro del reparto del regalo
+ giveItem(id, 1, true); toast('🗡 ' + L2('¡Y dentro venía un ', 'And inside there was a ') + ITEMS[id].n + '! (10 %)', 'ok'); } });
 hookAfter('xmPrize', (r, k, bells, best) => { const S = xmS(); if (k !== 'wrap' || !S.enc) return; S.encN = (S.encN | 0) + (best | 0);
   if (S.encN >= 4) { S.enc = 0; S.encN = 0; giveItem('xm_regalo2', 1, true); banner('🎁 ' + L2('¡Encargo de Santa listo!', 'Santa\'s errand done!'), L2('Te llevas un Regalo sorpresa. Puedes pedir otro encargo cuando quieras.', 'You get a Surprise gift. You can ask for another errand any time.')); xmMis(); }
   else toast('🎁 ' + L2('Encargo: ', 'Errand: ') + S.encN + '/4', 'quest'); markDirty(true); });
@@ -114,9 +117,9 @@ function xmErrand() { const S = xmS(); closeDialog(); const santa = G.ents.find(
   S.gal = 1; giveItem('xm_sec_galleta', 1, true); markDirty(true); banner('🍪 ' + ITEMS.xm_sec_galleta.n, L2('Ramita te la regala por envolver. Úsala en el inventario y toca la casilla cuadrada para curarte.', 'Twig gives it to you for wrapping. Use it in the inventory and tap the square slot to heal.')); }); }
 
 // ---------------- tienda de Santa (caramelos) ----------------
-function xmCarShop() { const rows = []; const pr = id => { const I = ITEMS[id]; if (id === 'xm_regalo2') return 20; if (id === 'xm_regalo') return 60; if (id === 'xm_sec_galleta') return 80; if (id === 'xm_sec_lanza') return 400; if (id === 'xm_sec_canon') return 350;
-    if (I.xsk) return 250; return 150; };
-  return ['xm_regalo2', 'xm_regalo', 'xm_sec_galleta', 'xm_sec_lanza', 'xm_sec_canon'].concat(XM_UNI).filter(id => ITEMS[id]).map(id => [id, pr(id)]); }
+function xmCarShop() { const rows = []; const pr = id => { const I = ITEMS[id]; if (id === 'xm_regalo2') return 40; if (id === 'xm_regalo') return 120; if (id === 'xm_sec_galleta') return 80; if (id === 'xm_sec_lanza') return 600; if (id === 'xm_sec_canon') return 550;
+    return 450; };   // 8.15: más caro (antes ropa 150, regalos 60/20)
+  return ['xm_regalo2', 'xm_regalo', 'xm_sec_galleta', 'xm_sec_lanza', 'xm_sec_canon'].concat(XM_UNI).filter(id => ITEMS[id] && !ITEMS[id].xsk).map(id => [id, pr(id)]); }
 function xmSantaShop() { const P = G.P, S = xmS(), have = countItem('xm_caramelo');
   const rows = xmCarShop().map(([id, c]) => { const own = ITEMS[id].xmUni && xmHas(id);
     return `<button class="btn xmcb" data-i="${id}" data-c="${c}" ${have < c ? 'disabled' : ''} style="display:flex;align-items:center;gap:.5em;width:100%;margin:.25em 0">${iconHTML(ITEMS[id].icon, 32)}<span style="flex:1;text-align:left">${esc(ITEMS[id].n)}${own ? ' <small style="opacity:.7">✓ ' + L2('ya la tienes', 'owned') + '</small>' : ''}</span><b>${c} 🍬</b></button>`; }).join('');
@@ -130,7 +133,8 @@ DLG_HOOKS.push((npc, opts) => { if (!xmLive() || npc.id !== 'xm_santa') return; 
 // ---------------- dash: recarga de 1,5 s ----------------
 let _xmDcd = 0;
 hookBefore('dodgeRoll', () => { _xmDcd = G.P ? (G.P.dashCd || 0) : 0; });
-hookAfter('dodgeRoll', () => { const P = G.P; if (P && _xmDcd <= 0 && P.dashCd > 0 && P.dashCd < 1.5) P.dashCd = 1.5; });
+// 8.15 (Sergio: «el dash ya no tenga cooldown, solo en PvP»): fuera de un duelo (online o local) solo dura la voltereta
+hookAfter('dodgeRoll', () => { const P = G.P; if (!P || _xmDcd > 0 || !(P.dashCd > 0)) return; if (typeof pvpActive === 'function' && pvpActive()) { if (P.dashCd < 1.5) P.dashCd = 1.5; } else P.dashCd = Math.min(P.dashCd, 0.3); });
 
 // ---------------- 8.11 (Sergio: «cuando pase la habilidad salga en el brazo el cañón o las otras armas secundarias por unos
 // segundos»): al usar un arma secundaria el personaje la saca en la mano con su dibujo (el del icono) durante 1,5 s.

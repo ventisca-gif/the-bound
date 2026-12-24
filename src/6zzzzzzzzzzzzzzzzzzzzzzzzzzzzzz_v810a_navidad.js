@@ -22,7 +22,7 @@ SAVEKEYS.push('xm');
 const XMT = { name: () => L2('Navidad en el Polo Norte', 'Christmas at the North Pole'), santa: () => L2('Papá Noel', 'Santa Claus'), polo: () => L2('Polo Norte', 'North Pole') };
 // --- objetos: cascabel (moneda del evento), regalo, panetón y chocolate ---
 it('xm_cascabel', { n: L2('Cascabel dorado', 'Golden bell'), t: 'mat', stack: true, price: 5, rar: 3, icon: ['xmi', 'bell'], d: L2('Moneda de la Navidad. Se gana en los minijuegos y las misiones del Polo Norte y se cambia en el puesto de la Señora Noel.', 'Christmas currency. Earn it in the North Pole minigames and quests and trade it at Mrs. Claus\'s stall.') });
-it('xm_regalo', { n: L2('Regalo de Navidad', 'Christmas gift'), t: 'cons', stack: true, price: 50, rar: 4, icon: ['xmi', 'gift'], xmGift: 1, d: L2('Ábrelo: trae una prenda navideña o una habilidad de temporada que todavía no tengas (nunca se repite).', 'Open it: it holds a Christmas outfit piece or a seasonal skill you don\'t have yet (never a repeat).') });
+it('xm_regalo', { n: L2('Regalo de Navidad', 'Christmas gift'), t: 'cons', stack: true, price: 50, rar: 4, icon: ['xmi', 'gift'], xmGift: 1, d: L2('Ábrelo: 18 % una prenda navideña que te falte, 5 % un arma secundaria navideña; si no, Carbón. Las habilidades navideñas solo las suelta Krampus.', 'Open it: 18% a Christmas outfit piece you lack, 5% a Christmas secondary weapon; otherwise Coal. Christmas skills only drop from Krampus.') });
 it('xm_chocolate', { n: L2('Chocolate caliente', 'Hot chocolate'), t: 'cons', stack: true, heal: 900, price: 40, rar: 2, icon: ['xmi', 'choco'], d: L2('Taza de chocolate con nubes. Cura y quita el frío.', 'A mug of hot chocolate with marshmallows. Heals and keeps you warm.') });
 it('xm_galleta', { n: L2('Galleta de jengibre', 'Gingerbread cookie'), t: 'cons', stack: true, heal: 600, price: 30, rar: 2, icon: ['xmi', 'cookie'], d: L2('Recién horneada en la cocina de los duendes.', 'Freshly baked in the elves\' kitchen.') });
 // --- objetos únicos e intercambiables (ropa y habilidades): cada uno es un objeto distinto, en el inventario, ---
@@ -35,8 +35,11 @@ function xmHas(id) { const P = G.P, I = ITEMS[id]; if (!I) return true; if ((P.i
   if (I.xcos && [].concat(I.xcos).every(c => (P.wardrobe || []).includes(c))) return true; if (I.xsk && xmS().sk[I.xsk]) return true; return false; }
 // --- abrir un regalo: nunca repite; si ya lo tienes todo, oro y dulces ---
 function xmOpenGift() { const P = G.P, miss = XM_UNI.filter(id => !xmHas(id)); let txt;
-  if (miss.length) { const id = miss[(Math.random() * miss.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n; }
-  else { const g = 1500 + P.lv * 40; P.gold += g; giveItem('xm_galleta', 3); giveItem('paneton', 1); txt = fmt(g) + ' ' + L2('oro y dulces', 'gold and sweets'); }
+  // 8.15 (Sergio: «baja probabilidad, si no sale nada carbón, y sin habilidades navideñas»): 18 % prenda, 5 % arma secundaria, si no Carbón
+  const outfits = miss.filter(id => !ITEMS[id].xsk), R = Math.random();
+  if (R < 0.18 && outfits.length) { const id = outfits[(Math.random() * outfits.length) | 0]; giveItem(id, 1, true); txt = ITEMS[id].n + ' (18 %)'; }
+  else if (R < 0.23) { const id = Math.random() < 0.5 ? 'xm_sec_lanza' : 'xm_sec_canon'; giveItem(id, 1, true); txt = '🗡 ' + ((ITEMS[id] || {}).n || id) + ' (5 %)'; }
+  else { giveItem('xm_carbon', 1); txt = '🪨 ' + L2('Carbón... ¡otra vez será!', 'Coal... better luck next time!'); }
   burst(P.x, P.y - 20, 26, { sp: 80, up: 70, g: 80, life: 1.1, c: ['#ff3a4a', '#ffd23a', '#3ad06a', '#ffffff', '#5ab0ff'] }); sfx('level');
   banner('🎁 ' + L2('¡Regalo abierto!', 'Gift opened!'), txt); uiDirty.inv = true; markDirty(true); return txt; }
 hookBefore('useItem', (idx) => { const P = G.P, s = P && P.inv[idx], I = s && ITEMS[s.id]; if (!I) return;

@@ -1,29 +1,29 @@
 {
- "build": 436,
- "ver": "8.14",
+ "build": 437,
+ "ver": "8.15",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93892310,
- "sha256": "1158f173a10fbacee360a320085085ab2e196293a9caa0d71f7cfce3b394bdda",
+ "size": 93902776,
+ "sha256": "a1e2968b1e9e09d3b7310245de0f74d69e03a219c51a738d1d72d7fe942629ea",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64244844,
- "gzSha256": "2baf613776d825536bf31aed6347174f256b52554d94cb7f2bca83a349b4af0b",
+ "gzSize": 64250502,
+ "gzSha256": "22478aa7f9902dd4122ff0319841448e6afd6e4279382d27973d46d2108185be",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "✨ Habilidades › botón «Habilidades de temporada»: una vista propia con todas las de temporada en orden (las de Navidad primero), con su icono, recarga, maná y botones 1-4 para equiparlas o ✕ para quitarlas. Las temporadas futuras saldrán ahí mismo.",
-   "😈 Krampus es un jefe de verdad: su vida y su daño se ajustan a tu fuerza real (ataque, crítico, vida y defensa con tu equipo), en cualquier nivel. Anda moviendo piernas y brazos, alza los brazos al preparar un golpe y los baja al atacar.",
-   "😈 Habilidades nuevas de Krampus con efectos: Azote de abedul (latigazos delante), Cadena (te atrae hacia él), ¡Al saco! (cae un saco y te atrapa: esquiva para salir), Lluvia de carbón (trozos ardiendo que queman), Cencerros (anillos de campanas doradas), golpe con grieta en el suelo y, con poca vida, Noche de Krampus (se oscurece la pantalla).",
-   "😈 Pasivas de Krampus: Castigo (cada golpe que te da sube su daño un 6 %, hasta 5 veces) y Pelaje de la noche (si dejas de pegarle 4 s, se cura).",
-   "🏃 El botón de esquivar muestra cuánto le falta para volver (número y barrido); si lo pulsas antes, tiembla."
+   "💬 Arreglado: los diálogos de Krampus (y de quien no está en el mapa) no se podían pasar tocando; solo dejaba Saltar.",
+   "😈 Krampus es más fácil: menos vida (70-110 golpes tuyos) y menos daño; Castigo sube un 4 % por golpe (máximo 4) y se cura más lento. La Noche de Krampus ahora tiene nieve oscura cayendo.",
+   "🏃 Esquivar ya no tiene recarga, salvo en PvP (cuando te pega otro jugador online o en el multijugador local): ahí vuelve en 2 s y sale el número.",
+   "🎁 Recompensas más difíciles: el Regalo de Navidad da 18 % una prenda navideña, 5 % un arma secundaria y si no Carbón; el Regalo sorpresa también da Carbón. Las habilidades navideñas ya no salen en regalos ni en la tienda: las suelta Krampus (20 % por victoria). La ropa en la tienda de Santa cuesta 450 🍬 y los regalos más.",
+   "🦊 Mascotas: el animal domesticado que te sigue (ciervo, zorro o gato callejero) sale ahora en 🐾 Mascotas, donde puedes mandarlo a casa, elegir otro para que te siga o dejarlo libre."
   ],
   "en": [
-   "✨ Skills › 'Seasonal skills' button: its own view with every seasonal skill in order (Christmas first), with icon, cooldown, mana and 1-4 buttons to equip them or ✕ to remove them. Future seasons will appear there too.",
-   "😈 Krampus is a real boss now: his HP and damage match your real strength (attack, crits, HP and defence with your gear) at any level. He walks moving legs and arms, raises his arms to wind up and slams them down to attack.",
-   "😈 New Krampus skills with effects: Birch lash (lashes in front), Chain (pulls you to him), Into the sack! (a sack falls and traps you: dodge to escape), Coal shower (burning coal), Cowbells (rings of golden bells), a ground-cracking slam and, at low HP, Krampus Night (the screen goes dark).",
-   "😈 Krampus passives: Punishment (each hit on you raises his damage by 6%, up to 5 times) and Night Fur (he heals if you stop hitting him for 4 s).",
-   "🏃 The dodge button shows when it's back (number and sweep); pressing it too early makes it shake."
+   "💬 Fixed: Krampus's lines (and those of anyone not on the map) couldn't be advanced by tapping; only Skip worked.",
+   "😈 Krampus is easier: less HP (70-110 of your hits) and less damage; Punishment adds 4% per hit (up to 4) and he heals slower. Krampus Night now has dark snow falling.",
+   "🏃 Dodge has no cooldown anymore, except in PvP (when another online or local-multiplayer player hits you): there it's back in 2 s with the number.",
+   "🎁 Harder rewards: the Christmas gift gives 18% a Christmas outfit piece, 5% a secondary weapon, otherwise Coal; the Surprise gift can also give Coal. Christmas skills are no longer in gifts or the shop: Krampus drops them (20% per win). Outfits in Santa's shop cost 450 🍬 and gifts cost more.",
+   "🦊 Pets: the tamed animal following you (deer, fox or stray cat) now shows up in 🐾 Pets, where you can send it home, pick another to follow you or set it free."
   ]
  }
 }
