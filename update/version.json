@@ -1,25 +1,23 @@
 {
- "build": 439,
- "ver": "8.17",
+ "build": 440,
+ "ver": "8.18",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94050701,
- "sha256": "a6951af241d7ff70dbed8ef54735308678db0e2a56a358d235ff4fd806c4bb31",
+ "size": 94056378,
+ "sha256": "21601aaffecda1f5663d501605d69a84610b83d463eeb07dafbafa80b9063805",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64314591,
- "gzSha256": "a0a8b5ce4bef3d415ec9e585e081d2841e30732eac2638c7ada2dcbdd302f0fd",
+ "gzSize": 64316561,
+ "gzSha256": "cca12c9b64c4e2b6ba35ed372687c3cc9e2237ab04e99e6ec171bee65aa7871f",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🗡 Arma secundaria: en el teléfono, «mantener pulsado» la casilla ya abre la lista para cambiarla o quitarla (Android lo cancelaba). Al cambiarla, la que tenías vuelve al inventario. Y en el Inventario sale la que tienes puesta con «Cambiar» y «Quitar».",
-   "❄ El Cañón de Bolas de Nieve tiene su propio dibujo en la mano: de lado a la altura de la cadera apuntando adonde miras, de frente con la boca hacia ti y de espaldas asomando por el hombro (antes salía el icono inclinado encima del cuerpo).",
-   "🎄 Polo Norte revisado de día y de noche: todos los carteles, puertas, duendes y misiones, sin errores."
+   "💇 Peinados arreglados de frente: «Capas abiertas», «Liso largo diagonal», «Ondas a los hombros», «Tirabuzones con flequillo», «Ondas largas abiertas», «Dos trenzas bajas» y los dos bobs ya no tapan los ojos ni la boca con pelo, ni dejan puntos sueltos flotando encima de la cabeza.",
+   "💇 «Capas abiertas» se veía con huecos y motas: ahora usa de frente el mismo peinado HD que de lado y de espaldas, igual en todas las estructuras de cuerpo."
   ],
   "en": [
-   "🗡 Secondary weapon: on phones, long-pressing the slot now opens the list to change or remove it (Android cancelled it). When you change it, the one you had goes back to your inventory. The Inventory also shows the one you have on with «Change» and «Remove».",
-   "❄ The Snowball Cannon has its own drawing in your hand: from the side at hip height pointing where you look, from the front with the muzzle towards you and from the back over the shoulder (before, its tilted icon was drawn over the body).",
-   "🎄 North Pole checked by day and night: all signs, doors, elves and quests, with no errors."
+   "💇 Front view of hairstyles fixed: Layered curtains, Long straight fringe, Shoulder waves, Ringlets with bangs, Long open waves, Two low braids and both bobs no longer cover the eyes or mouth with hair or leave loose dots floating above the head.",
+   "💇 Layered curtains looked patchy and speckled: from the front it now uses the same HD hairstyle as from the side and back, on every body type."
   ]
  }
 }
