@@ -124,9 +124,17 @@ window.tbPlayEv = function (type, data) {
   else if (type === 'buyFail') { TBP.busy = null; toast(L2('No se pudo abrir la compra. Revisa tu conexión e inténtalo otra vez.', 'Could not open the purchase. Check your connection and try again.'), 'info', 5); }
   else if (type === 'reward') adReward(d);
   else if (type === 'adDone' || type === 'adSkip') { TBP.busy = null; TBP.ad = false; if (type === 'adSkip') toast(L2('Mira el anuncio hasta el final para recibir la recompensa.', 'Watch the ad to the end to get the reward.'), 'info', 4); }
+  else if (type === 'updReady') { tbUpdAsk(); return; }
   else if (type === 'adFail') { TBP.busy = null; toast(L2('Ahora no hay anuncios disponibles. Prueba en un rato.', 'No ads available right now. Try again later.'), 'info', 4); }
   if (typeof panelTab !== 'undefined' && panelTab === 'pass' && P2UI.tab === 3 && !$('#panel').hidden) renderPanel();
 };
+// 1.0.89: la actualización de Play ya se bajó en segundo plano → preguntar si reiniciar (guarda antes)
+function tbUpdAsk() {
+  if (TBP.updAsked) return; TBP.updAsked = 1;
+  openModal(`<h2>⬇ ${L2('Actualización lista', 'Update ready')}</h2><p>${L2('Ya se descargó la nueva versión de The Bound. Reinicia para instalarla: tu partida se guarda antes.', 'The new version of The Bound has been downloaded. Restart to install it: your game is saved first.')}</p><div class="row"><button class="btn gold" id="tbUpdGo">${L2('Reiniciar ahora', 'Restart now')}</button><button class="btn" id="mclose">${L2('Más tarde', 'Later')}</button></div>`);
+  $('#tbUpdGo').onclick = () => { try { saveGame(true); } catch (e) {} closeModal(); setTimeout(() => tbpCall('updInstall'), 300); };
+  $('#mclose').onclick = () => { closeModal(); };
+}
 // al cargar la partida: precios y compras guardadas en Google (recupera lo comprado al reinstalar)
 hookAfter('startGame', () => { if (!tbpHas()) return; tbpCall('prices'); tbpCall('owned'); });
 
