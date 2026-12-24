@@ -1,23 +1,23 @@
 {
- "build": 440,
- "ver": "8.18",
+ "build": 441,
+ "ver": "8.19",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94056378,
- "sha256": "21601aaffecda1f5663d501605d69a84610b83d463eeb07dafbafa80b9063805",
+ "size": 94057107,
+ "sha256": "e0ca7360cec89875fc233e2c8ec058eba71a099a345b82228507f061349ee517",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64316561,
- "gzSha256": "cca12c9b64c4e2b6ba35ed372687c3cc9e2237ab04e99e6ec171bee65aa7871f",
+ "gzSize": 64316201,
+ "gzSha256": "63fa0dff1bfa717837487b847685ace39b3dd77a015977789060f2adaf3c87ac",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "💇 Peinados arreglados de frente: «Capas abiertas», «Liso largo diagonal», «Ondas a los hombros», «Tirabuzones con flequillo», «Ondas largas abiertas», «Dos trenzas bajas» y los dos bobs ya no tapan los ojos ni la boca con pelo, ni dejan puntos sueltos flotando encima de la cabeza.",
-   "💇 «Capas abiertas» se veía con huecos y motas: ahora usa de frente el mismo peinado HD que de lado y de espaldas, igual en todas las estructuras de cuerpo."
+   "🎄 El evento de Navidad dura más: el Polo Norte, Krampus, los regalos, el árbol de Albor y el panetón en las ciudades siguen hasta el 31 de enero.",
+   "🎟 Los dos pases de batalla duran 20 días más: ahora terminan el 16 de febrero de 2027 (75 días en total)."
   ],
   "en": [
-   "💇 Front view of hairstyles fixed: Layered curtains, Long straight fringe, Shoulder waves, Ringlets with bangs, Long open waves, Two low braids and both bobs no longer cover the eyes or mouth with hair or leave loose dots floating above the head.",
-   "💇 Layered curtains looked patchy and speckled: from the front it now uses the same HD hairstyle as from the side and back, on every body type."
+   "🎄 The Christmas event lasts longer: the North Pole, Krampus, the gifts, the Albor tree and the panettone in the cities stay until 31 January.",
+   "🎟 Both battle passes last 20 more days: they now end on 16 February 2027 (75 days in total)."
   ]
  }
 }

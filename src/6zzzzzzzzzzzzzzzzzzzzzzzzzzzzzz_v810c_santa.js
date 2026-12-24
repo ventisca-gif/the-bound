@@ -19,7 +19,7 @@ XM_ELF_APP.forEach((a, i) => { NPCS['xm_elf' + i] = { n: XM_ELF_N[i], title: L2(
 NPCS.xm_santa.lines = [L2('¡Jo, jo, jo! ¿Has sido bueno este año? Yo creo que sí.', 'Ho, ho, ho! Have you been good this year? I think so.')];
 NPCS.xm_noel.lines = [L2('Chocolate caliente, galletas recién hechas... ¡y regalos por cascabeles!', 'Hot chocolate, fresh cookies... and gifts for bells!')];
 NPCS.xm_ramita.lines = [L2('Aquí se hace la magia. Con mucho pegamento, eso sí.', 'This is where the magic happens. With lots of glue, mind you.')];
-NPCS.xm_pino.lines = [L2('¡El portal navideño está abierto hasta el 20 de enero! Entra y saluda a Papá Noel.', 'The Christmas portal is open until 20 January! Go in and say hi to Santa.')];
+NPCS.xm_pino.lines = [L2('¡El portal navideño está abierto hasta el 31 de enero! Entra y saluda a Papá Noel.', 'The Christmas portal is open until 31 January! Go in and say hi to Santa.')];
 const XM_ANIMS = ['idle', 'walk', 'chop', 'gather', 'cheer', 'wave', 'atk', 'dance'];
 function xmNpcLook(id) { if (XM_NPC[id]) return [XM_NPC[id][2], XM_NPC[id][3]]; const i = +id.replace('xm_elf', ''), a = XM_ELF_APP[i] || XM_ELF_APP[0]; return [{ g: a[0], hs: a[1], hair: a[2], skin: a[3], eyes: 'cafe' }, { body: 'c_xm_elfo', head: 'c_xm_elfo_cab' }]; }
 for (const id of Object.keys(XM_NPC).concat(XM_ELF_APP.map((a, i) => 'xm_elf' + i))) NPCS[id].atlas = () => getAtlas('XMN_' + id, () => { const [app, cos] = xmNpcLook(id), L = xmNpcCos(() => heroLook('guerrero', app, { weapon: 0 }, cos, {})); L.weapon = null; L.back = null; return xmNpcCos(() => buildAtlas(L, XM_ANIMS, drawHero)); });
