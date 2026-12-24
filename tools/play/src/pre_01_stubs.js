@@ -1,11 +1,13 @@
 // Edición Play Store: generado por tools/play/stubs.py. Funciones de archivos quitados que el juego aún nombra;
 // no hacen nada (devuelven undefined).
+function bank() { }   // 6zzzzzzz_v663_reference.js
 function baraDodge() { return false; }   // 6zzzz6_buggy_rewards.js
 function bossDropsText() { }   // 6zzzt_v583_frutas.js
 function buggyGloveBasic() { }   // 6zzzz6_buggy_rewards.js
 function crate() { }   // 6zzzzzzz_v663_reference.js
 function dawnHelm() { }   // 6zzzd_dawn_ships.js
 function dawnPx(p) { return [(p && p[0] || 0) * 16 + 8, (p && p[1] || 0) * 16 + 8]; }   // 6zzzd_dawn_ships.js
+function dfFormMix() { }   // 6zzzzzg_fruta_forma.js
 function dfNewAbsorb(P, src, d) { return d; }   // 6zzzzh_dawn_fruits.js
 function ease() { }   // 6zzzzl_v597_frutas2.js
 function lighthouse() { }   // 6zzzzzzz_v663_reference.js
@@ -25,4 +27,5 @@ var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
 var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
 var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
+var VAP_LV;   // 6zzzr_v581_engranaje2.js
 var jpGuestShow;   // 6zz9zh_teto_concierto.js

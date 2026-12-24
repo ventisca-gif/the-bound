@@ -11,7 +11,7 @@ const XMK = { atl: null, hi: null };
 // un fotograma de Krampus a 2× (d: 'down' | 'up' | 'left'; f: paso; pose: 'idle' | 'walk' | 'atk' | 'hurt')
 function xmKrampusDraw(g, ox, oy, d, f, pose) { const r = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(ox + x, oy + y, w, h); }, el = (x, y, rx, ry, c) => { g.fillStyle = c; g.beginPath(); g.ellipse(ox + x, oy + y, Math.max(0.5, rx), Math.max(0.5, ry), 0, 0, 7); g.fill(); };
   const poly = (pts, c) => { g.fillStyle = c; g.beginPath(); for (let i = 0; i < pts.length; i += 2) g[i ? 'lineTo' : 'moveTo'](ox + pts[i], oy + pts[i + 1]); g.closePath(); g.fill(); };
-  const FUR = '#1c1418', FUR2 = '#2e2228', FUR3 = '#46363c', SK = '#5a3a30', HORN = '#8a7a64', HORN2 = '#c4b498', HORN3 = '#5e5040', EYE = '#ffd23a', TONG = '#d8465a', CH = '#8a8a96', CH2 = '#c8c8d4';
+  const FUR = '#1c1418', FUR2 = '#2e2228', FUR3 = '#46363c', SK = '#1a1214', HORN = '#8a7a64', HORN2 = '#c4b498', HORN3 = '#5e5040', EYE = '#ffd23a', TONG = '#d8465a', CH = '#8a8a96', CH2 = '#c8c8d4';
   const up = d === 'up', side = d === 'left', step = pose === 'walk' ? [0, 1, 0, -1][f % 4] : 0, lift = pose === 'atk' ? [-6, 4, 0][f] || 0 : 0, bob = pose === 'idle' ? (f ? 1 : 0) : Math.abs(step);
   const cx = 60, by = 156; g.save(); if (side) { g.translate(ox * 2 + 120, 0); g.scale(-1, 1); g.translate(-0, 0); }
   // sombra
@@ -43,9 +43,9 @@ function xmKrampusDraw(g, ox, oy, d, f, pose) { const r = (x, y, w, h, c) => { g
     g.strokeStyle = HORN3; g.lineWidth = 11; g.lineCap = 'round'; g.beginPath(); g.moveTo(ox + hx + s * 10, oy + hy - 10); g.bezierCurveTo(ox + hx + s * 26, oy + hy - 34, ox + hx + s * 44, oy + hy - 24, ox + hx + s * 40, oy + hy - 6); g.quadraticCurveTo(ox + hx + s * 36, oy + hy + 6, ox + hx + s * 28, oy + hy - 2); g.stroke();
     g.strokeStyle = HORN; g.lineWidth = 8; g.stroke(); g.strokeStyle = HORN2; g.lineWidth = 2.5; g.beginPath(); g.moveTo(ox + hx + s * 12, oy + hy - 14); g.bezierCurveTo(ox + hx + s * 26, oy + hy - 34, ox + hx + s * 42, oy + hy - 26, ox + hx + s * 40, oy + hy - 10); g.stroke();
     for (let k = 0; k < 6; k++) { const t = k / 6, x = hx + s * (12 + t * 30), y = hy - 14 - Math.sin(t * Math.PI) * 18; r(x - 1, y - 3, 2, 6, HORN3); }
-    poly([hx + s * 14, hy - 4, hx + s * 30, hy - 2, hx + s * 16, hy + 4], FUR); poly([hx + s * 16, hy - 3, hx + s * 26, hy - 1, hx + s * 17, hy + 2], '#6a4a44'); }
+    poly([hx + s * 14, hy - 4, hx + s * 30, hy - 2, hx + s * 16, hy + 4], FUR); poly([hx + s * 16, hy - 3, hx + s * 26, hy - 1, hx + s * 17, hy + 2], '#3a2a2e'); }
   g.lineCap = 'butt'; el(hx, hy, 16, 17, FUR); for (let k = 0; k < 9; k++) poly([hx - 16 + k * 4, hy - 10, hx - 12 + k * 4, hy - 10, hx - 14 + k * 4, hy - 20 - (k % 2) * 4], FUR);
-  if (!up) { el(hx, hy + 8, 11, 10, '#2a1e22'); el(hx, hy + 12, 8, 6, SK); el(hx - 1, hy + 10, 5, 2.5, '#7a5048'); r(hx - 5, hy + 10, 3, 2, '#1a0a0a'); r(hx + 2, hy + 10, 3, 2, '#1a0a0a');
+  if (!up) { el(hx, hy + 8, 11, 10, '#2a1e22'); el(hx, hy + 12, 8, 6, SK); el(hx - 1, hy + 10, 5, 2.5, '#2e2226'); r(hx - 5, hy + 10, 3, 2, '#1a0a0a'); r(hx + 2, hy + 10, 3, 2, '#1a0a0a');
     // ojos que brillan, cejas fruncidas
     for (const s of [-1, 1]) { poly([hx + s * 3, hy - 4, hx + s * 12, hy - 7, hx + s * 11, hy - 3], '#0a0608'); el(hx + s * 7, hy - 1, 3.5, 2.6, EYE); el(hx + s * 7, hy - 1, 1, 2.2, '#1a0a0a'); r(hx + s * 7 - 2, hy - 3, 1, 1, '#ffffff'); }
     // boca abierta con colmillos y lengua larga (sin sangre)
@@ -72,12 +72,15 @@ function xmKrampusLv() { return Math.max(5, Math.min(MAXLV || 700, (G.P.lv | 0) 
 function xmKrampusFight() { const M = G.map, S = xmS(); if (!M || M.id !== 'xm_polo' || XMK_ST.m && !XMK_ST.m.remove && XMK_ST.m.hp > 0) return; const [ax, ay] = XMP.arena;
   const first = S.st === 6 && !S.ok, P = G.P;
   const spawn = () => { const m = spawnMob('xm_krampus', xmKrampusLv(), (ax + 2) * 16 + 8, (ay - 2) * 16 + 8, 0, null, true); m.map = M.id; m.state = 'chase'; m.aggroR = 400; m.xmK = 1; m.noLeash = 1; m.home = { x: m.x, y: m.y }; G.ents.push(m); XMK_ST.m = m; showBoss(m); setMusic('boss'); G.shake = 8; };
-  if (!first) { spawn(); return; }
-  xmCine([{ cam: [ax + 2, ay - 2] }, { fn: () => { G.shake = 10; sfx('hurt'); burst((ax + 2) * 16, (ay - 2) * 16, 26, { sp: 70, up: 50, g: 80, life: 1, c: ['#1c1418', '#46363c', '#e4eefa'] }); } }, { wait: 0.6 },
+  // 8.13 (Sergio: «las cinemáticas del evento se puedan repetir siempre, solo darle a Saltar»): la entrada de Krampus sale en cada pelea
+  const intro = [{ cam: [ax + 2, ay - 2] }, { fn: () => { G.shake = 10; sfx('hurt'); burst((ax + 2) * 16, (ay - 2) * 16, 26, { sp: 70, up: 50, g: 80, life: 1, c: ['#1c1418', '#46363c', '#e4eefa'] }); } }, { wait: 0.6 }];
+  if (!first) { xmCine(intro.concat([{ say: null, n: 'Krampus', tx: L2('¿Otra vez tú? Esta vez no te escapas: ¡a mi saco!', 'You again? This time you won\'t escape: into my sack!') },
+    { say: 'P', tx: L2('Ya te gané una vez. ¡Lo haré otra!', 'I beat you once. I\'ll do it again!') }, { cam: null }]), spawn); return; }
+  xmCine(intro.concat([
     { say: null, n: 'Krampus', tx: L2('¿Quién se atreve a entrar en MI cueva? ¿Otro amigo del gordo de rojo?', 'Who dares enter MY cave? Another friend of the fat man in red?') },
     { say: null, n: 'Krampus', tx: L2('La Estrella es mía. Sin ella no hay trineos... ¡y sin trineos no hay Navidad! ¡JA!', 'The Star is mine. No Star, no sleighs... and no sleighs, no Christmas! HA!') },
     { say: 'P', tx: L2('Devuélvela, o te la quito yo.', 'Give it back, or I\'ll take it.') },
-    { say: null, n: 'Krampus', tx: L2('¡Inténtalo, si te atreves!', 'Try it, if you dare!') }, { cam: null }], spawn); }
+    { say: null, n: 'Krampus', tx: L2('¡Inténtalo, si te atreves!', 'Try it, if you dare!') }, { cam: null }]), spawn); }
 // entrar en la arena con la misión 6 (o retarlo de nuevo cada día)
 V33_TICKS.push(() => { const M = G.map; if (!M || M.id !== 'xm_polo' || !xmLive() || (typeof XCN !== 'undefined' && XCN.on) || ACT.k) return; const S = xmS(), P = G.P, [ax, ay] = XMP.arena;
   if (Math.hypot(P.x - (ax * 16 + 8), P.y - (ay * 16 + 8)) > 40) return; if (XMK_ST.m && !XMK_ST.m.remove && XMK_ST.m.hp > 0) return;

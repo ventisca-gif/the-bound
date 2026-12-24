@@ -1,35 +1,37 @@
 {
- "build": 434,
- "ver": "8.12",
+ "build": 435,
+ "ver": "8.13",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93847706,
- "sha256": "df3e04e172dbe895a54092b43ea387bcf1398d79e6a815ea717bb378360fcd7d",
+ "size": 93867350,
+ "sha256": "1abe74ebf3a855379ae85094eb76b595a1c965f49d7954b721150a77ec785d89",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64226569,
- "gzSha256": "7092ca0a2178c22a059e81bcc287db40bf3d57d04f039f59db95d9181cec201f",
+ "gzSize": 64234754,
+ "gzSha256": "0be323f64662323bbde39f2bfda0f3e640d2a361c96a186abe4094677d7ccdd1",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "📷 Arreglado el temblor de la cámara al caminar con el joystick (también en el Polo Norte): ahora se mueve a medio píxel, suave.",
-   "🎄 Las misiones de Navidad salen en Misiones › «Misiones de evento» y en el rastreador (ya no se borran al hablar con alguien). Krampus sale ahí con su flecha a la cueva.",
-   "😈 Nueva transformación exclusiva: Krampus (la suelta Krampus; seguro la primera vez, 8 % en cada reto). Se intercambia. Tres estados: Mitad, Krampus y Krampus Navideño con capucha, barba y túnica larga que se arrastra. Tu pelo se ve, pero negro.",
-   "⛓ Igual de fuerte que la transformación más fuerte, pero estratégica: «Castigo» (+30 % a enemigos ralentizados) o «Lista de traviesos» (curas). 6 habilidades: Látigo de Abedul, Cadenas, Saco, Noche, Cencerros de Krampus y Lista de Traviesos.",
-   "✨ Habilidades navideñas con efectos HD: la Tormenta de Nieve es un remolino que te sigue, el Trineo Fugaz se ve dorado y deslizándose, los regalos marcan su sombra y la Estrella baja sobre ti.",
-   "⛸ Patinaje más difícil (15 de 18 estrellas en 40 s y grietas en el hielo), con patines en los pies, el cuerpo inclinándose y premios claros: 10 %, 25 % o 50 % de Regalo sorpresa según tus estrellas.",
-   "🌐 Las habilidades de Navidad y de Krampus, el cambio de forma y el arma secundaria en la mano se ven en el online y en el multijugador local.",
-   "🗺 El minimapa del Polo Norte ya no dice «INTERIOR»."
+   "📷 La pantalla ya no tiembla al caminar cerca de los bordes del Polo Norte (y de cualquier mapa pequeño)",
+   "😈 Transformación Krampus: 15 % de que la suelte Krampus en cada victoria y segura como mucho a las 30 (ya no es segura la primera vez)",
+   "😈 Su poder crece con tu nivel: 25 % al nivel 1 y 100 % al nivel de la transformación más fuerte (600), igual de fuerte que ella",
+   "😈 Al activarla en el inventario se gasta; si no la activas puedes intercambiarla",
+   "🖤 Krampus (jefe y transformación) con la cara negra de verdad, ya no gris",
+   "🎄 En el Polo Norte sale arriba hasta cuándo dura el evento (20 de enero) y los días que quedan",
+   "😈 Forma Krampus renovada como la postal clásica: estola dorada, faja roja con rombo, manos con garras, patas de caballo con cascos, orejas, lengua, cadena y canasta de mimbre a la espalda",
+   "🎅 Krampus Navideño: la capucha roja se ve aunque lleves pelo largo, barba larga gris y blanca, lengua fuera y la cola en todas las formas",
+   "🎬 Las cinemáticas de Navidad se repiten: la llegada al Polo Norte cada vez que entras desde Albor y la entrada de Krampus en cada pelea (botón «Saltar ⏭»)"
   ],
   "en": [
-   "📷 Fixed the camera shaking when walking with the joystick (also at the North Pole): it now moves by half pixels, smoothly.",
-   "🎄 Christmas quests show under Quests › «Event quests» and in the tracker (they no longer vanish after talking to someone). Krampus is listed there with an arrow to his cave.",
-   "😈 New exclusive transformation: Krampus (Krampus drops it; guaranteed the first time, 8% per challenge). Tradeable. Three states: Half, Krampus and Christmas Krampus with hood, beard and a long dragging robe. Your hair shows, but black.",
-   "⛓ As strong as the strongest transformation, but strategic: «Punishment» (+30% vs slowed enemies) or «Naughty list» (healing). 6 skills: Birch Switch, Chains, Sack, Night, Krampus Bells and Naughty List.",
-   "✨ Christmas skills with HD effects: Snowstorm is a whirl that follows you, Comet Sleigh shows a gliding golden sleigh, gifts cast shadows and the Star comes down on you.",
-   "⛸ Harder skating (15 of 18 stars in 40 s and cracks in the ice), with skates on your feet, a leaning body and clear prizes: 10%, 25% or 50% for a Surprise gift depending on your stars.",
-   "🌐 Christmas and Krampus skills, form changes and the secondary weapon in hand are visible online and in local multiplayer.",
-   "🗺 The North Pole minimap no longer says «INTERIOR»."
+   "📷 The screen no longer shakes when walking near the edges of the North Pole (and any small map)",
+   "😈 Krampus Transformation: 15% drop chance per win, guaranteed by the 30th at most (no longer guaranteed the first time)",
+   "😈 Its power grows with your level: 25% at level 1 and 100% at the level of the strongest transformation (600), just as strong",
+   "😈 Activating it in the inventory uses it up; if you don't activate it you can trade it",
+   "🖤 Krampus (boss and transformation) now has a truly black face, no longer grey",
+   "🎄 At the North Pole the top of the screen shows until when the event lasts (January 20) and the days left",
+   "😈 Krampus Form redesigned like the classic postcard: golden stole, red sash with a diamond, clawed hands, horse legs with hooves, ears, tongue, chain and a wicker basket on the back",
+   "🎅 Christmas Krampus: the red hood shows even with long hair, long grey-white beard, tongue out, and the tail in every form",
+   "🎬 Christmas cutscenes repeat: the North Pole arrival every time you come from Albor and Krampus's entrance in every fight («Skip ⏭» button)"
   ]
  }
 }

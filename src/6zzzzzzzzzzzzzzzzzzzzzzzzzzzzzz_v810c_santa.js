@@ -153,7 +153,7 @@ hookBefore('drawGuide', (cx, cy) => { const M = G.map; if (!M || M.isWorld || !(
 hookAround('guideTarget', (next) => { const r = next(); if (r) return r; try { const P = G.P; if (!xmLive() || !G.map || !G.map.isWorld) return r; const S = xmS(); const near = Math.hypot(P.x / 16 - XM_ALB.portal[0], P.y / 16 - XM_ALB.portal[1]) < 40; if ((S.st === 5 && !S.ok) || (S.st >= 8 && xmDaily() && !xmDaily().done) || (near && S.st < 8)) { const t = xmGuide(); if (t) return Object.assign({ label: xmMisText() }, t); } } catch (e) { errOnce('xmguide', e); } return r; });
 
 // ---------------- la cinemática de llegada ----------------
-function xmIntro() { const M = G.map, P = G.P, S = xmS(); if (M.id !== 'xm_polo') return; const santa = M.santa; if (!santa) return;
+function xmIntro() { const M = G.map, P = G.P, S = xmS(); if (M.id !== 'xm_polo') return; const santa = M.santa; if (!santa) return; const first = !S.st;   // 8.13: se puede repetir (Saltar ⏭)
   // Papá Noel sale de la fábrica y viene hacia ti; dos duendes corren detrás
   santa.x = XMP.fabDoor[0] * 16 + 8; santa.y = (XMP.fabDoor[1] + 1) * 16 + 8; santa.dir = 'down';
   const e0 = G.ents.find(e => e.id === 'xm_elf0' && e.map === M.id), e3 = G.ents.find(e => e.id === 'xm_elf3' && e.map === M.id);
@@ -172,9 +172,9 @@ function xmIntro() { const M = G.map, P = G.P, S = xmS(); if (M.id !== 'xm_polo'
     { cam: [32, 22], wait: 1.2 }, { cam: santa, say: santa, n: PN, tx: L2('Sin la Estrella, los trineos no encuentran el camino y los regalos se mezclan. ¡Y faltan pocos días!', 'Without the Star, the sleighs can\'t find their way and the gifts get mixed up. And there are only a few days left!') },
     { say: 'P', tx: L2('¡Yo te ayudo! ¿Por dónde empiezo?', 'I\'ll help you! Where do I start?') },
     { anim: santa, an: 'cheer', tt: 1.0 }, { say: santa, n: PN, tx: L2('¡Así me gusta! Empieza en la fábrica: Ramita necesita manos para envolver regalos. Cada vez que me ayudes, tendrás tu regalo.', 'That\'s the spirit! Start at the factory: Twig needs hands to wrap gifts. Every time you help me, you\'ll get a gift.') },
-    { fn: () => { S.st = 1; S.ok = 0; markDirty(true); } },
+    { fn: () => { if (first) { S.st = 1; S.ok = 0; markDirty(true); } } },
     { walk: santa, to: [XMP.santa[0], XMP.santa[1] + 1], sp: 40, d: 'down', nocam: 1 }, { cam: 'P', wait: 0.4 },
-  ], () => { if (e0) { e0.xmPath = e0.xcKeep; e0.xmTag = null; } if (e3) { e3.xmPath = e3.xcKeep; e3.xmTag = null; } banner('🎄 ' + XMT.name(), XM_MIS[1].go()); xmHudSet(); });
+  ], () => { if (e0) { e0.xmPath = e0.xcKeep; e0.xmTag = null; } if (e3) { e3.xmPath = e3.xcKeep; e3.xmTag = null; } if (first) banner('🎄 ' + XMT.name(), XM_MIS[1].go()); xmHudSet(); });
 }
 
 // ---------------- diálogos ----------------
