@@ -1,33 +1,35 @@
 {
- "build": 433,
- "ver": "8.11",
+ "build": 434,
+ "ver": "8.12",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93750143,
- "sha256": "1a4996df856525e8c74e8ad25955ffa6fffabd0498c72d178e2ce24a13092e9d",
+ "size": 93847706,
+ "sha256": "df3e04e172dbe895a54092b43ea387bcf1398d79e6a815ea717bb378360fcd7d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64192366,
- "gzSha256": "31e67135e0d84579e7ac477b3d1dbef01297eeade6c5770235657bec9ec0917b",
+ "gzSize": 64226569,
+ "gzSha256": "7092ca0a2178c22a059e81bcc287db40bf3d57d04f039f59db95d9181cec201f",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "❄ El Cañón de Bolas de Nieve ahora es un arma secundaria (casilla cuadrada): dispara 6 bolas gigantes que congelan poco a poco, pega según tu poder y recarga en 10 s. Sale con un 10 % en los regalos y está en la tienda de Santa. Quien lo tenía como habilidad recibe el arma.",
-   "🎅 Nuevos regalos únicos de Navidad: el Traje de Papá Noel del Polo Norte (con el gorro con barba y el gorro con gafas de la Señora Noel) y el Traje de duende de la fábrica. También en la tienda de Santa.",
-   "🗡 Al usar cualquier arma secundaria, el personaje la saca en la mano durante un momento (con su dibujo).",
-   "🟥 Rareza nueva «Exclusiva»: todo lo de Navidad (ropa, habilidades de temporada, armas secundarias, regalos y caramelos) lleva un recuadro rojo en el inventario y el nombre en rojo.",
-   "⚔ Las armas secundarias también sirven en PvP como acompañamiento (menos daño, recarga ×1,5; la galleta cura un 16 %). Las habilidades de Navidad también golpean a jugadores.",
-   "❄ Efecto de frío celeste: el cañón y la Tormenta de Nieve dejan un halo con copos a monstruos y jugadores; al 4.º golpe se congelan un momento.",
-   "📈 Habilidades de Navidad: a nivel bajo ahora pegan un poco más que las de clase (de ×1,5 a ×2,6 según tu nivel)."
+   "📷 Arreglado el temblor de la cámara al caminar con el joystick (también en el Polo Norte): ahora se mueve a medio píxel, suave.",
+   "🎄 Las misiones de Navidad salen en Misiones › «Misiones de evento» y en el rastreador (ya no se borran al hablar con alguien). Krampus sale ahí con su flecha a la cueva.",
+   "😈 Nueva transformación exclusiva: Krampus (la suelta Krampus; seguro la primera vez, 8 % en cada reto). Se intercambia. Tres estados: Mitad, Krampus y Krampus Navideño con capucha, barba y túnica larga que se arrastra. Tu pelo se ve, pero negro.",
+   "⛓ Igual de fuerte que la transformación más fuerte, pero estratégica: «Castigo» (+30 % a enemigos ralentizados) o «Lista de traviesos» (curas). 6 habilidades: Látigo de Abedul, Cadenas, Saco, Noche, Cencerros de Krampus y Lista de Traviesos.",
+   "✨ Habilidades navideñas con efectos HD: la Tormenta de Nieve es un remolino que te sigue, el Trineo Fugaz se ve dorado y deslizándose, los regalos marcan su sombra y la Estrella baja sobre ti.",
+   "⛸ Patinaje más difícil (15 de 18 estrellas en 40 s y grietas en el hielo), con patines en los pies, el cuerpo inclinándose y premios claros: 10 %, 25 % o 50 % de Regalo sorpresa según tus estrellas.",
+   "🌐 Las habilidades de Navidad y de Krampus, el cambio de forma y el arma secundaria en la mano se ven en el online y en el multijugador local.",
+   "🗺 El minimapa del Polo Norte ya no dice «INTERIOR»."
   ],
   "en": [
-   "❄ The Snowball Cannon is now a secondary weapon (square slot): it fires 6 giant snowballs that freeze little by little, hits according to your power and recharges in 10 s. 10% chance in gifts and sold in Santa's shop. Whoever had it as a skill gets the weapon.",
-   "🎅 New unique Christmas gifts: the North Pole Santa suit (with the bearded hat and Mrs. Claus's hat with glasses) and the Factory elf suit. Also in Santa's shop.",
-   "🗡 When you use any secondary weapon, your character holds it in their hand for a moment (with its own art).",
-   "🟥 New «Exclusive» rarity: everything from Christmas (clothes, seasonal skills, secondary weapons, gifts and candies) has a red frame in the inventory and a red name.",
-   "⚔ Secondary weapons also work in PvP as a backup (less damage, ×1.5 cooldown; the cookie heals 16%). Christmas skills also hit players.",
-   "❄ Light-blue frost effect: the cannon and the Snowstorm leave a halo with snowflakes on monsters and players; on the 4th hit they freeze for a moment.",
-   "📈 Christmas skills: at low level they now hit a bit harder than class skills (×1.5 to ×2.6 depending on your level)."
+   "📷 Fixed the camera shaking when walking with the joystick (also at the North Pole): it now moves by half pixels, smoothly.",
+   "🎄 Christmas quests show under Quests › «Event quests» and in the tracker (they no longer vanish after talking to someone). Krampus is listed there with an arrow to his cave.",
+   "😈 New exclusive transformation: Krampus (Krampus drops it; guaranteed the first time, 8% per challenge). Tradeable. Three states: Half, Krampus and Christmas Krampus with hood, beard and a long dragging robe. Your hair shows, but black.",
+   "⛓ As strong as the strongest transformation, but strategic: «Punishment» (+30% vs slowed enemies) or «Naughty list» (healing). 6 skills: Birch Switch, Chains, Sack, Night, Krampus Bells and Naughty List.",
+   "✨ Christmas skills with HD effects: Snowstorm is a whirl that follows you, Comet Sleigh shows a gliding golden sleigh, gifts cast shadows and the Star comes down on you.",
+   "⛸ Harder skating (15 of 18 stars in 40 s and cracks in the ice), with skates on your feet, a leaning body and clear prizes: 10%, 25% or 50% for a Surprise gift depending on your stars.",
+   "🌐 Christmas and Krampus skills, form changes and the secondary weapon in hand are visible online and in local multiplayer.",
+   "🗺 The North Pole minimap no longer says «INTERIOR»."
   ]
  }
 }
