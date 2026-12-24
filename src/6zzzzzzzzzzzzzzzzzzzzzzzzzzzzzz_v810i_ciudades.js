@@ -1,6 +1,6 @@
 // ============================================================
 // 8.10 · NAVIDAD (i): árbol HD en Aldea Albor y decoración navideña con panetón en las ciudades (Lima, Lima Norte,
-// Trujillo, Cusco, Machu Picchu, México y España). Solo mientras dura el evento (hasta el 20 de enero, fecha real):
+// Trujillo, Cusco, Machu Picchu, México y España). Solo mientras dura el evento (hasta el 31 de enero, fecha real):
 // después no se pone y lo que quede se quita solo.
 // Nada de esto bloquea el paso: el árbol de Albor solo es sólido en el tronco y se vuelve transparente si pasas por
 // detrás; los adornos de las ciudades son de adorno (sin colisión) y se colocan lejos de puertas, objetos y caminos.
@@ -45,7 +45,7 @@ XACT.xm_paneton = [() => xmLive() ? '🍞 ' + L2('Puesto de panetón', 'Panetton
 // al acabar el evento se quitan solos
 { let acc = 0; V33_TICKS.push(dt => { acc += dt || 0.016; if (acc < 5) return; acc = 0; if (xmLive()) return; if (G.ents.some(e => e.xmCity)) G.ents = G.ents.filter(e => !e.xmCity); }); }
 // Lupa › Ciudades y vida
-if (typeof LUPA_CIU !== 'undefined') { const H = LUPA_CIU.find(e => e[0] === 'hoy'); if (H) { const f = H[2]; H[2] = () => { const out = f(); try { if (xmLive() && Array.isArray(out)) out.push('🎄 ' + L2('Navidad (hasta el 20 de enero): árboles con luces, regalos y puesto de panetón en todas las ciudades; árbol grande en Albor y portal al Polo Norte.', 'Christmas (until 20 January): trees with lights, gifts and a panettone stall in every city; a big tree in Albor and a portal to the North Pole.')); } catch (e) { } return out; }; } }
-if (typeof LUPA_CIU !== 'undefined') LUPA_CIU.push(['navidad', '🎄 ' + L2('Navidad en las ciudades', 'Christmas in the cities'), () => [L2('Del 15 de diciembre al 20 de enero (fecha real) las ciudades se decoran: arbolitos con luces, montones de regalos y un puesto de panetón (45 de oro) cerca de la plaza.', 'From 15 December to 20 January (real date) the cities are decorated: little trees with lights, piles of gifts and a panettone stall (45 gold) near the square.'),
+if (typeof LUPA_CIU !== 'undefined') { const H = LUPA_CIU.find(e => e[0] === 'hoy'); if (H) { const f = H[2]; H[2] = () => { const out = f(); try { if (xmLive() && Array.isArray(out)) out.push('🎄 ' + L2('Navidad (hasta el 31 de enero): árboles con luces, regalos y puesto de panetón en todas las ciudades; árbol grande en Albor y portal al Polo Norte.', 'Christmas (until 31 January): trees with lights, gifts and a panettone stall in every city; a big tree in Albor and a portal to the North Pole.')); } catch (e) { } return out; }; } }
+if (typeof LUPA_CIU !== 'undefined') LUPA_CIU.push(['navidad', '🎄 ' + L2('Navidad en las ciudades', 'Christmas in the cities'), () => [L2('Del 15 de diciembre al 31 de enero (fecha real) las ciudades se decoran: arbolitos con luces, montones de regalos y un puesto de panetón (45 de oro) cerca de la plaza.', 'From 15 December to 31 January (real date) the cities are decorated: little trees with lights, piles of gifts and a panettone stall (45 gold) near the square.'),
     L2('En Aldea Albor hay un árbol grande y el portal navideño al Polo Norte, con la historia de Papá Noel, minijuegos, Krampus y regalos únicos.', 'In Albor Village there is a big tree and the Christmas portal to the North Pole, with Santa\'s story, minigames, Krampus and unique gifts.'),
-    L2('El 20 de enero todo se quita solo.', 'On 20 January it all goes away by itself.')]]);
+    L2('El 31 de enero todo se quita solo.', 'On 31 January it all goes away by itself.')]]);

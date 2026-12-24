@@ -1,11 +1,11 @@
 // ============================================================
 // 8.13 · En el Polo Norte (y la fábrica) sale arriba hasta cuándo dura el evento (Sergio: «en el polo norte arriba sale
-// hasta cuando está el evento, que era el 20 de enero»): «🎄 Evento hasta el 20 de enero · quedan N días», debajo del
+// hasta cuando está el evento, que era el 31 de enero»): «🎄 Evento hasta el 31 de enero · quedan N días», debajo del
 // cartel de la misión. El texto solo se recalcula al entrar o al cambiar de día (no en cada fotograma).
 // ============================================================
 function xmDaysLeft() { const d = new Date(), y = d.getMonth() === 11 ? d.getFullYear() + 1 : d.getFullYear(), end = new Date(y, 0, XM_END_DAY, 23, 59, 59);
   return Math.max(0, Math.ceil((end - d) / 86400000)); }
-function xmEndText() { const n = xmDaysLeft(); return '🎄 ' + L2('Evento hasta el 20 de enero', 'Event until January 20') + (n > 40 ? '' : n <= 1 ? ' · ' + L2('¡último día!', 'last day!') : ' · ⏳ ' + n + ' ' + L2('días', 'days')); }
+function xmEndText() { const n = xmDaysLeft(); return '🎄 ' + L2('Evento hasta el 31 de enero', 'Event until January 31') + (n > 40 ? '' : n <= 1 ? ' · ' + L2('¡último día!', 'last day!') : ' · ⏳ ' + n + ' ' + L2('días', 'days')); }
 function xmBossOn() { const b = $('#bossbar'); return !!(b && b.offsetParent && !b.classList.contains('hide') && b.style.display !== 'none'); }
 { let acc = 1, key = ''; V33_TICKS.push(dt => { acc += dt || 0.016; if (acc < 0.5) return; acc = 0; const M = G.map, on = G.P && M && (M.id === 'xm_polo' || M.id === 'xm_fab') && xmLive() && !xmBossOn();
     let d = $('#xmEnd'); if (!on) { if (d) d.remove(); key = ''; return; }

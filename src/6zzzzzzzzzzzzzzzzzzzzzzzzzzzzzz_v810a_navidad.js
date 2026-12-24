@@ -3,13 +3,13 @@
 // Pedido de Sergio (23 dic 2026): portal navideño al Polo Norte (fábrica de Santa, trineos, duendes trabajando), cinemática
 // en pleno juego con Papá Noel, historia y misiones de regalos, Krampus, minijuegos y bolas de nieve, ropa navideña
 // intercambiable que no se repite, habilidades de temporada intercambiables (se activan y salen en Habilidades), árbol
-// en Albor y Navidad en los países con panetón. Fuera del lore principal (no lo toca). Todo dura hasta el 20 de enero
+// en Albor y Navidad en los países con panetón. Fuera del lore principal (no lo toca). Todo dura hasta el 31 de enero
 // con la FECHA REAL del teléfono (no la hora del juego). Para cualquier nivel: lo que pega se adapta a tu nivel.
 // Archivos: a (esto), b (arte y mapas del Polo Norte), c (Papá Noel, duendes, cinemática, misiones), d (Krampus),
 // e (ropa), f (habilidades de temporada), g (bolas de nieve y minijuegos), h (Albor y ciudades).
 // ============================================================
-// --- fechas (reales): del 15 de diciembre al 20 de enero ---
-const XM_END_DAY = 20;
+// --- fechas (reales): del 15 de diciembre al 31 de enero ---
+const XM_END_DAY = 31;   // 8.19: Sergio alargó el evento hasta el 31 de enero (antes 20)
 function xmOn() { try { if (localStorage['thebound.xmtest'] === '1') return true; if (localStorage['thebound.xmtest'] === '0') return false; } catch (e) { }
   const d = new Date(), m = d.getMonth(), day = d.getDate(); return (m === 11 && day >= 15) || (m === 0 && day <= XM_END_DAY); }
 // el evento también se apaga en Supervivencia (no hay mundo normal)

@@ -1,5 +1,5 @@
 // ================= 7.30: PASE DE BATALLA 2 (Invierno), ropa navideña, conjunto carmesí, efectos de arma =================
-// - Los dos pases duran 55 días (hasta el 27/01/2027). Después ya no suben ni dan recompensas; lo ganado se queda.
+// - Los dos pases duran 75 días (hasta el 16/02/2027). Después ya no suben ni dan recompensas; lo ganado se queda.
 //   Se guarda la hora más alta vista (P.passSeen) para que atrasar el reloj del teléfono no reabra la temporada.
 // - Los PB ganados sirven a la vez para el pase 1 y el pase 2 (mismas misiones).
 // - Bailes: brazos con codo (danceJoints) en TODOS los bailes; con los brazos arriba las manos salen junto a la cabeza.
@@ -11,8 +11,8 @@ SAVEKEYS.push('pass2', 'passSeen', 'wfx', 'wfxOwn');
 // ---------- bailes: brazos con codo en todos ----------
 hookAfter('heroPose', (ps, dir, anim) => { if (ps && typeof anim === 'string' && anim.startsWith('dz_')) ps.danceJoints = true; });
 
-// ---------- temporada (55 días) ----------
-const PASS_END = { 1: new Date(2027, 0, 27, 23, 59, 59).getTime(), 2: new Date(2027, 0, 27, 23, 59, 59).getTime() };
+// ---------- temporada (75 días) ----------
+const PASS_END = { 1: new Date(2027, 1, 16, 23, 59, 59).getTime(), 2: new Date(2027, 1, 16, 23, 59, 59).getTime() };   // 8.19: +20 días (antes 27 de enero)
 function passNow() { const P = G.P, n = Date.now(); if (!P) return n; if (!(P.passSeen >= n)) P.passSeen = n; return P.passSeen; }
 function passLocked(k) { return passNow() > PASS_END[k]; }
 function passLeftTxt(k) {
@@ -421,7 +421,7 @@ function p2Render(B) {
   B.innerHTML = `<div class="frame passw p2w">${p2TabsHTML()}
     <div class="p2hero"><div class="p2snow"></div><div class="p2ttl"><b>❄ ${L2('Pase de Batalla 2', 'Battle Pass 2')}</b><span>${L2('Temporada de Invierno', 'Winter Season')}</span><small class="${lock ? 'p2end' : ''}">${passLeftTxt(2)}</small></div>
       <div class="p2lv"><div class="p2num">${S.lv}<small>/${PASS2_LV}</small></div><div class="bar xp big"><i style="width:${pct.toFixed(1)}%"></i></div><small>${S.lv >= PASS2_LV ? L2('¡Pase completado!', 'Pass complete!') : lock ? L2('Ya no se ganan PB', 'You can no longer earn BP') : S.xp + '/' + PASS2_XP + L2(' PB', ' BP')}</small></div></div>
-    <p class="hint">${L2('Los PB que ganas jugando valen para los dos pases a la vez. Cada pase dura 55 días; al terminar, las recompensas que faltan se bloquean y las que ya tienes se quedan para siempre.', 'The BP you earn count for both passes at once. Each pass lasts 55 days; when it ends, missing rewards are locked and the ones you have stay forever.')}</p>
+    <p class="hint">${L2('Los PB que ganas jugando valen para los dos pases a la vez. Cada pase dura 75 días; al terminar, las recompensas que faltan se bloquean y las que ya tienes se quedan para siempre.', 'The BP you earn count for both passes at once. Each pass lasts 75 days; when it ends, missing rewards are locked and the ones you have stay forever.')}</p>
     ${det}<div class="p2track">${track}</div>
     <h3>${L2('Misiones del pase', 'Pass missions')}</h3><div class="p2mss">${ms}</div></div>`;
   p2Bind(B);
@@ -514,7 +514,7 @@ hookAround('drawWardrobePreview', (next, dt) => { if (wdMode === 'wpn') { w30Pre
 if (typeof GSIS !== 'undefined') GSIS.unshift(['v730_pase2', '❄ ' + L2('Pase de Batalla 2 y efectos de arma (7.30)', 'Battle Pass 2 and weapon effects (7.30)'), () => [
   L2('❄ Pase de Batalla 2 · Temporada de Invierno: 60 niveles con ropa navideña (Papá Noel, Mamá Noel, elfo y elfa, reno, jerséis, hada de hielo), el conjunto Carmesí, 6 bailes nuevos y 7 efectos de arma. Ábrelo en el Pase con la pestaña ❄.', '❄ Battle Pass 2 · Winter Season: 60 levels with Christmas clothes (Santa, Mrs. Claus, elf, reindeer, sweaters, ice fairy), the Crimson set, 6 new dances and 7 weapon effects. Open it in the Pass with the ❄ tab.'),
   L2('🛷 Recompensas finales del pase 2: ' + MOUNTS.nv_reno.n + ' y el Trineo Volador, monturas que vuelan (también sobre el agua) y dejan una estela de luces. 5 gestos navideños con efectos (lanzar regalos, nevada, árbol de luces, muérdago, luces de fiesta) en el botón de gestos; los bailes navideños llevan nieve, cascabeles o estrellas.', '🛷 Final rewards of pass 2: ' + MOUNTS.nv_reno.n + ' and the Flying Sleigh, mounts that fly (also over water) and leave a trail of lights. 5 Christmas gestures with effects (throw gifts, snowfall, tree of lights, mistletoe, party lights) in the gestures button; Christmas dances carry snow, bells or stars.'),
-  L2('⏳ Los dos pases duran 55 días (hasta el 27 de enero de 2027). Los PB valen para los dos a la vez. Al terminar, las recompensas que faltan se bloquean; lo que ganaste se queda.', '⏳ Both passes last 55 days (until 27 January 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.'),
+  L2('⏳ Los dos pases duran 75 días (hasta el 16 de febrero de 2027). Los PB valen para los dos a la vez. Al terminar, las recompensas que faltan se bloquean; lo que ganaste se queda.', '⏳ Both passes last 75 days (until 16 February 2027). PB count for both at once. When they end, missing rewards are locked; what you earned stays.'),
   L2('⚔ Armario › Armas: los aspectos de arma de la Torre de los Portales (también se compran ahí con esencias) y los efectos de arma, que valen para cualquier arma y se ven en línea.', '⚔ Wardrobe › Weapons: Portal Tower weapon looks (also bought there with essences) and weapon effects, which work with any weapon and are seen online.'),
   L2('💃 Todos los bailes mueven los brazos con codo; con los brazos arriba las manos salen junto a la cabeza.', '💃 All dances move the arms with elbows; with arms up the hands show beside the head.'),
 ]]);
