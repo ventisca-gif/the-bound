@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono adaptable (Android 8+): la portada entera de fondo, sin capa delantera; el teléfono la recorta en círculo,
+     gota o cuadrado. icon_bg.png es tools/play/icon_bg.png (portada con margen para que se vea entera, casi todo el cuerpo). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+  <background android:drawable="@drawable/icon_bg" />
+  <foreground android:drawable="@android:color/transparent" />
+</adaptive-icon>
