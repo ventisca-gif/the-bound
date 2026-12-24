@@ -37,7 +37,7 @@ RZ9_SEC.xm_sec_lanza = { lv: 1, cd: 4, k: 'xmlanza', rar: 6, src: 'xm', dmg: 1, 
 RZ9_SEC.xm_sec_canon = { lv: 1, cd: 10, k: 'xmcanon', rar: 6, src: 'xm', dmg: 1, n: L2('Cañón de Bolas de Nieve', 'Snowball Cannon'), d: L2('Daño a distancia: dispara 6 bolas de nieve gigantes seguidas; cada una pega y enfría al enemigo y con 4 impactos se queda congelado (los jefes, menos tiempo). Pega según tu poder. Recarga 10 s.', 'Ranged damage: fires 6 giant snowballs in a row; each one hits and chills the enemy, and after 4 hits it freezes solid (bosses for less time). It hits according to your power. Cooldown 10 s.') };
 const XM_SEC_SRC = { xm_sec_galleta: L2('Se gana en la misión de Papá Noel (envolver regalos) y está en su tienda', 'Earned in Santa\'s quest (wrapping gifts) and sold in his shop'), xm_sec_lanza: L2('10 % en los regalos de Navidad; también en la tienda de Santa', '10% in Christmas gifts; also in Santa\'s shop'), xm_sec_canon: L2('10 % en los regalos de Navidad; también en la tienda de Santa', '10% in Christmas gifts; also in Santa\'s shop') };
 for (const id of ['xm_sec_galleta', 'xm_sec_lanza', 'xm_sec_canon']) { const D = RZ9_SEC[id]; it(id, { n: D.n, t: 'cons', lv: 1, price: 2000, icon: ['xmi', { xm_sec_lanza: 'seclanza', xm_sec_canon: 'seccanon' }[id] || 'secgal'], rar: D.rar, rz9sec: 1,
-  d: '🗡 ' + L2('Arma secundaria', 'Secondary weapon') + ' · ' + D.d + ' ' + L2('No se usa en PvP. «Usar» la pone en la casilla secundaria. Se puede intercambiar. ', 'Not usable in PvP. «Use» puts it in the secondary slot. Tradeable. ') + XM_SEC_SRC[id] + '.' }); }
+  d: '🗡 ' + L2('Arma secundaria', 'Secondary weapon') + ' · ' + D.d + ' ' + L2('También sirve en PvP (menos daño y recarga más larga). «Usar» la pone en la casilla secundaria. Se puede intercambiar. ', 'Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. It can be traded. ') + XM_SEC_SRC[id] + '.' }); }
 SEC6_LOOK.xmcanon = { k: 'staff', orb: ['#1a2a4a', '#3a5a8a', '#8ac8ff', '#e4f2ff', '#ffffff'] };
 XM_ICON_EXTRA.seccanon = (g, r, el, poly, ln) => { el(32, 56, 24, 4, 'rgba(0,0,0,.22)'); ln(14, 50, 26, 42, '#5a3a1a', 5); ln(50, 50, 38, 42, '#5a3a1a', 5);
   g.save(); g.translate(30, 36); g.rotate(-0.55); r(-18, -9, 36, 18, '#1a2438'); r(-18, -9, 36, 5, '#5a6e92'); r(-18, -4, 36, 7, '#34466a'); r(-18, 4, 36, 5, '#141c2c'); for (const x of [-12, 2]) { r(x, -10, 4, 20, '#b08a10'); r(x + 1, -10, 2, 20, '#ffd23a'); } r(16, -11, 7, 22, '#c8a020'); r(17, -11, 5, 22, '#ffe080'); r(-21, -6, 4, 12, '#c81e2a'); g.restore();
@@ -61,11 +61,11 @@ SEC6_LOOK.xmlanza = { k: 'staff', orb: ['#7a1018', '#c81e2a', '#ff5a64', '#ffd23
 // galleta: se come al tocar la casilla (no se «activa» como las de ataque)
 function xmEatCookie() { const P = G.P, left = RZ9.cd - G.t; if (left > 0) { toast(ITEMS.xm_sec_galleta.n + ': ' + Math.ceil(left) + ' s', 'info'); return; }
   if (P.hp >= P.S.maxhp) { toast(L2('Ya tienes toda la vida.', 'Your HP is already full.'), 'info'); return; }
-  const h = Math.round(P.S.maxhp * 0.4); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 44, '🍪 +' + fmt(h), '#6aff7a', true);
+  const pv = rz9Pvp(), h = Math.round(P.S.maxhp * 0.4 * (pv ? PVP_HEAL : 1)); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 44, '🍪 +' + fmt(h), '#6aff7a', true);
   setAnim(P, 'cast'); P.loopAnim = false; P.busy = 0.3; burst(P.x, P.y - 22, 14, { sp: 40, up: 40, g: 60, life: 0.7, c: ['#d88a44', '#ffffff', '#c81e2a'], s: 2 }); addFx({ type: 'ring', x: P.x, y: P.y, r: 26, dur: 0.5, col: '#6aff7a' }); sfx('buff');
-  RZ9.cd = G.t + 60; RZ9.cdMax = 60; rz9SecRefresh(true); }
+  const cd = pv ? 90 : 60; RZ9.cd = G.t + cd; RZ9.cdMax = cd; rz9SecRefresh(true); }   // 8.11: en PvP cura el 16 % y recarga 90 s
 RZ9_FX.xmgal = () => false;   // el ataque nunca la gasta: solo se come tocando la casilla
-hookBefore('rz9SecUse', () => { const P = G.P, S = P && P.rz9; if (!S || S.sec !== 'xm_sec_galleta' || P.dead || G.paused) return; if (rz9Pvp()) { toast(L2('El arma secundaria no se usa en PvP', 'Secondary weapons can\'t be used in PvP'), 'warn'); return HOOK_SKIP; }
+hookBefore('rz9SecUse', () => { const P = G.P, S = P && P.rz9; if (!S || S.sec !== 'xm_sec_galleta' || P.dead || G.paused) return;
   if (S.on) sec6Set(false); xmEatCookie(); return HOOK_SKIP; });
 // lanzador: un regalo que vuela hasta el enemigo y estalla en área
 const XMLZ = [];
@@ -141,7 +141,7 @@ function xmHoldImg(id) { if (XMHOLD.img[id]) return XMHOLD.img[id]; const sp = I
   return (XMHOLD.img[id] = c); }
 function xmHoldSet(id) { if (!id || !ITEMS[id]) return; XMHOLD.id = id; XMHOLD.t = G.t + 1.5; }
 for (const k in RZ9_FX) { const f = RZ9_FX[k]; if (f.xmh) continue; const w = function (P, D, id) { const r = f.apply(this, arguments); if (r !== false) xmHoldSet(id || (P && P.rz9 && P.rz9.sec)); return r; }; w.xmh = 1; RZ9_FX[k] = w; }
-hookAfter('xmEatCookie', () => { const P = G.P; if (P && RZ9.cd > G.t + 59) xmHoldSet('xm_sec_galleta'); });
+hookAfter('xmEatCookie', () => { const P = G.P; if (P && RZ9.cd > G.t + 58) xmHoldSet('xm_sec_galleta'); });
 WORLD_DRAW.push((cx, cy) => { if (!XMHOLD.id) return; const P = G.P, left = XMHOLD.t - G.t; if (!P || left <= 0 || P.dead) { XMHOLD.id = null; return; } const img = xmHoldImg(XMHOLD.id); if (!img) return;
   const d = P.dir || 'down', sx = d === 'left' ? -1 : 1, hx = Math.round(P.x - cx + (d === 'left' ? -7 : d === 'up' ? 6 : 7)), hy = Math.round(P.y - cy - (d === 'up' ? 15 : 12)), S = 20;
   ctx.save(); ctx.globalAlpha = Math.min(1, left / 0.25) * (d === 'up' ? 0.85 : 1); ctx.imageSmoothingEnabled = false; ctx.translate(hx, hy); ctx.scale(sx, 1); ctx.rotate(d === 'down' ? 0.25 : d === 'up' ? -0.5 : -0.15);

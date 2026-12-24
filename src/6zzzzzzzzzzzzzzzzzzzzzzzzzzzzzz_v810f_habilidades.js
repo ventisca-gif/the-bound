@@ -9,7 +9,7 @@
 const XSK_TIER = [1, 50, 120, 220, 350, 500, 650];
 const XSK_FRAME = [['#6a4428', '#a8764a', '#3a2210'], ['#8a5a2a', '#d8954a', '#4a2a10'], ['#8a92a4', '#e4e8f0', '#4a5060'], ['#b8860e', '#ffd84a', '#6a4a08'], ['#3a9ad8', '#bff0ff', '#1a4a7a'], ['#a8182e', '#ff6a7a', '#5a0a18'], ['#ff4a6a', '#ffe84a', '#4a2a8a']];
 const xskTier = (lv) => { let t = 0; for (let i = 0; i < XSK_TIER.length; i++) if ((lv | 0) >= XSK_TIER[i]) t = i; return t; };
-const xskPow = (lv) => 1 + Math.min(700, lv | 0) / 700 * 1.6;   // de ×1 a ×2,6 según el nivel
+const xskPow = (lv) => 1.5 + Math.min(700, lv | 0) / 700 * 1.1;   // 8.11: de ×1,5 a ×2,6 según el nivel (a nivel bajo, un poco mejor que las de clase; al máximo igual que antes)
 const XSK = {
   nevada: { n: L2('Tormenta de Nieve', 'Snowstorm'), mp: 30, cd: 16, d: () => L2('Un remolino de nieve gira a tu alrededor 4 s: golpea 6 veces a los enemigos cercanos y los ralentiza.', 'A snow whirl spins around you for 4 s: it hits nearby enemies 6 times and slows them.') },
   trineo: { n: L2('Trineo Fugaz', 'Comet Sleigh'), mp: 24, cd: 12, d: () => L2('Cruzas en un trineo dorado hacia delante y arrollas a todos los enemigos del camino.', 'You dash forward on a golden sleigh and run over every enemy in your path.') },
@@ -60,7 +60,7 @@ hookBefore('useSkill', (slot) => { const P = G.P, id = P && P.slots[slot], s = i
 // daño solo a monstruos (en PvP no cuenta)
 function xskHit(x, y, r, dmg, o) { let n = 0; for (const m of G.ents) { if (m.type !== 'mob' || m.dying || m.hp <= 0 || m.map !== G.map.id || m.friendly) continue; if (Math.hypot(m.x - x, m.y - y) > r + (m.rad || 8)) continue; hitMob(m, dmg, Object.assign({}, o || {})); n++; } return n; }
 function xskCast(k) { const P = G.P, pw = xskPow(P.lv), atk = P.S.atk * (1 + (P.S.skillP || 0) / 100), t = xskTier(P.lv);
-  const tgt = nearestMob(P.x, P.y, 170), ang = tgt ? Math.atan2(tgt.y - P.y, tgt.x - P.x) : Math.atan2(DIRV[P.dir][1], DIRV[P.dir][0]); if (tgt) P.dir = dirFromVec(tgt.x - P.x, tgt.y - P.y);
+  const tgt = nearestMob(P.x, P.y, 170) || (typeof sec11Foe === 'function' ? sec11Foe(170) : null), ang = tgt ? Math.atan2(tgt.y - P.y, tgt.x - P.x) : Math.atan2(DIRV[P.dir][1], DIRV[P.dir][0]); if (tgt) P.dir = dirFromVec(tgt.x - P.x, tgt.y - P.y);
   setAnim(P, k === 'trineo' ? 'dash' : 'cast'); P.busy = 0.32; P.loopAnim = false;
   if (k === 'nevada') { for (let i = 0; i < 6; i++) delayAct(0.1 + i * 0.6, () => { xskHit(P.x, P.y, 52, atk * 0.55 * pw, { slow: 0.5 }); for (const m of G.ents) if (m.type === 'mob' && Math.hypot(m.x - P.x, m.y - P.y) < 60) m.slow = Math.max(m.slow || 0, 1.2);
       addFx({ type: 'ring', x: P.x, y: P.y, r: 52, dur: 0.5, col: 'rgba(220,240,255,0.8)' }); burst(P.x, P.y - 8, 14 + t * 2, { sp: 90, up: 20, g: 10, life: 0.7, c: ['#ffffff', '#e4f2ff', '#bfe6ff'], s: 2 }); }); sfx('buff'); }
@@ -72,7 +72,7 @@ function xskCast(k) { const P = G.P, pw = xskPow(P.lv), atk = P.S.atk * (1 + (P.
     for (let i = 0; i < 8; i++) { const m = T[i % Math.max(1, T.length)], x = m ? m.x : P.x + Math.cos(i * 0.785) * 50, y = m ? m.y : P.y + Math.sin(i * 0.785) * 40; XSKG.push({ x, y, z: 120 + i * 18, c: ['#d8283a', '#2a8a4a', '#3a7ae0', '#ffd23a'][i % 4], map: G.map.id, dmg: atk * 0.6 * pw }); } sfx('buff'); }
   if (k === 'canon') { for (let i = 0; i < 6; i++) delayAct(i * 0.16, () => { const m = nearestMob(P.x, P.y, 220), a = m ? Math.atan2(m.y - P.y, m.x - P.x) : ang;
       XSKC.push({ x: P.x + Math.cos(a) * 10, y: P.y - 6 + Math.sin(a) * 8, vx: Math.cos(a) * 260, vy: Math.sin(a) * 260, t: 0, map: G.map.id, dmg: atk * 0.42 * pw }); burst(P.x + Math.cos(a) * 14, P.y - 8 + Math.sin(a) * 10, 5, { sp: 40, up: 10, g: 0, life: 0.3, c: ['#ffffff', '#e4f2ff'], s: 2 }); sfx('swing'); }); }
-  if (k === 'estrella') { const h = Math.round(P.S.maxhp * 0.3); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 40, '+' + h, '#6aff7a'); addBuff(P, 'xs_estrella', { atkP: 25, defP: 25 }, 15);
+  if (k === 'estrella') { const h = Math.round(P.S.maxhp * 0.3 * (rz9Pvp() ? PVP_HEAL : 1)); P.hp = Math.min(P.S.maxhp, P.hp + h); floatText(P.x, P.y - 40, '+' + h, '#6aff7a'); addBuff(P, 'xs_estrella', { atkP: 25, defP: 25 }, 15);
     addFx({ type: 'ring', x: P.x, y: P.y, r: 34, dur: 0.6, col: 'rgba(255,220,90,0.9)' }); burst(P.x, P.y - 30, 24 + t * 3, { sp: 50, up: 40, g: -20, life: 1.1, c: ['#ffd84a', '#ffffff', '#fff2b0'], s: 2 }); sfx('buff'); } }
 // las bolas del cañón: congelan poco a poco (4 impactos = congelado, con el hielo del motor: m.freeze)
 const XSKC = [];

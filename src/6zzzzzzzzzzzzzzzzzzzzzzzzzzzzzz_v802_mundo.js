@@ -57,7 +57,7 @@ function rz9Drop(key, id, chance, pity, x, y, why) { const S = rz9P(); S.pity[ke
 
 // ---------- 3) ARMA SECUNDARIA: una casilla nueva (8.03: cuadrada, a la izquierda de la barra de abajo) ----------
 // «no todas hacen daño y equivalen a un arma de nivel existente»: las de apoyo sujetan o dan un buff corto; las de daño pegan
-// como un arma de su nivel (relativo a tu arma principal, entre ×0,5 y ×1,2). Solo contra monstruos: en PvP no se usa.
+// como un arma de su nivel (relativo a tu arma principal, entre ×0,5 y ×1,2). 8.11: también en PvP, como acompañamiento (sec11 en v810k).
 const RZ9_SEC = {
   rz9_sec_red: { lv: 150, cd: 12, k: 'red', rar: 4, src: 'slime', n: L2('Red de Gel', 'Gel Net'), d: L2('Apoyo, sin daño: lanza una red al enemigo más cercano y lo deja pegado al suelo 2,5 s (jefes 1 s). Recarga 12 s.', 'Support, no damage: throws a net at the nearest enemy and sticks it to the ground for 2.5 s (bosses 1 s). Cooldown 12 s.') },
   rz9_sec_burbuja: { lv: 220, cd: 14, k: 'burbuja', rar: 4, src: 'slime', n: L2('Lanzaburbujas de Gel', 'Gel Bubble Blower'), d: L2('Apoyo, sin daño: burbujas en cono delante de ti que aturden 1,2 s (jefes 0,4 s). Recarga 14 s.', 'Support, no damage: a cone of bubbles in front of you that stuns for 1.2 s (bosses 0.4 s). Cooldown 14 s.') },
@@ -70,7 +70,7 @@ const RZ9_SEC = {
   rz9_sec_bomba: { lv: 400, cd: 10, k: 'bomba', rar: 6, src: 'reina', dmg: 1, n: L2('Bomba de Gel Real', 'Royal Gel Bomb'), d: L2('Daño: bomba de gel sobre el enemigo más cercano que pega en área como un arma de nivel 400 y frena 2,5 s. Recarga 10 s.', 'Damage: a gel bomb on the nearest enemy that hits an area like a level 400 weapon and slows for 2.5 s. Cooldown 10 s.') },
 };
 const RZ9_SRC_TXT = { slime: L2('Slimes de nivel 100+: 0,4 % (seguro a los 250)', 'Slimes level 100+: 0.4% (guaranteed by 250)'), ogro: L2('Tribu de los Ogros: 0,5 % (seguro a los 200)', 'Ogre tribe: 0.5% (guaranteed by 200)'), cv: L2('Clan Colmillo Verde: 0,5 % (seguro a los 200)', 'Green Fang Clan: 0.5% (guaranteed by 200)'), esc: L2('Escamados: 0,5 % (seguro a los 200)', 'The Scaled: 0.5% (guaranteed by 200)'), reina: L2('La Reina Slime: 15 % (segura a los 8)', 'The Slime Queen: 15% (guaranteed by 8)') };
-for (const id in RZ9_SEC) { const D = RZ9_SEC[id]; it(id, { n: D.n, t: 'cons', lv: D.lv, price: D.lv * 900, icon: ['rz9s', D.k], rar: D.rar, rz9sec: 1, d: '🗡 ' + L2('Arma secundaria', 'Secondary weapon') + ' · ' + D.d + ' ' + L2('No se usa en PvP. «Usar» la pone en la casilla secundaria. ', 'Not usable in PvP. «Use» puts it in the secondary slot. ') + RZ9_SRC_TXT[D.src] + '.' }); }
+for (const id in RZ9_SEC) { const D = RZ9_SEC[id]; it(id, { n: D.n, t: 'cons', lv: D.lv, price: D.lv * 900, icon: ['rz9s', D.k], rar: D.rar, rz9sec: 1, d: '🗡 ' + L2('Arma secundaria', 'Secondary weapon') + ' · ' + D.d + ' ' + L2('También sirve en PvP (menos daño y recarga más larga). «Usar» la pone en la casilla secundaria. ', 'Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. ') + RZ9_SRC_TXT[D.src] + '.' }); }
 function rz9SecMul(id) { const D = RZ9_SEC[id], P = G.P, w = P.equip && P.equip.weapon, wa = (w && ITEMS[w.id] && ITEMS[w.id].atk) || 1; return Math.max(0.5, Math.min(1.2, (8 + D.lv * 3.1 + 75) / wa)); }
 function rz9Aim(P, m) { if (m) return Math.atan2(m.y - P.y, m.x - P.x); return { left: Math.PI, right: 0, up: -Math.PI / 2, down: Math.PI / 2 }[P.dir] || 0; }
 const RZ9_FX = {
@@ -92,7 +92,6 @@ const RZ9_FX = {
     telegraph({ shape: 'circle', x, y, r, dur: 0.45, col: 'rgba(255,112,176,0.25)', cb: () => { for (const o of G.ents) { if (o.type !== 'mob' || o.dying || o.map !== G.map.id || dist2(o.x, o.y, x, y) > r * r) continue; hitMob(o, dmg, { rz9: 1 }); o.slow = Math.max(o.slow || 0, 2.5); }
       burst(x, y, 18, { sp: 80, up: 30, g: 120, life: 0.6, c: ['#ff70b0', '#ffc0e0', '#ffffff'] }); G.shake = Math.max(G.shake || 0, 3); } }); sfx('cast'); } };
 function rz9SecUse() { const P = G.P; if (!P || P.dead || G.paused) return; const S = rz9P(), id = S.sec, D = id && RZ9_SEC[id]; if (!D) { rz9SecPick(); return; }
-  if (rz9Pvp()) { toast(L2('El arma secundaria no se usa en PvP', 'Secondary weapons can\'t be used in PvP'), 'warn'); return; }
   if (P.lv < D.lv) { toast(L2('Requiere nivel ', 'Requires level ') + D.lv, 'warn'); return; }
   const left = RZ9.cd - G.t; if (left > 0) { toast(ITEMS[id].n + ': ' + Math.ceil(left) + ' s', 'info'); return; }
   if (RZ9_FX[D.k](P, D, id) === false) { toast(L2('No hay ningún enemigo cerca', 'No enemy nearby'), 'info'); return; }

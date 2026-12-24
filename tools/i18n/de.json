@@ -22899,5 +22899,8 @@
 "Ranged damage: fires 6 giant snowballs in a row; each one hits and chills the enemy, and after 4 hits it freezes solid (bosses for less time). It hits according to your power. Cooldown 10 s.": "Fernkampfschaden: Schießt 6 riesige Schneebälle hintereinander; jeder trifft und kühlt den Gegner ab, nach 4 Treffern friert er ein (Bosse kürzer). Trifft je nach deiner Stärke. Abklingzeit 10 s.",
 "It turns into the secondary weapon.": "Wird zur Zweitwaffe.",
 "A gift from Santa's errand: 10% Gift Launcher, 10% Snowball Cannon, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».": "Ein Geschenk aus der Besorgung des Weihnachtsmanns: 10 % Geschenkwerfer, 10 % Schneeballkanone, 5 % ein einzigartiges Weihnachtsteil, das dir fehlt; sonst Süßigkeiten und Glöckchen. Mit «Benutzen» öffnen.",
-"Christmas exclusive": "Weihnachts-Exklusiv"
+"Christmas exclusive": "Weihnachts-Exklusiv",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. It can be traded. ": "Funktioniert auch im PvP (weniger Schaden, längere Abklingzeit). «Benutzen» legt sie in den Zweitplatz. Handelbar. ",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. ": "Funktioniert auch im PvP (weniger Schaden, längere Abklingzeit). «Benutzen» legt sie in den Zweitplatz. ",
+"It is remembered when you save and other players see it in your hand. In duels and PvP it also works, as a backup: it deals less damage and takes longer to recharge.": "Sie wird beim Speichern gemerkt und andere Spieler sehen sie in deiner Hand. In Duellen und im PvP funktioniert sie auch, als Unterstützung: weniger Schaden und längere Abklingzeit."
 }

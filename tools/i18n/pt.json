@@ -22899,5 +22899,8 @@
 "Ranged damage: fires 6 giant snowballs in a row; each one hits and chills the enemy, and after 4 hits it freezes solid (bosses for less time). It hits according to your power. Cooldown 10 s.": "Dano à distância: dispara 6 bolas de neve gigantes seguidas; cada uma acerta e esfria o inimigo, e com 4 acertos ele congela (os chefes, por menos tempo). Bate de acordo com o seu poder. Recarga de 10 s.",
 "It turns into the secondary weapon.": "Vira a arma secundária.",
 "A gift from Santa's errand: 10% Gift Launcher, 10% Snowball Cannon, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».": "Um presente da encomenda do Papai Noel: 10% Lançador de Presentes, 10% Canhão de Bolas de Neve, 5% algo único de Natal que te falte; senão, doces e sinos. Abra com «Usar».",
-"Christmas exclusive": "Exclusivo de Natal"
+"Christmas exclusive": "Exclusivo de Natal",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. It can be traded. ": "Também funciona no PvP (menos dano e recarga mais longa). «Usar» coloca no espaço secundário. Pode ser trocado. ",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. ": "Também funciona no PvP (menos dano e recarga mais longa). «Usar» coloca no espaço secundário. ",
+"It is remembered when you save and other players see it in your hand. In duels and PvP it also works, as a backup: it deals less damage and takes longer to recharge.": "Fica salva ao gravar e os outros jogadores a veem na sua mão. Em duelos e PvP também funciona, como apoio: causa menos dano e demora mais para recarregar."
 }

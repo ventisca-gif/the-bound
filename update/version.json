@@ -1,39 +1,33 @@
 {
- "build": 432,
- "ver": "8.10",
- "date": "2026-12-23",
+ "build": 433,
+ "ver": "8.11",
+ "date": "2026-12-24",
  "file": "thebound.html",
- "size": 93730418,
- "sha256": "d0a09da124678bf07f1d0ecc24adb0c0b066727f3961454709f7334d95ac6afb",
+ "size": 93750143,
+ "sha256": "1a4996df856525e8c74e8ad25955ffa6fffabd0498c72d178e2ce24a13092e9d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64187037,
- "gzSha256": "57991553ac46e1499c6727e5e377876543c13c7c55385649a861f20635b1c8e5",
+ "gzSize": 64192366,
+ "gzSha256": "31e67135e0d84579e7ac477b3d1dbef01297eeade6c5770235657bec9ec0917b",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🎄 Navidad en el Polo Norte (hasta el 20 de enero, fecha real): entra por el portal navideño de Aldea Albor (junto al camino del norte). Papá Noel, la Señora Noel, los duendes y los renos te esperan en un mapa HD nevado con trineos, árboles con luces, lago helado y la cueva de Krampus.",
-   "🎬 Historia «La Estrella del Gran Árbol» con cinemáticas en pleno juego (los personajes caminan y hablan): envolver regalos, buscar los renos perdidos, guerra de bolas de nieve, patinaje con estrellas, repartir regalos en Albor y vencer a Krampus. Después, un reparto de regalos nuevo cada día.",
-   "🏭 Fábrica de Santa por dentro: pared de ladrillo con guirnaldas, estanterías llenas de juguetes, mostrador, caballito, tambores, oso gigante, árbol decorado y duendes trabajando en la cinta y en las mesas.",
-   "❄ Bolas de nieve: recógelas en los montones de nieve y lánzalas con ⚔. Minijuegos en el mapa: envolver regalos, guerra de bolas de nieve y patinaje en el lago (dan cascabeles y un regalo al día).",
-   "😈 Krampus, jefe HD sin sangre que se adapta a tu nivel. Se puede volver a retar cada día.",
-   "🎁 Regalos de Papá Noel: dan ropa única e intercambiable (disfraz de árbol, botarga de galleta cabezona, vestido de galleta con medias de rayas y lazo, pijama de galleta) o habilidades de temporada. Nunca se repiten.",
-   "✨ Habilidades de temporada (Tormenta de Nieve, Trineo Fugaz, Lluvia de Regalos y Estrella de Navidad): objetos únicos e intercambiables; al usarlos se activan, salen en Habilidades › Habilidades de temporada y se equipan. Su fuerza y su icono crecen con tu nivel (7 marcos del 1 al 700).",
-   "🌲 Árbol de Navidad HD en Albor y adornos con puesto de panetón en Lima, Lima Norte, Trujillo, Cusco, México y España. Todo se quita solo el 20 de enero.",
-   "🍬 Tienda de Santa: los caramelos se ganan cada 3 misiones de Santa (historia, minijuegos ganados, reparto, Krampus o el encargo repetible de envolver 4 regalos) y compran todo lo del Polo Norte: trajes, habilidades de temporada, armas secundarias y regalos.",
-   "🗡 Armas secundarias de Navidad (se pueden intercambiar): Galleta Navideña (infinita, cura el 40 % de la vida, recarga 60 s; Ramita te la regala en la misión de envolver) y Lanzador de Regalos (a distancia, pega según tu poder; 10 % en los regalos). Nueva habilidad de temporada: Cañón de Bolas de Nieve, que congela poco a poco. El dash ahora recarga en 1,5 s."
+   "❄ El Cañón de Bolas de Nieve ahora es un arma secundaria (casilla cuadrada): dispara 6 bolas gigantes que congelan poco a poco, pega según tu poder y recarga en 10 s. Sale con un 10 % en los regalos y está en la tienda de Santa. Quien lo tenía como habilidad recibe el arma.",
+   "🎅 Nuevos regalos únicos de Navidad: el Traje de Papá Noel del Polo Norte (con el gorro con barba y el gorro con gafas de la Señora Noel) y el Traje de duende de la fábrica. También en la tienda de Santa.",
+   "🗡 Al usar cualquier arma secundaria, el personaje la saca en la mano durante un momento (con su dibujo).",
+   "🟥 Rareza nueva «Exclusiva»: todo lo de Navidad (ropa, habilidades de temporada, armas secundarias, regalos y caramelos) lleva un recuadro rojo en el inventario y el nombre en rojo.",
+   "⚔ Las armas secundarias también sirven en PvP como acompañamiento (menos daño, recarga ×1,5; la galleta cura un 16 %). Las habilidades de Navidad también golpean a jugadores.",
+   "❄ Efecto de frío celeste: el cañón y la Tormenta de Nieve dejan un halo con copos a monstruos y jugadores; al 4.º golpe se congelan un momento.",
+   "📈 Habilidades de Navidad: a nivel bajo ahora pegan un poco más que las de clase (de ×1,5 a ×2,6 según tu nivel)."
   ],
   "en": [
-   "🎄 Christmas at the North Pole (until 20 January, real date): go through the Christmas portal in Albor Village (by the north road). Santa, Mrs. Claus, the elves and the reindeer are waiting on a snowy HD map with sleighs, trees with lights, a frozen lake and Krampus's cave.",
-   "🎬 Story \"The Great Tree's Star\" with in-game cutscenes (characters walk and talk): wrap gifts, find the lost reindeer, snowball fight, skating for stars, deliver gifts in Albor and defeat Krampus. Afterwards, a new gift delivery every day.",
-   "🏭 Inside Santa's Factory: brick wall with garlands, shelves full of toys, counter, rocking horse, drums, giant teddy bear, a decorated tree and elves working on the belt and at the tables.",
-   "❄ Snowballs: pick them up from snow piles and throw them with ⚔. Minigames on the map: gift wrapping, snowball fight and lake skating (they give bells and one gift a day).",
-   "😈 Krampus, an HD boss without blood that adapts to your level. You can challenge him again every day.",
-   "🎁 Santa's gifts: unique tradeable clothes (tree costume, big-head gingerbread mascot, gingerbread dress with striped tights and bow, gingerbread onesie) or seasonal skills. They never repeat.",
-   "✨ Seasonal skills (Snowstorm, Comet Sleigh, Gift Shower and Christmas Star): unique tradeable items; using one activates it, it appears in Skills › Seasonal skills and can be equipped. Their power and icon grow with your level (7 frames from 1 to 700).",
-   "🌲 HD Christmas tree in Albor and decorations with a panettone stall in Lima, Lima Norte, Trujillo, Cusco, Mexico and Spain. Everything goes away by itself on 20 January.",
-   "🍬 Santa's shop: candies are earned every 3 Santa quests (story, won minigames, deliveries, Krampus or the repeatable errand of wrapping 4 gifts) and buy everything from the North Pole: costumes, seasonal skills, secondary weapons and gifts.",
-   "🗡 Christmas secondary weapons (tradeable): Christmas Cookie (infinite, heals 40% of your HP, 60 s cooldown; Twig gives it to you in the wrapping quest) and Gift Launcher (ranged, hits according to your power; 10% in gifts). New seasonal skill: Snowball Cannon, which freezes little by little. Dash cooldown is now 1.5 s."
+   "❄ The Snowball Cannon is now a secondary weapon (square slot): it fires 6 giant snowballs that freeze little by little, hits according to your power and recharges in 10 s. 10% chance in gifts and sold in Santa's shop. Whoever had it as a skill gets the weapon.",
+   "🎅 New unique Christmas gifts: the North Pole Santa suit (with the bearded hat and Mrs. Claus's hat with glasses) and the Factory elf suit. Also in Santa's shop.",
+   "🗡 When you use any secondary weapon, your character holds it in their hand for a moment (with its own art).",
+   "🟥 New «Exclusive» rarity: everything from Christmas (clothes, seasonal skills, secondary weapons, gifts and candies) has a red frame in the inventory and a red name.",
+   "⚔ Secondary weapons also work in PvP as a backup (less damage, ×1.5 cooldown; the cookie heals 16%). Christmas skills also hit players.",
+   "❄ Light-blue frost effect: the cannon and the Snowstorm leave a halo with snowflakes on monsters and players; on the 4th hit they freeze for a moment.",
+   "📈 Christmas skills: at low level they now hit a bit harder than class skills (×1.5 to ×2.6 depending on your level)."
   ]
  }
 }

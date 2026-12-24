@@ -22899,5 +22899,8 @@
 "Ranged damage: fires 6 giant snowballs in a row; each one hits and chills the enemy, and after 4 hits it freezes solid (bosses for less time). It hits according to your power. Cooldown 10 s.": "Dégâts à distance : tire 6 boules de neige géantes d'affilée ; chacune frappe et refroidit l'ennemi, et après 4 impacts il gèle sur place (les boss, moins longtemps). Frappe selon ta puissance. Recharge 10 s.",
 "It turns into the secondary weapon.": "Se transforme en arme secondaire.",
 "A gift from Santa's errand: 10% Gift Launcher, 10% Snowball Cannon, 5% a unique Christmas item you lack; otherwise sweets and bells. Open it with «Use».": "Un cadeau de la commande du Père Noël : 10 % Lance-Cadeaux, 10 % Canon à Boules de Neige, 5 % un objet de Noël unique qui te manque ; sinon, des friandises et des grelots. Ouvre-le avec «Utiliser».",
-"Christmas exclusive": "Exclusivité de Noël"
+"Christmas exclusive": "Exclusivité de Noël",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. It can be traded. ": "Fonctionne aussi en PvP (moins de dégâts et une recharge plus longue). «Utiliser» la place dans l'emplacement secondaire. Échangeable. ",
+"Also works in PvP (less damage and a longer cooldown). «Use» puts it in the secondary slot. ": "Fonctionne aussi en PvP (moins de dégâts et une recharge plus longue). «Utiliser» la place dans l'emplacement secondaire. ",
+"It is remembered when you save and other players see it in your hand. In duels and PvP it also works, as a backup: it deals less damage and takes longer to recharge.": "Elle est mémorisée à la sauvegarde et les autres joueurs la voient dans ta main. En duel et en PvP elle fonctionne aussi, en appoint : moins de dégâts et une recharge plus longue."
 }
