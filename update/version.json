@@ -1,21 +1,21 @@
 {
- "build": 442,
- "ver": "8.20",
+ "build": 443,
+ "ver": "8.21",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94059020,
- "sha256": "003087b9e736ff76a8830d4bb8fb58f7d8b12f9e8c80bc1646b089025335bc9b",
+ "size": 94060726,
+ "sha256": "5e4fa7190ec89570cf38c2df0b3bd14294dc45ee3bad6cb0d5b26c5fcd42f645",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64316648,
- "gzSha256": "b87779602377b206c8a541231b347c78c457d93a870a815f31a5389e5207d135",
+ "gzSize": 64317325,
+ "gzSha256": "860a242c9865333fe3bbb5a3df1435a74e9439f4f790f59124633c520ade037f",
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🔄 El actualizador busca las versiones nuevas en un sitio nuevo. No tienes que hacer nada: las próximas actualizaciones te llegarán igual que siempre."
+   "👆 Arreglado: al tocar «Hablar» con un NPC (o el ataque, el dash o una habilidad) se elegía sola la opción del diálogo que quedaba debajo del dedo. Ahora un toque corto abre el diálogo y puedes elegir con calma."
   ],
   "en": [
-   "🔄 The updater now looks for new versions in a new place. You don't need to do anything: future updates will arrive as always."
+   "👆 Fixed: tapping «Talk» with an NPC (or attack, dash or a skill) picked the dialogue option that ended up under your finger. Now a quick tap opens the dialogue and you can choose calmly."
   ]
  }
 }
