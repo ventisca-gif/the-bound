@@ -3,39 +3,11 @@
 // hiciste, agrégalo… que no cause lag, por fa animado en ataques y todo».
 // Primer enemigo esculpido en 3D y pasado a pixel art con sombreado cuantizado (tools/art/px3d): espalda y perfil de
 // verdad, 8 cuadros de caminata y 8 de ataque.
-// - PX3: carga de estos dibujos. La imagen (webp sin pérdida, 3 filas; la derecha es el espejo) se descodifica fuera
-//   del hilo principal cuando te acercas a su zona y se suelta al alejarte: no pesa al abrir ni por cuadro.
+// - El cargador de estos dibujos (PX3) está en ..._v824b_px3.js.
 // - Se adapta a tu fuerza como Krampus (unos 70-110 golpes tuyos), así sirve a cualquier nivel.
 // - Ataques propios, a tiempo con el dibujo (golpea en el cuadro 4 de 8): Zarpazo del bosque (cono delante),
 //   Raíces vivas (línea de raíces hacia ti) y Bramido del claro (dos anillos que frenan). Además embiste.
 // ============================================================
-const PX3 = { atl: {}, st: {}, mini: {}, keep: 90 };
-// miniatura (un cuadro, 4 KB): bestiario, icono del mapa y mientras carga la hoja
-for (const id in PX3_SRC) { const S = PX3_SRC[id], I = new Image(); I.onload = () => { const w = S.w >> 1, c = mkCanvas(w * 16, S.h >> 1), g = c.getContext('2d'); g.drawImage(I, 0, 0); g.drawImage(I, w * 15, 0); /* cuadro 0 y reposo */ PX3.mini[id] = c; const A = PX3.atl[id]; if (A && !A.hi) A.img = c; }; I.src = S.mini; }
-function px3Atlas(id) {   // el atlas existe siempre; mientras no esté listo solo tiene la miniatura
-  if (PX3.atl[id]) return PX3.atl[id]; const S = PX3_SRC[id], e = PX3.mini[id] || mkCanvas(1, 1);
-  return PX3.atl[id] = { img: e, hi: null, fw: S.w >> 1, fh: S.h >> 1, idx: { walk: 0, atk: 8, idle: 15, hurt: 19 }, frames: { walk: 8, atk: 8, idle: 4, hurt: 1 }, ax: S.w >> 2, ay: S.ay >> 1, px3: id };
-}
-function px3Load(id) {
-  if (PX3.st[id]) return; PX3.st[id] = 1; const S = PX3_SRC[id], I = new Image(); I.src = S.src;
-  (I.decode ? I.decode() : new Promise((ok, no) => { I.onload = ok; I.onerror = no; })).then(() => {
-    const A = px3Atlas(id), H = S.h, hi = mkCanvas(I.width, H * 4), x = hi.getContext('2d'), n = I.width / S.w; x.imageSmoothingEnabled = false;
-    x.drawImage(I, 0, 0, I.width, H * 2, 0, 0, I.width, H * 2); x.drawImage(I, 0, H * 2, I.width, H, 0, H * 3, I.width, H);
-    // derecha: se voltea la fila entera de una vez y se colocan las columnas en su orden
-    const m = mkCanvas(I.width, H), mx = m.getContext('2d'); mx.translate(I.width, 0); mx.scale(-1, 1); mx.drawImage(I, 0, H, I.width, H, 0, 0, I.width, H);
-    for (let c = 0; c < n; c++) x.drawImage(m, (n - 1 - c) * S.w, 0, S.w, H, c * S.w, H * 2, S.w, H);
-    setTimeout(() => { const img = mkCanvas(hi.width >> 1, hi.height >> 1), ix = img.getContext('2d'); ix.imageSmoothingEnabled = true; ix.drawImage(hi, 0, 0, img.width, img.height); A.img = img; A.hi = hi; PX3.st[id] = 2; }, 0);
-  }).catch(e => { PX3.st[id] = 0; errOnce('px3 ' + id, e); });
-}
-function px3Free(id) { const A = PX3.atl[id]; if (PX3.st[id] !== 2) return; A.img = PX3.mini[id] || mkCanvas(1, 1); A.hi = null; PX3.st[id] = 0; }
-hookAround('mobAtlasFor', (next, art) => art && art[0] === 'px3' ? (px3Load(art[1]), px3Atlas(art[1])) : next(art));
-// mientras carga la hoja se ve la miniatura quieta
-hookAround('atlasBlit', (next, c, A, col, row, ...r) => A && A.px3 && !A.hi ? next(c, A, 0, 0, ...r) : next(c, A, col, row, ...r));
-setInterval(() => { try { const P = G.P, W = G.world; if (!P || !W || !W.bosses || document.hidden) return;
-  for (const id in PX3_SRC) { const b = W.bosses.find(o => (BOSSES[o.id] || {}).art && BOSSES[o.id].art[0] === 'px3' && BOSSES[o.id].art[1] === id); if (!b) continue;
-    const d = P.map === 'world' ? Math.abs(b.x - P.x / 16) + Math.abs(b.y - P.y / 16) : 1e9;
-    if (d < 60) px3Load(id); else if (d > PX3.keep && !G.ents.some(e => e.atlas && e.atlas.px3 === id)) px3Free(id); } } catch (e) { errOnce('px3t', e); } }, 1500);
-
 // ---------- el jefe ----------
 BOSSES.astado = { n: L2('Guardián Astado', 'Antlered Guardian'), lv: 16, art: ['px3', 'astado'], hp: 34, atk: 1.6, def: 1.4, spd: 40, moves: ['as_zarpazo', 'as_raices', 'as_bramido', 'charge'], acc: null, raza: 'planta', drops: [['log3', 1, 6], ['herb5', 1, 4], ['esencia', 0.5, 3], ['diamante', 0.1, 1]], r: 34 };
 const X823 = { at: [79, 152], fx: [], spr: {} };

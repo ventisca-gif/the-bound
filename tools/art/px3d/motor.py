@@ -54,17 +54,35 @@ class Tor:
         return np.sqrt((np.hypot(q[...,0],q[...,1])-s.R0)**2+q[...,2]**2)-s.r
 class Part:
     def __init__(s,bone,mat,prims,k=.04,moss=0,disp=0,df=9,lod=1): s.bone=bone; s.mat=mat; s.pr=prims; s.k=k; s.moss=moss; s.disp=disp; s.df=df
-    def map(s,p,want=False):
+    def map(s,p,want=False,sub=None):   # sub = piezas que pueden tocar estos rayos (las demás no cambian el resultado)
         d=None
-        for i,q in enumerate(s.pr):
+        for i in (range(len(s.pr)) if sub is None else sub):
+            q=s.pr[i]
             e=q.d(p)
-            if d is None: d=e; m=np.zeros(e.shape,int); near=e
+            if d is None: d=e; m=np.full(e.shape,i); near=e
             else:
                 m=np.where(e<near,i,m); near=np.minimum(near,e)
                 if s.k>0: h=np.clip(.5+.5*(d-e)/s.k,0,1); d=d+(e-d)*h-s.k*h*(1-h)
                 else: d=np.minimum(d,e)
-        if s.disp: d=d-s.disp*(noise(p*s.df,7)-.35)
+        if s.disp:   # el relieve solo se calcula cerca de la superficie
+            c=d<s.disp*2; e=d-s.disp*.65; e[c]=d[c]-s.disp*(noise(p[c]*s.df,7)-.35); d=e
         return (d,m) if want else d
+def _bloque(P,pi,R,o,sc,zc,s,cx,base,ix0,ix1,iy0,iy1,sub,Z,N,PI,MT,LP):
+    X,Y=np.meshgrid((np.arange(ix0,ix1)+.5-cx)/s,(base-np.arange(iy0,iy1)-.5)/s); sh=X.shape
+    ro=np.stack([X,Y,np.full(sh,zc)],-1).reshape(-1,3).astype(F)-o; ro=ro@R/sc**2; rd=(V(0,0,-1)@R)/sc**2
+    t=np.zeros(len(ro),F); act=np.arange(len(ro)); hit=np.zeros(len(ro),bool)
+    for _ in range(70):
+        if not len(act): break
+        d=P.map(ro[act]+t[act,None]*rd,False,sub); t[act]+=d*.8*sc; ok=d*sc<.0025; hit[act[ok]]=True; act=act[(~ok)&(t[act]<4)]
+    ii=np.where(hit)[0]
+    if not len(ii): return
+    p=ro[ii]+t[ii,None]*rd; z=zc-t[ii]; fy=ii//sh[1]+iy0; fx=ii%sh[1]+ix0; vis=z>Z[fy,fx]; p,z,fy,fx=p[vis],z[vis],fy[vis],fx[vis]
+    if not len(p): return
+    _,m=P.map(p,True,sub); e=.006; n=np.zeros_like(p)
+    for k in ([1,-1,-1],[-1,-1,1],[-1,1,-1],[1,1,1]): k=V(*k); n+=k*P.map(p+e*k,False,sub)[:,None]
+    n/=ln(n)[:,None]+1e-6
+    Z[fy,fx]=z; N[fy,fx]=n@R.T/sc; PI[fy,fx]=pi; LP[fy,fx]=p
+    mats=np.array([MID[q.mat or P.mat] for q in P.pr]); MT[fy,fx]=mats[m]
 def render(parts,bones,W,H,ppu,cx,base,SS=3):
     """devuelve buffers a SS× : depth, normal, part id, mat, posición local"""
     w,h=W*SS,H*SS; Z=np.full((h,w),-9,F); N=np.zeros((h,w,3),F); PI=np.full((h,w),-1); MT=np.full((h,w),-1); LP=np.zeros((h,w,3),F); s=ppu*SS
@@ -74,21 +92,15 @@ def render(parts,bones,W,H,ppu,cx,base,SS=3):
             c=R@q.bc+o; r=(q.br+P.disp)*sc+.02; x0=min(x0,c[0]-r); x1=max(x1,c[0]+r); y0=min(y0,c[1]-r); y1=max(y1,c[1]+r); zc=max(zc,c[2]+r)
         ix0=max(0,int(cx*SS+x0*s)); ix1=min(w,int(cx*SS+x1*s)+2); iy0=max(0,int(base*SS-y1*s)); iy1=min(h,int(base*SS-y0*s)+2)
         if ix1<=ix0 or iy1<=iy0: continue
-        X,Y=np.meshgrid((np.arange(ix0,ix1)+.5-cx*SS)/s,(base*SS-np.arange(iy0,iy1)-.5)/s); sh=X.shape
-        ro=np.stack([X,Y,np.full(sh,zc)],-1).reshape(-1,3).astype(F)-o; ro=ro@R/sc**2; rd=(V(0,0,-1)@R)/sc**2
-        t=np.zeros(len(ro),F); act=np.arange(len(ro)); hit=np.zeros(len(ro),bool)
-        for _ in range(70):
-            if not len(act): break
-            d=P.map(ro[act]+t[act,None]*rd); t[act]+=d*.8*sc; ok=d*sc<.0025; hit[act[ok]]=True; act=act[(~ok)&(t[act]<4)]
-        ii=np.where(hit)[0]
-        if not len(ii): continue
-        p=ro[ii]+t[ii,None]*rd; z=zc-t[ii]; fy=ii//sh[1]+iy0; fx=ii%sh[1]+ix0; vis=z>Z[fy,fx]; p,z,fy,fx=p[vis],z[vis],fy[vis],fx[vis]
-        if not len(p): continue
-        _,m=P.map(p,True); e=.006; n=np.zeros_like(p)
-        for k in ([1,-1,-1],[-1,-1,1],[-1,1,-1],[1,1,1]): k=V(*k); n+=k*P.map(p+e*k)[:,None]
-        n/=ln(n)[:,None]+1e-6
-        Z[fy,fx]=z; N[fy,fx]=n@R.T/sc; PI[fy,fx]=pi; LP[fy,fx]=p
-        mats=np.array([MID[q.mat or P.mat] for q in P.pr]); MT[fy,fx]=mats[m]
+        # por bloques: cada rayo solo mira las piezas que caen en su bloque
+        many=len(P.pr)>3; T=40 if many else 4096; C=np.array([R@q.bc+o for q in P.pr]); Q=np.array([(q.br+P.disp+max(P.k,0)*1.5)*sc+.02 for q in P.pr])
+        for by in range(iy0,iy1,T):
+            for bx in range(ix0,ix1,T):
+                ex,ey=min(ix1,bx+T),min(iy1,by+T); sub=None
+                if many:
+                    ux0,ux1=(bx-cx*SS)/s,(ex-cx*SS)/s; uy1,uy0=(base*SS-by)/s,(base*SS-ey)/s; sub=np.where((C[:,0]+Q>ux0)&(C[:,0]-Q<ux1)&(C[:,1]+Q>uy0)&(C[:,1]-Q<uy1))[0]
+                    if not len(sub): continue
+                _bloque(P,pi,R,o,sc,zc,s,cx*SS,base*SS,bx,ex,by,ey,sub,Z,N,PI,MT,LP)
     return Z,N,PI,MT,LP
 def hx(l): return np.array([[int(c[i:i+2],16) for i in (0,2,4)] for c in l.split()],float)
 PAL={}; MID={}; MN=[]; KIND={}; SHINE=dict(metal=.55,crys=.3,wet=.45,bone=.2,horn=.35,chitin=.4,scale=.22,glass=.6)

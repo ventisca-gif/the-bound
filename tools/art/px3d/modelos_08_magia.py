@@ -39,7 +39,7 @@ def f(M,s):
 def f(M,s): mat('nieb','16202e 283a50 42597a 6880a2 9cb2cc d4e2ee','cloth'); espectro(M,s,'nieb','ojg',AZU,.4,10,ab='nieb'); [M.add('b','nieb',chain(lambda t,q=q:(np.sign(np.cos(q))*(.32+.3*t+.04*np.sin(t*5+s.t+q)),.55-.2*np.sin(q)+.14*np.sin(t*4+s.t+q),-.1-.1*t),5,.05,.01)) for q in (.3,1.2,2.2,3.4)]
 @modelo('sombra_tejida')
 def f(M,s):
-    mat('teji','0c0a16 1a1628 2c2642 443c62 665c8a 9c92bc','cloth'); mat('hilo','5a4c86 9080c0 ccc0f0','plain'); espectro(M,s,'teji','ojv',PUR,.32,11,w=.42); [M.add('b','hilo',Cap((np.sin(a)*.47,.05,np.cos(a)*.45),(np.sin(a+.5)*.27,.56,np.cos(a+.5)*.235),.012,.012)) for a in np.linspace(0,TAU,9)[:-1]]; [M.add('b','hilo',Cap((np.sin(a)*.47,.05,np.cos(a)*.45),(np.sin(a-.5)*.27,.56,np.cos(a-.5)*.235),.012,.012)) for a in np.linspace(0,TAU,9)[:-1]]
+    mat('teji','0c0a16 1a1628 2c2642 443c62 665c8a 9c92bc','cloth'); mat('ojv2','b040f0 e898ff ffe8ff','glow'); mat('hilo','5a4c86 9080c0 ccc0f0','plain'); espectro(M,s,'teji','ojv2',PUR,.32,13,w=.5); M.add('hd','teji',[Tor((0,.1,.13),.2,.06,None,Rx(-.12)),Cap((0,.33,.06),(0,.5,-.1),.1,.025)],.05); M.add('b','teji',[Cap((k*.1,.52,.1),(k*.44,.38,.02),.13,.15) for k in (-1,1)],.08,.015,9); M.add('b','oro',Dia((0,.44,.3),(.05,.07,.04))); [M.add('b','hilo',Cap((np.sin(a)*.55,.05,np.cos(a)*.52),(np.sin(a+.5)*.31,.5,np.cos(a+.5)*.27),.012,.012)) for a in np.linspace(0,TAU,9)[:-1]]; [M.add('b','hilo',Cap((np.sin(a)*.55,.05,np.cos(a)*.52),(np.sin(a-.5)*.31,.5,np.cos(a-.5)*.27),.012,.012)) for a in np.linspace(0,TAU,9)[:-1]]
 def fuego(M,s,b,mt,c=(0,0,0),r=.3,H=.6,n=7,e=.45,par=1): 
     for i in range(n): a=i/n*TAU; q=np.sin(s.t+i*2.1); M.add(b,mt,chain(lambda t:(c[0]+np.sin(a)*r*(1-.75*t)+.09*np.sin(t*4+s.t+i)*t,c[1]+H*(.8+.2*q)*t,c[2]+np.cos(a)*r*(1-.75*t)),4,r*.42,.015),.02,e=e)
 @modelo('ix_alma')
@@ -61,7 +61,7 @@ def f(M,s):
 def globo(M,s,mt,iris,rend,R=.36): M.add('b',mt,Ell((0,0,0),(R,R,R*.95))); M.add('b',iris,Ell((0,0,R*.62),(R*.66,R*.66,R*.46)),0); M.add('b','tinta',Ell((0,0,R*1.02),(R*(.11-.04*s.wind+.12*s.hit),R*.42,R*.14))); M.add('b',rend,Ell((0,0,R*1.1),(R*.035,R*.3,R*.09)),0,e=.9); M.add('b',mt,Tor((0,0,R*.66),R*.68,R*.07)); M.add('b','blanco',Ell((-R*.3,R*.35,R*.88),(R*.1,R*.1,R*.06)))
 @modelo('ojo_vacio')
 def f(M,s):
-    mat('vacp','1a0c30 34185c 5a2c94 8a4cd0 c08cf4 ecd4ff','wet'); mat('irisv','3a0c78 7a2ce0 c070ff f4d0ff ffffff','orb'); flota(M,s,.75); globo(M,s,'vacp','irisv','ojr2',.42); [M.add('b',m,Ell((0,k*.12,.05),(.43,.36,.4),None,Rx(-k*(.75-.3*s.wind+.35*s.hit))),0,0) for k,m in ()]
+    mat('vaco','0e0620 1e0e3c 361a64 562c90 8050b8 b894e4','wet'); mat('irisv','5a0c88 b028d8 f070f0 ffc8ff ffffff','orb'); flota(M,s,.75); globo(M,s,'vaco','irisv','ojr2',.42); [M.add('b',m,Ell((0,k*.12,.05),(.43,.36,.4),None,Rx(-k*(.75-.3*s.wind+.35*s.hit))),0,0) for k,m in ()]
     for i in range(12): a=i/12*TAU+s.u*TAU/12*(s.a!='hurt'); q=1+.18*s.wind+.1*s.sn(i); c=V(np.cos(a)*.6*q,np.sin(a)*.56*q,-.08+.12*np.sin(i*2)); t=V(-np.sin(a),np.cos(a),0); M.add('b','amatz',Cry(tuple(c-t*(.1+.05*(i%3))),tuple(c+t*(.1+.06*(i%3))),.045+.012*(i%2),m=.45,flat=.6))
     M.light('b',(0,0,.6),.5,.35*(1+s.gl),PUR)
 mat('amatz','2a0c50 5a20a0 9048e0 c894ff f4e0ff','crys')
@@ -74,7 +74,7 @@ def f(M,s):
 mat('ojr2','e070d0 ffb0f0 fff0ff','glow')
 @modelo('ix_espiritu')
 def f(M,s):
-    mat('orbo','0c0618 1c0e34 341a58 5a3088 9060c4 d8b0f8','wet'); mat('coro','a82c10 f07020 ffb840 ffec90 fffff0','glow'); flota(M,s,.8); r=M.bone('ar','b',(0,0,0),Rz(s.u*TAU/12*(s.a!='hurt'))); [M.add(r,'coro',Cry((np.cos(a)*.34,np.sin(a)*.34,-.05),(np.cos(a)*(.82 if i%2 else .62),np.sin(a)*(.82 if i%2 else .62),-.05),.075,m=.12,flat=.6),0,e=.34+.2*(i%2)) for i,a in enumerate(np.linspace(0,TAU,13)[:-1])]; M.add(r,'amat',Tor((0,0,.02),.37,.05)); M.add('b','orbo',Ell((0,0,0),(.35,.35,.33))); M.add('b','ojv',Ell((0,0,.31),(.05,.12,.05)),0,e=.85); [M.add('b','ojv',Ell((np.cos(a)*.22,np.sin(a)*.22,.25),(.018,)*3),0,e=.8) for a in np.linspace(.4,TAU+.4,7)[:-1]]; M.light('b',(0,0,.5),.7,.35*(1+s.gl),(255,170,80))
+    mat('orbo','0c0618 1c0e34 341a58 5a3088 9060c4 d8b0f8','wet'); mat('coro','a82c10 f07020 ffb840 ffec90 fffff0','glow'); flota(M,s,.8); r=M.bone('ar','b',(0,0,0),Rz(s.u*TAU/12*(s.a!='hurt'))); [M.add(r,'coro',Cry((np.cos(a)*.34,np.sin(a)*.34,-.05),(np.cos(a)*(.82 if i%2 else .62),np.sin(a)*(.82 if i%2 else .62),-.05),.075,m=.12,flat=.6),0,e=.34+.2*(i%2)) for i,a in enumerate(np.linspace(0,TAU,13)[:-1])]; M.add(r,'amat',Tor((0,0,.02),.37,.05)); M.add('b','orbo',Ell((0,0,0),(.35,.35,.33))); mat('irie','6a0c98 c030e0 f078f8 ffd0ff ffffff','orb'); M.add('b','irie',Ell((0,0,.27),(.2,.13,.09)),0); M.add('b','ojv',Ell((0,0,.35),(.035,.1,.03)),0,e=.95); [M.add('b','ojv',Ell((np.cos(a)*.22,np.sin(a)*.22,.25),(.018,)*3),0,e=.8) for a in np.linspace(.4,TAU+.4,7)[:-1]]; M.light('b',(0,0,.5),.7,.35*(1+s.gl),(255,170,80))
 @modelo('escarabajo_sagrado')
 def f(M,s):
     mat('vfue','4a10a0 8a30e8 c070ff f0c8ff ffffff','glow'); mat('vidr','1a0638 4a14a0 9a40f0 e0a0ff ffffff','orb'); flota(M,s,.85); M.add('b','vidr',Ell((0,0,0),(.29,.31,.16))); M.add('b','oro',Tor((0,0,.02),.32,.06)); [M.add('b','oro',Cry((0,k*.32,.02),(0,k*.58,.02),.13,m=.2,flat=.5)) for k in (-1,1)]; [M.add('b','oro',Ell((k*.34,0,.04),(.06,.08,.06))) for k in (-1,1)]
@@ -99,7 +99,7 @@ def f(M,s):
     for i in range(7): a=i/7*TAU+.2; q=.72+.1*(i%2); M.add('b','vien2',[Ell((np.cos(a+.2*j)*q,.1+.03*np.sin(s.t+i+j)+(.05 if j==1 else 0),np.sin(a+.2*j)*q*.8),(.13-.03*abs(j-1),)*3) for j in range(3)],.03,.01)
 @modelo('elemental_viento')
 def f(M,s):
-    mat('vien3','1c4c70 3480a4 64b4cc a4dce4 dcf8f8 ffffff','cloud'); mat('vosc3','0c2440 164468 2a6c94 4c9cc0','cloud'); mat('ojbl','a0e0ff e8faff ffffff','glow'); c,w=torbellino(M,s,'vien3','vosc3','ojbl',1.0,.46,6); M.add('b','vosc3',Ell((0,.66,.2),(.33,.24,.24))); M.add('b','ojbl',Ell((0,.67,.42),(.16,.12,.05)),0,e=.75); M.add('b','tinta',Ell((0,.67,.47),(.045,.08,.025))); M.light('b',(0,.67,.6),.4,.3*(1+s.gl),AZU)
+    mat('vien3','1c4c70 3480a4 64b4cc a4dce4 dcf8f8 ffffff','cloud'); mat('vosc3','0c2440 164468 2a6c94 4c9cc0','cloud'); mat('ojbl','a0e0ff e8faff ffffff','glow'); c,w=torbellino(M,s,'vien3','vosc3','ojbl',1.0,.46,6); M.add('b','vosc3',Ell((0,.66,.2),(.33,.24,.24))); mat('iriz','0a2c80 1c6cd8 50b8ff c0f0ff ffffff','orb'); M.add('b','ojbl',Ell((0,.67,.42),(.19,.1,.05)),0,e=.75); M.add('b','iriz',Ell((0,.67,.455),(.1,.1,.035)),0); M.add('b','tinta',Ell((0,.67,.485),(.035,.05,.02))); M.light('b',(0,.67,.6),.4,.3*(1+s.gl),AZU)
 # ---- jefes de la torre ----
 def capas_fant(M,b,mt,s,L,w,k,p,borde=None): c=M.bone(f'cf{len(M.P)}',b,p,Rx(.15+.25*s.wk+.3*s.hit+.06*np.sin(s.t+k))@Rz(k*(.35+.05*s.sn(k)))); pts=[(-w*.5,0),(w*.5,0),(w*.95,-L*.7),(w*.8,-L*.95),(w*.5,-L*.8),(w*.25,-L*1.05),(-w*.1,-L*.84),(-w*.4,-L*1.),(-w*.6,-L*.7)]; M.add(c,mt,Poly(pts,.02,None or (0,0,0),None,None,.25,0,.01),0,.015,7); borde and M.add(c,borde,[Cap((-w*.5,0,0),(-w*.6,-L*.7,.06),.022,.018),Cap((w*.5,0,.0),(w*.95,-L*.7,.2),.022,.018)])
 @modelo('arquitecto_torre',sc=1.02)
