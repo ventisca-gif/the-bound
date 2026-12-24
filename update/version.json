@@ -1,41 +1,25 @@
 {
- "build": 438,
- "ver": "8.16",
+ "build": 439,
+ "ver": "8.17",
  "date": "2026-12-24",
  "file": "thebound.html",
- "size": 94040850,
- "sha256": "a1a2ca33f4102f542fe3ad38fe2481fa5b25600f0595cc2c6439b99c4da23f3a",
+ "size": 94050701,
+ "sha256": "a6951af241d7ff70dbed8ef54735308678db0e2a56a358d235ff4fd806c4bb31",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64311257,
- "gzSha256": "d976815f452e4ee8b86f7eca6c2c83363133e36bc89b98efe9444c31d4af4e03",
+ "gzSize": 64314591,
+ "gzSha256": "a0a8b5ce4bef3d415ec9e585e081d2841e30732eac2638c7ada2dcbdd302f0fd",
  "apk": "https://github.com/ventisca-gif/the-bound/releases/latest",
  "notes": {
   "es": [
-   "🏘 El Polo Norte crece: al este está la Aldea de los Elfos, con cabañas de troncos con torre, la Casa del Taller con murales de Papá Noel, farolas de piedra y el establo de Rodolfo. De noche todo se oscurece y se encienden ventanas, farolas y luces de colores.",
-   "🧝 8 duendes y duendas nuevos con frases nuevas, y frases nuevas para los de siempre.",
-   "⭐ Mascota exclusiva Estrellita Polar (+6 % de ataque y +4 % de crítico, ilumina la noche): sale en «Chocolate para los duendes» de la Señora Noel, que se repite. 1 % por intento y segura al intento 40. Las mascotas exclusivas tienen recuadro rojo.",
-   "🦌 Misión extra de Rodolfo con cinemáticas y su historia: de noche te sigue alumbrando con su nariz y bajas por las 7 chimeneas de la aldea. Primera vez: la mascota Rodolfito (segura), Astas y Jersey de Rodolfo y el arma secundaria Faro de Rodolfo. Durante la ronda vas montado en Rodolfo, volando de tejado en tejado. Luego se repite por cascabeles.",
-   "📖 Lo que completas en Navidad (misiones de la historia, Krampus, el reparto, el chocolate y la ronda) sale en Misiones › Hechas con la fecha, y el Libro › Historias extra tiene 8 capítulos nuevos de Navidad en el Polo Norte que se abren al descubrirlos.",
-   "🎁 Reparto de regalos arreglado: los 4 vecinos están siempre en la plaza de Albor (de día y de noche), llevan un regalo encima, la flecha dorada va a ellos aunque sigas otra misión y Papá Noel te dice dónde están.",
-   "📖 Papá Noel te deja repetir toda la historia de la Estrella cuando la terminas.",
-   "💨 Dash: 0,5 s de enfriamiento fuera de los duelos.",
-   "🐎 Si te pegan o atacas, te bajas de la montura (también en PvP) y no puedes volver a subir durante 3 s.",
-   "🗡 Las armas secundarias navideñas se ven en la mano (sin el palo) y, activadas, ya no atacas a la vez con tu arma principal.",
-   "🐾 En la tienda y en Mascotas ya no salen precios «0 oro» o «NaN oro» de las que no se compran."
+   "🗡 Arma secundaria: en el teléfono, «mantener pulsado» la casilla ya abre la lista para cambiarla o quitarla (Android lo cancelaba). Al cambiarla, la que tenías vuelve al inventario. Y en el Inventario sale la que tienes puesta con «Cambiar» y «Quitar».",
+   "❄ El Cañón de Bolas de Nieve tiene su propio dibujo en la mano: de lado a la altura de la cadera apuntando adonde miras, de frente con la boca hacia ti y de espaldas asomando por el hombro (antes salía el icono inclinado encima del cuerpo).",
+   "🎄 Polo Norte revisado de día y de noche: todos los carteles, puertas, duendes y misiones, sin errores."
   ],
   "en": [
-   "🏘 The North Pole grows: to the east is the Elf Village, with log cabins with towers, the Workshop House with Santa murals, stone lanterns and Rudolph's stable. At night everything goes dark and windows, lanterns and coloured lights come on.",
-   "🧝 8 new elves with new lines, and new lines for the old ones.",
-   "⭐ Exclusive pet Little Polar Star (+6% attack and +4% crit, lights up the night): it comes from Mrs. Claus's repeatable «Hot chocolate for the elves». 1% per try, guaranteed on try 40. Exclusive pets have a red frame.",
-   "🦌 Extra Rudolph quest with cutscenes and his story: at night he follows you lighting the way with his nose and you go down the village's 7 chimneys. First time: the Little Rudolph pet (guaranteed), Rudolph's Antlers and Sweater and the Rudolph's Beacon secondary weapon. During the round you ride Rudolph, flying from roof to roof. Then it repeats for bells.",
-   "📖 What you complete at Christmas (story quests, Krampus, deliveries, the chocolate and the round) shows in Quests › Done with the date, and Book › Extra stories has 8 new Christmas at the North Pole chapters that open as you discover them.",
-   "🎁 Gift delivery fixed: the 4 neighbours are always in Albor's square (day and night), have a gift above them, the golden arrow points to them even if you track another quest and Santa tells you where they are.",
-   "📖 Santa lets you replay the whole Star story once you finish it.",
-   "💨 Dash: 0.5 s cooldown outside duels.",
-   "🐎 If you get hit or attack, you get off your mount (also in PvP) and can't get back on for 3 s.",
-   "🗡 Christmas secondary weapons show in your hand (no staff) and, when on, you no longer attack with your main weapon at the same time.",
-   "🐾 The shop and Pets no longer show «0 gold» or «NaN gold» prices for pets that can't be bought."
+   "🗡 Secondary weapon: on phones, long-pressing the slot now opens the list to change or remove it (Android cancelled it). When you change it, the one you had goes back to your inventory. The Inventory also shows the one you have on with «Change» and «Remove».",
+   "❄ The Snowball Cannon has its own drawing in your hand: from the side at hip height pointing where you look, from the front with the muzzle towards you and from the back over the shoulder (before, its tilted icon was drawn over the body).",
+   "🎄 North Pole checked by day and night: all signs, doors, elves and quests, with no errors."
   ]
  }
 }
