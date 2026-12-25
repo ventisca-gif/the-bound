@@ -3,8 +3,8 @@
 python3 tools/dev/comprimir_img.py            # solo dice cuánto se ahorraría
 python3 tools/dev/comprimir_img.py --aplicar  # cambia los archivos (unos 7 min: lanzarlo de fondo)
 
-Cada imagen se cambia solo si la nueva pesa menos y sus píxeles son idénticos uno a uno (color y transparencia, también el
-color guardado bajo los píxeles transparentes). No toca los PNG con píxeles semitransparentes (Chromium los
+Cada imagen se cambia solo si la nueva pesa menos y sus píxeles son idénticos uno a uno (color y transparencia). Se limpia el
+color guardado bajo los píxeles del todo transparentes, que no se ve nunca. No toca los PNG con píxeles semitransparentes (Chromium los
 redondea con ±1 de diferencia al cambiar de formato), los webp con pérdida, los animados ni los que llevan perfil de color.
 """
 import base64, collections, concurrent.futures as cf, glob, io, re, sys
@@ -18,7 +18,9 @@ def mejor(b64):
     if d[:4] == b'\x89PNG':
         if d[24] != 8 or any(k in d for k in (b'iCCP', b'gAMA', b'cHRM', b'sRGB', b'acTL')): return None
     elif d[12:16] != b'VP8L': return None
-    im = Image.open(io.BytesIO(d)); im.load(); im = im.convert('RGBA'); ref = im.tobytes(); best = None
+    im = Image.open(io.BytesIO(d)); im.load(); im = im.convert('RGBA')
+    # color guardado bajo píxeles del todo transparentes: no se ve nunca (el lienzo lo borra), pero pesa
+    im = Image.composite(im, Image.new('RGBA', im.size, (0, 0, 0, 0)), im.getchannel('A').point(lambda v: 255 if v else 0)); ref = im.tobytes(); best = None
     if d[:4] == b'\x89PNG' and sum(im.getchannel('A').histogram()[1:255]): return None   # el navegador redondea distinto (±1) lo semitransparente al pasar de PNG a WebP
     for q in (100, 75, 40):
         o = io.BytesIO(); im.save(o, 'WEBP', lossless=True, quality=q, method=6, exact=True); v = o.getvalue()

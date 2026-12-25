@@ -96,6 +96,14 @@ def _u16(m):
     b = m.group().encode('utf-16-le'); return ''.join('\\u%02x%02x' % (b[i + 1], b[i]) for i in range(0, len(b), 2))
 assert not re.search(r'\\[^\x00-\xff]', js), 'barra invertida antes de un carácter no Latin-1'
 js = re.sub(r'[^\x00-\xff]', _u16, js)
+# 8.24: sin comentarios ni espacios que sobran (GitHub no admite archivos de más de 100 MiB). compacta.js comprueba que el
+# programa queda idéntico pieza a pieza; si no, falla y se para aquí.
+if shutil.which('node'):
+    with tempfile.TemporaryDirectory() as td:
+        a, b = os.path.join(td, 'in.js'), os.path.join(td, 'out.js'); open(a, 'w', encoding='utf-8', newline='').write(js)
+        r = subprocess.run(['node', '--max-old-space-size=6000', 'tools/dev/compacta.js', a, b], capture_output=True, text=True)
+        if r.returncode: print(r.stderr); raise SystemExit('fallo al compactar')
+        js = open(b, encoding='utf-8', newline='').read(); print(r.stdout.strip())
 out = tpl.replace('/*__GAME__*/', js)
 # Photon Realtime SDK (online por internet) solo en la APK/test: el artefacto de claude.ai bloquea servidores externos
 SDK = 'vendor/photon-realtime-4.3.2.js'  # npm photon-realtime 4.3.2 (Exit Games) sin el final para Node (require('ws')/module.exports)

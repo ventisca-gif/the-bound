@@ -20,10 +20,10 @@ page = os.path.join(tmp, 'apk.html'); open(page, 'wb').write(base_html)
 
 
 def make(build, ver, broken=False, min_apk=0, bad_sha=False, gz=True, gz_bad=False):
-    h = re.sub(rb"GAME_VER = '[^']+', GAME_BUILD = \d+", ("GAME_VER = '%s', GAME_BUILD = %d" % (ver, build)).encode(), base_html, 1)
+    h = re.sub(rb"GAME_VER\s*=\s*'[^']+',\s*GAME_BUILD\s*=\s*\d+", ("GAME_VER = '%s', GAME_BUILD = %d" % (ver, build)).encode(), base_html, count=1); assert h != base_html or ver == 'installed'
     h = h.replace(b'<div class="tfoot">', b'<div class="tfoot">TEST ' + ver.encode() + b' | ', 1)
     if broken:   # nunca llega al título
-        h = h.replace(b'function boot(hot) {', b'function boot(hot) { throw new Error("roto");', 1)
+        h, nb = re.subn(rb'function boot\(hot\)\s*\{', b'function boot(hot){throw new Error("roto");', h, count=1); assert nb == 1
     open(os.path.join(srv_dir, 'thebound.html'), 'wb').write(h)
     info = {'build': build, 'ver': ver, 'date': '2026-11-20', 'file': 'thebound.html', 'size': len(h),
             'sha256': hashlib.sha256(h + (b'x' if bad_sha else b'')).hexdigest(), 'minApk': min_apk,
