@@ -15,18 +15,21 @@ const PB8_WAIT = 2200, PB8_LEN = 5800;
 function pb8Name(k) { return k === 'town' ? L2('Pueblo', 'Town') : k === 'mobs' ? L2('Enemigos', 'Enemies') : k === 'sea' ? L2('Mar', 'Sea') : L2('Aquí', 'Here'); }
 
 // ---------- protecciones mientras dura ----------
-hookBefore('hurtPlayer', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('playerDie', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('killMob', () => { if (PB8.on) return HOOK_SKIP; });
-hookAround('hitMob', (next, ...a) => PB8.on ? 0 : next(...a));   // 0 de daño (hay habilidades que calculan con el resultado)
-hookBefore('regionCheck', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('netPresence', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('netTick', dt => { if (PB8.on) { updateRemotes(dt); return HOOK_SKIP; } });
-hookBefore('setMap', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('transition', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('toast', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('banner', () => { if (PB8.on) return HOOK_SKIP; });
-hookBefore('a7Auto', () => { if (PB8.on) return HOOK_SKIP; });   // la calidad no cambia sola a media prueba
+// Sergio: «que jamás te vuelva inmortal». La protección caduca sola: pasado el límite se termina la prueba aunque algo haya fallado.
+const PB8_LIM = 55000;
+function pb8On() { const R = PB8.on; if (!R) return false; if (performance.now() < R.lim) return true; pb8End(true); return false; }
+hookBefore('hurtPlayer', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('playerDie', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('killMob', () => { if (pb8On()) return HOOK_SKIP; });
+hookAround('hitMob', (next, ...a) => pb8On() ? 0 : next(...a));   // 0 de daño (hay habilidades que calculan con el resultado)
+hookBefore('regionCheck', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('netPresence', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('netTick', dt => { if (pb8On()) { updateRemotes(dt); return HOOK_SKIP; } });
+hookBefore('setMap', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('transition', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('toast', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('banner', () => { if (pb8On()) return HOOK_SKIP; });
+hookBefore('a7Auto', () => { if (pb8On()) return HOOK_SKIP; });   // la calidad no cambia sola a media prueba
 
 // ---------- copia del personaje y vuelta atrás ----------
 const PB8_LIVE = new Set(['wstate']);   // el mundo sigue su curso (otros sistemas guardan referencias a él)
@@ -36,7 +39,7 @@ function pb8Same(a, b) { try { return JSON.stringify(a) === JSON.stringify(b); }
 function pb8Put(o, s) {
   if (Array.isArray(s)) o.length = s.length; else for (const k of Object.keys(o)) if (!(k in s)) delete o[k];
   for (const k of Object.keys(s)) { const a = o[k], b = s[k]; if (a && b && typeof a === 'object' && typeof b === 'object' && Array.isArray(a) === Array.isArray(b) && !ArrayBuffer.isView(b)) pb8Put(a, b); else if (a !== b) o[k] = b; } }
-function pb8Snap(P) { const S = { prim: {}, obj: {}, time: G.time, bits: P.exploredBits ? P.exploredBits.slice() : null, buffs: P.buffs ? P.buffs.map(b => b) : null, fol: [] };
+function pb8Snap(P) { const S = { prim: {}, obj: {}, time: G.time, bits: P.exploredBits ? P.exploredBits.slice() : null, buffs: P.buffs ? P.buffs.map(b => [b, b.t]) : null, fol: [] };
   for (const k of Object.keys(P)) { const v = P[k]; if (v === null || (typeof v !== 'object' && typeof v !== 'function')) S.prim[k] = v; }
   for (const k of SAVEKEYS) { const v = P[k]; if (v && typeof v === 'object' && !PB8_LIVE.has(k)) S.obj[k] = pb8Clone(v); }
   for (const e of G.ents) if (e !== P && e.map === P.map && /^(comp|pet|kid|summon|hpet)$/.test(e.type || '')) S.fol.push([e, e.x, e.y, e.L]);
@@ -44,7 +47,7 @@ function pb8Snap(P) { const S = { prim: {}, obj: {}, time: G.time, bits: P.explo
 function pb8Back(P, S) {
   for (const k of SAVEKEYS) { if (PB8_LIVE.has(k)) continue; const v = P[k], s = S.obj[k]; if (s === undefined) { if (v && typeof v === 'object') delete P[k]; continue; } if (!pb8Same(v, s)) { if (v && typeof v === 'object' && Array.isArray(v) === Array.isArray(s)) pb8Put(v, s); else P[k] = s; } }
   for (const k of Object.keys(P)) { const v = P[k]; if ((v === null || (typeof v !== 'object' && typeof v !== 'function')) && !(k in S.prim) && !(k in S.obj)) delete P[k]; }
-  Object.assign(P, S.prim); if (S.bits) P.exploredBits = S.bits; if (S.buffs) P.buffs = S.buffs; G.time = S.time; P.target = null;
+  Object.assign(P, S.prim); if (S.bits) P.exploredBits = S.bits; if (S.buffs) P.buffs = S.buffs.map(([b, t]) => { b.t = t; return b; }); G.time = S.time; P.target = null;
   for (const [e, x, y, L] of S.fol) { e.x = x; e.y = y; e.L = L; }
   try { calcStats(P); } catch (e) { errOnce('pb8 stats', e); } P.hp = S.prim.hp; P.mp = S.prim.mp; }
 
@@ -67,10 +70,11 @@ function pb8Start() { if (PB8.on) return; const why = pb8Why(); if (why) { toast
   try { closeModal(); } catch (e) { } try { closePanel(); } catch (e) { }
   const P = G.P; saveGame(true); pb8Css();
   const box = document.createElement('div'); box.id = 'pb8'; box.innerHTML = `<div class="pb8b"><span></span><button class="btn sm" id="pb8X">${L2('Cancelar', 'Cancel')}</button></div>`; document.body.appendChild(box);
-  const full = pb8Free(), R = PB8.on = { P, noSave: G.noSave, snap: pb8Snap(P), map: G.map, box, txt: box.querySelector('span'), sc: full ? ['here', 'town', 'mobs', 'sea'] : ['here'], i: -1, t0: 0, l: 0, ts: [], res: [], mobs: [], sec: -1, full };
+  const full = pb8Free(), R = PB8.on = { P, noSave: G.noSave, snap: pb8Snap(P), map: G.map, box, txt: box.querySelector('span'), sc: full ? ['here', 'town', 'mobs', 'sea'] : ['here'], i: -1, lim: performance.now() + PB8_LIM, t0: 0, l: 0, ts: [], res: [], mobs: [], sec: -1, full };
   G.noSave = true; for (const k in keys) keys[k] = false; inp.jx = inp.jy = 0; inp.attack = inp.act = false;
   box.querySelector('#pb8X').onclick = () => pb8End(true);
-  pb8Next(performance.now()); requestAnimationFrame(pb8Frame); }
+  setTimeout(() => { if (PB8.on === R) pb8End(true); }, PB8_LIM);
+  try { pb8Next(performance.now()); requestAnimationFrame(pb8Frame); } catch (e) { errOnce('pb8 start', e); pb8End(true); } }
 function pb8Go(k) { const s = PB8_SPOT[k], P = G.P, W = G.world; if (!s) return; let [x, y] = s;
   // si algo ocupa la casilla, la libre más cercana
   out: for (let r = 0; r < 7; r++) for (let j = -r; j <= r; j++) for (let i = -r; i <= r; i++) { if (Math.max(Math.abs(i), Math.abs(j)) !== r) continue; const X = s[0] + i, Y = s[1] + j; if (!blockedFor(W, X, Y, W.lvl[W.I(X, Y)])) { x = X; y = Y; break out; } }
@@ -89,14 +93,16 @@ function pb8Frame(now) { const R = PB8.on; if (!R) return; if (G.P !== R.P || G.
     if (t >= PB8_WAIT + PB8_LEN) { R.res.push(pb8Calc(k, R.ts)); pb8Next(now); } } catch (e) { errOnce('pb8', e); pb8End(true); } }
 function pb8Calc(k, ts) { const a = []; let sum = 0, arr = 0; for (let i = 0; i < ts.length; i += 2) { if (ts[i + 1] > PB8_WAIT) { a.push(ts[i]); sum += ts[i]; } else if (i > 0) arr = Math.max(arr, ts[i]); }
   a.sort((x, y) => x - y); const n = a.length || 1; return { k, fps: Math.round(n * 1000 / (sum || 1)), worst: Math.round(a[n - 1] || 0), p95: Math.round(a[Math.floor(n * 0.95)] || a[n - 1] || 0), arr: Math.round(arr) }; }
-function pb8End(cancel) { const R = PB8.on; if (!R) return; for (const m of R.mobs) m.remove = true; G.ents = G.ents.filter(e => !e.pb8); inp.jx = inp.jy = 0;
+function pb8End(cancel) { const R = PB8.on; if (!R) return; PB8.on = null; G.noSave = R.noSave;   // lo primero: sin protección y guardando otra vez, pase lo que pase
+  R.box.remove(); for (const m of R.mobs) m.remove = true; G.ents = G.ents.filter(e => !e.pb8); inp.jx = inp.jy = 0;
   try { if (G.P === R.P) { pb8Back(R.P, R.snap); if (R.map === G.map) { chunkBudget = 99; prewarm(G.map); updateCamera(0, true); } } } catch (e) { errOnce('pb8 back', e); }
-  G.noSave = R.noSave; R.box.remove(); PB8.on = null; G.shake = 0; uiDirty.hud = true; try { netPresence(true); } catch (e) { }
+  G.shake = 0; uiDirty.hud = true; try { netPresence(true); } catch (e) { }
   if (cancel) { toast('📊 ' + L2('Prueba cancelada. Todo sigue como estaba.', 'Test cancelled. Everything is as it was.'), 'info', 4); return; }
   pb8Show(R); }
 document.addEventListener('visibilitychange', () => { if (document.hidden && PB8.on) pb8End(true); });
 for (const ev of ['keydown', 'keyup']) window.addEventListener(ev, e => { if (!PB8.on) return; e.stopImmediatePropagation(); if (e.key === 'Escape') pb8End(true); }, true);
-{ const back = window.onAndroidBack; window.onAndroidBack = function () { if (PB8.on) { pb8End(true); return; } return back && back.apply(this, arguments); }; }
+// (70_main.js define onAndroidBack después de este archivo: se envuelve cuando ya ha cargado todo)
+setTimeout(() => { const back = window.onAndroidBack; window.onAndroidBack = function () { if (PB8.on) { pb8End(true); return; } return back ? back.apply(this, arguments) : undefined; }; }, 0);
 
 // ---------- resultado ----------
 function pb8Phone() { const ua = navigator.userAgent || '', m = /Android ([\d.]+);\s*([^;)]+?)(?:\s+Build\/[^;)]*)?(?:;\s*wv)?\)/.exec(ua), c = /Chrome\/(\d+)/.exec(ua); let gpu = '';
