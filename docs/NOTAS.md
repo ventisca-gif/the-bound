@@ -14,6 +14,11 @@ Sergio: «el estilo de The Bound clásico nunca lo olvides… no perdamos el est
 
 **Habilidades (Sergio, 25 dic 2026):** los efectos de las habilidades nuevas van en **estilo The Bound**; si no llegan a algo mejor, se mejora el estilo probando algo nuevo. Detalle en `AGENTS.md` › «efectos de las habilidades».
 
+### Renovar los enemigos que faltan (25 dic 2026): EJEMPLOS hechos, espera el visto bueno de Sergio
+- Renovados: 125 (8.24) + Guardián Astado = **126** (no 192). **Faltan 182**: 82 son una imagen estirada (r143), 68 muy sencillos (r133), 17 `cb_*` y 15 de Supervivencia `sv_*`. Listas en `tools/art/px3d/pendientes.json`. Opcionales: 15 razas `rz8`. No se tocan slimes, `tjs`/port, franquicias, jugadores reflejo, Krampus…
+- 12 ejemplos en `tools/art/px3d/modelos_12_pendientes.py` (Esculpido: oso, jabalí, tiburón, murciélago, araña, escorpión, serpiente, yeti, ciervo, lagarto) y `modelos_13_pendientes_humanos.py` (Poligonal: pirata_fantasma, sv_zombi). **No están en el juego** ni en `anchos.json`.
+- Peso medido por enemigo en la página: 133 KB de media en los 125, 76 KB en los 12 ejemplos. Los 182 = +14 a 24 MB de página (+10 a 18 MB de descarga); 500 = +38 a 67 MB (+28 a 50 MB). En `update/thebound.html` quedan 1,4 MB hasta el límite de 100 MiB por archivo de GitHub: **antes de meterlos hay que hacer el «juego en paquetes»**.
+
 ## ⭐ ESTADO ACTUAL (9 dic 2026) — leer primero
 
 **📌 PLAN EN MARCHA: REPOSITORIO PRIVADO (pedido de Sergio, 24 dic 2026). Leer antes de publicar cualquier versión.**
