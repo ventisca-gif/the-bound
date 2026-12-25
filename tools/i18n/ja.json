@@ -23489,5 +23489,21 @@
 "Change name": "名前を変更",
 "Top name changed": "ランキングの名前を変更しました",
 "This name is shown in the top: use a nickname, not your email.": "この名前はランキングに表示されます。メールアドレスではなくニックネームを使ってください。",
-"Use a nickname instead of your email: other players can see this name.": "メールアドレスではなくニックネームを使ってください。他のプレイヤーにこの名前が見えます。"
+"Use a nickname instead of your email: other players can see this name.": "メールアドレスではなくニックネームを使ってください。他のプレイヤーにこの名前が見えます。",
+"Battle Gi": "戦いの道着",
+"Black Reaper": "黒き死神",
+"Pirate Captain": "海賊船長",
+"trousers": "ズボン",
+"footwear": "履物",
+"greatsword": "大剣",
+"hat": "帽子",
+"Asakusa kimono tailor (Japan)": "浅草の着物職人（日本）",
+"The Pirate Captain outfit is only for male bodies.": "「海賊船長」の衣装は男性の体型専用です。",
+"Appearance only. ": "見た目だけが変わります。",
+"male body only": "男性の体型専用",
+"You already have this outfit in your wardrobe.": "この衣装はもうワードローブにあります。",
+"A work of art! The outfit is in your wardrobe now: put it on from Wardrobe.": "見事な一着です！衣装はワードローブに入りました。そこから着られます。",
+"Japan: anime outfits": "日本：アニメ風の衣装",
+"The Asakusa kimono tailor sells three luxury outfits: Battle Gi (250,000 gold), Black Reaper with its greatsword (300,000) and Pirate Captain with straw hat (280,000).": "浅草の着物職人が高級衣装を3着売っています：戦いの道着（250,000ゴールド）、大剣付きの黒き死神（300,000）、麦わら帽子付きの海賊船長（280,000）。",
+"They only change your look and fit every body structure. The Pirate Captain one is only for male bodies.": "見た目だけが変わり、すべての体型に合います。海賊船長は男性の体型専用です。"
 }
