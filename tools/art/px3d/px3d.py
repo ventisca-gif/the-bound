@@ -138,7 +138,7 @@ def facetar(M):
 def modelo(id,**k):
     def d(f): REG[id]=(f,k); return f
     return d
-def build(id,a,i,n): M=Mdl(); s=St(a,i,n); REG[id][0](M,s); M.flash=s.flash; M.fin=os.environ.get('FIN') or REG[id][1].get('fin'); M.fin in ('poli','talla') and facetar(M); return M
+def build(id,a,i,n): M=Mdl(); M.id=id; s=St(a,i,n); REG[id][0](M,s); M.flash=s.flash; M.fin=os.environ.get('FIN') or REG[id][1].get('fin'); M.fin in ('poli','talla') and facetar(M); return M
 def shot(M,d,W,H,ppu,cx,base,SS=3):
     T=Rx(M.tilt)@Ry(M.yaw[d]); up=V(0,M.dy,0); B={k:((T@R).astype(F),(T@(o+up)).astype(F)) for k,(R,o) in M.B.items()}
     buf=render(M.P,B,W,H,ppu,cx,base,SS); g=[]
