@@ -25,6 +25,7 @@ var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
+var PK;   // 6zv_update.js
 var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
 var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
 var VAP_LV;   // 6zzzr_v581_engranaje2.js

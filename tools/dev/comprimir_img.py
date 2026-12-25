@@ -2,6 +2,7 @@
 
 python3 tools/dev/comprimir_img.py            # solo dice cuánto se ahorraría
 python3 tools/dev/comprimir_img.py --aplicar  # cambia los archivos (unos 7 min: lanzarlo de fondo)
+python3 tools/dev/comprimir_img.py --aplicar src/uno.js …   # solo esos archivos (dibujos recién metidos)
 
 Cada imagen se cambia solo si la nueva pesa menos y sus píxeles son idénticos uno a uno (color y transparencia). Se limpia el
 color guardado bajo los píxeles del todo transparentes, que no se ve nunca. No toca los PNG con píxeles semitransparentes (Chromium los
@@ -32,7 +33,7 @@ def mejor(b64):
 
 
 if __name__ == '__main__':
-    fs = sorted(glob.glob('src/*.js') + glob.glob('tools/play/src/*.js')); T = {f: open(f, encoding='utf-8', newline='').read() for f in fs}
+    fs = [x for x in sys.argv[1:] if x.endswith('.js')] or sorted(glob.glob('src/*.js') + glob.glob('tools/play/src/*.js')); T = {f: open(f, encoding='utf-8', newline='').read() for f in fs}
     U = sorted({m[2] for t in T.values() for m in P.finditer(t)}, key=len, reverse=True)
     with cf.ProcessPoolExecutor() as ex: N = dict(zip(U, ex.map(mejor, U)))
     a = collections.Counter(); n = 0
