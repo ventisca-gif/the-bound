@@ -129,7 +129,7 @@ function genSvBomb() { const cap = pal(['#123a10', '#2a6a20', '#46a032', '#8ae05
     for (const [dx, dy] of [[-6, 0], [-1, -4], [4, -1], [7, 3], [-3, 3]]) { const x = cx + dx * (side && dx > 0 ? 0.6 : 1), y = cy + dy; p.ell(x, y, 1.6, 1.2, spot); }
     p.hl(cx - 9, by - 13, 18, cap[0]); });
 }
-hookAround('mobAtlasFor', (next, art) => art && art[0] === 'svbomb' ? getAtlas('M' + art.join(','), genSvBomb) : next(art));
+hookAround('mobAtlasFor', (next, art) => art && art[0] === 'svbomb' && !(art[4] && art[4].hi) ? getAtlas('M' + art.join(','), genSvBomb) : next(art));
 hookBefore('updateMob', (m, dt) => { if (!m || !m.def || !m.def.svBomb || m.dying || m.boss || !svOn()) return; const P = G.P, d = Math.hypot(m.x - P.x, m.y - P.y);
   if (m.svFuse) { m.svFuse -= dt; m.flash = (m.svFuse * 8) % 1 < 0.5 ? 0.06 : 0; if ((d > 76 || P.map !== m.map || P.dead) && m.svFuse > 0.2) { m.svFuse = 0; m.state = 'chase'; return; }
     if (m.svFuse <= 0) { m.svFuse = 0; const M = G.maps[m.map] || G.map; svBoomAt(M, m.x, m.y, 2.2, 0.42); m.remove = true; } return HOOK_SKIP; }

@@ -5,7 +5,9 @@ sys.path.insert(0,'.'); OR=os.environ.get('ORIG','/tmp/claude-0/s/667350800734/s
 for f in sorted(glob.glob('modelos_*.py')): importlib.import_module(f[:-3])
 def one(j):
     id,ppu,a,i,n,d=j; return shot(build(id,a,i,n),d,int(ppu*5.2),int(ppu*4.4),ppu,ppu*2.6,ppu*3.7)
+TAM={'morena':(56,62)}   # dibujos de partida demasiado pequeños para el detalle nuevo
 def size(id):
+    if id in TAM: return TAM[id]
     p=f'{OR}/{id}.png'; s=Image.open(p).size if os.path.exists(p) else REG[id][1].get('size',(100,100)); return s
 def esc(id): w,h=size(id); return (1.22 if max(w,h)<84 else 1.08 if max(w,h)<120 else 1)
 if __name__=='__main__':

@@ -1,14 +1,14 @@
 {
- "build": 450,
- "ver": "8.28",
+ "build": 451,
+ "ver": "8.29",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86936106,
- "sha256": "88baed020bdb7ff89f8026d48cdba489cd781826195f5f62eed0051e4c7a27d0",
+ "size": 87001784,
+ "sha256": "7104261cb1c362acff23b1b08d4b00b5a086e06579ddff4d5bd9ae3eea1bf9e4",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60139850,
- "gzSha256": "429fde18c764428a675df74105fe632d28e145860bc470f77cc38a012dcc092e",
+ "gzSize": 60187075,
+ "gzSha256": "7e27453bc1659c2d439081f91e33e7ee863d6f919b36016bdab776598a81f161",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -34,17 +34,22 @@
    "f": "enemigos-81ab926ce5ec.pak",
    "n": 961225,
    "h": "81ab926ce5ec78959c1079c9dde0a73d2ebe1977c3e33e26681b95cc759bec06"
+  },
+  {
+   "f": "enemigos-d07b4e1988c7.pak",
+   "n": 1599470,
+   "h": "d07b4e1988c703d343755708c59553cc8b874eab90efb66001e43f81e9b44a9c"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐸 43 enemigos más con dibujo nuevo: murciélagos, arañas, escorpiones y salamandras de las cuevas y volcanes, medusas, cangrejos y peces del mar profundo, sapos, ajolotes, espíritus y los Sonrientes con su Luna.",
-   "⚔ Todos tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian."
+   "🐺 31 enemigos más con dibujo nuevo: los de las ciudades (Oni, Tengu, Kitsune, Jaguar, Calaca, Momia…) y los de Supervivencia (esqueletos, arañas, murciélagos, gólem de roca…).",
+   "✨ 78 enemigos y jefes (Lobo Nocturno, Huargo Espectral, Morena Verde, Vael, Volcanus, Sierpe de la Tormenta…) se ven ahora con toda la nitidez de su dibujo original, caminan moviendo las patas y atacan con su propia pose. Su vida, daño y botín no cambian."
   ],
   "en": [
-   "🐸 43 more enemies redrawn: bats, spiders, scorpions and salamanders from the caves and volcanoes, jellyfish, crabs and deep-sea fish, toads, axolotls, spirits and the Smilers with their Moon.",
-   "⚔ They all have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged."
+   "🐺 31 more enemies redrawn: the city ones (Oni, Tengu, Kitsune, Jaguar, Calaca, Mummy…) and the Survival ones (skeletons, spiders, bats, rock golem…).",
+   "✨ 78 enemies and bosses (Night Wolf, Spectral Warg, Green Moray, Vael, Volcanus, Storm Serpent…) now show the full sharpness of their original art, walk moving their legs and attack with their own pose. Their health, damage and loot are unchanged."
   ]
  }
 }
