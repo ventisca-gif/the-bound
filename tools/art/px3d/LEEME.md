@@ -11,3 +11,8 @@ Cada enemigo es un modelo de formas suaves (SDF) con huesos. Se dibuja con traza
 
 Reglas: diseños propios, conservar el diseño de cada enemigo y sustituir un dibujo solo si el nuevo gana de frente al original.
 - `astado.py`, `astado_anim.py`, `motor_astado.py`: el Guardián Astado tal como se hizo (primera versión del motor). `astado_anim.py` escribe `atlas21.png`; luego `hornear.py atlas21.png 208 190 104 174 astado <js>`.
+
+## Estilos (`fin` de `@modelo`)
+
+- **Esculpido** (sin `fin`): enemigos no humanos. **Poligonal** (`fin='poli'`): enemigos humanos. **Tallado** (`fin='talla'`): mezcla de los dos, guardado sin usar. El **Clásico** (como Krampus) está en `tools/art/clasico/`.
+- `modelos_11_humanos.py`: piezas comunes de los humanos (`tronco, brazos, piernas, tunica, capa, cara, pelo, capucha, yelmo, sombrero, espada, vara, escudo…`) y un modelo por enemigo. `alto=` es el alto del dibujo en píxeles. Un id nuevo necesita su entrada en `anchos.json` (ancho y alto del dibujo anterior).

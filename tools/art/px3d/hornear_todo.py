@@ -5,7 +5,7 @@ F_=[('idle',4),('walk',8),('atk',7),('hurt',1)]
 def cuadro(j): id,ppu,a,i,d,W,H,cx,by=j; return np.array(shot(build(id,a,i,dict(AN)[a]),d,W,H,ppu,cx,by))
 def caja(j):   # contorno del cuadro en unidades, a baja resolución
     id,a,i,d=j; q=20; y,x=np.where(np.array(shot(build(id,a,i,dict(AN)[a]),d,q*8,q*7,q,q*4,q*5,1))[...,3]>0); return max(q*4-x.min(),x.max()+1-q*4)/q,(q*5-y.min())/q,(y.max()+1-q*5)/q
-NO={'reyslime','slime_espora','nube_viva','dawn_alvida'}
+NO={'reyslime','slime_espora','nube_viva','dawn_alvida','renegado_il'}
 if __name__=='__main__':
     out=sys.argv[1]; os.makedirs(out,exist_ok=True); ids=sys.argv[2].split(',') if len(sys.argv)>2 else [i for i in REG if i not in NO]
     with Pool(4) as P:

@@ -6,7 +6,7 @@ for f in sorted(glob.glob('modelos_*.py')): importlib.import_module(f[:-3])
 def one(j):
     id,ppu,a,i,n,d=j; return shot(build(id,a,i,n),d,int(ppu*5.2),int(ppu*4.4),ppu,ppu*2.6,ppu*3.7)
 def size(id):
-    p=f'{OR}/{id}.png'; s=Image.open(p).size if os.path.exists(p) else REG[id][1]['size']; return s
+    p=f'{OR}/{id}.png'; s=Image.open(p).size if os.path.exists(p) else REG[id][1].get('size',(100,100)); return s
 def esc(id): w,h=size(id); return (1.22 if max(w,h)<84 else 1.08 if max(w,h)<120 else 1)
 if __name__=='__main__':
     ids=sys.argv[1].split(','); V_=[('idle',0,4,'down'),('idle',0,4,'left'),('idle',0,4,'up'),('atk',int(os.environ.get('AT','5')),8,'left')]

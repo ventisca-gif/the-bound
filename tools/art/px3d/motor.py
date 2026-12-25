@@ -123,9 +123,28 @@ def blur(a,r):
 def shift(a,dy,dx,fill):
     o=np.full_like(a,fill); H,W=a.shape[:2]; o[max(0,dy):H+min(0,dy),max(0,dx):W+min(0,dx)]=a[max(0,-dy):H+min(0,-dy),max(0,-dx):W+min(0,-dx)]; return o
 LIGHT=V(-.52,.68,.52); LIGHT/=ln(LIGHT); RIM=V(.8,.25,-.35); RIM/=ln(RIM)
-def compose(buf,parts,W,H,SS,ppu,texture,glowpts=(),flash=0,out=(16,10,20),alpha=None):
-    Z,N,PI,MT,LP=buf; on=PI>=0; s=ppu*SS
+BAY=np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]])/16
+def acabado(fin,tex,MT,PI,LP,N,on):   # otra textura de superficie sobre el mismo modelo (ver LEEME.md)
+    if fin in ('anime','poli'): return tex*0,None
+    if fin=='retro': return tex*.35,None
+    if fin=='talla': return tex*.8,None
+    p=LP[on]+PI[on][:,None]*1.7; n=N[on]; t=tex.copy(); kd=np.array([KIND.get(q,'') for q in MN])[MT[on]]
+    if fin=='pincel':   # pinceladas: manchas alargadas con su propio tono
+        d1,d2,c=voro(p*V(13,7,13)+noise(p*6,3)[:,None]*.9,21); _,_,c2=voro(p*V(24,13,24)+noise(p*9,5)[:,None],22); t[on]=t[on]*.25+(c-.5)*.24+(c2-.5)*.13; j=np.zeros(tex.shape,F); j[on]=c-.5; return t,j
+    e=np.zeros(len(p),F); ang=np.arctan2(p[:,0],p[:,2])*.22   # 'material': cada cosa con su tejido
+    k=kd=='metal'; q=p[k]
+    if len(q): d1,d2,c=voro(q*17,4); sc=np.abs(noise(q*V(9,30,9)+q[:,[1]]*22,8)-.5); e[k]=(c-.5)*.3+(.4-d1)*.3-.22*((sc<.02)&(noise(q*5,6)>.55))
+    k=(kd=='cloth')|(kd=='feather'); q=p[k]; a=ang[k]
+    if len(q): u=np.floor(a/.026); v=np.floor(q[:,1]/.034); e[k]=.15*(((u+v)%2)-.5)+(noise(q*V(9,2.2,9),1)-.5)*.3
+    k=(kd=='skin')&np.isin(MT[on],[MID[z] for z in MID if z.startswith('cue')]); q=p[k]
+    if len(q): d1,d2,c=voro(q*22,9); e[k]=(c-.5)*.16-.24*(d2-d1<.1)
+    k=(kd=='horn')|(kd=='bone'); q=p[k]
+    if len(q): e[k]=-.2*(np.abs(noise(q*V(18,5,18),1)-.5)<.05)
+    t[on]=np.where(e!=0,e,t[on]); return t,None
+def compose(buf,parts,W,H,SS,ppu,texture,glowpts=(),flash=0,out=(16,10,20),alpha=None,fin=None):
+    Z,N,PI,MT,LP=buf; on=PI>=0; s=ppu*SS; jit=None
     MT,tex,emis=texture(MT,PI,LP,N,parts)
+    if fin: tex,jit=acabado(fin,tex,MT,PI,LP,N,on)
     # oclusión y sombra en espacio de pantalla
     Zf=np.where(on,Z,-1.2); ao=0
     for r,wt in ((int(.05*s),.9),(int(.14*s),.8),(int(.3*s),.4)): ao=ao+wt*np.clip((blur(Zf,max(1,r))-Zf)*2.2,0,.6)
@@ -135,8 +154,11 @@ def compose(buf,parts,W,H,SS,ppu,texture,glowpts=(),flash=0,out=(16,10,20),alpha
     shd=blur(shd,2)
     OFF=np.array([DARK.get(KIND.get(n,''),0) for n in MN]+[0]); dif=N@LIGHT; l=.31+OFF[MT]+.5*np.clip(dif,-.35,1)+.1*np.clip(dif,-.5,1)*(OFF[MT]<0)+.12*N[...,1]-.38*ao-.2*shd*np.clip(dif+.2,0,1)
     spec=np.clip(N@((LIGHT+V(0,0,1))/ln(LIGHT+V(0,0,1))),0,1)
+    if fin=='anime': lz=(dif>.05)&(shd<.5); pe=np.array([KIND.get(n) in ('feather','fur') for n in MN]+[False])[MT]; l=.22+OFF[MT]*.5+.26*lz+.2*(lz&(dif>.62))-.12*(ao>.45)+.26*(pe&lz&(np.abs(N[...,1]-.52+.12*np.sin(LP[...,0]*70))<.1))
+    if fin=='talla': l=l+.04+.24*np.clip(dif-.25,-.7,1)+.07*N[...,1]
+    if fin=='poli': l=.34+OFF[MT]*.5+.44*np.clip(dif,-.6,1)+.14*N[...,1]+.08*N[...,2]-.22*ao
     l=l+tex; rim=np.clip(N@RIM,0,1)**2*(N[...,2]<.55)
-    kd=np.array([SHINE.get(KIND.get(n,''),0) for n in MN]+[0])[MT]; l=l+kd*spec**14+.2*rim
+    kd=np.array([SHINE.get(KIND.get(n,''),0) for n in MN]+[0])[MT]; l=l+(kd*spec**14+.2*rim if fin not in ('anime','poli') else 0 if fin=='poli' else .42*(spec>.985)*(kd>0)+.2*(rim>.45))
     gelm=np.array([KIND.get(n)=='gel' for n in MN]+[False])[MT]
     if gelm.any(): l=np.where(gelm,.4+.15*N[...,1]+.2*np.clip(dif,-1,1)-.16*np.clip(1-N[...,2],0,1)*(N[...,0]>0)+.22*np.clip(-N[...,1]-.1,0,1)+.12*(1-np.clip(N[...,2],0,1))**2+.6*(spec>.972)-.3*ao+tex,l)
     X,Y=np.meshgrid(np.arange(W*SS),np.arange(H*SS)); gl=np.zeros_like(Z); gc=np.zeros(Z.shape+(3,))
@@ -155,15 +177,24 @@ def compose(buf,parts,W,H,SS,ppu,texture,glowpts=(),flash=0,out=(16,10,20),alpha
     for m,n in enumerate(MN):
         ok=M1==m
         if not ok.any(): continue
-        R=PAL[n]; nl=len(R); v=np.where(E>0,E,L-line*.42); q=np.clip(np.floor(v*nl),0,nl-1).astype(int)
+        R=PAL[n]; nl=len(R); v=np.where(E>0,E,L-line*dict(poli=.1,talla=.26).get(fin,.42)); q=np.clip(np.floor(v*nl),0,nl-1).astype(int)
+        if fin=='retro': by=BAY[np.arange(H)[:,None]%4,np.arange(W)[None]%4]; q=np.where(E>0,q,np.clip(np.floor((v*nl-.5)/1.6+by)*1.6+.5,0,nl-1).astype(int))
         # quitar píxeles sueltos de sombra
-        for _ in range(1):
+        for _ in range(0 if fin=='retro' else 1):
             nb=np.stack([np.where(shift(M1,a,b,-1)==m,shift(q,a,b,0),q) for a,b in ((0,1),(0,-1),(1,0),(-1,0))]); lo,hi=nb.min(0),nb.max(0); q=np.where(E>0,q,np.clip(q,lo,hi))
         img[ok,:3]=R[q[ok]]; img[ok,3]=255
+        if fin in ('poli','talla'):   # PlayStation 1: color seguido, tramado 4×4 y 5 bits por canal
+            u=np.clip(np.where(E>0,E,v),0,.999)*(nl-1); u=u if fin=='poli' else np.where(E>0,u,np.floor(u*2+.5)/2); a=np.floor(u).astype(int); w=(u-a)[...,None]; c=R[a]*(1-w)+R[np.minimum(a+1,nl-1)]*w; img[ok,:3]=(np.floor((c+BAY[np.arange(H)[:,None]%4,np.arange(W)[None]%4][...,None]*10)/10)*10)[ok]
+    if jit is not None:   # luz cálida, sombra fría y un tono propio por pincelada
+        J=(blk(jit)*same).sum(-1)/cnt; w=np.clip((L-.45)*1.6,-.6,.6)*(E<=0); img[...,:3]=np.where(solid[...,None],(img[...,:3]*(1+J[...,None]*V(.12,.04,-.1))+w[...,None]*V(20,6,-16)).clip(0,255)//6*6,0)
     g=np.clip(np.floor(G*5)/5,0,.75)[...,None]*(E<=0)[...,None]; img[...,:3]=np.where(solid[...,None],img[...,:3]*(1-g*.55)+CB*g*.75,0).clip(0,255)
     if flash: img[...,:3]=np.where(solid[...,None],img[...,:3]*(1-flash)+255*flash,0)
     # contorno exterior oscuro (tinte del material hacia la luz: contorno selectivo)
     ring=np.zeros((H,W),bool)
     for a,b in ((0,1),(0,-1),(1,0),(-1,0)): ring|=shift(solid,a,b,False)
     ring&=~solid; img[ring]=[*out,255]
+    if fin in ('anime','pincel','poli','talla'):   # contorno del color de cada pieza, no negro
+        C=np.zeros((H,W,3)); c_=np.zeros((H,W))
+        for a,b in ((0,1),(0,-1),(1,0),(-1,0)): m1=shift(M1,a,b,-1); C+=np.where((m1>=0)[...,None],np.stack([PAL[n][0] for n in MN])[m1],0); c_+=m1>=0
+        img[ring,:3]=(C/np.maximum(c_,1)[...,None])[ring]*(.62 if fin=='anime' else .5)
     return img.round().astype(np.uint8),(M1,P1,E)

@@ -96,6 +96,11 @@ Reglas:
 - **Solo los enemigos.** Los NPC y los jugadores siguen con su diseño normal (chibi HD del motor), igual que lo demás.
 - Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
+- **Tres estilos con nombre (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
+  - **«Esculpido»**: el de los 92 de la 8.24 y el Guardián Astado (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**. Los que ya están así no se cambian.
+  - **«Poligonal»**: facetas planas como un juego 3D antiguo (`@modelo(..., fin='poli')`, piezas en `modelos_10_humanos.py` y `modelos_11_humanos.py`). Para **enemigos humanos**.
+  - **«Clásico»**: el de The Bound de siempre; en enemigos, el de Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`). **Es la base del juego y no se pierde nunca**: jugadores, ropa y NPC van siempre así, y también algunos enemigos.
+  - («Tallado» = Esculpido con facetas, `fin='talla'`: le gustó, pero no se usa salvo que lo pida.)
 
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 
