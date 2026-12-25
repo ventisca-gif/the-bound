@@ -17,7 +17,7 @@ def manto(M,b,mts,c,r,filas,rg,vel=.045,lib=.5,cae=.25,tono=None):   # mechones 
             d=no*(lib+.1*g[0])+V(.10*g[1],-cae,-1); M.add(b,mts[0] if tono is None else mts[tono(j,i,a)],mecha(p-no*.03,d,no,L*(1+.18*g[2]),w*(1+.12*g[3])),0)
 mat('lna','0a0920 151438 26255c 3a3a86 5252ae 7276cc 9ca4ea','fur'); mat('lnb','121133 24235a 3a3a84 5454ae 7276d0 959ce8 c0c8fa','fur'); mat('lnc','2e2a34 5c5660 928a92 c4bcbe ece6e2 ffffff','fur'); mat('lnk','3a2a2c 7a6458 b8a08a e6d4bc fff4e0','skin'); mat('lnn','0a0a14 14142a 20204a','skin')
 mat('lng','1450d8 2890ff 60c8ff b8f0ff','glow'); mat('lnp','1c3cb0 2c6ce4 48a4ff 94dcff','fur')
-@modelo('lobo_nocturno',fitdir='left',size=(116,88))
+@modelo('lobo_nocturno',fitdir='left',size=(124,90))
 def f(M,s):
     rg=np.random.RandomState(4); cuad(M,s,.64,.3,.5); w,h=s.wind,s.hit; M.tilt=.2
     M.add('b','lna',[Ell((0,.0,-.44),(.2,.21,.23)),Ell((0,.0,-.14),(.19,.18,.3)),Ell((0,.05,.2),(.25,.28,.25))],.12,.012,12); cuatro(M,s,'lna',.22,.25,-.52,r=.092,rh=.1,alza=1.1,pie='lnc',gar='colm',pz=.12,largo=.13,r2=.068,paso=.2)

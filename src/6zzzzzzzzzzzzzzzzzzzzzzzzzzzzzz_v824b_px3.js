@@ -62,19 +62,23 @@ hookAfter('a7Free', () => { for (const id in PX3.atl) { PX3.atl[id].fr.clear(); 
 
 // ---------- a quién se le pone ----------
 const PX3_OF = D => { const h = D && D.art && (D.art[0] === 'px3' ? 'px3:' + D.art[1] : D.art[4] && D.art[4].hi); return typeof h === 'string' && h.startsWith('px3:') ? h.slice(4) : null; };
-for (const id in PX3_SRC) if (id !== 'astado') for (const D of [BOSSES[id], MOBS[id]]) { if (!D || !Array.isArray(D.art)) continue; D.art = D.art.slice(); D.art[4] = Object.assign({}, D.art[4], { hi: 'px3:' + id }); }
+// 8.30: estos conservan su lámina y tienen además su versión esculpida: cada uno que aparece lleva una de las dos al azar (50 %). No salen más enemigos.
+const PX3_DOBLE = new Set('golem golemcristal golem_hierro golem_obs golem_rojo golem_vacio tsp_golemito golemhielo tsp_golem lobo_nocturno'.split(' ').filter(id => PX3_SRC[id]));
+for (const id in PX3_SRC) if (id !== 'astado' && !PX3_DOBLE.has(id)) for (const D of [BOSSES[id], MOBS[id]]) { if (!D || !Array.isArray(D.art)) continue; D.art = D.art.slice(); D.art[4] = Object.assign({}, D.art[4], { hi: 'px3:' + id }); }
 // la barra de vida y los números van a la altura del dibujo, no de su cuadro (que deja sitio para el ataque)
-hookAfter('spawnMob', e => { const A = e && e.atlas; if (!A || !A.px3) return; if (A.vh) e.hgt = Math.round(A.vh * (e.scale || 1)); PX3.lu[A.px3] = performance.now(); px3Load(A.px3); });
+hookAfter('spawnMob', e => { if (e && PX3_DOBLE.has(e.mid) && e.atlas && e.atlas === mobAtlasFor(e.def.art) && Math.random() < 0.5) e.atlas = px3Atlas(e.mid);
+  const A = e && e.atlas; if (!A || !A.px3) return; if (A.vh) e.hgt = Math.round(A.vh * (e.scale || 1)); PX3.lu[A.px3] = performance.now(); px3Load(A.px3); });
 // 8 cuadros de caminata en lugar de 4: pasan más rápido para que los pies sigan el paso
 hookAfter('updateMob', (r, m, dt) => { if (m && m.anim === 'walk' && m.atlas && m.atlas.px3 && m.atlas.bm) m.at += dt * (m.boss ? 0.3 : 0.6); });
 // qué hojas hacen falta: enemigos en el mapa, y campamentos y jefes a los que te acercas
 function px3Tick() { const P = G.P, W = G.world; if (!P || document.hidden) return; const now = performance.now(), use = (id, y) => { if (!id) return; PX3.lu[id] = now; if (y !== 0) px3Load(id); };
   for (const e of G.ents) if (e && e.atlas && e.atlas.px3 && !e.remove) use(e.atlas.px3);
-  if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_OF(MOBS[c.mob])); }
+  if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_DOBLE.has(b.id) ? b.id : PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_DOBLE.has(c.mob) ? c.mob : PX3_OF(MOBS[c.mob])); }
   for (const id in PX3.st) if (PX3.st[id] === 2 && now - (PX3.lu[id] || 0) > 40000) px3Free(id); }
 setInterval(() => { try { px3Tick(); } catch (e) { errOnce('px3t', e); } }, 700);
 // 8.26: los que venían de una imagen estirada (r143) conservan su efecto de ataque; el golpe cae en el cuadro 4 de 8
 const PX3_FX = { yeti: ['Yeti', 'beast'], ciervo: ['Ciervo Astral', 'beast'], lagarto: ['Guerrero Lagarto', 'legs'], pirata_fantasma: ['Pirata Fantasma', 'legs'] };
 for (const id in PX3_FX) PX3_FX[id] = { id, name: PX3_FX[id][0], sheet: 1, movement: PX3_FX[id][1] };
+for (const id of PX3_DOBLE) { const q = R143_OF.get(id) || R143_OF.get('B_' + id); if (q) PX3_FX[id] = q; }   // el mismo efecto de golpe que su lámina
 hookAfter('drawEnt', (r, e, cx, cy) => { const A = e && e.atlas; if (!A || !A.px3 || e.anim !== 'atk' || e.dying || e.remove) return; const S = PX3_FX[A.px3], f = (e.af || 0) - 3; if (!S || f < 0 || f > 3 || !A.bm) return;
   const s = (A.combatWidth || 48) / 144 * (e.scale || 1); ctx.drawImage(r143Effect(S, e.dir || 'down', f), Math.round(e.x - cx - 96 * s), Math.round(e.y - cy - (e.z || 0) - 132 * s), 192 * s, 192 * s); });
