@@ -229,4 +229,10 @@ const ESJ = {
     ['?', L2('Enséñame de qué color es tu luz.', 'Show me what colour your light is.')],
     ['1', L2('Podríamos. Pero entonces nunca sabré si soy algo más que una frontera. Ven. Sin miedo.', 'We could. But then I would never know whether I am more than a border. Come. Do not be afraid.')],
     ['2', L2('Violeta, creo. Es lo primero que elegí yo sola. ¡Mírala bien!', 'Violet, I think. It\'s the first thing I ever chose for myself. Look closely!')]],
+  coloso_telar: [['B', L2('Nadie me tejió. Me junté solo, hilo a hilo, porque todos los que me soltaron se olvidaron de mí.', 'No one wove me. I gathered myself, thread by thread, because everyone who let me go forgot about me.')],
+    ['P', L2('Eres los hilos sueltos del Telar. Si sigues tirando, descoserás las llanuras enteras.', 'You are the Loom\'s loose threads. If you keep pulling, you\'ll unravel the whole plains.')],
+    ['?', L2('Vengo con todos los héroes del mundo.', 'I come with every hero in the world.')],
+    ['?', L2('¿Y qué quieres llegar a ser?', 'And what do you want to become?')],
+    ['1', L2('Bien. Yo también vengo con muchos. Cada hilo mío fue de alguien.', 'Good. I come with many, too. Every thread of mine once belonged to someone.')],
+    ['2', L2('Una manta. Algo que abrigue. Pero solo sé hacer puños.', 'A blanket. Something warm. But all I know how to make is fists.')]],
 };

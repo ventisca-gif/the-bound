@@ -113,7 +113,8 @@ hookAround('sceneUpdate', (next, dt) => { if (!SCENE || SCENE.kind !== 'xm') ret
   if (fin) { if (s.walk) { const e = xcActor(s.walk); if (e === P) setAnim(P, 'idle'); } XCN.cur = null; } });
 // la cámara sigue a quien habla o camina (suave)
 hookBefore('updateCamera', (dt, snap) => { if (!XCN.on || !XCN.cam) return; const M = G.map, t = XCN.cam === 'P' ? G.P : Array.isArray(XCN.cam) ? { x: XCN.cam[0] * 16 + 8, y: XCN.cam[1] * 16 + 8 } : XCN.cam; if (!t || !M) return;
-  let tx = t.x - VW / 2, ty = t.y - 20 - VH / 2; const mw = M.w * 16, mh = M.h * 16; tx = mw < VW ? (mw - VW) / 2 : clamp(tx, 0, mw - VW); ty = mh < VH ? (mh - VH) / 2 : clamp(ty, 0, mh - VH);
+  const bx = ESC.m && !Array.isArray(XCN.cam) ? ESC.m : null, hb = bx && Math.hypot(bx.x - t.x, bx.y - t.y) < 170;   // 8.31: con un jefe, entero entre las dos franjas; si hablas tú, los dos en el cuadro
+  let tx = (hb ? (bx.x * 2 + t.x) / 3 : t.x) - VW / 2, ty = hb ? bx.y - (bx.z || 0) - Math.max(20, (bx.hgt || 0) / 2) - VH * 0.465 : t.y - 20 - VH / 2; const mw = M.w * 16, mh = M.h * 16; tx = mw < VW ? (mw - VW) / 2 : clamp(tx, 0, mw - VW); ty = mh < VH ? (mh - VH) / 2 : clamp(ty, 0, mh - VH);
   if (snap) { G.cam.x = tx; G.cam.y = ty; } else { const k = 1 - Math.pow(0.04, dt || 0.016); G.cam.x += (tx - G.cam.x) * k; G.cam.y += (ty - G.cam.y) * k; } return HOOK_SKIP; });
 { const st = document.createElement('style'); st.textContent = `#xmCine{position:fixed;inset:0;z-index:60;pointer-events:none}#xmCine.on{pointer-events:auto}
 #xmCine .xcb{position:absolute;left:0;right:0;background:#000;transition:transform .5s ease;height:13vh}#xmCine .xct{top:0;transform:translateY(-100%)}#xmCine .xcbt{bottom:0;transform:translateY(100%);height:20vh;display:flex;align-items:center;justify-content:center}
