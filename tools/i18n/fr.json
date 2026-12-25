@@ -23198,5 +23198,10 @@
 "back in your inventory": "retourne dans ton inventaire",
 "Update ready": "Mise à jour prête",
 "The new version of The Bound has been downloaded. Restart to install it: your game is saved first.": "La nouvelle version de The Bound a été téléchargée. Redémarre pour l’installer : ta partie est sauvegardée avant.",
-"Restart now": "Redémarrer maintenant"
+"Restart now": "Redémarrer maintenant",
+"Downloading the enemy art (just this once)…": "Téléchargement des dessins des ennemis (une seule fois)…",
+"Enemy art ready.": "Dessins des ennemis prêts.",
+"🐻 12 enemies redrawn: Brown Bear, Boar, Shark, Bat, Jungle Spider, Scorpion, Dune Snake, Yeti, Astral Deer, Lizard Warrior, Ghost Pirate and the Survival Zombie. They now have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged.": "🐻 12 ennemis redessinés : Ours brun, Sanglier, Requin, Chauve-souris, Araignée de la jungle, Scorpion, Serpent des dunes, Yéti, Cerf astral, Guerrier lézard, Pirate fantôme et le Zombie de Survie. Ils ont maintenant une vraie face, un profil et un dos, et ils marchent et attaquent pour de vrai. Leur vie, leurs dégâts et leur butin ne changent pas.",
+"📦 Lighter updates: enemy art now comes in a separate package that is only downloaded when it changes. The first time it downloads by itself when you open the game.": "📦 Mises à jour plus légères : les dessins des ennemis sont dans un paquet à part, téléchargé seulement quand il change. La première fois, il se télécharge tout seul à l'ouverture du jeu.",
+"📊 The performance test can be cancelled with the back button and always ends by itself.": "📊 Le test de performance s'annule avec le bouton retour et se termine toujours tout seul."
 }

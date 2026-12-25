@@ -1,4 +1,4 @@
-# EJEMPLOS humanos en Poligonal (ver modelos_12_pendientes.py)
+# Humanos en Poligonal (ver modelos_12_pendientes.py)
 from modelos_11_humanos import *
 for n,b in dict(fan='58d8c4',fao='1f8a8a',faz='22485a',fal='b8fff0',zpi='7a9a58',zpo='5a7a40',zaz='34508c',zao='22345e',zpa='5a4632').items(): C(n,b)
 mat('qojf','20b0a0 90fff0 ffffff','glow')

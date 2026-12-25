@@ -7,7 +7,7 @@
 // seguidas (o en 60 s), se marca como mala y se vuelve a la versión del APK.
 // Publicar una versión nueva: subir GAME_VER/GAME_BUILD, añadir su entrada al principio de CHANGELOG y ejecutar
 // python3 tools/dev/release.py (escribe update/thebound.html y update/version.json). Luego subirlo a la rama main.
-const GAME_VER = '8.25', GAME_BUILD = 447;
+const GAME_VER = '8.26', GAME_BUILD = 448;
 const UPD_MIN_APK = 24;   // primer APK con actualizador; súbelo solo si cambia la parte Android (tools/apk)
 const UPD_REPO = 'ventisca-gif/the-bound-update';   // 8.20: el actualizador lee del repositorio público de descargas (el del código pasa a privado)
 const UPD_BASE_DEF = 'https://raw.githubusercontent.com/' + UPD_REPO + '/main/update/';
@@ -15,6 +15,7 @@ const UPD_APK_PAGE = 'https://github.com/' + UPD_REPO + '/releases/latest';
 // Novedades: la más nueva primero. JSON estricto entre las marcas (tools/dev/release.py lo lee).
 const CHANGELOG = /*CL*/
 [
+{"v": "8.26", "b": 448, "d": "2026-12-25", "es": ["🐻 12 enemigos con dibujo nuevo: Oso Pardo, Jabalí, Tiburón, Murciélago, Araña de la Selva, Escorpión, Serpiente de las Dunas, Yeti, Ciervo Astral, Guerrero Lagarto, Pirata Fantasma y el Zombi de Supervivencia. Ahora tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian.", "📦 Actualizaciones más ligeras: los dibujos de los enemigos van en un paquete aparte que solo se descarga cuando cambia. La primera vez se baja solo al abrir el juego.", "📊 La prueba de rendimiento se cancela con el botón atrás y siempre termina sola."], "en": ["🐻 12 enemies redrawn: Brown Bear, Boar, Shark, Bat, Jungle Spider, Scorpion, Dune Snake, Yeti, Astral Deer, Lizard Warrior, Ghost Pirate and the Survival Zombie. They now have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged.", "📦 Lighter updates: enemy art now comes in a separate package that is only downloaded when it changes. The first time it downloads by itself when you open the game.", "📊 The performance test can be cancelled with the back button and always ends by itself."]},
 {"v": "8.25", "b": 447, "d": "2026-12-25", "es": ["📊 Nuevo en Ajustes › Pantalla y rendimiento: «Prueba de rendimiento». En unos 30 segundos mide qué tan fluido va el juego en tu teléfono donde estás, en un pueblo, con enemigos y junto al mar, y te da un resultado para copiar y mandar.", "🛡 Durante la prueba no recibes daño, no pierdes ni ganas nada y vuelves al mismo sitio. Sirve a cualquier nivel. En casas, mazmorras y Supervivencia mide solo donde estás. No se envía nada por internet."], "en": ["📊 New in Settings › Display and performance: “Performance test”. In about 30 seconds it measures how smoothly the game runs on your phone where you are, in a town, with enemies and by the sea, and gives you a result to copy and send.", "🛡 During the test you take no damage, lose or gain nothing, and return to the same spot. It works at any level. In houses, dungeons and Survival it only measures where you are. Nothing is sent over the internet."]},
 {"v": "8.24", "b": 446, "d": "2026-12-25", "es": ["👹 125 enemigos y jefes con dibujo nuevo, cada uno distinto a primera vista. Los que no son humanos van esculpidos, como el Guardián Astado: gólems, arañas, grifos, dragones, momias, el Kraken, Ignaroth, el Faraón, Seraviel, los jefes de la Torre y muchos más.", "⚔ 30 enemigos humanos en estilo poligonal: bandidos, ladrones, caballeros, gladiadores, hechiceras, brujas, el Renegado, las Damas Violeta y Carmesí, el Obispo Hueco, el Arcángel Caído, el Último Portador…", "🐺 El goblin, el orco, el esqueleto y el lobo, redibujados en el estilo clásico de The Bound, como Krampus.", "🚶 Todos tienen frente, perfil y espalda de verdad, caminan con 8 cuadros, se mueven al estar quietos y su ataque se ve entero. Los slimes y la Nube Viva siguen como siempre.", "⚡ Se cargan poco a poco cuando te acercas a su zona y se sueltan al alejarte, para que no den tirones. Su vida, daño, ataques y botín no cambian."], "en": ["👹 125 enemies and bosses with new art, each one easy to tell apart. Non-human ones are sculpted like the Antlered Guardian: golems, spiders, griffins, dragons, mummies, the Kraken, Ignaroth, the Pharaoh, Seraviel, the Tower bosses and many more.", "⚔ 30 human enemies in a polygonal style: bandits, thieves, knights, gladiators, sorceresses, witches, the Renegade, the Violet and Crimson Ladies, the Hollow Bishop, the Fallen Archangel, the Last Bearer…", "🐺 The goblin, orc, skeleton and wolf, redrawn in the classic The Bound style, like Krampus.", "🚶 They all have real front, side and back views, walk with 8 frames, move while standing still, and their attack is shown in full. Slimes and the Living Cloud stay the same.", "⚡ They load little by little as you approach their area and are released when you leave, so they don't cause stutters. Their health, damage, attacks and loot are unchanged."]},
 {"v": "8.23", "b": 445, "d": "2026-12-24", "es": ["🦌 Jefe nuevo: el Guardián Astado, en un claro del Bosque Susurrante, junto al camino al oeste del prado del Rey Slime. Es el primer enemigo esculpido en 3D y pasado a pixel art: frente, perfil y espalda de verdad, con 8 cuadros de caminata y 8 de ataque. Se adapta a tu fuerza, así que sirve a cualquier nivel.", "🌿 Sus ataques: Zarpazo del bosque (cono delante), Raíces vivas (una línea de raíces que te atrapa) y Bramido del claro (dos anillos que frenan). Además embiste.", "💥 Arreglado: los jefes y enemigos cortaban la animación de su golpe normal en el primer cuadro si estabas cerca. Ahora se ve entera (el daño y los tiempos no cambian)."], "en": ["🦌 New boss: the Antlered Guardian, in a clearing of the Whispering Forest, by the road west of the Slime King's meadow. It is the first enemy sculpted in 3D and turned into pixel art: real front, side and back views, with 8 walking and 8 attack frames. It adapts to your strength, so it suits any level.", "🌿 Its attacks: Forest Swipe (cone in front), Living Roots (a line of roots that traps you) and Glade Roar (two rings that slow you). It charges too.", "💥 Fixed: bosses and enemies cut their basic attack animation on its first frame when you were close. Now you see all of it (damage and timing are unchanged)."]},
@@ -4837,7 +4838,43 @@ function updIdb() {
 async function updIdbDo(mode, fn) { const db = await updIdb(); return new Promise((ok, no) => { const t = db.transaction('b', mode); const st = t.objectStore('b'); let res; const rq = fn(st); if (rq) rq.onsuccess = () => res = rq.result; t.oncomplete = () => { db.close(); ok(res); }; t.onerror = t.onabort = () => { db.close(); no(t.error); }; }); }
 const updIdbGet = k => updIdbDo('readonly', st => st.get(k));
 const updIdbPut = (k, v) => updIdbDo('readwrite', st => st.put(v, k));
-async function updClear() { const m = updMeta(); updSetMeta(m && m.bad ? { bad: m.bad } : null); try { await updIdbDo('readwrite', st => st.delete('cur')); } catch (e) { } }
+async function updClear() { const m = updMeta(); updSetMeta(m && m.bad ? { bad: m.bad } : null); try { await updIdbDo('readwrite', st => { st.delete('cur'); return st.delete(IDBKeyRange.bound('pk:', 'pk;')); }); } catch (e) { } }
+
+// ---- 8.26: juego en paquetes ----
+// La página que se descarga ya no lleva dentro las hojas de los enemigos: van en archivos aparte (update/*.pak) que solo
+// se bajan si cambian. tools/dev/release.py rellena UPD_PACKS en esa página y cambia cada hoja por '@<número de paquete>'.
+// En el APK, en Play y en las pruebas la lista está vacía y todo va dentro, como siempre.
+// Archivo .pak: 'TBPK', largo del índice (4 bytes), índice JSON {id: [inicio, largo]} y los datos seguidos. En IndexedDB
+// cada dibujo es un registro ('pk:<sha>/<id>') y se lee uno a uno, sin tener el paquete entero en memoria.
+// Quien llega desde una versión sin paquetes los baja en segundo plano al abrir (pkEnsure); mientras, sale la miniatura.
+const UPD_PACKS = [];
+const pkSay = (a, b) => { try { toast(L2(a, b), 'info'); } catch (e) { } };
+const PK = { ok: {}, mem: {}, wait: 0, tm: 0, told: 0 };
+const pkKey = h => 'pk:' + h.slice(0, 16);
+const pkHas = async h => !!PK.mem[h] || !!(await updIdbGet(pkKey(h)));
+function pkOpen(buf) {
+  if (String.fromCharCode(buf[0], buf[1], buf[2], buf[3]) !== 'TBPK') throw new Error('bad');
+  const n = new DataView(buf.buffer, buf.byteOffset).getUint32(4, true), ix = JSON.parse(new TextDecoder().decode(buf.subarray(8, 8 + n))), out = {};
+  for (const id in ix) { const [o, l] = ix[id]; out[id] = buf.slice(8 + n + o, 8 + n + o + l); if (out[id].length !== l) throw new Error('size'); } return out;
+}
+async function pkFetch(p, prog) {
+  const buf = await updFetchBytes(UPD.base + p.f, p.n, prog || (() => { }));
+  if (window.crypto && crypto.subtle && await updSha(buf) !== p.h) throw new Error('sha');
+  const D = pkOpen(buf), k = pkKey(p.h);
+  try { await updIdbDo('readwrite', st => { for (const id in D) st.put(D[id], k + '/' + id); return st.put(1, k); }); } catch (e) { PK.mem[p.h] = D; }   // sin sitio en el teléfono: al menos en esta sesión
+}
+// bytes de un dibujo; null = el paquete aún no ha llegado
+async function pkRead(i, id) { const p = UPD_PACKS[i]; if (!p || !PK.ok[i]) return null; const v = PK.mem[p.h] ? PK.mem[p.h][id] : await updIdbGet(pkKey(p.h) + '/' + id); if (!v) throw new Error('falta ' + id); return v; }
+async function pkEnsure() {
+  if (PK.run || !UPD_PACKS.length) return; PK.run = 1; clearTimeout(PK.tm); let bad = 0;
+  for (let i = 0; i < UPD_PACKS.length; i++) { if (PK.ok[i]) continue; const p = UPD_PACKS[i];
+    try { if (!await pkHas(p.h)) { if (!PK.told) { PK.told = 1; pkSay('Bajando los dibujos de los enemigos (solo esta vez)…', 'Downloading the enemy art (just this once)…'); } await pkFetch(p); } PK.ok[i] = 1; } catch (e) { bad = 1; } }
+  PK.run = 0;
+  if (bad) { PK.wait = Math.min(300, (PK.wait || 10) * 2); PK.tm = setTimeout(pkEnsure, PK.wait * 1000); return; }
+  const keep = UPD_PACKS.map(p => pkKey(p.h)); if (PK.told) { PK.told = 0; pkSay('Dibujos de los enemigos listos.', 'Enemy art ready.'); }
+  try { const ks = await updIdbDo('readonly', st => st.getAllKeys(IDBKeyRange.bound('pk:', 'pk;'))), old = ks.filter(k => !keep.includes(String(k).split('/')[0])); if (old.length && !UPD.busy) await updIdbDo('readwrite', st => { for (const k of old) st.delete(k); }); } catch (e) { }
+}
+if (UPD_PACKS.length) { setTimeout(pkEnsure, 300); addEventListener('online', () => { PK.wait = 0; pkEnsure(); }); }
 
 // ---- arranque: si hay una versión descargada más nueva que el APK, se ejecuta esa ----
 function tbStart(go) {
@@ -4880,13 +4917,15 @@ function updValid(j) {
   const n = j.notes || {};
   return { build: b, ver: j.ver, date: typeof j.date === 'string' ? j.date.slice(0, 10) : '', file: j.file, size, sha256: j.sha256, minApk: j.minApk | 0, apk: typeof j.apk === 'string' && /^https:\/\/github\.com\//.test(j.apk) ? j.apk : UPD_APK_PAGE, es: notes(n.es), en: notes(n.en),
     // 6.56: copia comprimida (gzip) opcional: ~40 % menos de descarga
-    gz: /^[\w.-]{1,64}$/.test(j.gz || '') && +j.gzSize > 1000 && +j.gzSize < size && /^[0-9a-f]{64}$/.test(j.gzSha256 || '') ? j.gz : '', gzSize: +j.gzSize || 0, gzSha256: j.gzSha256 || '' };
+    gz: /^[\w.-]{1,64}$/.test(j.gz || '') && +j.gzSize > 1000 && +j.gzSize < size && /^[0-9a-f]{64}$/.test(j.gzSha256 || '') ? j.gz : '', gzSize: +j.gzSize || 0, gzSha256: j.gzSha256 || '',
+    packs: (Array.isArray(j.packs) ? j.packs : []).filter(p => p && /^[\w-]{1,48}\.pak$/.test(p.f || '') && +p.n > 100 && +p.n < 100e6 && /^[0-9a-f]{64}$/.test(p.h || '')).slice(0, 40).map(p => ({ f: p.f, n: +p.n, h: p.h })), need: 0 };
 }
 async function updCheck() {
   if (!updEnabled()) throw new Error('noapp');
   const r = await fetch(UPD.base + 'version.json?t=' + Date.now(), { cache: 'no-store' });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const j = updValid(await r.json()); if (!j) throw new Error('bad');
+  for (const p of j.packs) try { if (!await pkHas(p.h)) j.need += p.n; } catch (e) { }   // solo cuentan los paquetes que faltan
   UPD.latest = j; return j;
 }
 const updNewer = j => !!(j && j.build > GAME_BUILD);
@@ -4905,8 +4944,8 @@ async function updFetchBytes(url, size, prog) {
   if (buf.length !== size) throw new Error('size');
   return buf;
 }
-async function updDownload(j, prog) {
-  let buf = null;
+async function updDownload(j, prog0) {
+  let buf = null; const pg = updGzOk(j) ? j.gzSize : j.size, all = pg + j.need, prog = q => prog0(q * pg / all);
   // 6.56: primero la copia comprimida (si el teléfono sabe descomprimir); si algo falla, la normal de siempre
   if (updGzOk(j)) {
     try {
@@ -4924,6 +4963,8 @@ async function updDownload(j, prog) {
   const html = new TextDecoder().decode(buf);
   const mb = /GAME_BUILD\s*=\s*(\d+)/.exec(html);
   if (!mb || +mb[1] !== j.build) throw new Error('build');
+  // paquetes que faltan: si alguno falla no se pierde la actualización, el juego nuevo lo vuelve a pedir al abrir
+  let done = pg; for (const p of j.packs) try { if (await pkHas(p.h)) continue; await pkFetch(p, q => prog0((done + q * p.n) / all)); done += p.n; } catch (e) { }
   await updIdbPut('cur', { build: j.build, ver: j.ver, html });
   const m = updMeta() || {}; updSetMeta({ b: j.build, v: j.ver, fails: 0, bad: m.bad && m.bad !== j.build ? m.bad : 0 });
 }
@@ -4971,7 +5012,7 @@ function openUpdate(j) {
     $('#updCopy').onclick = () => { try { navigator.clipboard.writeText(j.apk).then(() => $('#updMsg').textContent = L2('Enlace copiado.', 'Link copied.'), () => $('#updMsg').textContent = L2('Mantén pulsado el enlace para copiarlo.', 'Long-press the link to copy it.')); } catch (e) { $('#updMsg').textContent = L2('Mantén pulsado el enlace para copiarlo.', 'Long-press the link to copy it.'); } };
     return;
   }
-  openModal(`<div class="updm"><h2>¡${L2('Nueva versión', 'New version')} ${esc(j.ver)}!</h2><p class="hint" style="text-align:center">${L2('Tienes la', 'You have')} ${esc(GAME_VER)} · ${L2('Descarga', 'Download')}: ${updFmtMB(updGzOk(j) ? j.gzSize : j.size)}</p><ul>${updNotes(j).map(s => `<li>${esc(s)}</li>`).join('')}</ul><div class="updbar" id="updBar" hidden><i></i></div><p class="hint" id="updMsg">${L2('Tu partida se guarda antes de reiniciar.', 'Your game is saved before restarting.')}</p><div class="row"><button class="btn gold" id="updGo">${L2('Actualizar ahora', 'Update now')}</button><button class="btn" id="updLater">${L2('Más tarde', 'Later')}</button></div></div>`, 'updmodal');
+  openModal(`<div class="updm"><h2>¡${L2('Nueva versión', 'New version')} ${esc(j.ver)}!</h2><p class="hint" style="text-align:center">${L2('Tienes la', 'You have')} ${esc(GAME_VER)} · ${L2('Descarga', 'Download')}: ${updFmtMB((updGzOk(j) ? j.gzSize : j.size) + j.need)}</p><ul>${updNotes(j).map(s => `<li>${esc(s)}</li>`).join('')}</ul><div class="updbar" id="updBar" hidden><i></i></div><p class="hint" id="updMsg">${L2('Tu partida se guarda antes de reiniciar.', 'Your game is saved before restarting.')}</p><div class="row"><button class="btn gold" id="updGo">${L2('Actualizar ahora', 'Update now')}</button><button class="btn" id="updLater">${L2('Más tarde', 'Later')}</button></div></div>`, 'updmodal');
   $('#updLater').onclick = () => { if (!UPD.busy) closeModal(); };
   $('#updGo').onclick = async () => {
     if (UPD.busy) return; UPD.busy = true; $('#updGo').disabled = true; $('#updLater').disabled = true;

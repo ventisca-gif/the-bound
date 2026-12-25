@@ -1,23 +1,42 @@
 {
- "build": 447,
- "ver": "8.25",
+ "build": 448,
+ "ver": "8.26",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 103465477,
- "sha256": "2e9a651977882ccfc01e0e2dc4869c5039a28eccbcd0f0e1c988b64ae3d25382",
+ "size": 86864564,
+ "sha256": "edf5803077f06f54dda6b804a692296bab23384c081dca3301d6c80cd6c01fd1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 72675992,
- "gzSha256": "3ab0990a63d3955238d62e791c1894061e93a06417d63f9ca0067f37fb7b6655",
+ "gzSize": 60090232,
+ "gzSha256": "9be37ec46401c1a6a0dcc8d93431addcf1c97205312dcded2f0465820d88a396",
+ "packs": [
+  {
+   "f": "enemigos-e10c20ad5e85.pak",
+   "n": 201495,
+   "h": "e10c20ad5e854fc3d8e840b0a330a4d0df1c770a8c890d0a0d4eaf77c3f00606"
+  },
+  {
+   "f": "enemigos-88e6ba392623.pak",
+   "n": 12190054,
+   "h": "88e6ba39262326abe65104bcdcaa8bb1f0a3a45097c0283c9122bebabb599700"
+  },
+  {
+   "f": "enemigos-3f552a507943.pak",
+   "n": 667955,
+   "h": "3f552a50794351d1389ff6a35b75a4a14b9ea133e5ea065b9eb150f4cc17188f"
+  }
+ ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "📊 Nuevo en Ajustes › Pantalla y rendimiento: «Prueba de rendimiento». En unos 30 segundos mide qué tan fluido va el juego en tu teléfono donde estás, en un pueblo, con enemigos y junto al mar, y te da un resultado para copiar y mandar.",
-   "🛡 Durante la prueba no recibes daño, no pierdes ni ganas nada y vuelves al mismo sitio. Sirve a cualquier nivel. En casas, mazmorras y Supervivencia mide solo donde estás. No se envía nada por internet."
+   "🐻 12 enemigos con dibujo nuevo: Oso Pardo, Jabalí, Tiburón, Murciélago, Araña de la Selva, Escorpión, Serpiente de las Dunas, Yeti, Ciervo Astral, Guerrero Lagarto, Pirata Fantasma y el Zombi de Supervivencia. Ahora tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian.",
+   "📦 Actualizaciones más ligeras: los dibujos de los enemigos van en un paquete aparte que solo se descarga cuando cambia. La primera vez se baja solo al abrir el juego.",
+   "📊 La prueba de rendimiento se cancela con el botón atrás y siempre termina sola."
   ],
   "en": [
-   "📊 New in Settings › Display and performance: “Performance test”. In about 30 seconds it measures how smoothly the game runs on your phone where you are, in a town, with enemies and by the sea, and gives you a result to copy and send.",
-   "🛡 During the test you take no damage, lose or gain nothing, and return to the same spot. It works at any level. In houses, dungeons and Survival it only measures where you are. Nothing is sent over the internet."
+   "🐻 12 enemies redrawn: Brown Bear, Boar, Shark, Bat, Jungle Spider, Scorpion, Dune Snake, Yeti, Astral Deer, Lizard Warrior, Ghost Pirate and the Survival Zombie. They now have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged.",
+   "📦 Lighter updates: enemy art now comes in a separate package that is only downloaded when it changes. The first time it downloads by itself when you open the game.",
+   "📊 The performance test can be cancelled with the back button and always ends by itself."
   ]
  }
 }

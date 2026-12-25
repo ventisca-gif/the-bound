@@ -63,7 +63,7 @@ Reglas:
 ## Versiones y actualizador interno
 
 - La versión del juego y del APK está en `src/6zv_update.js` (`GAME_VER`, `GAME_BUILD`). `tools/apk/build_apk.py` la lee de ahí.
-- Para publicar una versión: sube `GAME_VER`/`GAME_BUILD`, añade su entrada al principio de `CHANGELOG` (español e inglés), actualiza el pie `tfoot` de `template.html` y ejecuta `python3 tools/dev/release.py`. Sube `update/` a la rama `main`: los teléfonos leen `update/version.json` en raw.githubusercontent.com. Desde la 6.56 `update/` lleva `thebound.html` y `thebound.html.gz` (descarga comprimida); sube siempre los dos.
+- Para publicar una versión: sube `GAME_VER`/`GAME_BUILD`, añade su entrada al principio de `CHANGELOG` (español e inglés), actualiza el pie `tfoot` de `template.html` y ejecuta `python3 tools/dev/release.py`. Sube `update/` a la rama `main`: los teléfonos leen `update/version.json` en raw.githubusercontent.com. Desde la 6.56 `update/` lleva `thebound.html` y `thebound.html.gz` (descarga comprimida); sube siempre los dos. Desde la 8.26 lleva además los paquetes `enemigos-*.pak` (dibujos de los enemigos): súbelos también, a los dos repositorios.
 - La página debe tener solo caracteres Latin-1 (`build.py` escapa el JS y tiene un `assert`): el actualizador la guarda como texto en IndexedDB y con un solo carácter > U+00FF ocupa el doble y falla (límite ~133 MB). En `template.html` usa `&#x…;` (o `\XXXX` en CSS) para los símbolos.
 - Sergio autoriza fusionar siempre: al terminar una versión, abre el pull request a `main` y fusiónalo tú mismo sin preguntar.
 - Sube `UPD_MIN_APK` solo si cambia la parte Android (`tools/apk/`). Entonces hay que instalar el APK nuevo a mano.
@@ -96,6 +96,7 @@ Reglas:
 - **Solo los enemigos.** Los NPC y los jugadores siguen con su diseño normal (chibi HD del motor), igual que lo demás.
 - Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
+- **No se tocan:** slimes y Reina Slime, tribus (`rz8_*`), franquicias (mar Dawn y demás) ni Krampus. Lista de los que faltan y pasos: `docs/NOTAS.md`.
 - **Los 3 estilos de The Bound (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
   1. **Estilo The Bound**: el original del juego y su base; **no se pierde nunca**. Lo llevan **todos los jugadores, la ropa y los NPC**, y en enemigos, los que se dibujan como Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`).
   2. **Estilo Esculpido**: con volumen y textura, como el Guardián Astado y los 92 de la 8.24 (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**: es donde va la mayoría. Los que ya están así no se cambian.

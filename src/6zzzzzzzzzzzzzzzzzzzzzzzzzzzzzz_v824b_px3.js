@@ -19,8 +19,11 @@ function px3Atlas(id) {
   return PX3.atl[id] = { px3: id, img: I, mini: I, bm: null, fr: new Map(), idx: PX3_ONE, frames: PX3_ONEF, fw: S.w >> 1, fh: S.h >> 1, ax: S.w >> 2, ay: S.ay >> 1, combatWidth: S.cw || 0, vh: S.vh || 0, blitHD(c, col, row, x, y, w, h) { px3Blit(c, this, col, row, x, y, w, h); } };
 }
 for (const id in PX3_SRC) px3Atlas(id);
-const px3Bm = src => { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length, u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); const b = new Blob([u], { type: 'image/webp' });
-  if (typeof createImageBitmap === 'function') return createImageBitmap(b); return new Promise((ok, no) => { const I = new Image(); I.onload = () => ok(I); I.onerror = no; I.src = src; }); };
+// 8.26: en la versión descargada la hoja es '@<paquete>' y sale de IndexedDB ya en binario (ver «juego en paquetes» en 6zv_update.js)
+const px3Bm = async (src, id) => { let u;
+  if (src[0] === '@') { u = await pkRead(+src.slice(1), id); if (!u) throw new Error('sin paquete'); } else { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length; u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); }
+  const b = new Blob([u], { type: 'image/webp' }); if (typeof createImageBitmap === 'function') return createImageBitmap(b);
+  return new Promise((ok, no) => { const I = new Image(), l = URL.createObjectURL(b); I.onload = () => ok(I); I.onerror = no; I.src = l; }); };
 // recorta el cuadro (col, fila del juego) de la hoja en `g`, a escala k; la fila derecha es la izquierda en espejo
 function px3Cell(g, A, col, row, dx, dy, k) { const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
   if (row === 2) { g.save(); g.translate(dx + w, dy); g.scale(-1, 1); g.drawImage(A.bm, sx, sy, S.w, S.h, 0, 0, w, h); g.restore(); } else g.drawImage(A.bm, sx, sy, S.w, S.h, dx, dy, w, h); }
@@ -34,9 +37,10 @@ function px3Blit(c, A, col, row, x, y, w, h) { const B = PX3.atl[A.px3]; A.lu = 
   c.drawImage(A.img, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); }
 hookAround('atlasBlit', (next, c, A, col, row, x, y, w, h) => A && A.px3 ? px3Blit(c, A, col, row, x, y, w, h) : next(c, A, col, row, x, y, w, h));
 hookAround('mobAtlasFor', (next, art) => { if (art) { if (art[0] === 'px3') return px3Atlas(art[1]); const h = art[4] && art[4].hi; if (typeof h === 'string' && h.startsWith('px3:')) return px3Atlas(h.slice(4)); } return next(art); });
-function px3Load(id) { if (!PX3_SRC[id] || PX3.st[id]) return; PX3.st[id] = 1; PX3.q.push(id); px3Go(); }
+function px3Load(id) { if (!PX3_SRC[id] || PX3.st[id]) return; const s = PX3_SRC[id].src; if (s[0] === '@' && !PK.ok[s.slice(1)]) return;   // el paquete aún no ha llegado: px3Tick lo vuelve a pedir
+  PX3.st[id] = 1; PX3.q.push(id); px3Go(); }
 function px3Go() { if (PX3.busy || !PX3.q.length) return; PX3.busy = 1; const id = PX3.q.shift(), A = px3Atlas(id), S = PX3_SRC[id], end = () => { PX3.busy = 0; setTimeout(px3Go, 60); };
-  px3Bm(S.src).then(bm => {
+  px3Bm(S.src, id).then(bm => {
     // hoja a media resolución (modo optimizado, destello de golpe): se arma por filas en ratos distintos
     const [img, g] = px3Cv(A.fw * 20, A.fh * 4); g.imageSmoothingEnabled = true; let r = 0;
     const T = { px3: id, bm }, step = () => { for (let c = 0; c < 20; c++) px3Cell(g, T, c, r, c * A.fw, r * A.fh, 0.5); if (++r < 4) { setTimeout(step, 16); return; }
@@ -66,3 +70,8 @@ function px3Tick() { const P = G.P, W = G.world; if (!P || document.hidden) retu
   if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_OF(MOBS[c.mob])); }
   for (const id in PX3.st) if (PX3.st[id] === 2 && now - (PX3.lu[id] || 0) > 40000) px3Free(id); }
 setInterval(() => { try { px3Tick(); } catch (e) { errOnce('px3t', e); } }, 700);
+// 8.26: los que venían de una imagen estirada (r143) conservan su efecto de ataque; el golpe cae en el cuadro 4 de 8
+const PX3_FX = { yeti: ['Yeti', 'beast'], ciervo: ['Ciervo Astral', 'beast'], lagarto: ['Guerrero Lagarto', 'legs'], pirata_fantasma: ['Pirata Fantasma', 'legs'] };
+for (const id in PX3_FX) PX3_FX[id] = { id, name: PX3_FX[id][0], sheet: 1, movement: PX3_FX[id][1] };
+hookAfter('drawEnt', (r, e, cx, cy) => { const A = e && e.atlas; if (!A || !A.px3 || e.anim !== 'atk' || e.dying || e.remove) return; const S = PX3_FX[A.px3], f = (e.af || 0) - 3; if (!S || f < 0 || f > 3 || !A.bm) return;
+  const s = (A.combatWidth || 48) / 144 * (e.scale || 1); ctx.drawImage(r143Effect(S, e.dir || 'down', f), Math.round(e.x - cx - 96 * s), Math.round(e.y - cy - (e.z || 0) - 132 * s), 192 * s, 192 * s); });

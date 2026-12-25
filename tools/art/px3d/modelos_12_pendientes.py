@@ -1,4 +1,4 @@
-# Enemigos que en la 8.25 siguen con dibujo sencillo (r133) o imagen estirada (r143). EJEMPLOS para que Sergio elija: aún no están en el juego.
+# Enemigos que en la 8.25 seguían con dibujo sencillo (r133) o imagen estirada (r143). Aprobados por Sergio; en el juego desde la 8.26.
 from comun import *
 import modelos_07_gente as G
 from modelos_02_golems import ojos as ojosg
