@@ -41,7 +41,7 @@ def f(M,s):   # abisal: patas de aguja con luz en las puntas y dibujo que brilla
     mat('ab1','04121e 0a2a3c 14485c 247084 4aa0ac 90d4d4','chitin'); mat('ab2','10c0c0 60ffe8 d8fff8 ffffff','glow'); arana(M,s,'ab1',(.33,.38,.4),.3,.46,.62,1.12,.036,(.19,.17,.2)); M.add('b','ab2',[Tor((0,.42,-.38),r_,.018,None,Rx(np.pi/2-.05)) for r_ in ()]+[Ell((np.sin(a)*.275,.3+.29,-.38+np.cos(a)*.335),(.045,.045,.045)) for a in np.arange(8)*TAU/8+.39]+[Dia((0,.7,-.38),(.09,.06,.13))]+[Ell((np.sin(a)*.365,.36,-.38+np.cos(a)*.44),(.035,.05,.035)) for a in np.arange(9)*TAU/9+.35],0,e=.6)
     q=s.wind+.35*s.hit
     for i,(x,z) in enumerate(((.52*1.12,.74),(.8*1.12,.36),(.84*1.12,-.18),(.62*1.12,-.66))):
-        for sd in (-1,1): ph=np.pi*((i+(sd>0))%2); lf=max(0,np.sin(s.t+ph))*.13*s.wk; dz=.13*np.cos(s.t+ph)*s.wk; u=q if i==0 else 0; M.add('b','ab2',Ell((sd*(x-.05*u),-.4+lf+.55*u,z+dz+.25*u),(.036,.06,.036)),0,e=.7)
+        for sd in (-1,1): ph=np.pi*((i+(sd>0))%2); lf=max(0,np.sin(s.t+ph))*.13*s.wk; dz=-.13*np.cos(s.t+ph)*s.wk; u=q if i==0 else 0; M.add('b','ab2',Ell((sd*(x-.05*u),-.4+lf+.55*u,z+dz+.25*u),(.036,.06,.036)),0,e=.7)
     ojitos(M,'b',[(.07,.08,.49,.055),(.155,.12,.44,.036),(.04,.18,.46,.026),(.11,.19,.42,.022)],'ab2'); [M.add('b','ab2',Cap((k*.09,-.16,.55),(k*.05,-.32,.6),.026,.005),0,e=.35) for k in (-1,1)]; M.light('b',(0,.3,.5),.7,.35*(1+s.gl),TEAL)
 @modelo('araña_playa')
 def f(M,s):   # lleva una concha de caracola en el lomo

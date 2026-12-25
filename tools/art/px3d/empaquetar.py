@@ -15,5 +15,5 @@ if __name__=='__main__':
     from multiprocessing import Pool
     src,anchos,out=sys.argv[1:]; W=json.load(open(anchos)); L=[]; tot=0
     with Pool(4) as P: R=P.map(uno,sorted(glob.glob(src+'/*.json')),1)
-    for id,w,h,ay,c,vh,b,m in R: tot+=len(b)+len(m); L.append(f"PX3_SRC['{id}'] = {{ w: {w}, h: {h}, ay: {ay}, c: {c}, vh: {vh}, cw: {W[id][0][2]}, mini: '{B(m)}', src: '{B(b)}' }};")
+    for id,w,h,ay,c,vh,b,m in R: tot+=len(b)+len(m); L.append(f"PX3_SRC['{id}'] = {{ w: {w}, h: {h}, ay: {ay}, c: {c}, vh: {vh}, cw: {W[id][0][2]}, pf: 1, mini: '{B(m)}', src: '{B(b)}' }};")
     open(out,'w').write("// 8.24: enemigos esculpidos en 3D y pasados a pixel art (tools/art/px3d: modelos_*.py -> hornear_todo.py -> empaquetar.py). No editar a mano.\n// 3 filas (abajo, izquierda, arriba; la derecha es el espejo) x 20 columnas (walk 0-7, atk 8-14, idle 15-18, hurt 19); c: 10 = en dos bancos de 10 columnas\n"+'\n'.join(L)+'\n'); print(len(L),'enemigos',tot,'bytes')
