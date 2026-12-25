@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v8.33 · Dos pugs para ti</div>
+  <div class="tfoot">v8.34 · Nadie se queda atascado</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -11746,13 +11746,14 @@ setHD(on);if(typeof renderPanel==='function'&&!$('#panel').hidden)renderPanel();
 function partnerServes(){const P=G.P;if(!P||!P.partner)return false;const k=P.partner;if(typeof dlg!=='undefined'&&dlg&&dlg.npc&&relKey(dlg.npc.id)===k)return true;return!!(P.inside&&typeof INT_NPC!=='undefined'&&relKey(INT_NPC[P.inside]||'')===k);}
 {const _os=openShop;openShop=function(kind,town){if(!partnerServes())return _os(kind,town);const _rs=repStatus;repStatus=function(tk){const r=_rs(tk);return r&&r.n==='Criminal'?Object.assign({},r,{n:'Neutral'}):r;};
 try{const r=_os(kind,town);toast(L2('Tu pareja te atiende aunque tengas la multa pendiente. \u2665',LX(4297,'Your partner serves you even with an unpaid fine. \u2665')),'info',3);return r;}finally{repStatus=_rs;}};}
-const GAME_VER='8.33',GAME_BUILD=455;
+const GAME_VER='8.34',GAME_BUILD=456;
 const UPD_MIN_APK=24;
 const UPD_REPO='ventisca-gif/the-bound-update';
 const UPD_BASE_DEF='https://raw.githubusercontent.com/'+UPD_REPO+'/main/update/';
 const UPD_APK_PAGE='https://github.com/'+UPD_REPO+'/releases/latest';
 const CHANGELOG=
 [
+{"v":"8.34","b":456,"d":"2026-12-25","es":["\ud83c\udf32 Los enemigos y jefes ya no se quedan chocando contra árboles y rocas: los rodean para llegar hasta ti, y también para volver a su sitio.","\ud83e\udd87 Los que vuelan pasan por encima de árboles, rocas y arbustos.","\ud83d\udc17 Los que embisten ya no arrancan contra un árbol: primero buscan un hueco."],"en":["\ud83c\udf32 Enemies and bosses no longer get stuck against trees and rocks: they go around them to reach you, and to get back to their spot.","\ud83e\udd87 Flying enemies now pass over trees, rocks and bushes.","\ud83d\udc17 Charging enemies no longer ram a tree: they look for a clear path first."]},
 {"v":"8.33","b":455,"d":"2026-12-25","es":["\ud83d\udc36 ¡Dos pugs para todos! El primer regalo diario trae a Pug Canela (+5 % de vida) y a Pug Bruno (muerde a tus enemigos). Si ya habías recogido tu primer regalo, los recibes al entrar.","\ud83c\udf56 Dale de comer a cualquier mascota, en \ud83d\udc3e Mascotas o en casa: come de su cuenco, sube su vínculo y crece. Dina, en Albor, vende croquetas; también sirven los platos cocinados.","\ud83c\udfe0 En tu casa ya caben hasta 4 mascotas a la vez.","\u2696\ufe0f Las misiones ya no regalan niveles. Las 12 del cielo te subían del nivel 200 al 681 y te saltabas medio juego: ahora cada misión de la historia sube 2 o 3 niveles.","\ud83d\udcdc También ajustadas las de evolución, los ídolos, el Velo Roto y las Tierras sin Pintar. La caza, los oficios, los encargos, el oro y los objetos siguen igual, y nadie pierde los niveles que ya tiene."],"en":["\ud83d\udc36 Two pugs for everyone! The first daily gift brings Cinnamon the Pug (+5% HP) and Bruno the Pug (bites your enemies). If you had already collected your first gift, you get them when you log in.","\ud83c\udf56 Feed any pet, in \ud83d\udc3e Pets or at home: it eats from its bowl, its bond rises and it grows. Dina, in Albor, sells kibble; cooked dishes work too.","\ud83c\udfe0 Up to 4 pets can now stay at your home at once.","\u2696\ufe0f Quests no longer give levels away. The 12 sky quests took you from level 200 to 681 and skipped half the game: now each story quest gives 2 or 3 levels.","\ud83d\udcdc The evolution, idol, Broken Veil and Unpainted Lands quests are adjusted too. Hunting, jobs, contracts, gold and items stay the same, and nobody loses the levels they already have."]},
 {"v":"8.32","b":454,"d":"2026-12-25","es":["\ud83e\uddf5 Las 15 criaturas y los 4 jefes de las Tierras Tejidas (la Hilandera, la Reina Polilla, la Rueca, el Nudo\u2026) están rehechos de cero: se acabaron los píxeles rotos. Tienen frente, perfil y espalda de verdad, caminan y cada uno ataca a su manera.","\u2728 Otros 21 enemigos y jefes que eran una lámina casi quieta también son nuevos, con el mismo diseño: Volcanus, Yarak, Baalzor, el Rey Sol de Ixtal, el Devorador Carmesí, el Señor de las Tormentas, el Alfa Nocturno, Kaelyra, la Sierpe de Tormenta, el Alce Velado, las setas\u2026","\u23f8\ufe0f En las escenas se para el tiempo: enemigos, ataques, venenos y zonas de daño esperan a que termine, también jugando con amigos por internet o por WiFi local. Al acabar tienes 1,5 segundos sin daño para reaccionar.","\ud83c\udfc3 Los enemigos que siguen con su lámina se mueven con más fluidez cuando hay muchos juntos.","\ud83d\udda5\ufe0f Pantalla de inicio: el texto de la versión ya no tapa «Nueva partida».","\u27a4 La flecha amarilla ya no se va sola al evento de Navidad: sigue tu historia, y lo navideño solo te guía si tú lo eliges. En \ud83d\udcdc Misiones se explica a qué te guía la flecha y cómo cambiarla.","\u21ba En Personaje puedes restablecer tus estadísticas por 100.000 de oro: te devuelve los 3 puntos de cada nivel para repartirlos de nuevo. Y ahora puedes ponerlos de 10 en 10, de 100 en 100 o todos de una vez.","\ud83d\udd27 Al subir de nivel ya no se pierden decimales de tus atributos cada vez que cierras el juego.","\u2744\ufe0f Guerra de bolas de nieve: ya no empiezas atascado dentro del muro de nieve."],"en":["\ud83e\uddf5 The 15 creatures and 4 bosses of the Woven Lands (the Spinner, the Moth Queen, the Spinning Wheel, the Knot\u2026) are remade from scratch: no more broken pixels. They have a real front, side and back, they walk, and each one attacks its own way.","\u2728 Another 21 enemies and bosses that were an almost still picture are new too, with the same design: Volcanus, Yarak, Baalzor, the Sun King of Ixtal, the Crimson Devourer, the Lord of Storms, the Night Alpha, Kaelyra, the Storm Serpent, the Veiled Elk, the mushrooms\u2026","\u23f8\ufe0f Time stops during scenes: enemies, attacks, poison and damage zones wait until it ends, also when playing with friends online or on local WiFi. When it ends you have 1.5 seconds without damage to react.","\ud83c\udfc3 Enemies that still use their picture move more smoothly when there are many together.","\ud83d\udda5\ufe0f Title screen: the version text no longer covers \u201cNew game\u201d.","\u27a4 The yellow arrow no longer jumps to the Christmas event on its own: it follows your story, and Christmas quests only lead you if you choose them. \ud83d\udcdc Quests now explains what the arrow points to and how to change it.","\u21ba In Character you can reset your stats for 100,000 gold: you get back the 3 points of every level to spend again. You can also add them 10 at a time, 100 at a time or all at once.","\ud83d\udd27 Levelling up no longer loses fractions of your attributes every time you close the game.","\u2744\ufe0f Snowball fight: you no longer start stuck inside the snow wall."]},
 {"v":"8.31","b":453,"d":"2026-12-25","es":["\ud83c\udfac Los jefes hablan antes de pelear: 56 jefes de la historia e importantes, del Rey Slime a Nihil, tienen su escena al empezar el combate. A veces eliges qué contestarles y cambia lo que dicen. Se repite cada vez, siempre se puede saltar y en Ajustes puedes dejarla solo la primera vez o quitarla.","\ud83e\udd1d En grupo, por internet o por WiFi local, la escena sale a la vez para todos los que estáis cerca. Contesta quien la empezó y se salta cuando todos lo pedís.","\u2728 Lienya, la Diosa sin Pintar, Nihil, el Ente Oscuro, y el Coloso del Telar están rehechos: frente, perfil y espalda de verdad, y se mueven y atacan con todo el cuerpo.","\ud83d\udc4a Más de 50 enemigos atacan y caminan de forma distinta: estocadas, giros, barridos, golpes hacia arriba, saltos, embestidas, dobles tajos\u2026 Unos van agachados, otros marchan, corren, cojean o acechan."],"en":["\ud83c\udfac Bosses talk before the fight: 56 story and important bosses, from the Slime King to Nihil, now have a scene when the battle starts. Sometimes you choose your answer and what they say changes. It plays every time, you can always skip it, and in Settings you can keep it for the first time only or turn it off.","\ud83e\udd1d In a group, online or on local WiFi, the scene plays at the same time for everyone nearby. Whoever started it answers, and it is skipped when everyone asks.","\u2728 Lienya, the Unpainted Goddess, Nihil, the Dark Entity, and the Loom Colossus are remade: a real front, side and back, and they move and attack with their whole body.","\ud83d\udc4a More than 50 enemies attack and walk in different ways: thrusts, spins, sweeps, uppercuts, leaps, charges, double slashes\u2026 Some sneak, others march, run, limp or stalk."]},
@@ -78657,6 +78658,82 @@ if(typeof GSIS!=='undefined')GSIS.unshift(['v833pug','\ud83d\udc36 '+L2('Pugs, c
 L2('El primer regalo diario trae dos mascotas: Pug Canela (+5 % de vida) y Pug Bruno (muerde a tus enemigos). Elige cuál te acompaña en \ud83d\udc3e Mascotas.',LX(21163,'The first daily gift includes two pets: Cinnamon the Pug (+5% HP) and Bruno the Pug (bites your enemies). Choose which one joins you in \ud83d\udc3e Pets.')),
 L2('Dar de comer: en \ud83d\udc3e Mascotas o en casa. Sirven las croquetas de Dina (Albor) y cualquier plato cocinado. Cada mascota come 3 veces al día y sube su vínculo.',LX(21164,'Feeding: in \ud83d\udc3e Pets or at home. Dina\'s kibble (Albor) and any cooked dish work. Each pet eats 3 times a day and its bond grows.')),
 L2('En tu casa se pueden quedar hasta 4 mascotas a la vez: juega con ellas, dales de comer o llévate la que quieras.',LX(21165,'Up to 4 pets can stay at your home at once: play with them, feed them or take any of them with you.'))],()=>null]);
+'use strict';
+const NAV={on:true,R:18,M:null,L:0,a:null,free:new WeakMap(),F:[],n:0,fr:-1,busq:0};
+const NAV_NAT= /tree|bush|rock|ore$|cactus|crystal|obsidian|pine|palm|stump|log$|boulder|coral|shroom|mushroom|hay|arbol|roca|seta/i;
+function navFree(M,tx,ty,L){
+if(tx<0||ty<0||tx>=M.w||ty>=M.h)return false;
+if(NAV.M!==M||NAV.L!==L){let o=NAV.free.get(M);if(!o){o={};NAV.free.set(M,o);}NAV.a=o[L]||(o[L]=new Uint16Array(M.w*M.h));NAV.M=M;NAV.L=L;}
+const a=NAV.a,i=ty*M.w+tx,g=(Math.floor(G.t / 1.5)%16000+1)*4;if((a[i]&0xfffc)===g)return(a[i]&1)===1;
+const f=!blockedFor(M,tx,ty,L);a[i]=g|(f? 1:0);return f;
+}
+function navNat(M,tx,ty,L){
+if(navFree(M,tx,ty,L))return true;const i=tileAt(M,tx,ty);if(i<0||!M.solidO[i])return false;
+const o=M.objAt[i]>=0?M.objs[M.objAt[i]]:null;if(!o||!NAV_NAT.test(o.k)||o.xact||(o.fp&&o.fp.length>4))return false;
+const t=M.ter[i];return!SOLID_T[t]&&(L<0||t===T.STAIRS||M.lvl[i]===L);
+}
+function navBox(M,x,y,hw,hh,L,f){
+const x0=Math.floor((x-hw) / 16),x1=Math.floor((x+hw) / 16),y0=Math.floor((y-hh) / 16),y1=Math.floor((y+hh) / 16);
+for(let ty=y0;ty<=y1;ty++)for(let tx=x0;tx<=x1;tx++)if(!f(M,tx,ty,L))return false;return true;
+}
+function navLine(M,m,x,y){
+const dx=x-m.x,dy=y-m.y,n=Math.ceil(Math.hypot(dx,dy) / 7),hw=m.hw||4,hh=m.hh||3,L=m.L;let a0=-1,a1=-1,b0=-1,b1=-1;
+for(let k=1;k<=n;k++){const px=m.x+dx*k / n,py=m.y+dy*k / n,x0=(px-hw)>>4,x1=(px+hw)>>4,y0=(py-hh)>>4,y1=(py+hh)>>4;
+if(x0===a0&&x1===a1&&y0===b0&&y1===b1)continue;a0=x0;a1=x1;b0=y0;b1=y1;
+if(!navFree(M,x0,y0,L)||(x1!==x0&&!navFree(M,x1,y0,L))||(y1!==y0&&(!navFree(M,x0,y1,L)||(x1!==x0&&!navFree(M,x1,y1,L)))))return false;}
+return true;
+}
+const NAV_D=[[1,0,2],[-1,0,2],[0,1,2],[0,-1,2],[1,1,3],[1,-1,3],[-1,1,3],[-1,-1,3]];
+function navField(M,x,y,L,vivo){
+const tx=Math.floor(x / 16),ty=Math.floor(y / 16);let old=null,F=null;
+for(const f of NAV.F)if(f.M===M&&f.L===L&&f.vivo===vivo){if(f.tx===tx&&f.ty===ty){F=f;break;}if(vivo)old=f;}
+if(F&&G.t-F.t<(vivo? 1.2:4)&&G.t>=F.t){F.u=G.t;return F;}
+if(old&&G.t-old.t<0.25&&G.t>=old.t)return old;
+if(NAV.fr===G.frame&&NAV.n>=2)return F||old;
+if(NAV.fr!==G.frame){NAV.fr=G.frame;NAV.n=0;}NAV.n++;NAV.busq++;
+const R=NAV.R,W=R*2+1;F=F||old;
+if(!F){if(NAV.F.length<8)NAV.F.push(F={d:new Int16Array(W*W)});else{F=NAV.F.reduce((a,b)=>(a.u||0)<(b.u||0)?a:b);}}
+F.M=M;F.L=L;F.vivo=vivo;F.tx=tx;F.ty=ty;F.t=F.u=G.t;const D=F.d;D.fill(-1);
+const B=[[],[],[],[]];D[R*W+R]=0;B[0].push(R*W+R);let c=0,vac=0;
+while(vac<4){const q=B[c&3];if(!q.length){c++;vac++;continue;}vac=0;B[c&3]=[];
+for(const i of q){if(D[i]!==c)continue;const ix=i%W,iy=(i-ix) / W;
+for(let q8=0;q8<8;q8++){const v8=NAV_D[q8],ax=v8[0],ay=v8[1],w=v8[2],nx=ix+ax,ny=iy+ay;if(nx<0||ny<0||nx>=W||ny>=W)continue;const j=ny*W+nx,nd=c+w;if(D[j]>=0&&D[j]<=nd)continue;
+const wx=tx-R+nx,wy=ty-R+ny;if(!navFree(M,wx,wy,L))continue;if(w===3&&(!navFree(M,wx-ax,wy,L)||!navFree(M,wx,wy-ay,L)))continue;
+D[j]=nd;B[nd&3].push(j);}}
+if(!B[c&3].length)c++;}
+return F;
+}
+const navAt=(F,tx,ty)=>{const R=NAV.R,x=tx-F.tx+R,y=ty-F.ty+R;return x<0||y<0||x>R*2||y>R*2?-1:F.d[y*(R*2+1)+x];};
+function navNext(M,m,F){
+let tx=Math.floor(m.x / 16),ty=Math.floor(m.y / 16),d=navAt(F,tx,ty);const ox=tx,oy=ty,P=[];
+if(d<0){let b=1e9;for(const[ax,ay]of NAV_D){const v=navAt(F,tx+ax,ty+ay);if(v>=0&&v<b){b=v;P[0]=[tx+ax,ty+ay];}}if(!P.length)return null;[tx,ty]=P[0];d=b;}
+for(let k=0;k<6&&d>0;k++){let b=d,bx=0,by=0;for(const[ax,ay,w]of NAV_D){const v=navAt(F,tx+ax,ty+ay);if(v<0||v+w>d||v>=b)continue;if(w===3&&(!navFree(M,tx+ax,ty,m.L)||!navFree(M,tx,ty+ay,m.L)))continue;b=v;bx=ax;by=ay;}if(b===d)break;d=b;tx+=bx;ty+=by;P.push([tx,ty]);}
+for(let k=P.length-1;k>=0;k=k>3?k-2:k-1){const x=P[k][0]*16+8,y=P[k][1]*16+8;if(navLine(M,m,x,y))return[x,y];}
+const cx=ox*16+8,cy=oy*16+8;if(Math.hypot(cx-m.x,cy-m.y)>2)return[cx,cy];return P.length?[P[0][0]*16+8,P[0][1]*16+8]:null;
+}
+function navHacia(m,x,y,dx,dy,L){const ax=x-m.x,ay=y-m.y,l=Math.sqrt(ax*ax+ay*ay);return l>1&&(ax*dx+ay*dy)>0.985*l*L;}
+hookAround('moveEnt',(next,M,m,dx,dy)=>{
+if(!m||m.type!=='mob'||!NAV.on||m.ghost||m.dying||!M||M!==G.map||(!dx&&!dy))return next(M,m,dx,dy);
+const st=m.state;if((st!=='chase'&&st!=='return'&&st!=='fight'&&st!=='idle')||m.dash||(m._ndt&&(m.kbx||m.kby)&&dx===m.kbx*m._ndt))return next(M,m,dx,dy);
+const P=G.P,L=Math.sqrt(dx*dx+dy*dy);
+const vivo=st!=='return'&&navHacia(m,P.x,P.y,dx,dy,L),g=vivo?P:m.home&&st!=='chase'&&!m.wt&&navHacia(m,m.home.x,m.home.y,dx,dy,L)?m.home:null;
+const fly=!!(m.def&&m.def.fly);
+if(!g){if(fly&&navBox(M,m.x+dx,m.y+dy,m.hw||4,m.hh||3,m.L,navNat)){m.x+=dx;m.y+=dy;return true;}return next(M,m,dx,dy);}
+if(fly||m._ngh>G.t){if(navBox(M,m.x+dx,m.y+dy,m.hw||4,m.hh||3,m.L,navNat)){m.x+=dx;m.y+=dy;return true;}return next(M,m,dx,dy);}
+if(!(m._nvT>G.t)||m._nvT>G.t+1||m._nvG!==g){m._nvG=g;m._nvT=G.t+0.22+Math.random()*0.12;m._nv=null;m._nvNo=0;
+if(Math.hypot(g.x-m.x,g.y-m.y)<NAV.R*16&&!navLine(M,m,g.x,g.y)){const F=navField(M,g.x,g.y,m.L,vivo);if(F){m._nv=navNext(M,m,F);m._nvNo=m._nv? 0:1;}}}
+const w=m._nv;let vx=dx,vy=dy;if(!w&&m._nvD){if(m._nvDt>G.t&&m._nvDt<G.t+1)m.dir=m._nvD;else m._nvD=null;}
+if(w){const ax=w[0]-m.x,ay=w[1]-m.y,l=Math.hypot(ax,ay);if(l>0.4){const s=Math.min(L,l);vx=ax / l*s;vy=ay / l*s;
+const h=m._nvD==='left'||m._nvD==='right',X=Math.abs(ax),Y=Math.abs(ay);if(l>4&&(!m._nvD||!(m._nvDt>G.t)||m._nvDt>G.t+1)&&(!m._nvD||(h?Y>X*1.4||(ax>0)!==(m._nvD==='right'):X>Y*1.4||(ay>0)!==(m._nvD==='down')))){const o=m._nvD;mobFace(m,ax,ay);m._nvD=m.dir;if(o!==m.dir)m._nvDt=G.t+0.4;}
+if(m._nvD)m.dir=m._nvD;}if(l<=L+0.6)m._nvT=0;}
+const x0=m.x,y0=m.y,ok=next(M,m,vx,vy);
+const adv=Math.abs(m.x-x0)+Math.abs(m.y-y0)>L*0.3;if(adv&&!m._nvNo)m._nst=Math.max(0,(m._nst||0)-0.03);else m._nst=(m._nst||0)+(m._ndt||0.016);
+if(m._nst>0.9){m._nst=0;const l=Math.hypot(g.x-m.x,g.y-m.y)||1,ux=(g.x-m.x) / l*12,uy=(g.y-m.y) / l*12;if(navBox(M,m.x+ux,m.y+uy,m.hw||4,m.hh||3,m.L,navNat))m._ngh=G.t+1.2;}
+return ok;
+});
+hookBefore('updateMob',(m,dt)=>{if(!m||m.type!=='mob')return;m._ndt=dt;
+if(NAV.on&&m.state==='chase'&&m.cd<=dt&&m.def&&m.def.ai==='charge'&&!m.boss&&!m.def.fly&&G.map&&G.P&&G.P.map===m.map&&dist2(m.x,m.y,G.P.x,G.P.y)<12000&&!navLine(G.map,m,G.P.x,G.P.y))m.cd=0.2+dt;});
+hookAfter('updateMob',(r,m)=>{if(NAV.on&&m&&m.state==='idle'&&m.wt&&m.stuck>0.15&&!m.boss){m.wt=null;m.stuck=0;setAnim(m,'idle');}});
 let lastT=0,titleMode=true,titleT=0;
 const warmQ=[];
 function runWarm(){if(!warmQ.length)return;

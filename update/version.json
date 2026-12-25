@@ -1,14 +1,14 @@
 {
- "build": 455,
- "ver": "8.33",
+ "build": 456,
+ "ver": "8.34",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86364986,
- "sha256": "de9963ea9dcdfd84f668d65be1abe1610d93d8ba4516e619c9083f71392168df",
+ "size": 86372002,
+ "sha256": "f5d74a7b8b7eefe63de2981fcddd1382fc225f4e41b84f66737f23ba7ed7fb9b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59674407,
- "gzSha256": "6012e462d6c92a3964de25820f86b92db6e80244f52f21d73e84ed15b0e8d363",
+ "gzSize": 59677190,
+ "gzSha256": "c80144c9d46eb5e48045361bf1d9867bad978c4ae93d340b4e1262ee5a9b988e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,18 +64,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐶 ¡Dos pugs para todos! El primer regalo diario trae a Pug Canela (+5 % de vida) y a Pug Bruno (muerde a tus enemigos). Si ya habías recogido tu primer regalo, los recibes al entrar.",
-   "🍖 Dale de comer a cualquier mascota, en 🐾 Mascotas o en casa: come de su cuenco, sube su vínculo y crece. Dina, en Albor, vende croquetas; también sirven los platos cocinados.",
-   "🏠 En tu casa ya caben hasta 4 mascotas a la vez.",
-   "⚖️ Las misiones ya no regalan niveles. Las 12 del cielo te subían del nivel 200 al 681 y te saltabas medio juego: ahora cada misión de la historia sube 2 o 3 niveles.",
-   "📜 También ajustadas las de evolución, los ídolos, el Velo Roto y las Tierras sin Pintar. La caza, los oficios, los encargos, el oro y los objetos siguen igual, y nadie pierde los niveles que ya tiene."
+   "🌲 Los enemigos y jefes ya no se quedan chocando contra árboles y rocas: los rodean para llegar hasta ti, y también para volver a su sitio.",
+   "🦇 Los que vuelan pasan por encima de árboles, rocas y arbustos.",
+   "🐗 Los que embisten ya no arrancan contra un árbol: primero buscan un hueco."
   ],
   "en": [
-   "🐶 Two pugs for everyone! The first daily gift brings Cinnamon the Pug (+5% HP) and Bruno the Pug (bites your enemies). If you had already collected your first gift, you get them when you log in.",
-   "🍖 Feed any pet, in 🐾 Pets or at home: it eats from its bowl, its bond rises and it grows. Dina, in Albor, sells kibble; cooked dishes work too.",
-   "🏠 Up to 4 pets can now stay at your home at once.",
-   "⚖️ Quests no longer give levels away. The 12 sky quests took you from level 200 to 681 and skipped half the game: now each story quest gives 2 or 3 levels.",
-   "📜 The evolution, idol, Broken Veil and Unpainted Lands quests are adjusted too. Hunting, jobs, contracts, gold and items stay the same, and nobody loses the levels they already have."
+   "🌲 Enemies and bosses no longer get stuck against trees and rocks: they go around them to reach you, and to get back to their spot.",
+   "🦇 Flying enemies now pass over trees, rocks and bushes.",
+   "🐗 Charging enemies no longer ram a tree: they look for a clear path first."
   ]
  }
 }
