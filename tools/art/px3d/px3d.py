@@ -105,7 +105,7 @@ class Mdl:
     def __init__(M): M.B={'w':(I3,V(0,0,0))}; M.P=[]; M.L=[]; M.dy=0; M.yaw={'down':0,'left':-1.05,'up':np.pi}; M.tilt=.24; M.alpha=None
     def bone(M,n,par,off=(0,0,0),rot=I3): R,o=M.B[par]; M.B[n]=((R@rot).astype(F),(R@V(*off)+o).astype(F)); return n
     def add(M,bone,mt,prims,k=0,disp=0,df=9,**opt):
-        if not isinstance(prims,list): prims=[prims]
+        prims=[q for p in (prims if isinstance(prims,list) else [prims]) for q in (p if isinstance(p,list) else [p])]   # admite chain() dentro de la lista
         P=Part(bone,mt,prims,k,0,disp,df); P.seed=len(M.P); P.opt=opt; M.P.append(P); return P
     def light(M,bone,p,r,i,col): M.L.append((bone,p,r,i,col))
     def ground(M,pts): M.dy=-min(float((M.B[b][0]@V(*p)+M.B[b][1])[1]) for b,p in pts)
