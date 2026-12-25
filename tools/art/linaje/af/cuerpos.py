@@ -1,4 +1,4 @@
-"""MUESTRA (no va en el juego): SSJ5-8 y 4.a marcha en hombre y mujer. 1) cuerpos.py dist/test.html .  2) hojas.py"""
+"""Formas de la 8.37, paso 1: cuerpos.py dist/test.html .   Paso 2: linaje2.py (hojas.py hace láminas para enseñar)"""
 import json,base64,sys,os; from playwright.sync_api import sync_playwright
 S=os.path.join(sys.argv[2],'')
 with sync_playwright() as p:

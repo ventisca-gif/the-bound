@@ -143,23 +143,32 @@ def puno(I,A,cx,cy,s,d=1):
     for i in range(4): vol(I,A,cx+(-10.5+i*7)*s,cy+7*s,4.3*s,7*s,HAK)
     vol(I,A,cx+d*9*s,cy-1*s,8*s,4.6*s,HAK,d*.35)
     linea(I,curva((cx-11*s,cy-9*s),(cx-4*s,cy-13*s),(cx+4*s,cy-12*s)),(255,196,212),2); linea(I,curva((cx-13*s,cy-4*s),(cx-12*s,cy-7*s),(cx-10*s,cy-8*s)),(255,150,180),1)
-def g4(g,d='down',f=0):
-    I=np.zeros((H,W,3),np.uint8); A=np.zeros((H,W),bool); b=math.sin(f*math.pi/4); dy=round(b*1.6); sq=1+b*.02; fem=g=='f'; x=XX-OX; y=YY-OY
+def paso(f):
+    """caminata a botes de la 4.a marcha (8 cuadros, 2 botes): salto, caída (0-1) y qué pierna va delante"""
+    p=2*math.pi*f/8; h=abs(math.sin(p)); return round(13*h),max(0,1-1.6*h),h,math.cos(p)
+def g4(g,d='down',f=0,anda=False):
+    I=np.zeros((H,W,3),np.uint8); A=np.zeros((H,W),bool); b=math.sin(f*math.pi/4); dy=round(b*1.6); sq=1+b*.02; salto,cae,h,co=paso(f) if anda else (0,0,0,0);
+    if anda: dy=round(6*cae-1.5*h); sq=1-.09*cae+.05*h
+    fem=g=='f'; x=XX-OX; y=YY-OY
     def edge(n=2): 
         o=dil(A,n)&~A; I[o]=OUT; A[:]=A|o
     PV=PAL['negro']; VEST=PALV['ro']; AZ_=P('#16285c','#24428c','#3a64bc','#5c8ce0','#9cc0f8'); FL=P('#8c8ca4','#b8b8cc','#e0e0ee','#f6f6ff','#ffffff'); AM=P('#8a5a08','#c88c14','#f0bc30','#ffdc62','#fff4b0')
-    lado=d=='left'; esp=d=='up'; cy=50+dy; rx=(25 if fem else 28)-(4 if lado else 0); ry=24*sq
+    lado=d=='left'; esp=d=='up'; cy=50+dy; rx=(25 if fem else 28)-(4 if lado else 0)+2.5*cae-1.2*h; ry=24*sq
     # cinta del fajín al viento
     if not lado: spike(I,A,(66,72+dy),(96,64+dy+b*3),7,AM,5); spike(I,A,(66,73+dy),(92,78+dy-b*3),6,AM,-4)
     else: spike(I,A,(60,72+dy),(90,66+dy+b*3),7,AM,5)
     edge()
     # brazos de atrás y piernas
-    pier=[(36,-1),(60,1)] if not lado else [(44,-1),(54,1)]
-    for px,s in pier:
-        vol(I,A,px+s*2,96+dy*.4,6.5,9.5,HAF); vol(I,A,px+s*2+(-3 if lado else s*2.5),105+dy*.3,8.5 if not lado else 9,4.6,HAK)
-        linea(I,curva((px+s*2-3,90),(px+s*2-4,95),(px+s*2-3,100)),(240,120,150),1)
-        vol(I,A,px+s,81+dy*.6,12.5 if not lado else 11,11,AZ_)
-        for q in range(5): vol(I,A,px+s-9+q*4.6,90.5+dy*.6+(q%2),3.4,3,FL,borde=False)
+    pier=[(36,-1),(60,1)] if not lado else [(48,-1),(50,1)] if anda else [(44,-1),(54,1)]
+    if lado and anda:   # brazo del otro lado, detrás del cuerpo
+        vol(I,A,42,44+dy,11,11,HAF); vol(I,A,39+8*co,53+dy,10,10,HAF); puno(I,A,34+17*co,62+dy-3*abs(co),.9,1); edge()
+    for px,s in (pier if co>=0 or not lado else pier[::-1]):
+        lx,ly=((-s*13*co if lado else 0),(-5*h if lado else -4*h-s*3.5*co)) if anda else (0,0); px+=lx; dyp,dy=dy,dy+ly
+        vol(I,A,px+s*2,96+dyp*.4+ly,6.5,9.5,HAF); vol(I,A,px+s*2+(-3 if lado else s*2.5),105+(dyp*.3 if not anda else 0)+ly,8.5 if not lado else 9,4.6,HAK)
+        linea(I,curva((px+s*2-3,90+ly),(px+s*2-4,95+ly),(px+s*2-3,100+ly)),(240,120,150),1)
+        vol(I,A,px*.7+(px-lx)*.3+s,81+dyp*.6+ly*.5,12.5 if not lado else 11,11,AZ_)
+        for q in range(5): vol(I,A,px+s-9+q*4.6,90.5+dyp*.6+ly*.8+(q%2),3.4,3,FL,borde=False)
+        dy=dyp
     # hombros y brazos: piel que se vuelve negra
     def brazo(s,cxh,fx,fy,esc):
         if s<0 or not lado:
@@ -189,7 +198,7 @@ def g4(g,d='down',f=0):
                 pts=curva(*[(48+ox+s*q[0]*(rx/28),q[1]+dy) for q in p]); linea(I,pts,TA[1],2,M); linea(I,pts,TA[0],1,M)
         FU=P('#4a0c14','#6a141c','#8a1e28','#a83038','#c04c50'); t_=np.zeros_like(I); a_=np.zeros_like(A)
         for s in ((-1,1) if not lado else (-1,)):
-            for (y0,l,h) in ((54,15,-7),(61,13,-5),(48,10,-8)): spike(t_,a_,(48+ox+s*(rx-2),y0+dy),(48+ox+s*(rx-2-l),y0+h+dy),5.5,FU,s*3,hl=False)
+            for (y0,l,hh) in ((54,15,-7),(61,13,-5),(48,10,-8)): spike(t_,a_,(48+ox+s*(rx-2),y0+dy),(48+ox+s*(rx-2-l),y0+hh+dy),5.5,FU,s*3,hl=False)
         a_&=M; I[a_]=t_[a_]
         # cicatriz en X
         if not fem: 
@@ -218,8 +227,8 @@ def g4(g,d='down',f=0):
     zc=np.full((H,W),2); zc[y<68+dy]=3; zc[y>71+dy]=1; zc[(np.floor(x)%7==0)]=1
     for q in (1,2,3): I[Z&(zc==q)]=AM[q]
     if not lado:
-        for s in (-1,1): brazo(s,48+s*(rx-3),48+s*(rx+20),62+(b*2)*s,1.0)
-    else: brazo(-1,50,26,63+b*2,1.0)
+        for s in (-1,1): brazo(s,48+s*(rx-3),48+s*(rx+20+(4*h if anda else 0)),62+(s*9*co-5*h if anda else (b*2)*s),1.0)
+    else: brazo(-1,50,(34-17*co) if anda else 26,63+(-3*abs(co)-3*h if anda else b*2),1.0)
     edge()
     # cabeza (la del cuerpo del juego) y pelo
     B=body(g,'s7',d,'idle0'); HD=np.zeros((96,96),bool); HD[:54]=B[:54,:,3]>0; E=EYE['neg']
@@ -247,6 +256,7 @@ def g4(g,d='down',f=0):
     if d=='up': dr([((40,30),(37,48),9,-1),((56,30),(59,48),9,1),((48,27),(48,50),10,0)],1)
     else: dr(hk['f'],1,.5)
     o1=dil(ha)&~ha; o2=dil(ha,2)&~ha; face=(np.abs(x-48)<14)&(yy>22)&(yy<54); b_=A&face; I[o1&b_]=PV[0]; q=o2&~b_; I[q]=OUT; A|=q; I[ha]=hi[ha]; A|=ha
+    if salto: I=np.concatenate([I[salto:],np.zeros((salto,W,3),np.uint8)]); A=np.concatenate([A[salto:],np.zeros((salto,W),bool)])
     return I,A
 def vapor(f,N,delante):
     """cintas de vapor blanco alrededor de los hombros"""
