@@ -4,7 +4,7 @@ AMB=(255,190,60); PUR=(190,90,255); AZU=(90,190,255); TEAL=(70,255,205)
 def patas(M,s,b,mt,L,r=.05,pie=None,sg=1,up=0):   # L: (cadera, rodilla, pie) lado derecho; se refleja; paso alterno
     for i,(h,k,f) in enumerate(L):
         for sd in (-1,1):
-            ph=np.pi*((i+(sd>0))%2); lift=max(0,np.sin(s.t+ph))*.13*s.wk; dz=.13*np.cos(s.t+ph)*s.wk; m=lambda v:(sd*v[0],v[1],v[2]); q=up if i==0 else 0
+            ph=np.pi*((i+(sd>0))%2); lift=max(0,np.sin(s.t+ph))*.13*s.wk; dz=-.13*np.cos(s.t+ph)*s.wk; m=lambda v:(sd*v[0],v[1],v[2]); q=up if i==0 else 0
             H=m(h); K=m((k[0],k[1]+lift*.7+.25*q,k[2]+dz*.5+.1*q)); E=m((f[0]-.05*q,f[1]+lift+.55*q,f[2]+dz+.25*q))
             M.add(b,mt,[Cap(H,K,r*1.15,r)],.0,.008,12); M.add(b,mt,Ell(K,(r*1.25,)*3)); M.add(b,pie or mt,[Cap(K,E,r*.95,r*.2)],.0,.006,12)
 def ojitos(M,b,L,mt='ojr',mir=True):

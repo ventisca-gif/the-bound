@@ -24,8 +24,11 @@ const px3Bm = async (src, id) => { let u;
   if (src[0] === '@') { u = await pkRead(+src.slice(1), id); if (!u) throw new Error('sin paquete'); } else { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length; u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); }
   const b = new Blob([u], { type: 'image/webp' }); if (typeof createImageBitmap === 'function') return createImageBitmap(b);
   return new Promise((ok, no) => { const I = new Image(), l = URL.createObjectURL(b); I.onload = () => ok(I); I.onerror = no; I.src = l; }); };
+// 8.30: en estas hojas el pie avanzaba apoyado y volvía por el aire (parecía andar hacia atrás): su caminata se pasa al revés.
+// Las hojas horneadas desde la 8.30 llevan `pf: 1` (pies ya corregidos en el taller) y no necesitan esto.
+const PX3_REV = new Set(('ajolote_ancestral ajolote_dorado ajolote_negro ajolote_rosa arana arana_abismo arana_cueva arana_hilo arana_vertigo aranacristal araña_mastil araña_playa bestia cangrejo cangrejo_ancla cangrejo_ermitano cangrejo_g cangrejo_mutante cb_alacran cb_dunas cb_escorpion cb_jaguar cb_kitsune ciervo colmillo draco_alado escarabajo_ambar escarabajo_brasa escarabajo_cielo escarabajo_perla escarabajo_reloj escorp_abismo escorp_brasa escorp_rey escorpcristal escorpion grifo_joven hiena hongo_andante ignaroth ix_arana ix_coatl ix_escarabajo ix_jaguar jabali jaguar kragg lagarto_espiral lobo_glacial lobohielo lobosombra mantis_jade oso reina_aracnida rey_cangrejo rey_grifo_aurion sahrak salamandra salamandra_azul salamandra_ignea salamandra_madre salamandra_v sv_arana sv_aranab sv_aranac sv_hongob').split(' ').filter(id => PX3_SRC[id] && !PX3_SRC[id].pf));
 // recorta el cuadro (col, fila del juego) de la hoja en `g`, a escala k; la fila derecha es la izquierda en espejo
-function px3Cell(g, A, col, row, dx, dy, k) { const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
+function px3Cell(g, A, col, row, dx, dy, k) { if (col && col < 8 && PX3_REV.has(A.px3)) col = 8 - col; const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
   if (row === 2) { g.save(); g.translate(dx + w, dy); g.scale(-1, 1); g.drawImage(A.bm, sx, sy, S.w, S.h, 0, 0, w, h); g.restore(); } else g.drawImage(A.bm, sx, sy, S.w, S.h, dx, dy, w, h); }
 const px3Cv = (w, h) => { const c = mkCanvas(w, h), g = c.getContext('2d', { willReadFrequently: true }) || c.getContext('2d'); g.imageSmoothingEnabled = false; return [c, g]; };
 function px3Frame(A, col, row) { const k = row * 32 + col; let f = A.fr.get(k); if (f) return f; const B = PX3.atl[A.px3];
@@ -59,19 +62,23 @@ hookAfter('a7Free', () => { for (const id in PX3.atl) { PX3.atl[id].fr.clear(); 
 
 // ---------- a quién se le pone ----------
 const PX3_OF = D => { const h = D && D.art && (D.art[0] === 'px3' ? 'px3:' + D.art[1] : D.art[4] && D.art[4].hi); return typeof h === 'string' && h.startsWith('px3:') ? h.slice(4) : null; };
-for (const id in PX3_SRC) if (id !== 'astado') for (const D of [BOSSES[id], MOBS[id]]) { if (!D || !Array.isArray(D.art)) continue; D.art = D.art.slice(); D.art[4] = Object.assign({}, D.art[4], { hi: 'px3:' + id }); }
+// 8.30: estos conservan su lámina y tienen además su versión esculpida: cada uno que aparece lleva una de las dos al azar (50 %). No salen más enemigos.
+const PX3_DOBLE = new Set('golem golemcristal golem_hierro golem_obs golem_rojo golem_vacio tsp_golemito golemhielo tsp_golem lobo_nocturno'.split(' ').filter(id => PX3_SRC[id]));
+for (const id in PX3_SRC) if (id !== 'astado' && !PX3_DOBLE.has(id)) for (const D of [BOSSES[id], MOBS[id]]) { if (!D || !Array.isArray(D.art)) continue; D.art = D.art.slice(); D.art[4] = Object.assign({}, D.art[4], { hi: 'px3:' + id }); }
 // la barra de vida y los números van a la altura del dibujo, no de su cuadro (que deja sitio para el ataque)
-hookAfter('spawnMob', e => { const A = e && e.atlas; if (!A || !A.px3) return; if (A.vh) e.hgt = Math.round(A.vh * (e.scale || 1)); PX3.lu[A.px3] = performance.now(); px3Load(A.px3); });
+hookAfter('spawnMob', e => { if (e && PX3_DOBLE.has(e.mid) && e.atlas && e.atlas === mobAtlasFor(e.def.art) && Math.random() < 0.5) e.atlas = px3Atlas(e.mid);
+  const A = e && e.atlas; if (!A || !A.px3) return; if (A.vh) e.hgt = Math.round(A.vh * (e.scale || 1)); PX3.lu[A.px3] = performance.now(); px3Load(A.px3); });
 // 8 cuadros de caminata en lugar de 4: pasan más rápido para que los pies sigan el paso
 hookAfter('updateMob', (r, m, dt) => { if (m && m.anim === 'walk' && m.atlas && m.atlas.px3 && m.atlas.bm) m.at += dt * (m.boss ? 0.3 : 0.6); });
 // qué hojas hacen falta: enemigos en el mapa, y campamentos y jefes a los que te acercas
 function px3Tick() { const P = G.P, W = G.world; if (!P || document.hidden) return; const now = performance.now(), use = (id, y) => { if (!id) return; PX3.lu[id] = now; if (y !== 0) px3Load(id); };
   for (const e of G.ents) if (e && e.atlas && e.atlas.px3 && !e.remove) use(e.atlas.px3);
-  if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_OF(MOBS[c.mob])); }
+  if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_DOBLE.has(b.id) ? b.id : PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_DOBLE.has(c.mob) ? c.mob : PX3_OF(MOBS[c.mob])); }
   for (const id in PX3.st) if (PX3.st[id] === 2 && now - (PX3.lu[id] || 0) > 40000) px3Free(id); }
 setInterval(() => { try { px3Tick(); } catch (e) { errOnce('px3t', e); } }, 700);
 // 8.26: los que venían de una imagen estirada (r143) conservan su efecto de ataque; el golpe cae en el cuadro 4 de 8
 const PX3_FX = { yeti: ['Yeti', 'beast'], ciervo: ['Ciervo Astral', 'beast'], lagarto: ['Guerrero Lagarto', 'legs'], pirata_fantasma: ['Pirata Fantasma', 'legs'] };
 for (const id in PX3_FX) PX3_FX[id] = { id, name: PX3_FX[id][0], sheet: 1, movement: PX3_FX[id][1] };
+for (const id of PX3_DOBLE) { const q = R143_OF.get(id) || R143_OF.get('B_' + id); if (q) PX3_FX[id] = q; }   // el mismo efecto de golpe que su lámina
 hookAfter('drawEnt', (r, e, cx, cy) => { const A = e && e.atlas; if (!A || !A.px3 || e.anim !== 'atk' || e.dying || e.remove) return; const S = PX3_FX[A.px3], f = (e.af || 0) - 3; if (!S || f < 0 || f > 3 || !A.bm) return;
   const s = (A.combatWidth || 48) / 144 * (e.scale || 1); ctx.drawImage(r143Effect(S, e.dir || 'down', f), Math.round(e.x - cx - 96 * s), Math.round(e.y - cy - (e.z || 0) - 132 * s), 192 * s, 192 * s); });

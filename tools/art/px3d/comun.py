@@ -15,7 +15,7 @@ def cuad(M,s,h=.55,rear=.35,z=.4,bob=.03):   # cuerpo de cuadrúpedo mirando a +
     return M.bone('b','w',(0,h+.02*s.br+bob*abs(s.st)*s.wk+.1*s.wind-.05*s.hit-.05*s.hurt,z*s.hit-.12*s.wind-.12*s.hurt),Rx(-rear*s.wind+.14*s.hit-.18*s.hurt)@Rz(.035*s.st))
 def pata(M,s,b,mt,H,x,z,ph,r=.08,bend=-1,pie=None,gar=None,sg=(.5,.85),alza=0,r2=None,pz=.1,ng=3,paso=.16,largo=.14):
     """pata de H (cadera en coords del hueso) a un pie apoyado en el suelo en (x,0,z) del mundo; bend: rodilla hacia -z/+z"""
-    R,o=M.B[b]; r2=r2 or r*.7; pie=pie or mt; lf=max(0,np.sin(s.t+ph))*.15*s.wk; dz=paso*np.cos(s.t+ph)*s.wk; q=alza*s.wind; h=alza*s.hit
+    R,o=M.B[b]; r2=r2 or r*.7; pie=pie or mt; lf=max(0,np.sin(s.t+ph))*.15*s.wk; dz=-paso*np.cos(s.t+ph)*s.wk; q=alza*s.wind; h=alza*s.hit
     w=V(x,pz*.62+lf+.42*q+.12*h*(s.i<5),z+dz+.14*q+.38*h); E=loc(M,b,w); H=V(*H); m=(H+E)/2; d=E-H; L=max(float(ln(H-V(0,o[1]*sg[1]*0,0)-E)),1e-3); T=(o[1]+abs(H[1])*0)*sg[1]+.02; T=max(T,L*1.03); off=np.sqrt(max((T/2)**2-(L/2)**2,0)); n=np.cross(d,V(1,0,0)); n=n/max(ln(n),1e-3); n=n*(1 if n[2]>0 else -1)*bend; K=m+n*min(off,.24)
     M.add(b,mt,[Cap(H,K,r*1.35,r),Cap(K,E,r,r2)],.03); f=M.bone(f'pf{len(M.P)}','w',tuple(w-V(0,pz*.62,0)),Rx(-.5*lf*5*.3)); M.add(f,pie,Ell((0,pz*.6,largo*.35),(r2*1.5,pz*.62,largo)))
     if gar: [M.add(f,gar,Cap((r2*1.0*u,pz*.45,largo*1.05),(r2*1.15*u,pz*.12,largo*1.5),r2*.4,.006)) for u in np.linspace(-1,1,ng)]

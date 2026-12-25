@@ -18,3 +18,7 @@ Reglas: diseños propios, conservar el diseño de cada enemigo y sustituir un di
 - `modelos_11_humanos.py`: piezas comunes de los humanos (`tronco, brazos, piernas, tunica, capa, cara, pelo, capucha, yelmo, sombrero, espada, vara, escudo…`) y un modelo por enemigo. `alto=` es el alto del dibujo en píxeles. Un id nuevo necesita su entrada en `anchos.json` (ancho y alto del dibujo anterior).
 
 Tandas nuevas (8.26): un archivo `src/…_v824a_px3_dataN.js` por tanda; `release.py` hace un paquete `.pak` con cada uno (ver «Juego en paquetes» en `docs/NOTAS.md`).
+
+## Caminata (8.30)
+
+El pie va hacia **delante en el aire** y hacia **atrás apoyado**. Hasta la 8.29 `pata` (comun.py) y `patas` (modelos_03) lo hacían al contrario y 66 enemigos parecían andar hacia atrás. Las hojas ya publicadas se pasan al revés en el juego (`PX3_REV`, `src/…_v824b_px3.js`); las que se empaqueten desde ahora llevan `pf: 1` y no se invierten. Para comprobar un modelo: la altura del pie y su velocidad hacia delante deben subir a la vez.

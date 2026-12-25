@@ -1,14 +1,27 @@
 from px3d import *
 from modelos_01_blobs import corona
+def _gesto(m,wd,ht,k):   # ataques distintos (8.30): devuelve (brazo adelante, brazo abierto, codo) de cada lado
+    d=k==1
+    return dict(aplasta=(2.7*wd+.95*ht,-.2*ht,.55*wd),
+        punetazo=(-.8*wd+1.6*ht,.1*wd-.3*ht,1.5*wd-.15*ht) if d else (1.0*wd-.4*ht,.1*wd,1.1*wd+1.0*ht),
+        gancho=(-.6*wd+2.35*ht,.15*wd-.25*ht,1.1*wd+.55*ht) if d else (.7*wd-.5*ht,.15*wd+.3*ht,1.0*wd+.5*ht),
+        suelo=(2.9*wd+.92*ht,-.1*wd-.35*ht,.4*wd) if d else (.3*wd-.55*ht,.4*wd+.55*ht,.3*wd+.5*ht),
+        palmada=(1.3*wd+1.45*ht,1.25*wd-.62*ht,.15*wd+.25*ht),
+        barrido=(1.15*wd+1.35*ht,1.15*wd-.55*ht,.1*wd) if d else (-.4*wd-.5*ht,.3*wd+.5*ht,.5*wd+.4*ht),
+        pisoton=(.7*wd-.25*ht,.85*wd+.95*ht,.7*wd),
+        embiste=(.5*wd+.55*ht,.1*wd-.1*ht,1.5*wd+1.6*ht),
+        zarpazo=(1.7*wd+1.05*ht,1.0*wd-.85*ht,.8*wd+.35*ht),
+        pecho=(-.35*wd-.65*ht,.35*wd+.75*ht,1.2*wd+.2*ht))[m]
+_TOR=dict(aplasta=(0,0,-.24,.44,0),punetazo=(.8,-.85,-.05,.22,.1),gancho=(.65,-.7,.4,-.2,.06),suelo=(.15,-.35,-.25,.6,.04),palmada=(0,0,-.2,.28,.04),barrido=(.95,-1.1,-.05,.25,0),pisoton=(0,0,-.22,.2,.0),embiste=(.35,.95,.3,.5,.3),zarpazo=(0,0,-.2,.4,.12),pecho=(0,0,.35,-.4,.05))   # giro y flexión del torso (carga, golpe) y avance extra
 def golem(M,s,T):
     """gólem: T = dict(cuerpo, junta, formas, medidas). Devuelve los huesos por nombre: root torso head shL upL foL haL thL snL"""
-    g=T.get; w=g('w',1.); hp=g('hip',.5); al=g('arm',1.); wd,ht,hu=s.wind,s.hit,s.hurt; two=g('two',1)
-    R=M.bone('root','w',(0,hp,.12*ht-.05*wd-.07*hu),Ry(-.1*s.st)); M.bone('torso','root',(0,.04,0),Ry(.17*s.st)@Rx(.06+.02*s.br+.06*s.wk-.24*wd+.44*ht-.25*hu)@Rz(.05*s.ct))
-    M.bone('head','torso',(0,g('hy',.88),g('hz',.12)),Rx(-.04+.03*s.br-.1*wd-.3*ht-.15*hu)@Ry(-.12*s.st)*g('hs',1.12))
+    g=T.get; w=g('w',1.); hp=g('hip',.5); al=g('arm',1.); wd,ht,hu=s.wind,s.hit,s.hurt; two=g('two',1); m=g('atk','aplasta'); g0,g1,f0,f1,av=_TOR[m]
+    R=M.bone('root','w',(0,hp,(.12+av)*ht-(.05+av*.4)*wd-.07*hu),Ry(-.1*s.st)); M.bone('torso','root',(0,.04,0),Ry(.17*s.st+g0*wd+g1*ht)@Rx(.06+.02*s.br+.06*s.wk+f0*wd+f1*ht-.25*hu)@Rz(.05*s.ct))
+    M.bone('head','torso',(0,g('hy',.88),g('hz',.12)),Rx(-.04+.03*s.br-.1*wd-.68*f1*ht-.15*hu)@Ry(-.12*s.st-.75*(g0*wd+g1*ht))*g('hs',1.12))
     for n,k in (('L',-1),('R',1)):
-        side=1 if (two or k==1) else .15; a=-.48*k*s.st*(-1)*-1+2.7*wd*side+.95*ht*side+.3*hu; e=.16+.12*k*s.st+.55*wd*side; sp=g('sp',.34)+.03*s.br-.2*ht*side+.3*hu
+        side=1 if (two or k==1) else .15; ga,gs,ge=_gesto(m,wd,ht,k); a=-.48*k*s.st+ga*side+.3*hu; e=.16+.12*k*s.st+ge*side; sp=g('sp',.34)+.03*s.br+gs*side+.3*hu
         M.bone('sh'+n,'torso',(k*g('sx',.58)*w,g('sy',.7),0),Rx(-a*.35)@Rz(k*.1)); M.bone('up'+n,'torso',(k*(g('sx',.58)*w+.07),g('sy',.7)-.03,0),Rx(-a)@Rz(k*sp)); M.bone('fo'+n,'up'+n,(0,-.36*al,0),Rx(-.2-e)@Rz(-k*sp*.75)*g('fs',1.32)); M.bone('ha'+n,'fo'+n,(0,-.43*al,0),Rx(-.08))
-        l=.55*k*s.st+(.4*ht if k==-1 else -.25*ht)*1.-.12*hu*k; kn=.7*max(0,-k*s.ct*-1)*s.wk*.9+.25*ht*(k==-1); M.bone('th'+n,'root',(k*g('lx',.25)*w,-.03,0),Rx(-l)@Rz(k*.08)*g('ls',1.08)); M.bone('sn'+n,'th'+n,(0,-.27,.01),Rx(l*.5+kn)@Rz(-k*.08))
+        l=.55*k*s.st+(.4*ht if k==-1 else -.25*ht)*1.-.12*hu*k; kn=.7*max(0,-k*s.ct*-1)*s.wk*.9+.25*ht*(k==-1); pz=(k==1)*(m=='pisoton'); l+=pz*(1.25*wd-.1*ht); kn+=pz*1.5*wd+(m=='suelo')*.35*ht; M.bone('th'+n,'root',(k*g('lx',.25)*w,-.03,0),Rx(-l)@Rz(k*.08)*g('ls',1.08)); M.bone('sn'+n,'th'+n,(0,-.27,.01),Rx(l*.5+kn)@Rz(-k*.08))
     M.ground([('sn'+n,(0,-.36,z)) for n in 'LR' for z in (-.1,.18)])
 def dedos(M,b,mt,k,sz=1.,gar=None,n=4):
     for i,x in enumerate(np.linspace(-.1,.1,n)): M.add(b,mt,[Cap((x*sz,-.1*sz,.04*sz),(x*1.1*sz,-.21*sz,.08*sz),.046*sz,.042*sz),Cap((x*1.1*sz,-.21*sz,.08*sz),(x*sz,-.27*sz,-.01),.042*sz,.034*sz)],.02); gar and M.add(b,gar,Cap((x*sz,-.25*sz,.06),(x*.95*sz,-.36*sz,.09),.03*sz,.005))

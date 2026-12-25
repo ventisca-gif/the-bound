@@ -71,7 +71,7 @@ function r143Warp(S,source,dir,anim,f){if(R143_IGUAL.has(S.id))return r143Antes(
     else{const z=c*side>0?1:-1;sx-=side*sn*z*5*L*r143Sm(0,.24,ab);sy+=Math.max(0,cs*z)*5*L*r143Sm(.02,.2,ab);sx-=side*sn*2.2*r143Sm(.3,.5,v)*(1-L)*(c*side>0?1:-.6);}}
    if(mv==='beast'&&side){const T=r143Sm(.72,1,side>0?1-u:u);sy-=Math.sin(tt+1)*4*T*amp;}}
   else if(mv==='toga'||mv==='float'){const H=r143Sm(.5,1,v);sx-=(Math.sin(tt+v*7+c*3)*(wk?3.2:1.8))*H;sy-=wk&&mv==='toga'?Math.max(0,Math.sin(t+c*7))*-3*r143Sm(.82,1,v):0;const a=r143Sm(.24,.42,ab)*(1-H);sy-=Math.sin(tt+(sd>0?0:mv==='toga'?Math.PI:.8))*2*a*amp;if(wk&&mv==='toga')sx-=(side?0:sn*2)*(1-v);if(side&&wk)sx+=side*3*H;}
-  else if(mv==='insect'){const L=r143Sm(.42,.8,v)+r143Sm(.3,.46,ab)*.5,p=tt+u*(side?15:19);if(wk){sx-=Math.sin(p)*(side?4:2)*Math.min(1,L);sy+=Math.max(0,Math.cos(p))*5*Math.min(1,L);}sy-=Math.sin(tt*2)*1.2*(1-Math.min(1,L));}
+  else if(mv==='insect'){const L=r143Sm(.42,.8,v)+r143Sm(.3,.46,ab)*.5,p=tt+u*(side?15:19);if(wk){sx-=Math.sin(p)*(side?side*4:2)*Math.min(1,L);sy+=Math.max(0,Math.cos(p))*5*Math.min(1,L);}sy-=Math.sin(tt*2)*1.2*(1-Math.min(1,L));}
   else if(mv==='swim'){sx-=Math.sin(tt+v*5.5)*3.2*amp*(side?.5:1)*r143Sm(0,.3,v);sy-=Math.sin(tt+u*6)*2.6*amp;}
   else if(mv==='hop'&&wk){const z=1+(sn<0?-.05:.05)*Math.abs(sn);sy=y1-(y1-sy)/z;sx=cx+(sx-cx)*z;}
   if(flap){const W=r143Sm(.13,.24,side?0:ab)*(1-r143Sm(.75,.95,v));if(!side){const px=cx+sd*w*.12,py=y0+h*.38,dx=sx-px,dy=sy-py,a=flap*W*sd,ca=Math.cos(a),sa=Math.sin(a);sx=px+dx*ca-dy*sa;sy=py+dx*sa+dy*ca;}else{const Q=r143Sm(.45,.8,side>0?1-u:u)*(1-r143Sm(.7,.95,v));sy+=flap*26*Q;}}
