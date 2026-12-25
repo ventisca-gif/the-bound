@@ -1,25 +1,29 @@
 {
- "build": 445,
- "ver": "8.23",
- "date": "2026-12-24",
+ "build": 446,
+ "ver": "8.24",
+ "date": "2026-12-25",
  "file": "thebound.html",
- "size": 94362971,
- "sha256": "a8471de005f01b3092157748a72158c2a8c66ef5982313c63c431e6d75c08ed2",
+ "size": 103447451,
+ "sha256": "fbe53028947251bd7ca7557a21793afa6f3496014f8bca4f1e831ff107469e2a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64538281,
- "gzSha256": "b8c7f6565a443887ff3fea5dae0fd80fd04392ff29c0bfeef6cdf38c9657c48e",
+ "gzSize": 72663091,
+ "gzSha256": "00e10f8bcd7d2bc2c12c9dc101a03b4fe25bd7c10d2835bfaee0277ad97afeb1",
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🦌 Jefe nuevo: el Guardián Astado, en un claro del Bosque Susurrante, junto al camino al oeste del prado del Rey Slime. Es el primer enemigo esculpido en 3D y pasado a pixel art: frente, perfil y espalda de verdad, con 8 cuadros de caminata y 8 de ataque. Se adapta a tu fuerza, así que sirve a cualquier nivel.",
-   "🌿 Sus ataques: Zarpazo del bosque (cono delante), Raíces vivas (una línea de raíces que te atrapa) y Bramido del claro (dos anillos que frenan). Además embiste.",
-   "💥 Arreglado: los jefes y enemigos cortaban la animación de su golpe normal en el primer cuadro si estabas cerca. Ahora se ve entera (el daño y los tiempos no cambian)."
+   "👹 125 enemigos y jefes con dibujo nuevo, cada uno distinto a primera vista. Los que no son humanos van esculpidos, como el Guardián Astado: gólems, arañas, grifos, dragones, momias, el Kraken, Ignaroth, el Faraón, Seraviel, los jefes de la Torre y muchos más.",
+   "⚔ 30 enemigos humanos en estilo poligonal: bandidos, ladrones, caballeros, gladiadores, hechiceras, brujas, el Renegado, las Damas Violeta y Carmesí, el Obispo Hueco, el Arcángel Caído, el Último Portador…",
+   "🐺 El goblin, el orco, el esqueleto y el lobo, redibujados en el estilo clásico de The Bound, como Krampus.",
+   "🚶 Todos tienen frente, perfil y espalda de verdad, caminan con 8 cuadros, se mueven al estar quietos y su ataque se ve entero. Los slimes y la Nube Viva siguen como siempre.",
+   "⚡ Se cargan poco a poco cuando te acercas a su zona y se sueltan al alejarte, para que no den tirones. Su vida, daño, ataques y botín no cambian."
   ],
   "en": [
-   "🦌 New boss: the Antlered Guardian, in a clearing of the Whispering Forest, by the road west of the Slime King's meadow. It is the first enemy sculpted in 3D and turned into pixel art: real front, side and back views, with 8 walking and 8 attack frames. It adapts to your strength, so it suits any level.",
-   "🌿 Its attacks: Forest Swipe (cone in front), Living Roots (a line of roots that traps you) and Glade Roar (two rings that slow you). It charges too.",
-   "💥 Fixed: bosses and enemies cut their basic attack animation on its first frame when you were close. Now you see all of it (damage and timing are unchanged)."
+   "👹 125 enemies and bosses with new art, each one easy to tell apart. Non-human ones are sculpted like the Antlered Guardian: golems, spiders, griffins, dragons, mummies, the Kraken, Ignaroth, the Pharaoh, Seraviel, the Tower bosses and many more.",
+   "⚔ 30 human enemies in a polygonal style: bandits, thieves, knights, gladiators, sorceresses, witches, the Renegade, the Violet and Crimson Ladies, the Hollow Bishop, the Fallen Archangel, the Last Bearer…",
+   "🐺 The goblin, orc, skeleton and wolf, redrawn in the classic The Bound style, like Krampus.",
+   "🚶 They all have real front, side and back views, walk with 8 frames, move while standing still, and their attack is shown in full. Slimes and the Living Cloud stay the same.",
+   "⚡ They load little by little as you approach their area and are released when you leave, so they don't cause stutters. Their health, damage, attacks and loot are unchanged."
   ]
  }
 }

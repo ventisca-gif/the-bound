@@ -1,0 +1,68 @@
+// ============================================================
+// 8.24 (las dos ediciones) · ENEMIGOS ESCULPIDOS. Sergio: «esos enemigos hazlos así, usando este nuevo detallado pixel
+// art… que no cause lag, animado en ataques y todo». Todos los dibujos HD de la 7.10/7.11 (menos los slimes y la nube
+// viva, que se quedan como estaban) pasan a la técnica del Guardián Astado: frente, perfil y espalda de verdad, 8 cuadros
+// de caminata, 8 de ataque, 4 de reposo y golpe. Los dibujos salen de tools/art/px3d. No cambian vida, daño, movimientos,
+// alcance ni botín.
+// Cómo carga (PX3) para no dar tirones:
+// - Al abrir solo se lee una miniatura de cada uno (un cuadro quieto): bestiario, retratos y mientras carga la hoja.
+// - La hoja (webp) se descodifica fuera del hilo principal, de una en una, cuando hay un campamento o jefe cerca o un
+//   enemigo de ese tipo en el mapa, y se suelta a los 40 s de no usarse.
+// - Cada fotograma se recorta la primera vez que se dibuja en un lienzo pequeño: por cuadro solo viaja ese trozo a la GPU.
+// ============================================================
+const PX3 = { atl: {}, st: {}, lu: {}, q: [], busy: 0, vars: {}, wmini: 0 };
+const PX3_ONE = { walk: 0, atk: 0, idle: 0, hurt: 0 }, PX3_ONEF = { walk: 1, atk: 1, idle: 1, hurt: 1 };
+const PX3_IDX = { walk: 0, atk: 8, idle: 15, hurt: 19 }, PX3_FR = { walk: 8, atk: 8, idle: 4, hurt: 1 };
+// el atlas existe siempre (las entidades lo guardan); al cargar o soltar la hoja cambian img, idx y frames del mismo objeto
+function px3Atlas(id) {
+  if (PX3.atl[id]) return PX3.atl[id]; const S = PX3_SRC[id], I = new Image(); I.src = S.mini;
+  return PX3.atl[id] = { px3: id, img: I, mini: I, bm: null, fr: new Map(), idx: PX3_ONE, frames: PX3_ONEF, fw: S.w >> 1, fh: S.h >> 1, ax: S.w >> 2, ay: S.ay >> 1, combatWidth: S.cw || 0, vh: S.vh || 0, blitHD(c, col, row, x, y, w, h) { px3Blit(c, this, col, row, x, y, w, h); } };
+}
+for (const id in PX3_SRC) px3Atlas(id);
+const px3Bm = src => { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length, u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); const b = new Blob([u], { type: 'image/webp' });
+  if (typeof createImageBitmap === 'function') return createImageBitmap(b); return new Promise((ok, no) => { const I = new Image(); I.onload = () => ok(I); I.onerror = no; I.src = src; }); };
+// recorta el cuadro (col, fila del juego) de la hoja en `g`, a escala k; la fila derecha es la izquierda en espejo
+function px3Cell(g, A, col, row, dx, dy, k) { const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
+  if (row === 2) { g.save(); g.translate(dx + w, dy); g.scale(-1, 1); g.drawImage(A.bm, sx, sy, S.w, S.h, 0, 0, w, h); g.restore(); } else g.drawImage(A.bm, sx, sy, S.w, S.h, dx, dy, w, h); }
+const px3Cv = (w, h) => { const c = mkCanvas(w, h), g = c.getContext('2d', { willReadFrequently: true }) || c.getContext('2d'); g.imageSmoothingEnabled = false; return [c, g]; };
+function px3Frame(A, col, row) { const k = row * 32 + col; let f = A.fr.get(k); if (f) return f; const B = PX3.atl[A.px3];
+  if (A !== B) { const o = px3Frame(B, col, row); f = A.tx ? A.tx(o) : o; } else { const S = PX3_SRC[A.px3], [c, g] = px3Cv(S.w, S.h); px3Cell(g, A, col, row, 0, 0, 1); f = c; }
+  A.fr.set(k, f); return f; }
+function px3Blit(c, A, col, row, x, y, w, h) { const B = PX3.atl[A.px3]; A.lu = G.t;
+  if (!B.bm) { if (A.img && A.img.width) c.drawImage(A.img, 0, 0, A.img.width, A.img.height, x, y, w, h); return; }   // cargando: miniatura quieta
+  if (HDS > 1 && !OPT.on) { const f = px3Frame(A, col, row); c.drawImage(f, 0, 0, f.width, f.height, x, y, w, h); return; }
+  c.drawImage(A.img, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); }
+hookAround('atlasBlit', (next, c, A, col, row, x, y, w, h) => A && A.px3 ? px3Blit(c, A, col, row, x, y, w, h) : next(c, A, col, row, x, y, w, h));
+hookAround('mobAtlasFor', (next, art) => { if (art) { if (art[0] === 'px3') return px3Atlas(art[1]); const h = art[4] && art[4].hi; if (typeof h === 'string' && h.startsWith('px3:')) return px3Atlas(h.slice(4)); } return next(art); });
+function px3Load(id) { if (!PX3_SRC[id] || PX3.st[id]) return; PX3.st[id] = 1; PX3.q.push(id); px3Go(); }
+function px3Go() { if (PX3.busy || !PX3.q.length) return; PX3.busy = 1; const id = PX3.q.shift(), A = px3Atlas(id), S = PX3_SRC[id], end = () => { PX3.busy = 0; setTimeout(px3Go, 60); };
+  px3Bm(S.src).then(bm => {
+    // hoja a media resolución (modo optimizado, destello de golpe): se arma por filas en ratos distintos
+    const [img, g] = px3Cv(A.fw * 20, A.fh * 4); g.imageSmoothingEnabled = true; let r = 0;
+    const T = { px3: id, bm }, step = () => { for (let c = 0; c < 20; c++) px3Cell(g, T, c, r, c * A.fw, r * A.fh, 0.5); if (++r < 4) { setTimeout(step, 16); return; }
+      A.bm = bm; A.img = img; A.idx = PX3_IDX; A.frames = PX3_FR; PX3.st[id] = 2; px3Sync(id); end(); };
+    setTimeout(step, 0);
+  }).catch(e => { PX3.st[id] = 0; PX3.lu[id] = 0; errOnce('px3 ' + id, e); end(); }); }
+function px3Free(id) { const A = PX3.atl[id]; if (PX3.st[id] !== 2) return; if (A.bm && A.bm.close) A.bm.close(); A.bm = null; A.img = A.mini; A.idx = PX3_ONE; A.frames = PX3_ONEF; A.fr.clear(); PX3.st[id] = 0; px3Sync(id); }
+// copias teñidas (almas invocadas, Luna de Sangre, corruptos…): el mismo dibujo con cada cuadro teñido una sola vez
+function px3Var(A, key, tx) { const id = A.px3, M = PX3.vars[id] || (PX3.vars[id] = {}); if (M[key]) return M[key]; const B = M[key] = Object.assign({}, PX3.atl[id], { fr: new Map(), tx, src: null });
+  Object.defineProperty(B, 'img', { get() { const s = PX3.atl[id].img; if (this.src !== s || !this.cv) { if (!s.width) return s; this.src = s; this.cv = tx(s); } return this.cv; }, configurable: true, enumerable: true }); return B; }
+function px3Sync(id) { const A = PX3.atl[id]; for (const k in PX3.vars[id] || {}) { const B = PX3.vars[id][k]; B.bm = A.bm; B.idx = A.idx; B.frames = A.frames; B.fr.clear(); } }
+hookAround('tintAtlas', (next, A, f) => A && A.px3 ? px3Var(A, f, s => tintCanvas(s, f)) : next(A, f));
+function px3Soul(s) { const c = mkCanvas(s.width, s.height), x = c.getContext('2d'); x.drawImage(s, 0, 0); x.globalCompositeOperation = 'color'; x.fillStyle = '#3a8cff'; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = 'screen'; x.fillStyle = 'rgba(30,70,140,0.55)'; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = 'destination-in'; x.drawImage(s, 0, 0); return c; }
+hookAround('soulAtlas', (next, D) => { const A = D && D.art && mobAtlasFor(D.art); return A && A.px3 ? px3Var(A, 'alma', px3Soul) : next(D); });
+hookAfter('a7Free', () => { for (const id in PX3.atl) { PX3.atl[id].fr.clear(); for (const k in PX3.vars[id] || {}) PX3.vars[id][k].fr.clear(); } });
+
+// ---------- a quién se le pone ----------
+const PX3_OF = D => { const h = D && D.art && (D.art[0] === 'px3' ? 'px3:' + D.art[1] : D.art[4] && D.art[4].hi); return typeof h === 'string' && h.startsWith('px3:') ? h.slice(4) : null; };
+for (const id in PX3_SRC) if (id !== 'astado') for (const D of [BOSSES[id], MOBS[id]]) { if (!D || !Array.isArray(D.art)) continue; D.art = D.art.slice(); D.art[4] = Object.assign({}, D.art[4], { hi: 'px3:' + id }); }
+// la barra de vida y los números van a la altura del dibujo, no de su cuadro (que deja sitio para el ataque)
+hookAfter('spawnMob', e => { const A = e && e.atlas; if (!A || !A.px3) return; if (A.vh) e.hgt = Math.round(A.vh * (e.scale || 1)); PX3.lu[A.px3] = performance.now(); px3Load(A.px3); });
+// 8 cuadros de caminata en lugar de 4: pasan más rápido para que los pies sigan el paso
+hookAfter('updateMob', (r, m, dt) => { if (m && m.anim === 'walk' && m.atlas && m.atlas.px3 && m.atlas.bm) m.at += dt * (m.boss ? 0.3 : 0.6); });
+// qué hojas hacen falta: enemigos en el mapa, y campamentos y jefes a los que te acercas
+function px3Tick() { const P = G.P, W = G.world; if (!P || document.hidden) return; const now = performance.now(), use = (id, y) => { if (!id) return; PX3.lu[id] = now; if (y !== 0) px3Load(id); };
+  for (const e of G.ents) if (e && e.atlas && e.atlas.px3 && !e.remove) use(e.atlas.px3);
+  if (W && P.map === 'world') { const px = P.x / 16, py = P.y / 16; for (const b of W.bosses || []) if (Math.abs(b.x - px) + Math.abs(b.y - py) < 50) use(PX3_OF(BOSSES[b.id])); for (const c of W.camps || []) if (Math.abs(c.x - px) + Math.abs(c.y - py) < 45) use(PX3_OF(MOBS[c.mob])); }
+  for (const id in PX3.st) if (PX3.st[id] === 2 && now - (PX3.lu[id] || 0) > 40000) px3Free(id); }
+setInterval(() => { try { px3Tick(); } catch (e) { errOnce('px3t', e); } }, 700);

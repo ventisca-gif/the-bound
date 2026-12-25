@@ -96,6 +96,18 @@ Reglas:
 - **Solo los enemigos.** Los NPC y los jugadores siguen con su diseño normal (chibi HD del motor), igual que lo demás.
 - Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
+- **Los 3 estilos de The Bound (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
+  1. **Estilo The Bound**: el original del juego y su base; **no se pierde nunca**. Lo llevan **todos los jugadores, la ropa y los NPC**, y en enemigos, los que se dibujan como Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`).
+  2. **Estilo Esculpido**: con volumen y textura, como el Guardián Astado y los 92 de la 8.24 (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**: es donde va la mayoría. Los que ya están así no se cambian.
+  3. **Estilo Poligonal** (Sergio también lo llama «diagonal»): facetas planas como un juego 3D antiguo (`@modelo(..., fin='poli')`, piezas en `modelos_10_humanos.py` y `modelos_11_humanos.py`). Para **enemigos humanos**.
+  - («Tallado» = Esculpido con facetas, `fin='talla'`: le gustó, pero no se usa salvo que lo pida.)
+
+## Regla permanente de Sergio: efectos de las habilidades (25 dic 2026)
+
+- Toda habilidad nueva (de clase, temporada, transformación, arma o jefe) lleva sus **efectos en el estilo The Bound**: pixel art HD a 2× con los colores del juego, silueta clara, brillo y contorno, como los de las habilidades navideñas (`src/…_v812c_xsk_hd.js`) y las de Krampus. Nada de círculos lisos ni brillos genéricos.
+- El efecto se entiende solo con verlo: carga, golpe y final, y coincide con lo que hace la habilidad (alcance, zona, congelar, quemar, curar…).
+- **Si no llega al nivel, no se deja a medias**: se prueba algo nuevo para mejorar el estilo (más cuadros, otra forma, partículas con dibujo propio, luz) y se enseña a Sergio el antes y el después.
+- Sin lag: los dibujos se preparan una vez en lienzos, con un máximo de partículas, y se respeta el modo optimizado. El efecto va en una capa aparte del personaje.
 
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 

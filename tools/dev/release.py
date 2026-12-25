@@ -40,6 +40,8 @@ def main():
     found = re.search(rb'GAME_BUILD\s*=\s*(\d+)', html)
     if not found or int(found.group(1)) != build:
         raise SystemExit('dist/test.html no tiene GAME_BUILD = %d: vuelve a compilar.' % build)
+    if len(html) >= 100 * 1024 * 1024:   # 8.24: GitHub rechaza el push entero
+        raise SystemExit('La página pesa %.2f MB y GitHub no admite archivos de más de 104,85 MB: aligera (tools/dev/comprimir_img.py) o parte el juego en paquetes (ver docs/NOTAS.md).' % (len(html) / 1e6))
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, 'thebound.html'), 'wb').write(html)
     # 6.56: copia comprimida para los teléfonos con 6.56 o más (descargan ~40 % menos). Los de antes siguen usando

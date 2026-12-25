@@ -162,7 +162,7 @@ const INF_LOOKS = {
 };
 function infLook(k) { const D = INF_LOOKS[k], app = { ...DEF_APP, g: D.g, bt: D.bt, skin: D.skin, hair: HAIRS[D.hair] ? D.hair : 'negro', eyes: 'marron', hs: D.hs, top: [D.top[0], CLOTH[D.top[1]] ? D.top[1] : 'negro'], bot: [0, CLOTH[D.bot[1]] ? D.bot[1] : 'negro'], shoe: [0, 'negro'] };
   const L = heroLook('guerrero', app, { weapon: k === 'pirata' ? 0 : 1 }, {}, {}); if (k === 'pirata') L.weapon = null; if (k !== 'pirata') L.head = { k: 'dawn_hat', dawn: 'band', cover: 'hat' }; return L; }
-hookAround('mobAtlasFor', (next, art) => art && art[0] === 'hum' && INF_LOOKS[art[1]] ? getAtlas('inf_hum:' + art[1], () => buildAtlas(infLook(art[1]), ['idle', 'walk', 'atk', 'hurt', 'dead'], drawHero)) : next(art));
+hookAround('mobAtlasFor', (next, art) => art && art[0] === 'hum' && INF_LOOKS[art[1]] && !(art[4] && art[4].hi) ? getAtlas('inf_hum:' + art[1], () => buildAtlas(infLook(art[1]), ['idle', 'walk', 'atk', 'hurt', 'dead'], drawHero)) : next(art));
 NPCS.inf_porchemy = { n: 'Porchemy', title: '', look: LK({}), quests: [], lines: [''], atlas: () => mobAtlasFor(['hum', 'porchemy']) };
 NPCS.inf_bluejam = { n: 'Bluejam', title: '', look: LK({}), quests: [], lines: [''], atlas: () => mobAtlasFor(['hum', 'bluejam']) };
 MOBS.inf_pirata = { ...MOBS.dawn_pirata, n: L2('Pirata de Bluejam', 'Bluejam pirate'), art: ['hum', 'pirata'], reg: [], drops: [] };

@@ -1,3 +1,4 @@
+import os
 # Taller: formas extra, texturas por tipo de material, esqueleto por fotograma y horneado del atlas.
 from motor import *
 from PIL import Image
@@ -109,17 +110,44 @@ class Mdl:
     def light(M,bone,p,r,i,col): M.L.append((bone,p,r,i,col))
     def ground(M,pts): M.dy=-min(float((M.B[b][0]@V(*p)+M.B[b][1])[1]) for b,p in pts)
 REG={}
+# ------- estilos «Poligonal» y «Tallado»: cualquier modelo pasa a caras planas (8.24) -------
+class Con:   # sólido convexo de caras planas
+    R=None
+    def __init__(s,c,N,h,br,mat=None): s.c=V(*c); N=np.array(N,F); k=ln(N); s.N=N/k[:,None]; s.h=np.array(h,F)/k; s.bc=s.c; s.br=br; s.mat=mat
+    def d(s,p): return ((p-s.c)@s.N.T-s.h).max(-1)
+def Pri(a,b,ra,rb,n=6,fl=1.,g=0.,mat=None):   # prisma de n caras de a (radio ra) a b (radio rb); fl = fondo/ancho; g = giro
+    a,b=V(*a),V(*b); L=float(ln(b-a)); M_=look(b-a,(0,0,1)) if abs((b-a)[1])>.5*L else look(b-a); t=np.arange(n)*TAU/n+g; k=(rb-ra)/L; N=[]; h=[]
+    for u in t: N.append(M_@V(np.cos(u),-k,np.sin(u)/fl)); h.append((ra+rb)/2)
+    N+=[M_@V(0,1,0),M_@V(0,-1,0)]; h+=[L/2,L/2]; return Con((a+b)/2,N,h,float(np.hypot(L/2,max(ra,rb)*max(1,fl)))*1.25+.01,mat)
+def Bol(c,r,n=7,g=0.,mat=None,cp=(.0,.85),R0=None):   # bola de pocas caras
+    N=[]
+    for la in (-cp[1],cp[0],cp[1]):
+        for k in range(n): u=(k+(.5 if la==cp[0] else 0))*TAU/n+g; N.append(V(np.cos(la)*np.cos(u),np.sin(la),np.cos(la)*np.sin(u)))
+    N+=[V(0,1,0),V(0,-1,0)]; h=[float(ln(q*V(*r))) for q in N]; N=[q if R0 is None else R0@q for q in N]; return Con(c,N,h,max(r)*1.2,mat)
+def _plano(q):
+    n=lambda r: 4 if r<.05 else 5 if r<.12 else 6 if r<.3 else 7
+    if type(q) is Ell and q.br>.035: r=q.r*.97; return Bol(q.c,r,n(q.br),.25,q.mat,(.05,.95),q.R)
+    if type(q) is Cap and max(q.ra,q.rb)>.02:   # cápsula: prisma alargado por sus dos puntas
+        u=q.b-q.a; L=float(ln(u))
+        if L<.4*max(q.ra,q.rb): r=max(q.ra,q.rb); return Bol((q.a+q.b)/2,(r,r+L/2,r),n(r),.25,q.mat)
+        u=u/L; k=(q.rb-q.ra)/L; ea,eb=q.ra*.7,q.rb*.7; return Pri(q.a-u*ea,q.b+u*eb,max(.004,(q.ra-k*ea)*.97),max(.004,(q.rb+k*eb)*.97),n(max(q.ra,q.rb)),1.,.3,q.mat)
+    if type(q) is Cone and not q.wav and abs(q.L)>.04: return Pri(q.a,q.b,max(.004,q.ra),max(.004,q.rb),n(max(q.ra,q.rb)),1.,.3,q.mat)
+    return q
+def facetar(M):
+    for P in M.P: P.pr=[_plano(q) for q in P.pr]; P.k*=.12; P.disp*=.3 if M.fin=='talla' else 0
 def modelo(id,**k):
     def d(f): REG[id]=(f,k); return f
     return d
-def build(id,a,i,n): M=Mdl(); s=St(a,i,n); REG[id][0](M,s); M.flash=s.flash; return M
+def build(id,a,i,n): M=Mdl(); s=St(a,i,n); REG[id][0](M,s); M.flash=s.flash; M.fin=os.environ.get('FIN') or REG[id][1].get('fin'); M.fin in ('poli','talla') and facetar(M); return M
 def shot(M,d,W,H,ppu,cx,base,SS=3):
     T=Rx(M.tilt)@Ry(M.yaw[d]); up=V(0,M.dy,0); B={k:((T@R).astype(F),(T@(o+up)).astype(F)) for k,(R,o) in M.B.items()}
     buf=render(M.P,B,W,H,ppu,cx,base,SS); g=[]
     for b,p,r,i,col in M.L: R,o=B[b]; c=R@V(*p)+o; g.append((cx+c[0]*ppu,base-c[1]*ppu,c[2],r,i*(1 if (R@V(0,0,1))[2]>-.2 else .25),col))
-    return Image.fromarray(compose(buf,M.P,W,H,SS,ppu,texture,g,M.flash)[0])
+    return Image.fromarray(compose(buf,M.P,W,H,SS,ppu,texture,g,M.flash,fin=getattr(M,'fin',None))[0])
 def fit(id,tw,th):   # px por unidad para que el reposo de frente (o el perfil) ocupe lo que el dibujo de antes
-    k=REG[id][1]; M=build(id,'idle',0,4); im=np.array(shot(M,k.get('fitdir','down'),260,240,40,130,200,1))[...,3]>0; y,x=np.where(im); w,h=np.ptp(x)+1,np.ptp(y)+1; return 40*float(np.sqrt(tw*th/(w*h)))*k.get('sc',1)
+    k=REG[id][1]; M=build(id,'idle',0,4); im=np.array(shot(M,k.get('fitdir','down'),260,240,40,130,200,1))[...,3]>0; y,x=np.where(im); w,h=np.ptp(x)+1,np.ptp(y)+1
+    if 'alto' in k: return 40*k['alto']/h   # humanos: alto exacto del dibujo de frente, en píxeles
+    return 40*float(np.sqrt(tw*th/(w*h)))*k.get('sc',1)
 # materiales comunes
 mat('oro','35191a 6b361f a5612a d9942f f6c74f fff0a6 fffbe0','metal'); mat('forro','6a1428','cloth'); mat('hierro','14141f 262838 414458 656a80 9096aa c3c9d6 f2f6fa','metal'); mat('acero','20243a 3b4460 63708e 92a0b8 c0cbd8 e8eff5 ffffff','metal')
 mat('rubi','d8203c','crys'); mat('esme','18a050','crys'); mat('zafi','2a60d8','crys'); mat('amat','8a3ad8','crys'); mat('lunar','fff0d8'); mat('blanco','9aa0b8 c8ccdc f0f0f6 ffffff'); mat('tinta','0c0810 16101c 241a2c 3a2c44'); mat('colm','5a4650 8c7672 bfa898 e6d6bc fbf3dc fffff0','horn'); mat('garra','17141f 2a2836 454457 6c6f82 9ea6b4 dbe4ea','horn')
