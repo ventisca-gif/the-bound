@@ -13,7 +13,7 @@ function r8HDFrame(id, dir) {
 function r8HDPaint(p, m, L, dir, anim, f, scale) {
  const F=r8HDFrame(L.hs.r8HD,dir); if(!F) return;
  const hx=(m.hx+.5)*scale, hy=m.hy*scale, rx=m.hrx*scale, ry=m.hry*scale;
- let sx=rx/F.radius, sy=ry/F.radius;
+ let sx=rx/F.radius, sy=ry/(F.radiusY||F.radius);
  // Keep tall spikes inside the original atlas cell, anchored at the same head centre.
  const upper=Math.min(sy,(hy-scale)/Math.max(1,F.hy));
  const bottomScale=Math.min(sy,(p.h-2*scale-hy)/Math.max(1,F.h-F.hy));

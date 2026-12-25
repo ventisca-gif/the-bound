@@ -1,14 +1,14 @@
 {
- "build": 457,
- "ver": "8.35",
+ "build": 458,
+ "ver": "8.36",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86381265,
- "sha256": "c03a12160d757bcbde4b3717cf78e154ed054315fe6d65249458b9bcdcebc393",
+ "size": 86724885,
+ "sha256": "4bdc7902d5204db5920bac9c798d7df6e2f4fc1c2e00941cccf7f5cd9320204d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59679130,
- "gzSha256": "3ae11aca3a2a51c897a8a91fc34653cc9d1febe542a52d3f402d6556bb5789da",
+ "gzSize": 59883482,
+ "gzSha256": "2a4a5fb513d02128a3ac0cf465f26bf75f3a99d06f60e34422fc4148ed542850",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,16 +64,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🏆 Elige tu nombre en el top: menú › Top jugadores › ✏️ Cambiar nombre. Tu cuenta, tu contraseña y tus partidas siguen igual.",
-   "🔒 El top ya no enseña correos: si alguien usó el suyo como nombre de cuenta, solo se ve un trozo. Y al crear una cuenta te avisa para que pongas un apodo.",
-   "👥 Arreglado: podías salir dos veces en tu propio top después de jugar online.",
-   "🎄 El árbol de Navidad de Albor ahora está en el centro de la plaza, en el sitio de la fuente, y nadie puede atravesarlo. La fuente vuelve al acabar el evento."
+   "🥋 Tres trajes de anime nuevos en la tienda de kimonos de Asakusa (Japón): Gi de combate (250.000 de oro), Segador negro con su espadón a la espalda (300.000) y Capitán pirata con sombrero de paja (280.000).",
+   "👘 Solo cambian tu aspecto y se ven en todas las estructuras de cuerpo. El de Capitán pirata es solo para cuerpo de hombre.",
+   "💇 Peinado nuevo «Púas rebeldes»: corto para hombre y mujer, y largo para mujer. Se tiñe con cualquier color de pelo.",
+   "⚡ En 🌀 Transformaciones hay un vistazo previo del Linaje Estelar: ocho formas bloqueadas con su aura. Todavía no se pueden conseguir."
   ],
   "en": [
-   "🏆 Choose your name in the top: menu › Top players › ✏️ Change name. Your account, password and saves stay the same.",
-   "🔒 The top no longer shows emails: if someone used theirs as an account name, only part of it is shown. New accounts also remind you to use a nickname.",
-   "👥 Fixed: you could appear twice in your own top after playing online.",
-   "🎄 Albor's Christmas tree now stands in the middle of the square, where the fountain was, and nobody can walk through it. The fountain returns when the event ends."
+   "🥋 Three new anime outfits at the Asakusa kimono shop (Japan): Battle Gi (250,000 gold), Black Reaper with its greatsword on the back (300,000) and Pirate Captain with straw hat (280,000).",
+   "👘 They only change your look and show on every body structure. The Pirate Captain one is only for male bodies.",
+   "💇 New hairstyle «Rebel spikes»: short for men and women, and long for women. It takes any hair color.",
+   "⚡ 🌀 Transformations now has a preview of the Star Lineage: eight locked forms with their aura. They cannot be obtained yet."
   ]
  }
 }
