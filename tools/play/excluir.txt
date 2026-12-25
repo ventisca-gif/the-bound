@@ -135,3 +135,5 @@
 
 # Trajes de anime del APK original (8.36)
 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v836a_trajes_anime.js
+6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v836c_linaje_data.js
+6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v836d_linaje.js

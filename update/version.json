@@ -3,12 +3,12 @@
  "ver": "8.36",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86396113,
- "sha256": "fa65573a8b4a059b52c1278a6ca22cdb6e93b6392c334af31e7973ea3756f9be",
+ "size": 86724885,
+ "sha256": "4bdc7902d5204db5920bac9c798d7df6e2f4fc1c2e00941cccf7f5cd9320204d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59685032,
- "gzSha256": "a1ab9db401f6eed5c157ae8f9fc3af83b9388848eeedece44021c64985a83645",
+ "gzSize": 59883482,
+ "gzSha256": "2a4a5fb513d02128a3ac0cf465f26bf75f3a99d06f60e34422fc4148ed542850",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -65,11 +65,15 @@
  "notes": {
   "es": [
    "🥋 Tres trajes de anime nuevos en la tienda de kimonos de Asakusa (Japón): Gi de combate (250.000 de oro), Segador negro con su espadón a la espalda (300.000) y Capitán pirata con sombrero de paja (280.000).",
-   "👘 Solo cambian tu aspecto y se ven en todas las estructuras de cuerpo. El de Capitán pirata es solo para cuerpo de hombre."
+   "👘 Solo cambian tu aspecto y se ven en todas las estructuras de cuerpo. El de Capitán pirata es solo para cuerpo de hombre.",
+   "💇 Peinado nuevo «Púas rebeldes»: corto para hombre y mujer, y largo para mujer. Se tiñe con cualquier color de pelo.",
+   "⚡ En 🌀 Transformaciones hay un vistazo previo del Linaje Estelar: ocho formas bloqueadas con su aura. Todavía no se pueden conseguir."
   ],
   "en": [
    "🥋 Three new anime outfits at the Asakusa kimono shop (Japan): Battle Gi (250,000 gold), Black Reaper with its greatsword on the back (300,000) and Pirate Captain with straw hat (280,000).",
-   "👘 They only change your look and show on every body structure. The Pirate Captain one is only for male bodies."
+   "👘 They only change your look and show on every body structure. The Pirate Captain one is only for male bodies.",
+   "💇 New hairstyle «Rebel spikes»: short for men and women, and long for women. It takes any hair color.",
+   "⚡ 🌀 Transformations now has a preview of the Star Lineage: eight locked forms with their aura. They cannot be obtained yet."
   ]
  }
 }
