@@ -1,14 +1,14 @@
 {
- "build": 456,
- "ver": "8.34",
+ "build": 457,
+ "ver": "8.35",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86372002,
- "sha256": "f5d74a7b8b7eefe63de2981fcddd1382fc225f4e41b84f66737f23ba7ed7fb9b",
+ "size": 86381265,
+ "sha256": "c03a12160d757bcbde4b3717cf78e154ed054315fe6d65249458b9bcdcebc393",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59677190,
- "gzSha256": "c80144c9d46eb5e48045361bf1d9867bad978c4ae93d340b4e1262ee5a9b988e",
+ "gzSize": 59679130,
+ "gzSha256": "3ae11aca3a2a51c897a8a91fc34653cc9d1febe542a52d3f402d6556bb5789da",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,14 +64,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🌲 Los enemigos y jefes ya no se quedan chocando contra árboles y rocas: los rodean para llegar hasta ti, y también para volver a su sitio.",
-   "🦇 Los que vuelan pasan por encima de árboles, rocas y arbustos.",
-   "🐗 Los que embisten ya no arrancan contra un árbol: primero buscan un hueco."
+   "🏆 Elige tu nombre en el top: menú › Top jugadores › ✏️ Cambiar nombre. Tu cuenta, tu contraseña y tus partidas siguen igual.",
+   "🔒 El top ya no enseña correos: si alguien usó el suyo como nombre de cuenta, solo se ve un trozo. Y al crear una cuenta te avisa para que pongas un apodo.",
+   "👥 Arreglado: podías salir dos veces en tu propio top después de jugar online.",
+   "🎄 El árbol de Navidad de Albor ahora está en el centro de la plaza, en el sitio de la fuente, y nadie puede atravesarlo. La fuente vuelve al acabar el evento."
   ],
   "en": [
-   "🌲 Enemies and bosses no longer get stuck against trees and rocks: they go around them to reach you, and to get back to their spot.",
-   "🦇 Flying enemies now pass over trees, rocks and bushes.",
-   "🐗 Charging enemies no longer ram a tree: they look for a clear path first."
+   "🏆 Choose your name in the top: menu › Top players › ✏️ Change name. Your account, password and saves stay the same.",
+   "🔒 The top no longer shows emails: if someone used theirs as an account name, only part of it is shown. New accounts also remind you to use a nickname.",
+   "👥 Fixed: you could appear twice in your own top after playing online.",
+   "🎄 Albor's Christmas tree now stands in the middle of the square, where the fountain was, and nobody can walk through it. The fountain returns when the event ends."
   ]
  }
 }
