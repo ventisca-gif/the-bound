@@ -96,7 +96,8 @@ Reglas:
 - **Solo los enemigos.** Los NPC y los jugadores siguen con su diseño normal (chibi HD del motor), igual que lo demás.
 - Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
-- **No se tocan:** slimes y Reina Slime, tribus (`rz8_*`), franquicias (mar Dawn y demás) ni Krampus. Lista de los que faltan y pasos: `docs/NOTAS.md`.
+- **No se tocan:** slimes y Reina Slime, tribus (`rz8_*`), franquicias (mar Dawn y demás) ni Krampus. Ya están todos hechos (8.29).
+- **Tampoco se sustituyen los que usan su lámina original (r143: Huargo Espectral, Lobo Nocturno, Vael, Volcanus, Morena Verde…)**: a Sergio le gustan tal como son. Se mejora cómo se dibujan y se mueven (`src/6zz9zz1_r143_runtime.js`), no el dibujo. Detalle en `docs/NOTAS.md`.
 - **Los 3 estilos de The Bound (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
   1. **Estilo The Bound**: el original del juego y su base; **no se pierde nunca**. Lo llevan **todos los jugadores, la ropa y los NPC**, y en enemigos, los que se dibujan como Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`).
   2. **Estilo Esculpido**: con volumen y textura, como el Guardián Astado y los 92 de la 8.24 (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**: es donde va la mayoría. Los que ya están así no se cambian.
