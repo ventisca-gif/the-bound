@@ -7,7 +7,7 @@
 //  c) Al terminar quedan 1,5 s sin daño para reaccionar.
 // Online no afecta a otros: los enemigos son de cada uno, y en grupo la escena sale a la vez para los que están cerca.
 // ============================================================
-const pzJefe = () => XCN.on && ESC.m;
+let pzRed = 0; const pzJefe = () => XCN.on && ESC.m;
 hookAround('update', (next, dt) => {
   if (!pzJefe() || !G.P || !G.map || G.paused || G.P.dead || G.fade > 0 || G.fadeTarget > 0) return next(dt);
   G.hitstop = 0; sceneUpdate(dt);
@@ -15,6 +15,8 @@ hookAround('update', (next, dt) => {
   G.parts = G.parts.filter(p => p.t < p.life); for (const t of G.texts) t.t += dt; G.texts = G.texts.filter(t => t.t < t.life);
   if (G.shake > 0) G.shake = Math.max(0, G.shake - dt * 18);
   updateCamera(dt); netTick(dt);
+  // el «sigo aquí» de la red va por G.t, que está parado: sin esto, a los 3 s no contaba tu voto y a los 10 s desaparecías del grupo de los demás
+  if ((pzRed += dt) > 1) { pzRed = 0; netPresence(true); }
 });
 // una escena de verdad: la de diálogos (XCN.on) o una corta con duración. Si algo la dejara a medias, se cierra sola: nunca quedas inmortal.
 const pzViva = () => !!SCENE && (SCENE.kind === 'xm' ? !!XCN.on : !(SCENE.t > (SCENE.dur || 10) + 3));

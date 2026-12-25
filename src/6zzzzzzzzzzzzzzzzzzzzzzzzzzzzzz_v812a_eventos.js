@@ -18,15 +18,29 @@ function xmEvList() { const out = []; if (typeof xmLive !== 'function' || !xmLiv
   if (S.st >= 7 && S.kd !== xmToday()) out.push({ id: 'xm_kr', n: L2('Reto diario: Krampus', 'Daily challenge: Krampus'), prog: '😈', d: L2('Krampus vive en la cueva del noreste del Polo Norte (sigue la flecha). Toca el cartel de la entrada para retarlo: se adapta a tu nivel y suelta un Regalo de Papá Noel y, a veces, la transformación Krampus.', 'Krampus lives in the cave in the north-east of the North Pole (follow the arrow). Touch the sign at the entrance to challenge him: he adapts to your level and drops a Santa\'s Gift and, sometimes, the Krampus transformation.') });
   if (S.st >= 1 && S.st < 6) out.push({ id: 'xm_kr0', n: L2('Krampus acecha', 'Krampus lurks'), prog: '🔒', d: L2('Krampus vive en la cueva del noreste del Polo Norte. En la misión 6 de la historia de Papá Noel robará la Estrella del Gran Árbol y tendrás que derrotarlo; después podrás retarlo cada día.', 'Krampus lives in the cave in the north-east of the North Pole. In mission 6 of Santa\'s story he steals the Great Tree\'s Star and you must defeat him; after that you can challenge him every day.') });
   return out; }
-function xmEvTracked() { const S = xmS(), L = xmEvList(); if (S.trk === 'off') return null; const A = L.filter(e => e.id !== 'xm_kr0'); return A.find(e => e.id === S.trk) || A[0] || null; }
+// 8.32 (una jugadora: «seguía la historia y de repente me guio al evento… quise volver y me sigue enviando al portal»):
+// lo navideño ya no le quita el sitio a tu misión. Fuera del Polo Norte solo se sigue si lo eliges tú en Misiones (S.trkM), si Papá Noel
+// te mandó repartir por Albor, o si no te queda nada más que hacer (XEV.libre). Dentro del Polo guía el evento, salvo que elijas otra misión.
+const xmEvDentro = () => !!G.map && /^xm_/.test(G.map.id || '');
+function xmEvTracked() { const S = xmS(), A = xmEvList().filter(e => e.id !== 'xm_kr0'); if (!A.length || S.trk === 'off') return null;
+  if (S.trkM) { const m = A.find(e => e.id === S.trkM); if (m) return m; }
+  if (xmEvDentro() || XEV.libre) return A.find(e => e.id === S.trk) || A[0];
+  return S.st === 5 && !S.ok ? A.find(e => e.id === 'xm_story') || null : null; }
+function xmEvOff() { try { const S = xmS(); S.trk = 'off'; S.trkM = null; XEV.last = '?'; markDirty(); } catch (e) { errOnce('xmevoff', e); } }
+// elegir cualquier otra misión (panel, mapa, entregar o bitácora) devuelve la flecha a esa misión
+document.addEventListener('click', ev => { if (ev.target.closest && ev.target.closest('#qtrack,#qgo,#qmap,[data-bgo^="q:"],[data-bgo^="t:"]')) xmEvOff(); }, true);
+hookAfter('setMap', () => { const d = xmEvDentro(); if (d === XEV.den) return; const antes = XEV.den; XEV.den = d; if (antes === undefined || !G.P || !xmLive()) return; const S = xmS();
+  if (d) { if (S.trk === 'off') S.trk = null; } else if (G.map && G.map.isWorld && !xmEvTracked() && (S.tipF | 0) < 2) { S.tipF = (S.tipF | 0) + 1; toast(L2('La flecha amarilla vuelve a tu misión. Se cambia en 📜 Misiones › Seguir.', 'The yellow arrow is back on your quest. Change it in 📜 Quests › Track.'), 'quest'); } XEV.last = '?'; });
 // revisar cada segundo: misiones nuevas se siguen solas; el rastreador se actualiza si cambia el progreso
 { let acc = 0; V33_TICKS.push(dt => { acc += dt || 0.016; if (acc < 1) return; acc = 0; const P = G.P; if (!P || typeof xmLive !== 'function' || !xmLive()) return;
   const S = xmS(), L = xmEvList(), ids = L.map(e => e.id).join(','); const prev = XEV.ids ? XEV.ids.split(',') : null; XEV.ids = ids;
-  if (prev) { const nw = L.find(e => !prev.includes(e.id) || (e.id === 'xm_story' && e.st !== XEV.st)); if (nw && nw.id !== 'xm_kr0') S.trk = nw.id; }
+  if (prev) { const nw = L.find(e => !prev.includes(e.id) || (e.id === 'xm_story' && e.st !== XEV.st)); if (nw && nw.id !== 'xm_kr0' && xmEvDentro()) S.trk = nw.id; }
+  if (S.trkM && !L.some(e => e.id === S.trkM)) S.trkM = null;
+  XEV.libre = !Object.keys(P.quests.active).length && !Object.keys(QUESTS).some(k => QUESTS[k].main && canOffer(k));
   const st = L.find(e => e.id === 'xm_story'); XEV.st = st ? st.st : null;
   if (S.trk && S.trk !== 'off' && !L.some(e => e.id === S.trk)) S.trk = L.length ? L[0].id : null;
   const t = xmEvTracked(), key = t ? t.id + t.n + t.prog : ''; if (key !== XEV.last) { XEV.last = key; uiDirty.quest = true; if (typeof updateTracker === 'function') updateTracker(); } }); }
-hookAfter('updateTracker', () => { try { const t = G.P && xmEvTracked(); if (!t) return; const el = $('#tracker'); if (!el) return; el.hidden = false; el.classList.remove('main'); el.classList.add('xmev');
+hookAfter('updateTracker', () => { try { const t = G.P && xmEvTracked(); if (!t) { if (XEV.cart) { XEV.cart = 0; const el = $('#tracker'); if (el) el.classList.remove('xmev'); } return; } const el = $('#tracker'); if (!el) return; el.hidden = false; el.classList.remove('main'); el.classList.add('xmev'); XEV.cart = 1;
   $('#trT').textContent = '🎄 ' + t.n; $('#trD').textContent = t.prog && t.prog !== '😈' ? t.prog + ' · ' + t.d : t.d; } catch (e) { errOnce('xmev1', e); } });
 // panel de misiones
 hookAfter('renderQuests', (r, B) => { try { if (!B || qFilt === 'done') return; const L = xmEvList(), qL = B.querySelector('.qL'); if (!L.length || !qL) return; const S = xmS(), tr = xmEvTracked();
@@ -35,16 +49,16 @@ hookAfter('renderQuests', (r, B) => { try { if (!B || qFilt === 'done') return; 
   const tabs = qL.querySelector('.qtabs'); if (tabs) tabs.after(sec); else qL.prepend(sec);
   qL.addEventListener('click', ev => { const b = ev.target.closest('[data-q],[data-qf],[data-qd]'); if (b) XEV.sel = null; }, true);
   for (const b of sec.querySelectorAll('[data-xev]')) b.onclick = () => { XEV.sel = b.dataset.xev; renderPanel(); };
-  const tb = B.querySelector('#qtrack'); if (tb) tb.addEventListener('click', () => { S.trk = 'off'; XEV.last = ''; }, true);
+  const tb = B.querySelector('#qtrack'); if (tb && tr) { tb.textContent = 'Seguir en pantalla'; tb.classList.add('gold'); }
   const e = XEV.sel && L.find(x => x.id === XEV.sel), R = B.querySelector('.qR'); if (!e || !R) return;
   R.innerHTML = `<h2>🎄 ${esc(e.n)}</h2><p class="sub">${L2('Misión de evento · Navidad en el Polo Norte', 'Event quest · Christmas at the North Pole')}</p><p>${esc(e.d)}</p>${e.prog && e.prog !== '😈' && e.prog !== '🔒' ? `<h3>${L2('Progreso', 'Progress')}</h3><p><b>${esc(e.prog)}</b></p>` : ''}
     ${e.id === 'xm_kr0' ? '' : `<div class="row"><button class="btn ${tr && tr.id === e.id ? '' : 'gold'}" id="xevTrack">${tr && tr.id === e.id ? L2('Siguiendo ✓', 'Tracking ✓') : L2('Seguir', 'Track')}</button></div>`}`;
-  const b = R.querySelector('#xevTrack'); if (b) b.onclick = () => { S.trk = e.id; XEV.last = ''; markDirty(); updateTracker(); renderPanel(); };
+  const b = R.querySelector('#xevTrack'); if (b) b.onclick = () => { S.trk = S.trkM = e.id; XEV.last = ''; markDirty(); updateTracker(); renderPanel(); };
 } catch (e) { errOnce('xmev2', e); } });
 // flecha hacia lo que sigues
-hookAround('xmGuide', (next) => { const t = G.P && xmEvTracked(), M = G.map; if (t && M) { if (t.id === 'xm_kr') return M.id === 'xm_polo' ? { loc: XMP.arena } : M.id === 'xm_fab' ? { loc: [15, 20] } : M.isWorld ? { loc: XM_ALB.portal } : null;
+hookAround('xmGuide', (next) => { const t = G.P && xmEvTracked(), M = G.map; if (!t && M && G.P && xmS().trk === 'off') { if (M.id === 'xm_polo') return { loc: XMP.portal }; if (M.id === 'xm_fab') return { loc: [15, 20] }; } if (t && M) { if (t.id === 'xm_kr') return M.id === 'xm_polo' ? { loc: XMP.arena } : M.id === 'xm_fab' ? { loc: [15, 20] } : M.isWorld ? { loc: XM_ALB.portal } : null;
   if (t.id === 'xm_enc') return M.id === 'xm_polo' ? { loc: XMP.fabDoor } : M.id === 'xm_fab' ? { loc: [21, 16] } : M.isWorld ? { loc: XM_ALB.portal } : null; } return next(); });
-hookAround('guideTarget', (next) => { try { const t = G.P && xmEvTracked(), M = G.map; if (t && M && M.isWorld && (t.id === 'xm_kr' || t.id === 'xm_enc')) { const g = xmGuide(); if (g) return Object.assign({ label: '🎄 ' + t.n }, g); } } catch (e) { errOnce('xmev3', e); } return next(); });
+hookAround('guideTarget', (next) => { try { const t = G.P && xmEvTracked(), M = G.map; if (t && M && M.isWorld) { const g = xmGuide(); if (g) return Object.assign({ label: '🎄 ' + t.n }, g); } } catch (e) { errOnce('xmev3', e); } return next(); });
 { const st = document.createElement('style'); st.textContent = '.qcat.qc-ev{color:#ff6a7a;border-left:4px solid #ff2a3a}.qi.qc-ev{border-left:4px solid #ff2a3a}.qi.qc-ev .ex{color:#ffd23a}#tracker.xmev{border-color:#ff2a3a!important;box-shadow:0 0 6px rgba(255,42,58,.45)}'; document.head.appendChild(st); }
 // 8.12: el minimapa del Polo Norte salía como «INTERIOR»: es un mapa exterior, se dibuja como los demás
 hookAfter('xmMakePolo', (M) => { if (M) M.overviewMinimap = true; });
