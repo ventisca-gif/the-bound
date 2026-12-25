@@ -20,7 +20,7 @@ mat('vA1','0a4458 10707c 1c9c9c 38c0b8 6cdcd0 a4f4e8','skin'); mat('vA2','98d0d4
 # ---------- gólems ----------
 @modelo('golem',size=(136,114))
 def f(M,s):   # gólem de piedra: hombros con musgo, pecho rúnico verde y placas en los puños
-    T=dict(w=1.08,hy=.82,hz=.16,hip=.45,hs=1.25,arm=1.05); golem(M,s,T); roca(M,'gA1',T,61); M.add('head','gA1',[Rock((0,.08,0),(.21,.19,.19),None,3)]+[Rock((x,.24,z),(.1,.07,.09),None,i+7) for i,(x,z) in enumerate(((-.11,.04),(.0,.08),(.11,.04),(0,-.1)))]+[Cap((-.15,.13,.15),(.15,.13,.15),.045,.045)],.01,.012,9); ojosg(M,'head',.06,.085,.18,'gA3',(.04,.026,.02),.3)
+    T=dict(w=1.08,hy=.82,hz=.16,hip=.45,hs=1.25,arm=1.05,atk='suelo'); golem(M,s,T); roca(M,'gA1',T,61); M.add('head','gA1',[Rock((0,.08,0),(.21,.19,.19),None,3)]+[Rock((x,.24,z),(.1,.07,.09),None,i+7) for i,(x,z) in enumerate(((-.11,.04),(.0,.08),(.11,.04),(0,-.1)))]+[Cap((-.15,.13,.15),(.15,.13,.15),.045,.045)],.01,.012,9); ojosg(M,'head',.06,.085,.18,'gA3',(.04,.026,.02),.3)
     M.add('torso','gA2',[Box((0,.5,.36),(.12,.12,.05),.01),Box((0,.31,.32),(.05,.06,.04),.01)],0,e=.2); M.add('torso','gA1',[Box((0,.5,.412),(.014,.085,.012),.004),Box((0,.54,.412),(.07,.014,.012),.004)]); M.light('torso',(0,.5,.55),.5,.3*(1+s.gl),VER)
     for n,k in (('L',-1),('R',1)): M.add('sh'+n,'gA4',Ell((k*.05,.17,-.01),(.25,.13,.25)),0,.05,13); mech(M,'sh'+n,'gA4',[((k*(.05+.1*np.sin(a)),.2,.1*np.cos(a)),(k*(.05+.26*np.sin(a)),.12,.3*np.cos(a))) for a in np.arange(6)*TAU/6],.07); M.add('fo'+n,'gA2',Dia((k*.17,-.16,.08),(.045,.07,.06)),0,e=.25); M.add('sn'+n,'gA2',Dia((0,-.05,.17),(.04,.05,.03)),0,e=.2)
 @modelo('golemcristal_a')
