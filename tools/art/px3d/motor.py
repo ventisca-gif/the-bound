@@ -166,9 +166,9 @@ def compose(buf,parts,W,H,SS,ppu,texture,glowpts=(),flash=0,out=(16,10,20),alpha
     # bajar a 1×: material y pieza por mayoría, luz por media
     blk=lambda a: a.reshape(H,SS,W,SS).swapaxes(1,2).reshape(H,W,-1)
     PB,MB,LB,ZB,EB,GB=map(blk,(PI,MT,l,np.where(on,Z,-9),emis,gl)); CB=[blk(gc[...,k]).mean(-1) for k in range(3)]; CB=np.stack(CB,-1)/np.maximum(GB.mean(-1),1e-4)[...,None]; cov=(PB>=0).mean(-1); solid=cov>=.45
-    key=PB*256+MB; S=np.sort(key,-1); best=S[...,-1].copy(); bc=np.zeros(best.shape)
+    key=PB*65536+MB; S=np.sort(key,-1); best=S[...,-1].copy(); bc=np.zeros(best.shape)
     for k in range(SS*SS): c=(key==key[...,k:k+1]).sum(-1)*(PB[...,k]>=0); up=c>bc; best=np.where(up,key[...,k],best); bc=np.where(up,c,bc)
-    same=(key==best[...,None]); cnt=np.maximum(same.sum(-1),1); L=(LB*same).sum(-1)/cnt; E=(EB*same).sum(-1)/cnt; G=(GB*same).sum(-1)/cnt; ZZ=np.where(solid,np.where(same,ZB,-9).max(-1),-9); P1=np.where(solid,best//256,-1); M1=np.where(solid,best%256,-1)
+    same=(key==best[...,None]); cnt=np.maximum(same.sum(-1),1); L=(LB*same).sum(-1)/cnt; E=(EB*same).sum(-1)/cnt; G=(GB*same).sum(-1)/cnt; ZZ=np.where(solid,np.where(same,ZB,-9).max(-1),-9); P1=np.where(solid,best//65536,-1); M1=np.where(solid,best%65536,-1)
     # líneas interiores: el píxel de detrás se oscurece donde cambia de pieza con salto de profundidad
     line=np.zeros((H,W))
     for dy,dx in ((0,1),(0,-1),(1,0),(-1,0)):
