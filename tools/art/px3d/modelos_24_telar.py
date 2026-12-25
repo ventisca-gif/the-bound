@@ -2,7 +2,7 @@
 from comun import *
 from modelos_23_lienya import mecha
 H=np.pi/2; MAG=(235,80,255)
-mat('nik','040208 0b0512 140a22 211036 341a54 5a2f88','cloth'); mat('niv','0c0418 1e0838 36105e 58189a 8a2cd0 d070ff','cloth'); mat('nis','1c0636 420e74 741cb4 a834e0 e068ff ffc0ff','plain'); mat('nim','a010c8 f040f8 ff9cff fff0ff','glow'); mat('nip','10041c 260a40 4c147c 8824c0 d850f8 ffb8ff','skin'); mat('nic','8a18b0 e048f0 ffb0ff ffffff ffffff','horn'); mat('nib','5a0c60 a01c98 e048c8 ff98e8','cloth'); mat('nio','3c0a5c 7a1ca8 c040e0 f890ff ffe0ff','metal'); mat('nir','160a24 2c1444 4c2474 8040b4 c884f4','stone')
+mat('nik','040208 0b0512 140a22 211036 341a54 5a2f88','cloth'); mat('niv','0c0418 1e0838 36105e 58189a 8a2cd0 d070ff','cloth'); mat('nis','1c0636 420e74 741cb4 a834e0 e068ff ffc0ff','plain'); mat('niz','0a0214 1c0838 3a1068 6418a8 a42ce4 f090ff','cloth'); mat('nim','a010c8 f040f8 ff9cff fff0ff','glow'); mat('nip','10041c 260a40 4c147c 8824c0 d850f8 ffb8ff','skin'); mat('nic','8a18b0 e048f0 ffb0ff ffffff ffffff','horn'); mat('nib','5a0c60 a01c98 e048c8 ff98e8','cloth'); mat('nio','3c0a5c 7a1ca8 c040e0 f890ff ffe0ff','metal'); mat('nir','160a24 2c1444 4c2474 8040b4 c884f4','stone')
 def humo(M,s,b,p,az,L,w,al,rz,ph=0,mt='nis',n=15,on=.35):   # voluta que nace en p, ondea y acaba en caracol
     d=V(np.sin(az),0,np.cos(az)); q=V(*p); P=[q]; th=al
     for k in range(n):
@@ -13,16 +13,19 @@ def f(M,s):
     M.tilt=.14; w,h=min(1.05,s.wind),s.hit; fl=.05*s.sn(0)+.08*w; k7=s.wk
     M.bone('b','w',(0,1.02+fl-.08*h,.24*h-.16*w-.1*s.hurt),Rx(.05+.14*k7+.26*h-.2*w-.22*s.hurt)@Rz(.03*s.sn(.5))); M.bone('hd','b',(0,.56,.1),Rx(-.03-.16*h+.12*w)@Rz(.05*s.sn(.9))*1.12)
     # túnica: masa oscura que se afila en una cola de humo, con jirones violetas
-    M.add('b','nik',[Ell((0,.28,0),(.44,.33,.3)),Ell((0,-.06,0),(.3,.3,.23)),Ell((0,-.32,-.02),(.19,.24,.16))],.12,.012,7)
+    M.add('b','nik',[Ell((0,.26,0),(.5,.34,.31)),Ell((0,-.06,0),(.37,.32,.26)),Ell((0,-.32,-.02),(.19,.24,.16))],.12,.012,7)
     tail=lambda t:(.2*np.sin(t*6.4+s.t)*t**.7,-.38-.62*t,-.03-.12*k7*t-.16*h*t+.07*np.cos(t*4.6+s.t)*t); M.add('b','niv',chain(tail,13,0,0,rf=lambda t:.15*(1-t)**.75+.008),.03); M.add('b','nis',chain(lambda t:tuple(V(*tail(t))+V(.09*np.cos(t*9+s.t),.0,.09*np.sin(t*9+s.t))*(1-t)),16,0,0,rf=lambda t:.032*(1-t)+.006),.0)
     for j in range(11):   # jirones de la túnica
-        a=(j-5)*.56; q=1+.25*np.sin(j*2.7); c=M.bone(f'ji{j}','b',(np.sin(a)*.27,-.1,np.cos(a)*.2),Ry(a)@Rx(-.16-.08*s.sn(j)-.2*k7*max(0,-np.cos(a))-.2*w)); M.add(c,'niv' if j%2 else 'nik',Poly([(-.11,.1),(.11,.1),(.1,-.25*q),(.04,-.2*q),(.0,-.5*q),(-.06,-.24*q),(-.11,-.36*q)],.02,rnd=.006,bend=-.6),0,.008,8)
+        a=(j-5)*.56; q=1+.25*np.sin(j*2.7); c=M.bone(f'ji{j}','b',(np.sin(a)*.34,-.06,np.cos(a)*.24),Ry(a)@Rx(-.3-.08*s.sn(j)-.2*k7*max(0,-np.cos(a))-.2*w)); M.add(c,('niz','nik','niv')[j%3],Poly([(-.11,.1),(.11,.1),(.1,-.25*q),(.04,-.2*q),(.0,-.5*q),(-.06,-.24*q),(-.11,-.36*q)],.02,rnd=.006,bend=-.6),0,.008,8)
     # capa de los hombros: dos vueltas de tela rota
-    for r,y,n,L,mt in ((.45,.44,13,.3,'niv'),(.35,.53,11,.26,'nik')):
-        for j in range(n): a=(j+.5*(mt=='nik'))*TAU/n; q=1+.3*np.sin(j*3.1+r*9); c=M.bone(f'cp{mt}{j}','b',(np.sin(a)*r*.62,y,np.cos(a)*r*.5),Ry(a)@Rx(-.92+.06*s.sn(j)-.25*w+.12*h)); M.add(c,mt,Poly([(-.13,.03),(.13,.03),(.15,-L*.7),(.07,-L*.6),(.03,-L*1.15*q),(-.06,-L*.68),(-.14,-L*.95*q)],.024,rnd=.008,bend=-.9),0,.008,8)
-    M.add('b','nik',Ell((0,.46,-.02),(.37,.15,.25)),0,.01,8)
+    for r,y,n,L,mt in ((.86,.3,17,.42,'niz'),(.72,.42,15,.38,'nik'),(.44,.54,11,.21,'niv')):
+        for j in range(n):
+            a=(j+.5*(mt=='nik'))*TAU/n; q=1+.3*np.sin(j*3.1+r*9)
+            if r>.5 and np.cos(a)>.62: continue   # el manto se abre delante: se ve la estrella del pecho
+            c=M.bone(f'cp{mt}{j}','b',(np.sin(a)*r*.62,y,np.cos(a)*r*.5),Ry(a)@Rx(-.78+.06*s.sn(j)-.25*w+.12*h)); M.add(c,mt,Poly([(-.13,.03),(.13,.03),(.15,-L*.7),(.07,-L*.6),(.03,-L*1.15*q),(-.06,-L*.68),(-.14,-L*.95*q)],.024,rnd=.008,bend=-.9),0,.008,8)
+    M.add('b','nik',[Ell((0,.44,-.02),(.5,.15,.27)),Ell((0,.3,-.1),(.52,.2,.23))],.08,.012,8)
     # núcleo: estrella del vacío y sus rayos; estandartes con el rombo
-    M.add('b','nio',Tor((0,.2,.285),.1,.018),0); M.add('b','nim',[Ell((0,.2,.295),(.065,.065,.045))]+[Cap((np.sin(a)*.09,.2+np.cos(a)*.09,.29),(np.sin(a)*L,.2+np.cos(a)*L,.275-.12*L),.011,.004) for a,L in [(q*TAU/8+.12*s.sn(q),.2 if q%2 else .28+.08*w) for q in range(8)]],0,e=.8); M.light('b',(0,.2,.5),.62,.6*(1+s.gl),MAG)
+    M.add('b','nio',Tor((0,.2,.3),.125,.02),0); M.add('b','nim',[Ell((0,.2,.295),(.08,.08,.05))]+[Cap((np.sin(a)*.09,.2+np.cos(a)*.09,.29),(np.sin(a)*L,.2+np.cos(a)*L,.275-.12*L),.011,.004) for a,L in [(q*TAU/8+.12*s.sn(q),.22 if q%2 else .34+.08*w) for q in range(8)]],0,e=.8); M.light('b',(0,.2,.5),.62,.6*(1+s.gl),MAG)
     for k in (-1,1):
         c=M.bone(f'es{k}','b',(k*.245,.31,.235),Ry(k*.42)@Rx(-.16-.12*h+.05*s.sn(k))); M.add(c,'nib',Poly([(-.052,0),(.052,0),(.054,-.34),(0,-.4),(-.054,-.34)],.014,rnd=0)); M.add(c,'nio',[Cap((-.062,0,.01),(.062,0,.01),.017,.017),Cap((k*.052,0,.01),(k*.053,-.33,.01),.008,.008),Cap((-k*.052,0,.01),(-k*.053,-.33,.01),.008,.008)]); M.add(c,'nim',Dia((0,-.17,.018),(.026,.05,.012)),0,e=.7)
     # capucha en punta con la cara en sombra: ojos y sonrisa de luz
@@ -31,19 +34,19 @@ def f(M,s):
     op=.012+.03*max(w*.6,h); M.add('hd','nim',[Cap((x0,.035+.9*x0*x0*3,.186-abs(x0)*.3),(x1,.035+.9*x1*x1*3,.186-abs(x1)*.3),op,op) for x0,x1 in zip(np.linspace(-.08,.08,7)[:-1],np.linspace(-.08,.08,7)[1:])],0,e=.9); M.add('hd','nik',[Cap((x,.02,.2-abs(x)*.3),(x,.085,.2-abs(x)*.3),.005,.005) for x in (-.05,-.017,.017,.05)],0)
     M.add('hd','nio',Dia((0,.29,.135),(.036,.055,.02))); M.light('hd',(0,.1,.32),.34,.4*(1+s.gl),MAG)
     # aro roto con pinchos y colgantes de luz
-    c=M.bone('aro','b',(0,1.11+.02*s.sn(1),-.02),Rx(.3)@Ry(.12*s.sn(.3))); R_=.42
+    c=M.bone('aro','b',(0,1.0+.02*s.sn(1),-.05),Rx(.16)@Ry(.12*s.sn(.3))); R_=.47
     M.add(c,'nio',[Cap((np.sin(a)*R_,0,np.cos(a)*R_),(np.sin(a+.21)*R_,0,np.cos(a+.21)*R_),.03,.03) for a in np.arange(0,TAU-.01,.2095)],0); M.add(c,'nim',[Cap((np.sin(a)*R_*.9,-.014,np.cos(a)*R_*.9),(np.sin(a+.21)*R_*.9,-.014,np.cos(a+.21)*R_*.9),.012,.012) for a in np.arange(0,TAU-.01,.2095)],0,e=.7)
     for j in range(9): a=j*TAU/9; g=1.5 if j==0 else 1; M.add(c,'nir',Cone((np.sin(a)*R_,.0,np.cos(a)*R_),(np.sin(a)*R_*1.16,.15*g,np.cos(a)*R_*1.16),.034,.004)); M.add(c,'nim',Cap((np.sin(a+.35)*R_,-.03,np.cos(a+.35)*R_),(np.sin(a+.35)*R_,-.09-.05*(j%3),np.cos(a+.35)*R_),.013,.006),0,e=.6)
     # brazos de sombra con garras: se abren a los lados y se cierran al frente
     for k in (-1,1):
-        n='L' if k<0 else 'R'; o=.06*s.sn(k*.9); M.bone('ar'+n,'b',(k*.35,.4,.02),Rx(-.25-.55*w-1.05*h)@Rz(k*(.92+o+.75*w-.75*h))); M.bone('fo'+n,'ar'+n,(0,-.34,0),Rx(-.5+.25*h-.6*w)@Rz(-k*(.35-.75*w-.1*h))); M.bone('ma'+n,'fo'+n,(0,-.34,0),Rx(.2-.7*h+.55*w)@Rz(-k*.15)*1.2)
+        n='L' if k<0 else 'R'; o=.06*s.sn(k*.9); M.bone('ar'+n,'b',(k*.44,.36,.04),Rx(-.25-.55*w-1.05*h)@Rz(k*(.98+o+.75*w-.75*h))); M.bone('fo'+n,'ar'+n,(0,-.34,0),Rx(-.5+.25*h-.6*w)@Rz(-k*(.35-.75*w-.1*h))); M.bone('ma'+n,'fo'+n,(0,-.34,0),Rx(.2-.7*h+.55*w)@Rz(-k*.15)*1.2)
         M.add('ar'+n,'nik',Cap((0,.02,0),(0,-.32,0),.12,.085),.0,.01,8); M.add('fo'+n,'niv',Cone((0,-.3,0),(0,.05,0),.125,.09),0,.01,8); M.add('fo'+n,'nip',Cap((0,-.2,0),(0,-.34,0),.055,.045))
         for j in range(5): a=j*TAU/5; M.add('fo'+n,'niv',Poly([(-.05,.02),(.05,.02),(.02,-.17-.04*(j%2)),(-.02,-.1)],.016,(np.sin(a)*.1,-.27,np.cos(a)*.1),Ry(a)@Rx(-.2),rnd=.004),0)
         M.add('ma'+n,'nip',Ell((0,-.05,.01),(.075,.08,.05))); cu=.9*w-.5*h
         for u in (-1,-.35,.35,1): A=(u*.06,-.1,.02); B_=(u*.115,-.21,.05+.03*cu); C_=(u*.13,-.33,.09+.13*cu+.02); M.add('ma'+n,'nis',[Cap(A,B_,.028,.024)],.01); M.add('ma'+n,'nic',Cap(B_,C_,.024,.004),0)
         M.add('ma'+n,'nic',Cap((-k*.06,-.05,.04),(-k*.15,-.17,.1),.026,.004)); q=max(w*.8,h); q>.3 and (M.add('ma'+n,'nim',Ell((0,-.2,.12),(.075*q,)*3),0,e=.45),M.light('ma'+n,(0,-.2,.2),.5,.6*q,MAG))
     # volutas de humo a los lados y a la espalda
-    for j,(k,az,y,L,ww,al,rz) in enumerate([(k,*q) for k in (-1,1) for q in ((1.3,.5,.82,.05,.85,1.05),(1.62,.3,.95,.052,.35,1.15),(2.2,.46,.95,.054,.8,-1.0),(1.4,.02,.85,.046,-.25,1.1),(2.6,.14,.85,.05,.1,1.1),(1.9,-.22,.7,.042,-.45,1.2))]): humo(M,s,'b',(np.sin(k*az)*.28,y,np.cos(az)*.2),k*az,L*(1+.15*w),ww,al,rz,j*1.4)
+    for j,(k,az,y,L,ww,al,rz) in enumerate([(k,*q) for k in (-1,1) for q in ((1.3,.5,.82,.036,.85,1.35),(1.62,.3,.95,.04,.35,1.4),(2.2,.46,.95,.04,.8,-1.3),(1.4,.02,.85,.034,-.25,1.35),(2.6,.14,.85,.038,.1,1.35),(1.9,-.22,.7,.032,-.45,1.4))]): humo(M,s,'b',(np.sin(k*az)*.42,y,np.cos(az)*.24),k*az,L*(1+.15*w),ww,al,rz,j*1.4)
     # astillas del mundo que flotan alrededor
     for j in range(12): a=j*TAU/12+.35*np.sin(s.t+j)*.2; r=.62+.16*np.sin(j*2.9); y=.1+.95*((j*.37)%1)+.04*s.sn(j); M.add('w','nir' if j%3 else 'nim',Dia((np.sin(a)*r,.35+y,np.cos(a)*r*.8),(.026,.045+.02*(j%2),.022)),0)
 mat('cok','0c0a14 1c1828 302a42 4a4262 6c628a 988cb8','stone'); mat('cop','14101e 2a2440 453c62 685c8c 9488b8 c4b8e0','stone'); mat('com','3a200e 70401a a8682a d89a48 f4cc80 fff0c0','wood'); mat('coh','a890d0 e0d0f8 ffffff','wrap'); mat('col','8a20e0 c070ff f0d0ff ffffff','glow')
