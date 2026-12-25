@@ -1,14 +1,14 @@
 {
- "build": 452,
- "ver": "8.30",
+ "build": 453,
+ "ver": "8.31",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86817136,
- "sha256": "e486b8be7d4cb8abf3646aeda733ffcc7f2103965d01005a55c14db91d92704c",
+ "size": 86951801,
+ "sha256": "5bf8ba8be8dc8010c044cd515a9ba378c8f1e3febf3d04b07ee31c34e926965d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60042901,
- "gzSha256": "d84220c2bcd1ecb1b1ba8e16f6bc1c1b4c87f7b38007199371996ff9b14ba690",
+ "gzSize": 60130571,
+ "gzSha256": "23391c8731d552f1721f363e5d25d6ce9e930664c522d67d2b38628e58b74e23",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -16,19 +16,19 @@
    "h": "e10c20ad5e854fc3d8e840b0a330a4d0df1c770a8c890d0a0d4eaf77c3f00606"
   },
   {
-   "f": "enemigos-88e6ba392623.pak",
-   "n": 12190054,
-   "h": "88e6ba39262326abe65104bcdcaa8bb1f0a3a45097c0283c9122bebabb599700"
+   "f": "enemigos-f4c022d02e9e.pak",
+   "n": 6613657,
+   "h": "f4c022d02e9e3e4f011aa89c76e9529001298d9bcf54f8f5e321e5a5f6abd8c9"
   },
   {
-   "f": "enemigos-3f552a507943.pak",
-   "n": 667955,
-   "h": "3f552a50794351d1389ff6a35b75a4a14b9ea133e5ea065b9eb150f4cc17188f"
+   "f": "enemigos-ed3fc66a19ca.pak",
+   "n": 416979,
+   "h": "ed3fc66a19ca9dadf230cf8a360d79db86bf2e679372b14a700397e299385d6a"
   },
   {
-   "f": "enemigos-ab2bf5637734.pak",
-   "n": 468089,
-   "h": "ab2bf563773481729409d1d02cd5797c52f0c1a8bb2f873ecf7ac70a4a5078fe"
+   "f": "enemigos-d4eeecb0bcad.pak",
+   "n": 405221,
+   "h": "d4eeecb0bcadc7ee0d2f2f5ec75ff50baa01429c0c995332932d90d52c76d1f5"
   },
   {
    "f": "enemigos-81ab926ce5ec.pak",
@@ -36,31 +36,34 @@
    "h": "81ab926ce5ec78959c1079c9dde0a73d2ebe1977c3e33e26681b95cc759bec06"
   },
   {
-   "f": "enemigos-d07b4e1988c7.pak",
-   "n": 1599470,
-   "h": "d07b4e1988c703d343755708c59553cc8b874eab90efb66001e43f81e9b44a9c"
+   "f": "enemigos-8613b66444e6.pak",
+   "n": 1178913,
+   "h": "8613b66444e67b25b101fb3b6d01ecfde23f040cc08d1072eb6c69b2faa3fca1"
   },
   {
    "f": "enemigos-530b504c896c.pak",
    "n": 2481214,
    "h": "530b504c896cacb2d07c8b08df6c750ffee3be6f3b76143f3a32e69a902e996a"
+  },
+  {
+   "f": "enemigos-b5eeff0e70b7.pak",
+   "n": 7363520,
+   "h": "b5eeff0e70b7302ddb8cd29d4b43ded70ca37e39b4002481f3d208854b642f78"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🪨 Los gólems tienen dos aspectos: cada vez que aparece uno (Piedra, Cristal, Hierro, Obsidiana, Rojo, Vacío, Cal, Escarcha y el Inacabado) sale con su dibujo de siempre o con el nuevo esculpido, a partes iguales. Lo mismo con el Lobo Nocturno.",
-   "⚒️ 14 enemigos y jefes de los portales redibujados con todas sus poses: Centinela y Castellano de Obsidiana, Araña y Reina de Cristal Negro, Lagarto de Cristal, Leviatán, Sapo, Cangrejo y Espectro hundidos, Escarabajo, Gólem y Dios de la Forja, Arpía y Guardián del Trono.",
-   "👊 Cada gólem ataca a su manera: puñetazo, gancho, palmada, pisotón, barrido, embestida, puño al suelo…",
-   "🐾 Lobos, osos, arañas, cangrejos, escarabajos y otros 60 enemigos ya no parecen caminar hacia atrás.",
-   "🤝 En grupo, por internet o por WiFi local, todos veis al mismo jefe: en el mismo sitio, con la misma vida y haciendo el mismo ataque a la vez. Los golpes de todos cuentan enteros y, si cae para uno, cae para el grupo. Los gólems y el Lobo Nocturno también salen con el mismo aspecto para todos."
+   "🎬 Los jefes hablan antes de pelear: 56 jefes de la historia e importantes, del Rey Slime a Nihil, tienen su escena al empezar el combate. A veces eliges qué contestarles y cambia lo que dicen. Se repite cada vez, siempre se puede saltar y en Ajustes puedes dejarla solo la primera vez o quitarla.",
+   "🤝 En grupo, por internet o por WiFi local, la escena sale a la vez para todos los que estáis cerca. Contesta quien la empezó y se salta cuando todos lo pedís.",
+   "✨ Lienya, la Diosa sin Pintar, Nihil, el Ente Oscuro, y el Coloso del Telar están rehechos: frente, perfil y espalda de verdad, y se mueven y atacan con todo el cuerpo.",
+   "👊 Más de 50 enemigos atacan y caminan de forma distinta: estocadas, giros, barridos, golpes hacia arriba, saltos, embestidas, dobles tajos… Unos van agachados, otros marchan, corren, cojean o acechan."
   ],
   "en": [
-   "🪨 Golems now have two looks: each one that appears (Stone, Crystal, Iron, Obsidian, Red, Void, Chalk, Frost and the Unfinished) shows either its usual art or the new sculpted one, half and half. Same for the Night Wolf.",
-   "⚒️ 14 portal enemies and bosses redrawn with all their poses: Obsidian Sentinel and Castellan, Black Crystal Spider and Queen, Crystal Lizard, Sunken Leviathan, Toad, Crab and Specter, Forge Beetle, Golem and God, Throne Harpy and Guardian.",
-   "👊 Every golem now attacks its own way: punch, hook, clap, stomp, sweep, charge, fist to the ground…",
-   "🐾 Wolves, bears, spiders, crabs, beetles and about 60 other enemies no longer look like they walk backwards.",
-   "🤝 In a group, online or on local WiFi, everyone now sees the same boss: same place, same health and the same attack at the same time. Everyone's hits count in full, and if it falls for one, it falls for the group. Golems and the Night Wolf also look the same for everyone."
+   "🎬 Bosses talk before the fight: 56 story and important bosses, from the Slime King to Nihil, now have a scene when the battle starts. Sometimes you choose your answer and what they say changes. It plays every time, you can always skip it, and in Settings you can keep it for the first time only or turn it off.",
+   "🤝 In a group, online or on local WiFi, the scene plays at the same time for everyone nearby. Whoever started it answers, and it is skipped when everyone asks.",
+   "✨ Lienya, the Unpainted Goddess, Nihil, the Dark Entity, and the Loom Colossus are remade: a real front, side and back, and they move and attack with their whole body.",
+   "👊 More than 50 enemies attack and walk in different ways: thrusts, spins, sweeps, uppercuts, leaps, charges, double slashes… Some sneak, others march, run, limp or stalk."
   ]
  }
 }

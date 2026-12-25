@@ -66,7 +66,7 @@ function loomColossusFrame(p, dir, anim, frame) {
   arm(x-r-4,y+7,-1,strike-stride,true);
 }
 BOSSES.coloso_telar.art = ['loom_colossus'];
-hookAround('mobAtlasFor', (next, art) => art?.[0] === 'loom_colossus'
+hookAround('mobAtlasFor', (next, art) => art?.[0] === 'loom_colossus' && !art[4]?.hi   // 8.31: con hoja esculpida manda PX3
   ? getAtlas('loom_colossus', () => mobAtlas(112, 120, loomColossusFrame)) : next(art));
 
 function loomHuntEligible(m, e) {

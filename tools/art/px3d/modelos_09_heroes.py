@@ -3,18 +3,50 @@
 from comun import *
 from modelos_02_golems import ojos as ojosg
 H=np.pi/2
-def heroe(M,s,**T):   # arma en la mano kw (-1 = izquierda de quien mira)
-    g=T.get; kw=g('kw',-1); w,h,hu=min(1,s.wind),s.hit,s.hurt; al=g('al',1.); sx,sy=g('sx',.42),g('sy',.54); M.ls=g('ls',1.3); tw=kw*.32*w-kw*.42*h; M.kw=kw
-    M.bone('root','w',(0,g('hip',.76),.14*h-.06*w-.07*hu),Ry(-.1*s.st)@Rz(.03*s.ct)); M.bone('torso','root',(0,.02,0),Ry(.15*s.st+tw)@Rx(.03+.02*s.br+.05*s.wk-.16*w+.3*h-.22*hu)@Rz(-.03*s.ct))
-    M.bone('head','torso',(0,g('hy',.76)+.01*s.br,g('hz',.02)),Rx(-.03-.18*h-.12*hu)@Ry(-tw*.9-.1*s.st)*g('hs',1.))
+def heroe(M,s,**T):   # arma en la mano kw (-1 = izquierda de quien mira); gesto de ataque y caminata en gestos.py
+    from gestos import gesto
+    g=T.get; kw=g('kw',-1); w,h,hu=min(1,s.wind),s.hit,s.hurt; al=g('al',1.); sx,sy=g('sx',.42),g('sy',.54); M.ls=g('ls',1.3); M.kw=kw; M.atq,M.andar=gesto(M); q=M.atq; c_=M.andar; wk=s.wk
+    # caminata: inclinación, balanceo, zancada, braceo, codo, encogido y bote
+    inc,bal,zan,bra,cod,enc,bot={'sigilo':(.3,.02,.62,.18,.95,.09,.0),'marcha':(-.06,.0,.62,.58,.0,-.0,.03),'pesado':(.08,.12,.4,.3,.12,.03,.0),'cojo':(.16,.07,.42,.2,.25,.03,.0),'corre':(.26,.03,.8,.75,1.05,.03,.05)}.get(c_,(.05,.03,.5,.42,0.,0.,0.)); co=wk*max(0,-s.st) if c_=='cojo' else 0
+    if c_!='cojo': st=s.st
+    else: st=s.st*(1. if s.st>0 else .45)
+    tw=kw*.32*w-kw*.42*h; lean=.03+.02*s.br+inc*wk-.16*w+.3*h-.22*hu; ox,oz,ry=0.,.14*h-.06*w-.07*hu,0.; pw,ph,ew,eh,sw_,sh_,pa,ph2=2.5,1.25,.6,-.1,-.13,-.22,0.,0.; du=0.
+    if q=='estoc': pw,ph,ew,eh,sw_,sh_=-.95,1.5,1.55,-.28,.1,-.3; tw=kw*.6*w-kw*.55*h; oz=-.12*w+.3*h-.07*hu; lean+=.02*w; du=.05*h
+    elif q=='barrido': pw,ph,ew,eh,sw_,sh_=1.25,1.35,.25,-.15,.75,-1.0; tw=kw*.85*w-kw*.95*h; lean+=.2*w-.12*h
+    elif q=='alza': pw,ph,ew,eh,sw_,sh_=-.7,2.75,.35,-.1,.15,-.2; lean+=.55*w-.6*h; du=.13*w-.05*h; tw=kw*.45*w-kw*.3*h
+    elif q=='salto': pw,ph,ew,eh=2.75,.85,.75,.0; lean+=.2*h; du=.15*h
+    elif q=='giro': pw,ph,ew,eh,sw_,sh_=1.2,1.45,.1,-.2,.55,.75; ry=kw*.9*w; tw=kw*.3*w
+    elif q=='doble': pw,ph,ew,eh,sw_,sh_=1.9,1.3,1.1,-.1,.35,-.75; tw=0.; lean+=.08*h; du=.05*h
+    sal=[.0,.12,.3,.34,.1,0,0,0][s.i] if q=='salto' and s.a=='atk' else 0.   # altura del salto
+    if q=='giro' and s.a=='atk': ry=kw*[.45,.85,1.,.6,-1.6,-3.6,-5.2,-6.1][s.i]
+    M.giro=ry
+    M.bone('root','w',(0,g('hip',.76)-enc*wk-du,oz),Ry(-.1*st+ry)@Rz(.03*s.ct+bal*s.st)@Rx(.0)); M.bone('torso','root',(0,.02,0),Ry(.15*st+tw)@Rx(lean+.1*co)@Rz(-.03*s.ct-bal*.6*s.st+.1*co))
+    M.bone('head','torso',(0,g('hy',.76)+.01*s.br,g('hz',.02)),Rx(-.03-.18*h-.12*hu-.7*inc*wk-(.4*w-.45*h if q=='alza' else 0))@Ry(-tw*.9-.1*st)*g('hs',1.))
     for n,k in (('L',-1),('R',1)):
-        m=1. if (g('two') or k==kw) else .15; a=.08-.42*k*s.st+2.5*w*m+1.25*h*m+.2*hu; e=.28+.6*w*m-.1*h*m; sp=g('sp',.5)+.03*s.br-.22*(h+.6*w)*m+.25*hu
-        M.bone('sh'+n,'torso',(k*sx,sy+.012*s.br,0),Rx(-a*.3)@Rz(k*(.05+.3*w*m))); M.bone('up'+n,'torso',(k*(sx+.03),sy-.05+.012*s.br,0),Rx(-a)@Rz(k*sp)); M.bone('fo'+n,'up'+n,(0,-.31*al,0),Rx(-e)@Rz(-k*sp*.5)); M.bone('ha'+n,'fo'+n,(0,-.32*al,0),I3)
-        l=.5*k*s.st+(.3*h if k!=kw else -.25*h); kn=.6*max(0,k*s.ct)*s.wk+.2*h*(k!=kw); ab=g('ab',.21); M.bone('th'+n,'root',(k*g('lx',.18),-.03,0),Rx(-l)@Rz(k*ab)); M.bone('sn'+n,'th'+n,(0,-.27*g('ls',1.3),0),Rx(l*.45+kn+.04)@Rz(-k*ab*.8))
-    M.ground([('sn'+n,(0,-.385,z)) for n in 'LR' for z in (-.08,.22)])
+        m=1. if (g('two') or k==kw or q in ('salto','doble')) else .15; hh,ww=h,w
+        if q=='doble' and s.a=='atk' and k!=kw: ww=[.3,.8,1,.9,1,.6,0,0][s.i]; hh=[0,0,0,0,.0,.45,1,.5][s.i]   # la otra mano pega después
+        elif q=='doble' and s.a=='atk': hh=[0,0,0,.6,1,.55,.2,0][s.i]; ww=[.5,1,1,.3,0,0,0,0][s.i]
+        if q in ('giro','barrido') and m<1: m_,m=m,.55
+        a=.08-bra*k*st+pw*ww*m+ph*hh*m+.2*hu; e=.28+cod*wk+ew*ww*m+eh*hh*m; sp=g('sp',.5)+.03*s.br+(sw_*ww+sh_*hh)*m+.25*hu
+        if m<1 and q=='estoc': a+=.9*w-.9*h; e+=.5*w
+        if m<1 and q=='alza': sp+=.4*h
+        M.bone('sh'+n,'torso',(k*sx,sy+.012*s.br,0),Rx(-a*.3)@Rz(k*(.05+.3*ww*m))); M.bone('up'+n,'torso',(k*(sx+.03),sy-.05+.012*s.br,0),Rx(-a)@Rz(k*sp)); M.bone('fo'+n,'up'+n,(0,-.31*al,0),Rx(-e)@Rz(-k*sp*.5)); M.bone('ha'+n,'fo'+n,(0,-.32*al,0),I3)
+        l=zan*k*st+(.3*h if k!=kw else -.25*h); kn=(.6+enc*3)*max(0,k*s.ct)*wk+enc*3.2*wk+.2*h*(k!=kw); ab=g('ab',.21)
+        if q=='estoc': l=zan*k*st+(.62*h if k!=kw else -.5*h)+(-.1*w if k!=kw else .1*w); kn=(.6+enc*3)*max(0,k*s.ct)*wk+enc*3.2*wk+.25*h*(k!=kw)
+        elif q=='salto': l+=sal*(2.2 if k!=kw else -.6); kn+=sal*3+.3*h
+        elif q in ('alza','doble'): l+=du*2; kn+=du*4.4
+        M.bone('th'+n,'root',(k*g('lx',.18),-.03,0),Rx(-l)@Rz(k*ab)); M.bone('sn'+n,'th'+n,(0,-.27*g('ls',1.3),0),Rx(l*.45+kn+.04)@Rz(-k*ab*.8))
+    M.ground([('sn'+n,(0,-.385,z)) for n in 'LR' for z in (-.08,.22)]); M.dy+=sal+bot*abs(s.ct)*wk
 def mundo(M,b,p,d,up=(0,0,1)): R=M.B[b][0]; R=R/ln(R[:,0]); M.na=getattr(M,'na',0)+1; return M.bone('ar' if M.na==1 else f'ar{M.na}',b,p,R.T@look(d,up))   # hueso con dirección absoluta
 def arma(M,s,r=(.78,-.62,.3)):
-    k=M.kw; w,h=min(1,s.wind),min(1,s.hit); d=V(k*r[0],r[1],r[2])*(1-w)*(1-h)+V(k*.3,.9,-.4)*w+V(k*.1,-.2,1)*h; return mundo(M,'ha'+('L' if k<0 else 'R'),(0,-.05,.03),d/ln(d))
+    k=M.kw; w,h=min(1,s.wind),min(1,s.hit); q=getattr(M,'atq','')
+    if q=='doble' and s.a=='atk':
+        a=[0,0,0,.6,1,.55,.2,0][s.i]; w=[.5,1,1,.3,0,0,0,0][s.i]; h=a
+        if getattr(M,'mano2',0): w=[.3,.8,1,.9,1,.6,0,0][s.i]; h=[0,0,0,0,.0,.45,1,.5][s.i]
+    A,B={'estoc':((.18,.02,1),(.02,.0,1)),'barrido':((1.,.15,.1),(-.55,-.06,1.)),'alza':((.35,-.8,-.5),(.05,1.,.4)),'salto':((.12,.75,-.7),(.05,-.55,.85)),'giro':((1.,.05,-.1),(1.,.05,.15)),'doble':((.75,.6,-.2),(-.6,-.25,.8))}.get(q,((.3,.9,-.4),(.1,-.2,1)))
+    e=(1-w)*(1-h); d=V(k*r[0],r[1],r[2])*e+V(k*A[0],*A[1:])*w+V(k*B[0],*B[1:])*h
+    if q=='giro' and s.a=='atk': d=V(k*r[0],r[1],r[2])*e+Ry(M.giro)@(d-V(k*r[0],r[1],r[2])*e)
+    return mundo(M,'ha'+('L' if k<0 else 'R'),(0,-.05,.03),d/ln(d))
 def puno(M,n,k,mt,z=1.,ud=None): M.add('ha'+n,mt,[Ell((0,-.05*z,.01),(.095*z,.1*z,.105*z))]+[Cap((x*z,-.035*z,.1*z),(x*z,-.12*z,.075*z),.036*z,.034*z) for x in (-.055,0,.055)]+[Cap((-k*.09*z,-.02*z,.03*z),(-k*.05*z,-.07*z,.12*z),.036*z,.03*z)],.012)
 def guante(M,n,mt,ri,r=.115,L=.3,pu=False):
     M.add('fo'+n,mt,Cone((0,-L,0),(0,-.0,0),r*.95,r*1.32),0,.004,9); M.add('fo'+n,ri,[Tor((0,-L+.02,0),r,.024,None,Rx(H)),Tor((0,-.02,0),r*1.3,.024,None,Rx(H))]); pu and M.add('fo'+n,mt,Cap((0,-.03,-.1),(0,.13,-.2),.06,.012))

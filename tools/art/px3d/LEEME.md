@@ -22,3 +22,8 @@ Tandas nuevas (8.26): un archivo `src/…_v824a_px3_dataN.js` por tanda; `releas
 ## Caminata (8.30)
 
 El pie va hacia **delante en el aire** y hacia **atrás apoyado**. Hasta la 8.29 `pata` (comun.py) y `patas` (modelos_03) lo hacían al contrario y 66 enemigos parecían andar hacia atrás. Las hojas ya publicadas se pasan al revés en el juego (`PX3_REV`, `src/…_v824b_px3.js`); las que se empaqueten desde ahora llevan `pf: 1` y no se invierten. Para comprobar un modelo: la altura del pie y su velocidad hacia delante deben subir a la vez.
+
+## Gestos: ataque y caminata (8.31)
+
+`gestos.py` dice cómo ataca y cómo camina cada humano (`heroe`: tajo, estoc, barrido, alza, salto, giro, doble · normal, sigilo, marcha, pesado, cojo, corre) y cada cuadrúpedo (`cuad`: zarpa, embiste, brinco, muerde, alzado · normal, trote, acecho). **Un enemigo nuevo de esas familias lleva su línea ahí**, distinta de la de sus vecinos de zona. Los gólems tienen los suyos en `modelos_02_golems.py` (`atk=`).
+Para volver a dibujar uno que ya está en el juego sin que cambie de tamaño: `rehornear.py carpeta ids` (mide su hoja publicada y repite la escala). Al empaquetarlo, quitar su línea vieja de `src/*_v824a_px3_data*.js` y su nombre de `PX3_REV`.

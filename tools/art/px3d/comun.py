@@ -11,12 +11,20 @@ def ojos(M,b,L,mt='ojr',e=.6,mir=True):
         for k in ((-1,1) if mir and x else (1,)): M.add(b,mt,Ell((k*x,y,z),(r,ry,r*.7)),0,e=e)
 def ojo(M,b,x,y,z,r,iris='tinta',blanco='blanco',k=None,giro=.5):   # ojo grande con brillo
     for q in ((-1,1) if k is None else (k,)): M.add(b,iris,Ell((q*x,y,z),(r,r*1.15,r*.75))); M.add(b,blanco,Ell((q*x-r*.25,y+r*.45,z+r*.55),(r*.36,r*.36,r*.3)))
-def cuad(M,s,h=.55,rear=.35,z=.4,bob=.03):   # cuerpo de cuadrúpedo mirando a +z
-    return M.bone('b','w',(0,h+.02*s.br+bob*abs(s.st)*s.wk+.1*s.wind-.05*s.hit-.05*s.hurt,z*s.hit-.12*s.wind-.12*s.hurt),Rx(-rear*s.wind+.14*s.hit-.18*s.hurt)@Rz(.035*s.st))
+def cuad(M,s,h=.55,rear=.35,z=.4,bob=.03):   # cuerpo de cuadrúpedo mirando a +z (gesto de ataque y caminata en gestos.py)
+    from gestos import gesto
+    q,an=gesto(M); w,g=s.wind,s.hit; i=s.i if s.a=='atk' else 0; at=s.a=='atk'; y=.1*w-.05*g; dz=z*g-.12*w; pi=-rear*w+.14*g; ya=ro=0.; M.sy=M.sz=0.
+    if q=='embiste': y=-.05*w; dz=1.35*z*g-.28*w; pi=.3*w-.06*g; ro=.05*g; M.sz=.25*g
+    elif q=='brinco' and at: M.sy=[0,0,-.0,.22,.36,.06,0,0][i]; y=[-.05,-.13,-.16,-.02,.0,-.08,-.04,0][i]+M.sy; pi=[.05,.12,.14,-.45,-.12,.3,.12,0][i]; dz=[-.05,-.16,-.2,.02,.35,.5,.3,.08][i]; M.sz=[0,0,0,.12,.4,.45,.28,.08][i]
+    elif q=='zarpa': pi=-rear*.8*w+.2*g; ya=.4*w-.5*g; ro=-.12*w+.14*g
+    elif q=='muerde' and at: k=[0,-.5,-1,.9,-.3,1,.5,.1][i]; y=-.04*abs(k); dz=.24*k+.06; pi=.1*k; ya=[0,.1,.18,-.05,-.2,.05,0,0][i]
+    elif q=='alzado': y=.24*w-.08*g; pi=-1.45*rear*w+.16*g; dz=.8*z*g-.2*w
+    y+={'trote':.045*abs(s.ct)*s.wk,'acecho':-.07*s.wk}.get(an,0.); pi+=(.05*s.s2 if an=='trote' else .07 if an=='acecho' else 0)*s.wk
+    return M.bone('b','w',(0,h+.02*s.br+bob*abs(s.st)*s.wk*(an!='acecho')+y-.05*s.hurt,dz-.12*s.hurt),Rx(pi-.18*s.hurt)@Ry(ya)@Rz(.035*s.st*(2.2 if an=='acecho' else 1)+ro))
 def pata(M,s,b,mt,H,x,z,ph,r=.08,bend=-1,pie=None,gar=None,sg=(.5,.85),alza=0,r2=None,pz=.1,ng=3,paso=.16,largo=.14):
     """pata de H (cadera en coords del hueso) a un pie apoyado en el suelo en (x,0,z) del mundo; bend: rodilla hacia -z/+z"""
     R,o=M.B[b]; r2=r2 or r*.7; pie=pie or mt; lf=max(0,np.sin(s.t+ph))*.15*s.wk; dz=-paso*np.cos(s.t+ph)*s.wk; q=alza*s.wind; h=alza*s.hit
-    w=V(x,pz*.62+lf+.42*q+.12*h*(s.i<5),z+dz+.14*q+.38*h); E=loc(M,b,w); H=V(*H); m=(H+E)/2; d=E-H; L=max(float(ln(H-V(0,o[1]*sg[1]*0,0)-E)),1e-3); T=(o[1]+abs(H[1])*0)*sg[1]+.02; T=max(T,L*1.03); off=np.sqrt(max((T/2)**2-(L/2)**2,0)); n=np.cross(d,V(1,0,0)); n=n/max(ln(n),1e-3); n=n*(1 if n[2]>0 else -1)*bend; K=m+n*min(off,.24)
+    w=V(x,pz*.62+lf+.42*q+.12*h*(s.i<5)+getattr(M,'sy',0),z+dz+.14*q+.38*h+getattr(M,'sz',0)); E=loc(M,b,w); H=V(*H); m=(H+E)/2; d=E-H; L=max(float(ln(H-V(0,o[1]*sg[1]*0,0)-E)),1e-3); T=(o[1]+abs(H[1])*0)*sg[1]+.02; T=max(T,L*1.03); off=np.sqrt(max((T/2)**2-(L/2)**2,0)); n=np.cross(d,V(1,0,0)); n=n/max(ln(n),1e-3); n=n*(1 if n[2]>0 else -1)*bend; K=m+n*min(off,.24)
     M.add(b,mt,[Cap(H,K,r*1.35,r),Cap(K,E,r,r2)],.03); f=M.bone(f'pf{len(M.P)}','w',tuple(w-V(0,pz*.62,0)),Rx(-.5*lf*5*.3)); M.add(f,pie,Ell((0,pz*.6,largo*.35),(r2*1.5,pz*.62,largo)))
     if gar: [M.add(f,gar,Cap((r2*1.0*u,pz*.45,largo*1.05),(r2*1.15*u,pz*.12,largo*1.5),r2*.4,.006)) for u in np.linspace(-1,1,ng)]
     return f

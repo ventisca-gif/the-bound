@@ -73,9 +73,14 @@ def espada(M,s,b='qace',g='qoro',L=1.1,w=.095,e=None,c=None):
     c=c or arma(M,s,(.74,-.62,.36)); M.add(c,'qcuo',Pri((0,-.2,0),(0,.06,0),.032,.032,5)); M.add(c,g,[Pri((-.17,.09,0),(.17,.09,0),.042,.042,4,.7,.78),Bol((0,-.22,0),(.048,.048,.048),5)]); M.add(c,b,Poly([(-w,.12),(w,.12),(w*1.05,L*.78),(0,L),(-w*1.05,L*.78)],.022,rnd=0,bev=.07),0,**({'e':e} if e else {})); return c
 def curva(M,s,b='qace',L=.95,c=None,g='qoro'):   # cimitarra o alfanje
     c=c or arma(M,s,(.74,-.62,.36)); M.add(c,'qcuo',Pri((0,-.18,0),(0,.06,0),.03,.03,5)); M.add(c,g,Pri((-.12,.08,0),(.12,.08,0),.036,.036,4,.7,.78)); M.add(c,b,Poly([(-.05,.1),(.05,.1),(.1,L*.45),(.03,L*.8),(-.14,L),(-.12,L*.7),(-.06,L*.4)],.02,rnd=0,bev=.05)); return c
-def otra(M,s,r=(.7,-.66,.3)):   # segunda arma en la otra mano
-    k=-M.kw; w,h=min(1,s.wind),min(1,s.hit); d=V(k*r[0],r[1],r[2])*(1-w)*(1-h)+V(k*.5,.6,-.3)*w+V(k*.15,-.25,1)*h; return mundo(M,'ha'+('L' if k<0 else 'R'),(0,-.05,.03),d/ln(d))
-def vara(M,s,a='qcue',L=.62,p=1.): w,h=min(1,s.wind),min(1,s.hit); k=M.kw; d=V(k*(.08+.1*w),1,.05-.25*w+1.1*h); c=mundo(M,'haL' if k<0 else 'haR',(0,-.05,.05),d/ln(d)); M.add(c,a,Pri((0,-L,0),(0,L*p,0),.03,.03,5)); return c
+def otra(M,s,r=(.7,-.66,.3)):   # segunda arma en la otra mano (mismo gesto que la principal)
+    M.kw=-M.kw; M.mano2=1; c=arma(M,s,r); M.kw=-M.kw; M.mano2=0; return c
+def vara(M,s,a='qcue',L=.62,p=1.):
+    w,h=min(1,s.wind),min(1,s.hit); k=M.kw; q=getattr(M,'atq',''); e=(1-w)*(1-h); D=V(k*.08,1,.05)
+    A,B={'alza':((.1,1,.5),(.05,1,-.12)),'salto':((.1,1,-.2),(.05,1,.12)),'barrido':((.95,.6,-.1),(-.9,.55,.55)),'giro':((.8,.7,0),(.8,.65,.1)),'doble':((.5,1,-.25),(-.45,.75,.6)),'estoc':((.1,.25,1),(.02,.3,1))}.get(q,((.18,1,-.2),(.08,1,1.15)))
+    d=D*e+V(k*A[0],*A[1:])*w+V(k*B[0],*B[1:])*h
+    if q=='giro' and s.a=='atk': d=D*e+Ry(M.giro)@(d-D*e)
+    c=mundo(M,'haL' if k<0 else 'haR',(0,-.05,.05),d/ln(d)); M.add(c,a,Pri((0,-L,0),(0,L*p,0),.03,.03,5)); return c
 def escudo(M,s,a,tr,em,k=1,forma=0): c=M.bone('es','foR' if k>0 else 'foL',(k*.1,-.2,.1),Ry(k*.35)@Rx(.25)); P=[(-.22,.26),(.22,.26),(.23,-.05),(0,-.36),(-.23,-.05)]; M.add(c,tr,Poly([(x*1.13,y*1.1) for x,y in P],.025,(0,0,.04),rnd=0)); M.add(c,a,Poly(P,.045,(0,0,.045),rnd=0)); em and M.add(c,em,[Box((0,.02,.095),(.014,.17,.012),.002),Box((0,.12,.095),(.12,.014,.012),.002),Pri((-.12,.0,.095),(-.12,.045,.095),.05,.05,5),Pri((.12,.0,.095),(.12,.045,.095),.05,.05,5)]); return c
 HU={}
 def hum(id,**k): HU[id]=k; return modelo(id,fin='poli',**k)
