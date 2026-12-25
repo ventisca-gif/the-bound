@@ -33,7 +33,7 @@ function x16Left() { if (!xmLive()) return []; const S = xmS(); if (S.st === 5 &
 hookAfter('xmDaily', (D) => { if (!D || D.done || D.x16) return; D.x16 = 1; if (D.who.every(k => XM_DPOOL.includes(k))) return; const keep = D.got.filter(k => XM_DPOOL.includes(k)), pool = XM_DPOOL.filter(k => NPCS[k] && !keep.includes(k));
   D.got = keep; D.who = keep.concat(pool.slice(0, Math.max(0, 4 - keep.length))); markDirty(); });
 function x16Near() { const P = G.P, left = x16Left(); let best = null, bd = 1e9; for (const k of left) { const p = npcWorldPos(k); if (!p) continue; const d = Math.hypot(p[0] - P.x / 16, p[1] - P.y / 16); if (d < bd) { bd = d; best = k; } } return best; }
-hookAround('guideTarget', (next) => { try { const P = G.P, M = G.map; if (P && M && M.isWorld && xmLive()) { const left = x16Left(); if (left.length && Math.hypot(P.x / 16 - XM_ALB.portal[0], P.y / 16 - XM_ALB.portal[1]) < 70) { const k = x16Near();
+hookAround('guideTarget', (next) => { try { const P = G.P, M = G.map; const tq = P && M && M.isWorld && xmLive() && xmEvTracked(); if (tq && (tq.id === 'xm_story' || tq.id === 'xm_daily')) { const left = x16Left(); if (left.length && Math.hypot(P.x / 16 - XM_ALB.portal[0], P.y / 16 - XM_ALB.portal[1]) < 70) { const k = x16Near();
   if (k) return { npc: k, label: '🎁 ' + NPCS[k].n + ' · ' + (X16_WHERE[k] || L2('Aldea Albor', 'Albor Village')) }; } } } catch (e) { errOnce('x16g', e); } return next(); });
 // los vecinos que esperan regalo no se van de paseo
 let _x16T = 0; V33_TICKS.push(dt => { _x16T += dt || 0; if (_x16T < 1) return; _x16T = 0; const M = G.map; if (!M || !M.isWorld) return; const left = x16Left();

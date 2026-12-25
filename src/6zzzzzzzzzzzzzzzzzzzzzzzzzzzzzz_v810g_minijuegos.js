@@ -62,9 +62,13 @@ WORLD_DRAW.push((cx, cy) => { const A = ACT; if (A.k !== 'xmwrap') return; const
 // ---------------- GUERRA DE BOLAS DE NIEVE ----------------
 XACT.xm_fuerte = [() => '❄ ' + L2('Guerra de bolas de nieve', 'Snowball fight'), 'snow', () => xmSnowStart()];
 hookAfter('xmMakePolo', (M) => { if (!M || M.xmFort) return; M.xmFort = 1; xmPut(M, 'cartel', 14, 41, { xact: 'xm_fuerte' }); });
+// te coloca en la casilla libre más cercana, con sitio para salir por los cuatro lados: nunca dentro de un muro, muñeco o cartel
+function xmPon(M, tx, ty) { const P = G.P, L = M.lvl[ty * M.w + tx], lib = (x, y) => !blockedFor(M, x, y, L), ab = (x, y) => lib(x, y) && lib(x - 1, y) && lib(x + 1, y) && lib(x, y - 1) && lib(x, y + 1);
+  let b = null; for (const f of [ab, lib]) { for (let r = 0; r < 12 && !b; r++) for (let y = ty - r; y <= ty + r && !b; y++) for (let x = tx - r; x <= tx + r; x++) if (Math.max(Math.abs(x - tx), Math.abs(y - ty)) === r && f(x, y)) { b = [x, y]; break; } if (b) break; }
+  if (!b) b = [tx, ty]; P.x = b[0] * 16 + 8; P.y = b[1] * 16 + 8; P.L = L; P.vx = P.vy = 0; }
 function xmSnowStart() { const P = G.P, M = G.map; if (actBusy() || !M || M.id !== 'xm_polo') return; if (P.mount) { P.mount = null; calcStats(P); }
-  P.x = 12 * 16 + 8; P.y = 40 * 16 + 4; P.dir = 'up'; const foes = [];
-  for (let k = 0; k < 4; k++) { const e = spawnNPC('xm_elf' + (k + 4), (6 + k * 4) * 16 + 8, 34 * 16 + 8, M.id, { face: 'down' }); if (!e) continue; e.scene = 1; e.xmTarget = 1; e.xmSnow = 1; e.noTag = 1; e.bx = e.x; e.ph = Math.random() * 6; e.cd = 1.5 + Math.random() * 2; foes.push(e); }
+  xmPon(M, 14, 39); P.dir = 'up'; const foes = [];   // 8.32: (12,40) caía dentro del muro de nieve y no te dejaba moverte sin dash
+  for (let k = 0; k < 4; k++) { const e = spawnNPC('xm_elf' + (k + 4), (6 + k * 4) * 16 + 8, 34 * 16 + 8, M.id, { face: 'down' }); if (!e) continue; e.scene = 1; e.xmTarget = 1; e.xmSnow = 1; e.noTag = 1; e.bx = e.x; e.ph = Math.random() * 6; e.cd = 2.5 + Math.random() * 2; foes.push(e); }
   Object.assign(ACT, { k: 'xmsnow', t: 0, hits: 0, got: 0, foes, onAtk: () => { if (P.busy > 0) return true; setAnim(P, 'cast'); P.busy = 0.28; xmThrow(P, xmDirAng(P.dir === 'down' ? 'up' : P.dir), 220, 'P'); return true; } });
   banner('❄ ' + L2('¡Guerra de bolas de nieve!', 'Snowball fight!'), L2('Muévete y pulsa ⚔ para lanzar. 10 impactos antes de recibir 6.', 'Move and press ⚔ to throw. 10 hits before you take 6.')); }
 V33_TICKS.push(dt => { const A = ACT; if (A.k !== 'xmsnow') return; dt = dt || 0.016; const P = G.P, S = xmS(); A.t += dt;

@@ -34,7 +34,7 @@ with sync_playwright() as p:
             if not any(x[0] for x in st): break
         puente(1200); T = [q.evaluate('TXG') for q in pg]; ok(k + ': mismas frases', T[0] == T[1] and len(T[0]) > 2, (len(T[0]), len(T[1]))); T[0] != T[1] and print(T); st = [q.evaluate(ST) for q in pg]; ok(k + ': termina en los dos y pelean', not st[0][0] and not st[1][0] and st[0][6] == st[1][6] == 'fight', (st[0][6], st[1][6]))
     # saltar por votos
-    nace('desatado', 0); puente(3500); pg[1].click('#xmCine .xcskip'); puente(700); a, c = [q.evaluate(ST) for q in pg]; ok('un voto no la quita', a[0] and c[0], (a[4], c[4])); pg[0].click('#xmCine .xcskip'); puente(1200); a, c = [q.evaluate(ST) for q in pg]; ok('dos votos la quitan', not a[0] and not c[0])
+    nace('desatado', 0); puente(3500); v = [q.evaluate('[escIn().length, Math.max(...[...G.remote.values()].map(r => performance.now() - r.esT))]') for q in pg]; ok('en plena escena siguen viéndose', all(x[0] == 1 and x[1] < 2500 for x in v), v); pg[1].click('#xmCine .xcskip'); puente(700); a, c = [q.evaluate(ST) for q in pg]; ok('un voto no la quita', a[0] and c[0], (a[4], c[4])); pg[0].click('#xmCine .xcskip'); puente(1200); a, c = [q.evaluate(ST) for q in pg]; ok('dos votos la quitan', not a[0] and not c[0])
     # quien llega tarde no la ve
     pg[1].evaluate("()=>{M.escD=0; M.state='chase'}"); puente(1200); ok('llegar tarde: directo a pelear', not pg[1].evaluate('XCN.on'))
     ok('sin errores', not er, er[:4]); b.close()

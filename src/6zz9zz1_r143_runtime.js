@@ -5,7 +5,7 @@ const R143_PROTECTED={drawHero,npcAtlas,heroLook,buildHeroAtlas,npcs:Object.entr
 const R143_EXCLUDED=['slime_v','slime_a','imitador','B_nihil','B_lienya'];
 for(const S of R143_DESIGNS){if(R143_EXCLUDED.includes(S.id))throw Error('Excluded redesign '+S.id);const D=S.boss?BOSSES[S.id.slice(2)]:MOBS[S.id];if(!D)throw Error('Unknown redesign '+S.id);S.originalArt=D.art;const art=D.art.slice();Object.defineProperty(art,'r143',{value:S.id,enumerable:false});D.art=art;}
 const R143_IMAGES=new Map(),R143_ATLASES=new Map(),R143_FRAMES=new Map();
-const R143_LIMIT={images:16*1024*1024,atlases:24*1024*1024,frames:30*1024*1024};
+const R143_LIMIT={images:16*1024*1024,atlases:24*1024*1024,frames:(navigator.deviceMemory<4?30:48)*1024*1024};
 const R143_BYTES={images:0,atlases:0,frames:0};
 function r143Get(m,k){const v=m.get(k);if(!v)return null;m.delete(k);m.set(k,v);return v.value;}
 function r143Put(m,k,value,bytes,kind){if(m.has(k)){R143_BYTES[kind]-=m.get(k).bytes;m.delete(k);}m.set(k,{value,bytes});R143_BYTES[kind]+=bytes;while(R143_BYTES[kind]>R143_LIMIT[kind]&&m.size>1){const key=m.keys().next().value;R143_BYTES[kind]-=m.get(key).bytes;m.delete(key);}return value;}
@@ -83,19 +83,43 @@ const r143Job=(A,col,row,source)=>{const P=r143Pose(col);return r143Warp(R143_OF
 function r143Make(A,col,row,source,ya){const c=ya||r143Job(A,col,row,source)(0);
  if(A.r143Tint){const g=c.getContext('2d');g.globalCompositeOperation='source-atop';g.fillStyle='rgba(35,110,220,.48)';g.fillRect(0,0,c.width,c.height);}
  r143Native(A,col,row,c);return r143Put(R143_FRAMES,r143Key(A,col,row),c,c.width*c.height*4,'frames');}
-const R143_Q=new Map();let r143Busy=0;
+// 8.32 · Con muchos tipos a la vez el teléfono no llegaba a preparar los cuadros y se veían quietos «como un PNG» (10 tipos: 72 %
+// quietos a los 30 s). Ahora los calcula otro hilo (Worker) con las mismas funciones; si no hay, se sigue haciendo aquí a ratos.
+const R143_Q=new Map(),R143_Q2=new Map(),R143_ORD=[0,4,2,6,1,3,5,7];let r143Busy=0;   // Q: lo que se está viendo; Q2: lo que se adelanta
+const R143_W={w:null,st:0,ids:[],step:{},wait:new Map()};
+function r143Worker(){const W=R143_W;if(W.st)return W.st>0;try{
+ const set=(n,x)=>'const '+n+'=new Set('+JSON.stringify([...x])+');',src=set('R143_IGUAL',R143_IGUAL)+set('R143_IZQ',R143_IZQ)+set('R143_LADO',R143_LADO)+'const R143_MOV='+JSON.stringify(R143_MOV)+',r143Mov='+r143Mov+',r143Sm='+r143Sm+',SRC={};'
+  +'const r143Pix=(S,source,pose,flip)=>source.pix[pose+(flip?"f":"")];const mkCanvas=(w,h)=>({width:w,height:h,getContext(){const c=this;return{putImageData(im,x,y){c.D=new Uint32Array(im.data.buffer);c.N=im.width;c.py=-y}}}});'+r143Antes+';'+r143Warp+';'
+  +'onmessage=e=>{const m=e.data;if(m.del){delete SRC[m.del];return}if(m.pix){SRC[m.id]={S:m.S,pix:m.pix};return}const q=SRC[m.id],c=q&&r143Warp(q.S,q,m.dir,m.anim,m.f)(0);if(!c){postMessage({k:m.k});return}'
+  +'const D=c.D,N=c.N;let x0=N,x1=-1,y0=N,y1=-1;for(let y=c.py;y<c.py+c.height&&y<N;y++)for(let x=0;x<N;x++)if(D[y*N+x]>>>24){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}if(x1<0){x0=y0=x1=y1=0}'
+  +'const w=x1-x0+1,h=y1-y0+1,o=new Uint32Array(w*h);for(let y=0;y<h;y++)o.set(D.subarray((y0+y)*N+x0,(y0+y)*N+x0+w),y*w);postMessage({k:m.k,ox:x0,oy:y0,w,h,b:o.buffer},[o.buffer])}';
+ const w=W.w=new Worker(URL.createObjectURL(new Blob([src],{type:'text/javascript'})));W.st=1;
+ w.onmessage=e=>{const m=e.data,j=W.wait.get(m.k);W.wait.delete(m.k);if(j&&m.b&&!R143_FRAMES.has(m.k)){const c=mkCanvas(m.w,m.h);c.ox=m.ox;c.oy=m.oy;c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(m.b),m.w,m.h),0,0);r143Make(j[0],j[1],j[2],null,c);}r143Kick();};
+ w.onerror=e=>{if(e&&e.preventDefault)e.preventDefault();W.st=-1;for(const[k,j]of W.wait)R143_Q.set(k,j);W.wait.clear();r143Kick();};
+}catch(x){W.st=-1;}return W.st>0;}
+// manda al otro hilo los píxeles de las poses (una por turno, para no dar tirones); true cuando ya las tiene
+function r143Send(S,source){const W=R143_W,i=W.ids.indexOf(S.id);if(i>=0){if(i<W.ids.length-1){W.ids.splice(i,1);W.ids.push(S.id);}return true;}
+ const n=W.step[S.id]|0;if(n<6){r143Pix(S,source,n<5?n:4,n===5);W.step[S.id]=n+1;return false;}
+ const pix={};for(const k of['0','1','2','3','4','4f'])pix[k]=source.pix&&source.pix[k]||r143Pix(S,source,+k[0],k==='4f');
+ W.w.postMessage({id:S.id,S:{id:S.id,cell:S.cell,fit:S.fit,movement:S.movement},pix});W.ids.push(S.id);W.step[S.id]=0;if(W.ids.length>16)W.w.postMessage({del:W.ids.shift()});return true;}
 let r143Cur=null;
-function r143Work(){r143Busy=0;if(!r143Cur){const e=R143_Q.entries().next().value;if(!e)return;R143_Q.delete(e[0]);const[A,col,row]=e[1],source=r143Source(R143_OF.get(A.r143));if(source.ready&&!R143_FRAMES.has(e[0]))r143Cur={A,col,row,source,job:r143Job(A,col,row,source)};}
+function r143Work(){r143Busy=0;
+ if(r143Worker()){while(R143_W.wait.size<6){const Q=R143_Q.size?R143_Q:R143_Q2,e=Q.entries().next().value;if(!e)return;const k=e[0],[A,col,row]=e[1],S=R143_OF.get(A.r143),source=r143Source(S);
+   if(R143_FRAMES.has(k)){Q.delete(k);continue;}if(!source.ready){Q.delete(k);continue;}
+   let ok;try{ok=r143Send(S,source);}catch(x){R143_W.st=-1;break;}if(!ok)break;
+   Q.delete(k);const P=r143Pose(col);R143_W.wait.set(k,e[1]);R143_W.w.postMessage({k,id:S.id,dir:['down','left','right','up'][row]||'down',anim:P[0],f:P[1]});}
+  if(R143_W.wait.size<6)r143Kick();return;}
+ if(!r143Cur){const Q=R143_Q.size?R143_Q:R143_Q2,e=Q.entries().next().value;if(!e)return;Q.delete(e[0]);const[A,col,row]=e[1],source=r143Source(R143_OF.get(A.r143));if(source.ready&&!R143_FRAMES.has(e[0]))r143Cur={A,col,row,source,job:r143Job(A,col,row,source)};}
  if(r143Cur){const J=r143Cur;try{const c=J.job(3);if(c){r143Cur=null;r143Make(J.A,J.col,J.row,J.source,c);}}catch(x){r143Cur=null;errOnce('r143 '+J.A.r143,x);}}r143Kick();}
-function r143Kick(){if(!r143Busy&&(r143Cur||R143_Q.size)){r143Busy=1;setTimeout(r143Work,12);}}
-function r143Want(A,col,row){const k=r143Key(A,col,row);if(!R143_FRAMES.has(k)&&!R143_Q.has(k)){R143_Q.set(k,[A,col,row]);r143Kick();}}
+function r143Kick(){if(!r143Busy&&(r143Cur||R143_Q.size||R143_Q2.size)&&R143_W.wait.size<6){r143Busy=1;setTimeout(r143Work,R143_W.st>0?4:12);}}
+function r143Want(A,col,row,luego){const k=r143Key(A,col,row);if(R143_FRAMES.has(k)||R143_Q.has(k)||R143_W.wait.has(k))return;if(luego){if(R143_Q2.has(k))return;R143_Q2.set(k,[A,col,row]);}else{R143_Q2.delete(k);R143_Q.set(k,[A,col,row]);}r143Kick();}
 function r143Cell(A,col,row,sourceOverride){if(A.r143Mirror)return null;const source=sourceOverride||r143Source(R143_OF.get(A.r143));if(!source.ready)return null;
  const c=r143Get(R143_FRAMES,r143Key(A,col,row));if(c){r143Native(A,col,row,c);return c;}
  if(col===15)return r143Make(A,col,row,source);
- // falta: se pide la animación entera de esa dirección y mientras se dibuja el reposo
- const a=col<8?0:col<15?8:col<19?15:19,b=a===0?8:a===8?15:a===15?19:20;r143Want(A,col,row);for(let i=a;i<b;i++)r143Want(A,i,row);return r143Get(R143_FRAMES,r143Key(A,15,row))||r143Make(A,15,row,source);}
+ // falta: se pide la animación entera de esa dirección y mientras se dibuja el último cuadro listo (o el reposo)
+ const a=col<8?0:col<15?8:col<19?15:19,b=a===0?8:a===8?15:a===15?19:20;const n=b-a;if(n>1){r143Want(A,col,row);for(const i of R143_ORD)if(i<n)r143Want(A,a+i,row);if(a!==8)for(let j=1;j<n;j++){const v=r143Get(R143_FRAMES,r143Key(A,a+(col-a-j+n)%n,row));if(v)return v;}}else r143Want(A,col,row);return r143Get(R143_FRAMES,r143Key(A,15,row))||r143Make(A,15,row,source);}
 // dibuja el cuadro donde iría la celda (x, y, w, h); k = tamaño en pantalla de un píxel de la lámina
-function r143Draw(c,A,F,x,y,w,h){const q=w/A.fw,k=r143Scale(A)*q,p=c===ctx?HDS:1;c.save();c.imageSmoothingEnabled=k*p<.95&&!R143_IGUAL.has(A.r143);c.drawImage(F,x+A.ax*q-72*k,y+A.ay*q-(132-F.oy)*k,F.width*k,F.height*k);c.restore();}
+function r143Draw(c,A,F,x,y,w,h){const q=w/A.fw,k=r143Scale(A)*q,p=c===ctx?HDS:1;c.save();c.imageSmoothingEnabled=k*p<.95&&!R143_IGUAL.has(A.r143);c.drawImage(F,x+A.ax*q-(72-(F.ox||0))*k,y+A.ay*q-(132-F.oy)*k,F.width*k,F.height*k);c.restore();}
 function r143Native(A,col,row,frame){const done=A.r143NativeDone||(A.r143NativeDone=new Set()),key=col+':'+row;if(done.has(key))return;const g=A.img.getContext('2d'),x=col*A.fw,y=row*A.fh;g.save();g.beginPath();g.rect(x,y,A.fw,A.fh);g.clip();g.clearRect(x,y,A.fw,A.fh);r143Draw(g,A,frame,x,y,A.fw,A.fh);g.restore();done.add(key);}
 function r143BaseAtlas(A,source){if(A.r143BaseReady||A.r143Mirror)return;for(let row=0;row<4;row++){const c=r143Cell(A,15,row,source);if(c)for(let col=0;col<20;col++){A.r143NativeDone?.delete(col+':'+row);r143Native(A,col,row,c);A.r143NativeDone.delete(col+':'+row);}}A.r143BaseReady=true;}
 {const prev=mobAtlasFor;r143Legacy=prev;mobAtlasFor=function(art){return art?.r143&&R143_OF.has(art.r143)?r143Atlas(art.r143):prev.apply(this,arguments);};}
@@ -112,7 +136,7 @@ const R143_PORT=new Map();
 // 8 cuadros de caminata en lugar de 4: pasan más rápido para que los pies sigan el paso (igual que PX3)
 hookAfter('updateMob',(r,m,dt)=>{const A=m&&m.atlas;if(!A||!A.r143||A.frames!==R143_FR)return;
  // cerca del jugador: se preparan los cuadros de ataque de esa dirección para que el primer golpe ya se vea entero
- const P=G.P;if(P&&!m.dying&&Math.abs(m.x-P.x)<110&&Math.abs(m.y-P.y)<110){const row={down:0,left:1,right:2,up:3}[m.dir]||0,W=A.r143Atk||(A.r143Atk=[0,0,0,0]);if(G.t-W[row]>6||!W[row]){W[row]=G.t||1;for(let c=8;c<15;c++)r143Want(A,c,row);}}
+ const P=G.P;if(P&&!m.dying&&Math.abs(m.x-P.x)<110&&Math.abs(m.y-P.y)<110){const row={down:0,left:1,right:2,up:3}[m.dir]||0,W=A.r143Atk||(A.r143Atk=[0,0,0,0]);if(G.t-W[row]>6||!W[row]){W[row]=G.t||1;for(let c=8;c<15;c++)r143Want(A,c,row,1);}}
  if(m.anim==='walk')m.at+=dt*(R143_IGUAL.has(m.atlas.r143)?1:m.boss?.3:.6);});
 // al aparecer un enemigo se preparan sus cuadros en ratos libres
-hookAfter('spawnMob',e=>{const A=e&&e.atlas;if(!A||!A.r143||A.r143Mirror||A.r143Warm)return;A.r143Warm=1;r143Source(R143_OF.get(A.r143)).promise.then(()=>{for(const row of[0,1,2,3])for(let c=0;c<19;c++)if(c<8||c>14)r143Want(A,c,row);}).catch(()=>{});});
+hookAfter('spawnMob',e=>{const A=e&&e.atlas;if(!A||!A.r143||A.r143Mirror||A.r143Warm)return;A.r143Warm=1;r143Source(R143_OF.get(A.r143)).promise.then(()=>{for(const c of[...R143_ORD,15,17,16,18])for(const row of[0,1,2,3])r143Want(A,c,row,1);}).catch(()=>{});});

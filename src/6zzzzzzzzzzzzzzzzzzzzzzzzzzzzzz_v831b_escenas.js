@@ -38,7 +38,7 @@ hookAfter('showBoss', (r, m) => { if (m) { try { if (escCan(m)) escPlay(m); } ca
 // todos los que la están viendo pulsan Saltar. Quien llega con el combate empezado no la ve: entra directo a pelear.
 const ESG = { sid: '', mid: '', pick: -1, vote: 0, n: 0, seen: new Set(), fin: {} };
 const escMates = () => { const P = G.P, o = []; if (PARTY.id) for (const r of G.remote.values()) if (r.pt === PARTY.id && r.map === P.map && !r.dn && dist(r.x, r.y, P.x, P.y) < 700) o.push(r); return o; };
-const escIn = () => { const o = []; for (const r of G.remote.values()) if (r.pt === PARTY.id && r.esS === ESG.sid && G.t - r.esT < 3) o.push(r); return o; };
+const escIn = () => { const o = []; for (const r of G.remote.values()) if (r.pt === PARTY.id && r.esS === ESG.sid && performance.now() - r.esT < 3000) o.push(r); return o; };
 const escMine = () => !ESG.sid || ESG.sid.split(':')[1] === NET.myId;
 const escWho = () => { if (escMine()) return null; const id = ESG.sid.split(':')[1]; for (const r of G.remote.values()) if (r.id === id) return r; return null; };
 const escLate = m => PARTY.id && (jfFresh(m) || G.t - (ESG.fin[m.mid] === undefined ? -99 : ESG.fin[m.mid]) < 60);
@@ -46,7 +46,7 @@ function escGroup(m, sid) { ESG.mid = m.mid; ESG.pick = -1; ESG.vote = 0; ESG.si
 function escEndG() { if (ESG.sid) { ESG.seen.add(ESG.sid); ESG.fin[ESG.mid] = G.t; } ESG.sid = ''; const b = XCN.el && XCN.el.querySelector('.xcskip'); if (b) b.textContent = L2('Saltar ⏭', 'Skip ⏭'); }
 hookAfter('partyPresence', (r, o) => { if (ESG.sid && XCN.on) o.es = [ESG.mid, ESG.sid, ESG.pick, ESG.vote]; });
 hookAfter('partyRecv', (q, r, pr) => { const e = pr.es, P = G.P; if (!P || !PARTY.id || r.pt !== PARTY.id) return; if (!Array.isArray(e) || typeof e[1] !== 'string' || !/^[ab]:[\w-]{1,24}:\d{1,12}$/.test(e[1]) || !Object.hasOwn(ESJ, e[0])) { if (r.esS) { ESG.fin[r.esM] = G.t; r.esS = ''; } return; }
-  r.esM = e[0]; r.esS = e[1]; r.esT = G.t; r.esV = e[3] ? 1 : 0; const own = e[1].split(':')[1] === r.id;
+  r.esM = e[0]; r.esS = e[1]; r.esT = performance.now(); r.esV = e[3] ? 1 : 0; const own = e[1].split(':')[1] === r.id;
   if (ESG.sid && XCN.on) {
     if (e[0] === ESG.mid && e[1] < ESG.sid && ESG.pick < 0) { const w0 = escWho() || 'P'; ESG.seen.add(ESG.sid); ESG.sid = e[1]; const w = escWho(); if (w) for (const s of [XCN.cur, ...XCN.q]) if (s && s.say === w0 && !s.ask) { s.say = w; s.n = w.name; } if (XCN.cur && XCN.cur.ask) escAskUI(XCN.cur); }   // dos la empezaron a la vez: manda la del líder
     if (e[1] === ESG.sid && own && e[2] >= 0) { ESG.pick = e[2] | 0; if (XCN.cur && XCN.cur.ask) escPick(ESG.pick, 1); }
@@ -73,8 +73,7 @@ hookAfter('xcStart', (r, s) => { if (s.ask) escAskUI(s); else escOps(null);
 hookAfter('xcEnd', () => { escOps(null); escEndG(); ESC.m = null; });
 // el jefe respira mientras habla y hace su gesto una vez al rugir (el mundo está parado: nadie más se mueve)
 hookAfter('sceneUpdate', (r, dt) => { const m = ESC.m; if (!m || !XCN.on) return; dt = dt || 0.016; const n = animN(m, m.anim), f = m.af; stepAnim(m, dt, m.anim === 'atk' ? 7 : 4); if (m.escA && m.af < f) { m.escA = 0; setAnim(m, 'idle'); } });
-// un golpe que ya venía de antes (proyectil, veneno, otro jefe) no hace daño mientras habla; si aun así mueres, la escena se cierra
-hookAround('hurtPlayer', (next, ...a) => XCN.on && ESC.m ? 0 : next(...a));
+// el tiempo se para mientras habla (v832a); si aun así mueres, la escena se cierra
 hookAfter('playerDie', () => { if (XCN.on && ESC.m && G.P && G.P.dead) xcEnd(); });
 // teclado: Intro o espacio para seguir, 1-2 para responder, Esc para saltar
 addEventListener('keydown', e => { if (!XCN.on) return; const k = e.key; if (k === 'Escape') xcSkip(); else if (k === 'Enter' || k === ' ') { if (!e.repeat) xcTap(); } else if (k === '1' || k === '2') escPick(+k - 1); else return; e.preventDefault(); e.stopPropagation(); }, true);

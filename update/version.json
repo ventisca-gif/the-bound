@@ -1,14 +1,14 @@
 {
- "build": 453,
- "ver": "8.31",
+ "build": 454,
+ "ver": "8.32",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86951801,
- "sha256": "5bf8ba8be8dc8010c044cd515a9ba378c8f1e3febf3d04b07ee31c34e926965d",
+ "size": 86262553,
+ "sha256": "93e722c7e9e9f5a250eff53c5a9d428041d8128393092ba282943a887f873e18",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60130571,
- "gzSha256": "23391c8731d552f1721f363e5d25d6ce9e930664c522d67d2b38628e58b74e23",
+ "gzSize": 59607418,
+ "gzSha256": "9f5a15bb8d69bb92430968910395500b131290ae95fa824ab578218d91582615",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -49,21 +49,41 @@
    "f": "enemigos-b5eeff0e70b7.pak",
    "n": 7363520,
    "h": "b5eeff0e70b7302ddb8cd29d4b43ded70ca37e39b4002481f3d208854b642f78"
+  },
+  {
+   "f": "enemigos-784e6cb6a93b.pak",
+   "n": 1631808,
+   "h": "784e6cb6a93b356e6200cfd43375607d720b32ba4de0efdce8e9f42b48f90b56"
+  },
+  {
+   "f": "enemigos-27a589c05251.pak",
+   "n": 3838711,
+   "h": "27a589c05251d8dc85ce45e9189203529d9f223154923355cd8b7822eaf2221e"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎬 Los jefes hablan antes de pelear: 56 jefes de la historia e importantes, del Rey Slime a Nihil, tienen su escena al empezar el combate. A veces eliges qué contestarles y cambia lo que dicen. Se repite cada vez, siempre se puede saltar y en Ajustes puedes dejarla solo la primera vez o quitarla.",
-   "🤝 En grupo, por internet o por WiFi local, la escena sale a la vez para todos los que estáis cerca. Contesta quien la empezó y se salta cuando todos lo pedís.",
-   "✨ Lienya, la Diosa sin Pintar, Nihil, el Ente Oscuro, y el Coloso del Telar están rehechos: frente, perfil y espalda de verdad, y se mueven y atacan con todo el cuerpo.",
-   "👊 Más de 50 enemigos atacan y caminan de forma distinta: estocadas, giros, barridos, golpes hacia arriba, saltos, embestidas, dobles tajos… Unos van agachados, otros marchan, corren, cojean o acechan."
+   "🧵 Las 15 criaturas y los 4 jefes de las Tierras Tejidas (la Hilandera, la Reina Polilla, la Rueca, el Nudo…) están rehechos de cero: se acabaron los píxeles rotos. Tienen frente, perfil y espalda de verdad, caminan y cada uno ataca a su manera.",
+   "✨ Otros 21 enemigos y jefes que eran una lámina casi quieta también son nuevos, con el mismo diseño: Volcanus, Yarak, Baalzor, el Rey Sol de Ixtal, el Devorador Carmesí, el Señor de las Tormentas, el Alfa Nocturno, Kaelyra, la Sierpe de Tormenta, el Alce Velado, las setas…",
+   "⏸️ En las escenas se para el tiempo: enemigos, ataques, venenos y zonas de daño esperan a que termine, también jugando con amigos por internet o por WiFi local. Al acabar tienes 1,5 segundos sin daño para reaccionar.",
+   "🏃 Los enemigos que siguen con su lámina se mueven con más fluidez cuando hay muchos juntos.",
+   "🖥️ Pantalla de inicio: el texto de la versión ya no tapa «Nueva partida».",
+   "➤ La flecha amarilla ya no se va sola al evento de Navidad: sigue tu historia, y lo navideño solo te guía si tú lo eliges. En 📜 Misiones se explica a qué te guía la flecha y cómo cambiarla.",
+   "↺ En Personaje puedes restablecer tus estadísticas por 100.000 de oro: te devuelve los 3 puntos de cada nivel para repartirlos de nuevo. Y ahora puedes ponerlos de 10 en 10, de 100 en 100 o todos de una vez.",
+   "🔧 Al subir de nivel ya no se pierden decimales de tus atributos cada vez que cierras el juego.",
+   "❄️ Guerra de bolas de nieve: ya no empiezas atascado dentro del muro de nieve."
   ],
   "en": [
-   "🎬 Bosses talk before the fight: 56 story and important bosses, from the Slime King to Nihil, now have a scene when the battle starts. Sometimes you choose your answer and what they say changes. It plays every time, you can always skip it, and in Settings you can keep it for the first time only or turn it off.",
-   "🤝 In a group, online or on local WiFi, the scene plays at the same time for everyone nearby. Whoever started it answers, and it is skipped when everyone asks.",
-   "✨ Lienya, the Unpainted Goddess, Nihil, the Dark Entity, and the Loom Colossus are remade: a real front, side and back, and they move and attack with their whole body.",
-   "👊 More than 50 enemies attack and walk in different ways: thrusts, spins, sweeps, uppercuts, leaps, charges, double slashes… Some sneak, others march, run, limp or stalk."
+   "🧵 The 15 creatures and 4 bosses of the Woven Lands (the Spinner, the Moth Queen, the Spinning Wheel, the Knot…) are remade from scratch: no more broken pixels. They have a real front, side and back, they walk, and each one attacks its own way.",
+   "✨ Another 21 enemies and bosses that were an almost still picture are new too, with the same design: Volcanus, Yarak, Baalzor, the Sun King of Ixtal, the Crimson Devourer, the Lord of Storms, the Night Alpha, Kaelyra, the Storm Serpent, the Veiled Elk, the mushrooms…",
+   "⏸️ Time stops during scenes: enemies, attacks, poison and damage zones wait until it ends, also when playing with friends online or on local WiFi. When it ends you have 1.5 seconds without damage to react.",
+   "🏃 Enemies that still use their picture move more smoothly when there are many together.",
+   "🖥️ Title screen: the version text no longer covers “New game”.",
+   "➤ The yellow arrow no longer jumps to the Christmas event on its own: it follows your story, and Christmas quests only lead you if you choose them. 📜 Quests now explains what the arrow points to and how to change it.",
+   "↺ In Character you can reset your stats for 100,000 gold: you get back the 3 points of every level to spend again. You can also add them 10 at a time, 100 at a time or all at once.",
+   "🔧 Levelling up no longer loses fractions of your attributes every time you close the game.",
+   "❄️ Snowball fight: you no longer start stuck inside the snow wall."
   ]
  }
 }
