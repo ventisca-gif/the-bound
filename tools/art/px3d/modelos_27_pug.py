@@ -1,4 +1,4 @@
-# Muestra para Sergio (25 dic 2026): pug como mascota, estilo Esculpido. No está en el juego.
+# 8.33 · Pug Bruno: mascota en estilo Esculpido. Se hornea con tools/art/mascotas/hornear_pugs.py.
 from modelos_04_bestias import *
 @modelo('pug',fitdir='left',size=(64,58))
 def f(M,s):
@@ -8,7 +8,7 @@ def f(M,s):
     cuatro(M,s,'pug',.17,.2,-.32,(-.05,-.04),.072,.095,None,None,pz=.075,largo=.09,paso=.11)
     # cola enroscada sobre el lomo
     w=.12*s.sn(0)*(1+s.wk); M.add('b','pug',chain(lambda t:(.03+.13*np.sin(t*5.6)*(1-.25*t)+w*t,.2+.13-.13*np.cos(t*5.6)*(1-.3*t),-.4-.05*t+.05*np.sin(t*3)),12,.062,.045),.02,.012,16)
-    hw=s.wind; hh=s.hit; M.bone('hd','b',(0,.36,.34),Rx(.03-.25*hw+.22*hh+.03*s.br)@Rz(.05*s.sn(0))*1.12)
+    hw=s.wind; hh=s.hit; ea=1. if s.a=='eat' else 0.; M.bone('hd','b',(0,.36-.3*ea,.34+.1*ea),Rx(.03-.25*hw+.22*hh+.03*s.br+ea*(.55+.1*np.sin(s.i*np.pi/2)))@Rz(.05*s.sn(0))*1.12)
     M.add('hd','pug',[Ell((0,.03,.0),(.3,.27,.26)),Ell((0,-.1,-.02),(.27,.2,.22))],.08,.014,16)
     # máscara negra, hocico chato y carrillos
     M.add('hd','pmas',[Ell((0,-.07,.2),(.165,.13,.1)),Ell((-.1,-.13,.19),(.105,.105,.09)),Ell((.1,-.13,.19),(.105,.105,.09))],.05,.01,14)

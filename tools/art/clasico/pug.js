@@ -1,4 +1,4 @@
-// Muestra para Sergio (25 dic 2026): pug como mascota en estilo The Bound (el original), dibujado por el motor a 2×. No está en el juego.
+// 8.33 · Pug Canela: mascota en estilo The Bound (el original). Se hornea con tools/art/mascotas/hornear_pugs.py.
 CLA.pug = (g, d, p) => { const { el, poly, lin, cur, bola, hebras } = claPen(g), s = d === 'left', up = d === 'up', b = -p.bob, at = p.h, wi = p.w;
   const F = ['#8a6844', '#d2ae80', '#ecd2a8', '#fdf0d6'], O = '#6a4c30', N = ['#120e14', '#2a242c', '#463e4a', '#6c6472'], R = ['#7a1018', '#c8202c', '#f06058'], INK = '#0c0a10';
   // pata corta y gordita, con dedos
@@ -26,7 +26,7 @@ CLA.pug = (g, d, p) => { const { el, poly, lin, cur, bola, hebras } = claPen(g),
   if (s) { const dx = wi * 5 - at * 11, z = p.st * 8; cola(25 + dx * .4, -45 + b, 1); pata(20, -24 + b, z, p.l0 * 5, 9, F[1]); pata(-11 + dx * .5, -24 + b, -z - at * 5, p.l1 * 5 + at * 6, 9, F[1]);
     bola(13 + dx * .4, -31 + b, 20, 16, F); bola(-4 + dx * .7, -33 + b, 20, 18.6, F); el(6 + dx * .5, -20 + b, 21, 4.6, F[0]); el(5 + dx * .5, -21.4 + b, 20, 4.4, F[2]); 
     pata(23, -23 + b, -z, p.l1 * 5, 10.6, F[1]); el(19 + dx * .2, -27 + b, 9.6, 10.4, F[1]); el(17.6 + dx * .2, -29 + b, 6.4, 6.4, F[2]); pata(-8 + dx * .5, -24 + b, z - at * 7, p.l0 * 5 + at * 9, 10.2, F[1]); el(-9 + dx * .7, -28 + b, 8.6, 9, F[1]); el(-10.6 + dx * .7, -30 + b, 5.8, 5.6, F[2]);
-    const hx = -20 + dx * 1.3, hy = -56 + b - wi * 4 + at * 5; collar(hx + 7, hy + 17, 13, -8); cabeza(hx, hy); }
+    const ea = p.eat || 0, hx = -20 + dx * 1.3 - ea * 5, hy = -56 + b - wi * 4 + at * 5 + ea * (21 + 2.4 * Math.sin(p.t * 2)); collar(hx + 7, hy + 17, 13, -8); cabeza(hx, hy); }
   else { const hy = -52 + b - wi * 4 + at * (up ? -4 : 7); for (const k of [-1, 1]) pata(k * 15, -20 + b, k * 1.6, (k < 0 ? p.l1 : p.l0) * 5, 9, F[1]);
     if (up) { cabeza(0, hy - 2); collar(0, hy + 15, 17, 0); } bola(0, -27 + b, 23, 19, F);
     if (up) {  for (const k of [-1, 1]) { pata(k * 13, -19 + b, k, (k < 0 ? p.l0 : p.l1) * 5, 11, F[1]); el(k * 13, -22 + b, 9.4, 9.6, F[1]); el(k * 13 - 1.4, -24 + b, 6.2, 5.8, F[2]); } cola(-2, -31 + b, 1); }
