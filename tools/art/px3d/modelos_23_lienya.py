@@ -3,7 +3,7 @@ from comun import *
 mat('zlp','07060f 100c1c 1c152c 2c2242 44345e 66508a 9478bc','skin'); mat('zlh','4a2c8c 7448bc a074e0 c49cf4 dec2ff f2e6ff ffffff','plain'); mat('zli','2a1658 45288a 6a42b4 9060d4 b48aec d0b0fa','plain'); mat('zlf','3c2478 6c48b0 a07cdc cca8f6 e6d0ff f8f0ff ffffff','plain'); mat('zlg','1c1040 341e68 543494 7a50bc a078dc c4a4f4','plain')
 mat('zlb','24124e 402484 6a40b4 9c70dc d0acfa f6e8ff','metal'); mat('zlc','140c28 241640 3a2462 563888 7c58b0','cloth'); mat('zlt','2090d8 5cd0ff b4f4ff ffffff','glow'); mat('zlo','d8a8ff f4e0ff ffffff ffffff','glow'); mat('zla','7a28e0 a858ff d8a4ff ffffff','glow'); mat('zlx','6a20d0 a860ff e4c0ff ffffff ffffff','crys'); mat('zll','6a4090 9468b8 c49cdc','plain'); mat('zlm','2c1068 4c22a0 7038cc 9858f0 c08cff','plain')
 H=np.pi/2
-mat('zlk','08080e 12121c 1f1f2e 34344a 62628a b8b8e4','metal'); mat('zlr','4a2c86 7a50bc a880dc cdaef4 e6d4ff f8f2ff','cloth'); mat('zlw','4a1e9c 7a3cd0 a868f0 cc9cff e8d0ff','plain')
+mat('zlq','8478b0 b4a8d8 dcd4f2 f4f0ff ffffff ffffff','cloth'); mat('zlk','08080e 12121c 1f1f2e 34344a 62628a b8b8e4','metal'); mat('zlr','4a2c86 7a50bc a880dc cdaef4 e6d4ff f8f2ff','cloth'); mat('zlw','4a1e9c 7a3cd0 a868f0 cc9cff e8d0ff','plain')
 def mecha(s,az,p,L,a0,a1,rizo,w,ph=0,n=17,am=.16,on=.45,lat=0,vu=0,gi=0):
     """mechón: sale de p hacia el azimut az con ángulo a0, cae hasta a1 ondeando y termina en rizo (signo = hacia dónde)"""
     d=V(np.sin(az),0,np.cos(az)); t_=V(np.cos(az),0,-np.sin(az)); q=V(*p); P=[q]; st=L/n; th=a0
@@ -29,11 +29,11 @@ def f(M,s):
     # cuerpo: cintura estrecha, caderas y pecho; corpiño con ribete y tirantes
     M.add('b','zlp',[Ell((0,-.1,-.005),(.17,.13,.135)),Ell((0,.04,.0),(.105,.13,.085))],.09); M.add('to','zlp',[Ell((0,.13,0),(.108,.12,.088)),Ell((0,.27,-.005),(.145,.13,.1)),Cap((-.13,.345,-.01),(.13,.345,-.01),.052,.052),Cap((0,.34,.0),(0,.46,.015),.05,.046)],.05)
     # traje de una pieza: negro con brillo y paneles lila; ribete claro en todo el borde para que se distinga de la piel (Sergio, 25 dic)
-    M.add('to','zlk',[Ell((0,.03,0),(.122,.12,.1)),Ell((0,.14,.002),(.12,.12,.1)),Ell((0,.235,.022),(.15,.085,.108))],.06)
-    M.add('to','zlr',[Ell((k*.1,.13,.028),(.034,.165,.07),None,Rz(-k*.16)) for k in (-1,1)],.02)
-    M.add('to','zlf',[chain(lambda t,k=k:(k*(.0+.15*t),.292+.03*np.sin(t*2.9),.136-.02*t-.075*t*t),7,.0145,.0135) for k in (-1,1)],0); M.add('to','zlf',Tor((0,.31,-.01),.142,.013,None,Rx(H+.12)),0)
-    M.add('to','zlf',[Cap((k*.108,.315,.095),(k*.098,.388,.015),.0125,.0125) for k in (-1,1)]+[Cap((k*.098,.388,.015),(k*.1,.31,-.1),.0125,.0125) for k in (-1,1)],0)
-    M.add('to','zlf',[Cap((k*.034,.235-.052*q,.128-.012*q),(-k*.034,.2-.052*q,.122-.012*q),.0065,.0065) for k in (-1,1) for q in range(3)],0)
+    M.add('to','zlk',[Ell((0,.03,0),(.122,.12,.1)),Ell((0,.14,.002),(.12,.12,.1))],.06); M.add('to','zlq',[Ell((0,.245,.02),(.156,.088,.112)),Ell((0,.21,.012),(.14,.06,.108))],.03)
+    M.add('to','zlr',[Ell((k*.1,.08,.028),(.034,.1,.07),None,Rz(-k*.16)) for k in (-1,1)],.02); M.add('to','zlb',Tor((0,.155,.006),.128,.0125,None,Rx(H)),0)
+    M.add('to','zlb',[chain(lambda t,k=k:(k*(.0+.15*t),.292+.03*np.sin(t*2.9),.136-.02*t-.075*t*t),7,.0145,.0135) for k in (-1,1)],0); M.add('to','zlb',Tor((0,.31,-.01),.142,.013,None,Rx(H+.12)),0)
+    M.add('to','zlb',[Cap((k*.108,.315,.095),(k*.098,.388,.015),.0125,.0125) for k in (-1,1)]+[Cap((k*.098,.388,.015),(k*.1,.31,-.1),.0125,.0125) for k in (-1,1)],0)
+    M.add('to','zlf',[Cap((k*.032,.125-.034*q,.124-.004*q),(-k*.032,.1-.034*q,.121-.004*q),.0065,.0065) for k in (-1,1) for q in range(3)],0)
     M.add('to','zlx',Dia((0,.288,.15),(.026,.038,.02)))
     # cinturón con la gema
     M.add('b','zlb',[Tor((0,-.015,0),.142,.022,None,Rx(H-.1)),Tor((0,-.055,0),.165,.013,None,Rx(H-.16))]); M.add('b','zlb',Dia((0,-.06,.165),(.074,.112,.035))); M.add('b','zlx',Dia((0,-.06,.185),(.046,.076,.036)),0); M.add('b','zlb',Dia((0,-.215,.17),(.022,.055,.018)))

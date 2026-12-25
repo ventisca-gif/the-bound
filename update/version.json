@@ -1,14 +1,14 @@
 {
- "build": 451,
- "ver": "8.29",
+ "build": 452,
+ "ver": "8.30",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 87001784,
- "sha256": "7104261cb1c362acff23b1b08d4b00b5a086e06579ddff4d5bd9ae3eea1bf9e4",
+ "size": 86817136,
+ "sha256": "e486b8be7d4cb8abf3646aeda733ffcc7f2103965d01005a55c14db91d92704c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60187075,
- "gzSha256": "7e27453bc1659c2d439081f91e33e7ee863d6f919b36016bdab776598a81f161",
+ "gzSize": 60042901,
+ "gzSha256": "d84220c2bcd1ecb1b1ba8e16f6bc1c1b4c87f7b38007199371996ff9b14ba690",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -39,17 +39,28 @@
    "f": "enemigos-d07b4e1988c7.pak",
    "n": 1599470,
    "h": "d07b4e1988c703d343755708c59553cc8b874eab90efb66001e43f81e9b44a9c"
+  },
+  {
+   "f": "enemigos-530b504c896c.pak",
+   "n": 2481214,
+   "h": "530b504c896cacb2d07c8b08df6c750ffee3be6f3b76143f3a32e69a902e996a"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐺 31 enemigos más con dibujo nuevo: los de las ciudades (Oni, Tengu, Kitsune, Jaguar, Calaca, Momia…) y los de Supervivencia (esqueletos, arañas, murciélagos, gólem de roca…).",
-   "✨ 78 enemigos y jefes (Lobo Nocturno, Huargo Espectral, Morena Verde, Vael, Volcanus, Sierpe de la Tormenta…) se ven ahora con toda la nitidez de su dibujo original, caminan moviendo las patas y atacan con su propia pose. Su vida, daño y botín no cambian."
+   "🪨 Los gólems tienen dos aspectos: cada vez que aparece uno (Piedra, Cristal, Hierro, Obsidiana, Rojo, Vacío, Cal, Escarcha y el Inacabado) sale con su dibujo de siempre o con el nuevo esculpido, a partes iguales. Lo mismo con el Lobo Nocturno.",
+   "⚒️ 14 enemigos y jefes de los portales redibujados con todas sus poses: Centinela y Castellano de Obsidiana, Araña y Reina de Cristal Negro, Lagarto de Cristal, Leviatán, Sapo, Cangrejo y Espectro hundidos, Escarabajo, Gólem y Dios de la Forja, Arpía y Guardián del Trono.",
+   "👊 Cada gólem ataca a su manera: puñetazo, gancho, palmada, pisotón, barrido, embestida, puño al suelo…",
+   "🐾 Lobos, osos, arañas, cangrejos, escarabajos y otros 60 enemigos ya no parecen caminar hacia atrás.",
+   "🤝 En grupo, por internet o por WiFi local, todos veis al mismo jefe: en el mismo sitio, con la misma vida y haciendo el mismo ataque a la vez. Los golpes de todos cuentan enteros y, si cae para uno, cae para el grupo. Los gólems y el Lobo Nocturno también salen con el mismo aspecto para todos."
   ],
   "en": [
-   "🐺 31 more enemies redrawn: the city ones (Oni, Tengu, Kitsune, Jaguar, Calaca, Mummy…) and the Survival ones (skeletons, spiders, bats, rock golem…).",
-   "✨ 78 enemies and bosses (Night Wolf, Spectral Warg, Green Moray, Vael, Volcanus, Storm Serpent…) now show the full sharpness of their original art, walk moving their legs and attack with their own pose. Their health, damage and loot are unchanged."
+   "🪨 Golems now have two looks: each one that appears (Stone, Crystal, Iron, Obsidian, Red, Void, Chalk, Frost and the Unfinished) shows either its usual art or the new sculpted one, half and half. Same for the Night Wolf.",
+   "⚒️ 14 portal enemies and bosses redrawn with all their poses: Obsidian Sentinel and Castellan, Black Crystal Spider and Queen, Crystal Lizard, Sunken Leviathan, Toad, Crab and Specter, Forge Beetle, Golem and God, Throne Harpy and Guardian.",
+   "👊 Every golem now attacks its own way: punch, hook, clap, stomp, sweep, charge, fist to the ground…",
+   "🐾 Wolves, bears, spiders, crabs, beetles and about 60 other enemies no longer look like they walk backwards.",
+   "🤝 In a group, online or on local WiFi, everyone now sees the same boss: same place, same health and the same attack at the same time. Everyone's hits count in full, and if it falls for one, it falls for the group. Golems and the Night Wolf also look the same for everyone."
   ]
  }
 }
