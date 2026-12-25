@@ -1,14 +1,14 @@
 {
- "build": 449,
- "ver": "8.27",
+ "build": 450,
+ "ver": "8.28",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86888035,
- "sha256": "b92332a35b231d3df7bfe6935383aba177dfcf64594799765fec57795127d419",
+ "size": 86936106,
+ "sha256": "88baed020bdb7ff89f8026d48cdba489cd781826195f5f62eed0051e4c7a27d0",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60106127,
- "gzSha256": "ffaba7fb27ac962f0962522048196e995c3ee216c03d165778d37b5caae4eb46",
+ "gzSize": 60139850,
+ "gzSha256": "429fde18c764428a675df74105fe632d28e145860bc470f77cc38a012dcc092e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -29,16 +29,21 @@
    "f": "enemigos-ab2bf5637734.pak",
    "n": 468089,
    "h": "ab2bf563773481729409d1d02cd5797c52f0c1a8bb2f873ecf7ac70a4a5078fe"
+  },
+  {
+   "f": "enemigos-81ab926ce5ec.pak",
+   "n": 961225,
+   "h": "81ab926ce5ec78959c1079c9dde0a73d2ebe1977c3e33e26681b95cc759bec06"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐺 18 enemigos más con dibujo nuevo: Cangrejo Coral, Lobo Sombrío, Lobo de Escarcha, Espectro, Alma Ígnea, Murciélago Ígneo, Hiena, Jaguar, Planta Carnívora, Víbora Esmeralda, Murciélago Vampiro, Espectro Prismático, Araña de Cristal, Escorpión de Cuarzo, Flor de Cuarzo, Demonio Umbrío, Bestia del Vacío y Sombra Errante.",
+   "🐸 43 enemigos más con dibujo nuevo: murciélagos, arañas, escorpiones y salamandras de las cuevas y volcanes, medusas, cangrejos y peces del mar profundo, sapos, ajolotes, espíritus y los Sonrientes con su Luna.",
    "⚔ Todos tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian."
   ],
   "en": [
-   "🐺 18 more enemies redrawn: Coral Crab, Shadow Wolf, Frost Wolf, Wraith, Fire Soul, Fire Bat, Hyena, Jaguar, Carnivorous Plant, Emerald Viper, Vampire Bat, Prismatic Wraith, Crystal Spider, Quartz Scorpion, Quartz Flower, Shadow Demon, Void Beast and Wandering Shadow.",
+   "🐸 43 more enemies redrawn: bats, spiders, scorpions and salamanders from the caves and volcanoes, jellyfish, crabs and deep-sea fish, toads, axolotls, spirits and the Smilers with their Moon.",
    "⚔ They all have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged."
   ]
  }
