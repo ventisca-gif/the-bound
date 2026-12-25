@@ -2,6 +2,16 @@
 
 > **Regla permanente de Sergio (9 dic 2026):** todo lo nuevo con la máxima calidad HD posible y siempre revisar el lag antes de publicar. Detalle en `AGENTS.md` › «Regla permanente de Sergio: máxima calidad HD y sin lag». Sergio usa dos cuentas de Claude: estas reglas viven en el repositorio para que las lean las dos.
 
+## Los 3 estilos de The Bound (recordar siempre)
+
+| Estilo | Cómo es | Quién lo lleva |
+|---|---|---|
+| **The Bound** (el original) | Chibi HD del motor; en enemigos, como Krampus: formas dibujadas por el juego, pelo en mechones, contorno oscuro | Todos los jugadores, la ropa y los NPC, y algunos enemigos. Ejemplos hechos (sin meter aún): goblin, orco, esqueleto y lobo (`tools/art/clasico/`) |
+| **Esculpido** | Con volumen y textura, como el Guardián Astado | **La mayoría de enemigos: los que no son humanos** (los de la 8.24; no cambiarlos) |
+| **Poligonal** («diagonal») | Facetas planas, como un juego 3D antiguo | **Enemigos humanos**: Renegado y 29 más (bandidos, caballeros, gladiador, campeón, brujas, damas, monjes, cazadores, arcángel…, `modelos_10/11_humanos.py`) |
+
+Sergio: «el estilo de The Bound clásico nunca lo olvides… no perdamos el estilo original, ya que Krampus te salió bien». Regla completa en `AGENTS.md`.
+
 ## ⭐ ESTADO ACTUAL (9 dic 2026) — leer primero
 
 **📌 PLAN EN MARCHA: REPOSITORIO PRIVADO (pedido de Sergio, 24 dic 2026). Leer antes de publicar cualquier versión.**
@@ -22,7 +32,6 @@ Solo afecta al APK original; Play Store no usa el actualizador.
 
 **Últimas versiones (comprobar siempre antes de trabajar):**
 - **APK original: 8.24** (build 446, 24 dic 2026) + **Play 1.0.93 (vc 103)** · **92 enemigos y jefes esculpidos** con el taller px3d (todos los dibujos HD de la 7.10/7.11). Sergio: «Si esas láminas podrías cambiarlas con ese diseño que estás haciendo menos el Slime… que no cause nada lag después pruebas». Se quedan como estaban: `reyslime`, `slime_espora`, `nube_viva` y `dawn_alvida` (franquicia).
-  - **Estilos de enemigos (25 dic 2026):** «Esculpido» = no humanos (los 92, sin tocar) · «Poligonal» = humanos (Renegado y 29 más: bandidos, caballeros, gladiador, campeón, brujas, damas, monjes, cazadores, arcángel…, `modelos_10/11_humanos.py`) · «Clásico» = el original, como Krampus (`tools/art/clasico/`; ejemplos goblin, orco, esqueleto y lobo, sin meter en el juego hasta que Sergio elija). Sergio: «el estilo de The Bound clásico nunca lo olvides… no perdamos el estilo original, ya que Krampus te salió bien». Regla completa en `AGENTS.md`.
   - `..._v824b_px3.js` es el cargador (`PX3`, sustituye al de la 8.23): atlas permanente por id cuyo `img/idx/frames` cambian al cargar; miniatura mientras tanto; hoja en `ImageBitmap` (descodifica fuera del hilo principal, de una en una); cada cuadro se recorta a un lienzo pequeño al usarse (`px3Frame`); se suelta a los 40 s sin uso (`px3Tick`, cada 0,7 s: enemigos en el mapa, campamentos a 45 casillas y jefes a 50). Copias teñidas (almas, Luna de Sangre, corruptos) con `px3Var`. `combatWidth` = ancho del dibujo anterior, para no cambiar alcance ni radio; `vh` = altura de la barra de vida.
   - `..._v824a_px3_data.js` (datos) se genera: `hornear_todo.py carpeta` (~15 min) → `empaquetar.py carpeta anchos.json salida.js`. Para rehacer uno: `hornear_todo.py carpeta id`. Las hojas de más de 4096 px van en dos bancos de 10 columnas (`c: 10`).
   - Se borraron los PNG viejos de esos 92 (`v710_a`, casi todo `v711_a`); el dibujo de código antiguo sigue por debajo si faltara la hoja.

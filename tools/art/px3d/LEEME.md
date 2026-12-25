@@ -14,5 +14,5 @@ Reglas: diseños propios, conservar el diseño de cada enemigo y sustituir un di
 
 ## Estilos (`fin` de `@modelo`)
 
-- **Esculpido** (sin `fin`): enemigos no humanos. **Poligonal** (`fin='poli'`): enemigos humanos. **Tallado** (`fin='talla'`): mezcla de los dos, guardado sin usar. El **Clásico** (como Krampus) está en `tools/art/clasico/`.
+- **Esculpido** (sin `fin`): enemigos no humanos. **Poligonal** (`fin='poli'`): enemigos humanos. **Tallado** (`fin='talla'`): mezcla de los dos, guardado sin usar. El **estilo The Bound** en enemigos (como Krampus) está en `tools/art/clasico/`.
 - `modelos_11_humanos.py`: piezas comunes de los humanos (`tronco, brazos, piernas, tunica, capa, cara, pelo, capucha, yelmo, sombrero, espada, vara, escudo…`) y un modelo por enemigo. `alto=` es el alto del dibujo en píxeles. Un id nuevo necesita su entrada en `anchos.json` (ancho y alto del dibujo anterior).

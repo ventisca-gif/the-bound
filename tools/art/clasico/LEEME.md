@@ -1,4 +1,4 @@
-# Clásico: enemigos con el estilo original de The Bound (como Krampus)
+# Estilo The Bound en enemigos (el original, como Krampus)
 
 `clasico.js` dibuja cada enemigo en un lienzo a 2×, sin imágenes: formas planas con sombra, base, luz y brillo, pelo y tela en mechones, contorno oscuro de 1 px. Frente, perfil y espalda; caminata y ataque de 8 cuadros.
 

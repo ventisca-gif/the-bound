@@ -1,4 +1,4 @@
-// Estilo «Clásico» (el de Krampus, 8.10): enemigos dibujados por el propio juego a 2× con formas planas, luz arriba a la izquierda,
+// Estilo The Bound (el original, como Krampus en la 8.10): enemigos dibujados por el propio juego a 2× con formas planas, luz arriba a la izquierda,
 // pelo y tela en mechones y muchos detalles. Frente, perfil (izquierda; la derecha es el espejo) y espalda de verdad.
 // CLA[id](g, d, p): d 'down' | 'left' | 'up'; p = { t, st (paso −1..1), l0, l1 (pie en el aire), bob, w (coger impulso 0..1), h (golpe 0..1), hurt }
 const CLA = {}, CLA_W = 224, CLA_H = 168, CLA_BY = 150;
