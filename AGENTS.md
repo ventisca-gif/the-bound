@@ -97,7 +97,7 @@ Reglas:
 - Los nuevos se hacen con el taller `tools/art/px3d/` (frente, perfil y espalda de verdad, caminata y ataque animados, sin lag con `PX3`). Los slimes y la nube viva se quedan como están.
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
 - **No se tocan:** slimes y Reina Slime, tribus (`rz8_*`), franquicias (mar Dawn y demás) ni Krampus. Ya están todos hechos (8.29).
-- **Tampoco se sustituyen los que usan su lámina original (r143: Huargo Espectral, Lobo Nocturno, Vael, Volcanus, Morena Verde…)**: a Sergio le gustan tal como son. Si se hace una versión nueva, sale **junto a la lámina, al 50 %** (`PX3_DOBLE`, como los gólems y el Lobo Nocturno de la 8.30), nunca en su lugar. Se mejora cómo se dibujan y se mueven (`src/6zz9zz1_r143_runtime.js`), no el dibujo. Detalle en `docs/NOTAS.md`.
+- **Tampoco se sustituyen los que usan su lámina original (r143: Huargo Espectral, Lobo Nocturno, Vael, Morena Verde…)**: a Sergio le gustan tal como son (en la 8.32 pidió rehacer enteras 21 concretas, Volcanus entre ellas, y las 19 de Tierras Tejidas; lista en `docs/NOTAS.md`). Si se hace una versión nueva, sale **junto a la lámina, al 50 %** (`PX3_DOBLE`, como los gólems y el Lobo Nocturno de la 8.30), nunca en su lugar. Se mejora cómo se dibujan y se mueven (`src/6zz9zz1_r143_runtime.js`), no el dibujo. Detalle en `docs/NOTAS.md`.
 - **Los 3 estilos de The Bound (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
   1. **Estilo The Bound**: el original del juego y su base; **no se pierde nunca**. Lo llevan **todos los jugadores, la ropa y los NPC**, y en enemigos, los que se dibujan como Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`).
   2. **Estilo Esculpido**: con volumen y textura, como el Guardián Astado y los 92 de la 8.24 (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**: es donde va la mayoría. Los que ya están así no se cambian.
@@ -110,6 +110,11 @@ Reglas:
 - El efecto se entiende solo con verlo: carga, golpe y final, y coincide con lo que hace la habilidad (alcance, zona, congelar, quemar, curar…).
 - **Si no llega al nivel, no se deja a medias**: se prueba algo nuevo para mejorar el estilo (más cuadros, otra forma, partículas con dibujo propio, luz) y se enseña a Sergio el antes y el después.
 - Sin lag: los dibujos se preparan una vez en lienzos, con un máximo de partículas, y se respeta el modo optimizado. El efecto va en una capa aparte del personaje.
+
+## Regla permanente de Sergio: escenas y cinemáticas (25 dic 2026)
+
+- Mientras dura una escena **el tiempo se para** para quien la ve (`src/…_v832a_pausa.js`), también online y en multijugador local, y siempre se puede saltar.
+- **Nunca se queda inmortal después**: una escena nueva cuelga de `SCENE` y se cierra sola si te trasladas, mueres o se queda a medias. Añade su caso a `tests/escena_pausa.py` (`URL 0` y `URL 1`).
 
 ## Regla permanente de Ventisca: cuerpos, pelo y auras
 

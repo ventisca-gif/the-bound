@@ -23,6 +23,10 @@ Tandas nuevas (8.26): un archivo `src/…_v824a_px3_dataN.js` por tanda; `releas
 
 El pie va hacia **delante en el aire** y hacia **atrás apoyado**. Hasta la 8.29 `pata` (comun.py) y `patas` (modelos_03) lo hacían al contrario y 66 enemigos parecían andar hacia atrás. Las hojas ya publicadas se pasan al revés en el juego (`PX3_REV`, `src/…_v824b_px3.js`); las que se empaqueten desde ahora llevan `pf: 1` y no se invierten. Para comprobar un modelo: la altura del pie y su velocidad hacia delante deben subir a la vez.
 
+## Rehacer una lámina o un dibujo roto (8.32)
+
+`modelos_25_tejidas.py` (Tierras Tejidas) y `modelos_26_laminas.py` (21 láminas r143). Se modela mirando la lámina: `size=tam(ancho, alto, *fit)` da el tamaño que ocupa hoy en el juego. Utilidades de `modelos_26`: `cuer` (esqueleto humanoide con gestos `GES`), `jir` (tela rota que ondea), `garfio` (garras), `cuernoS`, `asta`, `sombrero` (setas), `hojaA` (cuchillas), `hoja` (hojas y plumas). `M.tilt` bajo (.08-.14) para que un sombrero o casco no tape la cara.
+
 ## Gestos: ataque y caminata (8.31)
 
 `gestos.py` dice cómo ataca y cómo camina cada humano (`heroe`: tajo, estoc, barrido, alza, salto, giro, doble · normal, sigilo, marcha, pesado, cojo, corre) y cada cuadrúpedo (`cuad`: zarpa, embiste, brinco, muerde, alzado · normal, trote, acecho). **Un enemigo nuevo de esas familias lleva su línea ahí**, distinta de la de sus vecinos de zona. Los gólems tienen los suyos en `modelos_02_golems.py` (`atk=`).
