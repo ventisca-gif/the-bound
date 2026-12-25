@@ -55,8 +55,18 @@ def shot(pg):
     nm = out.replace('.png', '_%d.png' % shot_i[0]); pg.screenshot(path=nm); shot_i[0] += 1; print('shot', nm)
 
 
-def child(pg):
-    f = pg.frame_locator('#otaFrame'); return f, (pg.frames[1] if len(pg.frames) > 1 else None)
+def clic(pg, fr, sel):
+    """Clic de verdad dentro del marco descargado, sin selectores de Playwright: al resolverlos describe el <iframe> con su
+    srcdoc entero y con más de ~100 MB se cae la pestaña de la prueba (no el juego). Cierra antes las novedades si tapan,
+    comprueba que el elemento está encima de todo y pulsa con el ratón (el marco ocupa toda la pantalla)."""
+    for _ in range(100):
+        pg.evaluate("() => { const b = document.getElementById('nwOk'); if (b && b.getClientRects().length && !document.getElementById('otaFrame')) b.click(); }")
+        r = fr.evaluate("""sel => { const nw = document.getElementById('nwOk'); if (nw && nw.getClientRects().length) { nw.click(); return null; }
+            const e = document.querySelector(sel); if (!e) return null; e.scrollIntoView({ block: 'nearest' }); const b = e.getBoundingClientRect(); if (!b.width) return null;
+            const x = b.x + b.width / 2, y = b.y + b.height / 2, h = document.elementFromPoint(x, y); return h && (h === e || e.contains(h)) ? [x, y] : null; }""", sel)
+        if r: pg.mouse.click(*r); return
+        pg.wait_for_timeout(200)
+    raise AssertionError('no se puede pulsar ' + sel)
 
 
 with sync_playwright() as p:
@@ -84,7 +94,9 @@ with sync_playwright() as p:
     res['title_msg'] = pg.evaluate("document.getElementById('tUpdMsg').textContent"); shot(pg)
     pg.click('#updGo')
     # Wait for the real OTA frame: large lossless art packages can take over four seconds.
-    pg.wait_for_selector('#otaFrame', state='attached', timeout=30000)
+    # wait_for_function, no wait_for_selector: Playwright describe el elemento en su registro y copia el srcdoc entero
+    # (la página, >100 MB desde la 8.24), y eso tumba la pestaña de la prueba aunque el juego vaya bien.
+    pg.wait_for_function("() => !!document.getElementById('otaFrame')", timeout=30000)
     # 3) se reinició en la versión nueva
     res['frame'] = pg.evaluate("!!document.getElementById('otaFrame')")
     fr = pg.frames[1] if len(pg.frames) > 1 else None
@@ -97,14 +109,8 @@ with sync_playwright() as p:
     res['gz_used'] = '/thebound.html.gz' in REQ and '/thebound.html' not in REQ
     shot(pg)
     if fr:
-        # The APK shell and downloaded frame both have a delayed What's New dialog.
-        # Dismiss either via its real close button if it appears during actionability.
-        # This preserves the actual click/save check instead of forcing through an overlay.
-        pg.add_locator_handler(pg.locator('#nwOk'), lambda: pg.locator('#nwOk').click())
-        pg.add_locator_handler(pg.frame_locator('#otaFrame').locator('#nwOk'),
-                               lambda: pg.frame_locator('#otaFrame').locator('#nwOk').click())
         fr.evaluate("closeModal()")
-        fr.click('[data-slot]'); pg.wait_for_timeout(1500)
+        clic(pg, fr, '[data-slot]'); pg.wait_for_timeout(1500)
         res['child_gold'] = fr.evaluate('G.P.gold')
         pg.evaluate('window.onAndroidBack()'); pg.wait_for_timeout(300)
         res['back_opens_menu'] = fr.evaluate("!document.getElementById('panel').hidden")
@@ -113,8 +119,9 @@ with sync_playwright() as p:
     # 4) relanzar: sigue en la versión nueva y ya no avisa
     pg.goto(U); pg.wait_for_timeout(6500)
     # el juego relanzado (66 MB) puede tardar más en cargar dentro del marco: se espera hasta que esté listo
-    try: pg.frame_locator('#otaFrame').locator('#tUpdMsg').wait_for(state='attached', timeout=30000)
-    except Exception: pass
+    for _ in range(60):
+        if len(pg.frames) > 1 and pg.frames[1].evaluate("typeof GAME_BUILD !== 'undefined' && !!document.getElementById('tUpdMsg')"): break
+        pg.wait_for_timeout(500)
     fr = pg.frames[1] if len(pg.frames) > 1 else None
     res['relaunch_build'] = fr.evaluate('GAME_BUILD') if fr else None
     res['relaunch_msg'] = fr.evaluate("document.getElementById('tUpdMsg').textContent") if fr else None
@@ -122,7 +129,7 @@ with sync_playwright() as p:
     make(NEW + 1, '9.%d' % (NEW + 1), bad_sha=True)
     if fr:
         fr.evaluate("updRun(true)"); pg.wait_for_timeout(1500)
-        fr.click('#updGo'); pg.wait_for_timeout(2500)
+        clic(pg, fr, '#updGo'); pg.wait_for_timeout(2500)
         res['bad_sha_msg'] = fr.evaluate("document.getElementById('updMsg').textContent")
         res['bad_sha_still'] = pg.evaluate("JSON.parse(localStorage.getItem('thebound.ota')).b")
     # 6) versión que necesita APK nuevo
@@ -134,7 +141,7 @@ with sync_playwright() as p:
     make(NEW + 1, '9.%d' % (NEW + 1), broken=True)
     if fr:
         fr.evaluate("closeModal(); updRun(true)"); pg.wait_for_timeout(1500)
-        fr.click('#updGo'); pg.wait_for_timeout(3000)
+        clic(pg, fr, '#updGo'); pg.wait_for_timeout(3000)
     for i in range(2):   # dos arranques fallidos
         pg.goto(U); pg.wait_for_timeout(3000)
     res['fails_meta'] = pg.evaluate("JSON.parse(localStorage.getItem('thebound.ota'))")

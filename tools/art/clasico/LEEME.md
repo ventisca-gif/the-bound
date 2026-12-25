@@ -4,4 +4,4 @@
 
 - `CLA[id](g, d, p)` dibuja una pose; `claPen(g)` da las herramientas (`bola`, `tubo`, `pelo`, `hebras`, `poly`, `lin`, `cur`); `claCuerpo` coloca piernas y brazos de los que andan a dos patas; `claCuadro(id, vista, animación, cuadro, total)` da el cuadro terminado.
 - `python3 muestra.py salida [ids]`: lámina PNG y animación GIF (`HOY=carpeta` con los dibujos actuales para comparar).
-- Ejemplos: goblin, orco, esqueleto y lobo. **Todavía no están en el juego**: falta que Sergio elija cuáles van así.
+- Ejemplos: goblin, orco, esqueleto y lobo. **En el juego desde la 8.24** (a Sergio le gustaron: se quedan así).

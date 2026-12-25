@@ -118,7 +118,7 @@ def f(M,s):
 def f(M,s):
     heroe(M,s,hs=1.4,sx=.38,sy=.52,sp=.5,hy=.74,ls=1.2,ab=.22,lx=.16); tronco(M,s,'qpielm','qcue','qoro',1.15,1.05); M.add('torso','qcue',[Pri((-.24,.6,.1),(.22,.14,.16),.035,.035,4,.6)]); M.add('torso','qoro',Pri((0,.38,.19),(0,.38,.235),.07,.06,6)); brazos(M,'qpielm','qpielm','qcue','qoro',1.15,1.15); piernas(M,'qpielm','qcue','qoro',1.08); falda(M,s,'qcue','qoro',.28,.12,(-.6,.6,-1.6,1.6,-2.6,2.6)); tela(M,s,'qroj','qoro',.34); hombrera(M,'R','qoro','qcue',1.1,None,2); yelmo(M,'qoro','qbro','qoja','T','qroj')
     c=vara(M,s,'qcue',.66,1.); M.add(c,'qoro',[Pri((-.17,.62,0),(.17,.62,0),.035,.035,4)]); M.add(c,'qace',[Pua((x,.6,0),(x*1.15,1.0+(.08 if x==0 else 0),0),.05,4,.4,.6) for x in (-.15,0,.15)]); M.add('haR','qare',[Tor((.02,-.2-.1*i,.03),.1+.035*i,.016,None,Rx(.3)@Rz(.4*i+.1*s.sn(i))) for i in range(4)]+[Pri((0,-.05,.03),(x,-.62,.05),.012,.012,4) for x in (-.16,-.05,.07,.18)])
-@hum('campeon',alto=112)
+@hum('campeon',alto=146)
 def f(M,s):
     caballero(M,s,'qoro','qbro','qroj','qoja','qroj','qroj',1.45); tela(M,s,'qroj','qoro',.46,.1,'qoro'); [M.add('head','qoro',Pua((k*.16,.24,-.02),(k*.34,.42,-.08),.07)) for k in (-1,1)]; M.add('torso','qros',Dia((0,.42,.27),(.06,.08,.035))); espada(M,s,'qace','qoro',1.2,.13)
 def maga(M,s,v,v2,tr,pl,oj,gem,pi='qpiel',cor=None,al=1.):   # vestido largo, melena y bastón con gema
