@@ -41,8 +41,11 @@ with sync_playwright() as p, tempfile.TemporaryDirectory() as td:
         pg.on('pageerror', lambda e: pe2.append(str(e)[:200]))
         pg.goto(new); pg.wait_for_timeout(1500); pg.evaluate("(d)=>{ for(const k in d) localStorage.setItem(k,d[k]); return 1; }", old['dump'])
         pg.reload(); pg.wait_for_timeout(3000); pg.evaluate(HOOK)
-        pg.evaluate("(()=>{ try { closeModal(); } catch (e) {} return 1; })()")  # ventana de Novedades al venir de una versión vieja (normal)
-        pg.click('[data-slot]'); pg.wait_for_timeout(3000)
+        for _ in range(6):   # la ventana de Novedades (normal al venir de una versión vieja) puede tardar si el equipo va cargado
+            pg.evaluate("(()=>{ try { closeModal(); } catch (e) {} return 1; })()")
+            try: pg.click('[data-slot]', timeout=3000); break
+            except Exception: pass
+        pg.wait_for_timeout(3000)
         pg.evaluate("(()=>{ try { closeModal(); } catch (e) {} return 1; })()")
         r = pg.evaluate(NEW); ctx.close()
         same = r['lv'] == old['lv'] and r['gold'] == old['gold'] and r['inv'] == old['inv']

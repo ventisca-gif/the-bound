@@ -1,5 +1,6 @@
 """Prueba del «juego en paquetes» (8.26): python3 tests/upd_paquetes.py VIEJA.html
-VIEJA = página de una versión anterior publicada (p. ej. git show COMMIT:update/thebound.html > vieja.html). Sirve update/ como GitHub y mira:
+VIEJA = página de una versión anterior publicada (p. ej. git show COMMIT:update/thebound.html > vieja.html). Hace de APK: usa una de la 8.25 o anterior (o una
+página completa, dist/test.html); la del actualizador desde la 8.26 ya lleva UPD_PACKS y borraría los paquetes de la hija, cosa que no pasa en un APK. Sirve update/ como GitHub y mira:
 A) la versión vieja (sin paquetes) se actualiza con su propio actualizador; el juego nuevo baja los paquetes solo y las hojas cargan
 B) al reabrir no se baja nada otra vez
 C) versión siguiente con un solo paquete cambiado: el actualizador nuevo baja solo ese, y los registros viejos se borran

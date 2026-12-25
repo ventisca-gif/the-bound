@@ -1,14 +1,14 @@
 {
- "build": 448,
- "ver": "8.26",
+ "build": 449,
+ "ver": "8.27",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 86864564,
- "sha256": "edf5803077f06f54dda6b804a692296bab23384c081dca3301d6c80cd6c01fd1",
+ "size": 86888035,
+ "sha256": "b92332a35b231d3df7bfe6935383aba177dfcf64594799765fec57795127d419",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60090232,
- "gzSha256": "9be37ec46401c1a6a0dcc8d93431addcf1c97205312dcded2f0465820d88a396",
+ "gzSize": 60106127,
+ "gzSha256": "ffaba7fb27ac962f0962522048196e995c3ee216c03d165778d37b5caae4eb46",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -24,19 +24,22 @@
    "f": "enemigos-3f552a507943.pak",
    "n": 667955,
    "h": "3f552a50794351d1389ff6a35b75a4a14b9ea133e5ea065b9eb150f4cc17188f"
+  },
+  {
+   "f": "enemigos-ab2bf5637734.pak",
+   "n": 468089,
+   "h": "ab2bf563773481729409d1d02cd5797c52f0c1a8bb2f873ecf7ac70a4a5078fe"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐻 12 enemigos con dibujo nuevo: Oso Pardo, Jabalí, Tiburón, Murciélago, Araña de la Selva, Escorpión, Serpiente de las Dunas, Yeti, Ciervo Astral, Guerrero Lagarto, Pirata Fantasma y el Zombi de Supervivencia. Ahora tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian.",
-   "📦 Actualizaciones más ligeras: los dibujos de los enemigos van en un paquete aparte que solo se descarga cuando cambia. La primera vez se baja solo al abrir el juego.",
-   "📊 La prueba de rendimiento se cancela con el botón atrás y siempre termina sola."
+   "🐺 18 enemigos más con dibujo nuevo: Cangrejo Coral, Lobo Sombrío, Lobo de Escarcha, Espectro, Alma Ígnea, Murciélago Ígneo, Hiena, Jaguar, Planta Carnívora, Víbora Esmeralda, Murciélago Vampiro, Espectro Prismático, Araña de Cristal, Escorpión de Cuarzo, Flor de Cuarzo, Demonio Umbrío, Bestia del Vacío y Sombra Errante.",
+   "⚔ Todos tienen frente, perfil y espalda, y caminan y atacan de verdad. Su vida, daño y botín no cambian."
   ],
   "en": [
-   "🐻 12 enemies redrawn: Brown Bear, Boar, Shark, Bat, Jungle Spider, Scorpion, Dune Snake, Yeti, Astral Deer, Lizard Warrior, Ghost Pirate and the Survival Zombie. They now have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged.",
-   "📦 Lighter updates: enemy art now comes in a separate package that is only downloaded when it changes. The first time it downloads by itself when you open the game.",
-   "📊 The performance test can be cancelled with the back button and always ends by itself."
+   "🐺 18 more enemies redrawn: Coral Crab, Shadow Wolf, Frost Wolf, Wraith, Fire Soul, Fire Bat, Hyena, Jaguar, Carnivorous Plant, Emerald Viper, Vampire Bat, Prismatic Wraith, Crystal Spider, Quartz Scorpion, Quartz Flower, Shadow Demon, Void Beast and Wandering Shadow.",
+   "⚔ They all have a real front, side and back, and they truly walk and attack. Their health, damage and loot are unchanged."
   ]
  }
 }
