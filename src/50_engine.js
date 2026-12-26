@@ -6,8 +6,8 @@ let VW = 400, VH = 225;
 let HDS = (() => { try { return localStorage.getItem('thebound.hd') === '0' ? 1 : 2; } catch (e) { return 2; } })();
 // 8.46 (Sergio: «quiero que dibuje su HD siempre aunque esté apagado»): la pantalla va siempre al doble, también con «Gráficos HD»
 // apagado o en modo optimizado. HDS queda solo para el detalle caro (ropa, aldeas). Se baja a 1 solo si el teléfono no puede (v846a).
-const NIT = { on: true };
-function nitEsc() { return HDS > 1 || NIT.on ? 2 : 1; }
+const NIT = { on: true, tm: false };   // tm: hay una forma del Transmutador a la vista (8.50): siempre nítida
+function nitEsc() { return HDS > 1 || NIT.on || NIT.tm ? 2 : 1; }
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
 const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 function resize() {

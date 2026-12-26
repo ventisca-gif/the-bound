@@ -101,12 +101,12 @@ function fitCheck(only, limit) {
           if (it.slot === 'head' && !M.up && y >= M.ey && y <= M.ey + 1 && M.eyes.some(ex => x >= ex && x <= ex + 1)) eyeHit++;
           mask[y * 48 + x] = 1;
         }
-        // suelto: trozos de la prenda (píxeles conectados) que no tocan el cuerpo dibujado sin ella
+        // suelto: trozos de la prenda (píxeles conectados) que no tocan el cuerpo dibujado sin ella ni lo cubren (un traje con guantes repinta el torso entero)
         for (let i0 = 0; i0 < 48 * 48; i0++) if (mask[i0] === 1) {
           const st = [i0], comp = []; mask[i0] = 2; let touch = false;
           while (st.length) { const i = st.pop(), x = i % 48, y = (i / 48) | 0; comp.push(i);
             for (let j = -1; j <= 1; j++) for (let k2 = -1; k2 <= 1; k2++) { const xx = x + k2, yy = y + j; if (xx < 0 || yy < 0 || xx >= 48 || yy >= 48) continue; const q = yy * 48 + xx; if (mask[q] === 1) { mask[q] = 2; st.push(q); } else if (!mask[q] && uA(po.d[q])) touch = true; } }
-          if (!touch && comp.length > 2) loose += comp.length;
+          if (!touch && comp.length > 2 && comp.filter(i => uA(po.d[i])).length < comp.length * 0.6) loose += comp.length;
         }
         const key = dir + ':' + an + f; counts[key] = n;
         const tag = `${g === 'm' ? 'H' : 'M'}${bt} ${bodyName(g, bt)} · ${dir} ${an}${f}`;

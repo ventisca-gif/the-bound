@@ -1,14 +1,14 @@
 {
- "build": 471,
- "ver": "8.49",
+ "build": 472,
+ "ver": "8.50",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 97248851,
- "sha256": "99d2d4ea31db1c5382a10da280adc5314ef32c5ed09d5c54e1ac068fc8304019",
+ "size": 99041669,
+ "sha256": "7473ba6ed95841db6dfb5b833ceac3e92e1c906d49ed3724baea7506cd8dd46c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 67600201,
- "gzSha256": "2e2b86611153ded655ee0e2b2614849076fc308b20b50b8b260796ce52499fc9",
+ "gzSize": 68906238,
+ "gzSha256": "fc114b528cb1a606e95d3ba6ae4a52fb10620c20ecc916ba6ec997f37cbb70a7",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -69,21 +69,36 @@
    "f": "enemigos-fff2f1f38e10.pak",
    "n": 476632,
    "h": "fff2f1f38e1081cf9e9c0dc766a7c013833a4b544c860ee530a5e5fbbeee44a5"
+  },
+  {
+   "f": "enemigos-611dba4d3b8a.pak",
+   "n": 52659,
+   "h": "611dba4d3b8a04777f53ce12937fa9f4d4be0d153df1f967b0a5a7aaec1b6904"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🤖 Robots en el oeste del bosque de Bellwood: un Robot Cazador (nivel 30) y Robots Exploradores (nivel 20). Apuntan con una línea roja y disparan un rayo por los ojos; los árboles lo tapan.",
-   "🧪 Edificio nuevo en el parque del norte de Bellwood: el Animal Lab. Dentro esperan tres bestias de nivel 40: el Hámster Titán, el Sapo Titán y la Cacatúa Titán.",
-   "🥽 Jefe nuevo: el Doctor Animal (nivel 40), con su rayo del disco, frascos que dejan charcos, garras y bestias que salen de las cápsulas. Puede soltar el Disco del Doctor.",
-   "🧠 Estos enemigos piensan: rodean los árboles, guardan su distancia, no se amontonan y solo disparan si te ven."
+   "🎪 Circo nuevo en Bellwood, entre la ciudad, el bosque y el aeropuerto. Dentro espera un jefe de nivel 60: Carcajada, el payaso, con martillazos, esferas de luz, giros, una risa que frena y un gran final.",
+   "🤡 El payaso puede soltar su ropa (chistera, frac, pantalón y zapatos) y el Martillo de juguete, un arma de nivel 60 para todas las clases: cada cuarto golpe aturde a los de alrededor.",
+   "🥽 El Doctor Animal ahora puede soltar su ropa: casco, chaleco, pantalón y botas. Se adapta a todos los cuerpos.",
+   "🤖 Transmutador, forma nueva Circuito (nivel 250 y 50 de ADN del Doctor Animal): golpes largos, rayo ocular, asimila los robots del bosque y se convierte en tanque con cuatro técnicas propias. Segunda en vida y tercera en fuerza.",
+   "👁 Transmutador, forma nueva Espectro (nivel 60 y 50 de ADN del payaso): flota, da zarpazos, se vuelve intangible unos segundos y se abre para sacar tentáculos que dañan y paralizan.",
+   "❤️ Arreglado: ganar o perder una mejora ya no te quita vida ni maná. Pasaba en todas las clases y formas.",
+   "🔍 Las formas del Transmutador se ven siempre nítidas, también con «Gráficos HD» apagado o en modo optimizado.",
+   "⚡ Céfiro es la forma más rápida: corre más que antes y deja una estela. La Forma pequeña ahora es pequeña de verdad: mide la mitad.",
+   "🚀 El juego va más fluido con viento, huellas y animalitos en pantalla, sin perder nitidez."
   ],
   "en": [
-   "🤖 Robots in the west of Bellwood Forest: a Hunter Robot (level 30) and Scout Robots (level 20). They aim with a red line and fire a beam from their eyes; trees block it.",
-   "🧪 New building in the park in the north of Bellwood: the Animal Lab. Three level 40 beasts wait inside: the Titan Hamster, the Titan Toad and the Titan Cockatoo.",
-   "🥽 New boss: Doctor Animal (level 40), with his disc beam, vials that leave puddles, claws and beasts released from the capsules. He can drop the Doctor's Disc.",
-   "🧠 These enemies think: they go around trees, keep their distance, do not crowd together and only fire if they can see you."
+   "🎪 New circus in Bellwood, between the city, the forest and the airport. A level 60 boss waits inside: Cackle the Clown, with hammer blows, orbs of light, spins, a laugh that slows you and a grand finale.",
+   "🤡 The clown can drop his clothes (top hat, tailcoat, trousers and shoes) and the Toy Hammer, a level 60 weapon for every class: every fourth hit stuns everyone around.",
+   "🥽 Doctor Animal can now drop his clothes: helmet, vest, trousers and boots. They fit every body.",
+   "🤖 Transmuter, new form Circuit (level 250 and 50 of Doctor Animal's DNA): long punches, an eye beam, it assimilates the forest robots and turns into a tank with four techniques of its own. Second in health and third in strength.",
+   "👁 Transmuter, new form Specter (level 60 and 50 of the clown's DNA): it floats, claws, turns intangible for a few seconds and opens up to release tentacles that damage and paralyze.",
+   "❤️ Fixed: gaining or losing a buff no longer takes away health or mana. It happened with every class and form.",
+   "🔍 Transmuter forms always look sharp, even with “HD graphics” off or in optimized mode.",
+   "⚡ Zephyr is the fastest form: it runs faster than before and leaves a trail. The Small form is now truly small: half its size.",
+   "🚀 The game runs smoother with wind, footprints and small animals on screen, with no loss of sharpness."
   ]
  }
 }

@@ -37,6 +37,14 @@ function tmjPose(h, e) { // [animación, cuadro, efecto]
   return idle; }
 // efecto que sigue al cuerpo mientras dura una mejora (rayos de la Sobremarcha, engranajes del Enfoque)
 function tmjBucle(h, e) { return h.bucle && (e === G.P ? !!(e.buffs && e.buffs.some(b => b.id === h.bucle[0] && b.t > 0)) : !!e.tmb); }
+// 8.50 · Céfiro corre como un rayo (Ventisca): al correr deja dos siluetas suyas y unas rayas de luz. Son los cuadros que ya están recortados: no cuesta nada.
+function tmjEstela(h, e, c, a, row, k, X, Y, s) { const E = e._est || (e._est = { q: [], v: 0, t: 0 }), l = E.q[0], dt = G.t - E.t; if (dt > 0.3 || dt < 0) { E.q.length = 0; E.v = 0; } E.t = G.t;
+  if (!l || Math.hypot(e.x - l[0], e.y - l[1]) > 3) { if (l && Math.hypot(e.x - l[0], e.y - l[1]) > 60) E.q.length = 0; E.q.unshift([e.x, e.y, G.t]); if (E.q.length > 12) E.q.length = 12; }
+  E.v = a === 'walk' || a === 'embestida' ? Math.min(1, E.v + dt * 5) : Math.max(0, E.v - dt * 6); if (E.v < .1) return; const A0 = c.globalAlpha; let d = 0, n = 0, p = [e.x, e.y];
+  for (const q of E.q) { if (G.t - q[2] > .3) break; d += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; if (d < (n + 1) * 13) continue; if (!OPT.on || !n) { c.globalAlpha = A0 * E.v * (.34 - n * .16); tmjPut(h, c, 'c' + k, Math.round((X + (q[0] - e.x) * s) * 2) / 2, Math.round((Y + (q[1] - e.y) * s) * 2) / 2, s); } if (++n > 1) break; }
+  const [dx, dy] = DIRV[['down', 'left', 'right', 'up'][row]]; for (let i = 0; i < 5; i++) { const u = (G.t * 4.5 + i * .37) % 1, L = (10 + (i % 3) * 7) * s, o = (12 + u * 26) * s, z = (i - 2) * 8 * s; c.globalAlpha = A0 * E.v * (1 - u) * .85; c.fillStyle = i % 2 ? '#e4fbff' : '#58c8ff';
+    if (dx) c.fillRect(Math.round(X - dx * o - (dx > 0 ? L : 0)), Math.round((Y - 24 * s + z) * 2) / 2, L, i % 2 ? .5 : 1); else c.fillRect(Math.round((X + z) * 2) / 2, Math.round(Y - 22 * s - dy * o - (dy > 0 ? L : 0)), i % 2 ? .5 : 1, L); }
+  c.globalAlpha = A0; }
 hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
@@ -44,6 +52,7 @@ hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   const s = w / A.fw, X = x + A.ax * s, Y = y + A.ay * s;
   if (e && (e.dead || e.anim === 'dead')) { c.save(); c.translate(X, Y - 14 * s); c.rotate(-Math.PI / 2); tmjPut(h, c, 'c_idle_0_0', 0, h.hgt / 2 * s, s); c.restore(); return; }
   const [a, f, fx] = tmjPose(h, e), k = `_${a}_${row}_${f}`, B = !fx && e && tmjBucle(h, e) ? `_${h.bucle[1]}_${row}_${h.bucle[2] + Math.floor(G.t * 9) % h.bucle[3]}` : null;
+  if (h.estela && e && c === ctx) tmjEstela(h, e, c, a, row, k, X, Y, s);
   if (fx) tmjPut(h, c, 'e0' + k, X, Y, s); if (B) tmjPut(h, c, 'e0' + B, X, Y, s); tmjPut(h, c, 'c' + k, X, Y, s); if (fx) tmjPut(h, c, 'e1' + k, X, Y, s) || tmjPut(h, c, 'e' + k, X, Y, s); if (B) tmjPut(h, c, 'e1' + B, X, Y, s);
   if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
 });
@@ -57,18 +66,18 @@ hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.at
 
 // ---------- combate ----------
 // La maestría de cada forma crece con el nivel: [técnicas, golpes] ×1 en el nivel 1 → este valor en MAXLV (ver docs/NOTAS.md 8.44)
-const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15], lobezno: [5.4, 3.3] };
+const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15], lobezno: [5.4, 3.3], circuito: [4.95, 3.07], espectro: [5.7, 3.5] };
 hookAround('tmMastery', (next, P, tech) => { const M = TM_MAESTRIA[tmFormId(P)]; return (M ? 1 + (M[tech ? 0 : 1] - 1) * tmGrowth(P) : next(P, tech)) * tmDesp(P.lv); });   // tmDesp: …_zz_v846b_despertares.js
 // en PvP cada forma lleva su parte sobre PVP_CLS.transmutador (tools/dev/pvp.py lo tiene en cuenta)
-const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57, lobezno: 0.47 };
+const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57, lobezno: 0.47, circuito: 0.58, espectro: 0.6 };
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }
 hookAround('tmAttack', (next, P, i) => { const h = i < 0 && tmActive(P) ? TMJ[tmFormId(P)] : null; if (!h) return next(P, i);
   if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm || P.atkCd > 0) return; P.atkCd = P.S.aspd;   // ⚔: un brazo distinto cada vez
-  const [k, tandas, n, r, kb] = h.basico, m = nearestMob(P.x, P.y, r + 18); if (m) P.dir = dirFromVec(m.x - P.x, m.y - P.y); const [dx, dy] = DIRV[P.dir], ang = Math.atan2(dy, dx), dmg = tmDamage(P, TM_FORMS[h.form].punch, false), map = G.map, j = P._cbP = ((P._cbP || 0) + 1) % tandas.length, dur = Math.min(0.26, P.S.aspd * 0.95);
+  const [k, tandas, n, r, kb, arco = 1.7] = h.basico, m = nearestMob(P.x, P.y, r + 18); if (m) P.dir = dirFromVec(m.x - P.x, m.y - P.y); const [dx, dy] = DIRV[P.dir], ang = Math.atan2(dy, dx), dmg = tmDamage(P, TM_FORMS[h.form].punch, false), map = G.map, j = P._cbP = ((P._cbP || 0) + 1) % tandas.length, dur = Math.min(0.26, P.S.aspd * 0.95);
   setAnim(P, 'atk'); P.loopAnim = false; P.combatT = G.t; tmjAct(P, k, dur, tandas[j], n);
-  delayAct(dur * 0.36, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P)) return; if (hitArc(P.x, P.y, ang, r, 1.7, dmg, { kb })) G.shake = Math.max(G.shake || 0, 1); }); sfx('hit'); });
+  delayAct(dur * 0.36, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P)) return; if (hitArc(P.x, P.y, ang, r, arco, dmg, { kb })) G.shake = Math.max(G.shake || 0, 1); }); sfx('hit'); });
 
 // ---------- online y multijugador local: los demás ven la forma y sus ataques ----------
 // 8.45: Play Store no tiene esta clase y descartaba al jugador entero (ni se le veía ni se leía su chat). Se anuncia como Guerrero con

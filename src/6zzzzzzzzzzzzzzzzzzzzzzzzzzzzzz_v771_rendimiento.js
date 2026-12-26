@@ -29,14 +29,7 @@ hookAfter('v74Dens', d => A7.lite && typeof d === 'number' ? d * 0.6 : d);
 OPT.manual = true;
 
 // ---------- hierba al viento (7.18) más barata: mismo dibujo, sin crear un texto de color por cada brizna en cada fotograma ----------
-hookBefore('v718DrawGrass', (M, cx, cy) => { const k = V718.wind; if (k < 0.22 || !M || !M._v718g || v718Opt()) return HOOK_SKIP;
-  const c0 = Math.floor(cx / 128), c1 = Math.floor((cx + VW) / 128), r0 = Math.floor(cy / 128), r1 = Math.floor((cy + VH) / 128), w = G.t * (3 + k * 3), a = k * 1.4, b = V718.wdir * k; let last = null;
-  for (let ry = r0; ry <= r1; ry++) for (let rx = c0; rx <= c1; rx++) { const tips = M._v718g.get(rx + ',' + ry); if (!tips) continue;
-    let cs = tips._cs; if (!cs) { cs = tips._cs = []; for (let i = 0; i < tips.length; i += 6) cs.push(`rgb(${tips[i + 2]},${tips[i + 3]},${tips[i + 4]})`); }
-    for (let i = 0, j = 0; i < tips.length; i += 6, j++) { const X = tips[i], Y = tips[i + 1], sx = X - cx, sy = Y - cy; if (sx < -4 || sy < 0 || sx > VW + 4 || sy > VH) continue;
-      const dx = Math.round(Math.sin(w + X * 0.09 + Y * 0.05) * a + b * (1.2 - tips[i + 5] * 0.25)); if (!dx) continue;
-      const c = cs[j]; if (c !== last) { ctx.fillStyle = c; last = c; } ctx.fillRect(sx + dx, sy, 1, 1); } }
-  return HOOK_SKIP; });
+// (8.50: la hierba con viento está ahora en …_v850e_fluido.js)
 
 // 7.72: el modo optimizado ya no frena a 30 FPS (con la calidad automática dejaba a los celulares de gama media clavados en 30); es una casilla aparte
 A7.cap30 = a7Get('cap30', '0') === '1';

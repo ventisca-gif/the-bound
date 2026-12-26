@@ -98,10 +98,11 @@ Reglas:
 - Un dibujo existente solo se sustituye si Sergio ha visto el antes y el después.
 - **No se tocan:** slimes y Reina Slime, tribus (`rz8_*`), franquicias (mar Dawn y demás) ni Krampus. Ya están todos hechos (8.29).
 - **Tampoco se sustituyen los que usan su lámina original (r143: Huargo Espectral, Lobo Nocturno, Vael, Morena Verde…)**: a Sergio le gustan tal como son (en la 8.32 pidió rehacer enteras 21 concretas, Volcanus entre ellas, y las 19 de Tierras Tejidas; lista en `docs/NOTAS.md`). Si se hace una versión nueva, sale **junto a la lámina, al 50 %** (`PX3_DOBLE`, como los gólems y el Lobo Nocturno de la 8.30), nunca en su lugar. Se mejora cómo se dibujan y se mueven (`src/6zz9zz1_r143_runtime.js`), no el dibujo. Detalle en `docs/NOTAS.md`.
-- **Los 3 estilos de The Bound (Sergio, 25 dic 2026; no mezclarlos en un mismo enemigo):**
+- **Los 4 estilos de The Bound (Sergio, 25 dic 2026; el cuarto, Ventisca, 26 dic 2026; no mezclarlos en un mismo enemigo):**
   1. **Estilo The Bound**: el original del juego y su base; **no se pierde nunca**. Lo llevan **todos los jugadores, la ropa y los NPC**, y en enemigos, los que se dibujan como Krampus (formas dibujadas por el propio juego a 2×, `src/…_v810h_krampus.js` y `tools/art/clasico/`).
   2. **Estilo Esculpido**: con volumen y textura, como el Guardián Astado y los 92 de la 8.24 (`tools/art/px3d/`, sin `fin`). Para **enemigos que no son humanos**: es donde va la mayoría. Los que ya están así no se cambian.
   3. **Estilo Poligonal** (Sergio también lo llama «diagonal»): facetas planas como un juego 3D antiguo (`@modelo(..., fin='poli')`, piezas en `modelos_10_humanos.py` y `modelos_11_humanos.py`). Para **enemigos humanos**.
+  4. **Estilo Cómic a tinta** (Ventisca lo eligió entre tres nuevos para el payaso del circo, 8.50): contorno negro grueso, sombras de negro puro con rayas de tinta y pocos colores vivos (`tools/art/estilos/payaso.js`, `E = 'tinta'`; `hornear.py` saca la hoja `PX3`). El mismo archivo dibuja también «serie animada» y «pintado», que no se usan salvo que lo pidan. Solo para los enemigos que pidan con él.
   - («Tallado» = Esculpido con facetas, `fin='talla'`: le gustó, pero no se usa salvo que lo pida.)
 
 ## Regla permanente de Sergio: efectos de las habilidades (25 dic 2026)
