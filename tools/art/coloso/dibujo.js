@@ -4,7 +4,7 @@
 const CBW = 300, CBH = 272, CBX = 150, CBY = 250;
 const cRO = ['#4e0612', '#8a0f20', '#c01c30', '#e2404c', '#ff8a86'], cRL = ['#38040e', '#660a18', '#921424', '#b02836', '#cc5058'], cBL = ['#8288a0', '#b4bacb', '#e2e6ee', '#ffffff'], cNE = ['#07070c', '#14141c', '#262632', '#454759'], cGR = ['#363846', '#5a5e70', '#888da2', '#b6bace'];
 const cPI = ['#2a231f', '#4c4138', '#776858', '#a5937e', '#d2c2a8'];
-const CB_N = { idle: 8, walk: 8, golpes: 12, palmada: 12, roca: 12, suelo: 12 };
+const CB_N = { idle: 8, walk: 8, golpes: 12, palmada: 12, roca: 12, suelo: 12, x1: 12, x2: 12, x3: 12 };   // x1-x3: técnicas de nivel 300 (8.52)
 function cbPluma(g) {
   const T = Math.PI * 2, X = x => CBX + x, Y = y => CBY + y;
   const el = (x, y, rx, ry, c, a) => { g.fillStyle = c; g.beginPath(); g.ellipse(X(x), Y(y), Math.max(.4, rx), Math.max(.4, ry), a || 0, 0, T); g.fill(); };
@@ -47,6 +47,17 @@ function cbPose(d, a, f) {
     if (sube === 2) { P.m = s ? [[-62, S0 + 14], [-58, S0 + 10], [-46, S0 + 44], [-40, S0 + 36]] : up2(d) ? [[-20, S0 - 26], [20, S0 - 26], [-34, S0 + 24], [34, S0 + 24]] : [[-22, S0 + 34], [22, S0 + 34], [-30, S0 + 62], [30, S0 + 62]]; const v = f === 8 ? 1 : f === 9 ? .8 : .35; P.ad = [v, v, 0, 0]; P.puno = [2, 2, 1, 1]; if (f === 10) P.m.forEach((m, i) => { m[1] += 12; }); }
     else if (f > 0 && f < 8) { const ini = s ? [[-50, -24], [-40, -26], [-34, -12], [-26, -16]] : [[-31, -26], [31, -26], [-22, -12], [22, -12]], fin = s ? [[-26, S0 - 38], [14, S0 - 40], [-34, S0 + 40], [-28, S0 + 34]] : [[-29, S0 - 40], [29, S0 - 40], [-40, S0 + 42], [40, S0 + 42]], q = f === 1 ? .35 : 1;
       P.m = P.m.map((m, i) => { const A = [m[0] + (ini[i][0] - m[0]) * q, m[1] + (ini[i][1] - m[1]) * q]; return [A[0] + (fin[i][0] - A[0]) * e, A[1] + (fin[i][1] - A[1]) * e]; }); P.puno = e > .5 ? [2, 2, 1, 1] : [0, 0, 0, 0]; P.roca = f < 2 ? null : s ? [-40 + 34 * e, -14 + (S0 - 64 + 14) * e] : [0, -14 + (S0 - 66 + 14) * e]; if (f === 7 && s) P.roca[0] += 10; } }
+  // x1 salto titánico: se agacha, vuela con los puños en alto (la altura la pone el juego) y cae hundiéndolos
+  if (a === 'x1') { const g = f < 8 ? 0 : f < 11 ? 1 : .4, c = f < 3 ? 0 : f < 8 ? 1 : 0, k = f < 3 ? [.4, 1, .6][f] : 0, r = 1 - Math.max(g, c, k); P.bob = c * 4 - g * 31 - k * 22; P.inc = -c * 1.6 + g * 3 + k * 1.4; P.st = s ? .2 + c * .7 + g * .5 : g * .9 - c * .4; P.l0 = c; P.l1 = c * .5; const S0 = -128 - P.bob;
+    const ab = s ? [[-10, S0 - 48], [8, S0 - 50], [-30, S0 - 16], [-20, S0 - 20]] : [[-56, S0 - 40], [56, S0 - 40], [-70, S0 + 2], [70, S0 + 2]], ba = s ? [[-58, -17], [-47, -20], [-38, -12], [-30, -15]] : up2(d) ? [[-50, -30], [50, -30], [-36, -18], [36, -18]] : [[-40, -17], [40, -17], [-17, -10], [17, -10]], at = s ? [[32, -70], [24, -76], [28, -50], [20, -56]] : [[-66, -58], [66, -58], [-46, -42], [46, -42]];
+    P.m = P.m.map((m, i) => [0, 1].map(q => m[q] * r + ab[i][q] * c + ba[i][q] * g + at[i][q] * k)); P.puno = [1, 1, 1, 1]; P.ad = [g, g, g, g]; }
+  // x2 choque de puños: los de arriba y los de abajo se estrellan entre sí, dos veces (cuadros 3 y 7)
+  if (a === 'x2') { const g = [0, 0, .5, 1, .5, 0, .5, 1, 1, .8, .4, 0][f], c = [.5, 1, .5, 0, .5, 1, .5, 0, 0, 0, 0, 0][f], r = 1 - Math.max(g, c); P.inc = g * 1.4 - c * .8; P.bob = c * 3 - g * 5; P.st = .3 + g * .3;
+    const ab = s ? [[-20, -128], [44, -104], [-14, -84], [36, -70]] : [[-82, -112], [82, -112], [-66, -76], [66, -76]], ju = s ? [[-54, -100], [-46, -98], [-46, -70], [-38, -68]] : d === 'up' ? [[-13, -146], [13, -146], [-12, -122], [12, -122]] : [[-14, -94], [14, -94], [-13, -62], [13, -62]];
+    P.m = P.m.map((m, i) => [0, 1].map(q => m[q] * r + ab[i][q] * c + ju[i][q] * g)); P.puno = [1, 1, 1, 1]; P.ad = [g, g, 0, 0]; }
+  // x3 lluvia de rocas: se golpea el pecho por turnos y alza los cuatro brazos al cielo
+  if (a === 'x3') { const alto = f > 5 && f < 11 ? 1 : 0, S0 = -128, pe = s ? [[-30, -98], [-22, -100], [-28, -74], [-20, -76]] : [[-18, -98], [18, -98], [-16, -74], [16, -74]], fu = s ? [[-52, -112], [-2, -110], [-46, -80], [0, -78]] : [[-56, -106], [56, -106], [-48, -74], [48, -74]], ci = s ? [[-30, S0 - 44], [16, S0 - 46], [-50, S0 - 4], [28, S0 - 8]] : [[-60, S0 - 36], [60, S0 - 36], [-76, S0 + 8], [76, S0 + 8]];
+    if (f > 0 && f < 11) P.m = P.m.map((m, i) => alto ? [ci[i][0], ci[i][1] + (f % 2) * 3] : (i + f) % 2 ? pe[i] : fu[i]); P.puno = alto ? [2, 2, 2, 2] : [1, 1, 1, 1]; P.inc = alto ? -1.4 : (f % 2) * .6; P.bob = alto ? 3 : f % 2 ? 2 : -1; P.st = .35; }
   // suelo: levanta los cuatro puños y los hunde en la tierra (golpea en el cuadro 5)
   if (a === 'suelo') { const g = f < 5 ? 0 : f < 9 ? 1 : 1 - (f - 8) / 4, c = f < 5 ? cbSuave(0, 3, f) : 0; P.bob = c * 7 - g * 31 + (f === 6 || f === 8 ? 1.5 : 0); P.inc = c * -1.4 + g * 3; P.st = s ? .3 + g * .5 : g * .9; const S0 = -128 - P.bob, r = 1 - Math.max(c, g);
     const ab = s ? [[-4, S0 - 46], [6, S0 - 48], [-34, S0 - 6], [-28, S0 - 10]] : [[-24, S0 - 48], [24, S0 - 48], [-46, S0 - 10], [46, S0 - 10]], ba = s ? [[-58, -17], [-47, -20], [-38, -12], [-30, -15]] : up2(d) ? [[-50, -30], [50, -30], [-36, -18], [36, -18]] : [[-40, -17], [40, -17], [-17, -10], [17, -10]];

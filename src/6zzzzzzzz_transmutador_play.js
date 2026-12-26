@@ -131,7 +131,7 @@ const TM_FORMS = {
       { n: ['Pisotón estelar', 'Star stomp'], ico: 'pisoton', cd: 6, mp: 0.07, m: 3.0, sim: { k: 'slam', hits: 1, f: 0.85 }, run: c => c.astralStomp() },
       { n: ['Rayo de la corona', 'Crown beam'], ico: 'corona', cd: 8, mp: 0.09, m: 3.8, sim: { k: 'dash', hits: 1, f: 0.8 }, run: c => c.astralBeam() },
       { n: ['Lluvia de estrellas', 'Star shower'], ico: 'estrellas', cd: 12, mp: 0.11, m: 1.45, sim: { k: 'rain', hits: 3, f: 0.55 }, run: c => c.astralRain() },
-      { n: ['Supernova', 'Supernova'], ico: 'novaastral', cd: 18, mp: 0.14, m: 4.5, sim: { k: 'nova', hits: 1, f: 0.9 }, run: c => c.astralNova() }
+      { n: ['Explosión estelar', 'Stellar burst'], ico: 'novaastral', cd: 18, mp: 0.14, m: 4.5, sim: { k: 'nova', hits: 1, f: 0.9 }, run: c => c.astralNova() }
     ]
   },
   // 8.45: sección 2 del dial. lv: nivel que piden; pas: pasiva propia (6zzzzzzzz_transmutador_zz_pasivas.js)
@@ -232,7 +232,9 @@ const TM_FORMS = {
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
-function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs }; }
+function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs, sig: form }; }
+// recarga de la casilla i: va con la técnica (S.ix), así que cambiarla de sitio no la reinicia (8.52)
+const tmKey = (S, i) => 'tm_' + S.k + '_' + (S.ix && i >= 0 ? S.ix[i] : i);
 const TM_FORM_IDS = Object.keys(TM_FORMS);
 // adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
 const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]);
@@ -354,7 +356,7 @@ function tmExtraAttack(c, name) { }
 function tmAttack(P, i) {
   if (i < 0 && tmjBasico(P)) return;
   if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm) return;
-  const formId = tmFormId(P), F = TM_FORMS[formId], S_ = tmSet(P, formId), tech = S_.t[i], key = 'tm_' + S_.k + '_' + i;
+  const formId = tmFormId(P), F = TM_FORMS[formId], S_ = tmSet(P, formId), tech = S_.t[i], key = tmKey(S_, i); if (i >= 0 && !tech) return;   // casilla vacía
   if (tech) {
     const cost = tmCost(P, tech);
     if (P.cds[key] > 0 || P.mp < cost) return;
@@ -392,12 +394,12 @@ function tmAttack(P, i) {
   sfx(formId === 'ascua' ? 'fire' : 'hit');
 }
 hookBefore('basicAttack', () => { if (tmActive(G.P)) { tmAttack(G.P, -1); return HOOK_SKIP; } });
-hookBefore('useSkill', slot => { if (tmActive(G.P)) { const id=G.P.slots?.[slot]; if(SK[id]?.fruit && DFS[G.P.fruit]?.includes(id)) return; if (tmForm(G.P).techs[slot]) tmAttack(G.P, slot); return HOOK_SKIP; } });
+hookBefore('useSkill', slot => { if (tmActive(G.P)) { const id=G.P.slots?.[slot]; if(SK[id]?.fruit && DFS[G.P.fruit]?.includes(id)) return; tmAttack(G.P, slot); return HOOK_SKIP; } });
 
 // pvp.py: SK-like rotation of a form, so tools/dev/pvp.py can weigh the Transmutador with the other classes.
-function tmPvpSim(P, S, form) {
-  const F = TM_FORMS[form], base = (S.atk * 0.9 + P.lv * 0.65) / Math.max(1, S.atk), tb = base * tmMastery(P, true) * (1 + (S.skillP || 0) / 100);
-  return { basic: F.punch * base * tmMastery(P, false), acts: F.techs.map((t, i) => ({ id: 'tm_' + form + '_' + i, type: 'act', cd: t.cd, mp: Math.ceil(S.maxmp * t.mp * 0.3),
+function tmPvpSim(P, S, form, set) {   // set: qué técnicas lleva (sin él, las de siempre)
+  const F = TM_FORMS[form], T = set ? set.map(i => tmTodas(form)[i]) : F.techs, base = (S.atk * 0.9 + P.lv * 0.65) / Math.max(1, S.atk), tb = base * tmMastery(P, true) * (1 + (S.skillP || 0) / 100);
+  return { basic: F.punch * base * tmMastery(P, false), acts: T.map((t, i) => ({ id: 'tm_' + form + '_' + i, type: 'act', cd: t.cd, mp: Math.ceil(S.maxmp * t.mp * 0.3),
     eff: { k: t.sim.k, hits: t.sim.hits, dur: t.sim.dur || 0, p: t.sim.shield || 0 },
     sim: { m: Math.round(t.m * tb * 100), atkP: t.sim.atkP || 0, aspdP: t.sim.aspdP || 0, crit: t.sim.crit || 0, defP: t.sim.defP || 0, p: t.sim.shield || 0 } })) };
 }
@@ -522,6 +524,7 @@ function tmPickOpen(open) {
 function tmBuildTechs(controls, form, S_) {
   [...controls.querySelectorAll('[data-tmt]')].forEach(b => b.remove());
   S_.t.forEach((t, i) => {
+    if (!t) return;
     const button = document.createElement('button');
     button.className = 'chip'; button.dataset.tmt = i;
     const name = L2(t.n[0], t.n[1]); button.setAttribute('aria-label', name); button.title = name;
@@ -530,7 +533,7 @@ function tmBuildTechs(controls, form, S_) {
     tmBtnAct(button, () => { if (tmActive(G.P)) tmAttack(G.P, i); });
     controls.append(button);
   });
-  controls.dataset.form = S_.k;
+  controls.dataset.form = S_.sig || S_.k;
 }
 hookAfter('updateHUD', () => {
   const P = G.P;
@@ -550,7 +553,7 @@ hookAfter('updateHUD', () => {
     document.getElementById('hud').append(controls, pick);
   }
   const form = tmFormId(P), on = tmActive(P);
-  const S_ = tmSet(P, form); if (controls.dataset.form !== S_.k) tmBuildTechs(controls, form, S_);
+  const S_ = tmSet(P, form); if (controls.dataset.form !== (S_.sig || S_.k)) tmBuildTechs(controls, form, S_);
   const show = P.dead || P.tmIni === 1 ? 'none' : 'flex';   // tmIni 1: personaje nuevo, todavía sin el Brazalete (8.45, cráter de Bellwood)
   if (controls.style.display !== show) controls.style.display = show;
   if (P.dead || P.tmIni === 1) tmPickOpen(false);
@@ -558,7 +561,7 @@ hookAfter('updateHUD', () => {
   if (swap.hidden === on) swap.hidden = !on;
   S_.t.forEach((t, i) => {
     const button = controls.querySelector(`[data-tmt="${i}"]`); if (!button) return;
-    const cd = Math.ceil(P.cds['tm_' + S_.k + '_' + i] || 0);
+    const cd = Math.ceil(P.cds[tmKey(S_, i)] || 0);
     if (button.hidden === on) button.hidden = !on;
     const dis = cd > 0 || P.mp < tmCost(P, t);
     if (button.disabled !== dis) button.disabled = dis;

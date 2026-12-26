@@ -158,3 +158,5 @@
 *_v850a_circo_data.js
 *_v850b_circo.js
 *_v850c_ropa_bw.js
+*_v853a_barrio_data.js
+*_v853b_barrio.js

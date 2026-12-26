@@ -5,7 +5,7 @@
 // ============================================================
 // 1) Ascensión (nivel 190, Oráculo Ysolde): su nombre y el segundo golpe también transformado
 ASC.transmutador = { n: L2('Portador del Núcleo', 'Core Bearer'), d: L2('Cada golpe de tus formas lanza un segundo golpe de energía (60 %).', 'Every hit of your forms throws a second hit of energy (60%).'), col: '#8aff2a' };
-hookAround('tmAttack', (next, P, i, ...a) => { const cd = P.atkCd, k = 'tm_' + tmFormId(P) + '_' + i, c0 = P.cds[k] || 0, r = next(P, i, ...a);
+hookAround('tmAttack', (next, P, i, ...a) => { const cd = P.atkCd, k = tmKey(tmSet(P, tmFormId(P)), i), c0 = P.cds[k] || 0, r = next(P, i, ...a);
   if (i < 0 && P.app && P.app.asc && P.atkCd > cd) { const f = tmFormId(P), map = G.map; delayAct(0.24, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P) || tmFormId(P) !== f) return; const [dx, dy] = DIRV[P.dir], x = P.x + dx * 26, y = P.y + dy * 22; hitCircle(x, y, 26, tmDamage(P, TM_FORMS[f].punch, false) * 0.6, {}); addFx({ type: 'slash', x: P.x, y: P.y, ang: Math.atan2(dy, dx) + 0.3, arc: 2.1, r: 38, dur: 0.18, col: ASC.transmutador.col }); }); }
   if (i >= 0 && P.evo === 'transmutador' && (P.cds[k] || 0) > c0) P.cds[k] *= 0.85;   // 2) Evolución: Núcleo Despierto
   return r; });

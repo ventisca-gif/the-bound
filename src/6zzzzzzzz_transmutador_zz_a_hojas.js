@@ -31,7 +31,7 @@ function tmjPose(h, e) { // [animación, cuadro, efecto]
   if (s) { const k = (G.t - s.t0) / s.dur; if (k >= 0 && k < 1 && h.anims[s.k]) { const i = (s.a + Math.floor(k * s.n)) % h.anims[s.k]; if (h.rueda) { if (i < 2 && k < .5 && G.t - (e._rdT || -9) < 0.6 && s.k !== h.basico[0]) return ['rueda', 0]; if (i > 1 || s.k === h.basico[0]) e._rdT = G.t; } return [s.k, i, 1]; } e._cb = null; }
   const lx = e._cbX ?? e.x, ly = e._cbY ?? e.y, d = Math.hypot(e.x - lx, e.y - ly); e._cbX = e.x; e._cbY = e.y; if (d < 24) e._cbD = (e._cbD || 0) + d;   // el pie avanza lo que anda el cuerpo
   if (h.rueda && G.t - (e._rdT ?? -9) < h.rueda) return G.t - e._rdT > h.rueda - 0.1 ? ['fuego', 1] : ['rueda', Math.floor((e._cbD || 0) / 5.5) % 10];   // sigue rodando un momento y luego se abre
-  if (h.cuatro && tmjBucle(h, e)) return [h.cuatro, e.anim === 'walk' || e.anim === 'dash' ? Math.floor((e._cbD || 0) / 7) % 8 : 8 + Math.floor(G.t * 2) % 2];   // Lobezno a cuatro patas
+  if (h.cuatro && tmjBucle(h, e)) return [h.cuatro, e.anim === 'walk' || e.anim === 'dash' ? Math.floor((e._cbD || 0) / 7) % 8 : 8 + Math.floor(G.t * 2) % 2, h.cuatroFx];   // Lobezno a cuatro patas
   if (e.anim === 'walk' || e.anim === 'dash' || e.anim === 'carryw') return ['walk', Math.floor((e._cbD || 0) / h.paso) % 8];
   if (['atk', 'chop', 'mine', 'fish', 'gather', 'dig'].includes(e.anim)) return [B[0], Math.floor(G.t * 14) % h.anims[B[0]], 1];
   return idle; }
@@ -49,9 +49,10 @@ hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
   if (!h.bm) { tmjLoad(h); c.drawImage(A.img, 0, row * A.fh, A.fw, A.fh, x, y, w, H); return; }
-  const s = w / A.fw, X = x + A.ax * s, Y = y + A.ay * s;
+  const s = w / A.fw, X = x + A.ax * s; let Y = y + A.ay * s;
   if (e && (e.dead || e.anim === 'dead')) { c.save(); c.translate(X, Y - 14 * s); c.rotate(-Math.PI / 2); tmjPut(h, c, 'c_idle_0_0', 0, h.hgt / 2 * s, s); c.restore(); return; }
-  const [a, f, fx] = tmjPose(h, e), k = `_${a}_${row}_${f}`, B = !fx && e && tmjBucle(h, e) ? `_${h.bucle[1]}_${row}_${h.bucle[2] + Math.floor(G.t * 9) % h.bucle[3]}` : null;
+  const [a, f, fx] = tmjPose(h, e), k = `_${a}_${row}_${f}`, B = !fx && !h.cuatroFx && e && tmjBucle(h, e) ? `_${h.bucle[1]}_${row}_${h.bucle[2] + Math.floor(G.t * 9) % h.bucle[3]}` : null;
+  if (h.roca && a !== h.bucle[1] && a !== 'x1' && e && tmjBucle(h, e)) { tmjPut(h, c, `e0_${h.bucle[1]}_${row}_${8 + Math.floor(G.t * 6) % 2}`, X, Y, s); const q = h.S.f.c_vuelo_0_8; Y += (q[5] + q[3]) / 2 * s; }   // 8.52: Ascua ataca sin bajarse de la roca
   if (h.estela && e && c === ctx) tmjEstela(h, e, c, a, row, k, X, Y, s);
   if (fx) tmjPut(h, c, 'e0' + k, X, Y, s); if (B) tmjPut(h, c, 'e0' + B, X, Y, s); tmjPut(h, c, 'c' + k, X, Y, s); if (fx) tmjPut(h, c, 'e1' + k, X, Y, s) || tmjPut(h, c, 'e' + k, X, Y, s); if (B) tmjPut(h, c, 'e1' + B, X, Y, s);
   if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
@@ -94,8 +95,8 @@ hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer), pr = 
 function tmjN(form, q) { const h = TMJ[form], C = h.cta || (h.cta = {}); if (!C[q]) { let n = 0; while (h.S.f[q + n]) n++; C[q] = n; } return C[q]; }
 function tmjFx(form, k, x, y, dur, o) { const r = (o && o.r) || 0; addFx({ type: 'tmfx', h: form, k, n: tmjN(form, `f_${k}_${r}_`), r, x, y, dur, ...o }); }
 hookAround('drawFx', (next, f, cx, cy) => { if (f.type !== 'tmfx') return next(f, cx, cy); const h = TMJ[f.h], u = f.t / f.dur; if (!h.bm) return tmjLoad(h); h.lu = performance.now();
-  let i = Math.min(f.n - 1, Math.floor(u * f.n)); if (f.bucle) i = f.dur - f.t < 0.2 ? 0 : f.t < 0.12 ? 0 : f.bucle + Math.floor(f.t * 5) % (f.n - f.bucle);
-  tmjPut(h, ctx, `f_${f.k}_${f.r}_${i}`, Math.round(f.x - cx), Math.round(f.y - cy)); });
+  let i = Math.min(f.n - 1, Math.floor(u * f.n)); if (f.loop) i = Math.floor(f.t * f.loop) % f.n; if (f.bucle) i = f.dur - f.t < 0.2 ? 0 : f.t < 0.12 ? 0 : f.bucle + Math.floor(f.t * 5) % (f.n - f.bucle);
+  tmjPut(h, ctx, `f_${f.k}_${f.r}_${i + (f.f0 || 0)}`, Math.round(f.x - cx), Math.round(f.y - cy)); });
 // el proyectil de otro jugador solo se ve: no golpea a nadie
 hookBefore('updateProj', (e, dt) => { if (!e.soloDib) return; e.t += dt; e.x += e.vx * dt; e.y += e.vy * dt; if (e.t > e.life) { e.remove = true; if (e.fin) e.fin(e); } return HOOK_SKIP; });
 { const st = document.createElement('style'); st.textContent = '#tmControls [data-tmt]{position:relative}#tmControls [data-tmt]:disabled>:first-child{opacity:.45}#tmControls [data-tmt] span{position:absolute;inset:0;display:grid;place-items:center;font-weight:bold;font-size:1.15em;text-shadow:0 0 3px #000,0 1px 2px #000;pointer-events:none}'; document.head.appendChild(st); }   // el número de recarga va encima del icono: los botones ya no se mueven

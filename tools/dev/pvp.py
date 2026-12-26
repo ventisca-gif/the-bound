@@ -9,6 +9,7 @@ todas sus habilidades al máximo, estima:
     mucho cuenta un golpe cada 0,22 s por objetivo;
   - aguante: vida, escudos y curaciones por segundo;
   - tiempo para derrotar a cada rival y quién gana cada duelo.
+Con --set las formas llevan sus mejores técnicas, con las de nivel 300 (8.52).
 Con --formas mide cada forma del Transmutador por separado (vida, daño contra monstruos «pve» y PvP).
 Con --raw ignora el ajuste PvP por clase (PVP_CLS) para ver el estado sin corregir.
 """
@@ -40,7 +41,8 @@ for (const cls of CLS) {
   const S = calcStats(P), critMul = 1 + Math.min(70, S.crit) / 100 * (S.critD / 100 - 1);
   // buffs propios (promedio por tiempo activo)
   let atkB = 0, defB = 0, aspdB = 0, dodgeB = 0, critB = 0;
-  const TMS = form ? tmPvpSim(P, S, form) : null;
+  const mejor = f => tmTodas(f).map((t, i) => [t.m * (t.sim.hits || 1) / t.cd, i]).sort((a, b) => b[0] - a[0]).slice(0, TM_FORMS[f].techs.length).map(q => q[1]);   // --set: el set que más daño hace (8.52)
+  const TMS = form ? tmPvpSim(P, S, form, window.PVP_SET ? mejor(form) : null) : null;
   const acts = TMS ? TMS.acts : Object.keys(skills).map(id => SK[id]).filter(s => s.type === 'act' && s.eff);
   for (const s of acts) { const e = s.eff; if (e.k !== 'buff' && !(s.sim && e.dur)) continue; const v = s.sim || skillVal(s.id, skills[s.id]), up = Math.min(1, e.dur / s.cd);
     atkB += (v.atkP || 0) * up; defB += (v.defP || 0) * up; aspdB += (v.aspdP || 0) * up; dodgeB += (v.dodge || 0) * up; critB += (v.crit || 0) * up; }
@@ -84,6 +86,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files'])
     pg = b.new_page(); pg.goto(url); pg.wait_for_timeout(2500)
     pg.click('#tNew'); pg.wait_for_timeout(400); pg.fill('#ccName', 'Sim'); pg.click('#ccGo'); pg.wait_for_timeout(1500); pg.click('#introOk'); pg.wait_for_timeout(300)
+    pg.evaluate('v => { window.PVP_SET = v; }', '--set' in sys.argv)
     R = pg.evaluate('(' + JS + ')(%s)' % json.dumps([lv, raw, None, '--formas' in sys.argv]))
     if '--solve' in sys.argv:   # busca multiplicadores PvP por clase que igualen la fuerza media en duelo
         import math
