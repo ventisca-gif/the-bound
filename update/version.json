@@ -1,14 +1,14 @@
 {
- "build": 463,
- "ver": "8.41",
+ "build": 464,
+ "ver": "8.42",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 88537857,
- "sha256": "b65082e3595a2b857f99ab9d78f8a8e87f0c78f1e5fdb4d3ffad470345e410b3",
+ "size": 90827343,
+ "sha256": "e9699740cc5d4593790fdc0672b946a497aadf68a1171dc303f2992381e1e669",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61229858,
- "gzSha256": "3ffcccd54d922548f86b7031d934c872ef4f77f259fa729d139a4c4b681b9e87",
+ "gzSize": 62935691,
+ "gzSha256": "796459fb5d2ee501f563f7250e85ba208e1cbf1ee68650e5fe5cd960a44d7287",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,12 +64,12 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "👗 Navidad: traje nuevo, Colegiala marinera (cuerpo de mujer). Es lo más caro de la tienda de Papá Noel: 1.200 cascabeles 🔔. Está en la Tienda de Santa y en el puesto de la Señora Noel, y puedes verlo puesto antes de comprarlo.",
-   "✨ El peinado de coletas con moños detallado ya no deja manchas en la espalda de la ropa."
+   "🎵 Música navideña en el Polo Norte y en la fábrica de Papá Noel: Jingle Bells, We Wish You a Merry Christmas, Deck the Halls y Noche de paz, una tras otra. De noche empieza Noche de paz.",
+   "🔔 El combate contra Krampus tiene su propia música de campanas. Todo sigue el volumen de música de Opciones."
   ],
   "en": [
-   "👗 Christmas: new outfit, Sailor Schoolgirl (female bodies). It is the most expensive item in Santa's shop: 1,200 bells 🔔. Find it at Santa's shop and Mrs. Claus's stall, and see it on you before buying.",
-   "✨ The detailed bun pigtails hairstyle no longer leaves stains on the back of your clothes."
+   "🎵 Christmas music at the North Pole and in Santa's factory: Jingle Bells, We Wish You a Merry Christmas, Deck the Halls and Silent Night, one after another. At night it starts with Silent Night.",
+   "🔔 The Krampus fight has its own bell music. It all follows the music volume in Options."
   ]
  }
 }
