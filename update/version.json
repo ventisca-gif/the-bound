@@ -1,14 +1,14 @@
 {
- "build": 459,
- "ver": "8.37",
+ "build": 460,
+ "ver": "8.38",
  "date": "2026-12-25",
  "file": "thebound.html",
- "size": 87002133,
- "sha256": "138945548bba747b67ff6e74e07939cb463e5de802907dc73d7fe3acd6afa9a4",
+ "size": 86890084,
+ "sha256": "cd13d7af6e86628ae4be7412c45b82ccd536bcf0005c6801470f528631315a7c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60089868,
- "gzSha256": "24f337c3f8a05beb34376828fa279b73ff1b62cd12dc2ef52c4e6d73e10f257d",
+ "gzSize": 60005503,
+ "gzSha256": "f91dc4ce97567aa573c7598f53bbb6fb221f61744b0df1dbdf3a4a84a7c3d5d4",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,12 +64,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⚡ Cinco formas más en el vistazo previo del Linaje Estelar (🌀 Transformaciones): Plata Ancestral, Blanco Sagrado, Furia Abisal, Corona de Oro y Plata y Coloso Elástico. Siguen bloqueadas.",
-   "👊 El Coloso Elástico tiene cuerpo gigante y avanza a botes."
+   "⚡ Linaje Estelar: las 12 formas con pelo ya están animadas. Míralas quietas, caminando o atacando en 🌀 Transformaciones (siguen bloqueadas).",
+   "👕 Botón «Ropa de la forma»: quítala y verás la forma con tu ropa o tu armadura. Las que tienen pelaje lo mantienen.",
+   "👗 El Vestido de Gel Real lleva ahora manga larga y ya no deja piel al aire de lado."
   ],
   "en": [
-   "⚡ Five more forms in the Star Lineage preview (🌀 Transformations): Ancestral Silver, Sacred White, Abyssal Fury, Crown of Gold and Silver, and Elastic Colossus. They are still locked.",
-   "👊 The Elastic Colossus has a giant body and bounces along."
+   "⚡ Star Lineage: the 12 hair forms are now fully animated. Watch them standing, walking or attacking in 🌀 Transformations (still locked).",
+   "👕 «Form outfit» button: turn it off to see the form with your own clothes or armor. Furry forms keep their fur.",
+   "👗 The Royal Gel Gown now has long sleeves and no longer leaves bare skin on the side."
   ]
  }
 }
