@@ -1,14 +1,14 @@
 {
- "build": 465,
- "ver": "8.43",
+ "build": 466,
+ "ver": "8.44",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 91385067,
- "sha256": "c7af394cc95ce78b35d7dd34a9e8a0e5dd505cb1875433679c70bafafb9434f9",
+ "size": 88662863,
+ "sha256": "2d48bb5438b6bbfe481fe74f3b6dc5c3a54293855184f4f8552780bd8cfd413b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63349865,
- "gzSha256": "6ac5d5bf66d50a06b656158c3eeb2bbc97efabfa175236ad3f3480c341a0ead2",
+ "gzSize": 61239176,
+ "gzSha256": "1bff9bda90914c3dc302ffb5ed08ecb1f9aa5dca9fed2a260313b20f1370aae4",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,16 +64,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "💪 Transmutador: Coloso renovado. Gigante rojo de cuatro brazos, con dibujo nuevo en las cuatro direcciones y animación de caminar, golpear y lanzar.",
-   "✊ Cuatro técnicas nuevas con icono propio: Cuádruple golpe, Lanzar roca (revienta en área), Golpe sísmico (aturde a todos los de cerca) y Aplauso sónico (empuja, aturde y te da +25 % de ataque).",
-   "📈 Coloso es mucho más fuerte: su daño crece más con tu nivel y ya se compara con las demás clases.",
-   "👥 En online y en multijugador local los demás ya ven tu forma del Brazalete y los ataques del Coloso."
+   "⌚ Transmutador: cinco formas nuevas. Ascua, Prisma, Céfiro, Insecto y Forma pequeña cambian por completo: dibujo HD en las cuatro direcciones, y cuerpo y brazos que se mueven según el ataque.",
+   "✨ 21 técnicas nuevas con icono propio: bola de fuego, meteoro, muro de cristal que para disparos, torbellino, baba pegajosa, rayo de plasma…",
+   "🎛️ Dial nuevo: gíralo con el dedo y mira cada forma con sus técnicas, su daño, su aguante y la vida que te da.",
+   "⚖️ Las siete formas sirven y crecen con tu nivel. Todas dan más vida que antes. Coloso y Titán Astral son las que más daño hacen, Prisma la que más aguanta y Céfiro la más rápida."
   ],
   "en": [
-   "💪 Transmuter: Colossus renewed. A red four-armed giant with new art in all four directions and walking, punching and throwing animations.",
-   "✊ Four new techniques with their own icons: Quad strike, Boulder throw (bursts in an area), Seismic slam (stuns everyone nearby) and Sonic clap (pushes, stuns and gives you +25% attack).",
-   "📈 Colossus is much stronger: its damage grows more with your level and now stands up to the other classes.",
-   "👥 Online and in local multiplayer, others now see your Bracelet form and the Colossus attacks."
+   "⌚ Transmuter: five new forms. Ember, Prism, Zephyr, Insect and Small form change completely: HD art in all four directions, with body and arms that move with each attack.",
+   "✨ 21 new techniques with their own icons: fireball, meteor, a crystal wall that stops shots, whirlwind, sticky slime, plasma ray…",
+   "🎛️ New dial: spin it with your finger and see each form with its techniques, damage, toughness and the health it gives you.",
+   "⚖️ All seven forms are useful and grow with your level. They all give more health than before. Colossus and Astral Titan deal the most damage, Prism is the toughest and Zephyr the fastest."
   ]
  }
 }

@@ -28,7 +28,7 @@ op = [c for c in H.getdata() if c[3]]; tira = Image.new('RGB', (len(op) // 512 +
 H = H.convert('RGB').quantize(palette=pal, dither=0).convert('RGBA'); H.putalpha(a); H.paste((0, 0, 0, 0), mask=a.point(lambda v: 0 if v else 255))
 s = webp(H); ii = [webp(png(i)) for i in ic]; mini = im['c_idle_0_0']
 o = os.path.join(R, 'src', '6zzzzzzzz_transmutador_zz_coloso_hoja.js')
-open(o, 'w').write('// Hecho por tools/art/coloso/hornear.py: no editar a mano. Coloso del Transmutador (8.43, solo APK).\nconst CBH_SRC = { src: "data:image/webp;base64,' + s + '", mini: "data:image/webp;base64,' + webp(mini) + '", ic: ' + json.dumps(['data:image/webp;base64,' + i for i in ii]) + ', f: ' + json.dumps(F, separators=(',', ':')) + ' };\n')
+open(o, 'w').write('// Hecho por tools/art/coloso/hornear.py: no editar a mano. Coloso del Transmutador (8.43, solo APK).\nconst CBH_SRC = { src: "data:image/webp;base64,' + s + '", mini: "data:image/webp;base64,' + webp(mini) + '", ic: ' + json.dumps({n: 'data:image/webp;base64,' + i for n, i in zip(['golpes', 'roca', 'suelo', 'palmada'], ii)}) + ', f: ' + json.dumps(F, separators=(',', ':')) + ' };\n')
 print(len(F), 'cuadros', len(sitio), 'distintos', H.size, os.path.getsize(o) // 1024, 'KB')
 S = os.environ.get('MUESTRA')
 if S:
