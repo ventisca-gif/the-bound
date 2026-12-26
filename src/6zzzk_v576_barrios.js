@@ -213,7 +213,7 @@ let v76BT = 0; V33_TICKS.push(v76Try(dt => { const M = G.map, P = G.P; if (!M ||
   while (B.length < want) { const night = h >= 20 || h < 4.5; B.push({ x: P.x + (Math.random() - 0.5) * VW, y: P.y + (Math.random() - 0.5) * VH, vx: 0, vy: 0, p: Math.random() * 6, n: night, c: night ? '#d8ff60' : pick(['#ffd040', '#ff8ac0', '#8ad0ff', '#ffffff', '#ff9a3a']) }); }
   if (B.length > want) B.length = want; for (const b of B) { b.p += dt; b.vx += (Math.random() - 0.5) * 60 * dt; b.vy += (Math.random() - 0.5) * 60 * dt; b.vx *= 0.97; b.vy *= 0.97; b.x += b.vx * dt * (b.n ? 0.6 : 1.4); b.y += b.vy * dt * (b.n ? 0.6 : 1.4);
     if (Math.abs(b.x - P.x) > VW * 0.7 || Math.abs(b.y - P.y) > VH * 0.7) { b.x = P.x + (Math.random() - 0.5) * VW; b.y = P.y + (Math.random() - 0.5) * VH; } } }));
-WORLD_DRAW.push((cx, cy) => { for (const b of V76.buzz) { const x = Math.round(b.x - cx), y = Math.round(b.y - cy - 10); if (b.n) { const a = 0.4 + 0.6 * Math.max(0, Math.sin(b.p * 3)); ctx.save(); ctx.globalAlpha = a * 0.5; ctx.drawImage(glowSprite(6, [b.c]), x - 6, y - 6); ctx.globalAlpha = a; ctx.fillStyle = b.c; ctx.fillRect(x, y, 1, 1); ctx.restore(); }
+WORLD_DRAW.push((cx, cy) => { for (const b of V76.buzz) { const x = Math.round(b.x - cx), y = Math.round(b.y - cy - 10); if (b.n) { const a = 0.4 + 0.6 * Math.max(0, Math.sin(b.p * 3)); ctx.globalAlpha = a; ctx.drawImage(luciSprite(6, b.c, b.c, 0.5), x - 6, y - 6); ctx.globalAlpha = 1; }
   else { const w = Math.sin(b.p * 18) > 0 ? 2 : 1; ctx.fillStyle = b.c; ctx.fillRect(x - w, y, w, 2); ctx.fillRect(x + 1, y, w, 2); ctx.fillStyle = '#2a1a10'; ctx.fillRect(x, y, 1, 2); } } });
 
 // =====================================================================================

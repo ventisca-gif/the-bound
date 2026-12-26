@@ -352,6 +352,7 @@ function tmDamage(P, m, tech) { return (P.S.atk * 0.9 + P.lv * 0.65) * m * tmMas
 // techniques of the baked forms: each module takes its own with hookBefore('tmExtraAttack')
 function tmExtraAttack(c, name) { }
 function tmAttack(P, i) {
+  if (i < 0 && tmjBasico(P)) return;
   if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm) return;
   const formId = tmFormId(P), F = TM_FORMS[formId], S_ = tmSet(P, formId), tech = S_.t[i], key = 'tm_' + S_.k + '_' + i;
   if (tech) {
