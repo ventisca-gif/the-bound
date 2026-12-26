@@ -1,14 +1,14 @@
 {
- "build": 473,
- "ver": "8.51",
+ "build": 474,
+ "ver": "8.52",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 99065673,
- "sha256": "a543d2166a1b1073e04973c34ecd133b671a9b76e2211b620ea079bd801da46a",
+ "size": 103517388,
+ "sha256": "7f263bfa51b87e8f0210f00a309a3dd0c358b17521038c1e50c637658043a2ec",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 68920002,
- "gzSha256": "e0de379954d29e286620bdd36a6c86e9cadd003fedf829668cdc813a43ca9f68",
+ "gzSize": 72209157,
+ "gzSha256": "24b58ab74dcb23a265bfa27e3c922487b9d365af5321d14915207ec255a7e447",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -79,22 +79,22 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Más fluido de noche en los pueblos: las luces se calculan una vez cada pocos fotogramas en lugar de en cada uno, y ya no se dibujan sombras que quedan fuera de la pantalla.",
-   "Los objetos malditos ya solo caen si son de un nivel parecido al tuyo y al del enemigo: el Rey Slime no volverá a dar el Yelmo del Vacío (nivel 120).",
-   "Transmutador: cada forma tiene su maestría, del 0 al 100. Sube luchando con ella (unas 5 horas hasta el máximo) y da hasta +15 % de daño y +10 % de vida. Se ve en el dial.",
-   "Transmutador: las siete formas que no tenían pasiva ya la tienen (Forma pequeña, Insecto, Céfiro, Ascua, Prisma, Coloso y Titán Astral).",
-   "Transmutador: si caes en combate, revives en Bellwood.",
-   "Arreglado: el segundo golpe de la Ascensión y el cañón del modo tanque no salían con ⚔ en casi ninguna forma.",
-   "Nueva arma: Pistola de plasma (nivel 30, para todas las clases). La suelta el Doctor Animal: 15 % por victoria, segura a la décima."
+   "Transmutador: al nivel 300 cada forma aprende tres técnicas nuevas, animadas y algo más fuertes. Son 42 y ninguna se repite.",
+   "Ascua ya vuela: arranca una roca, se sube y la impulsa con sus llamas. En el mundo cruza agua y barrancos.",
+   "Prisma saca de sus manos un escudo, una navaja y un martillo de cristal; Coloso da un salto gigante y choca sus cuatro puños; Céfiro suelta un ciclón; Espectro se mete en un portal…",
+   "Nuevo botón «Mi set» en el dial ⌚: pon y quita las técnicas que quieras en las casillas de siempre. Cada forma guarda su set.",
+   "La Supernova del Titán Astral ahora se llama Explosión estelar, para que no se llame igual que la de Ascua.",
+   "Bellwood crece: sigue andando hacia el este por las calles del sur y llegas al barrio residencial, con trece casas, jardines, piscinas y un parque con estanque.",
+   "Se entra en ocho sitios distintos por dentro: la casa de los Parker (y el cuarto de Danny), la casa moderna, la de la abuela Rose, la cocina de los Miller, una sala de juegos, el estudio de música y el taller de Gus. Con vecinos y cosas que tocar."
   ],
   "en": [
-   "Smoother at night in towns: lights are computed once every few frames instead of every frame, and shadows outside the screen are no longer drawn.",
-   "Cursed items now only drop if they are close to your level and the enemy's: the Slime King will no longer give the Void Helm (level 120).",
-   "Transmuter: each form has its own mastery, from 0 to 100. It rises by fighting with it (about 5 hours to the maximum) and gives up to +15% damage and +10% health. You can see it on the dial.",
-   "Transmuter: the seven forms without a passive now have one (Small form, Insect, Zephyr, Ember, Prism, Colossus and Astral Titan).",
-   "Transmuter: if you fall in battle, you revive in Bellwood.",
-   "Fixed: the Ascension's second hit and the tank mode cannon did not come out with ⚔ in almost any form.",
-   "New weapon: Plasma Pistol (level 30, for every class). Doctor Animal drops it: 15% per win, guaranteed by the tenth."
+   "Transmuter: at level 300 each form learns three new animated techniques, a bit stronger. There are 42 and none is repeated.",
+   "Ember now flies: it rips out a rock, hops on and pushes it with its flames. In the world it crosses water and cliffs.",
+   "Prism forms a crystal shield, blade and hammer in its hands; Colossus makes a giant leap and clashes its four fists; Zephyr releases a cyclone; Specter steps through a portal…",
+   "New “My set” button on the ⌚ dial: place and remove the techniques you want in the usual slots. Each form keeps its own set.",
+   "The Astral Titan's Supernova is now called Stellar burst, so it no longer shares its name with Ember's.",
+   "Bellwood grows: keep walking east along the southern streets and you reach the residential area, with thirteen houses, gardens, pools and a pond park.",
+   "Eight different interiors to enter: the Parkers' house (and Danny's room), the modern house, Grandma Rose's, the Millers' kitchen, a game room, the music studio and Gus's workshop. With neighbors and things to use."
   ]
  }
 }
