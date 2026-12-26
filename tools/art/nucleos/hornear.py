@@ -17,7 +17,7 @@ png = lambda s: Image.open(io.BytesIO(base64.b64decode(s))).convert('RGBA')
 ASTRAL = ['pisoton', 'corona', 'estrellas', 'novaastral']   # el Titán Astral solo lleva iconos
 def navegador(p):
     b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg = b.new_page(); er = []; pg.on('pageerror', lambda e: er.append(str(e))); pg.set_content('<body>')
-    pg.add_script_tag(content=''.join(open(os.path.join(A, f)).read() + '\n' for f in ('../coloso/dibujo.js', 'dibujo.js', 'efectos.js', 'formas2.js', 'formas3.js', 'formas4.js', 'iconos.js'))); return b, pg, er
+    pg.add_script_tag(content=''.join(open(os.path.join(A, f)).read() + '\n' for f in ('../coloso/dibujo.js', 'dibujo.js', 'efectos.js', 'formas2.js', 'formas3.js', 'formas4.js', 'formas5.js', 'iconos.js'))); return b, pg, er
 def forma(k):
     U = 'data:image/webp;base64,'; o = os.path.join(R, 'src', f'6zzzzzzzz_transmutador_zz_nucleos_hoja_{k}.js'); C = f'// Hecho por tools/art/nucleos/hornear.py: no editar a mano. {k.capitalize()} del Transmutador (solo APK).\n(globalThis.NUH_SRC ||= {{}}).{k} = '
     if k == 'astral':
@@ -39,4 +39,4 @@ def forma(k):
     return f'{k}: {len(F)} cuadros, {len(sitio)} distintos, hoja {H.size}, {os.path.getsize(o) // 1024} KB {er}'
 if __name__ == '__main__':
     with ProcessPoolExecutor(4) as ex:
-        for r in ex.map(forma, sys.argv[1:] or ['ascua', 'prisma', 'cefiro', 'insecto', 'pequena', 'astral', 'rastreador', 'abisal', 'bolido', 'zarzal']): print(r, flush=True)
+        for r in ex.map(forma, sys.argv[1:] or ['ascua', 'prisma', 'cefiro', 'insecto', 'pequena', 'astral', 'rastreador', 'abisal', 'bolido', 'zarzal', 'lobezno']): print(r, flush=True)

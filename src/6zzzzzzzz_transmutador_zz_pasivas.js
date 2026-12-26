@@ -5,7 +5,7 @@
 // ============================================================
 const TMP_OLFATO = 190, tmpForma = k => tmActive(G.P) && tmFormId(G.P) === k;
 const tmpHuele = (P, m) => m.type === 'mob' && !m.dying && !m.remove && m.map === P.map && ((m.tmHuele || 0) > G.t || dist2(m.x, m.y, P.x, P.y) < TMP_OLFATO * TMP_OLFATO);
-hookAround('hitMob', (next, m, base, src, ...a) => { const P = G.P; if (m && base > 0 && tmActive(P)) { const f = tmFormId(P); if (f === 'rastreador' && tmpHuele(P, m)) base *= 1.15; else if (f === 'abisal' && m.hp < m.maxhp * 0.3) base *= 1.25; else if (f === 'zarzal' && m.root > 0) base *= 1.15; } return next(m, base, src, ...a); });
+hookAround('hitMob', (next, m, base, src, ...a) => { const P = G.P; if (m && base > 0 && tmActive(P)) { const f = tmFormId(P); if (f === 'rastreador' && tmpHuele(P, m)) base *= 1.15; else if (f === 'abisal' && m.hp < m.maxhp * 0.3) base *= 1.25; else if (f === 'zarzal' && m.root > 0) base *= 1.15; else if (f === 'lobezno' && P.hp < P.S.maxhp * 0.5) base *= 1.15; } return next(m, base, src, ...a); });
 // marca: cuatro esquinas alrededor del enemigo; fuera de la pantalla, una huella en el borde. Dibujos guardados en lienzos.
 const TMP_ART = {};
 function tmpMarca(w, h) { const k = w + 'x' + h; if (TMP_ART[k]) return TMP_ART[k]; const c = mkCanvas(w * 2, h * 2), g = c.getContext('2d'), W = w * 2, H = h * 2, L = 11;
@@ -31,3 +31,7 @@ hookAfter('updatePlayer', (_, dt) => { if (!(dt > 0) || (tmpS += dt) < 1) return
 function tmpBola(P) { return tmpForma('bolido') && ((P._cb && G.t - P._cb.t0 < P._cb.dur) || G.t - (P._rdT ?? -9) < 1.1); }
 hookAround('hurtPlayer', (next, base, src, ...a) => next(base > 0 && G.P && tmpBola(G.P) ? base * 0.8 : base, src, ...a));
 hookAfter('updatePlayer', (_, dt) => { const P = G.P; if (!(dt > 0) || !P || P.cls !== 'transmutador') return; const b = P.buffs.find(q => q.id === 'tm_bolido_rueda'); if (P.dead || !tmpBola(P)) return; if (b) { if (b.t < 0.2) b.t = b.dur; } else addBuff(P, 'tm_bolido_rueda', { spdP: 25 }, 0.5); });
+// 8.48 · Lobezno · Sed de caza: con menos de media vida pega +15 % (arriba) y recupera un 0,6 % cada segundo; cada enemigo vencido, un 3 %.
+let tmpC = 0; const tmpSana = (P, k) => { if (P.dead || pvpOn() || P.hp >= P.S.maxhp) return; P.hp = Math.min(P.S.maxhp, P.hp + P.S.maxhp * k); uiDirty.hud = true; if (!OPT.on) burst(P.x, P.y - 14, 3, { sp: 14, up: 22, life: 0.6, c: ['#a6c8ff', '#ffffff'] }); };
+hookAfter('updatePlayer', (_, dt) => { if (!(dt > 0) || (tmpC += dt) < 1) return; tmpC = 0; const P = G.P; if (tmpForma('lobezno') && P.hp < P.S.maxhp * 0.5) tmpSana(P, 0.006); });
+hookAfter('killMob', (_, m) => { const P = G.P; if (P && m && m.map === P.map && tmpForma('lobezno')) tmpSana(P, 0.03); });
