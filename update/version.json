@@ -1,14 +1,14 @@
 {
- "build": 462,
- "ver": "8.40",
+ "build": 463,
+ "ver": "8.41",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 88521551,
- "sha256": "39ffdac543948efabb417a87ce7f5367547d5a09405ebd2ffce0eb0974b9cab7",
+ "size": 88537857,
+ "sha256": "b65082e3595a2b857f99ab9d78f8a8e87f0c78f1e5fdb4d3ffad470345e410b3",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61225417,
- "gzSha256": "62432dcc3f0a2a5c7a9fd8b2adad8c760f66a22f668c96ab3cc1f3775951da02",
+ "gzSize": 61229858,
+ "gzSha256": "3ffcccd54d922548f86b7031d934c872ef4f77f259fa729d139a4c4b681b9e87",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,12 +64,12 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🌌 Linaje Estelar: aparece una forma nueva, Infinito. Es demasiado poderosa para verse: en 🌀 Transformaciones solo sale su sombra. Ya son 17 (siguen bloqueadas).",
-   "⚔ Se conocen los nombres de sus cinco ataques: Ráfaga de Manos, Onda Estelar, Esfera de Todos, Grito Primigenio y Paso Instantáneo."
+   "👗 Navidad: traje nuevo, Colegiala marinera (cuerpo de mujer). Es lo más caro de la tienda de Papá Noel: 1.200 cascabeles 🔔. Está en la Tienda de Santa y en el puesto de la Señora Noel, y puedes verlo puesto antes de comprarlo.",
+   "✨ El peinado de coletas con moños detallado ya no deja manchas en la espalda de la ropa."
   ],
   "en": [
-   "🌌 Star Lineage: a new form appears, Infinity. It is too powerful to be seen: in 🌀 Transformations only its shadow shows. That makes 17 (still locked).",
-   "⚔ The names of its five attacks are known: Hand Flurry, Star Wave, Sphere of All, Primeval Scream and Instant Step."
+   "👗 Christmas: new outfit, Sailor Schoolgirl (female bodies). It is the most expensive item in Santa's shop: 1,200 bells 🔔. Find it at Santa's shop and Mrs. Claus's stall, and see it on you before buying.",
+   "✨ The detailed bun pigtails hairstyle no longer leaves stains on the back of your clothes."
   ]
  }
 }
