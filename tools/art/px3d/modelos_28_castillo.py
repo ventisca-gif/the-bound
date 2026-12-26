@@ -1,0 +1,25 @@
+# Castillo de la ciudad nueva (8.45, solo APK): caballero de las fotos de Sergio (27 dic 2026). Armadura lisa azul violáceo con junturas
+# negras: casco de cubo con tres ranuras arriba y ceja en V, pecho ancho en V, cintura fina, faldón corto liso, disco del infinito, garras,
+# botas altas con rombo en la rodilla y punta larga, y mandoble de guarda dorada. Poligonal: es humano.
+from modelos_11_humanos import *
+for n,b in dict(kaz='6e74ac',kaa='969cd0',kao='4a4f80',kmu='343858',kju='0a0a14',kes='c4cedc',kdo='d8a030',kdi='e2e6ff').items(): C(n,b)
+@hum('bw_caballero',alto=102)
+def f(M,s):
+    heroe(M,s,hs=1.,sx=.37,sy=.6,sp=.36,hy=.8,hip=1.1,ls=1.75,ab=.16,lx=.125)
+    # pecho ancho que se cierra en V hasta la cintura, trapecios y junturas negras
+    M.add('torso','qkaz',[Pri((0,.06,0),(0,.44,.02),.155,.33,8,.66,.39),Pri((0,.44,.02),(0,.68,-.01),.33,.15,8,.68,.39)]+[Pri((k*.08,.68,-.01),(k*.33,.6,0),.09,.12,6,.9) for k in (-1,1)]); M.add('torso','qkaa',[Con((k*.125,.48,.12),[V(0,.2,1),V(k,0,.3),V(-k,0,.3),V(0,1,.3),V(0,-1,.4),V(0,0,-1)],[.1,.13,.1,.1,.1,.05],.3) for k in (-1,1)])
+    M.add('torso','qkju',[Cap((0,.64,.17),(0,.36,.245),.017,.017)]+[Cap((0,.35,.245),(k*.29,.45,.13),.022,.02) for k in (-1,1)]+[Cap((k*.13,.3,.17),(k*.11,.08,.13),.013,.013) for k in (-1,1)]+[Cap((k*.1,.68,.1),(k*.3,.5,.19),.016,.016) for k in (-1,1)])
+    # faldón corto de una pieza, con dobladillo negro, y el disco del infinito
+    c=M.bone('fal','root',(0,.12,0),Rx(-.05*s.wk)); M.add(c,'qkaz',Pri((0,-.38,.0),(0,.04,0),.275,.16,8,.76,.39)); M.add(c,'qkju',Pri((0,-.4,.0),(0,-.375,0),.286,.284,8,.76,.39)); M.add(c,'qkaa',Poly([(-.045,.0),(.045,.0),(.07,-.36),(-.07,-.36)],.02,(-.12,-.01,.135),Ry(-.35)@Rx(-.26),rnd=0))
+    M.add('torso','qkju',Pri((0,.14,.13),(0,.14,.2),.125,.12,9,1)); M.add('torso','qkdi',Pri((0,.14,.14),(0,.14,.21),.1,.098,9,1)); M.add('torso','qkju',[Pri((k*.04,.14,.18),(k*.04,.14,.22),.043,.042,6,1) for k in (-1,1)]); M.add('torso','qkdi',[Pri((k*.04,.14,.18),(k*.04,.14,.226),.019,.019,6,1) for k in (-1,1)])
+    for n,k in (('L',-1),('R',1)):
+        # hombro grande y liso, brazo fino, antebrazo que se ensancha con tres junturas y garras
+        M.add('sh'+n,'qkaz',Con((k*.04,.0,0),[V(k,.3,0),V(-k,.2,0),V(0,1,0),V(0,-1,0),V(0,0,1),V(0,0,-1),V(k,.8,.5),V(k,.8,-.5),V(k,-.7,.5),V(k,-.7,-.5),V(0,.7,.8),V(0,.7,-.8)],[.17,.14,.15,.16,.16,.16,.175,.175,.17,.17,.17,.17],.3)); M.add('sh'+n,'qkaa',Con((k*.05,.085,.05),[V(k,0,0),V(-k,0,0),V(0,1,.2),V(0,-1,0),V(0,.2,1),V(0,0,-1)],[.1,.1,.075,.05,.1,.06],.4)); M.add('sh'+n,'qkju',Pri((k*.02,-.15,0),(k*.02,-.175,0),.122,.112,7))
+        M.add('up'+n,'qkaz',Pri((0,.0,0),(0,-.3,0),.09,.075,7)); M.add('fo'+n,'qkju',Pri((0,.03,0),(0,.0,0),.092,.095,7)); M.add('fo'+n,'qkaz',Pri((0,.0,0),(0,-.27,0),.09,.125,7)); M.add('fo'+n,'qkaa',Box((-k*.02,-.13,.095),(.03,.11,.02),.004)); M.add('fo'+n,'qkju',[Pri((0,-y,0),(0,-y-.016,0),.1+.13*y,.1+.13*y,7) for y in (.1,.16,.22)]); M.add('ha'+n,'qkju',Pri((0,.05,0),(0,.025,0),.12,.11,7))
+        M.add('ha'+n,'qkaz',Bol((0,-.03,.01),(.085,.085,.085),6,.3)); M.add('ha'+n,'qkaa',[Pua((x,-.07,.02+z),(x*1.5,-.23,.05+z*1.6),.027,4) for x,z in ((-.05,.03),(-.016,.05),(.018,.05),(.052,.03))]+[Pua((-k*.07,-.02,.04),(-k*.11,-.14,.11),.027,4)])
+        # muslo oscuro, bota alta con rombo negro en la rodilla y puntera larga
+        M.add('th'+n,'qkmu',Pri((0,.04,0),(0,-.27*M.ls,0),.115,.085,7)); M.add('sn'+n,'qkaz',[Pri((0,.09,0),(0,-.12,0),.112,.115,7),Pri((0,-.12,0),(0,-.46,0),.115,.058,7),Con((0,-.5,.1),[V(1,.2,.22),V(-1,.2,.22),V(0,1,.5),V(0,-1,0),V(0,0,-1),V(.5,0,1),V(-.5,0,1)],[.07,.07,.065,.05,.16,.29,.29],.2)]); M.add('sn'+n,'qkaa',[Box((-k*.01,-.24,.075),(.028,.14,.02),.004,None,Rx(-.12)),Box((0,-.475,.15),(.022,.02,.09),.004)]); M.add('sn'+n,'qkju',[Pri((0,.09,0),(0,.115,0),.116,.112,7),Dia((0,.04,.12),(.098,.13,.035)),Pri((0,-.425,0),(0,-.445,0),.084,.082,7)]); M.add('sn'+n,'qkaa',Dia((0,.04,.14),(.052,.075,.034)))
+    # casco: cubo que se ensancha hacia arriba, corona plana, tres ranuras, ceja en V y mandíbula afilada
+    M.add('torso','qkmu',Pri((0,.64,0),(0,.78,.01),.12,.1,8,.9)); M.add('head','qkaz',Con((0,.16,0),[V(1,-.12,.25),V(-1,-.12,.25),V(1,-.1,-.4),V(-1,-.1,-.4),V(0,0,-1),V(0,-.12,1),V(0,1,.0),V(.6,-.1,.9),V(-.6,-.1,.9),V(0,-1,-.2),V(.6,-.8,.6),V(-.6,-.8,.6),V(0,.75,.75)],[.168,.168,.17,.17,.18,.215,.27,.188,.188,.22,.19,.19,.285],.2))
+    M.add('head','qkaa',[Pri((0,.38,-.02),(0,.43,-.03),.165,.13,6,.95,.52),Poly([(-.03,.12),(.03,.12),(.02,-.13),(-.02,-.13)],.02,(-.085,.05,.17),Ry(-.45),rnd=0)]); M.add('head','qkju',[Box((x,.325,.18),(.03,.085,.03),.003) for x in (-.09,0,.09)]+[Cap((0,.17,.225),(k*.17,.25,.12),.032,.03) for k in (-1,1)]+[Cap((0,.17,.222),(0,-.04,.19),.012,.012)]+[Cap((k*.15,.14,.1),(k*.06,-.05,.16),.011,.011) for k in (-1,1)])
+    c=arma(M,s,(.74,-.62,.36)); M.add(c,'qkju',Pri((0,-.24,0),(0,.07,0),.034,.034,6)); M.add(c,'qkdo',[Pri((-.19,.1,0),(.19,.1,0),.047,.047,4,.7,.78),Bol((0,-.28,0),(.062,.062,.045),7)]); M.add(c,'qkju',Bol((0,-.28,.03),(.026,.026,.03),5)); M.add(c,'qkes',Poly([(-.085,.13),(.085,.13),(.09,1.02),(0,1.24),(-.09,1.02)],.024,rnd=0,bev=.07))

@@ -1,65 +1,53 @@
 // ============================================================
 // 8.44 · Dial del Brazalete de núcleos, rehecho. Sergio: «renueva el dial del transmutador donde usar sus formas para mejorarlo
-// y mejor diseñado». Un aro de metal dibujado en píxeles HD con las siete caras alrededor, la forma elegida en el centro a su tamaño
+// y mejor diseñado». El reloj de la pantalla (8.45: verde y negro, tmReloj) con las caras alrededor, la forma elegida en el centro a su tamaño
 // real y, al lado, sus habilidades y lo que gana con ella a tu nivel. Se gira con el dedo, las flechas o tocando una cara.
 // Sin lag: todo se dibuja una sola vez al abrirlo (o al cambiar de forma) y girar es solo una transición del navegador.
 // ============================================================
 (() => {
   const style = document.createElement('style');
   style.textContent = `
-    #tmPick.core-dial{position:fixed!important;inset:50% auto auto 50%!important;transform:translate(-50%,-50%)!important;width:min(690px,96vw)!important;height:min(384px,94dvh);max-width:none!important;box-sizing:border-box;padding:0!important;display:none;color:#f5e4b8;overflow:hidden;border:2px solid #b98d45!important;border-radius:16px!important;background:radial-gradient(circle at 28% 52%,color-mix(in srgb,var(--ink) 26%,#1d1424) 0,#1a1220 46%,#100c15 100%)!important;box-shadow:0 14px 38px #07040bd9,inset 0 0 0 3px #17101c,inset 0 0 0 4px #6b4d26!important;container-type:size;z-index:240!important;pointer-events:auto;text-align:left}
+    #tmPick.core-dial{position:fixed!important;inset:50% auto auto 50%!important;transform:translate(-50%,-50%)!important;width:min(690px,96vw)!important;height:min(384px,94dvh);max-width:none!important;box-sizing:border-box;padding:0!important;display:none;color:#dff5c4;overflow:hidden;border:2px solid #6fae2c!important;border-radius:16px!important;background:radial-gradient(circle at 28% 52%,color-mix(in srgb,var(--ink) 26%,#101a12) 0,#0d1310 46%,#070a08 100%)!important;box-shadow:0 14px 38px #020402e0,inset 0 0 0 3px #070a08,inset 0 0 0 4px #3a5a1c!important;container-type:size;z-index:240!important;pointer-events:auto;text-align:left}
     .core-wheel{position:absolute;left:1.6cqw;top:50%;--d:min(94cqh,52cqw);width:var(--d);height:var(--d);transform:translateY(-50%);touch-action:none}
-    .core-wheel>canvas{position:absolute;image-rendering:pixelated;pointer-events:none}
-    .core-ring{inset:0;width:100%;height:100%}
-    .core-portrait{left:50%;bottom:23%;transform:translateX(-50%);max-width:66%;max-height:62%;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--ink) 60%,transparent))}
+    .core-wheel>canvas{position:absolute;pointer-events:none}
+    .core-ring{inset:0;width:100%;height:100%}.core-portrait{image-rendering:pixelated}
+    .core-portrait{left:50%;bottom:23.5%;transform:translateX(-50%);max-width:60%;max-height:58%;filter:drop-shadow(0 0 2px #070a08) drop-shadow(0 3px 5px #070a08cc)}
     .core-spin{position:absolute;inset:0;transform:rotate(var(--r));transition:transform .28s cubic-bezier(.2,.9,.3,1.12);pointer-events:none}
-    .core-node{position:absolute;pointer-events:auto;width:16%;aspect-ratio:1;padding:0;transform:translate(-50%,-50%) rotate(calc(-1*var(--r)));transition:transform .28s cubic-bezier(.2,.9,.3,1.12);border:2px solid #7c5a2c;border-radius:50%;background:radial-gradient(circle at 40% 30%,#4a3a55,#1a121f 72%);box-shadow:0 2px 0 #0a060d,inset 0 0 0 1px #0a060d;overflow:hidden;cursor:pointer;touch-action:none}
+    .core-node{position:absolute;pointer-events:auto;width:16%;aspect-ratio:1;padding:0;transform:translate(-50%,-50%) rotate(calc(-1*var(--r)));transition:transform .28s cubic-bezier(.2,.9,.3,1.12);border:2px solid #4a6a34;border-radius:50%;background:radial-gradient(circle at 40% 30%,#3c4a40,#0e1411 72%);box-shadow:0 2px 0 #030503,inset 0 0 0 1px #030503;overflow:hidden;cursor:pointer;touch-action:none}
     .core-node canvas{display:block;width:100%;height:100%;image-rendering:pixelated;pointer-events:none;filter:brightness(.62) saturate(.8)}
-    .core-node[aria-pressed=true]{border-color:#ffe2a3;box-shadow:0 0 0 2px #17101c,0 0 14px 3px var(--ink);transform:translate(-50%,-50%) rotate(calc(-1*var(--r))) scale(1.18);z-index:1;background:radial-gradient(circle at 40% 30%,color-mix(in srgb,var(--ink) 70%,#fff),color-mix(in srgb,var(--ink) 45%,#120c18) 75%)}
+    .core-node[aria-pressed=true]{border-color:#c8ff6a;box-shadow:0 0 0 2px #070a08,0 0 14px 3px var(--ink);transform:translate(-50%,-50%) rotate(calc(-1*var(--r))) scale(1.18);z-index:1;background:radial-gradient(circle at 40% 30%,color-mix(in srgb,var(--ink) 70%,#fff),color-mix(in srgb,var(--ink) 45%,#0a120a) 75%)}
     .core-node[aria-pressed=true] canvas{filter:none}
     .core-side{position:absolute;left:calc(min(94cqh,52cqw) + 4.2cqw);right:2.6cqw;top:5cqh;bottom:5cqh;display:flex;flex-direction:column;justify-content:space-between;gap:1.6cqh}
-    .core-title{color:#c9a563;font-size:clamp(9px,3.5cqh,14px);letter-spacing:.05em;padding-right:34px}
-    .core-info b{display:block;font-size:clamp(14px,7.2cqh,26px);line-height:1.05;color:#fff0cc;text-shadow:0 2px 0 #000,0 0 12px var(--ink)}
+    .core-title{color:#9ac85a;font-size:clamp(9px,3.5cqh,14px);letter-spacing:.05em;padding-right:34px}
+    .core-info b{display:block;font-size:clamp(14px,7.2cqh,26px);line-height:1.05;color:#f2ffe0;text-shadow:0 2px 0 #000,0 0 12px var(--ink)}
     .core-info small{color:color-mix(in srgb,var(--ink) 55%,#fff);font-size:clamp(9px,3.8cqh,14px)}
-    .core-stats{display:grid;grid-template-columns:auto 1fr auto;gap:1cqh 8px;align-items:center;font-size:clamp(8px,3.4cqh,13px);color:#d9c8ab}
-    .core-stats u{display:flex;gap:2px;text-decoration:none}.core-stats u i{flex:1;height:clamp(5px,2.2cqh,9px);background:#0d0911;box-shadow:inset 0 0 0 1px #4b3822}
-    .core-stats u i.on{background:linear-gradient(#ffffff66,transparent 45%),var(--ink);box-shadow:inset 0 0 0 1px #0d0911}
-    .core-stats em{font-style:normal;color:#ffe2a3;min-width:3.4em;text-align:right}
-    .core-techs{display:flex;gap:1.2cqw}.core-techs span{flex:1 1 0;min-width:0;text-align:center;font-size:clamp(7px,min(2.75cqh,1.36cqw),11px);line-height:1.1;color:#e9d9b9}
+    .core-stats{display:grid;grid-template-columns:auto 1fr auto;gap:1cqh 8px;align-items:center;font-size:clamp(8px,3.4cqh,13px);color:#c4d8b4}
+    .core-stats u{display:flex;gap:2px;text-decoration:none}.core-stats u i{flex:1;height:clamp(5px,2.2cqh,9px);background:#070a08;box-shadow:inset 0 0 0 1px #34482a}
+    .core-stats u i.on{background:linear-gradient(#ffffff66,transparent 45%),var(--ink);box-shadow:inset 0 0 0 1px #070a08}
+    .core-stats em{font-style:normal;color:#c8ff6a;min-width:3.4em;text-align:right}
+    .core-techs{display:flex;gap:1.2cqw}.core-techs span{flex:1 1 0;min-width:0;text-align:center;font-size:clamp(7px,min(2.75cqh,1.36cqw),11px);line-height:1.1;color:#dcecc8}
     .core-techs img{display:block;margin:0 auto 3px;width:min(100%,clamp(28px,12.6cqh,48px));image-rendering:pixelated}
     .core-go{display:flex;gap:8px;align-items:stretch}
-    .core-arrow,.core-exit,.core-confirm{font-family:inherit;cursor:pointer;touch-action:manipulation;color:#fae7b9;border:2px solid #b28750;border-radius:9px;background:linear-gradient(#3b2a3f,#1c1322);padding:0}
+    .core-arrow,.core-exit,.core-confirm{font-family:inherit;cursor:pointer;touch-action:manipulation;color:#d8ffa0;border:2px solid #6fae2c;border-radius:9px;background:linear-gradient(#2a342e,#0e1411);padding:0}
     .core-arrow{width:clamp(34px,12cqh,46px);font-size:clamp(17px,6.6cqh,26px);line-height:1}
-    .core-confirm{flex:1;min-height:clamp(32px,11.5cqh,44px);border-color:#ffe2a3;background:linear-gradient(color-mix(in srgb,var(--ink) 60%,#4a3413),color-mix(in srgb,var(--ink) 26%,#1c1210));font-size:clamp(11px,4.6cqh,17px);color:#fff;text-shadow:0 1px 2px #000,0 0 3px #000}
+    .core-confirm{flex:1;min-height:clamp(32px,11.5cqh,44px);border-color:#c8ff6a;background:linear-gradient(color-mix(in srgb,var(--ink) 60%,#1e3a10),color-mix(in srgb,var(--ink) 26%,#0c140a));font-size:clamp(11px,4.6cqh,17px);color:#fff;text-shadow:0 1px 2px #000,0 0 3px #000}
     .core-exit{position:absolute;right:0;top:-1.5cqh;width:clamp(28px,9.5cqh,36px);aspect-ratio:1;font-size:clamp(14px,5.4cqh,20px);z-index:2}
     .core-pag{position:absolute;left:1.4cqw;top:2.4cqh;display:flex;gap:6px;z-index:3}
-    .core-pag button{font-family:inherit;font-size:clamp(11px,4cqh,15px);min-width:clamp(30px,10cqh,38px);min-height:clamp(26px,8.6cqh,32px);color:#c9a563;border:2px solid #7c5a2c;border-radius:9px;background:#1c1322;padding:0 8px;cursor:pointer;touch-action:manipulation}
-    .core-pag button[aria-pressed=true]{color:#fff;border-color:#ffe2a3;background:linear-gradient(color-mix(in srgb,var(--ink) 60%,#4a3413),#1c1210)}
-    .core-pas{border:1px solid #7c5a2c;border-left:3px solid var(--ink);border-radius:6px;background:#0d0911aa;padding:4px 8px;font-size:clamp(8px,3.1cqh,12px);line-height:1.25;color:#e9d9b9}.core-pas b{color:#ffe2a3}.core-pas:empty{display:none}
+    .core-pag button{font-family:inherit;font-size:clamp(11px,4cqh,15px);min-width:clamp(30px,10cqh,38px);min-height:clamp(26px,8.6cqh,32px);color:#9ac85a;border:2px solid #4a6a34;border-radius:9px;background:#0e1411;padding:0 8px;cursor:pointer;touch-action:manipulation}
+    .core-pag button[aria-pressed=true]{color:#fff;border-color:#c8ff6a;background:linear-gradient(color-mix(in srgb,var(--ink) 60%,#1e3a10),#0c140a)}
+    .core-pas{border:1px solid #4a6a34;border-left:3px solid var(--ink);border-radius:6px;background:#070a08aa;padding:4px 8px;font-size:clamp(8px,3.1cqh,12px);line-height:1.25;color:#dcecc8}.core-pas b{color:#c8ff6a}.core-pas:empty{display:none}
     .core-pas:not(:empty)~.core-techs img{width:min(100%,clamp(28px,11cqh,44px))}
-    .core-info b i{font-style:normal;font-size:clamp(8px,3.2cqh,12px);color:#fff;background:#0d0911cc;border:1px solid var(--ink);border-radius:6px;padding:1px 6px;margin-left:8px;vertical-align:middle;text-shadow:none}
+    .core-info b i{font-style:normal;font-size:clamp(8px,3.2cqh,12px);color:#fff;background:#070a08cc;border:1px solid var(--ink);border-radius:6px;padding:1px 6px;margin-left:8px;vertical-align:middle;text-shadow:none}
     .core-node.bloq canvas{filter:grayscale(1) brightness(.5)!important}.core-node.bloq::after{content:'🔒';position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(12px,5cqh,20px)}
     .core-portrait.bloq{filter:grayscale(.7) brightness(.4) drop-shadow(0 0 6px var(--ink))}
-    .core-confirm:disabled{border-color:#7c5a2c;background:#241a28;color:#bba98c;cursor:default}
-    .core-dial :focus-visible{outline:2px solid #fff4cc;outline-offset:2px}
+    .core-confirm:disabled{border-color:#4a6a34;background:#161c18;color:#8a9a80;cursor:default}
+    .core-dial :focus-visible{outline:2px solid #e8ffc0;outline-offset:2px}
     @media (orientation:portrait){#tmPick.core-dial{height:min(620px,90dvh)}.core-wheel{left:50%;top:1.5cqh;--d:min(94cqw,54cqh);transform:translateX(-50%)}.core-side{left:4cqw;right:4cqw;top:calc(min(94cqw,54cqh) + 3cqh);bottom:2.5cqh}.core-title{display:none}.core-pas{font-size:clamp(10px,1.9cqh,13px)}.core-info b i{font-size:clamp(9px,1.9cqh,12px)}.core-pag{top:1.2cqh}.core-info b{font-size:clamp(16px,4.2cqh,26px)}.core-info small,.core-stats{font-size:clamp(10px,2.3cqh,14px)}.core-techs span{font-size:clamp(8px,1.8cqh,11px)}.core-techs img{width:min(100%,44px)}.core-exit{top:auto;bottom:calc(100% + min(94cqw,54cqh) - 4cqh)}}
     @media (prefers-reduced-motion:reduce){.core-spin,.core-node{transition:none}}
   `;
   document.head.append(style);
   // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 6
   const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4] }, N = 6;
-  // aro de metal en píxeles: se calcula una vez por color de núcleo
-  const AROS = new Map();
-  function aro(id) { if (AROS.has(id)) return AROS.get(id); const L = 188, R = 93.5, cv = mkCanvas(L, L), g = cv.getContext('2d'), I = g.createImageData(L, L), D = I.data;
-    const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), ink = hex(TM_FORMS[id].col), osc = hex(TM_FORMS[id].gem[0]), luz = hex(TM_FORMS[id].gem[1]), ORO = ['#3a2410', '#6e4a1e', '#a87632', '#d9a950', '#ffe39a'].map(hex), MET = ['#17121d', '#241d2c', '#332a3d', '#453a51'].map(hex), mz = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
-    for (let y = 0; y < L; y++) for (let x = 0; x < L; x++) { const dx = x + .5 - L / 2, dy = y + .5 - L / 2, r = Math.hypot(dx, dy), a = Math.atan2(dy, dx), l = -(dx * .6 + dy * .8) / (r || 1), b = ((x + y) & 1) * .5; let c = null;
-      const oro = (r0, r1) => { const m = (r - r0) / (r1 - r0), v = 2 + l * 1.5 + (.5 - Math.abs(m - .5)) * 2.4 * (m > .5 ? 1 : l > 0 ? -.4 : 1.2) + (b - .25) * .6; return ORO[clamp(Math.round(v), 0, 4)]; };
-      if (r > R) c = null; else if (r > R - 1.4) c = [12, 8, 14]; else if (r > R - 6) c = oro(R - 6, R - 1.4); else if (r > R - 7) c = [12, 8, 14];
-      else if (r > 58) { const m = (r - 58) / 28, s = ((a / 6.2832 * 7 + 100.25) % 1), raya = Math.abs(s - .5) < .012 * 60 / r; c = MET[clamp(Math.round(1 + l * .9 + Math.sin(m * Math.PI) * 1.1 + (b - .25) * .7), 0, 3)]; if (raya && r > 60 && r < 84) c = r < 73 ? ink : MET[0]; const w = Math.abs(((a / 6.2832 * 56 + 100) % 1) - .5); if (r > 82 && w < .12) c = ORO[l > 0 ? 3 : 2]; }
-      else if (r > 57) c = [12, 8, 14]; else if (r > 53) c = oro(53, 57); else if (r > 52) c = [12, 8, 14];
-      else { const q = Math.floor((1 - r / 52) * 5 + b * .9), rayo = ((a / 6.2832 * 14 + 100) % 1) < .5 ? .1 : 0; c = mz(mz([16, 11, 20], osc, .32), ink, clamp(q / 5 * .62 + rayo * (r / 52), 0, .75)); if (r > 49.6) c = mz(ink, luz, l > .2 ? .8 : 0); if (Math.hypot(dx / 34, (dy - 33) / 8) < 1) c = mz(c, [8, 5, 10], .45); }
-      if (c) { const i = (y * L + x) * 4; D[i] = c[0]; D[i + 1] = c[1]; D[i + 2] = c[2]; D[i + 3] = 255; } }
-    g.putImageData(I, 0, 0); AROS.set(id, cv); return cv; }
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -76,7 +64,7 @@
     pick.classList.add('core-dial'); pick.style.display = open ? 'block' : 'none'; if (!open) { pick.replaceChildren(); return; }
     const id = tmFormId(G.P); sec = Math.max(0, SEC.findIndex(l => l.includes(id))); selected = SEC[sec].indexOf(id); giro = -selected; build(pick); }
   function build(pick) { const ids = SEC[sec], n = ids.length; RET = {};
-    pick.innerHTML = `<div class="core-wheel"><canvas class="core-ring" width="188" height="188"></canvas><canvas class="core-portrait"></canvas><div class="core-spin">${ids.map((k, i) => { const a = i / n * 2 * Math.PI - Math.PI / 2; return `<button class="core-node${tmLocked(G.P, k) ? ' bloq' : ''}" data-core-index="${i}" data-core-form="${k}" aria-label="${tmFormName(k)}" style="left:${50 + 39.4 * Math.cos(a)}%;top:${50 + 39.4 * Math.sin(a)}%"><canvas width="52" height="52"></canvas></button>`; }).join('')}</div></div><div class="core-pag">${SEC.map((l, i) => `<button data-core-sec="${i}" aria-pressed="${i === sec}" aria-label="${L2('Sección', 'Section')} ${i + 1}">${i + 1}</button>`).join('')}</div>
+    pick.innerHTML = `<div class="core-wheel"><canvas class="core-ring" width="376" height="376"></canvas><canvas class="core-portrait"></canvas><div class="core-spin">${ids.map((k, i) => { const a = i / n * 2 * Math.PI - Math.PI / 2; return `<button class="core-node${tmLocked(G.P, k) ? ' bloq' : ''}" data-core-index="${i}" data-core-form="${k}" aria-label="${tmFormName(k)}" style="left:${50 + 39.4 * Math.cos(a)}%;top:${50 + 39.4 * Math.sin(a)}%"><canvas width="52" height="52"></canvas></button>`; }).join('')}</div></div><div class="core-pag">${SEC.map((l, i) => `<button data-core-sec="${i}" aria-pressed="${i === sec}" aria-label="${L2('Sección', 'Section')} ${i + 1}">${i + 1}</button>`).join('')}</div>
       <div class="core-side"><div class="core-title">${L2('Brazalete de núcleos', 'Core Bracelet')} · <span class="core-index"></span></div><button class="core-exit" aria-label="${L2('Cerrar', 'Close')}">×</button><div class="core-info" aria-live="polite"></div><div class="core-stats"></div><div class="core-pas"></div><div class="core-techs"></div>
       <div class="core-go"><button class="core-arrow core-prev" aria-label="${L2('Forma anterior', 'Previous form')}">‹</button><button class="core-confirm"></button><button class="core-arrow core-next" aria-label="${L2('Forma siguiente', 'Next form')}">›</button></div></div>`;
     const cara = (k, c) => { const R = RET[k] || (RET[k] = entero(k)), [x, y, l] = CARA[k], L = Math.round(R.height * l), g = c.getContext('2d'); c.width = c.height = L + 6; g.imageSmoothingEnabled = false; g.drawImage(R, Math.round(R.width * x - L / 2), Math.round(R.height * y), L, L, 3, 4, L, L); };
@@ -95,7 +83,7 @@
     W.addEventListener('pointerup', fin); W.addEventListener('pointercancel', fin); W.addEventListener('click', e => { e.stopPropagation(); const b = e.detail === 0 && e.target.closest('.core-node'); if (b) step(Number(b.dataset.coreIndex) - selected); });   // detail 0: teclado o lector de pantalla
     pinta(pick); }
   function pinta(pick) { const ids = SEC[sec], id = ids[selected], F = TM_FORMS[id], B = F.buff(tmGrowth(G.P)), pc = v => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(Math.round(v * 100)) + ' %', $q = s => pick.querySelector(s);
-    pick.style.setProperty('--ink', F.col); pick.style.setProperty('--r', giro * 360 / ids.length + 'deg'); $q('.core-ring').getContext('2d').drawImage(aro(id), 0, 0);
+    pick.style.setProperty('--ink', TM_VERDE); pick.style.setProperty('--r', giro * 360 / ids.length + 'deg'); $q('.core-ring').getContext('2d').drawImage(tmReloj(376, true), 0, 0);
     for (const b of pick.querySelectorAll('.core-node')) b.setAttribute('aria-pressed', b.dataset.coreForm === id);
     if (listo(id)) { const R = RET[id] || (RET[id] = entero(id)), c = $q('.core-portrait'); c.width = R.width; c.height = R.height; c.getContext('2d').drawImage(R, 0, 0); }
     const bloq = tmLocked(G.P, id); $q('.core-portrait').classList.toggle('bloq', bloq);

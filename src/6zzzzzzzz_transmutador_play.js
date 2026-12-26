@@ -34,7 +34,7 @@ hookAfter('bindAppEditor', (_, root, app, onChange) => {
   const button = root.querySelector('[data-tm-outfit]');
   if (button) button.onclick = () => { app.tmOutfit = app.tmOutfit === false; onChange(true); };
 });
-hookAfter('normApp', (o, a) => { if (typeof a?.tmForm === 'string') o.tmForm = a.tmForm; });
+hookAfter('normApp', (o, a) => { if (typeof a?.tmForm === 'string') o.tmForm = a.tmForm; if (a?.tmNo) o.tmNo = 1; });
 
 // ---------- shared helpers ----------
 const TM_STAGES = [[1, 'I'], [100, 'II'], [300, 'III'], [500, 'IV']];
@@ -254,7 +254,7 @@ function tmApply(P, on, form) {
   uiDirty.hud = true;
 }
 function tmToggle(P, form) {
-  if (!P || P.cls !== 'transmutador' || P.dead) return;
+  if (!P || P.cls !== 'transmutador' || P.dead || P.tmIni === 1) return;
   if (P.tmFire && !form) { // going back to human form is never blocked
     tmApply(P, false);
     burst(P.x, P.y - 10, 14, { sp: 50, up: 25, life: 0.4, c: ['#5a5a5a', '#a0a0a0', '#ffffff'] }); sfx('buff'); return;
@@ -476,11 +476,10 @@ hookAfter('updateHUD', () => {
   }
   const form = tmFormId(P), on = tmActive(P);
   if (controls.dataset.form !== form) tmBuildTechs(controls, form);
-  const show = P.dead ? 'none' : 'flex';
+  const show = P.dead || P.tmIni === 1 ? 'none' : 'flex';   // tmIni 1: personaje nuevo, todavía sin el Brazalete (8.45, cráter de Bellwood)
   if (controls.style.display !== show) controls.style.display = show;
-  if (P.dead) tmPickOpen(false);
-  const main = controls.querySelector('[data-tm-main]'), swap = controls.querySelector('[data-tm-swap]');
-  tmSetText(main, on ? L2('Volver a forma humana', 'Back to human form') : L2('⌚ Transformar', '⌚ Transform'));
+  if (P.dead || P.tmIni === 1) tmPickOpen(false);
+  const swap = controls.querySelector('[data-tm-swap]');
   if (swap.hidden === on) swap.hidden = !on;
   TM_FORMS[form].techs.forEach((t, i) => {
     const button = controls.querySelector(`[data-tmt="${i}"]`); if (!button) return;
