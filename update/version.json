@@ -1,14 +1,14 @@
 {
- "build": 470,
- "ver": "8.48",
+ "build": 471,
+ "ver": "8.49",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 96818615,
- "sha256": "de56537078b035d9c827061076f7210858a270819cfb1493580e61c39c01a22d",
+ "size": 97248851,
+ "sha256": "99d2d4ea31db1c5382a10da280adc5314ef32c5ed09d5c54e1ac068fc8304019",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 67278538,
- "gzSha256": "7e367f531cad93703ef8a9022bddd4917ffcce1905e19fe001d4476aef5cef34",
+ "gzSize": 67600201,
+ "gzSha256": "2e2b86611153ded655ee0e2b2614849076fc308b20b50b8b260796ce52499fc9",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,21 +64,26 @@
    "f": "enemigos-13697332e82d.pak",
    "n": 140685,
    "h": "13697332e82d21d50398c58e45d5b582d5ad7fdc56516ed70793c09a3bcdd987"
+  },
+  {
+   "f": "enemigos-fff2f1f38e10.pak",
+   "n": 476632,
+   "h": "fff2f1f38e1081cf9e9c0dc766a7c013833a4b544c860ee530a5e5fbbeee44a5"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🐺 Transmutador: forma nueva Lobezno (nivel 200). Garras desgarradoras, Aullido sónico con la boca abierta, A cuatro patas (salta sobre la presa y luego corre un 40 % más) y Luna llena. Es la quinta que más daño hace y la segunda que más vida da.",
-   "🌵 Bellwood crece: al sur del bosque está el Desierto de Bellwood, con un pueblo del viejo Oeste, tipis, mesetas, un oasis, un salar, un pozo que cura gratis y escorpiones de nivel 14.",
-   "🎵 Bellwood tiene música propia: una canción para la ciudad de día, otra para la noche, otra para el bosque y el cráter y otra para el castillo. Sigue el volumen de música de Opciones.",
-   "🗺️ Bellwood sale en el atlas, con su dibujo, cómo llegar y la flecha al aeropuerto de Albor."
+   "🤖 Robots en el oeste del bosque de Bellwood: un Robot Cazador (nivel 30) y Robots Exploradores (nivel 20). Apuntan con una línea roja y disparan un rayo por los ojos; los árboles lo tapan.",
+   "🧪 Edificio nuevo en el parque del norte de Bellwood: el Animal Lab. Dentro esperan tres bestias de nivel 40: el Hámster Titán, el Sapo Titán y la Cacatúa Titán.",
+   "🥽 Jefe nuevo: el Doctor Animal (nivel 40), con su rayo del disco, frascos que dejan charcos, garras y bestias que salen de las cápsulas. Puede soltar el Disco del Doctor.",
+   "🧠 Estos enemigos piensan: rodean los árboles, guardan su distancia, no se amontonan y solo disparan si te ven."
   ],
   "en": [
-   "🐺 Transmuter: new Wolfling form (level 200). Rending claws, Sonic howl with its mouth wide open, On all fours (it leaps at its prey and then runs 40% faster) and Full moon. It is fifth in damage and second in extra health.",
-   "🌵 Bellwood grows: south of the forest lies the Bellwood Desert, with an Old West town, tepees, mesas, an oasis, a salt flat, a well that heals for free and level 14 scorpions.",
-   "🎵 Bellwood has its own music: one song for the city by day, one for the night, one for the forest and the crater, and one for the castle. It follows the music volume in Options.",
-   "🗺️ Bellwood is on the atlas, with its picture, how to get there and the arrow to Albor Airport."
+   "🤖 Robots in the west of Bellwood Forest: a Hunter Robot (level 30) and Scout Robots (level 20). They aim with a red line and fire a beam from their eyes; trees block it.",
+   "🧪 New building in the park in the north of Bellwood: the Animal Lab. Three level 40 beasts wait inside: the Titan Hamster, the Titan Toad and the Titan Cockatoo.",
+   "🥽 New boss: Doctor Animal (level 40), with his disc beam, vials that leave puddles, claws and beasts released from the capsules. He can drop the Doctor's Disc.",
+   "🧠 These enemies think: they go around trees, keep their distance, do not crowd together and only fire if they can see you."
   ]
  }
 }

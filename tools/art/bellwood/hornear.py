@@ -20,7 +20,7 @@ def hoja(ims):   # empaqueta recortes por alturas
 if __name__ == '__main__':
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg = b.new_page(); er = []; pg.on('pageerror', lambda e: er.append(str(e))); pg.set_content('<body>')
-        pg.add_script_tag(content=''.join(open(os.path.join(A, f)).read() + '\n' for f in ('dibujo.js', 'lugares.js', 'bosque.js', 'castillo.js', 'desierto.js', 'juego.js'))); print(er)
+        pg.add_script_tag(content=''.join(open(os.path.join(A, f)).read() + '\n' for f in ('dibujo.js', 'lugares.js', 'bosque.js', 'castillo.js', 'desierto.js', 'laboratorio.js', 'juego.js'))); print(er)
         M = pg.evaluate("() => { const m = window.MM = bjMapa(); return { hal: m.hal, piezas: m.piezas, trafico: m.trafico, base: m.base, T: m.T, n: Object.keys(BJ.tipos).length, tipos: Object.values(BJ.tipos).map(t => [t.n, t.z]) }; }")
         trozo = lambda k, x, y: png(pg.evaluate("([k, x, y, w, h]) => { const c = bjLienzo(w, h); c.getContext('2d').drawImage(MM[k], -x, -y); return c.toDataURL('image/png').split(',')[1]; }", [k, x, y, min(TW, 3584 - x), TH]))
         S = {(i, j): trozo('suelo', i * TW, j * TH) for j in range(11) for i in range(4)}; L = {(i, j): trozo('luz', i * TW, j * TH) for j in range(11) for i in range(4)}
