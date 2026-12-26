@@ -61,7 +61,7 @@
     const portrait = pick.querySelector('canvas');
     const ctx = portrait.getContext("2d");
     ctx.imageSmoothingEnabled = false;
-    atlasBlit(ctx, atlas, atlas.idx.idle, DIRI.down, 0, 0, 136, 136);
+    if (atlas.grande) atlas.grande(portrait); else atlasBlit(ctx, atlas, atlas.idx.idle, DIRI.down, 0, 0, 136, 136);
     const step = delta => {selected=(selected+delta+ids.length)%ids.length;renderDial(pick);};
     onTap(pick.querySelector('.core-prev'),()=>step(-1));
     onTap(pick.querySelector('.core-next'),()=>step(1));

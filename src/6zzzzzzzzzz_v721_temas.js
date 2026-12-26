@@ -127,8 +127,8 @@ function uitFicha() { const P = G.P, S = P.S, t = UIT.dofus; closePanel(); G.pau
      <button class="ubtn sm" data-go="inv">${L2('Vista de lista', 'List view')}</button></div></div></div>`;
   document.body.appendChild(el);
   try { drawPortrait(el.querySelector('#uitPort'), playerAtlas(P)); } catch (e) { }
-  try { const A = playerAtlas(P), cv = el.querySelector('#uitBig'), hd = typeof hdEnsure === 'function' && HDS > 1 && A.hdL && hdEnsure(A, A.idx.idle, 0, true), k = hd ? 2 : 1; cv.width = A.fw * k; cv.height = A.fh * k; const x = cv.getContext('2d'); x.imageSmoothingEnabled = false;
-    x.drawImage(hd ? A.hd : A.img, A.idx.idle * A.fw * k, 0, A.fw * k, A.fh * k, 0, 0, cv.width, cv.height); } catch (e) { }
+  try { const A = playerAtlas(P), cv = el.querySelector('#uitBig'); if (A.grande) A.grande(cv); else { const hd = typeof hdEnsure === 'function' && HDS > 1 && A.hdL && hdEnsure(A, A.idx.idle, 0, true), k = hd ? 2 : 1; cv.width = A.fw * k; cv.height = A.fh * k; const x = cv.getContext('2d'); x.imageSmoothingEnabled = false;
+    x.drawImage(hd ? A.hd : A.img, A.idx.idle * A.fw * k, 0, A.fw * k, A.fh * k, 0, 0, cv.width, cv.height); } } catch (e) { }
   const close = () => { el.remove(); G.paused = !$('#panel').hidden || !$('#modal').hidden || !$('#dialog').hidden; };
   el.querySelector('#uitX').onclick = () => { close(); sfx('ui'); };
   el.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { UIT_CAT = b.dataset.cat; uitFicha(); sfx('ui'); });

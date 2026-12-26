@@ -62,8 +62,8 @@ for (const cls of CLS) {
   const hf = RAW || typeof PVP_HEAL === 'undefined' ? 1 : (PVP_HEALC[cls] !== undefined ? PVP_HEALC[cls] : PVP_HEAL); heal = heal * hf + S.maxhp * 0.002; shield *= hf;   // curas de habilidad reducidas en PvP + regeneración en combate
   const basicT = Math.max(0.2, 1 - busy * manaF), basic = atk * cm / aspd * basicT * (TMS ? TMS.basic : 1), basicH = basicT / aspd;
   let dps = dmg + basic, hps = hits + basicH; if (hps > 1 / 0.22) dps *= (1 / 0.22) / hps;
-  const pv = MUL ? (MUL[cls] || 1) : RAW || typeof PVP_CLS === 'undefined' ? 1 : (PVP_CLS[cls] || 1);
-  const o = { atk: S.atk, def: Math.round(S.def * (1 + defB / 100)), hp: S.maxhp, crit: S.crit, dodge: Math.min(40, S.dodge + dodgeB), dps: dps * pv, heal, shield, manaF, basicShare: basic / (dmg + basic), det, form };
+  const pv = MUL ? (MUL[cls] || 1) : RAW || typeof PVP_CLS === 'undefined' ? 1 : (PVP_CLS[cls] || 1), pf = form && !RAW && typeof tmPvpMul === 'function' ? tmPvpMul(form) : 1;
+  const o = { atk: S.atk, def: Math.round(S.def * (1 + defB / 100)), hp: S.maxhp, crit: S.crit, dodge: Math.min(40, S.dodge + dodgeB), dps: dps * pv * pf, heal, shield, manaF, basicShare: basic / (dmg + basic), det, form };
   o.score = o.dps * (o.hp + 6 * (heal + shield)) / dmgRedP(o.def, L);
   if (!bestO || o.score > bestO.score) bestO = o;
   }

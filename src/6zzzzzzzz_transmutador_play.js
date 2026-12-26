@@ -89,14 +89,15 @@ const TM_FORMS = {
     ]
   },
   coloso: {
-    n: ['Coloso', 'Colossus'], role: ['Fuerza de cuatro brazos', 'Four-armed strength'], gem: ['#8a1a10', '#ff8a5a'], col: '#ff5a3a',
+    // 8.43: dibujo, técnicas y efectos nuevos en 6zzzzzzzz_transmutador_zz_coloso_juego.js
+    n: ['Coloso', 'Colossus'], role: ['Fuerza de cuatro brazos', 'Four-armed strength'], gem: ['#8a0f20', '#ff6a5a'], col: '#ff4a3a',
     buff: g => ({ atk: tmLerp(0.18, 0.40, g), def: tmLerp(0.08, 0.18, g), hp: tmLerp(0.10, 0.25, g), spd: -0.08, aspd: -0.12 }), armor: 0.20,
     punch: 1.25, swipe: ['#8a1a10', '#ffcf5a', '#ffffff'],
     techs: [
-      { n: ['Aplauso de rocas', 'Rock clap'], icon: '🪨', cd: 5, mp: 0.06, m: 2.0, sim: { k: 'slash', hits: 1, f: 0.9 }, run: c => c.colosoClap() },
-      { n: ['Cuádruple golpe', 'Quad strike'], icon: '✊', cd: 7, mp: 0.08, m: 0.9, sim: { k: 'flurry', hits: 4, f: 0.9 }, run: c => c.colosoQuad() },
-      { n: ['Salto titánico', 'Titan leap'], icon: '⛰️', cd: 10, mp: 0.1, m: 3.0, sim: { k: 'leap', hits: 1, f: 0.8 }, run: c => c.colosoLeap() },
-      { n: ['Lluvia de peñascos', 'Boulder rain'], icon: '☄️', cd: 18, mp: 0.12, m: 0.8, sim: { k: 'rain', hits: 3, f: 0.6, atkP: 25, dur: 7 }, run: c => c.colosoRoar() }
+      { n: ['Cuádruple golpe', 'Quad strike'], img: 5, cd: 6, mp: 0.07, m: 0.9, sim: { k: 'flurry', hits: 4, f: 0.9 }, run: c => c.extra('cb_golpes') },
+      { n: ['Lanzar roca', 'Boulder throw'], img: 6, cd: 5, mp: 0.06, m: 2.4, sim: { k: 'proj', hits: 1, f: 0.85 }, run: c => c.extra('cb_roca') },
+      { n: ['Golpe sísmico', 'Seismic slam'], img: 7, cd: 10, mp: 0.1, m: 3.2, sim: { k: 'slam', hits: 1, f: 0.85 }, run: c => c.extra('cb_suelo') },
+      { n: ['Aplauso sónico', 'Sonic clap'], img: 8, cd: 14, mp: 0.12, m: 2.8, sim: { k: 'slash', hits: 1, f: 0.9, atkP: 25, dur: 7 }, run: c => c.extra('cb_palmada') }
     ]
   },
   astral: {
@@ -141,9 +142,7 @@ const TM_PAL = {
   // Way Big reference palette: white/red body, black accents and green eyes.
   astral: { skin: pal(['#89989d', '#bec8ca', '#e7eded', '#ffffff']), hair: pal(['#761421', '#b91f30', '#de3442', '#ff7880']), eyes: 'verde',
     m: P5(['#78878d', '#aab8bd', '#d0dadd', '#edf1f0', '#ffffff']), s: P5(['#67131f', '#9e1b2a', '#cc2938', '#ee4c57', '#ff969c']),
-    dark: P5(['#080b0d', '#14191c', '#242b2f', '#3d474c', '#626e75']) },
-  coloso: { skin: pal(['#5a0e0a', '#9a2216', '#cc3e28', '#f07a52']), hair: pal(['#6a6a78', '#a8a8b8', '#d8d8e4', '#ffffff']), eyes: 'dorado',
-    m: P5(['#3a1e08', '#6a3a12', '#9a5a20', '#c8843a', '#eab868']), s: P5(['#6a4a14', '#b08a2a', '#dcbc4a', '#f8e48a', '#ffffff']) }
+    dark: P5(['#080b0d', '#14191c', '#242b2f', '#3d474c', '#626e75']) }
 };
 function tmLook(P, form) {
   const app = normApp(P.app), stage = tmStage(P), C5 = TM_PAL[form];
@@ -163,11 +162,6 @@ function tmLook(P, form) {
     L.hs = { ...L.hs, cap: 'bald', bang: 'none', tail: null, back: 0, side: 0, r8HD: null, r8Base: null };
     L.top = { k: 'plate', m: C5.m, s: C5.s, t: 12 + stage }; L.bot = { k: 'greaves', m: C5.m, s: C5.s }; L.feet = { k: 'sabatons', m: C5.dark };
     L.back = { k: 'cape', o: C5.dark, i: C5.s, tr: C5.m };
-  } else {
-    // Bigger body: the widest structure of the player's gender (Titán / Guerrera).
-    const bt = app.g === 'f' ? 6 : 5; if (BODY_T[app.g === 'f' ? 'f' : 'm'][bt]) { L.bt = bt; L.btS = BODY_T[app.g === 'f' ? 'f' : 'm'][bt]; }
-    L.hs = { ...L.hs, cap: 'bald', bang: 'none', tail: null, back: 0, side: 0, r8HD: null, r8Base: null }; L.hair2 = null;
-    L.top = { k: 'plate', m: C5.m, s: C5.s, t: 10 + stage }; L.bot = { k: 'baggy', m: P5(['#0e0e14', '#1a1a24', '#262634', '#363648', '#4a4a60']) }; L.feet = { k: 'boots', m: C5.m };
   }
   L.tmDevice = false; L.tmForm = form; L.tmStage = stage; L.mirror = false;
   return L;
@@ -226,22 +220,6 @@ function tmDrawStorm(p, A, stage, fr) {
   if (A.anim === 'walk' || A.anim === 'dash') { const bx = Math.round(A.hx - (A.side ? A.d * 7 : 0)), by = Math.round(A.hy - 2);
     for (let k = 0; k < 3; k++) { const xx = bx - (A.side ? A.d * k : 0), yy = by + k * 2; if (!tmOpaque(p, xx, yy)) p.set(xx, yy, glow); } }
 }
-function tmDrawArms(p, A, L) {
-  // Second pair of arms below the first (counter-phase swing), placed from the torso anchors of each body structure.
-  const ps = heroPose(A.dir, A.anim, A.f, L), SK = L.skin, aw = 3, al = Math.max(5, Math.round(A.th * 0.8)), y0 = A.torsoTop + Math.max(3, Math.round(A.th * 0.35));
-  const outl = C('#1a0606'), band = C('#dcbc4a'), bandD = C('#8a6a1a');
-  const arm = (sx, dx, dy, back) => {
-    dx = clamp(dx || 0, -2, 2); dy = clamp(dy || 0, -2, 2);
-    for (let k = 0; k <= al; k++) { const t = k / al, x = Math.round(sx + dx * t), y = Math.round(y0 + k + dy * t);
-      for (let i = -1; i <= aw; i++) { const edge = i < 0 || i === aw; if (edge && tmOpaque(p, x + i, y)) continue;
-        p.set(x + i, y, edge ? outl : k === al - 2 ? (i === 0 ? band : bandD) : SK[back ? 0 : i === 0 ? 3 : i === 1 ? 2 : 1]); } }
-    // fist
-    const fx = Math.round(sx + dx), fy = Math.round(y0 + al + dy);
-    for (let i = -1; i <= aw; i++) { p.set(fx + i, fy + 1, outl); if (i >= 0 && i < aw) p.set(fx + i, fy, SK[back ? 0 : 2]); }
-  };
-  if (!A.side) { arm(A.tx0 - aw - 1, -(ps.rax || 0), ps.ray, A.up); arm(A.tx0 + A.tw + 1, -(ps.lax || 0), ps.lay, A.up); }
-  else { arm(Math.round(A.cx - 1 + A.d * 2), ps.rax, ps.ray, true); arm(Math.round(A.cx - 2 - A.d), ps.lax, ps.lay, false); }
-}
 // Keep legacy gold armour ornaments inside Astral's red/white/black palette.
 function tmAstralPalette(p) {
   for(let i=0;i<p.d.length;i++){
@@ -264,18 +242,6 @@ function tmDrawAstral(p, A, fr) {
   for (let dx = -w; dx <= w; dx++) p.set(hx + dx, cy, Math.abs(dx) === w ? gold : glow);
   for (const dx of A.side ? [-2, 0, 2] : [-4, -2, 0, 2, 4]) p.set(hx + dx, cy - 1 - (dx === 0 ? 1 : 0), gold);
 }
-function tmDrawHorns(p, A) {
-  // Coloso: two curved ivory horns and a gold war mark on the forehead (bald head).
-  const hx = Math.round(A.hx), ivory = [C('#8a7a5a'), C('#d8ccaa'), C('#fff6dc')], gold = C('#ffcf5a'), goldD = C('#b08a2a'), out = C('#1a0606');
-  let top = -1; for (let y = 0; y < A.torsoTop; y++) if (tmOpaque(p, hx, y)) { top = y; break; } if (top < 0) return;
-  const horn = (x0, dir) => { const pts = [[0, 0], [dir, -1], [dir * 2, -2], [dir * 2, -3], [dir * 3, -4]];
-    pts.forEach(([ox, oy], i) => { const x = x0 + ox, y = top + 3 + oy; p.set(x, y, ivory[i < 2 ? 0 : i < 4 ? 1 : 2]); if (i < 3) p.set(x + dir, y, ivory[1]); if (!tmOpaque(p, x, y - 1)) p.set(x, y - 1, out); }); };
-  if (!A.side) { horn(hx - 5, -1); horn(hx + 5, 1); }
-  else horn(hx - A.d * 2, -A.d);
-  if (!A.up) { const fx = A.side ? hx + A.d * 2 : hx, fy = top + 2;
-    if (A.side) { p.set(fx, fy, gold); p.set(fx, fy + 1, goldD); }
-    else { p.set(fx - 1, fy, gold); p.set(fx + 1, fy, gold); p.set(fx, fy + 1, gold); p.set(fx, fy + 2, goldD); } }
-}
 hookAround('drawHero', (next, p, L, ...a) => {
   if (!L.tmForm) return next(p, L, ...a);
   if (!p.t) p.t = new Uint8Array(p.w * p.h);
@@ -286,7 +252,6 @@ hookAround('drawHero', (next, p, L, ...a) => {
   else if (L.tmForm === 'prisma') tmDrawShards(p, A, L.tmStage);
   else if (L.tmForm === 'cefiro') tmDrawStorm(p, A, L.tmStage, fr);
   else if (L.tmForm === 'astral') tmDrawAstral(p, A, fr);
-  else { tmDrawArms(p, A, L); tmDrawHorns(p, A); }
   p.tg = tg;
   return r;
 });
@@ -320,7 +285,7 @@ function tmBuildPoseAtlas(form) {
   const frames = DIRS.map(() => []);
   const sourceRow = { down: 0, up: 1, left: 2, right: 3 };
   const walk = [1, 2, 3, 2];
-  const height = { ascua: 36, prisma: 48, cefiro: 37, coloso: 43 }[form];
+  const height = { ascua: 36, prisma: 48, cefiro: 37 }[form];
   for (const dir of DIRS) {
     const row = DIRI[dir];
     const poses = TM_POSE_FRAMES[form][sourceRow[dir]];
@@ -331,7 +296,7 @@ function tmBuildPoseAtlas(form) {
         else if (anim === 'dash') pose = form === 'cefiro' ? 5 : walk[f % walk.length];
         else if (['atk', 'cast', 'slam'].includes(anim) && f < ANIMS[anim][1] - 1) pose = 4;
         const source = poses[pose];
-        const h = pose === 4 && form === 'coloso' ? 54 : height;
+        const h = height;
         const w = source[2] * h / source[3];
         const col = idx[anim] + f;
         const frontPrismStep = form === 'prisma' && dir === 'down' && (pose === 1 || pose === 3);
@@ -421,12 +386,12 @@ function tmAttack(P, i) {
   // S.atk already carries the form buff (calcStats), so every technique and the punch grow with the level.
   const damage = tmDamage(P, tech ? tech.m : F.punch, !!tech);
   const self = tech && tech.m === 0;
-  setAnim(P, self || i === 3 ? 'cast' : formId === 'coloso' && i === 2 ? 'slam' : 'atk');
+  setAnim(P, self || i === 3 ? 'cast' : 'atk');
   P.loopAnim = false; P.busy = 0.3; P.combatT = G.t;
   const later = (s, fn) => delayAct(s, () => { if (G.P === P && G.map === map && !P.dead && tmActive(P) && tmFormId(P) === formId) fn(); });
   const ex = target?.x ?? P.x + dx * 62, ey = target?.y ?? P.y + dy * 62;
   const blast = (x, y, r, src, col) => { hitCircle(x, y, r, damage, src); addFx({ type: 'tmblast', x, y, r, dur: 0.45, light: r * 2, pal: col }); };
-  const fire = { fire: 1, burn: 1 }, ST = ['#3a8aff', '#ffe14a', '#ffffff'], CO = ['#8a1a10', '#ffcf5a', '#ffffff'];
+  const fire = { fire: 1, burn: 1 }, ST = ['#3a8aff', '#ffe14a', '#ffffff'];
   const c = {
     extra: name => tmExtraAttack({ P, dx, dy, angle, damage, later, ex, ey, grow }, name),
     // Ascua
@@ -457,15 +422,6 @@ function tmAttack(P, i) {
       addFx({ type: 'tmswipe', x: P.x + (tmHash(j, 3) - 0.5) * 10, y: P.y - 9 + (tmHash(3, j) - 0.5) * 8, ang: angle + (tmHash(j, 7) - 0.5) * 0.8, r: 16 + tmHash(j, 1) * 8, dur: 0.16, flip: j % 2, pal: ST }); }); },
     cefiroOverdrive: () => { addBuff(P, 'tm_cefiro_over', { aspdP: 40, spdP: 30, crit: 10 }, 6); addFx({ type: 'tmpillar', x: P.x, y: P.y, dur: 0.5, col: '#ffe14a', light: 60 });
       burst(P.x, P.y - 10, 22, { sp: 110, up: 20, life: 0.4, c: ST }); },
-    // Coloso
-    colosoClap: () => later(0.15, () => { hitArc(P.x, P.y, angle, 46 * grow, 1.2, damage * 0.6, { kb: 50 }); addFx({ type: 'tmquake', x: P.x, y: P.y, ang: angle, r: 52 * grow, dur: 0.5, light: 70 }); G.shake = Math.max(G.shake || 0, 3);
-      [-0.25, 0, 0.25].forEach(o => spawnProj('p', P.x + dx * 8, P.y - 8, angle + o, { spd: 210, dmg: damage * 0.6, art: 'tmrock', tmS: 1 + stage * 0.12, life: 0.6, kb: 30 })); }),
-    colosoQuad: () => { for (let j = 0; j < 4; j++) later(0.08 + j * 0.13, () => { setAnim(P, 'atk'); const x = P.x + dx * 18, y = P.y + dy * 14; hitCircle(x, y, 20 * grow, damage, j === 3 ? { kb: 45 } : {});
-      addFx({ type: 'tmblast', x: x + (j % 2 ? 5 : -5), y, r: 12 * grow, dur: 0.3, pal: CO }); burst(x, y - 4, 6, { sp: 70, up: 40, g: 160, life: 0.5, c: ['#6a5040', '#8a705a', '#4a3a30'], s: 2 }); G.shake = Math.max(G.shake || 0, 1.5); }); },
-    colosoLeap: () => { const d = Math.min(90, Math.hypot(ex - P.x, ey - P.y)), a = Math.atan2(ey - P.y, ex - P.x), steps = 8;
-      addFx({ type: 'tele', shape: 'circle', x: P.x + Math.cos(a) * d, y: P.y + Math.sin(a) * d, r: 40 * grow, dur: 0.3, col: 'rgba(255,90,58,0.18)' });
-      for (let j = 1; j <= steps; j++) later(j * 0.035, () => moveEnt(G.map, P, Math.cos(a) * d / steps, Math.sin(a) * d / steps));
-      later(steps * 0.035 + 0.02, () => { setAnim(P, 'slam'); hitCircle(P.x, P.y, 40 * grow, damage, { stun: 0.8 }); addFx({ type: 'tmslam', x: P.x, y: P.y, r: 40 * grow, dur: 0.6, light: 90 }); addFx({ type: 'tmrockspikes', x: P.x, y: P.y, r: 36 * grow, dur: 0.8, seed: 3 }); G.shake = Math.max(G.shake || 0, 5); }); },
     // Titán Astral (giant: longer reach)
     astralStomp: () => later(0.18, () => { const r = 52 * grow; hitCircle(P.x, P.y, r, damage, { stun: 0.6, kb: 40 }); addFx({ type: 'tmslam', x: P.x, y: P.y, r, dur: 0.6, light: 90 }); addFx({ type: 'tmsupernova', x: P.x, y: P.y, r: r * 0.8, dur: 0.4, small: 1 }); G.shake = Math.max(G.shake || 0, 4); }),
     astralBeam: () => later(0.2, () => { const len = 150 + stage * 15, x0 = P.x, y0 = P.y - 40;
@@ -475,16 +431,12 @@ function tmAttack(P, i) {
       later(0.1 + j * 0.12, () => addFx({ type: 'tmmeteor', x: ex + ox, y: ey + oy, dur: 0.32, s: grow, pal: ['#5a4cc0', '#8a7ee6', '#fff6c0', '#ffffff'] }));
       later(0.42 + j * 0.12, () => { hitCircle(ex + ox, ey + oy, 24 * grow, damage, {}); addFx({ type: 'tmsupernova', x: ex + ox, y: ey + oy, r: 22 * grow, dur: 0.4, small: 1 }); }); }),
     astralNova: () => later(0.25, () => { const r = 75 * grow; hitCircle(P.x, P.y, r, damage, { kb: 60 }); addFx({ type: 'tmsupernova', x: P.x, y: P.y - 10, r, dur: 0.8, light: 160 }); G.shake = Math.max(G.shake || 0, 5); }),
-    colosoRoar: () => { addBuff(P, 'tm_coloso_roar', { atkP: 25 }, 7); addFx({ type: 'tmroar', x: P.x, y: P.y - 14, r: 50 * grow, dur: 0.6 });
-      const spots = [[0, 0], [-24, 10], [22, -8], [-10, -20], [16, 18]].slice(0, 3 + Math.min(2, stage));
-      spots.forEach(([ox, oy], j) => { later(0.1 + j * 0.12, () => addFx({ type: 'tmboulder', x: ex + ox, y: ey + oy, dur: 0.34, s: grow }));
-        later(0.44 + j * 0.12, () => { hitCircle(ex + ox, ey + oy, 24 * grow, damage, { stun: 0.5 }); addFx({ type: 'tmrockspikes', x: ex + ox, y: ey + oy, r: 18 * grow, dur: 0.6, seed: j }); G.shake = Math.max(G.shake || 0, 2.5); }); }); }
   };
   if (tech) tech.run(c);
   else later(0.06, () => {
-    const r = formId === 'coloso' ? 34 : 29;
-    hitArc(P.x, P.y, angle, r, 1.7, damage, formId === 'ascua' ? fire : formId === 'coloso' ? { kb: 22 } : {});
-    addFx({ type: 'tmswipe', x: P.x, y: P.y - 9, ang: angle, r: formId === 'coloso' ? 27 : 22, dur: 0.22, flip: (P._tmSw = !P._tmSw), pal: F.swipe });
+    const r = 29;
+    hitArc(P.x, P.y, angle, r, 1.7, damage, formId === 'ascua' ? fire : {});
+    addFx({ type: 'tmswipe', x: P.x, y: P.y - 9, ang: angle, r: 22, dur: 0.22, flip: (P._tmSw = !P._tmSw), pal: F.swipe });
     if(formId==='insecto'||formId==='pequena')tmSkillFx678(formId==='insecto'?2:4,P.x+dx*17,P.y+dy*17-9,formId==='insecto'?32:38,angle,0.22);
   });
   sfx(formId === 'ascua' ? 'fire' : 'hit');
@@ -518,17 +470,8 @@ function tmCrystal(x, y, h, w, lean, cols) {
   ctx.strokeStyle = cols[2]; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(tx, ty); ctx.stroke();
 }
 hookAround('drawProj', (next, e, cx, cy) => {
-  if (e.art !== 'tmfire' && e.art !== 'tmshard' && e.art !== 'tmrock') return next(e, cx, cy);
+  if (e.art !== 'tmfire' && e.art !== 'tmshard') return next(e, cx, cy);
   const x = Math.round(e.x - cx), y = Math.round(e.y - cy - e.z), c = Math.cos(e.ang), s = Math.sin(e.ang), sc = e.tmS || 1;
-  if (e.art === 'tmrock') { // tumbling boulder with dust
-    const r = 4.5 * sc, rot = e.t * 14;
-    ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(x, y + e.z, r, r * 0.45, 0, 0, 7); ctx.fill();
-    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.fillStyle = '#5a4434'; ctx.beginPath();
-    for (let q = 0; q < 7; q++) { const a = q / 7 * Math.PI * 2, rr = r * (0.8 + tmHash(q, 5) * 0.35); q ? ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : ctx.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); }
-    ctx.closePath(); ctx.fill(); ctx.fillStyle = '#8a705a'; ctx.fillRect(-r * 0.5, -r * 0.6, r * 0.7, r * 0.5); ctx.fillStyle = '#2e221a'; ctx.fillRect(0, r * 0.2, r * 0.6, r * 0.35); ctx.restore();
-    if (Math.random() < 0.5) part(e.x - c * 5, e.y - s * 5, { z: e.z, vz: 8, life: 0.4, c: '#a89078', s: 2 });
-    return;
-  }
   if (e.art === 'tmshard') {
     ctx.save(); ctx.globalCompositeOperation = 'lighter'; tmGlow(x, y, 11 * sc, 0.45, '#6ad4ff');
     for (let k = 1; k < 5; k++) { ctx.globalAlpha = 0.5 - k * 0.1; ctx.fillStyle = '#6ad4ff'; ctx.fillRect(Math.round(x - c * k * 4 * sc), Math.round(y - s * k * 4 * sc), 2, 2); }
@@ -657,15 +600,6 @@ hookAround('drawFx', (next, f, cx, cy) => {
       if (Math.random() < 0.6) part(f.x + (Math.random() - 0.5) * f.r * 2, f.y + (Math.random() - 0.5) * f.r, { vz: 30, life: 0.4, c: '#fff6c0' });
       break;
     }
-    case 'tmquake': {
-      const r = f.r * (0.3 + 0.7 * Math.min(1, k * 1.6));
-      ctx.fillStyle = `rgba(40,30,20,${0.3 * fade})`; ctx.beginPath(); ctx.moveTo(x, y); ctx.arc(x, y, r, f.ang - 0.6, f.ang + 0.6); ctx.closePath(); ctx.fill();
-      ctx.globalCompositeOperation = 'lighter';
-      for (let j = 0; j < 3; j++) { const rr = r * (0.6 + j * 0.2); ctx.strokeStyle = `rgba(255,140,90,${(0.8 - j * 0.2) * fade})`; ctx.lineWidth = 3 - j; ctx.beginPath(); ctx.arc(x, y, rr, f.ang - 0.6, f.ang + 0.6); ctx.stroke(); }
-      ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#6a5a48';
-      for (let j = 0; j < 8; j++) { const a = f.ang + (tmHash(j, 4) - 0.5) * 1.2, d = r * tmHash(4, j), hh = Math.sin(k * Math.PI) * 10 * tmHash(j, j); ctx.fillRect(Math.round(x + Math.cos(a) * d), Math.round(y + Math.sin(a) * d * 0.6 - hh), 2, 2); }
-      break;
-    }
     case 'tmslam': {
       const r = f.r * (0.4 + 0.6 * Math.min(1, k * 2));
       ctx.fillStyle = `rgba(30,24,18,${0.4 * fade})`; ctx.beginPath(); ctx.ellipse(x, y, f.r * 0.7, f.r * 0.38, 0, 0, 7); ctx.fill();
@@ -674,24 +608,6 @@ hookAround('drawFx', (next, f, cx, cy) => {
       ctx.fillStyle = `rgba(200,190,170,${0.45 * fade})`;
       for (let j = 0; j < 14; j++) { const a = j / 14 * Math.PI * 2; ctx.beginPath(); ctx.arc(x + Math.cos(a) * r, y + Math.sin(a) * r * 0.55 - 3, 4 + tmHash(j, 1) * 3, 0, 7); ctx.fill(); }
       ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = `rgba(255,140,90,${fade})`; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.ellipse(x, y, r, r * 0.55, 0, 0, 7); ctx.stroke();
-      break;
-    }
-    case 'tmrockspikes': { // stone pillars bursting from the ground
-      const grow = Math.sin(Math.min(1, k * 2.4) * Math.PI * 0.5) * (k > 0.7 ? (1 - k) / 0.3 : 1), n = 7;
-      ctx.fillStyle = `rgba(40,28,20,${0.35 * fade})`; ctx.beginPath(); ctx.ellipse(x, y, f.r, f.r * 0.5, 0, 0, 7); ctx.fill();
-      for (let j = 0; j < n; j++) { const a = j / n * Math.PI * 2 + (f.seed || 0), rr = f.r * (0.45 + tmHash(j, f.seed || 0) * 0.45), px = x + Math.cos(a) * rr, py = y + Math.sin(a) * rr * 0.5, h = (8 + tmHash(f.seed || 0, j) * 10) * grow;
-        tmCrystal(px, py, h, 3.4, (tmHash(j, 8) - 0.5) * 4, ['#4a3828', '#8a705a', '#c8b098']); }
-      break;
-    }
-    case 'tmboulder': { // falling boulder with a burning trail
-      const sc = f.s || 1, hgt = 110 * (1 - k), mx = x - hgt * 0.3, my = y - hgt, r = 6 * sc;
-      ctx.fillStyle = `rgba(0,0,0,${0.3 * k})`; ctx.beginPath(); ctx.ellipse(x, y, r * k + 2, r * 0.5 * k + 1, 0, 0, 7); ctx.fill();
-      ctx.save(); ctx.globalCompositeOperation = 'lighter';
-      for (let j = 6; j >= 1; j--) { ctx.globalAlpha = 0.6 - j * 0.08; ctx.fillStyle = j > 3 ? '#ff5a3a' : '#ffb54a'; ctx.beginPath(); ctx.arc(mx - j * 1.6 * sc, my - j * 3.2 * sc, (r - j * 0.6) * 0.8, 0, 7); ctx.fill(); }
-      ctx.restore();
-      ctx.save(); ctx.translate(mx, my); ctx.rotate(G.t * 6); ctx.fillStyle = '#5a4434'; ctx.beginPath();
-      for (let q = 0; q < 8; q++) { const a = q / 8 * Math.PI * 2, rr = r * (0.8 + tmHash(q, 2) * 0.3); q ? ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : ctx.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); }
-      ctx.closePath(); ctx.fill(); ctx.fillStyle = '#8a705a'; ctx.fillRect(-r * 0.5, -r * 0.6, r * 0.7, r * 0.45); ctx.restore();
       break;
     }
     case 'tmbeam': { // beam of light from the crown
@@ -712,12 +628,6 @@ hookAround('drawFx', (next, f, cx, cy) => {
       for (let j = 0; j < n; j++) { const a = j / n * Math.PI * 2 + k; ctx.beginPath(); ctx.moveTo(x + Math.cos(a) * r * 0.3, y + Math.sin(a) * r * 0.18); ctx.lineTo(x + Math.cos(a) * r * 1.15, y + Math.sin(a) * r * 0.7); ctx.stroke(); }
       break;
     }
-    case 'tmroar': {
-      ctx.globalCompositeOperation = 'lighter';
-      for (let j = 0; j < 3; j++) { const kk = clamp(k * 1.3 - j * 0.15, 0, 1), r = f.r * kk; if (kk <= 0) continue;
-        ctx.strokeStyle = `rgba(${j === 1 ? '255,207,90' : '255,110,70'},${(1 - kk) * 0.9})`; ctx.lineWidth = 3 - j * 0.6; ctx.beginPath(); ctx.ellipse(x, y, r, r * 0.6, 0, 0, 7); ctx.stroke(); }
-      break;
-    }
     // Hooks run oldest first: delegate effects introduced by later form modules.
     default: ctx.restore(); return next(f,cx,cy);
   }
@@ -725,7 +635,7 @@ hookAround('drawFx', (next, f, cx, cy) => {
 });
 // Form aura while transformed (drawn over the world, never baked into the sprite).
 hookAround('drawEnt', (next, e, cx, cy) => {
-  const P = G.P, k = e === P && tmActive(P) && !P.dead ? TM_FORMS[tmFormId(P)].giant : 0;
+  const P = G.P, k = e === P && tmActive(P) && !P.dead ? TM_FORMS[tmFormId(P)].giant : e.tmf && e.anim !== 'dead' ? TM_FORMS[e.tmf].giant : 0;
   if (!k) return next(e, cx, cy);
   const fx = Math.round(P.x - cx), fy = Math.round(P.y - cy);
   ctx.save(); ctx.translate(fx, fy); ctx.scale(k, k); ctx.translate(-fx, -fy);
@@ -733,10 +643,10 @@ hookAround('drawEnt', (next, e, cx, cy) => {
 });
 hookAfter('drawEnt', (_, e, cx, cy) => {
   const P = G.P;
-  if (e !== P || !tmActive(P) || P.dead) return;
+  if (e !== P || !tmActive(P) || P.dead || tmFormId(P) === 'coloso') return;
   const st = tmStage(P), F = tmForm(P), x = P.x - cx, y = P.y - cy - 12, form = tmFormId(P);
   ctx.save(); ctx.globalCompositeOperation = 'lighter';
-  tmGlow(x, y, 16 + st * 3 + Math.sin(G.t * 9) * 1.5, (form === 'coloso' ? 0.08 : 0.16) + st * 0.03, F.col);
+  tmGlow(x, y, 16 + st * 3 + Math.sin(G.t * 9) * 1.5, 0.16 + st * 0.03, F.col);
   if (form === 'cefiro' && P._tmMove) {
     const [dx, dy] = DIRV[P.dir] || [0, 1];
     for (let j = 0; j < 4; j++) { const o = (j - 1.5) * 5, l = 10 + tmHash(j, (G.t * 20) | 0) * 10;
@@ -747,12 +657,12 @@ hookAfter('drawEnt', (_, e, cx, cy) => {
 });
 hookAfter('updatePlayer', dt => {
   const P = G.P;
-  if (!tmActive(P) || P.dead || !dt) return;
-  const form = tmFormId(P), rate = ({ ascua: 5, prisma: 1.5, cefiro: 3, coloso: 0.8, astral: 2 }[form] || 1) + tmStage(P) * (form === 'ascua' ? 3 : 1);
+  if (!tmActive(P) || P.dead || !dt || tmFormId(P) === 'coloso') return;
+  const form = tmFormId(P), rate = ({ ascua: 5, prisma: 1.5, cefiro: 3, astral: 2 }[form] || 1) + tmStage(P) * (form === 'ascua' ? 3 : 1);
   P._tmMove = Math.abs(P.x - (P._tmLX ?? P.x)) + Math.abs(P.y - (P._tmLY ?? P.y)) > 0.2; P._tmLX = P.x; P._tmLY = P.y;
   P._tmEmb = (P._tmEmb || 0) + dt * rate;
   const F = TM_FORMS[form], cols = form === 'ascua' ? TM_FIREC.slice(1) : [F.gem[0], F.col, F.gem[1]];
-  while (P._tmEmb >= 1) { P._tmEmb--; part(P.x + (Math.random() - 0.5) * 12, P.y - 4 - Math.random() * 6, { z: 6 + Math.random() * 12, vx: (Math.random() - 0.5) * 10, vz: form === 'coloso' ? 6 : 18 + Math.random() * 16, life: 0.55 + Math.random() * 0.4, c: cols[Math.random() * 3 | 0], s: Math.random() < 0.25 ? 2 : 1 }); }
+  while (P._tmEmb >= 1) { P._tmEmb--; part(P.x + (Math.random() - 0.5) * 12, P.y - 4 - Math.random() * 6, { z: 6 + Math.random() * 12, vx: (Math.random() - 0.5) * 10, vz: 18 + Math.random() * 16, life: 0.55 + Math.random() * 0.4, c: cols[Math.random() * 3 | 0], s: Math.random() < 0.25 ? 2 : 1 }); }
 });
 
 // ---------- HUD: bracelet button, form selector and technique buttons ----------
