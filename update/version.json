@@ -1,14 +1,14 @@
 {
- "build": 468,
- "ver": "8.46",
+ "build": 469,
+ "ver": "8.47",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 92374209,
- "sha256": "5a29756207895c0331bb0cef11ddada67d895147118cb7ba900ba5214132ddb6",
+ "size": 93176348,
+ "sha256": "05a5be9007d2ce0a55247a05c549566431bf344db920c52b8e07ec24ea2f8697",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63961918,
- "gzSha256": "85b175e0e02b1bd0633ba1021201c597341794e45af9e72a947bb57b3a2ab08d",
+ "gzSize": 64556696,
+ "gzSha256": "49f0a7143df7439937afbb2e0bd3e4cbc0975e9d0736d894b3d1d0b05f42c562",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -69,22 +69,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🟡 Forma nueva del Transmutador: Bólido, la más resistente y la tercera en daño. Ataca cerrada en una bola: Embestida ígnea, Impacto demoledor (salta, explota y deja un cráter), Remolino gigante y Zigzag.",
-   "🧬 Bólido se consigue con ADN: vence a los Caballeros Eternos de Bellwood (40 % de soltar 5). Con 100, actívalo en tu inventario y queda en el dial. El dial te dice cómo conseguirla.",
-   "🔋 El Brazalete tiene batería: 3 minutos de forma con el 100 %, en una barra debajo del maná. Se recarga sola en forma humana (50 s desde cero, menos si quedaba). Avisa cuando queda poca.",
-   "✨ Todo el juego se ve nítido siempre, aunque tengas apagada la calidad HD: antes, apagada, los dibujos perdían la mitad del detalle.",
-   "💨 Céfiro es mucho más rápido al caminar (hasta +110 % a nivel máximo).",
-   "⭐ El Transmutador ya tiene sus tres despertares: Portador del Núcleo (190), Heraldo de los Núcleos (240) y dos ramas a elegir (500). Antes no podía evolucionar y la misión «Despertar del Vínculo» se quedaba atascada.",
-   "⚖ Todas las formas pegan más a partir del nivel 250, para estar a la altura de las demás clases con sus transformaciones. En PvP siguen igualadas."
+   "🌿 Forma nueva del Transmutador: Zarzal, a nivel 150 (sección 2 del dial). Una planta de brazos largos que anda sobre sus raíces; es la cuarta forma que más daño hace.",
+   "💥 Cuatro técnicas: Brazos látigo (dos golpes, el segundo acerca al enemigo), Esferas explosivas (lanza las esferas azules de sus hombros), Enredadera (atrapa a todos los de cerca) y Zarzas gigantes.",
+   "☀️ Pasiva Savia: +15 % a los enemigos atrapados y, de día al aire libre, se cura poco a poco.",
+   "⌚ El aviso de secretos ya no tapa el dial del Brazalete."
   ],
   "en": [
-   "🟡 New Transmuter form: Bolide, the toughest and the third in damage. It attacks closed into a ball: Blazing charge, Crushing impact (it jumps, explodes and leaves a crater), Giant whirlwind and Zigzag.",
-   "🧬 Bolide is unlocked with DNA: defeat the Forever Knights of Bellwood (40% chance to drop 5). With 100, activate it in your inventory and it stays on the dial. The dial tells you how to get it.",
-   "🔋 The Bracelet has a battery: 3 minutes of form with 100%, on a bar below the mana. It recharges by itself in human form (50 s from zero, less if some was left). It warns you when it runs low.",
-   "✨ The whole game always looks sharp, even with HD quality off: before, with it off, the art lost half its detail.",
-   "💨 Zephyr walks much faster (up to +110% at max level).",
-   "⭐ The Transmuter now has its three awakenings: Core Bearer (190), Herald of the Cores (240) and two branches to choose from (500). Before, it could not evolve and the quest \"Awakening of the Bond\" got stuck.",
-   "⚖ All forms hit harder from level 250, to match the other classes with their transformations. In PvP they stay balanced."
+   "🌿 New Transmuter form: Bramble, at level 150 (section 2 of the dial). A long-armed plant that walks on its roots; it is the fourth strongest form in damage.",
+   "💥 Four techniques: Whip arms (two hits, the second pulls the enemy in), Explosive orbs (throws the blue orbs from its shoulders), Creeping vines (traps everyone nearby) and Giant brambles.",
+   "☀️ Sap passive: +15% to trapped enemies and, by day outdoors, it heals little by little.",
+   "⌚ The secrets notice no longer covers the Bracelet dial."
   ]
  }
 }
