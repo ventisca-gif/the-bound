@@ -113,20 +113,27 @@ def rizo(I,A,d,f,dy):
     C=np.array((HX,HY+dy)); j=3*math.sin(2*math.pi*f/8+1); k=1.0 if dy<10 else .78; s=1
     if d=='down': mechon(I,A,[C+np.array(q,float)*(1,k) for q in ((52,42),(46,104),(4,104),(-24+j,76+j*.5))],7,raiz=.15)
     else: mechon(I,A,[C+np.array(q,float)*(1,k) for q in ((40,52),(26,104),(-6,102),(-24+j,80+j*.5))],7,raiz=.15)
+def lomo(I,A,d,g,f,dy):
+    """de espalda: la melena que cae por encima del cuerpo"""
+    fin=SUELO-HY-dy; C=np.array((HX,HY+dy)); r=random.Random('esp'+g)
+    peina(I,A,[q for q in lote('e1'+g,34,.02,.74,11,0,ejes('up',g),f,2.6,.8) if q[0][3][1]<HY+34])
+    cc=(((X2-HX)/15)**2+((Y2-HY-dy+9)/9)**2<=1); I[cc]=CT[3]; q=cc&(np.abs((X2-HX)%4-1)<.6)&(Y2>HY+dy-12); I[q]=CT[2]; I[cc&(Y2<HY+dy-13)]=CT[4]; o=dil(cc)&~cc&(Y2<HY+dy-8); I[o]=CT[1]
+    for fila,(n,y0,lar,an_) in enumerate(((8,8,1.0,46),(7,-4,.80,38),(6,-12,.60,30))):     # tres capas que caen, cada mechón a su aire
+        for i in sorted(range(n),key=lambda i:-abs(i-(n-1)/2)+r.random()):
+            x=(i-(n-1)/2)/((n-1)/2); s=r.choice((-1,1)); j=2.6*math.sin(2*math.pi*f/8+i*1.4+fila); L_=(fin-7)*lar*r.uniform(.84,1.05)*(1+.22*abs(x)); k=r.uniform(5,11)*s
+            mechon(I,A,[C+np.array(q,float) for q in ((x*9,min(y0-12,-11)),(x*an_*.7+k*.6,y0+L_*.14),(x*an_+k*1.3,L_*.7),(x*an_*1.06-k+j,L_))],r.uniform(12,15))
+    for x,tx,ty in ((-9,-52,-56),(9,48,-62),(-4,-26,-84),(4,22,-88),(0,-4,-70)): j=2.4*math.sin(2*math.pi*f/8+x); mechon(I,A,[C+np.array(q,float) for q in ((x,-9),(x*1.8,-28),(tx*.9,ty*.7),(tx+j-(5 if x>0 else -5),ty+j))],14)
+def delante(g,d,f,dy):
+    """solo la capa de pelo que va por delante del cuerpo (magenta = vacío)"""
+    I=np.zeros((H2,W2,3),np.uint8); I[:]=(255,0,255); A=np.ones((H2,W2),bool)
+    if d=='up': lomo(I,A,d,g,f,dy)
+    else: nacimiento(I,A,d,f,dy,g); rizo(I,A,d,f,dy)
+    return I,(I!=(255,0,255)).any(-1)
 def figura(g,d='down',f=0,mus_=True,anda=False):
     b,ba,dy=base(g,d,f,mus_,anda); I,A=melena(d,g,f)
-    if d!='up':
-        I[ba]=b[ba]; A|=ba; nacimiento(I,A,d,f,dy,g); rizo(I,A,d,f,dy)
-    else:   # de espalda la melena lo tapa casi todo; se ven los pies
-        fin=SUELO-HY-dy; pie=ba&(Y2>SUELO-17); I[pie]=b[pie]; A|=pie; C=np.array((HX,HY+dy)); r=random.Random('esp'+g)
-        peina(I,A,[q for q in lote('e1'+g,34,.02,.74,11,0,ejes('up',g),f,2.6,.8) if q[0][3][1]<HY+34])
-        cc=(((X2-HX)/15)**2+((Y2-HY-dy+9)/9)**2<=1); I[cc]=CT[3]; q=cc&(np.abs((X2-HX)%4-1)<.6)&(Y2>HY+dy-12); I[q]=CT[2]; I[cc&(Y2<HY+dy-13)]=CT[4]; o=dil(cc)&~cc&(Y2<HY+dy-8); I[o]=CT[1]
-        for fila,(n,y0,lar,an_) in enumerate(((8,8,1.0,46),(7,-4,.80,38),(6,-12,.60,30))):     # tres capas que caen, cada mechón a su aire
-            for i in sorted(range(n),key=lambda i:-abs(i-(n-1)/2)+r.random()):
-                x=(i-(n-1)/2)/((n-1)/2); s=r.choice((-1,1)); j=2.6*math.sin(2*math.pi*f/8+i*1.4+fila); L_=(fin-7)*lar*r.uniform(.84,1.05)*(1+.22*abs(x)); k=r.uniform(5,11)*s
-                mechon(I,A,[C+np.array(q,float) for q in ((x*9,min(y0-12,-11)),(x*an_*.7+k*.6,y0+L_*.14),(x*an_+k*1.3,L_*.7),(x*an_*1.06-k+j,L_))],r.uniform(12,15))
-        for x,tx,ty in ((-9,-52,-56),(9,48,-62),(-4,-26,-84),(4,22,-88),(0,-4,-70)): j=2.4*math.sin(2*math.pi*f/8+x); mechon(I,A,[C+np.array(q,float) for q in ((x,-9),(x*1.8,-28),(tx*.9,ty*.7),(tx+j-(5 if x>0 else -5),ty+j))],14)
-    return I,A
+    if d!='up': I[ba]=b[ba]; A|=ba
+    else: pie=ba&(Y2>SUELO-17); I[pie]=b[pie]; A|=pie      # de espalda la melena tapa casi todo; se ven los pies
+    i,a=delante(g,d,f,dy); I[a]=i[a]; return I,A|a
 def fondo2():
     b=np.zeros((H2,W2,3)); r=random.Random('cielo')
     for y in range(H2): q=int(y/H2*9)/9; b[y]=(20+q*24,22+q*20,46+q*34)
