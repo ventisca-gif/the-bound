@@ -1,14 +1,14 @@
 {
- "build": 464,
- "ver": "8.42",
+ "build": 465,
+ "ver": "8.43",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 90827343,
- "sha256": "e9699740cc5d4593790fdc0672b946a497aadf68a1171dc303f2992381e1e669",
+ "size": 91385067,
+ "sha256": "c7af394cc95ce78b35d7dd34a9e8a0e5dd505cb1875433679c70bafafb9434f9",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62935691,
- "gzSha256": "796459fb5d2ee501f563f7250e85ba208e1cbf1ee68650e5fe5cd960a44d7287",
+ "gzSize": 63349865,
+ "gzSha256": "6ac5d5bf66d50a06b656158c3eeb2bbc97efabfa175236ad3f3480c341a0ead2",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,12 +64,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎵 Música navideña en el Polo Norte y en la fábrica de Papá Noel: Jingle Bells, We Wish You a Merry Christmas, Deck the Halls y Noche de paz, una tras otra. De noche empieza Noche de paz.",
-   "🔔 El combate contra Krampus tiene su propia música de campanas. Todo sigue el volumen de música de Opciones."
+   "💪 Transmutador: Coloso renovado. Gigante rojo de cuatro brazos, con dibujo nuevo en las cuatro direcciones y animación de caminar, golpear y lanzar.",
+   "✊ Cuatro técnicas nuevas con icono propio: Cuádruple golpe, Lanzar roca (revienta en área), Golpe sísmico (aturde a todos los de cerca) y Aplauso sónico (empuja, aturde y te da +25 % de ataque).",
+   "📈 Coloso es mucho más fuerte: su daño crece más con tu nivel y ya se compara con las demás clases.",
+   "👥 En online y en multijugador local los demás ya ven tu forma del Brazalete y los ataques del Coloso."
   ],
   "en": [
-   "🎵 Christmas music at the North Pole and in Santa's factory: Jingle Bells, We Wish You a Merry Christmas, Deck the Halls and Silent Night, one after another. At night it starts with Silent Night.",
-   "🔔 The Krampus fight has its own bell music. It all follows the music volume in Options."
+   "💪 Transmuter: Colossus renewed. A red four-armed giant with new art in all four directions and walking, punching and throwing animations.",
+   "✊ Four new techniques with their own icons: Quad strike, Boulder throw (bursts in an area), Seismic slam (stuns everyone nearby) and Sonic clap (pushes, stuns and gives you +25% attack).",
+   "📈 Colossus is much stronger: its damage grows more with your level and now stands up to the other classes.",
+   "👥 Online and in local multiplayer, others now see your Bracelet form and the Colossus attacks."
   ]
  }
 }
