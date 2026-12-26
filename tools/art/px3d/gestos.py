@@ -4,7 +4,7 @@
 G={
  # humanos: (ataque, caminata)
  'bandido':('doble','sigilo'),'ladron':('estoc','corre'),'nomada':('giro','normal'),'v76_carterista':('estoc','sigilo'),'pirata':('barrido','pesado'),'pirata_fantasma':('giro','cojo'),
- 'caballero':('tajo','marcha'),'caballero_e':('barrido','marcha'),'caballero_rosas':('estoc','marcha'),'guardia_ley':('alza','marcha'),'lancero_sepulcral':('estoc','cojo'),'gladiador':('estoc','pesado'),'campeon':('salto','pesado'),
+ 'caballero':('tajo','marcha'),'bw_caballero':('alza','marcha'),'caballero_e':('barrido','marcha'),'caballero_rosas':('estoc','marcha'),'guardia_ley':('alza','marcha'),'lancero_sepulcral':('estoc','cojo'),'gladiador':('estoc','pesado'),'campeon':('salto','pesado'),
  'hechicera_violeta':('alza','normal'),'hechicera_carmesi':('barrido','normal'),'bruja_caldera':('salto','cojo'),'morgana':('giro','normal'),'dama_violeta':('doble','normal'),'dama_carmesi':('giro','normal'),
  'acolito_velo':('alza','sigilo'),'bibliotecario_ahogado':('tajo','cojo'),'diacono_eclipse':('barrido','normal'),'obispo_hueco':('salto','marcha'),'serafin_umbrio':('alza','normal'),'ultimo_portador':('barrido','pesado'),
  'cazador_corrupto':('alza','sigilo'),'cazador_caido':('doble','corre'),'espadachin_portal':('estoc','corre'),'cazador_sombra':('giro','sigilo'),'arcangel_caido':('salto','normal'),

@@ -30,3 +30,4 @@ var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
 var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
 var VAP_LV;   // 6zzzr_v581_engranaje2.js
 var jpGuestShow;   // 6zz9zh_teto_concierto.js
+var tmpT;   // 6zzzzzzzz_transmutador_zz_pasivas.js

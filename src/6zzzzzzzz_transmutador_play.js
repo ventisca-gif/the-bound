@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre siete formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between seven forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre nueve formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between nine forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -34,7 +34,7 @@ hookAfter('bindAppEditor', (_, root, app, onChange) => {
   const button = root.querySelector('[data-tm-outfit]');
   if (button) button.onclick = () => { app.tmOutfit = app.tmOutfit === false; onChange(true); };
 });
-hookAfter('normApp', (o, a) => { if (typeof a?.tmForm === 'string') o.tmForm = a.tmForm; });
+hookAfter('normApp', (o, a) => { if (typeof a?.tmForm === 'string') o.tmForm = a.tmForm; if (a?.tmNo) o.tmNo = 1; });
 
 // ---------- shared helpers ----------
 const TM_STAGES = [[1, 'I'], [100, 'II'], [300, 'III'], [500, 'IV']];
@@ -133,9 +133,35 @@ const TM_FORMS = {
       { n: ['Lluvia de estrellas', 'Star shower'], ico: 'estrellas', cd: 12, mp: 0.11, m: 1.45, sim: { k: 'rain', hits: 3, f: 0.55 }, run: c => c.astralRain() },
       { n: ['Supernova', 'Supernova'], ico: 'novaastral', cd: 18, mp: 0.14, m: 4.5, sim: { k: 'nova', hits: 1, f: 0.9 }, run: c => c.astralNova() }
     ]
+  },
+  // 8.45: sección 2 del dial. lv: nivel que piden; pas: pasiva propia (6zzzzzzzz_transmutador_zz_pasivas.js)
+  rastreador: {
+    n: ['Rastreador', 'Tracker'], role: ['Caza y rastreo', 'Hunting and tracking'], gem: ['#8a3c08', '#ffd27a'], col: '#ff9a2e', lv: 50,
+    pas: [['Olfato', 'Scent'], ['no ve, pero huele. Marca a los enemigos cercanos aunque estén escondidos o a oscuras y les hace +15 % de daño.', 'it cannot see, but it can smell. It marks nearby enemies even if they are hidden or in the dark and deals +15% damage to them.']],
+    buff: g => ({ atk: tmLerp(0.08, 0.22, g), def: tmLerp(0.06, 0.16, g), hp: tmLerp(0.20, 0.34, g), spd: 0.30, aspd: tmLerp(0.05, 0.15, g) }), armor: 0.15,
+    punch: 0.92,
+    techs: [
+      { n: ['Zarpazos', 'Claw swipes'], ico: 'zarpazos', cd: 5, mp: 0.06, m: 1.1, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_zarpazos') },
+      { n: ['Embestida salvaje', 'Wild charge'], ico: 'embestida', cd: 7, mp: 0.07, m: 2.9, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_salvaje') },
+      { n: ['Rugido', 'Roar'], ico: 'rugido', cd: 11, mp: 0.09, m: 2.4, sim: { k: 'slash', hits: 1 }, run: c => c.extra('nu_rugido') },
+      { n: ['Olfatear', 'Sniff out'], ico: 'rastro', cd: 16, mp: 0.1, m: 1.5, sim: { k: 'nova', hits: 1, crit: 12, dur: 8 }, run: c => c.extra('nu_rastro') }
+    ]
+  },
+  abisal: {
+    n: ['Abisal', 'Abyssal'], role: ['Agua y mordiscos', 'Water and bites'], gem: ['#1c5a34', '#eaffb0'], col: '#9be04a', lv: 100,
+    pas: [['Sangre fría', 'Cold blood'], ['en agua, lluvia o nieve se cura poco a poco y corre +25 %. Hace +25 % a los enemigos con poca vida.', 'in water, rain or snow it heals little by little and runs +25%. Deals +25% to enemies with low health.']],
+    buff: g => ({ atk: tmLerp(0.10, 0.26, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.35, 0.46, g) }), armor: 0.2,
+    punch: 1.0,
+    techs: [
+      { n: ['Mordisco abisal', 'Abyssal bite'], ico: 'mordisco', cd: 5, mp: 0.06, m: 3.6, sim: { k: 'slash', hits: 1 }, run: c => c.extra('nu_mordisco') },
+      { n: ['Garra de marea', 'Tide claw'], ico: 'marea', cd: 6, mp: 0.07, m: 2.8, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_marea') },
+      { n: ['Remolino', 'Whirlpool'], ico: 'remolino', cd: 11, mp: 0.1, m: 1.05, sim: { k: 'spin', hits: 5 }, run: c => c.extra('nu_remolino') },
+      { n: ['Señuelo', 'Lure'], ico: 'senuelo', cd: 15, mp: 0.11, m: 2.5, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_senuelo') }
+    ]
   }
 };
 const TM_FORM_IDS = Object.keys(TM_FORMS);
+const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1);
 function tmArmorSum(P) {
   let def = 0, hp = 0;
   for (const s of TM_ARMOR) { const e = P.equip?.[s], it = e && ITEMS[e.id]; if (!it) continue; const k = 1 + 0.08 * (e.up || 0); def += (it.def || 0) * k; hp += (it.hpB || 0) * k; }
@@ -228,13 +254,14 @@ function tmApply(P, on, form) {
   uiDirty.hud = true;
 }
 function tmToggle(P, form) {
-  if (!P || P.cls !== 'transmutador' || P.dead) return;
+  if (!P || P.cls !== 'transmutador' || P.dead || P.tmIni === 1) return;
   if (P.tmFire && !form) { // going back to human form is never blocked
     tmApply(P, false);
     burst(P.x, P.y - 10, 14, { sp: 50, up: 25, life: 0.4, c: ['#5a5a5a', '#a0a0a0', '#ffffff'] }); sfx('buff'); return;
   }
   if (!P.tmFire && (P.job || P.fishing || P.busy > 0 || P.dawnHelm)) return;
-  const k = TM_FORMS[form] ? form : tmFormId(P);
+  let k = TM_FORMS[form] ? form : tmFormId(P);
+  if (tmLocked(P, k)) { if (form) { toast('🔒 ' + tmFormName(k) + ' · ' + L2('Nivel', 'Level') + ' ' + TM_FORMS[k].lv, 'warn'); return; } k = 'ascua'; }
   tmApply(P, true, k);
   addFx({ type: 'tmpillar', x: P.x, y: P.y, dur: 0.6, light: 70, col: TM_FORMS[k].col });
   burst(P.x, P.y - 10, 26, { sp: 80, up: 60, g: -20, life: 0.6, c: [TM_FORMS[k].gem[0], TM_FORMS[k].col, TM_FORMS[k].gem[1]] });
@@ -449,11 +476,10 @@ hookAfter('updateHUD', () => {
   }
   const form = tmFormId(P), on = tmActive(P);
   if (controls.dataset.form !== form) tmBuildTechs(controls, form);
-  const show = P.dead ? 'none' : 'flex';
+  const show = P.dead || P.tmIni === 1 ? 'none' : 'flex';   // tmIni 1: personaje nuevo, todavía sin el Brazalete (8.45, cráter de Bellwood)
   if (controls.style.display !== show) controls.style.display = show;
-  if (P.dead) tmPickOpen(false);
-  const main = controls.querySelector('[data-tm-main]'), swap = controls.querySelector('[data-tm-swap]');
-  tmSetText(main, on ? L2('Volver a forma humana', 'Back to human form') : L2('⌚ Transformar', '⌚ Transform'));
+  if (P.dead || P.tmIni === 1) tmPickOpen(false);
+  const swap = controls.querySelector('[data-tm-swap]');
   if (swap.hidden === on) swap.hidden = !on;
   TM_FORMS[form].techs.forEach((t, i) => {
     const button = controls.querySelector(`[data-tmt="${i}"]`); if (!button) return;

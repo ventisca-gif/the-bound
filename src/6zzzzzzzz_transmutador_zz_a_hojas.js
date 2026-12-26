@@ -54,10 +54,10 @@ hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.at
 
 // ---------- combate ----------
 // La maestría de cada forma crece con el nivel: [técnicas, golpes] ×1 en el nivel 1 → este valor en MAXLV (ver docs/NOTAS.md 8.44)
-const TM_MAESTRIA = { pequena: [5, 3.1], insecto: [4.9, 3.1], cefiro: [4.9, 3], ascua: [5.3, 3.2], prisma: [5.1, 3.2], coloso: [4.4, 3], astral: [4.5, 3] };
+const TM_MAESTRIA = { pequena: [5, 3.1], insecto: [4.9, 3.1], cefiro: [4.9, 3], ascua: [5.3, 3.2], prisma: [5.1, 3.2], coloso: [4.4, 3], astral: [4.5, 3], rastreador: [4.9, 3.1], abisal: [5, 3.1] };
 hookAround('tmMastery', (next, P, tech) => { const M = TM_MAESTRIA[tmFormId(P)]; return M ? 1 + (M[tech ? 0 : 1] - 1) * tmGrowth(P) : next(P, tech); });
 // en PvP cada forma lleva su parte sobre PVP_CLS.transmutador (tools/dev/pvp.py lo tiene en cuenta)
-const TM_PVP_FORM = { coloso: 0.48, astral: 0.46, prisma: 0.37, ascua: 0.54, cefiro: 0.61, insecto: 0.65, pequena: 0.66 };
+const TM_PVP_FORM = { coloso: 0.48, astral: 0.46, prisma: 0.37, ascua: 0.54, cefiro: 0.61, insecto: 0.65, pequena: 0.66, rastreador: 0.59, abisal: 0.45 };
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }
@@ -68,9 +68,12 @@ hookAround('tmAttack', (next, P, i) => { const h = i < 0 && tmActive(P) ? TMJ[tm
   delayAct(dur * 0.36, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P)) return; if (hitArc(P.x, P.y, ang, r, 1.7, dmg, { kb })) G.shake = Math.max(G.shake || 0, 1); }); sfx('hit'); });
 
 // ---------- online y multijugador local: los demás ven la forma y sus ataques ----------
-hookAfter('extraPresence', (_, o) => { const P = G.P; if (!tmActive(P)) return; o.tmf = tmFormId(P); const h = TMJ[o.tmf], s = P._cb; if (h && tmjBucle(h, P)) o.tmb = 1; if (h && s && G.t - s.t0 < s.dur) o.tma = [h.keys.indexOf(s.k), P._cbN, s.a, s.n, Math.round(s.dur * 100)]; });
+// 8.45: Play Store no tiene esta clase y descartaba al jugador entero (ni se le veía ni se leía su chat). Se anuncia como Guerrero con
+// una marca: Play ve a un guerrero normal y el APK recupera la clase de verdad.
+hookAround('upsertRemote', (next, p, ...a) => { const pr = p && p.presence; return pr && pr.cr === 'transmutador' ? next({ ...p, presence: { ...pr, c: pr.cr } }, ...a) : next(p, ...a); });
+hookAfter('extraPresence', (_, o) => { const P = G.P; if (P.cls === 'transmutador') { o.c = 'guerrero'; o.cr = P.cls; } if (!tmActive(P)) return; o.tmf = tmFormId(P); const h = TMJ[o.tmf], s = P._cb; if (h && tmjBucle(h, P)) o.tmb = 1; if (h && s && G.t - s.t0 < s.dur) o.tma = [h.keys.indexOf(s.k), P._cbN, s.a, s.n, Math.round(s.dur * 100)]; });
 hookAround('remoteAtlas', (next, r, ...a) => r && r.tmf ? tmAtlas(r) : next(r, ...a));
-hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer), pr = p && p.presence; if (!r || !pr) return; const f = pr.c === 'transmutador' && pr.s !== 'dead' && typeof pr.tmf === 'string' && Object.hasOwn(TM_FORMS, pr.tmf) ? pr.tmf : null, h = f && TMJ[f];
+hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer), pr = p && p.presence; if (!r || !pr) return; const f = (pr.cr || pr.c) === 'transmutador' && pr.s !== 'dead' && typeof pr.tmf === 'string' && Object.hasOwn(TM_FORMS, pr.tmf) ? pr.tmf : null, h = f && TMJ[f];
   if ((r.tmf || null) !== f) { r.tmf = f; if (f) r.app.tmForm = f; r.atlas = remoteAtlas(r); r.shR = h ? h.shR : 6; r.hgt = h ? h.hgt : f === 'astral' ? 72 : undefined; } r.tmb = h && pr.tmb ? 1 : 0;
   const t = pr.tma; if (!h || !Array.isArray(t) || t[1] === r._cbN || !h.keys[t[0]]) return; r._cbN = t[1]; const k = h.keys[t[0]], N = h.anims[k], dur = clamp(+t[4] || 60, 10, 140) / 100; r._cb = { k, t0: G.t, dur, a: clamp(t[2] | 0, 0, N - 1), n: clamp(t[3] | 0, 1, N) };
   if (h.lejos && t[3] === N) h.lejos(r, k, dur, (d, fn) => setTimeout(() => { if (r.map === G.map.id && G.remote.get(p.peer) === r) try { fn(); } catch (e) { errOnce('tmlejos', e); } }, d * 1000)); });   // solo dibujo: el daño lo calcula quien ataca

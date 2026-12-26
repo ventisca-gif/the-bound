@@ -36,18 +36,18 @@
   if(app?.tmOutfit !== false){const base=sl=>cos[sl]==='base'||(!gear[sl]&&!cos[sl]);// «Mostrar mi ropa base» = the editor outfit
    if(base('body'))L.top={k:'tm_classic',m:WHITE,s:BLACK};if(base('legs'))L.bot={k:'tm_cargo',m:OLIVE,s:OLIVE};if(base('feet'))L.feet={k:'tm_sneakers',m:SHOE};}
   if(L.head?.k==='of_bucket'&&!L.head.s)L.head={...L.head,s:L.head.m};
-  L.tmDevice=true;L.tmGem=typeof TM_FORMS!=='undefined'&&TM_FORMS[app?.tmForm]?TM_FORMS[app.tmForm].gem:['#c8420c','#ffb43a'];L.mirror=false;L.back=cos.back?L.back:null;return L;
+  L.tmDevice=true;L.tmNo=app?.tmNo?1:0;L.tmGem=['#5a9a1c','#b4f450'];L.mirror=false;L.back=cos.back?L.back:null;return L;
  });
  function wrist(A,L){const ps=heroPose(A.dir,A.anim,A.f,L),aw=A.aw;
   if(!A.side)return {x:(A.up?A.shL:A.shR)+aw/2+ps.lax,y:A.shY+A.al+ps.lay-2};
   const near=A.dir==='left';return {x:(near?A.cx-2:A.cx-1-A.d)+aw/2+(near?ps.rax:ps.lax),y:A.shY+A.al+(near?ps.ray:ps.lay)-2};
  }
- function device(p,A,L,scale){const w=wrist(A,L),x=Math.round(w.x*scale),y=Math.round(w.y*scale),r=scale===1?2:4,tg=p.tg;p.tg=3;
+ function device(p,A,L,scale){if(L.tmNo)return;const w=wrist(A,L),x=Math.round(w.x*scale),y=Math.round(w.y*scale),r=scale===1?2:4,tg=p.tg;p.tg=3;
   // The left wrist is drawn independently in all four directions; the right view is never a mirrored left watch.
   const set=(dx,dy,c)=>{const xx=x+dx,yy=y+dy,k=yy*p.w+xx;if(xx<0||yy<0||xx>=p.w||yy>=p.h)return;const tag=p.t?.[k];if(tag&&tag!==3)return;p.set(xx,yy,c);};
   for(let dy=-r;dy<=r;dy++)for(let dx=-r-1;dx<=r+1;dx++){if(Math.abs(dx)===r+1&&Math.abs(dy)===r)continue;set(dx,dy,C(Math.abs(dy)===r?'#999f96':Math.abs(dx)>=r?'#363e36':'#111811'));}
   for(let dx=-r;dx<=r;dx++){set(dx,-r+1,C('#d0d3c5'));set(dx,r-1,C('#aeb5a6'));}
-  const gm=L.tmGem||['#c8420c','#ffb43a'];// Core Bracelet: the gem shows the colour of the chosen form
+  const gm=L.tmGem||['#5a9a1c','#b4f450'];// 8.45: esfera verde, como el reloj de la pantalla
   if(scale===1){set(0,0,C(gm[0]));set(1,0,C(gm[1]));}else{for(let yy=-1;yy<=1;yy++)for(let xx=-1;xx<=1;xx++)set(xx,yy,C(xx<0?gm[0]:gm[1]));set(-2,-2,C('#b4bda8'));set(2,2,C('#76826e'));}
   p.tg=tg;
  }

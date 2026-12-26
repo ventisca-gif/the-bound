@@ -1,14 +1,14 @@
 {
- "build": 466,
- "ver": "8.44",
+ "build": 467,
+ "ver": "8.45",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 88662863,
- "sha256": "2d48bb5438b6bbfe481fe74f3b6dc5c3a54293855184f4f8552780bd8cfd413b",
+ "size": 91788551,
+ "sha256": "b255b23f0adcdba1882133e9f2a7f94d3eeeab825d19fb344a6457cc7a9a29ad",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61239176,
- "gzSha256": "1bff9bda90914c3dc302ffb5ed08ecb1f9aa5dca9fed2a260313b20f1370aae4",
+ "gzSize": 63544376,
+ "gzSha256": "e7a3b389a056e917d9bcdadefcf3171c73c5d9424321df2aa94dcaaf230e4002",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -59,21 +59,34 @@
    "f": "enemigos-27a589c05251.pak",
    "n": 3838711,
    "h": "27a589c05251d8dc85ce45e9189203529d9f223154923355cd8b7822eaf2221e"
+  },
+  {
+   "f": "enemigos-13697332e82d.pak",
+   "n": 140685,
+   "h": "13697332e82d21d50398c58e45d5b582d5ad7fdc56516ed70793c09a3bcdd987"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⌚ Transmutador: cinco formas nuevas. Ascua, Prisma, Céfiro, Insecto y Forma pequeña cambian por completo: dibujo HD en las cuatro direcciones, y cuerpo y brazos que se mueven según el ataque.",
-   "✨ 21 técnicas nuevas con icono propio: bola de fuego, meteoro, muro de cristal que para disparos, torbellino, baba pegajosa, rayo de plasma…",
-   "🎛️ Dial nuevo: gíralo con el dedo y mira cada forma con sus técnicas, su daño, su aguante y la vida que te da.",
-   "⚖️ Las siete formas sirven y crecen con tu nivel. Todas dan más vida que antes. Coloso y Titán Astral son las que más daño hacen, Prisma la que más aguanta y Céfiro la más rápida."
+   "🏙️ Ciudad nueva: Bellwood. Vuela desde el aeropuerto de Albor (2.500 de oro). Centro, bahía, barrios, tráfico y gente, de día y de noche con neones y farolas. Se puede entrar en Mr. Smoothy y en Max's Plumbing, y hay puestos de batidos, gyros, hamburguesas, pizza y limonada.",
+   "🌲 Al sur de la ciudad hay un bosque de pinos con río, campamento y un cráter: de noche cae una estrella dorada y la cápsula se abre una vez al día.",
+   "🏰 En el bosque está el castillo con foso y puente, y se puede entrar en su salón. Alrededor y dentro hay Caballeros Eternos de nivel 10.",
+   "⌚ El Transmutador tiene reloj: icono nuevo en la pantalla y dial verde y negro.",
+   "🌟 Un Transmutador nuevo empieza en el bosque de Bellwood: sigue la flecha hasta el cráter para conseguir el Brazalete de núcleos y usar las formas. El primer vuelo a Albor es gratis. Los personajes que ya tienes no cambian.",
+   "🐾 Dos formas nuevas en la sección 2 del dial: Rastreador (nivel 50), que huele a los enemigos escondidos, y Abisal (nivel 100), que se cura en agua, lluvia o nieve.",
+   "📏 Céfiro, Prisma, Ascua e Insecto son un poco más pequeños.",
+   "🌐 Arreglado: los jugadores de la versión de Play Store no veían a los Transmutadores ni lo que escribían en el chat."
   ],
   "en": [
-   "⌚ Transmuter: five new forms. Ember, Prism, Zephyr, Insect and Small form change completely: HD art in all four directions, with body and arms that move with each attack.",
-   "✨ 21 new techniques with their own icons: fireball, meteor, a crystal wall that stops shots, whirlwind, sticky slime, plasma ray…",
-   "🎛️ New dial: spin it with your finger and see each form with its techniques, damage, toughness and the health it gives you.",
-   "⚖️ All seven forms are useful and grow with your level. They all give more health than before. Colossus and Astral Titan deal the most damage, Prism is the toughest and Zephyr the fastest."
+   "🏙️ New city: Bellwood. Fly from Albor airport (2,500 gold). Downtown, bay, neighborhoods, traffic and people, by day and by night with neon signs and street lamps. You can walk into Mr. Smoothy and Max's Plumbing, and there are stalls with smoothies, gyros, burgers, pizza and lemonade.",
+   "🌲 South of the city there is a pine forest with a river, a campsite and a crater: at night a golden star falls and the capsule opens once a day.",
+   "🏰 The forest hides a castle with a moat and a bridge, and you can enter its hall. Level 10 Forever Knights wait around it and inside.",
+   "⌚ The Transmuter has a watch: new icon on the screen and a green and black dial.",
+   "🌟 A new Transmuter starts in Bellwood forest: follow the arrow to the crater to get the Core Bracelet and use the forms. The first flight to Albor is free. Your existing characters do not change.",
+   "🐾 Two new forms in section 2 of the dial: Tracker (level 50), which smells hidden enemies, and Abyssal (level 100), which heals in water, rain or snow.",
+   "📏 Zephyr, Prism, Ember and Insect are a little smaller.",
+   "🌐 Fixed: players on the Play Store version could not see Transmuters or what they wrote in chat."
   ]
  }
 }
