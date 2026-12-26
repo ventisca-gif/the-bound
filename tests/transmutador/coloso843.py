@@ -33,14 +33,14 @@ with sync_playwright() as p:
     for _ in range(4): pg.evaluate("() => { G.P.busy = 0; G.P.atkCd = 0; basicAttack(); }"); ks.append(pg.evaluate("G.P._cb && G.P._cb.a")); pg.wait_for_timeout(330)
     ok('⚔ alterna los cuatro brazos', len(set(ks)) == 4); ok('⚔ hace daño', pg.evaluate("1e9 - M.hp") > 0)
     # con poca vida sigue animado (antes las heridas dibujadas congelaban el cuadro)
-    pg.evaluate("() => { G.P.hp = G.P.S.maxhp * .1; window.V = new Set(); hookBefore; const o = cbjPose; window.cuadros = () => { const s = new Set(); return new Promise(r => { let n = 0; const f = () => { s.add(cbjPose(G.P)[1]); ++n < 70 ? requestAnimationFrame(f) : r(s.size); }; f(); }); }; }"); ok('animado con poca vida', pg.evaluate("cuadros()") > 3)
+    pg.evaluate("() => { G.P.hp = G.P.S.maxhp * .1; window.V = new Set(); hookBefore;  window.cuadros = () => { const s = new Set(); return new Promise(r => { let n = 0; const f = () => { s.add(tmjPose(CBJ, G.P)[1]); ++n < 70 ? requestAnimationFrame(f) : r(s.size); }; f(); }); }; }"); ok('animado con poca vida', pg.evaluate("cuadros()") > 3)
     # caminar en las cuatro direcciones
     for k, d in [('ArrowRight', 'right'), ('ArrowLeft', 'left'), ('ArrowUp', 'up'), ('ArrowDown', 'down')]:
-        pg.keyboard.down(k); pg.wait_for_timeout(380); q = pg.evaluate("[G.P.dir, cbjPose(G.P)[0]]")
+        pg.keyboard.down(k); pg.wait_for_timeout(380); q = pg.evaluate("[G.P.dir, tmjPose(CBJ, G.P)[0]]")
         if out: pg.screenshot(path=f'{out}/c_anda_{d}.png')
         pg.keyboard.up(k); ok('camina ' + d, q == [d, 'walk'])
     # otro jugador: presencia real
-    r = pg.evaluate("""() => { const o = { n: 'Otro', c: 'transmutador', a: normApp({ ...G.P.app, tmForm: 'coloso' }), g: {}, cs: {}, l: 500, m: G.P.map, x: G.P.x + 60, y: G.P.y, d: 'left', s: 'idle', tmf: 'coloso', tma: [1, 5, 0, 12, 78] }; upsertRemote({ peer: 'x1', presence: o }); const r = G.remote.get('x1'); const a = [!!r.atlas.cb43, r._cb && r._cb.k, r.hgt]; return a; }"""); ok('los demás ven la forma y el ataque', r == [True, 'roca', 84]); pg.wait_for_timeout(700)
+    r = pg.evaluate("""() => { const o = { n: 'Otro', c: 'transmutador', a: normApp({ ...G.P.app, tmForm: 'coloso' }), g: {}, cs: {}, l: 500, m: G.P.map, x: G.P.x + 60, y: G.P.y, d: 'left', s: 'idle', tmf: 'coloso', tma: [1, 5, 0, 12, 78] }; upsertRemote({ peer: 'x1', presence: o }); const r = G.remote.get('x1'); const a = [!!(r.atlas.h && r.atlas.h.form === "coloso"), r._cb && r._cb.k, r.hgt]; return a; }"""); ok('los demás ven la forma y el ataque', r == [True, 'roca', 84]); pg.wait_for_timeout(700)
     if out: pg.screenshot(path=out + '/c_otro.png')
     pg.wait_for_timeout(900); r = pg.evaluate("""() => { const o = {}; extraPresence(o); const P = { n: 'Otro', c: 'transmutador', a: normApp(G.P.app), g: {}, cs: {}, l: 500, m: G.P.map, x: G.P.x + 60, y: G.P.y, d: 'left', s: 'idle' }; upsertRemote({ peer: 'x1', presence: P }); const h = !G.remote.get('x1').atlas.cb43; upsertRemote({ peer: 'x1', presence: { ...P, tmf: 'constructor' } }); const m = G.remote.get('x1').tmf; G.remote.clear(); return [o.tmf, h, m]; }"""); ok('presencia: forma enviada, vuelve a humano y dato raro ignorado', r == ['coloso', True, None])
     pg.evaluate("() => { G.P.ifr = 0; G.P.hp = 0; playerDie(); }"); pg.wait_for_timeout(400); ok('al morir vuelve a humano', pg.evaluate("!tmActive(G.P) && !G.P._cb"))
