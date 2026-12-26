@@ -73,7 +73,10 @@ def base(g,d,f,mus_,anda):
         q=(B[...,:3].max(-1)<60)&(B[...,2]>=B[...,0])&a&(B[...,:3].sum(-1)>40); q[:70]=0; q[:,:x0]=0; q[:,x1:]=0; ys=np.where(q.sum(1)>3)[0]
         if len(ys):
             for k in range(4): m=q[ys[0]+k]; B[ys[0]+k,m,:3]=FAJ[2] if k%2==0 else FAJ[1]
-    y_=(B[...,0]>170)&(B[...,2]<110)&a&(d=='down'); y_[:58]=0; y_[:,:44]=0; y_[:,53:]=0; B[y_,:3]=FAJ[2]
+    if d=='down':      # sin hebilla
+        for y in range(66,70):
+            for x in range(44,53):
+                if B[y,x,0]>B[y,x,2]: B[y,x,:3]=FAJ[2 if y<68 else 1]
     if d=='down':
         for q in range(6): B[36+q//2,39+q,:3]=(74,42,18); B[36+q//2,56-q,:3]=(74,42,18)
     I[OY2+OY+22:OY2+OY+118,OX2+OX:OX2+OX+96][a]=B[a][:,:3]; A[OY2+OY+22:OY2+OY+118,OX2+OX:OX2+OX+96]=a; return I,A,22
