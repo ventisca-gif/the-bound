@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre diez formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between ten forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre once formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between eleven forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -170,6 +170,19 @@ const TM_FORMS = {
       { n: ['Impacto demoledor', 'Crushing impact'], ico: 'salto', cd: 10, mp: 0.1, m: 3.9, sim: { k: 'leap', hits: 1 }, run: c => c.extra('nu_salto') },
       { n: ['Remolino gigante', 'Giant whirlwind'], ico: 'tornado', cd: 13, mp: 0.12, m: 0.95, sim: { k: 'spin', hits: 7 }, run: c => c.extra('nu_tornado') },
       { n: ['Zigzag', 'Zigzag'], ico: 'zigzag', cd: 8, mp: 0.08, m: 1.1, sim: { k: 'flurry', hits: 4 }, run: c => c.extra('nu_zigzag') }
+    ]
+  },
+  // 8.47: planta de brazos largos que atrapa y lanza sus esferas como explosivos
+  zarzal: {
+    n: ['Zarzal', 'Bramble'], role: ['Atrapa y explota', 'Traps and blasts'], gem: ['#14602e', '#ccf490'], col: '#66bc3e', lv: 150,
+    pas: [['Savia', 'Sap'], ['hace +15 % a los enemigos atrapados. De día, al aire libre, se cura poco a poco.', 'deals +15% to trapped enemies. By day, outdoors, it heals little by little.']],
+    buff: g => ({ atk: tmLerp(0.10, 0.27, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.32, 0.42, g) }), armor: 0.2,
+    punch: 1.05,
+    techs: [
+      { n: ['Brazos látigo', 'Whip arms'], ico: 'latigo', cd: 5, mp: 0.06, m: 1.9, sim: { k: 'slash', hits: 2 }, run: c => c.extra('nu_latigo') },
+      { n: ['Esferas explosivas', 'Explosive orbs'], ico: 'esferas', cd: 7, mp: 0.08, m: 1.15, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_esferas') },
+      { n: ['Enredadera', 'Creeping vines'], ico: 'enredadera', cd: 12, mp: 0.1, m: 2.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_enredadera') },
+      { n: ['Zarzas gigantes', 'Giant brambles'], ico: 'zarzas', cd: 14, mp: 0.12, m: 2.4, sim: { k: 'nova', hits: 2 }, run: c => c.extra('nu_zarzas') }
     ]
   }
 };

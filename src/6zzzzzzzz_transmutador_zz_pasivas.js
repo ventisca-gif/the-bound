@@ -5,7 +5,7 @@
 // ============================================================
 const TMP_OLFATO = 190, tmpForma = k => tmActive(G.P) && tmFormId(G.P) === k;
 const tmpHuele = (P, m) => m.type === 'mob' && !m.dying && !m.remove && m.map === P.map && ((m.tmHuele || 0) > G.t || dist2(m.x, m.y, P.x, P.y) < TMP_OLFATO * TMP_OLFATO);
-hookAround('hitMob', (next, m, base, src, ...a) => { const P = G.P; if (m && base > 0 && tmActive(P)) { const f = tmFormId(P); if (f === 'rastreador' && tmpHuele(P, m)) base *= 1.15; else if (f === 'abisal' && m.hp < m.maxhp * 0.3) base *= 1.25; } return next(m, base, src, ...a); });
+hookAround('hitMob', (next, m, base, src, ...a) => { const P = G.P; if (m && base > 0 && tmActive(P)) { const f = tmFormId(P); if (f === 'rastreador' && tmpHuele(P, m)) base *= 1.15; else if (f === 'abisal' && m.hp < m.maxhp * 0.3) base *= 1.25; else if (f === 'zarzal' && m.root > 0) base *= 1.15; } return next(m, base, src, ...a); });
 // marca: cuatro esquinas alrededor del enemigo; fuera de la pantalla, una huella en el borde. Dibujos guardados en lienzos.
 const TMP_ART = {};
 function tmpMarca(w, h) { const k = w + 'x' + h; if (TMP_ART[k]) return TMP_ART[k]; const c = mkCanvas(w * 2, h * 2), g = c.getContext('2d'), W = w * 2, H = h * 2, L = 11;
@@ -24,6 +24,9 @@ let tmpT = 0;
 hookAfter('updatePlayer', (_, dt) => { if (!(dt > 0) || (tmpT += dt) < 0.5) return; tmpT = 0; const P = G.P; if (!tmpForma('abisal') || P.dead || !tmpMojado(P)) return;
   if (P.hp < P.S.maxhp && !pvpOn()) { P.hp = Math.min(P.S.maxhp, P.hp + P.S.maxhp * 0.008); uiDirty.hud = true; if (!OPT.on) burst(P.x, P.y - 14, 3, { sp: 14, up: 22, life: 0.5, c: ['#9be04a', '#bfefff'] }); }
   const b = P.buffs.find(q => q.id === 'tm_abisal_frio'); if (b) b.t = b.dur; else addBuff(P, 'tm_abisal_frio', { spdP: 25 }, 1.3); });
+// 8.47 · Zarzal · Savia: +15 % a los atrapados (arriba); de día y al aire libre se cura un 0,4 % cada segundo.
+let tmpS = 0; const tmpSol = () => !!(G.map && G.map.isWorld && !isNight());
+hookAfter('updatePlayer', (_, dt) => { if (!(dt > 0) || (tmpS += dt) < 1) return; tmpS = 0; const P = G.P; if (!tmpForma('zarzal') || P.dead || pvpOn() || P.hp >= P.S.maxhp || !tmpSol()) return; P.hp = Math.min(P.S.maxhp, P.hp + P.S.maxhp * 0.004); uiDirty.hud = true; if (!OPT.on) burst(P.x, P.y - 14, 3, { sp: 14, up: 22, life: 0.6, c: ['#92da56', '#fff6b8'] }); });
 // 8.46 · Bólido · Caparazón: cerrado en bola (mientras ataca y un momento después) recibe un 20 % menos y rueda un 25 % más rápido.
 function tmpBola(P) { return tmpForma('bolido') && ((P._cb && G.t - P._cb.t0 < P._cb.dur) || G.t - (P._rdT ?? -9) < 1.1); }
 hookAround('hurtPlayer', (next, base, src, ...a) => next(base > 0 && G.P && tmpBola(G.P) ? base * 0.8 : base, src, ...a));

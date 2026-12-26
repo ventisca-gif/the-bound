@@ -12,17 +12,19 @@
   def('prisma', { shR: 9, paso: 3.8, cara: 2, basico: ['golpe', [0, 5], 5, 40, 24] });
   def('rastreador', { shR: 12, paso: 4.6, cara: 10, basico: ['golpe', [0, 5], 5, 44, 20] });
   def('abisal', { shR: 9, paso: 4.2, cara: 26, basico: ['golpe', [0, 5], 5, 40, 16] });
-  def('bolido', { shR: 12, paso: 4.2, cara: 0, basico: ['golpe', [0, 5], 5, 44, 26], rueda: 1.1 }); }
+  def('bolido', { shR: 12, paso: 4.2, cara: 0, basico: ['golpe', [0, 5], 5, 44, 26], rueda: 1.1 });
+  def('zarzal', { shR: 11, paso: 4, cara: 4, basico: ['golpe', [0, 5], 5, 44, 14] }); }
 
 // ---------- proyectiles: salen de la mano a su altura y bajan hacia el enemigo; el cuadro sigue la dirección (16 giros) ----------
-const NUJ_PROJ = { nu_bola: { h: 'ascua', k: 'bola', n: 2, z: [28, 13, 0.3], fin: ['estalla', 0.42] }, nu_esq: { h: 'prisma', k: 'esq', n: 1, z: [32, 12, 0.24], fin: ['rompe', 0.26] }, nu_goo: { h: 'insecto', k: 'goo', n: 2, z: [29, 8, 0.36], fin: ['salpica', 0.3] }, nu_bomba: { h: 'pequena', k: 'bomba', n: 4, z: [20, 6, 0.42, 26], fin: ['estalla', 0.5] }, nu_ola: { h: 'abisal', k: 'ola', n: 3, z: [11, 9, 0.5] } };
+const NUJ_PROJ = { nu_bola: { h: 'ascua', k: 'bola', n: 2, z: [28, 13, 0.3], fin: ['estalla', 0.42] }, nu_esq: { h: 'prisma', k: 'esq', n: 1, z: [32, 12, 0.24], fin: ['rompe', 0.26] }, nu_goo: { h: 'insecto', k: 'goo', n: 2, z: [29, 8, 0.36], fin: ['salpica', 0.3] }, nu_bomba: { h: 'pequena', k: 'bomba', n: 4, z: [20, 6, 0.42, 26], fin: ['estalla', 0.5] }, nu_ola: { h: 'abisal', k: 'ola', n: 3, z: [11, 9, 0.5] }, nu_semilla: { h: 'zarzal', k: 'semilla', n: 2, z: [26, 5, 0.46, 24], fin: ['estalla', 0.46] } };
+const nujArco = e => !!NUJ_PROJ[e.art].z[3];   // las que vuelan en arco explotan más fuerte
 const nujFin = e => { const d = NUJ_PROJ[e.art]; if (d.fin) tmjFx(d.h, d.fin[0], e.x, e.y - (e.art === 'nu_goo' ? 2 : 10), d.fin[1], { light: 70 }); if (e.art === 'nu_goo') tmjFx('insecto', 'charco', e.x, e.y, NUJ_CHARCO, { ground: 1, bucle: 1 }); };
 const NUJ_CHARCO = 4;
 hookAround('drawProj', (next, e, cx, cy) => { const d = NUJ_PROJ[e.art]; if (!d) return next(e, cx, cy); const h = TMJ[d.h], u = Math.min(1, e.t / d.z[2]), z = d.z[0] + (d.z[1] - d.z[0]) * u * u + (d.z[3] || 0) * Math.sin(u * Math.PI); if (!h.bm) return tmjLoad(h); h.lu = performance.now(); e.z = z;
-  tmjPut(h, ctx, `f_${d.k}_${e.art === 'nu_bomba' ? 0 : ((Math.round(e.ang / Math.PI * 8) % 16) + 16) % 16}_${Math.floor(e.t * 14) % d.n}`, Math.round(e.x - cx), Math.round(e.y - cy - z));
+  tmjPut(h, ctx, `f_${d.k}_${d.z[3] ? 0 : ((Math.round(e.ang / Math.PI * 8) % 16) + 16) % 16}_${Math.floor(e.t * 14) % d.n}`, Math.round(e.x - cx), Math.round(e.y - cy - z));
   if (e.art === 'nu_bola' && Math.random() < 0.4 && !OPT.on) part(e.x, e.y, { z, vz: 8, life: 0.35, c: Math.random() < 0.5 ? '#f48c1c' : '#ffc83c', s: 2 }); });
 hookAround('explode', (next, e) => { if (!e || !NUJ_PROJ[e.art]) return next(e); if (e.boomed) return; e.boomed = 1; nujFin(e); if (e.owner !== 'p') return;
-  hitCircle(e.x, e.y, e.ex, e.dmg, e.src); G.shake = Math.max(G.shake || 0, e.art === 'nu_bomba' ? 4 : 2); sfx(e.art === 'nu_goo' ? 'hit' : 'boom');
+  hitCircle(e.x, e.y, e.ex, e.dmg, e.src); G.shake = Math.max(G.shake || 0, nujArco(e) ? 4 : 2); sfx(e.art === 'nu_goo' ? 'hit' : 'boom');
   if (e.art === 'nu_goo') { const map = G.map, P = G.P; for (let t = 0.5; t < NUJ_CHARCO; t += 0.5) delayAct(t, () => { if (G.map === map && G.P === P && !P.dead) hitCircle(e.x, e.y, 34, e.dmg * 0.1, { slow: 1 }); }); } });
 hookAfter('updateProj', (_, e) => { if (e.art === 'nu_esq' && e.remove && !e.soloDib) nujFin(e); });
 // la ola es ancha: alcanza a todos los que toca su media luna
@@ -36,11 +38,12 @@ const NUJ_TIRO = {
   baba: (e, dx, dy, a, o) => nujLanza(e, 'nu_goo', e.x + dx * 19, e.y + dy * 12, a, { spd: 230, life: 0.62, shR: 5, ...o }),
   bomba: (e, dx, dy, a, o) => nujLanza(e, 'nu_bomba', e.x + dx * 12, e.y + dy * 8, a, { spd: 170, life: 0.46, shR: 4, ...o }),
   marea: (e, dx, dy, a, o) => nujLanza(e, 'nu_ola', e.x + dx * 24, e.y + dy * 15, a, { spd: 230, life: 0.55, shR: 10, pierce: 1, ...o }),
+  esferas: (e, dx, dy, a, o) => { for (const z of [-0.34, 0, 0.34]) nujLanza(e, 'nu_semilla', e.x + dx * 14, e.y + dy * 9, a + z, { spd: 190, life: 0.46, shR: 4, ...o }); },
   salto: e => tmjFx('bolido', 'crater', e.x, e.y, 3.6, { ground: 1, bucle: 1 }),
   fuego: e => tmjFx('bolido', 'brasa', e.x, e.y, 1.1, { light: 40 }),
   muro: (e, dx, dy) => nujMuro(e.x + dx * 33, e.y + (dy > 0 ? 12 : dy < 0 ? -18 : 0), dx ? 1 : 0, e === G.P)
 };
-const NUJ_CUANDO = { bola: [0.5], esquirlas: [0.2, 0.4, 0.6], baba: [0.5], bomba: [0.5], muro: [0.4], marea: [0.5], salto: [0.6], fuego: [0.35, 0.48, 0.61, 0.74] };   // en qué parte del ataque sale la pieza
+const NUJ_CUANDO = { bola: [0.5], esquirlas: [0.2, 0.4, 0.6], baba: [0.5], bomba: [0.5], muro: [0.4], marea: [0.5], salto: [0.6], esferas: [0.5], fuego: [0.35, 0.48, 0.61, 0.74] };   // en qué parte del ataque sale la pieza
 function nujLejos(r, k, dur, tras) { const [dx, dy] = DIRV[r.dir] || [0, 1]; for (const u of NUJ_CUANDO[k] || []) tras(u * dur, () => NUJ_TIRO[k](r, dx, dy, Math.atan2(dy, dx))); }
 
 // ---------- muro de cristal: se queda en el suelo, frena a los enemigos y para sus disparos ----------
@@ -60,6 +63,10 @@ const nujAvanza = (c, f0, f1, dist, dur) => { const { P, dx, dy } = c, n = 10; P
 const nujHasta = (c, max, min = 20) => { const t = nearestMob(c.P.x, c.P.y, max + 40); return t ? clamp(Math.hypot(t.x - c.P.x, t.y - c.P.y) - 26, 0, max) : Math.max(min, max * 0.7); };
 // golpea una sola vez a cada enemigo que toca (yo: los ya golpeados)
 function nujArrolla(P, r, dmg, src, yo) { for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && !yo.has(m) && Math.hypot(m.x - P.x, (m.y - P.y) * 1.2) < r + (m.rad || 8)) { yo.add(m); hitMob(m, dmg, src); } if (pvpOn()) for (const o of pvpTargets()) if (!yo.has(o) && dist2(o.x, o.y, P.x, P.y) < (r + 8) ** 2) { yo.add(o); pvpHit(o, dmg); } }
+// lazo de enredadera sobre cada enemigo atrapado: le sigue y se suelta cuando se libera o muere (como mucho 10 a la vez)
+const ZA_ATRAPA = 2.6, ZA_LAZOS = new Set();
+function zaAtrapa(P, r) { for (const m of G.ents) { if (m.type !== 'mob' || m.dying || m.map !== G.map.id || !(m.root > 0) || Math.hypot(m.x - P.x, (m.y - P.y) * 1.3) > r + (m.rad || 8)) continue; let L = null; for (const q of ZA_LAZOS) if (q.m === m) L = q; if (L) { L.dur = Math.max(L.dur, L.t + m.root); continue; } if (ZA_LAZOS.size >= 10) return; const n = G.fx.length; tmjFx('zarzal', 'lazo', m.x, m.y + 1, m.root, { bucle: 1 }); const f = G.fx[n]; if (f) { f.m = m; ZA_LAZOS.add(f); } } }
+hookAfter('update', () => { for (const f of ZA_LAZOS) { const m = f.m; if (f.t >= f.dur || !G.fx.includes(f)) ZA_LAZOS.delete(f); else if (m.dying || m.remove || !(m.root > 0)) { f.dur = Math.min(f.dur, f.t + 0.12); } else { f.x = m.x; f.y = m.y + 1; } } });
 const NU_FUEGO = { fire: 1, burn: 1 };
 const NUJ_TEC = {
   // Ascua
@@ -99,17 +106,23 @@ const NUJ_TEC = {
   tornado: [1.3, ({ P, damage, en }) => { for (let j = 0; j < 7; j++) en(2.2 + j * 1.05, () => { hitCircle(P.x, P.y, 76, damage, { kb: j < 6 ? -34 : 70, slow: 1 }); if (j === 6) nujTiembla(5); sfx('hit'); }); }],
   zigzag: [0.9, c => { const { P, dx, dy, damage, en } = c, L = clamp(nujHasta(c, 110, 70) + 40, 70, 140); P.ifr = Math.max(P.ifr || 0, 0.75);
     for (let q = 0; q < 4; q++) { const yo = new Set(), m = (q % 2 ? -1 : 1) * (q === 0 || q === 3 ? 22 : 44); for (let j = 0; j < 4; j++) en(2 + (q + j / 4) * 1.75, () => { moveEnt(G.map, P, (dx * L / 4 - dy * m) / 4, (dy * L / 4 + dx * m) / 4); nujArrolla(P, 30, damage, { stun: 0.25, kb: 12 }, yo); if (j === 3) { tmjFx('bolido', 'choque', P.x + dy * -Math.sign(m) * 16, P.y - 8 + dx * Math.sign(m) * 14, 0.28, { light: 50 }); nujTiembla(3); sfx('hit'); } }); } }],
+  // Zarzal
+  latigo: [0.8, ({ P, angle, damage, en }) => { for (const [f, o] of [[4, {}], [7, { kb: -40, slow: 2 }]]) en(f, () => { hitArc(P.x, P.y, angle, 98, 0.7, damage, o); nujTiembla(3); sfx('hit'); }); }],
+  esferas: [0.7, ({ P, dx, dy, angle, damage, en }) => en(5, () => { const m = nearestMob(P.x, P.y, 140), d = m ? clamp(Math.hypot(m.x - P.x, m.y - P.y) - 10, 26, 120) : 84; NUJ_TIRO.esferas(P, dx, dy, nujApunta(P, dx, dy, angle, 14), { dmg: damage, ex: 44, spd: d / 0.46, src: { stun: 0.4, kb: 16 } }); sfx('fire'); })],
+  enredadera: [0.85, ({ P, damage, en }) => en(5, () => { hitCircle(P.x, P.y, 78, damage, { root: ZA_ATRAPA, slow: ZA_ATRAPA }); zaAtrapa(P, 84); nujTiembla(4); sfx('boom'); })],
+  zarzas: [0.95, ({ P, damage, en }) => { en(5.4, () => { hitCircle(P.x, P.y, 44, damage, { stun: 0.6 }); nujTiembla(7); sfx('boom'); }); en(6.6, () => { hitCircle(P.x, P.y, 72, damage, { root: 1.2, poison: 4 }); zaAtrapa(P, 78); nujTiembla(5); sfx('hit'); }); }],
   // Abisal
   mordisco: [0.6, ({ P, angle, damage, en }) => en(5, () => { if (hitArc(P.x, P.y, angle, 60, 1.2, damage, { critB: 15, root: 0.8 })) P.hp = Math.min(P.S.maxhp, P.hp + (pvpOn() ? 0 : P.S.maxhp * 0.03)); nujTiembla(4); sfx('crit'); })],
   marea: [0.65, ({ P, dx, dy, angle, damage, en }) => en(5, () => { NUJ_TIRO.marea(P, dx, dy, nujApunta(P, dx, dy, angle, 24), { dmg: damage, slow: 2, kb: 25 }); sfx('hit'); })],
   remolino: [1, ({ P, damage, en }) => { for (let j = 0; j < 5; j++) en(2.4 + j * 1.25, () => { hitCircle(P.x, P.y, 60, damage, { kb: -28, slow: 1 }); sfx('hit'); }); }],
   senuelo: [0.85, ({ P, damage, en }) => en(5.4, () => { hitCircle(P.x, P.y, 76, damage, { stun: 1.3, kb: -45 }); nujTiembla(3); sfx('buff'); })]
 };
-GSIS.push(['tm844', L2('Transmutador: las diez formas', 'Transmuter: the ten forms'), () => [
+GSIS.push(['tm844', L2('Transmutador: las once formas', 'Transmuter: the eleven forms'), () => [
   L2('Toca ⌚ Transformar y gira el dial con el dedo, con las flechas o tocando una cara. Verás la forma, sus técnicas, su daño, su aguante y la vida que te da a tu nivel.', 'Tap ⌚ Transform and spin the dial with your finger, with the arrows or by tapping a face. You will see the form, its techniques, its damage, its toughness and the health it gives you at your level.'),
   L2('Todas crecen con tu nivel, y también la vida extra. Forma pequeña: poco daño, ágil y con escudo. Insecto: vuela, frena y envenena. Céfiro: la más rápida. Ascua: fuego a distancia y en área. Prisma: la que más aguanta; su muro frena a los enemigos y para sus disparos.', 'They all grow with your level, and so does the extra health. Small form: low damage, agile and shielded. Insect: flies, slows and poisons. Zephyr: the fastest. Ember: ranged and area fire. Prism: the toughest; its wall slows enemies and stops their shots.'),
   L2('Coloso y Titán Astral son las que más daño hacen, pero son más lentas.', 'Colossus and Astral Titan deal the most damage, but they are slower.'),
   L2('El dial tiene dos secciones: toca 1 o 2. En la 2 están el Rastreador (nivel 50), que huele y marca a los enemigos cercanos, y el Abisal (nivel 100), que se cura y corre más en agua, lluvia o nieve. Cada una tiene su pasiva, escrita en el dial.', 'The dial has two sections: tap 1 or 2. Section 2 holds the Tracker (level 50), which smells and marks nearby enemies, and the Abyssal (level 100), which heals and runs faster in water, rain or snow. Each one has its own passive, written on the dial.'),
   L2('Bólido es la más resistente y la tercera que más daño hace. Ataca cerrada en una bola: mientras rueda recibe menos daño y va más rápido.', 'Bolide is the toughest and the third in damage. It attacks closed into a ball: while it rolls it takes less damage and moves faster.'),
+  L2('Zarzal (nivel 150) es la cuarta que más daño hace y la que mejor atrapa: Enredadera deja quietos a todos los de cerca y las esferas de sus hombros explotan. De día, al aire libre, se cura poco a poco.', 'Bramble (level 150) is the fourth in damage and the best at trapping: Creeping vines hold everyone nearby in place and the orbs on its shoulders explode. By day, outdoors, it heals little by little.'),
   tmAdnComo('bolido'),
   L2('El Brazalete tiene batería: 3 minutos de forma con el 100 %. En forma humana se recarga sola, 50 segundos desde cero. Si la guardas antes de que se acabe, puedes volver a usarla con lo que quede; si se agota, hay que esperar a que se llene.', 'The Bracelet has a battery: 3 minutes of form with 100%. In human form it recharges by itself, 50 seconds from zero. If you change back before it runs out you can use it again with what is left; if it runs dry, you have to wait until it is full.')], () => null]);

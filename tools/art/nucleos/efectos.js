@@ -1,6 +1,6 @@
 // Efectos de las 21 habilidades de las cinco formas nuevas (capa aparte del cuerpo). Ver dibujo.js. SOLO APK de amigos.
 // nuEfecto(forma, vista, habilidad, cuadro, capa) → lienzo NUW×NUH con los pies en (NUX, NUY); capa 0 va detrás del cuerpo y 1 delante.
-const NUW = 600, NUH = 460, NUX = 300, NUY = 330;
+const NUW = 600, NUH = 540, NUX = 300, NUY = 330;
 const bFU = [84, 16, 4], bCR = [14, 56, 44], bVE = [22, 52, 10], bRA = [10, 40, 78], bTI = [34, 20, 10];
 const nRA = ['#1a6ab8', '#4ab8f4', '#a8ecff', '#ffffff'], nBA = ['#3e6a12', '#6ea61e', '#a6dc3a', '#e4ff9a'], nPL = ['#1e7a1a', '#46d83a', '#a8ff7a', '#f4ffe8'], nVI = ['#8fb0a0', '#c4dccc', '#eefaf0'];
 const fxP = (g, B, f) => nuPieza(g, f, B), rt = (x, y, an) => (l, o) => [x + Math.cos(an) * l - Math.sin(an) * o, y + Math.sin(an) * l + Math.cos(an) * o];
