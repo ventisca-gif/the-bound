@@ -7,11 +7,12 @@
 { const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort(); tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, lejos: nujLejos, ...o }); };
   def('pequena', { shR: 7, paso: 3.4, cara: 0, basico: ['golpe', [0, 5], 5, 36, 14], bucle: ['tm_pequena_focus', 'enfoque', 3, 5] });
   def('insecto', { shR: 8, fps: 13, cara: 24, basico: ['golpe', [0, 5], 5, 38, 14] });
-  def('cefiro', { shR: 8, paso: 5, cara: 4, basico: ['golpe', [0, 5], 5, 36, 8], bucle: ['tm_cefiro_over', 'sobremarcha', 1, 4] });
+  def('cefiro', { shR: 8, paso: 7, cara: 4, basico: ['golpe', [0, 5], 5, 36, 8], bucle: ['tm_cefiro_over', 'sobremarcha', 1, 4] });
   def('ascua', { shR: 8, paso: 3.8, cara: 6, basico: ['golpe', [0, 5], 5, 38, 18] });
   def('prisma', { shR: 9, paso: 3.8, cara: 2, basico: ['golpe', [0, 5], 5, 40, 24] });
   def('rastreador', { shR: 12, paso: 4.6, cara: 10, basico: ['golpe', [0, 5], 5, 44, 20] });
-  def('abisal', { shR: 9, paso: 4.2, cara: 26, basico: ['golpe', [0, 5], 5, 40, 16] }); }
+  def('abisal', { shR: 9, paso: 4.2, cara: 26, basico: ['golpe', [0, 5], 5, 40, 16] });
+  def('bolido', { shR: 12, paso: 4.2, cara: 0, basico: ['golpe', [0, 5], 5, 44, 26], rueda: 1.1 }); }
 
 // ---------- proyectiles: salen de la mano a su altura y bajan hacia el enemigo; el cuadro sigue la dirección (16 giros) ----------
 const NUJ_PROJ = { nu_bola: { h: 'ascua', k: 'bola', n: 2, z: [28, 13, 0.3], fin: ['estalla', 0.42] }, nu_esq: { h: 'prisma', k: 'esq', n: 1, z: [32, 12, 0.24], fin: ['rompe', 0.26] }, nu_goo: { h: 'insecto', k: 'goo', n: 2, z: [29, 8, 0.36], fin: ['salpica', 0.3] }, nu_bomba: { h: 'pequena', k: 'bomba', n: 4, z: [20, 6, 0.42, 26], fin: ['estalla', 0.5] }, nu_ola: { h: 'abisal', k: 'ola', n: 3, z: [11, 9, 0.5] } };
@@ -35,9 +36,11 @@ const NUJ_TIRO = {
   baba: (e, dx, dy, a, o) => nujLanza(e, 'nu_goo', e.x + dx * 19, e.y + dy * 12, a, { spd: 230, life: 0.62, shR: 5, ...o }),
   bomba: (e, dx, dy, a, o) => nujLanza(e, 'nu_bomba', e.x + dx * 12, e.y + dy * 8, a, { spd: 170, life: 0.46, shR: 4, ...o }),
   marea: (e, dx, dy, a, o) => nujLanza(e, 'nu_ola', e.x + dx * 24, e.y + dy * 15, a, { spd: 230, life: 0.55, shR: 10, pierce: 1, ...o }),
+  salto: e => tmjFx('bolido', 'crater', e.x, e.y, 3.6, { ground: 1, bucle: 1 }),
+  fuego: e => tmjFx('bolido', 'brasa', e.x, e.y, 1.1, { light: 40 }),
   muro: (e, dx, dy) => nujMuro(e.x + dx * 33, e.y + (dy > 0 ? 12 : dy < 0 ? -18 : 0), dx ? 1 : 0, e === G.P)
 };
-const NUJ_CUANDO = { bola: [0.5], esquirlas: [0.2, 0.4, 0.6], baba: [0.5], bomba: [0.5], muro: [0.4], marea: [0.5] };   // en qué parte del ataque sale la pieza
+const NUJ_CUANDO = { bola: [0.5], esquirlas: [0.2, 0.4, 0.6], baba: [0.5], bomba: [0.5], muro: [0.4], marea: [0.5], salto: [0.6], fuego: [0.35, 0.48, 0.61, 0.74] };   // en qué parte del ataque sale la pieza
 function nujLejos(r, k, dur, tras) { const [dx, dy] = DIRV[r.dir] || [0, 1]; for (const u of NUJ_CUANDO[k] || []) tras(u * dur, () => NUJ_TIRO[k](r, dx, dy, Math.atan2(dy, dx))); }
 
 // ---------- muro de cristal: se queda en el suelo, frena a los enemigos y para sus disparos ----------
@@ -55,6 +58,8 @@ const nujApunta = (P, dx, dy, a, L) => { const m = nearestMob(P.x, P.y, 190); re
 // avance con las colisiones del juego paso a paso: no atraviesa paredes ni entra en zonas cerradas
 const nujAvanza = (c, f0, f1, dist, dur) => { const { P, dx, dy } = c, n = 10; P.ifr = Math.max(P.ifr || 0, f1 / 10 * dur); for (let j = 0; j < n; j++) c.later((f0 + (f1 - f0) * j / n) / 10 * dur, () => moveEnt(G.map, P, dx * dist / n, dy * dist / n)); };
 const nujHasta = (c, max, min = 20) => { const t = nearestMob(c.P.x, c.P.y, max + 40); return t ? clamp(Math.hypot(t.x - c.P.x, t.y - c.P.y) - 26, 0, max) : Math.max(min, max * 0.7); };
+// golpea una sola vez a cada enemigo que toca (yo: los ya golpeados)
+function nujArrolla(P, r, dmg, src, yo) { for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && !yo.has(m) && Math.hypot(m.x - P.x, (m.y - P.y) * 1.2) < r + (m.rad || 8)) { yo.add(m); hitMob(m, dmg, src); } if (pvpOn()) for (const o of pvpTargets()) if (!yo.has(o) && dist2(o.x, o.y, P.x, P.y) < (r + 8) ** 2) { yo.add(o); pvpHit(o, dmg); } }
 const NU_FUEGO = { fire: 1, burn: 1 };
 const NUJ_TEC = {
   // Ascua
@@ -88,14 +93,23 @@ const NUJ_TEC = {
   salvaje: [0.6, c => { const { P, dx, dy, angle, damage, en } = c, x = P.x, y = P.y; nujAvanza(c, 3, 6, clamp(nujHasta(c, 100, 60) + 12, 40, 105), 0.6); en(6.2, () => { hitArc((x + P.x) / 2, (y + P.y) / 2, angle, Math.hypot(P.x - x, P.y - y) / 2 + 30, 7, damage, { stun: 0.8, kb: 35 }); nujTiembla(6); sfx('boom'); }); }, 'embestida'],
   rugido: [0.85, ({ P, angle, damage, en }) => en(4.6, () => { hitArc(P.x, P.y, angle, 108, 1.5, damage, { stun: 0.8, slow: 3, kb: 30 }); nujTiembla(6); sfx('boom'); })],
   rastro: [0.8, ({ P, damage, en }) => en(5.2, () => { hitCircle(P.x, P.y, 84, damage, { slow: 2 }); addBuff(P, 'tm_rastro', { crit: 12, spdP: 10 }, 8); for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && Math.hypot(m.x - P.x, m.y - P.y) < 420) m.tmHuele = G.t + 8; sfx('buff'); })],
+  // Bólido: rueda contra lo que toca; cada enemigo recibe el golpe al pasar por encima
+  fuego: [0.8, c => { const { P, damage, en } = c, yo = new Set(), L = clamp(nujHasta(c, 130, 90) + 34, 60, 150); nujAvanza(c, 2.5, 8, L, 0.8); for (let f = 3; f <= 8; f++) en(f, () => nujArrolla(P, 27, damage, { ...NU_FUEGO, stun: 0.5, kb: 30 }, yo)); for (const f of NUJ_CUANDO.fuego) en(f * 10, () => NUJ_TIRO.fuego(P)); en(2.4, () => sfx('fire')); en(8.2, () => { hitCircle(P.x, P.y, 34, damage * 0.25, NU_FUEGO); nujTiembla(5); sfx('boom'); }); }],
+  salto: [0.95, c => { const { P, damage, en } = c; nujAvanza(c, 2.5, 5.8, nujHasta(c, 110, 0), 0.95); en(6, () => { NUJ_TIRO.salto(P); hitCircle(P.x, P.y, 62, damage, { stun: 0.9, kb: 40 }); nujTiembla(9); sfx('boom'); }); }],
+  tornado: [1.3, ({ P, damage, en }) => { for (let j = 0; j < 7; j++) en(2.2 + j * 1.05, () => { hitCircle(P.x, P.y, 76, damage, { kb: j < 6 ? -34 : 70, slow: 1 }); if (j === 6) nujTiembla(5); sfx('hit'); }); }],
+  zigzag: [0.9, c => { const { P, dx, dy, damage, en } = c, L = clamp(nujHasta(c, 110, 70) + 40, 70, 140); P.ifr = Math.max(P.ifr || 0, 0.75);
+    for (let q = 0; q < 4; q++) { const yo = new Set(), m = (q % 2 ? -1 : 1) * (q === 0 || q === 3 ? 22 : 44); for (let j = 0; j < 4; j++) en(2 + (q + j / 4) * 1.75, () => { moveEnt(G.map, P, (dx * L / 4 - dy * m) / 4, (dy * L / 4 + dx * m) / 4); nujArrolla(P, 30, damage, { stun: 0.25, kb: 12 }, yo); if (j === 3) { tmjFx('bolido', 'choque', P.x + dy * -Math.sign(m) * 16, P.y - 8 + dx * Math.sign(m) * 14, 0.28, { light: 50 }); nujTiembla(3); sfx('hit'); } }); } }],
   // Abisal
   mordisco: [0.6, ({ P, angle, damage, en }) => en(5, () => { if (hitArc(P.x, P.y, angle, 60, 1.2, damage, { critB: 15, root: 0.8 })) P.hp = Math.min(P.S.maxhp, P.hp + (pvpOn() ? 0 : P.S.maxhp * 0.03)); nujTiembla(4); sfx('crit'); })],
   marea: [0.65, ({ P, dx, dy, angle, damage, en }) => en(5, () => { NUJ_TIRO.marea(P, dx, dy, nujApunta(P, dx, dy, angle, 24), { dmg: damage, slow: 2, kb: 25 }); sfx('hit'); })],
   remolino: [1, ({ P, damage, en }) => { for (let j = 0; j < 5; j++) en(2.4 + j * 1.25, () => { hitCircle(P.x, P.y, 60, damage, { kb: -28, slow: 1 }); sfx('hit'); }); }],
   senuelo: [0.85, ({ P, damage, en }) => en(5.4, () => { hitCircle(P.x, P.y, 76, damage, { stun: 1.3, kb: -45 }); nujTiembla(3); sfx('buff'); })]
 };
-GSIS.push(['tm844', L2('Transmutador: las nueve formas', 'Transmuter: the nine forms'), () => [
+GSIS.push(['tm844', L2('Transmutador: las diez formas', 'Transmuter: the ten forms'), () => [
   L2('Toca ⌚ Transformar y gira el dial con el dedo, con las flechas o tocando una cara. Verás la forma, sus técnicas, su daño, su aguante y la vida que te da a tu nivel.', 'Tap ⌚ Transform and spin the dial with your finger, with the arrows or by tapping a face. You will see the form, its techniques, its damage, its toughness and the health it gives you at your level.'),
   L2('Todas crecen con tu nivel, y también la vida extra. Forma pequeña: poco daño, ágil y con escudo. Insecto: vuela, frena y envenena. Céfiro: la más rápida. Ascua: fuego a distancia y en área. Prisma: la que más aguanta; su muro frena a los enemigos y para sus disparos.', 'They all grow with your level, and so does the extra health. Small form: low damage, agile and shielded. Insect: flies, slows and poisons. Zephyr: the fastest. Ember: ranged and area fire. Prism: the toughest; its wall slows enemies and stops their shots.'),
   L2('Coloso y Titán Astral son las que más daño hacen, pero son más lentas.', 'Colossus and Astral Titan deal the most damage, but they are slower.'),
-  L2('El dial tiene dos secciones: toca 1 o 2. En la 2 están el Rastreador (nivel 50), que huele y marca a los enemigos cercanos, y el Abisal (nivel 100), que se cura y corre más en agua, lluvia o nieve. Cada una tiene su pasiva, escrita en el dial.', 'The dial has two sections: tap 1 or 2. Section 2 holds the Tracker (level 50), which smells and marks nearby enemies, and the Abyssal (level 100), which heals and runs faster in water, rain or snow. Each one has its own passive, written on the dial.')], () => null]);
+  L2('El dial tiene dos secciones: toca 1 o 2. En la 2 están el Rastreador (nivel 50), que huele y marca a los enemigos cercanos, y el Abisal (nivel 100), que se cura y corre más en agua, lluvia o nieve. Cada una tiene su pasiva, escrita en el dial.', 'The dial has two sections: tap 1 or 2. Section 2 holds the Tracker (level 50), which smells and marks nearby enemies, and the Abyssal (level 100), which heals and runs faster in water, rain or snow. Each one has its own passive, written on the dial.'),
+  L2('Bólido es la más resistente y la tercera que más daño hace. Ataca cerrada en una bola: mientras rueda recibe menos daño y va más rápido.', 'Bolide is the toughest and the third in damage. It attacks closed into a ball: while it rolls it takes less damage and moves faster.'),
+  tmAdnComo('bolido'),
+  L2('El Brazalete tiene batería: 3 minutos de forma con el 100 %. En forma humana se recarga sola, 50 segundos desde cero. Si la guardas antes de que se acabe, puedes volver a usarla con lo que quede; si se agota, hay que esperar a que se llene.', 'The Bracelet has a battery: 3 minutes of form with 100%. In human form it recharges by itself, 50 seconds from zero. If you change back before it runs out you can use it again with what is left; if it runs dry, you have to wait until it is full.')], () => null]);

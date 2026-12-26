@@ -36,7 +36,7 @@ function px3Frame(A, col, row) { const k = row * 32 + col; let f = A.fr.get(k); 
   A.fr.set(k, f); return f; }
 function px3Blit(c, A, col, row, x, y, w, h) { const B = PX3.atl[A.px3]; A.lu = G.t;
   if (!B.bm) { if (A.img && A.img.width) c.drawImage(A.img, 0, 0, A.img.width, A.img.height, x, y, w, h); return; }   // cargando: miniatura quieta
-  if (HDS > 1 && !OPT.on) { const f = px3Frame(A, col, row); c.drawImage(f, 0, 0, f.width, f.height, x, y, w, h); return; }
+  if (nitEsc() > 1 && (NIT.on || !OPT.on)) { const f = px3Frame(A, col, row); c.drawImage(f, 0, 0, f.width, f.height, x, y, w, h); return; }
   c.drawImage(A.img, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); }
 hookAround('atlasBlit', (next, c, A, col, row, x, y, w, h) => A && A.px3 ? px3Blit(c, A, col, row, x, y, w, h) : next(c, A, col, row, x, y, w, h));
 hookAround('mobAtlasFor', (next, art) => { if (art) { if (art[0] === 'px3') return px3Atlas(art[1]); const h = art[4] && art[4].hi; if (typeof h === 'string' && h.startsWith('px3:')) return px3Atlas(h.slice(4)); } return next(art); });

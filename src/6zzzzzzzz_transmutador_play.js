@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre nueve formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between nine forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre diez formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between ten forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -79,7 +79,7 @@ const TM_FORMS = {
   },
   cefiro: {
     n: ['Céfiro', 'Zephyr'], role: ['Velocidad extrema', 'Extreme speed'], gem: ['#1a6ab8', '#a8ecff'], col: '#4ab8f4',
-    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(0.30, 0.50, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
+    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(0.80, 1.10, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
     punch: 0.66,
     techs: [
       { n: ['Embestida veloz', 'Swift charge'], ico: 'embestida', cd: 4, mp: 0.05, m: 3.3, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_embestida') },
@@ -158,10 +158,24 @@ const TM_FORMS = {
       { n: ['Remolino', 'Whirlpool'], ico: 'remolino', cd: 11, mp: 0.1, m: 1.05, sim: { k: 'spin', hits: 5 }, run: c => c.extra('nu_remolino') },
       { n: ['Señuelo', 'Lure'], ico: 'senuelo', cd: 15, mp: 0.11, m: 2.5, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_senuelo') }
     ]
+  },
+  // 8.46: la más resistente; ataca cerrada en una bola
+  bolido: {
+    n: ['Bólido', 'Bolide'], role: ['Bola acorazada', 'Armoured ball'], gem: ['#9a660a', '#ffe688'], col: '#f2c02a', lv: 1, adn: 'adn_bolido',
+    pas: [['Caparazón', 'Shell'], ['al atacar se cierra en una bola: recibe un 20 % menos de daño y rueda un 25 % más rápido.', 'when it attacks it closes into a ball: it takes 20% less damage and rolls 25% faster.']],
+    buff: g => ({ atk: tmLerp(0.10, 0.28, g), def: tmLerp(0.28, 0.52, g), hp: tmLerp(0.28, 0.58, g), spd: -0.05 }), armor: 0.36,
+    punch: 1.1,
+    techs: [
+      { n: ['Embestida ígnea', 'Blazing charge'], ico: 'fuego', cd: 6, mp: 0.07, m: 3.4, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_fuego') },
+      { n: ['Impacto demoledor', 'Crushing impact'], ico: 'salto', cd: 10, mp: 0.1, m: 3.9, sim: { k: 'leap', hits: 1 }, run: c => c.extra('nu_salto') },
+      { n: ['Remolino gigante', 'Giant whirlwind'], ico: 'tornado', cd: 13, mp: 0.12, m: 0.95, sim: { k: 'spin', hits: 7 }, run: c => c.extra('nu_tornado') },
+      { n: ['Zigzag', 'Zigzag'], ico: 'zigzag', cd: 8, mp: 0.08, m: 1.1, sim: { k: 'flurry', hits: 4 }, run: c => c.extra('nu_zigzag') }
+    ]
   }
 };
 const TM_FORM_IDS = Object.keys(TM_FORMS);
-const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1);
+// adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
+const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]);
 function tmArmorSum(P) {
   let def = 0, hp = 0;
   for (const s of TM_ARMOR) { const e = P.equip?.[s], it = e && ITEMS[e.id]; if (!it) continue; const k = 1 + 0.08 * (e.up || 0); def += (it.def || 0) * k; hp += (it.hpB || 0) * k; }
@@ -261,7 +275,7 @@ function tmToggle(P, form) {
   }
   if (!P.tmFire && (P.job || P.fishing || P.busy > 0 || P.dawnHelm)) return;
   let k = TM_FORMS[form] ? form : tmFormId(P);
-  if (tmLocked(P, k)) { if (form) { toast('🔒 ' + tmFormName(k) + ' · ' + L2('Nivel', 'Level') + ' ' + TM_FORMS[k].lv, 'warn'); return; } k = 'ascua'; }
+  if (tmLocked(P, k)) { if (form) { toast('🔒 ' + tmFormName(k) + ' · ' + (TM_FORMS[k].adn ? tmAdnTxt(k) : L2('Nivel', 'Level') + ' ' + TM_FORMS[k].lv), 'warn'); return; } k = 'ascua'; }
   tmApply(P, true, k);
   addFx({ type: 'tmpillar', x: P.x, y: P.y, dur: 0.6, light: 70, col: TM_FORMS[k].col });
   burst(P.x, P.y - 10, 26, { sp: 80, up: 60, g: -20, life: 0.6, c: [TM_FORMS[k].gem[0], TM_FORMS[k].col, TM_FORMS[k].gem[1]] });
