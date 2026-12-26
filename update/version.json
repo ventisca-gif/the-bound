@@ -1,14 +1,14 @@
 {
- "build": 472,
- "ver": "8.50",
+ "build": 473,
+ "ver": "8.51",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 99041669,
- "sha256": "7473ba6ed95841db6dfb5b833ceac3e92e1c906d49ed3724baea7506cd8dd46c",
+ "size": 99065673,
+ "sha256": "a543d2166a1b1073e04973c34ecd133b671a9b76e2211b620ea079bd801da46a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 68906238,
- "gzSha256": "fc114b528cb1a606e95d3ba6ae4a52fb10620c20ecc916ba6ec997f37cbb70a7",
+ "gzSize": 68920002,
+ "gzSha256": "e0de379954d29e286620bdd36a6c86e9cadd003fedf829668cdc813a43ca9f68",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -79,26 +79,22 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎪 Circo nuevo en Bellwood, entre la ciudad, el bosque y el aeropuerto. Dentro espera un jefe de nivel 60: Carcajada, el payaso, con martillazos, esferas de luz, giros, una risa que frena y un gran final.",
-   "🤡 El payaso puede soltar su ropa (chistera, frac, pantalón y zapatos) y el Martillo de juguete, un arma de nivel 60 para todas las clases: cada cuarto golpe aturde a los de alrededor.",
-   "🥽 El Doctor Animal ahora puede soltar su ropa: casco, chaleco, pantalón y botas. Se adapta a todos los cuerpos.",
-   "🤖 Transmutador, forma nueva Circuito (nivel 250 y 50 de ADN del Doctor Animal): golpes largos, rayo ocular, asimila los robots del bosque y se convierte en tanque con cuatro técnicas propias. Segunda en vida y tercera en fuerza.",
-   "👁 Transmutador, forma nueva Espectro (nivel 60 y 50 de ADN del payaso): flota, da zarpazos, se vuelve intangible unos segundos y se abre para sacar tentáculos que dañan y paralizan.",
-   "❤️ Arreglado: ganar o perder una mejora ya no te quita vida ni maná. Pasaba en todas las clases y formas.",
-   "🔍 Las formas del Transmutador se ven siempre nítidas, también con «Gráficos HD» apagado o en modo optimizado.",
-   "⚡ Céfiro es la forma más rápida: corre más que antes y deja una estela. La Forma pequeña ahora es pequeña de verdad: mide la mitad.",
-   "🚀 El juego va más fluido con viento, huellas y animalitos en pantalla, sin perder nitidez."
+   "Más fluido de noche en los pueblos: las luces se calculan una vez cada pocos fotogramas en lugar de en cada uno, y ya no se dibujan sombras que quedan fuera de la pantalla.",
+   "Los objetos malditos ya solo caen si son de un nivel parecido al tuyo y al del enemigo: el Rey Slime no volverá a dar el Yelmo del Vacío (nivel 120).",
+   "Transmutador: cada forma tiene su maestría, del 0 al 100. Sube luchando con ella (unas 5 horas hasta el máximo) y da hasta +15 % de daño y +10 % de vida. Se ve en el dial.",
+   "Transmutador: las siete formas que no tenían pasiva ya la tienen (Forma pequeña, Insecto, Céfiro, Ascua, Prisma, Coloso y Titán Astral).",
+   "Transmutador: si caes en combate, revives en Bellwood.",
+   "Arreglado: el segundo golpe de la Ascensión y el cañón del modo tanque no salían con ⚔ en casi ninguna forma.",
+   "Nueva arma: Pistola de plasma (nivel 30, para todas las clases). La suelta el Doctor Animal: 15 % por victoria, segura a la décima."
   ],
   "en": [
-   "🎪 New circus in Bellwood, between the city, the forest and the airport. A level 60 boss waits inside: Cackle the Clown, with hammer blows, orbs of light, spins, a laugh that slows you and a grand finale.",
-   "🤡 The clown can drop his clothes (top hat, tailcoat, trousers and shoes) and the Toy Hammer, a level 60 weapon for every class: every fourth hit stuns everyone around.",
-   "🥽 Doctor Animal can now drop his clothes: helmet, vest, trousers and boots. They fit every body.",
-   "🤖 Transmuter, new form Circuit (level 250 and 50 of Doctor Animal's DNA): long punches, an eye beam, it assimilates the forest robots and turns into a tank with four techniques of its own. Second in health and third in strength.",
-   "👁 Transmuter, new form Specter (level 60 and 50 of the clown's DNA): it floats, claws, turns intangible for a few seconds and opens up to release tentacles that damage and paralyze.",
-   "❤️ Fixed: gaining or losing a buff no longer takes away health or mana. It happened with every class and form.",
-   "🔍 Transmuter forms always look sharp, even with “HD graphics” off or in optimized mode.",
-   "⚡ Zephyr is the fastest form: it runs faster than before and leaves a trail. The Small form is now truly small: half its size.",
-   "🚀 The game runs smoother with wind, footprints and small animals on screen, with no loss of sharpness."
+   "Smoother at night in towns: lights are computed once every few frames instead of every frame, and shadows outside the screen are no longer drawn.",
+   "Cursed items now only drop if they are close to your level and the enemy's: the Slime King will no longer give the Void Helm (level 120).",
+   "Transmuter: each form has its own mastery, from 0 to 100. It rises by fighting with it (about 5 hours to the maximum) and gives up to +15% damage and +10% health. You can see it on the dial.",
+   "Transmuter: the seven forms without a passive now have one (Small form, Insect, Zephyr, Ember, Prism, Colossus and Astral Titan).",
+   "Transmuter: if you fall in battle, you revive in Bellwood.",
+   "Fixed: the Ascension's second hit and the tank mode cannon did not come out with ⚔ in almost any form.",
+   "New weapon: Plasma Pistol (level 30, for every class). Doctor Animal drops it: 15% per win, guaranteed by the tenth."
   ]
  }
 }

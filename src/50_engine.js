@@ -10,11 +10,12 @@ const NIT = { on: true, tm: false };   // tm: hay una forma del Transmutador a l
 function nitEsc() { return HDS > 1 || NIT.on || NIT.tm ? 2 : 1; }
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
 const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
+const LUZ_M = 16, NOCHE = { M: null, n: 0, t: -1e9, x: 0, y: 0, dk: 0, w: 0, h: 0, c: [], gl: false };
 function resize() {
   const w = innerWidth, h = innerHeight; let s;
   if (w >= h) s = Math.min(h / 216, w / 380); else s = Math.min(w / 240, h / 300);
   s = Math.max(1, s); VW = Math.round(w / s); VH = Math.round(h / s); const z = nitEsc(); cv.width = VW * z; cv.height = VH * z; ctx.setTransform(z, 0, 0, z, 0, 0); ctx.imageSmoothingEnabled = false;
-  lightCv.width = VW; lightCv.height = VH;
+  lightCv.width = VW + LUZ_M * 2; lightCv.height = VH + LUZ_M * 2; NOCHE.t = -1e9;
 }
 addEventListener('resize', resize);
 // ---------- input ----------
@@ -129,6 +130,8 @@ function addFx(o) { G.fx.push(Object.assign({ t: 0 }, o)); }
 const GLOW = {}; let GLOW_N = 0;
 function glowSprite(r, col) { r = Math.max(1, Math.round(r)); const k = r + col; if (GLOW[k]) return GLOW[k]; if (++GLOW_N > 600) { for (const q in GLOW) delete GLOW[q]; GLOW_N = 1; }   // 7.76: radio entero (una luz que parpadea creaba un lienzo nuevo en cada cuadro y no se borraba nunca) y tope de la caché
  const c = mkCanvas(r * 2, r * 2), x = c.getContext('2d'); const g = x.createRadialGradient(r, r, 0, r, r, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, r * 2, r * 2); GLOW[k] = c; return c; }
+// 8.51: luciérnaga ya con su punto claro (antes: brillo + rectángulo + save/restore por cada una)
+const LUCI = {}; function luciSprite(r, col, dot, x) { const k = r + col; return LUCI[k] || (LUCI[k] = (() => { const c = mkCanvas(r * 2, r * 2), g = c.getContext('2d'); g.globalAlpha = x; g.drawImage(glowSprite(r, col), 0, 0); g.globalAlpha = 1; g.fillStyle = dot; g.fillRect(r, r, 1, 1); return c; })()); }
 // ---------- camera ----------
 function updateCamera(dt, snap) {
   const P = G.P, M = G.map; let tx = P.x - VW / 2, ty = P.y - 12 - VH / 2;
@@ -171,8 +174,8 @@ function render() {
   if (M.drawExtra) M.drawExtra(cx, cy);
   // shadows pass
   for (const d of drawList) {
-    if (d.k) { const s = OBJSH[d.k]; if (!s) continue; let rx, ry; if (s === 1) { if (d.k === 'tree' && d.st !== 'stump') { const tr = objSprite(d); rx = tr.sh[0]; ry = tr.sh[1]; } else if (d.k === 'tree') { rx = 6; ry = 2; } else { const sp = objSprite(d); rx = Math.round(sp.c.width * 0.4); ry = Math.max(2, Math.round(sp.c.height * 0.12)); } } else { rx = s[0]; ry = s[1]; } const sh = shadowSprite(rx, ry); ctx.drawImage(sh, Math.round(d.px - cx - rx - 1 + (d.k === 'tree' ? 3 : 1)), Math.round(d.py - cy - ry - 1)); }
-    else if (!d.noShadow) { const r = d.shR || 6; const sh = shadowSprite(r, Math.max(2, Math.round(r * 0.4))); ctx.drawImage(sh, Math.round(d.x - cx - r - 1), Math.round(d.y - cy - Math.round(r * 0.4) - 1)); }
+    if (d.k) { const s = OBJSH[d.k]; if (!s) continue; let rx, ry; if (s === 1) { if (d.k === 'tree' && d.st !== 'stump') { const tr = objSprite(d); rx = tr.sh[0]; ry = tr.sh[1]; } else if (d.k === 'tree') { rx = 6; ry = 2; } else { const sp = objSprite(d); rx = Math.round(sp.c.width * 0.4); ry = Math.max(2, Math.round(sp.c.height * 0.12)); } } else { rx = s[0]; ry = s[1]; } if (d.px + rx + 4 < cx || d.px - rx - 4 > cx + VW || d.py + ry + 4 < cy || d.py - ry - 4 > cy + VH) continue; const sh = shadowSprite(rx, ry); ctx.drawImage(sh, Math.round(d.px - cx - rx - 1 + (d.k === 'tree' ? 3 : 1)), Math.round(d.py - cy - ry - 1)); }
+    else if (!d.noShadow) { const r = d.shR || 6; if (d.x + r + 2 < cx || d.x - r - 2 > cx + VW || d.y + r < cy || d.y - r > cy + VH) continue; const sh = shadowSprite(r, Math.max(2, Math.round(r * 0.4))); ctx.drawImage(sh, Math.round(d.x - cx - r - 1), Math.round(d.y - cy - Math.round(r * 0.4) - 1)); }
   }
   // ground fx (telegraphs, fields)
   for (const f of G.fx) if (f.ground) drawFx(f, cx, cy);
@@ -206,17 +209,21 @@ function render() {
   // lighting
   const dk = Math.min(1, darkness() + wxDark());
   if (dk > 0.02) {
-    lctx.globalCompositeOperation = 'source-over'; lctx.fillStyle = `rgba(8,12,38,${dk.toFixed(3)})`; lctx.clearRect(0, 0, VW, VH); lctx.fillRect(0, 0, VW, VH);
-    lctx.globalCompositeOperation = 'destination-out';
-    const lights = collectLights(M, cx, cy, drawList);
-    for (const L of lights) { const g = glowSprite(L.r, 'rgba(255,255,255,1)'); lctx.drawImage(g, Math.round(L.x - cx - L.r), Math.round(L.y - cy - L.r)); }
-    ctx.drawImage(lightCv, 0, 0);
-    // 7.75: los brillos de color se suman en una capa a resolución normal y se pegan de una vez (antes ~50 dibujos en HD con 'lighter': de noche en Albor era ~2,4 pantallas de mezcla por cuadro)
-    let nc = 0; for (const L of lights) if (L.c) nc++;
-    if (nc && nc < 10) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = dk * 0.9; for (const L of lights) if (L.c) { const g = glowSprite(Math.round(L.r * 0.7), L.c); ctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); } nc = 0; }   // con pocas luces sale más barato dibujarlas directas
-    let gl = 0; if (nc) for (const L of lights) if (L.c) { if (!gl) { gl = 1; if (glowCv.width !== VW || glowCv.height !== VH) { glowCv.width = VW; glowCv.height = VH; } gctx.globalCompositeOperation = 'source-over'; gctx.globalAlpha = 1; gctx.clearRect(0, 0, VW, VH); gctx.globalCompositeOperation = 'lighter'; gctx.globalAlpha = dk * 0.9; }
-      const g = glowSprite(Math.round(L.r * 0.7), L.c); gctx.drawImage(g, Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); }
-    if (gl) { ctx.globalCompositeOperation = 'lighter'; ctx.drawImage(glowCv, 0, 0); ctx.globalCompositeOperation = 'source-over'; }
+    // 8.51: las dos capas de luces se rehacen cada 3 fotogramas (o si la cámara, la hora o el mapa cambian) y mientras tanto se
+    // desplazan con la cámara: antes, de noche en un pueblo, eran más de 100 dibujos en otros dos lienzos en cada fotograma.
+    const K = NOCHE, z = LUZ_M, now = performance.now();
+    if (K.M !== M || K.w !== VW || K.h !== VH || ++K.n >= 3 || now - K.t > 180 || now < K.t || Math.abs(cx - K.x) > z || Math.abs(cy - K.y) > z || Math.abs(dk - K.dk) > 0.02) {
+      const w = VW + z * 2, h = VH + z * 2; if (lightCv.width !== w || lightCv.height !== h) { lightCv.width = w; lightCv.height = h; }
+      K.M = M; K.n = 0; K.w = VW; K.h = VH; K.t = now; K.x = cx; K.y = cy; K.dk = dk; const X = cx - z, Y = cy - z;
+      lctx.globalCompositeOperation = 'source-over'; lctx.fillStyle = `rgba(8,12,38,${dk.toFixed(3)})`; lctx.clearRect(0, 0, w, h); lctx.fillRect(0, 0, w, h);
+      lctx.globalCompositeOperation = 'destination-out'; const lights = collectLights(M, cx, cy, drawList), ve = (L, r) => L.x + r > X && L.x - r < X + w && L.y + r > Y && L.y - r < Y + h;
+      for (const L of lights) if (ve(L, L.r)) lctx.drawImage(glowSprite(L.r, 'rgba(255,255,255,1)'), Math.round(L.x - X - L.r), Math.round(L.y - Y - L.r));
+      K.c = lights.filter(L => L.c && ve(L, L.r * 0.7)); K.gl = K.c.length >= 10;
+      if (K.gl) { if (glowCv.width !== w || glowCv.height !== h) { glowCv.width = w; glowCv.height = h; } gctx.globalCompositeOperation = 'source-over'; gctx.globalAlpha = 1; gctx.clearRect(0, 0, w, h); gctx.globalCompositeOperation = 'lighter'; gctx.globalAlpha = dk * 0.9;
+        for (const L of K.c) gctx.drawImage(glowSprite(Math.round(L.r * 0.7), L.c), Math.round(L.x - X - L.r * 0.7), Math.round(L.y - Y - L.r * 0.7)); }
+    }
+    ctx.drawImage(lightCv, K.x - cx - z, K.y - cy - z);
+    if (K.c.length) { ctx.globalCompositeOperation = 'lighter'; if (K.gl) ctx.drawImage(glowCv, K.x - cx - z, K.y - cy - z); else { ctx.globalAlpha = dk * 0.9; for (const L of K.c) ctx.drawImage(glowSprite(Math.round(L.r * 0.7), L.c), Math.round(L.x - cx - L.r * 0.7), Math.round(L.y - cy - L.r * 0.7)); } }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   }
   drawWeather(cx, cy, 1);

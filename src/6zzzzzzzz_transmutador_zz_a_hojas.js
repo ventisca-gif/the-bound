@@ -73,11 +73,12 @@ const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefi
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }
-hookAround('tmAttack', (next, P, i) => { const h = i < 0 && tmActive(P) ? TMJ[tmFormId(P)] : null; if (!h) return next(P, i);
-  if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm || P.atkCd > 0) return; P.atkCd = P.S.aspd;   // ⚔: un brazo distinto cada vez
+// 8.51: lo llama tmAttack desde dentro. Antes era un gancho exterior y los de los demás módulos (segundo golpe de la Ascensión, cañón del tanque) no corrían.
+function tmjBasico(P) { const h = tmActive(P) ? TMJ[tmFormId(P)] : null; if (!h) return false;
+  if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm || P.atkCd > 0) return true; P.atkCd = P.S.aspd;   // ⚔: un brazo distinto cada vez
   const [k, tandas, n, r, kb, arco = 1.7] = h.basico, m = nearestMob(P.x, P.y, r + 18); if (m) P.dir = dirFromVec(m.x - P.x, m.y - P.y); const [dx, dy] = DIRV[P.dir], ang = Math.atan2(dy, dx), dmg = tmDamage(P, TM_FORMS[h.form].punch, false), map = G.map, j = P._cbP = ((P._cbP || 0) + 1) % tandas.length, dur = Math.min(0.26, P.S.aspd * 0.95);
   setAnim(P, 'atk'); P.loopAnim = false; P.combatT = G.t; tmjAct(P, k, dur, tandas[j], n);
-  delayAct(dur * 0.36, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P)) return; if (hitArc(P.x, P.y, ang, r, arco, dmg, { kb })) G.shake = Math.max(G.shake || 0, 1); }); sfx('hit'); });
+  delayAct(dur * 0.36, () => { if (G.P !== P || G.map !== map || P.dead || !tmActive(P)) return; if (hitArc(P.x, P.y, ang, r, arco, dmg, { kb })) G.shake = Math.max(G.shake || 0, 1); }); sfx('hit'); return true; }
 
 // ---------- online y multijugador local: los demás ven la forma y sus ataques ----------
 // 8.45: Play Store no tiene esta clase y descartaba al jugador entero (ni se le veía ni se leía su chat). Se anuncia como Guerrero con
