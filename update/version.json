@@ -1,14 +1,14 @@
 {
- "build": 467,
- "ver": "8.45",
+ "build": 468,
+ "ver": "8.46",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 91788551,
- "sha256": "b255b23f0adcdba1882133e9f2a7f94d3eeeab825d19fb344a6457cc7a9a29ad",
+ "size": 92374209,
+ "sha256": "5a29756207895c0331bb0cef11ddada67d895147118cb7ba900ba5214132ddb6",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63544376,
- "gzSha256": "e7a3b389a056e917d9bcdadefcf3171c73c5d9424321df2aa94dcaaf230e4002",
+ "gzSize": 63961918,
+ "gzSha256": "85b175e0e02b1bd0633ba1021201c597341794e45af9e72a947bb57b3a2ab08d",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -69,24 +69,22 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🏙️ Ciudad nueva: Bellwood. Vuela desde el aeropuerto de Albor (2.500 de oro). Centro, bahía, barrios, tráfico y gente, de día y de noche con neones y farolas. Se puede entrar en Mr. Smoothy y en Max's Plumbing, y hay puestos de batidos, gyros, hamburguesas, pizza y limonada.",
-   "🌲 Al sur de la ciudad hay un bosque de pinos con río, campamento y un cráter: de noche cae una estrella dorada y la cápsula se abre una vez al día.",
-   "🏰 En el bosque está el castillo con foso y puente, y se puede entrar en su salón. Alrededor y dentro hay Caballeros Eternos de nivel 10.",
-   "⌚ El Transmutador tiene reloj: icono nuevo en la pantalla y dial verde y negro.",
-   "🌟 Un Transmutador nuevo empieza en el bosque de Bellwood: sigue la flecha hasta el cráter para conseguir el Brazalete de núcleos y usar las formas. El primer vuelo a Albor es gratis. Los personajes que ya tienes no cambian.",
-   "🐾 Dos formas nuevas en la sección 2 del dial: Rastreador (nivel 50), que huele a los enemigos escondidos, y Abisal (nivel 100), que se cura en agua, lluvia o nieve.",
-   "📏 Céfiro, Prisma, Ascua e Insecto son un poco más pequeños.",
-   "🌐 Arreglado: los jugadores de la versión de Play Store no veían a los Transmutadores ni lo que escribían en el chat."
+   "🟡 Forma nueva del Transmutador: Bólido, la más resistente y la tercera en daño. Ataca cerrada en una bola: Embestida ígnea, Impacto demoledor (salta, explota y deja un cráter), Remolino gigante y Zigzag.",
+   "🧬 Bólido se consigue con ADN: vence a los Caballeros Eternos de Bellwood (40 % de soltar 5). Con 100, actívalo en tu inventario y queda en el dial. El dial te dice cómo conseguirla.",
+   "🔋 El Brazalete tiene batería: 3 minutos de forma con el 100 %, en una barra debajo del maná. Se recarga sola en forma humana (50 s desde cero, menos si quedaba). Avisa cuando queda poca.",
+   "✨ Todo el juego se ve nítido siempre, aunque tengas apagada la calidad HD: antes, apagada, los dibujos perdían la mitad del detalle.",
+   "💨 Céfiro es mucho más rápido al caminar (hasta +110 % a nivel máximo).",
+   "⭐ El Transmutador ya tiene sus tres despertares: Portador del Núcleo (190), Heraldo de los Núcleos (240) y dos ramas a elegir (500). Antes no podía evolucionar y la misión «Despertar del Vínculo» se quedaba atascada.",
+   "⚖ Todas las formas pegan más a partir del nivel 250, para estar a la altura de las demás clases con sus transformaciones. En PvP siguen igualadas."
   ],
   "en": [
-   "🏙️ New city: Bellwood. Fly from Albor airport (2,500 gold). Downtown, bay, neighborhoods, traffic and people, by day and by night with neon signs and street lamps. You can walk into Mr. Smoothy and Max's Plumbing, and there are stalls with smoothies, gyros, burgers, pizza and lemonade.",
-   "🌲 South of the city there is a pine forest with a river, a campsite and a crater: at night a golden star falls and the capsule opens once a day.",
-   "🏰 The forest hides a castle with a moat and a bridge, and you can enter its hall. Level 10 Forever Knights wait around it and inside.",
-   "⌚ The Transmuter has a watch: new icon on the screen and a green and black dial.",
-   "🌟 A new Transmuter starts in Bellwood forest: follow the arrow to the crater to get the Core Bracelet and use the forms. The first flight to Albor is free. Your existing characters do not change.",
-   "🐾 Two new forms in section 2 of the dial: Tracker (level 50), which smells hidden enemies, and Abyssal (level 100), which heals in water, rain or snow.",
-   "📏 Zephyr, Prism, Ember and Insect are a little smaller.",
-   "🌐 Fixed: players on the Play Store version could not see Transmuters or what they wrote in chat."
+   "🟡 New Transmuter form: Bolide, the toughest and the third in damage. It attacks closed into a ball: Blazing charge, Crushing impact (it jumps, explodes and leaves a crater), Giant whirlwind and Zigzag.",
+   "🧬 Bolide is unlocked with DNA: defeat the Forever Knights of Bellwood (40% chance to drop 5). With 100, activate it in your inventory and it stays on the dial. The dial tells you how to get it.",
+   "🔋 The Bracelet has a battery: 3 minutes of form with 100%, on a bar below the mana. It recharges by itself in human form (50 s from zero, less if some was left). It warns you when it runs low.",
+   "✨ The whole game always looks sharp, even with HD quality off: before, with it off, the art lost half its detail.",
+   "💨 Zephyr walks much faster (up to +110% at max level).",
+   "⭐ The Transmuter now has its three awakenings: Core Bearer (190), Herald of the Cores (240) and two branches to choose from (500). Before, it could not evolve and the quest \"Awakening of the Bond\" got stuck.",
+   "⚖ All forms hit harder from level 250, to match the other classes with their transformations. In PvP they stay balanced."
   ]
  }
 }
