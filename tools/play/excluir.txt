@@ -145,9 +145,12 @@
 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v840b_infinito.js
 # 8.45: ciudad de Bellwood con su bosque, castillo y caballeros, y el comienzo del Transmutador (solo APK)
 *_v824a_px3_data_ciudad.js
+*_v824a_px3_data_ciudad2.js
 *_v845a_ciudad_data.js
 *_v845b_ciudad.js
 *_v845c_inicio.js
 *_v848a_musica_bw_data.js
 *_v848b_bellwood.js
 *_v848c_desierto.js
+*_v849a_lab_data.js
+*_v849b_laboratorio.js

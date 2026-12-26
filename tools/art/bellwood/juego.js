@@ -18,6 +18,7 @@ function bjMapa() { const { W, H: HT } = BJ, H = DV, suelo = bjLienzo(W, HT), S 
   // ciudad: el mapa aprobado, con su suelo en una capa y sus edificios en otra
   BW.capas = () => { BJ.gCiudad = BW.g; BW.g = E; }; const c = bwMapa(0); BW.capas = null; S.drawImage(c, 0, 0); const luces = BW.luz; BW.luz = [];
   bjT('c', 0, 0, W, 3560); for (const [x, y, w, h] of [[1120, 0, 540, 470], [0, 2204, 1120, 270], [1260, 2204, 1080, 210], [2480, 2204, 340, 456], [2820, 2204, 780, 210], [0, 2920, 1120, 460], [1260, 2920, 1080, 460], [2480, 2920, 1120, 460]]) bjT('g', x, y, w, h); bjT('w', 1720, 0, 1900, 520); bjT('s', 1640, 0, 80, 508);
+  laboratorioFuera(1270, 414);   // 8.49: el laboratorio del doctor Animal, en el parque del norte
   // ---- bosque
   BW.g = S; desiertoSuelo(W, HT); sueloBosque(0, 3560, W, H - 3560); asfalto(0, 3534, W, 6); acera(0, 3540, W, 32); El(1250, 4430, 380, 210, 'rgba(168,160,84,.42)'); El(1250, 4430, 300, 160, 'rgba(196,184,110,.42)'); El(1890, 5170, 170, 80, 'rgba(196,184,110,.4)'); El(220, 4620, 190, 100, 'rgba(196,184,110,.34)');
   rio(RIO, 104); oasis(...OASIS); for (const q of SENDAS) camino(q, 62); puenteMadera(400, 4470, 210, 74); crater(2170, 4850); foso(...CAS); El(2736, 5900, 420, 110, 'rgba(140,140,80,.28)'); for (let i = 0; i < 300; i++) { const x = bwH(i, 1, 201) * W, y = 3590 + bwH(i, 2, 201) * (H - 3600); if ((x > 2330 && y < 4720) || bjDist(RIO, x, y) < 80 || (Math.abs(x - 2736) < 840 && y > 4880 && y < 5740) || SENDAS.some(q => bjDist(q, x, y) < 46)) continue; mata(x, y, bwH(i, 3, 201) < .3 ? 1 : 0, i); }
