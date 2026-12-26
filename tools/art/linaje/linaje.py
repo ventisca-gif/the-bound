@@ -17,5 +17,5 @@ if __name__=='__main__':
     AU=[]
     for i in range(1,9):
         fr=[aura(FORM[i][5],f,6,1.06 if FORM[i][1]=='ss3' else 1,i)[::2,::2] for f in range(6)]; M=np.concatenate(fr,1); rgb=(M[...,:3]//4*4).clip(0,255).astype(np.uint8); AU.append(png(rgb,M[...,3]>0))
-    js="'use strict';\n// 8.36 · láminas del Linaje Estelar (solo APK de amigos, NUNCA en Play Store). Generado con tools/art/linaje/: no editar a mano.\nconst LINAJE_IMG = "+json.dumps(out)+";\nconst LINAJE_AURA = "+json.dumps(AU)+";\n"
+    js="'use strict';\n// 8.36 · láminas del Linaje Estelar (solo APK de amigos, NUNCA en Play Store). Generado con tools/art/linaje/: no editar a mano.\nconst LINAJE_IMG = "+json.dumps([0]*8)+";   // 8.38: el cuerpo lo dibuja el motor; el pelo y la cola están en LINAJE_CAP (capas.py)\nconst LINAJE_AURA = "+json.dumps(AU)+";\n"
     R_=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'); open(R_+'/src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v836c_linaje_data.js','w').write(js); print(len(js),[len(x) for x in out],[len(x) for x in AU])

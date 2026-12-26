@@ -212,6 +212,11 @@ function rz8IconCos(id) { const p = new Pix(16, 16), K = RZS_CO_IC[id], ol = C('
   if (id === 'c_rz8_botas_gel') { for (const bx of [3, 9]) { p.rect(bx + 1, 4, 3, 8, D[2]); p.vl(bx + 1, 4, 8, D[3]); p.rect(bx, 11, 5, 3, D[1]); p.hl(bx, 13, 5, D[0]); p.hl(bx + 1, 4, 3, T[3]); } return p; }
   if (id === 'c_rz8_capa_gel') { for (let y = 3; y <= 14; y++) { const w = 3 + Math.round((y - 3) * 0.45); for (let x = 8 - w; x < 8 + w; x++) p.set(x, y, (x === 8 - w || x === 8 + w - 1) ? P2[1] : P2[2]); } p.rect(6, 3, 4, 3, D[2]); p.hl(4, 3, 8, GOLD[4]); p.set(8, 4, GOLD[5]); return p; }
   return p; }
+// 8.38 (Sergio): el Vestido de Gel Real lleva manga larga con puño; con manga corta los brazos anchos dejaban piel al aire de perfil
+hookBefore('drawHero', (p, L) => { if (L && L.top && L.top.gel && !p.t) { p.t = new Uint8Array(p.w * p.h); p.tg = 0; } });
+hookAfter('drawHero', (r, p, L) => { const T = L && L.top; if (!T || !T.gel || !p.t || !p.meta) return; const M = p.meta, sk = L.skin || [], W = p.w, fin = [-1, -1], ini = [99, 99], lado = x => M.side || x < M.cx ? 0 : 1, br = (x, y) => p.t[y * W + x] === 3 && sk.includes(p.get(x, y));
+  for (let y = 0; y < p.h; y++) for (let x = 0; x < W; x++) if (p.t[y * W + x] === 3 && uA(p.get(x, y))) { const l = lado(x); fin[l] = Math.max(fin[l], y); ini[l] = Math.min(ini[l], y); }
+  for (let y = 0; y < p.h; y++) for (let x = 0; x < W; x++) if (br(x, y)) { const l = lado(x), h = ini[l] < M.torsoTop - 1 ? y - ini[l] : fin[l] - y; if (h < 2) continue; const i = Math.max(0, sk.indexOf(p.get(x, y))); p.d[y * W + x] = h === 2 ? T.s[Math.min(4, i + 1)] : T.m[Math.min(4, i + 1)]; } });
 hookAround('genIcon', (next, spec) => spec && spec[0] === 'rz8i' ? (String(spec[1]).startsWith('c_') ? rz8IconCos(spec[1]) : rz8Icon(spec[1])) : next(spec));
 
 // ---------- 4) CAMPAMENTOS FIJOS DE LAS TRIBUS (mismas casillas para todos; se crean solo cerca del jugador) ----------
@@ -313,7 +318,7 @@ V33_TICKS.push(() => { const m = RZS.reina; if (!m) return; const P = G.P; if (m
 // ropa slime: 25 % por prenda con la Reina (segura a los 8) y 0,3 % en slimes de nivel 100+ (una segura cada 400 slimes)
 const RZS_SL_SRC = L2('La Reina Slime · 25 % por prenda (segura a los 8 intentos) · slimes de nivel 100+ 0,3 % (una segura cada 400)', 'The Slime Queen · 25% per piece (guaranteed by the 8th try) · level 100+ slimes 0.3% (one guaranteed every 400)');
 const RZS_SL_COS = [
-  ['c_rz8_vestido_gel', L2('Vestido de Gel Real', 'Royal Gel Gown'), 'body', () => ({ k: 'dress', m: RZSC.gelDress2, s: RZSC.gelTrim })],
+  ['c_rz8_vestido_gel', L2('Vestido de Gel Real', 'Royal Gel Gown'), 'body', () => ({ k: 'dress', m: RZSC.gelDress2, s: RZSC.gelTrim, gel: 1 })],
   ['c_rz8_tiara_gel', L2('Tiara de Gel Rosa', 'Pink Gel Tiara'), 'head', () => ({ k: 'circlet', s: RZSC.gelPink, cover: 'hat' })],
   ['c_rz8_falda_gel', L2('Falda Viscosa', 'Slimy Skirt'), 'legs', () => ({ k: 'skirt', m: RZSC.gelPink })],
   ['c_rz8_botas_gel', L2('Botas de Gelatina', 'Jelly Boots'), 'feet', () => ({ k: 'boots', m: RZSC.gelDress2 })],

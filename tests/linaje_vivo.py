@@ -1,0 +1,26 @@
+"""8.38 · Linaje Estelar animado y con tu ropa:  python3 tests/linaje_vivo.py file://$PWD/dist/test.html [captura.png]
+Todas las estructuras: ojos a la vista, caminata y ataque que se mueven, ropa de la forma o la tuya, pelaje que se mantiene,
+botón que se guarda, formas que siguen bloqueadas y dibujo en el mundo (P.lnj, que nada del juego activa)."""
+import sys,json; from playwright.sync_api import sync_playwright
+JS=r"""async()=>{const P=G.P,o={fallos:[]},ok=(n,c,x)=>{o[n]=!!c;if(!c)o.fallos.push(n+(x?' '+x:''))},esp=m=>new Promise(r=>setTimeout(r,m)),D=c=>{const x=c.getContext('2d');return new Uint32Array(x.getImageData(0,0,c.width,c.height).data.buffer.slice(0))},dif=(a,b)=>{let n=0;for(let i=0;i<a.length;i++)if(a[i]!==b[i])n++;return n};
+ closeModal();for(let i=0;i<13;i++){while(!lnjImg(i))await esp(20)}
+ const base=normApp(P.app),mk=(g,bt,t,cos)=>({cls:'guerrero',app:normApp(Object.assign({},base,{g,bt,skin:bt%5})),gear:{weapon:t,head:t,body:t,legs:t,feet:t},cos:cos||{},key:'t'+g+bt+t+JSON.stringify(cos||{})});
+ const fig=(i,g,s,own,dir,an,f)=>{const c=document.createElement('canvas');c.width=lnjW(i);c.height=lnjH(i);lnvFig(c.getContext('2d'),i,g,dir,lnvCuerpo(s,i,g,own,1,dir,an,f,1),0);return c};
+ let mal=[],n=0;for(let i=0;i<12;i++)for(const g of ['m','f'])for(let bt=0;bt<BODY_T[g].length;bt++){const s=mk(g,bt,6),own=(i+bt)&1,d=D(fig(i,g,s,own,'down','idle',0)),ec=C(EYEC[LNV_F[i].e])>>>0;let k=0;for(const v of d)if(v===ec)k++;n++;if(k<2)mal.push(i+g+bt+':'+k)}
+ o.cuerpos=n;ok('ojos a la vista en todas las estructuras',!mal.length,mal.slice(0,8).join(' '));mal=[];
+ for(let i=0;i<12;i++)for(const own of [0,1])for(const dir of ['down','left','up']){const s=mk(i&1?'f':'m',0,6),q=[0,1,2,3].map(f=>D(lnvCuerpo(s,i,s.app.g,own,1,dir,'walk',f,1).c));if(dif(q[0],q[1])<40||dif(q[1],q[2])<40||dif(q[0],q[2])<8)mal.push('camina'+i+dir+own);const a=[0,2].map(f=>D(lnvCuerpo(s,i,s.app.g,own,1,dir,'atk',f,1).c));if(dif(a[0],a[1])<30)mal.push('ataca'+i+dir+own)}
+ ok('caminan y atacan en las 3 vistas',!mal.length,mal.join(' '));mal=[];
+ for(let i=0;i<12;i++){const s=mk('m',5,9),a=D(lnvCuerpo(s,i,'m',0,0,'down','idle',0,1).c),b=D(lnvCuerpo(s,i,'m',1,0,'down','idle',0,1).c);if(dif(a,b)<250)mal.push('ropa'+i);
+  const F=LNV_F[i].p?LNV_C[LNV_F[i].p]:null;for(const cos of [{},{body:'c_kimono_sakura'},{body:'c_armadura_draco'}]){const p=new Pix(48,48);p.t=new Uint8Array(2304);p.tg=0;const L=lnvLook(mk('f',7,9,cos),i,'f',1,0);drawHero(p,L,'down','idle',0);const an=p.d.slice();if(F){lnvPelo(p,L,F);let k=0,mano=0;for(let z=0;z<2304;z++)if(p.t[z]===3&&uA(p.d[z])){if(F.includes(p.d[z]))k++;else mano++}if(k<8||mano<2)mal.push('pelaje'+i+' '+k+'/'+mano)}}}
+ ok('tu ropa se ve y el pelaje sigue',!mal.length,mal.join(' '));ok('con tu ropa no hay casco ni otro pelo',(()=>{const L=lnvLook(mk('m',0,9),0,'m',1,1);return !L.head&&L.hs===HS_M[14]&&L.weapon})());
+ // menú
+ delete P.lnjRopa;LNJS.an=0;linajeOpen();await esp(400);ok('todas siguen bloqueadas',[...document.querySelectorAll('#modal [data-li]')].every(x=>x.textContent.includes('\u{1F512}')));document.querySelector('#lnjR').click();ok('botón: con tu ropa',P.lnjRopa===1&&SAVEKEYS.includes('lnjRopa')&&!SAVEKEYS.includes('lnj'));
+ linajeVer(9,1);await esp(250);const t=()=>document.querySelector('#modal canvas'),e0=t().dataset.a;document.querySelector('#lnjM').click();ok('botón: camina',e0==='0'&&t().dataset.a==='1');document.querySelector('#lnjR').click();ok('botón: ropa de la forma',!P.lnjRopa);linajeVer(12,0);await esp(200);ok('el coloso no lleva botones de ropa',!document.querySelector('#lnjR')&&!document.querySelector('#lnjM'));ok('nada la pone',!P.lnj);closeModal();LNJS.an=0;await esp(250);
+ // en el mundo
+ const c=document.createElement('canvas');c.width=300;c.height=300;const x=c.getContext('2d');mal=[];x.setTransform(2,0,0,2,0,0);let ms=0;for(let i=0;i<13;i++){P.lnj=i+1;const A=playerAtlas(P);if(!A.lnj)mal.push('sin'+i);for(const an of ['idle','walk','atk','cast','hurt'])for(let r=0;r<4;r++){x.clearRect(0,0,300,300);if(!lnvBlit(x,A,A.idx[an],r,50,60,48))mal.push(i+an+r)}const t0=performance.now();for(let k=0;k<100;k++)lnvBlit(x,A,A.idx.walk+k%4,1,50,60,48);x.getImageData(0,0,1,1);ms=Math.max(ms,(performance.now()-t0)/100)}
+ o.mundo_ms=+ms.toFixed(3);ok('en el mundo: todas las animaciones',!mal.length,mal.join(' '));delete P.lnj;P.atlas=playerAtlas(P);ok('al quitarla vuelve tu aspecto',!P.atlas.lnj);o.err=typeof ERR_SEEN==='object'?Object.keys(ERR_SEEN):[];return o}"""
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg=b.new_page(viewport={'width':915,'height':412}); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200])); pg.on('console',lambda m:'lnv' in m.text and errs.append(m.text[:200]))
+    pg.goto(sys.argv[1]); pg.wait_for_timeout(2300); pg.click('#tNew'); pg.fill('#ccName','Ana'); pg.click('#ccGo'); pg.wait_for_timeout(1500); r=pg.evaluate(JS); print(json.dumps(r,ensure_ascii=False,indent=0)); print('errores',errs)
+    if len(sys.argv)>2: pg.evaluate("()=>{linajeOpen()}"); pg.wait_for_timeout(900); pg.screenshot(path=sys.argv[2])
+    b.close(); mal=r['fallos'] or errs; print('FALLO' if mal else 'TODO OK'); sys.exit(1 if mal else 0)

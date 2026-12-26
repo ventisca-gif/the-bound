@@ -25,5 +25,5 @@ if __name__=='__main__':
         for i in range(4):
             M=np.concatenate([aura(AF[i][5],f,6,1.08,AF[i][0])[::2,::2] for f in range(6)],1); AU.append(png((M[...,:3]//4*4).clip(0,255).astype(np.uint8),M[...,3]>0))
         AU.append(png4(np.concatenate(p.map(vaho,range(8)),1)))
-    js="'use strict';\n// 8.37 · cinco formas más del Linaje Estelar (solo APK de amigos, NUNCA en Play Store). Generado con tools/art/linaje/af/: no editar a mano.\nLINAJE_IMG.push("+json.dumps(out)[1:-1]+");\nLINAJE_AURA.push("+json.dumps(AU)[1:-1]+");\n"
+    js="'use strict';\n// 8.37 · cinco formas más del Linaje Estelar (solo APK de amigos, NUNCA en Play Store). Generado con tools/art/linaje/af/: no editar a mano.\nLINAJE_IMG.push("+json.dumps([0]*4+out[4:])[1:-1]+");\nLINAJE_AURA.push("+json.dumps(AU)[1:-1]+");\n"
     open('/home/user/the-bound/src/'+'6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v837a_linaje2_data.js','w').write(js); print(len(js),[len(x) for x in out],[len(x) for x in AU])
