@@ -1,14 +1,14 @@
 {
- "build": 460,
- "ver": "8.38",
- "date": "2026-12-25",
+ "build": 461,
+ "ver": "8.39",
+ "date": "2026-12-26",
  "file": "thebound.html",
- "size": 86890084,
- "sha256": "cd13d7af6e86628ae4be7412c45b82ccd536bcf0005c6801470f528631315a7c",
+ "size": 87378486,
+ "sha256": "631f7998a5da4a858a26eb5e1e06690bfb59f35e979b40d243a5e37423c0094a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60005503,
- "gzSha256": "f91dc4ce97567aa573c7598f53bbb6fb221f61744b0df1dbdf3a4a84a7c3d5d4",
+ "gzSize": 60371975,
+ "gzSha256": "f637828811219445843f1fefd16dff84de4535fb2ad178d895c24c6a97078bec",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -64,14 +64,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⚡ Linaje Estelar: las 12 formas con pelo ya están animadas. Míralas quietas, caminando o atacando en 🌀 Transformaciones (siguen bloqueadas).",
-   "👕 Botón «Ropa de la forma»: quítala y verás la forma con tu ropa o tu armadura. Las que tienen pelaje lo mantienen.",
-   "👗 El Vestido de Gel Real lleva ahora manga larga y ya no deja piel al aire de lado."
+   "⚡ Linaje Estelar: tres formas nuevas en 🌀 Transformaciones: Colmillo Blanco, Colmillo Dorado y el gigante Titán de Ceniza. Ya son 16 (siguen bloqueadas).",
+   "💪 Botón «Cuerpo musculoso»: los dos Colmillos salen con el cuerpo de tu personaje o con uno musculoso, tú eliges.",
+   "👕 Los Colmillos también se pueden ver con tu ropa o tu armadura, con los dos cuerpos."
   ],
   "en": [
-   "⚡ Star Lineage: the 12 hair forms are now fully animated. Watch them standing, walking or attacking in 🌀 Transformations (still locked).",
-   "👕 «Form outfit» button: turn it off to see the form with your own clothes or armor. Furry forms keep their fur.",
-   "👗 The Royal Gel Gown now has long sleeves and no longer leaves bare skin on the side."
+   "⚡ Star Lineage: three new forms in 🌀 Transformations: White Fang, Golden Fang and the giant Ashen Titan. That makes 16 (still locked).",
+   "💪 «Muscular body» button: both Fang forms can use your character's body or a muscular one, your choice.",
+   "👕 The Fang forms can also be shown with your own clothes or armor, on both bodies."
   ]
  }
 }
