@@ -15,13 +15,13 @@
 // ============================================================
 G.CAMF = null;
 const CAM12 = { fx: 0, fy: 0, hx: 0, hy: 0, on: 0 };
-const cam12q = v => Math.round(v * HDS) / HDS;
+const cam12q = v => Math.round(v * nitEsc()) / nitEsc();
 hookAround('updateCamera', (next, dt, snap) => {
   const P = G.P, M = G.map, c = G.cam, F = G.CAMF;
   // devolver la cámara decimal antes de moverla (salvo que alguien la haya puesto a mano)
   if (F && !snap && c.x === F.qx && c.y === F.qy && F.m === M) { c.x = F.x; c.y = F.y; }
   const r = next(dt, snap);
-  try { if (!P || !M) return r; const u = 1 / HDS, hold = 0.75 * u;
+  try { if (!P || !M) return r; const u = 1 / nitEsc(), hold = 0.75 * u;
     const hx = cam12q(P.x), hy = cam12q(P.y), ox = P.x - c.x, oy = P.y - c.y;
     let rx = cam12q(ox), ry = cam12q(oy);
     if (F && F.m === M && !snap) { if (Math.abs(ox - F.rx) < hold) rx = F.rx; if (Math.abs(oy - F.ry) < hold) ry = F.ry; }
@@ -32,8 +32,8 @@ hookAround('updateCamera', (next, dt, snap) => {
     // redondeo (cámara del motor ↔ héroe) y la cámara iba ±0,5 px adelante y atrás. El Polo es pequeño (64 casillas) y
     // se llega mucho al borde. Ahora: un solo redondeo, recortado al borde ya en medios píxeles, y nunca retrocede
     // contra el movimiento real de la cámara.
-    if (!follow || mw <= VW) qx = cam12q(c.x); else qx = Math.max(0, Math.min(Math.floor((mw - VW) * HDS) / HDS, qx));
-    if (!follow || mh <= VH) qy = cam12q(c.y); else qy = Math.max(0, Math.min(Math.floor((mh - VH) * HDS) / HDS, qy));
+    if (!follow || mw <= VW) qx = cam12q(c.x); else qx = Math.max(0, Math.min(Math.floor((mw - VW) * nitEsc()) / nitEsc(), qx));
+    if (!follow || mh <= VH) qy = cam12q(c.y); else qy = Math.max(0, Math.min(Math.floor((mh - VH) * nitEsc()) / nitEsc(), qy));
     if (F && F.m === M && !snap && follow) { const dx = c.x - F.x, dy = c.y - F.y;
       if ((qx - F.qx) * dx < 0 || (!dx && Math.abs(qx - F.qx) <= u)) qx = F.qx;
       if ((qy - F.qy) * dy < 0 || (!dy && Math.abs(qy - F.qy) <= u)) qy = F.qy; }
@@ -41,7 +41,7 @@ hookAround('updateCamera', (next, dt, snap) => {
   } catch (e) { errOnce('cam9', e); }
   return r; });
 // dibujo: parte entera al motor + desplazamiento de medio píxel para todo el mundo
-hookAround('render', (next) => { const c = G.cam; if (!c || HDS < 2 || !G.map || !G.P) return next();
+hookAround('render', (next) => { const c = G.cam; if (!c || nitEsc() < 2 || !G.map || !G.P) return next();
   const ox = c.x, oy = c.y, qx = cam12q(ox), qy = cam12q(oy), ix = Math.round(qx), iy = Math.round(qy), fx = qx - ix, fy = qy - iy;   // (las cinemáticas dejan la cámara con decimales: aquí se pone en medios píxeles)
   if (!fx && !fy) { if (ox === qx && oy === qy) return next(); c.x = qx; c.y = qy; try { return next(); } finally { c.x = ox; c.y = oy; } }
   const P = G.P; c.x = ix; c.y = iy; CAM12.on = 1; CAM12.fx = fx; CAM12.fy = fy;

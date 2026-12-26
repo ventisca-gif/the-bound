@@ -110,7 +110,7 @@ function itemUses(id) {
     if (it.comic) push('📚 ' + L2('Úsalo para leerlo (no se gasta).', 'Use it to read it (not used up).'));
     if (!out.length) push('✨ ' + L2('Consumible: pulsa Usar.', 'Consumable: press Use.'));
   }
-  if (it.t === 'quest') { push('📜 ' + L2('Objeto de misión: guárdalo hasta entregarlo.', 'Quest item: keep it until you hand it in.')); if (it.d) push(it.d); }
+  if (it.t === 'quest') { push(it.tmAdn ? '🧬 ' + L2('Junta 100 y pulsa Activar.', 'Collect 100 and press Activate.') : '📜 ' + L2('Objeto de misión: guárdalo hasta entregarlo.', 'Quest item: keep it until you hand it in.')); if (it.d) push(it.d); }
   if (it.t === 'mat') {
     if (it.d) push('ℹ ' + it.d);
     if (it.gift === 'bouquet' || /^ramo_/.test(id)) push('💐 ' + L2('Ramo: el regalo que gusta a casi todo el mundo (romance y amistad).', 'Bouquet: the gift almost everyone likes (romance and friendship).'));

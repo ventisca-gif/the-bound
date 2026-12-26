@@ -4,12 +4,16 @@ const cv = document.getElementById('game'), ctx = cv.getContext('2d', { alpha: f
 let VW = 400, VH = 225;
 // v4.0: la pantalla se dibuja al doble por dentro (HDS = 2) para que la ropa tenga píxeles finos; se puede apagar en Ajustes
 let HDS = (() => { try { return localStorage.getItem('thebound.hd') === '0' ? 1 : 2; } catch (e) { return 2; } })();
+// 8.46 (Sergio: «quiero que dibuje su HD siempre aunque esté apagado»): la pantalla va siempre al doble, también con «Gráficos HD»
+// apagado o en modo optimizado. HDS queda solo para el detalle caro (ropa, aldeas). Se baja a 1 solo si el teléfono no puede (v846a).
+const NIT = { on: true };
+function nitEsc() { return HDS > 1 || NIT.on ? 2 : 1; }
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
 const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 function resize() {
   const w = innerWidth, h = innerHeight; let s;
   if (w >= h) s = Math.min(h / 216, w / 380); else s = Math.min(w / 240, h / 300);
-  s = Math.max(1, s); VW = Math.round(w / s); VH = Math.round(h / s); cv.width = VW * HDS; cv.height = VH * HDS; ctx.setTransform(HDS, 0, 0, HDS, 0, 0); ctx.imageSmoothingEnabled = false;
+  s = Math.max(1, s); VW = Math.round(w / s); VH = Math.round(h / s); const z = nitEsc(); cv.width = VW * z; cv.height = VH * z; ctx.setTransform(z, 0, 0, z, 0, 0); ctx.imageSmoothingEnabled = false;
   lightCv.width = VW; lightCv.height = VH;
 }
 addEventListener('resize', resize);

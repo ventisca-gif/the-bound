@@ -24,3 +24,7 @@ let tmpT = 0;
 hookAfter('updatePlayer', (_, dt) => { if (!(dt > 0) || (tmpT += dt) < 0.5) return; tmpT = 0; const P = G.P; if (!tmpForma('abisal') || P.dead || !tmpMojado(P)) return;
   if (P.hp < P.S.maxhp && !pvpOn()) { P.hp = Math.min(P.S.maxhp, P.hp + P.S.maxhp * 0.008); uiDirty.hud = true; if (!OPT.on) burst(P.x, P.y - 14, 3, { sp: 14, up: 22, life: 0.5, c: ['#9be04a', '#bfefff'] }); }
   const b = P.buffs.find(q => q.id === 'tm_abisal_frio'); if (b) b.t = b.dur; else addBuff(P, 'tm_abisal_frio', { spdP: 25 }, 1.3); });
+// 8.46 · Bólido · Caparazón: cerrado en bola (mientras ataca y un momento después) recibe un 20 % menos y rueda un 25 % más rápido.
+function tmpBola(P) { return tmpForma('bolido') && ((P._cb && G.t - P._cb.t0 < P._cb.dur) || G.t - (P._rdT ?? -9) < 1.1); }
+hookAround('hurtPlayer', (next, base, src, ...a) => next(base > 0 && G.P && tmpBola(G.P) ? base * 0.8 : base, src, ...a));
+hookAfter('updatePlayer', (_, dt) => { const P = G.P; if (!(dt > 0) || !P || P.cls !== 'transmutador') return; const b = P.buffs.find(q => q.id === 'tm_bolido_rueda'); if (P.dead || !tmpBola(P)) return; if (b) { if (b.t < 0.2) b.t = b.dur; } else addBuff(P, 'tm_bolido_rueda', { spdP: 25 }, 0.5); });

@@ -130,7 +130,7 @@ try { cbApply(); } catch (e) { }
 // solo se comparte lo que es del jugador y no del modo: nombre, clase, aspecto, compras, cosméticos, títulos, gremio y tiempo jugado.
 // Muerte permanente solo se elige al crear el personaje: después ya no se puede activar, ni un personaje de Muerte permanente puede cambiar de modo.
 SAVEKEYS.push('gmStash');
-const GM_SHARED = ['v', 'name', 'cls', 'app', 'tbid', 'shopOwn', 'pdGot', 'pdDay', 'pbx', 'adDay', 'cos', 'wardrobe', 'hideHelm', 'cosTint', 'cosSets', 'heroLooks', 'wlook', 'wlooks', 'wfx', 'wfxOwn', 'wings', 'wskin', 'wskins', 'trAuraOff', 'titles', 'title', 'tips', 'tutSeen', 'seen', 'playT', 'clan', 'clanReq5', 'cosAuraOwn', 'cosAura'];
+const GM_SHARED = ['v', 'name', 'cls', 'app', 'tbid', 'shopOwn', 'pdGot', 'pdDay', 'pbx', 'adDay', 'cos', 'wardrobe', 'hideHelm', 'cosTint', 'cosSets', 'heroLooks', 'wlook', 'wlooks', 'wfx', 'wfxOwn', 'wings', 'wskin', 'wskins', 'trAuraOff', 'titles', 'title', 'tips', 'tutSeen', 'seen', 'playT', 'clan', 'clanReq5', 'cosAuraOwn', 'cosAura', 'tmAdn'];
 const gmCur = P => P && P.gm === 'sv' ? 'sv' : 'normal';
 function gmSwitchPicker(sel) {
   const P = G.P; if (!P || P.gm === 'pd' || P.ghost) return; const cur = gmCur(P), st = P.gmStash || {}, unl = svUnlocked();
