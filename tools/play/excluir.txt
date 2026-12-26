@@ -154,3 +154,7 @@
 *_v848c_desierto.js
 *_v849a_lab_data.js
 *_v849b_laboratorio.js
+*_v824a_px3_data_ciudad3.js
+*_v850a_circo_data.js
+*_v850b_circo.js
+*_v850c_ropa_bw.js

@@ -48,7 +48,7 @@
   `;
   document.head.append(style);
   // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 6
-  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5] }, N = 6;
+  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5], circuito: [5, 6], espectro: [4, 3] }, N = 6;
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -56,7 +56,7 @@
   function recorta(cv, k = 1) { const w = cv.width, h = cv.height, d = cv.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, w, h).data; let x0 = w, x1 = 0, y0 = h, y1 = 0; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 40) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     if (x1 <= x0) return cv; const W = x1 - x0 + 1, H = y1 - y0 + 1, o = mkCanvas(W * k, H * k), g = o.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(cv, x0, y0, W, H, 0, 0, W * k, H * k); return o; }
   // cara de cada forma: [centro x, arriba y, lado] en fracciones del retrato
-  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5] };
+  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5], circuito: [.5, .0, .5], espectro: [.5, .0, .46] };
   // secciones del dial: 1 las siete de siempre, 2 las que piden nivel
   const SEC = [TM_FORM_IDS.filter(k => !TM_FORMS[k].lv), TM_FORM_IDS.filter(k => TM_FORMS[k].lv)];
   let selected = 0, giro = 0, sec = 0, RET = {};
@@ -83,15 +83,16 @@
     const fin = e => { const q = g0; g0 = null; if (q && !q.m && q.b && e.type === 'pointerup') { let d = Number(q.b.dataset.coreIndex) - selected; if (d > n / 2) d -= n; if (d < -n / 2) d += n; if (d) step(d); } };
     W.addEventListener('pointerup', fin); W.addEventListener('pointercancel', fin); W.addEventListener('click', e => { e.stopPropagation(); const b = e.detail === 0 && e.target.closest('.core-node'); if (b) step(Number(b.dataset.coreIndex) - selected); });   // detail 0: teclado o lector de pantalla
     pinta(pick); }
+  const falta = id => !!TM_FORMS[id].adn && !(G.P.tmAdn && G.P.tmAdn[id]);   // aún no tiene su ADN activado
   function pinta(pick) { const ids = SEC[sec], id = ids[selected], F = TM_FORMS[id], B = F.buff(tmGrowth(G.P)), pc = v => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(Math.round(v * 100)) + ' %', $q = s => pick.querySelector(s);
     pick.style.setProperty('--ink', TM_VERDE); pick.style.setProperty('--r', giro * 360 / ids.length + 'deg'); $q('.core-ring').getContext('2d').drawImage(tmReloj(376, true), 0, 0);
     for (const b of pick.querySelectorAll('.core-node')) b.setAttribute('aria-pressed', b.dataset.coreForm === id);
     if (listo(id)) { const R = RET[id] || (RET[id] = entero(id)), c = $q('.core-portrait'); c.width = R.width; c.height = R.height; c.getContext('2d').drawImage(R, 0, 0); }
     const bloq = tmLocked(G.P, id); $q('.core-portrait').classList.toggle('bloq', bloq);
-    $q('.core-index').textContent = `${TM_FORM_IDS.indexOf(id) + 1} / ${TM_FORM_IDS.length}`; $q('.core-pas').innerHTML = F.adn && bloq ? `<b>${L2('Cómo se consigue', 'How to get it')}:</b> ${tmAdnComo(id)}` : F.pas ? `<b>${L2('Pasiva', 'Passive')} · ${L2(F.pas[0][0], F.pas[0][1])}:</b> ${L2(F.pas[1][0], F.pas[1][1])}` : ''; $q('.core-info').innerHTML = `<b>${tmFormName(id)}${F.adn ? (bloq ? `<i>\uD83D\uDD12 ${tmAdnTxt(id)}</i>` : '') : F.lv ? `<i>${bloq ? '\uD83D\uDD12 ' : ''}${L2('Nivel', 'Level')} ${F.lv}</i>` : ''}</b><small>${L2(F.role[0], F.role[1])}</small>`;
+    $q('.core-index').textContent = `${TM_FORM_IDS.indexOf(id) + 1} / ${TM_FORM_IDS.length}`; $q('.core-pas').innerHTML = falta(id) ? `<b>${L2('Cómo se consigue', 'How to get it')}:</b> ${tmAdnComo(id)}` : F.pas ? `<b>${L2('Pasiva', 'Passive')} · ${L2(F.pas[0][0], F.pas[0][1])}:</b> ${L2(F.pas[1][0], F.pas[1][1])}` : ''; $q('.core-info').innerHTML = `<b>${tmFormName(id)}${falta(id) ? `<i>\uD83D\uDD12 ${tmAdnTxt(id)}</i>` : F.lv && !(F.adn && !bloq) ? `<i>${bloq ? '\uD83D\uDD12 ' : ''}${L2('Nivel', 'Level')} ${F.lv}</i>` : ''}</b><small>${L2(F.role[0], F.role[1])}</small>`;
     const fila = (t, v, x) => `<span>${t}</span><u>${Array.from({ length: N }, (_, i) => `<i${i < v ? ' class="on"' : ''}></i>`).join('')}</u><em>${x}</em>`;
     $q('.core-stats').innerHTML = fila(L2('Daño', 'Damage'), NOTA[id][0], '') + fila(L2('Aguante', 'Toughness'), NOTA[id][1], pc(B.hp) + ' ' + L2('vida', 'HP')) + fila(L2('Velocidad', 'Speed'), clamp(Math.round(2 + (B.spd || 0) * (B.spd > .45 ? 4 : 9)), 1, N), B.spd ? pc(B.spd) : L2('normal', 'normal'));
     $q('.core-techs').innerHTML = F.techs.map(t => `<span><img src="${tmIco(id, t.ico)}" alt="">${L2(t.n[0], t.n[1])}</span>`).join('');
-    $q('.core-confirm').disabled = bloq; $q('.core-confirm').textContent = bloq ? (F.adn ? tmAdnTxt(id) : L2('Necesitas nivel', 'You need level') + ' ' + F.lv) : tmActive(G.P) && tmFormId(G.P) === id ? L2('Ya la llevas', 'Already active') : L2('Transformar', 'Transform'); }
+    $q('.core-confirm').disabled = bloq; $q('.core-confirm').textContent = bloq ? (falta(id) ? tmAdnTxt(id) : L2('Necesitas nivel', 'You need level') + ' ' + F.lv) : tmActive(G.P) && tmFormId(G.P) === id ? L2('Ya la llevas', 'Already active') : L2('Transformar', 'Transform'); }
   hookAround('tmPickOpen', (_next, open) => openDial(open));
 })();

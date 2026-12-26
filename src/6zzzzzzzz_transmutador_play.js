@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre doce formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between twelve forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre catorce formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between fourteen forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -197,8 +197,42 @@ const TM_FORMS = {
       { n: ['A cuatro patas', 'On all fours'], ico: 'caceria', cd: 11, mp: 0.08, m: 2.8, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_caceria') },
       { n: ['Luna llena', 'Full moon'], ico: 'luna', cd: 16, mp: 0.12, m: 3.2, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_luna') }
     ]
+  },
+  // 8.50: metal vivo; la segunda que más vida da y la tercera que más daño hace. `tanque`: sus técnicas en modo tanque (…_zz_v850_formas.js)
+  circuito: {
+    n: ['Circuito', 'Circuit'], role: ['Metal vivo', 'Living metal'], gem: ['#0c3a08', '#8dff4a'], col: '#5ce03a', lv: 250, adn: 'adn_circuito',
+    pas: [['Asimilación', 'Assimilation'], ['absorbe los robots de Bellwood que vence: +3 % de daño y defensa por pieza (hasta 5, 2 minutos) y cura un 12 %. Los demás enemigos le devuelven un 1,5 %.', 'absorbs the Bellwood robots it defeats: +3% damage and defense per piece (up to 5, 2 minutes) and heals 12%. Other enemies give back 1.5%.']],
+    buff: g => ({ atk: tmLerp(0.11, 0.29, g), def: tmLerp(0.13, 0.28, g), hp: tmLerp(0.38, 0.565, g) }), armor: 0.27,
+    punch: 1.05,
+    techs: [
+      { n: ['Rayo óptico', 'Optic beam'], ico: 'rayo', cd: 6, mp: 0.07, m: 0.78, sim: { k: 'proj', hits: 5 }, run: c => c.extra('nu_rayo') },
+      { n: ['Asimilar máquina', 'Assimilate machine'], ico: 'absorber', cd: 9, mp: 0.08, m: 2.6, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_absorber') },
+      { n: ['Pulso de circuito', 'Circuit pulse'], ico: 'pulso', cd: 11, mp: 0.1, m: 1.15, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_pulso') },
+      { n: ['Modo tanque', 'Tank mode'], ico: 'tanque', cd: 26, mp: 0.12, m: 1.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_tanque') }
+    ],
+    tanque: [
+      { n: ['Cañonazo', 'Cannon shot'], ico: 'canon', cd: 5, mp: 0.06, m: 3.4, run: c => c.extra('nu_t_canon') },
+      { n: ['Misiles', 'Missiles'], ico: 'misiles', cd: 8, mp: 0.08, m: 1.05, run: c => c.extra('nu_t_misiles') },
+      { n: ['Megarrayo', 'Mega beam'], ico: 'megarrayo', cd: 13, mp: 0.12, m: 1.05, run: c => c.extra('nu_t_mega') },
+      { n: ['Volver a Circuito', 'Back to Circuit'], ico: 'volver', cd: 3, mp: 0, m: 1.2, run: c => c.extra('nu_t_volver') }
+    ]
+  },
+  // 8.50: fantasma que flota; se vuelve intangible, se abre y paraliza con sus tentáculos
+  espectro: {
+    n: ['Espectro', 'Specter'], role: ['Intangible y tentáculos', 'Intangible and tentacles'], gem: ['#3a0a5e', '#e9b8ff'], col: '#b06af0', lv: 60, adn: 'adn_espectro',
+    pas: [['Ser de sombra', 'Shadow being'], ['flota: nada lo frena. De noche o en interiores hace +12 % de daño.', 'floats: nothing slows it. At night or indoors it deals +12% damage.']],
+    buff: g => ({ atk: tmLerp(0.09, 0.25, g), def: tmLerp(0.08, 0.2, g), hp: tmLerp(0.28, 0.38, g), spd: 0.12 }), armor: 0.18,
+    punch: 1,
+    techs: [
+      { n: ['Garras de sombra', 'Shadow claws'], ico: 'garras', cd: 5, mp: 0.06, m: 1.2, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_sombra') },
+      { n: ['Intangible', 'Intangible'], ico: 'intangible', cd: 18, mp: 0.1, m: 0, sim: { k: 'buff', shield: 10, crit: 0, defP: 20, atkP: 0, dur: 3.5 }, run: c => c.extra('nu_intangible') },
+      { n: ['Abrirse: tentáculos', 'Open up: tentacles'], ico: 'tentaculos', cd: 14, mp: 0.12, m: 1.15, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_tentaculos') },
+      { n: ['Posesión', 'Possession'], ico: 'posesion', cd: 12, mp: 0.1, m: 0.95, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_posesion') }
+    ]
   }
 };
+// técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
+function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs }; }
 const TM_FORM_IDS = Object.keys(TM_FORMS);
 // adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
 const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]);
@@ -319,7 +353,7 @@ function tmDamage(P, m, tech) { return (P.S.atk * 0.9 + P.lv * 0.65) * m * tmMas
 function tmExtraAttack(c, name) { }
 function tmAttack(P, i) {
   if (P.dead || P.job || P.fishing || P.busy > 0 || P.dawnHelm) return;
-  const formId = tmFormId(P), F = TM_FORMS[formId], tech = F.techs[i], key = 'tm_' + formId + '_' + i;
+  const formId = tmFormId(P), F = TM_FORMS[formId], S_ = tmSet(P, formId), tech = S_.t[i], key = 'tm_' + S_.k + '_' + i;
   if (tech) {
     const cost = tmCost(P, tech);
     if (P.cds[key] > 0 || P.mp < cost) return;
@@ -484,9 +518,9 @@ function tmPickOpen(open) {
     TM_FORM_IDS.map(k => `<button class="chip${tmActive(P) && k === cur ? ' gold' : ''}" data-tmf="${k}" style="min-width:8.5em;text-align:left">${tmGemHTML(k)}<span><b>${tmFormName(k)}</b><br><small>${L2(TM_FORMS[k].role[0], TM_FORMS[k].role[1])}</small></span></button>`).join('');
   pick.querySelectorAll('[data-tmf]').forEach(b => tmBtnAct(b, () => { tmPickOpen(false); const P = G.P; if (tmActive(P) && tmFormId(P) === b.dataset.tmf) return; tmToggle(P, b.dataset.tmf); }));
 }
-function tmBuildTechs(controls, form) {
+function tmBuildTechs(controls, form, S_) {
   [...controls.querySelectorAll('[data-tmt]')].forEach(b => b.remove());
-  TM_FORMS[form].techs.forEach((t, i) => {
+  S_.t.forEach((t, i) => {
     const button = document.createElement('button');
     button.className = 'chip'; button.dataset.tmt = i;
     const name = L2(t.n[0], t.n[1]); button.setAttribute('aria-label', name); button.title = name;
@@ -495,7 +529,7 @@ function tmBuildTechs(controls, form) {
     tmBtnAct(button, () => { if (tmActive(G.P)) tmAttack(G.P, i); });
     controls.append(button);
   });
-  controls.dataset.form = form;
+  controls.dataset.form = S_.k;
 }
 hookAfter('updateHUD', () => {
   const P = G.P;
@@ -515,15 +549,15 @@ hookAfter('updateHUD', () => {
     document.getElementById('hud').append(controls, pick);
   }
   const form = tmFormId(P), on = tmActive(P);
-  if (controls.dataset.form !== form) tmBuildTechs(controls, form);
+  const S_ = tmSet(P, form); if (controls.dataset.form !== S_.k) tmBuildTechs(controls, form, S_);
   const show = P.dead || P.tmIni === 1 ? 'none' : 'flex';   // tmIni 1: personaje nuevo, todavía sin el Brazalete (8.45, cráter de Bellwood)
   if (controls.style.display !== show) controls.style.display = show;
   if (P.dead || P.tmIni === 1) tmPickOpen(false);
   const swap = controls.querySelector('[data-tm-swap]');
   if (swap.hidden === on) swap.hidden = !on;
-  TM_FORMS[form].techs.forEach((t, i) => {
+  S_.t.forEach((t, i) => {
     const button = controls.querySelector(`[data-tmt="${i}"]`); if (!button) return;
-    const cd = Math.ceil(P.cds['tm_' + form + '_' + i] || 0);
+    const cd = Math.ceil(P.cds['tm_' + S_.k + '_' + i] || 0);
     if (button.hidden === on) button.hidden = !on;
     const dis = cd > 0 || P.mp < tmCost(P, t);
     if (button.disabled !== dis) button.disabled = dis;
