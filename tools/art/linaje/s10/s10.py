@@ -1,5 +1,5 @@
-"""Muestra (26 dic 2026): SSJ 9, SSJ 9 completo y SSJ 10 con cuerpo musculoso propio. No está en el juego.
-Uso, dentro de la carpeta donde af/cuerpos.py dejó los cuerpos:  PYTHONPATH=<repo>/tools/art/linaje/af python3 <repo>/tools/art/linaje/s10/hojas10.py"""
+"""8.39 · SSJ 9, SSJ 9 completo y SSJ 10 (Colmillo Blanco, Colmillo Dorado y Titán de Ceniza): cuerpo musculoso propio y
+capas de pelo para el cuerpo del jugador. Datos del juego: linaje3.py. Láminas para enseñar, dentro de la carpeta donde af/cuerpos.py dejó los cuerpos:  PYTHONPATH=<repo>/tools/art/linaje/af python3 <repo>/tools/art/linaje/s10/hojas10.py"""
 from af import *
 import af as AF_, fases as Q_
 OROP=PAL['oro3']; NEG=P('#08080c','#15151c','#26262f','#3e3e4a','#6a6a7c')
@@ -36,7 +36,8 @@ FM9=dict(down=[((38,44),(26,82),14,-4),((58,44),(70,82),14,4),((36,40),(16,68),1
 def paso2(f):
     """caminata pesada, 8 cuadros: fase de la pierna, altura del pie y balanceo"""
     p=2*math.pi*f/8; return math.cos(p),max(0,math.sin(p)),max(0,-math.sin(p)),abs(math.sin(p))
-def mus(g,nom,d='down',f=0,anda=False):
+def mus(g,nom,d='down',f=0,anda=False,at=-1):
+    """at: 0-3 = cuadros del puñetazo (carga, golpe, golpe, vuelta)"""
     S=FORMAS[nom]; K=S['k']; s=S['s']; fem=g=='f'; gig=K=='s10'; SK=S['sk']; I=np.zeros((H,W,3),np.uint8); A=np.zeros((H,W),bool)
     co,le,ld,bo=paso2(f) if anda else (0,0,0,0); b=math.sin(f*math.pi/4); lado=d=='left'; esp=d=='up'; fw=.86 if fem else 1.0
     alza=(bo*3-1 if anda else b*1.1)*(s*.6+.4)   # cuerpo sube y baja
@@ -90,7 +91,8 @@ def mus(g,nom,d='down',f=0,anda=False):
         if gig: zig(bajo(pu,4),DOR[1],DOR[3],DOR[0])
         else: zig(pu,LIMA[2] if K=='s9' else BOT[2],LIMA[1] if K=='s9' else BOT[1],LIMA[0] if K=='s9' else BOT[3]); I[bajo(pu,1)]=NEG[1]
     if lado:
-        pierna(1,1,le if anda else 0,-13*co if anda else -5); edge(1); pierna(-1,-1,ld if anda else 0,13*co if anda else 4)
+        za=(6,13,13,8)[at] if at>=0 else 0
+        pierna(1,1,le if anda else 0,-13*co if anda else -5-za); edge(1); pierna(-1,-1,ld if anda else 0,13*co if anda else 4+za)
     else:
         for sd,sb in ((-1,le),(1,ld)): pierna(sd,sd*12*(.95 if fem else 1),sb,0)
     edge()
@@ -107,6 +109,14 @@ def mus(g,nom,d='down',f=0,anda=False):
         n=5
         for i in range(n):
             t=i/(n-1); pal=(BOT if i%2==0 else MOR) if gig else (NEG if i%2==0 else BOT); V(u0+(u1-u0)*t,v0+(v1-v0)*t,r*(1.12 if i%2==0 else 1.02),1.9 if i%2==0 else 2.3,pal,borde=gig)
+    def golpe(sd,frente=True):
+        """brazo que pega: codo y puño en cada cuadro"""
+        e=1 if not fem else .84
+        if lado: (cu_,cv),(mu_,mv),r_={0:((13,64),(9,54),1.0),1:((-13,72),(-31,72),1.12),2:((-14,72),(-34,71),1.16),3:((-7,62),(-17,56),1.0)}[at]; h0=(1,75)
+        elif esp: (cu_,cv),(mu_,mv),r_={0:((an+13,70),(an+18,82),1.0),1:((an+17,66),(an+30,52),1.1),2:((an+18,65),(an+32,49),1.14),3:((an+15,68),(an+22,64),1.0)}[at]; cu_*=sd; mu_*=sd; h0=(sd*an,74.5)
+        else: (cu_,cv),(mu_,mv),r_={0:((an+7,63),(an+3,72),1.0),1:((an+1,66),(an-13,62),1.5),2:((an,65),(an-15,60),1.62),3:((an+4,60),(an+1,52),1.12)}[at]; cu_*=sd; mu_*=sd; h0=(sd*an,74.5)
+        V((h0[0]+cu_)/2,(h0[1]+cv)/2,8.8*e,9.2*e,SK); V(cu_,cv,8.8*e,9*e,SK); V((cu_+mu_)/2,(cv+mv)/2,8.4*e*min(r_,1.2),8.4*e*min(r_,1.2),SK); V(*h0,ha,ha,SK)
+        muneca(cu_*.4+mu_*.6,cv*.4+mv*.6,cu_*.12+mu_*.88,cv*.12+mv*.88,7.8*e*min(r_,1.25)); mano(mu_,mv,1.05*e*r_,-1 if lado else sd)
     def brazo(sd,sw=0,cap_=True):
         """sw: balanceo (perfil: adelante +; frente: sube)"""
         e=1 if not fem else .84
@@ -119,7 +129,7 @@ def mus(g,nom,d='down',f=0,anda=False):
     # ---------------------------------------------------------------- torso
     R=(lambda q:q) if not lado else (lambda q:q)
     if lado: 
-        if anda: brazo(1,-co); edge(1)
+        if anda or at>=0: brazo(1,-co if anda else -.5); edge(1)
         w0=(.98 if not fem else .9)
         T=[(-6,88),(8,88),(14,82),(16*w0,72),(13,60),(9,48),(10,42),(-10,42),(-10,50),(-13,60),(-17*w0,69),(-14,80)]
     else:
@@ -190,9 +200,12 @@ def mus(g,nom,d='down',f=0,anda=False):
         if d=='down': ln([(0,45),(vi*.6,27)],NEG[2],2,m_)
         c=pol([(-(11.5 if lado else 17.5*fw),50),((11 if lado else 17.5*fw),50),((11 if lado else 18*fw),44),(-(11.5 if lado else 18*fw),44)],VER); I[c&(np.floor(xx/2)%3==0)]=NEG[2]; I[bajo(c,1)]=NEG[1]
         if not esp and K=='s9' or not esp: V(-9 if lado else 0,47,3.6 if lado else 5.4,5.2,NEG,br=False); V(-9 if lado else 0,47,2 if lado else 3.2,3,GRIS)
-    if lado: brazo(-1,co if anda else b*.06)
+    pega=-1 if not esp else 1
+    if lado: golpe(-1) if at>=0 else brazo(-1,co if anda else b*.06)
     else:
-        for sd in (-1,1): brazo(sd,(sd*co if anda else b*.25))
+        for sd in (-1,1):
+            if at>=0 and sd==pega and esp: golpe(sd)
+            elif at<0 or sd!=pega: brazo(sd,(sd*co if anda else b*.25))
         if not gig:    # sisa del chaleco sobre el hombro
             for sd in (-1,1):
                 m_=pol([(sd*13*fw,87),(sd*(an-3),84.5),(sd*(an+1),76),(sd*(an-6),70),(sd*15*fw,74)],VER,luz=.25*sd,cut=A); I[m_&~(np.roll(m_,sd*2,1)&m_)&(yy>Y_(84))]=NEG[2] if sd<0 else NEG[2]
@@ -200,6 +213,7 @@ def mus(g,nom,d='down',f=0,anda=False):
         else:
             for sd in (-1,1): V(sd*14*fw,83.5,9.5*fw,5.2,SK,sd*.42)
     if gig: V(0 if not lado else 1,88,8*fw,6,SK,borde=False)
+    if at>=0 and d=='down': golpe(pega)
     edge()
     if gig and not esp:   # cicatrices (sin sangre)
         for u,v,x in ((-13,75,3),(9,69,-3),(16,63,2)) if not lado else ((-9,73,2),): ln([(u,v),(u+x,v-5)],GRIS[1],1,A)
@@ -262,3 +276,37 @@ def celda10(g,nom,d='down',f=0,N=8,bg=None,au=True,anda=False):
             p_=.8+.2*math.sin(f*math.pi/4); q=np.exp(-(((XX-OX-ex)/7)**2+((YY-OY-43-dy)/3.2)**2))*.75*p_+np.exp(-(((XX-OX-ex)/17)**2+((YY-OY-43-dy)/1.1)**2))*.55*p_; I+=(np.array([255,40,60.])-I)*np.clip(q,0,.9)[...,None]*np.array([1,.75,.75])
     if S['ray'] and au: J=I.copy(); rayos(I,S['ray'],f,S['rc'],nom+g+d); I[al]=J[al]
     return I.clip(0,255).astype(np.uint8)
+
+# ---------------------------------------------------------------- datos del juego
+def brillo(I,al,d,f,dy):
+    """brillo rojo de los ojos del SSJ 10, en escalones; devuelve RGBA"""
+    R=np.zeros((H,W,4),np.uint8); R[al,:3]=I[al]; R[al,3]=255
+    if d=='up': return R
+    q=np.zeros((H,W))
+    for ex in ((41.5,55.5) if d=='down' else (37.5,)): q=np.maximum(q,np.maximum(np.exp(-(((XX-OX-ex)/7)**2+((YY-OY-43-dy)/3.2)**2))*.72,np.exp(-(((XX-OX-ex)/17)**2+((YY-OY-43-dy)/1.3)**2))*.62))
+    q=np.floor(q*5+.35)/5; m=al&(q>0); c=I[m].astype(float); R[m,:3]=((c+(np.array([255,40,60.])-c)*q[m][:,None])//6*6).clip(0,255); o=~al&(q>0); R[o]=(255,56,76,0); R[o,3]=(q[o]*200).astype(np.uint8); return R
+def capas9(g,nom,d,f):
+    """pelo (detrás y delante) y cola para el cuerpo del jugador: mismas capas que capas.py"""
+    S=FORMAS[nom]; N=lambda:(np.zeros((H,W,3),np.uint8),np.zeros((H,W),bool)); bi,ba=N(); hi,ha=N(); ti,ta=N(); xx=XX-OX; yy=YY-OY; pal=PAL[S['pp']]; K=S['k']; fem=g=='f'
+    def edge(I,A): o=dil(A,2)&~A; I[o]=OUT; A|=o
+    def dr(L,I_,A_,amp=1.):
+        for i,q in enumerate(L):
+            p_=q[4] if len(q)>4 else S['pp']; j=1.5*math.sin(f*math.pi/4+i*1.3)*amp; mech(I_,A_,q[0],(q[1][0]+j*.5,q[1][1]+j),q[2],PAL[p_],q[3],p_=='lila')
+    old=PAL['piel']; PAL['piel']=PAL[S['cola']]; tail(ti,ta,d,f); edge(ti,ta); PAL['piel']=old
+    if d=='up':
+        L=[((96-q[0][0],q[0][1]),(96-q[1][0],q[1][1]),q[2],-q[3],*q[4:]) for q in H9[S['pelo']]['a']+H9[S['pelo']]['b']]
+        if K=='s9c': L+=[((48,44),(48,104),22,0,'lila'),((41,42),(34,93),16,-2,'lila'),((55,42),(62,93),16,2,'lila')]+[((40,26),(35,50),12,-2),((56,26),(61,50),12,2),((48,24),(48,58),14,0)]
+        else: L+=[((40,38),(33,62),12,-2),((56,38),(63,62),12,2),((48,38),(48,66),14,0)]
+        if fem and K!='s9c': L+=[((40,42),(30,80),15,-3),((56,42),(66,80),15,3),((48,44),(48,88),19,0)]
+        hs=dict(b=L,f=[],a=[])
+    else: hs=(H9 if d=='down' else L9)[S['pelo']]
+    if d=='down': dr(hs.get('a',[])+(FM9['down'] if fem and K!='s9c' else []),bi,ba); edge(bi,ba)
+    if fem and d=='left' and K!='s9c': dr(FM9['left'],hi,ha)
+    if d=='down': cap(hi,ha,48,37,16.2,16.5,pal,(yy<29+((xx-48)/16)**2*6))
+    elif d=='left': cap(hi,ha,47,37,16,16.5,pal,(yy<30)|(xx>48+(yy-31)*.18)&(yy<50))
+    else: cap(hi,ha,48,38,16.5,17,pal)
+    dr(hs['b'],hi,ha)
+    if d=='down': ha&=~((np.abs(xx-48)<14.2)&(yy>34+np.abs(xx-48)*.12)&(yy<60))
+    dr(hs['f'],hi,ha,.5)
+    B=body(g,'s7',d,'idle0'); al=ba.copy(); al[OY:OY+96,OX:OX+96]|=B[...,3]>0; face=np.zeros_like(al); face[OY+22:OY+54,OX+34:OX+62]=True; b_=al&face
+    o1=dil(ha)&~ha; o2=dil(ha,2)&~ha; q=o2&~b_; hi[o1&b_]=pal[0]; hi[q]=OUT; return (bi,ba),(hi,ha|q|(o1&b_)),(ti,ta)
