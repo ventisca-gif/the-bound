@@ -67,8 +67,9 @@ const NU_FX = {
   prisma: { esq: [1, 16, 60, 60, 30, 30], rompe: [4, 1, 120, 120, 60, 70], muro: [5, 2, 260, 190, 130, 150] },
   insecto: { goo: [2, 16, 90, 90, 45, 45], salpica: [4, 1, 170, 130, 85, 80], charco: [4, 1, 180, 100, 90, 55] },
   pequena: { bomba: [4, 1, 50, 50, 25, 25], estalla: [7, 1, 230, 220, 115, 150] }, cefiro: {} };
-function nuFx(k, t, giro, f) { const [, , w, h, ax, ay] = NU_FX[k][t], c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }); g.translate(ax - CBX, ay - CBY); if (['bola', 'esq', 'goo', 'muro'].includes(t)) nuTam(g, .8); const an = giro / 8 * Math.PI;
+function nuFx(k, t, giro, f) { const [, , w, h, ax, ay] = NU_FX[k][t], c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }); g.translate(ax - CBX, ay - CBY); if (['bola', 'esq', 'goo', 'muro', 'ola'].includes(t)) nuTam(g, .8); const an = giro / 8 * Math.PI;
   const boom = (C, B, X, R) => { const r = R[f], n = f > 3 ? C.slice(0, 6 - f) : C; fxP(g, B, p => { if (f < R.length - 1) fxFlor(p, 0, 0, r, n, f * .35); fxChispas(p, 0, -4, r * 1.25, 10 + f, 5, X, f > 3 ? 2.2 : 3.4); }); };
+  if (t === 'ola') fxP(g, bAG, p => fxOla(p, Math.cos(an) * 12, Math.sin(an) * 12, an, 1, f));
   if (t === 'bola') fxP(g, bFU, p => fxBola(p, Math.cos(an) * 14, Math.sin(an) * 14, 17, an, f * 1.7));
   if (t === 'esq') fxP(g, bCR, p => fxEsquirla(p, 0, 0, an, 30, 6.4));
   if (t === 'goo') fxP(g, bVE, p => { fxGoo(p, Math.cos(an) * 8, Math.sin(an) * 8, 14, f * 2.4, an); fxGoo(p, -Math.cos(an) * 20, -Math.sin(an) * 20 + 3, 5, f, an); });

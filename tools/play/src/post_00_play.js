@@ -58,3 +58,5 @@ if (typeof GSIS !== 'undefined') for (let i = GSIS.length - 1; i >= 0; i--) if (
 DLG_HOOKS.push((npc, opts) => { for (let i = opts.length - 1; i >= 0; i--) if (/apost|apuesta|loter[ií]a|\bbet\b/i.test(String(opts[i] && opts[i].label))) opts.splice(i, 1); });
 // 1.0.3: partidas guardadas con la 1.0.0–1.0.2, cuando la vida podía quedar en NaN (dfNewAbsorb vacía): se repara al cargar
 hookAfter('initPlayerRuntime', (r, P) => { if (!P) return; try { if (!isFinite(P.hp) || P.hp == null) P.hp = (P.S && P.S.maxhp) || 100; if (!isFinite(P.mp) || P.mp == null) P.mp = (P.S && P.S.maxmp) || 50; } catch (e) { } });
+// 8.45: un jugador del APK con una clase que aquí no existe se ve como Guerrero, en vez de no verse ni leerse su chat
+hookAround('upsertRemote', (next, p, ...a) => { const pr = p && p.presence; return pr && typeof pr.c === 'string' && !CLASSES[pr.c] ? next({ ...p, presence: { ...pr, c: 'guerrero' } }, ...a) : next(p, ...a); });

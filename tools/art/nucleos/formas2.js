@@ -109,6 +109,7 @@ function fxGota(p, x, y, r, C = nAG) { p.masa([x, y - r * 1.8, x + r, y, x, y + 
 // aro completo pintado en el suelo: va entero en la capa de detrás del personaje
 function fxAro(g, B, capa, R, y, w, C, on) { if (capa || R < 6 || w < .6) return; const P = []; for (let i = 0; i <= 60; i++) { const a = i / 60 * Math.PI * 2 + .1; P.push(Math.cos(a) * R, y + Math.sin(a) * R * .42 + (on ? on(a) : 0)); } fxP(g, B, p => { p.lin(P, w, C[0]); p.lin(P.map((v, i) => i % 2 ? v - w * .14 : v), w * .62, C[1]); if (w > 3) p.lin(P.map((v, i) => i % 2 ? v - w * .26 : v), w * .2, C[2]); }); }
 const fxHuella = (p, x, y, z, m) => { p.el(x, y, 8 * z, 5 * z, nZA[1]); p.el(x - 1, y - 1, 5 * z, 2.6 * z, nZA[2]); for (const o of [-1, 0, 1]) { p.el(x - 9 * z + Math.abs(o) * 2, y + o * 5 * z, 3 * z, 2.4 * z, nZA[1]); p.poly([x - 11 * z, y + o * 5 * z - 1.6, x - 17 * z, y + o * 6 * z, x - 11 * z, y + o * 5 * z + 1.6], nZA[2]); } };
+Object.assign(NU_FX, { rastreador: {}, abisal: { ola: [3, 16, 150, 150, 75, 75] } });
 const NU_EF2 = {
   rastreador: {
     golpe({ g, f, s, up, capa, fw }) { const e = f % 5 - 2; if (capa !== fw || e < 0 || e > 2) return; const m = f < 5 ? 1 : -1; fxP(g, bZA, p => fxRasgon(p, s ? -112 : m * 8, s ? -60 : up ? -118 : -22, [44, 56, 30][e], 4.4, s, nZA, m)); },
