@@ -14,7 +14,8 @@ function tmjFree(h) { if (h.st !== 2) return; if (h.bm.close) h.bm.close(); h.bm
 function tmjFrame(h, k) { let c = h.fr.get(k); if (c) return c; const f = h.S.f[k]; if (!f || !h.bm) return null; const [v, g] = px3Cv(f[2], f[3]); if (f[6]) { g.translate(f[2], 0); g.scale(-1, 1); } g.drawImage(h.bm, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]);
   while (h.px > TMJ_MAX) { const [a, b] = h.fr.entries().next().value; h.fr.delete(a); h.px -= b.width * b.height; } h.fr.set(k, v); h.px += f[2] * f[3]; return v; }
 // dibuja un cuadro con su ancla en (x, y), en unidades del mundo
-function tmjPut(h, c, k, x, y, s = 1) { const f = h.S.f[k], v = f && tmjFrame(h, k); if (v) c.drawImage(v, x + f[4] / 2 * s, y + f[5] / 2 * s, f[2] / 2 * s, f[3] / 2 * s); return !!v; }
+function tmjPut(h, c, k, x, y, s = 1) { const f = h.S.f[k], v = f && tmjFrame(h, k); if (!v) return false; const r = c === ctx && nitEsc() < 2 && !c.imageSmoothingEnabled;   // 8.47: con la pantalla a 1x (red de seguridad de la 8.46) se promedian los puntos en vez de perder la mitad
+  if (r) c.imageSmoothingEnabled = true; c.drawImage(v, x + f[4] / 2 * s, y + f[5] / 2 * s, f[2] / 2 * s, f[3] / 2 * s); if (r) c.imageSmoothingEnabled = false; return true; }
 
 // ---------- atlas vivo: elige el cuadro según lo que hace su dueño ----------
 function tmjAtlas(h, e) { tmjLoad(h); if (e._tmAt && e._tmAt.h === h) return e._tmAt; const idx = {}, frames = {}; for (const a of HERO_ANIMS) { idx[a] = 0; frames[a] = 1; }
@@ -55,10 +56,10 @@ hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.at
 
 // ---------- combate ----------
 // La maestría de cada forma crece con el nivel: [técnicas, golpes] ×1 en el nivel 1 → este valor en MAXLV (ver docs/NOTAS.md 8.44)
-const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3] };
+const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15] };
 hookAround('tmMastery', (next, P, tech) => { const M = TM_MAESTRIA[tmFormId(P)]; return (M ? 1 + (M[tech ? 0 : 1] - 1) * tmGrowth(P) : next(P, tech)) * tmDesp(P.lv); });   // tmDesp: …_zz_v846b_despertares.js
 // en PvP cada forma lleva su parte sobre PVP_CLS.transmutador (tools/dev/pvp.py lo tiene en cuenta)
-const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37 };
+const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57 };
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }

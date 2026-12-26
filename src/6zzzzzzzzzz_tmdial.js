@@ -8,6 +8,7 @@
   const style = document.createElement('style');
   style.textContent = `
     #tmPick.core-dial{position:fixed!important;inset:50% auto auto 50%!important;transform:translate(-50%,-50%)!important;width:min(690px,96vw)!important;height:min(384px,94dvh);max-width:none!important;box-sizing:border-box;padding:0!important;display:none;color:#dff5c4;overflow:hidden;border:2px solid #6fae2c!important;border-radius:16px!important;background:radial-gradient(circle at 28% 52%,color-mix(in srgb,var(--ink) 26%,#101a12) 0,#0d1310 46%,#070a08 100%)!important;box-shadow:0 14px 38px #020402e0,inset 0 0 0 3px #070a08,inset 0 0 0 4px #3a5a1c!important;container-type:size;z-index:240!important;pointer-events:auto;text-align:left}
+    body.tmdial #secChip{visibility:hidden}
     .core-wheel{position:absolute;left:1.6cqw;top:50%;--d:min(94cqh,52cqw);width:var(--d);height:var(--d);transform:translateY(-50%);touch-action:none}
     .core-wheel>canvas{position:absolute;pointer-events:none}
     .core-ring{inset:0;width:100%;height:100%}.core-portrait{image-rendering:pixelated}
@@ -47,7 +48,7 @@
   `;
   document.head.append(style);
   // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 6
-  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6] }, N = 6;
+  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4] }, N = 6;
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -55,13 +56,13 @@
   function recorta(cv, k = 1) { const w = cv.width, h = cv.height, d = cv.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, w, h).data; let x0 = w, x1 = 0, y0 = h, y1 = 0; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 40) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     if (x1 <= x0) return cv; const W = x1 - x0 + 1, H = y1 - y0 + 1, o = mkCanvas(W * k, H * k), g = o.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(cv, x0, y0, W, H, 0, 0, W * k, H * k); return o; }
   // cara de cada forma: [centro x, arriba y, lado] en fracciones del retrato
-  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74] };
+  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5] };
   // secciones del dial: 1 las siete de siempre, 2 las que piden nivel
   const SEC = [TM_FORM_IDS.filter(k => !TM_FORMS[k].lv), TM_FORM_IDS.filter(k => TM_FORMS[k].lv)];
   let selected = 0, giro = 0, sec = 0, RET = {};
   const onTap = (button, action) => { button.addEventListener('pointerdown', e => e.stopPropagation()); button.addEventListener('click', e => { e.stopPropagation(); action(); }); };
   function openDial(open) { const pick = document.getElementById('tmPick'); if (!pick) return; if (!open && !pick.classList.contains('core-dial')) return;
-    pick.classList.add('core-dial'); pick.style.display = open ? 'block' : 'none'; if (!open) { pick.replaceChildren(); return; }
+    document.body.classList.toggle('tmdial', !!open); pick.classList.add('core-dial'); pick.style.display = open ? 'block' : 'none'; if (!open) { pick.replaceChildren(); return; }
     const id = tmFormId(G.P); sec = Math.max(0, SEC.findIndex(l => l.includes(id))); selected = SEC[sec].indexOf(id); giro = -selected; build(pick); }
   function build(pick) { const ids = SEC[sec], n = ids.length; RET = {};
     pick.innerHTML = `<div class="core-wheel"><canvas class="core-ring" width="376" height="376"></canvas><canvas class="core-portrait"></canvas><div class="core-spin">${ids.map((k, i) => { const a = i / n * 2 * Math.PI - Math.PI / 2; return `<button class="core-node${tmLocked(G.P, k) ? ' bloq' : ''}" data-core-index="${i}" data-core-form="${k}" aria-label="${tmFormName(k)}" style="left:${50 + 39.4 * Math.cos(a)}%;top:${50 + 39.4 * Math.sin(a)}%"><canvas width="52" height="52"></canvas></button>`; }).join('')}</div></div><div class="core-pag">${SEC.map((l, i) => `<button data-core-sec="${i}" aria-pressed="${i === sec}" aria-label="${L2('Sección', 'Section')} ${i + 1}">${i + 1}</button>`).join('')}</div>
