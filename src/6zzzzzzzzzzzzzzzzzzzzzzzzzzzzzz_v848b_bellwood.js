@@ -11,7 +11,7 @@ function bwTema(P) {
   if (bwMusU && bwMusU !== 'ciudad' && bwMusU !== a || bwMusU === 'ciudad' && a) { for (const [i, j] of [[0, -32], [0, 32], [-32, 0], [32, 0]]) if ((en(P.x + i, P.y + j) || 'ciudad') === bwMusU) return bwMusU === 'ciudad' ? null : bwMusU; }
   bwMusU = a || 'ciudad'; return a;
 }
-hookAfter('currentMusic', () => { const P = G.P; if (!P || P.ghost || G.bossBar || (P.map !== BWM && !BW_IN[P.map])) { bwMusU = null; return; }
+hookAfter('currentMusic', () => { const P = G.P; if (!P || P.ghost || G.bossBar || (!BW_MAPAS[P.map] && !BW_IN[P.map])) { bwMusU = null; return; }
   const t = bwTema(P); if (t) return t; const n = bwNight(); return n > (curMusic === 'bw_noche' ? 0.4 : 0.6) ? 'bw_noche' : 'bw_dia'; });
 // ---------- atlas ----------
 ATLAS_PLACES[BWM] = ['land', 828, 342, 177, 84, 'world'];

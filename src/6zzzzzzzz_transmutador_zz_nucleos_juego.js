@@ -4,7 +4,8 @@
 // las formas inútiles: diferencia tendrán pero todas sirven por su escalado». El dibujo sale de tools/art/nucleos y lo mueve
 // 6zzzzzzzz_transmutador_zz_a_hojas.js. Los ataques duran 10 cuadros: el golpe cae cuando el dibujo lo enseña.
 // ============================================================
-{ const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort(); tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, lejos: nujLejos, ...o }); };
+{ const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort((a, b) => (/^(x\d|vuelo)$/.test(a) - /^(x\d|vuelo)$/.test(b)) || (a < b ? -1 : 1));   // las de nivel 300 al final: el número de las de siempre no cambia online
+    tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, lejos: nujLejos, ...o }); };
   def('pequena', { shR: 4, paso: 1.8, cara: 0, basico: ['golpe', [0, 5], 5, 36, 14], bucle: ['tm_pequena_focus', 'enfoque', 3, 5] });
   def('insecto', { shR: 8, fps: 13, cara: 24, basico: ['golpe', [0, 5], 5, 38, 14] });
   def('cefiro', { shR: 8, paso: 9, estela: 1, cara: 4, basico: ['golpe', [0, 5], 5, 36, 8], bucle: ['tm_cefiro_over', 'sobremarcha', 1, 4] });
@@ -24,7 +25,7 @@ const nujArco = e => !!NUJ_PROJ[e.art].z[3];   // las que vuelan en arco explota
 const nujFin = e => { const d = NUJ_PROJ[e.art]; if (d.fin) tmjFx(d.h, d.fin[0], e.x, e.y - (e.art === 'nu_goo' ? 2 : 10), d.fin[1], { light: 70 }); if (e.art === 'nu_goo') tmjFx('insecto', 'charco', e.x, e.y, NUJ_CHARCO, { ground: 1, bucle: 1 }); };
 const NUJ_CHARCO = 4;
 hookAround('drawProj', (next, e, cx, cy) => { const d = NUJ_PROJ[e.art]; if (!d) return next(e, cx, cy); const h = TMJ[d.h], u = Math.min(1, e.t / d.z[2]), z = d.z[0] + (d.z[1] - d.z[0]) * u * u + (d.z[3] || 0) * Math.sin(u * Math.PI); if (!h.bm) return tmjLoad(h); h.lu = performance.now(); e.z = z;
-  tmjPut(h, ctx, `f_${d.k}_${d.z[3] ? 0 : ((Math.round(e.ang / Math.PI * 8) % 16) + 16) % 16}_${Math.floor(e.t * 14) % d.n}`, Math.round(e.x - cx), Math.round(e.y - cy - z));
+  tmjPut(h, ctx, `f_${d.k}_${d.z[3] ? 0 : ((Math.round(e.ang / Math.PI * (d.giros || 16) / 2) % (d.giros || 16)) + (d.giros || 16)) % (d.giros || 16)}_${Math.floor(e.t * 14) % d.n}`, Math.round(e.x - cx), Math.round(e.y - cy - z));
   if (e.art === 'nu_bola' && Math.random() < 0.4 && !OPT.on) part(e.x, e.y, { z, vz: 8, life: 0.35, c: Math.random() < 0.5 ? '#f48c1c' : '#ffc83c', s: 2 }); });
 hookAround('explode', (next, e) => { if (!e || !NUJ_PROJ[e.art]) return next(e); if (e.boomed) return; e.boomed = 1; nujFin(e); if (e.owner !== 'p') return;
   hitCircle(e.x, e.y, e.ex, e.dmg, e.src); G.shake = Math.max(G.shake || 0, nujArco(e) ? 4 : 2); sfx(e.art === 'nu_goo' ? 'hit' : 'boom');
