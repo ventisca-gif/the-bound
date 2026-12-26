@@ -26,7 +26,7 @@ const PY_MV = {
 };
 // elige según dónde estás y no repite: lejos orbes o salto, cerca remolino, carcajada o martillo
 hookAround('bossMove', (next, m, mv) => { if (!m || m.mid !== 'bw_payaso') return next(m, mv); const P = G.P, d = Math.hypot(P.x - m.x, P.y - m.y), I = m.ia || (m.ia = {}); mobFace(m, P.x - m.x, P.y - m.y);
-  if (mv === 'nova') return PY_MV.py_gran(m); { const L = d > 110 ? ['py_orbes', 'py_martillo'] : d > 55 ? ['py_martillo', 'py_orbes', 'py_giro'] : ['py_giro', 'py_risa', 'py_martillo'], V = L.filter(k => k !== I.ult); mv = V[Math.floor(Math.random() * V.length)]; } I.ult = mv; (PY_MV[mv] || PY_MV.py_orbes)(m); });
+  if (mv === 'nova') return PY_MV.py_gran(m); { const L = d > 110 ? ['py_orbes', 'py_martillo', 'py_giro'] : d > 55 ? ['py_martillo', 'py_orbes', 'py_giro'] : ['py_giro', 'py_risa', 'py_martillo'], V = L.filter(k => k !== I.ult); mv = V[Math.floor(Math.random() * V.length)]; } I.ult = mv; (PY_MV[mv] || PY_MV.py_orbes)(m); });
 hookAround('updateBoss', (next, m, dt, d, dh, spd, moveTo) => { if (m.mid !== 'bw_payaso') return next(m, dt, d, dh, spd, moveTo); const I = m.ia || (m.ia = {});
   if (m.state !== 'fight') { I.act = null; m.z = 0; return next(m, dt, d, dh, spd, moveTo); }
   if (m.hp < m.maxhp * 0.66 && !I.b1 && !(m.busyT > 0)) { I.b1 = 1; PY_MV.py_gran(m); }

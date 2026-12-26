@@ -79,7 +79,7 @@ const TM_FORMS = {
   },
   cefiro: {
     n: ['Céfiro', 'Zephyr'], role: ['Velocidad extrema', 'Extreme speed'], gem: ['#1a6ab8', '#a8ecff'], col: '#4ab8f4',
-    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(0.80, 1.10, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
+    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(1.05, 1.40, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
     punch: 0.66,
     techs: [
       { n: ['Embestida veloz', 'Swift charge'], ico: 'embestida', cd: 4, mp: 0.05, m: 3.3, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_embestida') },

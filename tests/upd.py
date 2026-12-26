@@ -12,6 +12,9 @@ from playwright.sync_api import sync_playwright
 
 url, out = sys.argv[1], sys.argv[2]
 base_html = open(url.replace('file://', ''), 'rb').read()
+# 8.50: la página completa (dist/test.html) ya no cabe en IndexedDB (máximo 133 169 152 bytes); se sirve la del actualizador de verdad, sin los dibujos de los enemigos
+nueva_html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'update', 'thebound.html'), 'rb').read() if len(base_html) > 132e6 else base_html
+assert len(nueva_html) < 132e6
 cur = int(re.search(rb'GAME_BUILD\s*=\s*(\d+)', base_html).group(1))
 NEW = cur + 1
 tmp = tempfile.mkdtemp()
@@ -20,7 +23,7 @@ page = os.path.join(tmp, 'apk.html'); open(page, 'wb').write(base_html)
 
 
 def make(build, ver, broken=False, min_apk=0, bad_sha=False, gz=True, gz_bad=False):
-    h = re.sub(rb"GAME_VER\s*=\s*'[^']+',\s*GAME_BUILD\s*=\s*\d+", ("GAME_VER = '%s', GAME_BUILD = %d" % (ver, build)).encode(), base_html, count=1); assert h != base_html or ver == 'installed'
+    h = re.sub(rb"GAME_VER\s*=\s*'[^']+',\s*GAME_BUILD\s*=\s*\d+", ("GAME_VER = '%s', GAME_BUILD = %d" % (ver, build)).encode(), nueva_html, count=1); assert h != nueva_html or ver == 'installed'
     h = h.replace(b'<div class="tfoot">', b'<div class="tfoot">TEST ' + ver.encode() + b' | ', 1)
     if broken:   # nunca llega al título
         h, nb = re.subn(rb'function boot\(hot\)\s*\{', b'function boot(hot){throw new Error("roto");', h, count=1); assert nb == 1

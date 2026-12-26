@@ -37,6 +37,14 @@ function tmjPose(h, e) { // [animación, cuadro, efecto]
   return idle; }
 // efecto que sigue al cuerpo mientras dura una mejora (rayos de la Sobremarcha, engranajes del Enfoque)
 function tmjBucle(h, e) { return h.bucle && (e === G.P ? !!(e.buffs && e.buffs.some(b => b.id === h.bucle[0] && b.t > 0)) : !!e.tmb); }
+// 8.50 · Céfiro corre como un rayo (Ventisca): al correr deja dos siluetas suyas y unas rayas de luz. Son los cuadros que ya están recortados: no cuesta nada.
+function tmjEstela(h, e, c, a, row, k, X, Y, s) { const E = e._est || (e._est = { q: [], v: 0, t: 0 }), l = E.q[0], dt = G.t - E.t; if (dt > 0.3 || dt < 0) { E.q.length = 0; E.v = 0; } E.t = G.t;
+  if (!l || Math.hypot(e.x - l[0], e.y - l[1]) > 3) { if (l && Math.hypot(e.x - l[0], e.y - l[1]) > 60) E.q.length = 0; E.q.unshift([e.x, e.y, G.t]); if (E.q.length > 12) E.q.length = 12; }
+  E.v = a === 'walk' || a === 'embestida' ? Math.min(1, E.v + dt * 5) : Math.max(0, E.v - dt * 6); if (E.v < .1) return; const A0 = c.globalAlpha; let d = 0, n = 0, p = [e.x, e.y];
+  for (const q of E.q) { if (G.t - q[2] > .3) break; d += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; if (d < (n + 1) * 13) continue; if (!OPT.on || !n) { c.globalAlpha = A0 * E.v * (.34 - n * .16); tmjPut(h, c, 'c' + k, Math.round((X + (q[0] - e.x) * s) * 2) / 2, Math.round((Y + (q[1] - e.y) * s) * 2) / 2, s); } if (++n > 1) break; }
+  const [dx, dy] = DIRV[['down', 'left', 'right', 'up'][row]]; for (let i = 0; i < 5; i++) { const u = (G.t * 4.5 + i * .37) % 1, L = (10 + (i % 3) * 7) * s, o = (12 + u * 26) * s, z = (i - 2) * 8 * s; c.globalAlpha = A0 * E.v * (1 - u) * .85; c.fillStyle = i % 2 ? '#e4fbff' : '#58c8ff';
+    if (dx) c.fillRect(Math.round(X - dx * o - (dx > 0 ? L : 0)), Math.round((Y - 24 * s + z) * 2) / 2, L, i % 2 ? .5 : 1); else c.fillRect(Math.round((X + z) * 2) / 2, Math.round(Y - 22 * s - dy * o - (dy > 0 ? L : 0)), i % 2 ? .5 : 1, L); }
+  c.globalAlpha = A0; }
 hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
@@ -44,6 +52,7 @@ hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   const s = w / A.fw, X = x + A.ax * s, Y = y + A.ay * s;
   if (e && (e.dead || e.anim === 'dead')) { c.save(); c.translate(X, Y - 14 * s); c.rotate(-Math.PI / 2); tmjPut(h, c, 'c_idle_0_0', 0, h.hgt / 2 * s, s); c.restore(); return; }
   const [a, f, fx] = tmjPose(h, e), k = `_${a}_${row}_${f}`, B = !fx && e && tmjBucle(h, e) ? `_${h.bucle[1]}_${row}_${h.bucle[2] + Math.floor(G.t * 9) % h.bucle[3]}` : null;
+  if (h.estela && e && c === ctx) tmjEstela(h, e, c, a, row, k, X, Y, s);
   if (fx) tmjPut(h, c, 'e0' + k, X, Y, s); if (B) tmjPut(h, c, 'e0' + B, X, Y, s); tmjPut(h, c, 'c' + k, X, Y, s); if (fx) tmjPut(h, c, 'e1' + k, X, Y, s) || tmjPut(h, c, 'e' + k, X, Y, s); if (B) tmjPut(h, c, 'e1' + B, X, Y, s);
   if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
 });

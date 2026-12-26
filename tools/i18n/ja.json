@@ -23878,5 +23878,8 @@
 "🥽 Doctor Animal can now drop his clothes: helmet, vest, trousers and boots. They fit every body.": "🥽 ドクター・アニマルが服を落とすようになった：ヘルメット、ベスト、ズボン、ブーツ。すべての体型に合う。",
 "🤖 Transmuter, new form Circuit (level 250 and 50 of Doctor Animal's DNA): long punches, an eye beam, it assimilates the forest robots and turns into a tank with four techniques of its own. Second in health and third in strength.": "🤖 変成師の新しい姿「サーキット」（レベル250とドクター・アニマルのDNA50個）：長いパンチ、目からのビーム、森のロボットを同化し、4つの専用技を持つ戦車に変形。体力2位、強さ3位。",
 "👁 Transmuter, new form Specter (level 60 and 50 of the clown's DNA): it floats, claws, turns intangible for a few seconds and opens up to release tentacles that damage and paralyze.": "👁 変成師の新しい姿「スペクター」（レベル60と道化師のDNA50個）：浮遊し、爪で切り裂き、数秒間攻撃がすり抜け、体を開いて触手でダメージと麻痺を与える。",
-"❤️ Fixed: gaining or losing a buff no longer takes away health or mana. It happened with every class and form.": "❤️ 修正：強化効果の獲得や終了で体力やマナが減らなくなった。すべての職業と姿で起きていた。"
+"❤️ Fixed: gaining or losing a buff no longer takes away health or mana. It happened with every class and form.": "❤️ 修正：強化効果の獲得や終了で体力やマナが減らなくなった。すべての職業と姿で起きていた。",
+"🔍 Las formas del Transmutador se ven siempre nítidas, también con «Gráficos HD» apagado o en modo optimizado.": "🔍 トランスミューターの各形態は、「HDグラフィック」がオフでも最適化モードでも、いつもくっきり表示されます。",
+"⚡ Céfiro es la forma más rápida: corre más que antes y deja una estela. La Forma pequeña ahora es pequeña de verdad: mide la mitad.": "⚡ ゼファーは最速の形態です。前より速く走り、残像を残します。小型形態は本当に小さくなり、大きさは半分です。",
+"🚀 El juego va más fluido con viento, huellas y animalitos en pantalla, sin perder nitidez.": "🚀 風、足跡、小動物が画面にあるときの動作が、画質はそのままで軽くなりました。"
 }

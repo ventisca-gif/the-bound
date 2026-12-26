@@ -5,9 +5,9 @@
 // 6zzzzzzzz_transmutador_zz_a_hojas.js. Los ataques duran 10 cuadros: el golpe cae cuando el dibujo lo enseña.
 // ============================================================
 { const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort(); tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, lejos: nujLejos, ...o }); };
-  def('pequena', { shR: 7, paso: 3.4, cara: 0, basico: ['golpe', [0, 5], 5, 36, 14], bucle: ['tm_pequena_focus', 'enfoque', 3, 5] });
+  def('pequena', { shR: 4, paso: 1.8, cara: 0, basico: ['golpe', [0, 5], 5, 36, 14], bucle: ['tm_pequena_focus', 'enfoque', 3, 5] });
   def('insecto', { shR: 8, fps: 13, cara: 24, basico: ['golpe', [0, 5], 5, 38, 14] });
-  def('cefiro', { shR: 8, paso: 7, cara: 4, basico: ['golpe', [0, 5], 5, 36, 8], bucle: ['tm_cefiro_over', 'sobremarcha', 1, 4] });
+  def('cefiro', { shR: 8, paso: 9, estela: 1, cara: 4, basico: ['golpe', [0, 5], 5, 36, 8], bucle: ['tm_cefiro_over', 'sobremarcha', 1, 4] });
   def('ascua', { shR: 8, paso: 3.8, cara: 6, basico: ['golpe', [0, 5], 5, 38, 18] });
   def('prisma', { shR: 9, paso: 3.8, cara: 2, basico: ['golpe', [0, 5], 5, 40, 24] });
   def('rastreador', { shR: 12, paso: 4.6, cara: 10, basico: ['golpe', [0, 5], 5, 44, 20] });
