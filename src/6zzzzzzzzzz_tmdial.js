@@ -42,7 +42,7 @@
     .core-node.bloq canvas{filter:grayscale(1) brightness(.5)!important}.core-node.bloq::after{content:'🔒';position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(12px,5cqh,20px)}
     .core-portrait.bloq{filter:grayscale(.7) brightness(.4) drop-shadow(0 0 6px var(--ink))}
     .core-confirm:disabled{border-color:#4a6a34;background:#161c18;color:#8a9a80;cursor:default}
-    .core-mae{display:flex;align-items:center;gap:7px;font-size:clamp(8px,3.2cqh,12px);color:#dcecc8;margin-top:.8cqh;white-space:nowrap}.core-mae b{color:#ffd870;font-size:1em!important;display:inline!important;text-shadow:none!important}.core-mae u{flex:1;min-width:24px;height:clamp(6px,2.3cqh,9px);background:#070a08;box-shadow:inset 0 0 0 1px #6a5420;text-decoration:none}.core-mae u i{display:block;height:100%;background:linear-gradient(#fff8,transparent 45%),#f0b830;box-shadow:inset 0 0 0 1px #070a08}
+    .core-mae{display:flex;align-items:center;gap:7px;font-size:clamp(8px,3.2cqh,12px);color:#dcecc8;margin-top:.8cqh;white-space:nowrap}.core-mae strong{color:#ffd870;font-weight:inherit}.core-mae u{flex:1;min-width:24px;height:clamp(6px,2.3cqh,9px);background:#070a08;box-shadow:inset 0 0 0 1px #6a5420;text-decoration:none}.core-mae u i{display:block;height:100%;background:linear-gradient(#fff8,transparent 45%),#f0b830;box-shadow:inset 0 0 0 1px #070a08}
     @media (orientation:portrait){.core-mae{font-size:clamp(10px,2.1cqh,13px)}}
     .core-dial :focus-visible{outline:2px solid #e8ffc0;outline-offset:2px}
     @media (orientation:portrait){#tmPick.core-dial{height:min(620px,90dvh)}.core-wheel{left:50%;top:1.5cqh;--d:min(94cqw,54cqh);transform:translateX(-50%)}.core-side{left:4cqw;right:4cqw;top:calc(min(94cqw,54cqh) + 3cqh);bottom:2.5cqh}.core-title{display:none}.core-pas{font-size:clamp(10px,1.9cqh,13px)}.core-info b i{font-size:clamp(9px,1.9cqh,12px)}.core-pag{top:1.2cqh}.core-info b{font-size:clamp(16px,4.2cqh,26px)}.core-info small,.core-stats{font-size:clamp(10px,2.3cqh,14px)}.core-techs span{font-size:clamp(8px,1.8cqh,11px)}.core-techs img{width:min(100%,44px)}.core-exit{top:auto;bottom:calc(100% + min(94cqw,54cqh) - 4cqh)}}
@@ -87,7 +87,7 @@
     pinta(pick); }
   const falta = id => !!TM_FORMS[id].adn && !(G.P.tmAdn && G.P.tmAdn[id]);   // aún no tiene su ADN activado
   // 8.51 · maestría de la forma: nivel, barra y lo que suma
-  const mae = id => { const m = tmxInfo(G.P, id); return `<div class="core-mae"><b>\u2B50 ${L2('Maestría', 'Mastery')} ${m.n}/100</b><u><i style="width:${Math.round(m.u * 100)}%"></i></u><span>+${tmxPc(m.dmg)} % ${L2('daño', 'damage')} · +${tmxPc(m.hp)} % ${L2('vida', 'HP')}</span></div>`; };
+  const mae = id => { const m = tmxInfo(G.P, id); return `<div class="core-mae"><strong>\u2B50 ${L2('Maestría', 'Mastery')} ${m.n}/100</strong><u><i style="width:${Math.round(m.u * 100)}%"></i></u><span>+${tmxPc(m.dmg)} % ${L2('daño', 'damage')} · +${tmxPc(m.hp)} % ${L2('vida', 'HP')}</span></div>`; };
   function pinta(pick) { const ids = SEC[sec], id = ids[selected], F = TM_FORMS[id], B = F.buff(tmGrowth(G.P)), pc = v => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(Math.round(v * 100)) + ' %', $q = s => pick.querySelector(s);
     pick.style.setProperty('--ink', TM_VERDE); pick.style.setProperty('--r', giro * 360 / ids.length + 'deg'); $q('.core-ring').getContext('2d').drawImage(tmReloj(376, true), 0, 0);
     for (const b of pick.querySelectorAll('.core-node')) b.setAttribute('aria-pressed', b.dataset.coreForm === id);
