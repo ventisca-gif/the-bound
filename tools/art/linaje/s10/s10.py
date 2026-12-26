@@ -4,13 +4,14 @@ from af import *
 import af as AF_, fases as Q_
 OROP=PAL['oro3']; NEG=P('#08080c','#15151c','#26262f','#3e3e4a','#6a6a7c')
 PAL.update(b9=P('#4a4e6c','#8f93b4','#c9cce0','#f2f3fb','#ffffff'),lila=P('#4a2a66','#8c58ae','#b880d8','#d8b6ee','#ffffff'),g10=P('#26243a','#464260','#6a6688','#9591b2','#ccc8e0'),neg9=NEG)
-PIEL=SK5; GRIS=P('#4a4e62','#838aa0','#aeb6c6','#d3dae4','#f6f9fd')
+BLA9=P('#4c5a72','#8fa2ba','#cfdbe6','#f2f7fb','#ffffff'); FAJ=P('#0a1434','#16265c','#24409a','#3f66c8','#86a6f0'); PIEL=SK5; GRIS=P('#4a4e62','#838aa0','#aeb6c6','#d3dae4','#f6f9fd')
 VER=P('#16380a','#2c6a10','#479a16','#66c422','#a4ee5c'); PV9=P('#04140c','#0a2c18','#124426','#1e6038','#3c8a58'); LIMA=P('#1e4a08','#3a8410','#5cb81c','#86e034','#c4ff84')
 AZU=P('#0c1030','#182050','#263478','#3c50a2','#6c84d0'); BOT=P('#06080c','#12161a','#232a2c','#3a4446','#64706e'); MOR=P('#22122e','#442858','#6c4486','#9a70b4','#d0aee4'); DOR=P('#6a4206','#b47c14','#e6b42c','#ffdc62','#fff4b0'); CUE=P('#260c08','#4c1c10','#7a3420','#a4543a','#cc8464')
 VG=P('#0c3a18','#166428','#24903a','#3cba50','#86e68c')
 FORMAS={
  'SSJ 9':dict(k='s9',s=.64,sk=PIEL,pelo='s9',pp='b9',ojos=('#8a0c14','#3a0408','#ff2430','#ff9a92'),cola='b9',aura=['#3a9a44','#bff0a8','#ffffff'],ray=0,rc=None),
  'SSJ 9 COMPLETO':dict(k='s9c',s=.68,sk=PIEL,pelo='s9c',pp='oro3',ojos=('#8a5a08','#4a2c04','#ffd020','#fff0a0'),cola='lila',aura=['#8a48cc','#e2b4ff','#ffe860'],ray=6,rc=('#00c896','#d8fff2')),
+ 'INFINITO':dict(k='inf',s=.68,sk=PIEL,pelo=None,pp='oro3',ojos=('#aab4c4','#2a1a10','#eef2f8','#ffffff'),cola=None),   # cuerpo sin pelo: la melena la pone inf/inf.py
  'SSJ 10':dict(k='s10',s=1.0,sk=GRIS,pelo='s10',pp='g10',ojos=('#c00818','#a00010','#ff3040','#ffffff'),cola='g10',aura=['#2c1648','#7c3cb0','#ff7a8c'],ray=4,rc=('#c01838','#ffe0e6'))}
 def vol(I,A,cx,cy,rx,ry,pal,rot=0,cut=None,borde=True,brillo=True,OU=None):
     M=AF_.vol(I,A,cx,cy,rx,ry,pal,rot,cut,borde,brillo)
@@ -36,7 +37,17 @@ FM9=dict(down=[((38,44),(26,82),14,-4),((58,44),(70,82),14,4),((36,40),(16,68),1
 def paso2(f):
     """caminata pesada, 8 cuadros: fase de la pierna, altura del pie y balanceo"""
     p=2*math.pi*f/8; return math.cos(p),max(0,math.sin(p)),max(0,-math.sin(p)),abs(math.sin(p))
-def mus(g,nom,d='down',f=0,anda=False,at=-1):
+# poses del Infinito: por vista, (codo, mano, tamaño de la mano) de cada brazo; u hacia fuera del cuerpo (de perfil, - es delante)
+POSE={'down':dict(ma0=(((2,66),(-14,64),1.5),((9,62),(4,72),1.0)),ma1=(((9,62),(4,72),1.0),((2,66),(-14,60),1.5)),ma2=(((3,72),(-10,78),1.45),((9,60),(6,66),1.0)),ma3=(((9,60),(6,66),1.0),((3,60),(-12,52),1.55)),
+  kc0=(((-4,60),(-46,50),1.0),((9,62),(-3,48),1.1)),kc1=(((-4,60),(-45,51),1.0),((9,62),(-2,49),1.1)),kf0=(((-2,66),(-22,61),1.35),((-2,66),(-22,61),1.35)),kf1=(((-2,67),(-22,62),1.5),((-2,67),(-22,62),1.5)),
+  gu0=(((9,90),(9,114),1.0),((9,90),(9,114),1.0)),gu1=(((9,91),(8,117),1.0),((9,91),(8,117),1.0)),gt0=(((6,80),(-2,88),1.3),((6,80),(-2,88),1.3)),gt1=(((1,68),(-13,62),1.5),((1,68),(-13,62),1.5)),
+  gr0=(((11,64),(6,50),1.1),((11,64),(6,50),1.1)),gr1=(((13,65),(8,51),1.12),((13,65),(8,51),1.12)),tp0=(((6,60),(9,46),1.0),((11,72),(-10,104),.9))),
+ 'left':dict(ma0=(((-14,72),(-33,72),1.15),((13,64),(6,56),1.0)),ma1=(((13,64),(6,58),1.0),((-14,70),(-34,68),1.15)),ma2=(((-13,76),(-31,80),1.15),((13,62),(7,54),1.0)),ma3=(((12,62),(5,56),1.0),((-13,66),(-33,60),1.15)),
+  kc0=(((12,66),(18,52),1.05),((6,60),(14,49),1.0)),kc1=(((12,66),(19,53),1.05),((6,60),(15,50),1.0)),kf0=(((-15,72),(-33,73),1.1),((-13,69),(-32,68),1.1)),kf1=(((-16,72),(-35,73),1.15),((-14,69),(-34,68),1.15)),
+  gu0=(((17,88),(23,110),1.0),((-14,88),(-23,109),1.0)),gu1=(((17,89),(22,113),1.0),((-14,89),(-22,112),1.0)),gt0=(((-10,86),(-22,94),1.1),((-6,84),(-16,92),1.0)),gt1=(((-14,70),(-32,64),1.15),((-12,68),(-31,60),1.1)),
+  gr0=(((9,64),(3,50),1.1),((4,62),(-6,50),1.0)),gr1=(((11,65),(5,51),1.1),((5,63),(-5,51),1.0)),tp0=(((-9,78),(-15,104),.9),((8,62),(6,46),1.0)))}
+POSE['up']={k:v for k,v in POSE['down'].items()}; POSE['up'].update(kf0=(((3,72),(-4,80),.9),)*2,kf1=(((3,72),(-4,81),.9),)*2,ma0=(((8,74),(6,86),1.0),((9,62),(4,56),1.0)),ma1=(((9,62),(4,56),1.0),((8,74),(6,86),1.0)),ma2=(((8,78),(8,92),1.0),((9,60),(5,54),1.0)),ma3=(((9,60),(5,54),1.0),((8,70),(10,80),1.0)),gt1=(((6,80),(0,90),1.0),)*2)
+def mus(g,nom,d='down',f=0,anda=False,at=-1,pose=None):
     """at: 0-3 = cuadros del puñetazo (carga, golpe, golpe, vuelta)"""
     S=FORMAS[nom]; K=S['k']; s=S['s']; fem=g=='f'; gig=K=='s10'; SK=S['sk']; I=np.zeros((H,W,3),np.uint8); A=np.zeros((H,W),bool)
     co,le,ld,bo=paso2(f) if anda else (0,0,0,0); b=math.sin(f*math.pi/4); lado=d=='left'; esp=d=='up'; fw=.86 if fem else 1.0
@@ -70,9 +81,10 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         t=np.zeros_like(I); 
         for q in range(5): t[M&(c==q)]=pal[q]
         return t,M
-    if d!='up': t,M=cola(); I[M]=t[M]; A|=M; edge()
+    inf=K=='inf'
+    if d!='up' and not inf: t,M=cola(); I[M]=t[M]; A|=M; edge()
     # ---------------------------------------------------------------- piernas
-    PT=AZU if gig else PV9
+    PT=AZU if gig else BLA9 if inf else PV9
     def pierna(sd,px,sube,ade):
         """sd: lado, px: x de la cadera, sube: altura del pie, ade: adelanto (perfil)"""
         a0=0; kx=px+sd*(3 if not lado else 0)-ade*.55; fx=px+sd*(5.5 if not lado else 0)-ade; up=sube*7
@@ -80,18 +92,19 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         BO=BOT if K!='s9c' else LIMA; fr=(LIMA if K=='s9' else VG if gig else VER)
         V(fx+(-4.5 if lado else sd*1.5),4.2+up,10.5 if lado else 8.6,4.8,BO,al_=a0); M=pol([(fx-6.6,17+up),(fx+6.6,17+up),(fx+6,4+up),(fx-6,4+up)],BO,a0)
         if gig: rs=pol([(fx-2+(-2 if lado else 0),17+up),(fx+1.4+(-2 if lado else 0),17+up),(fx+2+(-5 if lado else sd),2+up),(fx-1.8+(-5 if lado else sd),2+up)],fr,a0,borde=False)
-        else: ln([(fx+(-3 if lado else 0),17+up),(fx+(-5 if lado else sd),3+up)],PV9[1] if K=='s9c' else LIMA[3],1,None,a0)
-        su=(np.abs(yy-Y_(0.6+up,a0))<1.1)&A&(np.abs(xx-X_(fx-(4 if lado else 0)))<13*s); I[su]=LIMA[3] if K=='s9' else (232,236,240)
+        elif not inf: ln([(fx+(-3 if lado else 0),17+up),(fx+(-5 if lado else sd),3+up)],PV9[1] if K=='s9c' else LIMA[3],1,None,a0)
+        su=(np.abs(yy-Y_(0.6+up,a0))<1.1)&A&(np.abs(xx-X_(fx-(4 if lado else 0)))<13*s); I[su]=LIMA[3] if K=='s9' else BOT[3] if inf else (232,236,240)
         # pantalón ancho
         V(px+sd*1.2-ade*.2,36,13.8*fw,13.5,PT); V(kx,25+up*.5,13.4,11,PT)
         for q in ((-5,2),(1,-3),(5,3)): cur((kx+q[0]-3,31+up*.4),(kx+q[0],25+up*.5),(kx+q[0]+q[1],17+up*.6),PT[1],1,A)
         cur((kx-9,30+up*.4),(kx-7,23+up*.5),(kx-8,18+up*.6),PT[3],1,A)
-        pu=pol([(fx-8.6,17.5+up),(fx+8.6,17.5+up),(fx+9.4,12+up),(fx-9.4,12+up)],DOR if gig else (LIMA if K=='s9' else BOT),a0)
+        pu=pol([(fx-8.6,17.5+up),(fx+8.6,17.5+up),(fx+(8 if inf else 9.4),(8.5 if inf else 12)+up),(fx-(8 if inf else 9.4),(8.5 if inf else 12)+up)],DOR if gig else FAJ if inf else (LIMA if K=='s9' else BOT),a0)
         n=max(2,round(2.4*s)); 
         if gig: zig(bajo(pu,4),DOR[1],DOR[3],DOR[0])
+        elif inf: I[pu&(np.floor(yy)%3==0)]=FAJ[1]
         else: zig(pu,LIMA[2] if K=='s9' else BOT[2],LIMA[1] if K=='s9' else BOT[1],LIMA[0] if K=='s9' else BOT[3]); I[bajo(pu,1)]=NEG[1]
     if lado:
-        za=(6,13,13,8)[at] if at>=0 else 0
+        za=(6,13,13,8)[at] if at>=0 else dict(ma=10,kc=9,kf=14,gu=3,gt=11,gr=9,tp=0)[pose[:2]] if pose else 0
         pierna(1,1,le if anda else 0,-13*co if anda else -5-za); edge(1); pierna(-1,-1,ld if anda else 0,13*co if anda else 4+za)
     else:
         for sd,sb in ((-1,le),(1,ld)): pierna(sd,sd*12*(.95 if fem else 1),sb,0)
@@ -102,10 +115,11 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         pal=SK; V(u,v,9*r,8.4*r,pal)
         for i in range(4): V(u+(-5.4+i*3.6)*r,v-3.6*r,2.5*r,3.6*r,pal,borde=s>.8)
         V(u-sd*4.6*r,v+.4,4.2*r,2.5*r,pal,-sd*.4)
-        if not gig:   # nudillos negros
+        if not gig and not inf:   # nudillos negros
             for i in range(4): V(u+(-5.4+i*3.6)*r,v-1.2*r,1.5,1.7,NEG,borde=False)
     def muneca(u0,v0,u1,v1,r):
         """muñequera: aros"""
+        if inf: return
         n=5
         for i in range(n):
             t=i/(n-1); pal=(BOT if i%2==0 else MOR) if gig else (NEG if i%2==0 else BOT); V(u0+(u1-u0)*t,v0+(v1-v0)*t,r*(1.12 if i%2==0 else 1.02),1.9 if i%2==0 else 2.3,pal,borde=gig)
@@ -117,6 +131,12 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         else: (cu_,cv),(mu_,mv),r_={0:((an+7,63),(an+3,72),1.0),1:((an+1,66),(an-13,62),1.5),2:((an,65),(an-15,60),1.62),3:((an+4,60),(an+1,52),1.12)}[at]; cu_*=sd; mu_*=sd; h0=(sd*an,74.5)
         V((h0[0]+cu_)/2,(h0[1]+cv)/2,8.8*e,9.2*e,SK); V(cu_,cv,8.8*e,9*e,SK); V((cu_+mu_)/2,(cv+mv)/2,8.4*e*min(r_,1.2),8.4*e*min(r_,1.2),SK); V(*h0,ha,ha,SK)
         muneca(cu_*.4+mu_*.6,cv*.4+mv*.6,cu_*.12+mu_*.88,cv*.12+mv*.88,7.8*e*min(r_,1.25)); mano(mu_,mv,1.05*e*r_,-1 if lado else sd)
+    def posado(sd):
+        """brazo del Infinito en una pose"""
+        (cu_,cv),(mu_,mv),r_=POSE[d][pose][0 if sd<0 else 1]; e=1 if not fem else .84
+        if lado: h0=(1 if sd<0 else 3,75)
+        else: h0=(sd*an,74.5); cu_=sd*(an+cu_); mu_=sd*(an+mu_)
+        V((h0[0]+cu_)/2,(h0[1]+cv)/2,8.8*e,9.2*e,SK); V(cu_,cv,8.8*e,9*e,SK); V((cu_+mu_)/2,(cv+mv)/2,8.2*e*min(r_,1.2),8.2*e*min(r_,1.2),SK); V(*h0,ha,ha,SK); mano(mu_,mv,1.02*e*r_,-1 if lado else sd)
     def brazo(sd,sw=0,cap_=True):
         """sw: balanceo (perfil: adelante +; frente: sube)"""
         e=1 if not fem else .84
@@ -129,7 +149,8 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
     # ---------------------------------------------------------------- torso
     R=(lambda q:q) if not lado else (lambda q:q)
     if lado: 
-        if anda or at>=0: brazo(1,-co if anda else -.5); edge(1)
+        if pose: posado(1); edge(1)
+        elif anda or at>=0: brazo(1,-co if anda else -.5); edge(1)
         w0=(.98 if not fem else .9)
         T=[(-6,88),(8,88),(14,82),(16*w0,72),(13,60),(9,48),(10,42),(-10,42),(-10,50),(-13,60),(-17*w0,69),(-14,80)]
     else:
@@ -155,7 +176,13 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         for sd in (-1,1): V(sd*13*fw,74,11*fw,8.5,SK,cut=M,borde=False); V(sd*9*fw,60,8*fw,10,SK,sd*.2,cut=M,borde=False); cur((sd*3,82),(sd*18*fw,78),(sd*8,64),SK[1],1,M)
         ln([(0,84),(0,46)],SK[0],1,M)
     # ropa de arriba
-    if not gig:
+    if inf:
+        if fem:   # el pecho siempre tapado
+            TP=M&(yy>Y_(79))&(yy<Y_(62)) if not esp else M&(yy>Y_(74))&(yy<Y_(65)); I[TP]=FAJ[2]; I[TP&(xx<48-9*s)]=FAJ[3]; I[TP&(xx>48+13*s)]=FAJ[1]
+            if not esp:
+                for c_ in ([-8] if lado else [-9,9]): I[TP&(((xx-X_(c_))/(8*s))**2+((yy-Y_(71.5))/(6.5*s))**2<.8)]=FAJ[3]; I[TP&(((xx-X_(c_-2))/(3*s))**2+((yy-Y_(74))/(2*s))**2<1)]=FAJ[4]
+            I[bajo(TP,1)]=FAJ[1]; I[TP&~np.roll(TP,1,0)]=BLA9[3]
+    elif not gig:
         esc=(np.abs(xx-X_(-9 if lado else 0))<np.clip((Y_(50)-yy)*(.62 if not fem else .42),0,99)) if not esp else np.zeros((H,W),bool)
         CH=M&~esc&(yy>Y_(87)); t=(xx-48)/(24*s); k=np.full((H,W),2); k[t<-.45]=3; k[t>.45]=1; k[t>.95]=0
         for q in range(4): I[CH&(k==q)]=VER[q]
@@ -176,7 +203,9 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         TP=M&(yy>Y_(73))&(yy<Y_(65)); I[TP]=MOR[2]; I[TP&(xx<48-10)]=MOR[3]; I[TP&(xx>48+12)]=MOR[1]; I[bajo(TP,2)]=BOT[2]
     # ---------------------------------------------------------------- faldón y cinturón
     vi=(b*1.6 if not anda else co*2.2)
-    if gig:
+    if inf:   # faja azul enrollada
+        q=(11.8 if lado else 17.6*fw); c=pol([(-q,52.5),(q-(.8 if lado else 0),52.5),(q,42.5),(-q,42.5)],FAJ); I[c&(np.floor(yy)%3==0)]=FAJ[1]; I[c&~np.roll(c,1,0)]=FAJ[3]; I[bajo(c,1)]=FAJ[0]
+    elif gig:
         if lado: pan=[[(-11,45),(1,45),(-1+vi,28),(-17+vi,30)],[(0,45),(11,45),(18+vi,29),(0+vi,27)]]
         elif esp: pan=[[(-18*fw,45),(18*fw,45),(24+vi,30),(8+vi,27),(-8+vi,27),(-24+vi,30)]]
         else: pan=[[(1,45),(18*fw,45),(26*fw+vi,28),(14+vi,31),(5+vi,25)],[(-18*fw,45),(-3,45),(-5+vi,29),(-15+vi,26),(-26*fw+vi,30)]]
@@ -201,23 +230,32 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
         c=pol([(-(11.5 if lado else 17.5*fw),50),((11 if lado else 17.5*fw),50),((11 if lado else 18*fw),44),(-(11.5 if lado else 18*fw),44)],VER); I[c&(np.floor(xx/2)%3==0)]=NEG[2]; I[bajo(c,1)]=NEG[1]
         if not esp and K=='s9' or not esp: V(-9 if lado else 0,47,3.6 if lado else 5.4,5.2,NEG,br=False); V(-9 if lado else 0,47,2 if lado else 3.2,3,GRIS)
     pega=-1 if not esp else 1
-    if lado: golpe(-1) if at>=0 else brazo(-1,co if anda else b*.06)
-    else:
+    if pose:
+        if lado: posado(-1) if pose[:2] !='tp' else None
+        elif pose=='tp0': posado(-1)
+        else:
+            for sd in ((-1,1) if pose not in ('ma0','ma2') else (1,-1)): posado(sd)
+        if not lado:
+            for sd in (-1,1): V(sd*13*fw,83,8.5*fw,4.6,SK,sd*.42)
+    elif lado: golpe(-1) if at>=0 else brazo(-1,co if anda else b*.06)
+    if not lado and not pose:
         for sd in (-1,1):
             if at>=0 and sd==pega and esp: golpe(sd)
             elif at<0 or sd!=pega: brazo(sd,(sd*co if anda else b*.25))
-        if not gig:    # sisa del chaleco sobre el hombro
+        if inf:
+            for sd in (-1,1): V(sd*13*fw,83,8.5*fw,4.6,SK,sd*.42)
+        elif not gig:    # sisa del chaleco sobre el hombro
             for sd in (-1,1):
                 m_=pol([(sd*13*fw,87),(sd*(an-3),84.5),(sd*(an+1),76),(sd*(an-6),70),(sd*15*fw,74)],VER,luz=.25*sd,cut=A); I[m_&~(np.roll(m_,sd*2,1)&m_)&(yy>Y_(84))]=NEG[2] if sd<0 else NEG[2]
         # trapecios
         else:
             for sd in (-1,1): V(sd*14*fw,83.5,9.5*fw,5.2,SK,sd*.42)
-    if gig: V(0 if not lado else 1,88,8*fw,6,SK,borde=False)
+    if gig or inf: V(0 if not lado else 1,88,(8 if gig else 6.5)*fw,6,SK,borde=False)
     if at>=0 and d=='down': golpe(pega)
     edge()
     if gig and not esp:   # cicatrices (sin sangre)
         for u,v,x in ((-13,75,3),(9,69,-3),(16,63,2)) if not lado else ((-9,73,2),): ln([(u,v),(u+x,v-5)],GRIS[1],1,A)
-    if d=='up': t,m_=cola(); o=dil(m_,2); I[o]=OUT; A|=o; I[m_]=t[m_]; A|=m_
+    if d=='up' and not inf: t,m_=cola(); o=dil(m_,2); I[o]=OUT; A|=o; I[m_]=t[m_]; A|=m_
     # ---------------------------------------------------------------- cabeza del motor y pelo
     dyh=round(Y_(89)-52.5); B=body(g,'s7',d,'idle0'); HD=np.zeros((96,96),bool); HD[:54]=B[:54,:,3]>0; C_=B[...,:3].astype(int)
     esrc=np.zeros((96,96),bool); 
@@ -230,15 +268,28 @@ def mus(g,nom,d='down',f=0,anda=False,at=-1):
     if not esp:
         W_=(B[...,:3]==(255,255,255)).all(-1)&HD
         if gig: B[W_,:3]=(255,170,176)
-        ce=NEG[1] if not gig else (40,36,56)
+        ce=NEG[1] if not gig and not inf else (40,36,56) if gig else (74,42,18)
         if d=='down':
             for q in range(7): B[36+q//2,38+q,:3]=ce; B[37+q//2,38+q,:3]=ce; B[36+q//2,59-q,:3]=ce; B[37+q//2,59-q,:3]=ce
         else:
             for q in range(6): B[38-q//2,34+q,:3]=ce
-        if not gig:    # marcas negras de la cara
+        if not gig and not inf:    # marcas negras de la cara
             for (x,y) in ([(39,50),(57,50)] if d=='down' else [(42,50)]): B[y-1:y+3,x:x+2,:3]=NEG[1]; B[y-1,x,:3]=NEG[3]
         if K=='s9c' and d=='down': B[48:52,44:52,:3]=(92,28,34); B[49:51,45:51,:3]=(244,244,250)
     ys,xs=np.where(HD); yt=np.clip(ys+OY+dyh,0,H-1); I[yt,xs+OX]=B[ys,xs,:3]; A[yt,xs+OX]=True
+    if inf:
+        if pose and pose[:2]=='gr' and not esp:      # boca abierta del grito
+            x0,x1=(41,55) if d=='down' else (33,40); q=4 if pose=='gr0' else 6
+            for y in range(46,47+q):
+                for x in range(x0+(y in(46,46+q))*2,x1-(y in(46,46+q))*(2 if d=='down' else 1)):
+                    if B[y,x,3]: I[y+OY+dyh,x+OX]=(70,14,22) if y<46+q-1 else (150,48,56); 
+                    if B[y,x,3] and y==47 and x0+2<=x<x1-2: I[y+OY+dyh,x+OX]=(244,246,250)
+        if pose in ('tp0','gu0','gu1'):      # los brazos en alto, sueltos: el juego los pone por delante del pelo
+            I0,A0=I.copy(),A.copy(); A[:]=False
+            for sd in ((-1,) if lado else (1,) if pose=='tp0' else (-1,1)): posado(sd)
+            n_=A.copy(); o=dil(n_,2)&~n_; I[o]=OUT; mus.sobre=(I.copy(),(n_|o)&(yy<Y_(80))); I,A=I0,A0
+            I0,A0=I.copy(),A.copy(); A[:]=False; posado(1 if not lado else -1); n_=A.copy(); A|=A0; q=A0&~n_; I[q]=I0[q]; o=dil(n_)&~n_&(yy<Y_(78)); I[o]=OUT; A|=o
+        return I,A,dyh
     if d=='up':
         L=[((96-q[0][0],q[0][1]),(96-q[1][0],q[1][1]),q[2],-q[3],*q[4:]) for q in H9[S['pelo']]['a']+H9[S['pelo']]['b']]
         if K=='s9c': L+=[((48,44),(48,108),22,0,'lila'),((41,42),(32,96),16,-2,'lila'),((55,42),(64,96),16,2,'lila')]+[((40,26),(35,50),12,-2),((56,26),(61,50),12,2),((48,24),(48,58),14,0)]

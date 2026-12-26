@@ -4,7 +4,7 @@ botón que se guarda, formas que siguen bloqueadas y dibujo en el mundo (P.lnj, 
 import sys,json; from playwright.sync_api import sync_playwright
 JS=r"""async()=>{const P=G.P,o={fallos:[]},ok=(n,c,x)=>{o[n]=!!c;if(!c)o.fallos.push(n+(x?' '+x:''))},esp=m=>new Promise(r=>setTimeout(r,m)),D=c=>{const x=c.getContext('2d');return new Uint32Array(x.getImageData(0,0,c.width,c.height).data.buffer.slice(0))},dif=(a,b)=>{let n=0;for(let i=0;i<a.length;i++)if(a[i]!==b[i])n++;return n};
  closeModal();for(let i=0;i<16;i++){while(!lnjImg(i)||(LINAJE_HOJA[i]&&!lnjHoja(i)))await esp(20)}
- const VIVAS=LNV_F.map((q,i)=>q?i:-1).filter(i=>i>=0);ok('14 formas con el cuerpo del motor',VIVAS.length===14);
+ const VIVAS=LNV_F.map((q,i)=>q&&!LNJ[i].som?i:-1).filter(i=>i>=0);ok('14 formas con el cuerpo del motor',VIVAS.length===14);
  const base=normApp(P.app),mk=(g,bt,t,cos)=>({cls:'guerrero',app:normApp(Object.assign({},base,{g,bt,skin:bt%5})),gear:{weapon:t,head:t,body:t,legs:t,feet:t},cos:cos||{},key:'t'+g+bt+t+JSON.stringify(cos||{})});
  const fig=(i,g,s,own,dir,an,f)=>{const c=document.createElement('canvas');c.width=lnjW(i);c.height=lnjH(i);lnvFig(c.getContext('2d'),i,g,dir,lnvCuerpo(s,i,g,own,1,dir,an,f,1),0);return c};
  let mal=[],n=0;for(const i of VIVAS)for(const g of ['m','f'])for(let bt=0;bt<BODY_T[g].length;bt++){const s=mk(g,bt,6),own=(i+bt)&1,d=D(fig(i,g,s,own,'down','idle',0)),ec=C(EYEC[LNV_F[i].e])>>>0;let k=0;for(const v of d)if(v===ec)k++;n++;if(k<2)mal.push(i+g+bt+':'+k)}
