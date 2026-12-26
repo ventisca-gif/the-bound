@@ -27,6 +27,9 @@ def game_info():
     return build, ver, min_apk, cl
 
 
+PAQ_BW = ['v845a', 'v849a', 'v850a', 'v853a', 'v854a']   # datos de Bellwood que van en paquetes
+
+
 def paquetes(html):
     """8.26 · juego en paquetes: saca de la página las hojas de los enemigos (PX3_SRC) y las deja en update/*.pak, un
     paquete por archivo de datos de src/. Así una tanda nueva no obliga a bajar otra vez las anteriores. El nombre lleva
@@ -35,14 +38,34 @@ def paquetes(html):
     def saca(m):
         D[m.group(2) or m.group(3)] = base64.b64decode(m.group(4)); return m.group(1) + '@?' + (m.group(2) or m.group(3)) + "'"
     t = re.sub(r"(PX3_SRC(?:\.(\w+)|\['([^']+)'\])=\{[^{}]*?\bsrc:')data:image/webp;base64,([A-Za-z0-9+/=]+)'", saca, t)
-    lista = []
+    lista = []; T, V = {}, {}   # lo que se cambia en la página, en una sola pasada
     for f in sorted(glob.glob(os.path.join(ROOT, 'src', '*_data*.js'))):
         ids = [a or b for a, b in re.findall(r"^PX3_SRC(?:\.(\w+)|\['([^']+)'\]) = \{", open(f, encoding='utf-8').read(), re.M)]
         if not ids: continue
         ix, blob = {}, b''
-        for i in ids: ix[i] = [len(blob), len(D[i])]; blob += D.pop(i); assert t.count("'@?" + i + "'") == 1, i; t = t.replace("'@?" + i + "'", "'@%d'" % len(lista))
+        for i in ids: ix[i] = [len(blob), len(D[i])]; blob += D.pop(i); T[i] = "'@%d'" % len(lista)
         j = json.dumps(ix, ensure_ascii=False, separators=(',', ':')).encode('utf-8'); b = b'TBPK' + struct.pack('<I', len(j)) + j + blob; h = hashlib.sha256(b).hexdigest()
         lista.append(({'f': 'enemigos-%s.pak' % h[:12], 'n': len(b), 'h': h}, b))
+    # 8.53: también las hojas del Transmutador y los dibujos de Bellwood, con «@<paquete>:<número>» (la miniatura y los iconos se quedan dentro)
+    # el móvil acepta 40 paquetes como mucho: las hojas del Transmutador van de cuatro en cuatro
+    H = sorted(glob.glob(os.path.join(ROOT, 'src', '*_transmutador_zz_*_hoja*.js')))
+    for G in [H[i:i + 4] for i in range(0, len(H), 4)] + [[f] for v in PAQ_BW for f in glob.glob(os.path.join(ROOT, 'src', '*_%s_*data.js' % v))]:
+        U = []
+        for f in G:
+            s = open(f, encoding='utf-8').read(); U += re.findall(r'\bsrc: ?"data:image/webp;base64,([A-Za-z0-9+/=]+)"', s) if '_hoja' in f else [u for u in re.findall(r'"data:image/webp;base64,([A-Za-z0-9+/=]+)"', s) if len(u) > 8000]
+        ix, blob = {}, b''; assert U, G
+        for k, u in enumerate(dict.fromkeys(U)):
+            b = base64.b64decode(u); ix[str(k)] = [len(blob), len(b)]; blob += b; V[u] = '@%d:%d' % (len(lista), k)
+        j = json.dumps(ix, separators=(',', ':')).encode('utf-8'); b = b'TBPK' + struct.pack('<I', len(j)) + j + blob; h = hashlib.sha256(b).hexdigest()
+        lista.append(({'f': 'enemigos-%s.pak' % h[:12], 'n': len(b), 'h': h}, b))
+    assert len(lista) <= 40, 'demasiados paquetes'
+    n = [0, set()]
+    def pon(m): n[0] += 1; return T[m.group(1)]
+    t = re.sub(r"'@\?([^']+)'", pon, t); assert n[0] == len(T)
+    def uri(m):
+        if m.group(1) in V: n[1].add(m.group(1)); return V[m.group(1)]
+        return m.group(0)
+    t = re.sub(r'data:image/webp;base64,([A-Za-z0-9+/=]+)', uri, t); assert len(n[1]) == len(V), 'dibujos que no están en la página'
     if D or '@?' in t: raise SystemExit('Hojas sin paquete: ' + ', '.join(D))
     assert lista and t.count('const UPD_PACKS=[];') == 1
     return t.replace('const UPD_PACKS=[];', 'const UPD_PACKS=' + json.dumps([p for p, _ in lista]) + ';').encode('utf-8'), lista

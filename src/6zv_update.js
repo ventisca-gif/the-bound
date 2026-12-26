@@ -4891,6 +4891,7 @@ async function pkFetch(p, prog) {
 }
 // bytes de un dibujo; null = el paquete aún no ha llegado
 async function pkRead(i, id) { const p = UPD_PACKS[i]; if (!p || !PK.ok[i]) return null; const v = PK.mem[p.h] ? PK.mem[p.h][id] : await updIdbGet(pkKey(p.h) + '/' + id); if (!v) throw new Error('falta ' + id); return v; }
+const pkFalta = src => typeof src === 'string' && src[0] === '@' && !PK.ok[src.slice(1).split(':')[0]];   // 8.53: su paquete aún no ha llegado
 async function pkEnsure() {
   if (PK.run || !UPD_PACKS.length) return; PK.run = 1; clearTimeout(PK.tm); let bad = 0;
   for (let i = 0; i < UPD_PACKS.length; i++) { if (PK.ok[i]) continue; const p = UPD_PACKS[i];

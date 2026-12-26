@@ -9,7 +9,7 @@ const TMJ = {}, TMJ_MAX = 7e6;   // forma → hoja; tope de píxeles recortados 
 function tmjDef(form, S, o) { const h = TMJ[form] = { form, S, bm: null, st: 0, lu: 0, fr: new Map(), px: 0, fw: 150, fh: 136, ax: 75, ay: 125, paso: 5, fps: 7, shR: 11, mini: new Image(), ...o }; h.hgt = o.hgt || Math.round(-S.f.c_idle_0_0[5] / 2) + 6; h.mini.src = S.mini; return h; }
 function tmjDe(P) { return tmActive(P) || (P && P.type === 'remote' && P.tmf) ? TMJ[tmFormId(P)] : null; }
 function tmIco(form, k) { return (TMJ[form] ? TMJ[form].S : NUH_SRC[form]).ic[k]; }
-function tmjLoad(h) { h.lu = performance.now(); if (h.st) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
+function tmjLoad(h) { h.lu = performance.now(); if (h.st || pkFalta(h.S.src)) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
 function tmjFree(h) { if (h.st !== 2) return; if (h.bm.close) h.bm.close(); h.bm = null; h.st = 0; h.fr.clear(); h.px = 0; }
 function tmjFrame(h, k) { let c = h.fr.get(k); if (c) return c; const f = h.S.f[k]; if (!f || !h.bm) return null; const [v, g] = px3Cv(f[2], f[3]); if (f[6]) { g.translate(f[2], 0); g.scale(-1, 1); } g.drawImage(h.bm, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]);
   while (h.px > TMJ_MAX) { const [a, b] = h.fr.entries().next().value; h.fr.delete(a); h.px -= b.width * b.height; } h.fr.set(k, v); h.px += f[2] * f[3]; return v; }

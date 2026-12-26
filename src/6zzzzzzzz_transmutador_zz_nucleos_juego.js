@@ -4,7 +4,7 @@
 // las formas inútiles: diferencia tendrán pero todas sirven por su escalado». El dibujo sale de tools/art/nucleos y lo mueve
 // 6zzzzzzzz_transmutador_zz_a_hojas.js. Los ataques duran 10 cuadros: el golpe cae cuando el dibujo lo enseña.
 // ============================================================
-{ const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort((a, b) => (/^(x\d|vuelo)$/.test(a) - /^(x\d|vuelo)$/.test(b)) || (a < b ? -1 : 1));   // las de nivel 300 al final: el número de las de siempre no cambia online
+{ const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk' && a !== 'nada').sort((a, b) => (/^(x\d|vuelo)$/.test(a) - /^(x\d|vuelo)$/.test(b)) || (a < b ? -1 : 1));   // las de nivel 300 al final: el número de las de siempre no cambia online
     tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, lejos: nujLejos, ...o }); };
   def('pequena', { shR: 4, paso: 1.8, cara: 0, basico: ['golpe', [0, 5], 5, 36, 14], bucle: ['tm_pequena_focus', 'enfoque', 3, 5] });
   def('insecto', { shR: 8, fps: 13, cara: 24, basico: ['golpe', [0, 5], 5, 38, 14] });
