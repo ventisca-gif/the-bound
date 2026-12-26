@@ -1,14 +1,14 @@
 {
- "build": 469,
- "ver": "8.47",
+ "build": 470,
+ "ver": "8.48",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 93176348,
- "sha256": "05a5be9007d2ce0a55247a05c549566431bf344db920c52b8e07ec24ea2f8697",
+ "size": 96818615,
+ "sha256": "de56537078b035d9c827061076f7210858a270819cfb1493580e61c39c01a22d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 64556696,
- "gzSha256": "49f0a7143df7439937afbb2e0bd3e4cbc0975e9d0736d894b3d1d0b05f42c562",
+ "gzSize": 67278538,
+ "gzSha256": "7e367f531cad93703ef8a9022bddd4917ffcce1905e19fe001d4476aef5cef34",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -69,16 +69,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🌿 Forma nueva del Transmutador: Zarzal, a nivel 150 (sección 2 del dial). Una planta de brazos largos que anda sobre sus raíces; es la cuarta forma que más daño hace.",
-   "💥 Cuatro técnicas: Brazos látigo (dos golpes, el segundo acerca al enemigo), Esferas explosivas (lanza las esferas azules de sus hombros), Enredadera (atrapa a todos los de cerca) y Zarzas gigantes.",
-   "☀️ Pasiva Savia: +15 % a los enemigos atrapados y, de día al aire libre, se cura poco a poco.",
-   "⌚ El aviso de secretos ya no tapa el dial del Brazalete."
+   "🐺 Transmutador: forma nueva Lobezno (nivel 200). Garras desgarradoras, Aullido sónico con la boca abierta, A cuatro patas (salta sobre la presa y luego corre un 40 % más) y Luna llena. Es la quinta que más daño hace y la segunda que más vida da.",
+   "🌵 Bellwood crece: al sur del bosque está el Desierto de Bellwood, con un pueblo del viejo Oeste, tipis, mesetas, un oasis, un salar, un pozo que cura gratis y escorpiones de nivel 14.",
+   "🎵 Bellwood tiene música propia: una canción para la ciudad de día, otra para la noche, otra para el bosque y el cráter y otra para el castillo. Sigue el volumen de música de Opciones.",
+   "🗺️ Bellwood sale en el atlas, con su dibujo, cómo llegar y la flecha al aeropuerto de Albor."
   ],
   "en": [
-   "🌿 New Transmuter form: Bramble, at level 150 (section 2 of the dial). A long-armed plant that walks on its roots; it is the fourth strongest form in damage.",
-   "💥 Four techniques: Whip arms (two hits, the second pulls the enemy in), Explosive orbs (throws the blue orbs from its shoulders), Creeping vines (traps everyone nearby) and Giant brambles.",
-   "☀️ Sap passive: +15% to trapped enemies and, by day outdoors, it heals little by little.",
-   "⌚ The secrets notice no longer covers the Bracelet dial."
+   "🐺 Transmuter: new Wolfling form (level 200). Rending claws, Sonic howl with its mouth wide open, On all fours (it leaps at its prey and then runs 40% faster) and Full moon. It is fifth in damage and second in extra health.",
+   "🌵 Bellwood grows: south of the forest lies the Bellwood Desert, with an Old West town, tepees, mesas, an oasis, a salt flat, a well that heals for free and level 14 scorpions.",
+   "🎵 Bellwood has its own music: one song for the city by day, one for the night, one for the forest and the crater, and one for the castle. It follows the music volume in Options.",
+   "🗺️ Bellwood is on the atlas, with its picture, how to get there and the arrow to Albor Airport."
   ]
  }
 }

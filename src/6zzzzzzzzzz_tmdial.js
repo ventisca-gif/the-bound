@@ -48,7 +48,7 @@
   `;
   document.head.append(style);
   // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 6
-  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4] }, N = 6;
+  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5] }, N = 6;
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -56,7 +56,7 @@
   function recorta(cv, k = 1) { const w = cv.width, h = cv.height, d = cv.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, w, h).data; let x0 = w, x1 = 0, y0 = h, y1 = 0; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 40) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     if (x1 <= x0) return cv; const W = x1 - x0 + 1, H = y1 - y0 + 1, o = mkCanvas(W * k, H * k), g = o.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(cv, x0, y0, W, H, 0, 0, W * k, H * k); return o; }
   // cara de cada forma: [centro x, arriba y, lado] en fracciones del retrato
-  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5] };
+  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5] };
   // secciones del dial: 1 las siete de siempre, 2 las que piden nivel
   const SEC = [TM_FORM_IDS.filter(k => !TM_FORMS[k].lv), TM_FORM_IDS.filter(k => TM_FORMS[k].lv)];
   let selected = 0, giro = 0, sec = 0, RET = {};

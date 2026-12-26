@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre once formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between eleven forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre doce formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between twelve forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -183,6 +183,19 @@ const TM_FORMS = {
       { n: ['Esferas explosivas', 'Explosive orbs'], ico: 'esferas', cd: 7, mp: 0.08, m: 1.15, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_esferas') },
       { n: ['Enredadera', 'Creeping vines'], ico: 'enredadera', cd: 12, mp: 0.1, m: 2.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_enredadera') },
       { n: ['Zarzas gigantes', 'Giant brambles'], ico: 'zarzas', cd: 14, mp: 0.12, m: 2.4, sim: { k: 'nova', hits: 2 }, run: c => c.extra('nu_zarzas') }
+    ]
+  },
+  // 8.48: hombre lobo; la segunda que más vida da y corre a cuatro patas
+  lobezno: {
+    n: ['Lobezno', 'Wolfling'], role: ['Garras y aullido', 'Claws and howl'], gem: ['#26367e', '#dce9ff'], col: '#7da4f0', lv: 200,
+    pas: [['Sed de caza', 'Thirst for the hunt'], ['con menos de media vida pega +15 % y se regenera poco a poco. Cada enemigo que cae le devuelve un 3 % de la vida.', 'below half health it deals +15% and regenerates little by little. Every enemy that falls gives back 3% of its health.']],
+    buff: g => ({ atk: tmLerp(0.10, 0.27, g), def: tmLerp(0.12, 0.26, g), hp: tmLerp(0.36, 0.55, g), spd: 0.05 }), armor: 0.26,
+    punch: 1.05,
+    techs: [
+      { n: ['Garras desgarradoras', 'Rending claws'], ico: 'desgarro', cd: 5, mp: 0.06, m: 1.2, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_desgarro') },
+      { n: ['Aullido sónico', 'Sonic howl'], ico: 'aullido', cd: 9, mp: 0.09, m: 1.05, sim: { k: 'slash', hits: 3 }, run: c => c.extra('nu_aullido') },
+      { n: ['A cuatro patas', 'On all fours'], ico: 'caceria', cd: 11, mp: 0.08, m: 2.8, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_caceria') },
+      { n: ['Luna llena', 'Full moon'], ico: 'luna', cd: 16, mp: 0.12, m: 3.2, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_luna') }
     ]
   }
 };
