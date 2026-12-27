@@ -255,6 +255,19 @@ const TM_FORMS = {
       { n: ['Súper rayo', 'Super bolt'], ico: 'superrayo', cd: 14, mp: 0.13, m: 1.1, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_superrayo') },
       { n: ['Golpe sísmico verde', 'Green quake'], ico: 'ondas', cd: 11, mp: 0.11, m: 1.75, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_ondas') }
     ]
+  },
+  // 8.56: el de los muchos ojos (Ventisca: «top 2.5 en fuerza y top 4 en vida»). Aún no hay manera de conseguirlo: sale en la 2.ª página del dial (…_v856_vigia.js)
+  vigia: {
+    n: ['Vigía', 'Watcher'], role: ['Mil miradas', 'A thousand gazes'], gem: ['#4a3410', '#a4f060'], col: '#8fe03a', adn: 'mision',
+    pas: [['Ojos por todas partes', 'Eyes everywhere'], ['ve a los enemigos cercanos aunque estén detrás de árboles o muros, y los golpes por la espalda le hacen un 25 % menos.', 'it sees nearby enemies even behind trees or walls, and hits from behind deal 25% less damage.']],
+    buff: g => ({ atk: tmLerp(0.12, 0.32, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.365, 0.535, g), spd: 0 }), armor: 0.24,
+    punch: 1.12,
+    techs: [
+      { n: ['Rayo del pecho', 'Chest ray'], ico: 'pecho', cd: 8, mp: 0.08, m: 1.05, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_pecho') },
+      { n: ['Lluvia de miradas', 'Rain of gazes'], ico: 'lluvia', cd: 9, mp: 0.09, m: 0.8, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_lluvia') },
+      { n: ['Mirada helada', 'Freezing gaze'], ico: 'helada', cd: 12, mp: 0.1, m: 3.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_helada') },
+      { n: ['Ojo por ojo', 'Eye for an eye'], ico: 'ojoxojo', cd: 15, mp: 0.11, m: 3.8, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_ojoxojo') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
