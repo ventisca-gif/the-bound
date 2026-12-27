@@ -5,7 +5,7 @@ const ATLAS_LAYERS = {
   sea: { title: ['Bajo el mar', 'Under the sea'], y: 446, h: 154, colors: ['#0f2d4b', '#87cfec'], backdrop: ['#102e4f', '#081422'] },
   veil: { title: ['Dimensiones', 'Dimensions'], y: 600, h: 154, colors: ['#040407', '#c1b0da'], backdrop: ['#08070d', '#020204'] },
 };
-const ATLAS_W = 1220, ATLAS_H = 754;
+const ATLAS_W = 1220, ATLAS_H = 754, ATLAS_WX = { v: ATLAS_W };   // v: ancho de la carta (los mapas de cada edición pueden ampliarlo)
 const ATLAS_PLACES = {
   // capa, posición y tamaño en la carta, destino desde el que se accede
   cielo: ['sky', 138, 34, 196, 104, 'world'],
@@ -118,7 +118,7 @@ function atlasOpenDetail(id) {
 function atlasRender(B) {
   const places = MAPW_LIST.filter(e => ATLAS_PLACES[e.id]);
   const countries = MAPW_LIST.filter(e => !ATLAS_PLACES[e.id]);
-  const chartWidth = places.some(e => ATLAS_PLACES[e.id][1] > 800) ? ATLAS_W : 800;
+  const chartWidth = places.some(e => ATLAS_PLACES[e.id][1] > 800) ? ATLAS_WX.v : 800;
   const atlasTitle = L2('Tierras del Vínculo', 'Lands of the Bound');
   const options = entries => entries.map(e => `<option value="${e.id}">${esc(atlasName(e))}</option>`).join('');
   B.innerHTML = `<div class="frame atlas">
