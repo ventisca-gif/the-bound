@@ -63,7 +63,7 @@ with sync_playwright() as p:
     entra('es'); print('nivel máximo', pg.evaluate('MAXLV'), 'topes', pg.evaluate("['tala','mineria','pesca'].map(j => [j, jobCap(j), jobCap(j) + 30 - 10 * (mastRank(j) || 0)])"))
     play = pg.evaluate("!MAPW_LIST.some(e => e.id === 'dawn')")
     for lv in (74, 114, 122, 134):
-        pg.evaluate("""lv => { const P = G.P; P.lv = MAXLV; calcStats(P); P.hp = P.S.maxhp; for (const j of ['tala', 'mineria', 'pesca']) { P.jobs[j].lv = lv; const id = Object.keys(ITEMS).filter(k => ITEMS[k].t === 'tool' && ITEMS[k].tool === j && (ITEMS[k].lv || 1) <= P.lv).sort((a, b) => ITEMS[b].power - ITEMS[a].power)[0]; giveItem(id, 1); P.tEq[j] = id; } }""", lv)
+        pg.evaluate("""lv => { const P = G.P; P.lv = MAXLV; calcStats(P); P.hp = P.S.maxhp; for (const j of ['tala', 'mineria', 'pesca']) { P.jobs[j].lv = lv; const id = Object.keys(ITEMS).filter(k => ITEMS[k].t === 'tool' && ITEMS[k].tool === j && (ITEMS[k].lv || 1) <= P.lv && RECIPES.some(r => r.out === k)).sort((a, b) => ITEMS[b].power - ITEMS[a].power)[0]; giveItem(id, 1); P.tEq[j] = id; } }""", lv)
         pg.evaluate('qhOpen()'); pg.wait_for_timeout(400); pg.evaluate("document.querySelector('#modal .qhjobs').scrollIntoView()"); pg.wait_for_timeout(300); shot('menu_oficio_%d' % lv)
         tx = pg.evaluate("document.querySelector('#modal .qhjobs').innerText + ' ' + (document.querySelector('#modal .q3arm') || {}).innerText"); print('oficio', lv, tx[:900].replace(chr(10), ' / '))
         mal = [w for w in ('Dawn', 'Coralita', 'Nacarita', 'Piedra del Mar', 'Palma de Coral', 'Coralino', 'Foosha', 'Bellwood', 'Japón', 'Grand Line', 'Skypiea') if w in tx]
