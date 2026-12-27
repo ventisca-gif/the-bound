@@ -1,14 +1,14 @@
 {
- "build": 475,
- "ver": "8.53",
- "date": "2026-12-26",
+ "build": 476,
+ "ver": "8.54",
+ "date": "2026-12-27",
  "file": "thebound.html",
- "size": 87306004,
- "sha256": "d3e1bf34b959fbd6e717151f1396b1b2ca3fbceaa6bdbd4de197b40829b49b2d",
+ "size": 89911176,
+ "sha256": "a8c5f7a50df2da98c972da8dc3fe76516f30bd25a16dee4f0dd1ef8ff61a32fa",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 59902161,
- "gzSha256": "4dda5ef0ae235a28bfaacb6bb4ee8fb8f13eb295750657d5c63bb96c77850d2c",
+ "gzSize": 61804061,
+ "gzSha256": "452bf3ab3183b5b6d659fd40f0fdd0f9d6aa28f9a6db6c7427bbebe22491bb67",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -81,6 +81,11 @@
    "h": "bf4caf6d95208f68bcb86b0b2a0fd0a5b9f68d3de49418e9e34224be19f514be"
   },
   {
+   "f": "enemigos-5692571a4653.pak",
+   "n": 797696,
+   "h": "5692571a46530073b8f4a7591a4e1673c854bc8375125c5fd23d97e0af824b23"
+  },
+  {
    "f": "enemigos-ccfd237c33ca.pak",
    "n": 2042533,
    "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
@@ -91,14 +96,19 @@
    "h": "9bdc6272e313ebc1f886da9574d9c014642adf231c01ad2cf4f8bcbc78cf90a1"
   },
   {
-   "f": "enemigos-311c2b84d037.pak",
-   "n": 2371543,
-   "h": "311c2b84d037ef20b4fa5e89cafd75a908d9b7e4ad84e6bed03ffb373d306ed7"
+   "f": "enemigos-da1485cf5370.pak",
+   "n": 2886413,
+   "h": "da1485cf53701ed5a58f490ae4b3abc4d3b72cce8cdad346536e305200de9320"
   },
   {
-   "f": "enemigos-73f83fc3f060.pak",
-   "n": 2082393,
-   "h": "73f83fc3f060df0a08e3a9c7822a5107497a05c013eae28e9d6f9d67f91d0c11"
+   "f": "enemigos-873fb7089730.pak",
+   "n": 2135052,
+   "h": "873fb7089730f39a9bf53ce9b23e26c9c7fd3a560378c2b40a1b69bc15983895"
+  },
+  {
+   "f": "enemigos-f9a3b7746839.pak",
+   "n": 1495538,
+   "h": "f9a3b7746839be1ebb52f5b3df69c309d9a39623fc15540390d7e83f7d6477e5"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -129,28 +139,20 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Bellwood crece hacia el oeste, junto al bosque: el Valle de Bellwood, con la Academia de Magia, la Torre Bellwood, la calle GAMES y un lago. Se puede entrar en la Academia, en la torre y en los recreativos.",
-   "Se nada en el lago, y casi todas las formas del Transmutador nadan con su propia animación. Ascua se apaga y Coloso se hunde.",
-   "Sumérgete desde el muelle: en el fondo del lago viven criaturas de nivel 47-48 y un jefe nuevo de nivel 50, el Leviacoraza, con cinco ataques. Puede soltar su perla.",
-   "Abisal saca la cola en el agua: nada mucho más rápido y gana Instinto del mar (+18 % de ataque y +12 % de defensa). También en el Fondo Marino y en Nerea.",
-   "Mapa nuevo al sur del valle: el Pantano de Bellwood, con Amasijos de nivel 45 y la cabaña de Mamá Odile.",
-   "Cinco acertijos por el mapa, con premio una vez al día; si resuelves los cinco, hay otro más.",
-   "Ropa de robot: casco puntiagudo, coraza, piernas y botas. Los robots del bosque sueltan una pieza que no tengas el 5 % de las veces.",
-   "Transmutador: botón «Escáner» en el dial, en forma humana. Un barrido amarillo marca a los enemigos cercanos y abre su ficha; también puedes buscar a cualquiera por su nombre.",
-   "La hoguera del bosque tiene ahora su claro de tierra.",
-   "Arreglado: varios efectos de las formas no se veían, como la transparencia del Espectro, el Rastreador bajo tierra, la bola gigante del Bólido y el salto del Coloso."
+   "Brazalete: las 16 formas caben ya en una sola página del dial, con mejoras propias que se compran con sus puntos: rayo que apuntas con el brazo, onda verde que te salva de morir, más batería, cambio rápido e imán de ADN. Tiene su maestría, del 0 al 30.",
+   "Forma nueva: Momia (nivel 270). Larga y estirada, esquiva uno de cada cinco golpes y enreda, frena y atrapa. Tres técnicas más a nivel 350, 360 y 370.",
+   "Forma nueva: Frankenstein (nivel 400), la que más daño hace. Carga sus puños de electricidad verde, lanza rayos y golpea el suelo. Tres técnicas más a nivel 410, 420 y 430.",
+   "Misión de la gran pirámide, en el desierto de Bellwood: cinco salas que se superan con formas distintas (Coloso, Ascua, Abisal y la Forma pequeña) y una jefa nueva, la Momia Escarlata.",
+   "Misión del castillo de la tormenta, en el bosque de Bellwood: tres salas de puzles para reunir a Frankenstein y despertarlo con un rayo.",
+   "El dial explica cómo conseguir cada forma, y un botón de flecha te guía hasta las que te faltan. El escáner marca con una flecha al enemigo que buscas y enseña su nivel y el tuyo."
   ],
   "en": [
-   "Bellwood grows to the west, by the forest: Bellwood Valley, with the Academy of Magic, Bellwood Tower, GAMES street and a lake. You can enter the Academy, the tower and the arcade.",
-   "You can swim in the lake, and almost every Transmuter form swims with its own animation. Ember goes out and Colossus sinks.",
-   "Dive from the dock: level 47-48 creatures live on the lake bed, along with a new level 50 boss, the Leviashell, with five attacks. It can drop its pearl.",
-   "Abyssal grows its tail in water: it swims much faster and gains Sea instinct (+18% attack and +12% defense). In the Seabed and Nerea too.",
-   "New map south of the valley: Bellwood Swamp, with level 45 Tangles and Mama Odile's cabin.",
-   "Five puzzles around the map, each with a prize once a day; solve all five and there is one more.",
-   "Robot outfit: pointed helmet, chestplate, legs and boots. The forest robots drop a piece you do not have 5% of the time.",
-   "Transmuter: \"Scanner\" button in the dial, in human form. A yellow sweep marks nearby enemies and opens their file; you can also search any enemy by name.",
-   "The forest campfire now sits in its own dirt clearing.",
-   "Fixed: several form effects were not showing, such as Specter's transparency, Tracker underground, Bolide's giant ball and Colossus's jump."
+   "Bracelet: all 16 forms now fit on a single dial page, with its own upgrades bought with its points: a ray you aim with your arm, a green wave that saves you from death, more battery, quick change and a DNA magnet. It has its own mastery, from 0 to 30.",
+   "New form: Mummy (level 270). Long and stretched, it dodges one hit in five and entangles, slows and traps. Three more techniques at level 350, 360 and 370.",
+   "New form: Frankenstein (level 400), the one that deals the most damage. It charges its fists with green electricity, throws bolts and pounds the ground. Three more techniques at level 410, 420 and 430.",
+   "Quest of the great pyramid, in the Bellwood desert: five rooms cleared with different forms (Colossus, Ember, Abyssal and the Small form) and a new boss, the Scarlet Mummy.",
+   "Quest of the storm castle, in the Bellwood forest: three puzzle rooms to gather Frankenstein and awaken him with a bolt of lightning.",
+   "The dial explains how to get each form, and an arrow button guides you to the ones you are missing. The scanner points an arrow at the enemy you look for and shows its level and yours."
   ]
  }
 }
