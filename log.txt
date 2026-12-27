@@ -1,0 +1,51 @@
+version v1.0.105 · Oficios claros
+cerezo [149, 29]
+aviso: 🎉 Hoy hay festival en los pueblos: habla con cualquier aldeano · 🌸 Este árbol es de adorno: no se puede talar. El más cercano para ti: Roble (Tierras de Arxar · a 15 pasos). · La flecha dorada te lleva a: Roble
+texto: ⚒ Oficios · 0/59 (Empieza por Tala, Minería y Pesca)
+🪓 Tala 6
+Hacha de Cobre
+
+✅ Puedes ahora: Roble Tierras de Arxar · a 15 pasos
+
+🔒 Después: Pino
+✖ Tala 8 (tienes 6) · ✔ Hacha de Cobre
+
+➜ Llévame
+🔍 Más
+⛏ Minería 3
+Pico de Cobre
+
+✅ Puedes ahora: Cobre Costa Coral · a 102 pasos
+
+🔒 Después: Hierro
+✖ Minería 8 (tienes 3) · ✔ Pico de Cobre
+
+➜ Llévame
+🔍 Más
+🎣 Pesca 3
+Caña de Cobre
+
+✅ Puedes ahora: Sardina Tierras de Arxar · a 26 pasos
+
+🔒 Después: Lubina, Salmón
+✖ Pesca 8 (tienes 3) · ✔ Caña de
+botones cortados: []
+tala [{"t": "Roble", "loc": [128, 136], "m": "world"}, 7, {"llega": 5, "apagada_a": 55}, "trabaja tala", 2]
+mineria [{"t": "Cobre", "loc": [123, 172], "m": "world"}, 7, {"llega": 5, "apagada_a": 29}, "trabaja mineria", 2]
+pesca [{"t": "Orilla para pescar: Carpa", "loc": [131, 167], "m": "world"}, 7, {"llega": 5, "apagada_a": 64}, "pesca", "pescando"]
+botones ['➜ Llévame → Orco · con ruta', '➜ Llévame → Guardián Astado · con ruta', '➜ Llévame → Oso Pardo · con ruta', '➜ Llévame a la Herrería → Herrería · con ruta', '➜ Llévame → Roble · con ruta', '🔍 Más → abre', '➜ Llévame → Cobre · con ruta', '🔍 Más → abre', '➜ Llévame → Orilla para pescar: Carpa · con ruta', '🔍 Más → abre']
+en desbordados 0
+pt desbordados 0
+ja desbordados 0
+tr desbordados 0
+fr desbordados 0
+de desbordados 0
+nivel máximo 600 topes [['tala', 120, 150], ['mineria', 120, 150], ['pesca', 120, 150]]
+oficio 74 ⚒ Oficios · 0/59 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 74 / Hacha de Coralita /  / ✅ Puedes ahora: Sombra Valle Cristalino · a 235 pasos /  / 🔒 Después: Árbol Nube / ✖ Tala 78 (tienes 74) · ✔ Hacha de Coralita /  / ➜ Llévame / 🔍 Más / ⛏ Minería 74 / Pico de Coralita /  / ✅ Puedes ahora: Eclipsita Isla Brasa · a 58 pasos /  / 🔒 Después: Aurorita / ✖ Minería 78 (tienes 74) · ✔ Pico de Coralita /  / ➜ Llévame / 🔍 Más / 🎣 Pesca 74 / Caña de Coralita /  / ✅ Puedes ahora: Cría de Leviatán, Pez Dragón, Atún Real Valle de Albor · a 32 pasos /  / 🔒 Después: Corvina, Lenguado / ✖ Pesca 78 (tienes 74) · ✔ Caña de Coralita /  / ➜ Llévame / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ Yelmo de la Aurora Divina · ✖ Coraza de la Aurora Divina · ✖ Grebas de la Aurora Divina · ✖ Botas de la Aurora Divina /  / Para todo te falta: /  / Sedalita 0/56 / Minería: ve
+oficio 114 ⚒ Oficios · 0/59 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 114 / Hacha de Coralita /  / ✅ Puedes ahora: Sombra Valle Cristalino · a 235 pasos /  / ⭐ Mejor: Árbol del Telar El Continente del Velo Roto /  / 🔒 Después: Árbol de Algodón / ✖ Tala 116 (tienes 114) · ✔ Hacha de Coralita /  / ➜ Llévame / ⭐ Árbol del Telar / 🔍 Más / ⛏ Minería 114 / Pico de Coralita /  / ✅ Puedes ahora: Eclipsita Isla Brasa · a 58 pasos /  / ⭐ Mejor: Tejedita El Continente del Velo Roto /  / 🔒 Después: Hebrita / ✖ Minería 116 (tienes 114) · ✔ Pico de Coralita /  / ➜ Llévame / ⭐ Tejedita / 🔍 Más / 🎣 Pesca 114 / Caña de Coralita /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / 🔒 Después: Pez Hilo / ✖ Pesca 116 (tienes 114) · ✔ Caña de Coralita /  / ➜ Llévame / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ Yelmo de la Aurora Divina · ✖ Coraza 
+oficio 122 ⚒ Oficios · 3/59 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 122 / Hacha de Coralita /  / ✅ Puedes ahora: Sauce Hilandero Tierras Tejidas · a 207 pasos /  / 🔒 Después: Roble de Ovillos / ✖ Tala 128 (tienes 122) · ✔ Hacha de Coralita /  / ⭐ Entrena la maestría con Sauce la Leñadora en Aldea Albor: siguiente rango con Tala 40, 15,000 de oro, 20 Tronco de Ébano (+10 al tope, hasta 150). /  / ➜ Llévame / ⭐ Maestría / 🔍 Más / ⛏ Minería 122 / Pico de Coralita /  / ✅ Puedes ahora: Tintolita Tierras Tejidas · a 171 pasos /  / 🔒 Después: Plata de Huso / ✖ Minería 128 (tienes 122) · ✔ Pico de Coralita /  / ⭐ Entrena la maestría con Brok Picahondo en Ciudadela de Arxar: siguiente rango con Minería 40, 15,000 de oro, 20 Mineral de Oro (+10 al tope, hasta 150). /  / ➜ Llévame / ⭐ Maestría / 🔍 Más / 🎣 Pesca 122 / Caña de Coralita /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / ⭐ Mejor: Carpa de Tinte Tierras Tejidas /  / 🔒 Despu
+mejor pez → ['Orilla para pescar: Carpa de Tinte', 'world', True]
+oficio 134 ⚒ Oficios · 3/59 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 134 / Hacha de Coralita /  / ✅ Puedes ahora: Ceiba de Seda Tierras Tejidas · a 233 pasos /  / ➜ Llévame / 🔍 Más / ⛏ Minería 134 / Pico de Coralita /  / ✅ Puedes ahora: Sedalita Tierras Tejidas · a 232 pasos /  / ➜ Llévame / 🔍 Más / 🎣 Pesca 134 / Caña de Coralita /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / ⭐ Mejor: Koi de Seda Tierras Tejidas /  / ➜ Llévame / ⭐ Koi de Seda / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ Yelmo de la Aurora Divina · ✖ Coraza de la Aurora Divina · ✖ Grebas de la Aurora Divina · ✖ Botas de la Aurora Divina /  / Para todo te falta: /  / Sedalita 0/56 / Minería: vetas de Sedalita / ➜ Llévame / Engranaje de la Rueca 0/8 / Jefe: La Rueca Desbocada · mundo / ➜ Llévame / Hebra del Silencio 0/4 / Jefe: La Hilandera Muda · mundo
+mejor pez → ['Orilla para pescar: Koi de Seda', 'world', True]
+errores []
+FALLOS ["Play anuncia ['Coralita'] con oficio 74", "Play anuncia ['Coralita'] con oficio 114", "Play anuncia ['Coralita'] con oficio 122", "Play anuncia ['Coralita'] con oficio 134"]
