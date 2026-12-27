@@ -1,14 +1,14 @@
 {
- "build": 478,
- "ver": "8.56",
+ "build": 479,
+ "ver": "8.57",
  "date": "2026-12-27",
  "file": "thebound.html",
- "size": 90086191,
- "sha256": "9da2b542b3225a7b52ab2e0d77e89f777fe410160c125e41a10510233d6fe9a4",
+ "size": 90119765,
+ "sha256": "e9d4cc67def7e7a312e022068fb5efaf48c979e168a113622b97b85e2233e770",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61910671,
- "gzSha256": "5bae6f075e5569369105daf067ac362665ffb220e8df6a5a3eeb737bce8d0a02",
+ "gzSize": 61930391,
+ "gzSha256": "2565d2be1551adb272917f2ed3e8d2e4aac25fca32976faedddb8100ceadb285",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -139,16 +139,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Combo de formas del Transmutador: usa una técnica, cambia de forma antes de 8 segundos y la siguiente hace un 30 % más de daño y suelta un torbellino de las dos formas. Ascua y Céfiro juntas hacen un tornado de fuego.",
-   "Brazalete loco: muy de vez en cuando te transforma en otra de tus formas, con un 25 % más de daño y la batería llena. Se puede apagar en el dial, en «Mejoras».",
-   "El dial tiene una segunda página con Vigía, la forma de los muchos ojos. Todavía está bloqueada: no hay manera de conseguirla por ahora.",
-   "Arreglado: la Arqueóloga del desierto de Bellwood ya no está encajada en su sitio."
+   "Oficios claros: ▦ Atajos › ¿Qué hago ahora? te dice en pocas líneas qué puedes talar, picar o pescar ahora, a cuántos pasos está, y qué nivel o herramienta te falta para lo siguiente.",
+   "«Llévame» ya solo te lleva a árboles, vetas y orillas que puedes usar. La flecha no se apaga hasta que estás al lado, y una flechita dorada marca el árbol o la veta.",
+   "Si un árbol es de adorno o aún no puedes con él, el juego te dice el motivo exacto y dónde conseguir la herramienta.",
+   "Tu armadura: los materiales de las cuatro piezas van sumados en una sola lista, cada uno con su flecha.",
+   "Arreglado: la flecha ya lleva al aeropuerto, al barco o a la entrada cuando el sitio está en otro país o mapa. Antes no salía nada."
   ],
   "en": [
-   "Transmuter form combo: use a technique, change form within 8 seconds and the next one deals 30% more damage and releases a whirlwind of both forms. Ember and Zephyr together make a fire tornado.",
-   "Crazy Bracelet: very rarely it turns you into another of your forms, with 25% more damage and a full battery. You can turn it off on the dial, under “Upgrades”.",
-   "The dial has a second page with Watcher, the form with many eyes. It is still locked: there is no way to get it for now.",
-   "Fixed: the Archaeologist in the Bellwood desert is no longer stuck in her spot."
+   "Clear jobs: ▦ Shortcuts › What do I do now? tells you in a few lines what you can chop, mine or fish now, how many steps away it is, and which level or tool you need for the next one.",
+   "\"Take me\" now only leads to trees, veins and shores you can use. The arrow stays on until you are right next to it, and a small golden arrow marks the tree or vein.",
+   "If a tree is decorative or you can't handle it yet, the game tells you exactly why and where to get the tool.",
+   "Your armour: the materials for all four pieces are added up in one list, each with its own arrow.",
+   "Fixed: the arrow now leads to the airport, ship or entrance when the place is in another country or map. Before, nothing showed up."
   ]
  }
 }

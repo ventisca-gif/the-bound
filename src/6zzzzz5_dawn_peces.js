@@ -29,10 +29,4 @@ hookAround('pickFish', function (next, hab) { if (hab === 'dawn' && Math.random(
     if (ok.length) { const maxT = Math.max(...ok.map(f => f[2])); return choiceW(new RNG((Math.random() * 1e9) | 0), ok.map(f => ({ f, w: f[2] === maxT ? 1 : 2 }))).f; } }
   return next(hab); });
 
-// «¿Qué hago ahora?» / guía de oficios: la flecha «Árbol/Veta para tu nivel» solo miraba el nivel de oficio y podía
-// llevarte a un recurso que tu herramienta no puede recoger. Ahora mira también la herramienta.
-if (typeof JOB_GUIDE !== 'undefined') {
-  const can = (job, t) => { const b = bestTool(job) || 0; return b > 0 && toolNeed(job, t) <= b; };
-  if (JOB_GUIDE.tala) JOB_GUIDE.tala.find = () => oLoc(nearObj(['tree'], o => o.st !== 'stump' && RESLV[WOODT[o.sp] || 1] <= jlv('tala') && can('tala', WOODT[o.sp] || 1)), L2('Árbol para tu nivel', 'Tree for your level'));
-  if (JOB_GUIDE.mineria) JOB_GUIDE.mineria.find = () => oLoc(nearObj(['ore'], o => o.st !== 'dep' && RESLV[o.tier || 1] <= jlv('mineria') && can('mineria', o.tier || 1)), L2('Veta para tu nivel', 'Vein for your level'));
-}
+// La flecha de Tala, Minería y Pesca se decide desde la 8.57 en …_v857_oficios.js (ofxPlan).

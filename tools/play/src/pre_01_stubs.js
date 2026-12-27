@@ -22,6 +22,8 @@ function tmFormName() { return ""; }   // 6zzzzzzzz_transmutador_play.js
 function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 // variables de archivos quitados: quedan sin valor (undefined)
 var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
+var BZ;   // 6zzzzzzzz_transmutador_zz_v855_brazalete.js
+var C1;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v855c_castillo.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
