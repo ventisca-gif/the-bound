@@ -1,14 +1,14 @@
 {
- "build": 474,
- "ver": "8.52",
+ "build": 475,
+ "ver": "8.53",
  "date": "2026-12-26",
  "file": "thebound.html",
- "size": 103517388,
- "sha256": "7f263bfa51b87e8f0210f00a309a3dd0c358b17521038c1e50c637658043a2ec",
+ "size": 87306004,
+ "sha256": "d3e1bf34b959fbd6e717151f1396b1b2ca3fbceaa6bdbd4de197b40829b49b2d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 72209157,
- "gzSha256": "24b58ab74dcb23a265bfa27e3c922487b9d365af5321d14915207ec255a7e447",
+ "gzSize": 59902161,
+ "gzSha256": "4dda5ef0ae235a28bfaacb6bb4ee8fb8f13eb295750657d5c63bb96c77850d2c",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -74,27 +74,83 @@
    "f": "enemigos-611dba4d3b8a.pak",
    "n": 52659,
    "h": "611dba4d3b8a04777f53ce12937fa9f4d4be0d153df1f967b0a5a7aaec1b6904"
+  },
+  {
+   "f": "enemigos-bf4caf6d9520.pak",
+   "n": 268403,
+   "h": "bf4caf6d95208f68bcb86b0b2a0fd0a5b9f68d3de49418e9e34224be19f514be"
+  },
+  {
+   "f": "enemigos-ccfd237c33ca.pak",
+   "n": 2042533,
+   "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
+  },
+  {
+   "f": "enemigos-9bdc6272e313.pak",
+   "n": 1721170,
+   "h": "9bdc6272e313ebc1f886da9574d9c014642adf231c01ad2cf4f8bcbc78cf90a1"
+  },
+  {
+   "f": "enemigos-311c2b84d037.pak",
+   "n": 2371543,
+   "h": "311c2b84d037ef20b4fa5e89cafd75a908d9b7e4ad84e6bed03ffb373d306ed7"
+  },
+  {
+   "f": "enemigos-73f83fc3f060.pak",
+   "n": 2082393,
+   "h": "73f83fc3f060df0a08e3a9c7822a5107497a05c013eae28e9d6f9d67f91d0c11"
+  },
+  {
+   "f": "enemigos-108401ac28f2.pak",
+   "n": 3021146,
+   "h": "108401ac28f2aef5c64062093afe4a60594fb930601fe80ce1d53b8b8ee62e71"
+  },
+  {
+   "f": "enemigos-fe3855654157.pak",
+   "n": 285371,
+   "h": "fe38556541573b559c504d0868debf0452af2de4f7e4db32b33f017956baacd4"
+  },
+  {
+   "f": "enemigos-6f1f792b811e.pak",
+   "n": 145074,
+   "h": "6f1f792b811ef16b10f881214fc6911d6b5705430314ce5ca9ac2af0b936ee4a"
+  },
+  {
+   "f": "enemigos-97dccba2d197.pak",
+   "n": 685144,
+   "h": "97dccba2d1978b3cab9a8a3cefc5673627d6300b2ec6714f22790a375e830283"
+  },
+  {
+   "f": "enemigos-63a37049ca75.pak",
+   "n": 2241183,
+   "h": "63a37049ca75417dad10ed885042ec7e7b3865cc23a63ab28bb76a5c84f842cd"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Transmutador: al nivel 300 cada forma aprende tres técnicas nuevas, animadas y algo más fuertes. Son 42 y ninguna se repite.",
-   "Ascua ya vuela: arranca una roca, se sube y la impulsa con sus llamas. En el mundo cruza agua y barrancos.",
-   "Prisma saca de sus manos un escudo, una navaja y un martillo de cristal; Coloso da un salto gigante y choca sus cuatro puños; Céfiro suelta un ciclón; Espectro se mete en un portal…",
-   "Nuevo botón «Mi set» en el dial ⌚: pon y quita las técnicas que quieras en las casillas de siempre. Cada forma guarda su set.",
-   "La Supernova del Titán Astral ahora se llama Explosión estelar, para que no se llame igual que la de Ascua.",
-   "Bellwood crece: sigue andando hacia el este por las calles del sur y llegas al barrio residencial, con trece casas, jardines, piscinas y un parque con estanque.",
-   "Se entra en ocho sitios distintos por dentro: la casa de los Parker (y el cuarto de Danny), la casa moderna, la de la abuela Rose, la cocina de los Miller, una sala de juegos, el estudio de música y el taller de Gus. Con vecinos y cosas que tocar."
+   "Bellwood crece hacia el oeste, junto al bosque: el Valle de Bellwood, con la Academia de Magia, la Torre Bellwood, la calle GAMES y un lago. Se puede entrar en la Academia, en la torre y en los recreativos.",
+   "Se nada en el lago, y casi todas las formas del Transmutador nadan con su propia animación. Ascua se apaga y Coloso se hunde.",
+   "Sumérgete desde el muelle: en el fondo del lago viven criaturas de nivel 47-48 y un jefe nuevo de nivel 50, el Leviacoraza, con cinco ataques. Puede soltar su perla.",
+   "Abisal saca la cola en el agua: nada mucho más rápido y gana Instinto del mar (+18 % de ataque y +12 % de defensa). También en el Fondo Marino y en Nerea.",
+   "Mapa nuevo al sur del valle: el Pantano de Bellwood, con Amasijos de nivel 45 y la cabaña de Mamá Odile.",
+   "Cinco acertijos por el mapa, con premio una vez al día; si resuelves los cinco, hay otro más.",
+   "Ropa de robot: casco puntiagudo, coraza, piernas y botas. Los robots del bosque sueltan una pieza que no tengas el 5 % de las veces.",
+   "Transmutador: botón «Escáner» en el dial, en forma humana. Un barrido amarillo marca a los enemigos cercanos y abre su ficha; también puedes buscar a cualquiera por su nombre.",
+   "La hoguera del bosque tiene ahora su claro de tierra.",
+   "Arreglado: varios efectos de las formas no se veían, como la transparencia del Espectro, el Rastreador bajo tierra, la bola gigante del Bólido y el salto del Coloso."
   ],
   "en": [
-   "Transmuter: at level 300 each form learns three new animated techniques, a bit stronger. There are 42 and none is repeated.",
-   "Ember now flies: it rips out a rock, hops on and pushes it with its flames. In the world it crosses water and cliffs.",
-   "Prism forms a crystal shield, blade and hammer in its hands; Colossus makes a giant leap and clashes its four fists; Zephyr releases a cyclone; Specter steps through a portal…",
-   "New “My set” button on the ⌚ dial: place and remove the techniques you want in the usual slots. Each form keeps its own set.",
-   "The Astral Titan's Supernova is now called Stellar burst, so it no longer shares its name with Ember's.",
-   "Bellwood grows: keep walking east along the southern streets and you reach the residential area, with thirteen houses, gardens, pools and a pond park.",
-   "Eight different interiors to enter: the Parkers' house (and Danny's room), the modern house, Grandma Rose's, the Millers' kitchen, a game room, the music studio and Gus's workshop. With neighbors and things to use."
+   "Bellwood grows to the west, by the forest: Bellwood Valley, with the Academy of Magic, Bellwood Tower, GAMES street and a lake. You can enter the Academy, the tower and the arcade.",
+   "You can swim in the lake, and almost every Transmuter form swims with its own animation. Ember goes out and Colossus sinks.",
+   "Dive from the dock: level 47-48 creatures live on the lake bed, along with a new level 50 boss, the Leviashell, with five attacks. It can drop its pearl.",
+   "Abyssal grows its tail in water: it swims much faster and gains Sea instinct (+18% attack and +12% defense). In the Seabed and Nerea too.",
+   "New map south of the valley: Bellwood Swamp, with level 45 Tangles and Mama Odile's cabin.",
+   "Five puzzles around the map, each with a prize once a day; solve all five and there is one more.",
+   "Robot outfit: pointed helmet, chestplate, legs and boots. The forest robots drop a piece you do not have 5% of the time.",
+   "Transmuter: \"Scanner\" button in the dial, in human form. A yellow sweep marks nearby enemies and opens their file; you can also search any enemy by name.",
+   "The forest campfire now sits in its own dirt clearing.",
+   "Fixed: several form effects were not showing, such as Specter's transparency, Tracker underground, Bolide's giant ball and Colossus's jump."
   ]
  }
 }
