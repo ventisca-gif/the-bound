@@ -21,6 +21,7 @@ with sync_playwright() as p:
     def shot(n): pg.screenshot(path=os.path.join(out, n + '.png'))
     def entra(lang):
         pg.goto(url + '?lang=' + lang); pg.wait_for_timeout(3000)
+        pg.evaluate("localStorage.clear()"); pg.goto('about:blank'); pg.goto(url + '?lang=' + lang); pg.wait_for_timeout(3000)   # ranuras de partida vacías
         pg.evaluate("localStorage.setItem('thebound.seen', String(GAME_BUILD))")
         pg.tap('#tNew'); pg.wait_for_timeout(500); pg.fill('#ccName', 'Prueba'); pg.tap('#ccGo'); pg.wait_for_timeout(1500); pg.tap('#introOk'); pg.wait_for_timeout(1500); pg.evaluate(PREP)
     entra('es'); print('version', pg.evaluate("document.querySelector('.tfoot').textContent"))
