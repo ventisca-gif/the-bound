@@ -187,7 +187,7 @@ function hbSetup() { const bar = $('#hotbar'); if (!bar || $('#hbAxe')) return;
 #hotbar .hb{position:relative}#hotbar .hb .pcd{position:absolute;inset:0;border-radius:inherit;background:conic-gradient(rgba(0,0,0,.65) var(--a),transparent 0);display:flex;align-items:center;justify-content:center;color:#fff;font:bold 1em Verdana,sans-serif;text-shadow:0 1px 0 #000;pointer-events:none}
 @media (orientation:landscape){body.hb8 #hotbar{transform:translateX(calc(-50% - 4.6em))}}@media (orientation:portrait){body.hb8 #hotbar .hb{width:2.6em;height:2.6em}}
 .slot .teq{position:absolute;top:1px;right:3px;color:#7aff8a;font:bold 10px Verdana,sans-serif;text-shadow:0 1px 0 #000;pointer-events:none}`; document.head.appendChild(st); }
-V33_TICKS.push(() => { const P = G.P; if (!P || !$('#hbAxe')) return; if (HB2.mig !== P) { HB2.mig = P; tEqMigrate(); } HB2.t++; if (HB2.t % 4 === 0) { try { HB2.near.tala = !!(eqTool('tala') && hbFindRes('tala')); HB2.near.mineria = !!(eqTool('mineria') && hbFindRes('mineria')); HB2.near.pesca = !!(eqTool('pesca') && !P.fishing && hbFindWater()); } catch (e) { } }
+V33_TICKS.push(() => { const P = G.P; if (!P || !$('#hbAxe')) return; if (HB2.mig !== P) { HB2.mig = P; tEqMigrate(); } HB2.t++; if (HB2.t % 4 === 0) { try { for (const j of ['tala', 'mineria']) HB2.near[j] = !!(eqTool(j) && ofxUsable(j, hbFindRes(j))); HB2.near.pesca = !!(eqTool('pesca') && !P.fishing && hbFindWater()); } catch (e) { } }
   hbRefresh(); hbCdTick(); });
 // teclado (PC): Z hacha · X pico · C caña · V casilla libre
 document.addEventListener('keydown', e => { if (!G.P || e.repeat || /INPUT|TEXTAREA/.test((e.target && e.target.tagName) || '')) return; if (!$('#hbAxe')) return;

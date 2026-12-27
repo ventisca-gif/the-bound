@@ -39,13 +39,7 @@ function ocAdvice(job) { const P = G.P, J = P.jobs[job] || { lv: 1 }, cap = jobC
   if (J.lv >= cap && mastRank(job) < 3) { const l = ocMasteryLine(job); if (l && !out.some(x => x.includes(l))) out.push('⭐ ' + L2('Has llegado al tope. ', 'You reached the cap. ') + l); const M = ocMaster(job); if (M) wp = M.wp; }
   return { lines: out, wp }; }
 
-// ---------- 2) avisos al recolectar ----------
-hookBefore('hbGather', function (job) { try { const P = G.P;
-    if (P && !P.dead && !P.job && !P.fishing && (job === 'tala' || job === 'mineria') && eqTool(job)) { const o = hbFindRes(job);
-      if (o) { const tier = job === 'tala' ? WOODT[o.sp] : o.tier, need = RESLV[tier] || 999, lv = (P.jobs[job] || { lv: 1 }).lv, cap = jobCap(job);
-        if (lv < need) { toast(L2('Requiere ', 'Requires ') + JOBS[job].n + L2(' nivel ', ' level ') + need + (need > cap ? ' · ' + L2(`tu tope es ${cap}: `, `your cap is ${cap}: `) + ocMasteryLine(job) : ''), 'warn', need > cap ? 6 : 3); return HOOK_SKIP; }
-        const nt = toolNeed(job, tier); if (bestTool(job) < nt) { const id = ocTool(job, nt), I = id && ITEMS[id];
-          toast(L2('Necesitas ', 'You need ') + (I ? I.n : L2('una herramienta mejor', 'a better tool')) + L2(` (potencia ${nt})`, ` (power ${nt})`) + (I && P.lv < (I.lv || 1) ? L2(`: pide nivel de personaje ${I.lv}`, `: needs character level ${I.lv}`) : I ? L2(': fabrícala en la Herrería', ': craft it at the Forge') : ''), 'warn', 4); return HOOK_SKIP; } } } } catch (e) { } });
+// ---------- 2) avisos al recolectar: desde la 8.57 en …_v857_oficios.js (ofxWhy) ----------
 
 // ---------- 3) aviso al llegar al tope ----------
 hookAround('gainJobXp', function (next, job, ...rest) { const P = G.P, J = P && P.jobs && P.jobs[job], before = J ? J.lv : 0; const r = next(job, ...rest);
