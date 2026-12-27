@@ -75,8 +75,8 @@ function ofxShores(M, filas) { let S = OFX.idx.get(M); if (!S) OFX.idx.set(M, S 
   return H.out; }
 // se prepara poco a poco mientras juegas (3 filas por tic), para que el menú abra al momento la primera vez
 let ofxW = 0; V33_TICKS.push(() => { const W = G.world; if (ofxW > 2 || !W || !G.P || G.P.ghost || !G.map || (typeof svOn === 'function' && svOn())) return; if (ofxW === 0) { ofxNodes(W, 'tala'); ofxW = 1; } else if (ofxW === 1) { ofxNodes(W, 'mineria'); ofxW = 2; } else { ofxShores(W, 3); if (OFX.idx.get(W).sh.y >= W.h - 1) ofxW = 3; } });
-function ofxFish(M) { if (!M.isWorld && !FISH_MAP[M.id]) return null; const [px, py] = ofxFrom(M), S = ofxShores(M); let best = null;
-  for (const h in S) { const pool = ofxPool(h); if (!pool.length) continue; const t = Math.max(...pool.map(f => f[2])); const w = M.w, lim = best ? best.d + (t - best.tier) * 400 : Infinity;   // un tier más compensa 25 casillas
+function ofxFish(M, solo) { if (!M.isWorld && !FISH_MAP[M.id]) return null; const [px, py] = ofxFrom(M), S = ofxShores(M); let best = null;
+  for (const h in S) { if (solo && h !== solo) continue; const pool = ofxPool(h); if (!pool.length) continue; const t = Math.max(...pool.map(f => f[2])); const w = M.w, lim = best ? best.d + (t - best.tier) * 400 : Infinity;   // un tier más compensa 25 casillas
     const b = ofxPick(S[h], i => dist2((i % w) * 16 + 8, ((i / w) | 0) * 16 + 8, px, py), (i, d) => { const x = i % w, y = (i / w) | 0; if (d > lim * lim) return { d: Infinity }; return !ofxDanger(M, x, y) && ofxFree(M, x, y) && ofxOpen(M, x, y) && { loc: [x, y], tier: t, hab: h, pool, d: Math.sqrt(d) }; }, 40);
     if (b && b.loc && (!best || b.d < lim)) best = b; }
   return best; }
@@ -84,15 +84,24 @@ function ofxFish(M) { if (!M.isWorld && !FISH_MAP[M.id]) return null; const [px,
 // ---------- plan de un oficio: a qué ir ahora, qué viene después y qué falta ----------
 const OFX_AWAY = { 12: 'cielo', 13: 'reino_celeste', 14: 'velo_roto', 15: 'lima_norte', 16: 'cusco', 17: 'mexico', 18: 'velo_roto', 23: 'dawn', 24: 'dawn', 25: 'dawn' };
 const ofxMapN = id => { const e = MAPW_LIST.find(e => e.id === id); return e ? e.n : id; };
+const ofxMapOk = m => m === 'world' || MAPW_LIST.some(e => e.id === m);
+// dónde está el agua de ese pez: el mundo, o un país que exista en esta edición (la de Play no tiene Japón ni el Mar de Dawn)
+function ofxHabMap(h) { const S = ofxShores(G.world); return S[h] && S[h].length ? 'world' : Object.keys(FISH_MAP).find(m => FISH_MAP[m] === h && ofxMapOk(m)) || null; }
+// ¿hay algo de ese tier en esta edición del juego? Si no, el menú no lo anuncia
+function ofxHas(job, t) { const H = OFX.has = OFX.has || {}, k = job + t; if (H[k] === undefined) H[k] = job === 'pesca' ? FISH.some(f => f[2] === t && f[3].some(ofxHabMap)) : !!(ofxNodes(G.world, job)[t] || []).length || !!OFX_AWAY[t] && ofxMapOk(OFX_AWAY[t]); return H[k]; }
+// el mejor pez que ya puedes sacar, si no está en la orilla de al lado
+function ofxFishTop(now) { const L = [...new Set(FISH.flatMap(f => f[3]))].map(h => { const p = ofxPool(h); return { h, t: p.length ? Math.max(...p.map(f => f[2])) : 0, p }; }).filter(q => q.t > (now ? now.tier : 0)).map(q => (q.m = ofxHabMap(q.h), q)).filter(q => q.m && q.m !== curMapId() || q.m === 'world')
+    .sort((a, b) => b.t - a.t || (b.m === 'world') - (a.m === 'world'));
+  for (const q of L) { const M = G.maps[q.m], n = M && M.ter ? ofxFish(M, q.h) : null; if (q.m === 'world' && !n) continue; return { loc: n ? n.loc : [1, 1], q: n ? 0 : 1, m: q.m, t: q.p.filter(f => f[2] === q.t).map(f => f[1]).slice(0, 2).join(', ') }; } return null; }
 function ofxPlan(job) { const M = G.map, W = G.world, P = G.P, lv = ofxLv(job), out = { job, lv, tool: eqTool(job), power: bestTool(job), now: null, next: 0, away: 0 };
-  const T_ = Object.keys(RESLV).map(Number).filter(t => t > 0 && t <= 25), ok = T_.filter(t => ofxNeed(job, t).ok);
+  const T_ = Object.keys(RESLV).map(Number).filter(t => t > 0 && t <= 25 && ofxHas(job, t)), ok = T_.filter(t => ofxNeed(job, t).ok);
   out.can = ok; out.next = T_.find(t => !ofxNeed(job, t).ok) || 0;
   if (!out.power) return out;
-  if (job === 'pesca') { const here = M && M !== W ? ofxFish(M) : null; out.now = here ? Object.assign(here, { m: M.id }) : Object.assign(ofxFish(W) || { none: 1 }, { m: 'world' }); if (out.now.none) out.now = null; return out; }
+  if (job === 'pesca') { const here = M && M !== W ? ofxFish(M) : null; out.now = here ? Object.assign(here, { m: M.id }) : Object.assign(ofxFish(W) || { none: 1 }, { m: 'world' }); if (out.now.none) out.now = null; out.top = ofxFishTop(out.now); return out; }
   const maps = M && M !== W && M.objs ? [M, W] : [W];
   for (const Q of maps) { for (let i = ok.length - 1; i >= 0 && !out.now; i--) { const n = ofxNearest(Q, job, ok[i]); if (n) { n.m = Q.isWorld ? 'world' : Q.id; out.now = n; } } if (out.now) break; }
   if (!out.now) for (let i = ok.length - 1; i >= 0 && !out.now; i--) { const n = ofxNearest(W, job, ok[i], true); if (n) { n.m = 'world'; out.now = n; } }
-  const top = ok[ok.length - 1]; if (top && OFX_AWAY[top] && (!out.now || out.now.tier < top) && curMapId() !== OFX_AWAY[top] && typeof MAPW_LIST.find(e => e.id === OFX_AWAY[top]) === 'object') out.away = top;
+  const top = ok[ok.length - 1]; if (top && OFX_AWAY[top] && (!out.now || out.now.tier < top) && curMapId() !== OFX_AWAY[top] && ofxMapOk(OFX_AWAY[top])) out.away = top;
   return out; }
 function ofxNowName(pl) { const n = pl.now; if (!n) return ''; return pl.job === 'pesca' ? n.pool.slice().sort((a, b) => b[2] - a[2]).map(f => f[1]).slice(0, 3).join(', ') : ofxResName(pl.job, n.tier, n.o); }
 function ofxWhere(n) { const cur = curMapId(), R = n.m === 'world' ? regionAt(n.loc[0], n.loc[1]) : null, st = Math.max(1, Math.round(Math.hypot(n.loc[0] - G.P.x / 16, n.loc[1] - G.P.y / 16)));
@@ -119,7 +128,7 @@ hookAfter('setWp', (r, d) => { const P = G.P, w = P && P.wp; OFX.mark = null; if
 // recurso usable que alcanza la casilla ahora mismo
 function ofxHere(job) { if (job === 'pesca') return hbFindWater(); if (job === 'tala' || job === 'mineria') { const o = hbFindRes(job); return o && ofxUsable(job, o) ? o : null; } const P = G.P, w = P.wp; return w && Math.hypot(P.x / 16 - w.x - 0.5, P.y / 16 - w.y - 0.5) < 1.6 ? 1 : null; }
 // el destino era «en ese mapa»: ya dentro, el sitio exacto más cercano
-function ofxResolve(w) { const M = G.map, q = w.q; w.q = 0; let n = null; if (w.j) { n = ofxNearest(M, w.j, q, true); if (n) OFX.mark = { o: n.o, m: w.m, t: G.t + 600 }; } else { const [px, py] = ofxFrom(M), L = (M.camps || []).filter(c => c.mob === q).sort((a, b) => dist2(a.x * 16, a.y * 16, px, py) - dist2(b.x * 16, b.y * 16, px, py)); if (L[0]) n = { loc: [L[0].x, L[0].y] }; }
+function ofxResolve(w) { const M = G.map, q = w.q; w.q = 0; let n = null; if (w.j === 'pesca') n = ofxFish(M); else if (w.j) { n = ofxNearest(M, w.j, q, true); if (n) OFX.mark = { o: n.o, m: w.m, t: G.t + 600 }; } else { const [px, py] = ofxFrom(M), L = (M.camps || []).filter(c => c.mob === q).sort((a, b) => dist2(a.x * 16, a.y * 16, px, py) - dist2(b.x * 16, b.y * 16, px, py)); if (L[0]) n = { loc: [L[0].x, L[0].y] }; }
   if (n) { w.x = n.loc[0]; w.y = n.loc[1]; } else { G.P.wp = null; toast('🧭 ' + w.t + ': ' + ofxMapN(w.m), 'info', 4); } markDirty(); return !!n; }
 hookAround('guideTarget', next => { const P = G.P, w = P && P.wp; if (w && w.q && curMapId() === w.m && !G.fading && !ofxResolve(w)) return next(); if (!w || !w.j || curMapId() !== w.m) return next();
   if (Math.hypot(P.x / 16 - w.x, P.y / 16 - w.y) < 4 && G.frame !== OFX.fr) { OFX.fr = G.frame; const h = ofxHere(w.j); if (h) { const t = w.t, j = w.j; P.wp = null; markDirty(); if (h.k) OFX.mark = { o: h, m: w.m, t: G.t + 20 };
@@ -173,7 +182,7 @@ hookAfter('itemSources', (out, id) => { if (!Array.isArray(out) || !out.length |
     const k = mobs.find(k => t.includes(MOBS[k].n) && !t.startsWith('👹') && !t.startsWith(OFX_PRE().boss)); if (k) { const w = ofxMob(k); if (w) { d = { loc: w.loc, m: w.m, t: w.t, q: w.q }; r = w.hard ? 3 : 0; if (w.hard) t += ' · 🔒 ' + L2(`nivel ${MOBS[k].lv[0]}`, `level ${MOBS[k].lv[0]}`); } return [r, i, x ? [t, d, x] : [t, d]]; }
     if (t.startsWith(OFX_PRE().boss)) { const b = Object.keys(BOSSES).find(b => typeof BOSSES[b].n === 'string' && t.includes(BOSSES[b].n)); const hard = b && (BOSSES[b].lv || 0) > G.P.lv + 5; if (b) { let w = null; try { w = bossWhere(b); } catch (e) { } if (w && w.loc) d = { loc: w.loc, m: w.m || 'world', t: BOSSES[b].n }; } if (hard) t += ' · 🔒 ' + L2(`nivel ${BOSSES[b].lv}`, `level ${BOSSES[b].lv}`); return [hard ? 3 : 2, i, x ? [t, d, x] : [t, d]]; }
     return [OFX_PRE().shop.some(p => t.startsWith(p)) ? 1 : 2, i, s]; });
-  S.sort((a, b) => a[0] - b[0] || a[1] - b[1]); return S.map(q => q[2]); });
+  S.sort((a, b) => a[0] - b[0] || a[1] - b[1]); return S.map(q => q[2]).filter(s => !(s[1] && OFX_SEA.includes(s[1].m) && !ofxMapOk(s[1].m))); });   // sin sitios que no existen en esta edición
 
 // ---------- ▦ Atajos › ¿Qué hago ahora?: oficios y armadura en pocas líneas ----------
 function ofxCard(k) { const P = G.P, pl = ofxPlan(k), J = P.jobs[k] || { lv: 1, xp: 0 }, cap = jobCap(k), pct = J.lv >= cap ? 100 : Math.min(100, Math.round((J.xp || 0) / jobXpToNext(J.lv) * 100)), tn = pl.tool && ITEMS[pl.tool];
@@ -183,6 +192,7 @@ function ofxCard(k) { const P = G.P, pl = ofxPlan(k), J = P.jobs[k] || { lv: 1, 
   else if (pl.now) { h += `<p class="ofxl ok">✅ ${L2('Puedes ahora: ', 'You can now: ')}<b>${esc(ofxNowName(pl))}</b> <small>${esc(ofxWhere(pl.now))}</small></p>`; go = `<button class="btn sm gold" data-qhwp="${k}">➜ ${L2('Llévame', 'Take me')}</button>`; }
   else h += `<p class="ofxl no">🔒 ${L2('Nada a tu alcance en este mapa.', 'Nothing you can use on this map.')}</p>`;
   if (pl.away) h += `<p class="ofxl ok">⭐ ${L2('Mejor: ', 'Better: ')}<b>${esc(ofxResName(k, pl.away))}</b> <small>${esc(ofxMapN(OFX_AWAY[pl.away]))}</small></p>`, go += `<button class="btn sm" data-ofxaway="${k}|${pl.away}">⭐ ${esc(ofxResName(k, pl.away))}</button>`;
+  if (pl.top) { (Q3.pezWp = pl.top); h += `<p class="ofxl ok">⭐ ${L2('Mejor: ', 'Better: ')}<b>${esc(pl.top.t)}</b> <small>${esc(pl.top.m === 'world' ? (regionAt(pl.top.loc[0], pl.top.loc[1]) || {}).n || '' : ofxMapN(pl.top.m))}</small></p>`; go += `<button class="btn sm" data-ofxpez="1">⭐ ${esc(pl.top.t.split(', ')[0])}</button>`; }
   if (pl.power && pl.next) { const N = ofxNeed(k, pl.next), a = [];
     a.push(N.lvOk ? `<span class="q3ok">✔ ${esc(JOBS[k].n)} ${N.need}</span>` : `<span class="q3no">✖ ${esc(JOBS[k].n)} ${N.need} (${L2('tienes ', 'you have ')}${N.lv})</span>`);
     const id = ofxTool(k, Math.max(1, N.nt)); if (id) a.push(N.toolOk ? `<span class="q3ok">✔ ${esc(tn ? tn.n : ITEMS[id].n)}</span>` : `<span class="q3no">✖ ${esc(ITEMS[id].n)}</span>`);
@@ -206,6 +216,7 @@ hookAround('q3ArmorHTML', () => { const P = G.P, need = {}, rows = []; let gold 
   return h + `<div class="row"><button class="btn sm ${ready || !miss.length ? 'gold' : ''}" data-q3forge="1">➜ ${L2('Llévame a la Herrería', 'Take me to the Forge')}</button></div></span></div>`; });
 hookAfter('qhOpen', () => { const M = $('#modal'); if (!M) return; M.querySelectorAll('[data-ofxtool]').forEach(b => b.onclick = () => { const id = b.dataset.ofxtool; let w = ofxToolWp(id); if (id.endsWith('1')) { const p = npcWorldPos('mira'); if (p) w = { loc: [Math.floor(p[0]), Math.floor(p[1]) + 1], m: 'world', t: NPCS.mira.n }; } if (w) { closeModal(); setWp(w); } });
   M.querySelectorAll('[data-ofxaway]').forEach(b => b.onclick = () => { const [k, t] = b.dataset.ofxaway.split('|'), m = OFX_AWAY[t], Q = G.maps[m], n = Q && Q.objs && ofxNearest(Q, k, +t, true); closeModal(); setWp({ loc: n ? n.loc : [1, 1], m, t: ofxResName(k, +t), j: k, o: n && n.o, q: n ? 0 : +t }); });
+  M.querySelectorAll('[data-ofxpez]').forEach(b => b.onclick = () => { const w = Q3.pezWp; closeModal(); if (w) setWp({ loc: w.loc, m: w.m, q: w.q, j: 'pesca', t: L2('Orilla para pescar: ', 'Fishing shore: ') + w.t }); });
   M.querySelectorAll('[data-ofxeq]').forEach(b => b.onclick = () => { equipTool(b.dataset.ofxeq); closeModal(); qhOpen(); }); });
 { const st = document.createElement('style'); st.textContent = '.ofx .ofxh{display:flex;justify-content:space-between;align-items:baseline;gap:.5em}.ofx .ofxh b{font-size:1.1em}.ofxl{margin:.3em 0}.ofxl.ok{color:#a8f0a0}.ofxl.no{color:#ffb08a}.ofxl small{color:#e8dcc0}.ofxm{display:flex;justify-content:space-between;align-items:center;gap:.5em;margin:.3em 0;padding-top:.3em;border-top:1px solid rgba(220,180,110,.2)}.ofxm .btn{flex:none}'; document.head.appendChild(st); }
 if (typeof GSIS !== 'undefined') GSIS.unshift(['oficios857', '🪓 ' + L2('Oficios: qué puedes usar y qué te falta', 'Jobs: what you can use and what you need'), () => [

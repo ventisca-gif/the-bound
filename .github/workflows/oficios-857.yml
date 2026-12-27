@@ -3,7 +3,7 @@ on:
   push:
     branches: [v857-oficios]
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: oficios-857
   cancel-in-progress: true
@@ -73,3 +73,16 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'res-${{ matrix.t }}', path: out, retention-days: 14 }
+      - name: Guardar resultados en una rama temporal
+        if: always()
+        env: { T: '${{ matrix.t }}', GH_TOKEN: '${{ github.token }}' }
+        run: |
+          python3 - <<'P'
+          import glob, os
+          from PIL import Image
+          for f in glob.glob('out/**/*.png', recursive=True):
+              im = Image.open(f).convert('RGB'); im.thumbnail((1800, 1800)); im.save(f[:-4] + '.jpg', quality=85); os.remove(f)
+          P
+          cd out; git init -q -b r; git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A; git commit -q --allow-empty -m "Resultados $T ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "r:refs/heads/res857-$T"
