@@ -1,14 +1,14 @@
 {
- "build": 476,
- "ver": "8.54",
+ "build": 477,
+ "ver": "8.55",
  "date": "2026-12-27",
  "file": "thebound.html",
- "size": 89911176,
- "sha256": "a8c5f7a50df2da98c972da8dc3fe76516f30bd25a16dee4f0dd1ef8ff61a32fa",
+ "size": 89990606,
+ "sha256": "ccc273d026fbdf5de6937351e0ed2417ff9a07df5fb53a476cc39ab55f1d5290",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61804061,
- "gzSha256": "452bf3ab3183b5b6d659fd40f0fdd0f9d6aa28f9a6db6c7427bbebe22491bb67",
+ "gzSize": 61851706,
+ "gzSha256": "8d4425bc85639e02764cbcde371cd8c58f2cfc9246ed9356e4b2b80c84364ac0",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -61,14 +61,14 @@
    "h": "27a589c05251d8dc85ce45e9189203529d9f223154923355cd8b7822eaf2221e"
   },
   {
-   "f": "enemigos-13697332e82d.pak",
-   "n": 140685,
-   "h": "13697332e82d21d50398c58e45d5b582d5ad7fdc56516ed70793c09a3bcdd987"
+   "f": "enemigos-c4308d5e1135.pak",
+   "n": 98170,
+   "h": "c4308d5e1135f1caecd432b55da056c8447be4e5f804e78af30f316e1a3ffeb2"
   },
   {
-   "f": "enemigos-fff2f1f38e10.pak",
-   "n": 476632,
-   "h": "fff2f1f38e1081cf9e9c0dc766a7c013833a4b544c860ee530a5e5fbbeee44a5"
+   "f": "enemigos-940b12474b30.pak",
+   "n": 457526,
+   "h": "940b12474b30f3aa36ffbddbbae03f5905c65c6d6a7a09eb4346b2765078e240"
   },
   {
    "f": "enemigos-611dba4d3b8a.pak",
@@ -139,20 +139,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Brazalete: las 16 formas caben ya en una sola página del dial, con mejoras propias que se compran con sus puntos: rayo que apuntas con el brazo, onda verde que te salva de morir, más batería, cambio rápido e imán de ADN. Tiene su maestría, del 0 al 30.",
-   "Forma nueva: Momia (nivel 270). Larga y estirada, esquiva uno de cada cinco golpes y enreda, frena y atrapa. Tres técnicas más a nivel 350, 360 y 370.",
-   "Forma nueva: Frankenstein (nivel 400), la que más daño hace. Carga sus puños de electricidad verde, lanza rayos y golpea el suelo. Tres técnicas más a nivel 410, 420 y 430.",
-   "Misión de la gran pirámide, en el desierto de Bellwood: cinco salas que se superan con formas distintas (Coloso, Ascua, Abisal y la Forma pequeña) y una jefa nueva, la Momia Escarlata.",
-   "Misión del castillo de la tormenta, en el bosque de Bellwood: tres salas de puzles para reunir a Frankenstein y despertarlo con un rayo.",
-   "El dial explica cómo conseguir cada forma, y un botón de flecha te guía hasta las que te faltan. El escáner marca con una flecha al enemigo que buscas y enseña su nivel y el tuyo."
+   "Diseños nuevos de Bellwood, en el estilo de las formas del Brazalete: Caballero Eterno (con su espada), Robot Cazador, Robot Explorador y Doctor Animal.",
+   "Los cinco mapas de Bellwood salen en el atlas: la ciudad, el valle, el barrio, el pantano y el fondo del lago.",
+   "Escáner: pestaña nueva «Guía». Explica cada sitio de Bellwood, sus salidas y sus enemigos, y te lleva con la flecha. Un punto rojo marca lo que no has leído.",
+   "Al acercarte a un borde que lleva a otro mapa, un aviso te dice a cuál. La flecha ya sabe ir de un mapa de Bellwood a otro.",
+   "Arreglado: la mascota ya nada en el lago en vez de andar por encima, la sombra ya no se queda suelta en el agua y el botón de curarte ya no tapa la misión."
   ],
   "en": [
-   "Bracelet: all 16 forms now fit on a single dial page, with its own upgrades bought with its points: a ray you aim with your arm, a green wave that saves you from death, more battery, quick change and a DNA magnet. It has its own mastery, from 0 to 30.",
-   "New form: Mummy (level 270). Long and stretched, it dodges one hit in five and entangles, slows and traps. Three more techniques at level 350, 360 and 370.",
-   "New form: Frankenstein (level 400), the one that deals the most damage. It charges its fists with green electricity, throws bolts and pounds the ground. Three more techniques at level 410, 420 and 430.",
-   "Quest of the great pyramid, in the Bellwood desert: five rooms cleared with different forms (Colossus, Ember, Abyssal and the Small form) and a new boss, the Scarlet Mummy.",
-   "Quest of the storm castle, in the Bellwood forest: three puzzle rooms to gather Frankenstein and awaken him with a bolt of lightning.",
-   "The dial explains how to get each form, and an arrow button guides you to the ones you are missing. The scanner points an arrow at the enemy you look for and shows its level and yours."
+   "New Bellwood designs in the style of the Bracelet forms: Forever Knight (with its sword), Hunter Robot, Scout Robot and Doctor Animal.",
+   "Bellwood's five maps are in the atlas: the city, the valley, the residential area, the swamp and the lake bed.",
+   "Scanner: new \"Guide\" tab. It explains each place in Bellwood, its exits and its enemies, and takes you there with the arrow. A red dot marks what you have not read.",
+   "When you get close to an edge that leads to another map, a notice tells you which one. The arrow can now go from one Bellwood map to another.",
+   "Fixed: pets now swim in the lake instead of walking on it, the shadow no longer floats loose on the water and the healing button no longer covers the quest."
   ]
  }
 }

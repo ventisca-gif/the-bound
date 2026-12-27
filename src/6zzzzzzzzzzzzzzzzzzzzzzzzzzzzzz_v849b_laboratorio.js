@@ -24,7 +24,7 @@ const BIA = {
   bw_dron: { a: 78, b: 135, ray: { len: 180, w: 6, T: 0.8, k: 1.15, cd: 2.3 }, golpe: 26, hw: 6 },
   bw_droncito: { a: 48, b: 100, ray: { len: 135, w: 4, T: 0.7, k: 0.9, cd: 2.7 }, golpe: 0 },
   bw_hamster: { a: 25, b: 0, esp: 'carga', golpe: 37, hw: 6 }, bw_sapo: { a: 27, b: 0, esp: 'lengua', golpe: 38, hw: 6 }, bw_cacatua: { a: 40, b: 85, esp: 'chillido', golpe: 26, hw: 5 } };
-const BIA_OJO = { bw_dron: { down: [0, -47], left: [-12, -49], right: [12, -49], up: [0, -54] }, bw_droncito: { down: [0, -15], left: [-12, -17], right: [12, -17], up: [0, -22] }, bw_doctor: { down: [0, -30], left: [-6, -30], right: [6, -30], up: [0, -30] } };
+const BIA_OJO = { bw_dron: { down: [0, -63], left: [-9, -63], right: [9, -63], up: [0, -68] }, bw_droncito: { down: [0, -28], left: [-4, -28], right: [4, -28], up: [0, -30] }, bw_doctor: { down: [0, -35], left: [-5, -35], right: [5, -35], up: [0, -36] } };
 const BI = { sig: 0, fx: [], sp: {} }, biaLow = () => typeof OPT !== 'undefined' && OPT.on;
 // hasta dónde llega un rayo desde (x, y) antes de dar con algo sólido: árboles y paredes tapan
 function biaTiro(M, x, y, a, len, L) { const c = Math.cos(a), s = Math.sin(a); for (let k = 8; k < len; k += 7) if (!navFree(M, Math.floor((x + c * k) / 16), Math.floor((y + s * k) / 16), L)) return k - 5; return len; }
