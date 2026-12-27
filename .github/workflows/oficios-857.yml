@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: ${{ fromJSON(contains(github.event.head_commit.message, '[menu]') && '["menu","menu-play"]' || '["menu","menu-play","fps","upd","upd-real","saves","reg-new","reg-old"]') }}
+        t: ${{ fromJSON(contains(github.event.head_commit.message, '[menu]') && '["menu","menu-play"]' || contains(github.event.head_commit.message, '[fps]') && '["fps-a","fps-b","fps-c"]' || '["menu","menu-play","fps","upd","upd-real","saves","reg-new","reg-old"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -64,6 +64,7 @@ jobs:
             menu-play) sed -i 's#p.chromium.launch(args#p.chromium.launch(executable_path="/usr/bin/google-chrome", args#' tools/play/franquicias.py
               python3 tools/play/franquicias.py file://$PWD/pag/play.html 2>&1 | tee out/franquicias.txt; python3 tests/oficios857/menu.py pag/play.html out 2>&1 | tee out/log.txt;;
             fps) python3 tests/oficios857/fps.py pag/old.html pag/new.html 2>&1 | tee out/log.txt;;
+            fps-*) python3 tests/oficios857/fps.py pag/old.html pag/new.html bosque,albor 2>&1 | tee out/log.txt;;
             upd) rm -rf update; cp -r pag/update update; python3 tests/upd.py $N out/upd.png 2>&1 | tee out/log.txt;;
             upd-real) rm -rf update; cp -r pag/update update; python3 tests/upd_paquetes.py pag/old.html 2>&1 | tee out/log.txt;;
             saves) git fetch -q --filter=blob:none --unshallow origin; python3 tests/saves.py $N 2>&1 | tee out/log.txt
