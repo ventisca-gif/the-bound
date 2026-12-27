@@ -68,4 +68,4 @@ GSIS.push(['tm854', L2('Transmutador: Momia y Frankenstein', 'Transmuter: Mummy 
 ], () => null]);
 Object.assign(TM_ADN, {
   momia: { mision: 1, como: L2('Misión de la gran pirámide, en el desierto de Bellwood: supera sus cinco salas con tus formas y vence a la Momia Escarlata. Pide nivel 270.', 'Quest of the great pyramid, in the Bellwood desert: clear its five rooms with your forms and defeat the Scarlet Mummy. Requires level 270.') },
-  franken: { mision: 1, como: L2('Misión del castillo de la tormenta, al noreste de Bellwood: reúne sus piezas, enciende las bobinas y despiértalo con un rayo. Pide nivel 400.', 'Quest of the storm castle, northeast of Bellwood: gather its parts, power up the coils and awaken it with a bolt of lightning. Requires level 400.') } });
+  franken: { mision: 1, como: L2('Misión del castillo de la tormenta, en el bosque de Bellwood: reúne sus piezas, enciende las bobinas y despiértalo con un rayo. Pide nivel 400.', 'Quest of the storm castle, in the Bellwood forest: gather its parts, power up the coils and awaken it with a bolt of lightning. Requires level 400.') } });
