@@ -9,7 +9,7 @@ const TMJ = {}, TMJ_MAX = 7e6;   // forma → hoja; tope de píxeles recortados 
 function tmjDef(form, S, o) { const h = TMJ[form] = { form, S, bm: null, st: 0, lu: 0, fr: new Map(), px: 0, fw: 150, fh: 136, ax: 75, ay: 125, paso: 5, fps: 7, shR: 11, mini: new Image(), ...o }; h.hgt = o.hgt || Math.round(-S.f.c_idle_0_0[5] / 2) + 6; h.mini.src = S.mini; return h; }
 function tmjDe(P) { return tmActive(P) || (P && P.type === 'remote' && P.tmf) ? TMJ[tmFormId(P)] : null; }
 function tmIco(form, k) { return (TMJ[form] ? TMJ[form].S : NUH_SRC[form]).ic[k]; }
-function tmjLoad(h) { h.lu = performance.now(); if (h.st) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
+function tmjLoad(h) { h.lu = performance.now(); if (h.st || pkFalta(h.S.src)) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
 function tmjFree(h) { if (h.st !== 2) return; if (h.bm.close) h.bm.close(); h.bm = null; h.st = 0; h.fr.clear(); h.px = 0; }
 function tmjFrame(h, k) { let c = h.fr.get(k); if (c) return c; const f = h.S.f[k]; if (!f || !h.bm) return null; const [v, g] = px3Cv(f[2], f[3]); if (f[6]) { g.translate(f[2], 0); g.scale(-1, 1); } g.drawImage(h.bm, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]);
   while (h.px > TMJ_MAX) { const [a, b] = h.fr.entries().next().value; h.fr.delete(a); h.px -= b.width * b.height; } h.fr.set(k, v); h.px += f[2] * f[3]; return v; }
@@ -45,7 +45,7 @@ function tmjEstela(h, e, c, a, row, k, X, Y, s) { const E = e._est || (e._est = 
   const [dx, dy] = DIRV[['down', 'left', 'right', 'up'][row]]; for (let i = 0; i < 5; i++) { const u = (G.t * 4.5 + i * .37) % 1, L = (10 + (i % 3) * 7) * s, o = (12 + u * 26) * s, z = (i - 2) * 8 * s; c.globalAlpha = A0 * E.v * (1 - u) * .85; c.fillStyle = i % 2 ? '#e4fbff' : '#58c8ff';
     if (dx) c.fillRect(Math.round(X - dx * o - (dx > 0 ? L : 0)), Math.round((Y - 24 * s + z) * 2) / 2, L, i % 2 ? .5 : 1); else c.fillRect(Math.round((X + z) * 2) / 2, Math.round(Y - 22 * s - dy * o - (dy > 0 ? L : 0)), i % 2 ? .5 : 1, L); }
   c.globalAlpha = A0; }
-hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
+const tmjPinta = hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {   // pinta y no sigue: debe ir el último (lo coloca …_v854c_nado.js)
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
   if (!h.bm) { tmjLoad(h); c.drawImage(A.img, 0, row * A.fh, A.fw, A.fh, x, y, w, H); return; }

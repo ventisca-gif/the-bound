@@ -96,7 +96,7 @@
     W.addEventListener('pointermove', e => { if (!g0) return; let d = ang(e) - g0.a; if (d > Math.PI) d -= 2 * Math.PI; if (d < -Math.PI) d += 2 * Math.PI; const p = Math.round(d / (2 * Math.PI / n)); if (Math.abs(d) > .16) g0.m = 1; if (p) { g0.a = ang(e); step(-p); } });
     const fin = e => { const q = g0; g0 = null; if (q && !q.m && q.b && e.type === 'pointerup') { let d = Number(q.b.dataset.coreIndex) - selected; if (d > n / 2) d -= n; if (d < -n / 2) d += n; if (d) step(d); } };
     W.addEventListener('pointerup', fin); W.addEventListener('pointercancel', fin); W.addEventListener('click', e => { e.stopPropagation(); const b = e.detail === 0 && e.target.closest('.core-node'); if (b) step(Number(b.dataset.coreIndex) - selected); });   // detail 0: teclado o lector de pantalla
-    pinta(pick); }
+    pinta(pick); if (typeof scnBoton === 'function') scnBoton(pick); }   // 8.53: botón del escáner (…_v854g_escaner.js)
   const falta = id => !!TM_FORMS[id].adn && !(G.P.tmAdn && G.P.tmAdn[id]);   // aún no tiene su ADN activado
   // 8.51 · maestría de la forma: nivel, barra y lo que suma
   const mae = id => { const m = tmxInfo(G.P, id); return `<div class="core-mae"><strong>\u2B50 ${L2('Maestría', 'Mastery')} ${m.n}/100</strong><u><i style="width:${Math.round(m.u * 100)}%"></i></u><span>+${tmxPc(m.dmg)} % ${L2('daño', 'damage')} · +${tmxPc(m.hp)} % ${L2('vida', 'HP')}</span></div>`; };

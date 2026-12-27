@@ -60,3 +60,5 @@ DLG_HOOKS.push((npc, opts) => { for (let i = opts.length - 1; i >= 0; i--) if (/
 hookAfter('initPlayerRuntime', (r, P) => { if (!P) return; try { if (!isFinite(P.hp) || P.hp == null) P.hp = (P.S && P.S.maxhp) || 100; if (!isFinite(P.mp) || P.mp == null) P.mp = (P.S && P.S.maxmp) || 50; } catch (e) { } });
 // 8.45: un jugador del APK con una clase que aquí no existe se ve como Guerrero, en vez de no verse ni leerse su chat
 hookAround('upsertRemote', (next, p, ...a) => { const pr = p && p.presence; return pr && typeof pr.c === 'string' && !CLASSES[pr.c] ? next({ ...p, presence: { ...pr, c: 'guerrero' } }, ...a) : next(p, ...a); });
+// 1.0.103: el pie de la portada lleva siempre la versión de Play (el de template.html es el del APK y puede nombrar cosas que aquí no existen)
+{ const e = document.querySelector('.tfoot'); if (e && !e.textContent.includes('v' + PLAY_VER)) e.textContent = 'v' + PLAY_VER; }

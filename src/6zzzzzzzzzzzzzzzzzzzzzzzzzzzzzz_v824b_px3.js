@@ -21,7 +21,7 @@ function px3Atlas(id) {
 for (const id in PX3_SRC) px3Atlas(id);
 // 8.26: en la versión descargada la hoja es '@<paquete>' y sale de IndexedDB ya en binario (ver «juego en paquetes» en 6zv_update.js)
 const px3Bm = async (src, id) => { let u;
-  if (src[0] === '@') { u = await pkRead(+src.slice(1), id); if (!u) throw new Error('sin paquete'); } else { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length; u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); }
+  if (src[0] === '@') { const q = src.slice(1).split(':'); u = await pkRead(+q[0], q[1] || id); if (!u) throw new Error('sin paquete'); } else { const s = atob(src.slice(src.indexOf(',') + 1)), n = s.length; u = new Uint8Array(n); for (let i = 0; i < n; i++) u[i] = s.charCodeAt(i); }
   const b = new Blob([u], { type: 'image/webp' }); if (typeof createImageBitmap === 'function') return createImageBitmap(b);
   return new Promise((ok, no) => { const I = new Image(), l = URL.createObjectURL(b); I.onload = () => ok(I); I.onerror = no; I.src = l; }); };
 // 8.30: en estas hojas el pie avanzaba apoyado y volvía por el aire (parecía andar hacia atrás): su caminata se pasa al revés.
