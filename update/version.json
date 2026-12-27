@@ -1,14 +1,14 @@
 {
- "build": 477,
- "ver": "8.55",
+ "build": 478,
+ "ver": "8.56",
  "date": "2026-12-27",
  "file": "thebound.html",
- "size": 89990606,
- "sha256": "ccc273d026fbdf5de6937351e0ed2417ff9a07df5fb53a476cc39ab55f1d5290",
+ "size": 90086191,
+ "sha256": "9da2b542b3225a7b52ab2e0d77e89f777fe410160c125e41a10510233d6fe9a4",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61851706,
- "gzSha256": "8d4425bc85639e02764cbcde371cd8c58f2cfc9246ed9356e4b2b80c84364ac0",
+ "gzSize": 61910671,
+ "gzSha256": "5bae6f075e5569369105daf067ac362665ffb220e8df6a5a3eeb737bce8d0a02",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -106,9 +106,9 @@
    "h": "873fb7089730f39a9bf53ce9b23e26c9c7fd3a560378c2b40a1b69bc15983895"
   },
   {
-   "f": "enemigos-f9a3b7746839.pak",
-   "n": 1495538,
-   "h": "f9a3b7746839be1ebb52f5b3df69c309d9a39623fc15540390d7e83f7d6477e5"
+   "f": "enemigos-19c18fba4eb4.pak",
+   "n": 2486033,
+   "h": "19c18fba4eb476663dfc2cb4df9655a443c9504de24cb275ffdd027e26bc6ecf"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -139,18 +139,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Diseños nuevos de Bellwood, en el estilo de las formas del Brazalete: Caballero Eterno (con su espada), Robot Cazador, Robot Explorador y Doctor Animal.",
-   "Los cinco mapas de Bellwood salen en el atlas: la ciudad, el valle, el barrio, el pantano y el fondo del lago.",
-   "Escáner: pestaña nueva «Guía». Explica cada sitio de Bellwood, sus salidas y sus enemigos, y te lleva con la flecha. Un punto rojo marca lo que no has leído.",
-   "Al acercarte a un borde que lleva a otro mapa, un aviso te dice a cuál. La flecha ya sabe ir de un mapa de Bellwood a otro.",
-   "Arreglado: la mascota ya nada en el lago en vez de andar por encima, la sombra ya no se queda suelta en el agua y el botón de curarte ya no tapa la misión."
+   "Combo de formas del Transmutador: usa una técnica, cambia de forma antes de 8 segundos y la siguiente hace un 30 % más de daño y suelta un torbellino de las dos formas. Ascua y Céfiro juntas hacen un tornado de fuego.",
+   "Brazalete loco: muy de vez en cuando te transforma en otra de tus formas, con un 25 % más de daño y la batería llena. Se puede apagar en el dial, en «Mejoras».",
+   "El dial tiene una segunda página con Vigía, la forma de los muchos ojos. Todavía está bloqueada: no hay manera de conseguirla por ahora.",
+   "Arreglado: la Arqueóloga del desierto de Bellwood ya no está encajada en su sitio."
   ],
   "en": [
-   "New Bellwood designs in the style of the Bracelet forms: Forever Knight (with its sword), Hunter Robot, Scout Robot and Doctor Animal.",
-   "Bellwood's five maps are in the atlas: the city, the valley, the residential area, the swamp and the lake bed.",
-   "Scanner: new \"Guide\" tab. It explains each place in Bellwood, its exits and its enemies, and takes you there with the arrow. A red dot marks what you have not read.",
-   "When you get close to an edge that leads to another map, a notice tells you which one. The arrow can now go from one Bellwood map to another.",
-   "Fixed: pets now swim in the lake instead of walking on it, the shadow no longer floats loose on the water and the healing button no longer covers the quest."
+   "Transmuter form combo: use a technique, change form within 8 seconds and the next one deals 30% more damage and releases a whirlwind of both forms. Ember and Zephyr together make a fire tornado.",
+   "Crazy Bracelet: very rarely it turns you into another of your forms, with 25% more damage and a full battery. You can turn it off on the dial, under “Upgrades”.",
+   "The dial has a second page with Watcher, the form with many eyes. It is still locked: there is no way to get it for now.",
+   "Fixed: the Archaeologist in the Bellwood desert is no longer stuck in her spot."
   ]
  }
 }
