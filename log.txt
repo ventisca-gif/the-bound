@@ -1,0 +1,51 @@
+version v8.57 · Oficios claros
+cerezo [149, 29]
+aviso: 🎉 Hoy hay festival en los pueblos: habla con cualquier aldeano · 🌸 Este árbol es de adorno: no se puede talar. El más cercano para ti: Roble (Tierras de Arxar · a 15 pasos). · La flecha dorada te lleva a: Roble
+texto: ⚒ Oficios · 0/68 (Empieza por Tala, Minería y Pesca)
+🪓 Tala 6
+Hacha de Cobre
+
+✅ Puedes ahora: Roble Tierras de Arxar · a 15 pasos
+
+🔒 Después: Pino
+✖ Tala 8 (tienes 6) · ✔ Hacha de Cobre
+
+➜ Llévame
+🔍 Más
+⛏ Minería 3
+Pico de Cobre
+
+✅ Puedes ahora: Cobre Costa Coral · a 102 pasos
+
+🔒 Después: Hierro
+✖ Minería 8 (tienes 3) · ✔ Pico de Cobre
+
+➜ Llévame
+🔍 Más
+🎣 Pesca 3
+Caña de Cobre
+
+✅ Puedes ahora: Sardina Tierras de Arxar · a 26 pasos
+
+🔒 Después: Lubina, Salmón
+✖ Pesca 8 (tienes 3) · ✔ Caña de
+botones cortados: []
+tala [{"t": "Roble", "loc": [128, 136], "m": "world"}, 7, {"llega": 5, "apagada_a": 55}, "trabaja tala", 4]
+mineria [{"t": "Cobre", "loc": [123, 172], "m": "world"}, 7, {"llega": 5, "apagada_a": 29}, "trabaja mineria", 1]
+pesca [{"t": "Orilla para pescar: Carpa", "loc": [131, 167], "m": "world"}, 7, {"llega": 4, "apagada_a": 65}, "pesca", "pescando"]
+botones ['➜ Llévame → Orco · con ruta', '➜ Llévame → Guardián Astado · con ruta', '➜ Llévame → Oso Pardo · con ruta', '➜ Llévame a la Herrería → Herrería · con ruta', '➜ Llévame → Roble · con ruta', '🔍 Más → abre', '➜ Llévame → Cobre · con ruta', '🔍 Más → abre', '➜ Llévame → Orilla para pescar: Carpa · con ruta', '🔍 Más → abre']
+en desbordados 0
+pt desbordados 0
+ja desbordados 0
+tr desbordados 0
+fr desbordados 0
+de desbordados 0
+nivel máximo 700 topes [['tala', 130, 160], ['mineria', 130, 160], ['pesca', 130, 160]]
+oficio 74 ⚒ Oficios · 0/68 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 74 / Hacha de Piedra del Mar /  / ✅ Puedes ahora: Sombra Valle Cristalino · a 235 pasos /  / 🔒 Después: Árbol Nube / ✖ Tala 78 (tienes 74) · ✔ Hacha de Piedra del Mar /  / ➜ Llévame / 🔍 Más / ⛏ Minería 74 / Pico de Piedra del Mar /  / ✅ Puedes ahora: Eclipsita Isla Brasa · a 58 pasos /  / 🔒 Después: Aurorita / ✖ Minería 78 (tienes 74) · ✔ Pico de Piedra del Mar /  / ➜ Llévame / 🔍 Más / 🎣 Pesca 74 / Caña de Piedra del Mar /  / ✅ Puedes ahora: Cría de Leviatán, Pez Dragón, Atún Real Valle de Albor · a 32 pasos /  / 🔒 Después: Corvina, Lenguado / ✖ Pesca 78 (tienes 74) · ✔ Caña de Piedra del Mar /  / ➜ Llévame / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ Tocado de Clase de los Mares · ✖ Traje de Clase de los Mares · ✖ Pantalón de Clase de los Mares · ✖ Calzado de Clase de los Mares
+oficio 114 ⚒ Oficios · 0/68 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 114 / Hacha de Piedra del Mar /  / ✅ Puedes ahora: Sombra Valle Cristalino · a 235 pasos /  / ⭐ Mejor: Árbol del Telar El Continente del Velo Roto /  / 🔒 Después: Árbol de Algodón / ✖ Tala 116 (tienes 114) · ✔ Hacha de Piedra del Mar /  / ➜ Llévame / ⭐ Árbol del Telar / 🔍 Más / ⛏ Minería 114 / Pico de Piedra del Mar /  / ✅ Puedes ahora: Eclipsita Isla Brasa · a 58 pasos /  / ⭐ Mejor: Tejedita El Continente del Velo Roto /  / 🔒 Después: Hebrita / ✖ Minería 116 (tienes 114) · ✔ Pico de Piedra del Mar /  / ➜ Llévame / ⭐ Tejedita / 🔍 Más / 🎣 Pesca 114 / Caña de Piedra del Mar /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / 🔒 Después: Pez Hilo / ✖ Pesca 116 (tienes 114) · ✔ Caña de Piedra del Mar /  / ➜ Llévame / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ T
+oficio 122 ⚒ Oficios · 0/68 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 122 / Hacha de Piedra del Mar /  / ✅ Puedes ahora: Sauce Hilandero Tierras Tejidas · a 207 pasos /  / 🔒 Después: Roble de Ovillos / ✖ Tala 128 (tienes 122) · ✔ Hacha de Piedra del Mar /  / ➜ Llévame / 🔍 Más / ⛏ Minería 122 / Pico de Piedra del Mar /  / ✅ Puedes ahora: Tintolita Tierras Tejidas · a 171 pasos /  / 🔒 Después: Plata de Huso / ✖ Minería 128 (tienes 122) · ✔ Pico de Piedra del Mar /  / ➜ Llévame / 🔍 Más / 🎣 Pesca 122 / Caña de Piedra del Mar /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / ⭐ Mejor: Carpa de Tinte Tierras Tejidas /  / 🔒 Después: Anguila de Huso / ✖ Pesca 128 (tienes 122) · ✔ Caña de Piedra del Mar /  / ➜ Llévame / ⭐ Carpa de Tinte / 🔍 Más / 💡 Los encargos de oficio del tablón de Kael dan experiencia extra, y cada rango de maestría sube el tope 10 niveles (hasta +30). 🛡 Tu armadura /  / ✖ Tocado de Clase de los Mares · ✖ Traje de Clas
+mejor pez → ['Orilla para pescar: Carpa de Tinte', 'world', True]
+oficio 134 ⚒ Oficios · 3/68 (Empieza por Tala, Minería y Pesca) / 🪓 Tala 134 / Hacha de Piedra del Mar /  / ✅ Puedes ahora: Ceiba de Seda Tierras Tejidas · a 233 pasos /  / 🔒 Después: Palma de Coral / ✖ Tala 140 (tienes 134) · ✔ Hacha de Piedra del Mar /  / ⭐ Entrena la maestría con Sauce la Leñadora en Aldea Albor: siguiente rango con Tala 40, 15,000 de oro, 20 Tronco de Ébano (+10 al tope, hasta 160). /  / ➜ Llévame / ⭐ Maestría / 🔍 Más / ⛏ Minería 134 / Pico de Piedra del Mar /  / ✅ Puedes ahora: Sedalita Tierras Tejidas · a 232 pasos /  / 🔒 Después: Coralita / ✖ Minería 140 (tienes 134) · ✔ Pico de Piedra del Mar /  / ⭐ Entrena la maestría con Brok Picahondo en Ciudadela de Arxar: siguiente rango con Minería 40, 15,000 de oro, 20 Mineral de Oro (+10 al tope, hasta 160). /  / ➜ Llévame / ⭐ Maestría / 🔍 Más / 🎣 Pesca 134 / Caña de Piedra del Mar /  / ✅ Puedes ahora: Pez Tejedor, Pez Reloj, Pez Nube Valle de Albor · a 18 pasos /  / ⭐ Mejor: Koi de Seda Tierras
+mejor pez → ['Orilla para pescar: Koi de Seda', 'world', True]
+errores []
+FALLOS []
