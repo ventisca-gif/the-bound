@@ -35,6 +35,7 @@ with sync_playwright() as p:
     if des: fails.append('botones cortados')
     pg.evaluate('closeModal()')
     for job in ('tala', 'mineria', 'pesca'):
+        pg.evaluate("(() => { const P = G.P, W = G.world; P.x = 118.5 * 16; P.y = 154 * 16; P.L = W.lvl[W.I(118, 154)]; P.wp = null; })()"); pg.wait_for_timeout(1500)   # desde el centro de Albor
         pg.evaluate('qhOpen()'); pg.wait_for_timeout(300); sel = '#modal [data-qhwp="%s"]' % job
         pg.evaluate("s => document.querySelector(s).scrollIntoView({ block: 'center' })", sel); pg.wait_for_timeout(200); pg.tap(sel); pg.wait_for_timeout(300)
         wp = pg.evaluate('G.P.wp && { t: G.P.wp.t, loc: [G.P.wp.x, G.P.wp.y], m: G.P.wp.m }'); r = pg.evaluate(LEJOS); pg.wait_for_timeout(1500); shot('flecha_' + job)
