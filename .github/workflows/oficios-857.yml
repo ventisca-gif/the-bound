@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: oficios-857
+  group: oficios-857-${{ github.sha }}
   cancel-in-progress: true
 jobs:
   build:
@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: [menu, menu-play, fps, upd, upd-real, saves, reg-new, reg-old]
+        t: ${{ fromJSON(contains(github.event.head_commit.message, '[menu]') && '["menu","menu-play"]' || '["menu","menu-play","fps","upd","upd-real","saves","reg-new","reg-old"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

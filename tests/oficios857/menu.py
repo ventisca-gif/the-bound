@@ -9,10 +9,10 @@ PREP = """() => { closeModal(); const P = G.P, W = G.world; P.lv = 33; P.gold = 
   window.__T = []; const t = toast; toast = function (m) { __T.push(String(m)); return t.apply(this, arguments); }; return 1; }"""
 CEREZO = """() => { const P = G.P, W = G.world, o = W.objs.find(o => o.k === 'tree' && o.sp === 'cerezo' && o.deco && o.ty < 60); P.x = o.px - 14; P.y = o.py + 4; P.L = W.lvl[W.I(P.x >> 4, P.y >> 4)]; P.wp = null; return [o.tx, o.ty]; }"""
 # punto libre a 5-7 casillas del destino, en línea recta y sin obstáculos
-LEJOS = """() => { const P = G.P, W = G.world, [x, y] = P.wp.loc, L = W.lvl[W.I(Math.floor(x), Math.floor(y))], ok = (a, b) => !blockedFor(W, Math.floor(a), Math.floor(b), L);
+LEJOS = """() => { const P = G.P, W = G.world, { x, y } = P.wp, L = W.lvl[W.I(Math.floor(x), Math.floor(y))], ok = (a, b) => !blockedFor(W, Math.floor(a), Math.floor(b), L);
   for (const r of [7, 6, 5, 4, 3]) for (let k = 0; k < 32; k++) { const c = Math.cos(k * Math.PI / 16), s = Math.sin(k * Math.PI / 16); let v = true; for (let d = 0; d <= r; d += .25) for (const [i, j] of [[0,0],[.4,0],[-.4,0],[0,.4],[0,-.4]]) if (d > .6 && !ok(x + .5 + c * d + i, y + .5 + s * d + j)) { v = false; break; }
     if (v) { P.x = (x + .5 + c * r) * 16; P.y = (y + .5 + s * r) * 16; P.L = L; return r; } } return 0; }"""
-ANDA = """async () => { const P = G.P, [x, y] = P.wp.loc, t0 = performance.now(); let apagada = 0; while (performance.now() - t0 < 15000) { const dx = x * 16 + 8 - P.x, dy = y * 16 + 8 - P.y, d = Math.hypot(dx, dy); if (!P.wp && !apagada) apagada = Math.round(d); if (d < 5) break; inp.jx = dx / d * .7; inp.jy = dy / d * .7; await new Promise(r => setTimeout(r, 30)); } inp.jx = inp.jy = 0; return { llega: Math.round(Math.hypot(x * 16 + 8 - P.x, y * 16 + 8 - P.y)), apagada_a: apagada }; }"""
+ANDA = """async () => { const P = G.P, { x, y } = P.wp, t0 = performance.now(); let apagada = 0; while (performance.now() - t0 < 15000) { const dx = x * 16 + 8 - P.x, dy = y * 16 + 8 - P.y, d = Math.hypot(dx, dy); if (!P.wp && !apagada) apagada = Math.round(d); if (d < 5) break; inp.jx = dx / d * .7; inp.jy = dy / d * .7; await new Promise(r => setTimeout(r, 30)); } inp.jx = inp.jy = 0; return { llega: Math.round(Math.hypot(x * 16 + 8 - P.x, y * 16 + 8 - P.y)), apagada_a: apagada }; }"""
 TOT = "() => G.P.inv.reduce((a, s) => a + (s ? (s.n || s.q || 1) : 0), 0)"
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'])
@@ -25,7 +25,7 @@ with sync_playwright() as p:
         pg.tap('#tNew'); pg.wait_for_timeout(500); pg.fill('#ccName', 'Prueba'); pg.tap('#ccGo'); pg.wait_for_timeout(1500); pg.tap('#introOk'); pg.wait_for_timeout(1500); pg.evaluate(PREP)
     entra('es'); print('version', pg.evaluate("document.querySelector('.tfoot').textContent"))
     print('cerezo', pg.evaluate(CEREZO)); pg.wait_for_timeout(2500)
-    pg.evaluate("hbGather('tala')"); pg.wait_for_timeout(500); av = pg.evaluate('__T.slice(-1)[0]'); print('aviso:', av); shot('aviso_cerezo')
+    pg.evaluate("hbGather('tala')"); pg.wait_for_timeout(500); av = pg.evaluate("__T.slice(-3).join(' · ')"); print('aviso:', av); shot('aviso_cerezo')
     if 'adorno' not in (av or ''): fails.append('aviso del cerezo: %s' % av)
     pg.evaluate('qhOpen()'); pg.wait_for_timeout(700); shot('menu_arriba')
     pg.evaluate("document.querySelector('#modal .qhjobs').scrollIntoView()"); pg.wait_for_timeout(400); shot('menu_oficios')
@@ -37,7 +37,7 @@ with sync_playwright() as p:
     for job in ('tala', 'mineria', 'pesca'):
         pg.evaluate('qhOpen()'); pg.wait_for_timeout(300); sel = '#modal [data-qhwp="%s"]' % job
         pg.evaluate("s => document.querySelector(s).scrollIntoView({ block: 'center' })", sel); pg.wait_for_timeout(200); pg.tap(sel); pg.wait_for_timeout(300)
-        wp = pg.evaluate('G.P.wp && { t: G.P.wp.t, loc: G.P.wp.loc, m: G.P.wp.m }'); r = pg.evaluate(LEJOS); pg.wait_for_timeout(1500); shot('flecha_' + job)
+        wp = pg.evaluate('G.P.wp && { t: G.P.wp.t, loc: [G.P.wp.x, G.P.wp.y], m: G.P.wp.m }'); r = pg.evaluate(LEJOS); pg.wait_for_timeout(1500); shot('flecha_' + job)
         a = pg.evaluate(ANDA); pg.wait_for_timeout(500); shot('llegada_' + job); n0 = pg.evaluate(TOT)
         pg.evaluate("j => { closeModal(); hbGather(j); }", job); pg.wait_for_timeout(300); act = pg.evaluate("G.P.job ? 'trabaja ' + G.P.job.kind : G.P.fishing ? 'pesca' : 'NADA: ' + __T.slice(-1)")
         for _ in range(60):
