@@ -75,9 +75,11 @@ function ofxShores(M, filas) { let S = OFX.idx.get(M); if (!S) OFX.idx.set(M, S 
   return H.out; }
 // se prepara poco a poco mientras juegas (3 filas por tic), para que el menú abra al momento la primera vez
 let ofxW = 0; V33_TICKS.push(() => { const W = G.world; if (ofxW > 2 || !W || !G.P || G.P.ghost || !G.map || (typeof svOn === 'function' && svOn())) return; if (ofxW === 0) { ofxNodes(W, 'tala'); ofxW = 1; } else if (ofxW === 1) { ofxNodes(W, 'mineria'); ofxW = 2; } else { ofxShores(W, 3); if (OFX.idx.get(W).sh.y >= W.h - 1) ofxW = 3; } });
+// toda el agua que alcanza la caña desde esa orilla es del mismo hábitat (en las fronteras picaban peces de la zona vecina)
+function ofxAgua(M, x, y, h) { const m0 = G.map; if (M.isWorld && m0 !== M) G.map = M; try { for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) if (hbWaterOk(M, tileAt(M, x + dx, y + dy)) && habitatAt(x + dx, y + dy) !== h) return false; } finally { G.map = m0; } return true; }
 function ofxFish(M, solo) { if (!M.isWorld && !FISH_MAP[M.id]) return null; const [px, py] = ofxFrom(M), S = ofxShores(M); let best = null;
   for (const h in S) { if (solo && h !== solo) continue; const pool = ofxPool(h); if (!pool.length) continue; const t = Math.max(...pool.map(f => f[2])); const w = M.w, lim = best ? best.d + (t - best.tier) * 400 : Infinity;   // un tier más compensa 25 casillas
-    const b = ofxPick(S[h], i => dist2((i % w) * 16 + 8, ((i / w) | 0) * 16 + 8, px, py), (i, d) => { const x = i % w, y = (i / w) | 0; if (d > lim * lim) return { d: Infinity }; return !ofxDanger(M, x, y) && ofxFree(M, x, y) && ofxOpen(M, x, y) && { loc: [x, y], tier: t, hab: h, pool, d: Math.sqrt(d) }; }, 40);
+    const b = ofxPick(S[h], i => dist2((i % w) * 16 + 8, ((i / w) | 0) * 16 + 8, px, py), (i, d) => { const x = i % w, y = (i / w) | 0; if (d > lim * lim) return { d: Infinity }; return !ofxDanger(M, x, y) && ofxFree(M, x, y) && ofxOpen(M, x, y) && ofxAgua(M, x, y, h) && { loc: [x, y], tier: t, hab: h, pool, d: Math.sqrt(d) }; }, 40);
     if (b && b.loc && (!best || b.d < lim)) best = b; }
   return best; }
 
