@@ -20,8 +20,8 @@ const NU_N = 10, NU_G = { // hombro (sy), medio ancho (sx), alcance del brazo (r
 let NU_JUEGO = false;
 // 8.45 · tamaño de cada forma (Sergio: «un poco más que un NPC»; el Coloso se queda grande). El dibujo se vuelve a trazar a ese tamaño y el
 // contorno de 1 píxel se pone después: sigue nítido, no es una imagen encogida. Los efectos (NU_ZE) encogen algo menos para que se lean bien.
-const NU_Z = { pequena: .5, ascua: .62, prisma: .64, cefiro: .7, insecto: .62, rastreador: .74, abisal: .6 }, NU_ZE = k => NU_Z[k] ? NU_Z[k] + .12 : 1; let NU_TAM = true;
-const nuTam = (g, z) => { if (z !== 1) { g.translate(CBX, CBY); g.scale(z, z); g.translate(-CBX, -CBY); } };
+const NU_Z = { pequena: .5, ascua: .62, prisma: .64, cefiro: .7, insecto: .62, rastreador: .74, abisal: .6 }, NU_ZE = k => NU_Z[k] ? NU_Z[k] + .12 : 1; let NU_TAM = true; const NU_EST = {};   // NU_EST: formas estiradas (más estrechas que altas)
+const nuTam = (g, z, e = 1) => { if (z !== 1) { g.translate(CBX, CBY); g.scale(z * e, z); g.translate(-CBX, -CBY); } };
 const NU_GOLPE = (i, b, al) => [[0, 'r', 'r'], [1, 'atras', 'frenteb', { inc: -.08, st: .4, al: -al }], [2.6, 'frente', 'atras', { inc: i, st: .8, bob: b, al: al }], [4, 'frenteb', 'atras', { inc: i * .7, st: .7, bob: b }], [6, 'frenteb', 'atras', { inc: -.08, st: -.4, al: -al }], [7.6, 'atras', 'frente', { inc: i, st: -.8, bob: b, al: al }], [9, 'atras', 'frenteb', { inc: i * .7, st: -.7, bob: b }], [10, 'r', 'r']];
 const NU_HAB = {
   ascua: { golpe: NU_GOLPE(.2, -4, 0), bola: [[0, 'r', 'r'], [3, 'atras', 'frente', { inc: -.14, st: .3 }], [5, 'frente', 'atras', { inc: .2, st: .8, bob: -4 }], [7, 'frente', 'atras', { inc: .16, st: .8, bob: -3 }], [10, 'r', 'r']],
@@ -173,5 +173,5 @@ function nuPequena(g, d, a, f) { const s = d === 'left', up = d === 'up', A = nu
 
 const NU_DIB = { ascua: nuAscua, prisma: nuPrisma, cefiro: nuCefiro, insecto: nuInsecto, pequena: nuPequena };
 const nuGiro = ['down', 'left', 'up', 'right'];
-function nuCuadro(k, d, a, f) { const c = cbLienzo(), g = c.getContext('2d', { willReadFrequently: true }); let A = nuHab(k, d === 'right' ? 'left' : d, a, f); if (A.gira) { d = nuGiro[f % 4]; } const M = d === 'right', v = M ? 'left' : d; if (M) { g.translate(CBW, 0); g.scale(-1, 1); } if (NU_TAM) nuTam(g, NU_Z[k] || 1);
+function nuCuadro(k, d, a, f) { const c = cbLienzo(), g = c.getContext('2d', { willReadFrequently: true }); let A = nuHab(k, d === 'right' ? 'left' : d, a, f); if (A.gira) { d = nuGiro[f % 4]; } const M = d === 'right', v = M ? 'left' : d; if (M) { g.translate(CBW, 0); g.scale(-1, 1); } if (NU_TAM) nuTam(g, NU_Z[k] || 1, NU_EST[k]);
   if (A.h) { const G = NU_G[k]; g.translate(A.gira ? 0 : v === 'left' ? A.x : 0, -A.y + (v === 'down' ? -A.x : v === 'up' ? A.x : 0)); if (A.rot && A.rot < 1) { g.translate(CBX, CBY - G.c); g.rotate(-A.rot * Math.PI * 2); g.translate(-CBX, -(CBY - G.c)); } } NU_DIB[k](g, v, a, f, M); return c; }

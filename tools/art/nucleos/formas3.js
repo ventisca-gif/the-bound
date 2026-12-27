@@ -76,7 +76,7 @@ const NU_FXD = { bolido: {
   crater(g, f) { nuTam(g, .9); fxP(g, bTI, p => boCrater(p, f ? 84 : 58, f)); },
   choque(g, f) { fxP(g, bBO, p => { if (f < 3) fxFlor(p, 0, -6, [26, 40, 30][f], [nVN[0], nVN[1], nVN[2], nVN[3]], f * .4); fxChispas(p, 0, -6, 30 + f * 14, 9, 4, [nVN[1], nVN[2]], 3.4 - f * .5); }); },
   brasa(g, f) { fxP(g, bFU, p => { const h = [16, 30, 26, 30, 14][f]; for (const [o, k] of [[-11, .7], [11, .75], [0, 1]]) fxLengua(p, o, k < 1 ? -3 : 0, h * k, 8 * k, Math.sin(f * 2 + o) * 5); }); } } };
-{ const antes = nuFx; nuFx = function (k, t, giro, f) { const F = NU_FXD[k] && NU_FXD[k][t]; if (!F) return antes(k, t, giro, f); const [, , w, h, ax, ay] = NU_FX[k][t], c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }); g.translate(ax - CBX, ay - CBY); F(g, f); return c; }; }
+{ const antes = nuFx; nuFx = function (k, t, giro, f) { const F = NU_FXD[k] && NU_FXD[k][t]; if (!F) return antes(k, t, giro, f); const [, , w, h, ax, ay] = NU_FX[k][t], c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }); g.translate(ax - CBX, ay - CBY); F(g, f, giro / NU_FX[k][t][1] * Math.PI * 2); return c; }; }
 const BO_C = -40;   // centro de la bola, en unidades de los efectos
 NU_EF2.bolido = {
   rueda() {},

@@ -6,7 +6,7 @@ def cuadro(j): id,ppu,a,i,d,W,H,cx,by=j; return np.array(shot(build(id,a,i,dict(
 def caja(j):   # contorno del cuadro en unidades, a baja resolución
     id,a,i,d=j; q=20; y,x=np.where(np.array(shot(build(id,a,i,dict(AN)[a]),d,q*8,q*7,q,q*4,q*5,1))[...,3]>0); return max(q*4-x.min(),x.max()+1-q*4)/q,(q*5-y.min())/q,(y.max()+1-q*5)/q
 NO={'reyslime','slime_espora','nube_viva','dawn_alvida','renegado_il'}
-PPU=dict(bw_dron=62,bw_droncito=52,bw_doctor=46,bw_hamster=70,bw_sapo=74,bw_cacatua=70,bw_leviacoraza=84,bw_amasijo=62)   # 8.49: tamaño de la muestra que aprobó Ventisca
+PPU=dict(bw_dron=62,bw_droncito=52,bw_doctor=46,bw_hamster=70,bw_sapo=74,bw_cacatua=70,bw_leviacoraza=84,bw_amasijo=62,bw_momia_roja=80)   # 8.49: tamaño de la muestra que aprobó Ventisca
 if __name__=='__main__':
     out=sys.argv[1]; os.makedirs(out,exist_ok=True); ids=sys.argv[2].split(',') if len(sys.argv)>2 else [i for i in REG if i not in NO]
     with Pool(4) as P:

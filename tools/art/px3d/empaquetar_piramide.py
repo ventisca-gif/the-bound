@@ -1,0 +1,9 @@
+"""8.54: python3 hornear_todo.py CARPETA bw_momia_roja && python3 empaquetar_piramide.py CARPETA"""
+import base64, json, os, sys
+import numpy as np
+from PIL import Image
+c0 = sys.argv[1]; o = "// 8.54 (solo APK): la Momia Escarlata, jefa de la gran pirámide (tools/art/px3d/modelos_31_piramide.py y empaquetar_piramide.py). No editar a mano.\n"; B = lambda p: 'data:image/webp;base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+for i in ('bw_momia_roja',):
+    c = c0 + '/' + i; q = json.load(open(c + '.json')); w, h = q['w'], q['h']; a = np.array(Image.open(c + '.webp').convert('RGBA')); vh = (q['ay'] - int(np.where(a[:h, 15 * w:16 * w, 3].any(1))[0][0])) // 2
+    o += "PX3_SRC['%s'] = { w: %d, h: %d, ay: %d, c: 20, vh: %d, cw: %d, pf: 1, mini: '%s', src: '%s' };\n" % (i, w, h, q['ay'], vh, 46, B(c + '.mini.webp'), B(c + '.webp')); print(i, w, h, vh)
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v824a_px3_data_ciudad5.js'), 'w').write(o)

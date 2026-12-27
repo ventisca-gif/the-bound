@@ -5,17 +5,18 @@
 // humana y el reloj se queda en rojo hasta llenarse. P.tmBat: 0-100 (sin definir = llena); P.tmBatV: 1 = agotada, esperando.
 // ============================================================
 SAVEKEYS.push('tmBat', 'tmBatV');
-const TMB_USO = 180, TMB_CARGA = 50;
+// 8.54: las mejoras del Brazalete dan más segundos, recarga más corta y transformarse otra vez sin llegar al 100 %
+const tmbUso = P => 180 + 20 * bzMej(P, 'bat'), tmbCarga = P => 50 - 5 * bzMej(P, 'bat'), tmbTope = P => [100, 80, 65, 50][bzMej(P, 'cambio')];
 function tmbPct(P) { const v = P.tmBat; return typeof v === 'number' && v >= 0 ? Math.min(100, v) : 100; }
-function tmbSeg(P) { return Math.ceil(tmActive(P) ? tmbPct(P) / 100 * TMB_USO : (100 - tmbPct(P)) / 100 * TMB_CARGA); }   // segundos que quedan de forma o para llenarse
+function tmbSeg(P) { return Math.ceil(tmActive(P) ? tmbPct(P) / 100 * tmbUso(P) : Math.max(0, (P.tmBatV ? tmbTope(P) : 100) - tmbPct(P)) / 100 * tmbCarga(P)); }   // segundos que quedan de forma o para llenarse
 let tmbAviso = 0;
 hookAfter('updatePlayer', (_, dt) => { const P = G.P; if (!(dt > 0) || !P || P.cls !== 'transmutador') return; const v = tmbPct(P);
-  if (tmActive(P)) { P.tmBat = Math.max(0, v - 100 * dt / TMB_USO); const s = tmbSeg(P);
-    if (P.tmBat <= 0) { P.tmBatV = 1; tmbAviso = 0; tmApply(P, false); tmPickOpen(false); burst(P.x, P.y - 12, 20, { sp: 60, up: 35, life: 0.5, c: ['#ff3a2a', '#ff8a5a', '#ffffff'] }); sfx('deny'); toast('\uD83D\uDD0B ' + L2('Batería agotada: el Brazalete se recarga en 50 s.', 'Battery empty: the Bracelet recharges in 50 s.'), 'warn', 5); }
+  if (tmActive(P)) { P.tmBat = Math.max(0, v - 100 * dt / tmbUso(P)); const s = tmbSeg(P);
+    if (P.tmBat <= 0) { P.tmBatV = 1; tmbAviso = 0; tmApply(P, false); tmPickOpen(false); burst(P.x, P.y - 12, 20, { sp: 60, up: 35, life: 0.5, c: ['#ff3a2a', '#ff8a5a', '#ffffff'] }); sfx('deny'); toast('\uD83D\uDD0B ' + L2('Batería agotada. El Brazalete estará listo en', 'Battery empty. The Bracelet will be ready in') + ' ' + tmbSeg(P) + ' s', 'warn', 5); }
     else if (s <= 30 && tmbAviso < 1) { tmbAviso = 1; sfx('ui'); toast('\uD83D\uDD0B ' + L2('Queda poca batería: 30 segundos.', 'Low battery: 30 seconds left.'), 'warn', 4); }
     else if (s <= 10 && tmbAviso < 2) { tmbAviso = 2; sfx('ui'); toast('\uD83D\uDD0B ' + L2('10 segundos de batería.', '10 seconds of battery.'), 'warn', 3); }
     else if (s > 30) tmbAviso = 0;
-  } else if (v < 100) { P.tmBat = Math.min(100, v + 100 * dt / TMB_CARGA); if (P.tmBat >= 100 && P.tmBatV) { P.tmBatV = 0; sfx('buff'); toast('\uD83D\uDD0B ' + L2('Brazalete listo: batería al 100 %.', 'Bracelet ready: battery at 100%.'), 'info', 3); } } });
+  } else if (v < 100) { P.tmBat = Math.min(100, v + 100 * dt / tmbCarga(P)); if (P.tmBat >= tmbTope(P) && P.tmBatV) { P.tmBatV = 0; sfx('buff'); toast('\uD83D\uDD0B ' + L2('Brazalete listo: ya puedes transformarte.', 'Bracelet ready: you can transform again.'), 'info', 3); } } });
 // agotada: no se puede transformar hasta que se llene (quitarse la forma siempre se puede)
 hookBefore('tmToggle', P => { if (P && P.cls === 'transmutador' && !P.tmFire && P.tmBatV) { toast('\uD83D\uDD0B ' + L2('El Brazalete se está recargando', 'The Bracelet is recharging') + ': ' + tmbSeg(P) + ' s', 'warn', 2); return HOOK_SKIP; } });
 // ---------- barra bajo el maná, reloj en rojo y aviso en el dial ----------
