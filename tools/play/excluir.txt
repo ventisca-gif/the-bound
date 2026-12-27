@@ -160,3 +160,6 @@
 *_v850c_ropa_bw.js
 *_v853a_barrio_data.js
 *_v853b_barrio.js
+# 8.53: valle, lago, pantano, Leviacoraza, acertijos, ropa de robot y escáner (solo APK)
+*_v824a_px3_data_ciudad4.js
+*_v854*

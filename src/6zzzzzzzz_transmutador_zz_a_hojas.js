@@ -45,7 +45,7 @@ function tmjEstela(h, e, c, a, row, k, X, Y, s) { const E = e._est || (e._est = 
   const [dx, dy] = DIRV[['down', 'left', 'right', 'up'][row]]; for (let i = 0; i < 5; i++) { const u = (G.t * 4.5 + i * .37) % 1, L = (10 + (i % 3) * 7) * s, o = (12 + u * 26) * s, z = (i - 2) * 8 * s; c.globalAlpha = A0 * E.v * (1 - u) * .85; c.fillStyle = i % 2 ? '#e4fbff' : '#58c8ff';
     if (dx) c.fillRect(Math.round(X - dx * o - (dx > 0 ? L : 0)), Math.round((Y - 24 * s + z) * 2) / 2, L, i % 2 ? .5 : 1); else c.fillRect(Math.round((X + z) * 2) / 2, Math.round(Y - 22 * s - dy * o - (dy > 0 ? L : 0)), i % 2 ? .5 : 1, L); }
   c.globalAlpha = A0; }
-hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
+const tmjPinta = hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {   // pinta y no sigue: debe ir el último (lo coloca …_v854c_nado.js)
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
   if (!h.bm) { tmjLoad(h); c.drawImage(A.img, 0, row * A.fh, A.fw, A.fh, x, y, w, H); return; }
