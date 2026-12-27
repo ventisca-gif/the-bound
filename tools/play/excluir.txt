@@ -163,3 +163,6 @@
 # 8.53: valle, lago, pantano, Leviacoraza, acertijos, ropa de robot y escáner (solo APK)
 *_v824a_px3_data_ciudad4.js
 *_v854*
+# 8.54: Brazalete, gran pirámide, castillo de la tormenta y Momia Escarlata (solo APK)
+*_v824a_px3_data_ciudad5.js
+*_v855*

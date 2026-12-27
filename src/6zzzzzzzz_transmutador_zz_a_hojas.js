@@ -67,10 +67,10 @@ hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.at
 
 // ---------- combate ----------
 // La maestría de cada forma crece con el nivel: [técnicas, golpes] ×1 en el nivel 1 → este valor en MAXLV (ver docs/NOTAS.md 8.44)
-const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15], lobezno: [5.4, 3.3], circuito: [4.95, 3.07], espectro: [5.7, 3.5] };
+const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15], lobezno: [5.4, 3.3], circuito: [4.95, 3.07], espectro: [5.7, 3.5], momia: [5.65, 3.45], franken: [5.2, 3.3] };
 hookAround('tmMastery', (next, P, tech) => { const M = TM_MAESTRIA[tmFormId(P)]; return (M ? 1 + (M[tech ? 0 : 1] - 1) * tmGrowth(P) : next(P, tech)) * tmDesp(P.lv); });   // tmDesp: …_zz_v846b_despertares.js
 // en PvP cada forma lleva su parte sobre PVP_CLS.transmutador (tools/dev/pvp.py lo tiene en cuenta)
-const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57, lobezno: 0.47, circuito: 0.58, espectro: 0.6 };
+const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57, lobezno: 0.47, circuito: 0.58, espectro: 0.6, momia: 0.4, franken: 0.44 };
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }
@@ -96,7 +96,7 @@ function tmjN(form, q) { const h = TMJ[form], C = h.cta || (h.cta = {}); if (!C[
 function tmjFx(form, k, x, y, dur, o) { const r = (o && o.r) || 0; addFx({ type: 'tmfx', h: form, k, n: tmjN(form, `f_${k}_${r}_`), r, x, y, dur, ...o }); }
 hookAround('drawFx', (next, f, cx, cy) => { if (f.type !== 'tmfx') return next(f, cx, cy); const h = TMJ[f.h], u = f.t / f.dur; if (!h.bm) return tmjLoad(h); h.lu = performance.now();
   let i = Math.min(f.n - 1, Math.floor(u * f.n)); if (f.loop) i = Math.floor(f.t * f.loop) % f.n; if (f.bucle) i = f.dur - f.t < 0.2 ? 0 : f.t < 0.12 ? 0 : f.bucle + Math.floor(f.t * 5) % (f.n - f.bucle);
-  tmjPut(h, ctx, `f_${f.k}_${f.r}_${i + (f.f0 || 0)}`, Math.round(f.x - cx), Math.round(f.y - cy)); });
+  const K = `f_${f.k}_${f.r}_${i + (f.f0 || 0)}`, X = Math.round(f.x - cx), Y = Math.round(f.y - cy); if (!f.esp) return tmjPut(h, ctx, K, X, Y); ctx.save(); ctx.translate(X, Y); ctx.scale(-1, 1); tmjPut(h, ctx, K, 0, 0); ctx.restore(); });   // esp: en espejo
 // el proyectil de otro jugador solo se ve: no golpea a nadie
 hookBefore('updateProj', (e, dt) => { if (!e.soloDib) return; e.t += dt; e.x += e.vx * dt; e.y += e.vy * dt; if (e.t > e.life) { e.remove = true; if (e.fin) e.fin(e); } return HOOK_SKIP; });
 { const st = document.createElement('style'); st.textContent = '#tmControls [data-tmt]{position:relative}#tmControls [data-tmt]:disabled>:first-child{opacity:.45}#tmControls [data-tmt] span{position:absolute;inset:0;display:grid;place-items:center;font-weight:bold;font-size:1.15em;text-shadow:0 0 3px #000,0 1px 2px #000;pointer-events:none}'; document.head.appendChild(st); }   // el número de recarga va encima del icono: los botones ya no se mueven

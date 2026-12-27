@@ -4,8 +4,8 @@
 // (6zzzzzzzz_transmutador_zz_*.js); Titán Astral is drawn with the game's engine on the player's body.
 CLASSES.transmutador = {
   ...CLASSES.guerrero, n: 'Transmutador', color: '#8ed344',
-  desc: L2('Elige entre catorce formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
-    'Choose between fourteen forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
+  desc: L2('Elige entre dieciséis formas con el Brazalete de núcleos. Su poder, puños y técnicas crecen con tu nivel y estadísticas.',
+    'Choose between sixteen forms with the Core Bracelet. Their power, punches and techniques grow with your level and stats.')
 };
 BR.transmutador = ['Forma', 'Combate', 'Control'];
 for (const [id, item] of Object.entries(ITEMS)) {
@@ -228,6 +228,32 @@ const TM_FORMS = {
       { n: ['Intangible', 'Intangible'], ico: 'intangible', cd: 18, mp: 0.1, m: 0, sim: { k: 'buff', shield: 10, crit: 0, defP: 20, atkP: 0, dur: 3.5 }, run: c => c.extra('nu_intangible') },
       { n: ['Abrirse: tentáculos', 'Open up: tentacles'], ico: 'tentaculos', cd: 14, mp: 0.12, m: 1.15, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_tentaculos') },
       { n: ['Posesión', 'Possession'], ico: 'posesion', cd: 12, mp: 0.1, m: 0.95, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_posesion') }
+    ]
+  },
+  // 8.54: vendas largas que enredan; la tercera que más daño hace, a la par de Circuito. Se consigue en la gran pirámide (…_v855b_piramide.js)
+  momia: {
+    n: ['Momia', 'Mummy'], role: ['Vendas y arena', 'Bandages and sand'], gem: ['#5a4a26', '#fff0c0'], col: '#e6cf86', lv: 270, adn: 'mision',
+    pas: [['Vendas esquivas', 'Slippery bandages'], ['un 20 % de los golpes solo encuentra vendas vacías: los esquiva.', '20% of hits find only empty bandages: it dodges them.']],
+    buff: g => ({ atk: tmLerp(0.11, 0.29, g), def: tmLerp(0.10, 0.22, g), hp: tmLerp(0.30, 0.45, g), spd: 0.06 }), armor: 0.22,
+    punch: 1.05,
+    techs: [
+      { n: ['Enredar', 'Entangle'], ico: 'enredar', cd: 8, mp: 0.08, m: 2, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_enredar') },
+      { n: ['Látigo de vendas', 'Bandage whip'], ico: 'latigo', cd: 7, mp: 0.07, m: 1.15, sim: { k: 'spin', hits: 3 }, run: c => c.extra('nu_latigo') },
+      { n: ['Tormenta de arena', 'Sandstorm'], ico: 'arena', cd: 12, mp: 0.1, m: 0.78, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_arena') },
+      { n: ['Sarcófago', 'Sarcophagus'], ico: 'sarcofago', cd: 15, mp: 0.12, m: 4.4, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_sarcofago') }
+    ]
+  },
+  // 8.54: casi tan grande como el Coloso; la que más daño hace. Se consigue en el castillo de la tormenta (…_v855d_castillo.js)
+  franken: {
+    n: ['Frankenstein', 'Frankenstein'], role: ['Fuerza eléctrica', 'Electric strength'], gem: ['#143a1c', '#a8ff6a'], col: '#6fe04a', lv: 400, adn: 'mision',
+    pas: [['Corazón de tormenta', 'Storm heart'], ['cada quinto golpe suelta un rayo que daña y aturde a los de alrededor.', 'every fifth hit releases a bolt that hurts and stuns everyone around.']],
+    buff: g => ({ atk: tmLerp(0.13, 0.34, g), def: tmLerp(0.12, 0.26, g), hp: tmLerp(0.36, 0.52, g), spd: -0.04 }), armor: 0.25,
+    punch: 1.2,
+    techs: [
+      { n: ['Choque eléctrico', 'Electric shock'], ico: 'choque', cd: 18, mp: 0.1, m: 2, sim: { k: 'buff', atkP: 20, aspdP: 10, crit: 8, defP: 0, shield: 0, dur: 10 }, run: c => c.extra('nu_choque') },
+      { n: ['Rayos eléctricos', 'Electric bolts'], ico: 'rayos', cd: 7, mp: 0.08, m: 1.35, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_rayos') },
+      { n: ['Súper rayo', 'Super bolt'], ico: 'superrayo', cd: 14, mp: 0.13, m: 1.1, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_superrayo') },
+      { n: ['Golpe sísmico verde', 'Green quake'], ico: 'ondas', cd: 11, mp: 0.11, m: 1.75, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_ondas') }
     ]
   }
 };
