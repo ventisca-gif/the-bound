@@ -197,7 +197,7 @@ function killMob(m) {
   if (m.elite) { const st = m.lv >= 100 ? 'piedra2' : 'piedra1'; if (Math.random() < 0.7) { giveItem(st, 1, true); lootFx(m.x, m.y, st); } for (const [id, ch, n] of (m.def.drops || [])) if (Math.random() < ch) giveItem(id, 1, true); }
   if (m.boss) bossKilled(m);
   questEvent('kill', { m: m.mid, fam: m.def.fam, lv: m.lv });
-  if (m.camp) { m.camp.dead.push(G.t + (m.camp.boss ? 300 : 28 + Math.random() * 20)); }
+  if (m.camp && m.camp.dead) { m.camp.dead.push(G.t + (m.camp.boss ? 300 : 28 + Math.random() * 20)); }   // 8.58: cielo, velo, lienzo y zonas 400-500 no llevan `dead`; el error hacía repetir cada muerte 8 veces
   if (P.target === m) P.target = null;
 }
 function lootFx(x, y, id) { addFx({ type: 'ring', x, y, r: 14, dur: 0.4, col: RARC[ITEMS[id].rar || 0] }); }
