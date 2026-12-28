@@ -1,0 +1,11 @@
+version 8.59 481 alabasta
+JEFE ["alabasta_boss_croc", 671, 11.3, 0, 0, 8258674, 3.6]
+JEFE ["alabasta_boss_four", 670, 69.7, 0, 0, 8856341, 3.66]
+JEFE ["alabasta_boss_merry", 672, 71.6, 0, 0, 9533712, 3.72]
+JEFE ["alabasta_boss_bon", 673, 72.5, 0, 0, 10188827, 3.78]
+JEFE ["alabasta_boss_double", 675, 86.4, 3, 0, 10879240, 3.84]
+JEFE ["alabasta_boss_one", 676, 76.1, 0, 0, 11543645, 2.93]
+JEFE ["alabasta_boss_croc2", 678, 72.3, 0, 0, 12247186, 2.78]
+JEFE ["alabasta_boss_croc3", 680, 70.3, 0, 0, 12958299, 2.42]
+rescates 0 bot []
+jefes 8 de 8 errores []
