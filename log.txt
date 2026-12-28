@@ -1,0 +1,13 @@
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+arquero mecánica -
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+arquero   x4    40.4 >  41.1      14.30 > 14.00       27.90 > 28.30
+arquero   x6    23.5 >  25.5      25.70 > 24.70       35.90 > 33.50
+errores []
