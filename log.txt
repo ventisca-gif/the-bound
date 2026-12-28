@@ -1,0 +1,3 @@
+27ba6b9 v4.3 → v8.60: nivel 250, oro 123456, objetos 31 · OK
+bc571d0 v6.28 → v8.60: nivel 700, oro 123456, objetos 62 · OK
+79f570d v8.59 → v8.60: nivel 700, oro 123456, objetos 62 · OK
