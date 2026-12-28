@@ -2,6 +2,8 @@
 // anteriores no cambian), pero aquí no se pintan: en su lugar, y en el mismo sitio y momento, van los dibujos nuevos ----------
 // FZ.E[id] = { c(I, w): al lanzar (w: quien lanza), area/slash/field/bolt/fall/boom/ring(I, f, n): cada efecto viejo, proj(e, x, y, t) }
 const FZ_MAX = 60;
+// por cuadro se gastan como mucho unos 7 ms en preparar dibujos nuevos; lo que falte aparece en los cuadros siguientes
+const fzLoza = () => { if (FZ.fr !== G.frame) { FZ.fr = G.frame; FZ.ft = 0; } FZ.dr = 1; };
 function fzAdd(I, o) { const F = G.fx; let n = 0; for (let i = 0; i < F.length; i++) if (F[i].type === 'fz') n++; if (n >= FZ_MAX) return null; const f = Object.assign({ type: 'fz', t: 0, dur: 0.6, x: I.x, y: I.y }, o); F.push(f); return f; }
 function fzInst(id, net) { const k = net ? id + '~' + net : id; let I = FZ.I[k]; if (!I || I.map !== (G.map && G.map.id) || G.t - I.t0 > 4 || G.t < I.t0) I = FZ.I[k] = { id, t0: G.t, map: G.map && G.map.id, n: {}, x: 0, y: 0, net: !!net }; return I; }
 const FZ_OLD = { slash: 1, ring: 1, field: 1, bolt: 1, beam: 1, boom: 1, fall: 1, note: 1, line: 1, v8c: 1 };
@@ -14,9 +16,9 @@ if (!FZ.on) { FZ.on = 1;
   hookAround('hitMob', (next, ...a) => { FZ.hit++; try { return next(...a); } finally { FZ.hit--; } });
   hookAfter('addFx', (r, o) => { if (FZ.hit || !o || !FZ_OLD[o.type]) return; const id = o.svId || FZ.cur || (typeof svContext !== 'undefined' && svContext && svContext.id); if (!id || !FZ.E[id]) return; const f = G.fx[G.fx.length - 1]; if (f && f.type === o.type) fzEvent(id, f, o.net ? 1 : 0); });
   hookAround('burst', (next, x, y, n, o) => { const id = !FZ.hit && (FZ.cur || (typeof svContext !== 'undefined' && svContext && svContext.id) || (o && o.svId)); if (!id || !FZ.E[id]) return next(x, y, n, o); const L = G.parts.length; next(x, y, n, o); if (G.parts.length > L) G.parts.length = L; });
-  hookBefore('drawFx', (f, cx, cy) => { if (f.fz0) return HOOK_SKIP; if (f.type !== 'fz') return; ctx.imageSmoothingEnabled = false; f.d(f.x - cx, f.y - cy, Math.min(1, f.t / f.dur), f.t, f); ctx.globalAlpha = 1; return HOOK_SKIP; });
+  hookBefore('drawFx', (f, cx, cy) => { if (f.fz0) return HOOK_SKIP; if (f.type !== 'fz') return; ctx.imageSmoothingEnabled = false; fzLoza(); f.d(f.x - cx, f.y - cy, Math.min(1, f.t / f.dur), f.t, f); FZ.dr = 0; ctx.globalAlpha = 1; return HOOK_SKIP; });
   hookBefore('svDrawEffect', D => { if (D && FZ.E[D.id]) return HOOK_SKIP; });
-  hookBefore('drawProj', (e, cx, cy) => { const E = e.svId && FZ.E[e.svId]; if (!E || !E.proj) return; ctx.imageSmoothingEnabled = false; E.proj(e.ang, e.x - cx, e.y - cy - (e.z || 0), e.t || 0); ctx.globalAlpha = 1; return HOOK_SKIP; });
+  hookBefore('drawProj', (e, cx, cy) => { const E = e.svId && FZ.E[e.svId]; if (!E || !E.proj) return; ctx.imageSmoothingEnabled = false; fzLoza(); E.proj(e.ang, e.x - cx, e.y - cy - (e.z || 0), e.t || 0); FZ.dr = 0; ctx.globalAlpha = 1; return HOOK_SKIP; });
   // lo que lanzan los demás jugadores llega con el nombre de la habilidad
   hookAround('nfxPlay', (next, r, ev) => { const id = ev && (ev.id || ev.svId || (ev.o && ev.o.svId)), E = id && FZ.E[id]; if (!E || !SK[id] || SK[id].cls !== r.cls) return next(r, ev);
     if (ev.k === 'sv') { next(r, ev); const I = fzInst(id, 1); if (E.c && !I.sv) { I.sv = 1; I.x0 = I.x = r.x; I.y0 = I.y = r.y; E.c(I, r, DIRS.includes(ev.dir) ? ev.dir : r.dir); } r.fzT = G.t; return; }
@@ -27,5 +29,5 @@ if (!FZ.on) { FZ.on = 1;
   hookAround('floatText', (next, x, y, s, col, big) => { const id = FZ.hit && (FZ.cur || (typeof svContext !== 'undefined' && svContext && svContext.id)); if (!id || !FZ.E[id] || !/^\d/.test(String(s))) return next(x, y, s, col, big); FZ.nu = ((FZ.nu || 0) + 1) % 5; const e = SK[id].eff, m = e.hits || e.ticks || e.n > 3; return next(x + (m ? [0, -20, 20, -10, 10][FZ.nu] : 0), y - 24 - (m ? FZ.nu * 3 : 0), s, col, big); });
   // los dibujos de tus habilidades equipadas se preparan en ratos libres, uno por vez
   let wt = 0, wk = ''; V33_TICKS.push(dt => { wt += dt || 0.016; if (wt < 0.12) return; wt = 0; const P = G.P; if (!P || !P.slots || titleMode) return; const k = P.slots.join(); if (k !== wk) { wk = k; FZ.warm = []; for (const id of P.slots) for (const n of (FZ.E[id] && FZ.E[id].w) || []) for (let i = 0; i < FZ.def[n].n; i++) if (!FZ.spr.has(n + i)) FZ.warm.push([n, i]); }
-    const q = FZ.warm.shift(); if (q) fzS(q[0], q[1]); });
+    let q; while ((q = FZ.warm.shift()) && FZ.spr.has(q[0] + q[1])); if (q) fzS(q[0], q[1]); });
 }
