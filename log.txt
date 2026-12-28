@@ -1,0 +1,63 @@
+shot out/upd_0.png
+shot out/upd_1.png
+shot out/upd_2.png
+shot out/upd_3.png
+shot out/upd_4.png
+shot out/upd_5.png
+{
+ "apk_build": 481,
+ "opts_has_upd": true,
+ "modal_after_check": true,
+ "title_msg": "¡Nueva versión 9.482 disponible! Toca para actualizar.",
+ "frame": true,
+ "child_build": 482,
+ "child_ota": 482,
+ "child_footer": "TEST 9.482 | v8.59 · Jefes de 600 a 700",
+ "child_news_open": false,
+ "meta": {
+  "b": 482,
+  "v": "9.482",
+  "fails": 1,
+  "bad": 0
+ },
+ "gz_used": true,
+ "child_gold": 4321,
+ "back_opens_menu": true,
+ "child_opts_ver": "Versión 9.482 · descargada (APK 481)",
+ "relaunch_build": 482,
+ "relaunch_msg": "",
+ "bad_sha_msg": "La descarga llegó dañada. Inténtalo otra vez.",
+ "bad_sha_still": 482,
+ "needs_apk": true,
+ "fails_meta": {
+  "b": 483,
+  "v": "9.483",
+  "fails": 2,
+  "bad": 0
+ },
+ "rollback_frame": false,
+ "rollback_build": 481,
+ "rollback_meta": {
+  "b": 483,
+  "v": "9.483",
+  "fails": 2,
+  "bad": 483
+ },
+ "rollback_slot": 2,
+ "timeout_frame": false,
+ "timeout_title": true,
+ "timeout_meta": {
+  "b": 484,
+  "v": "9.484",
+  "fails": 0,
+  "bad": 484
+ },
+ "gz_fallback": true,
+ "gz_fallback_meta": {
+  "b": 485,
+  "v": "9.485",
+  "fails": 1,
+  "bad": 484
+ },
+ "errs": []
+}
