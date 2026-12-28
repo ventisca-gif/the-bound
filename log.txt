@@ -1,0 +1,11 @@
+version 8.59 481 sky
+JEFE ["skyj_boss_bellamy", 680, 77.1, 0, 0, 13321616, 2.41]
+JEFE ["skyj_boss_satori", 682, 70.6, 3, 0, 14007631, 2.26]
+JEFE ["skyj_boss_shura", 683, 80.1, 1, 0, 14658742, 2.3]
+JEFE ["skyj_boss_gedatsu", 684, 92.2, 0, 0, 15313424, 2.56]
+JEFE ["skyj_boss_ohm", 685, 76, 0, 0, 15971683, 2.62]
+JEFE ["skyj_boss_wyper", 686, 96, 2, 0, 16633527, 2.44]
+JEFE ["skyj_boss_enel", 688, 76.3, 1, 0, 17348414, 2.49]
+JEFE ["skyj_boss_enelFinal", 690, 115.7, 0, 0, 18070654, 2.54]
+rescates 0 bot []
+jefes 8 de 8 errores []
