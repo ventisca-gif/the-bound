@@ -33,8 +33,10 @@ function hookInstall(name) {
   const BF = H.before, AR = H.around, AF = H.after;
   const fcall = (f, self, x, a) => { switch (a.length) { case 0: return f.call(self, x); case 1: return f.call(self, x, a[0]); case 2: return f.call(self, x, a[0], a[1]);
     case 3: return f.call(self, x, a[0], a[1], a[2]); case 4: return f.call(self, x, a[0], a[1], a[2], a[3]); default: return f.call(self, x, ...a); } };
-  const run = (k, self, args) => { if (k >= AR.length) return base.apply(self, args); const f = AR[k]; const next = function () { return run(k + 1, self, arguments); };
-    try { return fcall(f, self, next, args); } catch (e) { hookWarn(name, e); return run(k + 1, self, args); } };
+  const run = (k, self, args) => { if (k >= AR.length) return base.apply(self, args); const f = AR[k];
+    // 8.58: si el gancho ya llamó a `next`, un error no vuelve a ejecutar la función (repetía muertes, oro y experiencia ×2 por gancho)
+    let st = 0, res, err; const next = function () { st = 1; try { return res = run(k + 1, self, arguments); } catch (e) { st = 2; err = e; throw e; } };
+    try { return fcall(f, self, next, args); } catch (e) { if (st === 2 && e === err) throw e; hookWarn(name, e); return st ? res : run(k + 1, self, args); } };
   const disp = function () {
     const self = this, a = arguments;
     for (let i = 0; i < BF.length; i++) { let v; try { v = BF[i].apply(self, a); } catch (e) { hookWarn(name, e); } if (v === HOOK_SKIP) return undefined; }
