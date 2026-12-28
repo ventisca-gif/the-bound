@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: ${{ fromJSON(contains(github.event.head_commit.message, '[juego]') && '["juego","juego-play"]' || contains(github.event.head_commit.message, '[lag]') && '["masp-arquero","iguala-arquero","masp-pez","juego"]' || '["juego","juego-play","franq","fps","fps-a","pelea-pez","pelea-asesino","pelea-mago","pelea-arquero","upd","upd-real","saves","reg-new","reg-old"]') }}
+        t: ${{ fromJSON(contains(github.event.head_commit.message, '[juego]') && '["juego","juego-play"]' || contains(github.event.head_commit.message, '[lag]') && '["perfil-arquero","quita-todo","quita-dibujo","quita-golpe"]' || '["juego","juego-play","franq","fps","fps-a","pelea-pez","pelea-asesino","pelea-mago","pelea-arquero","upd","upd-real","saves","reg-new","reg-old"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -65,6 +65,13 @@ jobs:
             juego-play) python3 -u tests/clases860/juego.py pag/play.html out 2>&1 | tee out/log.txt;;
             pelea-*) python3 -u tests/clases860/fps_pelea.py pag/old.html pag/new.html ${T#pelea-} 2>&1 | tee out/log.txt;;
             masp-*) VUELTAS=3 CPU=4,6 python3 -u tests/clases860/fps_pelea.py pag/old.html pag/new.html ${T#masp-} 2>&1 | tee out/log.txt;;
+            perfil-*) PERFIL=1 CPU=6 python3 -u tests/clases860/fps_pelea.py pag/old.html pag/new.html ${T#perfil-} 2>&1 | tee out/log.txt;;
+            quita-*) case $T in
+                quita-todo) export QUITA='cmArqTick = () => { CM.wk = null; }';;
+                quita-dibujo) export QUITA='const i = WORLD_DRAW.findIndex(f => /marca/.test(String(f))); console.log(i); WORLD_DRAW[i] = () => {}';;
+                quita-golpe) export QUITA='cmWeakHit = () => { CM.wk = null; CM.wkNx = G.t + 2.2; cmCount("debil"); }';;
+              esac
+              VUELTAS=3 CPU=6 python3 -u tests/clases860/fps_pelea.py pag/new.html pag/new.html arquero 2>&1 | tee out/log.txt;;
             iguala-*) VUELTAS=3 CPU=4,6 python3 -u tests/clases860/fps_pelea.py pag/old.html pag/old.html ${T#iguala-} 2>&1 | tee out/log.txt;;
             franq) sed -i 's#p.chromium.launch(args#p.chromium.launch(executable_path="/usr/bin/google-chrome", args#' tools/play/franquicias.py
               python3 tools/play/franquicias.py file://$PWD/pag/play.html 2>&1 | tee out/log.txt;;
