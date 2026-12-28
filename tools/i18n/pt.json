@@ -24544,5 +24544,18 @@
 "▦ Shortcuts › What do I do now? › Jobs: ✅ what you can chop, mine or fish now and how many steps away it is; 🔒 what comes next, with the job level and tool it needs.": "▦ Atalhos › O que eu faço agora? › Ofícios: ✅ o que você já pode cortar, minerar ou pescar e a quantos passos está; 🔒 o que vem depois, com o nível de ofício e a ferramenta que pede.",
 "➜ Take me only leads to places you can use. When you arrive, a small golden arrow marks the tree or vein.": "➜ Me leve só leva a lugares que você pode usar. Ao chegar, uma setinha dourada marca a árvore ou o veio.",
 "Cherry trees, dead trees and town decorations give no wood: the game tells you and points to the nearest one that does.": "Cerejeiras, árvores secas e as decorativas das vilas não dão madeira: o jogo avisa e aponta a mais próxima que dá.",
-"Tap {0} on the bottom bar.": "Toque em {0} na barra de baixo."
+"Tap {0} on the bottom bar.": "Toque em {0} na barra de baixo.",
+"Scent of blood": "Cheiro de sangue",
+"Every hit adds a drop of blood. At 5 drops, your next ⚔ devours the enemy and heals you.": "Cada golpe soma uma gota de sangue. Com 5 gotas, seu próximo ⚔ devora o inimigo e cura você.",
+"Dodge right before the hit: you turn into a shadow and your next hit is a stronger critical.": "Esquive logo antes do golpe: você vira sombra e seu próximo golpe é um crítico mais forte.",
+"Arcane circle": "Círculo arcano",
+"Stand still in combat and your circle appears. Each skill (or four hits) lights a rune; with three, they explode on the enemy.": "Fique parado em combate e seu círculo aparece. Cada habilidade (ou quatro golpes) acende uma runa; com três, elas explodem no inimigo.",
+"Weak spot": "Ponto fraco",
+"Look for the golden mark beside the enemy and shoot from that side: guaranteed critical. Then it moves.": "Procure a marca dourada ao lado do inimigo e atire desse lado: crítico garantido. Depois ela muda de lugar.",
+"DEVOURED!": "DEVORADO!",
+"SHADOW!": "SOMBRA!",
+"WEAK SPOT!": "PONTO FRACO!",
+"Your class mechanic": "A mecânica da sua classe",
+"It is learned at level 10 and works against monsters, bosses and other players.": "Aprende-se no nível 10 e funciona contra monstros, chefes e outros jogadores.",
+"In duels, ⚔ and class skills aim at your rival by themselves.": "Nos duelos, ⚔ e as habilidades de classe miram sozinhas no rival."
 }

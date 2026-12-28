@@ -1,14 +1,14 @@
 {
- "build": 481,
- "ver": "8.59",
+ "build": 482,
+ "ver": "8.60",
  "date": "2026-12-28",
  "file": "thebound.html",
- "size": 90122143,
- "sha256": "f1e49000823ff7e5a5e145e6a233d082216de284ed8e1e6eab9dc7825ff66591",
+ "size": 90153518,
+ "sha256": "81084559984ccb264d7c3883c90c09667ac9df6aac0cc31c505aeb7c7caadc21",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61931590,
- "gzSha256": "3cdf9aa1427e86e654b0be9476ebb8b1e44abd19d715e65a6f663c465b972753",
+ "gzSize": 61941650,
+ "gzSha256": "91c4f44e3b6f3ed92d3868c96f6ced6a11f9b721b2ddd0e19ef1dca9256a3b23",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -139,10 +139,22 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Jefes de nivel 600 a 700: los de pelea larga (Arlong, Smoker, Drum, Alabasta, Skypiea y Garp, entre otros) tienen menos defensa. Tus golpes hacen más daño y las peleas más largas duran unos 2 minutos menos. Su vida, su ataque y sus premios no cambian."
+   "Pez, Asesino, Mago y Arquero se juegan ahora distinto. Cada uno tiene su propia mecánica desde el nivel 10, sin botones nuevos.",
+   "🐟 Pez, «Olor a sangre»: cada golpe suma una gota de sangre. Con cinco, tu próximo ⚔ devora al enemigo y te cura.",
+   "🗡 Asesino, «Paso de sombra»: si esquivas justo antes del golpe te vuelves sombra, y tu próximo golpe es un crítico más fuerte.",
+   "🔮 Mago, «Círculo arcano»: quédate quieto en combate y saldrá tu círculo. Cada habilidad enciende una runa y, con tres, estallan sobre el enemigo.",
+   "🏹 Arquero, «Punto débil»: busca la marca dorada junto al enemigo y dispara desde ese lado para un crítico seguro.",
+   "Duelos entre jugadores: ⚔ y las habilidades de clase ya apuntan al rival, y la fuerza de las siete clases queda mucho más pareja.",
+   "Transmutador: contra otros jugadores sus formas pegan más en niveles bajos y menos en niveles altos. Su vida y su daño a monstruos no cambian."
   ],
   "en": [
-   "Bosses from level 600 to 700: the long fights (Arlong, Smoker, Drum, Alabasta, Skypiea and Garp, among others) have less defence. Your hits deal more damage and the longest fights last about 2 minutes less. Their HP, attack and rewards do not change."
+   "Fishfolk, Assassin, Mage and Archer now play differently. Each has its own mechanic from level 10, with no new buttons.",
+   "🐟 Fishfolk, \"Scent of blood\": every hit adds a drop of blood. At five, your next ⚔ devours the enemy and heals you.",
+   "🗡 Assassin, \"Shadow step\": dodge right before the hit to turn into a shadow, and your next hit is a stronger critical.",
+   "🔮 Mage, \"Arcane circle\": stand still in combat and your circle appears. Each skill lights a rune and, with three, they explode on the enemy.",
+   "🏹 Archer, \"Weak spot\": look for the golden mark beside the enemy and shoot from that side for a guaranteed critical.",
+   "Duels between players: ⚔ and class skills now aim at your rival, and the strength of the seven classes is much more even.",
+   "Transmuter: against other players its forms hit harder at low levels and softer at high levels. Its health and its damage to monsters stay the same."
   ]
  }
 }

@@ -1,0 +1,5 @@
+// ajusta CM_PVP con la fuerza por duelos por parejas (out/pz_TAG.json) y reescala los flujos a TAG2
+const fs=require('fs');const [,,tag,t2]=process.argv,F=JSON.parse(fs.readFileSync(`out/pz_${tag}.json`)),src='/home/claude/the-bound/src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v860_clases.js';let s=fs.readFileSync(src,'utf8');const old=eval('('+/const CM_PVP = (\{[\s\S]*?\});/.exec(s)[1]+')'),out=[];
+for(const c of ['guerrero','pez','asesino','mago','arquero','bardo','invocador']){const k={};out.push(c+': ['+old[c].map(([l,o])=>{const f=Math.pow(F[c][l+'normal']*F[c][l+'prep'],.45),n=+Math.min(2.4,Math.max(.4,o/f)).toFixed(2);k[l]=n/o;return `[${l}, ${n.toFixed(2)}]`}).join(', ')+']');
+ if(t2){const S=JSON.parse(fs.readFileSync(`out/st_${tag}_${c}.json`));for(const q in S)for(const x of S[q].out){x[1]=Math.round(x[1]*k[parseInt(q)]);x[2]=Math.round(x[2]*k[parseInt(q)])}fs.writeFileSync(`out/st_${t2}_${c}.json`,JSON.stringify(S))}}
+s=s.replace(/const CM_PVP = \{[\s\S]*?\};/,'const CM_PVP = { '+out.join(',\n  ')+' };');fs.writeFileSync(src,s);console.log(out.join('\n'));

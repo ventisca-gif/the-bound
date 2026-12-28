@@ -24546,5 +24546,18 @@
 "▦ Shortcuts › What do I do now? › Jobs: ✅ what you can chop, mine or fish now and how many steps away it is; 🔒 what comes next, with the job level and tool it needs.": "▦ ショートカット › 今なにをする？ › 仕事：✅ 今切れる木、 掘れる鉱脈、 釣れる魚と、 そこまでの歩数。 🔒 次に使えるものと、 必要な仕事レベルと道具。",
 "➜ Take me only leads to places you can use. When you arrive, a small golden arrow marks the tree or vein.": "➜「連れていって」は使える場所だけに案内します。 着くと、 小さな金色の矢印が木や鉱脈を示します。",
 "Cherry trees, dead trees and town decorations give no wood: the game tells you and points to the nearest one that does.": "桜の木、 枯れ木、 町の飾りの木からは木材が取れません。 ゲームが知らせて、 一番近い切れる木を示します。",
-"Tap {0} on the bottom bar.": "下のバーの{0}をタップしましょう。"
+"Tap {0} on the bottom bar.": "下のバーの{0}をタップしましょう。",
+"Scent of blood": "血の匂い",
+"Every hit adds a drop of blood. At 5 drops, your next ⚔ devours the enemy and heals you.": "攻撃するたびに血のしずくがたまる。 5滴で次の⚔が敵をむさぼり、 自分を回復する。",
+"Dodge right before the hit: you turn into a shadow and your next hit is a stronger critical.": "攻撃を受ける直前に回避すると影になり、 次の一撃がより強い会心になる。",
+"Arcane circle": "秘術の円",
+"Stand still in combat and your circle appears. Each skill (or four hits) lights a rune; with three, they explode on the enemy.": "戦闘中に立ち止まると円が現れる。 スキル1回 (または攻撃4回) でルーンが1つ光り、 3つそろうと敵の上で爆発する。",
+"Weak spot": "弱点",
+"Look for the golden mark beside the enemy and shoot from that side: guaranteed critical. Then it moves.": "敵の横にある金色の印を探し、 その側から撃つと必ず会心になる。 その後、 印は移動する。",
+"DEVOURED!": "丸のみ！",
+"SHADOW!": "影！",
+"WEAK SPOT!": "弱点！",
+"Your class mechanic": "クラス固有の能力",
+"It is learned at level 10 and works against monsters, bosses and other players.": "レベル10で習得し、 モンスター、 ボス、 他のプレイヤーに有効。",
+"In duels, ⚔ and class skills aim at your rival by themselves.": "決闘では、 ⚔とクラススキルが自動で相手を狙う。"
 }

@@ -24546,5 +24546,18 @@
 "▦ Shortcuts › What do I do now? › Jobs: ✅ what you can chop, mine or fish now and how many steps away it is; 🔒 what comes next, with the job level and tool it needs.": "▦ Raccourcis › Que faire maintenant ? › Métiers : ✅ ce que tu peux couper, miner ou pêcher et à combien de pas ; 🔒 ce qui vient ensuite, avec le niveau de métier et l'outil demandés.",
 "➜ Take me only leads to places you can use. When you arrive, a small golden arrow marks the tree or vein.": "➜ Emmène-moi ne mène qu'à des endroits que tu peux utiliser. À l'arrivée, une petite flèche dorée marque l'arbre ou le filon.",
 "Cherry trees, dead trees and town decorations give no wood: the game tells you and points to the nearest one that does.": "Les cerisiers, les arbres morts et ceux qui décorent les villages ne donnent pas de bois : le jeu te le dit et te montre le plus proche qui en donne.",
-"Tap {0} on the bottom bar.": "Touche {0} dans la barre du bas."
+"Tap {0} on the bottom bar.": "Touche {0} dans la barre du bas.",
+"Scent of blood": "Odeur du sang",
+"Every hit adds a drop of blood. At 5 drops, your next ⚔ devours the enemy and heals you.": "Chaque coup ajoute une goutte de sang. À 5 gouttes, votre prochain ⚔ dévore l’ennemi et vous soigne.",
+"Dodge right before the hit: you turn into a shadow and your next hit is a stronger critical.": "Esquivez juste avant le coup : vous devenez une ombre et votre prochain coup est un critique plus puissant.",
+"Arcane circle": "Cercle arcanique",
+"Stand still in combat and your circle appears. Each skill (or four hits) lights a rune; with three, they explode on the enemy.": "Restez immobile en combat et votre cercle apparaît. Chaque compétence (ou quatre coups) allume une rune ; à trois, elles explosent sur l’ennemi.",
+"Weak spot": "Point faible",
+"Look for the golden mark beside the enemy and shoot from that side: guaranteed critical. Then it moves.": "Cherchez la marque dorée à côté de l’ennemi et tirez de ce côté : critique garanti. Ensuite, elle change de place.",
+"DEVOURED!": "DÉVORÉ !",
+"SHADOW!": "OMBRE !",
+"WEAK SPOT!": "POINT FAIBLE !",
+"Your class mechanic": "La mécanique de votre classe",
+"It is learned at level 10 and works against monsters, bosses and other players.": "Elle s’apprend au niveau 10 et fonctionne contre les monstres, les boss et les autres joueurs.",
+"In duels, ⚔ and class skills aim at your rival by themselves.": "En duel, ⚔ et les compétences de classe visent seules votre rival."
 }
