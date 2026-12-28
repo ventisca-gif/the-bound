@@ -10,7 +10,7 @@ with sync_playwright() as p:
     pg.goto(url + '?lang=es'); pg.wait_for_timeout(3000); pg.evaluate("localStorage.setItem('thebound.seen', String(GAME_BUILD))")
     pg.click('#tNew'); pg.wait_for_timeout(500); pg.fill('#ccName', 'Prueba'); pg.click('#ccGo'); pg.wait_for_timeout(1500); pg.click('#introOk'); pg.wait_for_timeout(1500)
     print('version', pg.evaluate("GAME_VER + ' ' + GAME_BUILD"), isla, flush=True)
-    for f in ('bot.js', 'isla.js'): pg.add_script_tag(path=os.path.join(H, f))
+    pg.evaluate("c => { (0, eval)(c); }", '\n'.join(open(os.path.join(H, f), encoding='utf-8').read() for f in ('bot.js', 'isla.js')))
     pg.evaluate("i => J59I(i)", isla)
     if isla == 'sky':
         pg.wait_for_function("SKYJ_READY.every(k => SKYJ_IMAGES[k])", timeout=60000)
