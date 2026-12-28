@@ -1,0 +1,34 @@
+ESPAÑOL
+Más oro en los niveles altos
+• Desde el nivel 500 los enemigos y los jefes dan más oro.
+• Arreglado: en siete zonas de nivel 200 a 500 cada enemigo contaba ocho veces. Ahora cuenta una.
+
+ENGLISH
+More gold at high levels
+• From level 500, enemies and bosses give more gold.
+• Fixed: in seven zones from level 200 to 500, each enemy counted eight times. Now it counts once.
+
+PORTUGUÊS
+Mais ouro nos níveis altos
+• A partir do nível 500, inimigos e chefes dão mais ouro.
+• Corrigido: em sete zonas do nível 200 ao 500, cada inimigo contava oito vezes. Agora conta uma.
+
+日本語
+高レベルでゴールドが増加
+• レベル500から、敵とボスのゴールドが増えます。
+• 修正：レベル200〜500の7つのエリアで、敵1体が8回分数えられていました。今は1回だけです。
+
+TÜRKÇE
+Yüksek seviyelerde daha çok altın
+• 500. seviyeden itibaren düşmanlar ve patronlar daha çok altın verir.
+• Düzeltildi: 200-500 seviye arası yedi bölgede her düşman sekiz kez sayılıyordu. Artık bir kez sayılıyor.
+
+FRANÇAIS
+Plus d'or à haut niveau
+• Dès le niveau 500, les ennemis et les boss donnent plus d'or.
+• Corrigé : dans sept zones du niveau 200 à 500, chaque ennemi comptait huit fois. Il compte maintenant une fois.
+
+DEUTSCH
+Mehr Gold auf hohen Stufen
+• Ab Stufe 500 geben Gegner und Bosse mehr Gold.
+• Behoben: In sieben Gebieten von Stufe 200 bis 500 zählte jeder Gegner achtmal. Jetzt zählt er einmal.
