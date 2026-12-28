@@ -1,22 +1,5 @@
 // Corre dentro del juego. Juega con las funciones propias del juego (moverse, basicAttack, useSkill, pociones, misiones…).
 var BOT={extra:0,log:[],why:{},gear:[],deaths:[],lvT:{1:0},lvK:{1:0},lvG:{1:0},off:1,safeLv:0,zone:null,camp:null,ready:new Map(),black:new WeakMap(),mode:'hunt',q:null,stuckT:0,path:null,pi:0,buyT:0,fails:{},qpost:{},matSec:0,travSec:0,townSec:0,questSec:0,gate:{},potUsed:0,react:0,fight:{},seen:{}};
-var $$orig=document.querySelector.bind(document);
-{ // DOM ligero: el juego no necesita la página para jugar, solo que sus elementos existan
- const M=new Map();const CL=()=>{const s=new Set();return{add:(...a)=>a.forEach(x=>s.add(x)),remove:(...a)=>a.forEach(x=>s.delete(x)),toggle:(x,f)=>{const v=f===undefined?!s.has(x):!!f;v?s.add(x):s.delete(x);return v},contains:x=>s.has(x),replace(){}}};
- class FE{constructor(tag,id){this.tagName=(tag||'DIV').toUpperCase();this.nodeName=this.tagName;this.id=id||'';this.hidden=false;this.style=new Proxy({setProperty(){},removeProperty(){},getPropertyValue(){return ''}},{get:(t,k)=>k in t?t[k]:'',set:(t,k,v)=>(t[k]=v,true)});this.classList=CL();this.dataset={};this.children=[];this.childNodes=[];this._h='';this.textContent='';this.value='';this.className='';this.isConnected=true;this.parentNode=null;this.clientWidth=300;this.clientHeight=200;this.offsetWidth=60;this.offsetHeight=30;this.scrollTop=0;this.scrollHeight=100;this.width=64;this.height=64;this.own=[];this.attrs={}}
-  set innerHTML(v){for(const k of this.own)M.delete(k);this.own=[];this._h='';this._ids(String(v))}get innerHTML(){return this._h}
-  _ids(v){for(const m of v.matchAll(/\bid="([\w-]+)"/g)){M.set(m[1],new FE('div',m[1]));this.own.push(m[1])}}
-  insertAdjacentHTML(p,v){this._ids(String(v))}insertAdjacentElement(p,e){return this.appendChild(e)}
-  appendChild(e){if(e){e.parentNode=this;e.isConnected=true;if(e.id&&!M.has(e.id))M.set(e.id,e)}return e}append(...a){a.forEach(e=>e&&typeof e==='object'&&this.appendChild(e))}prepend(...a){this.append(...a)}insertBefore(e){return this.appendChild(e)}replaceChildren(...a){this.innerHTML='';this.append(...a)}replaceWith(){}before(...a){this.append(...a)}after(...a){this.append(...a)}
-  remove(){this.isConnected=false;if(this.id&&M.get(this.id)===this)M.delete(this.id)}removeChild(e){e&&e.remove&&e.remove()}
-  querySelector(s){const m=/^#([\w-]+)$/.exec(s);return m?M.get(m[1])||null:new FE('div')}querySelectorAll(){return[]}getElementsByClassName(){return[]}getElementsByTagName(){return[]}closest(){return null}matches(){return false}contains(){return false}
-  setAttribute(k,v){this.attrs[k]=v;if(k==='hidden')this.hidden=true}getAttribute(k){return k in this.attrs?this.attrs[k]:null}removeAttribute(k){delete this.attrs[k];if(k==='hidden')this.hidden=false}hasAttribute(k){return k in this.attrs}toggleAttribute(){}
-  addEventListener(){}removeEventListener(){}dispatchEvent(){return true}click(){this.onclick&&this.onclick({stopPropagation(){},preventDefault(){}})}focus(){}blur(){}animate(){return{cancel(){},finished:Promise.resolve()}}scrollTo(){}scrollIntoView(){}setPointerCapture(){}getBoundingClientRect(){return{x:0,y:0,left:0,top:0,right:60,bottom:30,width:60,height:30}}cloneNode(){return new FE(this.tagName)}getContext(){return this._c||(this._c=document.__cv(8,8).getContext('2d'))}get firstChild(){return null}get lastChild(){return null}get firstElementChild(){return null}get nextElementSibling(){return null}get parentElement(){return this.parentNode}get options(){return[]}}
- for(const e of document.querySelectorAll('[id]')){const f=new FE(e.tagName,e.id);f.hidden=e.hasAttribute('hidden');M.set(e.id,f)}
- const cv=document.createElement.bind(document);document.__cv=(w,h)=>new OffscreenCanvas(w,h);const body=new FE('body');Object.defineProperty(document,'body',{value:body,configurable:true});
- document.createElement=t=>String(t).toLowerCase()==='canvas'?new OffscreenCanvas(300,150):new FE(t);document.createElementNS=(n,t)=>new FE(t);document.createTextNode=()=>new FE('#text');
- document.getElementById=i=>M.get(i)||null;document.querySelector=s=>{const m=/^#([\w-]+)$/.exec(s);if(m)return M.get(m[1])||null;if(s==='body')return body;const c=/^#([\w-]+)[ .>:[]/.exec(s);return c&&M.has(c[1])?M.get(c[1]).querySelector('x'):null};document.querySelectorAll=()=>[];document.getElementsByClassName=()=>[];document.addEventListener=()=>{};
-}
 const bT=()=>G.t+BOT.extra;
 function bChg(k,s){BOT.extra+=s;BOT[k]+=s;}
 function bNote(m){BOT.log.push([Math.round(bT()),G.P.lv,m]);}
