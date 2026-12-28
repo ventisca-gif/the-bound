@@ -1,0 +1,69 @@
+ESPAÑOL
+64 habilidades con dibujo nuevo, propio de cada una. Su daño no cambia.
+• Pez: fauces, olas, kraken y leviatán.
+• Mago: meteoro, runas y agujero negro.
+• Arquero: fénix, lobo y raíces.
+• Asesino: hacha de verdugo y calavera tóxica.
+• Guerrero: león, avatar y espada del cielo.
+• Invocador: la Parca y esqueletos que bailan.
+• Bardo: ángeles y tormenta de rayos.
+
+ENGLISH
+64 skills with new artwork, unique to each one. Their damage stays the same.
+• Fishfolk: jaws, waves, kraken and leviathan.
+• Mage: meteor, runes and black hole.
+• Archer: phoenix, wolf and roots.
+• Assassin: executioner's axe and toxic skull.
+• Warrior: lion, avatar and sword from the sky.
+• Summoner: the Reaper and dancing skeletons.
+• Bard: angels and a lightning storm.
+
+PORTUGUÊS
+64 habilidades com arte nova, própria de cada uma. O dano não muda.
+• Peixe: mandíbulas, ondas, kraken e leviatã.
+• Mago: meteoro, runas e buraco negro.
+• Arqueiro: fênix, lobo e raízes.
+• Assassino: machado de carrasco e caveira tóxica.
+• Guerreiro: leão, avatar e espada do céu.
+• Invocador: a Morte e esqueletos dançantes.
+• Bardo: anjos e tempestade de raios.
+
+日本語
+64のスキルに専用の新しいエフェクト。ダメージは変わりません。
+• 魚：大顎、大波、クラーケン、リヴァイアサン。
+• 魔法使い：隕石、ルーン、ブラックホール。
+• 弓使い：不死鳥、狼、木の根。
+• アサシン：処刑の斧、毒のドクロ。
+• 戦士：獅子、化身、天空の剣。
+• 召喚士：死神、踊る骸骨。
+• 吟遊詩人：天使、雷の嵐。
+
+TÜRKÇE
+64 yeteneğin her birine özel yeni çizimler. Hasarları değişmedi.
+• Balık: çeneler, dalgalar, kraken ve leviathan.
+• Büyücü: meteor, rünler ve kara delik.
+• Okçu: anka kuşu, kurt ve kökler.
+• Suikastçı: cellat baltası ve zehirli kafatası.
+• Savaşçı: aslan, avatar ve gökten inen kılıç.
+• Çağırıcı: Azrail ve dans eden iskeletler.
+• Ozan: melekler ve yıldırım fırtınası.
+
+FRANÇAIS
+64 compétences avec un nouveau dessin, propre à chacune. Leurs dégâts ne changent pas.
+• Poisson : mâchoires, vagues, kraken et léviathan.
+• Mage : météore, runes et trou noir.
+• Archer : phénix, loup et racines.
+• Assassin : hache de bourreau et crâne toxique.
+• Guerrier : lion, avatar et épée du ciel.
+• Invocateur : la Faucheuse et squelettes dansants.
+• Barde : anges et tempête d'éclairs.
+
+DEUTSCH
+64 Fähigkeiten mit neuen, eigenen Effekten. Ihr Schaden bleibt gleich.
+• Fisch: Kiefer, Wellen, Krake und Leviathan.
+• Magier: Meteor, Runen und schwarzes Loch.
+• Bogenschütze: Phönix, Wolf und Wurzeln.
+• Assassine: Henkersaxt und giftiger Schädel.
+• Krieger: Löwe, Avatar und Himmelsschwert.
+• Beschwörer: der Sensenmann und tanzende Skelette.
+• Barde: Engel und Gewittersturm.
