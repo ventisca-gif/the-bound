@@ -1,0 +1,103 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58594)
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 735, in send_head
+    f = open(path, 'rb')
+        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp5o4r33pc/srv/enemigos-f4c022d02e9e.pak'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/home/runner/work/the-bound/the-bound/tests/upd.py", line 43, in __init__
+    def __init__(s, *a, **k): super().__init__(*a, directory=srv_dir, **k)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/home/runner/work/the-bound/the-bound/tests/upd.py", line 46, in do_GET
+    def do_GET(s): REQ.append(s.path.split('?')[0]); return super().do_GET()
+                                                            ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 680, in do_GET
+    f = self.send_head()
+        ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 737, in send_head
+    self.send_error(HTTPStatus.NOT_FOUND, "File not found")
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/server.py", line 495, in send_error
+    self.wfile.write(body)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+shot out/upd_0.png
+shot out/upd_1.png
+shot out/upd_2.png
+shot out/upd_3.png
+shot out/upd_4.png
+shot out/upd_5.png
+{
+ "apk_build": 482,
+ "opts_has_upd": true,
+ "modal_after_check": true,
+ "title_msg": "¡Nueva versión 9.483 disponible! Toca para actualizar.",
+ "frame": true,
+ "child_build": 483,
+ "child_ota": 483,
+ "child_footer": "TEST 9.483 | v8.60 · Clases distintas",
+ "child_news_open": false,
+ "meta": {
+  "b": 483,
+  "v": "9.483",
+  "fails": 1,
+  "bad": 0
+ },
+ "gz_used": true,
+ "child_gold": 4321,
+ "back_opens_menu": true,
+ "child_opts_ver": "Versión 9.483 · descargada (APK 482)",
+ "relaunch_build": 483,
+ "relaunch_msg": "",
+ "bad_sha_msg": "La descarga llegó dañada. Inténtalo otra vez.",
+ "bad_sha_still": 483,
+ "needs_apk": true,
+ "fails_meta": {
+  "b": 484,
+  "v": "9.484",
+  "fails": 2,
+  "bad": 0
+ },
+ "rollback_frame": false,
+ "rollback_build": 482,
+ "rollback_meta": {
+  "b": 484,
+  "v": "9.484",
+  "fails": 2,
+  "bad": 484
+ },
+ "rollback_slot": 2,
+ "timeout_frame": false,
+ "timeout_title": true,
+ "timeout_meta": {
+  "b": 485,
+  "v": "9.485",
+  "fails": 0,
+  "bad": 485
+ },
+ "gz_fallback": true,
+ "gz_fallback_meta": {
+  "b": 486,
+  "v": "9.486",
+  "fails": 1,
+  "bad": 485
+ },
+ "errs": []
+}
