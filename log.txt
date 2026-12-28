@@ -1,0 +1,8 @@
+version 8.58 480 drum
+JEFE ["dr_lapahn", 650, 78.8, 0, 0, 8867936, 3.58]
+JEFE ["dr_chess", 652, 82.6, 0, 0, 9877384, 3.68]
+JEFE ["dr_kuromarimo", 654, 94.7, 0, 0, 10417690, 3.73]
+JEFE ["dr_chessmarimo", 656, 108.5, 1, 0, 11447654, 3.82]
+JEFE ["dr_wapol", 658, 112.2, 0, 0, 12489388, 3.92]
+rescates 0 bot []
+jefes 5 de 5 errores []
