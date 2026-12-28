@@ -1,0 +1,3 @@
+Revisión de ajuste: 2393 prendas, 1560540 dibujos.
+Avisos solo en estructuras nuevas: 0 en 0 prendas.
+Avisos que también tiene la estructura clásica (diseño de la prenda): 440 en 2 prendas: c_dc_casco, c_rb_casco
