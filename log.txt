@@ -1,0 +1,10 @@
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+mago mecánica {"circulo":1,"runa":6,"estallo":2}
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+mago      x4    44.0 >  44.1      11.75 > 12.15       29.50 > 28.80
+mago      x6    31.8 >  30.5      19.30 > 19.95       30.35 > 31.50
+errores []
