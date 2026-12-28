@@ -1,14 +1,14 @@
 {
- "build": 483,
- "ver": "8.61",
+ "build": 484,
+ "ver": "8.62",
  "date": "2026-12-28",
  "file": "thebound.html",
- "size": 90286571,
- "sha256": "97f6e978a95daace533d86036ce9f35acb4a1dcc4f531571b10b0c139ba82080",
+ "size": 90399392,
+ "sha256": "1061085172298ac3191f0e679e68b8d2705af2e9053c8d60f385bf7a1a234411",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61983845,
- "gzSha256": "3dcfca00cae0e4467b9bd2abc5d5aa16628ce193c0f3c1ca2e1ca8d223b7e837",
+ "gzSize": 62027454,
+ "gzSha256": "0ccaf24c316801b12d33943119ddb0df9a9a9f03b8c1e7736af4a5a5dd5c5bbd",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -101,14 +101,14 @@
    "h": "da1485cf53701ed5a58f490ae4b3abc4d3b72cce8cdad346536e305200de9320"
   },
   {
-   "f": "enemigos-873fb7089730.pak",
-   "n": 2135052,
-   "h": "873fb7089730f39a9bf53ce9b23e26c9c7fd3a560378c2b40a1b69bc15983895"
+   "f": "enemigos-bc50e50deefd.pak",
+   "n": 2482788,
+   "h": "bc50e50deefdeed6dfbb103c7414a29550821efd553703bf7ded4ba6eb54da3c"
   },
   {
-   "f": "enemigos-19c18fba4eb4.pak",
-   "n": 2486033,
-   "h": "19c18fba4eb476663dfc2cb4df9655a443c9504de24cb275ffdd027e26bc6ecf"
+   "f": "enemigos-a5b282430552.pak",
+   "n": 2936688,
+   "h": "a5b282430552d5fe0ce4c5cea604e0334f434e88962686ab13ee57e793e5b585"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -134,29 +134,28 @@
    "f": "enemigos-63a37049ca75.pak",
    "n": 2241183,
    "h": "63a37049ca75417dad10ed885042ec7e7b3865cc23a63ab28bb76a5c84f842cd"
+  },
+  {
+   "f": "enemigos-598f6518b7c3.pak",
+   "n": 774616,
+   "h": "598f6518b7c3e30d89467703e970dce9cb1ab9b7aefa766b5ac66d5a1db415ba"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "64 habilidades de las siete clases tienen un dibujo nuevo, propio de cada una y con más detalle. Su daño, su alcance y su espera no cambian.",
-   "🐟 Pez: fauces de megalodón, olas gigantes, un kraken y un leviatán que cae del cielo.",
-   "🔮 Mago: un meteoro de verdad, runas que caen, un agujero negro y púas de hielo.",
-   "🏹 Arquero: fénix en picado, un lobo de hojas, raíces que brotan y una lluvia de plumas.",
-   "🗡 Asesino: hacha de verdugo, sombras que atacan, cuervos y una calavera tóxica.",
-   "🛡 Guerrero: león que ruge, avatar gigante, espada del cielo y rocas con lava.",
-   "💀 Invocador: la Parca, esqueletos que bailan y la Puerta del Más Allá que se abre.",
-   "🎵 Bardo: tambores, coro de ángeles, arpa celestial y una tormenta de rayos."
+   "🎯 Bellwood: nuevo Centro de pruebas junto al bosque. Una prueba para cada una de las dieciséis formas del Brazalete que tengas desbloqueadas, con premio la primera vez y otro cada día.",
+   "💀 Tu clon con Brazalete (desde nivel 60, para todas las clases): tiene tu nivel y se adapta a tu equipo y a tus despertares. Responde a tu forma con la que cree mejor y, con poca vida, usa Noctorius, una forma que solo tiene él, con cuatro habilidades propias.",
+   "⏳ En esa pelea, cuando alguien usa una forma, el clon y sus ataques van a cámara lenta un momento. También online.",
+   "✨ Cada forma del Brazalete entra a su manera: Coloso cae y agrieta el suelo, la Momia sale de su sarcófago, Espectro sube por un portal… Con un efecto propio cada 15 segundos.",
+   "🌊 Poderes en la calle de Bellwood: Céfiro corre sobre el agua, Coloso aparta rocas, Ascua quema zarzas y la forma pequeña baja por huecos. Hay quince cofres escondidos, marcados en el mapa."
   ],
   "en": [
-   "64 skills across the seven classes have new artwork, unique to each one and more detailed. Their damage, range and cooldown stay the same.",
-   "🐟 Fishfolk: megalodon jaws, giant waves, a kraken and a leviathan falling from the sky.",
-   "🔮 Mage: a real meteor, falling runes, a black hole and ice spikes.",
-   "🏹 Archer: diving phoenixes, a wolf made of leaves, sprouting roots and a rain of feathers.",
-   "🗡 Assassin: an executioner's axe, attacking shadows, crows and a toxic skull.",
-   "🛡 Warrior: a roaring lion, a giant avatar, a sword from the sky and lava rocks.",
-   "💀 Summoner: the Reaper, dancing skeletons and the Gate to the Beyond opening.",
-   "🎵 Bard: drums, a choir of angels, a celestial harp and a lightning storm."
+   "🎯 Bellwood: new Trial Center next to the forest. One trial for each of the sixteen Bracelet forms you have unlocked, with a first-time prize and another one every day.",
+   "💀 Your clone with a Bracelet (from level 60, for every class): it has your level and adapts to your gear and awakenings. It answers your form with the one it thinks is best and, at low health, uses Noctorius, a form only it has, with four abilities of its own.",
+   "⏳ In that fight, when someone uses a form, the clone and its attacks go in slow motion for a moment. Online too.",
+   "✨ Each Bracelet form now has its own entrance: Colossus lands and cracks the ground, the Mummy rises from its sarcophagus, Specter comes up through a portal… With its own effect every 15 seconds.",
+   "🌊 Powers around Bellwood: Zephyr runs on water, Colossus pushes boulders, Ember burns brambles and the small form goes down holes. There are fifteen hidden chests, marked on the map."
   ]
  }
 }

@@ -27,7 +27,7 @@ def game_info():
     return build, ver, min_apk, cl
 
 
-PAQ_BW = ['v845a', 'v849a', 'v850a', 'v853a', 'v854a']   # datos de Bellwood que van en paquetes
+PAQ_BW = ['v845a', 'v849a', 'v850a', 'v853a', 'v854a', 'v862a']   # datos de Bellwood que van en paquetes
 
 
 def paquetes(html):
