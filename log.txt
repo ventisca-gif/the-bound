@@ -1,0 +1,75 @@
+== smoke
+JS> {"jobs": 68, "eq": ["weapon", "head", "body", "legs", "feet", "acc", "neck"], "items": 2893, "recipes": 805, "mobs": 311, "bosses": 168, "skills": 241, "cos": 733, "plots": 14, "mounds": 102}
+JS> []
+JS> ["acc:rey_cangrejo", "acc:ajolote_ancestral", "acc:salamandra_madre", "acc:leviatan", "acc:coloso_ruinas", "acc:faraon", "acc:gusano_roca", "acc:devorador_carmesi", "acc:eco_nihil", "acc:rey_grifo_aurion", "acc:tifon", "acc:seraviel", "acc:telar_viviente", "acc:nihil", "acc:reina_arpia", "acc:co
+JS> {"bad": [], "q": 242, "npcs": 2468, "bosses": "volcanus,gruk,vael,morgana,ent,reyslime,golemhielo,kragg,colmillo,renegado,sahrak,yarak,coloso,eclipsor,ignaroth,desatado,tj_reina,tj_nudo,tj_rueca,tj_hilandera,rz8_gran_ogro,rz8_ogra_reina,rz8_caudillo_cv,rz8_cv_reina,rz8_matriarca_esc,rz8_esc_rey,
+== flow
+JS> {"slots": ["s1", "s3", "s5", "s6"], "mob": "hongo", "lv": 8}
+JS> {"hp": 494, "max": 494, "kills": 1}
+JS> true
+== guide
+JS> "Despertar\nLa Anciana Mira te pidi\u00f3 demostrar que puedes defenderte. Derrota slimes al sur de la aldea.\nRecibes ahora:  Hacha de Cobre Ca\u00f1a de Cobre Pico de Cobre\n120 XP\n 40\n Poci\u00f3n de Vida Peque\u00f1a \u00d73"
+JS> ["pocion1", "b_1", "hacha1", "cana1", "pico1"]
+== skills2
+JS> "g13:spin:ok g14:slash:ok g15:buff:ok g16:shield:ok g17:leap:ok g18:slam:ok m13:meteor:ok m14:rain:ok m15:field:ok m16:nova:ok m17:vortex:ok m18:proj:ok a13:proj:ok a14:mark:ok a15:rain:ok a16:nova:ok a17:proj:ok a18:buff:ok a13:proj:ok a14:mark:ok a15:rain:ok a16:nova:ok a17:proj:ok a18:buff:ok
+JS> []
+== skills3
+JS> "g19:skyfall:ok m19:beams:ok a19:rain:ok s19:flurry:ok d1:proj:ok d2:proj:ok d4:nova:ok d5:heal:ok d6:buff:ok d8:heal:ok d9:dash:ok d11:buff:ok d12:buff:ok d13:rain:ok d14:field:ok d15:shield:ok d16:buff:ok d17:proj:ok d18:nova:ok d19:concert:ok ev_b1:heal:ok ev_b2:nova:ok i1:summon:ok i4:sumbuf
+JS> []
+== jobs2
+JS> [125, 162, "a00"]
+JS> "{\"a00\":{\"c\":\"trigo\",\"t\":1798431901903}}"
+JS> {"inv": "pocion1:4 b_1:1 trigo:3", "agr": {"lv": 3, "xp": 67}, "farm": "{\"a00\":{\"c\":\"trigo\",\"t\":1798431903637},\"a02\":{\"c\":\"trigo\",\"t\":1798431903638}}"}
+JS> [106, 134, 1, ["hacha1", "cana1", "pico1"]]
+JS> {"inv": "pocion1:4 b_1:1 trigo:3", "exc": {"lv": 1, "xp": 0}, "hidden": null}
+JS> {"w": "{\"id\":\"w_guerrero_1\",\"up\":3}", "gold": 4628, "atk": 48}
+== romance
+JS> [102, 153]
+JS> {"partner": "greta", "rel": {"t": 1000, "a": 1000, "ch": 1798431924935, "ck": 1798431928085, "kc9": 1798431928086, "kn": 1, "rd": 1, "rdD": 0}}
+JS> [110, 163]
+JS> []
+== boss3
+JS> [96, 171]
+JS> {"st": "fight", "hp": 12641, "max": 12641}
+JS> {"st": "fight", "hp": 11711}
+JS> {"st": "fight", "hp": 11711, "d": 380}
+JS> {"st": null, "hp": null, "max": null, "d": null}
+JS> 11711
+JS> {"st": "idle", "hp": 11711, "max": 12641}
+JS> {"dead": false, "t": 18.632699999999872, "resp": null, "ent": true, "px": 109, "py": 171, "paused": false, "map": "world"}
+== family
+JS> true
+JS> {"kids": 1}
+JS> [2, true]
+JS> ["orco"]
+JS> {"kid": [["world", -74, 26, "atk"]], "kills": {}}
+JS> []
+== world2
+JS> {"ev": ["asalto:albor:6"], "mobs": 5, "safe": false}
+JS> {"ev": ["asalto:albor"], "towns": "{}"}
+JS> {"towns": "{\"albor\":{\"ruled\":\"bandidos\",\"since\":61}}", "regime": 6, "mul": 1.6402265906799585}
+JS> {"towns": "{}", "ev": ["bendicion:null", "festival:albor"], "mul": 0.8201132953399792}
+JS> []
+== slots
+JS> {"name": "Segunda", "slot": 1}
+JS> {"name": "Primero", "slot": 0}
+== portrait
+== apk
+JS> {"rtc": true, "online": true, "back": "function"}
+JS> {"panel": true}
+JS> {"panel": false}
+== perf
+JS> {"chunks": 4, "chunkAvg": "9.50", "chunkMax": "14.1", "uAvg": "2.08", "rAvg": "1.70", "rMax": "21.6", "frames": 354, "ents": 231, "objsDrawn": 231}
+== fit
+Revisión de ajuste: 2393 prendas, 1560540 dibujos.
+Avisos solo en estructuras nuevas: 0 en 0 prendas.
+Avisos que también tiene la estructura clásica (diseño de la prenda): 440 en 2 prendas: c_dc_casco, c_rb_casco
+== capas
+Más envueltas: drawEnt 67, killMob 64, placeDiveSpots 54, interactTarget 49, calcStats 47, doInteract 46, genFurn2 36, socialRecv 34, drawHero 33, npcAtlas 31, socialPresence 31, hitMob 29
+Ganchos (una sola capa por función): a7Auto 2, a7Free 2, a8RemasterG 1, accBarHTML 2, accWire 3, actEnd 1, addFx 1, addRel 1, aihCount 1, aihFree 1, aihToggle 1, animN 1, appEditorHTML 2, archiTick 1, armqCap 1, atlasBlit 8, atlasGateway 2, banner 5, basicAttack 13, battleFrame685 1, bindAppEditor 2, bkCostTxt 1, bkHave 1, bldApply 1, bldDrawFloors 2, bldGroundOk 1, bldMove 1, bldPlace 1, bldRecs 1, bldRemoveAt 1, bldSave 1, bldZone 1, blockedFor 2, boardQuests 1, bodyTorsoShape 1, bossKilled 10, bossMove 15, buggyGloveBasic 3, bvMar 1, bvPantano 1, bvValle 1, bwMake 9, bwMakeIn 2, calcStats 13, canEquip 3, canOffer 1, captureSoul 1, carSprite 1, caveLayout 1, cinePlay 2, clanMeRow 1, clanOpen 2, cleanGear 10, clinicMenu 1, clinicQuote 1, closeDialog 1, closeModal 3, closePanel 2, cmSync 1, cocAddOven 1, collectLights 5, completeQuest 4, cosAuraBuy 1, cosAuraWorld 1, coupleDance 1, cqCast 1, crewDuelEnd 1, crewPoster 1, crewTechniqueAttack 3, currentMusic 4, cursedOffer 1, dailyCheck 3, darkness 3, dawnAssets 1, dawnMerrySprite 1, dawnSpawnPeople 1, devourerStomp 1, df683Sprite 3, dfCast 2, dfClearNewEffects 2, dfEat 1, dfNewAbsorb 1, dfTabHow 5, dfTrySpawn 2, dg5Go 1, dgEnter 1, dialogMenu 1, doInteract 10, dodgeRoll 6, downUI 1, drawBubble 2, drawDish 1, drawEnt 48, drawFx 14, drawGuide 5, drawHero 26, drawHumanoid 2, drawIng 1, drawMinimap 1, drawOverhead 2, drawProj 4, drawReferenceFringe 1, drawSpriteRot 1, drawWardrobePreview 3, drawWeapon 8, drawWeather 1, duelStart 1, emoPopHTML 1, endWedding 2, equipFromInv 2, exitInterior 2, explode 2, extraPresence 10, extraRecv 9, facDone 1, famTree 1, famTreeHTML 1, famWalkQueue 1, farmAction 2, finishChunk 2, fitCheck 2, fitHeadLayer 1, fitItems 2, floatText 2, floorSpr 3, forestBusy 1, gainJobXp 4, gainXp 8, gearTiers 11, gearVis 3, genFurn 1, genFurn2 3, genIcon 22, genMount 7, genPet 1, genRock 1, genTree 1, giveCosmetic 1, giveItem 11, giveUpDown 1, glpDrawMissingChunk 2, gmPicker 1, gmSwitchPicker 1, grantPass2 1, guiaJobs 1, guideTarget 5, habitatAt 1, hbFindRes 1, hbGather 2, hbPageHTML 1, hbRender 1, hdDetail 2, hdEnsure 1, hdOrn 5, heroKey 1, heroLook 19, heroPose 6, hitMob 26, hlAdd 1, homeFloorFx 1, hrsClean 1, hrsDevice 1, hrsLoad 1, hrsMerge 2, hrsOpenTop 1, hrsPack 1, hrsRows 2, hrsSelfEntry 1, hrsTitleSync 1, hrsTopRefresh 2, huntUpdate 1, hurtPlayer 28, iconHTML 8, illGet 1, initPlayerRuntime 6, injApply 1, injCure 1, interactTarget 23, itemSources 15, itemUses 2, kidDie 2, killMob 55, lkGear 1, lnvCara 1, lnvDet 1, lnvRopa 1, loadSettings 1, loop 1, mailSend 1, makeCamps 4, makeCave 2, makeDawn 8, makeHome 3, makeInterior 11, makeJpIn 1, makeMerryBajo 1, makeResto 1, makeSede 2, makeSkypiea 1, makeSpirit 1, makeTower 2, makeVelo 1, mapOverview 5, mbCookEnd 1, mbCookStart 1, mbTrainEnd 1, mixApps 1, mobAtlasFor 16, mobStats 2, mobWhere 8, mountOf 1, moveEnt 5, moveInput 2, mrTick 1, msText 1, netChat 1, netHero 1, netPresence 1, netTick 1, newDay 2, newHomeMap 5, newPlayer 2, nfxPlay 2, normApp 4, npcAtlas 3, npcStep 1, npcWorldPos 1, nvKill 2, nvOn 2, nvTargets 1, objSprite 3, ofOrderList 1, openBank 1, openBook 1, openCraft 1, openCreate 2, openDecor 1, openDialog 3, openMarket 2, openModal 3, openMuseum 1, openPanel 2, openPetShop 1, openShop 1, openStorage 1, openTravel 1, optApply 2, optFpsCap 1, orangeOverviewColor 5, otherPOI 17, p2TabsHTML 1, p2Thumb 1, partnerApp 1, partyOnBossHit 1, partyPresence 2, partyRecv 3, pass2Xp 1, passEvent 1, passXp 2, pdGrant 1, petAtlas 1, petStats 3, petStayHome 1, petTakeAlong 1, petTick 3, phnFlush 1, phnJoinCode 1, phnJoinWorld 1, phnJoined 2, phnLeftRoom 1, phnOff 1, phnRecv 1, phnRefresh 1, pickBossMove 1, pickFish 1, playerAtlas 5, playerDie 14, poseFor 2, pvpHit 2, pvpProj 2, pwFx 1, px3Blit 1, q3ArmorHTML 1, q3JobRow 1, qhJobsHTML 2, qhOpen 3, questEvent 1, r8HDFrame 2, refreshTitle 7, regionCheck 1, remoteAtlas 2, render 4, renderBestiary 1, renderChar 2, renderChunk 13, renderCraft 1, renderEncyclo 1, renderInv 6, renderMap 7, renderOpts 14, renderPanel 10, renderPass 2, renderPets 3, renderQuests 2, renderRel 1, renderShop 2, renderSkills 1, renderWardrobe 4, revive 3, reviveFromDown 1, rmCanStart 1, romFlirt 1, romKiss2 1, romPartnerTalk 1, romScene 3, romTalk 3, romanceMenu 3, rs7Atk 2, rs7End 4, rs7Make 1, rs7Manage 2, rs7Open 1, rs7Rate 2, rs7Serve 2, rs7Staff 2, rs7StaffSpawn 2, rs7Tile 1, rs7TileKey 1, rs9Prof 1, rs9Step 1, rs9Want 1, rsGo 1, rsOpen 1, rsShift 1, rz9SecEquip 1, rz9SecMount 1, rz9SecOff 1, rz9SecPick 1, rz9SecRefresh 1, rz9SecUse 2, saveGame 2, sceneUpdate 4, scnAbre 1, scnBoton 1, selvaRestoreStay 5, serializeP 6, setMap 47, setMusic 1, setOpts 3, setPet 1, setWp 1, sfx 1, shopGive 1, shopGrant 1, shopRewardName 1, showBoss 2, showDeath 4, socialPresence 6, socialRecv 7, soulAtlas 1, spawnMob 9, spawnProj 1, srCast 3, srRitual 1, srSet 3, srToggle 2, startComp 2, startDown 1, startFishing 1, startGame 31, startWedding 1, stepAnim 1, storeChunk 3, storyMapWaypoint 2, svCraftMenu 3, svEnter 1, svGoWorld 1, svGuideTalk 2, svGuideTips 3, svHud 1, svMakeMap 1, svMenu 2, svSleep 1, svSlotUse 1, svTorchNear 1, svZone 1, syncMemberRecv 1, syncPresence 1, syrupCrewStats 2, t81Give 2, t81Info 1, t81ItemOk 1, takeItem 1, tdRender 3, telegraph 2, textSprite 1, tiCleared 6, tiEnd 3, tiEnterFloor 1, tiModFor 1, tiOpen 2, tiSpawn 2, tiStart 1, tintAtlas 1, tioRecv 1, tjNearest 1, tmApply 1, tmAtlas 1, tmAttack 4, tmDamage 2, tmExtraAttack 4, tmMastery 1, tmPickOpen 2, tmPvpMul 2, tmSet 2, tmToggle 3, tmjPose 1, toast 6, toggleEmoPop 1, toggleMount 2, townPlaza 1, tpShop 1, tprMake 1, trackedTarget 1, transOpen 4, transSet 1, transition 2, treeSway 1, typeText 1, uitFicha 1, update 4, updateBoss 10, updateCamera 7, updateHUD 9, updateJob 4, updateMob 18, updateNPC 4, updatePlayer 30, updateProj 5, updateRemoteExtra 1, updateRemotes 2, updateSpawns 2, updateTracker 2, upsertRemote 3, useItem 11, useSkill 9, v33Tick 2, v710Atlas 1, v711Atlas 1, v712Atlas 1, v712Prep 1, v713Pasto 1, v718DrawCrit 1, v718DrawFeet 1, v718DrawGrass 1, v718Opt 1, v74Dens 3, v74Dinner 1, vaelPhase 1, vrSeal 1, w28Go 1, w28List 1, w28Render 1, w28Tab 1, w28Thumb 1, w28Wear 2, wedDecor 1, wedTick 2, wfxDraw 1, wfxIcon 1, wiCanStart 1, wmHud 1, worldPOI 3, wpRoute 4, x16ChoTalk 1, x16HandDraw 1, xMsg 2, xcEnd 2, xcSkip 1, xcStart 1, xcTap 2, xmAlborSetup 1, xmAlborTree 1, xmCarShop 1, xmDaily 1, xmEatCookie 1, xmEnterPolo 4, xmFinale 1, xmGuide 2, xmHoldSet 2, xmMakeFab 1, xmMakePolo 7, xmMisText 2, xmOpenGift 1, xmPrize 2, xmSantaShop 1, xmSantaTalk 1, xmShop 1, xmSkateStart 1, xmTile 1, xmTileKey 1, xskCast 2, xskChill 2, xskHit 1
+Capas: 0 envolturas nuevas sobre la referencia.
+== doble toque
+ "fallos": [],
+ "errores": [],
+ "errores de página": []
+}
