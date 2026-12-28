@@ -1,0 +1,12 @@
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+arquero mecánica {}
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+arquero   x6    17.5 >  17.6      33.10 > 33.10       73.30 > 71.70
+errores []
