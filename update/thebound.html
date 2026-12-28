@@ -399,7 +399,7 @@ body.v656noslot #acts .sk.empty{visibility:hidden;pointer-events:none}
   <div class="chain">&#x25C6;</div>
   <div id="tmain"><div id="tslots"></div><button class="tbtn" id="tNew">Nueva partida<small>Crea tu héroe</small></button></div>
   <div id="create" class="frame" hidden><div class="cc"><div class="ccL"><h2>Crea tu héroe</h2><canvas id="ccPrev" width="48" height="48"></canvas><div class="ccRot"><button class="btn sm" id="ccRotL" aria-label="Girar a la izquierda">&#x27F2;</button><button class="btn sm" id="ccAnim">Caminar</button><button class="btn sm" id="ccRotR" aria-label="Girar a la derecha">&#x27F3;</button></div><input id="ccName" maxlength="14" placeholder="Nombre" autocomplete="off" enterkeyhint="done"></div><div class="ccR"><div class="cclasses" id="ccClasses"></div><div id="ccEd"></div></div><div class="ccA"><div id="ccUi"></div><p id="ccMsg"></p><button class="btn gold big" id="ccGo">Comenzar aventura</button><button class="btn" id="ccBack">Volver</button></div></div></div>
-  <div class="tfoot">v8.57 · Oficios claros</div>
+  <div class="tfoot">v8.58 · Oro de nivel alto</div>
 </div>
 <div id="errlog" hidden></div>
 <script>var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.ASSUME_ES5=!1;$jscomp.ASSUME_NO_NATIVE_MAP=!1;$jscomp.ASSUME_NO_NATIVE_SET=!1;$jscomp.SIMPLE_FROUND_POLYFILL=!1;$jscomp.ISOLATE_POLYFILLS=!1;$jscomp.FORCE_POLYFILL_PROMISE=!1;$jscomp.FORCE_POLYFILL_PROMISE_WHEN_NO_UNHANDLED_REJECTION=!1;$jscomp.defineProperty=$jscomp.ASSUME_ES5||"function"==typeof Object.defineProperties?Object.defineProperty:function(g,d,p){if(g==Array.prototype||g==Object.prototype)return g;g[d]=p.value;return g};
@@ -819,8 +819,9 @@ H.base=base;
 const BF=H.before,AR=H.around,AF=H.after;
 const fcall=(f,self,x,a)=>{switch(a.length){case 0:return f.call(self,x);case 1:return f.call(self,x,a[0]);case 2:return f.call(self,x,a[0],a[1]);
 case 3:return f.call(self,x,a[0],a[1],a[2]);case 4:return f.call(self,x,a[0],a[1],a[2],a[3]);default:return f.call(self,x,...a);}};
-const run=(k,self,args)=>{if(k>=AR.length)return base.apply(self,args);const f=AR[k];const next=function(){return run(k+1,self,arguments);};
-try{return fcall(f,self,next,args);}catch(e){hookWarn(name,e);return run(k+1,self,args);}};
+const run=(k,self,args)=>{if(k>=AR.length)return base.apply(self,args);const f=AR[k];
+let st=0,res,err;const next=function(){st=1;try{return res=run(k+1,self,arguments);}catch(e){st=2;err=e;throw e;}};
+try{return fcall(f,self,next,args);}catch(e){if(st===2&&e===err)throw e;hookWarn(name,e);return st?res:run(k+1,self,args);}};
 const disp=function(){
 const self=this,a=arguments;
 for(let i=0;i<BF.length;i++){let v;try{v=BF[i].apply(self,a);}catch(e){hookWarn(name,e);}if(v===HOOK_SKIP)return undefined;}
@@ -4027,7 +4028,7 @@ P.stats.kills=(P.stats.kills||0)+1;if(!m.boss)P.best[m.mid]=(P.best[m.mid]||0)+1
 if(m.elite){const st=m.lv>=100?'piedra2':'piedra1';if(Math.random()<0.7){giveItem(st,1,true);lootFx(m.x,m.y,st);}for(const[id,ch,n]of(m.def.drops||[]))if(Math.random()<ch)giveItem(id,1,true);}
 if(m.boss)bossKilled(m);
 questEvent('kill',{m:m.mid,fam:m.def.fam,lv:m.lv});
-if(m.camp){m.camp.dead.push(G.t+(m.camp.boss? 300:28+Math.random()*20));}
+if(m.camp&&m.camp.dead){m.camp.dead.push(G.t+(m.camp.boss? 300:28+Math.random()*20));}
 if(P.target===m)P.target=null;
 }
 function lootFx(x,y,id){addFx({type:'ring',x,y,r:14,dur:0.4,col:RARC[ITEMS[id].rar||0]});}
@@ -11754,13 +11755,14 @@ setHD(on);if(typeof renderPanel==='function'&&!$('#panel').hidden)renderPanel();
 function partnerServes(){const P=G.P;if(!P||!P.partner)return false;const k=P.partner;if(typeof dlg!=='undefined'&&dlg&&dlg.npc&&relKey(dlg.npc.id)===k)return true;return!!(P.inside&&typeof INT_NPC!=='undefined'&&relKey(INT_NPC[P.inside]||'')===k);}
 {const _os=openShop;openShop=function(kind,town){if(!partnerServes())return _os(kind,town);const _rs=repStatus;repStatus=function(tk){const r=_rs(tk);return r&&r.n==='Criminal'?Object.assign({},r,{n:'Neutral'}):r;};
 try{const r=_os(kind,town);toast(L2('Tu pareja te atiende aunque tengas la multa pendiente. \u2665',LX(4297,'Your partner serves you even with an unpaid fine. \u2665')),'info',3);return r;}finally{repStatus=_rs;}};}
-const GAME_VER='8.57',GAME_BUILD=479;
+const GAME_VER='8.58',GAME_BUILD=480;
 const UPD_MIN_APK=24;
 const UPD_REPO='ventisca-gif/the-bound-update';
 const UPD_BASE_DEF='https://raw.githubusercontent.com/'+UPD_REPO+'/main/update/';
 const UPD_APK_PAGE='https://github.com/'+UPD_REPO+'/releases/latest';
 const CHANGELOG=
 [
+{"v":"8.58","b":480,"d":"2026-12-27","es":["Arreglado: en el cielo, el Reino Celeste, el Velo Roto, el Lienzo y las tres zonas de nivel 400 a 500, cada enemigo contaba ocho veces. Ahora cuenta una, así que de nivel 200 a 500 se avanza más despacio, como estaba previsto.","Más oro desde el nivel 500: sube poco a poco y, desde el 550, los enemigos dan el doble y los jefes la mitad más."],"en":["Fixed: in the sky, the Celestial Kingdom, the Broken Veil, the Canvas and the three level 400 to 500 zones, each enemy counted eight times. Now it counts once, so progress from level 200 to 500 is slower, as intended.","More gold from level 500: it rises little by little and, from level 550, enemies give twice as much and bosses half as much again."]},
 {"v":"8.57","b":479,"d":"2026-12-27","es":["Oficios claros: \u25a6 Atajos \u203a ¿Qué hago ahora? te dice en pocas líneas qué puedes talar, picar o pescar ahora, a cuántos pasos está, y qué nivel o herramienta te falta para lo siguiente.","«Llévame» ya solo te lleva a árboles, vetas y orillas que puedes usar. La flecha no se apaga hasta que estás al lado, y una flechita dorada marca el árbol o la veta.","Si un árbol es de adorno o aún no puedes con él, el juego te dice el motivo exacto y dónde conseguir la herramienta.","Tu armadura: los materiales de las cuatro piezas van sumados en una sola lista, cada uno con su flecha.","Arreglado: la flecha ya lleva al aeropuerto, al barco o a la entrada cuando el sitio está en otro país o mapa. Antes no salía nada."],"en":["Clear jobs: \u25a6 Shortcuts \u203a What do I do now? tells you in a few lines what you can chop, mine or fish now, how many steps away it is, and which level or tool you need for the next one.","\"Take me\" now only leads to trees, veins and shores you can use. The arrow stays on until you are right next to it, and a small golden arrow marks the tree or vein.","If a tree is decorative or you can't handle it yet, the game tells you exactly why and where to get the tool.","Your armour: the materials for all four pieces are added up in one list, each with its own arrow.","Fixed: the arrow now leads to the airport, ship or entrance when the place is in another country or map. Before, nothing showed up."]},
 {"v":"8.56","b":478,"d":"2026-12-27","es":["Combo de formas del Transmutador: usa una técnica, cambia de forma antes de 8 segundos y la siguiente hace un 30 % más de daño y suelta un torbellino de las dos formas. Ascua y Céfiro juntas hacen un tornado de fuego.","Brazalete loco: muy de vez en cuando te transforma en otra de tus formas, con un 25 % más de daño y la batería llena. Se puede apagar en el dial, en «Mejoras».","El dial tiene una segunda página con Vigía, la forma de los muchos ojos. Todavía está bloqueada: no hay manera de conseguirla por ahora.","Arreglado: la Arqueóloga del desierto de Bellwood ya no está encajada en su sitio."],"en":["Transmuter form combo: use a technique, change form within 8 seconds and the next one deals 30% more damage and releases a whirlwind of both forms. Ember and Zephyr together make a fire tornado.","Crazy Bracelet: very rarely it turns you into another of your forms, with 25% more damage and a full battery. You can turn it off on the dial, under \u201cUpgrades\u201d.","The dial has a second page with Watcher, the form with many eyes. It is still locked: there is no way to get it for now.","Fixed: the Archaeologist in the Bellwood desert is no longer stuck in her spot."]},
 {"v":"8.55","b":477,"d":"2026-12-27","es":["Diseños nuevos de Bellwood, en el estilo de las formas del Brazalete: Caballero Eterno (con su espada), Robot Cazador, Robot Explorador y Doctor Animal.","Los cinco mapas de Bellwood salen en el atlas: la ciudad, el valle, el barrio, el pantano y el fondo del lago.","Escáner: pestaña nueva «Guía». Explica cada sitio de Bellwood, sus salidas y sus enemigos, y te lleva con la flecha. Un punto rojo marca lo que no has leído.","Al acercarte a un borde que lleva a otro mapa, un aviso te dice a cuál. La flecha ya sabe ir de un mapa de Bellwood a otro.","Arreglado: la mascota ya nada en el lago en vez de andar por encima, la sombra ya no se queda suelta en el agua y el botón de curarte ya no tapa la misión."],"en":["New Bellwood designs in the style of the Bracelet forms: Forever Knight (with its sword), Hunter Robot, Scout Robot and Doctor Animal.","Bellwood's five maps are in the atlas: the city, the valley, the residential area, the swamp and the lake bed.","Scanner: new \"Guide\" tab. It explains each place in Bellwood, its exits and its enemies, and takes you there with the arrow. A red dot marks what you have not read.","When you get close to an edge that leads to another map, a notice tells you which one. The arrow can now go from one Bellwood map to another.","Fixed: pets now swim in the lake instead of walking on it, the shadow no longer floats loose on the water and the healing button no longer covers the quest."]},
@@ -81172,6 +81174,13 @@ if(typeof GSIS!=='undefined')GSIS.unshift(['oficios857','\ud83e\ude93 '+L2('Ofic
 L2('\u25a6 Atajos \u203a ¿Qué hago ahora? \u203a Oficios: \u2705 lo que puedes talar, picar o pescar ahora y a cuántos pasos está; \ud83d\udd12 lo que viene después, con el nivel de oficio y la herramienta que pide.',LX(22105,'\u25a6 Shortcuts \u203a What do I do now? \u203a Jobs: \u2705 what you can chop, mine or fish now and how many steps away it is; \ud83d\udd12 what comes next, with the job level and tool it needs.')),
 L2('\u279c Llévame solo te lleva a sitios que puedes usar. Al llegar, una flechita dorada marca el árbol o la veta.',LX(22106,'\u279c Take me only leads to places you can use. When you arrive, a small golden arrow marks the tree or vein.')),
 L2('Los cerezos, los árboles secos y los de adorno de los pueblos no dan madera: el juego te lo dice y te señala el más cercano que sí.',LX(22107,'Cherry trees, dead trees and town decorations give no wood: the game tells you and points to the nearest one that does.'))],()=>null]);
+'use strict';
+const ORO_HI={from:500,to:550,mob:2,boss:1.5};
+hookAfter('mobStats',(s,def,lv,boss)=>{
+if(!s||!(lv>ORO_HI.from))return;
+s.gold=Math.round(s.gold*(1+((boss?ORO_HI.boss:ORO_HI.mob)-1)*Math.min(1,(lv-ORO_HI.from) / (ORO_HI.to-ORO_HI.from))));
+return s;
+});
 let lastT=0,titleMode=true,titleT=0;
 const warmQ=[];
 function runWarm(){if(!warmQ.length)return;

@@ -1,14 +1,14 @@
 {
- "build": 479,
- "ver": "8.57",
+ "build": 480,
+ "ver": "8.58",
  "date": "2026-12-27",
  "file": "thebound.html",
- "size": 90119765,
- "sha256": "e9d4cc67def7e7a312e022068fb5efaf48c979e168a113622b97b85e2233e770",
+ "size": 90120899,
+ "sha256": "2293b468bc01f3a0f4b85a1c65dd47ad754ad903a159c99fb583c85697302d5d",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61930391,
- "gzSha256": "2565d2be1551adb272917f2ed3e8d2e4aac25fca32976faedddb8100ceadb285",
+ "gzSize": 61930996,
+ "gzSha256": "34f7f8f1abbe0a821ad24b24d195ae2793de7cf72d3a116476cfeb3162b48fe3",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -139,18 +139,12 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Oficios claros: ▦ Atajos › ¿Qué hago ahora? te dice en pocas líneas qué puedes talar, picar o pescar ahora, a cuántos pasos está, y qué nivel o herramienta te falta para lo siguiente.",
-   "«Llévame» ya solo te lleva a árboles, vetas y orillas que puedes usar. La flecha no se apaga hasta que estás al lado, y una flechita dorada marca el árbol o la veta.",
-   "Si un árbol es de adorno o aún no puedes con él, el juego te dice el motivo exacto y dónde conseguir la herramienta.",
-   "Tu armadura: los materiales de las cuatro piezas van sumados en una sola lista, cada uno con su flecha.",
-   "Arreglado: la flecha ya lleva al aeropuerto, al barco o a la entrada cuando el sitio está en otro país o mapa. Antes no salía nada."
+   "Arreglado: en el cielo, el Reino Celeste, el Velo Roto, el Lienzo y las tres zonas de nivel 400 a 500, cada enemigo contaba ocho veces. Ahora cuenta una, así que de nivel 200 a 500 se avanza más despacio, como estaba previsto.",
+   "Más oro desde el nivel 500: sube poco a poco y, desde el 550, los enemigos dan el doble y los jefes la mitad más."
   ],
   "en": [
-   "Clear jobs: ▦ Shortcuts › What do I do now? tells you in a few lines what you can chop, mine or fish now, how many steps away it is, and which level or tool you need for the next one.",
-   "\"Take me\" now only leads to trees, veins and shores you can use. The arrow stays on until you are right next to it, and a small golden arrow marks the tree or vein.",
-   "If a tree is decorative or you can't handle it yet, the game tells you exactly why and where to get the tool.",
-   "Your armour: the materials for all four pieces are added up in one list, each with its own arrow.",
-   "Fixed: the arrow now leads to the airport, ship or entrance when the place is in another country or map. Before, nothing showed up."
+   "Fixed: in the sky, the Celestial Kingdom, the Broken Veil, the Canvas and the three level 400 to 500 zones, each enemy counted eight times. Now it counts once, so progress from level 200 to 500 is slower, as intended.",
+   "More gold from level 500: it rises little by little and, from level 550, enemies give twice as much and bosses half as much again."
   ]
  }
 }
