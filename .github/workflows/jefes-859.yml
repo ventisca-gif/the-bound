@@ -1,0 +1,89 @@
+name: Validate bosses 8.59
+on:
+  push:
+    branches: [jefes-600-700]
+permissions:
+  contents: write
+concurrency:
+  group: jefes-859-${{ github.sha }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: new }
+      - uses: actions/checkout@v4
+        with: { path: old, ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          pip install pillow
+          npm pack acorn@8.14.0
+          for d in new old; do mkdir -p $d/tools/i18n/vendor; tar -xOzf acorn-8.14.0.tgz package/dist/acorn.js > $d/tools/i18n/vendor/acorn.js; done
+          mkdir -p out
+          (cd new && python3 tools/dev/release.py)
+          cp new/dist/test.html out/new.html; cp -r new/update out/update
+          (cd new && python3 tools/play/stubs.py && python3 build.py --play) && cp new/dist/play_test.html out/play.html
+          (cd old && python3 build.py) && cp old/dist/test.html out/old.html
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: paginas, path: out, retention-days: 3, compression-level: 1 }
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        t: ${{ fromJSON(contains(github.event.head_commit.message, '[isla]') && '["drum-new","drum-old","alabasta-new","alabasta-old","sky-new","sky-old"]' || '["drum-new","drum-old","alabasta-new","alabasta-old","sky-new","sky-old","oro","oro-play","fps","fps-a","upd","upd-real","saves","reg-new","reg-old"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: paginas, path: pag }
+      - run: |
+          pip install playwright pillow
+          test -x /usr/bin/google-chrome && google-chrome --version
+          sudo apt-get install -y -q fonts-noto-color-emoji fonts-noto-cjk > /dev/null || true
+          mkdir -p dist out
+      - name: ${{ matrix.t }}
+        env: { T: '${{ matrix.t }}' }
+        run: |
+          set -o pipefail
+          N=file://$PWD/dist/test.html
+          if [ "$T" = reg-old ]; then cp pag/old.html dist/test.html; else cp pag/new.html dist/test.html; fi
+          case $T in
+            *-new|*-old) if [ "${T%%-*}" = reg ]; then bash tools/dev/reg.sh out 2>&1 | tee out/log.txt; else timeout 80m python3 -u tests/jefes859/isla.py pag/${T##*-}.html out ${T%%-*} 2>&1 | tee out/log.txt; fi;;
+            oro) python3 tests/oro858/oro.py pag/new.html out 2>&1 | tee out/log.txt;;
+            oro-play) sed -i 's#p.chromium.launch(args#p.chromium.launch(executable_path="/usr/bin/google-chrome", args#' tools/play/franquicias.py
+              python3 tools/play/franquicias.py file://$PWD/pag/play.html 2>&1 | tee out/franquicias.txt; python3 tests/oro858/oro.py pag/play.html out 2>&1 | tee out/log.txt;;
+            fps) python3 tests/oficios857/fps.py pag/old.html pag/new.html 2>&1 | tee out/log.txt;;
+            fps-*) python3 tests/oficios857/fps.py pag/old.html pag/new.html velo,bosque 2>&1 | tee out/log.txt;;
+            upd) rm -rf update; cp -r pag/update update; python3 tests/upd.py $N out/upd.png 2>&1 | tee out/log.txt;;
+            upd-real) rm -rf update; cp -r pag/update update; python3 tests/upd_paquetes.py pag/old.html 2>&1 | tee out/log.txt;;
+            saves) git fetch -q --filter=blob:none --unshallow origin; python3 tests/saves.py $N 2>&1 | tee out/log.txt
+              python3 tests/saves.py $N $(git log -1 --format=%h origin/main -- update/version.json || git log -1 --format=%h -- update/version.json) 2>&1 | tee -a out/log.txt;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'res-${{ matrix.t }}', path: out, retention-days: 14 }
+      - name: Guardar resultados en una rama temporal
+        if: always()
+        env: { T: '${{ matrix.t }}', GH_TOKEN: '${{ github.token }}' }
+        run: |
+          python3 - <<'P'
+          import glob, os
+          from PIL import Image
+          for f in glob.glob('out/**/*.png', recursive=True):
+              im = Image.open(f).convert('RGB'); im.thumbnail((1800, 1800)); im.save(f[:-4] + '.jpg', quality=85); os.remove(f)
+          P
+          cd out; git init -q -b r; git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A; git commit -q --allow-empty -m "Resultados $T ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "r:refs/heads/res859-$T"
