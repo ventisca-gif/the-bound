@@ -24544,5 +24544,18 @@
 "▦ Shortcuts › What do I do now? › Jobs: ✅ what you can chop, mine or fish now and how many steps away it is; 🔒 what comes next, with the job level and tool it needs.": "▦ Kısayollar › Şimdi ne yapayım? › Meslekler: ✅ şimdi kesebileceğin, kazabileceğin veya tutabileceğin şey ve kaç adım ötede olduğu; 🔒 sırada ne var, istediği meslek seviyesi ve aletle birlikte.",
 "➜ Take me only leads to places you can use. When you arrive, a small golden arrow marks the tree or vein.": "➜ Beni götür yalnızca kullanabileceğin yerlere götürür. Varınca küçük altın ok ağacı veya damarı gösterir.",
 "Cherry trees, dead trees and town decorations give no wood: the game tells you and points to the nearest one that does.": "Kiraz ağaçları, kuru ağaçlar ve kasabalardaki süs ağaçları odun vermez: oyun bunu söyler ve en yakın uygun ağacı gösterir.",
-"Tap {0} on the bottom bar.": "Alt çubukta {0} simgesine dokun."
+"Tap {0} on the bottom bar.": "Alt çubukta {0} simgesine dokun.",
+"Scent of blood": "Kan Kokusu",
+"Every hit adds a drop of blood. At 5 drops, your next ⚔ devours the enemy and heals you.": "Her vuruş bir damla kan ekler. 5 damlada bir sonraki ⚔ düşmanı yutar ve seni iyileştirir.",
+"Dodge right before the hit: you turn into a shadow and your next hit is a stronger critical.": "Vuruştan hemen önce kaçın: gölgeye dönüşürsün ve bir sonraki vuruşun daha güçlü bir kritik olur.",
+"Arcane circle": "Gizemli Çember",
+"Stand still in combat and your circle appears. Each skill (or four hits) lights a rune; with three, they explode on the enemy.": "Savaşta hareketsiz dur, çemberin belirir. Her yetenek (ya da dört vuruş) bir rün yakar; üç rün düşmanın üzerinde patlar.",
+"Weak spot": "Zayıf Nokta",
+"Look for the golden mark beside the enemy and shoot from that side: guaranteed critical. Then it moves.": "Düşmanın yanındaki altın işareti bul ve o taraftan ateş et: kesin kritik. Sonra işaret yer değiştirir.",
+"DEVOURED!": "YUTULDU!",
+"SHADOW!": "GÖLGE!",
+"WEAK SPOT!": "ZAYIF NOKTA!",
+"Your class mechanic": "Sınıfının mekaniği",
+"It is learned at level 10 and works against monsters, bosses and other players.": "10. seviyede öğrenilir; canavarlara, bosslara ve diğer oyunculara karşı çalışır.",
+"In duels, ⚔ and class skills aim at your rival by themselves.": "Düellolarda ⚔ ve sınıf yetenekleri rakibini kendiliğinden hedefler."
 }

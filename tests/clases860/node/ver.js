@@ -1,0 +1,9 @@
+const fs=require('fs');const [,,tag]=process.argv;const CL='guerrero,pez,asesino,mago,arquero,bardo,invocador,transmutador'.split(',').filter(c=>fs.existsSync(`out/st_${tag}_${c}.json`));const J=(k,c)=>{try{return JSON.parse(fs.readFileSync(`out/${k}_${tag}_${c}.json`))}catch(e){return null}};
+const P=(s,n=9)=>String(s).padStart(n);
+const st={},du={},pv={};for(const c of CL){st[c]=J('st',c);du[c]=J('du',c);pv[c]=J('pve',c)}
+const keys=Object.keys(st[CL[0]]);const sum={};
+for(const k of keys){console.log('\n== PvP',k);console.log(P('',12)+CL.map(c=>P(c.slice(0,8))).join('')+P('fuerza'));const mat={};
+ for(const a of CL){let g=0,n=0,row='';for(const b of CL){const ta=du[a]&&du[a][b+'|'+k],tb=du[b]&&du[b][a+'|'+k];if(ta&&tb){const r=ta/tb;row+=P(r.toFixed(2));if(a!==b&&b!=='transmutador'){g+=Math.log(r);n++}}else row+=P('-')}const f=n?Math.exp(g/n):0;(sum[a]=sum[a]||{})[k]=f;const s=st[a][k];console.log(P(a,12)+row+P(f.toFixed(2))+P(Math.round(s.out.reduce((x,y)=>x+y[1],0)/60),9)+' dps '+(du[a]?Math.round(CL.filter(b=>b!==a).reduce((x,b)=>x+(du[a][b+'|'+k]||0),0)/(CL.length-1)):'')+' s vive')}}
+console.log('\n== FUERZA (1 = igualado; >1 aguanta mas que su rival)');console.log(P('',12)+keys.map(k=>P(k,11)).join(''));for(const c of CL)console.log(P(c,12)+keys.map(k=>P(sum[c][k].toFixed(2),11)).join(''));
+console.log('\n== JEFES: segundos por jefe (estimado al 100%) / muertes');const pk=[];for(const c of CL)for(const r of pv[c]||[]){const k=r.lv+r.pf;if(!pk.includes(k))pk.push(k)}
+console.log(P('',12)+pk.map(k=>P(k,13)).join(''));for(const c of CL)console.log(P(c,12)+pk.map(k=>{const R=(pv[c]||[]).filter(r=>r.lv+r.pf===k);const t=R.reduce((a,r)=>a+r.t/Math.max(.02,r.frac),0)/R.length,d=R.reduce((a,r)=>a+r.d+0,0)/R.length;return P(Math.round(t)+'s/'+d.toFixed(1),13)}).join(''));
