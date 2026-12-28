@@ -1,0 +1,136 @@
+{
+ "base": 481,
+ "D_ok_parcial": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "D_hoja_sin_paquete": [
+  1,
+  true,
+  true
+ ],
+ "D_recupera": true,
+ "A_hojas": {
+  "astado": 2,
+  "ent": 2,
+  "araña_mastil": 2,
+  "oso": 2,
+  "sv_zombi": 2
+ },
+ "A_claves": [
+  469,
+  [
+   "cur",
+   "pk:108401ac28f2aef5",
+   "pk:19c18fba4eb47666",
+   "pk:27a589c05251d8dc",
+   "pk:530b504c896cacb2",
+   "pk:5692571a46530073",
+   "pk:611dba4d3b8a0477",
+   "pk:63a37049ca75417d",
+   "pk:6f1f792b811ef16b",
+   "pk:784e6cb6a93b356e",
+   "pk:81ab926ce5ec7895",
+   "pk:8613b66444e67b25",
+   "pk:873fb7089730f39a",
+   "pk:940b12474b30f3aa",
+   "pk:97dccba2d1978b3c",
+   "pk:9bdc6272e313ebc1",
+   "pk:b5eeff0e70b7302d",
+   "pk:bf4caf6d95208f68",
+   "pk:c4308d5e1135f1ca",
+   "pk:ccfd237c33ca01b7",
+   "pk:d4eeecb0bcadc7ee",
+   "pk:da1485cf53701ed5",
+   "pk:e10c20ad5e854fc3",
+   "pk:ed3fc66a19ca9dad",
+   "pk:f4c022d02e9e3e4f",
+   "pk:fe38556541573b55"
+  ]
+ ],
+ "B_ok": true,
+ "B_hojas": {
+  "astado": 2,
+  "ent": 2,
+  "araña_mastil": 2,
+  "oso": 2,
+  "sv_zombi": 2
+ },
+ "B_pedidos": [],
+ "C_falta": [
+  2241310,
+  0,
+  100
+ ],
+ "C_pedidos": [
+  "enemigos-db3a8a3d1a60.pak"
+ ],
+ "C_solo_el_nuevo": true,
+ "C_ok": true,
+ "C_hojas": {
+  "astado": 2,
+  "ent": 2,
+  "araña_mastil": 2,
+  "oso": 2,
+  "sv_zombi": 2
+ },
+ "C_claves": [
+  470,
+  [
+   "cur",
+   "pk:108401ac28f2aef5",
+   "pk:19c18fba4eb47666",
+   "pk:27a589c05251d8dc",
+   "pk:530b504c896cacb2",
+   "pk:5692571a46530073",
+   "pk:611dba4d3b8a0477",
+   "pk:6f1f792b811ef16b",
+   "pk:784e6cb6a93b356e",
+   "pk:81ab926ce5ec7895",
+   "pk:8613b66444e67b25",
+   "pk:873fb7089730f39a",
+   "pk:940b12474b30f3aa",
+   "pk:97dccba2d1978b3c",
+   "pk:9bdc6272e313ebc1",
+   "pk:b5eeff0e70b7302d",
+   "pk:bf4caf6d95208f68",
+   "pk:c4308d5e1135f1ca",
+   "pk:ccfd237c33ca01b7",
+   "pk:d4eeecb0bcadc7ee",
+   "pk:da1485cf53701ed5",
+   "pk:db3a8a3d1a60eeae",
+   "pk:e10c20ad5e854fc3",
+   "pk:ed3fc66a19ca9dad",
+   "pk:f4c022d02e9e3e4f",
+   "pk:fe38556541573b55"
+  ]
+ ],
+ "C_limpio": true,
+ "C_sin_bajar_otra_vez": true,
+ "volver_al_APK": [
+  0,
+  []
+ ],
+ "errs": []
+}
