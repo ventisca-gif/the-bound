@@ -1,0 +1,39 @@
+pez 1.0.107 117
+OK  pez: 5 gotas 
+OK  pez: devora y cura 
+OK  pez: boton encendido 
+OK  pez: limpio al acabar 
+OK  pez: se explica en Personaje ✦ Olor a sangre · Cada golpe suma una gota de sangre. Con 5 gotas, tu próximo ⚔ devora al enemigo y te cura.
+OK  pez: guarda 
+asesino 1.0.107 117
+OK  asesino: sombra 
+OK  asesino: golpe de sombra 
+OK  asesino: limpio al acabar 
+OK  asesino: se explica en Personaje ✦ Paso de sombra · Esquiva justo antes del golpe: te vuelves sombra y tu próximo golpe es un crítico más fuerte.
+OK  asesino: guarda 
+mago 1.0.107 117
+OK  mago: circulo 
+OK  mago: estallido 
+OK  mago: el circulo se apaga al irse 
+OK  mago: limpio al acabar 
+OK  mago: se explica en Personaje ✦ Círculo arcano · Quédate quieto en combate y saldrá tu círculo. Cada habilidad (o cuatro golpes) enciende una runa; con tres, estallan sobre el enemigo.
+OK  mago: guarda 
+arquero 1.0.107 117
+OK  arquero: marca 
+OK  arquero: punto debil 
+OK  arquero: vuelve a salir 
+OK  arquero: limpio al acabar 
+OK  arquero: se explica en Personaje ✦ Punto débil · Busca la marca dorada junto al enemigo y dispara desde ese lado: crítico seguro. Luego cambia de sitio.
+OK  arquero: guarda 
+OK  idioma en Scent of blood | Every hit adds a drop of blood. At 5 drops, your next ⚔ devours the enemy and heals you. || Arcane circle
+OK  idioma pt Cheiro de sangue | Cada golpe soma uma gota de sangue. Com 5 gotas, seu próximo ⚔ devora o inimigo e cura você. || Círculo arcano
+OK  idioma ja 血の匂い | 攻撃するたびに血のしずくがたまる。 5滴で次の⚔が敵をむさぼり、 自分を回復する。 || 秘術の円
+OK  idioma tr Kan Kokusu | Her vuruş bir damla kan ekler. 5 damlada bir sonraki ⚔ düşmanı yutar ve seni iyileştirir. || Gizemli Çember
+OK  idioma fr Odeur du sang | Chaque coup ajoute une goutte de sang. À 5 gouttes, votre prochain ⚔ dévore l’ennemi et vous soigne. || Cercle arcanique
+OK  idioma de Blutgeruch | Jeder Treffer fügt einen Blutstropfen hinzu. Bei 5 Tropfen verschlingt dein nächster ⚔ den Gegner und heilt dich. || Arkaner Kreis
+OK  duelo asesino-mago vida del rival 13798 -> 5706, golpes 24
+OK    Golpe Sombrio apunta al rival 
+OK  duelo pez-guerrero vida del rival 21910 -> 20214, golpes 21
+OK  duelo arquero-pez vida del rival 22566 -> 12485, golpes 21
+errores 1 ['arquero Failed to load resource: the server responded with a status of 401 (Unauthorized)']
+MAL []
