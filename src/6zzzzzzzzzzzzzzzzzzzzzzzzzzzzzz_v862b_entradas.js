@@ -1,0 +1,40 @@
+// ================= 8.62 (solo APK) · ENTRADAS CON EFECTO: al ponerte una forma, esa forma entra a su manera =================
+// Ventisca (28 dic 2026): «mete todo lo que me mostró al juego». Cada entrada son piezas y ataques que la forma ya trae en su hoja: no se carga nada más.
+// El efecto (daño, empujón, escudo…) sale una vez cada 15 s y nunca en duelo; el dibujo sale siempre y los demás también lo ven.
+// a: ataque de la forma; f: piezas [nombre, retraso, por el suelo, dx, dy, vueltas]; cae: altura desde la que baja; brota: sale del suelo; ef: lo que hace.
+const ENT_CD = 15, entG = (r, m, o) => hitCircle(G.P.x, G.P.y, r, tmDamage(G.P, m, true), o);
+const ENTR = {
+  coloso: { a: 'suelo', cae: 90, f: [['grieta', 0.3, 1], ['alza', 0.3], ['estalla', 0.36]], t: ['Cae y aturde', 'Lands and stuns'], ef: () => entG(74, 1.5, { stun: 1.4 }) },
+  ascua: { a: 'erupcion', f: [['corona', 0.2, 1, 0, 0, 2], ['quiebra', 0.3, 1]], t: ['Anillo de fuego', 'Ring of fire'], ef: () => entG(66, 1.2, { burn: 1, fire: 1 }) },
+  momia: { a: 'arena', brota: 1, f: [['sarco', 0], ['torbe', 0.3, 1, 0, 0, 2]], t: ['Sale de su sarcófago: +25 % de defensa 6 s', 'Rises from its sarcophagus: +25% defense for 6 s'], ef: P => { addBuff(P, 'pb_ent', { defP: 25 }, 6); entG(56, 0.8, { slow: 2 }); } },
+  franken: { a: 'ondas', f: [['trueno', 0], ['chispa', 0.2, 0, 0, -10, 2], ['trueno', 0.45]], t: ['Un rayo lo despierta: +15 % de ataque 6 s', 'Lightning wakes it: +15% attack for 6 s'], ef: P => { addBuff(P, 'pb_ent', { atkP: 15 }, 6); entG(58, 1.1, { stun: 0.9 }); } },
+  prisma: { a: 'puas', f: [['pico', 0.2, 1], ['escudo', 0.5]], t: ['Púas que protegen: escudo', 'Protective spikes: shield'], ef: P => { P.shield = Math.max(P.shield || 0, Math.round(P.S.maxhp * 0.15)); entG(54, 0.9, { slow: 1.5 }); } },
+  cefiro: { a: 'torbellino', f: [['ciclon', 0.1, 0, 0, 0, 2]], t: ['Ciclón que aparta', 'Cyclone that pushes away'], ef: () => entG(72, 0.8, { kb: 190 }) },
+  abisal: { a: 'marea', cae: 34, f: [['ola', 0.25, 1]], t: ['Ola que empuja y cura', 'Wave that pushes and heals'], ef: P => { P.hp = Math.min(P.S.maxhp, P.hp + P.S.maxhp * 0.06); entG(74, 0.9, { kb: 130, slow: 1.5 }); } },
+  zarzal: { a: 'enredadera', brota: 1, f: [['bosque', 0.25, 1, 0, 0, 2], ['semilla', 0, 1]], t: ['Brota y enreda', 'Sprouts and entangles'], ef: () => entG(78, 0.8, { root: 2.2 }) },
+  lobezno: { a: 'aullido', f: [['sangre', 0.25, 1, 0, 0, 2]], t: ['Aullido que asusta', 'Frightening howl'], ef: () => entG(86, 0.7, { slow: 3.5, stun: 0.5 }) },
+  espectro: { a: 'tentaculos', brota: 1, f: [['portal', 0, 1, 0, 0, 2], ['manos', 0.3, 1, 34, 4], ['humo', 0.5]], t: ['Sube desde un portal y hiela', 'Rises from a portal and freezes'], ef: () => entG(64, 0.9, { freeze: 1.1 }) },
+  circuito: { a: 'pulso', f: [['asimila', 0], ['pem', 0.25, 1, 0, 0, 2]], t: ['Pulso que apaga máquinas', 'Pulse that shuts machines down'], ef: () => { entG(80, 0.9, { stun: 0.8 }); for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && /robot|automata|torreta|maquina|gear|dron|mech/i.test(m.mid) && Math.hypot(m.x - G.P.x, m.y - G.P.y) < 100) m.stun = Math.max(m.stun || 0, m.boss ? 1 : 3.5); } },
+  bolido: { a: 'tornado', cae: 90, f: [['crater', 0.3, 1, 0, 0, 2], ['demo', 0.3], ['puas', 0.45, 1]], t: ['Cae rodando', 'Lands rolling'], ef: () => entG(66, 1.4, { kb: 110 }) },
+  insecto: { a: 'rafaga', f: [['capullo', 0], ['enjambre', 0.4, 0, 0, 0, 2]], t: ['Sale de su capullo y envenena', 'Hatches and poisons'], ef: () => entG(70, 0.7, { poison: 6 }) },
+  pequena: { a: 'enfoque', f: [['mina', 0.1, 1, 0, 6], ['estalla', 1.2, 0, 0, 6]], t: ['Deja una mina', 'Leaves a mine'], tarde: 1.2, ef: (P, x, y) => { G.shake = Math.max(G.shake, 4); sfx('boom'); hitCircle(x, y, 58, tmDamage(P, 1.8, true), { fire: 1, stun: 0.5 }); } },
+  rastreador: { a: 'rugido', cae: 60, f: [['tierra', 0.25, 1], ['ira', 0.35, 0, 0, 0, 2]], t: ['Salta y ruge', 'Leaps and roars'], ef: () => entG(74, 1.1, { stun: 1 }) },
+  vigia: { a: 'lluvia', f: [['fin', 0.1], ['toque', 0.4, 0, 0, 0, 2]], t: ['Abre todos sus ojos: marca a los enemigos', 'Opens every eye: marks enemies'], ef: () => { entG(84, 0.8, { slow: 1.5 }); entMarca(90); } },
+  astral: { a: 'cast', h: 'gigantes', brota: 1, f: [['agujero', 0, 1, 0, 0, 2], ['estrella', 0.35, 0, 0, -16]], t: ['Abre una estrella: atrae y marca', 'Opens a star: pulls and marks'], ef: P => { entG(86, 1.1, { stun: 0.6 }); for (const m of G.ents) if (m.type === 'mob' && !m.boss && !m.dying && m.map === G.map.id && Math.hypot(m.x - P.x, m.y - P.y) < 96) { m.kbx = (P.x - m.x) * 2; m.kby = (P.y - m.y) * 2; } entMarca(90); } }
+};
+function entMarca(r) { for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && Math.hypot(m.x - G.P.x, m.y - G.P.y) < r) { m.mark = 6; m.markP = 15; } }
+// piezas en (x, y); si la hoja aún se está abriendo, espera hasta 1,5 s
+function entPiezas(k, x, y) { const E = ENTR[k], h = TMJ[E.h || k]; if (!h) return; for (const [n, d, g, dx = 0, dy = 0, v = 1] of E.f) { const N = tmjN(h.form, `f_${n}_0_`); if (!N) continue; ENT.q.push({ h: h.form, n, t: d, x: x + dx, y: y + dy, g, D: N * 0.075 * v, loop: v > 1 ? 13 : 0 }); } }
+const ENT = { q: [], pend: null, ult: {}, dib: new WeakMap() };
+V33_TICKS.push(dt => { dt = Math.min(0.1, dt || 0.016);
+  const p = ENT.pend; if (p) { p.t += dt; const P = G.P; if (P !== p.P || !tmActive(P) || tmFormId(P) !== p.k || P.dead) ENT.pend = null; else { const h = TMJ[ENTR[p.k].h || p.k]; if (h && !h.bm) tmjLoad(h); if (!h || h.bm) { ENT.pend = null; entYa(P, p.k); } else if (p.t > 2.2) { ENT.pend = null; entYa(P, p.k); } } }
+  for (let i = ENT.q.length - 1; i >= 0; i--) { const q = ENT.q[i]; if (q.map && q.map !== G.map) { ENT.q.splice(i, 1); continue; } q.map = G.map; if ((q.t -= dt) > 0) continue; ENT.q.splice(i, 1); if (biaLow() && i > 1) continue; tmjFx(q.h, q.n, q.x, q.y, q.D, { ground: !!q.g, loop: q.loop || undefined, light: 40 }); } });
+function entYa(P, k) { const E = ENTR[k], x = P.x, y = P.y, solo = !nadEn(P); if (solo) { ENT.dib.set(P, { t: G.t, E }); entPiezas(k, x, y); } if (TMJ[k] && TMJ[k].anims[E.a] && !(P.busy > 0)) tmjAct(P, E.a, 0.62); sfx(E.cae ? 'boom' : 'magic'); if (E.cae) G.shake = Math.max(G.shake || 0, 4);
+  if (typeof DUEL !== 'undefined' && DUEL || (typeof pvpOn === 'function' && pvpOn()) || P._entT > G.t && P._entT < G.t + ENT_CD + 1) return; P._entT = G.t + ENT_CD; const M = G.map; delayAct(E.tarde || (E.cae ? 0.3 : 0.25), () => { if (G.P !== P || G.map !== M || P.dead) return; E.ef(P, x, y); }); floatText(P.x, P.y - (P.hgt || 40) - 14, L2(...E.t), '#c4ffa8'); }
+hookAfter('tmApply', (_, P, on, form) => { if (!on || !P || P !== G.P || P.dead || P.tmIni === 1) return; const k = tmFormId(P); if (ENTR[k]) ENT.pend = { P, k, t: 0 }; });
+// la forma cae desde arriba o sale del suelo (0,3 s): solo mueve el dibujo
+hookAround('drawEnt', (next, e, cx, cy, ...a) => { const d = e && (e.type === 'player' || e.type === 'remote') && ENT.dib.get(e); if (!d) return next(e, cx, cy, ...a); const u = (G.t - d.t) / 0.32; if (!(u >= 0 && u < 1)) { ENT.dib.delete(e); return next(e, cx, cy, ...a); } const z = e.z;
+  if (d.E.cae) { e.z = (z || 0) + d.E.cae * (1 - u * u); try { return next(e, cx, cy, ...a); } finally { e.z = z; } }
+  if (d.E.brota) { ctx.save(); ctx.beginPath(); ctx.rect(e.x - cx - 110, e.y - cy - 170, 220, 174); ctx.clip(); e.z = (z || 0) - (e.hgt || 40) * (1 - u); try { return next(e, cx, cy, ...a); } finally { e.z = z; ctx.restore(); } } return next(e, cx, cy, ...a); });
+// a los demás jugadores también se les ve entrar
+hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer); if (!r || r._entF === (r.tmf || null)) return; const antes = r._entF; r._entF = r.tmf || null; if (antes === undefined || !r.tmf || !ENTR[r.tmf] || r.map !== (G.map && G.map.id) || Math.hypot(r.x - G.P.x, r.y - G.P.y) > 320) return; const h = TMJ[ENTR[r.tmf].h || r.tmf]; if (h && h.bm) { ENT.dib.set(r, { t: G.t, E: ENTR[r.tmf] }); entPiezas(r.tmf, r.x, r.y); } });

@@ -168,3 +168,5 @@
 *_v855*
 # 8.55: atlas de Bellwood y guía del escáner (solo APK)
 *_v856*
+# 8.62: entradas de las formas, centro de pruebas, poderes en la calle y clon con Brazalete (solo APK)
+*_v862*
