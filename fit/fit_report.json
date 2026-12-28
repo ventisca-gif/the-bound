@@ -1,0 +1,6168 @@
+{
+ "stats": {
+  "items": 2393,
+  "draws": 1560540
+ },
+ "issues": [
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_dc_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H0 Clásico · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H0 Clásico · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H1 Héroe · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H1 Héroe · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H2 Atlético · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H2 Atlético · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H3 Robusto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H3 Robusto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M0 Clásica · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    0
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M0 Clásica · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M1 Esbelta · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    1
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M1 Esbelta · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M2 Curvas · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    2
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M2 Curvas · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M3 Menuda · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    3
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M3 Menuda · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H4 Esbelto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H4 Esbelto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H5 Titán · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H5 Titán · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H6 Juvenil · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H6 Juvenil · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H7 Galán · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H7 Galán · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H8 Compacto · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H8 Compacto · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "H9 Larguirucho · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "m",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "H9 Larguirucho · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M4 Atlética · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    4
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M4 Atlética · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M5 Alta · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    5
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M5 Alta · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M6 Guerrera · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    6
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M6 Guerrera · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M7 Chibi · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    7
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M7 Chibi · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M8 Señorial · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    8
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M8 Señorial · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M9 Llenita · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    9
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M9 Llenita · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M10 Cintura · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    10
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M10 Cintura · left walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "down",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 8,
+   "tag": "M11 Avispa · down walk3",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "idle",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left idle0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 0,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk0",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 1,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk1",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 2,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk2",
+   "base": true
+  },
+  {
+   "id": "c_rb_casco",
+   "body": [
+    "f",
+    11
+   ],
+   "dir": "left",
+   "an": "walk",
+   "f": 3,
+   "issue": "tapa los ojos",
+   "n": 4,
+   "tag": "M11 Avispa · left walk3",
+   "base": true
+  }
+ ]
+}
