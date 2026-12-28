@@ -8,7 +8,7 @@ Cada clase se juega distinta (desde el nivel 10)
 
 ENGLISH
 Every class plays differently (from level 10)
-• Fish: gather blood drops and devour.
+• Fishfolk: gather blood drops and devour.
 • Assassin: dodge just in time and strike from the shadow.
 • Mage: stand still, charge the circle and burst.
 • Archer: look for the golden weak spot.

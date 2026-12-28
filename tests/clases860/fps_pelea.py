@@ -12,11 +12,11 @@ ARMA = """() => { const P = G.P; a7Set('auto', '0'); a7Auto = () => {}; OPT.manu
 MIDE = """async ms => { __ms.length = 0; const f = []; const t0 = performance.now(); await new Promise(r => { let l = 0; const g = t => { if (l) f.push(t - l); l = t; performance.now() - t0 < ms ? requestAnimationFrame(g) : r(); }; requestAnimationFrame(g); }); f.sort((a, b) => a - b); const w = __ms.slice().sort((a, b) => a - b); return { fps: 1000 / (f.reduce((a, b) => a + b, 0) / f.length), p95: f[Math.floor(f.length * .95)], ms: w[w.length >> 1], ms95: w[Math.floor(w.length * .95)] }; }"""
 with sync_playwright() as p:
     for cls in CL:
-        for v in (0, 1, 1, 0, 0, 1):
+        for v in (0, 1, 1, 0, 0, 1) * int(os.environ.get('VUELTAS', 1)):
             b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files']); ctx = b.new_context(viewport={'width': 900, 'height': 420}, device_scale_factor=1, has_touch=True); pg = ctx.new_page(); pg.add_init_script(SEED); pg.on('pageerror', lambda e: errs.append(str(e)[:200])); pg.goto('file://' + V[v] + '?lang=es'); pg.wait_for_timeout(2500)
             pg.evaluate("c => { CC.cls = c; startGame(null, true, 'Fps'); }", cls); pg.wait_for_timeout(1500); pg.evaluate("() => { const b = document.getElementById('introOk'); b && b.onclick && b.onclick(); }"); pg.wait_for_timeout(400); pg.evaluate(ns['PREP']); pg.wait_for_timeout(2500); pg.evaluate(ARMA); cdp = ctx.new_cdp_session(pg); pg.wait_for_timeout(1500)
-            for r in (1, 4, 6): cdp.send('Emulation.setCPUThrottlingRate', {'rate': r}); pg.wait_for_timeout(1000); R.setdefault((cls, r), ([], []))[v].append(pg.evaluate(MIDE, 5000))
-            if v: print(cls, 'mecánica', pg.evaluate("JSON.stringify(CM.n)"), flush=True)
+            for r in map(int, os.environ.get('CPU', '1,4,6').split(',')): cdp.send('Emulation.setCPUThrottlingRate', {'rate': r}); pg.wait_for_timeout(1000); R.setdefault((cls, r), ([], []))[v].append(pg.evaluate(MIDE, 5000))
+            if v: print(cls, 'mecánica', pg.evaluate("typeof CM === 'undefined' ? '-' : JSON.stringify(CM.n)"), flush=True)
             b.close()
 print('%-9s cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %%' % 'clase')
 for (c, r), (a, b_) in R.items():
