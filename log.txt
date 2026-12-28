@@ -1,0 +1,8 @@
+arquero mecánica {"debil":7}
+arquero mecánica {"debil":7}
+arquero mecánica {"debil":6}
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+arquero   x1    60.0 >  60.0       2.80 >  3.00        6.40 >  6.60
+arquero   x4    46.8 >  43.7      10.70 > 11.70       14.80 > 16.70
+arquero   x6    26.6 >  23.1      18.00 > 22.20       26.70 > 31.30
+errores []
