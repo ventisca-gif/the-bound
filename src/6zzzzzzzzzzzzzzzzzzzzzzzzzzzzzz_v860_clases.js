@@ -28,13 +28,13 @@ const cmPv = () => typeof pvpOn === 'function' && pvpOn();
 // golpes propios: ni invocaciones, ni hijos, ni los que ya son de la mecánica
 const cmMine = src => !(src && (src.cm || src.summon || src.kid || src.kidShot || src.kidE || src.pet || src.crew));
 // ---------- equilibrio en duelo: [nivel, factor] por clase; entre niveles se interpola ----------
-const CM_PVP = { guerrero: [[60, 1.13], [150, 1.19], [300, 1.15], [500, 1.21], [700, 1.13]],
-  pez: [[60, 0.57], [150, 0.46], [300, 0.50], [500, 0.53], [700, 0.52]],
-  asesino: [[60, 0.78], [150, 0.65], [300, 0.74], [500, 0.74], [700, 0.78]],
-  mago: [[60, 1.27], [150, 1.80], [300, 1.19], [500, 1.45], [700, 1.59]],
-  arquero: [[60, 1.75], [150, 1.60], [300, 2.18], [500, 1.92], [700, 2.07]],
-  bardo: [[60, 1.62], [150, 1.34], [300, 0.88], [500, 0.92], [700, 0.81]],
-  invocador: [[60, 0.50], [150, 0.66], [300, 0.92], [500, 0.73], [700, 0.73]] };
+const CM_PVP = { guerrero: [[60, 1.17], [150, 1.21], [300, 1.12], [500, 1.16], [700, 1.11]],
+  pez: [[60, 0.78], [150, 0.48], [300, 0.51], [500, 0.54], [700, 0.51]],
+  asesino: [[60, 0.78], [150, 0.69], [300, 0.78], [500, 0.81], [700, 0.86]],
+  mago: [[60, 1.28], [150, 1.42], [300, 1.30], [500, 1.42], [700, 1.65]],
+  arquero: [[60, 1.36], [150, 1.55], [300, 1.96], [500, 1.69], [700, 2.04]],
+  bardo: [[60, 1.59], [150, 1.51], [300, 0.93], [500, 0.91], [700, 0.78]],
+  invocador: [[60, 0.46], [150, 0.68], [300, 0.83], [500, 0.80], [700, 0.71]] };
 function cmPvpK(c, lv) { const T_ = CM_PVP[c]; if (!T_) return 1; if (lv <= T_[0][0]) return T_[0][1]; for (let i = 1; i < T_.length; i++) if (lv <= T_[i][0]) { const [a, x] = T_[i - 1], [b, y] = T_[i]; return x + (y - x) * (lv - a) / (b - a); } return T_[T_.length - 1][1]; }
 
 // ---------- dibujos (una vez, a 2×) ----------
