@@ -1,14 +1,14 @@
 {
- "build": 480,
- "ver": "8.58",
- "date": "2026-12-27",
+ "build": 481,
+ "ver": "8.59",
+ "date": "2026-12-28",
  "file": "thebound.html",
- "size": 90120899,
- "sha256": "2293b468bc01f3a0f4b85a1c65dd47ad754ad903a159c99fb583c85697302d5d",
+ "size": 90122143,
+ "sha256": "f1e49000823ff7e5a5e145e6a233d082216de284ed8e1e6eab9dc7825ff66591",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 61930996,
- "gzSha256": "34f7f8f1abbe0a821ad24b24d195ae2793de7cf72d3a116476cfeb3162b48fe3",
+ "gzSize": 61931590,
+ "gzSha256": "3cdf9aa1427e86e654b0be9476ebb8b1e44abd19d715e65a6f663c465b972753",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -139,12 +139,10 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "Arreglado: en el cielo, el Reino Celeste, el Velo Roto, el Lienzo y las tres zonas de nivel 400 a 500, cada enemigo contaba ocho veces. Ahora cuenta una, así que de nivel 200 a 500 se avanza más despacio, como estaba previsto.",
-   "Más oro desde el nivel 500: sube poco a poco y, desde el 550, los enemigos dan el doble y los jefes la mitad más."
+   "Jefes de nivel 600 a 700: los de pelea larga (Arlong, Smoker, Drum, Alabasta, Skypiea y Garp, entre otros) tienen menos defensa. Tus golpes hacen más daño y las peleas más largas duran unos 2 minutos menos. Su vida, su ataque y sus premios no cambian."
   ],
   "en": [
-   "Fixed: in the sky, the Celestial Kingdom, the Broken Veil, the Canvas and the three level 400 to 500 zones, each enemy counted eight times. Now it counts once, so progress from level 200 to 500 is slower, as intended.",
-   "More gold from level 500: it rises little by little and, from level 550, enemies give twice as much and bosses half as much again."
+   "Bosses from level 600 to 700: the long fights (Arlong, Smoker, Drum, Alabasta, Skypiea and Garp, among others) have less defence. Your hits deal more damage and the longest fights last about 2 minutes less. Their HP, attack and rewards do not change."
   ]
  }
 }
