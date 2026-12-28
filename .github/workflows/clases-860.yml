@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: ${{ fromJSON(contains(github.event.head_commit.message, '[juego]') && '["juego","juego-play"]' || contains(github.event.head_commit.message, '[lag]') && '["masp-arquero","masp-mago","masp-asesino","masp-pez"]' || '["juego","juego-play","franq","fps","fps-a","pelea-pez","pelea-asesino","pelea-mago","pelea-arquero","upd","upd-real","saves","reg-new","reg-old"]') }}
+        t: ${{ fromJSON(contains(github.event.head_commit.message, '[juego]') && '["juego","juego-play"]' || contains(github.event.head_commit.message, '[final]') && '["juego","juego-play","upd","upd-real","saves","franq"]' || contains(github.event.head_commit.message, '[lag]') && '["masp-arquero","masp-mago","masp-asesino","masp-pez"]' || '["juego","juego-play","franq","fps","fps-a","pelea-pez","pelea-asesino","pelea-mago","pelea-arquero","upd","upd-real","saves","reg-new","reg-old"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
