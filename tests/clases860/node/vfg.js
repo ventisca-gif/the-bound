@@ -1,0 +1,3 @@
+// escala los flujos de cada forma con la tabla TM_PVP_NV: node vfg.js salida
+const fs=require('fs');const T=eval('('+/const TM_PVP_NV = (\{[\s\S]*?\});/.exec(fs.readFileSync('/home/claude/the-bound/src/6zzzzzzzz_transmutador_zz_v860_pvp.js','utf8'))[1]+')');const k=(f,l)=>(T[f].find(q=>q[0]==l)||T[f][0])[1];
+for(const f in T)for(const d of [22,50]){const S=JSON.parse(fs.readFileSync(`out/st_f_${f}_${d}_transmutador.json`));for(const q in S)for(const x of S[q].out)x[1]=Math.round(x[1]*k(f,parseInt(q)));fs.writeFileSync(`out/st_${process.argv[2]}_${f}_${d}_transmutador.json`,JSON.stringify(S))}
