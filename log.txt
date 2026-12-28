@@ -1,0 +1,15 @@
+version 8.58 480 · v8.58 · Oro de nivel alto
+mundo {"mob": "slime_arena", "lv": 100, "campDead": true, "muertes": 1, "bestiario": 1, "oro": 112, "ganado": 112, "xpEnemigo": 1007, "xp": 1007}
+archipielago {"mob": "sapo_volcan", "lv": 184, "campDead": true, "muertes": 1, "bestiario": 1, "oro": 204, "ganado": 204, "xpEnemigo": 3658, "xp": 3658}
+cielo {"mob": "nube_viva", "lv": 217, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 241, "ganado": 241, "xpEnemigo": 4068, "xp": 4068}
+celeste {"mob": "centinela_aeris", "lv": 246, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 273, "ganado": 273, "xpEnemigo": 5918, "xp": 5918}
+velo {"mob": "espectro_niebla", "lv": 300, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 332, "ganado": 332, "xpEnemigo": 8860, "xp": 11961}
+lienzo {"mob": "tsp_borron", "lv": 345, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 382, "ganado": 382, "xpEnemigo": 9885, "xp": 9885}
+lomas {"mob": "cb_escorpion", "lv": 433, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 478, "ganado": 478, "xpEnemigo": 14152, "xp": 14152}
+osore {"mob": "cb_oni", "lv": 440, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 486, "ganado": 486, "xpEnemigo": 14837, "xp": 14837}
+animas {"mob": "cb_alacran", "lv": 490, "campDead": false, "muertes": 1, "bestiario": 1, "oro": 541, "ganado": 541, "xpEnemigo": 17617, "xp": 17617}
+tejidas {"mob": "slime_arena", "lv": 101, "campDead": true, "muertes": 1, "bestiario": 1, "oro": 113, "ganado": 113, "xpEnemigo": 1018, "xp": 1018}
+oro × [[300, 1, 1], [499, 1, 1], [500, 1, 1], [525, 1.5, 1.2500431406384815], [550, 2, 1.5], [600, 2, 1.5]]
+gancho [5, 1]
+errores []
+FALLOS []
