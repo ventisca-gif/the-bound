@@ -1,0 +1,8 @@
+pez mecánica {"devora":3}
+pez mecánica {"devora":3}
+pez mecánica {"devora":3}
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+pez       x1    60.0 >  60.0       4.10 >  4.20        7.20 >  7.30
+pez       x4    29.8 >  30.9      19.30 > 18.50       28.40 > 27.50
+pez       x6    20.4 >  20.7      27.50 > 27.40       35.20 > 37.00
+errores []
