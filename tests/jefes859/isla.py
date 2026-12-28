@@ -31,7 +31,7 @@ with sync_playwright() as p:
             segundo = True
             pg.evaluate("() => { J59.go = 0; J59.fin = 0; J59.ini = 0; [G.P.x, G.P.y] = dawnPx(JAYA_PIER); XACT.jaya_sail[2](); }"); pg.wait_for_function("G.P.dawnHelm && !G.fading")
             pg.evaluate("() => { [G.P.x, G.P.y] = dawnPx(JAYA_STREAM); XACT.skyj_up[2](); }"); pg.wait_for_function('CINE.on'); pg.wait_for_timeout(800); pg.click('#cineX')
-            pg.wait_for_function("G.map && G.map.skypiea && G.P.dawnHelm", timeout=30000); pg.evaluate("() => { [G.P.x, G.P.y] = dawnPx(SKYJ_GATE); XACT.skyj_gate[2](); }"); pg.wait_for_function('CINE.on'); pg.wait_for_timeout(800); pg.click('#cineX'); pg.wait_for_function('!CINE.on')
+            pg.wait_for_function("G.map && G.map.skypiea && G.P.dawnHelm", timeout=30000); pg.wait_for_function('!G.fading && !CINE.on')
             pg.evaluate("() => { [G.P.x, G.P.y] = dawnPx(SKYJ_MOOR); XACT.skyj_land[2](); }"); pg.wait_for_function("skyjOnIsland() && !G.fading"); pg.evaluate("J59.go = 1; skyjStart(1, 'trials')"); continue
         if s['fin']: break
         if s['m'] and s['m'][2] > 700: errs.append('atascado en ' + str(s['m'])); break
