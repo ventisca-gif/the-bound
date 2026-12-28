@@ -1,0 +1,10 @@
+asesino mecánica {"sombra":14,"sombraHit":14}
+asesino mecánica {"sombra":14,"sombraHit":14}
+asesino mecánica {"sombra":20,"sombraHit":20}
+asesino mecánica {"sombra":17,"sombraHit":17}
+asesino mecánica {"sombra":15,"sombraHit":15}
+asesino mecánica {"sombra":14,"sombraHit":13}
+clase     cpu   fps vieja > nueva    ms por fotograma     ms peor 5 %
+asesino   x4    45.6 >  42.7      12.35 > 12.85       25.35 > 26.10
+asesino   x6    32.9 >  30.1      16.95 > 18.00       26.95 > 28.80
+errores []
