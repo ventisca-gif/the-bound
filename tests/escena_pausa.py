@@ -14,6 +14,10 @@ CASOS=[('jefe, se salta',JEFE%'ignaroth','xcSkip()'),('jefe, hasta el final',JEF
  ("Hilandera, hasta el final (8.68)","h6Luego(()=>h6Cine([h6Nar('ht5.s1'),h6Nar('ht5.s3')]),0)","FIN"),
  ("el Hueco, con decisión y cambio de mapa","const R=G.P;P.quests.active.ht8={p:[1]};setMap(makeReves(),RV.at[0]*16+8,(RV.at[1]+6)*16,'up');H6.cola.length=0;h6Cine([h6Nar('ht8.e1'),{say:'P',tx:'',ask:[[h6T('ht8.a1'),[h6Nar('ht8.b1')]],[h6T('ht8.a2'),[h6Nar('ht8.b2')]]]},h6Nar('ht8.e4')])","setMap(G.world,118*16,152*16,'down')"),
  ("Lys, se salta (8.68)","h6Cine([h6Nar('ht6.s1'),h6Nar('ht6.s2')])","xcSkip()")]
+CASOS[-9:-9]=[("La señal del Brazalete, hasta el final (8.72)","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};h6Cine([...snLin({},'P.1b P.1f'),{say:'P',tx:'',ask:[[snT('1l'),[snNar('1m')]],[snT('1l2'),[snNar('1n')]]]}],()=>snLimpia(1))","FIN"),
+ ("La señal del Brazalete, cambio de mapa","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};const M=snQ('bw_max',snJunto(4,0),'left');h6Cine([snAnda(M,snJunto(1,0),'left'),...snLin({M},'M.1a M.1c')],()=>snLimpia(1))","setMap(G.world,118*16,152*16,'down')"),
+ ("La señal del Brazalete, se salta","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};h6Cine(snLin({},'P.1b P.1f'),()=>snLimpia(1))","xcSkip()")]
+if parte=='872': CASOS=CASOS[-12:-9]; parte=''   # la historia del Transmutador
 if parte=='tm': CASOS=CASOS[-9:-3]; parte=''   # solo la cinemática del Transmutador
 if parte=='868': CASOS=CASOS[-3:]; parte=''
 if parte: CASOS=CASOS[int(parte)::2]
