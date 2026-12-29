@@ -590,6 +590,7 @@ hookAfter('updateHUD', () => {
     const pick = document.createElement('div'); pick.id = 'tmPick';
     pick.style.cssText = 'position:fixed;z-index:8;left:50%;bottom:calc(15% + 3.4em);transform:translateX(-50%);display:none;flex-wrap:wrap;justify-content:center;gap:4px;max-width:80vw;background:rgba(14,9,7,.88);border:2px solid var(--gold);border-radius:10px;padding:6px';
     document.getElementById('hud').append(controls, pick);
+    if (window.tmDialPrepara) tmDialPrepara();
   }
   const form = tmFormId(P), on = tmActive(P);
   const S_ = tmSet(P, form); if (controls.dataset.form !== (S_.sig || S_.k)) tmBuildTechs(controls, form, S_);

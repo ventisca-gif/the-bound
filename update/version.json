@@ -1,14 +1,14 @@
 {
- "build": 487,
- "ver": "8.65",
+ "build": 488,
+ "ver": "8.66",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90566694,
- "sha256": "e3feadaa0598237c5d7c9bf37c32f841a182e84d4f4c24de9d9a9cd23d8798bc",
+ "size": 90590252,
+ "sha256": "4acc5ea984a76e5183b2565ce6e268724f7daac01201cc747dbd23d9ce1d20e3",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62109211,
- "gzSha256": "a6e4a1e4a755bedabb434fe332ac8fcd4393c3cfb199e50f2de8c90393094f56",
+ "gzSize": 62122629,
+ "gzSha256": "d98b4c8a509b0650de2ed0089ccb88aa20dbd1f060393390226d0d89a2ddddfb",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -144,20 +144,12 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "✦ Línea del tiempo: toca Misiones y verás toda la historia en 5 partes y 31 capítulos, cada uno con su jefe o personaje más importante. Lo que ya hiciste sale a color; lo que falta, en gris y con candado.",
-   "👆 Toca un capítulo para leer su resumen y ver sus misiones; toca una misión y se abre en el menú.",
-   "❗ El botón dorado «Misiones» lleva al menú de siempre (historia, secundarias, trabajo y hechas), y desde ahí vuelves a la línea del tiempo.",
-   "🎄 Debajo, la historia extra de Navidad en el Polo Norte.",
-   "🍕 Las comidas ya se parecen a lo que son: 99 iconos nuevos o cambiados (pizza, helado, tacos, sandía, batidos…).",
-   "🌐 La línea del tiempo está en los 7 idiomas."
+   "⌚ El Brazalete se abre al instante: las caras de las formas se preparan solas al entrar al juego y se guardan toda la sesión. Antes la primera vez tardaba unos segundos.",
+   "🌐 Los textos de Bellwood, el Centro de pruebas, el clon y las cinemáticas ya están también en portugués, japonés, turco, francés y alemán."
   ],
   "en": [
-   "✦ Timeline: tap Quests to see the whole story in 5 parts and 31 chapters, each with its most important boss or character. What you have done is in colour; what is left is grey and locked.",
-   "👆 Tap a chapter to read its summary and see its quests; tap a quest to open it in the menu.",
-   "❗ The golden “Quests” button opens the usual menu (story, side, work and done), and from there you can return to the timeline.",
-   "🎄 Below it, the extra Christmas story at the North Pole.",
-   "🍕 Food now looks like what it is: 99 new or changed icons (pizza, ice cream, tacos, watermelon, smoothies…).",
-   "🌐 The timeline is available in all 7 languages."
+   "⌚ The Bracelet opens instantly: the faces of the forms are prepared on their own when you enter the game and kept for the whole session. Before, the first time took a few seconds.",
+   "🌐 The texts of Bellwood, the Trial Center, the clone and the cutscenes are now also in Portuguese, Japanese, Turkish, French and German."
   ]
  }
 }
