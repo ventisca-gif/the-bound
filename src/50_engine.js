@@ -7,7 +7,7 @@ let HDS = (() => { try { return localStorage.getItem('thebound.hd') === '0' ? 1 
 // 8.46 (Sergio: «quiero que dibuje su HD siempre aunque esté apagado»): la pantalla va siempre al doble, también con «Gráficos HD»
 // apagado o en modo optimizado. HDS queda solo para el detalle caro (ropa, aldeas). Se baja a 1 solo si el teléfono no puede (v846a).
 const NIT = { on: true, tm: false };   // tm: hay una forma del Transmutador a la vista (8.50): siempre nítida
-function nitEsc() { return HDS > 1 || NIT.on || NIT.tm ? 2 : 1; }
+function nitEsc() { if (CAMZ.v > 1.5 && (OPT.on || CAMZ.lo || innerWidth * (devicePixelRatio || 1) < VW * 1.5)) return 1; /* 8.71: con la cámara tan lejos, a 1 ya son tantos píxeles como en el juego normal: en modo optimizado o si la pantalla no puede enseñar más */ return HDS > 1 || NIT.on || NIT.tm ? 2 : 1; }
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
 const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 const LUZ_M = 16, NOCHE = { M: null, n: 0, t: -1e9, x: 0, y: 0, dk: 0, w: 0, h: 0, c: [], gl: false };
@@ -52,7 +52,8 @@ let chunkBudget = 2;
 function storeChunk(M, k, cv) {
   railChunk(M, k, cv);
   M.chunks.set(k, { cv, t: G.frame });
-  if (M.chunks.size > 90) { let old = null, ot = 1e12; for (const [kk, v] of M.chunks) if (v.t < ot) { ot = v.t; old = kk; } M.chunks.delete(old); }
+  if (M.chunks.size > (CAMZ.v > 1.2 ? Math.max(90, (Math.ceil(VW / CHP) + 8) * (Math.ceil(VH / CHP) + 7)) : 90)) {   // 8.71: con la cámara lejos se ven más trozos; con 90 se tiraban y rehacían sin parar
+    let old = null, ot = 1e12; for (const [kk, v] of M.chunks) if (v.t < ot) { ot = v.t; old = kk; } M.chunks.delete(old); }
   return cv;
 }
 const useWorker = M => !!(CW.w && CW.maps && CW.maps[M.id]);
