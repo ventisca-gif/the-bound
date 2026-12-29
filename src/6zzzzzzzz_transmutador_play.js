@@ -388,9 +388,9 @@ const TM_FORMS = {
     buff: g => ({ atk: tmLerp(0.165, 0.468, g), def: tmLerp(0.34, 0.62, g), hp: tmLerp(0.475, 0.765, g), spd: -0.02 }), armor: 0.42,
     punch: 1.38,
     techs: [
-      { n: ['Embestida ígnea', 'Blazing charge'], ico: 'fuego', cd: 8, mp: 0.08, m: 4.7, sim: { k: 'dash', hits: 1.6 }, run: c => c.extra('nu_fu_fuego') },
+      { n: ['Rodada de fuego', 'Fire roll'], ico: 'fuego', cd: 8, mp: 0.08, m: 4.7, sim: { k: 'dash', hits: 1.6 }, run: c => c.extra('nu_fu_fuego') },
       { n: ['Caída del meteoro', 'Meteor fall'], ico: 'salto', cd: 10, mp: 0.1, m: 5.6, sim: { k: 'leap', hits: 1.6 }, run: c => c.extra('nu_fu_salto') },
-      { n: ['Erupción', 'Eruption'], ico: 'erupcion', cd: 9, mp: 0.09, m: 2, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_erupcion') }
+      { n: ['Columnas de magma', 'Magma pillars'], ico: 'erupcion', cd: 9, mp: 0.09, m: 2, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_erupcion') }
     ]
   },
   // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»

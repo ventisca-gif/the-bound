@@ -1,7 +1,7 @@
 // ================= 8.74 (solo APK) · METEORO: entrada, cinemática y rivales del clon =================
 // Bólido se cierra en bola, Ascua lo envuelve en fuego, suben hasta salirse del cielo y vuelven a caer juntos como un meteoro.
 TMC_CARA.meteoro = [0, -58, 7]; CL_VS.meteoro = ['abisal', 'cefiro'];
-ENTR.meteoro = { a: 'salto', f: [['crater', 0.42, 0, 2, 4, 5], ['boom', 0.42], ['columna', 0.5, 0, -52, 6], ['columna', 0.5, 0, 52, 6]], t: ['Cae del cielo como un meteoro', 'Falls from the sky like a meteor'], ef: () => { entG(98, 1.7, { burn: 4, fire: 1, stun: 0.8 }); nujTiembla(10); } };
+ENTR.meteoro = { a: 'salto', f: [['crater', 0.42, 1, 0, 4, 5], ['boom', 0.42], ['columna', 0.5, 0, -52, 6], ['columna', 0.5, 0, 52, 6]], t: ['Cae del cielo como un meteoro', 'Falls from the sky like a meteor'], ef: () => { entG(98, 1.7, { burn: 4, fire: 1, stun: 0.8 }); nujTiembla(10); } };
 FUC.meteoro = ['#1a0808', '#a82c08', '#ff8a24', '#fff4c0']; FUM.meteoro = { modo: 'meteoro', fondo: 'cielo874', fin: 'fuego' };
 MUT.meteoro = { fu: 1, ...FUM.meteoro, C: FUC.meteoro, P: [[.3], [.5]], pz: [], cam: [] };
 // noche con lluvia de meteoros sobre un campo de roca con grietas de lava
