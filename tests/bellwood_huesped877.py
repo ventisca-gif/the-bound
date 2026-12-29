@@ -20,8 +20,8 @@ with sync_playwright() as p:
         pg.evaluate("()=>{const [x,y]=E5_CALLE[1];G.time=60;setMap(BW_MAPAS[BWM](),x*16+8,y*16+70)}"); pg.wait_for_timeout(2500); ok('de noche, otro grupo de cuatro', "()=>{const L=G.ents.filter(e=>e.mid==='bw_huesped'&&!e.dying&&Math.abs(e.y/16-30)<14);return [L.length===4,L.length]}"); foto('noche')
         pg.evaluate("()=>{G.P.lv=60;calcStats(G.P);G.ents=G.ents.filter(e=>e.mid!=='bw_huesped');for(const c of BW_MAPAS[BWM]().camps)c.alive=[];const [x,y]=E5_CALLE[0];setMap(BW_MAPAS[BWM](),x*16+8,y*16+80)}"); pg.wait_for_timeout(1500); ok('no molestan por debajo del nivel 100', "()=>[!G.ents.some(e=>e.mid==='bw_huesped')]")
     if Q in ('todo', 'jefe'):
-        pg.evaluate("()=>{const J=E5_J.bw_tirano;G.P.lv=130;calcStats(G.P);setMap(BW_MAPAS[J.m](),J.x*16+70,J.y*16+8)}"); pg.wait_for_timeout(2500)
-        ok('un solo Tirano y es jefe', "()=>{const L=G.ents.filter(e=>e.mid==='bw_tirano');return [L.length===1&&L[0].boss,L.length,L[0]&&L[0].lv,L[0]&&L[0].maxhp]}")
+        pg.evaluate("()=>{const J=E5_J.bw_tirano;G.P.lv=170;calcStats(G.P);setMap(BW_MAPAS[J.m](),J.x*16+70,J.y*16+8)}"); pg.wait_for_timeout(2500)
+        ok('un solo Tirano y es jefe', "()=>{const L=G.ents.filter(e=>e.mid==='bw_tirano');return [L.length===1&&L[0].boss&&L[0].lv===160,L.length,L[0]&&L[0].lv,L[0]&&L[0].maxhp]}")
         pg.wait_for_function("()=>{const m=E5.jefes.bw_tirano;if(m&&m.state==='fight')return 1;if(m){G.P.x=m.x+40;G.P.y=m.y}}", timeout=15000)
         for k in ('ti_rayo', 'ti_grietas', 'ti_embiste', 'ti_nova') * (1 if SAL else 3):
             pg.evaluate("k=>{const m=E5.jefes.bw_tirano;m.ia.act=null;m.busyT=0;m.hp=m.maxhp;G.P.x=m.x+(k==='ti_rayo'?90:70);G.P.y=m.y+14;G.P.ifr=0;G.P.dead=false;E5_MV[k](m)}", k)
@@ -36,7 +36,7 @@ with sync_playwright() as p:
         mal += [k + ' no pega' for k, v in VI.items() if not any(v)]
         ok('furia a dos tercios', "async()=>{const m=E5.jefes.bw_tirano;m.ia={};m.busyT=0;m.hp=m.maxhp*.5;for(let i=0;i<40;i++){await new Promise(r=>setTimeout(r,50));if(m.ia.g1)return [1]}return [0]}")
     if Q in ('todo', 'botin'):
-        ok('el Tirano da su botín de jefe', "()=>{const P=G.P;P.lv=200;setMap(BW_MAPAS[BWM](),80*16+60,137*16);const c=[...BWR.bw_tirano];P.bwrPity=Object.fromEntries(c.map(r=>[r[0],99]));const m=spawnMob('bw_tirano',120,P.x+30,P.y,0,null,true);m.map=BWM;killMob(m);const n=c.filter(r=>r[3](P)).length;return [n===c.length&&!!m.dying,n,c.length]}")
+        ok('el Tirano da su botín de jefe', "()=>{const P=G.P;P.lv=200;setMap(BW_MAPAS[BWM](),80*16+60,137*16);const c=[...BWR.bw_tirano];P.bwrPity=Object.fromEntries(c.map(r=>[r[0],99]));const m=spawnMob('bw_tirano',160,P.x+30,P.y,0,null,true);m.map=BWM;killMob(m);const n=c.filter(r=>r[3](P)).length;return [n===c.length&&!!m.dying,n,c.length]}")
         ok('el Huésped suelta sus 10 piezas con seguro', "()=>{const P=G.P,N=BWR.bw_huesped.length;let k=0;for(let i=0;i<2500&&bwrFalta(P,'bw_huesped').length;i++){const m=spawnMob('bw_huesped',160,P.x+30,P.y,0,null);m.map=BWM;killMob(m);m.remove=true;k++;if(G.ents.length>300)G.ents=G.ents.filter(e=>!e.remove&&!e.dying)}return [N===10&&!bwrFalta(P,'bw_huesped').length,N,k]}")
         ok('dónde: escáner y accesorios', "()=>[mobWhere('bw_huesped').loc[0]===37&&mobWhere('bw_tirano').loc[0]===80&&!!SCN_TIP.bw_huesped&&!!ITEMS.acc_tirano&&!!ITEMS.acc_huesped,mobWhere('bw_huesped').t]")
     print('errores', er); print('MAL ' + str(mal + er) if mal or er else 'TODO OK'); b.close()
