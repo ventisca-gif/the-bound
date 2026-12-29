@@ -1,14 +1,14 @@
 {
- "build": 493,
- "ver": "8.71",
+ "build": 494,
+ "ver": "8.72",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 92411444,
- "sha256": "abe45fb5e52edb3e1d553d19a588cf1ff9dcde2cab4c0dac7bc5de31cd250f43",
+ "size": 92824596,
+ "sha256": "a9b4320f81e7f80611a1093a8dadcea03ef990e2b50cc4fd58894db3df949f06",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63309508,
- "gzSha256": "41a34460a03a30b8674e7a0833e0c79e3813265b020bf543b5bcdf5d27f25c8f",
+ "gzSize": 63584839,
+ "gzSha256": "4890c8236cf824594ece8c7239998ed914c48d6914e3a451412ff7a08f626cb5",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -91,6 +91,11 @@
    "h": "62c77577c1378445f421028a8a98db4f9c953c0124716fb682a032602bb4dda6"
   },
   {
+   "f": "enemigos-bb701025169a.pak",
+   "n": 484642,
+   "h": "bb701025169a5e1be63c672c238ab4c8dd690b816e3d18cbe5da36d7eab14684"
+  },
+  {
    "f": "enemigos-ccfd237c33ca.pak",
    "n": 2042533,
    "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
@@ -159,12 +164,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🏙 Grandote es mucho más grande: el edificio más alto de Bellwood le llega al pecho. La cámara se aleja más y sus golpes, cráteres y rayos crecen con él. Sigue bloqueado.",
-   "⚡ La gente de los pueblos y ciudades se dibuja más rápido, con el mismo aspecto."
+   "⌚ La señal del Brazalete: historia del Transmutador en nueve capítulos, en Bellwood, con cinemáticas, visiones, peleas y decisiones. Habla con Max o ábrela en la Línea del tiempo, en su propia sección. Cada capítulo pide un nivel, del 1 al 400.",
+   "🎁 Cada capítulo sube 1 o 2 niveles y da un premio una sola vez. Se puede repetir sin recompensa. El último abre a Grandote.",
+   "🔧 Base secreta de Max bajo su fontanería y un jefe nuevo, Zhorak, el Oyente. Al final, un portal lleva a la Temporada 2: próximamente.",
+   "✦ Omninivel: desde el nivel 700 el Transmutador sigue subiendo hasta el 2000. Míralo en el dial. No cuenta en los duelos."
   ],
   "en": [
-   "🏙 Hugeling is much bigger: the tallest building in Bellwood reaches his chest. The camera pulls back further, and his hits, craters and rays grow with him. Still locked.",
-   "⚡ People in towns and cities are drawn faster, looking exactly the same."
+   "⌚ The Bracelet's Signal: the Transmuter's story in nine chapters, set in Bellwood, with cutscenes, visions, fights and choices. Talk to Max or open it from its own section in the Timeline. Each chapter needs a level, from 1 to 400.",
+   "🎁 Each chapter gives 1 or 2 levels and a one-time reward. You can replay it with no reward. The last one unlocks Hugeling.",
+   "🔧 Max's secret base under his plumbing shop and a new boss, Zhorak the Listener. At the end, a portal leads to Season 2: coming soon.",
+   "✦ Omnilevel: from level 700 the Transmuter keeps levelling up to 2000. See it on the dial. It does not count in duels."
   ]
  }
 }

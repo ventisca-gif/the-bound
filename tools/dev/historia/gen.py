@@ -21,6 +21,7 @@ def hacer(ficheros, var, sale, nota):
     open('src/' + Z + sale, 'w', encoding='utf-8').write('\n'.join(o) + '\n'); print(sale, len(H))
 hacer(['parte6.txt', 'parte7.txt', 'extra67.txt'], 'H68T', '_v868a_hilos_data.js', '// 8.68 · textos de las partes VI y VII (generado por tools/dev/historia/gen.py: no editar a mano)')
 hacer(['parte8_dawn.txt'], 'H68D', '_v868d_dawn_data.js', '// 8.68 · Mar de Dawn en la línea del tiempo, solo APK (generado por tools/dev/historia/gen.py: no editar a mano)')
+hacer(['senal.txt'], 'H72D', '_v872a_senal_data.js', '// 8.72 · «La señal del Brazalete», historia del Transmutador, solo APK (generado por tools/dev/historia/gen.py: no editar a mano)')
 for k in tr:
     open(f'tools/i18n/{k}.json', 'w', encoding='utf-8').write('{\n' + ',\n'.join(json.dumps(a, ensure_ascii=False) + ': ' + json.dumps(b, ensure_ascii=False) for a, b in tr[k].items()) + '\n}\n')
 print('conflictos', mal)

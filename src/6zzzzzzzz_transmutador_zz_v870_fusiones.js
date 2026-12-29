@@ -6,7 +6,7 @@
 // Dibujo: tools/art/nucleos/formas9.js, formas10.js y formas11.js. Fichas en TM_FORMS (…_play.js; `fus`: las dos formas que la hacen).
 // Una fusión nueva: su ficha con `fus`, su línea en def(), NUJ_TEC, NX, nxFicha y las tablas de abajo; el dial la pone sola en la página Fusiones.
 // ============================================================
-TM_ADN.grandote = { mision: 1, pronto: 1, como: L2('todavía no hay manera de conseguirlo. Llegará en una próxima actualización.', 'there is no way to get it yet. It will arrive in a future update.') };
+TM_ADN.grandote = { mision: 1, como: '' };   // 8.72: premio del capítulo 9 de «La señal del Brazalete» (el texto lo pone …_v872b_senal_z.js)
 { const def = (k, o) => { const keys = [...new Set(Object.keys(NUH_SRC[k].f).filter(q => q[0] === 'c').map(q => q.split('_')[1]))].filter(a => a !== 'idle' && a !== 'walk').sort((a, b) => (/^x\d$/.test(a) - /^x\d$/.test(b)) || (a < b ? -1 : 1)); tmjDef(k, NUH_SRC[k], { anims: Object.fromEntries(keys.map(a => [a, 10])), keys, fw: 230, fh: 210, ax: 115, ay: 192, ...o }); };
   def('volcan', { shR: 13, paso: 5, cara: 4, basico: ['golpe', [0, 5], 5, 54, 26] });
   def('ciclon', { shR: 10, paso: 7, cara: 4, estela: 1, basico: ['golpe', [0, 5], 5, 48, 12] });
@@ -171,5 +171,5 @@ GSIS.push(['tm870', '\uD83E\uDDEC ' + L2('Transmutador: fusiones y Grandote', 'T
   L2('Las fusiones juntan dos formas en una más fuerte, con técnicas y pasiva propias. Están en la segunda página del dial: Volcán (Coloso + Ascua, nivel 347), Ciclón (Céfiro + Circuito, 357), Arrecife (Abisal + Prisma, 367) y Aullido (Lobezno + Espectro, 377). Necesitas tener las dos formas.', 'Fusions join two forms into a stronger one with its own techniques and passive. They are on the second page of the dial: Volcano (Colossus + Ember, level 347), Cyclone (Zephyr + Circuit, 357), Reef (Abyssal + Prism, 367) and Howler (Wolfling + Specter, 377). You need both forms.'),
   L2('Al principio una fusión dura 30 segundos. Cada nivel de maestría suma 1,5 segundos y con 100 dura mientras quede batería. Cuando se separa vuelves a la primera forma y hay que esperar hasta 45 segundos para otra fusión.', 'At first a fusion lasts 30 seconds. Each mastery level adds 1.5 seconds, and at 100 it lasts as long as there is battery. When it splits you return to the first form and must wait up to 45 seconds for another fusion.'),
   L2('Cada fusión abre dos técnicas más al subir de nivel, y son las que más dañan. Ponlas en «Mi set».', 'Each fusion opens two more techniques as you level up, and they hit the hardest. Place them in “My set”.'),
-  L2('Grandote, el gigante, ya se ve en la tercera página del dial con Vigía. Todavía no hay manera de conseguirlo.', 'Hugeling, the giant, can already be seen on the third page of the dial with Watcher. There is no way to get it yet.')
+  tmFormName('grandote') + ': ' + H72D['m.gr']
 ], () => null]);

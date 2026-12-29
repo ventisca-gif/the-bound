@@ -33,6 +33,7 @@ var NX;   // 6zzzzzzzz_transmutador_zz_v852_nivel300.js
 var PB;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862c_pruebas.js
 var PK;   // 6zv_update.js
 var PW;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862d_poderes.js
+var SN;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v872b_senal.js
 var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
 var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
 var VAP_LV;   // 6zzzr_v581_engranaje2.js
