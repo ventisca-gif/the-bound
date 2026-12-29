@@ -84847,8 +84847,8 @@ const o=new Pix(16,16),xs=P_.map(v=>v[0]),ys=P_.map(v=>v[1]),x0=Math.min(...xs),
 o.outline(OUTL,false);return(E5_ICP[id]=o);});
 const E5_LISO=pal(['#010203','#010204','#010205','#010206','#010207']);
 const E5={jefes:{},haz:[],img:null,t:0,px:0,py:0},E5_IDS=['bw_tirano','bw_huesped','bw_soberano','bw_quimera'];
-function e5Img(){if(E5.img||E5.pide)return E5.img;E5.pide=1;px3Bm(E5_SRC,'e5').then(b=>{E5.img=b;}).catch(e=>{E5.pide=0;errOnce('e5',e);});return null;}
-function e5Cel(i,j,x,y,z=1,g=ctx){const s=E5.img;if(s)g.drawImage(s,i*200,j*200,200,200,x-50*z,y-75*z,100*z,100*z);}
+function e5Img(){if(E5.img||E5.pide)return E5.img;E5.pide=1;px3Bm(E5_SRC,'e5').then(b=>{const L=[];for(let j=0;j<5;j++)for(let i=0;i<12;i++){const c=mkCanvas(200,200);c.getContext('2d').drawImage(b,i*200,j*200,200,200,0,0,200,200);L.push(c);}if(b.close)b.close();E5.img=L;}).catch(e=>{E5.pide=0;errOnce('e5',e);});return null;}
+function e5Cel(i,j,x,y,z=1,g=ctx){const s=E5.img;if(s)g.drawImage(s[j*12+i],x-50*z,y-75*z,100*z,100*z);}
 const e5Esp=id=>{const A=px3Var(PX3.atl[id],'esp',s=>s);A.esp=1;return A;},e5Pose=(m,esp)=>{const A=esp?e5Esp(m.mid):PX3.atl[m.mid];if(m.atlas!==A)m.atlas=A;};
 const e5Lib=(x,y)=>navFree(G.map,Math.floor(x / 16),Math.floor(y / 16),0);
 MOBS.bw_huesped={n:L2('Huésped',LX(23367,'Host')),art:['px3','bw_huesped'],reg:[],lv:[160,160],hp:1.4,atk:1.35,def:1.1,spd:58,ai:'aggro',fam:'bw_noche',drops:[['esencia',0.3],['ore5',0.25],['pocion3',0.12]]};

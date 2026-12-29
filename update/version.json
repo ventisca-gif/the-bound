@@ -3,12 +3,12 @@
  "ver": "8.77",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 95748757,
- "sha256": "8fad33409fbde70a1ae86808c243c68ff13fdd61cbcb8e03a218f610a4f2279e",
+ "size": 95748920,
+ "sha256": "48463c1b1acbf8950083259996a17c048a689c448cf94c2b2ca97f5104ba829b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 65665257,
- "gzSha256": "9428e0716b75889b057a7363ae4477f5ed170bc264662e536641b618ff60a518",
+ "gzSize": 65665333,
+ "gzSha256": "afdbdf9dd7c35ec1e1a69f56782ae995467c9c01b8a4efe1b4dd9c9fc5c29c24",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",

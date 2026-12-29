@@ -6,9 +6,10 @@
 // el Huésped es el enemigo de la calle (de 4 en 4) y el Tirano, el jefe del bosque. Cada uno conserva su nivel y su botín.
 // Hojas PX3 (tools/art/nucleos/enemigos1.js) y efectos (efectos_enemigos1.js) dibujados una vez; cada fotograma solo copia recortes.
 const E5 = { jefes: {}, haz: [], img: null, t: 0, px: 0, py: 0 }, E5_IDS = ['bw_tirano', 'bw_huesped', 'bw_soberano', 'bw_quimera'];
-function e5Img() { if (E5.img || E5.pide) return E5.img; E5.pide = 1; px3Bm(E5_SRC, 'e5').then(b => { E5.img = b; }).catch(e => { E5.pide = 0; errOnce('e5', e); }); return null; }
+function e5Img() { if (E5.img || E5.pide) return E5.img; E5.pide = 1; px3Bm(E5_SRC, 'e5').then(b => { const L = []; for (let j = 0; j < 5; j++) for (let i = 0; i < 12; i++) { const c = mkCanvas(200, 200); c.getContext('2d').drawImage(b, i * 200, j * 200, 200, 200, 0, 0, 200, 200); L.push(c); } if (b.close) b.close(); E5.img = L; }).catch(e => { E5.pide = 0; errOnce('e5', e); }); return null; }
+// 8.77: la hoja se corta una vez en 60 lienzos; copiar un recorte de la hoja entera costaba 1,8 ms por fotograma
 // celda (columna, fila) con los pies en (x, y) de la pantalla
-function e5Cel(i, j, x, y, z = 1, g = ctx) { const s = E5.img; if (s) g.drawImage(s, i * 200, j * 200, 200, 200, x - 50 * z, y - 75 * z, 100 * z, 100 * z); }
+function e5Cel(i, j, x, y, z = 1, g = ctx) { const s = E5.img; if (s) g.drawImage(s[j * 12 + i], x - 50 * z, y - 75 * z, 100 * z, 100 * z); }
 const e5Esp = id => { const A = px3Var(PX3.atl[id], 'esp', s => s); A.esp = 1; return A; }, e5Pose = (m, esp) => { const A = esp ? e5Esp(m.mid) : PX3.atl[m.mid]; if (m.atlas !== A) m.atlas = A; };
 const e5Lib = (x, y) => navFree(G.map, Math.floor(x / 16), Math.floor(y / 16), 0);
 // ---------- fichas ----------
