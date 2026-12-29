@@ -21,7 +21,7 @@ JS = r"""(T) => { const hits = {}; const L = 'A-Za-zÁÉÍÓÚÜáéíóúüñÑ
   return hits; }"""
 EN_COMUN = {'Drum'}   # «War Drum» = tambor; «Isla Drum» se sigue buscando en español
 with sync_playwright() as p:
-    b = p.chromium.launch(args=['--allow-file-access-from-files']); pg = b.new_page(viewport={'width': 900, 'height': 500})
+    b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium', args=['--allow-file-access-from-files']); pg = b.new_page(viewport={'width': 900, 'height': 500})
     errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
     hits = {}
     for lg in ('es', 'en'):   # en los idiomas que no son español los textos base llegan en inglés

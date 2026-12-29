@@ -172,6 +172,5 @@
 *_v862*
 # 8.63: cinemática de transformación del Transmutador (solo APK)
 *_v863*
-# 8.64: mutaciones de la cinemática (solo APK)
-*_v864*
-*_v865*
+# 8.64: mutaciones de la cinemática (solo APK; la fluidez v864b va también en Play)
+*_v864a*

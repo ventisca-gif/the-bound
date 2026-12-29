@@ -1,14 +1,14 @@
 {
- "build": 486,
- "ver": "8.64",
+ "build": 487,
+ "ver": "8.65",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90456010,
- "sha256": "7beb4a2c8f76706a64793324676ae7598178a950d48f557afe1c6d77ba6c5305",
+ "size": 90566694,
+ "sha256": "e3feadaa0598237c5d7c9bf37c32f841a182e84d4f4c24de9d9a9cd23d8798bc",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62048620,
- "gzSha256": "7294f06b612b08cc4b4d63995414704490976d66e139bed8332fc00e87184201",
+ "gzSize": 62109211,
+ "gzSha256": "a6e4a1e4a755bedabb434fe332ac8fcd4393c3cfb199e50f2de8c90393094f56",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -144,20 +144,20 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🧬 Transmutador: cada una de las 17 formas tiene ahora su propia mutación en la cinemática. En Coloso tu piel se vuelve roja y te salen brazos, en Ascua te prendes, en Insecto te brotan alas… Con fondo, cámara y ataque final propios.",
-   "⭐ Superar la prueba de una forma sube 5 niveles su maestría la primera vez y 1 cada día. Si ya la habías superado, los 5 niveles te llegan al entrar.",
-   "⭐ La barra amarilla de maestría enseña ahora lo que llevas de los 100 niveles.",
-   "💎 Prueba de Prisma rehecha: un círculo verde marca dónde ponerte, el rayo se desvía solo y los cristales se ven siempre. La de Momia ya no se atasca con los dos postes sueltos.",
-   "🎵 Bellwood: «Las piedras que cantan» se mudan del campamento al salar del desierto, con sitio de sobra y su propio suelo.",
-   "🚀 El juego va más fluido en todos los mapas, sobre todo en los teléfonos sencillos."
+   "✦ Línea del tiempo: toca Misiones y verás toda la historia en 5 partes y 31 capítulos, cada uno con su jefe o personaje más importante. Lo que ya hiciste sale a color; lo que falta, en gris y con candado.",
+   "👆 Toca un capítulo para leer su resumen y ver sus misiones; toca una misión y se abre en el menú.",
+   "❗ El botón dorado «Misiones» lleva al menú de siempre (historia, secundarias, trabajo y hechas), y desde ahí vuelves a la línea del tiempo.",
+   "🎄 Debajo, la historia extra de Navidad en el Polo Norte.",
+   "🍕 Las comidas ya se parecen a lo que son: 99 iconos nuevos o cambiados (pizza, helado, tacos, sandía, batidos…).",
+   "🌐 La línea del tiempo está en los 7 idiomas."
   ],
   "en": [
-   "🧬 Transmuter: each of the 17 forms now has its own mutation in the cutscene. As Colossus your skin turns red and you grow extra arms, as Ember you catch fire, as Insect you sprout wings… Each with its own backdrop, camera and final attack.",
-   "⭐ Clearing a form's trial raises its mastery by 5 levels the first time and 1 every day. If you had already cleared it, you get the 5 levels when you log in.",
-   "⭐ The yellow mastery bar now shows how far you are out of the 100 levels.",
-   "💎 Prism's trial remade: a green circle shows where to stand, the beam deflects by itself and the crystals are always in view. Mummy's no longer gets stuck with both posts loose.",
-   "🎵 Bellwood: “The Singing Stones” move from the campsite to the desert salt flat, with plenty of room and their own floor.",
-   "🚀 The game runs more smoothly on every map, especially on basic phones."
+   "✦ Timeline: tap Quests to see the whole story in 5 parts and 31 chapters, each with its most important boss or character. What you have done is in colour; what is left is grey and locked.",
+   "👆 Tap a chapter to read its summary and see its quests; tap a quest to open it in the menu.",
+   "❗ The golden “Quests” button opens the usual menu (story, side, work and done), and from there you can return to the timeline.",
+   "🎄 Below it, the extra Christmas story at the North Pole.",
+   "🍕 Food now looks like what it is: 99 new or changed icons (pizza, ice cream, tacos, watermelon, smoothies…).",
+   "🌐 The timeline is available in all 7 languages."
   ]
  }
 }
