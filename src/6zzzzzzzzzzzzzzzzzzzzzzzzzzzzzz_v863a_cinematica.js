@@ -20,8 +20,8 @@ function tmcAbre(P, k, larga) { let el = TMC.el;
   const px = innerHeight * (devicePixelRatio || 1), n = Math.max(1, Math.ceil(px / (OPT.on || biaLow() ? 420 : 640))), H = Math.max(200, Math.round(px / n)), W = Math.max(200, Math.round(innerWidth * (devicePixelRatio || 1) / n)); if (TMC.c.width !== W || TMC.c.height !== H) { TMC.c.width = W; TMC.c.height = H; }
   // última imagen del mundo, con el cuerpo humano todavía: la cámara se acerca sobre ella
   const cv = ctx.canvas, foto = larga ? mkCanvas(Math.min(cv.width, 1600), Math.round(cv.height * Math.min(1, 1600 / cv.width))) : null; if (foto) foto.getContext('2d').drawImage(cv, 0, 0, foto.width, foto.height);
-  Object.assign(TMC, { on: 1, P, k, larga, t: 0, i: 0, esp: 0, H: 400, W: W / H * 400, q: H / 400, foto, fx: (P.x - G.cam.x) / VW, fy: (P.y - 16 - G.cam.y) / VH, son: 0, map: G.map, dur: larga ? 5.35 : 1.2 }); TMC.K.clear();
-  if (TMC.cu && TMC.cu.P === P) TMC.hum = TMC.cu.A; else { const f = P.tmFire; P.tmFire = false; try { TMC.hum = playerAtlas(P); } finally { P.tmFire = f; } } if (TMJ[k]) tmjLoad(TMJ[k]);
+  Object.assign(TMC, { on: 1, P, k, larga, t: 0, i: 0, esp: 0, H: 400, W: W / H * 400, q: H / 400, foto, fx: (P.x - G.cam.x) / VW, fy: (P.y - 16 - G.cam.y) / VH, son: 0, map: G.map, mu: typeof MUT !== 'undefined' && MUT[k] || null, dur: larga ? (typeof MUT !== 'undefined' && MUT[k] ? TMC.fin : 5.35) : 1.55 }); TMC.K.clear();
+  if (TMC.cu && TMC.cu.P === P) TMC.hum = TMC.cu.A; else { const f = P.tmFire; P.tmFire = false; try { TMC.hum = playerAtlas(P); } finally { P.tmFire = f; } } if (TMJ[k] || TMJ.gigantes) tmjLoad(TMJ[k] || TMJ.gigantes);
   P.tmCn = { ...P.tmCn, [k]: 1 }; SCENE = { kind: 'tmc', e: null, t: 0, dur: 12 }; P.dot = 0; el.classList.add('on'); document.body.classList.add('tmcine'); tmcDib(); }
 function tmcFin() { if (!TMC.on) return; const P = TMC.P, bien = P === G.P && G.map === TMC.map && !P.dead; TMC.on = 0; if (SCENE && SCENE.kind === 'tmc') SCENE = null; TMC.K.clear(); TMC.foto = TMC.hum = null; TMC.el.classList.remove('on'); document.body.classList.remove('tmcine'); if (!bien) return; P.ifr = Math.max(P.ifr || 0, 1.5);
   // vuelta al mapa: la cámara se aleja de un tirón y la forma hace su entrada (…_v862b_entradas.js)
@@ -37,7 +37,7 @@ hookAround('update', (next, dt) => { if (!TMC.on) return next(dt); const P = G.P
 hookAround('render', next => { if (!TMC.on) return next(); tmcDib(); });
 hookAfter('setMap', () => { if (TMC.on) tmcFin(); }); hookAfter('playerDie', () => { if (TMC.on) tmcFin(); });
 hookBefore('tmToggle', () => { if (TMC.on) return HOOK_SKIP; }); hookBefore('tmAttack', () => { if (TMC.on) return HOOK_SKIP; });
-function tmcSon() { const L = TMC.larga ? [[0.05, 'ui'], [1.05, 'buff'], [1.62, 'crit'], [2, 'magic'], [3.1, 'magic'], [4.5, 'level']] : [[0.02, 'crit'], [0.3, 'magic']]; while (TMC.son < L.length && TMC.t >= L[TMC.son][0]) sfx(L[TMC.son++][1]); }
+function tmcSon() { const L = TMC.larga ? TMC.mu ? [[0.05, 'ui'], [1.05, 'buff'], [1.62, 'crit'], [2, 'magic'], ...TMC.mu.P.map(p => [TMC.t3 + p[0] * (TMC.t4 - TMC.t3), 'slash']), [TMC.t3 + .74 * (TMC.t4 - TMC.t3), 'boom'], [TMC.t4, 'level']] : [[0.05, 'ui'], [1.05, 'buff'], [1.62, 'crit'], [2, 'magic'], [3.1, 'magic'], [4.5, 'level']] : [[0.02, 'crit'], [0.3, 'magic']]; while (TMC.son < L.length && TMC.t >= L[TMC.son][0]) sfx(L[TMC.son++][1]); }
 addEventListener('keydown', e => { if (!TMC.on) return; if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); tmcFin(); } e.stopImmediatePropagation(); }, true);
 setTimeout(() => { const ob = window.onAndroidBack; window.onAndroidBack = function () { if (TMC.on) { tmcFin(); return; } return ob ? ob.apply(this, arguments) : undefined; }; }, 0);
 
@@ -55,7 +55,8 @@ const tmcTapa = (g, a, c = '#ffffff') => { if (a <= 0) return; g.globalAlpha = M
 // un fallo al dibujar nunca deja el juego tapado: la escena se cierra
 function tmcDib() { try { tmcPinta(); } catch (e) { errOnce('tmcdib', e); tmcFin(); } }
 function tmcPinta() { const g = TMC.g, t = TMC.t, W = TMC.W; g.setTransform(TMC.q, 0, 0, TMC.q, 0, 0); g.globalAlpha = 1; g.imageSmoothingEnabled = false;
-  if (!TMC.larga) { if (t < .32) tmcBraz(g, .6 + t / .32 * .4); else tmcGiro(g, .1 + (t - .32) / .88 * .9); return; }
+  const M = TMC.mu; if (!TMC.larga) { if (t < .5) tmcBraz(g, .4 + t / .5 * .6); else if (M) mutEscena(g, M, .5 + (t - .5) / 1.05 * .5); else tmcGiro(g, .1 + (t - .5) / 1.05 * .9); return; }
+  if (M) { if (t < 1) tmcZoom(g, t); else if (t < TMC.t3) tmcBraz(g, (t - 1) / (TMC.t3 - 1)); else if (t < TMC.t4) mutEscena(g, M, (t - TMC.t3) / (TMC.t4 - TMC.t3)); else tmcCara(g, (t - TMC.t4) / (TMC.fin - TMC.t4)); } else
   if (t < 1) tmcZoom(g, t); else if (t < 1.95) tmcBraz(g, (t - 1) / .95); else if (t < 4.5) tmcGiro(g, (t - 1.95) / 2.55); else tmcCara(g, (t - 4.5) / .85);
   const b = 34 * tmcS(t / .5); g.fillStyle = '#000'; g.fillRect(0, 0, W + 1, b); g.fillRect(0, 400 - b, W + 1, b + 1); }
 // 1 · la cámara se acerca al brazo y se inclina
@@ -82,9 +83,9 @@ function tmcGiro(g, u) { const W = TMC.W, X = W / 2, Hf = tmcAlto(), i = TMC.i, 
   for (let j = 0; j < (low ? 16 : 44); j++) { const v = (TMC.i / 20 * (.5 + tmcAz(j) * .9) + tmcAz(j, 2)) % 1, q = 2 + tmcAz(j, 5) * 4; g.fillStyle = j % 3 ? '#8cff6c' : '#ffffff'; g.fillRect(X + (tmcAz(j, 7) - .5) * W * .85, 390 - v * 420, q, q * 2); }
   for (const [c, s, j] of col) if (c < -.55) { g.globalAlpha = .8 * clamp((Math.abs(s * R0 * 1.5) - 170) / 90, 0, 1); if (g.globalAlpha > 0) pinta(c, s * 1.5, j); } g.globalAlpha = 1; g.restore(); tmcTapa(g, 1 - u / .09); tmcTapa(g, (u - .93) / .07); }
 // 4 · primer plano de la cara con el destello en los ojos
-function tmcCara(g, u) { const W = TMC.W, X = W / 2, i = Math.floor(TMC.i), Hf = tmcAlto(), C = TMC_CARA[TMC.k] || [0, -Hf * .84, 5.5], z = C[2] * (1.16 - tmcS(u * 2) * .16 + u * .05), s = u < .35 ? (.35 - u) * 26 : 0, c = tmcForma('down'); g.fillStyle = '#0c3416'; g.fillRect(0, 0, W + 1, 401); tmcLineas(g, 34, i, '#2cb040', 150, .05); tmcLineas(g, 20, i + 40, '#b4ff7c', 230, .016);
+function tmcCara(g, u) { const W = TMC.W, X = W / 2, i = Math.floor(TMC.i), Hf = tmcAlto(), C = TMC_CARA[TMC.k] || [0, -Hf * .84, 5.5], z = C[2] * (1.16 - tmcS(u * 2) * .16 + u * .05), s = u < .35 ? (.35 - u) * 26 : 0, c = tmcForma('down'); g.fillStyle = '#0c3416'; g.fillRect(0, 0, W + 1, 401); const M = TMC.mu; if (M) { MUT_F[M.fondo](g, W, TMC.i, 1, M.C, 346); tmcLineas(g, 26, i, M.C[1], 210, .035); tmcLineas(g, 16, i + 40, M.C[3], 270, .012); } else { tmcLineas(g, 34, i, '#2cb040', 150, .05); tmcLineas(g, 20, i + 40, '#b4ff7c', 230, .016); }
   if (c) { g.save(); g.translate(X + (tmcAz(i) - .5) * s, 206 + (tmcAz(i, 4) - .5) * s); g.rotate((1 - tmcS(u * 2)) * .1 - .03); g.scale(z, z); g.drawImage(c, -c.A[0] - C[0], -c.A[1] - C[1]); g.restore(); }
-  if (u > .4 && u < .85) { const a = Math.sin((u - .4) / .45 * 3.14); for (const [q, k] of [[1, '#8cff6c'], [.6, '#ffffff']]) { g.fillStyle = k; g.beginPath(); for (let j = 0; j < 8; j++) { const e = j / 8 * 6.283, R = (j % 2 ? 9 : j % 4 ? 60 : 260) * a * q; g.lineTo(X + Math.cos(e) * R, 200 + Math.sin(e) * R * (j % 4 ? 1.6 : 1)); } g.fill(); } } tmcTapa(g, 1 - u / .08); tmcTapa(g, (u - .9) / .1); }
+  if (u > .4 && u < .85) { const a = Math.sin((u - .4) / .45 * 3.14); for (const [q, k] of [[1, M ? M.C[2] : '#8cff6c'], [.6, '#ffffff']]) { g.fillStyle = k; g.beginPath(); for (let j = 0; j < 8; j++) { const e = j / 8 * 6.283, R = (j % 2 ? 9 : j % 4 ? 60 : 260) * a * q; g.lineTo(X + Math.cos(e) * R, 200 + Math.sin(e) * R * (j % 4 ? 1.6 : 1)); } g.fill(); } } tmcTapa(g, 1 - u / .08); tmcTapa(g, (u - .9) / .1); }
 
 // ---------- botón de saltar y ajuste ----------
 { const st = document.createElement('style'); st.textContent = `#tmCine{position:fixed;inset:0;z-index:61;background:#04070a;display:none}#tmCine.on{display:block}#tmCine canvas{width:100%;height:100%;display:block;image-rendering:pixelated}

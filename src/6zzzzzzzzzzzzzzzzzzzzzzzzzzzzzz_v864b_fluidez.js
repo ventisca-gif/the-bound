@@ -1,0 +1,7 @@
+// ================= 8.64 (solo APK) · FLUIDEZ: la interfaz ya no obliga a maquetar la página en cada fotograma =================
+// Medido con la CPU ×4 en Bellwood y en Albor: la barra de maná se animaba por ancho mientras se regenera (maquetación en cada fotograma)
+// y cada número que cambiaba quitaba y ponía su texto, con lo que el navegador repasaba las reglas `body:has(…)` de toda la página.
+{ const s = document.createElement('style'); s.id = 'flu864'; s.textContent = '#hud .bar i,#hpbar i,#mpbar i,#xpbar i{transition:none}'; document.head.append(s); }
+{ const d = Object.getOwnPropertyDescriptor(Node.prototype, 'textContent'); if (d && d.set && d.get) Object.defineProperty(Node.prototype, 'textContent', { configurable: true, enumerable: d.enumerable, get: d.get, set(v) { const f = this.nodeType === 1 && v != null && v !== '' ? this.firstChild : null; if (f && f.nodeType === 3 && f === this.lastChild) { const t = String(v); if (f.nodeValue !== t) f.nodeValue = t; return; } d.set.call(this, v); } }); }
+// las pestañas de los botones miraban el estilo ya calculado (lo más caro que hay) diez veces por segundo; basta con dos
+{ const i = V33_TICKS.findIndex(f => { try { return String(f).includes('TR_TABS.map'); } catch (e) { return false; } }); if (i >= 0) { const f = V33_TICKS[i]; let n = 0; V33_TICKS[i] = () => { if (n++ % 5 === 0 || !document.querySelector('#trTabs')) f(); }; } }

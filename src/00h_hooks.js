@@ -12,6 +12,9 @@
 // Orden: antes → alrededor (el primero registrado es el más externo) → función → después, en orden de registro.
 // Un gancho que falla no rompe el juego: se avisa una vez (errOnce) y se sigue con el resto.
 // Solo sirve para funciones globales declaradas con `function` (las `const f = () =>` no se pueden enganchar).
+// 8.64: los objetos de un mapa que cumplen algo (hogueras, focos de calor…), sin recorrer miles en cada fotograma. Se repasa una vez por segundo.
+const OBJS_SI = new Map();
+function objsSi(M, k, f) { const t = performance.now(), n = M.objs.length; let c = OBJS_SI.get(k); if (!c || c.M !== M || c.o !== M.objs || c.n !== n || t - c.t > 1000) { c = { M, o: M.objs, n, t, L: M.objs.filter(f) }; OBJS_SI.set(k, c); } return c.L; }
 const HOOK_SKIP = Object.freeze({ hookSkip: true });
 const HOOKS = {};
 let HOOKS_LIVE = false;
