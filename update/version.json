@@ -1,14 +1,14 @@
 {
- "build": 498,
- "ver": "8.76",
+ "build": 499,
+ "ver": "8.77",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 95745329,
- "sha256": "902a264b401a262c3367c14528bc5d632692d28f644125d5c021dd855bbfced1",
+ "size": 95748920,
+ "sha256": "48463c1b1acbf8950083259996a17c048a689c448cf94c2b2ca97f5104ba829b",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 65663807,
- "gzSha256": "c912a57f40b5244b76d7944abc91e115016e1eac4e548502e058136673883343",
+ "gzSize": 65665333,
+ "gzSha256": "afdbdf9dd7c35ec1e1a69f56782ae995467c9c01b8a4efe1b4dd9c9fc5c29c24",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -86,9 +86,9 @@
    "h": "5692571a46530073b8f4a7591a4e1673c854bc8375125c5fd23d97e0af824b23"
   },
   {
-   "f": "enemigos-c70c20a68a66.pak",
-   "n": 193555,
-   "h": "c70c20a68a663c3dc0f2575e9bd4606d296541bf0d771d02ccdb0f48698f0299"
+   "f": "enemigos-b4e689e73e27.pak",
+   "n": 74650,
+   "h": "b4e689e73e27c89c542e3ea9258e52b07c8c0f03b7ae11502fb5d5bbc069ae92"
   },
   {
    "f": "enemigos-f8b34bb38e71.pak",
@@ -101,9 +101,9 @@
    "h": "f3f10d16fdaa48871f498f91e6353a3c1ef41ca07b7de684eb4de3d276434b70"
   },
   {
-   "f": "enemigos-52c986090a2b.pak",
-   "n": 163156,
-   "h": "52c986090a2bd9d8886268b25d692dcb63611df8e5f90be14ca9af675f14549b"
+   "f": "enemigos-fd2a3116bd40.pak",
+   "n": 246000,
+   "h": "fd2a3116bd40802d1196a28e0f021ee6546d75b23adf7295412440cdd23c7c1b"
   },
   {
    "f": "enemigos-62c77577c137.pak",
@@ -189,16 +189,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "📼 Duplo se consigue ahora con su propia misión (nivel 500): entra en el Video Club de Bellwood y supera cinco salas con ecos, cintas, copias que se parten en dos y un jefe nuevo, La Primera Copia. Si ya tenías a Duplo, lo conservas.",
-   "👁️ Vigía ya se puede conseguir (nivel 520): habla con Max, busca los seis ojos de piedra que Nora escondió por los mapas de Bellwood y resuelve la cámara del Museo: estatuas, espejos y una sala donde no te pueden ver.",
-   "💪 Más daño contra enemigos: Tragón, Momia y Vigía +20 %, Duplo +10 %. En los duelos no cambia nada.",
-   "➤ El dial explica dónde se consigue cada forma que te falta y, si ya tienes el nivel, el botón «Llévame» enciende la flecha."
+   "👾 Los Huéspedes son ahora los enemigos de la calle en Bellwood: van de cuatro en cuatro, más de noche, y son solo un poco más altos que tu personaje. Pegan, escupen baba y saltan encima.",
+   "👑 El Tirano es ahora un jefe único, más grande, en el campo al sur del aeropuerto. Tres ataques nuevos (rayo triple por los ojos, grietas en el suelo y embestida) y una furia con rayos en cruz.",
+   "🎁 Los dos siguen soltando su armadura, su ropa y sus brazos. El Tirano estrena accesorio: Ojos del Tirano."
   ],
   "en": [
-   "📼 Duplo now has its own quest (level 500): enter the Bellwood Video Club and clear five rooms with echoes, tapes, copies that split in two and a new boss, The First Copy. If you already had Duplo, you keep it.",
-   "👁️ Watcher can now be obtained (level 520): talk to Max, find the six stone eyes Nora hid across the Bellwood maps and solve the Museum vault: statues, mirrors and a room where you must not be seen.",
-   "💪 More damage against enemies: Glutton, Mummy and Watcher +20%, Duplo +10%. Duels are unchanged.",
-   "➤ The dial explains where to get every form you are missing and, if you have the level, the “Take me there” button turns on the arrow."
+   "👾 Hosts are now the street enemies of Bellwood: they come in fours, more at night, and are only a bit taller than your character. They punch, spit slime and leap on you.",
+   "👑 The Tyrant is now a single, bigger boss in the field south of the airport. Three new attacks (triple eye beam, cracks in the ground and a charge) and a fury with crossed beams.",
+   "🎁 Both still drop their armor, clothes and arms. The Tyrant gets a new accessory: Tyrant's Eyes."
   ]
  }
 }

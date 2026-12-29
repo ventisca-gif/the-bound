@@ -5,7 +5,7 @@ import base64, io, os, sys; from concurrent.futures import ProcessPoolExecutor
 from hornear import A, R, navegador, png; from PIL import Image; from playwright.sync_api import sync_playwright
 import numpy as np
 COL = [('walk', i) for i in range(8)] + [('golpe', x) for x in (1.2, 2.6, 3.8, 4.6, 6, 7.8, 9.2)] + [('idle', i * 2) for i in range(4)] + [('herida', 5)] + [('especial', x) for x in (1.6, 2.8, 3.8, 5, 6.8, 8.6)]
-Q = {'tirano': (.64, 52), 'huesped': (.86, 56), 'soberano': (.9, 60), 'quimera': (.82, 58)}
+Q = {'tirano': (.88, 58), 'huesped': (.44, 34), 'soberano': (.9, 60), 'quimera': (.82, 58)}
 def wp(i): o = io.BytesIO(); i.save(o, 'WEBP', lossless=True, quality=100, method=6); return 'data:image/webp;base64,' + base64.b64encode(o.getvalue()).decode()
 def uno(k):
     zz, cw = Q[k]; vs = ('down', 'left', 'up') + (('right',) if k == 'quimera' else ()); n = len(COL)
