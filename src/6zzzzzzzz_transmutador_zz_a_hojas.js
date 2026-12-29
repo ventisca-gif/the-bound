@@ -11,8 +11,9 @@ function tmjDe(P) { return tmActive(P) || (P && P.type === 'remote' && P.tmf) ? 
 function tmIco(form, k) { return (TMJ[form] ? TMJ[form].S : NUH_SRC[form]).ic[k]; }
 function tmjLoad(h) { h.lu = performance.now(); if (h.st || pkFalta(h.S.src)) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
 function tmjFree(h) { if (h.st !== 2) return; if (h.bm.close) h.bm.close(); h.bm = null; h.st = 0; h.fr.clear(); h.px = 0; }
-function tmjFrame(h, k) { let c = h.fr.get(k); if (c) return c; const f = h.S.f[k]; if (!f || !h.bm) return null; const [v, g] = px3Cv(f[2], f[3]); if (f[6]) { g.translate(f[2], 0); g.scale(-1, 1); } g.drawImage(h.bm, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]);
-  while (h.px > TMJ_MAX) { const [a, b] = h.fr.entries().next().value; h.fr.delete(a); h.px -= b.width * b.height; } h.fr.set(k, v); h.px += f[2] * f[3]; return v; }
+function tmjFrame(h, k) { const K = h.azul ? k + '~' : k; let c = h.fr.get(K); if (c) return c; const f = h.S.f[k]; if (!f || !h.bm) return null; const [v, g] = px3Cv(f[2], f[3]); if (f[6]) { g.translate(f[2], 0); g.scale(-1, 1); } g.drawImage(h.bm, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]);
+  if (h.azul) h.azul(g, f[2], f[3]);   // 8.73: Fumarola en el agua, con las llamas azules (se tiñe una vez y se guarda)
+  while (h.px > TMJ_MAX) { const [a, b] = h.fr.entries().next().value; h.fr.delete(a); h.px -= b.width * b.height; } h.fr.set(K, v); h.px += f[2] * f[3]; return v; }
 // dibuja un cuadro con su ancla en (x, y), en unidades del mundo
 function tmjPut(h, c, k, x, y, s = 1) { const f = h.S.f[k], v = f && tmjFrame(h, k); if (!v) return false; const r = c === ctx && nitEsc() < 2 && !c.imageSmoothingEnabled;   // 8.47: con la pantalla a 1x (red de seguridad de la 8.46) se promedian los puntos en vez de perder la mitad
   if (r) c.imageSmoothingEnabled = true; c.drawImage(v, x + f[4] / 2 * s, y + f[5] / 2 * s, f[2] / 2 * s, f[3] / 2 * s); if (r) c.imageSmoothingEnabled = false; return true; }

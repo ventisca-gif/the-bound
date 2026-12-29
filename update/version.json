@@ -1,14 +1,14 @@
 {
- "build": 494,
- "ver": "8.72",
+ "build": 495,
+ "ver": "8.73",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 92824596,
- "sha256": "a9b4320f81e7f80611a1093a8dadcea03ef990e2b50cc4fd58894db3df949f06",
+ "size": 93081062,
+ "sha256": "712d1d23579d155408f57c3f512fd6afd13a1d8a23d34676f5ea759349c762ed",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63584839,
- "gzSha256": "4890c8236cf824594ece8c7239998ed914c48d6914e3a451412ff7a08f626cb5",
+ "gzSize": 63709370,
+ "gzSha256": "4b9061ef489e79494f9a82433ddbb43ea0cfc6a9fe0dd7e76bd3750fcefdf985",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -101,34 +101,39 @@
    "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
   },
   {
-   "f": "enemigos-9bdc6272e313.pak",
-   "n": 1721170,
-   "h": "9bdc6272e313ebc1f886da9574d9c014642adf231c01ad2cf4f8bcbc78cf90a1"
+   "f": "enemigos-43b9de732ab8.pak",
+   "n": 2817475,
+   "h": "43b9de732ab8bbd3226415880f6c2526a5208f1dee00c4ce447e8e72665d754c"
   },
   {
-   "f": "enemigos-9ca9db88e0f4.pak",
-   "n": 2984525,
-   "h": "9ca9db88e0f4b8a701bf76e163aa16cee64afd4c912be66d402f133e9dc0e876"
+   "f": "enemigos-5481d66bee4e.pak",
+   "n": 3649007,
+   "h": "5481d66bee4e03b6d6dc343baa6930e0065c03b25641351cc64ac0dbf6f7e8a1"
   },
   {
-   "f": "enemigos-c86d411eece7.pak",
-   "n": 2854902,
-   "h": "c86d411eece7b0f2ba62b402ca978a11989a4defea818e88556565d92d566ca1"
+   "f": "enemigos-8fa1d31b9d93.pak",
+   "n": 1875840,
+   "h": "8fa1d31b9d93eec93a0f6e05a58cda2ee6637b7952d5af7a4d82730075d205b5"
   },
   {
-   "f": "enemigos-ce36652b3175.pak",
-   "n": 1867209,
-   "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
+   "f": "enemigos-bc50e50deefd.pak",
+   "n": 2482788,
+   "h": "bc50e50deefdeed6dfbb103c7414a29550821efd553703bf7ded4ba6eb54da3c"
   },
   {
-   "f": "enemigos-0120f8f9526c.pak",
-   "n": 4437586,
-   "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
+   "f": "enemigos-e20d96ddcea7.pak",
+   "n": 2721504,
+   "h": "e20d96ddcea794ca9a55d6ebf2975d938eddf9a1dfbdab1a03dbca0ec0c62f12"
   },
   {
-   "f": "enemigos-460d604b39c1.pak",
-   "n": 4635007,
-   "h": "460d604b39c17e245db6076c6b45b186f6b85bf581ceff66488c3d2218fdbd9e"
+   "f": "enemigos-deb75584bc84.pak",
+   "n": 4811141,
+   "h": "deb75584bc848d27536302b9ce3df14258b60177079c1cf8d6b24fc5a38a2ba6"
+  },
+  {
+   "f": "enemigos-ba43efe0fba5.pak",
+   "n": 3270957,
+   "h": "ba43efe0fba5cbb9d9fcbecc10afe0487ad2a9f2d5b1b076714c421c98f52cfa"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -164,16 +169,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⌚ La señal del Brazalete: historia del Transmutador en nueve capítulos, en Bellwood, con cinemáticas, visiones, peleas y decisiones. Habla con Max o ábrela en la Línea del tiempo, en su propia sección. Cada capítulo pide un nivel, del 1 al 400.",
-   "🎁 Cada capítulo sube 1 o 2 niveles y da un premio una sola vez. Se puede repetir sin recompensa. El último abre a Grandote.",
-   "🔧 Base secreta de Max bajo su fontanería y un jefe nuevo, Zhorak, el Oyente. Al final, un portal lleva a la Temporada 2: próximamente.",
-   "✦ Omninivel: desde el nivel 700 el Transmutador sigue subiendo hasta el 2000. Míralo en el dial. No cuenta en los duelos."
+   "🧬 Tres fusiones nuevas del Transmutador, las más fuertes después de Grandote: Geoda (Prisma + Forma pequeña, nivel 387), Fumarola (Ascua + Abisal, 397) y Avispón (Insecto + Coloso, 407). Cada una con cuatro técnicas, tres más por desbloquear, pasiva, entrada y cinemática de fusión propia.",
+   "💎 Geoda es la que más aguanta: minas que revientan en púas y escudos de cristal que paran disparos. 🌊 Fumarola mezcla fuego y agua, y al nadar sus llamas se vuelven azules. 🐝 Avispón vuela, cruza lagos, pica y escupe ácido.",
+   "⭐ Como las demás fusiones, con maestría 100 duran mientras quede batería.",
+   "🟥 En el dial, las barras rojas de Daño marcan las formas que pasan del límite normal."
   ],
   "en": [
-   "⌚ The Bracelet's Signal: the Transmuter's story in nine chapters, set in Bellwood, with cutscenes, visions, fights and choices. Talk to Max or open it from its own section in the Timeline. Each chapter needs a level, from 1 to 400.",
-   "🎁 Each chapter gives 1 or 2 levels and a one-time reward. You can replay it with no reward. The last one unlocks Hugeling.",
-   "🔧 Max's secret base under his plumbing shop and a new boss, Zhorak the Listener. At the end, a portal leads to Season 2: coming soon.",
-   "✦ Omnilevel: from level 700 the Transmuter keeps levelling up to 2000. See it on the dial. It does not count in duels."
+   "🧬 Three new Transmuter fusions, the strongest after Hugeling: Geode (Prism + Small Form, level 387), Fumarole (Ember + Abyssal, 397) and Hornet (Insect + Colossus, 407). Each has four techniques, three more to unlock, a passive, an entrance and its own fusion cutscene.",
+   "💎 Geode is the toughest: mines that burst into spikes and crystal shields that stop shots. 🌊 Fumarole mixes fire and water, and its flames turn blue when it swims. 🐝 Hornet flies, crosses lakes, stings and spits acid.",
+   "⭐ Like the other fusions, at mastery 100 they last as long as there is battery.",
+   "🟥 On the dial, red Damage bars mark the forms that go beyond the normal limit."
   ]
  }
 }

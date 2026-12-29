@@ -344,6 +344,43 @@ const TM_FORMS = {
       { n: ['Robo de alma', 'Soul theft'], ico: 'alma', cd: 12, mp: 0.1, m: 1.27, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_alma') }
     ]
   },
+  // 8.73: tres más, casi tan fuertes como Grandote. Ventisca: «que sean top 1.5, 1.6 en fuerza y top 2 en vida, y quizá la pequeña top 1 en defensa»
+  geoda: {
+    n: ['Geoda', 'Geode'], role: ['Fusión: Prisma + Forma pequeña', 'Fusion: Prism + Small Form'], gem: ['#0c2c1e', '#c4ffdc'], col: '#7ae0a0', lv: 387, fus: ['prisma', 'pequena'],
+    pas: [['Corazón de geoda', 'Geode heart'], ['es la que más aguanta: recibe un 18 % menos de daño, y quien le pega se encuentra una mina de cristal a los pies (una cada 4 segundos).', 'the toughest of all: it takes 18% less damage, and whoever hits it finds a crystal mine at its feet (one every 4 seconds).']],
+    buff: g => ({ atk: tmLerp(0.155, 0.45, g), def: tmLerp(0.3, 0.56, g), hp: tmLerp(0.46, 0.72, g), spd: 0.08 }), armor: 0.38,
+    punch: 1.32,
+    techs: [
+      { n: ['Púas de geoda', 'Geode spikes'], ico: 'pua', cd: 8, mp: 0.08, m: 1.72, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_fu_pua') },
+      { n: ['Minas de cristal', 'Crystal mines'], ico: 'minas', cd: 11, mp: 0.1, m: 1.5, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_minas') },
+      { n: ['Escudos de cristal', 'Crystal shields'], ico: 'blindaje', cd: 15, mp: 0.1, m: 1.25, sim: { k: 'buff', hits: 4, defP: 35, shield: 14, dur: 7, atkP: 0, crit: 0 }, run: c => c.extra('nu_fu_blindaje') },
+      { n: ['Rayo refractado', 'Refracted ray'], ico: 'refracta', cd: 12, mp: 0.1, m: 1.28, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_fu_refracta') }
+    ]
+  },
+  fumarola: {
+    n: ['Fumarola', 'Fumarole'], role: ['Fusión: Ascua + Abisal', 'Fusion: Ember + Abyssal'], gem: ['#3a0c10', '#7ad4ff'], col: '#ff8a3a', lv: 397, fus: ['ascua', 'abisal'],
+    pas: [['Fuego de las profundidades', 'Fire from the deep'], ['el agua no la apaga: allí nada tan rápido como Abisal, sus llamas se vuelven azules, se cura y pega más. En tierra hace un 15 % más a los que arden.', 'water does not put it out: there it swims as fast as Abyssal, its flames turn blue, it heals and hits harder. On land it deals 15% more to burning enemies.']],
+    buff: g => ({ atk: tmLerp(0.16, 0.46, g), def: tmLerp(0.12, 0.28, g), hp: tmLerp(0.47, 0.75, g), spd: 0.06 }), armor: 0.28,
+    punch: 1.35,
+    techs: [
+      { n: ['Tornado de fuego y agua', 'Fire and water tornado'], ico: 'remolin', cd: 12, mp: 0.1, m: 0.72, sim: { k: 'nova', hits: 11 }, run: c => c.extra('nu_fu_remolin') },
+      { n: ['Aletazos', 'Fin slaps'], ico: 'aletazo', cd: 8, mp: 0.08, m: 1.16, sim: { k: 'flurry', hits: 6 }, run: c => c.extra('nu_fu_aletazo') },
+      { n: ['Aliento de vapor', 'Steam breath'], ico: 'vapor', cd: 10, mp: 0.09, m: 1.46, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_vapor') },
+      { n: ['Olas hirvientes', 'Boiling waves'], ico: 'hervor', cd: 9, mp: 0.09, m: 2.42, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_fu_hervor') }
+    ]
+  },
+  avispon: {
+    n: ['Avispón', 'Hornet'], role: ['Fusión: Insecto + Coloso', 'Fusion: Insect + Colossus'], gem: ['#3a0a10', '#f0e890'], col: '#e2404c', lv: 407, fus: ['insecto', 'coloso'],
+    pas: [['Cuatro puños y un aguijón', 'Four fists and a sting'], ['en marcha vuela: nada lo frena, cruza los lagos de Bellwood y esquiva un 12 % de los golpes. Los suyos envenenan, y hace un 12 % más a los envenenados.', 'it flies when it moves: nothing slows it, it crosses the lakes of Bellwood and dodges 12% of hits. Its own hits poison, and it deals 12% more to poisoned enemies.']],
+    buff: g => ({ atk: tmLerp(0.165, 0.47, g), def: tmLerp(0.12, 0.29, g), hp: tmLerp(0.48, 0.78, g), spd: 0.05 }), armor: 0.28,
+    punch: 1.38,
+    techs: [
+      { n: ['Pisotón volador', 'Flying stomp'], ico: 'pison', cd: 11, mp: 0.1, m: 5.5, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_fu_pison') },
+      { n: ['Aguijonazos', 'Stings'], ico: 'clavo', cd: 8, mp: 0.08, m: 2.3, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_fu_clavo') },
+      { n: ['Escupitajo ácido', 'Acid spit'], ico: 'acido', cd: 11, mp: 0.1, m: 1.15, sim: { k: 'proj', hits: 6 }, run: c => c.extra('nu_fu_acido') },
+      { n: ['Cuatro puños', 'Four fists'], ico: 'cuatro', cd: 9, mp: 0.09, m: 0.92, sim: { k: 'flurry', hits: 8 }, run: c => c.extra('nu_fu_cuatro') }
+    ]
+  },
   // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»
   grandote: {
     n: ['Grandote', 'Hugeling'], role: ['Más grande que un edificio', 'Bigger than a building'], gem: ['#3a0a10', '#f4f6ff'], col: '#e83a44', adn: 'mision',
