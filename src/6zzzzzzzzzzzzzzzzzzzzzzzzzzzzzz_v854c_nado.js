@@ -3,7 +3,7 @@
 // submarino y en los de The Bound, con un buff y su cola», «todas las formas podrán nadar con una animación».
 // Sin lag: el nado de las formas es el cuadro de siempre girado y ondulado al pintarlo; Abisal lleva cuadros propios con cola (nada, tools/art/nucleos).
 const NAD = { on: null, sin: new Set(['ascua', 'coloso']), av: 0 }, NAD_SUB = new Set(['bw_mar', 'submarino', 'nerea']);
-const nadAgua = (M, x, y) => { if (!M || !M.bvLago) return false; const i = M.I(x >> 4, y >> 4); return M.ter[i] === T.WATER; };
+const nadAgua = (M, x, y) => { if (!M || !(M.bvLago || M.id === 'bellwood' && miForma('abisal'))) return false; const i = M.I(x >> 4, y >> 4); return M.ter[i] === T.WATER; };
 const nadFondo = id => NAD_SUB.has(id), nadForma = e => e === G.P ? (tmActive(e) ? tmFormId(e) : null) : e.type === 'remote' && e.tmf ? tmFormId(e) : null;
 const nadVuela = P => nxVuela(P);
 const nadEn = P => !!P && !!G.map && (nadFondo(P.map) || nadAgua(G.map, P.x, P.y));

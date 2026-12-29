@@ -1,14 +1,14 @@
 {
- "build": 490,
- "ver": "8.68",
+ "build": 491,
+ "ver": "8.69",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 91003397,
- "sha256": "f1e29a4c1bfd985d59925c8dd38cbbb295c8486c4f0df8d28087217622b49075",
+ "size": 92014184,
+ "sha256": "b2b9fabfab5b9ffe4d87c6e5349190925a4ef53ce63d234bf017e0fa2b3eebe9",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62338983,
- "gzSha256": "4a6c25b0185a47292178a716b82118e31078511f0dd65d2c5535f59c9e2cd39e",
+ "gzSize": 63086747,
+ "gzSha256": "5a937f7de5fd8570f212aeaec364a4bd98e524ab66e5346271ef81d4f50ade82",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -101,9 +101,9 @@
    "h": "9bdc6272e313ebc1f886da9574d9c014642adf231c01ad2cf4f8bcbc78cf90a1"
   },
   {
-   "f": "enemigos-5b3d0ca13c6b.pak",
-   "n": 2947595,
-   "h": "5b3d0ca13c6b515861245944ea72bfdd62af1605269d80fdba4de8deb5e2f95e"
+   "f": "enemigos-9ca9db88e0f4.pak",
+   "n": 2984525,
+   "h": "9ca9db88e0f4b8a701bf76e163aa16cee64afd4c912be66d402f133e9dc0e876"
   },
   {
    "f": "enemigos-c86d411eece7.pak",
@@ -154,18 +154,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "📖 La historia sigue: Parte VI, «El borde de lo pintado» (nivel 400-500). Lienya va contigo a los tres desiertos a buscar los hilos que dejaron Lima, el Monte Osore y Chihuahua.",
-   "🧵 Parte VII, «El hilo que despierta» (nivel 500-600). Las Tierras Tejidas se acortan, la Hilandera no era lo que contaban y descubres el nombre del Tejedor que te guardó sitio.",
-   "🕳 Mapa nuevo, el Revés del tapiz, y jefe nuevo, el Hueco del Telar (nivel 610), con cuatro ataques propios. Al terminar: el Ojal de Oriel y la Capa de los Tres Hilos.",
-   "👁 Escenas nuevas, 12 recuerdos ilustrados y decisiones con respuesta. Todo en los 7 idiomas.",
-   "✨ Línea del tiempo: 14 capítulos nuevos y, aparte, el Mar de Dawn y el Grand Line contados isla por isla."
+   "🕳 Bellwood por debajo: baja a las alcantarillas, recoge bolsas de basura y búscalas en tu inventario. Un 20 % trae de 5 a 10 de ADN de Tragón; con 100 y nivel 340 desbloqueas la forma. Tragón se come los tapones y abre túneles con cofres.",
+   "🚨 Alarmas en la ciudad (robos, fuego, robots, derrumbes y gatos) y fama de héroe: saludos, regalos y tu estatua en la plaza; si rompes la calle, se apartan y ponen carteles.",
+   "🛸 De noche cae una nave en el desierto: cinco salas, cinco formas y ADN estelar. Y una carrera de formas: corre, nada, vuela y trepa.",
+   "💨 Céfiro camina más rápido y tiene un botón con cinco marchas. Atacar las apaga.",
+   "👥 Duplo: ninguna técnica congela ya. Técnica nueva «¡Te tengo!»: sus clones sujetan al enemigo mientras le pega. En Duplo y Tragón, las que se abren por nivel son las que más dañan."
   ],
   "en": [
-   "📖 The story goes on: Part VI, “The Edge of the Painted” (level 400-500). Lienya goes with you to the three deserts to find the threads left by Lima, Mount Osore and Chihuahua.",
-   "🧵 Part VII, “The Thread That Wakes” (level 500-600). The Woven Lands are shrinking, the Spinner was not what people said, and you learn the name of the Weaver who kept a place for you.",
-   "🕳 New map, the Back of the Tapestry, and new boss, the Loom's Hollow (level 610), with four attacks of its own. Rewards: Oriel's Eyelet and the Cloak of the Three Threads.",
-   "👁 New scenes, 12 illustrated memories and choices that get an answer. All in the 7 languages.",
-   "✨ Timeline: 14 new chapters and, separately, the Dawn Sea and the Grand Line told island by island."
+   "🕳 Bellwood below: go down to the sewers, pick up trash bags and search them in your inventory. 20% hold 5 to 10 Glutton DNA; with 100 and level 340 you unlock the form. Glutton eats the plugs and opens tunnels with chests.",
+   "🚨 City alarms (robberies, fire, robots, collapses and cats) and hero fame: greetings, gifts and your statue in the square; if you wreck the street, people avoid you and put up signs.",
+   "🛸 At night a ship falls in the desert: five rooms, five forms and stellar DNA. And a form race: run, swim, fly and climb.",
+   "💨 Zephyr walks faster and has a button with five gears. Attacking turns them off.",
+   "👥 Duplo: no technique freezes anymore. New technique “Gotcha!”: its clones hold the enemy while it hits. For Duplo and Glutton, the techniques unlocked by level now hit the hardest."
   ]
  }
 }

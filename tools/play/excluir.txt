@@ -177,3 +177,5 @@
 # 8.68: Mar de Dawn en la línea del tiempo (solo APK)
 *_v868d*
 *_v868f*
+# 8.69: alcantarillas, alarmas, fama, nave y carrera de Bellwood; Grandote y fusiones (solo APK)
+*_v869*
