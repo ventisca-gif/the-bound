@@ -258,7 +258,7 @@ const TM_FORMS = {
   },
   // 8.56: el de los muchos ojos (Ventisca: «top 2.5 en fuerza y top 4 en vida»). Aún no hay manera de conseguirlo: sale en la 2.ª página del dial (…_v856_vigia.js)
   vigia: {
-    n: ['Vigía', 'Watcher'], role: ['Mil miradas', 'A thousand gazes'], gem: ['#4a3410', '#a4f060'], col: '#8fe03a', adn: 'mision',
+    n: ['Vigía', 'Watcher'], role: ['Mil miradas', 'A thousand gazes'], gem: ['#4a3410', '#a4f060'], col: '#8fe03a', lv: 520, adn: 'mision',
     pas: [['Ojos por todas partes', 'Eyes everywhere'], ['ve a los enemigos cercanos aunque estén detrás de árboles o muros, y los golpes por la espalda le hacen un 25 % menos.', 'it sees nearby enemies even behind trees or walls, and hits from behind deal 25% less damage.']],
     buff: g => ({ atk: tmLerp(0.12, 0.32, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.365, 0.535, g), spd: 0 }), armor: 0.24,
     punch: 1.12,
@@ -271,7 +271,7 @@ const TM_FORMS = {
   },
   // 8.67: se multiplica. Ventisca: «top 5 de fuerza y top 3 de vida» (…_v867_duplo_tragon.js)
   duplo: {
-    n: ['Duplo', 'Duplo'], role: ['Se multiplica', 'It multiplies'], gem: ['#10241c', '#eaffd8'], col: '#8cf04a', lv: 350,
+    n: ['Duplo', 'Duplo'], role: ['Se multiplica', 'It multiplies'], gem: ['#10241c', '#eaffd8'], col: '#8cf04a', lv: 500, adn: 'mision',
     pas: [['Uno para todos', 'One for all'], ['un clon libre pelea por su cuenta desde el principio y cada clon se lleva un 8 % del daño que recibe.', 'a free clone fights on its own from the start and each clone takes 8% of the damage it receives.']],
     buff: g => ({ atk: tmLerp(0.11, 0.30, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.38, 0.56, g), spd: 0.08 }), armor: 0.265,
     punch: 1,
@@ -413,7 +413,7 @@ function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs, sig: form }
 const tmKey = (S, i) => 'tm_' + S.k + '_' + (S.ix && i >= 0 ? S.ix[i] : i);
 const TM_FORM_IDS = Object.keys(TM_FORMS);
 // adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
-const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]) || (TM_FORMS[k]?.fus || []).some(q => tmLocked(P, q));   // una fusión pide sus dos formas (8.70)
+const tmLocked = (P, k) => ((P?.lv || 1) < (TM_FORMS[k]?.lv || 1) && !(k === 'duplo' && P?.tmAdn?.duplo)) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]) || (TM_FORMS[k]?.fus || []).some(q => tmLocked(P, q));   // una fusión pide sus dos formas (8.70)
 function tmArmorSum(P) {
   let def = 0, hp = 0;
   for (const s of TM_ARMOR) { const e = P.equip?.[s], it = e && ITEMS[e.id]; if (!it) continue; const k = 1 + 0.08 * (e.up || 0); def += (it.def || 0) * k; hp += (it.hpB || 0) * k; }
@@ -526,7 +526,9 @@ hookAfter('playerDie', () => { if (tmActive(G.P)) tmApply(G.P, false); });
 // Techniques gain mastery with the level (as other classes rank up their skills): ×1 at level 1 → ×TM_MASTERY at MAXLV.
 const TM_MASTERY = [2.6, 1.8];   // [techniques, punch]
 function tmMastery(P, tech) { return 1 + ((tech ? TM_MASTERY[0] : TM_MASTERY[1]) - 1) * tmGrowth(P); }
-function tmDamage(P, m, tech) { return (P.S.atk * 0.9 + P.lv * 0.65) * m * tmMastery(P, tech) * (tech ? 1 + P.S.skillP / 100 : 1); }
+// 8.76: Tragón, Momia y Vigía se habían quedado atrás contra los jefes de nivel 600-700; en duelos no cambia nada (TM_PVP_FORM baja lo mismo)
+const TM_FUERZA = { tragon: 1.2, momia: 1.2, vigia: 1.2, duplo: 1.1 };
+function tmDamage(P, m, tech) { return (P.S.atk * 0.9 + P.lv * 0.65) * m * (TM_FUERZA[tmFormId(P)] || 1) * tmMastery(P, tech) * (tech ? 1 + P.S.skillP / 100 : 1); }
 // techniques of the baked forms: each module takes its own with hookBefore('tmExtraAttack')
 function tmExtraAttack(c, name) { }
 function tmAttack(P, i) {

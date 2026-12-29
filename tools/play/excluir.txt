@@ -187,3 +187,5 @@
 *_v824a_px3_data_oyente.js
 *_v824a_px3_data_ciudad6_*.js
 *_v875*
+# 8.76: Video Club (Duplo) y Museo (Vigía) de Bellwood (solo APK)
+*_v876*

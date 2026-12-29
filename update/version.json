@@ -1,14 +1,14 @@
 {
- "build": 497,
- "ver": "8.75",
+ "build": 498,
+ "ver": "8.76",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 93340900,
- "sha256": "1767dab83aa9538a194ccfec8ea0e38d554c8e095ceda95dacd1d365f7e85f77",
+ "size": 95745329,
+ "sha256": "902a264b401a262c3367c14528bc5d632692d28f644125d5c021dd855bbfced1",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63863371,
- "gzSha256": "c2e369d74cca6631cbb75f64a6a9784cee0f6cd59621a84eba77f6779b610ebc",
+ "gzSize": 65663807,
+ "gzSha256": "c912a57f40b5244b76d7944abc91e115016e1eac4e548502e058136673883343",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -189,18 +189,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "👾 Tiranos en Bellwood: enemigos nuevos (nivel 120) que van en grupos de 3 o 4 por la ciudad, más de noche. Rayo rojo por los ojos y golpe que rompe el suelo.",
-   "👑 Tres jefes nuevos con tres ataques y uno de furia: Huésped (nivel 160, bosque), Soberano (nivel 360, pantano) y Quimera (nivel 480, desierto).",
-   "🎁 Los cuatro sueltan con probabilidad su conjunto de armadura, su ropa para el armario y sus brazos como arma, para cualquier clase. Si no salen, hay un seguro.",
-   "🚶 Vecinos nuevos en Bellwood: gente distinta que pasea por la vereda y cuenta la historia de la ciudad, también dentro de las casas. Los personajes de la historia siguen igual y los jugadores cazadores ya no aparecen allí.",
-   "🔍 El escáner enseña, en «Cerca», a todos los enemigos del mapa de Bellwood donde estás y por dónde andan."
+   "📼 Duplo se consigue ahora con su propia misión (nivel 500): entra en el Video Club de Bellwood y supera cinco salas con ecos, cintas, copias que se parten en dos y un jefe nuevo, La Primera Copia. Si ya tenías a Duplo, lo conservas.",
+   "👁️ Vigía ya se puede conseguir (nivel 520): habla con Max, busca los seis ojos de piedra que Nora escondió por los mapas de Bellwood y resuelve la cámara del Museo: estatuas, espejos y una sala donde no te pueden ver.",
+   "💪 Más daño contra enemigos: Tragón, Momia y Vigía +20 %, Duplo +10 %. En los duelos no cambia nada.",
+   "➤ El dial explica dónde se consigue cada forma que te falta y, si ya tienes el nivel, el botón «Llévame» enciende la flecha."
   ],
   "en": [
-   "👾 Tyrants in Bellwood: new enemies (level 120) that roam the city in packs of 3 or 4, more at night. Red beam from their eyes and a blow that cracks the ground.",
-   "👑 Three new bosses with three attacks plus a fury one: Host (level 160, forest), Sovereign (level 360, swamp) and Chimera (level 480, desert).",
-   "🎁 All four can drop their armor set, their clothes for the wardrobe and their arms as a weapon, for any class. If they do not drop, a pity counter guarantees them.",
-   "🚶 New neighbors in Bellwood: different people who stroll along the sidewalk and tell the story of the city, inside the houses too. Story characters stay the same, and hunter players no longer appear there.",
-   "🔍 In \"Nearby\", the scanner shows every enemy of the Bellwood map you are on and where they roam."
+   "📼 Duplo now has its own quest (level 500): enter the Bellwood Video Club and clear five rooms with echoes, tapes, copies that split in two and a new boss, The First Copy. If you already had Duplo, you keep it.",
+   "👁️ Watcher can now be obtained (level 520): talk to Max, find the six stone eyes Nora hid across the Bellwood maps and solve the Museum vault: statues, mirrors and a room where you must not be seen.",
+   "💪 More damage against enemies: Glutton, Mummy and Watcher +20%, Duplo +10%. Duels are unchanged.",
+   "➤ The dial explains where to get every form you are missing and, if you have the level, the “Take me there” button turns on the arrow."
   ]
  }
 }
