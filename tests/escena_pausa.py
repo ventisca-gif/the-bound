@@ -17,6 +17,10 @@ CASOS=[('jefe, se salta',JEFE%'ignaroth','xcSkip()'),('jefe, hasta el final',JEF
 CASOS[-9:-9]=[("La señal del Brazalete, hasta el final (8.72)","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};h6Cine([...snLin({},'P.1b P.1f'),{say:'P',tx:'',ask:[[snT('1l'),[snNar('1m')]],[snT('1l2'),[snNar('1n')]]]}],()=>snLimpia(1))","FIN"),
  ("La señal del Brazalete, cambio de mapa","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};const M=snQ('bw_max',snJunto(4,0),'left');h6Cine([snAnda(M,snJunto(1,0),'left'),...snLin({M},'M.1a M.1c')],()=>snLimpia(1))","setMap(G.world,118*16,152*16,'down')"),
  ("La señal del Brazalete, se salta","P.cls='transmutador';P.tmIni=3;P.sn={c:0,k:0,p:0};h6Cine(snLin({},'P.1b P.1f'),()=>snLimpia(1))","xcSkip()")]
+CASOS+=[("Video Club (8.76), hasta el final","P.cls='transmutador';P.tmIni=0;h6Cine([duDice('Copiando'),duYo('No'),duDice('Rebobinando')],()=>{})","FIN"),
+ ("Museo (8.76), cambio de mapa","P.cls='transmutador';P.tmIni=0;h6Cine([duDice('Nora'),duYo('Max')],()=>{})","setMap(G.world,118*16,152*16,'down')")]
+if parte=='876': CASOS=CASOS[-2:]; parte=''
+elif parte in('872','tm','868'): CASOS=CASOS[:-2]
 if parte=='872': CASOS=CASOS[-12:-9]; parte=''   # la historia del Transmutador
 if parte=='tm': CASOS=CASOS[-9:-3]; parte=''   # solo la cinemática del Transmutador
 if parte=='868': CASOS=CASOS[-3:]; parte=''

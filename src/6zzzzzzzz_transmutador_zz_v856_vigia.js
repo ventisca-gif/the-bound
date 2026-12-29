@@ -2,9 +2,9 @@
 // 8.56 (solo APK de amigos) · VIGÍA, COMBO DE FORMAS Y BRAZALETE LOCO. Ventisca (27 dic 2026), con fotos: «agrega toda habilidad que dice, estará
 // bloqueado, aún no habrá manera de conseguirlo pero saldrá en una segunda página del dial… rayos oculares en todas direcciones y otra, la que tiene
 // más cooldown… su ojo se pone hacia adelante y lanza… top 2.5 en fuerza y top 4 vida». Dibujo: tools/art/nucleos/ojon.js.
-// Para abrirlo un día: quitar `pronto` de TM_ADN.vigia, poner su `como`/`donde` y llamar a tmFormaGana('vigia').
+// Desde la 8.76 se consigue con Max (…_v876c_vigia.js, que pone su `como` y su `donde`).
 // ============================================================
-TM_ADN.vigia = { mision: 1, pronto: 1, como: L2('todavía no hay manera de conseguirla. Llegará en una próxima actualización.', 'there is no way to get it yet. It will arrive in a future update.') };
+TM_ADN.vigia = { mision: 1 };
 NXC.mirada = ['#123a0a', '#8ff02c', '#f8ffc0'];
 
 // ---------- el rayo: tramos dibujados una vez a 2× que se repiten hasta donde apunta ----------
