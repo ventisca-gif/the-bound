@@ -57,7 +57,7 @@ const tmCost = (P, t) => Math.ceil(P.S.maxmp * t.mp * 0.3);   // mana share × 0
 const TM_FORMS = {
   pequena: {
     n: ['Forma pequeña', 'Small form'], role: ['Ingenio y agilidad', 'Wits and agility'], gem: ['#42595e', '#c8ec5a'], col: '#8dc7cb',
-    buff: g => ({ atk: tmLerp(0.02, 0.14, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.08, 0.18, g), spd: tmLerp(0.12, 0.24, g), aspd: tmLerp(0.10, 0.22, g), crit: tmLerp(3, 8, g) }), armor: 0.12,
+    buff: g => ({ atk: tmLerp(0.02, 0.14, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.16, 0.32, g), spd: tmLerp(0.12, 0.24, g), aspd: tmLerp(0.10, 0.22, g), crit: tmLerp(3, 8, g) }), armor: 0.12,
     punch: 0.78,
     techs: [
       { n: ['Rayo de plasma', 'Plasma ray'], ico: 'plasma', cd: 4, mp: 0.05, m: 0.88, sim: { k: 'dash', hits: 3 }, run: c => c.extra('nu_plasma') },
@@ -68,7 +68,7 @@ const TM_FORMS = {
   },
   insecto: {
     n: ['Insecto', 'Insect'], role: ['Vuelo y veneno', 'Flight and poison'], gem: ['#52691b', '#d8ef72'], col: '#b0db47',
-    buff: g => ({ atk: tmLerp(0.04, 0.18, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.09, 0.25, g), spd: tmLerp(0.10, 0.20, g) }), armor: 0.15,
+    buff: g => ({ atk: tmLerp(0.04, 0.18, g), def: tmLerp(0.03, 0.12, g), hp: tmLerp(0.18, 0.36, g), spd: tmLerp(0.10, 0.20, g) }), armor: 0.15,
     punch: 0.88,
     techs: [
       { n: ['Baba pegajosa', 'Sticky slime'], ico: 'baba', cd: 5, mp: 0.05, m: 1.75, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_baba') },
@@ -79,7 +79,7 @@ const TM_FORMS = {
   },
   cefiro: {
     n: ['Céfiro', 'Zephyr'], role: ['Velocidad extrema', 'Extreme speed'], gem: ['#1a6ab8', '#a8ecff'], col: '#4ab8f4',
-    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(1.25, 1.62, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
+    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.16, 0.32, g), spd: tmLerp(1.25, 1.62, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
     punch: 0.66,
     techs: [
       { n: ['Embestida veloz', 'Swift charge'], ico: 'embestida', cd: 4, mp: 0.05, m: 3.3, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_embestida') },
@@ -90,7 +90,7 @@ const TM_FORMS = {
   },
   ascua: {
     n: ['Ascua', 'Ember'], role: ['Fuego a distancia', 'Ranged fire'], gem: ['#c8420c', '#ffb43a'], col: '#ff7a1a',
-    buff: g => ({ atk: tmLerp(0.10, 0.28, g), def: tmLerp(0.05, 0.15, g), hp: tmLerp(0.09, 0.28, g) }), armor: 0.15,
+    buff: g => ({ atk: tmLerp(0.10, 0.28, g), def: tmLerp(0.05, 0.15, g), hp: tmLerp(0.2, 0.4, g) }), armor: 0.15,
     punch: 0.95,
     techs: [
       { n: ['Bola de fuego', 'Fireball'], ico: 'bola', cd: 3, mp: 0.035, m: 2.0, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_bola') },
@@ -102,7 +102,7 @@ const TM_FORMS = {
   },
   prisma: {
     n: ['Prisma', 'Prism'], role: ['Cristal resistente', 'Tough crystal'], gem: ['#22684e', '#c8ffe4'], col: '#74cda0',
-    buff: g => ({ atk: tmLerp(0.06, 0.18, g), def: tmLerp(0.20, 0.42, g), hp: tmLerp(0.15, 0.42, g), spd: -0.04 }), armor: 0.32,
+    buff: g => ({ atk: tmLerp(0.06, 0.18, g), def: tmLerp(0.20, 0.42, g), hp: tmLerp(0.24, 0.48, g), spd: -0.04 }), armor: 0.32,
     punch: 1.0,
     techs: [
       { n: ['Esquirlas', 'Crystal shards'], ico: 'esquirlas', cd: 5, mp: 0.06, m: 0.56, sim: { k: 'proj', hits: 5 }, run: c => c.extra('nu_esquirlas') },
@@ -138,7 +138,7 @@ const TM_FORMS = {
   rastreador: {
     n: ['Rastreador', 'Tracker'], role: ['Caza y rastreo', 'Hunting and tracking'], gem: ['#8a3c08', '#ffd27a'], col: '#ff9a2e', lv: 50,
     pas: [['Olfato', 'Scent'], ['no ve, pero huele. Marca a los enemigos cercanos aunque estén escondidos o a oscuras y les hace +15 % de daño.', 'it cannot see, but it can smell. It marks nearby enemies even if they are hidden or in the dark and deals +15% damage to them.']],
-    buff: g => ({ atk: tmLerp(0.08, 0.22, g), def: tmLerp(0.06, 0.16, g), hp: tmLerp(0.20, 0.34, g), spd: 0.30, aspd: tmLerp(0.05, 0.15, g) }), armor: 0.15,
+    buff: g => ({ atk: tmLerp(0.08, 0.22, g), def: tmLerp(0.06, 0.16, g), hp: tmLerp(0.26, 0.44, g), spd: 0.30, aspd: tmLerp(0.05, 0.15, g) }), armor: 0.15,
     punch: 0.92,
     techs: [
       { n: ['Zarpazos', 'Claw swipes'], ico: 'zarpazos', cd: 5, mp: 0.06, m: 1.1, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_zarpazos') },
@@ -150,7 +150,7 @@ const TM_FORMS = {
   abisal: {
     n: ['Abisal', 'Abyssal'], role: ['Agua y mordiscos', 'Water and bites'], gem: ['#1c5a34', '#eaffb0'], col: '#9be04a', lv: 100,
     pas: [['Sangre fría', 'Cold blood'], ['en agua, lluvia o nieve se cura poco a poco y corre +25 %. Hace +25 % a los enemigos con poca vida.', 'in water, rain or snow it heals little by little and runs +25%. Deals +25% to enemies with low health.']],
-    buff: g => ({ atk: tmLerp(0.10, 0.26, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.35, 0.46, g) }), armor: 0.2,
+    buff: g => ({ atk: tmLerp(0.10, 0.26, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.36, 0.5, g) }), armor: 0.2,
     punch: 1.0,
     techs: [
       { n: ['Mordisco abisal', 'Abyssal bite'], ico: 'mordisco', cd: 5, mp: 0.06, m: 3.6, sim: { k: 'slash', hits: 1 }, run: c => c.extra('nu_mordisco') },
@@ -176,7 +176,7 @@ const TM_FORMS = {
   zarzal: {
     n: ['Zarzal', 'Bramble'], role: ['Atrapa y explota', 'Traps and blasts'], gem: ['#14602e', '#ccf490'], col: '#66bc3e', lv: 150,
     pas: [['Savia', 'Sap'], ['hace +15 % a los enemigos atrapados. De día, al aire libre, se cura poco a poco.', 'deals +15% to trapped enemies. By day, outdoors, it heals little by little.']],
-    buff: g => ({ atk: tmLerp(0.10, 0.27, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.32, 0.42, g) }), armor: 0.2,
+    buff: g => ({ atk: tmLerp(0.10, 0.27, g), def: tmLerp(0.10, 0.24, g), hp: tmLerp(0.34, 0.47, g) }), armor: 0.2,
     punch: 1.05,
     techs: [
       { n: ['Brazos látigo', 'Whip arms'], ico: 'latigo', cd: 5, mp: 0.06, m: 1.9, sim: { k: 'slash', hits: 2 }, run: c => c.extra('nu_latigo') },
@@ -221,7 +221,7 @@ const TM_FORMS = {
   espectro: {
     n: ['Espectro', 'Specter'], role: ['Intangible y tentáculos', 'Intangible and tentacles'], gem: ['#3a0a5e', '#e9b8ff'], col: '#b06af0', lv: 60, adn: 'adn_espectro',
     pas: [['Ser de sombra', 'Shadow being'], ['flota: nada lo frena. De noche o en interiores hace +12 % de daño.', 'floats: nothing slows it. At night or indoors it deals +12% damage.']],
-    buff: g => ({ atk: tmLerp(0.09, 0.25, g), def: tmLerp(0.08, 0.2, g), hp: tmLerp(0.28, 0.38, g), spd: 0.12 }), armor: 0.18,
+    buff: g => ({ atk: tmLerp(0.09, 0.25, g), def: tmLerp(0.08, 0.2, g), hp: tmLerp(0.32, 0.45, g), spd: 0.12 }), armor: 0.18,
     punch: 1,
     techs: [
       { n: ['Garras de sombra', 'Shadow claws'], ico: 'garras', cd: 5, mp: 0.06, m: 1.2, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_sombra') },
@@ -234,7 +234,7 @@ const TM_FORMS = {
   momia: {
     n: ['Momia', 'Mummy'], role: ['Vendas y arena', 'Bandages and sand'], gem: ['#5a4a26', '#fff0c0'], col: '#e6cf86', lv: 270, adn: 'mision',
     pas: [['Vendas esquivas', 'Slippery bandages'], ['un 20 % de los golpes solo encuentra vendas vacías: los esquiva.', '20% of hits find only empty bandages: it dodges them.']],
-    buff: g => ({ atk: tmLerp(0.11, 0.29, g), def: tmLerp(0.10, 0.22, g), hp: tmLerp(0.30, 0.45, g), spd: 0.06 }), armor: 0.22,
+    buff: g => ({ atk: tmLerp(0.11, 0.29, g), def: tmLerp(0.10, 0.22, g), hp: tmLerp(0.34, 0.49, g), spd: 0.06 }), armor: 0.22,
     punch: 1.05,
     techs: [
       { n: ['Enredar', 'Entangle'], ico: 'enredar', cd: 8, mp: 0.08, m: 2, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_enredar') },
@@ -294,6 +294,68 @@ const TM_FORMS = {
       { n: ['Vómito ácido', 'Acid vomit'], ico: 'escupir', cd: 11, mp: 0.1, m: 1.15, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_escupir') },
       { n: ['Eructo tóxico', 'Toxic burp'], ico: 'eructo', cd: 12, mp: 0.09, m: 1.3, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_eructo') }
     ]
+  },
+  // 8.70: fusiones (fus: las dos formas que la hacen; …_v870_fusiones.js). Ventisca: «las 4 fusiones… nivel 347 y hacia arriba… las formas más fuertes actuales»
+  volcan: {
+    n: ['Volcán', 'Volcano'], role: ['Fusión: Coloso + Ascua', 'Fusion: Colossus + Ember'], gem: ['#3a0c06', '#ffd860'], col: '#ff7a24', lv: 347, fus: ['coloso', 'ascua'],
+    pas: [['Piel de magma', 'Magma skin'], ['quien le pega de cerca se quema, y hace un 15 % más a los enemigos que arden. El fuego no le daña y nada lo frena.', 'whoever hits it up close burns, and it deals 15% more to burning enemies. Fire does not hurt it and nothing slows it.']],
+    buff: g => ({ atk: tmLerp(0.15, 0.43, g), def: tmLerp(0.12, 0.28, g), hp: tmLerp(0.42, 0.64, g), spd: 0 }), armor: 0.27,
+    punch: 1.28,
+    techs: [
+      { n: ['Palmada ígnea', 'Fire clap'], ico: 'palmas', cd: 8, mp: 0.08, m: 1.57, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_palmas') },
+      { n: ['Grieta de lava', 'Lava rift'], ico: 'grieta', cd: 11, mp: 0.1, m: 1.33, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_grieta') },
+      { n: ['Lluvia de brasas', 'Ember rain'], ico: 'brasas', cd: 12, mp: 0.1, m: 0.986, sim: { k: 'nova', hits: 7 }, run: c => c.extra('nu_fu_brasas') },
+      { n: ['Coraza de magma', 'Magma armor'], ico: 'coraza', cd: 18, mp: 0.1, m: 0.464, sim: { k: 'buff', hits: 12, defP: 30, atkP: 10, dur: 6, crit: 0, shield: 0 }, run: c => c.extra('nu_fu_coraza') }
+    ]
+  },
+  ciclon: {
+    n: ['Ciclón', 'Cyclone'], role: ['Fusión: Céfiro + Circuito', 'Fusion: Zephyr + Circuit'], gem: ['#0a1c2c', '#a8ffb0'], col: '#3ce070', lv: 357, fus: ['cefiro', 'circuito'],
+    pas: [['Alta tensión', 'High voltage'], ['en movimiento esquiva un 18 % de los golpes, y cada tres golpes ⚔ salta una chispa a otros tres enemigos.', 'while moving it dodges 18% of hits, and every three ⚔ hits a spark jumps to three more enemies.']],
+    buff: g => ({ atk: tmLerp(0.14, 0.41, g), def: tmLerp(0.11, 0.25, g), hp: tmLerp(0.41, 0.62, g), spd: 0.2 }), armor: 0.25,
+    punch: 1.12,
+    techs: [
+      { n: ['Carrera eléctrica', 'Electric dash'], ico: 'carrera', cd: 8, mp: 0.08, m: 2.91, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_fu_carrera') },
+      { n: ['Tornado voltaico', 'Voltaic tornado'], ico: 'tornado', cd: 12, mp: 0.1, m: 0.694, sim: { k: 'nova', hits: 11 }, run: c => c.extra('nu_fu_tornado') },
+      { n: ['Cuchillas de luz', 'Blades of light'], ico: 'cuchillas', cd: 8, mp: 0.08, m: 1.1, sim: { k: 'flurry', hits: 6 }, run: c => c.extra('nu_fu_cuchillas') },
+      { n: ['Pulso imán', 'Magnet pulse'], ico: 'iman', cd: 12, mp: 0.09, m: 4.93, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_fu_iman') }
+    ]
+  },
+  arrecife: {
+    n: ['Arrecife', 'Reef'], role: ['Fusión: Abisal + Prisma', 'Fusion: Abyssal + Prism'], gem: ['#0c2c34', '#b8ffe8'], col: '#4cd8c0', lv: 367, fus: ['abisal', 'prisma'],
+    pas: [['Coral vivo', 'Living coral'], ['recibe un 15 % menos de daño y devuelve una parte en esquirlas.', 'it takes 15% less damage and returns part of it as shards.']],
+    buff: g => ({ atk: tmLerp(0.14, 0.41, g), def: tmLerp(0.13, 0.3, g), hp: tmLerp(0.44, 0.68, g), spd: 0 }), armor: 0.28,
+    punch: 1.25,
+    techs: [
+      { n: ['Mordisco de cristal', 'Crystal bite'], ico: 'mordisco', cd: 8, mp: 0.08, m: 3.45, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('nu_fu_mordisco') },
+      { n: ['Marea de esquirlas', 'Shard tide'], ico: 'marea', cd: 10, mp: 0.09, m: 2.26, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_fu_marea') },
+      { n: ['Muralla de coral', 'Coral wall'], ico: 'coral', cd: 14, mp: 0.1, m: 0.892, sim: { k: 'buff', hits: 7, defP: 25, shield: 12, dur: 6, atkP: 0, crit: 0 }, run: c => c.extra('nu_fu_coral') },
+      { n: ['Luz del abismo', 'Light of the abyss'], ico: 'farol', cd: 13, mp: 0.1, m: 5.47, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_fu_farol') }
+    ]
+  },
+  aullido: {
+    n: ['Aullido', 'Howler'], role: ['Fusión: Lobezno + Espectro', 'Fusion: Wolfling + Specter'], gem: ['#1c1030', '#e0c8ff'], col: '#a868ff', lv: 377, fus: ['lobezno', 'espectro'],
+    pas: [['Hambre de almas', 'Hunger for souls'], ['hace un 20 % más a los enemigos con menos del 40 % de vida, y cada enemigo que cae cerca le cura.', 'it deals 20% more to enemies below 40% health, and every enemy that falls nearby heals it.']],
+    buff: g => ({ atk: tmLerp(0.15, 0.44, g), def: tmLerp(0.11, 0.25, g), hp: tmLerp(0.41, 0.62, g), spd: 0.1 }), armor: 0.25,
+    punch: 1.37,
+    techs: [
+      { n: ['Garra fantasma', 'Ghost claw'], ico: 'garra', cd: 7, mp: 0.07, m: 2.03, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_fu_garra') },
+      { n: ['Aullido del más allá', 'Howl from beyond'], ico: 'aullar', cd: 12, mp: 0.09, m: 1.91, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_fu_aullar') },
+      { n: ['Entre sombras', 'Between shadows'], ico: 'sombra', cd: 11, mp: 0.1, m: 1.46, sim: { k: 'flurry', hits: 5 }, run: c => c.extra('nu_fu_sombra') },
+      { n: ['Robo de alma', 'Soul theft'], ico: 'alma', cd: 12, mp: 0.1, m: 1.27, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_alma') }
+    ]
+  },
+  // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»
+  grandote: {
+    n: ['Grandote', 'Hugeling'], role: ['Más grande que un edificio', 'Bigger than a building'], gem: ['#3a0a10', '#f4f6ff'], col: '#e83a44', adn: 'mision',
+    pas: [['Demasiado grande', 'Too big'], ['nada lo empuja, lo frena ni lo aturde, y sus pasos hacen temblar el suelo y dañan a los que tiene a los pies.', 'nothing pushes, slows or stuns it, and its steps shake the ground and hurt whoever is at its feet.']],
+    buff: g => ({ atk: tmLerp(0.17, 0.48, g), def: tmLerp(0.13, 0.3, g), hp: tmLerp(0.5, 0.82, g), spd: -0.06 }), armor: 0.29,
+    punch: 1.4,
+    techs: [
+      { n: ['Agarrar y estampar', 'Grab and slam'], ico: 'agarre', cd: 11, mp: 0.09, m: 6.94, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_fu_agarre') },
+      { n: ['Lluvia de puños', 'Rain of fists'], ico: 'punos', cd: 10, mp: 0.1, m: 1.06, sim: { k: 'flurry', hits: 8 }, run: c => c.extra('nu_fu_punos') },
+      { n: ['Rayo cósmico', 'Cosmic ray'], ico: 'rayo', cd: 13, mp: 0.11, m: 1.46, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_fu_rayo') },
+      { n: ['Embestida', 'Charge'], ico: 'embestida', cd: 11, mp: 0.1, m: 3.81, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_fu_embestida') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
@@ -302,7 +364,7 @@ function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs, sig: form }
 const tmKey = (S, i) => 'tm_' + S.k + '_' + (S.ix && i >= 0 ? S.ix[i] : i);
 const TM_FORM_IDS = Object.keys(TM_FORMS);
 // adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
-const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]);
+const tmLocked = (P, k) => (P?.lv || 1) < (TM_FORMS[k]?.lv || 1) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]) || (TM_FORMS[k]?.fus || []).some(q => tmLocked(P, q));   // una fusión pide sus dos formas (8.70)
 function tmArmorSum(P) {
   let def = 0, hp = 0;
   for (const s of TM_ARMOR) { const e = P.equip?.[s], it = e && ITEMS[e.id]; if (!it) continue; const k = 1 + 0.08 * (e.up || 0); def += (it.def || 0) * k; hp += (it.hpB || 0) * k; }

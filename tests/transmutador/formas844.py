@@ -11,9 +11,9 @@ with sync_playwright() as p:
     pg.evaluate("""() => { try { closeModal(); closeDialog(); } catch (e) { } const P = G.P; P.lv = 700; calcStats(P); P.hp = P.S.maxhp; P.mp = P.S.maxmp; G.time = 720; const W = G.world; let best = null;
       for (let y = 20; y < W.h - 20 && !best; y += 2) for (let x = 25; x < W.w - 25; x += 2) { const i0 = W.I(x, y); if (W.ter[i0] !== T.GRASS || W.townAt[i0] >= 0) continue; let n = 0; for (let j = -7; j <= 7; j++) for (let k = -12; k <= 12; k++) { const i = W.I(x + k, y + j); if (W.ter[i] !== T.GRASS || W.lvl[i] !== W.lvl[i0]) n++; } if (!n) { best = [x, y]; break; } }
       setMap(W, best[0] * 16, best[1] * 16, 'right'); for (const o of W.objs) if (Math.abs(o.tx - best[0]) < 16 && Math.abs(o.ty - best[1]) < 11) o.hidden = true; window.B = [best[0] * 16, best[1] * 16]; P.ifr = 1e9;
-      window.limpia = d => { P.tmBat = 100; P.tmBatV = 0; P.tmAdn = { bolido: 1, circuito: 1, espectro: 1 }; for (const e of G.ents) if (['mob', 'npc', 'numuro'].includes(e.type)) e.remove = true; P.x = B[0]; P.y = B[1]; P.busy = 0; P._cb = null; P._rdT = -9; P.cds = {}; P.buffs = []; P.atkCd = 0; P.mp = P.S.maxmp; P.dir = d; };
+      window.limpia = d => { if (typeof tgSuelta === 'function' && P._tg) tgSuelta(P); P.tmBat = 100; P.tmBatV = 0; P.tmAdn = Object.fromEntries(TM_FORM_IDS.map(k => [k, 1])); for (const e of G.ents) if (['mob', 'npc', 'numuro'].includes(e.type)) e.remove = true; P.x = B[0]; P.y = B[1]; P.busy = 0; P._cb = null; P._rdT = -9; P.cds = {}; P.buffs = []; P.atkCd = 0; P.mp = P.S.maxmp; P.dir = d; };
       window.saco = (x, y) => { const m = spawnMob('lobo', 700, P.x + x, P.y + y, 0, null); m.map = G.map.id; m.hp = m.maxhp = 1e12; m.spd = 0; m.dmg = 0; G.ents.includes(m) || G.ents.push(m); window.M = m; window.D = 0; }; hitMob = (o => function (m, d, ...a) { if (m === window.M) window.D += d; return o(m, d, ...a); })(hitMob); }""")
-    TEC = pg.evaluate("Object.fromEntries(TM_FORM_IDS.map(k => [k, TM_FORMS[k].techs.map(t => t.ico)]))"); ok(f'{len(TEC)} formas', len(TEC) >= 19)
+    TEC = pg.evaluate("Object.fromEntries(TM_FORM_IDS.filter(k => !TM_FORMS[k].fus && k !== 'grandote').map(k => [k, TM_FORMS[k].techs.map(t => t.ico)]))"); ok(f'{len(TEC)} formas', len(TEC) >= 19)
     # dial: girar con el dedo y elegir una cara
     pg.locator('#tmControls [data-tm-main]').tap(); pg.wait_for_timeout(400); r = pg.locator('.core-wheel').bounding_box(); cx, cy, R = r['x'] + r['width'] / 2, r['y'] + r['height'] / 2, r['width'] * .3
     a = pg.locator('.core-index').inner_text(); pg.mouse.move(cx + R, cy); pg.mouse.down()
@@ -21,6 +21,9 @@ with sync_playwright() as p:
     pg.mouse.up(); ok(f'el dial gira con el dedo ({a} -> {pg.locator(".core-index").inner_text()})', a != pg.locator('.core-index').inner_text()); pg.locator('.core-exit').tap(); ok('se cierra', not pg.locator('.core-side').count())
     for f in SOLO or TEC:
         pg.evaluate("() => { limpia('right'); try { closeModal(); closeDialog(); } catch (e) { } }"); pg.locator('#tmControls [data-tm-main]').tap() if not pg.evaluate("tmActive(G.P)") else pg.evaluate("tmPickOpen(true)"); pg.wait_for_timeout(450); pg.wait_for_timeout(200)
+        for _ in range(3):   # el dial tiene varias páginas
+            if pg.locator(f'[data-core-form="{f}"]').count(): break
+            pg.locator('.core-hoja').tap(); pg.wait_for_timeout(700)
         c = pg.locator(f'[data-core-form="{f}"]'); q = c.bounding_box(); pg.mouse.click(q['x'] + q['width'] / 2, q['y'] + q['height'] / 2); pg.wait_for_timeout(700); ok(f + ': iconos del dial', pg.evaluate("[...document.querySelectorAll('.core-techs img')].every(i => i.complete && i.naturalWidth === 60)") and pg.locator(f'[data-core-form="{f}"]').get_attribute('aria-pressed') == 'true')
         pg.locator('.core-confirm').tap(); pg.wait_for_function("f => tmActive(G.P) && tmFormId(G.P) === f && (!TMJ[f] || TMJ[f].st === 2)", arg=f, timeout=9000)
         for i, t in enumerate(TEC[f]):
@@ -69,6 +72,6 @@ with sync_playwright() as p:
         r = pg.evaluate("() => new Promise(res => { const P = G.P; limpia('right'); P.busy = 0; saco(60, 0); const a = M; saco(-50, 20); const h = [a.hp, M.hp]; tmAttack(P, 2); setTimeout(() => res([a.root > .8 && a.stun > .8, M.root > .8 && M.stun > .8, a.hp < h[0], M.hp < h[1]]), 900); })"); ok(f'Tentáculos dañan y paralizan a todos {r}', all(r))
         ok('flota: nada lo frena', pg.evaluate("() => new Promise(r => { G.P.slowT = 5; setTimeout(() => r(!(G.P.slowT > 0)), 150); })"))
     px = pg.evaluate("Object.values(TMJ).map(h => h.px)"); ok(f'memoria con tope ({round(max(px) * 4 / 1e6)} MB)', max(px) <= 7.4e6)
-    pg.evaluate("() => { if (tmActive(G.P)) tmToggle(G.P); }"); pg.wait_for_timeout(5300); pg.wait_for_function("!G.fx.some(f => f.type === 'tmfx')", timeout=12000); pg.evaluate("() => { for (const k in TMJ) TMJ[k].lu = -99999; }"); pg.wait_for_timeout(400); ok('las hojas se sueltan', pg.evaluate("Object.values(TMJ).every(h => h.st === 0 && !h.fr.size)"))
+    pg.evaluate("() => { if (tmActive(G.P)) tmToggle(G.P); for (const e of G.ents) if (e.type === 'remote') e.remove = true; }"); pg.wait_for_timeout(5300); pg.wait_for_function("!G.fx.some(f => f.type === 'tmfx')", timeout=12000); pg.evaluate("() => { for (const k in TMJ) TMJ[k].lu = -99999; }"); pg.wait_for_timeout(400); ok('las hojas se sueltan', pg.evaluate("Object.values(TMJ).every(h => h.st === 0 && !h.fr.size)"))
     ok('sin errores ' + str(errs[:3]), not errs); b.close()
 print('TODO OK' if not mal else 'FALLOS: ' + '; '.join(mal)); sys.exit(1 if mal else 0)

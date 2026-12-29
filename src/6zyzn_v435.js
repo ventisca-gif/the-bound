@@ -136,7 +136,7 @@ const EL_RX = { descarga: [L2('¡Descarga!', 'Discharge!'), '#8ad8ff'], congelad
     base = bpMod(m, base, src); base = tmMod(m, base);
     const b0 = m.burn || 0, s0 = m.slow || 0, f0 = m.freeze || 0; const d = _hm.call(this, m, base, src); if (!d || m.dying && m.hp <= 0) { bpHit(m, d, src); return d; }
     let k = src.fire ? 'fire' : ''; if (!k && P._el && G.t - P._el.t < 2.5) k = P._el.k; if (!k && P.cls === 'pez') k = 'wet';
-    if (!k && (m.burn || 0) > b0) k = 'fire'; if (!k && ((m.slow || 0) > s0 || (m.freeze || 0) > f0)) k = 'ice';
+    if (!k && (m.burn || 0) > b0) k = 'fire'; if (!k && !(src && src.sinHielo) && ((m.slow || 0) > s0 || (m.freeze || 0) > f0)) k = 'ice';
     if (!k) { const w = fgW && fgW(); if (w && w.fg && w.fg.rune === 'rayo' && Math.random() < 0.25) k = 'shock'; if (w && w.fg && w.fg.rune === 'fuego' && Math.random() < 0.2) k = 'fire'; if (w && w.fg && w.fg.rune === 'hielo') k = 'ice'; }
     if (!k && P.buff && P.buff.cmbShock) k = 'shock';
     elBusy = true; try { elReact(m, k, d); bpHit(m, d, src, k); } finally { elBusy = false; } return d; }; }

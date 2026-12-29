@@ -11,10 +11,11 @@ function nitEsc() { return HDS > 1 || NIT.on || NIT.tm ? 2 : 1; }
 const lightCv = mkCanvas(64, 64), lctx = lightCv.getContext('2d');
 const glowCv = mkCanvas(64, 64), gctx = glowCv.getContext('2d');   // 7.75: capa de brillos de las luces
 const LUZ_M = 16, NOCHE = { M: null, n: 0, t: -1e9, x: 0, y: 0, dk: 0, w: 0, h: 0, c: [], gl: false };
+const CAMZ = { v: 1, up: 0 };   // 8.70: cámara más lejos (v) y más alta (up) mientras alguien enorme está en pantalla
 function resize() {
   const w = innerWidth, h = innerHeight; let s;
   if (w >= h) s = Math.min(h / 216, w / 380); else s = Math.min(w / 240, h / 300);
-  s = Math.max(1, s); VW = Math.round(w / s); VH = Math.round(h / s); const z = nitEsc(); cv.width = VW * z; cv.height = VH * z; ctx.setTransform(z, 0, 0, z, 0, 0); ctx.imageSmoothingEnabled = false;
+  s = Math.max(1, s) / CAMZ.v; VW = Math.round(w / s); VH = Math.round(h / s); const z = nitEsc(); cv.width = VW * z; cv.height = VH * z; ctx.setTransform(z, 0, 0, z, 0, 0); ctx.imageSmoothingEnabled = false;
   lightCv.width = VW + LUZ_M * 2; lightCv.height = VH + LUZ_M * 2; NOCHE.t = -1e9;
 }
 addEventListener('resize', resize);
@@ -134,7 +135,7 @@ function glowSprite(r, col) { r = Math.max(1, Math.round(r)); const k = r + col;
 const LUCI = {}; function luciSprite(r, col, dot, x) { const k = r + col; return LUCI[k] || (LUCI[k] = (() => { const c = mkCanvas(r * 2, r * 2), g = c.getContext('2d'); g.globalAlpha = x; g.drawImage(glowSprite(r, col), 0, 0); g.globalAlpha = 1; g.fillStyle = dot; g.fillRect(r, r, 1, 1); return c; })()); }
 // ---------- camera ----------
 function updateCamera(dt, snap) {
-  const P = G.P, M = G.map; let tx = P.x - VW / 2, ty = P.y - 12 - VH / 2;
+  const P = G.P, M = G.map; let tx = P.x - VW / 2, ty = P.y - 12 - CAMZ.up - VH / 2;
   if (M.dawn && P.dawnCrewJoined && P.dawnHelm?.kind === 'skiff') ty -= Math.max(0, 150 - VH / 2);
   const mw = M.w * 16, mh = M.h * 16;
   tx = mw < VW ? (mw - VW) / 2 : clamp(tx, 0, mw - VW); ty = mh < VH ? (mh - VH) / 2 : clamp(ty, 0, mh - VH);
