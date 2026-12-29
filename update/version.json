@@ -1,14 +1,14 @@
 {
- "build": 489,
- "ver": "8.67",
+ "build": 490,
+ "ver": "8.68",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90760799,
- "sha256": "3499d9c4b5aa84ae9aeb46e2cbef7c55995719d37ae3f03d8a2a6b020d7a8185",
+ "size": 91003397,
+ "sha256": "f1e29a4c1bfd985d59925c8dd38cbbb295c8486c4f0df8d28087217622b49075",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62209055,
- "gzSha256": "efcaa9876c490a48a730e6f28068cd9728155c20c9e7d6aa24f022ef03170aea",
+ "gzSize": 62338983,
+ "gzSha256": "4a6c25b0185a47292178a716b82118e31078511f0dd65d2c5535f59c9e2cd39e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -86,6 +86,11 @@
    "h": "5692571a46530073b8f4a7591a4e1673c854bc8375125c5fd23d97e0af824b23"
   },
   {
+   "f": "enemigos-62c77577c137.pak",
+   "n": 322185,
+   "h": "62c77577c1378445f421028a8a98db4f9c953c0124716fb682a032602bb4dda6"
+  },
+  {
    "f": "enemigos-ccfd237c33ca.pak",
    "n": 2042533,
    "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
@@ -149,16 +154,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🟢 Transmutador, forma nueva: Duplo (nivel 350). Siempre lleva un clon libre que pelea por su cuenta, y «Multiplicarse» añade dos más con la mitad de tu vida y de tu fuerza.",
-   "💥 Duplo agarra un clon, gira con él y lo lanza; pega entre los tres; cambia de sitio con uno. Después aprende la Torre de Duplos, que se lanzan en picado, el Eco sónico y la Estampida.",
-   "🗑 Forma nueva: Tragón (nivel 370). La basura sale a su alrededor mientras lo usas y se va al dejarlo. Se come a un enemigo y lo escupe contra los demás, lanza basura, vomita ácido y eructa veneno.",
-   "⭐ Tragón es la cuarta forma en fuerza y en vida; Duplo, la quinta en fuerza y la tercera en vida. Cada una tiene su maestría de 100 niveles, su entrada y su cinemática."
+   "📖 La historia sigue: Parte VI, «El borde de lo pintado» (nivel 400-500). Lienya va contigo a los tres desiertos a buscar los hilos que dejaron Lima, el Monte Osore y Chihuahua.",
+   "🧵 Parte VII, «El hilo que despierta» (nivel 500-600). Las Tierras Tejidas se acortan, la Hilandera no era lo que contaban y descubres el nombre del Tejedor que te guardó sitio.",
+   "🕳 Mapa nuevo, el Revés del tapiz, y jefe nuevo, el Hueco del Telar (nivel 610), con cuatro ataques propios. Al terminar: el Ojal de Oriel y la Capa de los Tres Hilos.",
+   "👁 Escenas nuevas, 12 recuerdos ilustrados y decisiones con respuesta. Todo en los 7 idiomas.",
+   "✨ Línea del tiempo: 14 capítulos nuevos y, aparte, el Mar de Dawn y el Grand Line contados isla por isla."
   ],
   "en": [
-   "🟢 Transmuter, new form: Duplo (level 350). It always has a free clone that fights on its own, and “Multiply” adds two more with half your health and strength.",
-   "💥 Duplo grabs a clone, spins with it and throws it; strikes as a trio; swaps places with one. Later it learns the Tower of Duplos, which dive at the enemy, the Sonic echo and the Stampede.",
-   "🗑 New form: Glutton (level 370). Trash appears around it while you use it and goes away when you stop. It eats an enemy and spits it at the others, throws trash, vomits acid and burps poison.",
-   "⭐ Glutton is the fourth form in strength and in health; Duplo is fifth in strength and third in health. Each has its own 100-level mastery, entrance and cutscene."
+   "📖 The story goes on: Part VI, “The Edge of the Painted” (level 400-500). Lienya goes with you to the three deserts to find the threads left by Lima, Mount Osore and Chihuahua.",
+   "🧵 Part VII, “The Thread That Wakes” (level 500-600). The Woven Lands are shrinking, the Spinner was not what people said, and you learn the name of the Weaver who kept a place for you.",
+   "🕳 New map, the Back of the Tapestry, and new boss, the Loom's Hollow (level 610), with four attacks of its own. Rewards: Oriel's Eyelet and the Cloak of the Three Threads.",
+   "👁 New scenes, 12 illustrated memories and choices that get an answer. All in the 7 languages.",
+   "✨ Timeline: 14 new chapters and, separately, the Dawn Sea and the Grand Line told island by island."
   ]
  }
 }

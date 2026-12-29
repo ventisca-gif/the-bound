@@ -2,10 +2,11 @@
 // Sin Japón (sus archivos base quedan como motor de Perú, México y España, pero el mapa no se puede abrir), sin One
 // Piece (Mar de Dawn, Grand Line, Skypiea, Puerto del Revés y sus interiores), sin frutas del diablo, Engranaje 2 ni
 // Transmutador. Los archivos quitados están en tools/play/excluir.txt.
-const PLAY_SIN_MAPAS = new Set(['japon', 'jp_osore', 'jp_live_in', 'jp_acuario_in', 'jp_onsen_in', 'jp_nekocafe_in', 'jp_kimono_in', 'jp_comics_in',
+const PLAY_SIN_MAPAS = new Set(['japon', 'jp_live_in', 'jp_acuario_in', 'jp_onsen_in', 'jp_nekocafe_in', 'jp_kimono_in', 'jp_comics_in',
   'dawn', 'grand_line', 'skypiea', 'puerto_reves', 'tortuga', 'alvida_deck', 'marina_deck', 'merry_bajo', 'logue_armeria', 'marina_hq']);
 const PLAY_LUPA_FUERA = /^(jp|japon|dawn|crew|tripul|fruta|frutas|df|tm|transmut|gear|engranaje|logue|merry|alab|jaya|sky|drum|grand|op_|cross|voluntad|haki|shanks|nami|luffy|baratie|conomi|syrup|orange|shells|alvida|infancia|marina)/i;
-function playMapaFuera(M) { return !M || (M.id && (PLAY_SIN_MAPAS.has(M.id) || /^jp_/.test(M.id))); }
+// el Monte Osore sí entra (Parte VI, 8.68): lo abre Lienya, sin pasar por Japón
+function playMapaFuera(M) { return !M || (M.id && (PLAY_SIN_MAPAS.has(M.id) || /^jp_(?!osore)/.test(M.id))); }
 // nunca se entra a un mapa quitado, aunque algo (aeródromo, festival, casa, mapa) intente llevarte
 hookBefore('setMap', M => { if (playMapaFuera(M)) { try { toast(L2('Ese lugar no está en esta versión.', 'That place is not in this version.'), 'warn'); } catch (e) { } return HOOK_SKIP; } });
 hookBefore('goJapan', () => HOOK_SKIP);
@@ -17,7 +18,7 @@ if (typeof GSIS !== 'undefined') for (let i = GSIS.length - 1; i >= 0; i--) if (
 hookBefore('initPlayerRuntime', P => {
   if (!P) return;
   if (!CLASSES[P.cls]) P.cls = 'guerrero';
-  if (PLAY_SIN_MAPAS.has(P.map) || /^jp_/.test(P.map || '')) { P.map = 'world'; P.inside = null; P.x = 0; P.y = 0; P.playMoved = 1; }
+  if (PLAY_SIN_MAPAS.has(P.map) || /^jp_(?!osore)/.test(P.map || '')) { P.map = 'world'; P.inside = null; P.x = 0; P.y = 0; P.playMoved = 1; }
   if (Array.isArray(P.inv)) P.inv = P.inv.filter(s => s && ITEMS[s.id]);
   if (P.equip) for (const k in P.equip) if (P.equip[k] && !ITEMS[P.equip[k].id]) P.equip[k] = null;
   if (P.tEq) for (const k in P.tEq) if (P.tEq[k] && !ITEMS[P.tEq[k]]) P.tEq[k] = null;

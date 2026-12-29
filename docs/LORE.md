@@ -97,6 +97,16 @@ Los jefes de la historia principal no son jefes normales: salen como **Súper je
 8. **Bilingüe.** Todo texto de lore va con `L2('es', 'en')`.
 9. **Cada capítulo nuevo** lleva: entrada en `CRON` al final, su época en `ERAS`, al menos una pista (`CLUES`) o un NPC que lo cuente, y su escena en las cinemáticas. Actualiza este archivo con un resumen de una o dos líneas.
 
+## Partes VI y VII (v8.68, Ventisca): lo que ya es canon
+
+Textos en `tools/dev/historia/parte6.txt`, `parte7.txt` y `extra67.txt` (7 idiomas; `gen.py` los pasa al juego). Crónicas `CH_BORDE` y `CH_OJAL`.
+
+34. **Los cinco sueños del borde (Parte VI, nv. 400-500).** Tras el Lienzo en Blanco, los sueños de Nihil se posan en lugares que la Ventisca pintó de memoria: Castellano de Obsidiana, Desierto de las Lomas, Jardín de Cristal, Monte Osore y Desierto de las Ánimas. No son malos: querían quedarse. **Lienya no es la creadora**: es una vigilante que por fin entra en un sitio terminado, y acompaña al héroe. Los cinco llevaban atado el mismo hilo.
+35. **Oriel, el último Tejedor**, firmó la nota «para quien venga del otro lado». Se partió en cuatro para que Nihil no hallara el hilo vacío: la **luz** (el hilo del jugador), el **nombre** (descosido, dentro del Nudo Ciego), la **voz** (Lys: es ella misma, no un Oriel dormido) y el **hueco** que quedó en el Telar. Oriel no vuelve.
+36. **La Reina Polilla y la Hilandera Muda** eran sueños de Nihil que eligieron ayudar: una remendaba y la otra sujetaba. La Hilandera no es diosa ni Tejedora. Vencerlas fue un error de buena fe y Lino lo reconoce.
+37. **El Hueco del Telar** tiene la forma del jugador y no es malvado: tiene frío. Está en **el Revés del tapiz** (`tj_reves`), al que se entra por una costura de la Hilandería Rota. No se cierra ni muere: se le cose un borde y pasa a ser **un ojal**. Por él se ve a quien mira desde fuera (la persona que juega). **Nihil sigue dormido** (regla 25) y nadie lo despierta aquí.
+38. **La Parte VIII de la línea del tiempo (solo APK)** cuenta el Mar de Dawn y el Grand Line por capítulos, como «mares que alguien del otro lado quiso mucho» vistos por el ojal. Sigue siendo crossover: sin `CRON`, `ERAS` ni pistas, y no cuenta como historia del Vínculo.
+
 ## Historias extra (aparte del lore principal)
 
 Sergio (5.29): «es una historia extra aparte del lore principal de The Bound: la historia de Perú». No forman parte del canon de Nihil, el Telar ni los hilos, y **no** llevan `CRON`, `ERAS`, pistas ni cinemáticas. Cuentan la **historia real** de los lugares que la Ventisca pintó, con fechas verificables. Van en el Libro › **Historias extra** (`CZ_HIST` en `src/6zz9zzzzzzz_cusco.js`, guardado en `P.czH`) y se desbloquean visitando los lugares, con la guía de la Plaza de Armas del Cusco (`cz_guia`), el guardaparque de Machu Picchu (`mp_guardian`) y el oficio de guía de Machu Picchu.
