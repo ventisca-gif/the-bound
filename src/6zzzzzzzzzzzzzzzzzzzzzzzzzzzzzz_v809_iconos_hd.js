@@ -75,7 +75,7 @@ function ihdConvert(p) {
     const [j2, d2] = near(x - 2, y - 3, 2); if (j2 >= 0 && d2 <= 4) { out[i * 4 + 3] = 46; } }
   return out;
 }
-// --- la comida y la percha de la ropa se quedan como están (Sergio: «la comida, sus iconos actuales, eso no cambies»; ropa «los de siempre») ---
+// --- la percha de la ropa se queda («los de siempre»); la comida tiene dibujo propio (8.65: Ventisca quitó la regla de no cambiar sus iconos) ---
 const IHD_FOODK = new Set(['hanger', 'comida', 'food', 'cake', 'coc736', 'ofi', 'crop', 'fruit', 'meat', 'fish', 'bread', 'sv3']);
 const IHD_NOFOOD = new Set(['potion', 'potion2', 'scroll', 'book', 'gem', 'card', 'flag', 'star', 'gel']);
 let IHD_SKIP = null;

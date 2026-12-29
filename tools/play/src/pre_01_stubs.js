@@ -24,11 +24,14 @@ function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
 var BZ;   // 6zzzzzzzz_transmutador_zz_v855_brazalete.js
 var C1;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v855c_castillo.js
+var CL;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862e_clon.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
 var NX;   // 6zzzzzzzz_transmutador_zz_v852_nivel300.js
+var PB;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862c_pruebas.js
 var PK;   // 6zv_update.js
+var PW;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862d_poderes.js
 var TM_FORMS;   // 6zzzzzzzz_transmutador_play.js
 var TM_FORM_IDS;   // 6zzzzzzzz_transmutador_play.js
 var VAP_LV;   // 6zzzr_v581_engranaje2.js

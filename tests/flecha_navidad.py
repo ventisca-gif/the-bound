@@ -16,8 +16,8 @@ with sync_playwright() as p:
     # misión sin sitio fijo (subir de nivel): antes la flecha se iba al portal
     pg.evaluate("()=>{xmS().st=3;window._qd=QUESTS[HQ].obj;QUESTS[HQ].obj=[{t:'level',n:99}]}"); r = esp(); ok('misión sin sitio en el mapa: la flecha no se va al portal', not r['portal'] and not r['ev'], r); pg.evaluate("QUESTS[HQ].obj=_qd")
     # elegirla a mano sí la sigue; elegir la historia la devuelve
-    pg.evaluate("openPanel('quest')"); pg.wait_for_timeout(300); pg.click('[data-xev=xm_story]'); pg.wait_for_timeout(200); pg.click('#xevTrack'); pg.wait_for_timeout(200); h = pg.inner_text('.qflecha'); pg.evaluate("closePanel()"); r = esp(); ok('si la eliges tú, te guía el evento', r['ev'] == 'xm_story' and r['portal'] and r['rojo'] and '🎄' in h, [r, h])
-    pg.evaluate("openPanel('quest')"); pg.wait_for_timeout(300); pg.click('[data-q=%s]' % pg.evaluate('HQ')); pg.wait_for_timeout(200); t = pg.inner_text('#qtrack'); pg.click('#qtrack'); pg.wait_for_timeout(300); h = pg.inner_text('.qflecha')
+    pg.evaluate("openPanel('quest')"); pg.click('#ltMis'); pg.wait_for_timeout(300); pg.click('[data-xev=xm_story]'); pg.wait_for_timeout(200); pg.click('#xevTrack'); pg.wait_for_timeout(200); h = pg.inner_text('.qflecha'); pg.evaluate("closePanel()"); r = esp(); ok('si la eliges tú, te guía el evento', r['ev'] == 'xm_story' and r['portal'] and r['rojo'] and '🎄' in h, [r, h])
+    pg.evaluate("openPanel('quest')"); pg.click('#ltMis'); pg.wait_for_timeout(300); pg.click('[data-q=%s]' % pg.evaluate('HQ')); pg.wait_for_timeout(200); t = pg.inner_text('#qtrack'); pg.click('#qtrack'); pg.wait_for_timeout(300); h = pg.inner_text('.qflecha')
     if out: pg.screenshot(path=out)
     pg.evaluate("closePanel()"); r = esp(); ok('al pulsar Seguir en la historia, vuelve la historia', not r['ev'] and r['cart'] == nom and not r['portal'] and not r['rojo'] and nom in h, [t, r, h])
     # ir al Polo, que te mate Krampus y volver
