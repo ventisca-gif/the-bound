@@ -24,6 +24,7 @@ function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
 var BZ;   // 6zzzzzzzz_transmutador_zz_v855_brazalete.js
 var C1;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v855c_castillo.js
+var CF;   // 6zzzzzzzz_transmutador_zz_v869_adn_cefiro.js
 var CL;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862e_clon.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js

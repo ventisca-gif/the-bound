@@ -1,14 +1,14 @@
 {
- "build": 491,
- "ver": "8.69",
+ "build": 492,
+ "ver": "8.70",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 92014184,
- "sha256": "b2b9fabfab5b9ffe4d87c6e5349190925a4ef53ce63d234bf017e0fa2b3eebe9",
+ "size": 92410152,
+ "sha256": "36b39832cd84183b6baeb16fd36e2d1a9b851e1895c8e2353e9885ab8c0d3b8a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63086747,
- "gzSha256": "5a937f7de5fd8570f212aeaec364a4bd98e524ab66e5346271ef81d4f50ade82",
+ "gzSize": 63309022,
+ "gzSha256": "f50e5b7495d97ed0cfdf2a2c5b44e12378e1b3092d0c933e3e92dceec564826e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -116,9 +116,14 @@
    "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
   },
   {
-   "f": "enemigos-12f61afe9c4a.pak",
-   "n": 1724198,
-   "h": "12f61afe9c4ab669ae2f192c1ecdb78fecd3a024cf682a70d2af57c34cb201a0"
+   "f": "enemigos-0120f8f9526c.pak",
+   "n": 4437586,
+   "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
+  },
+  {
+   "f": "enemigos-460d604b39c1.pak",
+   "n": 4635007,
+   "h": "460d604b39c17e245db6076c6b45b186f6b85bf581ceff66488c3d2218fdbd9e"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -154,18 +159,20 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🕳 Bellwood por debajo: baja a las alcantarillas, recoge bolsas de basura y búscalas en tu inventario. Un 20 % trae de 5 a 10 de ADN de Tragón; con 100 y nivel 340 desbloqueas la forma. Tragón se come los tapones y abre túneles con cofres.",
-   "🚨 Alarmas en la ciudad (robos, fuego, robots, derrumbes y gatos) y fama de héroe: saludos, regalos y tu estatua en la plaza; si rompes la calle, se apartan y ponen carteles.",
-   "🛸 De noche cae una nave en el desierto: cinco salas, cinco formas y ADN estelar. Y una carrera de formas: corre, nada, vuela y trepa.",
-   "💨 Céfiro camina más rápido y tiene un botón con cinco marchas. Atacar las apaga.",
-   "👥 Duplo: ninguna técnica congela ya. Técnica nueva «¡Te tengo!»: sus clones sujetan al enemigo mientras le pega. En Duplo y Tragón, las que se abren por nivel son las que más dañan."
+   "🧬 Fusiones del Transmutador, en su propia página del dial: Volcán (Coloso + Ascua, nivel 347), Ciclón (Céfiro + Circuito, 357), Arrecife (Abisal + Prisma, 367) y Aullido (Lobezno + Espectro, 377). Cada una tiene pasiva, maestría, 4 técnicas y 2 más por nivel.",
+   "⏳ Una fusión empieza durando 30 segundos y dura más con cada nivel de maestría. Con 100, dura mientras quede batería.",
+   "🎬 Cinemática propia para cada fusión: chocan, giran, se encierran en cristal o una posee a la otra. Duplo y Tragón estrenan escenario en la suya.",
+   "🏙 Grandote, el gigante más alto que los edificios, ya se ve en el dial. Es el primero en vida y daño, y todavía no se puede conseguir.",
+   "❤ Todas las formas dan más vida: Grandote la que más y las fusiones justo detrás.",
+   "🔧 Frenar a un enemigo mojado ya no lo congela con Duplo ni con las fusiones. Si otro jugador con Tragón se desconecta, su basura también se va."
   ],
   "en": [
-   "🕳 Bellwood below: go down to the sewers, pick up trash bags and search them in your inventory. 20% hold 5 to 10 Glutton DNA; with 100 and level 340 you unlock the form. Glutton eats the plugs and opens tunnels with chests.",
-   "🚨 City alarms (robberies, fire, robots, collapses and cats) and hero fame: greetings, gifts and your statue in the square; if you wreck the street, people avoid you and put up signs.",
-   "🛸 At night a ship falls in the desert: five rooms, five forms and stellar DNA. And a form race: run, swim, fly and climb.",
-   "💨 Zephyr walks faster and has a button with five gears. Attacking turns them off.",
-   "👥 Duplo: no technique freezes anymore. New technique “Gotcha!”: its clones hold the enemy while it hits. For Duplo and Glutton, the techniques unlocked by level now hit the hardest."
+   "🧬 Transmuter fusions, on their own page of the dial: Volcano (Colossus + Ember, level 347), Cyclone (Zephyr + Circuit, 357), Reef (Abyssal + Prism, 367) and Howler (Wolfling + Specter, 377). Each has a passive, mastery, 4 techniques and 2 more by level.",
+   "⏳ A fusion starts at 30 seconds and lasts longer with each mastery level. At 100, it lasts as long as there is battery.",
+   "🎬 Each fusion has its own cinematic: they clash, spin, get encased in crystal or one possesses the other. Duplo and Glutton get a new stage in theirs.",
+   "🏙 Hugeling, the giant taller than buildings, can already be seen on the dial. It ranks first in health and damage, and cannot be obtained yet.",
+   "❤ Every form gives more health: Hugeling the most, with the fusions right behind.",
+   "🔧 Slowing a wet enemy no longer freezes it with Duplo or the fusions. If another player using Glutton disconnects, the trash goes away too."
   ]
  }
 }

@@ -49,13 +49,13 @@ const tmjPinta = hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   if (!A || !A.h || !A.h.S) return next(c, A, col, row, x, y, w, H); const h = A.h, e = A.own; h.lu = performance.now();
   if (e && WDA.active === e && !WDA.capture) cosAuraWorld(c, A, 0, row, x, y, w, H, e);   // aura cosmética comprada
   if (!h.bm) { tmjLoad(h); c.drawImage(A.img, 0, row * A.fh, A.fw, A.fh, x, y, w, H); return; }
-  const s = w / A.fw, X = x + A.ax * s; let Y = y + A.ay * s;
+  const s0 = w / A.fw, X = x + A.ax * s0; let Y = y + A.ay * s0; const s = h.esc && e && c === ctx ? s0 * h.esc(e) : s0;   // esc: Grandote es más grande que su hoja (8.70)
   if (e && (e.dead || e.anim === 'dead')) { c.save(); c.translate(X, Y - 14 * s); c.rotate(-Math.PI / 2); tmjPut(h, c, 'c_idle_0_0', 0, h.hgt / 2 * s, s); c.restore(); return; }
   const [a, f, fx] = tmjPose(h, e), k = `_${a}_${row}_${f}`, B = !fx && !h.cuatroFx && e && tmjBucle(h, e) ? `_${h.bucle[1]}_${row}_${h.bucle[2] + Math.floor(G.t * 9) % h.bucle[3]}` : null;
   if (h.roca && a !== h.bucle[1] && a !== 'x1' && e && tmjBucle(h, e)) { tmjPut(h, c, `e0_${h.bucle[1]}_${row}_${8 + Math.floor(G.t * 6) % 2}`, X, Y, s); const q = h.S.f.c_vuelo_0_8; Y += (q[5] + q[3]) / 2 * s; }   // 8.52: Ascua ataca sin bajarse de la roca
   if (h.estela && e && c === ctx) tmjEstela(h, e, c, a, row, k, X, Y, s);
   if (fx) tmjPut(h, c, 'e0' + k, X, Y, s); if (B) tmjPut(h, c, 'e0' + B, X, Y, s); tmjPut(h, c, 'c' + k, X, Y, s); if (fx) tmjPut(h, c, 'e1' + k, X, Y, s) || tmjPut(h, c, 'e' + k, X, Y, s); if (B) tmjPut(h, c, 'e1' + B, X, Y, s);
-  if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
+  if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); if (s === s0) tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
 });
 hookAround('tmAtlas', (next, P = G.P) => TMJ[tmFormId(P)] ? tmjAtlas(TMJ[tmFormId(P)], P) : next(P));
 hookAround('battleFrame685', (next, A, ...a) => A && A.h && A.h.S ? null : next(A, ...a));   // las heridas dibujadas congelaban la animación
@@ -70,7 +70,7 @@ hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.at
 const TM_MAESTRIA = { pequena: [5.4, 3.3], insecto: [5.2, 3.3], cefiro: [4.9, 3], ascua: [5.2, 3.1], prisma: [4.8, 3.1], coloso: [5.3, 3.5], astral: [4.9, 3.2], rastreador: [4.9, 3.1], abisal: [5, 3.1], bolido: [4.6, 3], zarzal: [5.2, 3.15], lobezno: [5.4, 3.3], circuito: [4.95, 3.07], espectro: [5.7, 3.5], momia: [5.65, 3.45], franken: [5.2, 3.3], vigia: [5.45, 3.4], duplo: [5.3, 3.3], tragon: [5.35, 3.35] };
 hookAround('tmMastery', (next, P, tech) => { const M = TM_MAESTRIA[tmFormId(P)]; return (M ? 1 + (M[tech ? 0 : 1] - 1) * tmGrowth(P) : next(P, tech)) * tmDesp(P.lv); });   // tmDesp: …_zz_v846b_despertares.js
 // en PvP cada forma lleva su parte sobre PVP_CLS.transmutador (tools/dev/pvp.py lo tiene en cuenta)
-const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.44, ascua: 0.57, cefiro: 0.65, insecto: 0.71, pequena: 0.74, rastreador: 0.62, abisal: 0.45, bolido: 0.37, zarzal: 0.57, lobezno: 0.47, circuito: 0.58, espectro: 0.6, momia: 0.4, franken: 0.44, vigia: 0.42, duplo: 0.42, tragon: 0.42 };
+/* 8.70: baja lo mismo que subió la vida de la forma */ const TM_PVP_FORM = { coloso: 0.4, astral: 0.44, prisma: 0.42, ascua: 0.52, cefiro: 0.59, insecto: 0.65, pequena: 0.66, rastreador: 0.58, abisal: 0.44, bolido: 0.37, zarzal: 0.55, lobezno: 0.47, circuito: 0.58, espectro: 0.57, momia: 0.39, franken: 0.44, vigia: 0.42, duplo: 0.42, tragon: 0.42 };
 function tmPvpMul(form) { return TM_PVP_FORM[form] || 1; }
 hookAround('pvpHit', (next, r, dmg, ...a) => next(r, tmActive(G.P) ? dmg * tmPvpMul(tmFormId(G.P)) : dmg, ...a));
 function tmjAct(P, k, dur, a = 0, n = 0) { const h = TMJ[tmFormId(P)]; P._cb = { k, t0: G.t, dur, a, n: n || h.anims[k] }; P._cbN = ((P._cbN || 0) + 1) % 1000; P.busy = Math.max(P.busy || 0, dur * 0.9); try { netPresence(true); } catch (e) { } }

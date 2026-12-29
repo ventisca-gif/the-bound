@@ -97,7 +97,7 @@ const tgbVa = f => { f.dur = f.t + 0.3; };
 function tgbPaso(e, on) { let S = TGB.get(e); if (!on) { if (S) { S.L.forEach(tgbVa); TGB.delete(e); } return; } const M = G.map; if (S && (S.M !== M || S.L.length && !G.fx.includes(S.L[0]))) { TGB.delete(e); S = null; }
   if (!S) { if (!TMJ.tragon.bm) return tmjLoad(TMJ.tragon); S = { L: [], M, x: e.x, y: e.y, max: e === G.P && !OPT.on ? TGB_MAX : 6 }; TGB.set(e, S); for (let i = 0; i < S.max - 3; i++) { const a = i * 2.4, r = 20 + (i % 3) * 11; tgbPon(S, e, e.x + Math.cos(a) * r, e.y + Math.sin(a) * r * 0.6); } return; }
   if (Math.hypot(e.x - S.x, e.y - S.y) > 24) { S.x = e.x; S.y = e.y; const a = Math.random() * 6.28; tgbPon(S, e, e.x + Math.cos(a) * 17, e.y + Math.sin(a) * 9 + 2); } }
-let tgbT = 0; V33_TICKS.push(dt => { if ((tgbT += dt || 0.016) < 0.1) return; tgbT = 0; const P = G.P; if (!P || !G.map) return; tgbPaso(P, !P.dead && tmpForma('tragon')); for (const r of G.remote.values()) if (r.tmf === 'tragon' || TGB.has(r)) tgbPaso(r, r.tmf === 'tragon' && !r.remove && r.map === G.map.id); });
+let tgbT = 0; V33_TICKS.push(dt => { if ((tgbT += dt || 0.016) < 0.1) return; tgbT = 0; const P = G.P; if (!P || !G.map) return; tgbPaso(P, !P.dead && tmpForma('tragon')); for (const r of G.remote.values()) if (r.tmf === 'tragon' || TGB.has(r)) tgbPaso(r, r.tmf === 'tragon' && !r.remove && r.map === G.map.id); if (TGB.size) { const V = new Set(G.remote.values()); for (const e of [...TGB.keys()]) if (e !== P && !V.has(e)) tgbPaso(e, false); } /* 8.70: también si se desconecta */ });
 
 // ---------- Tragón: lo que lleva en la barriga ----------
 const TG_LLENO = 5, TG_CASILLA = 'tm_tragon_1';
