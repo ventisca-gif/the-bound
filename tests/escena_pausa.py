@@ -10,8 +10,12 @@ CASOS=[('jefe, se salta',JEFE%'ignaroth','xcSkip()'),('jefe, hasta el final',JEF
  ("transformación, cambio de mapa a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'coloso')","setMap(G.world,118*16,152*16,'down')"),
  ("transformación, mueres a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'momia')","P.hp=0;playerDie()"),
  ("transformación, pausa a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'prisma')","G.paused=true;setTimeout(()=>{G.paused=false},400);FIN"),
- ("transformación corta","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','c');tmApply(P,true,'bolido')","")]
-if parte=='tm': CASOS=CASOS[-6:]; parte=''   # solo la cinemática del Transmutador
+ ("transformación corta","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','c');tmApply(P,true,'bolido')",""),
+ ("Hilandera, hasta el final (8.68)","h6Luego(()=>h6Cine([h6Nar('ht5.s1'),h6Nar('ht5.s3')]),0)","FIN"),
+ ("el Hueco, con decisión y cambio de mapa","const R=G.P;P.quests.active.ht8={p:[1]};setMap(makeReves(),RV.at[0]*16+8,(RV.at[1]+6)*16,'up');H6.cola.length=0;h6Cine([h6Nar('ht8.e1'),{say:'P',tx:'',ask:[[h6T('ht8.a1'),[h6Nar('ht8.b1')]],[h6T('ht8.a2'),[h6Nar('ht8.b2')]]]},h6Nar('ht8.e4')])","setMap(G.world,118*16,152*16,'down')"),
+ ("Lys, se salta (8.68)","h6Cine([h6Nar('ht6.s1'),h6Nar('ht6.s2')])","xcSkip()")]
+if parte=='tm': CASOS=CASOS[-9:-3]; parte=''   # solo la cinemática del Transmutador
+if parte=='868': CASOS=CASOS[-3:]; parte=''
 if parte: CASOS=CASOS[int(parte)::2]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg=b.new_page(viewport={'width':900,'height':420}); er=[]; pg.on('pageerror',lambda e:er.append(str(e)[:200])); pg.goto(url)
