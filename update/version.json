@@ -1,14 +1,14 @@
 {
- "build": 485,
- "ver": "8.63",
+ "build": 486,
+ "ver": "8.64",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90416512,
- "sha256": "ca574a9932834fab9470ea02ce70f0ccb67ae616d7f1f838f534920a085943f4",
+ "size": 90456010,
+ "sha256": "7beb4a2c8f76706a64793324676ae7598178a950d48f557afe1c6d77ba6c5305",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62034101,
- "gzSha256": "2864f024546007922360739e1d0ccbadc40f4dc9f17eb099ff76101d22e33375",
+ "gzSize": 62048620,
+ "gzSha256": "7294f06b612b08cc4b4d63995414704490976d66e139bed8332fc00e87184201",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -144,14 +144,20 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⌚ Transmutador: cinemática al transformarte, para todas las formas. Primer plano del Brazalete, media vuelta de cámara mientras cambia tu cuerpo y la cara de tu nueva forma.",
-   "Mientras dura, todo se para y nadie puede hacerte daño. Arriba a la derecha tienes el botón «Saltar».",
-   "Sale completa la primera vez que usas cada forma y después en una versión de un segundo. En Ajustes puedes ponerla siempre completa, siempre corta o quitarla."
+   "🧬 Transmutador: cada una de las 17 formas tiene ahora su propia mutación en la cinemática. En Coloso tu piel se vuelve roja y te salen brazos, en Ascua te prendes, en Insecto te brotan alas… Con fondo, cámara y ataque final propios.",
+   "⭐ Superar la prueba de una forma sube 5 niveles su maestría la primera vez y 1 cada día. Si ya la habías superado, los 5 niveles te llegan al entrar.",
+   "⭐ La barra amarilla de maestría enseña ahora lo que llevas de los 100 niveles.",
+   "💎 Prueba de Prisma rehecha: un círculo verde marca dónde ponerte, el rayo se desvía solo y los cristales se ven siempre. La de Momia ya no se atasca con los dos postes sueltos.",
+   "🎵 Bellwood: «Las piedras que cantan» se mudan del campamento al salar del desierto, con sitio de sobra y su propio suelo.",
+   "🚀 El juego va más fluido en todos los mapas, sobre todo en los teléfonos sencillos."
   ],
   "en": [
-   "⌚ Transmuter: a transformation cutscene for every form. A close-up of the Bracelet, a half turn of the camera while your body changes, and the face of your new form.",
-   "While it plays everything stops and nothing can hurt you. The “Skip” button is at the top right.",
-   "You see it in full the first time you use each form and then as a one-second version. In Settings you can make it always full, always short, or turn it off."
+   "🧬 Transmuter: each of the 17 forms now has its own mutation in the cutscene. As Colossus your skin turns red and you grow extra arms, as Ember you catch fire, as Insect you sprout wings… Each with its own backdrop, camera and final attack.",
+   "⭐ Clearing a form's trial raises its mastery by 5 levels the first time and 1 every day. If you had already cleared it, you get the 5 levels when you log in.",
+   "⭐ The yellow mastery bar now shows how far you are out of the 100 levels.",
+   "💎 Prism's trial remade: a green circle shows where to stand, the beam deflects by itself and the crystals are always in view. Mummy's no longer gets stuck with both posts loose.",
+   "🎵 Bellwood: “The Singing Stones” move from the campsite to the desert salt flat, with plenty of room and their own floor.",
+   "🚀 The game runs more smoothly on every map, especially on basic phones."
   ]
  }
 }

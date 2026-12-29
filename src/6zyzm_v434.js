@@ -109,9 +109,9 @@ XACT.ofi_fire = [L2('Cocinar en la hoguera', 'Cook at the campfire'), 'food', o 
   p.line(8, 25, 22, 20, WOOD[1]); p.line(8, 20, 22, 25, WOOD[2]); p.vl(4, 6, 20, IRON[1]); p.vl(26, 6, 20, IRON[1]); p.hl(4, 6, 23, IRON[2]); p.rect(11, 7, 9, 7, IRON[0]); p.hl(11, 7, 9, IRON[2]); p.rect(12, 8, 7, 2, D('#c8702a'));
   p.outline(D('#1a1010')); return { c: p.canvas(), ax: 15, ay: 28 }; }; }
 // fuego animado encima de la hoguera
-WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.isWorld) return; for (const o of M.objs) { if (o.xact !== 'ofi_fire') continue; const sx = o.px - cx, sy = o.py - cy; if (sx < -20 || sy < -40 || sx > VW + 20 || sy > VH + 20) continue;
+WORLD_DRAW.push((cx, cy) => { const M = G.map; if (!M || !M.isWorld) return; for (const o of objsSi(M, 'fuego', o => o.xact === 'ofi_fire')) { const sx = o.px - cx, sy = o.py - cy; if (sx < -20 || sy < -40 || sx > VW + 20 || sy > VH + 20) continue;
     const t = G.t * 8 + o.tx; for (let k = 0; k < 5; k++) { const h = 6 + ((k * 7 + Math.floor(t)) % 5); ctx.fillStyle = ['#ff4a1a', '#ff8a2a', '#ffd040', '#ff6a1a', '#fff0a0'][k]; ctx.fillRect(Math.round(sx - 5 + k * 2 + Math.sin(t + k) * 0.8), Math.round(sy - 12 - h), 2, h); } } });
-{ const _cl = collectLights; collectLights = function (M, cx, cy, list) { const out = _cl.apply(this, arguments); if (M && M.isWorld && Array.isArray(out)) for (const o of M.objs) if (o.xact === 'ofi_fire') out.push({ x: o.px, y: o.py - 14, r: 70, c: 'rgba(255,150,60,0.55)' }); return out; }; }
+{ const _cl = collectLights; collectLights = function (M, cx, cy, list) { const out = _cl.apply(this, arguments); if (M && M.isWorld && Array.isArray(out)) for (const o of objsSi(M, 'fuego', o => o.xact === 'ofi_fire')) out.push({ x: o.px, y: o.py - 14, r: 70, c: 'rgba(255,150,60,0.55)' }); return out; }; }
 
 // ---------- ventana de cocina ----------
 let PL_TAB = 'cook';

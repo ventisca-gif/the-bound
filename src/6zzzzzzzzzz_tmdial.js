@@ -109,7 +109,7 @@
     pinta(pick); if (typeof scnBoton === 'function') scnBoton(pick); }   // 8.53: botón del escáner (…_v854g_escaner.js)
   const falta = id => !!TM_FORMS[id].adn && !(G.P.tmAdn && G.P.tmAdn[id]);   // aún no tiene su ADN activado
   // 8.51 · maestría de la forma: nivel, barra y lo que suma
-  const mae = id => { const m = tmxInfo(G.P, id); return `<div class="core-mae"><strong>\u2B50 ${L2('Maestría', 'Mastery')} ${m.n}/100</strong><u><i style="width:${Math.round(m.u * 100)}%"></i></u><span>+${tmxPc(m.dmg)} % ${L2('daño', 'damage')} · +${tmxPc(m.hp)} % ${L2('vida', 'HP')}</span></div>`; };
+  const mae = id => { const m = tmxInfo(G.P, id); return `<div class="core-mae"><strong>\u2B50 ${L2('Maestría', 'Mastery')} ${m.n}/100</strong><u><i style="width:${Math.round((m.n + (m.n < 100 ? m.u : 0)) * 10) / 10}%"></i></u><span>+${tmxPc(m.dmg)} % ${L2('daño', 'damage')} · +${tmxPc(m.hp)} % ${L2('vida', 'HP')}</span></div>`; };
   // 8.52 · «Mi set»: arriba las casillas, abajo todas las técnicas de la forma. Tocar una técnica la pone en la casilla elegida; si ya estaba puesta, la quita.
   function pintaSet(pick) { const id = SEC[sec][selected], P = G.P, C = pick.querySelector('.core-set'), L = tmEqDe(P, id), T = tmTodas(id), nom = t => L2(t.n[0], t.n[1]), ico = t => `<img src="${tmIco(id, t.ico)}" alt="">`; cas = Math.min(cas, L.length - 1);
     const d = des === null ? null : T[des], txt = d ? `<b>${nom(d)}</b> · ${d.cd} s${d.lv && P.lv < d.lv ? ` · \uD83D\uDD12 ${L2('Nivel', 'Level')} ${d.lv}` : ''}${d.d ? '<br>' + L2(d.d[0], d.d[1]) : ''}` : L2('Toca una casilla y luego la técnica que quieras. Toca una técnica puesta para quitarla.', 'Tap a slot and then the technique you want. Tap an equipped technique to remove it.');
