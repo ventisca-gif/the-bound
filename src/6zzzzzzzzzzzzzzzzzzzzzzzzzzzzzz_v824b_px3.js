@@ -27,16 +27,16 @@ const px3Bm = async (src, id) => { let u;
 // 8.30: en estas hojas el pie avanzaba apoyado y volvía por el aire (parecía andar hacia atrás): su caminata se pasa al revés.
 // Las hojas horneadas desde la 8.30 llevan `pf: 1` (pies ya corregidos en el taller) y no necesitan esto.
 const PX3_REV = new Set(('ajolote_dorado ajolote_negro ajolote_rosa arana arana_abismo arana_cueva arana_hilo arana_vertigo aranacristal araña_mastil araña_playa cangrejo cangrejo_ancla cangrejo_ermitano cangrejo_g cangrejo_mutante cb_alacran cb_dunas cb_escorpion draco_alado escarabajo_ambar escarabajo_brasa escarabajo_cielo escarabajo_perla escarabajo_reloj escorp_abismo escorp_brasa escorp_rey escorpcristal escorpion hongo_andante ignaroth ix_arana ix_coatl ix_escarabajo kragg lobohielo lobosombra mantis_jade oso reina_aracnida rey_cangrejo rey_grifo_aurion sahrak salamandra salamandra_azul salamandra_ignea salamandra_v sv_arana sv_aranab sv_aranac sv_hongob').split(' ').filter(id => PX3_SRC[id] && !PX3_SRC[id].pf));
-// recorta el cuadro (col, fila del juego) de la hoja en `g`, a escala k; la fila derecha es la izquierda en espejo
-function px3Cell(g, A, col, row, dx, dy, k) { if (col && col < 8 && PX3_REV.has(A.px3)) col = 8 - col; const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
-  if (row === 2) { g.save(); g.translate(dx + w, dy); g.scale(-1, 1); g.drawImage(A.bm, sx, sy, S.w, S.h, 0, 0, w, h); g.restore(); } else g.drawImage(A.bm, sx, sy, S.w, S.h, dx, dy, w, h); }
+// recorta el cuadro (col, fila del juego) de la hoja en `g`, a escala k; la fila derecha es la izquierda en espejo, salvo en las hojas de 4 filas (nr: 4, 8.75), que traen la suya
+function px3Cell(g, A, col, row, dx, dy, k) { if (col && col < 8 && PX3_REV.has(A.px3)) col = 8 - col; const S = PX3_SRC[A.px3], c = S.c || 20, r = (row === 3 ? 2 : row === 0 ? 0 : row === 2 && S.nr === 4 ? 3 : 1) + 3 * Math.floor(col / c), sx = (col % c) * S.w, sy = r * S.h, w = S.w * k, h = S.h * k;
+  if (row === 2 && S.nr !== 4) { g.save(); g.translate(dx + w, dy); g.scale(-1, 1); g.drawImage(A.bm, sx, sy, S.w, S.h, 0, 0, w, h); g.restore(); } else g.drawImage(A.bm, sx, sy, S.w, S.h, dx, dy, w, h); }
 const px3Cv = (w, h) => { const c = mkCanvas(w, h), g = c.getContext('2d', { willReadFrequently: true }) || c.getContext('2d'); g.imageSmoothingEnabled = false; return [c, g]; };
 function px3Frame(A, col, row) { const k = row * 32 + col; let f = A.fr.get(k); if (f) return f; const B = PX3.atl[A.px3];
   if (A !== B) { const o = px3Frame(B, col, row); f = A.tx ? A.tx(o) : o; } else { const S = PX3_SRC[A.px3], [c, g] = px3Cv(S.w, S.h); px3Cell(g, A, col, row, 0, 0, 1); f = c; }
   A.fr.set(k, f); return f; }
 function px3Blit(c, A, col, row, x, y, w, h) { const B = PX3.atl[A.px3]; A.lu = G.t;
   if (!B.bm) { if (A.img && A.img.width) c.drawImage(A.img, 0, 0, A.img.width, A.img.height, x, y, w, h); return; }   // cargando: miniatura quieta
-  if (nitEsc() > 1 && (NIT.on || !OPT.on)) { const f = px3Frame(A, col, row); c.drawImage(f, 0, 0, f.width, f.height, x, y, w, h); return; }
+  if (nitEsc() > 1 && (NIT.on || !OPT.on)) { if (A.esp && col > 7 && col < 15) col = 19 + [1, 1, 2, 3, 4, 5, 6][col - 8]; const f = px3Frame(A, col, row); c.drawImage(f, 0, 0, f.width, f.height, x, y, w, h); return; }
   c.drawImage(A.img, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); }
 hookAround('atlasBlit', (next, c, A, col, row, x, y, w, h) => A && A.px3 ? px3Blit(c, A, col, row, x, y, w, h) : next(c, A, col, row, x, y, w, h));
 hookAround('mobAtlasFor', (next, art) => { if (art) { if (art[0] === 'px3') return px3Atlas(art[1]); const h = art[4] && art[4].hi; if (typeof h === 'string' && h.startsWith('px3:')) return px3Atlas(h.slice(4)); } return next(art); });
