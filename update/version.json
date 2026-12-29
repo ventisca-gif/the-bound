@@ -1,14 +1,14 @@
 {
- "build": 484,
- "ver": "8.62",
- "date": "2026-12-28",
+ "build": 485,
+ "ver": "8.63",
+ "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90399392,
- "sha256": "1061085172298ac3191f0e679e68b8d2705af2e9053c8d60f385bf7a1a234411",
+ "size": 90416512,
+ "sha256": "ca574a9932834fab9470ea02ce70f0ccb67ae616d7f1f838f534920a085943f4",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62027454,
- "gzSha256": "0ccaf24c316801b12d33943119ddb0df9a9a9f03b8c1e7736af4a5a5dd5c5bbd",
+ "gzSize": 62034101,
+ "gzSha256": "2864f024546007922360739e1d0ccbadc40f4dc9f17eb099ff76101d22e33375",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -144,18 +144,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎯 Bellwood: nuevo Centro de pruebas junto al bosque. Una prueba para cada una de las dieciséis formas del Brazalete que tengas desbloqueadas, con premio la primera vez y otro cada día.",
-   "💀 Tu clon con Brazalete (desde nivel 60, para todas las clases): tiene tu nivel y se adapta a tu equipo y a tus despertares. Responde a tu forma con la que cree mejor y, con poca vida, usa Noctorius, una forma que solo tiene él, con cuatro habilidades propias.",
-   "⏳ En esa pelea, cuando alguien usa una forma, el clon y sus ataques van a cámara lenta un momento. También online.",
-   "✨ Cada forma del Brazalete entra a su manera: Coloso cae y agrieta el suelo, la Momia sale de su sarcófago, Espectro sube por un portal… Con un efecto propio cada 15 segundos.",
-   "🌊 Poderes en la calle de Bellwood: Céfiro corre sobre el agua, Coloso aparta rocas, Ascua quema zarzas y la forma pequeña baja por huecos. Hay quince cofres escondidos, marcados en el mapa."
+   "⌚ Transmutador: cinemática al transformarte, para todas las formas. Primer plano del Brazalete, media vuelta de cámara mientras cambia tu cuerpo y la cara de tu nueva forma.",
+   "Mientras dura, todo se para y nadie puede hacerte daño. Arriba a la derecha tienes el botón «Saltar».",
+   "Sale completa la primera vez que usas cada forma y después en una versión de un segundo. En Ajustes puedes ponerla siempre completa, siempre corta o quitarla."
   ],
   "en": [
-   "🎯 Bellwood: new Trial Center next to the forest. One trial for each of the sixteen Bracelet forms you have unlocked, with a first-time prize and another one every day.",
-   "💀 Your clone with a Bracelet (from level 60, for every class): it has your level and adapts to your gear and awakenings. It answers your form with the one it thinks is best and, at low health, uses Noctorius, a form only it has, with four abilities of its own.",
-   "⏳ In that fight, when someone uses a form, the clone and its attacks go in slow motion for a moment. Online too.",
-   "✨ Each Bracelet form now has its own entrance: Colossus lands and cracks the ground, the Mummy rises from its sarcophagus, Specter comes up through a portal… With its own effect every 15 seconds.",
-   "🌊 Powers around Bellwood: Zephyr runs on water, Colossus pushes boulders, Ember burns brambles and the small form goes down holes. There are fifteen hidden chests, marked on the map."
+   "⌚ Transmuter: a transformation cutscene for every form. A close-up of the Bracelet, a half turn of the camera while your body changes, and the face of your new form.",
+   "While it plays everything stops and nothing can hurt you. The “Skip” button is at the top right.",
+   "You see it in full the first time you use each form and then as a one-second version. In Settings you can make it always full, always short, or turn it off."
   ]
  }
 }
