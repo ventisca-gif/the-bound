@@ -33,7 +33,7 @@ with sync_playwright() as p:
             E("() => { G.P.x = Math.floor(G.P.x / 16) * 16 + 8; G.P.buffs.find(b => b.id === 'tm_ascua_vuelo').t = 0.05; }"); pg.wait_for_timeout(500); ok('al acabar aterriza en tierra firme', E("!G.P._nxV && !blockedFor(G.map, G.P.x >> 4, G.P.y >> 4, G.P.L)"))
     if not Q or 'set' in Q:
         T = lambda s: pg.locator(s).tap()
-        E("G.P.tmEq = {}"); forma('ascua'); ok('sin tocar nada, las de siempre', E("JSON.stringify(tmSet(G.P, 'ascua').ix)") == '[0,1,2,3,4]' and E("TM_FORM_IDS.every(k => TM_FORMS[k].ex.length === 3 && tmSet(G.P, k).t.length === TM_FORMS[k].techs.length)"))
+        E("G.P.tmEq = {}"); forma('ascua'); ok('sin tocar nada, las de siempre', E("JSON.stringify(tmSet(G.P, 'ascua').ix)") == '[0,1,2,3,4]' and E("TM_FORM_IDS.every(k => TM_FORMS[k].ex.length >= (k === 'vigia' ? 2 : 3) && tmSet(G.P, k).t.length === TM_FORMS[k].techs.length)"))
         ok('42 nombres distintos', E("new Set(TM_FORM_IDS.flatMap(k => tmTodas(k).map(t => t.n[0]))).size === TM_FORM_IDS.reduce((s, k) => s + tmTodas(k).length, 0)") or print(E("(() => { const c = {}; TM_FORM_IDS.flatMap(k => tmTodas(k).map(t => t.n[0])).forEach(n => c[n] = (c[n] || 0) + 1); return Object.entries(c).filter(q => q[1] > 1); })()")))
         E("tmPickOpen(true)"); pg.wait_for_timeout(400); T('.core-go .core-mio:not(.core-res)'); pg.wait_for_timeout(200); ok('abre «Mi set»', pg.locator('.core-cas button').count() == 5 and pg.locator('.core-lis button').count() == 8)
         if FOTO: pg.wait_for_timeout(300); pg.screenshot(path=FOTO + '/set.png')

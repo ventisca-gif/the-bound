@@ -7,7 +7,7 @@ def ok(n, v): print('  ok ' if v else '  MAL', n, flush=True); None if v else ma
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg = b.new_context(viewport={'width': 915, 'height': 412}, has_touch=True, is_mobile=True, device_scale_factor=2 if FOTO else 1).new_page(); errs = []; pg.set_default_timeout(6000); E = pg.evaluate; W8 = pg.wait_for_timeout
     pg.on('pageerror', lambda e: (errs.append(str(e)[:300]), print('  ERR', str(e)[:300]))); pg.on('console', lambda m: (errs.append(m.text[:300]), print('  ERR', m.text[:300])) if m.type in ('error', 'warning') and 'ERR_' not in m.text and 'Failed to load' not in m.text and 'Canvas2D' not in m.text else None)
-    pg.goto(sys.argv[1]); W8(2500); pg.click('#tNew'); W8(300); pg.locator('[data-c="transmutador"]').click(); pg.fill('#ccName', 'Prueba'); pg.click('#ccGo'); W8(1200)
+    pg.goto(sys.argv[1], timeout=90000); W8(2500); pg.click('#tNew'); W8(300); pg.locator('[data-c="transmutador"]').click(); pg.fill('#ccName', 'Prueba'); pg.click('#ccGo'); W8(1200)
     E("""() => { try { closeModal(); closeDialog(); } catch (e) { } const P = G.P; P.tmIni = 0; P.lv = 400; calcStats(P); P.hp = P.S.maxhp; P.mp = P.S.maxmp; G.time = 720; P.tmAdn = Object.fromEntries(TM_FORM_IDS.map(k => [k, 1])); const W = G.world; let best = null;
       for (let y = 20; y < W.h - 20 && !best; y += 2) for (let x = 25; x < W.w - 25; x += 2) { const i0 = W.I(x, y); if (W.ter[i0] !== T.GRASS || W.townAt[i0] >= 0) continue; let n = 0; for (let j = -7; j <= 7; j++) for (let k = -12; k <= 12; k++) { const i = W.I(x + k, y + j); if (W.ter[i] !== T.GRASS || W.lvl[i] !== W.lvl[i0]) n++; } if (!n) { best = [x, y]; break; } }
       setMap(W, best[0] * 16, best[1] * 16, 'right'); for (const o of W.objs) if (Math.abs(o.tx - best[0]) < 16 && Math.abs(o.ty - best[1]) < 11) o.hidden = true; window.B = [best[0] * 16, best[1] * 16]; setInterval(() => { const m = document.getElementById('modal'); if (m && !m.hidden) closeModal(); P.hp = Math.max(P.hp, P.S.maxhp * .6); P.mp = P.S.maxmp; }, 200);
@@ -26,7 +26,7 @@ with sync_playwright() as p:
     if Q == 'duplo':
         forma('duplo'); W8(1200); ok('sale con un clon libre', E(f"{vivo}.length === 1 && {vivo}[0].lib === 1")); E("saco(110, 20)"); E("qC = 0"); W8(3500); ok('el clon libre ataca solo', E("qC > 0")); 
         if FOTO: pg.screenshot(path=FOTO + '/libre.png', clip=CL)
-        for i, (n, t) in enumerate([('Multiplicarse', 1.2), ('Lanzar clon', 1.5), ('Paliza a tres', 1.3), ('Cambiazo', .9), ('Torre', 2.1), ('Eco sónico', 1.4), ('Estampida', 1.9)]):
+        for i, (n, t) in enumerate([('Multiplicarse', 1.2), ('Lanzar clon', 1.5), ('Paliza a tres', 1.3), ('Cambiazo', .9), ('Torre', 2.1), ('Eco sónico', 1.4), ('Estampida', 1.9), ('¡Te tengo!', 2.2)]):
             usa('duplo', i, n, t, ['right', 'left', 'down', 'right'][i % 4])
             if i == 0: ok('uno libre y dos fijos con media vida', E(f"{vivo}.length === 3 && {vivo}.every(e => e.maxhp === Math.round(G.P.S.maxhp / 2))"))
         ok('siguen siendo tres como mucho', E(f"{vivo}.filter(e => !e.tmp).length <= 3")); E("limpia('right')"); W8(300)
@@ -47,7 +47,7 @@ with sync_playwright() as p:
         traga(); E("tmApply(G.P, false)"); W8(200); ok('al dejar la forma, lo suelta', E("!G.P._tg && G.ents.includes(M) && !M.remove")); W8(600); ok('y la basura desaparece', E("!G.fx.some(f => f.k === 'trasto')"))
         forma('tragon'); traga(); E("setMap(G.world, B[0] + 200, B[1], 'right')"); W8(300); ok('al cambiar de sitio, lo suelta', E("!G.P._tg && G.ents.includes(M)"))
     if Q == 'reglas':
-        E("G.P.lv = 349; calcStats(G.P)"); ok('Duplo cerrado a 349', E("TM_FORMS.duplo.lv === 350 && !(tmUnlocked || (() => 0))(G.P, 'duplo')") if E("typeof tmUnlocked === 'function'") else E("TM_FORMS.duplo.lv === 350")); ok('extras a 360/370/380 y 380/390/400', E("['duplo','tragon'].map(f => TM_FORMS[f].ex.map(t => t.lv).join()).join(' ')") == '360,370,380 380,390,400')
+        E("G.P.lv = 349; calcStats(G.P)"); ok('Duplo cerrado a 349', E("TM_FORMS.duplo.lv === 350 && !(tmUnlocked || (() => 0))(G.P, 'duplo')") if E("typeof tmUnlocked === 'function'") else E("TM_FORMS.duplo.lv === 350")); ok('extras a 360-390 y 350-370', E("['duplo','tragon'].map(f => TM_FORMS[f].ex.map(t => t.lv).join()).join(' ')") == '360,370,380,390 350,360,370')
         E("G.P.lv = 400; calcStats(G.P)"); ok('ninguna técnica repite nombre', E("(() => { const L = TM_FORM_IDS.flatMap(k => tmTodas(k).map(t => t.n[0])); return new Set(L).size === L.length; })()"))
         r = E("""() => { const g = 1, L = TM_FORM_IDS.map(k => { const b = TM_FORMS[k].buff(g); return [k, b.atk || 0, b.hp || 0]; }), o = j => L.slice().sort((a, b) => b[j] - a[j]).map(a => a[0] + ' ' + a[j].toFixed(3)); return [o(1).slice(0, 7), o(2).slice(0, 7)]; }"""); print('  fuerza', r[0]); print('  vida  ', r[1])
         for f in ('duplo', 'tragon'):

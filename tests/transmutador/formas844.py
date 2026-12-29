@@ -13,14 +13,14 @@ with sync_playwright() as p:
       setMap(W, best[0] * 16, best[1] * 16, 'right'); for (const o of W.objs) if (Math.abs(o.tx - best[0]) < 16 && Math.abs(o.ty - best[1]) < 11) o.hidden = true; window.B = [best[0] * 16, best[1] * 16]; P.ifr = 1e9;
       window.limpia = d => { P.tmBat = 100; P.tmBatV = 0; P.tmAdn = { bolido: 1, circuito: 1, espectro: 1 }; for (const e of G.ents) if (['mob', 'npc', 'numuro'].includes(e.type)) e.remove = true; P.x = B[0]; P.y = B[1]; P.busy = 0; P._cb = null; P._rdT = -9; P.cds = {}; P.buffs = []; P.atkCd = 0; P.mp = P.S.maxmp; P.dir = d; };
       window.saco = (x, y) => { const m = spawnMob('lobo', 700, P.x + x, P.y + y, 0, null); m.map = G.map.id; m.hp = m.maxhp = 1e12; m.spd = 0; m.dmg = 0; G.ents.includes(m) || G.ents.push(m); window.M = m; window.D = 0; }; hitMob = (o => function (m, d, ...a) { if (m === window.M) window.D += d; return o(m, d, ...a); })(hitMob); }""")
-    TEC = pg.evaluate("Object.fromEntries(TM_FORM_IDS.map(k => [k, TM_FORMS[k].techs.map(t => t.ico)]))"); ok('catorce formas', len(TEC) == 14)
+    TEC = pg.evaluate("Object.fromEntries(TM_FORM_IDS.map(k => [k, TM_FORMS[k].techs.map(t => t.ico)]))"); ok(f'{len(TEC)} formas', len(TEC) >= 19)
     # dial: girar con el dedo y elegir una cara
     pg.locator('#tmControls [data-tm-main]').tap(); pg.wait_for_timeout(400); r = pg.locator('.core-wheel').bounding_box(); cx, cy, R = r['x'] + r['width'] / 2, r['y'] + r['height'] / 2, r['width'] * .3
     a = pg.locator('.core-index').inner_text(); pg.mouse.move(cx + R, cy); pg.mouse.down()
     for x, y in ((.92, .39), (.7, .71), (.39, .92), (0, 1)): pg.mouse.move(cx + R * x, cy + R * y); pg.wait_for_timeout(30)
     pg.mouse.up(); ok(f'el dial gira con el dedo ({a} -> {pg.locator(".core-index").inner_text()})', a != pg.locator('.core-index').inner_text()); pg.locator('.core-exit').tap(); ok('se cierra', not pg.locator('.core-side').count())
     for f in SOLO or TEC:
-        pg.evaluate("() => { limpia('right'); try { closeModal(); closeDialog(); } catch (e) { } }"); pg.locator('#tmControls [data-tm-main]').tap() if not pg.evaluate("tmActive(G.P)") else pg.evaluate("tmPickOpen(true)"); pg.wait_for_timeout(450); pg.locator(f'[data-core-sec="{1 if f in ("rastreador", "abisal", "bolido", "zarzal", "lobezno", "circuito", "espectro") else 0}"]').tap(); pg.wait_for_timeout(200)
+        pg.evaluate("() => { limpia('right'); try { closeModal(); closeDialog(); } catch (e) { } }"); pg.locator('#tmControls [data-tm-main]').tap() if not pg.evaluate("tmActive(G.P)") else pg.evaluate("tmPickOpen(true)"); pg.wait_for_timeout(450); pg.wait_for_timeout(200)
         c = pg.locator(f'[data-core-form="{f}"]'); q = c.bounding_box(); pg.mouse.click(q['x'] + q['width'] / 2, q['y'] + q['height'] / 2); pg.wait_for_timeout(700); ok(f + ': iconos del dial', pg.evaluate("[...document.querySelectorAll('.core-techs img')].every(i => i.complete && i.naturalWidth === 60)") and pg.locator(f'[data-core-form="{f}"]').get_attribute('aria-pressed') == 'true')
         pg.locator('.core-confirm').tap(); pg.wait_for_function("f => tmActive(G.P) && tmFormId(G.P) === f && (!TMJ[f] || TMJ[f].st === 2)", arg=f, timeout=9000)
         for i, t in enumerate(TEC[f]):

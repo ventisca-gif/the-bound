@@ -79,7 +79,7 @@ const TM_FORMS = {
   },
   cefiro: {
     n: ['Céfiro', 'Zephyr'], role: ['Velocidad extrema', 'Extreme speed'], gem: ['#1a6ab8', '#a8ecff'], col: '#4ab8f4',
-    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(1.05, 1.40, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
+    buff: g => ({ atk: tmLerp(0.05, 0.18, g), def: tmLerp(0, 0.06, g), hp: tmLerp(0.07, 0.20, g), spd: tmLerp(1.25, 1.62, g), aspd: tmLerp(0.15, 0.35, g), crit: tmLerp(3, 8, g) }), armor: 0.1,
     punch: 0.66,
     techs: [
       { n: ['Embestida veloz', 'Swift charge'], ico: 'embestida', cd: 4, mp: 0.05, m: 3.3, sim: { k: 'dash', hits: 1 }, run: c => c.extra('nu_embestida') },
@@ -284,7 +284,7 @@ const TM_FORMS = {
   },
   // 8.67: traga y escupe. Ventisca: «top 4 en fuerza y vida»
   tragon: {
-    n: ['Tragón', 'Glutton'], role: ['Traga y escupe', 'Swallows and spits'], gem: ['#16300a', '#cdf088'], col: '#8cc832', lv: 370,
+    n: ['Tragón', 'Glutton'], role: ['Traga y escupe', 'Swallows and spits'], gem: ['#16300a', '#cdf088'], col: '#8cc832', lv: 340, adn: 'adn_tragon',
     pas: [['Estómago sin fondo', 'Bottomless stomach'], ['se come uno de cada cuatro disparos que le lanzan y recupera vida; los enemigos que caen cerca también lo alimentan.', 'it eats one in four shots fired at it and recovers health; enemies that fall nearby feed it too.']],
     buff: g => ({ atk: tmLerp(0.115, 0.31, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.375, 0.555, g), spd: -0.02 }), armor: 0.262,
     punch: 1.08,
