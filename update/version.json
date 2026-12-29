@@ -1,14 +1,14 @@
 {
- "build": 499,
- "ver": "8.77",
- "date": "2026-12-29",
+ "build": 500,
+ "ver": "8.78",
+ "date": "2026-12-30",
  "file": "thebound.html",
- "size": 95748920,
- "sha256": "48463c1b1acbf8950083259996a17c048a689c448cf94c2b2ca97f5104ba829b",
+ "size": 95749223,
+ "sha256": "ba188c21a962963c06387c271a614ee088c241bfd66ec15a8db28718d0a94c82",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 65665333,
- "gzSha256": "afdbdf9dd7c35ec1e1a69f56782ae995467c9c01b8a4efe1b4dd9c9fc5c29c24",
+ "gzSize": 65665377,
+ "gzSha256": "6faf12f7a1570bd9b1dc736ffa0aa2a003a6e9d5cfe0c886ee343e94b6071884",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -189,14 +189,10 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "👾 Los Huéspedes son ahora los enemigos de la calle en Bellwood: van de cuatro en cuatro, más de noche, y son solo un poco más altos que tu personaje. Pegan, escupen baba y saltan encima.",
-   "👑 El Tirano es ahora un jefe único, más grande, en el campo al sur del aeropuerto. Tres ataques nuevos (rayo triple por los ojos, grietas en el suelo y embestida) y una furia con rayos en cruz.",
-   "🎁 Los dos siguen soltando su armadura, su ropa y sus brazos. El Tirano estrena accesorio: Ojos del Tirano."
+   "👑 El Tirano, el jefe de Bellwood, sube a nivel 160 y aparece desde tu nivel 100. Su armadura, su ropa y sus brazos siguen siendo de nivel 120."
   ],
   "en": [
-   "👾 Hosts are now the street enemies of Bellwood: they come in fours, more at night, and are only a bit taller than your character. They punch, spit slime and leap on you.",
-   "👑 The Tyrant is now a single, bigger boss in the field south of the airport. Three new attacks (triple eye beam, cracks in the ground and a charge) and a fury with crossed beams.",
-   "🎁 Both still drop their armor, clothes and arms. The Tyrant gets a new accessory: Tyrant's Eyes."
+   "👑 The Tyrant, the Bellwood boss, rises to level 160 and appears from your level 100. Its armor, clothes and arms are still level 120."
   ]
  }
 }
