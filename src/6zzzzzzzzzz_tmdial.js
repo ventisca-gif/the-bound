@@ -25,6 +25,7 @@
     .core-stats{display:grid;grid-template-columns:auto 1fr auto;gap:1cqh 8px;align-items:center;font-size:clamp(8px,3.4cqh,13px);color:#c4d8b4}
     .core-stats u{display:flex;gap:2px;text-decoration:none}.core-stats u i{flex:1;height:clamp(5px,2.2cqh,9px);background:#070a08;box-shadow:inset 0 0 0 1px #34482a}
     .core-stats u i.on{background:linear-gradient(#ffffff66,transparent 45%),var(--ink);box-shadow:inset 0 0 0 1px #070a08}
+    .core-stats u i.on.top{background:linear-gradient(#ffd0c0aa,transparent 40%),linear-gradient(#ff5a48,#c01018);box-shadow:inset 0 0 0 1px #3a0408,0 0 4px #ff3a2ccc}.core-stats em s{text-decoration:none;color:#ff7a68;font-weight:bold}
     .core-stats em{font-style:normal;color:#c8ff6a;min-width:3.4em;text-align:right}
     .core-techs{display:flex;gap:1.2cqw}.core-techs span{flex:1 1 0;min-width:0;text-align:center;font-size:clamp(7px,min(2.75cqh,1.36cqw),11px);line-height:1.1;color:#dcecc8}
     .core-techs img{display:block;margin:0 auto 3px;width:min(100%,clamp(28px,12.6cqh,48px));image-rendering:pixelated}
@@ -69,8 +70,8 @@
     @media (prefers-reduced-motion:reduce){.core-spin,.core-node{transition:none}}
   `;
   document.head.append(style);
-  // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 8 (7 en adelante: fusiones y Grandote, 8.70)
-  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5], circuito: [5, 6], espectro: [4, 3], momia: [5, 4], franken: [6, 5], vigia: [6, 5], duplo: [5, 6], tragon: [6, 5], volcan: [7, 6], ciclon: [7, 6], arrecife: [6, 7], aullido: [7, 6], grandote: [8, 8] }, N = 8;
+  // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 8 (7 en adelante: fusiones y Grandote, 8.70); más de 8, otro nivel de fuerza (barras rojas, 8.73)
+  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5], circuito: [5, 6], espectro: [4, 3], momia: [5, 4], franken: [6, 5], vigia: [6, 5], duplo: [5, 6], tragon: [6, 5], volcan: [7, 6], ciclon: [7, 6], arrecife: [6, 7], aullido: [7, 6], geoda: [9, 8], fumarola: [10, 7], avispon: [11, 7], grandote: [12, 8] }, N = 8;   // 8.73: el daño que pasa de 8 se pinta en rojo encima de las mismas ocho barras
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -88,7 +89,7 @@
   async function calienta() { if (cal) return; cal = 1; try { for (const id of ['', ...TM_FORM_IDS]) { if (!G.P || G.P.cls !== 'transmutador') break; if (id) await decod(id); await new Promise(libre); if (!G.P) break; if (!id) tmReloj(376, true); else { if (listo(id)) retrato(id); await new Promise(libre); for (const t of tmTodas(id)) { tmIco(id, t.ico); await new Promise(libre); } } } } catch (e) { errOnce('dial', e); } cal = 0; }
   window.tmDialPrepara = () => setTimeout(() => { if (G.P && G.P.cls === 'transmutador') calienta(); }, 1200);   // al aparecer sus botones (transmutador_play)
   // cara de cada forma: [centro x, arriba y, lado] en fracciones del retrato
-  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5], circuito: [.5, .0, .5], espectro: [.5, .0, .46], momia: [.5, .0, .36], franken: [.5, .0, .42], vigia: [.5, .13, .4], duplo: [.5, .06, .5], tragon: [.5, .0, .52], volcan: [.5, .0, .46], ciclon: [.5, .0, .46], arrecife: [.5, .02, .46], aullido: [.5, .0, .46], grandote: [.5, .0, .34] };
+  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5], circuito: [.5, .0, .5], espectro: [.5, .0, .46], momia: [.5, .0, .36], franken: [.5, .0, .42], vigia: [.5, .13, .4], duplo: [.5, .06, .5], tragon: [.5, .0, .52], volcan: [.5, .0, .46], ciclon: [.5, .0, .46], arrecife: [.5, .02, .46], aullido: [.5, .0, .46], grandote: [.5, .0, .34], geoda: [.5, .0, .5], fumarola: [.5, .12, .42], avispon: [.5, .14, .34] };
   // 8.54: todas en una sola página. Hasta 18 en un aro; con más, en zigzag en dos aros. Las que piden nivel van detrás, de menor a mayor.
   // 8.56: segunda página para lo que viene después de Frankenstein (el botón 1/2 la cambia)
   // 8.70: las fusiones tienen página propia; lo que aún no se consigue (Vigía, Grandote) va en la última
@@ -146,8 +147,8 @@
     clearTimeout(ant); ant = setTimeout(() => { if (pick.firstChild && TMJ[id] && !tmLocked(G.P, id)) { TMJ[id].lu = performance.now(); tmjLoad(TMJ[id]); } }, 200);   // su hoja se carga mientras la miras: al pulsar Transformar ya está
     const bloq = tmLocked(G.P, id); $q('.core-portrait').classList.toggle('bloq', bloq);
     $q('.core-index').textContent = `${selected + 1} / ${ids.length}`; $q('.core-pas').innerHTML = falta(id) ? `<b>${L2('Cómo se consigue', 'How to get it')}:</b> ${tmAdnComo(id)}` : F.pas ? `<b>${L2('Pasiva', 'Passive')} · ${L2(F.pas[0][0], F.pas[0][1])}:</b> ${L2(F.pas[1][0], F.pas[1][1])}` : ''; $q('.core-info').innerHTML = `<b>${tmFormName(id)}${falta(id) ? `<i>\uD83D\uDD12 ${tmAdnTxt(id)}</i>` : F.lv && !(F.adn && !bloq) ? `<i>${bloq ? '\uD83D\uDD12 ' : ''}${L2('Nivel', 'Level')} ${F.lv}</i>` : ''}</b><small>${L2(F.role[0], F.role[1])}</small>${mae(id)}`;
-    const fila = (t, v, x) => `<span>${t}</span><u>${Array.from({ length: N }, (_, i) => `<i${i < v ? ' class="on"' : ''}></i>`).join('')}</u><em>${x}</em>`;
-    $q('.core-stats').innerHTML = fila(L2('Daño', 'Damage'), NOTA[id][0], '') + fila(L2('Aguante', 'Toughness'), NOTA[id][1], pc(B.hp) + ' ' + L2('vida', 'HP')) + fila(L2('Velocidad', 'Speed'), clamp(Math.round(2 + (B.spd || 0) * (B.spd > .45 ? 4 : 9)), 1, N), B.spd ? pc(B.spd) : L2('normal', 'normal'));
+    const fila = (t, v, x) => `<span>${t}</span><u>${Array.from({ length: N }, (_, i) => `<i${i < v ? ` class="on${i < v - N ? ' top' : ''}"` : ''}></i>`).join('')}</u><em>${x}</em>`;
+    $q('.core-stats').innerHTML = fila(L2('Daño', 'Damage'), NOTA[id][0], NOTA[id][0] > N ? `<s>+${NOTA[id][0] - N}</s>` : '') + fila(L2('Aguante', 'Toughness'), NOTA[id][1], pc(B.hp) + ' ' + L2('vida', 'HP')) + fila(L2('Velocidad', 'Speed'), clamp(Math.round(2 + (B.spd || 0) * (B.spd > .45 ? 4 : 9)), 1, N), B.spd ? pc(B.spd) : L2('normal', 'normal'));
     $q('.core-techs').innerHTML = tmEqDe(G.P, id).map(i => tmTodas(id)[i]).filter(Boolean).map(t => `<span><img src="${tmIco(id, t.ico)}" alt="">${L2(t.n[0], t.n[1])}</span>`).join('');
     $q('.core-confirm').disabled = bloq; $q('.core-confirm').textContent = bloq ? (falta(id) ? tmAdnTxt(id) : F.fus && G.P.lv >= F.lv ? L2('Te falta', 'You are missing') + ': ' + F.fus.filter(q => tmLocked(G.P, q)).map(tmFormName).join(' + ') : L2('Necesitas nivel', 'You need level') + ' ' + F.lv) : tmActive(G.P) && tmFormId(G.P) === id ? L2('Ya la llevas', 'Already active') : L2('Transformar', 'Transform'); }
   hookAround('tmPickOpen', (_next, open) => openDial(open));

@@ -180,6 +180,7 @@
 # 8.69: alcantarillas, alarmas, fama, nave y carrera de Bellwood; Grandote y fusiones (solo APK)
 *_v869*
 *_v870*
+*_v873a_*
 # 8.72 · «La señal del Brazalete», Omninivel y Zhorak (solo Transmutador)
 *_v872*
 *_v824a_px3_data_oyente.js
