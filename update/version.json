@@ -1,14 +1,14 @@
 {
- "build": 496,
- "ver": "8.74",
+ "build": 497,
+ "ver": "8.75",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 93179444,
- "sha256": "bfd729e9f0725a1babdb985aac82657a245a3826000c49cb0e6fc2331129667e",
+ "size": 93340900,
+ "sha256": "1767dab83aa9538a194ccfec8ea0e38d554c8e095ceda95dacd1d365f7e85f77",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63766064,
- "gzSha256": "6d2787f0d65998230c24ffb50ccddf9ed5d5c8ddcbbe5d2d39a813ceb1bf1c96",
+ "gzSize": 63863371,
+ "gzSha256": "c2e369d74cca6631cbb75f64a6a9784cee0f6cd59621a84eba77f6779b610ebc",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -84,6 +84,26 @@
    "f": "enemigos-5692571a4653.pak",
    "n": 797696,
    "h": "5692571a46530073b8f4a7591a4e1673c854bc8375125c5fd23d97e0af824b23"
+  },
+  {
+   "f": "enemigos-c70c20a68a66.pak",
+   "n": 193555,
+   "h": "c70c20a68a663c3dc0f2575e9bd4606d296541bf0d771d02ccdb0f48698f0299"
+  },
+  {
+   "f": "enemigos-f8b34bb38e71.pak",
+   "n": 464279,
+   "h": "f8b34bb38e71115e2cf8884cca0e8e965e184055e9eccd0f29623f9b78b94cbd"
+  },
+  {
+   "f": "enemigos-f3f10d16fdaa.pak",
+   "n": 317638,
+   "h": "f3f10d16fdaa48871f498f91e6353a3c1ef41ca07b7de684eb4de3d276434b70"
+  },
+  {
+   "f": "enemigos-52c986090a2b.pak",
+   "n": 163156,
+   "h": "52c986090a2bd9d8886268b25d692dcb63611df8e5f90be14ca9af675f14549b"
   },
   {
    "f": "enemigos-62c77577c137.pak",
@@ -169,16 +189,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "☄️ Meteoro, fusión nueva del Transmutador (Bólido + Ascua, nivel 450): la forma que más resiste de todas, la tercera con más vida y de las más fuertes. Con cinemática de fusión, entrada y pasiva propias.",
-   "🔥 Tres técnicas (Rodada de fuego, Caída del meteoro y Columnas de magma) y tres más a los niveles 460, 470 y 480: Lluvia de meteoros, Rebote ardiente e Impacto final.",
-   "🟠 Casilla nueva de modo bola: tócala para rodar más rápido, aguantar más, arrollar enemigos y dejar llamas; tócala otra vez para ponerte de pie.",
-   "🧬 El dial ahora tiene todas las formas juntas y un botón «Fusiones» que enseña las ocho fusiones con la misma información."
+   "👾 Tiranos en Bellwood: enemigos nuevos (nivel 120) que van en grupos de 3 o 4 por la ciudad, más de noche. Rayo rojo por los ojos y golpe que rompe el suelo.",
+   "👑 Tres jefes nuevos con tres ataques y uno de furia: Huésped (nivel 160, bosque), Soberano (nivel 360, pantano) y Quimera (nivel 480, desierto).",
+   "🎁 Los cuatro sueltan con probabilidad su conjunto de armadura, su ropa para el armario y sus brazos como arma, para cualquier clase. Si no salen, hay un seguro.",
+   "🚶 Vecinos nuevos en Bellwood: gente distinta que pasea por la vereda y cuenta la historia de la ciudad, también dentro de las casas. Los personajes de la historia siguen igual y los jugadores cazadores ya no aparecen allí.",
+   "🔍 El escáner enseña, en «Cerca», a todos los enemigos del mapa de Bellwood donde estás y por dónde andan."
   ],
   "en": [
-   "☄️ Meteor, a new Transmuter fusion (Bolide + Ember, level 450): the toughest form of all, third in health and among the strongest. With its own fusion cutscene, entrance and passive.",
-   "🔥 Three techniques (Fire roll, Meteor fall and Magma pillars) and three more at levels 460, 470 and 480: Meteor shower, Burning ricochet and Final impact.",
-   "🟠 New ball mode slot: tap it to roll faster, resist more, run enemies over and leave flames; tap it again to stand up.",
-   "🧬 The dial now has every form together and a “Fusions” button that shows the eight fusions with the same information."
+   "👾 Tyrants in Bellwood: new enemies (level 120) that roam the city in packs of 3 or 4, more at night. Red beam from their eyes and a blow that cracks the ground.",
+   "👑 Three new bosses with three attacks plus a fury one: Host (level 160, forest), Sovereign (level 360, swamp) and Chimera (level 480, desert).",
+   "🎁 All four can drop their armor set, their clothes for the wardrobe and their arms as a weapon, for any class. If they do not drop, a pity counter guarantees them.",
+   "🚶 New neighbors in Bellwood: different people who stroll along the sidewalk and tell the story of the city, inside the houses too. Story characters stay the same, and hunter players no longer appear there.",
+   "🔍 In \"Nearby\", the scanner shows every enemy of the Bellwood map you are on and where they roam."
   ]
  }
 }

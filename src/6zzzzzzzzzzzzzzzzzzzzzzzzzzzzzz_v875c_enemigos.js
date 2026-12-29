@@ -10,17 +10,17 @@ function e5Cel(i, j, x, y, z = 1, g = ctx) { const s = E5.img; if (s) g.drawImag
 const e5Esp = id => { const A = px3Var(PX3.atl[id], 'esp', s => s); A.esp = 1; return A; }, e5Pose = (m, esp) => { const A = esp ? e5Esp(m.mid) : PX3.atl[m.mid]; if (m.atlas !== A) m.atlas = A; };
 const e5Lib = (x, y) => navFree(G.map, Math.floor(x / 16), Math.floor(y / 16), 0);
 // ---------- fichas ----------
-MOBS.bw_tirano = { n: L2('Tirano', 'Tyrant'), art: ['px3', 'bw_tirano'], reg: [], lv: [120, 120], hp: 1.5, atk: 1.2, def: 1.2, spd: 52, ai: 'aggro', fam: 'bw_noche', drops: [['esencia', 0.3], ['ore5', 0.25], ['pocion3', 0.12]] };
+MOBS.bw_tirano = { n: L2('Tirano', 'Tyrant'), art: ['px3', 'bw_tirano'], reg: [], lv: [120, 120], hp: 1.8, atk: 1.6, def: 1.2, spd: 52, ai: 'aggro', fam: 'bw_noche', drops: [['esencia', 0.3], ['ore5', 0.25], ['pocion3', 0.12]] };
 BIA.bw_tirano = { a: 34, b: 122, ray: { len: 180, w: 6, T: 0.85, k: 1.2, cd: 3 }, golpe: 40, hw: 8 }; BIA_OJO.bw_tirano = { down: [0, -73], left: [-8, -67], right: [8, -67], up: [0, -74] }; BIA_ACT.rayo_bw_tirano = biaRayo(BIA.bw_tirano.ray);
 const e5Acc = (id, es, en, lv, atk, hpB, o, des, den) => it(id, { n: L2(es, en), t: 'acc', slot: 'acc', lv, price: lv * 220, icon: ['ring', 2], rar: 4, atk, hpB, ...o, d: L2(des, den) });
 e5Acc('acc_huesped', 'Ojo del Huésped', 'Host\'s Eye', 160, 205, 1900, { crit: 4 }, 'Sigue abierto. Mira siempre hacia la persona más cercana.', 'It is still open. It always looks at the nearest person.');
 e5Acc('acc_soberano', 'Mirada del Soberano', 'Sovereign\'s Gaze', 360, 420, 3900, { crit: 7 }, 'Cuatro rendijas rojas en una placa blanca. Se encienden antes que tú.', 'Four red slits on a white plate. They light up before you do.');
 e5Acc('acc_quimera', 'Corazón de la Quimera', 'Chimera\'s Heart', 480, 560, 5200, { crit: 8 }, 'Medio cristal, medio lava. Las dos mitades laten a destiempo.', 'Half crystal, half lava. The two halves beat out of step.');
-const e5Def = (id, es, en, lv, hp, atk, def, spd, moves, acc, dr, where) => { BOSSES[id] = { n: L2(es, en), lv, art: ['px3', id], hp, atk, def, spd, moves, acc, drops: dr, r: 26, where }; BW_MOB.add(id); };
+const e5Def = (id, n, lv, hp, atk, def, spd, moves, acc, dr, where) => { BOSSES[id] = { n, lv, art: ['px3', id], hp, atk, def, spd, moves, acc, drops: dr, r: 26, where }; BW_MOB.add(id); };
 const E5_D = { bw_tirano: L2('Calles de Bellwood: tres de día y, de noche, tres grupos (desde tu nivel 80)', 'Bellwood streets: one pack by day, three packs at night (from your level 80)'), bw_huesped: L2('Bosque de Bellwood, campo al sur del aeropuerto (desde tu nivel 100)', 'Bellwood Forest, field south of the airport (from your level 100)'), bw_soberano: L2('Pantano de Bellwood, claro del suroeste (desde tu nivel 250)', 'Bellwood Swamp, southwest clearing (from your level 250)'), bw_quimera: L2('Desierto de Bellwood, salar del oeste (desde tu nivel 370)', 'Bellwood Desert, western salt flat (from your level 370)') };
-e5Def('bw_huesped', 'Huésped', 'Host', 160, 36, 1.7, 1.5, 58, ['hs_baba', 'hs_puno', 'hs_salto'], 'acc_huesped', [['pocion3', 1, 4], ['esencia', 1, 8], ['ore5', 0.9, 5]], E5_D.bw_huesped);
-e5Def('bw_soberano', 'Soberano', 'Sovereign', 360, 40, 2.5, 2.4, 70, ['so_dardos', 'so_vuelo', 'so_garras'], 'acc_soberano', [['pocion3', 1, 6], ['esencia', 1, 14], ['ore5', 1, 8]], E5_D.bw_soberano);
-e5Def('bw_quimera', 'Quimera', 'Chimera', 480, 44, 3.1, 3, 56, ['qu_cristal', 'qu_fuego', 'qu_cola'], 'acc_quimera', [['pocion3', 1, 8], ['esencia', 1, 20], ['ore5', 1, 10]], E5_D.bw_quimera);
+e5Def('bw_huesped', L2('Huésped', 'Host'), 160, 38, 2.3, 1.5, 58, ['hs_baba', 'hs_puno', 'hs_salto'], 'acc_huesped', [['pocion3', 1, 4], ['esencia', 1, 8], ['ore5', 0.9, 5]], E5_D.bw_huesped);
+e5Def('bw_soberano', L2('Soberano', 'Sovereign'), 360, 75, 2.9, 2.4, 70, ['so_dardos', 'so_vuelo', 'so_garras'], 'acc_soberano', [['pocion3', 1, 6], ['esencia', 1, 14], ['ore5', 1, 8]], E5_D.bw_soberano);
+e5Def('bw_quimera', L2('Quimera', 'Chimera'), 480, 95, 3.1, 3, 56, ['qu_cristal', 'qu_fuego', 'qu_cola'], 'acc_quimera', [['pocion3', 1, 8], ['esencia', 1, 20], ['ore5', 1, 10]], E5_D.bw_quimera);
 BW_MOB.add('bw_tirano');
 // dónde está cada jefe: mapa, casilla, nivel y desde qué nivel tuyo aparece
 const E5_J = { bw_huesped: { m: BWM, x: 80, y: 137, lv: 160, min: 100 }, bw_soberano: { m: BVP, x: 9, y: 54, lv: 360, min: 250 }, bw_quimera: { m: BWM, x: 24, y: 218, lv: 480, min: 370 } }, E5_CALLE = [[37, 53, 3, 0], [75, 30, 4, 1], [75, 98, 4, 1]];
