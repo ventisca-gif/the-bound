@@ -1,14 +1,14 @@
 {
- "build": 495,
- "ver": "8.73",
+ "build": 496,
+ "ver": "8.74",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 93081062,
- "sha256": "712d1d23579d155408f57c3f512fd6afd13a1d8a23d34676f5ea759349c762ed",
+ "size": 93179444,
+ "sha256": "bfd729e9f0725a1babdb985aac82657a245a3826000c49cb0e6fc2331129667e",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63709370,
- "gzSha256": "4b9061ef489e79494f9a82433ddbb43ea0cfc6a9fe0dd7e76bd3750fcefdf985",
+ "gzSize": 63766064,
+ "gzSha256": "6d2787f0d65998230c24ffb50ccddf9ed5d5c8ddcbbe5d2d39a813ceb1bf1c96",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -116,24 +116,24 @@
    "h": "8fa1d31b9d93eec93a0f6e05a58cda2ee6637b7952d5af7a4d82730075d205b5"
   },
   {
-   "f": "enemigos-bc50e50deefd.pak",
-   "n": 2482788,
-   "h": "bc50e50deefdeed6dfbb103c7414a29550821efd553703bf7ded4ba6eb54da3c"
+   "f": "enemigos-60f852b0416f.pak",
+   "n": 3249470,
+   "h": "60f852b0416fb6cd8f4385c27ea72f27571f030e5daebdac4101f182e8792448"
   },
   {
-   "f": "enemigos-e20d96ddcea7.pak",
-   "n": 2721504,
-   "h": "e20d96ddcea794ca9a55d6ebf2975d938eddf9a1dfbdab1a03dbca0ec0c62f12"
+   "f": "enemigos-ce36652b3175.pak",
+   "n": 1867209,
+   "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
   },
   {
-   "f": "enemigos-deb75584bc84.pak",
-   "n": 4811141,
-   "h": "deb75584bc848d27536302b9ce3df14258b60177079c1cf8d6b24fc5a38a2ba6"
+   "f": "enemigos-0120f8f9526c.pak",
+   "n": 4437586,
+   "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
   },
   {
-   "f": "enemigos-ba43efe0fba5.pak",
-   "n": 3270957,
-   "h": "ba43efe0fba5cbb9d9fcbecc10afe0487ad2a9f2d5b1b076714c421c98f52cfa"
+   "f": "enemigos-460d604b39c1.pak",
+   "n": 4635007,
+   "h": "460d604b39c17e245db6076c6b45b186f6b85bf581ceff66488c3d2218fdbd9e"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -169,16 +169,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🧬 Tres fusiones nuevas del Transmutador, las más fuertes después de Grandote: Geoda (Prisma + Forma pequeña, nivel 387), Fumarola (Ascua + Abisal, 397) y Avispón (Insecto + Coloso, 407). Cada una con cuatro técnicas, tres más por desbloquear, pasiva, entrada y cinemática de fusión propia.",
-   "💎 Geoda es la que más aguanta: minas que revientan en púas y escudos de cristal que paran disparos. 🌊 Fumarola mezcla fuego y agua, y al nadar sus llamas se vuelven azules. 🐝 Avispón vuela, cruza lagos, pica y escupe ácido.",
-   "⭐ Como las demás fusiones, con maestría 100 duran mientras quede batería.",
-   "🟥 En el dial, las barras rojas de Daño marcan las formas que pasan del límite normal."
+   "☄️ Meteoro, fusión nueva del Transmutador (Bólido + Ascua, nivel 450): la forma que más resiste de todas, la tercera con más vida y de las más fuertes. Con cinemática de fusión, entrada y pasiva propias.",
+   "🔥 Tres técnicas (Rodada de fuego, Caída del meteoro y Columnas de magma) y tres más a los niveles 460, 470 y 480: Lluvia de meteoros, Rebote ardiente e Impacto final.",
+   "🟠 Casilla nueva de modo bola: tócala para rodar más rápido, aguantar más, arrollar enemigos y dejar llamas; tócala otra vez para ponerte de pie.",
+   "🧬 El dial ahora tiene todas las formas juntas y un botón «Fusiones» que enseña las ocho fusiones con la misma información."
   ],
   "en": [
-   "🧬 Three new Transmuter fusions, the strongest after Hugeling: Geode (Prism + Small Form, level 387), Fumarole (Ember + Abyssal, 397) and Hornet (Insect + Colossus, 407). Each has four techniques, three more to unlock, a passive, an entrance and its own fusion cutscene.",
-   "💎 Geode is the toughest: mines that burst into spikes and crystal shields that stop shots. 🌊 Fumarole mixes fire and water, and its flames turn blue when it swims. 🐝 Hornet flies, crosses lakes, stings and spits acid.",
-   "⭐ Like the other fusions, at mastery 100 they last as long as there is battery.",
-   "🟥 On the dial, red Damage bars mark the forms that go beyond the normal limit."
+   "☄️ Meteor, a new Transmuter fusion (Bolide + Ember, level 450): the toughest form of all, third in health and among the strongest. With its own fusion cutscene, entrance and passive.",
+   "🔥 Three techniques (Fire roll, Meteor fall and Magma pillars) and three more at levels 460, 470 and 480: Meteor shower, Burning ricochet and Final impact.",
+   "🟠 New ball mode slot: tap it to roll faster, resist more, run enemies over and leave flames; tap it again to stand up.",
+   "🧬 The dial now has every form together and a “Fusions” button that shows the eight fusions with the same information."
   ]
  }
 }

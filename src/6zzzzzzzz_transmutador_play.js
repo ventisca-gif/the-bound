@@ -381,6 +381,18 @@ const TM_FORMS = {
       { n: ['Cuatro puños', 'Four fists'], ico: 'cuatro', cd: 9, mp: 0.09, m: 0.92, sim: { k: 'flurry', hits: 8 }, run: c => c.extra('nu_fu_cuatro') }
     ]
   },
+  // 8.74: «métela a nivel 450 la fusión de Bólido y Ascua… top 1 en resistencia, top 3 en vida… un botón para el modo bola» (Ventisca)
+  meteoro: {
+    n: ['Meteoro', 'Meteor'], role: ['Fusión: Bólido + Ascua', 'Fusion: Bolide + Ember'], gem: ['#2a0a08', '#ff9a34'], col: '#e8502a', lv: 450, fus: ['bolido', 'ascua'],
+    pas: [['Núcleo fundido', 'Molten core'], ['nada la quema y recibe un 18 % menos de daño. En bola rueda un 35 % más rápido, recibe otro 22 % menos y arrolla, pero sus técnicas pegan un 15 % menos.', 'nothing burns it and it takes 18% less damage. As a ball it rolls 35% faster, takes another 22% less and runs enemies over, but its techniques hit 15% weaker.']],
+    buff: g => ({ atk: tmLerp(0.165, 0.468, g), def: tmLerp(0.34, 0.62, g), hp: tmLerp(0.475, 0.765, g), spd: -0.02 }), armor: 0.42,
+    punch: 1.38,
+    techs: [
+      { n: ['Rodada de fuego', 'Fire roll'], ico: 'fuego', cd: 8, mp: 0.08, m: 4.7, sim: { k: 'dash', hits: 1.6 }, run: c => c.extra('nu_fu_fuego') },
+      { n: ['Caída del meteoro', 'Meteor fall'], ico: 'salto', cd: 10, mp: 0.1, m: 5.6, sim: { k: 'leap', hits: 1.6 }, run: c => c.extra('nu_fu_salto') },
+      { n: ['Columnas de magma', 'Magma pillars'], ico: 'erupcion', cd: 9, mp: 0.09, m: 2, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_erupcion') }
+    ]
+  },
   // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»
   grandote: {
     n: ['Grandote', 'Hugeling'], role: ['Más grande que un edificio', 'Bigger than a building'], gem: ['#3a0a10', '#f4f6ff'], col: '#e83a44', adn: 'mision',

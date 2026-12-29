@@ -29,6 +29,7 @@ var CL;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862e_clon.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
+var MB;   // 6zzzzzzzz_transmutador_zz_v874_meteoro.js
 var NX;   // 6zzzzzzzz_transmutador_zz_v852_nivel300.js
 var PB;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862c_pruebas.js
 var PK;   // 6zv_update.js
