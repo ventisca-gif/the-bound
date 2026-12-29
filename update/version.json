@@ -1,14 +1,14 @@
 {
- "build": 492,
- "ver": "8.70",
+ "build": 493,
+ "ver": "8.71",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 92410152,
- "sha256": "36b39832cd84183b6baeb16fd36e2d1a9b851e1895c8e2353e9885ab8c0d3b8a",
+ "size": 92411444,
+ "sha256": "abe45fb5e52edb3e1d553d19a588cf1ff9dcde2cab4c0dac7bc5de31cd250f43",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 63309022,
- "gzSha256": "f50e5b7495d97ed0cfdf2a2c5b44e12378e1b3092d0c933e3e92dceec564826e",
+ "gzSize": 63309508,
+ "gzSha256": "41a34460a03a30b8674e7a0833e0c79e3813265b020bf543b5bcdf5d27f25c8f",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -159,20 +159,12 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🧬 Fusiones del Transmutador, en su propia página del dial: Volcán (Coloso + Ascua, nivel 347), Ciclón (Céfiro + Circuito, 357), Arrecife (Abisal + Prisma, 367) y Aullido (Lobezno + Espectro, 377). Cada una tiene pasiva, maestría, 4 técnicas y 2 más por nivel.",
-   "⏳ Una fusión empieza durando 30 segundos y dura más con cada nivel de maestría. Con 100, dura mientras quede batería.",
-   "🎬 Cinemática propia para cada fusión: chocan, giran, se encierran en cristal o una posee a la otra. Duplo y Tragón estrenan escenario en la suya.",
-   "🏙 Grandote, el gigante más alto que los edificios, ya se ve en el dial. Es el primero en vida y daño, y todavía no se puede conseguir.",
-   "❤ Todas las formas dan más vida: Grandote la que más y las fusiones justo detrás.",
-   "🔧 Frenar a un enemigo mojado ya no lo congela con Duplo ni con las fusiones. Si otro jugador con Tragón se desconecta, su basura también se va."
+   "🏙 Grandote es mucho más grande: el edificio más alto de Bellwood le llega al pecho. La cámara se aleja más y sus golpes, cráteres y rayos crecen con él. Sigue bloqueado.",
+   "⚡ La gente de los pueblos y ciudades se dibuja más rápido, con el mismo aspecto."
   ],
   "en": [
-   "🧬 Transmuter fusions, on their own page of the dial: Volcano (Colossus + Ember, level 347), Cyclone (Zephyr + Circuit, 357), Reef (Abyssal + Prism, 367) and Howler (Wolfling + Specter, 377). Each has a passive, mastery, 4 techniques and 2 more by level.",
-   "⏳ A fusion starts at 30 seconds and lasts longer with each mastery level. At 100, it lasts as long as there is battery.",
-   "🎬 Each fusion has its own cinematic: they clash, spin, get encased in crystal or one possesses the other. Duplo and Glutton get a new stage in theirs.",
-   "🏙 Hugeling, the giant taller than buildings, can already be seen on the dial. It ranks first in health and damage, and cannot be obtained yet.",
-   "❤ Every form gives more health: Hugeling the most, with the fusions right behind.",
-   "🔧 Slowing a wet enemy no longer freezes it with Duplo or the fusions. If another player using Glutton disconnects, the trash goes away too."
+   "🏙 Hugeling is much bigger: the tallest building in Bellwood reaches his chest. The camera pulls back further, and his hits, craters and rays grow with him. Still locked.",
+   "⚡ People in towns and cities are drawn faster, looking exactly the same."
   ]
  }
 }

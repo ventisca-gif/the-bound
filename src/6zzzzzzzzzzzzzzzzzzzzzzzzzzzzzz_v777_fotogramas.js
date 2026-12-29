@@ -5,7 +5,7 @@
 // se copia una vez a un lienzo pequeño y se dibuja ese: mismo dibujo, píxel a píxel, pero subiendo ~18 KB en vez de 2 MB.
 // Solo atlas normales y grandes: los que se pintan a trozos (r133, r143, ídolos, habilidades) y el del aura cosmética
 // siguen su camino de siempre.
-const FRC = { m: new Map(), n: 0, LIM: 1000, MIN: 256 * 256, on: 1, npc: false };
+const FRC = { m: new Map(), n: 0, LIM: 1600, MIN: 256 * 256, on: 1, npc: false };
 function frcTrim() { const L = [...FRC.m.entries()].sort((a, b) => a[1].lu - b[1].lu); for (const [src, v] of L) { if (FRC.n <= FRC.LIM >> 1) break; FRC.n -= v.f.size; FRC.m.delete(src); } }
 function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof G !== 'undefined' ? G.t || 0 : 0;
   if (!L) { L = { f: new Map(), lu: t }; FRC.m.set(src, L); } L.lu = t;
@@ -21,7 +21,7 @@ hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
   else if (A.hi && HDS > 1) src = A.hi;
   else if (HDS > 1 && A.hdL && typeof hdEnsure === 'function' && hdEnsure(A, col, row)) src = A.hd;
   else { src = A.img; s = 1; }
-  if (lo && src && src.width && A.fw > 0 && src.width * src.height < FRC.MIN) { A.lu = G.t; c.drawImage(src, col * A.fw, row * A.fh, A.fw, A.fh, x, y, w, h); return HOOK_SKIP; }   // atlas pequeño: directo, pero sin HD
+  if (lo && src && src.width && A.fw > 0 && src.width * src.height < FRC.MIN) { A.lu = G.t; const X = col * A.fw, Y = row * A.fh; if (X + A.fw > src.width || Y + A.fh > src.height) c.drawImage(src, X, Y, A.fw, A.fh, x, y, w, h); else c.drawImage(frcGet(src, X, Y, A.fw, A.fh), x, y, w, h); return HOOK_SKIP; }   // atlas pequeño, sin HD; 8.71: también recortado (la hoja vive en la memoria del procesador y cada dibujo costaba 50 veces más)
   if (!src || !src.width || src.width * src.height < FRC.MIN || !(A.fw > 0)) return;
   A.lu = G.t;
   const fw = A.fw * s, fh = A.fh * s, sx = col * fw, sy = row * fh;
