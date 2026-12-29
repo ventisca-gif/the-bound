@@ -4,7 +4,14 @@ import sys; from playwright.sync_api import sync_playwright
 url=sys.argv[1]; parte=sys.argv[2] if len(sys.argv)>2 else ''; mal=0
 JEFE="const m=spawnMob('%s',P.lv,P.x+70,P.y-10,P.L,null,true);m.map=P.map;m.state='chase';m.aggroR=300;window.M=m;if(!G.ents.includes(m))G.ents.push(m)"
 CASOS=[('jefe, se salta',JEFE%'ignaroth','xcSkip()'),('jefe, hasta el final',JEFE%'reyslime','FIN'),('jefe, cambio de mapa a mitad',JEFE%'faraon',"setMap(G.world,118*16,152*16,'down')"),('jefe, desaparece a mitad',JEFE%'nihil','M.remove=true;FIN'),
- ('jefe, mueres a mitad',JEFE%'lienya','P.hp=0;playerDie()'),('jefe, pausa a mitad',JEFE%'vael','G.paused=true;setTimeout(()=>{G.paused=false},400);FIN'),('escena de Navidad',"xmCine([{say:'P',tx:'Hola'},{wait:.4},{say:'P',tx:'Adios'}],()=>{})",'FIN'),('escena rota (se queda a medias)',"xmCine([{wait:60}],()=>{})",'XCN.on=0'),('beso',"SCENE={e:null,kind:'sit',t:0,dur:4,pt:0,done:()=>{}}",'')]
+ ('jefe, mueres a mitad',JEFE%'lienya','P.hp=0;playerDie()'),('jefe, pausa a mitad',JEFE%'vael','G.paused=true;setTimeout(()=>{G.paused=false},400);FIN'),('escena de Navidad',"xmCine([{say:'P',tx:'Hola'},{wait:.4},{say:'P',tx:'Adios'}],()=>{})",'FIN'),('escena rota (se queda a medias)',"xmCine([{wait:60}],()=>{})",'XCN.on=0'),('beso',"SCENE={e:null,kind:'sit',t:0,dur:4,pt:0,done:()=>{}}",''),
+ ("transformación, hasta el final","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'ascua')","FIN"),
+ ("transformación, se salta","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'cefiro')","document.querySelector('#tmCine button').click()"),
+ ("transformación, cambio de mapa a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'coloso')","setMap(G.world,118*16,152*16,'down')"),
+ ("transformación, mueres a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'momia')","P.hp=0;playerDie()"),
+ ("transformación, pausa a mitad","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','2');tmApply(P,true,'prisma')","G.paused=true;setTimeout(()=>{G.paused=false},400);FIN"),
+ ("transformación corta","P.cls='transmutador';P.tmIni=2;P.tmFire=false;storage.set('thebound.tmcin','c');tmApply(P,true,'bolido')","")]
+if parte=='tm': CASOS=CASOS[-6:]; parte=''   # solo la cinemática del Transmutador
 if parte: CASOS=CASOS[int(parte)::2]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/opt/pw-browsers/chromium'); pg=b.new_page(viewport={'width':900,'height':420}); er=[]; pg.on('pageerror',lambda e:er.append(str(e)[:200])); pg.goto(url)

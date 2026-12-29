@@ -170,3 +170,5 @@
 *_v856*
 # 8.62: entradas de las formas, centro de pruebas, poderes en la calle y clon con Brazalete (solo APK)
 *_v862*
+# 8.63: cinemática de transformación del Transmutador (solo APK)
+*_v863*
