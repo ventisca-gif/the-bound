@@ -268,6 +268,32 @@ const TM_FORMS = {
       { n: ['Mirada helada', 'Freezing gaze'], ico: 'helada', cd: 12, mp: 0.1, m: 3.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_helada') },
       { n: ['Ojo por ojo', 'Eye for an eye'], ico: 'ojoxojo', cd: 15, mp: 0.11, m: 3.8, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_ojoxojo') }
     ]
+  },
+  // 8.67: se multiplica. Ventisca: «top 5 de fuerza y top 3 de vida» (…_v867_duplo_tragon.js)
+  duplo: {
+    n: ['Duplo', 'Duplo'], role: ['Se multiplica', 'It multiplies'], gem: ['#10241c', '#eaffd8'], col: '#8cf04a', lv: 350,
+    pas: [['Uno para todos', 'One for all'], ['un clon libre pelea por su cuenta desde el principio y cada clon se lleva un 8 % del daño que recibe.', 'a free clone fights on its own from the start and each clone takes 8% of the damage it receives.']],
+    buff: g => ({ atk: tmLerp(0.11, 0.30, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.38, 0.56, g), spd: 0.08 }), armor: 0.265,
+    punch: 1,
+    techs: [
+      { n: ['Multiplicarse', 'Multiply'], ico: 'clonar', cd: 14, mp: 0.1, m: 1.2, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_clonar') },
+      { n: ['Lanzar clon', 'Throw a clone'], ico: 'lanza', cd: 8, mp: 0.08, m: 3.5, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_lanza') },
+      { n: ['Paliza a tres', 'Three-way beating'], ico: 'paliza', cd: 9, mp: 0.09, m: 0.82, sim: { k: 'flurry', hits: 5 }, run: c => c.extra('nu_paliza') },
+      { n: ['Cambiazo', 'Switcheroo'], ico: 'cambiazo', cd: 12, mp: 0.09, m: 2.7, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cambiazo') }
+    ]
+  },
+  // 8.67: traga y escupe. Ventisca: «top 4 en fuerza y vida»
+  tragon: {
+    n: ['Tragón', 'Glutton'], role: ['Traga y escupe', 'Swallows and spits'], gem: ['#16300a', '#cdf088'], col: '#8cc832', lv: 370,
+    pas: [['Estómago sin fondo', 'Bottomless stomach'], ['se come uno de cada cuatro disparos que le lanzan y recupera vida; los enemigos que caen cerca también lo alimentan.', 'it eats one in four shots fired at it and recovers health; enemies that fall nearby feed it too.']],
+    buff: g => ({ atk: tmLerp(0.115, 0.31, g), def: tmLerp(0.11, 0.24, g), hp: tmLerp(0.375, 0.555, g), spd: -0.02 }), armor: 0.262,
+    punch: 1.08,
+    techs: [
+      { n: ['Lanzar basura', 'Throw trash'], ico: 'basura', cd: 7, mp: 0.07, m: 1.3, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_basura') },
+      { n: ['Tragar', 'Swallow'], ico: 'tragar', cd: 10, mp: 0.07, m: 3.6, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_tragar') },
+      { n: ['Vómito ácido', 'Acid vomit'], ico: 'escupir', cd: 11, mp: 0.1, m: 1.15, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_escupir') },
+      { n: ['Eructo tóxico', 'Toxic burp'], ico: 'eructo', cd: 12, mp: 0.09, m: 1.3, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_eructo') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)

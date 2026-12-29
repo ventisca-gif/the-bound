@@ -70,7 +70,7 @@
   `;
   document.head.append(style);
   // daño y aguante medidos de verdad (docs/NOTAS.md 8.44), de 1 a 6
-  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5], circuito: [5, 6], espectro: [4, 3], momia: [5, 4], franken: [6, 5], vigia: [6, 5] }, N = 6;
+  const NOTA = { pequena: [2, 2], insecto: [3, 2], cefiro: [3, 2], ascua: [5, 3], prisma: [4, 6], coloso: [6, 4], astral: [6, 5], rastreador: [4, 3], abisal: [5, 4], bolido: [5, 6], zarzal: [5, 4], lobezno: [5, 5], circuito: [5, 6], espectro: [4, 3], momia: [5, 4], franken: [6, 5], vigia: [6, 5], duplo: [5, 6], tragon: [6, 5] }, N = 6;
   const atlasDe = id => tmAtlas({ ...G.P, type: 'dial', app: { ...G.P.app, tmForm: id } });
   // retrato entero, recortado a su dibujo: [lienzo]
   const listo = id => !TMJ[id] || TMJ[id].mini.naturalWidth > 0;
@@ -88,7 +88,7 @@
   async function calienta() { if (cal) return; cal = 1; try { for (const id of ['', ...TM_FORM_IDS]) { if (!G.P || G.P.cls !== 'transmutador') break; if (id) await decod(id); await new Promise(libre); if (!G.P) break; if (!id) tmReloj(376, true); else { if (listo(id)) retrato(id); await new Promise(libre); for (const t of tmTodas(id)) { tmIco(id, t.ico); await new Promise(libre); } } } } catch (e) { errOnce('dial', e); } cal = 0; }
   window.tmDialPrepara = () => setTimeout(() => { if (G.P && G.P.cls === 'transmutador') calienta(); }, 1200);   // al aparecer sus botones (transmutador_play)
   // cara de cada forma: [centro x, arriba y, lado] en fracciones del retrato
-  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5], circuito: [.5, .0, .5], espectro: [.5, .0, .46], momia: [.5, .0, .36], franken: [.5, .0, .42], vigia: [.5, .13, .4] };
+  const CARA = { pequena: [.5, .0, .9], insecto: [.5, .1, .42], cefiro: [.44, .1, .5], ascua: [.5, .0, .46], prisma: [.5, .0, .5], coloso: [.5, .0, .42], astral: [.5, .0, .5], rastreador: [.5, .0, .6], abisal: [.5, .2, .32], bolido: [.5, .02, .74], zarzal: [.5, .0, .5], lobezno: [.62, .0, .5], circuito: [.5, .0, .5], espectro: [.5, .0, .46], momia: [.5, .0, .36], franken: [.5, .0, .42], vigia: [.5, .13, .4], duplo: [.5, .06, .5], tragon: [.5, .0, .52] };
   // 8.54: todas en una sola página. Hasta 18 en un aro; con más, en zigzag en dos aros. Las que piden nivel van detrás, de menor a mayor.
   // 8.56: segunda página para lo que viene después de Frankenstein (el botón 1/2 la cambia)
   const PAG2 = ['vigia'], SEC = [[...TM_FORM_IDS.filter(k => !TM_FORMS[k].lv && !PAG2.includes(k)), ...TM_FORM_IDS.filter(k => TM_FORMS[k].lv && !PAG2.includes(k)).sort((a, b) => TM_FORMS[a].lv - TM_FORMS[b].lv)], PAG2];

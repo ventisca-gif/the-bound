@@ -20,7 +20,9 @@
   def('espectro', { shR: 9, paso: 4.2, cara: 4, basico: ['golpe', [0, 5], 5, 46, 14], bucle: ['tm_espectro_intang', 'intangible', 6, 3] });
   def('momia', { shR: 8, paso: 4, cara: 2, basico: ['golpe', [0, 5], 5, 46, 16] });
   def('franken', { shR: 15, paso: 5.4, cara: 6, fw: 200, fh: 170, ax: 100, ay: 158, basico: ['golpe', [0, 5], 5, 56, 30], bucle: ['tm_franken_choque', 'cargado', 0, 8] });
-  def('vigia', { shR: 12, paso: 5, cara: 40, fw: 200, fh: 170, ax: 100, ay: 158, basico: ['golpe', [0, 5], 5, 52, 24] }); }
+  def('vigia', { shR: 12, paso: 5, cara: 40, fw: 200, fh: 170, ax: 100, ay: 158, basico: ['golpe', [0, 5], 5, 52, 24] });
+  def('duplo', { shR: 7, paso: 4.2, cara: 2, fw: 200, fh: 150, ax: 100, ay: 136, basico: ['golpe', [0, 5], 5, 44, 14] });
+  def('tragon', { shR: 11, paso: 3.6, cara: 4, fw: 170, fh: 150, ax: 85, ay: 136, basico: ['golpe', [0, 5], 5, 42, 20] }); }
 
 // ---------- proyectiles: salen de la mano a su altura y bajan hacia el enemigo; el cuadro sigue la dirección (16 giros) ----------
 const NUJ_PROJ = { nu_bola: { h: 'ascua', k: 'bola', n: 2, z: [28, 13, 0.3], fin: ['estalla', 0.42] }, nu_esq: { h: 'prisma', k: 'esq', n: 1, z: [32, 12, 0.24], fin: ['rompe', 0.26] }, nu_goo: { h: 'insecto', k: 'goo', n: 2, z: [29, 8, 0.36], fin: ['salpica', 0.3] }, nu_bomba: { h: 'pequena', k: 'bomba', n: 4, z: [20, 6, 0.42, 26], fin: ['estalla', 0.5] }, nu_ola: { h: 'abisal', k: 'ola', n: 3, z: [11, 9, 0.5] }, nu_semilla: { h: 'zarzal', k: 'semilla', n: 2, z: [26, 5, 0.46, 24], fin: ['estalla', 0.46] } };

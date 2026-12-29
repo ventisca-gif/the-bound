@@ -1,14 +1,14 @@
 {
- "build": 488,
- "ver": "8.66",
+ "build": 489,
+ "ver": "8.67",
  "date": "2026-12-29",
  "file": "thebound.html",
- "size": 90590252,
- "sha256": "4acc5ea984a76e5183b2565ce6e268724f7daac01201cc747dbd23d9ce1d20e3",
+ "size": 90760799,
+ "sha256": "3499d9c4b5aa84ae9aeb46e2cbef7c55995719d37ae3f03d8a2a6b020d7a8185",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 62122629,
- "gzSha256": "d98b4c8a509b0650de2ed0089ccb88aa20dbd1f060393390226d0d89a2ddddfb",
+ "gzSize": 62209055,
+ "gzSha256": "efcaa9876c490a48a730e6f28068cd9728155c20c9e7d6aa24f022ef03170aea",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -96,19 +96,24 @@
    "h": "9bdc6272e313ebc1f886da9574d9c014642adf231c01ad2cf4f8bcbc78cf90a1"
   },
   {
-   "f": "enemigos-da1485cf5370.pak",
-   "n": 2886413,
-   "h": "da1485cf53701ed5a58f490ae4b3abc4d3b72cce8cdad346536e305200de9320"
+   "f": "enemigos-5b3d0ca13c6b.pak",
+   "n": 2947595,
+   "h": "5b3d0ca13c6b515861245944ea72bfdd62af1605269d80fdba4de8deb5e2f95e"
   },
   {
-   "f": "enemigos-bc50e50deefd.pak",
-   "n": 2482788,
-   "h": "bc50e50deefdeed6dfbb103c7414a29550821efd553703bf7ded4ba6eb54da3c"
+   "f": "enemigos-c86d411eece7.pak",
+   "n": 2854902,
+   "h": "c86d411eece7b0f2ba62b402ca978a11989a4defea818e88556565d92d566ca1"
   },
   {
-   "f": "enemigos-a5b282430552.pak",
-   "n": 2936688,
-   "h": "a5b282430552d5fe0ce4c5cea604e0334f434e88962686ab13ee57e793e5b585"
+   "f": "enemigos-ce36652b3175.pak",
+   "n": 1867209,
+   "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
+  },
+  {
+   "f": "enemigos-12f61afe9c4a.pak",
+   "n": 1724198,
+   "h": "12f61afe9c4ab669ae2f192c1ecdb78fecd3a024cf682a70d2af57c34cb201a0"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -144,12 +149,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⌚ El Brazalete se abre al instante: las caras de las formas se preparan solas al entrar al juego y se guardan toda la sesión. Antes la primera vez tardaba unos segundos.",
-   "🌐 Los textos de Bellwood, el Centro de pruebas, el clon y las cinemáticas ya están también en portugués, japonés, turco, francés y alemán."
+   "🟢 Transmutador, forma nueva: Duplo (nivel 350). Siempre lleva un clon libre que pelea por su cuenta, y «Multiplicarse» añade dos más con la mitad de tu vida y de tu fuerza.",
+   "💥 Duplo agarra un clon, gira con él y lo lanza; pega entre los tres; cambia de sitio con uno. Después aprende la Torre de Duplos, que se lanzan en picado, el Eco sónico y la Estampida.",
+   "🗑 Forma nueva: Tragón (nivel 370). La basura sale a su alrededor mientras lo usas y se va al dejarlo. Se come a un enemigo y lo escupe contra los demás, lanza basura, vomita ácido y eructa veneno.",
+   "⭐ Tragón es la cuarta forma en fuerza y en vida; Duplo, la quinta en fuerza y la tercera en vida. Cada una tiene su maestría de 100 niveles, su entrada y su cinemática."
   ],
   "en": [
-   "⌚ The Bracelet opens instantly: the faces of the forms are prepared on their own when you enter the game and kept for the whole session. Before, the first time took a few seconds.",
-   "🌐 The texts of Bellwood, the Trial Center, the clone and the cutscenes are now also in Portuguese, Japanese, Turkish, French and German."
+   "🟢 Transmuter, new form: Duplo (level 350). It always has a free clone that fights on its own, and “Multiply” adds two more with half your health and strength.",
+   "💥 Duplo grabs a clone, spins with it and throws it; strikes as a trio; swaps places with one. Later it learns the Tower of Duplos, which dive at the enemy, the Sonic echo and the Stampede.",
+   "🗑 New form: Glutton (level 370). Trash appears around it while you use it and goes away when you stop. It eats an enemy and spits it at the others, throws trash, vomits acid and burps poison.",
+   "⭐ Glutton is the fourth form in strength and in health; Duplo is fifth in strength and third in health. Each has its own 100-level mastery, entrance and cutscene."
   ]
  }
 }

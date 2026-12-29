@@ -17,7 +17,9 @@ const TM_PVP_NV = {
   espectro: [[60, 1.22], [150, 1.40], [300, 0.99], [500, 0.58], [700, 0.42]],
   momia: [[300, 1.16], [500, 0.69], [700, 0.44]],
   franken: [[500, 0.61], [700, 0.43]],
-  vigia: [[60, 1.28], [150, 1.50], [300, 1.19], [500, 0.74], [700, 0.49]]
+  vigia: [[60, 1.28], [150, 1.50], [300, 1.19], [500, 0.74], [700, 0.49]],
+  duplo: [[300, 1.17], [500, 0.71], [700, 0.47]],
+  tragon: [[300, 1.17], [500, 0.71], [700, 0.47]]
 };
 function tmPvpNv(f, lv) { const T = TM_PVP_NV[f]; if (!T) return 1; if (lv <= T[0][0]) return T[0][1]; for (let i = 1; i < T.length; i++) if (lv <= T[i][0]) { const [a, x] = T[i - 1], [b, y] = T[i]; return x + (y - x) * (lv - a) / (b - a); } return T[T.length - 1][1]; }
 hookAround('tmPvpMul', (next, f, lv) => next(f, lv) * tmPvpNv(f, lv || G.P?.lv || 1));

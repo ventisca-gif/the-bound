@@ -20,6 +20,8 @@ const ENTR = {
   pequena: { a: 'enfoque', f: [['mina', 0.1, 1, 0, 6], ['estalla', 1.2, 0, 0, 6]], t: ['Deja una mina', 'Leaves a mine'], tarde: 1.2, ef: (P, x, y) => { G.shake = Math.max(G.shake, 4); sfx('boom'); hitCircle(x, y, 58, tmDamage(P, 1.8, true), { fire: 1, stun: 0.5 }); } },
   rastreador: { a: 'rugido', cae: 60, f: [['tierra', 0.25, 1], ['ira', 0.35, 0, 0, 0, 2]], t: ['Salta y ruge', 'Leaps and roars'], ef: () => entG(74, 1.1, { stun: 1 }) },
   vigia: { a: 'lluvia', f: [['fin', 0.1], ['toque', 0.4, 0, 0, 0, 2]], t: ['Abre todos sus ojos: marca a los enemigos', 'Opens every eye: marks enemies'], ef: () => { entG(84, 0.8, { slow: 1.5 }); entMarca(90); } },
+  duplo: { a: 'clonar', f: [['pop', 0], ['onda', 0.2, 1], ['pop', 0.4, 0, -30, 0], ['pop', 0.4, 0, 30, 0]], t: ['Sale por partida triple: aturde', 'Appears in triplicate: stuns'], ef: () => entG(70, 1, { stun: 0.9 }) },
+  tragon: { a: 'eructo', cae: 60, f: [['salpica', 0.3], ['charco', 0.3, 1], ['nube', 0.45]], t: ['Cae con su basura y envenena', 'Lands with its trash and poisons'], ef: () => entG(68, 1, { poison: 6, slow: 2 }) },
   astral: { a: 'cast', h: 'gigantes', brota: 1, f: [['agujero', 0, 1, 0, 0, 2], ['estrella', 0.35, 0, 0, -16]], t: ['Abre una estrella: atrae y marca', 'Opens a star: pulls and marks'], ef: P => { entG(86, 1.1, { stun: 0.6 }); for (const m of G.ents) if (m.type === 'mob' && !m.boss && !m.dying && m.map === G.map.id && Math.hypot(m.x - P.x, m.y - P.y) < 96) { m.kbx = (P.x - m.x) * 2; m.kby = (P.y - m.y) * 2; } entMarca(90); } }
 };
 function entMarca(r) { for (const m of G.ents) if (m.type === 'mob' && !m.dying && m.map === G.map.id && Math.hypot(m.x - G.P.x, m.y - G.P.y) < r) { m.mark = 6; m.markP = 15; } }

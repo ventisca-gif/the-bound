@@ -57,6 +57,9 @@ function run(src) {
       const a = keyOf(node.elements[0]), b = keyOf(node.elements[1]);
       if (a !== b && spanish(a) && !spanish(b) && !codey(b)) want(node.elements[1], false);
     }
+    // 8.67: nombres cortos de las técnicas del Transmutador ({ n: [es, en], ico } y nxFicha): sin tilde no se reconocían como español
+    if (node.type === 'ObjectExpression') { const P = q => node.properties.find(p => p.key && p.key.name === q), n = P('n'); if (n && P('ico') && P('run') && n.value.type === 'ArrayExpression' && n.value.elements.length === 2) want(n.value.elements[1], false); }
+    if (node.type === 'ArrayExpression' && node.elements.length >= 9 && node.elements.every(Boolean)) { const E = node.elements; if (isStr(E[0]) && isStr(E[1]) && [2, 3, 4, 6].every(i => E[i].type === 'Literal' && typeof E[i].value === 'number') && isStr(E[5]) && isStr(E[8])) want(E[1], false); }
     if (node.type === 'Property' && isStr(node.value)) {
       const kn = node.key.type === 'Identifier' ? node.key.name : typeof node.key.value === 'string' ? node.key.value : '';
       if (/^(en|n_en|d_en|t_en|en\d|[a-z]+En|[a-z]+_en)$/.test(kn)) want(node.value, false);
