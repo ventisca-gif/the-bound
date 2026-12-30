@@ -393,6 +393,55 @@ const TM_FORMS = {
       { n: ['Columnas de magma', 'Magma pillars'], ico: 'erupcion', cd: 9, mp: 0.09, m: 2, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_erupcion') }
     ]
   },
+  // 8.80: cuatro fusiones con mecánica propia (…_v880_fusiones.js). Ventisca: «mecánicas únicas, a la par en poder, fuerza y vida de otras fusiones, 4 habilidades»
+  zarcofago: {
+    n: ['Zarcófago', 'Thornophagus'], role: ['Fusión: Momia + Zarzal', 'Fusion: Mummy + Bramble'], gem: ["#142810", "#ff9cc0"], col: '#7cb84c', lv: 417, fus: ['momia', 'zarzal'],
+    pas: [['Raíces compartidas', 'Shared roots'], ['sus técnicas atan con zarzas. Lo que le hagas a un atado lo sienten otros tres (22 %) y a ti te cura un poco; si solo hay uno, recibe un 12 % más. Los atados te pegan un 18 % menos.', 'its techniques bind with brambles. Three others feel (22%) whatever you do to a bound enemy, and it heals you a little; if there is only one, it takes 12% more. Bound enemies hit you 18% weaker.']],
+    buff: g => ({ atk: tmLerp(0.16, 0.455, g), def: tmLerp(0.13, 0.3, g), hp: tmLerp(0.47, 0.75, g), spd: 0.02 }), armor: 0.29,
+    punch: 1.34,
+    techs: [
+      { n: ['Camino de zarzas', 'Bramble path'], ico: 'zarzas', cd: 9, mp: 0.09, m: 3, sim: { k: 'nova', hits: 2 }, run: c => c.extra('nu_fu_zarzas') },
+      { n: ['Cosecha de vida', 'Life harvest'], ico: 'roba', cd: 10, mp: 0.09, m: 1.5, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_roba') },
+      { n: ['Flor carnívora', 'Carnivorous flower'], ico: 'flor', cd: 13, mp: 0.1, m: 0.85, sim: { k: 'proj', hits: 11 }, run: c => c.extra('nu_fu_flor') },
+      { n: ['Tumba de espinas', 'Tomb of thorns'], ico: 'tumba', cd: 20, mp: 0.14, m: 9.5, sim: { k: 'nova', hits: 1.45 }, run: c => c.extra('nu_fu_tumba') }
+    ]
+  },
+  rastrueno: {
+    n: ['Rastrueno', 'Thundertrack'], role: ['Fusión: Frankenstein + Rastreador', 'Fusion: Frankenstein + Tracker'], gem: ["#1a2018", "#7cff5c"], col: '#8cae7c', lv: 437, fus: ['franken', 'rastreador'],
+    pas: [['Presa marcada', 'Marked prey'], ['cada tres golpes ⚔ marca a un enemigo: recibe un 12 % más, te pega un 15 % menos y un rayo le cae cada poco. Si la presa cae, la marca salta al más cercano.', 'every three ⚔ hits it marks an enemy: it takes 12% more, hits you 15% weaker and is struck by lightning every so often. If the prey falls, the mark jumps to the nearest one.']],
+    buff: g => ({ atk: tmLerp(0.165, 0.465, g), def: tmLerp(0.12, 0.29, g), hp: tmLerp(0.47, 0.745, g), spd: 0.08 }), armor: 0.28,
+    punch: 1.38,
+    techs: [
+      { n: ['Rastro eléctrico', 'Electric trail'], ico: 'rastro', cd: 9, mp: 0.09, m: 2.3, sim: { k: 'nova', hits: 2.6 }, run: c => c.extra('nu_fu_rastro') },
+      { n: ['Rugido de tormenta', 'Storm roar'], ico: 'rugido', cd: 9, mp: 0.09, m: 2.35, sim: { k: 'proj', hits: 2.8 }, run: c => c.extra('nu_fu_rugido') },
+      { n: ['Cacería relámpago', 'Lightning hunt'], ico: 'caza', cd: 8, mp: 0.08, m: 2.05, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_fu_caza') },
+      { n: ['Tormenta viva', 'Living storm'], ico: 'tormenta', cd: 20, mp: 0.14, m: 0.98, sim: { k: 'nova', hits: 13 }, run: c => c.extra('nu_fu_tormenta') }
+    ]
+  },
+  trifauces: {
+    n: ['Trifauces', 'Trimaw'], role: ['Fusión: Duplo + Tragón', 'Fusion: Duplo + Glutton'], gem: ["#0c2214", "#9cf03c"], col: '#8ce020', lv: 510, fus: ['duplo', 'tragon'],
+    pas: [['Buche lleno', 'Full gullet'], ['guarda hasta tres bocados: cada uno le quita un 5 % del daño que recibe y es una bala más para escupir. De vez en cuando se come un disparo enemigo y también lo guarda.', 'it stores up to three mouthfuls: each one cuts the damage it takes by 5% and is one more bullet to spit. Now and then it eats an enemy shot and stores that too.']],
+    buff: g => ({ atk: tmLerp(0.165, 0.46, g), def: tmLerp(0.13, 0.3, g), hp: tmLerp(0.475, 0.755, g), spd: 0.04 }), armor: 0.29,
+    punch: 1.34,
+    techs: [
+      { n: ['Tres bocas', 'Three mouths'], ico: 'traga', cd: 9, mp: 0.08, m: 1.35, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_traga') },
+      { n: ['Balas vivas', 'Living bullets'], ico: 'escupe', cd: 8, mp: 0.08, m: 1.55, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_fu_escupe') },
+      { n: ['Rebote triple', 'Triple bounce'], ico: 'rebote', cd: 10, mp: 0.09, m: 0.78, sim: { k: 'nova', hits: 9 }, run: c => c.extra('nu_fu_rebote') },
+      { n: ['Gran banquete', 'Grand feast'], ico: 'banquete', cd: 20, mp: 0.14, m: 6.3, sim: { k: 'nova', hits: 2.15 }, run: c => c.extra('nu_fu_banquete') }
+    ]
+  },
+  argos: {
+    n: ['Argos', 'Argus'], role: ['Fusión: Vigía + Titán Astral', 'Fusion: Watcher + Astral Titan'], gem: ["#101638", "#e24a50"], col: '#e8586c', lv: 530, fus: ['vigia', 'astral'],
+    pas: [['Cinco guardianes', 'Five guardians'], ['cinco ojos flotan a su lado y disparan solos al enemigo más cercano. Cada 3 segundos destruyen un disparo que se acerca, y recibe un 8 % menos de daño.', 'five eyes float beside it and fire on their own at the nearest enemy. Every 3 seconds they destroy an incoming shot, and it takes 8% less damage.']],
+    buff: g => ({ atk: tmLerp(0.165, 0.465, g), def: tmLerp(0.12, 0.28, g), hp: tmLerp(0.47, 0.745, g), spd: 0.03 }), armor: 0.28,
+    punch: 1.32,
+    techs: [
+      { n: ['Ráfaga orbital', 'Orbital burst'], ico: 'orbita', cd: 9, mp: 0.09, m: 0.52, sim: { k: 'nova', hits: 12 }, run: c => c.extra('nu_fu_orbita') },
+      { n: ['Ojos centinela', 'Sentinel eyes'], ico: 'guardia', cd: 14, mp: 0.1, m: 0.28, sim: { k: 'proj', hits: 29 }, run: c => c.extra('nu_fu_guardia') },
+      { n: ['Constelación', 'Constellation'], ico: 'estrella', cd: 11, mp: 0.1, m: 1.05, sim: { k: 'nova', hits: 7 }, run: c => c.extra('nu_fu_estrella') },
+      { n: ['La gran mirada', 'The great gaze'], ico: 'parpadeo', cd: 20, mp: 0.14, m: 7.8, sim: { k: 'nova', hits: 1.6 }, run: c => c.extra('nu_fu_parpadeo') }
+    ]
+  },
   // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»
   grandote: {
     n: ['Grandote', 'Hugeling'], role: ['Más grande que un edificio', 'Bigger than a building'], gem: ['#3a0a10', '#f4f6ff'], col: '#e83a44', adn: 'mision',
