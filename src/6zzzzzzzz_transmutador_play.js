@@ -402,7 +402,7 @@ const TM_FORMS = {
     techs: [
       { n: ['Camino de zarzas', 'Bramble path'], ico: 'zarzas', cd: 9, mp: 0.09, m: 3, sim: { k: 'nova', hits: 2 }, run: c => c.extra('nu_fu_zarzas') },
       { n: ['Cosecha de vida', 'Life harvest'], ico: 'roba', cd: 10, mp: 0.09, m: 1.5, sim: { k: 'nova', hits: 5 }, run: c => c.extra('nu_fu_roba') },
-      { n: ['Flor carnívora', 'Carnivorous flower'], ico: 'flor', cd: 13, mp: 0.1, m: 0.85, sim: { k: 'proj', hits: 11 }, run: c => c.extra('nu_fu_flor') },
+      { n: ['Flor devoradora', 'Devouring flower'], ico: 'flor', cd: 13, mp: 0.1, m: 0.85, sim: { k: 'proj', hits: 11 }, run: c => c.extra('nu_fu_flor') },
       { n: ['Tumba de espinas', 'Tomb of thorns'], ico: 'tumba', cd: 20, mp: 0.14, m: 9.5, sim: { k: 'nova', hits: 1.45 }, run: c => c.extra('nu_fu_tumba') }
     ]
   },
@@ -438,7 +438,7 @@ const TM_FORMS = {
     techs: [
       { n: ['Ráfaga orbital', 'Orbital burst'], ico: 'orbita', cd: 9, mp: 0.09, m: 0.52, sim: { k: 'nova', hits: 12 }, run: c => c.extra('nu_fu_orbita') },
       { n: ['Ojos centinela', 'Sentinel eyes'], ico: 'guardia', cd: 14, mp: 0.1, m: 0.28, sim: { k: 'proj', hits: 29 }, run: c => c.extra('nu_fu_guardia') },
-      { n: ['Constelación', 'Constellation'], ico: 'estrella', cd: 11, mp: 0.1, m: 1.05, sim: { k: 'nova', hits: 7 }, run: c => c.extra('nu_fu_estrella') },
+      { n: ['Pentagrama de luz', 'Pentagram of light'], ico: 'estrella', cd: 11, mp: 0.1, m: 1.05, sim: { k: 'nova', hits: 7 }, run: c => c.extra('nu_fu_estrella') },
       { n: ['La gran mirada', 'The great gaze'], ico: 'parpadeo', cd: 20, mp: 0.14, m: 7.8, sim: { k: 'nova', hits: 1.6 }, run: c => c.extra('nu_fu_parpadeo') }
     ]
   },
