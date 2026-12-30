@@ -29,7 +29,7 @@ const NUJ_PROJ = { nu_bola: { h: 'ascua', k: 'bola', n: 2, z: [28, 13, 0.3], fin
 const nujArco = e => !!NUJ_PROJ[e.art].z[3];   // las que vuelan en arco explotan más fuerte
 const nujFin = e => { const d = NUJ_PROJ[e.art]; if (d.fin) tmjFx(d.h, d.fin[0], e.x, e.y - (e.art === 'nu_goo' ? 2 : 10), d.fin[1], { light: 70 }); if (e.art === 'nu_goo') tmjFx('insecto', 'charco', e.x, e.y, NUJ_CHARCO, { ground: 1, bucle: 1 }); };
 const NUJ_CHARCO = 4;
-hookAround('drawProj', (next, e, cx, cy) => { const d = NUJ_PROJ[e.art]; if (!d) return next(e, cx, cy); const h = TMJ[d.h], u = Math.min(1, e.t / d.z[2]), z = d.z[0] + (d.z[1] - d.z[0]) * u * u + (d.z[3] || 0) * Math.sin(u * Math.PI); if (!h.bm) return tmjLoad(h); h.lu = performance.now(); e.z = z;
+hookAround('drawProj', (next, e, cx, cy) => { const d = NUJ_PROJ[e.art]; if (!d) return next(e, cx, cy); const h = e._H || (e._H = tmsZona(d.h, e.x, e.y) || TMJ[d.h]), u = Math.min(1, e.t / d.z[2]), z = d.z[0] + (d.z[1] - d.z[0]) * u * u + (d.z[3] || 0) * Math.sin(u * Math.PI); if (!h.bm) return tmjLoad(h); h.lu = performance.now(); e.z = z;
   tmjPut(h, ctx, `f_${d.k}_${d.z[3] ? 0 : ((Math.round(e.ang / Math.PI * (d.giros || 16) / 2) % (d.giros || 16)) + (d.giros || 16)) % (d.giros || 16)}_${Math.floor(e.t * 14) % d.n}`, Math.round(e.x - cx), Math.round(e.y - cy - z));
   if (e.art === 'nu_bola' && Math.random() < 0.4 && !OPT.on) part(e.x, e.y, { z, vz: 8, life: 0.35, c: Math.random() < 0.5 ? '#f48c1c' : '#ffc83c', s: 2 }); });
 hookAround('explode', (next, e) => { if (!e || !NUJ_PROJ[e.art]) return next(e); if (e.boomed) return; e.boomed = 1; nujFin(e); if (e.owner !== 'p') return;

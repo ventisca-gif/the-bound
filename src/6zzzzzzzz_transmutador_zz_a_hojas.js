@@ -7,7 +7,8 @@
 const TMJ = {}, TMJ_MAX = 7e6;   // forma → hoja; tope de píxeles recortados por hoja (~28 MB)
 // anims: cuadros de cada animación; keys: ataques que se envían online; basico: [animación, tandas de cuadros, cuadros por golpe, alcance, empuje]
 function tmjDef(form, S, o) { const h = TMJ[form] = { form, S, bm: null, st: 0, lu: 0, fr: new Map(), px: 0, fw: 150, fh: 136, ax: 75, ay: 125, paso: 5, fps: 7, shR: 11, mini: new Image(), ...o }; h.hgt = o.hgt || Math.round(-S.f.c_idle_0_0[5] / 2) + 6; h.mini.src = S.mini; return h; }
-function tmjDe(P) { return tmActive(P) || (P && P.type === 'remote' && P.tmf) ? TMJ[tmFormId(P)] : null; }
+function tmjDe(P) { return tmActive(P) || (P && P.type === 'remote' && P.tmf) ? tmjH(P) : null; }
+function tmjH(P) { const k = tmFormId(P), h = TMJ[k]; return h ? tmsDe(P, k) || h : undefined; }   // 8.79: la hoja de su forma, o la del traje que lleve puesto (…_v879a_skins.js)
 function tmIco(form, k) { return (TMJ[form] ? TMJ[form].S : NUH_SRC[form]).ic[k]; }
 function tmjLoad(h) { h.lu = performance.now(); if (h.st || pkFalta(h.S.src)) return; h.st = 1; px3Bm(h.S.src, 'tm_' + h.form).then(b => { h.bm = b; h.st = 2; h.lu = performance.now(); }).catch(e => { h.st = 0; errOnce('tm_' + h.form, e); }); }
 function tmjFree(h) { if (h.st !== 2) return; if (h.bm.close) h.bm.close(); h.bm = null; h.st = 0; h.fr.clear(); h.px = 0; }
@@ -58,10 +59,10 @@ const tmjPinta = hookAround('atlasBlit', (next, c, A, col, row, x, y, w, H) => {
   if (fx) tmjPut(h, c, 'e0' + k, X, Y, s); if (B) tmjPut(h, c, 'e0' + B, X, Y, s); tmjPut(h, c, 'c' + k, X, Y, s); if (fx) tmjPut(h, c, 'e1' + k, X, Y, s) || tmjPut(h, c, 'e' + k, X, Y, s); if (B) tmjPut(h, c, 'e1' + B, X, Y, s);
   if (e && e.flash > 0) { const g = A.img.getContext('2d'); g.clearRect(0, row * A.fh, A.fw, A.fh); if (s === s0) tmjPut(h, g, 'c' + k, A.ax, row * A.fh + A.ay); }   // destello al recibir un golpe
 });
-hookAround('tmAtlas', (next, P = G.P) => TMJ[tmFormId(P)] ? tmjAtlas(TMJ[tmFormId(P)], P) : next(P));
+hookAround('tmAtlas', (next, P = G.P) => { const h = tmjH(P); return h ? tmjAtlas(h, P) : next(P); });
 hookAround('battleFrame685', (next, A, ...a) => A && A.h && A.h.S ? null : next(A, ...a));   // las heridas dibujadas congelaban la animación
 // sombra y altura de cada forma, y soltar las hojas que nadie usa
-hookAfter('updatePlayer', () => { const P = G.P, h = tmActive(P) ? TMJ[tmFormId(P)] : null; if ((h || null) !== (P._tmSh || null)) { P._tmSh = h || undefined; P.shR = h ? h.shR : 6; if (h) P.hgt = h.hgt; else delete P.hgt; P._cb = null; } if (h) h.lu = performance.now();
+hookAfter('updatePlayer', () => { const P = G.P, h = tmActive(P) ? tmjH(P) : null; if ((h || null) !== (P._tmSh || null)) { P._tmSh = h || undefined; P.shR = h ? h.shR : 6; if (h) P.hgt = h.hgt; else delete P.hgt; P._cb = null; } if (h) h.lu = performance.now();
   for (const k in TMJ) if (TMJ[k].st === 2 && performance.now() - TMJ[k].lu > 40000) tmjFree(TMJ[k]); });
 // el armario enseña la ropa en el cuerpo humano, también transformado
 hookAround('drawWardrobePreview', (next, dt) => { const P = G.P; if (!P || !P.atlas || !P.atlas.h || !P.atlas.h.S || !tmActive(P)) return next(dt); const o = P.atlas; P.tmFire = false; try { P.atlas = playerAtlas(P); return next(dt); } finally { P.tmFire = true; P.atlas = o; } });
@@ -88,14 +89,14 @@ function tmjBasico(P) { const h = tmActive(P) ? TMJ[tmFormId(P)] : null; if (!h)
 hookAround('upsertRemote', (next, p, ...a) => { const pr = p && p.presence; return pr && pr.cr === 'transmutador' ? next({ ...p, presence: { ...pr, c: pr.cr } }, ...a) : next(p, ...a); });
 hookAfter('extraPresence', (_, o) => { const P = G.P; if (P.cls === 'transmutador') { o.c = 'guerrero'; o.cr = P.cls; } if (!tmActive(P)) return; o.tmf = tmFormId(P); const h = TMJ[o.tmf], s = P._cb; if (h && tmjBucle(h, P)) o.tmb = 1; if (h && s && G.t - s.t0 < s.dur) o.tma = [h.keys.indexOf(s.k), P._cbN, s.a, s.n, Math.round(s.dur * 100)]; });
 hookAround('remoteAtlas', (next, r, ...a) => r && r.tmf ? tmAtlas(r) : next(r, ...a));
-hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer), pr = p && p.presence; if (!r || !pr) return; const f = (pr.cr || pr.c) === 'transmutador' && pr.s !== 'dead' && typeof pr.tmf === 'string' && Object.hasOwn(TM_FORMS, pr.tmf) ? pr.tmf : null, h = f && TMJ[f];
-  if ((r.tmf || null) !== f) { r.tmf = f; if (f) r.app.tmForm = f; r.atlas = remoteAtlas(r); r.shR = h ? h.shR : 6; r.hgt = h ? h.hgt : f === 'astral' ? 72 : undefined; } r.tmb = h && pr.tmb ? 1 : 0;
+hookAfter('upsertRemote', (_, p) => { const r = p && G.remote.get(p.peer), pr = p && p.presence; if (!r || !pr) return; const f = (pr.cr || pr.c) === 'transmutador' && pr.s !== 'dead' && typeof pr.tmf === 'string' && Object.hasOwn(TM_FORMS, pr.tmf) ? pr.tmf : null, h = f && (tmsDe(r, f) || TMJ[f]);
+  if ((r.tmf || null) !== f || f && r._tmH !== h) { r._tmH = h; r.tmf = f; if (f) r.app.tmForm = f; r.atlas = remoteAtlas(r); r.shR = h ? h.shR : 6; r.hgt = h ? h.hgt : f === 'astral' ? 72 : undefined; } r.tmb = h && pr.tmb ? 1 : 0;
   const t = pr.tma; if (!h || !Array.isArray(t) || t[1] === r._cbN || !h.keys[t[0]]) return; r._cbN = t[1]; const k = h.keys[t[0]], N = h.anims[k], dur = clamp(+t[4] || 60, 10, 140) / 100; r._cb = { k, t0: G.t, dur, a: clamp(t[2] | 0, 0, N - 1), n: clamp(t[3] | 0, 1, N) };
   if (h.lejos && t[3] === N) h.lejos(r, k, dur, (d, fn) => setTimeout(() => { if (r.map === G.map.id && G.remote.get(p.peer) === r) try { fn(); } catch (e) { errOnce('tmlejos', e); } }, d * 1000)); });   // solo dibujo: el daño lo calcula quien ataca
 // pieza suelta del mapa: { type: 'tmfx', h: forma, k, n: cuadros, r: giro, bucle: desde qué cuadro se repite }
 function tmjN(form, q) { const h = TMJ[form], C = h.cta || (h.cta = {}); if (!C[q]) { let n = 0; while (h.S.f[q + n]) n++; C[q] = n; } return C[q]; }
-function tmjFx(form, k, x, y, dur, o) { const r = (o && o.r) || 0; addFx({ type: 'tmfx', h: form, k, n: tmjN(form, `f_${k}_${r}_`), r, x, y, dur, ...o }); }
-hookAround('drawFx', (next, f, cx, cy) => { if (f.type !== 'tmfx') return next(f, cx, cy); const h = TMJ[f.h], u = f.t / f.dur; if (!h.bm) return tmjLoad(h); h.lu = performance.now();
+function tmjFx(form, k, x, y, dur, o) { const r = (o && o.r) || 0; addFx({ type: 'tmfx', h: form, H: tmsZona(form, x, y), k, n: tmjN(form, `f_${k}_${r}_`), r, x, y, dur, ...o }); }
+hookAround('drawFx', (next, f, cx, cy) => { if (f.type !== 'tmfx') return next(f, cx, cy); const h = f.H || TMJ[f.h], u = f.t / f.dur; if (!h.bm) return tmjLoad(h); h.lu = performance.now();
   let i = Math.min(f.n - 1, Math.floor(u * f.n)); if (f.loop) i = Math.floor(f.t * f.loop) % f.n; if (f.bucle) i = f.dur - f.t < 0.2 ? 0 : f.t < 0.12 ? 0 : f.bucle + Math.floor(f.t * 5) % (f.n - f.bucle);
   const K = `f_${f.k}_${f.r}_${i + (f.f0 || 0)}`, X = Math.round(f.x - cx), Y = Math.round(f.y - cy); if (!f.esp) return tmjPut(h, ctx, K, X, Y, f.s || 1); ctx.save(); ctx.translate(X, Y); ctx.scale(-1, 1); tmjPut(h, ctx, K, 0, 0); ctx.restore(); });   // esp: en espejo
 // el proyectil de otro jugador solo se ve: no golpea a nadie

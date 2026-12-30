@@ -5,6 +5,7 @@
 // Sin lag: mientras dura no se dibuja el mundo; el lienzo va a la mitad o a un tercio de los puntos de la pantalla y lo que se tiñe se guarda y se suelta al acabar.
 SAVEKEYS.push('tmCn');
 const TMC = { on: 0, el: null, c: null, g: null, K: new Map(), red: 0 };
+const tmcH = () => TMC.P && tmsDe(TMC.P, TMC.k) || TMJ[TMC.k];   // con el traje que lleve puesto
 const tmcModo = () => storage.get('thebound.tmcin') || (navigator.webdriver ? '0' : '1');   // 2 siempre completa · 1 completa la primera vez · c siempre corta · 0 nunca
 // cara de cada forma: [x, y] desde los pies en puntos de su hoja y aumento del primer plano
 const TMC_CARA = { pequena: [0, -32, 7.5], cefiro: [0, -76, 6.5], prisma: [0, -88, 6], astral: [0, -48, 5.5], abisal: [0, -86, 6], zarzal: [0, -78, 6], circuito: [0, -112, 6.5], momia: [0, -103, 6.5], vigia: [0, -112, 5], insecto: [0, -80, 6], ascua: [0, -78, 6], coloso: [0, -148, 5.5], rastreador: [0, -46, 5], bolido: [0, -72, 5], lobezno: [0, -97, 6], espectro: [0, -122, 6.5], franken: [0, -128, 5.5], duplo: [0, -66, 7], tragon: [0, -60, 6.5] };
@@ -21,7 +22,7 @@ function tmcAbre(P, k, larga) { let el = TMC.el;
   // última imagen del mundo, con el cuerpo humano todavía: la cámara se acerca sobre ella
   const cv = ctx.canvas, foto = larga ? mkCanvas(Math.min(cv.width, 1600), Math.round(cv.height * Math.min(1, 1600 / cv.width))) : null; if (foto) foto.getContext('2d').drawImage(cv, 0, 0, foto.width, foto.height);
   Object.assign(TMC, { on: 1, P, k, larga, t: 0, i: 0, esp: 0, H: 400, W: W / H * 400, q: H / 400, foto, fx: (P.x - G.cam.x) / VW, fy: (P.y - 16 - G.cam.y) / VH, son: 0, map: G.map, mu: typeof MUT !== 'undefined' && MUT[k] || null, dur: larga ? (typeof MUT !== 'undefined' && MUT[k] ? TMC.fin : 5.35) : 1.55 }); TMC.K.clear();
-  if (TMC.cu && TMC.cu.P === P) TMC.hum = TMC.cu.A; else { const f = P.tmFire; P.tmFire = false; try { TMC.hum = playerAtlas(P); } finally { P.tmFire = f; } } if (TMJ[k] || TMJ.gigantes) tmjLoad(TMJ[k] || TMJ.gigantes);
+  if (TMC.cu && TMC.cu.P === P) TMC.hum = TMC.cu.A; else { const f = P.tmFire; P.tmFire = false; try { TMC.hum = playerAtlas(P); } finally { P.tmFire = f; } } if (TMJ[k] || TMJ.gigantes) tmjLoad(tmcH() || TMJ.gigantes);
   P.tmCn = { ...P.tmCn, [k]: 1 }; SCENE = { kind: 'tmc', e: null, t: 0, dur: 12 }; P.dot = 0; el.classList.add('on'); document.body.classList.add('tmcine'); tmcDib(); }
 function tmcFin() { if (!TMC.on) return; const P = TMC.P, bien = P === G.P && G.map === TMC.map && !P.dead; TMC.on = 0; if (SCENE && SCENE.kind === 'tmc') SCENE = null; TMC.K.clear(); TMC.foto = TMC.hum = null; TMC.el.classList.remove('on'); document.body.classList.remove('tmcine'); if (!bien) return; P.ifr = Math.max(P.ifr || 0, 1.5);
   // vuelta al mapa: la cámara se aleja de un tirón y la forma hace su entrada (…_v862b_entradas.js)
@@ -30,7 +31,7 @@ function tmcFin() { if (!TMC.on) return; const P = TMC.P, bien = P === G.P && G.
 hookAfter('startGame', () => setTimeout(() => { if (G.P && G.P.cls === 'transmutador' && tmcModo() !== '0') { tmReloj(300, 0); } }, 400));
 // ---------- el mundo se para ----------
 hookAround('update', (next, dt) => { if (!TMC.on) return next(dt); const P = G.P; if (!P || P !== TMC.P || P.dead || G.map !== TMC.map || !tmActive(P) || tmFormId(P) !== TMC.k) { tmcFin(); return next(dt); } if (G.paused) return next(dt);
-  dt = Math.min(0.1, dt || 0.016); const h = TMJ[TMC.k]; if (h) { h.lu = performance.now(); if (!h.bm) tmjLoad(h); }
+  dt = Math.min(0.1, dt || 0.016); const h = tmcH(); if (h) { h.lu = performance.now(); if (!h.bm) tmjLoad(h); }
   // si la hoja aún se está abriendo, el Brazalete espera un poco; si no llega (sin descargar), se acaba aquí
   const tope = TMC.larga ? 1.66 : 0.12; if (h && !h.bm && TMC.t + dt > tope) { TMC.esp += dt; TMC.i += dt * 20; if (TMC.esp > 2.5) tmcFin(); } else { TMC.t += dt; TMC.i += dt * 20; }
   if (SCENE && SCENE.kind === 'tmc') SCENE.t = Math.min(TMC.t, 10); tmcSon(); if ((TMC.red += dt) > 1) { TMC.red = 0; netPresence(true); } netTick(dt); if (TMC.on && TMC.t >= TMC.dur) tmcFin(); });
@@ -44,9 +45,9 @@ setTimeout(() => { const ob = window.onAndroidBack; window.onAndroidBack = funct
 // ---------- cuadros ----------
 const TMC_F = { up: 3, left: 1, down: 0 };
 function tmcAt(id, A, anim, f, row) { return tmcK('a' + id + anim + f + row, () => { const c = mkCanvas(A.fw * 2, A.fh * 2), g = c.getContext('2d'); g.imageSmoothingEnabled = false; const hu = P => { const o = P.tmFire; P.tmFire = id !== 'h'; return o; }, o = hu(TMC.P); try { atlasBlit(g, A, (A.idx[anim] ?? A.idx.idle) + f, row, 0, 0, A.fw * 2, A.fh * 2); } finally { TMC.P.tmFire = o; } c.A = [A.ax * 2, A.ay * 2]; return c; }); }
-function tmcForma(d) { const h = TMJ[TMC.k], r = TMC_F[d]; if (!h) { const A = tmAtlas(TMC.P); return tmcAt('f', A, 'idle', Math.floor(TMC.i / 5) % 2, r); } const f = Math.floor(TMC.i * h.fps / 20) % 8, k = `c_idle_${r}_${f}`, c = tmjFrame(h, k); if (!c) return null; c.A = [-h.S.f[k][4], -h.S.f[k][5]]; c.id = k; return c; }
+function tmcForma(d) { const h = tmcH(), r = TMC_F[d]; if (!h) { const A = tmAtlas(TMC.P); return tmcAt('f', A, 'idle', Math.floor(TMC.i / 5) % 2, r); } const f = Math.floor(TMC.i * h.fps / 20) % 8, k = `c_idle_${r}_${f}`, c = tmjFrame(h, k); if (!c) return null; c.A = [-h.S.f[k][4], -h.S.f[k][5]]; c.id = k; return c; }
 function tmcTinta(c, col, id) { return tmcK('t' + col + id, () => { const o = mkCanvas(c.width, c.height), g = o.getContext('2d'); g.drawImage(c, 0, 0); g.globalCompositeOperation = 'source-in'; g.fillStyle = col; g.fillRect(0, 0, o.width, o.height); o.A = c.A; return o; }); }
-const tmcAlto = () => { const h = TMJ[TMC.k]; return h ? h.hgt * 2 : 92; };
+const tmcAlto = () => { const h = tmcH(); return h ? h.hgt * 2 : 92; };
 function tmcLineas(g, n, sem, c, r0, w) { const x = TMC.W / 2, y = 200; g.fillStyle = c; g.beginPath(); for (let i = 0; i < n; i++) { const a = i / n * 6.283 + tmcAz(i, sem) * .3, q = w * (.4 + tmcAz(i, sem + 2)), r = r0 * (.8 + tmcAz(i, sem + 5) * .6); g.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r); g.lineTo(x + Math.cos(a - q) * 900, y + Math.sin(a - q) * 900); g.lineTo(x + Math.cos(a + q) * 900, y + Math.sin(a + q) * 900); } g.fill(); }
 function tmcRayo(g, x0, y0, x1, y1, sem, w) { const a = Math.atan2(y1 - y0, x1 - x0) + 1.57; g.lineJoin = 'miter'; g.beginPath(); g.moveTo(x0, y0); for (let i = 1; i < 7; i++) { const u = i / 7, z = (tmcAz(sem, i) - .5) * 44; g.lineTo(x0 + (x1 - x0) * u + Math.cos(a) * z, y0 + (y1 - y0) * u + Math.sin(a) * z); } g.lineTo(x1, y1); for (const [k, c] of [[1, '#1c7a1c'], [.6, '#7cff4c'], [.24, '#ffffff']]) { g.strokeStyle = c; g.lineWidth = w * k; g.stroke(); } }
 const tmcTapa = (g, a, c = '#ffffff') => { if (a <= 0) return; g.globalAlpha = Math.min(1, a); g.fillStyle = c; g.fillRect(0, 0, TMC.W + 1, 401); g.globalAlpha = 1; };
