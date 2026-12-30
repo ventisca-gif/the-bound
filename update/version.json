@@ -1,14 +1,14 @@
 {
- "build": 504,
- "ver": "8.82",
+ "build": 505,
+ "ver": "8.83",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 96606893,
- "sha256": "61d34d7110702248b94ebd6f74272c6dc1e296e2c7dc798392825d700a5d6960",
+ "size": 97000175,
+ "sha256": "f82edfc99748d368385e5441424d1b3320c4a18c095504ac98029453c169f22c",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66148897,
- "gzSha256": "da48792127196323b4e2f567eb9d999d3e9f329a4f91b752153c7ef44a95cda6",
+ "gzSize": 66421103,
+ "gzSha256": "95d8eb7e6a46ce337885b4c87c7f10eb845b8d42d886338a84ad495aded4c408",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -106,6 +106,16 @@
    "h": "fd2a3116bd40802d1196a28e0f021ee6546d75b23adf7295412440cdd23c7c1b"
   },
   {
+   "f": "enemigos-196d82ea8584.pak",
+   "n": 1070597,
+   "h": "196d82ea858406853fd4b90ef13ac47dc27b4a09e193fe3f44eff753332ad782"
+  },
+  {
+   "f": "enemigos-12b79cc472d7.pak",
+   "n": 602126,
+   "h": "12b79cc472d7ad2f1cad962435b04f07a7bed8d52e96c05df9c31725b01acf88"
+  },
+  {
    "f": "enemigos-62c77577c137.pak",
    "n": 322185,
    "h": "62c77577c1378445f421028a8a98db4f9c953c0124716fb682a032602bb4dda6"
@@ -199,14 +209,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "💬 Mensajes, nueva app del teléfono del Transmutador: Max y sus vecinos de Bellwood te escriben con 23 encargos cortos (llevar pedidos, buscar cosas, escanear, hacer fotos o ayudar con una forma), hasta cuatro al día. Dan oro, tickets y fama. A veces escribe también un número desconocido…",
-   "📷 Cámara: haz fotos a los enemigos y lugares de Bellwood y llena un álbum de 43. Cada foto nueva da 2 tickets y hay premios al llegar a 10, 20, 30 y 43. Cada una puede tener hasta tres estrellas.",
-   "👾 Omnipedia de enemigos: escanea un enemigo y se abre su artículo, con su punto débil y las formas que mejor le van. Esas formas, y sus fusiones, le hacen un 15 % más de daño."
+   "🎭 Trastienda del circo de Bellwood: detrás del telón de la pista hay una sala nueva. Toca un cartel para llamar a su artista: Mantis (nivel 80), Melena (95), Ácido (110) y Bruto (130).",
+   "👑 Cinco jefes nuevos por el mapa de Bellwood: Encapuchado (nivel 210), Arácnido (300), Señor del Cristal (420), Los Voltios (540) y Chatarra (650), que se arranca la coraza y cambia de forma a media vida.",
+   "⚡ Grupos de Voltios (nivel 540) al sur y guardianes de la pirámide (nivel 270) al aire libre: ya no hay saltos grandes de nivel en Bellwood.",
+   "🎁 Diez armaduras completas inspiradas en su ropa, nueve armas (entre ellas la melena de Melena, que azota de lejos) y nueve accesorios, para cualquier clase. Cada jefe suelta lo suyo, con seguro."
   ],
   "en": [
-   "💬 Messages, a new app on the Transmuter's phone: Max and the neighbors of Bellwood text you with 23 short errands (deliver orders, find things, scan, take photos or lend a hand with a form), up to four a day. They give gold, tickets and fame. Sometimes an unknown number writes too…",
-   "📷 Camera: photograph the enemies and places of Bellwood and fill an album of 43. Each new photo gives 2 tickets, with prizes at 10, 20, 30 and 43. Each one can earn up to three stars.",
-   "👾 Omnipedia of enemies: scan an enemy to open its article, with its weak point and the forms that work best. Those forms, and their fusions, deal 15% more damage to it."
+   "🎭 Backstage at the Bellwood Circus: there is a new room behind the ring curtain. Touch a poster to call its artist: Mantis (level 80), Mane (95), Acid (110) and Brute (130).",
+   "👑 Five new bosses across the Bellwood map: Hooded One (level 210), Arachnid (300), Crystal Lord (420), The Volts (540) and Scrapper (650), who tears off his plating and changes form at half health.",
+   "⚡ Packs of Volts (level 540) in the south and pyramid guardians (level 270) out in the open: no more big level jumps in Bellwood.",
+   "🎁 Ten full armor sets inspired by their clothes, nine weapons (including Mane's hair, which lashes from afar) and nine accessories, for any class. Each boss drops its own, with a pity counter."
   ]
  }
 }
