@@ -194,5 +194,6 @@
 *_v881*
 *_v882*
 *_v883*
+*_v884*
 *_v824a_px3_data_ciudad7.js
 *_v824a_px3_data_ciudad8.js
