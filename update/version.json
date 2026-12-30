@@ -1,14 +1,14 @@
 {
- "build": 501,
- "ver": "8.79",
+ "build": 502,
+ "ver": "8.80",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 96123536,
- "sha256": "6ffd7af339e81353d77778713ca57c3cef85ebf8ad7528b3c15c3328e3d9686f",
+ "size": 96410655,
+ "sha256": "b30fe779c71ccc8ac73ecae2f02a4cd1118a78e498d108cddcc10c3206bbd9f2",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 65884379,
- "gzSha256": "aaf94fed84cfbbb94253e57e5652dfb513f65ecd5e3aea159041d7b5ecf005a9",
+ "gzSize": 66049783,
+ "gzSha256": "e5b40addff3c6ad0bee02f2708df07e4ed8723c95ade551aff6d36ed472dd24e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -156,9 +156,14 @@
    "h": "7f491f7b8af220398d89cf2c6c861b5b082c1ceaadf261ab2bdb22ee4a213334"
   },
   {
-   "f": "enemigos-35379f6762dc.pak",
-   "n": 1841369,
-   "h": "35379f6762dc7d849035a4031be1a3592bbbd17759f64389e0bfdcaaf22d4797"
+   "f": "enemigos-ff565d7c14ae.pak",
+   "n": 2631304,
+   "h": "ff565d7c14ae1cd797b60a3dba625acf3f07041797fa686b0e8b8e1f4dfae5bf"
+  },
+  {
+   "f": "enemigos-ec28e922375b.pak",
+   "n": 2476285,
+   "h": "ec28e922375bca5fdf9d5fbec7ac554cc978dcb21dcb56ed616f721d9c4adee4"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -194,14 +199,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "📱 Nuevo para el Transmutador: un teléfono junto a la barra de abajo. Su app Trajes de formas enseña cada skin, cómo se consigue y una flecha que te lleva.",
-   "🎟️ Abre el STAR ARCADE en el centro de Bellwood: pista de baile, cazaglitches y jaula láser. Gana tickets y cámbialos por cuatro skins con efecto propio: Ascua Nocturna, Tragón Chef, Lobezno Ronin y Duplo Arlequín.",
-   "⌚ Contraataque del Brazalete: transfórmate justo cuando te vayan a dar y el golpe no hace nada; además sueltas una onda que aturde."
+   "🧬 Cuatro fusiones nuevas del Transmutador, tan fuertes como las demás, cada una con su mecánica, cuatro técnicas, pasiva, maestría y cinemática de fusión.",
+   "🌹 Zarcófago (Momia + Zarzal, nivel 417): ata con zarzas, y lo que le hagas a un atado lo sienten los demás. Planta una flor que dispara sola.",
+   "⚡ Rastrueno (Frankenstein + Rastreador, nivel 437): marca a su presa, el rayo la persigue y, si cae, la marca salta a otro.",
+   "👄 Trifauces (Duplo + Tragón, nivel 510): se hace tres, traga y guarda bocados que le protegen y que escupe como balas.",
+   "👁 Argos (Vigía + Titán Astral, nivel 530): cinco ojos giran a su alrededor y disparan solos; puedes dejarlos de guardia o hacer que dibujen una estrella de luz."
   ],
   "en": [
-   "📱 New for the Transmuter: a phone next to the bottom bar. Its Form outfits app shows each skin, how to get it and an arrow that takes you there.",
-   "🎟️ STAR ARCADE opens in downtown Bellwood: dance floor, glitch hunt and laser cage. Win tickets and trade them for four skins with their own effects: Night Ember, Chef Glutton, Ronin Wolfling and Harlequin Duplo.",
-   "⌚ Bracelet Counter: transform right as you are about to be hit and the blow does nothing; you also release a stunning wave."
+   "🧬 Four new Transmuter fusions, as strong as the others, each with its own mechanics, four techniques, passive, mastery and fusion cinematic.",
+   "🌹 Thornophagus (Mummy + Bramble, level 417): binds with brambles, and whatever you do to one bound enemy the others feel. It plants a flower that shoots on its own.",
+   "⚡ Thundertrack (Frankenstein + Tracker, level 437): marks its prey, lightning chases it, and the mark jumps to another if it falls.",
+   "👄 Trimaw (Duplo + Glutton, level 510): splits in three, swallows and stores mouthfuls that protect it and that it spits as bullets.",
+   "👁 Argus (Watcher + Astral Titan, level 530): five eyes orbit it and fire on their own; you can leave them on watch or have them draw a star of light."
   ]
  }
 }
