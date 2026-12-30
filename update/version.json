@@ -1,14 +1,14 @@
 {
- "build": 500,
- "ver": "8.78",
+ "build": 501,
+ "ver": "8.79",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 95749223,
- "sha256": "ba188c21a962963c06387c271a614ee088c241bfd66ec15a8db28718d0a94c82",
+ "size": 96123536,
+ "sha256": "6ffd7af339e81353d77778713ca57c3cef85ebf8ad7528b3c15c3328e3d9686f",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 65665377,
- "gzSha256": "6faf12f7a1570bd9b1dc736ffa0aa2a003a6e9d5cfe0c886ee343e94b6071884",
+ "gzSize": 65884379,
+ "gzSha256": "aaf94fed84cfbbb94253e57e5652dfb513f65ecd5e3aea159041d7b5ecf005a9",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -151,9 +151,14 @@
    "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
   },
   {
-   "f": "enemigos-460d604b39c1.pak",
-   "n": 4635007,
-   "h": "460d604b39c17e245db6076c6b45b186f6b85bf581ceff66488c3d2218fdbd9e"
+   "f": "enemigos-7f491f7b8af2.pak",
+   "n": 5409128,
+   "h": "7f491f7b8af220398d89cf2c6c861b5b082c1ceaadf261ab2bdb22ee4a213334"
+  },
+  {
+   "f": "enemigos-35379f6762dc.pak",
+   "n": 1841369,
+   "h": "35379f6762dc7d849035a4031be1a3592bbbd17759f64389e0bfdcaaf22d4797"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -189,10 +194,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "👑 El Tirano, el jefe de Bellwood, sube a nivel 160 y aparece desde tu nivel 100. Su armadura, su ropa y sus brazos siguen siendo de nivel 120."
+   "📱 Nuevo para el Transmutador: un teléfono junto a la barra de abajo. Su app Trajes de formas enseña cada skin, cómo se consigue y una flecha que te lleva.",
+   "🎟️ Abre el STAR ARCADE en el centro de Bellwood: pista de baile, cazaglitches y jaula láser. Gana tickets y cámbialos por cuatro skins con efecto propio: Ascua Nocturna, Tragón Chef, Lobezno Ronin y Duplo Arlequín.",
+   "⌚ Contraataque del Brazalete: transfórmate justo cuando te vayan a dar y el golpe no hace nada; además sueltas una onda que aturde."
   ],
   "en": [
-   "👑 The Tyrant, the Bellwood boss, rises to level 160 and appears from your level 100. Its armor, clothes and arms are still level 120."
+   "📱 New for the Transmuter: a phone next to the bottom bar. Its Form outfits app shows each skin, how to get it and an arrow that takes you there.",
+   "🎟️ STAR ARCADE opens in downtown Bellwood: dance floor, glitch hunt and laser cage. Win tickets and trade them for four skins with their own effects: Night Ember, Chef Glutton, Ronin Wolfling and Harlequin Duplo.",
+   "⌚ Bracelet Counter: transform right as you are about to be hit and the blow does nothing; you also release a stunning wave."
   ]
  }
 }
