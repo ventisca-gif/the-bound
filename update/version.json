@@ -1,14 +1,14 @@
 {
- "build": 503,
- "ver": "8.81",
+ "build": 504,
+ "ver": "8.82",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 96492116,
- "sha256": "83e58cc45792bf816b12099982b5f91d24c5356833d3caeb88f0d771984c7962",
+ "size": 96606893,
+ "sha256": "61d34d7110702248b94ebd6f74272c6dc1e296e2c7dc798392825d700a5d6960",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66093001,
- "gzSha256": "d0acaed3aac5e534cc738f75ab4e1ea22fc4c539b0e378280475010e0f9978c8",
+ "gzSize": 66148897,
+ "gzSha256": "da48792127196323b4e2f567eb9d999d3e9f329a4f91b752153c7ef44a95cda6",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -199,14 +199,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "📖 Omnipedia, nueva app en el teléfono del Transmutador: un artículo de cada forma y cada fusión con su resumen, daño, aguante, velocidad, pasiva, técnicas, cómo se consigue y con quién se fusiona.",
-   "🔎 Busca por nombre o por técnica, salta de un artículo a otro y mira cada forma en movimiento. Si te falta una, «Llévame» enciende la flecha.",
-   "⌚ Todas las técnicas de las formas explican ahora lo que hacen, también en «Mi set» del dial."
+   "💬 Mensajes, nueva app del teléfono del Transmutador: Max y sus vecinos de Bellwood te escriben con 23 encargos cortos (llevar pedidos, buscar cosas, escanear, hacer fotos o ayudar con una forma), hasta cuatro al día. Dan oro, tickets y fama. A veces escribe también un número desconocido…",
+   "📷 Cámara: haz fotos a los enemigos y lugares de Bellwood y llena un álbum de 43. Cada foto nueva da 2 tickets y hay premios al llegar a 10, 20, 30 y 43. Cada una puede tener hasta tres estrellas.",
+   "👾 Omnipedia de enemigos: escanea un enemigo y se abre su artículo, con su punto débil y las formas que mejor le van. Esas formas, y sus fusiones, le hacen un 15 % más de daño."
   ],
   "en": [
-   "📖 Omnipedia, a new app on the Transmuter's phone: an article on every form and fusion with its summary, damage, toughness, speed, passive, techniques, how to get it and what it fuses with.",
-   "🔎 Search by name or technique, jump from one article to another and watch each form in motion. If you are missing one, “Take me there” turns on the arrow.",
-   "⌚ Every form technique now explains what it does, also in the dial's “My set”."
+   "💬 Messages, a new app on the Transmuter's phone: Max and the neighbors of Bellwood text you with 23 short errands (deliver orders, find things, scan, take photos or lend a hand with a form), up to four a day. They give gold, tickets and fame. Sometimes an unknown number writes too…",
+   "📷 Camera: photograph the enemies and places of Bellwood and fill an album of 43. Each new photo gives 2 tickets, with prizes at 10, 20, 30 and 43. Each one can earn up to three stars.",
+   "👾 Omnipedia of enemies: scan an enemy to open its article, with its weak point and the forms that work best. Those forms, and their fusions, deal 15% more damage to it."
   ]
  }
 }

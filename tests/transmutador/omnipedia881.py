@@ -11,7 +11,7 @@ with sync_playwright() as p:
     b, pg = abre(p, 'transmutador'); E = pg.evaluate
     # un transmutador que aún no tiene nada, para ver lo bloqueado
     E("() => { G.P.tmAdn = {}; G.P.lv = 400; telAbre(''); }"); pg.click('[data-ap=omni]'); pg.wait_for_timeout(500)
-    ok('la portada cuenta todas las formas', E("[...document.querySelectorAll('.op-li button[data-k]')].length === TM_FORM_IDS.length + 1"))
+    ok('la portada cuenta todas las formas', E("[...document.querySelectorAll('.op-li button[data-k]')].filter(b => b.dataset.k && b.dataset.k[0] !== '@').length === TM_FORM_IDS.length"))
     faltan = E("""() => { const m = []; for (const k of TM_FORM_IDS) { opIr(k); const A = document.querySelector('.op-ar'), t = A.textContent; if (!OP_TXT[k]) m.push(k + ' sin resumen'); if (/undefined|null|NaN/.test(t)) m.push(k + ' texto roto'); if (A.querySelectorAll('.op-te li').length !== tmTodas(k).length || [...A.querySelectorAll('.op-te small')].some(x => !x.innerHTML.includes('<br>'))) m.push(k + ' técnica sin explicar'); if (!A.querySelector('.op-lz')) m.push(k + ' sin retrato');
         if ((TM_FORMS[k].fus || []).some(q => !A.querySelector(`[data-ir="${q}"]`))) m.push(k + ' sin sus partes'); if (tmFalta(k) && !A.querySelector('[data-lleva]')) m.push(k + ' sin Llévame'); } return m; }"""); ok(f'cada forma tiene su artículo completo {faltan}', not faltan)
     E("OP.f = 0; telAbre('omni')"); pg.click('.op-li [data-k="ascua"]'); pg.click('.op-ar [data-ir="volcan"]'); ok('los enlaces llevan a otro artículo', E("OP.id") == 'volcan')
