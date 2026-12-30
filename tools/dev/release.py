@@ -48,7 +48,7 @@ def paquetes(html):
         lista.append(({'f': 'enemigos-%s.pak' % h[:12], 'n': len(b), 'h': h}, b))
     # 8.53: también las hojas del Transmutador y los dibujos de Bellwood, con «@<paquete>:<número>» (la miniatura y los iconos se quedan dentro)
     # el móvil acepta 40 paquetes como mucho: las hojas del Transmutador van de cuatro en cuatro
-    H = sorted(glob.glob(os.path.join(ROOT, 'src', '*_transmutador_zz_*_hoja*.js')), key=lambda f: (any(k in f for k in ('hoja_volcan', 'hoja_ciclon', 'hoja_arrecife', 'hoja_aullido', 'hoja_grandote')), f))   # las de la 8.70, al final: así los paquetes de antes no cambian y nadie los vuelve a bajar
+    H = sorted(glob.glob(os.path.join(ROOT, 'src', '*_transmutador_zz_*_hoja*.js')), key=lambda f: ('skins_hoja' in f, any(k in f for k in ('hoja_volcan', 'hoja_ciclon', 'hoja_arrecife', 'hoja_aullido', 'hoja_grandote')), f))   # las de la 8.70, al final: así los paquetes de antes no cambian y nadie los vuelve a bajar
     for G in [H[i:i + 4] for i in range(0, len(H), 4)] + [[f] for v in PAQ_BW for f in glob.glob(os.path.join(ROOT, 'src', '*_%s_*data.js' % v))]:
         U = []
         for f in G:

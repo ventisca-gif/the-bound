@@ -53,6 +53,7 @@ function nuLobo(g, d, a, f, M) { const s = d === 'left', up = d === 'up', A = nu
         for (const k of [-1, 1]) { ojo(p, k * 11, -149 + y + o, k, 5.2); p.poly(Y(au > .3 ? [k * 4.4, -123, k * 6.6, -111, k * 9, -123] : [k * 5, -123, k * 6.2, -118.4, k * 7.6, -123], y + o), '#ffffff'); } }); } };
   const en = (x, y, F) => { g.save(); g.translate(x, y); F(); g.restore(); };
   // ---- a cuatro patas: lomo casi plano, brazos largos apoyados, grupa alta y la cabeza por delante. Galope de 8 cuadros y 2 de reposo
+  const K4 = { s, up, b, P, A, t, Y: (L, o = b) => Y(L, o) }, ca4 = () => { cabeza(); nuSk('cabeza', g, K4); };
   const cuatro = () => { const gal = a === 'galope' && f < 8, z = f / 8 * Math.PI * 2, salto = a === 'caceria', ex = salto ? [0, 0, -.8, -.4, .9, 1, .8, -.5, -.2, 0][f] : 0, y4 = gal ? -Math.abs(Math.sin(z)) * 5 : a === 'galope' ? (f === 9 ? 1.6 : 0) : 0, cab = gal ? Math.sin(z) * 4 : 0;
     // pie: [avance de la zancada, altura]
     const pie = (fase, L) => gal ? [-Math.cos(z + fase) * L, Math.max(0, Math.sin(z + fase)) * 15] : [0, 0];
@@ -68,19 +69,20 @@ function nuLobo(g, d, a, f, M) { const s = d === 'left', up = d === 'up', A = nu
       muslo(36, -72 + y4, ...H(2, -4), 1); 
       // melena: del cráneo a la cruz, en picos hacia atrás
       Z(p => { const L = Y([-56, -84, -50, -108, -34, -122, -14, -121, 8, -112, 2, -108, 18, -98, 4, -98, 12, -86, -6, -91, -8, -78, -22, -84, -34, -66, -44, -74], y4); p.poly(L, nLO[1]); p.masa(Y([-52, -88, -44, -108, -30, -118, -10, -116, 0, -106, -10, -96, -26, -90, -40, -78], y4), nLO[2]); for (const q of [[-34, -116, -16, -112, -2, -104], [-42, -108, -24, -102, -8, -95], [-46, -98, -32, -92, -20, -86]]) p.lin(Y(q, y4), 2, nLO[3]); });
-      en(-42, 42 + y4 + cab, cabeza); brazo(1, false, [-26, -76 + y4], F(0, 0)); g.restore(); return; }
+      nuSk('lomo', g, K4, y4); en(-42, 42 + y4 + cab, ca4); brazo(1, false, [-26, -76 + y4], F(0, 0)); nuSk('brazo', g, K4, 1, [-26, -76 + y4], false); g.restore(); return; }
     const pv = (fa, k) => { const [x, h] = pie(fa + (k < 0 ? .7 : 0), 9); return [x, h]; };
-    if (up) { for (const k of [-1, 1]) { const [x, h] = pv(0, k); brazo(k, true, [k * 34, -92 + y4], [k * 44, -30 + x - h * .6 - Math.max(0, ex) * 12]); } en(0, 32 + y4 - cab * .5, cabeza); Z(p => { const L = Y([-30, -98, -18, -118, 0, -124, 18, -118, 30, -98, 22, -84, 8, -76, 0, -66, -8, -76, -22, -84], y4); p.poly(L, nLO[1]); p.masa(L.map((v, i) => i % 2 ? v - 3 : v * .8 - 2), nLO[2]); for (const x of [-14, 0, 14]) p.lin(Y([x, -112, x * .8, -90], y4), 2, nLO[3]); });
+    if (up) { for (const k of [-1, 1]) { const [x, h] = pv(0, k); brazo(k, true, [k * 34, -92 + y4], [k * 44, -30 + x - h * .6 - Math.max(0, ex) * 12]); } en(0, 32 + y4 - cab * .5, ca4); Z(p => { const L = Y([-30, -98, -18, -118, 0, -124, 18, -118, 30, -98, 22, -84, 8, -76, 0, -66, -8, -76, -22, -84], y4); p.poly(L, nLO[1]); p.masa(L.map((v, i) => i % 2 ? v - 3 : v * .8 - 2), nLO[2]); for (const x of [-14, 0, 14]) p.lin(Y([x, -112, x * .8, -90], y4), 2, nLO[3]); });
       Z(p => { const L = Y([-22, -92, 0, -86, 22, -92, 27, -72, 22, -54, 0, -48, -22, -54, -27, -72], y4); p.masa(L, nWH[0], () => { p.masa(L.map((v, i) => i % 2 ? v - 3 : v * .9 - 2), nWH[1]); p.masa(L.map((v, i) => i % 2 ? v - 6 : v * .62 - 4), nWH[2]); p.lin(Y([0, -84, 0, -50], y4), 1.8, nBK[2]); for (const k of [-1, 1]) p.masa(Y([k * 27, -78, k * 12, -76, k * 11, -71, k * 27, -70], y4), nBK[1]); }); });
-      for (const k of [-1, 1]) { const [x, h] = pv(2, k); muslo(k * 15, -64 + y4, k * 27, -5 + x * .7 - h * .6 + Math.max(0, ex) * 6, k); } en(0, -2 + y4, cola); return; }
+      for (const k of [-1, 1]) { const [x, h] = pv(2, k); muslo(k * 15, -64 + y4, k * 27, -5 + x * .7 - h * .6 + Math.max(0, ex) * 6, k); } nuSk('lomo', g, K4, y4); en(0, -2 + y4, cola); return; }
     en(0, -22 + y4, cola); for (const k of [-1, 1]) { const [x, h] = pv(2, k); muslo(k * 16, -70 + y4, k * 30, -24 + x * .6 - h * .6 - Math.max(0, ex) * 8, k, true); }
     Z(p => { const L = Y([-28, -104, 0, -116, 28, -104, 30, -80, 18, -54, 0, -48, -18, -54, -30, -80], y4); p.masa(L, nWH[0], () => { p.masa(L.map((v, i) => i % 2 ? v - 2 : v * .9 - 2), nWH[1]); }); }); 
     Z(p => { const L = Y([-32, -92, -26, -114, -10, -126, 10, -126, 26, -114, 32, -92, 24, -84, 16, -66, 8, -76, 0, -58, -8, -76, -16, -66, -24, -84], y4); p.poly(L, nLO[1]); p.masa(L.map((v, i) => i % 2 ? v - 3 : v * .82 - 2), nLO[1], () => p.el(-8, -106 + y4, 14, 13, nLO[2])); for (const k of [-1, 1]) p.lin(Y([k * 20, -108, k * 17, -88], y4), 2, nLO[3]); });
-    for (const k of [-1, 1]) { const [x, h] = pv(0, k); brazo(k, false, [k * 34, -84 + y4], [k * 42, -9 + x * .8 - h * .7 + Math.max(0, ex) * 8]); } en(0, 50 + y4 + cab, cabeza); };
+    for (const k of [-1, 1]) { const [x, h] = pv(0, k); brazo(k, false, [k * 34, -84 + y4], [k * 42, -9 + x * .8 - h * .7 + Math.max(0, ex) * 8]); nuSk('brazo', g, K4, k, [k * 34, -84 + y4], false); } en(0, 50 + y4 + cab, ca4); };
   if (A.arma) return cuatro();
-  if (s) { cola(); T(() => brazo(1, true)); pierna(-1, true); T(torso); pierna(1); T(melena, cabeza, () => brazo(1)); }
-  else if (up) { pierna(-1); pierna(1); brazo(-1); brazo(1); torso(); melena(); cabeza(); cola(); }
-  else { cola(); pierna(-1); pierna(1); torso(); melena(); brazo(-1); brazo(1); cabeza(); } }
+  const K = { s, up, b, P, A, t, Y: (L, o = b) => Y(L, o) }, to = () => { torso(); nuSk('torso', g, K); }, me = () => { melena(); nuSk('melena', g, K); }, ca = () => { cabeza(); nuSk('cabeza', g, K); }, br = (k, far) => { brazo(k, far); nuSk('brazo', g, K, k, s ? [far ? -8 : 6, -122 + b] : [k * 35, -122 + b], far); }, co = () => { cola(); nuSk('cola', g, K); };
+  if (s) { co(); T(() => br(1, true)); pierna(-1, true); T(to); pierna(1); T(me, ca, () => br(1)); }
+  else if (up) { pierna(-1); pierna(1); br(-1); br(1); to(); me(); ca(); co(); }
+  else { co(); pierna(-1); pierna(1); to(); me(); br(-1); br(1); ca(); } }
 Object.assign(NU_DIB, { lobezno: nuLobo });
 
 // ---------- efectos pegados al cuerpo: luz de luna (azul plata) ----------

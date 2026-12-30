@@ -21,6 +21,7 @@ function tmFormId() { return null; }   // 6zzzzzzzz_transmutador_play.js
 function tmFormName() { return ""; }   // 6zzzzzzzz_transmutador_play.js
 function tmPickOpen() { }   // 6zzzzzzzz_transmutador_play.js
 // variables de archivos quitados: quedan sin valor (undefined)
+var AR;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v879b_arcade.js
 var BOSS_EXTRA;   // 6zzzt_v583_frutas.js
 var BZ;   // 6zzzzzzzz_transmutador_zz_v855_brazalete.js
 var C1;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v855c_castillo.js

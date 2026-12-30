@@ -68,7 +68,7 @@ with sync_playwright() as p:
         ir('bw_tor2', 'coloso')
         for i, v in enumerate((1, 1, 0, 1)):
             if pg.evaluate("i=>MIX.s.v[i]", i) != v: x, y = pg.evaluate("i=>[C2.x+(C2_E[i][0]+.5)*80,C2.y+(C2_E[i][1]+.5)*80+44]", i); toca(x, y, 'espejo')
-        ok('sin Prisma no llega', "()=>MIX.s.dan.size<3"); pg.evaluate("va(248+6.5*80,388+4.5*80);forma('prisma')"); pg.wait_for_timeout(600); foto('c2'); pg.wait_for_timeout(700); ok('sala 2 del castillo', "()=>MIX.s.ok&&G.P.mi.cas===2")
+        ok('sin Prisma no llega', "()=>MIX.s.dan.size<3"); pg.evaluate("va(248+6.5*80,388+4.5*80);forma('prisma')"); pg.wait_for_timeout(600); foto('c2'); pg.wait_for_function('()=>MIX.s.ok', timeout=9000); ok('sala 2 del castillo', "()=>MIX.s.ok&&G.P.mi.cas===2")
         ir('bw_tor3', 'coloso')
         for i in range(5):
             x, y = pg.evaluate("i=>C3_S[i]", i); toca(x, y + 6, 'Coger'); pg.evaluate("va(560,770)"); 
@@ -79,9 +79,9 @@ with sync_playwright() as p:
             pg.evaluate("limpia()"); pg.wait_for_timeout(300)
             if pg.evaluate("()=>MIX.s.fase===2"): break
         pg.evaluate("va(672,880)"); foto('c3b')
-        for _ in range(900):
-            if pg.evaluate("()=>{const S=MIX.s;if(S.fase!==2)return 1;va(672,880);if(Math.abs(c3Agu(S))<.2&&G.t>(S.tirT||0))doInteract(interactTarget());return 0}"): break
-            pg.wait_for_timeout(15)
-        ok('palanca tirada', "()=>MIX.s.fase>=3"); foto('c3c'); pg.wait_for_timeout(3200); ok('despierta', "()=>MIX.s.fase===4"); pg.evaluate("va(560,790)"); foto('c3d'); toca(672, 730, 'mano'); pg.wait_for_timeout(1300); ok('forma Frankenstein conseguida', "()=>G.P.tmAdn&&G.P.tmAdn.franken===1&&G.P.mi.cas===3")
+        pg.evaluate("()=>{const f=setInterval(()=>{const S=MIX.s;if(S.fase!==2)return clearInterval(f);va(672,880);if(Math.abs(c3Agu(S))<.24&&G.t>(S.tirT||0))doInteract(interactTarget())},8)}")
+        try: pg.wait_for_function("()=>MIX.s.fase>=3", timeout=45000)
+        except Exception: pass
+        ok('palanca tirada', "()=>MIX.s.fase>=3"); foto('c3c'); pg.wait_for_function('()=>MIX.s.fase!==3', timeout=12000); ok('despierta', "()=>MIX.s.fase===4"); pg.evaluate("va(560,790)"); foto('c3d'); toca(672, 730, 'mano'); pg.wait_for_timeout(1300); ok('forma Frankenstein conseguida', "()=>G.P.tmAdn&&G.P.tmAdn.franken===1&&G.P.mi.cas===3")
     ok('la partida lo guarda', "()=>{const o=serializeP(G.P);return !!o.mi&&!!o.tmAdn}")
     print('errores', er[:6]); print('MAL' if mal or er else 'TODO BIEN', mal[:12]); b.close(); sys.exit(1 if mal or er else 0)
