@@ -10,7 +10,7 @@ function e5Img() { if (E5.img || E5.pide) return E5.img; E5.pide = 1; px3Bm(E5_S
 // 8.77: la hoja se corta una vez en 60 lienzos; copiar un recorte de la hoja entera costaba 1,8 ms por fotograma
 // celda (columna, fila) con los pies en (x, y) de la pantalla
 function e5Cel(i, j, x, y, z = 1, g = ctx) { const s = E5.img; if (s) g.drawImage(s[j * 12 + i], x - 50 * z, y - 75 * z, 100 * z, 100 * z); }
-const e5Esp = id => { const A = px3Var(PX3.atl[id], 'esp', s => s); A.esp = 1; return A; }, e5Pose = (m, esp) => { const A = esp ? e5Esp(m.mid) : PX3.atl[m.mid]; if (m.atlas !== A) m.atlas = A; };
+const e5Esp = id => { const A = px3Var(PX3.atl[id], 'esp', s => s); A.esp = 1; return A; }, e5Pose = (m, esp) => { const a = m.arte || m.mid, A = esp ? e5Esp(a) : PX3.atl[a]; if (m.atlas !== A) m.atlas = A; };
 const e5Lib = (x, y) => navFree(G.map, Math.floor(x / 16), Math.floor(y / 16), 0);
 // ---------- fichas ----------
 MOBS.bw_huesped = { n: L2('Huésped', 'Host'), art: ['px3', 'bw_huesped'], reg: [], lv: [160, 160], hp: 1.4, atk: 1.35, def: 1.1, spd: 58, ai: 'aggro', fam: 'bw_noche', drops: [['esencia', 0.3], ['ore5', 0.25], ['pocion3', 0.12]] };
