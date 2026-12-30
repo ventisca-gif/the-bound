@@ -2,6 +2,11 @@
 
 > **Regla permanente de Sergio (9 dic 2026):** todo lo nuevo con la máxima calidad HD posible y siempre revisar el lag antes de publicar. Detalle en `AGENTS.md` › «Regla permanente de Sergio: máxima calidad HD y sin lag». Sergio usa dos cuentas de Claude: estas reglas viven en el repositorio para que las lean las dos.
 
+
+## Muestras pendientes de aprobar (30 dic 2026): 10 dibujos de jefes de Bellwood
+
+Ventisca mandó 9 fotos y pidió **ejemplos**; nada de esto está en el juego. Dibujos en `tools/art/nucleos/enemigos2.js` (solo de frente, quieto y ataque), GIF con `muestra_enemigos2.py`: Arácnido, Señor del Cristal, Voltios, Chatarra (jefe de dos fases), Encapuchado (ronda la ciudad), y para una **segunda sala del circo**: Mantis (por confirmar si va ahí), Melena, Ácido y Bruto. Nombres provisionales. Si los aprueba falta: perfil, espalda, caminata, combate, niveles, botín, la sala, Omnipedia/cámara y los 7 idiomas. Pueden cubrir los huecos de nivel 61-159 y 161-700.
+
 ## Los 4 estilos de The Bound (recordar siempre)
 
 | Estilo | Cómo es | Quién lo lleva |
