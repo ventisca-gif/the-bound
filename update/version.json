@@ -1,14 +1,14 @@
 {
- "build": 502,
- "ver": "8.80",
+ "build": 503,
+ "ver": "8.81",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 96410655,
- "sha256": "b30fe779c71ccc8ac73ecae2f02a4cd1118a78e498d108cddcc10c3206bbd9f2",
+ "size": 96492116,
+ "sha256": "83e58cc45792bf816b12099982b5f91d24c5356833d3caeb88f0d771984c7962",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66049783,
- "gzSha256": "e5b40addff3c6ad0bee02f2708df07e4ed8723c95ade551aff6d36ed472dd24e",
+ "gzSize": 66093001,
+ "gzSha256": "d0acaed3aac5e534cc738f75ab4e1ea22fc4c539b0e378280475010e0f9978c8",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -199,18 +199,14 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🧬 Cuatro fusiones nuevas del Transmutador, tan fuertes como las demás, cada una con su mecánica, cuatro técnicas, pasiva, maestría y cinemática de fusión.",
-   "🌹 Zarcófago (Momia + Zarzal, nivel 417): ata con zarzas, y lo que le hagas a un atado lo sienten los demás. Planta una flor que dispara sola.",
-   "⚡ Rastrueno (Frankenstein + Rastreador, nivel 437): marca a su presa, el rayo la persigue y, si cae, la marca salta a otro.",
-   "👄 Trifauces (Duplo + Tragón, nivel 510): se hace tres, traga y guarda bocados que le protegen y que escupe como balas.",
-   "👁 Argos (Vigía + Titán Astral, nivel 530): cinco ojos giran a su alrededor y disparan solos; puedes dejarlos de guardia o hacer que dibujen una estrella de luz."
+   "📖 Omnipedia, nueva app en el teléfono del Transmutador: un artículo de cada forma y cada fusión con su resumen, daño, aguante, velocidad, pasiva, técnicas, cómo se consigue y con quién se fusiona.",
+   "🔎 Busca por nombre o por técnica, salta de un artículo a otro y mira cada forma en movimiento. Si te falta una, «Llévame» enciende la flecha.",
+   "⌚ Todas las técnicas de las formas explican ahora lo que hacen, también en «Mi set» del dial."
   ],
   "en": [
-   "🧬 Four new Transmuter fusions, as strong as the others, each with its own mechanics, four techniques, passive, mastery and fusion cinematic.",
-   "🌹 Thornophagus (Mummy + Bramble, level 417): binds with brambles, and whatever you do to one bound enemy the others feel. It plants a flower that shoots on its own.",
-   "⚡ Thundertrack (Frankenstein + Tracker, level 437): marks its prey, lightning chases it, and the mark jumps to another if it falls.",
-   "👄 Trimaw (Duplo + Glutton, level 510): splits in three, swallows and stores mouthfuls that protect it and that it spits as bullets.",
-   "👁 Argus (Watcher + Astral Titan, level 530): five eyes orbit it and fire on their own; you can leave them on watch or have them draw a star of light."
+   "📖 Omnipedia, a new app on the Transmuter's phone: an article on every form and fusion with its summary, damage, toughness, speed, passive, techniques, how to get it and what it fuses with.",
+   "🔎 Search by name or technique, jump from one article to another and watch each form in motion. If you are missing one, “Take me there” turns on the arrow.",
+   "⌚ Every form technique now explains what it does, also in the dial's “My set”."
   ]
  }
 }

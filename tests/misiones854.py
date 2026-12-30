@@ -10,7 +10,7 @@ with sync_playwright() as p:
     pg.evaluate("""()=>{closeModal();const P=G.P;P.cls='transmutador';P.lv=430;P.tmIni=2;calcStats(P);P.hp=P.S.maxhp;P.ifr=1e9;SETTINGS.autoQ=false;refreshLook();
       window.forma=k=>{const P=G.P;if(tmActive(P))tmApply(P,false);if(k){P.app.tmForm=k;P.tmBat=100;P.tmBatV=0;tmApply(P,true,k)}};
       window.va=(x,y)=>{G.P.x=x/2;G.P.y=y/2;G.P.ifr=1e9};window.toca=(x,y,q)=>{va(x,y);const t=interactTarget();if(!t||t.kind!=='xact')return 'nada en '+x+','+y+' '+JSON.stringify(t&&t.kind);if(q&&!t.label.includes(q))return 'dice '+t.label;doInteract(t);return ''};
-      setInterval(()=>{const m=document.querySelector('#modal');if(m&&!m.hidden)closeModal()},250);window.limpia=()=>{for(const m of MIX.mobs)killMob(m)}}""")
+      setInterval(()=>{const m=document.querySelector('#modal');if(m&&!m.hidden)closeModal();if(BOT97.open)bot97Close()},250);window.limpia=()=>{for(const m of MIX.mobs)killMob(m)}}""")
     def ir(id, k='', t=500): pg.evaluate("([i,k])=>{const M=bwDe(i);G.P.inside=i;setMap(M,M.spawn.x,M.spawn.y,'up');G.P.ifr=1e9;closeModal();forma(k)}", [id, k]); pg.wait_for_timeout(t)
     def toca(x, y, q='', t=80):
         r = pg.evaluate("([x,y,q])=>toca(x,y,q)", [x, y, q]); pg.wait_for_timeout(t)
