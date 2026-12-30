@@ -1,14 +1,14 @@
 {
- "build": 505,
- "ver": "8.83",
+ "build": 506,
+ "ver": "8.84",
  "date": "2026-12-30",
  "file": "thebound.html",
- "size": 97000175,
- "sha256": "f82edfc99748d368385e5441424d1b3320c4a18c095504ac98029453c169f22c",
+ "size": 97665031,
+ "sha256": "4ec09179422840f4584ad0d0be6a990269e19ccbeacce499adae38f7517c3a01",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66421103,
- "gzSha256": "95d8eb7e6a46ce337885b4c87c7f10eb845b8d42d886338a84ad495aded4c408",
+ "gzSize": 66925875,
+ "gzSha256": "d488f8fed408b7b92f4c4d812381895969757b39bbca293bf677ce1ada7dae4c",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -209,16 +209,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎭 Trastienda del circo de Bellwood: detrás del telón de la pista hay una sala nueva. Toca un cartel para llamar a su artista: Mantis (nivel 80), Melena (95), Ácido (110) y Bruto (130).",
-   "👑 Cinco jefes nuevos por el mapa de Bellwood: Encapuchado (nivel 210), Arácnido (300), Señor del Cristal (420), Los Voltios (540) y Chatarra (650), que se arranca la coraza y cambia de forma a media vida.",
-   "⚡ Grupos de Voltios (nivel 540) al sur y guardianes de la pirámide (nivel 270) al aire libre: ya no hay saltos grandes de nivel en Bellwood.",
-   "🎁 Diez armaduras completas inspiradas en su ropa, nueve armas (entre ellas la melena de Melena, que azota de lejos) y nueve accesorios, para cualquier clase. Cada jefe suelta lo suyo, con seguro."
+   "🗺 App nueva en el teléfono del Transmutador: «Dónde salen». Es el mapa de Bellwood con cada enemigo y jefe en su sitio: su nivel, desde qué nivel tuyo aparece, qué suelta y el botón «Llévame».",
+   "🔍 El mismo mapa está en el escáner del dial, en la pestaña «Mapa», y cada ficha tiene «Ver en el mapa».",
+   "📖 En la Omnipedia, todos los enemigos y jefes de Bellwood tienen ya «Cómo llegar»: un trozo de mapa con su sitio, los pasos y la flecha. Su nombre y su nivel se ven aunque no los hayas escaneado; el escáner abre su punto débil.",
+   "🐞 Arreglado: Encapuchado, Arácnido, Señor del Cristal, Los Voltios y Chatarra no tenían flecha en el escáner ni en la Omnipedia. Ya te llevan hasta ellos."
   ],
   "en": [
-   "🎭 Backstage at the Bellwood Circus: there is a new room behind the ring curtain. Touch a poster to call its artist: Mantis (level 80), Mane (95), Acid (110) and Brute (130).",
-   "👑 Five new bosses across the Bellwood map: Hooded One (level 210), Arachnid (300), Crystal Lord (420), The Volts (540) and Scrapper (650), who tears off his plating and changes form at half health.",
-   "⚡ Packs of Volts (level 540) in the south and pyramid guardians (level 270) out in the open: no more big level jumps in Bellwood.",
-   "🎁 Ten full armor sets inspired by their clothes, nine weapons (including Mane's hair, which lashes from afar) and nine accessories, for any class. Each boss drops its own, with a pity counter."
+   "🗺 New app on the Transmuter's phone: \"Where they appear\". It is the Bellwood map with every enemy and boss in its place: its level, the level you need for it to appear, what it drops and the \"Take me there\" button.",
+   "🔍 The same map is in the dial scanner, under the \"Map\" tab, and every file has \"See on the map\".",
+   "📖 In the Omnipedia, every enemy and boss of Bellwood now has \"How to get there\": a piece of the map with its place, the steps and the arrow. Their name and level can be seen even if you have not scanned them; the scanner opens their weak point.",
+   "🐞 Fixed: Hooded One, Arachnid, Crystal Lord, The Volts and Scrapper had no arrow in the scanner or the Omnipedia. Now you are taken to them."
   ]
  }
 }
