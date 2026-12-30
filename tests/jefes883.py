@@ -9,7 +9,7 @@ with sync_playwright() as p:
     pg.on('pageerror',lambda e:er.append(str(e)[:200])); pg.on('console',lambda m:er.append(m.text[:300]) if m.type=='error' and 'net::' not in m.text and 'load resource' not in m.text else None)
     w=pg.wait_for_timeout; q=pg.evaluate
     pg.goto(U); w(2300); pg.click('#tNew'); pg.fill('#ccName','Ana'); pg.click('#ccGo'); w(1400)
-    q("()=>{closeModal();G.P.lv=700;calcStats(G.P);G.P.hp=G.P.S.maxhp;G.time=720;BOT97.cap=0;window.INM=1;setInterval(()=>{const m=document.querySelector('#modal');if(m&&!m.hidden)closeModal();for(const b of document.querySelectorAll('.bt7 button'))if(/OK/.test(b.textContent))b.click();if(INM){const P=G.P;P.S.maxhp=1e9;P.hp=1e9;P.dead=false}},16)}")
+    q("()=>{closeModal();G.P.lv=700;calcStats(G.P);G.P.hp=G.P.S.maxhp;G.time=720;BOT97.cap=0;window.INM=1;setInterval(()=>{const m=document.querySelector('#modal');if(m&&!m.hidden)closeModal();for(const b of document.querySelectorAll('button,.bt7 *'))if(/^.?OK.?$/.test(b.textContent.trim())&&b.offsetParent)b.click();if(INM){const P=G.P;P.S.maxhp=1e9;P.hp=1e9;P.dead=false}},16)}")
     if '1' in PA:
         r=q("""()=>{const M=bwMake();setMap(M,896,2010,'up');const W=M.w,D=new Uint8Array(W*M.h),Q=[(G.P.y>>4)*W+(G.P.x>>4)];while(Q.length){const k=Q.pop();if(D[k])continue;D[k]=1;for(const j of [1,-1,W,-W])if(!blockedFor(M,(k+j)%W,(k+j)/W|0,0))Q.push(k+j)}
           return [...Object.keys(E5_J).filter(k=>E6_J[k.slice(3)]).map(k=>[k,E5_J[k].x,E5_J[k].y]),...E6_VO.map(v=>[v[3],v[0],v[1]])].filter(([k,x,y])=>!D[y*W+x])}"""); ok('se llega andando a los cinco jefes y a los grupos',not r,r)
