@@ -4,11 +4,11 @@
  "date": "2026-12-30",
  "file": "thebound.html",
  "size": 96410655,
- "sha256": "4cffc656ecbeccf207083a4cc25b0eea2deb82fe2873d616762f11b27f6987ff",
+ "sha256": "b30fe779c71ccc8ac73ecae2f02a4cd1118a78e498d108cddcc10c3206bbd9f2",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66049793,
- "gzSha256": "430e1ac870812d8b251a85429b6deb47f3b2034ad3d7efdfa4ce0c2797e96416",
+ "gzSize": 66049783,
+ "gzSha256": "e5b40addff3c6ad0bee02f2708df07e4ed8723c95ade551aff6d36ed472dd24e",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -116,44 +116,39 @@
    "h": "bb701025169a5e1be63c672c238ab4c8dd690b816e3d18cbe5da36d7eab14684"
   },
   {
-   "f": "enemigos-db13e208ec98.pak",
-   "n": 2225773,
-   "h": "db13e208ec980d3a19d2228beaadf8db87826d71c517a647b1d03ca20a65c113"
+   "f": "enemigos-ccfd237c33ca.pak",
+   "n": 2042533,
+   "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
   },
   {
-   "f": "enemigos-3606b5313867.pak",
-   "n": 2939666,
-   "h": "3606b5313867e7701c5d0adb0aec1e1fcbd8b37922acbefbce9d410989b9ee9e"
+   "f": "enemigos-43b9de732ab8.pak",
+   "n": 2817475,
+   "h": "43b9de732ab8bbd3226415880f6c2526a5208f1dee00c4ce447e8e72665d754c"
   },
   {
-   "f": "enemigos-7a15b243b019.pak",
-   "n": 2727222,
-   "h": "7a15b243b0197e36e14ff8080b214b332cb8a46ec99320281241dcc85d7bf6c8"
+   "f": "enemigos-5481d66bee4e.pak",
+   "n": 3649007,
+   "h": "5481d66bee4e03b6d6dc343baa6930e0065c03b25641351cc64ac0dbf6f7e8a1"
   },
   {
-   "f": "enemigos-82e2a919b16c.pak",
-   "n": 2773814,
-   "h": "82e2a919b16cd4014a01792a2a8b715e4a8b6fbf3a5d23d40c8204a62077eefd"
+   "f": "enemigos-8fa1d31b9d93.pak",
+   "n": 1875840,
+   "h": "8fa1d31b9d93eec93a0f6e05a58cda2ee6637b7952d5af7a4d82730075d205b5"
   },
   {
-   "f": "enemigos-de2ea53994d5.pak",
-   "n": 2959394,
-   "h": "de2ea53994d57d9abaad1c897b5222a9dc795fcbeb5c49554dd08ececd33edec"
+   "f": "enemigos-60f852b0416f.pak",
+   "n": 3249470,
+   "h": "60f852b0416fb6cd8f4385c27ea72f27571f030e5daebdac4101f182e8792448"
   },
   {
-   "f": "enemigos-c973f551c2be.pak",
-   "n": 2147083,
-   "h": "c973f551c2be74588850a1df981c76365ef81609448b18b85e63501fdbd46619"
+   "f": "enemigos-ce36652b3175.pak",
+   "n": 1867209,
+   "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
   },
   {
-   "f": "enemigos-77b6dbfc5a45.pak",
-   "n": 3268068,
-   "h": "77b6dbfc5a4564d960220fced2066c28fa6101bbdd2959849ed8ca6c2460aced"
-  },
-  {
-   "f": "enemigos-dd29fc7fd6d5.pak",
-   "n": 4164320,
-   "h": "dd29fc7fd6d5934b120f4f56c7ee8a68690c6ce47f7d76d1d44afede9a94e3ce"
+   "f": "enemigos-0120f8f9526c.pak",
+   "n": 4437586,
+   "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
   },
   {
    "f": "enemigos-7f491f7b8af2.pak",
@@ -161,9 +156,14 @@
    "h": "7f491f7b8af220398d89cf2c6c861b5b082c1ceaadf261ab2bdb22ee4a213334"
   },
   {
-   "f": "enemigos-35379f6762dc.pak",
-   "n": 1841369,
-   "h": "35379f6762dc7d849035a4031be1a3592bbbd17759f64389e0bfdcaaf22d4797"
+   "f": "enemigos-ff565d7c14ae.pak",
+   "n": 2631304,
+   "h": "ff565d7c14ae1cd797b60a3dba625acf3f07041797fa686b0e8b8e1f4dfae5bf"
+  },
+  {
+   "f": "enemigos-ec28e922375b.pak",
+   "n": 2476285,
+   "h": "ec28e922375bca5fdf9d5fbec7ac554cc978dcb21dcb56ed616f721d9c4adee4"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
