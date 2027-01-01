@@ -28,6 +28,7 @@ var C1;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v855c_castillo.js
 var CF;   // 6zzzzzzzz_transmutador_zz_v869_adn_cefiro.js
 var CL;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v862e_clon.js
 var CREW_DUEL;   // 6zzzzzh_crew_poder.js
+var CT;   // 6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v885c_contratos_equipos.js
 var DAWN_RETO;   // 6zzzzb_dawn_reto.js
 var LUPA_DAWN;   // 6zzzzk_dawn_tripulacion.js
 var MB;   // 6zzzzzzzz_transmutador_zz_v874_meteoro.js
