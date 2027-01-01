@@ -1,4 +1,4 @@
-"""8.84 (solo APK): saca la imagen de los cinco mapas de Bellwood con el propio juego (6 px por casilla) para «Dónde salen».
+"""8.84 (solo APK): saca la imagen de los seis mapas de Bellwood con el propio juego (6 px por casilla) para «Dónde salen».
 python3 tools/art/mapas/hornear_bellwood.py dist/test.html   → src/…_v884a_mapas_data.js
 Vuelve a pasarlo si cambia el dibujo de un mapa de Bellwood."""
 import sys, os, io, json, base64
@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 K = 6; U = 'file://' + os.path.abspath(sys.argv[1]); MUE = sys.argv[2] if len(sys.argv) > 2 else ''
 SAL = 'src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v884a_mapas_data.js'
-TR = [('bellwood', 0, 3), ('bellwood', 1, 3), ('bellwood', 2, 3), ('bw_barrio', 0, 1), ('bw_valle', 0, 1), ('bw_pantano', 0, 1), ('bw_mar', 0, 1)]
+TR = [('bellwood', 0, 3), ('bellwood', 1, 3), ('bellwood', 2, 3), ('bw_barrio', 0, 1), ('bw_valle', 0, 1), ('bw_pantano', 0, 1), ('bw_mar', 0, 1), ('bw_abajo', 0, 1)]
 def uno(a):
     m, i, n = a
     with sync_playwright() as p:
@@ -25,11 +25,11 @@ def uno(a):
             y += ph
         b.close()
     return m, im.crop((0, y0 * K // 16, W * K, y1 * K // 16))
-with ThreadPoolExecutor(3) as ex: R = list(ex.map(uno, TR))
+with ThreadPoolExecutor(4) as ex: R = list(ex.map(uno, TR))
 out = {}
 for m in dict.fromkeys(a[0] for a in TR):
     P = [im for q, im in R if q == m]; T = Image.new('RGB', (P[0].width, sum(q.height for q in P))); y = 0
     for q in P: T.paste(q, (0, y)); y += q.height
     f = io.BytesIO(); T.save(f, 'WEBP', quality=82, method=6); out[m] = 'data:image/webp;base64,' + base64.b64encode(f.getvalue()).decode(); print(m, T.size, len(f.getvalue()) // 1024, 'KB')
     if MUE: T.save(f'{MUE}/mapa_{m}.png')
-open(SAL, 'w').write(f'// Hecho por tools/art/mapas/hornear_bellwood.py: no editar a mano. Los cinco mapas de Bellwood vistos desde arriba, {K} px por casilla (solo APK).\nconst DS_MAP = ' + json.dumps(out) + ';\n')
+open(SAL, 'w').write(f'// Hecho por tools/art/mapas/hornear_bellwood.py: no editar a mano. Los seis mapas de Bellwood vistos desde arriba, {K} px por casilla (solo APK).\nconst DS_MAP = ' + json.dumps(out) + ';\n')

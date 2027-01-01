@@ -1,14 +1,14 @@
 {
- "build": 507,
- "ver": "8.85",
+ "build": 508,
+ "ver": "8.86",
  "date": "2027-01-01",
  "file": "thebound.html",
- "size": 97795698,
- "sha256": "16c78308d3986262db32e31689cb577c35e121951dee849ebde63cde98f0a561",
+ "size": 98893196,
+ "sha256": "00bd9445d2d20f1f6a4c7c3338149eca96dec40b269fa88100815fc665280822",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66993625,
- "gzSha256": "189bd337128afa1b71e148f71a6d896ab0d7e95e73eb88916cd1bdb373ba183d",
+ "gzSize": 67799692,
+ "gzSha256": "ae3d98de8639934fac7f47e4c6f75628d0a527db09741f51b8605f07cce57982",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -209,22 +209,18 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⇄ Nuevo en el teléfono del Transmutador: «Mis equipos». Dos grupos de cuatro formas, uno para jefes y otro para explorar; sus caras salen en la pantalla y con un toque te transformas.",
-   "📜 «Contratos»: cada día, tres cacerías en Bellwood elegidas para tu nivel, con tickets, oro y el botón «Llévame».",
-   "🔥 Jefes despiertos: vence cinco veces a un jefe de Bellwood y podrás llamar a su versión de tu nivel, con un ataque nuevo y una pieza de su equipo asegurada.",
-   "🎭 Gran función del circo: los cuatro artistas seguidos y dos a la vez al final, con cronómetro y estrellas.",
-   "⌚ Transformación de emergencia: si un golpe te fuera a matar, el Brazalete te salva con una forma al azar (una vez cada 10 minutos).",
-   "🤝 Técnica a dúo: dos Transmutadores que usan una técnica a la vez lanzan un ataque combinado. Hay 15 distintos.",
-   "🧬 Nueva en Fusiones: Cataclismo, la primera fusión de tres formas (Coloso, Ascua y Prisma). Está bloqueada: todavía no se puede conseguir."
+   "🏮 Ciudad de abajo: bajo Bellwood hay una ciudad entera, con un mercado de neones, vecinos de otros mundos, una torre y un muelle de camiones. Se puede ir con cualquier clase.",
+   "⬇️ Siete tubos de alcantarilla en los bordes de todos los mapas de Bellwood: tres en la ciudad y uno en el barrio, el valle, el pantano y el fondo del lago. También sirven de atajo.",
+   "🍜 Cuatro vendedores con seis comidas nuevas: uvas lunares, naranja de neón, bayas de tubería, ramen de las profundidades, helado sonriente y tónico burbujeante.",
+   "🟢 Base secreta del Transmutador, en lo alto de la escalera del arco: una vitrina para cada forma, trofeos de los jefes vencidos, un muñeco que mide tu daño por segundo, baúl, nevera, un círculo que te cura y luces de seis colores.",
+   "📱 App nueva «Casa» en el teléfono: los siete tubos, cómo llegar y «Llévame». También sale en la Omnipedia, en el escáner del dial y en el atlas."
   ],
   "en": [
-   "⇄ New on the Transmuter's phone: \"My teams\". Two groups of four forms, one for bosses and one for exploring; their faces appear on screen and one tap transforms you.",
-   "📜 \"Contracts\": every day, three hunts in Bellwood chosen for your level, with tickets, gold and the \"Take me there\" button.",
-   "🔥 Awakened bosses: defeat a Bellwood boss five times and you can call its version at your level, with a new attack and a guaranteed piece of its gear.",
-   "🎭 The circus grand show: all four artists in a row and two at once at the end, with a timer and stars.",
-   "⌚ Emergency transformation: if a hit would kill you, the Bracelet saves you with a random form (once every 10 minutes).",
-   "🤝 Duo technique: two Transmuters who use a technique at the same time launch a combined attack. There are 15 different ones.",
-   "🧬 New in Fusions: Cataclysm, the first fusion of three forms (Colossus, Ember and Prism). It is locked: it can't be obtained yet."
+   "🏮 The city below: beneath Bellwood there is a whole city, with a neon market, neighbors from other worlds, a tower and a truck dock. Any class can go.",
+   "⬇️ Seven sewer pipes at the edges of every Bellwood map: three in the city and one each in the neighborhood, the valley, the swamp and the lake bed. They also work as shortcuts.",
+   "🍜 Four vendors with six new foods: moon grapes, neon orange, pipe berries, ramen of the deep, smiling ice cream and bubbling tonic.",
+   "🟢 Secret base for the Transmuter, at the top of the stairs in the arch: a display case for each form, trophies from the bosses you have beaten, a dummy that measures your damage per second, a chest, a fridge, a circle that heals you and lights in six colors.",
+   "📱 New \"Home\" app on the phone: the seven pipes, how to get there and \"Take me there\". It is also in the Omnipedia, the dial's scanner and the atlas."
   ]
  }
 }
