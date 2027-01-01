@@ -442,6 +442,19 @@ const TM_FORMS = {
       { n: ['La gran mirada', 'The great gaze'], ico: 'parpadeo', cd: 20, mp: 0.14, m: 7.8, sim: { k: 'nova', hits: 1.6 }, run: c => c.extra('nu_fu_parpadeo') }
     ]
   },
+  // 8.85: fusión de tres. Ventisca: «la fusión triple A agrégala; sale bloqueada, no se puede conseguir, pero guárdala ahí en fusiones». Ver TM_ADN.cataclismo.pronto.
+  cataclismo: {
+    n: ['Cataclismo', 'Cataclysm'], role: ['Fusión: Coloso + Ascua + Prisma', 'Fusion: Colossus + Ember + Prism'], gem: ['#2a0610', '#5cc896'], col: '#ff8a3a', lv: 600, fus: ['coloso', 'ascua', 'prisma'], adn: 'pronto',
+    pas: [['Tres corazones', 'Three hearts'], ['cuatro brazos, piel de cristal y sangre de lava: aguanta más que las fusiones de dos y sus técnicas queman y aturden a la vez.', 'four arms, crystal skin and lava for blood: it is tougher than two-form fusions and its techniques burn and stun at the same time.']],
+    buff: g => ({ atk: tmLerp(0.17, 0.48, g), def: tmLerp(0.13, 0.305, g), hp: tmLerp(0.51, 0.84, g), spd: 0 }), armor: 0.292,   // la más fuerte por ahora: un poco más que Grandote (lo pidió Ventisca)
+    punch: 1.6,
+    techs: [
+      { n: ['Falla ardiente', 'Burning fault'], ico: 'falla', cd: 9, mp: 0.09, m: 1.98, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_fu_falla') },
+      { n: ['Lluvia de cristal', 'Crystal rain'], ico: 'lluvia3', cd: 10, mp: 0.09, m: 1.25, sim: { k: 'nova', hits: 7 }, run: c => c.extra('nu_fu_lluvia3') },
+      { n: ['Cuatro puños', 'Four fists'], ico: 'punos4', cd: 9, mp: 0.08, m: 1.12, sim: { k: 'flurry', hits: 8 }, run: c => c.extra('nu_fu_punos4') },
+      { n: ['Fin del mundo', 'End of the world'], ico: 'cata3', cd: 20, mp: 0.14, m: 8.2, sim: { k: 'nova', hits: 2.2 }, run: c => c.extra('nu_fu_cata3') }
+    ]
+  },
   // 8.70: el gigante. Ventisca: «llámalo Grandote… que esté bloqueado aún… top 1 en daño y vida de momento… mucho más grande que un edificio de Bellwood»
   grandote: {
     n: ['Grandote', 'Hugeling'], role: ['Más grande que un edificio', 'Bigger than a building'], gem: ['#3a0a10', '#f4f6ff'], col: '#e83a44', adn: 'mision',
