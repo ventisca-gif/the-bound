@@ -1,14 +1,14 @@
 {
- "build": 506,
- "ver": "8.84",
- "date": "2026-12-30",
+ "build": 507,
+ "ver": "8.85",
+ "date": "2027-01-01",
  "file": "thebound.html",
- "size": 97665031,
- "sha256": "4ec09179422840f4584ad0d0be6a990269e19ccbeacce499adae38f7517c3a01",
+ "size": 97795698,
+ "sha256": "16c78308d3986262db32e31689cb577c35e121951dee849ebde63cde98f0a561",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 66925875,
- "gzSha256": "d488f8fed408b7b92f4c4d812381895969757b39bbca293bf677ce1ada7dae4c",
+ "gzSize": 66993625,
+ "gzSha256": "189bd337128afa1b71e148f71a6d896ab0d7e95e73eb88916cd1bdb373ba183d",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -131,49 +131,49 @@
    "h": "ccfd237c33ca01b7cb8ca9fa08c51101bf37276a8b8b4d43e76f3b72b3fa287d"
   },
   {
-   "f": "enemigos-43b9de732ab8.pak",
-   "n": 2817475,
-   "h": "43b9de732ab8bbd3226415880f6c2526a5208f1dee00c4ce447e8e72665d754c"
+   "f": "enemigos-e8fda5ec85ce.pak",
+   "n": 2884421,
+   "h": "e8fda5ec85ce4f0e596f8a7151bfdfb740302716753fab7f20c8ad3ed0156f7b"
   },
   {
-   "f": "enemigos-5481d66bee4e.pak",
-   "n": 3649007,
-   "h": "5481d66bee4e03b6d6dc343baa6930e0065c03b25641351cc64ac0dbf6f7e8a1"
+   "f": "enemigos-7a15b243b019.pak",
+   "n": 2727222,
+   "h": "7a15b243b0197e36e14ff8080b214b332cb8a46ec99320281241dcc85d7bf6c8"
   },
   {
-   "f": "enemigos-8fa1d31b9d93.pak",
-   "n": 1875840,
-   "h": "8fa1d31b9d93eec93a0f6e05a58cda2ee6637b7952d5af7a4d82730075d205b5"
+   "f": "enemigos-82e2a919b16c.pak",
+   "n": 2773814,
+   "h": "82e2a919b16cd4014a01792a2a8b715e4a8b6fbf3a5d23d40c8204a62077eefd"
   },
   {
-   "f": "enemigos-60f852b0416f.pak",
-   "n": 3249470,
-   "h": "60f852b0416fb6cd8f4385c27ea72f27571f030e5daebdac4101f182e8792448"
+   "f": "enemigos-de2ea53994d5.pak",
+   "n": 2959394,
+   "h": "de2ea53994d57d9abaad1c897b5222a9dc795fcbeb5c49554dd08ececd33edec"
   },
   {
-   "f": "enemigos-ce36652b3175.pak",
-   "n": 1867209,
-   "h": "ce36652b317513fa559dfb5648dbfc662ff3e6ab830ed56c62fcb468a4f516e4"
+   "f": "enemigos-c973f551c2be.pak",
+   "n": 2147083,
+   "h": "c973f551c2be74588850a1df981c76365ef81609448b18b85e63501fdbd46619"
   },
   {
-   "f": "enemigos-0120f8f9526c.pak",
-   "n": 4437586,
-   "h": "0120f8f9526c978db366521169b7d60929e1190cd945500dd0f7ead70dddccd4"
+   "f": "enemigos-61910cf19b80.pak",
+   "n": 3456793,
+   "h": "61910cf19b80ee5520e21763b88efcdeae6b0c498ddba3f1e1652cf57e15ea67"
   },
   {
-   "f": "enemigos-7f491f7b8af2.pak",
-   "n": 5409128,
-   "h": "7f491f7b8af220398d89cf2c6c861b5b082c1ceaadf261ab2bdb22ee4a213334"
+   "f": "enemigos-65f1312ffc3f.pak",
+   "n": 6134317,
+   "h": "65f1312ffc3f5227ce58a33cbb1a7970f32f6ff85dfc838fc0464698dbe91a55"
   },
   {
-   "f": "enemigos-ff565d7c14ae.pak",
-   "n": 2631304,
-   "h": "ff565d7c14ae1cd797b60a3dba625acf3f07041797fa686b0e8b8e1f4dfae5bf"
+   "f": "enemigos-b09653e9ae5b.pak",
+   "n": 2615490,
+   "h": "b09653e9ae5b1b95fed5f054e5014a8ac34836d72efa85f04e25be4f9ac0f70f"
   },
   {
-   "f": "enemigos-ec28e922375b.pak",
-   "n": 2476285,
-   "h": "ec28e922375bca5fdf9d5fbec7ac554cc978dcb21dcb56ed616f721d9c4adee4"
+   "f": "enemigos-422176a42f2e.pak",
+   "n": 3266219,
+   "h": "422176a42f2e35402e1570c3b6523af51d7fb0e0b4156fdb1183315212cc2e2c"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -209,16 +209,22 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🗺 App nueva en el teléfono del Transmutador: «Dónde salen». Es el mapa de Bellwood con cada enemigo y jefe en su sitio: su nivel, desde qué nivel tuyo aparece, qué suelta y el botón «Llévame».",
-   "🔍 El mismo mapa está en el escáner del dial, en la pestaña «Mapa», y cada ficha tiene «Ver en el mapa».",
-   "📖 En la Omnipedia, todos los enemigos y jefes de Bellwood tienen ya «Cómo llegar»: un trozo de mapa con su sitio, los pasos y la flecha. Su nombre y su nivel se ven aunque no los hayas escaneado; el escáner abre su punto débil.",
-   "🐞 Arreglado: Encapuchado, Arácnido, Señor del Cristal, Los Voltios y Chatarra no tenían flecha en el escáner ni en la Omnipedia. Ya te llevan hasta ellos."
+   "⇄ Nuevo en el teléfono del Transmutador: «Mis equipos». Dos grupos de cuatro formas, uno para jefes y otro para explorar; sus caras salen en la pantalla y con un toque te transformas.",
+   "📜 «Contratos»: cada día, tres cacerías en Bellwood elegidas para tu nivel, con tickets, oro y el botón «Llévame».",
+   "🔥 Jefes despiertos: vence cinco veces a un jefe de Bellwood y podrás llamar a su versión de tu nivel, con un ataque nuevo y una pieza de su equipo asegurada.",
+   "🎭 Gran función del circo: los cuatro artistas seguidos y dos a la vez al final, con cronómetro y estrellas.",
+   "⌚ Transformación de emergencia: si un golpe te fuera a matar, el Brazalete te salva con una forma al azar (una vez cada 10 minutos).",
+   "🤝 Técnica a dúo: dos Transmutadores que usan una técnica a la vez lanzan un ataque combinado. Hay 15 distintos.",
+   "🧬 Nueva en Fusiones: Cataclismo, la primera fusión de tres formas (Coloso, Ascua y Prisma). Está bloqueada: todavía no se puede conseguir."
   ],
   "en": [
-   "🗺 New app on the Transmuter's phone: \"Where they appear\". It is the Bellwood map with every enemy and boss in its place: its level, the level you need for it to appear, what it drops and the \"Take me there\" button.",
-   "🔍 The same map is in the dial scanner, under the \"Map\" tab, and every file has \"See on the map\".",
-   "📖 In the Omnipedia, every enemy and boss of Bellwood now has \"How to get there\": a piece of the map with its place, the steps and the arrow. Their name and level can be seen even if you have not scanned them; the scanner opens their weak point.",
-   "🐞 Fixed: Hooded One, Arachnid, Crystal Lord, The Volts and Scrapper had no arrow in the scanner or the Omnipedia. Now you are taken to them."
+   "⇄ New on the Transmuter's phone: \"My teams\". Two groups of four forms, one for bosses and one for exploring; their faces appear on screen and one tap transforms you.",
+   "📜 \"Contracts\": every day, three hunts in Bellwood chosen for your level, with tickets, gold and the \"Take me there\" button.",
+   "🔥 Awakened bosses: defeat a Bellwood boss five times and you can call its version at your level, with a new attack and a guaranteed piece of its gear.",
+   "🎭 The circus grand show: all four artists in a row and two at once at the end, with a timer and stars.",
+   "⌚ Emergency transformation: if a hit would kill you, the Bracelet saves you with a random form (once every 10 minutes).",
+   "🤝 Duo technique: two Transmuters who use a technique at the same time launch a combined attack. There are 15 different ones.",
+   "🧬 New in Fusions: Cataclysm, the first fusion of three forms (Colossus, Ember and Prism). It is locked: it can't be obtained yet."
   ]
  }
 }
