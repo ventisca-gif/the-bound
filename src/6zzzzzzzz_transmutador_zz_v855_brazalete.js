@@ -80,7 +80,7 @@ function tmGuia(k) { const P = G.P, W = P.wp, on = tmGuiaOn(), q = tmFalta(k) ? 
   const d = TM_ADN[q].donde(); if (!d || !d.loc) return; setWp({ loc: d.loc, m: d.m, t: tmFormName(q) + ' · ' + d.t }); if (P.wp) P.wp.tmg = q; sfx('ui'); if (P.lv < (TM_FORMS[q].lv || 1)) toast('\uD83D\uDD12 ' + tmFormName(q) + ' · ' + L2('Necesitas nivel', 'You need level') + ' ' + TM_FORMS[q].lv, 'warn', 4); }
 // Bellwood y sus interiores: desde el mundo, al avión; desde un interior, a su puerta (antes la flecha no sabía salir del mundo normal)
 hookAround('storyMapWaypoint', (next, wp) => { if (typeof BWM === 'undefined') return next(wp); const id = curMapId(), t = wp && wp.m, dentro = m => !!(BW_IN[m] || (typeof BV_DONDE !== 'undefined' && BV_AVISO[m])); if (t !== BWM && !dentro(t)) return next(wp);
-  if (id === 'world') return [SA.term.door, SA.term.y + SA.term.h + 1]; if (BW_IN[id]) { const M = G.map; return M.exit && M.exit.x ? [M.exit.x, M.exit.y] : [M.w / 2, M.h - 1]; } if (id === BWM && BW_IN[t]) { const r = BW_IN[t].ret; return [r[0] / 32, r[1] / 32]; } return next(wp); });
+  if (id === 'world') return [SA.term.door, SA.term.y + SA.term.h + 1]; if (BW_IN[id] && id !== UCM) { const M = G.map; return M.exit && M.exit.x ? [M.exit.x, M.exit.y] : [M.w / 2, M.h - 1]; } if (id === BWM && BW_IN[t] && t !== UCM && (BW_IN[t].m || BWM) === BWM) { const r = BW_IN[t].ret; return [r[0] / 32, r[1] / 32]; } return next(wp); });
 
 // ---------- iconos a 2× ----------
 const BZ_IC = {};
