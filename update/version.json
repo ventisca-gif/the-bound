@@ -1,14 +1,14 @@
 {
- "build": 509,
- "ver": "8.87",
+ "build": 510,
+ "ver": "8.88",
  "date": "2027-01-02",
  "file": "thebound.html",
- "size": 98992657,
- "sha256": "d172cdfdde97835541ceb4f46d381878653a6387222887d2585044b79e9b5f15",
+ "size": 99054605,
+ "sha256": "71d36ca12dae0325a6995255063e91e951c192a567cef8e776392707be91d630",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 67864040,
- "gzSha256": "b9e4553588f6771d679aebb7a36428643435f254d1847961c9b9826f7cb3919b",
+ "gzSize": 67891989,
+ "gzSha256": "7904fd160a6f419b2ec48e53c5dbbed6d916d4d423de6de3282bc11b577b8c28",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -136,49 +136,49 @@
    "h": "e8fda5ec85ce4f0e596f8a7151bfdfb740302716753fab7f20c8ad3ed0156f7b"
   },
   {
-   "f": "enemigos-7a15b243b019.pak",
-   "n": 2727222,
-   "h": "7a15b243b0197e36e14ff8080b214b332cb8a46ec99320281241dcc85d7bf6c8"
+   "f": "enemigos-02071a2eb5a3.pak",
+   "n": 2090762,
+   "h": "02071a2eb5a31c7ca920c54aadaa458482ecfb74f1cac5b94f0b09783fc917e1"
   },
   {
-   "f": "enemigos-82e2a919b16c.pak",
-   "n": 2773814,
-   "h": "82e2a919b16cd4014a01792a2a8b715e4a8b6fbf3a5d23d40c8204a62077eefd"
+   "f": "enemigos-85af5eca9c68.pak",
+   "n": 3543111,
+   "h": "85af5eca9c68f9c1daa2e57f30cd5fcd7aa4d44d3a56549001592020c598f50a"
   },
   {
-   "f": "enemigos-de2ea53994d5.pak",
-   "n": 2959394,
-   "h": "de2ea53994d57d9abaad1c897b5222a9dc795fcbeb5c49554dd08ececd33edec"
+   "f": "enemigos-a39c1ff6942f.pak",
+   "n": 2403873,
+   "h": "a39c1ff6942f552e53570d81fb42350615413d4e343e7f395b1ed06a1b7abab7"
   },
   {
-   "f": "enemigos-c973f551c2be.pak",
-   "n": 2147083,
-   "h": "c973f551c2be74588850a1df981c76365ef81609448b18b85e63501fdbd46619"
+   "f": "enemigos-6c1672efab04.pak",
+   "n": 2042024,
+   "h": "6c1672efab04a4e5199fc168f619770f4928051b52aebf2a28568e32d9999286"
   },
   {
-   "f": "enemigos-e43efad46b1c.pak",
-   "n": 2791738,
-   "h": "e43efad46b1c717085998a5d0f4d72abb405fb148d7ee804369d53dc5e1c3ded"
+   "f": "enemigos-c4af18c847ac.pak",
+   "n": 2819872,
+   "h": "c4af18c847ac585b85b228550e5a55151e752bedd53266ac68cb7e8320916d4f"
   },
   {
-   "f": "enemigos-483f85908900.pak",
-   "n": 5969019,
-   "h": "483f85908900f17cdd16a2a9efabb7006e81d6c4d9b0d113f2c9f9217d965790"
+   "f": "enemigos-deb75584bc84.pak",
+   "n": 4811141,
+   "h": "deb75584bc848d27536302b9ce3df14258b60177079c1cf8d6b24fc5a38a2ba6"
   },
   {
-   "f": "enemigos-68c93cf3ccfa.pak",
-   "n": 3554336,
-   "h": "68c93cf3ccfa19a7dfcfef7b8095103d8bc2b8d667d96e51639d3b5b9b0eb130"
+   "f": "enemigos-0de0f07d29a1.pak",
+   "n": 4676979,
+   "h": "0de0f07d29a10ace05f41b11afe02df4f405dc4c1adb2285db19ea5f60b6d782"
   },
   {
-   "f": "enemigos-b8340a3f350d.pak",
-   "n": 2989521,
-   "h": "b8340a3f350dbb2034da27d8337f9cd710790453848e07c920dfc8fb18e69945"
+   "f": "enemigos-8972dd60a9ee.pak",
+   "n": 3196219,
+   "h": "8972dd60a9ee9126e87ceab72717303d445c70ed1b4be665da5e2fcc88d36712"
   },
   {
-   "f": "enemigos-34419241bc27.pak",
-   "n": 717232,
-   "h": "34419241bc2709d65a7498929a67c9c40a3020cb8d3116964af023e1165a81c9"
+   "f": "enemigos-795b34fc3ebc.pak",
+   "n": 1279468,
+   "h": "795b34fc3ebc600e494e42e13c81a0d1dfda98716758b97176cb073dc32617b3"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -214,16 +214,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "⌚ Brazalete Génesis: al llegar a nivel 700 y entrar en el Omninivel, el Brazalete del Transmutador evoluciona. Cambian el botón, el dial y el reloj de tu muñeca.",
-   "🔋 Con él, la batería dura 5 minutos en vez de 3, y mientras se recarga el reloj se queda en verde.",
-   "🌿 Forma nueva: Zarza, solo en el Brazalete Génesis y más fuerte que cualquier fusión. Seis habilidades: bola de fuego, gas del pantano, enredaderas, llamarada doble, vainas explosivas y renacer. Si el fuego toca el gas, explota.",
-   "📱 App nueva «Brazalete» en el teléfono: el Génesis trae a Zarza y tus fusiones; el antiguo, tus formas de siempre y tus fusiones. Cambia cuando quieras, sin perder nada."
+   "🎵 Forma nueva: Coro, en el Brazalete Génesis (nivel 700). Igual de fuerte y con la misma vida que Zarza, y un poco más bajo que Duplo.",
+   "👥 Sus copias no desaparecen: pelean contigo, repiten tus técnicas y, si una cae, vuelve. Usa «Multiplicarse» una vez y serán tres.",
+   "🔊 Seis habilidades: Grito sónico, Multiplicarse, ¡A coro!, Muro de sonido, Cambio de voz y Resonancia.",
+   "💚 Si te fueran a matar, sigues en una de tus copias (cada 90 segundos; en duelos no)."
   ],
   "en": [
-   "⌚ Genesis Bracelet: when you reach level 700 and enter the Omnilevel, the Transmuter's Bracelet evolves. The button, the dial and the watch on your wrist all change.",
-   "🔋 With it, the battery lasts 5 minutes instead of 3, and the watch stays green while it recharges.",
-   "🌿 New form: Firethorn, only in the Genesis Bracelet and stronger than any fusion. Six skills: fireball, swamp gas, creepers, double blaze, exploding pods and rebirth. If the fire touches the gas, it explodes.",
-   "📱 New \"Bracelet\" app on the phone: the Genesis brings Firethorn and your fusions; the old one, your usual forms and your fusions. Switch whenever you like, without losing anything."
+   "🎵 New form: Chorus, in the Genesis Bracelet (level 700). As strong as Firethorn and with the same health, and a little shorter than Duplo.",
+   "👥 Its copies do not vanish: they fight with you, repeat your techniques and, if one falls, it comes back. Use \"Multiply\" once and there will be three.",
+   "🔊 Six skills: Sonic scream, Multiply, In chorus!, Wall of sound, Voice swap and Resonance.",
+   "💚 If you would be killed, you live on in one of your copies (every 90 seconds; not in duels)."
   ]
  }
 }
