@@ -497,6 +497,22 @@ const TM_FORMS = {
       { n: ['Cambio de voz', 'Voice swap'], ico: 'cambio', cd: 8, mp: 0.06, m: 4.2, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cr8_cambio') },
       { n: ['Resonancia', 'Resonance'], ico: 'resonancia', cd: 11, mp: 0.09, m: 2.3, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_cr8_resonancia') }
     ]
+  },
+  // 8.90: tercera forma del Génesis y la más fuerte. «Crece, golpes fuertes, lanza tanques… la más fuerte actual». Ver …_zz_v890_gigarrex.js.
+  gigarrex: {
+    n: ['Gigarrex', 'Gigarrex'], role: ['Gigante que crece', 'Growing giant'], gem: ['#8e6032', '#faf0cc'], col: '#e0a050', lv: 700,
+    pas: [['Piel de cantera', 'Quarry hide'], ['cada golpe que recibe lo hace crecer, hasta 4 veces. Por cada una pega un 4 % más y aguanta un 4 % más, llega más lejos y sus púas devuelven daño. Si nadie le pega, encoge poco a poco.', 'every hit it takes makes it grow, up to 4 times. Each time it deals 4% more damage and resists 4% more, reaches further, and its spikes hit back. If nobody hits it, it slowly shrinks.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.16, 0.38, g), hp: tmLerp(0.64, 1.06, g), spd: -0.04 }), armor: 0.32,
+    punch: 1.95,
+    techs: [
+      { n: ['Puños de cantera', 'Quarry fists'], ico: 'punos', cd: 3, mp: 0.035, m: 2, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('nu_gg9_punos') },
+      { n: ['Crecer', 'Grow'], ico: 'crecer', cd: 20, mp: 0.09, m: 3.6, sim: { k: 'nova', hits: 1, shield: 18, dur: 6 }, run: c => c.extra('nu_gg9_crecer') },
+      { n: ['¡Tanque va!', 'Tank toss!'], ico: 'tanque', cd: 10, mp: 0.1, m: 9.6, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_gg9_tanque') },
+      { n: ['Terremoto', 'Earthquake'], ico: 'terremoto', cd: 9, mp: 0.08, m: 6.3, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_gg9_terremoto') },
+      { n: ['Palmada de trueno', 'Thunderclap'], ico: 'palmada', cd: 11, mp: 0.08, m: 5.2, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_gg9_palmada') },
+      { n: ['Lluvia de púas', 'Spike rain'], ico: 'puas', cd: 10, mp: 0.09, m: 2.4, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_gg9_puas') },
+      { n: ['Caída del coloso', 'Titan drop'], ico: 'caida', cd: 22, mp: 0.14, m: 17, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_gg9_caida') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
