@@ -1,14 +1,14 @@
 {
- "build": 510,
- "ver": "8.88",
+ "build": 511,
+ "ver": "8.89",
  "date": "2027-01-02",
  "file": "thebound.html",
- "size": 99054605,
- "sha256": "71d36ca12dae0325a6995255063e91e951c192a567cef8e776392707be91d630",
+ "size": 99214464,
+ "sha256": "e614e0726d34b5174347c385f6b68f478ce47bac3798b6643c8df3b26313b61a",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 67891989,
- "gzSha256": "7904fd160a6f419b2ec48e53c5dbbed6d916d4d423de6de3282bc11b577b8c28",
+ "gzSize": 68000255,
+ "gzSha256": "1e8b532823b614a1db021af99c459e1ab396e7efd6248e6564873f822f354f05",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -156,29 +156,29 @@
    "h": "6c1672efab04a4e5199fc168f619770f4928051b52aebf2a28568e32d9999286"
   },
   {
-   "f": "enemigos-c4af18c847ac.pak",
-   "n": 2819872,
-   "h": "c4af18c847ac585b85b228550e5a55151e752bedd53266ac68cb7e8320916d4f"
+   "f": "enemigos-5346193df376.pak",
+   "n": 2345732,
+   "h": "5346193df376f8b52785958b3de0bfc2850c2d33622d0bfeae511b48955efc43"
   },
   {
-   "f": "enemigos-deb75584bc84.pak",
-   "n": 4811141,
-   "h": "deb75584bc848d27536302b9ce3df14258b60177079c1cf8d6b24fc5a38a2ba6"
+   "f": "enemigos-441a5f49a152.pak",
+   "n": 3996114,
+   "h": "441a5f49a152401e833e8c9a84375e375435971161246142abe4b65ac8302a1c"
   },
   {
-   "f": "enemigos-0de0f07d29a1.pak",
-   "n": 4676979,
-   "h": "0de0f07d29a10ace05f41b11afe02df4f405dc4c1adb2285db19ea5f60b6d782"
+   "f": "enemigos-7f491f7b8af2.pak",
+   "n": 5409128,
+   "h": "7f491f7b8af220398d89cf2c6c861b5b082c1ceaadf261ab2bdb22ee4a213334"
   },
   {
-   "f": "enemigos-8972dd60a9ee.pak",
-   "n": 3196219,
-   "h": "8972dd60a9ee9126e87ceab72717303d445c70ed1b4be665da5e2fcc88d36712"
+   "f": "enemigos-ff565d7c14ae.pak",
+   "n": 2631304,
+   "h": "ff565d7c14ae1cd797b60a3dba625acf3f07041797fa686b0e8b8e1f4dfae5bf"
   },
   {
-   "f": "enemigos-795b34fc3ebc.pak",
-   "n": 1279468,
-   "h": "795b34fc3ebc600e494e42e13c81a0d1dfda98716758b97176cb073dc32617b3"
+   "f": "enemigos-ec28e922375b.pak",
+   "n": 2476285,
+   "h": "ec28e922375bca5fdf9d5fbec7ac554cc978dcb21dcb56ed616f721d9c4adee4"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -214,16 +214,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🎵 Forma nueva: Coro, en el Brazalete Génesis (nivel 700). Igual de fuerte y con la misma vida que Zarza, y un poco más bajo que Duplo.",
-   "👥 Sus copias no desaparecen: pelean contigo, repiten tus técnicas y, si una cae, vuelve. Usa «Multiplicarse» una vez y serán tres.",
-   "🔊 Seis habilidades: Grito sónico, Multiplicarse, ¡A coro!, Muro de sonido, Cambio de voz y Resonancia.",
-   "💚 Si te fueran a matar, sigues en una de tus copias (cada 90 segundos; en duelos no)."
+   "🫖 Tienda nueva en la ciudad de abajo: los tés de Tokmar. Está en la pared del fondo, a la izquierda de la escalera, entre dos teteras gigantes, y se puede entrar.",
+   "🍵 Cinco tés: rojo (+15 % de ataque), azul (+15 % de defensa), dorado (+10 % de los dos), verde (cura y quita el veneno) y el de la casa, gratis una vez al día.",
+   "🪑 En las mesitas puedes sentarte a recuperar la vida y el maná.",
+   "🗺 Sale en el mapa de la ciudad, en el escáner y en la Omnipedia, con cómo llegar y «Llévame»."
   ],
   "en": [
-   "🎵 New form: Chorus, in the Genesis Bracelet (level 700). As strong as Firethorn and with the same health, and a little shorter than Duplo.",
-   "👥 Its copies do not vanish: they fight with you, repeat your techniques and, if one falls, it comes back. Use \"Multiply\" once and there will be three.",
-   "🔊 Six skills: Sonic scream, Multiply, In chorus!, Wall of sound, Voice swap and Resonance.",
-   "💚 If you would be killed, you live on in one of your copies (every 90 seconds; not in duels)."
+   "🫖 New shop in the city below: Tokmar's Fine Teas. It is on the back wall, to the left of the stairs, between two giant teapots, and you can go in.",
+   "🍵 Five teas: red (+15% attack), blue (+15% defense), golden (+10% of both), green (heals and removes poison) and the house tea, free once a day.",
+   "🪑 You can sit at the small tables to recover health and mana.",
+   "🗺 It appears on the city map, in the scanner and in the Omnipedia, with how to get there and \"Take me there\"."
   ]
  }
 }

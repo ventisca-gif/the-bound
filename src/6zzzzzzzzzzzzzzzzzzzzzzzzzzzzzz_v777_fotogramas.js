@@ -14,7 +14,7 @@ function frcGet(src, sx, sy, sw, sh) { let L = FRC.m.get(src); const t = typeof 
     c = mkCanvas(sw, sh); const g = c.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(src, sx, sy, sw, sh, 0, 0, sw, sh); L.f.set(k, c); FRC.n++; }
   return c; }
 hookBefore('atlasBlit', function (c, A, col, row, x, y, w, h) {
-  if (!FRC.on || !A || !c || A.r133 || A.r143 || A.blitHD || A.idolHD || A.svDone || A.ready === false) return;
+  if (!FRC.on || !A || !c || A.r133 || A.r143 || A.blitHD || A.idolHD || A.svDone || A.ready === false || (A.h && A.h.S && A.own)) return;   // 8.89: los del taller de formas, siempre con su hoja nítida (Tokmar salía borroso)
   if (typeof WDA !== 'undefined' && WDA.active && A === WDA.active.atlas) return;
   let src, s = 2; const lo = OPT.on || FRC.npc;   // 7.78: en modo optimizado, personajes y armaduras sin el atlas HD; 7.80: los NPC siempre sin HD (pedido de Sergio)
   if (lo) { src = A.img; s = 1; }
