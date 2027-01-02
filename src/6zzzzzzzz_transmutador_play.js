@@ -513,6 +513,35 @@ const TM_FORMS = {
       { n: ['Lluvia de púas', 'Spike rain'], ico: 'puas', cd: 10, mp: 0.09, m: 2.4, sim: { k: 'proj', hits: 4 }, run: c => c.extra('nu_gg9_puas') },
       { n: ['Caída del coloso', 'Titan drop'], ico: 'caida', cd: 22, mp: 0.14, m: 17, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_gg9_caida') }
     ]
+  },
+  // 8.91: cuarta y quinta formas del Génesis, con la fuerza de Zarza y Coro. Ver …_zz_v891_simiarana.js y …_zz_v891_cromalux.js.
+  simiarana: {
+    n: ['Simiaraña', 'Spidermunk'], role: ['Redes y agilidad', 'Webs and agility'], gem: ['#2c3a9c', '#a4e83c'], col: '#6c8ee0', lv: 700,
+    pas: [['Cuatro ojos', 'Four eyes'], ['cada 6 segundos ve venir un golpe: lo esquiva entero, salta hacia atrás y deja pegado a quien le atacó.', 'every 6 seconds it sees a hit coming: it dodges it completely, leaps back and leaves the attacker stuck.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.06 }), armor: 0.295,
+    punch: 1.6,
+    techs: [
+      { n: ['Cuatro zarpas', 'Four claws'], ico: 'zarpas', cd: 3, mp: 0.035, m: 0.95, sim: { k: 'flurry', hits: 4 }, run: c => c.extra('nu_smn_zarpas') },
+      { n: ['Red pegajosa', 'Sticky web'], ico: 'red', cd: 8, mp: 0.06, m: 3.6, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_smn_red') },
+      { n: ['Balanceo', 'Swing'], ico: 'balanceo', cd: 8, mp: 0.07, m: 3.4, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_smn_balanceo') },
+      { n: ['Capullo', 'Cocoon'], ico: 'capullo', cd: 10, mp: 0.09, m: 2.9, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_smn_capullo') },
+      { n: ['Telaraña gigante', 'Giant web'], ico: 'tela', cd: 13, mp: 0.09, m: 0.75, sim: { k: 'nova', hits: 12 }, run: c => c.extra('nu_smn_tela') },
+      { n: ['Danza de la araña', 'Spider dance'], ico: 'danza', cd: 18, mp: 0.13, m: 2.5, sim: { k: 'flurry', hits: 6 }, run: c => c.extra('nu_smn_danza') }
+    ]
+  },
+  cromalux: {
+    n: ['Cromalux', 'Chromalux'], role: ['Cristal que come luz', 'Light-eating crystal'], gem: ['#3f376e', '#ff5ad8'], col: '#ff78c8', lv: 700,
+    pas: [['Siete colores', 'Seven colors'], ['cada golpe que da enciende un color sobre su cabeza. Con los siete, el siguiente Rayo arcoíris pega el doble.', 'every hit it lands lights up a color above its head. With all seven, the next Rainbow beam deals double damage.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.02 }), armor: 0.295,
+    punch: 1.65,
+    techs: [
+      { n: ['Puños de cristal', 'Crystal fists'], ico: 'punos', cd: 3, mp: 0.035, m: 1.7, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('nu_cmx_punos') },
+      { n: ['Rayo arcoíris', 'Rainbow beam'], ico: 'rayo', cd: 8, mp: 0.08, m: 1.15, sim: { k: 'flurry', hits: 6 }, run: c => c.extra('nu_cmx_rayo') },
+      { n: ['Absorber', 'Absorb'], ico: 'absorbe', cd: 16, mp: 0.08, m: 0.5, sim: { k: 'nova', hits: 8, shield: 12, dur: 5 }, run: c => c.extra('nu_cmx_absorbe') },
+      { n: ['Estallido de siete colores', 'Seven-color burst'], ico: 'estallido', cd: 10, mp: 0.09, m: 2.1, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_cmx_estallido') },
+      { n: ['Jardín de cristal', 'Crystal garden'], ico: 'cristales', cd: 9, mp: 0.08, m: 4.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cmx_cristales') },
+      { n: ['Mundo gris', 'Gray world'], ico: 'gris', cd: 20, mp: 0.14, m: 2.3, sim: { k: 'flurry', hits: 7 }, run: c => c.extra('nu_cmx_gris') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
