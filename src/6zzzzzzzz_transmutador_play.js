@@ -542,6 +542,36 @@ const TM_FORMS = {
       { n: ['Jardín de cristal', 'Crystal garden'], ico: 'cristales', cd: 9, mp: 0.08, m: 4.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cmx_cristales') },
       { n: ['Mundo gris', 'Gray world'], ico: 'gris', cd: 20, mp: 0.14, m: 2.3, sim: { k: 'flurry', hits: 7 }, run: c => c.extra('nu_cmx_gris') }
     ]
+  },
+  // 8.92: sexta y séptima formas del Génesis, desde el Omninivel 10 (lv 710 = 700 + 10). Ver …_zz_v892_boreal.js y …_zz_v892_plasmo.js.
+  boreal: {
+    n: ['Boreal', 'Borealis'], role: ['Hielo e intangibilidad', 'Ice and intangibility'], gem: ['#0a3a5c', '#7ad8ff'], col: '#58c8ff', lv: 710,
+    pas: [['Frío de polilla', 'Moth chill'], ['el tercer golpe seguido congela al enemigo. Mientras eres intangible, basta con uno.', 'the third hit in a row freezes the enemy. While you are intangible, one is enough.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.05 }), armor: 0.295,
+    punch: 1.6,
+    techs: [
+      { n: ['Garras heladas', 'Frost claws'], ico: 'garras', cd: 3, mp: 0.035, m: 1.4, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_bor_garras') },
+      { n: ['Aliento de hielo', 'Ice breath'], ico: 'aliento', cd: 8, mp: 0.08, m: 1.3, sim: { k: 'flurry', hits: 6 }, run: c => c.extra('nu_bor_aliento') },
+      { n: ['Ventisca', 'Blizzard'], ico: 'ventisca', cd: 9, mp: 0.08, m: 2.3, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_bor_ventisca') },
+      { n: ['Paso fantasma', 'Ghost step'], ico: 'paso', cd: 9, mp: 0.07, m: 4, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_bor_paso') },
+      { n: ['Intangibilidad', 'Intangibility'], ico: 'intang', cd: 20, mp: 0.1, m: 1.5, sim: { k: 'buff', hits: 2, shield: 12, crit: 0, defP: 20, atkP: 0, dur: 5 }, run: c => c.extra('nu_bor_intang') },
+      { n: ['Lluvia de carámbanos', 'Icicle rain'], ico: 'lluvia', cd: 11, mp: 0.09, m: 1.65, sim: { k: 'flurry', hits: 7 }, run: c => c.extra('nu_bor_caram') },
+      { n: ['Noche polar', 'Polar night'], ico: 'noche', cd: 30, mp: 0.18, m: 2.7, sim: { k: 'nova', hits: 9, shield: 10, dur: 5 }, run: c => c.extra('nu_bor_noche') }
+    ]
+  },
+  plasmo: {
+    n: ['Plasmo', 'Plasmo'], role: ['Baba y platillo volador', 'Slime and flying saucer'], gem: ['#1a7a24', '#b8f04a'], col: '#8ce02a', lv: 710,
+    pas: [['Cuerpo de baba', 'Slime body'], ['uno de cada cuatro golpes te atraviesa sin hacerte nada y te cura un poco.', 'one in every four hits goes right through you without hurting and heals you a little.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.02 }), armor: 0.295,
+    punch: 1.65,
+    techs: [
+      { n: ['Brazos elásticos', 'Stretchy arms'], ico: 'brazos', cd: 3, mp: 0.035, m: 2, sim: { k: 'flurry', hits: 2 }, run: c => c.extra('nu_pls_brazos') },
+      { n: ['Chorro ácido', 'Acid jet'], ico: 'acido', cd: 8, mp: 0.08, m: 1.1, sim: { k: 'flurry', hits: 8 }, run: c => c.extra('nu_pls_acido') },
+      { n: ['Charco vivo', 'Living puddle'], ico: 'charco', cd: 10, mp: 0.08, m: 3.9, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_pls_charco') },
+      { n: ['Platillo volador', 'Flying saucer'], ico: 'disco', cd: 12, mp: 0.1, m: 1.7, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_pls_disco') },
+      { n: ['Burbujas', 'Bubbles'], ico: 'burbuja', cd: 11, mp: 0.09, m: 2.9, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_pls_burbuja') },
+      { n: ['Marea verde', 'Green tide'], ico: 'marea', cd: 30, mp: 0.18, m: 1.5, sim: { k: 'nova', hits: 11 }, run: c => c.extra('nu_pls_marea') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)
@@ -550,7 +580,9 @@ function tmSet(P, form) { return { k: form, t: TM_FORMS[form].techs, sig: form }
 const tmKey = (S, i) => 'tm_' + S.k + '_' + (S.ix && i >= 0 ? S.ix[i] : i);
 const TM_FORM_IDS = Object.keys(TM_FORMS);
 // adn: la forma se consigue juntando ADN (…_zz_v846c_adn.js), no por nivel
-const tmLocked = (P, k) => ((P?.lv || 1) < (TM_FORMS[k]?.lv || 1) && !(k === 'duplo' && P?.tmAdn?.duplo)) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]) || (TM_FORMS[k]?.fus || []).some(q => tmLocked(P, q));   // una fusión pide sus dos formas (8.70)
+// 8.92: nivel con el Omninivel sumado (700 + n) y cómo se escribe
+const tmNv = P => (P?.lv || 1) + (P && P.lv >= MAXLV && P.omni ? clamp(P.omni.n | 0, 0, 1300) : 0), tmNvT = (lv, pide) => lv > MAXLV ? (pide ? L2('Necesitas el Omninivel', 'You need Omnilevel') : L2('Omninivel', 'Omnilevel')) + ' ' + (lv - MAXLV) : (pide ? L2('Necesitas nivel', 'You need level') : L2('Nivel', 'Level')) + ' ' + (lv || 1);
+const tmLocked = (P, k) => (tmNv(P) < (TM_FORMS[k]?.lv || 1) && !(k === 'duplo' && P?.tmAdn?.duplo)) || (!!TM_FORMS[k]?.adn && !P?.tmAdn?.[k]) || (TM_FORMS[k]?.fus || []).some(q => tmLocked(P, q));   // una fusión pide sus dos formas (8.70)
 function tmArmorSum(P) {
   let def = 0, hp = 0;
   for (const s of TM_ARMOR) { const e = P.equip?.[s], it = e && ITEMS[e.id]; if (!it) continue; const k = 1 + 0.08 * (e.up || 0); def += (it.def || 0) * k; hp += (it.hpB || 0) * k; }
@@ -650,7 +682,7 @@ function tmToggle(P, form) {
   }
   if (!P.tmFire && (P.job || P.fishing || P.busy > 0 || P.dawnHelm)) return;
   let k = TM_FORMS[form] ? form : tmFormId(P);
-  if (tmLocked(P, k)) { if (form) { toast('🔒 ' + tmFormName(k) + ' · ' + (TM_FORMS[k].adn ? tmAdnTxt(k) : L2('Nivel', 'Level') + ' ' + TM_FORMS[k].lv), 'warn'); return; } k = 'ascua'; }
+  if (tmLocked(P, k)) { if (form) { toast('🔒 ' + tmFormName(k) + ' · ' + (TM_FORMS[k].adn ? tmAdnTxt(k) : tmNvT(TM_FORMS[k].lv)), 'warn'); return; } k = 'ascua'; }
   tmApply(P, true, k);
   addFx({ type: 'tmpillar', x: P.x, y: P.y, dur: 0.6, light: 70, col: TM_FORMS[k].col });
   burst(P.x, P.y - 10, 26, { sp: 80, up: 60, g: -20, life: 0.6, c: [TM_FORMS[k].gem[0], TM_FORMS[k].col, TM_FORMS[k].gem[1]] });

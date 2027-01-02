@@ -33,6 +33,7 @@ function tmjPose(h, e) { // [animación, cuadro, efecto]
   if (s) { const k = (G.t - s.t0) / s.dur; if (k >= 0 && k < 1 && h.anims[s.k]) { const i = (s.a + Math.floor(k * s.n)) % h.anims[s.k]; if (h.rueda) { if (i < 2 && k < .5 && G.t - (e._rdT || -9) < 0.6 && s.k !== h.basico[0]) return ['rueda', 0]; if (i > 1 || s.k === h.basico[0]) e._rdT = G.t; } return [s.k, i, 1]; } e._cb = null; }
   const lx = e._cbX ?? e.x, ly = e._cbY ?? e.y, d = Math.hypot(e.x - lx, e.y - ly); e._cbX = e.x; e._cbY = e.y; if (d < 24) e._cbD = (e._cbD || 0) + d;   // el pie avanza lo que anda el cuerpo
   if (h.rueda && G.t - (e._rdT ?? -9) < h.rueda) return G.t - e._rdT > h.rueda - 0.1 ? ['fuego', 1] : ['rueda', Math.floor((e._cbD || 0) / 5.5) % 10];   // sigue rodando un momento y luego se abre
+  if (h.planea && tmjBucle(h, e)) return [h.planea, Math.floor(G.t * 10) % 10];   // Boreal intangible: flota con las alas abiertas
   if (h.cuatro && tmjBucle(h, e)) return [h.cuatro, e.anim === 'walk' || e.anim === 'dash' ? Math.floor((e._cbD || 0) / 7) % 8 : 8 + Math.floor(G.t * 2) % 2, h.cuatroFx];   // Lobezno a cuatro patas
   if (e.anim === 'walk' || e.anim === 'dash' || e.anim === 'carryw') return ['walk', Math.floor((e._cbD || 0) / h.paso) % 8];
   if (['atk', 'chop', 'mine', 'fish', 'gather', 'dig'].includes(e.anim)) return [B[0], Math.floor(G.t * 14) % h.anims[B[0]], 1];

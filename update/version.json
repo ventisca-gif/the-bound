@@ -1,14 +1,14 @@
 {
- "build": 513,
- "ver": "8.91",
+ "build": 514,
+ "ver": "8.92",
  "date": "2027-01-02",
  "file": "thebound.html",
- "size": 89156263,
- "sha256": "9f771b6fcc7488d68508b395c09f38d8f72e3b4409c10f1802b43808611ecef6",
+ "size": 89280276,
+ "sha256": "6f9cd252050598bb0ffd0c2fe476be50341320a5df1e4dde92fd3d766627bb9e",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 60337966,
- "gzSha256": "e4b98e4b4aafcf69ede8398e692ec9e32e36e739a399f6bc1a0d3ecdc04353ca",
+ "gzSize": 60397691,
+ "gzSha256": "dbaf5b41f8bd18656c695918f924c39dfe13148952fe587e47b7d6ba9e7b38b9",
  "packs": [
   {
    "f": "enemigos-f4c022d02e9e.pak",
@@ -159,21 +159,29 @@
    "f": "enemigos-daba91bc8e78.pak",
    "n": 391718,
    "h": "daba91bc8e78904ec8ce57035a8f0345e8b89098b70679d1bed881dd9d324628"
+  },
+  {
+   "f": "enemigos-6bf29ed00079.pak",
+   "n": 512728,
+   "h": "6bf29ed000791150ba18c4f059f47294fb8972202d716a0fb86e9d376fa1e3f9"
+  },
+  {
+   "f": "enemigos-779b03818dab.pak",
+   "n": 410854,
+   "h": "779b03818dab02ada4bc5dc9fcaf9ed3d407d32cbd9348f56f9bbbb0d9d12002"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🕷️ Transmutador: dos formas nuevas en el Brazalete Génesis (nivel 700), con fuerza y vida parecidas a Zarza y Coro.",
-   "🐒 Simiaraña: cuatro brazos, cuatro ojos y redes. Cuatro zarpas, Red pegajosa, Balanceo, Capullo, Telaraña gigante y Danza de la araña. Cada 6 segundos ve venir un golpe y lo esquiva.",
-   "🌈 Cromalux: un cristal que come luz. Puños de cristal, Rayo arcoíris, Absorber, Estallido de siete colores, Jardín de cristal y Mundo gris. Cada golpe enciende un color; con los siete, el rayo pega el doble.",
-   "⬇️ La descarga de las actualizaciones pesa menos."
+   "✦ Transmutador: dos formas nuevas en el Brazalete Génesis que se abren al llegar al Omninivel 10. Su fuerza es como la de Zarza o un poco más.",
+   "🦋 Boreal: una polilla de hielo con siete técnicas. Garras heladas, Aliento de hielo, Ventisca, Paso fantasma, Lluvia de carámbanos y Noche polar. Con Intangibilidad, durante 5 segundos nada te da y congelas a quien atraviesas. Su tercer golpe seguido también congela.",
+   "🛸 Plasmo: una baba con platillo volador. Brazos elásticos, Chorro ácido, Charco vivo, Platillo volador, Burbujas y Marea verde. Uno de cada cuatro golpes lo atraviesa y le cura."
   ],
   "en": [
-   "🕷️ Transmuter: two new forms in the Genesis Bracelet (level 700), with strength and health similar to Firethorn and Chorus.",
-   "🐒 Spidermunk: four arms, four eyes and webs. Four claws, Sticky web, Swing, Cocoon, Giant web and Spider dance. Every 6 seconds it sees a hit coming and dodges it.",
-   "🌈 Chromalux: a crystal that eats light. Crystal fists, Rainbow beam, Absorb, Seven-color burst, Crystal garden and Gray world. Every hit lights up a color; with all seven, the beam deals double damage.",
-   "⬇️ Updates are now a smaller download."
+   "✦ Transmuter: two new forms in the Genesis Bracelet that open when you reach Omnilevel 10. They are as strong as Firethorn or slightly stronger.",
+   "🦋 Borealis: an ice moth with seven techniques. Frost claws, Ice breath, Blizzard, Ghost step, Icicle rain and Polar night. With Intangibility, for 5 seconds nothing can hit you and you freeze anyone you pass through. Its third hit in a row freezes too.",
+   "🛸 Plasmo: a slime with a flying saucer. Stretchy arms, Acid jet, Living puddle, Flying saucer, Bubbles and Green tide. One in every four hits goes right through it and heals it."
   ]
  }
 }
