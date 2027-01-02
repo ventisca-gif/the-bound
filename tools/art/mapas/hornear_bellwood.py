@@ -1,5 +1,5 @@
 """8.84 (solo APK): saca la imagen de los seis mapas de Bellwood con el propio juego (6 px por casilla) para «Dónde salen».
-python3 tools/art/mapas/hornear_bellwood.py dist/test.html   → src/…_v884a_mapas_data.js
+python3 tools/art/mapas/hornear_bellwood.py dist/test.html [carpeta|'' [mapa]]   → src/…_v884a_mapas_data.js
 Vuelve a pasarlo si cambia el dibujo de un mapa de Bellwood."""
 import sys, os, io, json, base64
 from concurrent.futures import ThreadPoolExecutor
@@ -8,6 +8,7 @@ from PIL import Image
 K = 6; U = 'file://' + os.path.abspath(sys.argv[1]); MUE = sys.argv[2] if len(sys.argv) > 2 else ''
 SAL = 'src/6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_v884a_mapas_data.js'
 TR = [('bellwood', 0, 3), ('bellwood', 1, 3), ('bellwood', 2, 3), ('bw_barrio', 0, 1), ('bw_valle', 0, 1), ('bw_pantano', 0, 1), ('bw_mar', 0, 1), ('bw_abajo', 0, 1)]
+if len(sys.argv) > 3: TR = [t for t in TR if t[0] == sys.argv[3]]   # solo un mapa: los demás se quedan como estaban
 def uno(a):
     m, i, n = a
     with sync_playwright() as p:
@@ -26,7 +27,7 @@ def uno(a):
         b.close()
     return m, im.crop((0, y0 * K // 16, W * K, y1 * K // 16))
 with ThreadPoolExecutor(4) as ex: R = list(ex.map(uno, TR))
-out = {}
+out = json.loads(open(SAL).read().split('const DS_MAP = ')[1].rstrip().rstrip(';')) if len(sys.argv) > 3 else {}
 for m in dict.fromkeys(a[0] for a in TR):
     P = [im for q, im in R if q == m]; T = Image.new('RGB', (P[0].width, sum(q.height for q in P))); y = 0
     for q in P: T.paste(q, (0, y)); y += q.height
