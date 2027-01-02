@@ -4929,6 +4929,8 @@ async function pkFetch(p, prog) {
 }
 // bytes de un dibujo; null = el paquete aún no ha llegado
 async function pkRead(i, id) { const p = UPD_PACKS[i]; if (!p || !PK.ok[i]) return null; const v = PK.mem[p.h] ? PK.mem[p.h][id] : await updIdbGet(pkKey(p.h) + '/' + id); if (!v) throw new Error('falta ' + id); return v; }
+// 8.91: imagen suelta que va en un paquete (im.pk = '@<paquete>:<número>', la pone release.py): se carga en cuanto el paquete llega
+async function pkImg(im, n = 0) { let u = null; const q = im.pk.slice(1).split(':'); try { u = await pkRead(+q[0], q[1]); } catch (e) { } if (u) { const d = URL.createObjectURL(new Blob([u], { type: 'image/webp' })), fin = () => URL.revokeObjectURL(d); im.addEventListener('load', fin, { once: true }); im.src = d; } else if (n < 400) setTimeout(() => pkImg(im, n + 1), 1500); }
 const pkFalta = src => typeof src === 'string' && src[0] === '@' && !PK.ok[src.slice(1).split(':')[0]];   // 8.53: su paquete aún no ha llegado
 async function pkEnsure() {
   if (PK.run || !UPD_PACKS.length) return; PK.run = 1; clearTimeout(PK.tm); let bad = 0;

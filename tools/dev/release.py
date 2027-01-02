@@ -15,7 +15,7 @@ import base64, glob, gzip, hashlib, json, os, re, struct, subprocess, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.join(ROOT, 'src', '6zv_update.js')
-OUT = os.path.join(ROOT, 'update')
+OUT = os.environ.get('TB_OUT') or os.path.join(ROOT, 'update')   # TB_OUT: prueba en otra carpeta sin tocar update/
 
 
 def game_info():
@@ -39,13 +39,24 @@ def paquetes(html):
         D[m.group(2) or m.group(3)] = base64.b64decode(m.group(4)); return m.group(1) + '@?' + (m.group(2) or m.group(3)) + "'"
     t = re.sub(r"(PX3_SRC(?:\.(\w+)|\['([^']+)'\])=\{[^{}]*?\bsrc:')data:image/webp;base64,([A-Za-z0-9+/=]+)'", saca, t)
     lista = []; T, V = {}, {}   # lo que se cambia en la página, en una sola pasada
+    # 8.91: el móvil acepta 40 paquetes; los archivos pequeños de enemigos (< 700 KB) van juntos en uno solo
+    F = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'src', '*_data*.js'))):
         ids = [a or b for a, b in re.findall(r"^PX3_SRC(?:\.(\w+)|\['([^']+)'\]) = \{", open(f, encoding='utf-8').read(), re.M)]
-        if not ids: continue
+        if ids: F.append((os.path.getsize(f) < 700000, ids))
+    for ids in [i for chico, i in F if not chico] + [[x for chico, i in F if chico for x in i]]:
         ix, blob = {}, b''
         for i in ids: ix[i] = [len(blob), len(D[i])]; blob += D.pop(i); T[i] = "'@%d'" % len(lista)
         j = json.dumps(ix, ensure_ascii=False, separators=(',', ':')).encode('utf-8'); b = b'TBPK' + struct.pack('<I', len(j)) + j + blob; h = hashlib.sha256(b).hexdigest()
         lista.append(({'f': 'enemigos-%s.pak' % h[:12], 'n': len(b), 'h': h}, b))
+    # 8.91: las cinco auras grandes del Armario (10 MB) también salen de la página: «AURA681_X.pk = '@<paquete>:<número>'», las carga pkImg
+    ix, blob = {}, b''
+    def aura(m):
+        nonlocal blob
+        d = base64.b64decode(m.group(2)); k = str(len(ix)); ix[k] = [len(blob), len(d)]; blob += d; return "%s.pk='@%d:%s'" % (m.group(1), len(lista), k)
+    t = re.sub(r"(AURA681_[A-Z]+)\.src='data:image/webp;base64,([A-Za-z0-9+/=]+)'", aura, t); assert len(ix) == 5, 'auras'
+    j = json.dumps(ix, separators=(',', ':')).encode('utf-8'); b = b'TBPK' + struct.pack('<I', len(j)) + j + blob; h = hashlib.sha256(b).hexdigest()
+    lista.append(({'f': 'enemigos-%s.pak' % h[:12], 'n': len(b), 'h': h}, b))
     # 8.53: también las hojas del Transmutador y los dibujos de Bellwood, con «@<paquete>:<número>» (la miniatura y los iconos se quedan dentro)
     # el móvil acepta 40 paquetes como mucho: las hojas del Transmutador van de cuatro en cuatro
     H = sorted(glob.glob(os.path.join(ROOT, 'src', '*_transmutador_zz_*_hoja*.js')), key=lambda f: (any(k in f for k in ('hoja_zarcofago', 'hoja_rastrueno', 'hoja_trifauces', 'hoja_argos')), 'skins_hoja' in f, any(k in f for k in ('hoja_volcan', 'hoja_ciclon', 'hoja_arrecife', 'hoja_aullido', 'hoja_grandote')), f))   # las de la 8.70, las skins y las de la 8.80, al final: así los paquetes de antes no cambian y nadie los vuelve a bajar
