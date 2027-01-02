@@ -2,7 +2,8 @@
 // Se carga después de formas22.js. NU_Z.gigarrex cambia al crecer (giZ), así cada tamaño se dibuja entero y nítido. Muestra: muestra_formas23.js.
 const giB = ['#24120a', '#5c3a1e', '#8e6032', '#b07c42', '#d0a060'], giC = ['#4a3618', '#a88c54', '#d6bc82', '#ead6a0', '#faf0cc'], giN = ['#08090a', '#1e2626', '#3c4a4a', '#7a8c8a'];
 let giLiso = 1; // 1 = versión normal (lisa, sin púas); 0 = crecido (púas, hombreras rotas y cola con pinchos)
-NU_Z.gigarrex = .64; NU_G.gigarrex = { sy: -152, sx: 47, r: 92, ox: 0, c: 96, s: [[-24, -52], [-34, -57]], f: [72, -47] };
+const GI_N = .74, GI_G = 1.1; // tamaño normal (como Coloso, un pelín más) y crecido
+NU_Z.gigarrex = GI_N; NU_G.gigarrex = { sy: -152, sx: 47, r: 92, ox: 0, c: 96, s: [[-24, -52], [-34, -57]], f: [72, -47] };
 { const p = (...q) => [[0, 'r', 'r'], ...q, [10, 'r', 'r']];
   NU_HAB.gigarrex = { golpe: p([2, 'atras', 'pecho', { inc: -.14, st: .5, bob: -4 }], [3.6, 'frente', 'atras', { inc: .24, st: .8, bob: -10 }], [5, 'frente', 'atras', { inc: .24, st: .8, bob: -10 }], [6.8, 'atras', 'frente', { inc: .24, st: -.8, bob: -10 }], [8.6, 'atras', 'frente', { inc: .22, st: -.8, bob: -10 }]),
     crecer: p([2.6, 'cruza', 'cruza', { inc: .1, bob: -16 }], [4.4, 'lado', 'lado', { inc: -.12, bob: 4, st: .3 }], [8.8, 'lado', 'lado', { inc: -.12, bob: 4, st: .3 }]),
@@ -53,3 +54,5 @@ NU_DIB.gigarrex = function (g, d, a, f) { const B = blBase('gigarrex', d, a, f),
       if (up) return; for (const q of s ? [0] : [-1, 1]) { const X = s ? -14 : q * 14, V = -221 + y, c = a === 'idle' && Math.floor(f) === 6; p.poly(s ? [X - 9, V + 2, X - 7, V - 5, X + 6, V - 7, X + 6, V + 3] : [X - q * 8, V + 3, X - q * 6, V - 2, X + q * 6, V - 6, X + q * 6, V + 2], giB[0]); if (!c) { p.poly(s ? [X - 6, V + .6, X - 4, V - 2, X + 3, V - 3.4, X + 3, V + 1] : [X - q * 5, V + 1.4, X - q * 4, V - .6, X + q * 3.6, V - 3, X + q * 3.6, V + .6], '#8ef03a'); p.el(X + (s ? -1 : 0), V - 1, 1.2, 1.2, '#f0ffd8'); } p.lin(s ? [X - 10, V - 3, X + 7, V - 9] : [X - q * 8, V - 2, X + q * 7, V - 8], 3.6, giB[1]); p.lin(s ? [X - 9, V - 4, X + 6, V - 10] : [X - q * 7, V - 3, X + q * 6, V - 9], 1.6, giB[4]); } });
     Z(p => { for (const [x, yy, e, l] of s ? [[11, -226, -.9, 6], [2, -232, -1.3, 6]] : [[-10, -232, -2, 5], [10, -232, -1.14, 5], [0, -235, -1.57, 6]]) pua(p, x, yy + y, e, l, 4); }); };
   if (s) { T(() => brazo(1, true)); cola(); pierna(1, true); pierna(-1); T(torso, cabeza, () => brazo(-1)); } else if (up) { pierna(-1); pierna(1); brazo(-1); brazo(1); torso(); cabeza(); cola(); } else { cola(); pierna(-1); pierna(1); torso(); cabeza(); brazo(-1); brazo(1); } };
+// lienzo propio de 460×420 con los pies en (230, 384): crecido no cabe en el de 300×272
+function giCuadro(z, d, a, f) { const c = document.createElement('canvas'); c.width = 460; c.height = 420; const g = c.getContext('2d', { willReadFrequently: true }); g.translate(230, 384); g.scale(d === 'right' ? -z : z, z); g.translate(-CBX, -CBY); giLiso = z < .8 ? 1 : 0; NU_DIB.gigarrex(g, d === 'right' ? 'left' : d, a, f, d === 'right'); return c; }
