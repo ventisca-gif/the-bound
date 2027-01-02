@@ -397,6 +397,7 @@ Solo afecta al APK original; Play Store no usa el actualizador.
   - **Pasiva Piel de cantera:** cada golpe recibido, +1 tamaño (+4 % daño, −4 % daño recibido, más alcance, las púas devuelven daño; en PvP no devuelven). Baja uno cada 7 s sin golpes; «Crecer» lo sube al máximo 15 s.
   - **Cámara:** `ggCam` aleja y sube la vista un poco para que no se le corte la cabeza (la aplica `…_v870_fusiones.js`, como con Grandote).
   - Fuerza a nivel 700 (`dps` contra un blanco / tres): Gigarrex 67k / 191k, Zarza 57k / 140k. Vida 33.248 frente a 30.020.
+  - **Paquetes del actualizador:** el móvil acepta 40 y se llegó al tope. En `release.py`, `NUEVAS` mete las hojas de cada forma nueva en un solo paquete (al final, así los viejos no cambian) y los pequeños de Bellwood van juntos: quedan 39. Para la próxima forma, añade su `hoja_x` a `NUEVAS` y, si se pasa de 40, júntala con otra. `thebound.html` va por 99,4 MB y GitHub no admite archivos de más de 104,8 MB: habrá que sacar más dibujos a paquetes.
   - Al medir fps en Bellwood se abre una ventana del juego y lo pausa: hay que cerrarla en cada paso o `update` sale a 0.
 - **8.88 (Ventisca, 2 ene 2027, build 510; solo APK): Coro**, segunda forma del Brazalete Génesis (`GEN_FORMAS`). «Sus clones también duran y no desaparecen enseguida.»
   - **Archivos:** combate y copias en `…_transmutador_zz_v888_coro.js`, cinemática y textos en `…_v888b_coro.js`, dibujo en `tools/art/nucleos/formas21.js`, prueba `tests/coro888.py`. Prefijo `cr8`/`CR8` (`CK` es la cocina).

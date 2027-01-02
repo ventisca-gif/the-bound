@@ -1,14 +1,14 @@
 {
- "build": 511,
- "ver": "8.89",
+ "build": 512,
+ "ver": "8.90",
  "date": "2027-01-02",
  "file": "thebound.html",
- "size": 99214464,
- "sha256": "e614e0726d34b5174347c385f6b68f478ce47bac3798b6643c8df3b26313b61a",
+ "size": 99376150,
+ "sha256": "7705d4803da38fd458f6b5355d306f77dcb1734e2ed9b4ce16d9a00384db7cb9",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 68000255,
- "gzSha256": "1e8b532823b614a1db021af99c459e1ab396e7efd6248e6564873f822f354f05",
+ "gzSize": 68096455,
+ "gzSha256": "3d43d907e77fdcff68940e4f067d00641bdb8cb47cfdcbbf42d20e0213440c32",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -186,21 +186,6 @@
    "h": "108401ac28f2aef5c64062093afe4a60594fb930601fe80ce1d53b8b8ee62e71"
   },
   {
-   "f": "enemigos-fe3855654157.pak",
-   "n": 285371,
-   "h": "fe38556541573b559c504d0868debf0452af2de4f7e4db32b33f017956baacd4"
-  },
-  {
-   "f": "enemigos-6f1f792b811e.pak",
-   "n": 145074,
-   "h": "6f1f792b811ef16b10f881214fc6911d6b5705430314ce5ca9ac2af0b936ee4a"
-  },
-  {
-   "f": "enemigos-97dccba2d197.pak",
-   "n": 685144,
-   "h": "97dccba2d1978b3cab9a8a3cefc5673627d6300b2ec6714f22790a375e830283"
-  },
-  {
    "f": "enemigos-63a37049ca75.pak",
    "n": 2241183,
    "h": "63a37049ca75417dad10ed885042ec7e7b3865cc23a63ab28bb76a5c84f842cd"
@@ -209,21 +194,31 @@
    "f": "enemigos-598f6518b7c3.pak",
    "n": 774616,
    "h": "598f6518b7c3e30d89467703e970dce9cb1ab9b7aefa766b5ac66d5a1db415ba"
+  },
+  {
+   "f": "enemigos-0b732bd54cd8.pak",
+   "n": 1115588,
+   "h": "0b732bd54cd8ac9cf373ef3c34317bce020210310934eab1b565ecae2842e02f"
+  },
+  {
+   "f": "enemigos-23b8f8e6079a.pak",
+   "n": 4580719,
+   "h": "23b8f8e6079a19f9996053de08bd20a35c59ee5e05c5949bd0690a1610df5ae4"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🫖 Tienda nueva en la ciudad de abajo: los tés de Tokmar. Está en la pared del fondo, a la izquierda de la escalera, entre dos teteras gigantes, y se puede entrar.",
-   "🍵 Cinco tés: rojo (+15 % de ataque), azul (+15 % de defensa), dorado (+10 % de los dos), verde (cura y quita el veneno) y el de la casa, gratis una vez al día.",
-   "🪑 En las mesitas puedes sentarte a recuperar la vida y el maná.",
-   "🗺 Sale en el mapa de la ciudad, en el escáner y en la Omnipedia, con cómo llegar y «Llévame»."
+   "🦖 Transmutador: Gigarrex, la tercera forma del Brazalete Génesis (nivel 700) y la más fuerte hasta ahora. Es un poco más alto que Coloso.",
+   "📈 Crece: cada golpe que recibe lo hace más grande, hasta 4 veces. Le salen púas, pega más, aguanta más y devuelve daño.",
+   "🛡️ Siete técnicas: puños de cantera, crecer, ¡tanque va!, terremoto, palmada de trueno, lluvia de púas y caída del coloso.",
+   "⌚ Está en el dial con el Génesis puesto, junto a Zarza y Coro, con su cinemática y su página en la Omnipedia."
   ],
   "en": [
-   "🫖 New shop in the city below: Tokmar's Fine Teas. It is on the back wall, to the left of the stairs, between two giant teapots, and you can go in.",
-   "🍵 Five teas: red (+15% attack), blue (+15% defense), golden (+10% of both), green (heals and removes poison) and the house tea, free once a day.",
-   "🪑 You can sit at the small tables to recover health and mana.",
-   "🗺 It appears on the city map, in the scanner and in the Omnipedia, with how to get there and \"Take me there\"."
+   "🦖 Transmuter: Gigarrex, the third form of the Genesis Bracelet (level 700) and the strongest so far. It is a bit taller than Colossus.",
+   "📈 It grows: every hit it takes makes it bigger, up to 4 times. Spikes come out, it hits harder, resists more and hits back.",
+   "🛡️ Seven techniques: quarry fists, grow, tank toss, earthquake, thunderclap, spike rain and titan drop.",
+   "⌚ It is on the dial while wearing the Genesis, next to Firethorn and Chorus, with its cinematic and its Omnipedia page."
   ]
  }
 }

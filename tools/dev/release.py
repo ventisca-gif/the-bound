@@ -49,7 +49,11 @@ def paquetes(html):
     # 8.53: también las hojas del Transmutador y los dibujos de Bellwood, con «@<paquete>:<número>» (la miniatura y los iconos se quedan dentro)
     # el móvil acepta 40 paquetes como mucho: las hojas del Transmutador van de cuatro en cuatro
     H = sorted(glob.glob(os.path.join(ROOT, 'src', '*_transmutador_zz_*_hoja*.js')), key=lambda f: (any(k in f for k in ('hoja_zarcofago', 'hoja_rastrueno', 'hoja_trifauces', 'hoja_argos')), 'skins_hoja' in f, any(k in f for k in ('hoja_volcan', 'hoja_ciclon', 'hoja_arrecife', 'hoja_aullido', 'hoja_grandote')), f))   # las de la 8.70, las skins y las de la 8.80, al final: así los paquetes de antes no cambian y nadie los vuelve a bajar
-    for G in [H[i:i + 4] for i in range(0, len(H), 4)] + [[f] for v in PAQ_BW for f in glob.glob(os.path.join(ROOT, 'src', '*_%s_*data.js' % v))]:
+    # 8.90: se llegó a 40. Lo nuevo va en un paquete por forma (NUEVAS) y los pequeños de Bellwood se juntan; los demás quedan idénticos
+    NUEVAS = ['hoja_gigarrex']
+    N = [[f for f in H if k in f] for k in NUEVAS]; H = [f for f in H if not any(k in f for k in NUEVAS)]
+    BW = [f for v in PAQ_BW for f in glob.glob(os.path.join(ROOT, 'src', '*_%s_*data.js' % v))]; chicos = [f for f in BW if os.path.getsize(f) < 1000000]
+    for G in [H[i:i + 4] for i in range(0, len(H), 4)] + [[f] for f in BW if f not in chicos] + [chicos] + N:
         U = []
         for f in G:
             s = open(f, encoding='utf-8').read(); U += re.findall(r'\bsrc: ?"data:image/webp;base64,([A-Za-z0-9+/=]+)"', s) if '_hoja' in f else [u for u in re.findall(r'"data:image/webp;base64,([A-Za-z0-9+/=]+)"', s) if len(u) > 8000]
