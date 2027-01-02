@@ -467,6 +467,21 @@ const TM_FORMS = {
       { n: ['Rayo cósmico', 'Cosmic ray'], ico: 'rayo', cd: 13, mp: 0.11, m: 1.46, sim: { k: 'nova', hits: 6 }, run: c => c.extra('nu_fu_rayo') },
       { n: ['Embestida', 'Charge'], ico: 'embestida', cd: 11, mp: 0.1, m: 3.81, sim: { k: 'dash', hits: 2 }, run: c => c.extra('nu_fu_embestida') }
     ]
+  },
+  // 8.87: la forma propia del Brazalete Génesis. Ventisca: «en el génesis solo que aparezca esa forma, las otras no; las fusiones sí; y debe ser algo más fuerte que las fusiones». Ver …_zz_v887_zarza.js (genPuede).
+  zarza: {
+    n: ['Zarza', 'Firethorn'], role: ['Fuego y gas del pantano', 'Fire and swamp gas'], gem: ['#3c4c1a', '#ff5a3a'], col: '#a8e452', lv: 700,
+    pas: [['Savia ardiente', 'Burning sap'], ['su fuego revienta su propio gas, pega un 15 % más a los enemigos envenenados o atrapados y de día, al aire libre, se cura poco a poco.', 'its fire blows up its own gas, it deals 15% more damage to poisoned or trapped enemies and it slowly heals outdoors in daylight.']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.02 }), armor: 0.295,
+    punch: 1.65,
+    techs: [
+      { n: ['Bola de fuego', 'Fireball'], ico: 'bola', cd: 3, mp: 0.035, m: 2.9, sim: { k: 'proj', hits: 1 }, run: c => c.extra('nu_zz_bola') },
+      { n: ['Gas del pantano', 'Swamp gas'], ico: 'gas', cd: 10, mp: 0.08, m: 0.5, sim: { k: 'nova', hits: 14 }, run: c => c.extra('nu_zz_gas') },
+      { n: ['Enredaderas', 'Creepers'], ico: 'enredaderas', cd: 12, mp: 0.08, m: 4.6, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_zz_enredaderas') },
+      { n: ['Llamarada doble', 'Double blaze'], ico: 'llamarada', cd: 9, mp: 0.09, m: 1.65, sim: { k: 'flurry', hits: 5 }, run: c => c.extra('nu_zz_llamarada') },
+      { n: ['Vainas explosivas', 'Exploding pods'], ico: 'vainas', cd: 10, mp: 0.09, m: 2.9, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_zz_vainas') },
+      { n: ['Renacer', 'Rebirth'], ico: 'renacer', cd: 20, mp: 0.12, m: 3.4, sim: { k: 'nova', hits: 1, shield: 16, dur: 5 }, run: c => c.extra('nu_zz_renacer') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)

@@ -1,7 +1,6 @@
 // Muestra de Zarza (formas20.js): e20(_, cuadro) → lienzo 640×420 a 2×, suelo en y = 378. python3 muestra_formas17.py fondo x y carpeta formas20.js,muestra_formas20.js e20 zarza
 const e20K = new Map(), e20P = (g, k, d, a, f, x, y) => { const F = Math.floor(f * 2) / 2, q = k + d + a + F; if (!e20K.has(q)) e20K.set(q, nuCuadro(k, d, a, F)); g.drawImage(e20K.get(q), Math.round(x - CBX), Math.round(y - CBY)); };
 const e20Tx = (g, s) => { g.font = 'bold 22px sans-serif'; g.textAlign = 'center'; g.lineWidth = 5; g.lineJoin = 'round'; g.strokeStyle = '#10180c'; g.fillStyle = '#d8ff9a'; g.strokeText(s, 320, 36); g.fillText(s, 320, 36); };
-const zzGas = ['#1c3a0c', '#3f7a18', '#6fb92c', '#a8e452', '#e4ffa8'];
 // nube de gas: bultos que suben y giran, con burbujas
 const e20Gas = (g, x, y, r, n, al = 1) => { g.globalAlpha = al; f9Fx(g, x, y, [20, 44, 10], p => { const Q = []; for (let i = 0; i < 11; i++) { const a = i * 2.4 + Math.sin(n * .11 + i) * .3, q = r * (.25 + .7 * ((i * .37) % 1)); Q.push([Math.cos(a) * q, Math.sin(a) * q * .36 - 16 - (i % 3) * 9 - 4 * Math.sin(n * .25 + i * 2), r * .3 + (i % 4) * 4]); } Q.sort((a, b) => a[1] - b[1]); for (const [c, z, o] of [[1, 1, 0], [2, .8, -2], [3, .5, -5]]) for (const [X, Y, R] of Q) p.el(X + o, Y + o, R * z, R * z * .8, zzGas[c]); for (let i = 0; i < 7; i++) { const u = (i * .31 + n * .05) % 1; p.el(Math.cos(i * 2.1) * r * .8, -10 - u * 60, 4 - u * 2, 4 - u * 2, zzGas[4]); } }); g.globalAlpha = 1; };
 // bola de fuego con cola
