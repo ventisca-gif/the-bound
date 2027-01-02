@@ -1,14 +1,14 @@
 {
- "build": 508,
- "ver": "8.86",
- "date": "2027-01-01",
+ "build": 509,
+ "ver": "8.87",
+ "date": "2027-01-02",
  "file": "thebound.html",
- "size": 98893196,
- "sha256": "00bd9445d2d20f1f6a4c7c3338149eca96dec40b269fa88100815fc665280822",
+ "size": 98992657,
+ "sha256": "d172cdfdde97835541ceb4f46d381878653a6387222887d2585044b79e9b5f15",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 67799692,
- "gzSha256": "ae3d98de8639934fac7f47e4c6f75628d0a527db09741f51b8605f07cce57982",
+ "gzSize": 67864040,
+ "gzSha256": "b9e4553588f6771d679aebb7a36428643435f254d1847961c9b9826f7cb3919b",
  "packs": [
   {
    "f": "enemigos-e10c20ad5e85.pak",
@@ -156,24 +156,29 @@
    "h": "c973f551c2be74588850a1df981c76365ef81609448b18b85e63501fdbd46619"
   },
   {
-   "f": "enemigos-61910cf19b80.pak",
-   "n": 3456793,
-   "h": "61910cf19b80ee5520e21763b88efcdeae6b0c498ddba3f1e1652cf57e15ea67"
+   "f": "enemigos-e43efad46b1c.pak",
+   "n": 2791738,
+   "h": "e43efad46b1c717085998a5d0f4d72abb405fb148d7ee804369d53dc5e1c3ded"
   },
   {
-   "f": "enemigos-65f1312ffc3f.pak",
-   "n": 6134317,
-   "h": "65f1312ffc3f5227ce58a33cbb1a7970f32f6ff85dfc838fc0464698dbe91a55"
+   "f": "enemigos-483f85908900.pak",
+   "n": 5969019,
+   "h": "483f85908900f17cdd16a2a9efabb7006e81d6c4d9b0d113f2c9f9217d965790"
   },
   {
-   "f": "enemigos-b09653e9ae5b.pak",
-   "n": 2615490,
-   "h": "b09653e9ae5b1b95fed5f054e5014a8ac34836d72efa85f04e25be4f9ac0f70f"
+   "f": "enemigos-68c93cf3ccfa.pak",
+   "n": 3554336,
+   "h": "68c93cf3ccfa19a7dfcfef7b8095103d8bc2b8d667d96e51639d3b5b9b0eb130"
   },
   {
-   "f": "enemigos-422176a42f2e.pak",
-   "n": 3266219,
-   "h": "422176a42f2e35402e1570c3b6523af51d7fb0e0b4156fdb1183315212cc2e2c"
+   "f": "enemigos-b8340a3f350d.pak",
+   "n": 2989521,
+   "h": "b8340a3f350dbb2034da27d8337f9cd710790453848e07c920dfc8fb18e69945"
+  },
+  {
+   "f": "enemigos-34419241bc27.pak",
+   "n": 717232,
+   "h": "34419241bc2709d65a7498929a67c9c40a3020cb8d3116964af023e1165a81c9"
   },
   {
    "f": "enemigos-108401ac28f2.pak",
@@ -209,18 +214,16 @@
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🏮 Ciudad de abajo: bajo Bellwood hay una ciudad entera, con un mercado de neones, vecinos de otros mundos, una torre y un muelle de camiones. Se puede ir con cualquier clase.",
-   "⬇️ Siete tubos de alcantarilla en los bordes de todos los mapas de Bellwood: tres en la ciudad y uno en el barrio, el valle, el pantano y el fondo del lago. También sirven de atajo.",
-   "🍜 Cuatro vendedores con seis comidas nuevas: uvas lunares, naranja de neón, bayas de tubería, ramen de las profundidades, helado sonriente y tónico burbujeante.",
-   "🟢 Base secreta del Transmutador, en lo alto de la escalera del arco: una vitrina para cada forma, trofeos de los jefes vencidos, un muñeco que mide tu daño por segundo, baúl, nevera, un círculo que te cura y luces de seis colores.",
-   "📱 App nueva «Casa» en el teléfono: los siete tubos, cómo llegar y «Llévame». También sale en la Omnipedia, en el escáner del dial y en el atlas."
+   "⌚ Brazalete Génesis: al llegar a nivel 700 y entrar en el Omninivel, el Brazalete del Transmutador evoluciona. Cambian el botón, el dial y el reloj de tu muñeca.",
+   "🔋 Con él, la batería dura 5 minutos en vez de 3, y mientras se recarga el reloj se queda en verde.",
+   "🌿 Forma nueva: Zarza, solo en el Brazalete Génesis y más fuerte que cualquier fusión. Seis habilidades: bola de fuego, gas del pantano, enredaderas, llamarada doble, vainas explosivas y renacer. Si el fuego toca el gas, explota.",
+   "📱 App nueva «Brazalete» en el teléfono: el Génesis trae a Zarza y tus fusiones; el antiguo, tus formas de siempre y tus fusiones. Cambia cuando quieras, sin perder nada."
   ],
   "en": [
-   "🏮 The city below: beneath Bellwood there is a whole city, with a neon market, neighbors from other worlds, a tower and a truck dock. Any class can go.",
-   "⬇️ Seven sewer pipes at the edges of every Bellwood map: three in the city and one each in the neighborhood, the valley, the swamp and the lake bed. They also work as shortcuts.",
-   "🍜 Four vendors with six new foods: moon grapes, neon orange, pipe berries, ramen of the deep, smiling ice cream and bubbling tonic.",
-   "🟢 Secret base for the Transmuter, at the top of the stairs in the arch: a display case for each form, trophies from the bosses you have beaten, a dummy that measures your damage per second, a chest, a fridge, a circle that heals you and lights in six colors.",
-   "📱 New \"Home\" app on the phone: the seven pipes, how to get there and \"Take me there\". It is also in the Omnipedia, the dial's scanner and the atlas."
+   "⌚ Genesis Bracelet: when you reach level 700 and enter the Omnilevel, the Transmuter's Bracelet evolves. The button, the dial and the watch on your wrist all change.",
+   "🔋 With it, the battery lasts 5 minutes instead of 3, and the watch stays green while it recharges.",
+   "🌿 New form: Firethorn, only in the Genesis Bracelet and stronger than any fusion. Six skills: fireball, swamp gas, creepers, double blaze, exploding pods and rebirth. If the fire touches the gas, it explodes.",
+   "📱 New \"Bracelet\" app on the phone: the Genesis brings Firethorn and your fusions; the old one, your usual forms and your fusions. Switch whenever you like, without losing anything."
   ]
  }
 }

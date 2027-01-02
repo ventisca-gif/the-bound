@@ -6,7 +6,7 @@ with sync_playwright() as p:
     for q in ['muestra_formas9.js', 'muestra_formas12.js', 'muestra_formas14.js', 'muestra_formas15.js', 'formas18.js', *js.split(',')]: pg.add_script_tag(content=open(os.path.join(A, q)).read())
     for k in sys.argv[7:]:
         T = tempfile.mkdtemp(dir=sal); S = []
-        for n in range(220):
+        for n in range(300):
             r = pg.evaluate("([e, k, n]) => { const c = (0, eval)(e)(k, n); return c && c.toDataURL('image/png').split(',')[1]; }", [fn, k, n])
             if not r: break
             o = F.copy(); im = png(r); o.paste(im, (0, 0), im); o.save(f'{T}/{n:03d}.png'); S.append(o)

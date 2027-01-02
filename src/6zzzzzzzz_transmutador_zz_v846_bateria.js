@@ -5,8 +5,8 @@
 // humana y el reloj se queda en rojo hasta llenarse. P.tmBat: 0-100 (sin definir = llena); P.tmBatV: 1 = agotada, esperando.
 // ============================================================
 SAVEKEYS.push('tmBat', 'tmBatV');
-// 8.54: las mejoras del Brazalete dan más segundos, recarga más corta y transformarse otra vez sin llegar al 100 %
-const tmbUso = P => 180 + 20 * bzMej(P, 'bat'), tmbCarga = P => 50 - 5 * bzMej(P, 'bat'), tmbTope = P => [100, 80, 65, 50][bzMej(P, 'cambio')];
+// 8.87: 5 min con el Brazalete Génesis (nivel 700, …_v887b_genesis.js). 8.54: las mejoras del Brazalete dan más segundos, recarga más corta y transformarse otra vez sin llegar al 100 %
+const tmbUso = P => (genNv(P) ? 300 : 180) + 20 * bzMej(P, 'bat'), tmbCarga = P => 50 - 5 * bzMej(P, 'bat'), tmbTope = P => [100, 80, 65, 50][bzMej(P, 'cambio')];
 function tmbPct(P) { const v = P.tmBat; return typeof v === 'number' && v >= 0 ? Math.min(100, v) : 100; }
 function tmbSeg(P) { return Math.ceil(tmActive(P) ? tmbPct(P) / 100 * tmbUso(P) : Math.max(0, (P.tmBatV ? tmbTope(P) : 100) - tmbPct(P)) / 100 * tmbCarga(P)); }   // segundos que quedan de forma o para llenarse
 let tmbAviso = 0;
