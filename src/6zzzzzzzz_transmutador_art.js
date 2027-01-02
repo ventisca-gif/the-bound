@@ -45,8 +45,8 @@
  function device(p,A,L,scale){if(L.tmNo)return;const w=wrist(A,L),x=Math.round(w.x*scale),y=Math.round(w.y*scale),r=scale===1?2:4,tg=p.tg;p.tg=3;
   // The left wrist is drawn independently in all four directions; the right view is never a mirrored left watch.
   const set=(dx,dy,c)=>{const xx=x+dx,yy=y+dy,k=yy*p.w+xx;if(xx<0||yy<0||xx>=p.w||yy>=p.h)return;const tag=p.t?.[k];if(tag&&tag!==3)return;p.set(xx,yy,c);};
-  for(let dy=-r;dy<=r;dy++)for(let dx=-r-1;dx<=r+1;dx++){if(Math.abs(dx)===r+1&&Math.abs(dy)===r)continue;set(dx,dy,C(Math.abs(dy)===r?'#999f96':Math.abs(dx)>=r?'#363e36':'#111811'));}
-  for(let dx=-r;dx<=r;dx++){set(dx,-r+1,C('#d0d3c5'));set(dx,r-1,C('#aeb5a6'));}
+  for(let dy=-r;dy<=r;dy++)for(let dx=-r-1;dx<=r+1;dx++){if(Math.abs(dx)===r+1&&Math.abs(dy)===r)continue;set(dx,dy,C(Math.abs(dy)===r?(L.tmGz?(dx<0?'#0f5a1e':'#1eaa32'):'#999f96'):Math.abs(dx)>=r?(L.tmGz?'#8c95a4':'#363e36'):'#111811'));}
+  for(let dx=-r;dx<=r;dx++){set(dx,-r+1,C(L.tmGz?'#1eaa32':'#d0d3c5'));set(dx,r-1,C(L.tmGz?'#128a24':'#aeb5a6'));}
   const gm=L.tmGem||['#5a9a1c','#b4f450'];// 8.45: esfera verde, como el reloj de la pantalla
   if(scale===1){set(0,0,C(gm[0]));set(1,0,C(gm[1]));}else{for(let yy=-1;yy<=1;yy++)for(let xx=-1;xx<=1;xx++)set(xx,yy,C(xx<0?gm[0]:gm[1]));set(-2,-2,C('#b4bda8'));set(2,2,C('#76826e'));}
   p.tg=tg;
