@@ -482,6 +482,21 @@ const TM_FORMS = {
       { n: ['Vainas explosivas', 'Exploding pods'], ico: 'vainas', cd: 10, mp: 0.09, m: 2.9, sim: { k: 'proj', hits: 3 }, run: c => c.extra('nu_zz_vainas') },
       { n: ['Renacer', 'Rebirth'], ico: 'renacer', cd: 20, mp: 0.12, m: 3.4, sim: { k: 'nova', hits: 1, shield: 16, dur: 5 }, run: c => c.extra('nu_zz_renacer') }
     ]
+  },
+  // 8.88: segunda forma del Génesis, igual de fuerte que Zarza contando lo que pegan sus copias. Ver …_zz_v888_coro.js.
+  coro: {
+    n: ['Coro', 'Chorus'], role: ['Ondas de sonido y copias', 'Sound waves and copies'], gem: ['#8a939c', '#a4ec3c'], col: '#a4ec3c', lv: 700,
+    pas: [['Una voz, muchos cuerpos', 'One voice, many bodies'], ['sus copias no se van: pelean a tu lado, repiten tus técnicas, se llevan parte de cada golpe y vuelven si caen. Si te fueran a matar, sigues en una de ellas (cada 90 s).', 'its copies never leave: they fight by your side, repeat your techniques, take part of every hit and come back if they fall. If you would be killed, you live on in one of them (every 90 s).']],
+    buff: g => ({ atk: tmLerp(0.18, 0.5, g), def: tmLerp(0.13, 0.31, g), hp: tmLerp(0.52, 0.86, g), spd: 0.02 }), armor: 0.295,
+    punch: 1.3,
+    techs: [
+      { n: ['Grito sónico', 'Sonic scream'], ico: 'grito', cd: 3, mp: 0.035, m: 0.85, sim: { k: 'flurry', hits: 3 }, run: c => c.extra('nu_cr8_grito') },
+      { n: ['Multiplicarse', 'Multiply'], ico: 'multiplica', cd: 14, mp: 0.08, m: 2.8, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cr8_multiplica') },
+      { n: ['¡A coro!', 'In chorus!'], ico: 'coro', cd: 10, mp: 0.09, m: 1.75, sim: { k: 'nova', hits: 4 }, run: c => c.extra('nu_cr8_coro') },
+      { n: ['Muro de sonido', 'Wall of sound'], ico: 'muro', cd: 18, mp: 0.1, m: 0.5, sim: { k: 'nova', hits: 8, shield: 12, dur: 5 }, run: c => c.extra('nu_cr8_muro') },
+      { n: ['Cambio de voz', 'Voice swap'], ico: 'cambio', cd: 8, mp: 0.06, m: 4.2, sim: { k: 'nova', hits: 1 }, run: c => c.extra('nu_cr8_cambio') },
+      { n: ['Resonancia', 'Resonance'], ico: 'resonancia', cd: 11, mp: 0.09, m: 2.3, sim: { k: 'nova', hits: 3 }, run: c => c.extra('nu_cr8_resonancia') }
+    ]
   }
 };
 // técnicas de ahora mismo: { k: prefijo de sus recargas, t: técnicas } (Circuito las cambia en modo tanque)

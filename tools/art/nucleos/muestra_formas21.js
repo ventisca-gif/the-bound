@@ -1,7 +1,6 @@
 // Muestra de Coro (formas21.js): e21(_, cuadro) → lienzo 640×420 a 2×, suelo en y = 378. python3 muestra_formas17.py fondo x y carpeta formas20.js,muestra_formas20.js,formas21.js,muestra_formas21.js e21 coro
-const coS = ['#123a0c', '#48a81c', '#a4ec3c', '#f4ffd8'];
 // onda de sonido como en la serie: aro completo, blanco y transparente, en píxel de 2; sq aplasta a lo ancho o a lo alto
-const e21Aro = (g, x, y, r, w = 9, al = .5, sx = 1, sy = 1) => { if (r < 5 || w < 2 || al <= 0) return; g.save(); for (let b = Math.floor((y - (r + w) * sy) / 2) * 2; b < y + (r + w) * sy; b += 2) for (let a = Math.floor((x - (r + w) * sx) / 2) * 2; a < x + (r + w) * sx; a += 2) { const d = Math.hypot((a + 1 - x) / sx, (b + 1 - y) / sy) - r; if (Math.abs(d) > w / 2) continue; g.globalAlpha = al * (Math.abs(d) < w * .2 ? 1 : .62); g.fillStyle = Math.abs(d) < w * .2 ? '#ffffff' : '#cfe8f0'; g.fillRect(a, b, 2, 2); } g.restore(); };
+const e21Aro = coAro;
 // aros que salen de la boca hacia dir, crecen y se apagan
 const e21Voz = (g, x, y, e, dir = 1, N = 4, L = 400, z = 1) => { for (let k = 0; k < N; k++) { const r = (e * 24 + k * L / N) % L; if (r > e * 30 + 8) continue; const u = r / L; e21Aro(g, x + dir * r, y + u * 16, (12 + u * 62) * z, 7 + u * 5, .72 * (1 - u * u * .85), .82); } };
 // nota de golpe: barras de ecualizador sobre el enemigo
