@@ -27,7 +27,7 @@ function tmjAtlas(h, e) { tmjLoad(h); if (e._tmAt && e._tmAt.h === h) return e._
   return A; }
 // retratos: siempre a su tamaño real, sin encoger ni suavizar (Sergio: «que no se vea borroso»)
 function tmjPortrait(h, cv, bust) { const I = h.mini; if (!I.naturalWidth) { I.addEventListener('load', () => tmjPortrait(h, cv, bust), { once: true }); return; } const w = I.naturalWidth, H0 = I.naturalHeight;
-  if (!bust) cv.width = cv.height = Math.max(w, H0) + 8; const x = cv.getContext('2d'), W = cv.width, H = cv.height, k = bust ? Math.max(1, Math.floor(W / 64)) : 1, up = bust ? h.cara || 0 : 0; x.imageSmoothingEnabled = false; x.clearRect(0, 0, W, H); x.drawImage(I, Math.round((W - w * k) / 2), bust ? 3 - up * k : H - H0 - 4, w * k, H0 * k); }
+  if (!bust) cv.width = cv.height = Math.max(w, H0) + 8; const x = cv.getContext('2d'), W = cv.width, H = cv.height, k = bust ? Math.max(1, Math.floor(W / 64)) : 1, up = bust ? h.cara || 0 : 0; x.imageSmoothingEnabled = false; x.clearRect(0, 0, W, H); x.drawImage(I, Math.round((W - w * k) / 2) - (bust ? (h.cx || 0) * k : 0), bust ? 3 - up * k : H - H0 - 4, w * k, H0 * k); }
 function tmjPose(h, e) { // [animación, cuadro, efecto]
   const idle = ['idle', Math.floor(G.t * h.fps) % 8]; if (!e) return idle; const s = e._cb, B = h.basico;
   if (s) { const k = (G.t - s.t0) / s.dur; if (k >= 0 && k < 1 && h.anims[s.k]) { const i = (s.a + Math.floor(k * s.n)) % h.anims[s.k]; if (h.rueda) { if (i < 2 && k < .5 && G.t - (e._rdT || -9) < 0.6 && s.k !== h.basico[0]) return ['rueda', 0]; if (i > 1 || s.k === h.basico[0]) e._rdT = G.t; } return [s.k, i, 1]; } e._cb = null; }
