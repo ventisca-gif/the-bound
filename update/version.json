@@ -1,34 +1,19 @@
 {
- "build": 512,
- "ver": "8.90",
+ "build": 513,
+ "ver": "8.91",
  "date": "2027-01-02",
  "file": "thebound.html",
- "size": 99376150,
- "sha256": "7705d4803da38fd458f6b5355d306f77dcb1734e2ed9b4ce16d9a00384db7cb9",
+ "size": 89156263,
+ "sha256": "9f771b6fcc7488d68508b395c09f38d8f72e3b4409c10f1802b43808611ecef6",
  "minApk": 24,
  "gz": "thebound.html.gz",
- "gzSize": 68096455,
- "gzSha256": "3d43d907e77fdcff68940e4f067d00641bdb8cb47cfdcbbf42d20e0213440c32",
+ "gzSize": 60337966,
+ "gzSha256": "e4b98e4b4aafcf69ede8398e692ec9e32e36e739a399f6bc1a0d3ecdc04353ca",
  "packs": [
-  {
-   "f": "enemigos-e10c20ad5e85.pak",
-   "n": 201495,
-   "h": "e10c20ad5e854fc3d8e840b0a330a4d0df1c770a8c890d0a0d4eaf77c3f00606"
-  },
   {
    "f": "enemigos-f4c022d02e9e.pak",
    "n": 6613657,
    "h": "f4c022d02e9e3e4f011aa89c76e9529001298d9bcf54f8f5e321e5a5f6abd8c9"
-  },
-  {
-   "f": "enemigos-ed3fc66a19ca.pak",
-   "n": 416979,
-   "h": "ed3fc66a19ca9dadf230cf8a360d79db86bf2e679372b14a700397e299385d6a"
-  },
-  {
-   "f": "enemigos-d4eeecb0bcad.pak",
-   "n": 405221,
-   "h": "d4eeecb0bcadc7ee0d2f2f5ec75ff50baa01429c0c995332932d90d52c76d1f5"
   },
   {
    "f": "enemigos-81ab926ce5ec.pak",
@@ -61,49 +46,9 @@
    "h": "27a589c05251d8dc85ce45e9189203529d9f223154923355cd8b7822eaf2221e"
   },
   {
-   "f": "enemigos-c4308d5e1135.pak",
-   "n": 98170,
-   "h": "c4308d5e1135f1caecd432b55da056c8447be4e5f804e78af30f316e1a3ffeb2"
-  },
-  {
-   "f": "enemigos-940b12474b30.pak",
-   "n": 457526,
-   "h": "940b12474b30f3aa36ffbddbbae03f5905c65c6d6a7a09eb4346b2765078e240"
-  },
-  {
-   "f": "enemigos-611dba4d3b8a.pak",
-   "n": 52659,
-   "h": "611dba4d3b8a04777f53ce12937fa9f4d4be0d153df1f967b0a5a7aaec1b6904"
-  },
-  {
-   "f": "enemigos-bf4caf6d9520.pak",
-   "n": 268403,
-   "h": "bf4caf6d95208f68bcb86b0b2a0fd0a5b9f68d3de49418e9e34224be19f514be"
-  },
-  {
    "f": "enemigos-5692571a4653.pak",
    "n": 797696,
    "h": "5692571a46530073b8f4a7591a4e1673c854bc8375125c5fd23d97e0af824b23"
-  },
-  {
-   "f": "enemigos-b4e689e73e27.pak",
-   "n": 74650,
-   "h": "b4e689e73e27c89c542e3ea9258e52b07c8c0f03b7ae11502fb5d5bbc069ae92"
-  },
-  {
-   "f": "enemigos-f8b34bb38e71.pak",
-   "n": 464279,
-   "h": "f8b34bb38e71115e2cf8884cca0e8e965e184055e9eccd0f29623f9b78b94cbd"
-  },
-  {
-   "f": "enemigos-f3f10d16fdaa.pak",
-   "n": 317638,
-   "h": "f3f10d16fdaa48871f498f91e6353a3c1ef41ca07b7de684eb4de3d276434b70"
-  },
-  {
-   "f": "enemigos-fd2a3116bd40.pak",
-   "n": 246000,
-   "h": "fd2a3116bd40802d1196a28e0f021ee6546d75b23adf7295412440cdd23c7c1b"
   },
   {
    "f": "enemigos-196d82ea8584.pak",
@@ -116,14 +61,14 @@
    "h": "12b79cc472d7ad2f1cad962435b04f07a7bed8d52e96c05df9c31725b01acf88"
   },
   {
-   "f": "enemigos-62c77577c137.pak",
-   "n": 322185,
-   "h": "62c77577c1378445f421028a8a98db4f9c953c0124716fb682a032602bb4dda6"
+   "f": "enemigos-679855c36166.pak",
+   "n": 3809820,
+   "h": "679855c361665a16c01123f39cdebf35467cef2812e036686a593630b8e6e8da"
   },
   {
-   "f": "enemigos-bb701025169a.pak",
-   "n": 484642,
-   "h": "bb701025169a5e1be63c672c238ab4c8dd690b816e3d18cbe5da36d7eab14684"
+   "f": "enemigos-6ca464c03e64.pak",
+   "n": 7757615,
+   "h": "6ca464c03e640731d6b0397616dd274c535455d78adcae4f8827b682b2a16205"
   },
   {
    "f": "enemigos-ccfd237c33ca.pak",
@@ -204,21 +149,31 @@
    "f": "enemigos-23b8f8e6079a.pak",
    "n": 4580719,
    "h": "23b8f8e6079a19f9996053de08bd20a35c59ee5e05c5949bd0690a1610df5ae4"
+  },
+  {
+   "f": "enemigos-868dcb033316.pak",
+   "n": 395996,
+   "h": "868dcb0333169273e9e1a0d7de95184ca32ab12300c84fdbb13e76031ded114b"
+  },
+  {
+   "f": "enemigos-daba91bc8e78.pak",
+   "n": 391718,
+   "h": "daba91bc8e78904ec8ce57035a8f0345e8b89098b70679d1bed881dd9d324628"
   }
  ],
  "apk": "https://github.com/ventisca-gif/the-bound-update/releases/latest",
  "notes": {
   "es": [
-   "🦖 Transmutador: Gigarrex, la tercera forma del Brazalete Génesis (nivel 700) y la más fuerte hasta ahora. Es un poco más alto que Coloso.",
-   "📈 Crece: cada golpe que recibe lo hace más grande, hasta 4 veces. Le salen púas, pega más, aguanta más y devuelve daño.",
-   "🛡️ Siete técnicas: puños de cantera, crecer, ¡tanque va!, terremoto, palmada de trueno, lluvia de púas y caída del coloso.",
-   "⌚ Está en el dial con el Génesis puesto, junto a Zarza y Coro, con su cinemática y su página en la Omnipedia."
+   "🕷️ Transmutador: dos formas nuevas en el Brazalete Génesis (nivel 700), con fuerza y vida parecidas a Zarza y Coro.",
+   "🐒 Simiaraña: cuatro brazos, cuatro ojos y redes. Cuatro zarpas, Red pegajosa, Balanceo, Capullo, Telaraña gigante y Danza de la araña. Cada 6 segundos ve venir un golpe y lo esquiva.",
+   "🌈 Cromalux: un cristal que come luz. Puños de cristal, Rayo arcoíris, Absorber, Estallido de siete colores, Jardín de cristal y Mundo gris. Cada golpe enciende un color; con los siete, el rayo pega el doble.",
+   "⬇️ La descarga de las actualizaciones pesa menos."
   ],
   "en": [
-   "🦖 Transmuter: Gigarrex, the third form of the Genesis Bracelet (level 700) and the strongest so far. It is a bit taller than Colossus.",
-   "📈 It grows: every hit it takes makes it bigger, up to 4 times. Spikes come out, it hits harder, resists more and hits back.",
-   "🛡️ Seven techniques: quarry fists, grow, tank toss, earthquake, thunderclap, spike rain and titan drop.",
-   "⌚ It is on the dial while wearing the Genesis, next to Firethorn and Chorus, with its cinematic and its Omnipedia page."
+   "🕷️ Transmuter: two new forms in the Genesis Bracelet (level 700), with strength and health similar to Firethorn and Chorus.",
+   "🐒 Spidermunk: four arms, four eyes and webs. Four claws, Sticky web, Swing, Cocoon, Giant web and Spider dance. Every 6 seconds it sees a hit coming and dodges it.",
+   "🌈 Chromalux: a crystal that eats light. Crystal fists, Rainbow beam, Absorb, Seven-color burst, Crystal garden and Gray world. Every hit lights up a color; with all seven, the beam deals double damage.",
+   "⬇️ Updates are now a smaller download."
   ]
  }
 }

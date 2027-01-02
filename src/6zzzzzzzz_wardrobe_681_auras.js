@@ -84,6 +84,7 @@ for(const [key,img] of Object.entries(AURA681_ART)){
  };
  paint.hd=true;AURA2['a681_'+key]=paint;
  img.addEventListener('load',()=>WDA.effects.clear());
+ if(img.pk)pkImg(img);
 }
 if(typeof GSIS!=='undefined')GSIS.unshift(['auras681','✦ '+L2('Diez auras nuevas en el Armario','Ten new Wardrobe auras'),()=>[
  L2('Armario › Auras: cinco efectos dibujados por el motor y cinco con arte animado de inspiración anime y fantasía. Se compran con el oro existente y se equipa una a la vez.','Wardrobe › Auras: five engine-drawn effects and five animated anime/fantasy-inspired artworks. Buy with existing gold and equip one at a time.'),
